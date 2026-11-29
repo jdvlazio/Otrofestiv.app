@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "IG @9_festcineprovinciadevelez (láminas) vía provinciadevelez-2026-catalogo.json",
-  "capturado": "2026-11-27",
+  "capturado": "2026-11-29",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "_por_que_secciones": "Rótulos de las láminas y la web: «SELECCIÓN OFICIAL 2026», «FRANJA INFANTIL», «MUESTRA ESPECIAL». PROPUESTA para Juan. «Muestra Central» se suma cuando tenga función.",
@@ -1243,7 +1243,7 @@
    "time": "20:00",
    "day_order": 5,
    "venue": "Parque Emilio Ulloa - Barbosa",
-   "has_qa": false,
+   "has_qa": true,
    "synopsis": "Cuenta cómo abrir una pequeña puerta en la juventud puede traer problemas enormes: quien siembra vientos cosecha tempestades.",
    "synopsis_lang": "es",
    "poster": "/assets/provinciadevelez-2026/tres-lunas-nuevas.jpg",
@@ -1260,6 +1260,7 @@
    "_fid": "f_98f2cf4a66",
    "id": "f_98f2cf4a66",
    "is_free": true,
+   "qa_type": "team",
    "_procedencia": {
     "day": {
      "tipo": "festival-web",
@@ -1282,8 +1283,14 @@
      "fecha": "2026-11-27"
     },
     "has_qa": {
-     "tipo": "festival-web",
-     "fecha": "2026-11-27"
+     "tipo": "juan",
+     "fecha": "2026-11-29",
+     "frase": "Tres lunas nuevas: está súper claro que hay conversatorio (IG DgQ_70SkZ6E)"
+    },
+    "qa_type": {
+     "tipo": "juan",
+     "fecha": "2026-11-29",
+     "frase": "Tres lunas nuevas: está súper claro que hay conversatorio (IG DgQ_70SkZ6E)"
     },
     "title": {
      "tipo": "festival-web",
@@ -1529,7 +1536,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-11-27T22:16:50",
+  "fecha": "2026-11-29T11:20:07",
   "plan_sha": "254aa265ad13e76d",
   "paso": 7,
   "cmd": "python3 pipeline/provinciadevelez-2026-verificar.py"

@@ -28,6 +28,30 @@
     "fecha": "2026-11-27"
    },
    "evidencia": "Story de IG del festival vista por Juan (26-27 nov); Carolina Muñoz es la directora de la obra"
+  },
+  {
+   "funcion": "f_98f2cf4a66",
+   "casilla": "has_qa",
+   "valor": true,
+   "contra": false,
+   "fuente": {
+    "tipo": "juan",
+    "frase": "Tres lunas nuevas: está súper claro que hay conversatorio (IG DgQ_70SkZ6E)",
+    "fecha": "2026-11-29"
+   },
+   "evidencia": "IG del festival p/DgQ_70SkZ6E: «Tres lunas nuevas», 5 dic 8:00 p. m., Parque Emilio Ulloa, «con la presencia del director y preguntas del público»"
+  },
+  {
+   "funcion": "f_98f2cf4a66",
+   "casilla": "qa_type",
+   "valor": "team",
+   "contra": null,
+   "fuente": {
+    "tipo": "juan",
+    "frase": "Tres lunas nuevas: está súper claro que hay conversatorio (IG DgQ_70SkZ6E)",
+    "fecha": "2026-11-29"
+   },
+   "evidencia": "IG del festival p/DgQ_70SkZ6E: «Tres lunas nuevas», 5 dic 8:00 p. m., Parque Emilio Ulloa, «con la presencia del director y preguntas del público»"
   }
  ]
 }
