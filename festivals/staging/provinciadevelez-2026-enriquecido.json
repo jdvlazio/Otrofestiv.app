@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "TMDB + letterboxd.com/tmdb/<id>, emparejado con ficha_verifica() (director + año ±1 o duración ±3 min). Lo que no verifica no entra.",
-  "capturado": "2026-11-27"
+  "capturado": "2026-11-29"
  },
  "obras": [
   {
@@ -59,7 +59,7 @@
    "lbSlug": "de-la-tradicion-a-la-prohibicion",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/de-la-tradicion-a-la-prohibicion.jpg",
    "posterSource": "tmdb",
    "director_heredado": "Lente Andino Films",
@@ -79,9 +79,10 @@
    "duracion_tmdb": 7,
    "pais_tmdb": "Colombia",
    "lbSlug": "ecos-del-canaveral",
-   "_verificado": "director ✓ + título idéntico; no hay año ni duración EN COMÚN con qué contrastar",
+   "_verificado": "el catálogo ya la tiene (w_FZRWMRPKYHC4, provinciadevelez-2026)",
+   "work_id": "w_FZRWMRPKYHC4",
    "_director": "Juan Sebastián Parra",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/ecos-del-canaveral.jpg",
    "posterSource": "tmdb"
   },
@@ -99,7 +100,7 @@
    "lbSlug": "el-arte-de-inmortalizar-mortales",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Javier Jiménez Corzo",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-arte-de-inmortalizar-mortales.jpg",
    "posterSource": "tmdb"
   },
@@ -117,7 +118,7 @@
    "lbSlug": "el-dolor-del-vientre",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "María Candelaria Aldana",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-dolor-del-vientre.jpg",
    "posterSource": "tmdb"
   },
@@ -135,7 +136,7 @@
    "lbSlug": "fantastic-mr-fox",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB 10315 «Fantastic Mr. Fox» (2009) de Wes Anderson: la web la presenta como «El fantástico Sr. Fox · Wes Anderson · stop motion» y la lámina del 18 nov pinta el afiche francés «Fantastic Mr. Fox · un film de Wes Anderson» (Amalric, Huppert). Título en español de la obra",
    "_director": "Wes Anderson",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-fantastico-sr-fox.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Estados Unidos",
@@ -157,7 +158,7 @@
    "lbSlug": "el-latir-de-la-memoria",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Javier Jiménez Corzo",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-latir-de-la-memoria.jpg",
    "posterSource": "tmdb"
   },
@@ -170,15 +171,15 @@
    "synopsis_en": "El Pescador is an intimate portrait of the Caribbean through the lives of those who devote themselves to the sea. From the voice of a Puerto Rican fisherman to the bond between a father and his son in Colombia, the film reveals how fishing both unites and distinguishes, portraying a legacy shaped by tradition, struggle, and hope. Filmed in La Parguera, Lajas, Puerto Rico and Palomino, La Guajira, Colombia.",
    "genero": "Documental",
    "anio_tmdb": 0,
+   "duracion_tmdb": 10,
    "pais_tmdb": "",
    "lbSlug": "el-pescador-1",
    "_verificado": "el catálogo ya la tiene (w_7JCX65BM88M0, provinciadevelez-2026)",
    "work_id": "w_7JCX65BM88M0",
    "_director": "Juan Cruz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-pescador.jpg",
    "posterSource": "tmdb",
-   "duracion_tmdb": 10,
    "_heredado": {
     "duracion_tmdb": "catálogo w_7JCX65BM88M0 (provinciadevelez-2026)"
    }
@@ -197,7 +198,7 @@
    "lbSlug": "entre-amigos-1",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Edward Llanos, Simón Muñoz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/entre-amigos.jpg",
    "posterSource": "tmdb"
   },
@@ -216,7 +217,7 @@
    "_verificado": "el catálogo ya la tiene (w_7JCXP98PJ2V9, provinciadevelez-2026)",
    "work_id": "w_7JCXP98PJ2V9",
    "_director": "Absalón Rincón Muñoz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/escision-de-la-cigarra.jpg",
    "posterSource": "tmdb"
   },
@@ -234,7 +235,7 @@
    "lbSlug": "la-belleza-1",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Nelson Silva",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/la-belleza-v2.jpg",
    "posterSource": "tmdb"
   },
@@ -275,7 +276,7 @@
    "lbSlug": "la-imaginada",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Carolina Muñoz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/la-imaginada.jpg",
    "posterSource": "tmdb"
   },
@@ -293,7 +294,7 @@
    "lbSlug": "limones",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Sergio Fernández, Nicolás Duque",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/limones.jpg",
    "posterSource": "tmdb"
   },
@@ -311,7 +312,7 @@
    "lbSlug": "llantos-del-monte",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/llantos-del-monte.jpg",
    "posterSource": "tmdb"
   },
@@ -351,7 +352,7 @@
    "lbSlug": "nueve-jueves-en-riachuelo",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Nelson Silva",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/nueve-jueves-en-riachuelo-v2.jpg",
    "posterSource": "tmdb"
   },
@@ -369,7 +370,7 @@
    "lbSlug": "olvidar-a-miriam",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Tatiana Lobera",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/olvidar-a-miriam.jpg",
    "posterSource": "tmdb"
   },
@@ -387,7 +388,7 @@
    "lbSlug": "paisaje-niebla",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Fabián Chávez",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/paisaje-niebla.jpg",
    "posterSource": "tmdb"
   },
@@ -405,7 +406,7 @@
    "lbSlug": "pez-azul-1",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "J. Joel Gómez G.",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/pez-azul-v2.jpg",
    "posterSource": "tmdb"
   },
@@ -423,7 +424,7 @@
    "lbSlug": "salvemos-el-agua",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/salvemos-el-agua.jpg",
    "posterSource": "tmdb"
   },
@@ -475,9 +476,10 @@
    "pais_tmdb": "Colombia",
    "title_en": "Three New Moons",
    "lbSlug": "three-new-moons",
-   "_verificado": "director ✓ + título idéntico; no hay año ni duración EN COMÚN con qué contrastar",
+   "_verificado": "el catálogo ya la tiene (w_EJEM1K21JJAJ, provinciadevelez-2026)",
+   "work_id": "w_EJEM1K21JJAJ",
    "_director": "Rodrigo Dimaté",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/tres-lunas-nuevas.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Colombia",
@@ -499,7 +501,7 @@
    "lbSlug": "uma-unjirinaka-alto-milluni",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Left Hand Rotation",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/uma-unjirinaka-alto-milluni.jpg",
    "posterSource": "tmdb"
   },
@@ -622,7 +624,7 @@
    "lbSlug": "de-la-tradicion-a-la-prohibicion",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/de-la-tradicion-a-la-prohibicion.jpg",
    "posterSource": "tmdb",
    "director_heredado": "Lente Andino Films",
@@ -641,9 +643,10 @@
    "duracion_tmdb": 7,
    "pais_tmdb": "Colombia",
    "lbSlug": "ecos-del-canaveral",
-   "_verificado": "director ✓ + título idéntico; no hay año ni duración EN COMÚN con qué contrastar",
+   "_verificado": "el catálogo ya la tiene (w_FZRWMRPKYHC4, provinciadevelez-2026)",
+   "work_id": "w_FZRWMRPKYHC4",
    "_director": "Juan Sebastián Parra",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/ecos-del-canaveral.jpg",
    "posterSource": "tmdb"
   },
@@ -660,7 +663,7 @@
    "lbSlug": "el-arte-de-inmortalizar-mortales",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Javier Jiménez Corzo",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-arte-de-inmortalizar-mortales.jpg",
    "posterSource": "tmdb"
   },
@@ -677,7 +680,7 @@
    "lbSlug": "el-dolor-del-vientre",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "María Candelaria Aldana",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-dolor-del-vientre.jpg",
    "posterSource": "tmdb"
   },
@@ -694,7 +697,7 @@
    "lbSlug": "fantastic-mr-fox",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB 10315 «Fantastic Mr. Fox» (2009) de Wes Anderson: la web la presenta como «El fantástico Sr. Fox · Wes Anderson · stop motion» y la lámina del 18 nov pinta el afiche francés «Fantastic Mr. Fox · un film de Wes Anderson» (Amalric, Huppert). Título en español de la obra",
    "_director": "Wes Anderson",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-fantastico-sr-fox.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Estados Unidos",
@@ -715,7 +718,7 @@
    "lbSlug": "el-latir-de-la-memoria",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Javier Jiménez Corzo",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-latir-de-la-memoria.jpg",
    "posterSource": "tmdb"
   },
@@ -727,15 +730,15 @@
    "synopsis_en": "El Pescador is an intimate portrait of the Caribbean through the lives of those who devote themselves to the sea. From the voice of a Puerto Rican fisherman to the bond between a father and his son in Colombia, the film reveals how fishing both unites and distinguishes, portraying a legacy shaped by tradition, struggle, and hope. Filmed in La Parguera, Lajas, Puerto Rico and Palomino, La Guajira, Colombia.",
    "genero": "Documental",
    "anio_tmdb": 0,
+   "duracion_tmdb": 10,
    "pais_tmdb": "",
    "lbSlug": "el-pescador-1",
    "_verificado": "el catálogo ya la tiene (w_7JCX65BM88M0, provinciadevelez-2026)",
    "work_id": "w_7JCX65BM88M0",
    "_director": "Juan Cruz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/el-pescador.jpg",
    "posterSource": "tmdb",
-   "duracion_tmdb": 10,
    "_heredado": {
     "duracion_tmdb": "catálogo w_7JCX65BM88M0 (provinciadevelez-2026)"
    }
@@ -753,7 +756,7 @@
    "lbSlug": "entre-amigos-1",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Edward Llanos, Simón Muñoz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/entre-amigos.jpg",
    "posterSource": "tmdb"
   },
@@ -771,7 +774,7 @@
    "_verificado": "el catálogo ya la tiene (w_7JCXP98PJ2V9, provinciadevelez-2026)",
    "work_id": "w_7JCXP98PJ2V9",
    "_director": "Absalón Rincón Muñoz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/escision-de-la-cigarra.jpg",
    "posterSource": "tmdb"
   },
@@ -788,7 +791,7 @@
    "lbSlug": "la-belleza-1",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Nelson Silva",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/la-belleza-v2.jpg",
    "posterSource": "tmdb"
   },
@@ -827,7 +830,7 @@
    "lbSlug": "la-imaginada",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Carolina Muñoz",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/la-imaginada.jpg",
    "posterSource": "tmdb"
   },
@@ -844,7 +847,7 @@
    "lbSlug": "limones",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Sergio Fernández, Nicolás Duque",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/limones.jpg",
    "posterSource": "tmdb"
   },
@@ -861,7 +864,7 @@
    "lbSlug": "llantos-del-monte",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/llantos-del-monte.jpg",
    "posterSource": "tmdb"
   },
@@ -899,7 +902,7 @@
    "lbSlug": "nueve-jueves-en-riachuelo",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Nelson Silva",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/nueve-jueves-en-riachuelo-v2.jpg",
    "posterSource": "tmdb"
   },
@@ -916,7 +919,7 @@
    "lbSlug": "olvidar-a-miriam",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Tatiana Lobera",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/olvidar-a-miriam.jpg",
    "posterSource": "tmdb"
   },
@@ -933,7 +936,7 @@
    "lbSlug": "paisaje-niebla",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Fabián Chávez",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/paisaje-niebla.jpg",
    "posterSource": "tmdb"
   },
@@ -950,7 +953,7 @@
    "lbSlug": "pez-azul-1",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "J. Joel Gómez G.",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/pez-azul-v2.jpg",
    "posterSource": "tmdb"
   },
@@ -967,7 +970,7 @@
    "lbSlug": "salvemos-el-agua",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/salvemos-el-agua.jpg",
    "posterSource": "tmdb"
   },
@@ -1017,9 +1020,10 @@
    "pais_tmdb": "Colombia",
    "title_en": "Three New Moons",
    "lbSlug": "three-new-moons",
-   "_verificado": "director ✓ + título idéntico; no hay año ni duración EN COMÚN con qué contrastar",
+   "_verificado": "el catálogo ya la tiene (w_EJEM1K21JJAJ, provinciadevelez-2026)",
+   "work_id": "w_EJEM1K21JJAJ",
    "_director": "Rodrigo Dimaté",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/tres-lunas-nuevas.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Colombia",
@@ -1040,7 +1044,7 @@
    "lbSlug": "uma-unjirinaka-alto-milluni",
    "_verificado": "declarada a mano: alta en TMDB hecha por nosotros el 2026-11-27 (registro provinciadevelez-2026-altas.json)",
    "_director": "Left Hand Rotation",
-   "_sondeado": "2026-11-27",
+   "_sondeado": "2026-11-29",
    "poster": "/assets/provinciadevelez-2026/uma-unjirinaka-alto-milluni.jpg",
    "posterSource": "tmdb"
   },
