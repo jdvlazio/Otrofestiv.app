@@ -51,7 +51,7 @@ class ConDireccion(unittest.TestCase):
     def test_direccion_precisa_sin_ficha_queda_en_la_direccion(self):
         g = self.base()
         n = G.con_direccion(g, 'Auditorio Juan Carlos Escobar', 'Cra. 51 #51-55', 'https://itagui.gov.co/x', 'Itagüí',
-                            geocodificar=lambda d, c: geo(*CAMI), buscar=lambda *a: [])
+                            geocodificar=lambda d, c, **k: geo(*CAMI), buscar=lambda *a, **k: [])
         self.assertEqual((n['lat'], n['lng'], n['_prec'], n['_place_id']), (*CAMI, 'maps', 'dir1'))
         self.assertEqual(n['_fuente'], 'https://itagui.gov.co/x')
         self.assertNotIn('_todo', n)
@@ -59,19 +59,19 @@ class ConDireccion(unittest.TestCase):
     def test_con_ficha_con_nombre_en_ese_punto_toma_la_ficha(self):
         g = self.base()
         n = G.con_direccion(g, 'Auditorio Juan Carlos Escobar', 'Cra. 51 #51-55', 'https://x.co', 'Itagüí',
-                            geocodificar=lambda d, c: geo(*CAMI),
-                            buscar=lambda *a: [cand('Auditorio Juan Carlos Escobar', 6.17338, -75.6088, 'pX')])
+                            geocodificar=lambda d, c, **k: geo(*CAMI),
+                            buscar=lambda *a, **k: [cand('Auditorio Juan Carlos Escobar', 6.17338, -75.6088, 'pX')])
         self.assertEqual(n['_place_id'], 'pX')
 
     def test_direccion_imprecisa_no_entra(self):
         with self.assertRaises(SystemExit):
             G.con_direccion(self.base(), 'Auditorio Juan Carlos Escobar', 'Itagüí', 'https://x.co', 'Itagüí',
-                            geocodificar=lambda d, c: geo(*CAMI, precisa=False), buscar=lambda *a: [])
+                            geocodificar=lambda d, c, **k: geo(*CAMI, precisa=False), buscar=lambda *a, **k: [])
 
     def test_sin_fuente_no_entra(self):
         with self.assertRaises(SystemExit):
             G.con_direccion(self.base(), 'Auditorio Juan Carlos Escobar', 'Cra. 51 #51-55', '', 'Itagüí',
-                            geocodificar=lambda d, c: geo(*CAMI), buscar=lambda *a: [])
+                            geocodificar=lambda d, c, **k: geo(*CAMI), buscar=lambda *a, **k: [])
 
 
 if __name__ == '__main__':

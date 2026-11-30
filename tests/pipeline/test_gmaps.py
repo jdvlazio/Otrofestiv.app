@@ -143,3 +143,30 @@ class Almacen(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class Pais(unittest.TestCase):
+    """30 nov 2026: `country:CO` fijo mandaba Tribeca/FINCA/Olhar al centro de Colombia."""
+
+    def test_el_pais_va_a_la_consulta(self):
+        urls = []
+        def h(url, body=None, headers=None):
+            urls.append(url)
+            return geo_ok(40.72, -74.01)
+        os.environ.setdefault('GOOGLE_MAPS_API_KEY', 'x')
+        gmaps.geocodificar('375 Greenwich St', 'New York', http=h, pais='US')
+        self.assertIn('country%3AUS', urls[0])
+        self.assertNotIn('country%3ACO', urls[0])
+
+    def test_caer_en_el_pais_no_es_precisa(self):
+        r = geo_ok(4.570868, -74.297333, 'APPROXIMATE')
+        r['results'][0]['types'] = ['country', 'political']
+        os.environ.setdefault('GOOGLE_MAPS_API_KEY', 'x')
+        g = gmaps.geocodificar('Av. Corrientes 1530', 'Buenos Aires', http=http_de(geo=r))
+        self.assertTrue(g['amplio'])
+        self.assertFalse(g['precisa'])
+
+    def test_pais_de_festival_desde_config(self):
+        self.assertEqual(gmaps.pais_de('tribeca2026'), 'US')
+        self.assertEqual(gmaps.pais_de('anibia2026'), 'CO')
+        self.assertEqual(gmaps.pais_de('no-existe'), 'CO')

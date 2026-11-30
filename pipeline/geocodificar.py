@@ -57,7 +57,7 @@ def pendientes(geo):
     return out
 
 
-def con_direccion(geo, sede, direccion, fuente, ciudad='', geocodificar=None, buscar=None):
+def con_direccion(geo, sede, direccion, fuente, ciudad='', geocodificar=None, buscar=None, pais='CO'):
     """La dirección que se encontró en la web (paso 5) vuelve a Google (paso 3).
     Entra solo si Google la ubica con precisión, y nunca sin su fuente. Si en
     ese punto hay un lugar con el nombre (o una variante), se toma su ficha;
@@ -66,13 +66,13 @@ def con_direccion(geo, sede, direccion, fuente, ciudad='', geocodificar=None, bu
     buscar = buscar or gmaps.buscar_lugar
     if not (fuente or '').startswith('http'):
         sys.exit('✗ --fuente debe ser la URL donde se publicó la dirección')
-    g = geocodificar(direccion, ciudad)
+    g = geocodificar(direccion, ciudad, pais=pais)
     if not g or not g.get('precisa'):
         sys.exit(f'✗ Google no ubica con precisión «{direccion}»' + (f' (dio {g["direccion"]})' if g else '')
                  + ' — buscar una dirección con número (Cra. 51 #51-55)')
     c = None
     for q in [sede] + gmaps.variantes(sede):
-        c, _ = gmaps.elegir(sede, buscar(q, ciudad, (g['lat'], g['lng']), 150), (g['lat'], g['lng']), 150,
+        c, _ = gmaps.elegir(sede, buscar(q, ciudad, (g['lat'], g['lng']), 150, pais=pais), (g['lat'], g['lng']), 150,
                             direccion=g)
         if c:
             break
@@ -94,6 +94,7 @@ def main():
     if len(sys.argv) < 2 or '--centro' not in sys.argv:
         sys.exit('uso: python3 pipeline/geocodificar.py <fest-id> --centro LAT,LNG [--radio 0.3] [--ciudad "Sasaima, Cundinamarca"]')
     fid = sys.argv[1]
+    pais = _pais(fid)
     lat0, lng0 = map(float, sys.argv[sys.argv.index('--centro') + 1].split(','))
     radio = float(sys.argv[sys.argv.index('--radio') + 1]) if '--radio' in sys.argv else 0.3
     ciudad = (sys.argv[sys.argv.index('--ciudad') + 1]
@@ -163,8 +164,8 @@ def main():
         # hay, se ubica con Geocoding y el lugar debe caer a <150 m de ella.
         donde = meta['ciudad'] or ciudad
         _dir = (direcciones or {}).get(s)
-        dirg = gmaps.geocodificar(_dir, donde) if _dir else None
-        cands = gmaps.buscar_lugar(s, donde, (lat0, lng0), radio * 111000)
+        dirg = gmaps.geocodificar(_dir, donde, pais=pais) if _dir else None
+        cands = gmaps.buscar_lugar(s, donde, (lat0, lng0), radio * 111000, pais=pais)
         c, por = gmaps.elegir(s, cands, (lat0, lng0), radio * 111000,
                               barrio_ok=s in barrios_ok, direccion=dirg)
         cascada = {'1 almacén': 'no está',
@@ -177,7 +178,7 @@ def main():
         if not c:
             intentos = []
             for q in gmaps.variantes(s):
-                c, por_v = gmaps.elegir(s, gmaps.buscar_lugar(q, donde, (lat0, lng0), radio * 111000),
+                c, por_v = gmaps.elegir(s, gmaps.buscar_lugar(q, donde, (lat0, lng0), radio * 111000, pais=pais),
                                         (lat0, lng0), radio * 111000,
                                         barrio_ok=s in barrios_ok, direccion=dirg)
                 intentos.append(f'«{q}»: {"sí" if c else por_v}')
@@ -224,6 +225,12 @@ def main():
     print(f'\n{len(sedes)} sedes · ubicadas ahora {ok} · ya estaban {ya} · a mano {falta}')
 
 
+def _pais(fid):
+    """--pais XX manda; si no, el `country` del festival en src/config.js."""
+    a = sys.argv
+    return a[a.index('--pais') + 1].upper() if '--pais' in a else gmaps.pais_de(fid)
+
+
 def _pasos_5_y_6(fid):
     a = sys.argv
     geo_p, geo = _leer_geo(fid)
@@ -234,7 +241,7 @@ def _pasos_5_y_6(fid):
             sys.exit(f'✗ «{sede}» no está en {geo_p}')
         fuente = a[a.index('--fuente') + 1] if '--fuente' in a else ''
         ciudad = a[a.index('--ciudad') + 1] if '--ciudad' in a else sede.split(' - ')[-1] if ' - ' in sede else ''
-        n = con_direccion(geo, sede, dire, fuente, ciudad)
+        n = con_direccion(geo, sede, dire, fuente, ciudad, pais=_pais(fid))
         print(f'✓ {sede}: {n["lat"]},{n["lng"]} — {n["_por"]}')
     elif '--sin-resultado' in a:
         i = a.index('--sin-resultado')
