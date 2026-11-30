@@ -233,13 +233,20 @@
   },
   "s_010ecd16": {
    "nombre": "Casa Cultural El Bordillo",
-   "lat": 10.9998767,
-   "lng": -74.8190555,
+   "lat": 11.0019558,
+   "lng": -74.8238046,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=6563487423670400120&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJF50c9Xct9I4ReDSedwkxFls",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026) geocodificado a 5 m + Google; tanda 3",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Cra. 44 # 87-44",
+   "address": "Cra. 44 #87-44",
    "alias": [
     "Casa Cultural El Bordillo - Barranquilla"
    ],
@@ -247,7 +254,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Casa Cultural El Bordillo"
+   "corto": "Casa Cultural El Bordillo",
+   "coords_fecha": null
   },
   "s_0237c113": {
    "nombre": "Casa Aparte",
@@ -539,13 +547,20 @@
   },
   "s_0a0f2470": {
    "nombre": "Fundación Alianza Tecnologica y Desarrollo Educativo",
-   "lat": 10.9946547,
-   "lng": -74.7936587,
+   "lat": 10.9959061,
+   "lng": -74.7958451,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=1388717273409286209&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ4_rg2XUt9I4RQXACnwC3RRM",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026) geocodificado a 13 m (ALITIC) + Google; tanda 3",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Cra. 54 # 64-73",
+   "address": "Cra. 54 #64-73",
    "alias": [
     "Fundación Alianza Tecnologica y Desarrollo Educativo - ALITIC - Barranquilla"
    ],
@@ -553,7 +568,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Fundación Alianza Tecnologica y Desarrollo Educativo - ALITIC"
+   "corto": "Fundación Alianza Tecnologica y Desarrollo Educativo - ALITIC",
+   "coords_fecha": null
   },
   "s_0a4d1410": {
    "nombre": "Bar Yenyeré",
@@ -2523,13 +2539,20 @@
   },
   "s_301651c3": {
    "nombre": "Cinema Local",
-   "lat": 3.373295,
-   "lng": -76.5456344,
+   "lat": 3.4269328999999997,
+   "lng": -76.5475146,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=14920521879392479773&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJvWbdNHSnMI4RHeqh1JhXEM8",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026) geocodificado a 13 m + Google; tanda 3",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Calle 4B # 38A-66",
+   "address": "Cl. 4B #38A-66, Nueva Granada",
    "alias": [
     "Cinema Local - Cali"
    ],
@@ -2537,7 +2560,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Cali",
-   "corto": "Cinema Local"
+   "corto": "Cinema Local",
+   "coords_fecha": null
   },
   "s_30a5d6b9": {
    "nombre": "Potocine",
@@ -3108,13 +3132,20 @@
   },
   "s_3d810f53": {
    "nombre": "CasArte3962",
-   "lat": 10.9900266,
-   "lng": -74.8098764,
+   "lat": 10.988549299999999,
+   "lng": -74.8106292,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=14771637456732042049&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJL0CvQQAt9I4RQTNe3wBm_8w",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026) geocodificado a 13 m + Google; tanda 3",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Calle 73B # 39-62",
+   "address": "Cl. 73B #39-62, Betania",
    "alias": [
     "CasArte3962 - Barranquilla"
    ],
@@ -3122,7 +3153,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "CasArte3962"
+   "corto": "CasArte3962",
+   "coords_fecha": null
   },
   "s_3d933a6f": {
    "nombre": "Escuela Jahel Peláez Montoya",
@@ -5742,13 +5774,20 @@
   },
   "s_7d5e0def": {
    "nombre": "Museo de Arte Moderno",
-   "lat": 10.9869747,
-   "lng": -74.7780462,
+   "lat": 11.0036548,
+   "lng": -74.8051851,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8318341674876316976&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJG-nhsp8t9I4RMK1US66vcHM",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH; la ficha de Google trae la misma dirección y local + Google; tanda 3",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Edificio World Trade Center (Calle 76 # 54-11, loc B3)",
+   "address": "WTC, Cl. 76 #54-11, local B3",
    "alias": [
     "Museo de Arte Moderno - MAMB - Barranquilla"
    ],
@@ -5756,7 +5795,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Museo de Arte Moderno - MAMB"
+   "corto": "Museo de Arte Moderno - MAMB",
+   "coords_fecha": null
   },
   "s_7dac69ba": {
    "nombre": "UdeA Campus Caucasia",
@@ -7472,13 +7512,20 @@
   },
   "s_a3e4479d": {
    "nombre": "Caas Morón",
-   "lat": 11.0063726,
-   "lng": -74.8137185,
+   "lat": 10.9929323,
+   "lng": -74.7868347,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=9967544427374513243&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJMZQAdnct9I4RWwyVrNjUU4o",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026) geocodificado a 3 m + Google; tanda 3",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Cra. 53 # 48-134",
+   "address": "Cra. 53 #48-134",
    "alias": [
     "Caas Morón - Barranquilla"
    ],
@@ -7486,7 +7533,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Caas Morón"
+   "corto": "Caas Morón",
+   "coords_fecha": null
   },
   "s_a49e5821": {
    "nombre": "Cartel Urbano (San Felipe)",
@@ -9386,19 +9434,27 @@
   },
   "s_d278bee5": {
    "nombre": "Plazoleta La Maceta",
-   "lat": 3.4470002,
-   "lng": -76.5405434,
+   "lat": 3.4470001999999997,
+   "lng": -76.54054339999999,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficcali-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17782850546368166934&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJheuC0GWmMI4RFrwitlpgyfY",
+    "fecha": "2026-11-30",
+    "fuente": "dirección FICCALI 2025 (fuentes/ficcali-2026/sedes-pines.json) a <1 m + OSM + Google; tanda 3",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficcali-2026-venues-geo.json"
+    }
    },
-   "address": "Calle 1 #6-90, Colina de San Antonio",
+   "address": "Cl. 1 #6-90, Colina de San Antonio",
    "alias": [],
    "festivales": [
     "ficcali-2026"
    ],
    "ciudad": "Cali",
-   "corto": "Plazoleta La Maceta"
+   "corto": "Plazoleta La Maceta",
+   "coords_fecha": null
   },
   "s_d478c93a": {
    "nombre": "Biblioteca Pública San Luis I",
@@ -12376,7 +12432,6 @@
    "s_bf32b45a",
    "s_bf5c6a6a",
    "s_bfb2e06b",
-   "s_d278bee5",
    "s_dbb94309",
    "s_e4f61235",
    "s_e6b32b7f",
@@ -12392,25 +12447,20 @@
    "s_fd423d59"
   ],
   "importados": [
-   "s_010ecd16",
    "s_0237c113",
-   "s_0a0f2470",
    "s_0cc0d8e2",
    "s_2056aff0",
    "s_23463670",
    "s_24c3ac31",
    "s_27e8f3e2",
    "s_2f988a5e",
-   "s_301651c3",
    "s_30a8fc5c",
    "s_3c174214",
-   "s_3d810f53",
    "s_3facd89f",
    "s_4cdb95d4",
    "s_72d9a1aa",
    "s_73e47185",
    "s_77fb8213",
-   "s_7d5e0def",
    "s_854bd5a3",
    "s_8d369c94",
    "s_928f01a3",
@@ -12418,7 +12468,6 @@
    "s_9a119b45",
    "s_9bd9d312",
    "s_9cd42c9a",
-   "s_a3e4479d",
    "s_bc53ff29",
    "s_cc663c68",
    "s_ce6a3ac5",
