@@ -7585,10 +7585,11 @@
   },
   "Auditorio Nido": {
    "short": "Auditorio Nido",
-   "lat": 10.425,
+   "lat": 10.423485999999999,
    "lon": -75.549,
    "city": "Cartagena",
-   "lng": -75.5481
+   "lng": -75.5506614,
+   "_matriz": "s_00cb56fc"
   },
   "Plaza Proclamación": {
    "short": "Plaza Proclamación",
@@ -7607,10 +7608,11 @@
   },
   "Unibac": {
    "short": "Unibac",
-   "lat": 10.418,
+   "lat": 10.428161,
    "lon": -75.543,
    "city": "Cartagena",
-   "lng": -75.507
+   "lng": -75.5473187,
+   "_matriz": "s_8da0fd42"
   },
   "AECID": {
    "short": "AECID",
@@ -7639,8 +7641,9 @@
    "short": "Auditorio Nido",
    "city": "Cartagena",
    "address": "Cartagena",
-   "lat": 10.391,
-   "lng": -75.4794
+   "lat": 10.423485999999999,
+   "lng": -75.5506614,
+   "_matriz": "s_00cb56fc"
   },
   "CC Caribe Plaza ‒ Sala 2": {
    "short": "CC Caribe Plaza",
@@ -7702,8 +7705,9 @@
    "short": "UNIBAC",
    "city": "Cartagena",
    "address": "Universidad de Cartagena, Cartagena",
-   "lat": 10.4,
-   "lng": -75.507
+   "lat": 10.428161,
+   "lng": -75.5473187,
+   "_matriz": "s_3324b403"
   },
   "aecid": {
    "short": "AECID",
