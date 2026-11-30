@@ -41,7 +41,7 @@
   "lng": -75.4913791,
   "_prec": "nominatim",
   "_match": "Universidad Nacional - Campus Palogrande, Avenida Paralela, Palogrande, Comuna Palogrande,",
-  "_matriz": "s_7585ad81"
+  "_matriz": "s_ce9371b5"
  },
  "Auditorio Roberto Vélez Correa - Universidad de Caldas": {
   "ciclo": "",
@@ -52,7 +52,7 @@
   "lat": 5.0559375,
   "lng": -75.4929375,
   "_todo": "buscar a mano en Google Maps",
-  "_matriz": "s_fe8d7da8"
+  "_matriz": "s_384e68d5"
  },
  "Auditorio principal Campus El Cable - Universidad Nacional de Colombia": {
   "ciclo": "",
@@ -284,8 +284,8 @@
   "n": 1,
   "salas": [],
   "consulta": "Torre del Cable, Manizales, Caldas, Colombia",
-  "lat": 5.0572695,
-  "lng": -75.4860656,
+  "lat": 5.056158,
+  "lng": -75.486412,
   "_prec": "nominatim",
   "_match": "Portal del Cable Torre Empresarial, Calle 64, El Cable, Comuna Palogrande, Perímetro Urban",
   "_matriz": "s_b7e0f2f4"

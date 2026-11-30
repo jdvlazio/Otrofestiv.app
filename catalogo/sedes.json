@@ -585,7 +585,11 @@
    "lng": -75.1950155,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "fecibac-2026-venues-geo.json"
+    "fuente": "fecibac-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Bar Yenyeré - Caucasia"
@@ -789,7 +793,11 @@
    "lng": -75.65313,
    "evidencia": {
     "nivel": "aproximado",
-    "fuente": "cinemancia-2025.json (publicado)"
+    "fuente": "cinemancia-2025.json (publicado)",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
@@ -1558,17 +1566,25 @@
   },
   "s_1b1244a2": {
    "nombre": "I.E San Antonio",
-   "lat": 5.6004441,
-   "lng": -75.8197326,
+   "lat": 5.596552,
+   "lng": -75.81393349999999,
    "evidencia": {
-    "nivel": "nominatim",
-    "fuente": "jardin-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5717381266653215848&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJtyX9pnhTRo4RaHxWVPg3WE8",
+    "fecha": "2026-11-30",
+    "fuente": "IG Jardín «I.E San Antonio» + ficha Liceo Departamental Integrado San Antonio; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "nominatim",
+     "fuente": "jardin-2026-venues-geo.json"
+    }
    },
    "alias": [],
    "festivales": [
     "jardin-2026"
    ],
-   "ciudad": "Jardín"
+   "ciudad": "Jardín",
+   "coords_fecha": null
   },
   "s_1b7d9bf0": {
    "nombre": "Cámara de Comercio de Bogotá",
@@ -1859,8 +1875,15 @@
    "lat": 4.7542802,
    "lng": -74.0533574,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=16216130255953783415&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJG7fzfpiFP44Rd-qWEY1EC-E",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH «Auditorio Principal - UNIAGRARIA»; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "alias": [
     "Auditorio Principal - UNIAGRARIA - Bogotá"
@@ -1869,7 +1892,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Auditorio Principal - UNIAGRARIA"
+   "corto": "Auditorio Principal - UNIAGRARIA",
+   "coords_fecha": null
   },
   "s_205f3363": {
    "nombre": "COMFAMA",
@@ -2086,7 +2110,11 @@
    "lng": -74.7953414,
    "evidencia": {
     "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "fuente": "ficdeh-2026.json (publicado)",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Calle 74 # 58-79",
    "alias": [
@@ -2268,20 +2296,30 @@
   },
   "s_27e8f3e2": {
    "nombre": "Shorts Theater at Spring Studios",
-   "lat": 40.7258,
-   "lng": -74.0063,
+   "lat": 40.720873399999995,
+   "lng": -74.0060041,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "tribeca-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8807912842672787877&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJd4Ht1IpZwokRpdEcaBD-O3o",
+    "fecha": "2026-11-30",
+    "fuente": "Tribeca, 50 Varick St = Spring Studios; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "tribeca-2026.json (publicado)"
+    }
    },
    "address": "50 Varick St, New York, NY 10013",
-   "alias": [],
+   "alias": [
+    "Spring Studios"
+   ],
    "festivales": [
     "tribeca-2026"
    ],
    "corto": "Shorts Theater",
    "ciudad": "Nueva York",
-   "_ciudad_fijada": "Nominatim reverso"
+   "_ciudad_fijada": "Nominatim reverso",
+   "coords_fecha": null
   },
   "s_2807be45": {
    "nombre": "Casa de la Juventud El Cacma",
@@ -2528,21 +2566,31 @@
   },
   "s_2f988a5e": {
    "nombre": "Maloka Cultural",
-   "lat": 10.9954675,
-   "lng": -74.8076454,
+   "lat": 10.9984824,
+   "lng": -74.8126315,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=7095771145949399958&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJGYbCIw8t9I4RlsvHIUM-eWI",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH dirección a 76 m de la ficha La Maloca Cultural; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Cra. 46 # 79-18",
    "alias": [
+    "La Maloca Cultural",
     "Maloka Cultural - Barranquilla"
    ],
    "festivales": [
-    "ficdeh-2026"
+    "ficdeh-2026",
+    "ficidi-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Maloka Cultural"
+   "corto": "Maloka Cultural",
+   "coords_fecha": null
   },
   "s_2f9c41f8": {
    "nombre": "Donde Robin",
@@ -2621,7 +2669,11 @@
    "lng": -75.5081209,
    "evidencia": {
     "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "fuente": "ficdeh-2026.json (publicado)",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Institución Educativa Los Arrieritos - Manizales"
@@ -2832,18 +2884,26 @@
   },
   "s_36b34e66": {
    "nombre": "Cine fest",
-   "lat": 5.0416875,
-   "lng": -75.4753125,
+   "lat": 5.0417109,
+   "lng": -75.4753017,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficma-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=9480421660159226207&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJn6L_NJ9lR44RX7G1PkU5kYM",
+    "fecha": "2026-11-30",
+    "fuente": "FICMA crudo «Expoferias - Cine fest»: Cine fest es el ciclo, el lugar es Expoferias; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficma-2026-venues-geo.json"
+    }
    },
    "alias": [],
    "festivales": [
     "ficma-2026"
    ],
    "ciudad": "Manizales",
-   "_ciudad_fijada": "lugar vecino del almacén a 1957 m"
+   "_ciudad_fijada": "lugar vecino del almacén a 1957 m",
+   "coords_fecha": null
   },
   "s_3704da4c": {
    "nombre": "Lubianka",
@@ -3059,38 +3119,17 @@
    "corto": "Auditorio Tulio Gómez Estrada, Facultad de Ciencias Jurídicas y Sociales",
    "coords_fecha": null
   },
-  "s_3c174214": {
-   "nombre": "Spring Studios",
-   "lat": 40.720873399999995,
-   "lng": -74.0060041,
-   "evidencia": {
-    "nivel": "maps",
-    "url": "https://maps.google.com/?cid=8807912842672787877&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "place_id": "ChIJd4Ht1IpZwokRpdEcaBD-O3o",
-    "fecha": "2026-11-30",
-    "fuente": "festivals/tribeca-2026.json, 50 Varick St geocodificada a 36 m + Google; tanda 4",
-    "antes": {
-     "nivel": "aproximado",
-     "fuente": "tribeca-2026.json (publicado)"
-    }
-   },
-   "address": "50 Varick St, New York, NY 10013",
-   "alias": [],
-   "festivales": [
-    "tribeca-2026"
-   ],
-   "corto": "Spring Studios",
-   "ciudad": "Nueva York",
-   "_ciudad_fijada": "Nominatim reverso",
-   "coords_fecha": null
-  },
   "s_3c28b8d0": {
    "nombre": "Secretaría de la Mujer y Equidad de Género",
    "lat": 5.0678125,
    "lng": -75.5199375,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "ficma-2026-venues-geo.json"
+    "fuente": "ficma-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
@@ -3251,7 +3290,11 @@
    "lng": -75.5794182,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "mamut-2026-venues-geo.json"
+    "fuente": "mamut-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Universidad Nacional de Colombia, sede Medellín",
    "alias": [],
@@ -3439,8 +3482,15 @@
    "lat": 6.2327157,
    "lng": -75.1610147,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "guatape-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17137564712914463764&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJxagosR0dRI4RFCyJxE7c1O0",
+    "fecha": "2026-11-30",
+    "fuente": "IG Guatapé «1811 Gelatería» + ficha casa18once (misma marca); cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "guatape-2026-venues-geo.json"
+    }
    },
    "alias": [
     "1811 Gelatería - Guatapé",
@@ -3450,7 +3500,8 @@
     "guatape-2026"
    ],
    "ciudad": "Guatapé",
-   "corto": "1811 Gelatería"
+   "corto": "1811 Gelatería",
+   "coords_fecha": null
   },
   "s_445eff6c": {
    "nombre": "AMC 19th St. East 6",
@@ -3616,15 +3667,26 @@
    "lat": 5.6016033,
    "lng": -75.8220115,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "jardin-2026-venues-geo.json"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=5.6016033,-75.8220115",
+    "fecha": "2026-11-30",
+    "fuente": "IG Jardín + cancha en Google y OSM a 30 m",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "jardin-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
     "jardin-2026"
    ],
    "ciudad": "Jardín",
-   "corto": "Placa deportiva Simón Bolívar"
+   "corto": "Placa deportiva Simón Bolívar",
+   "coords_fecha": null
   },
   "s_49da25fa": {
    "nombre": "Persona",
@@ -3677,8 +3739,15 @@
    "lat": 6.2935852,
    "lng": -75.5666907,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "miradas-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8450294204300957941&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJs82IPywvRI4R9Zjmps55RXU",
+    "fecha": "2026-11-30",
+    "fuente": "Miradas «UVA Tricentenario» + ficha UVA Sin Fronteras, barrio Tricentenario; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "miradas-2026-venues-geo.json"
+    }
    },
    "address": "Tricentenario, Medellín",
    "alias": [
@@ -3819,11 +3888,18 @@
   },
   "s_4cdb95d4": {
    "nombre": "Sena Galán",
-   "lat": 4.5169258,
-   "lng": -75.6918669,
+   "lat": 4.541112399999999,
+   "lng": -75.6681764,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5046087011969069986&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ0YkGp6r1OI4RovMg7mZNB0Y",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH dirección Cra. 18 #7-58 = la de la ficha SENA Comercio y Turismo; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Cra. 18 # 7-58",
    "alias": [
@@ -3833,7 +3909,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Armenia",
-   "corto": "Sena Galán"
+   "corto": "Sena Galán",
+   "coords_fecha": null
   },
   "s_4d15085b": {
    "nombre": "Cine Club La Florida",
@@ -3892,8 +3969,18 @@
    "lat": 6.2344925,
    "lng": -75.1613676,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "guatape-2026-venues-geo.json"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=6.2344925,-75.1613676",
+    "fecha": "2026-11-30",
+    "fuente": "Cl. 31 #30-08, geocodificada precisa",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "guatape-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Cl. 31 #30-08",
    "alias": [
@@ -3903,7 +3990,8 @@
     "guatape-2026"
    ],
    "ciudad": "Guatapé",
-   "corto": "Casa de la Juventud"
+   "corto": "Casa de la Juventud",
+   "coords_fecha": null
   },
   "s_4ed8fa7d": {
    "nombre": "Lugar del Poema",
@@ -4081,7 +4169,17 @@
    "lng": -76.0823845,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "cinetoro-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=4.6089432,-76.0823845",
+    "fecha": "2026-11-30",
+    "fuente": "Cinetoro anunció la sede «por definir»",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "cinetoro-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "no es un lugar",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Por definir - Toro"
@@ -4090,7 +4188,8 @@
     "cinetoro-2026"
    ],
    "ciudad": "Toro",
-   "corto": "Por definir"
+   "corto": "Por definir",
+   "coords_fecha": null
   },
   "s_54dc6bb5": {
    "nombre": "City U",
@@ -4744,7 +4843,17 @@
    "lng": -75.6145,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "mambe-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=1.654916,-75.6145",
+    "fecha": "2026-11-30",
+    "fuente": "centro poblado Santuario (lámina Mambe)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "mambe-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio o vereda; el festival no dio sitio exacto",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Inspección de Policía Santuario - Florencia",
@@ -4754,7 +4863,8 @@
     "mambe-2026"
    ],
    "ciudad": "Florencia",
-   "corto": "Inspección de Policía Santuario"
+   "corto": "Inspección de Policía Santuario",
+   "coords_fecha": null
   },
   "s_63e34462": {
    "nombre": "CCEBA",
@@ -4998,7 +5108,11 @@
    "lng": -75.4896875,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "ficma-2026-venues-geo.json"
+    "fuente": "ficma-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
@@ -5013,7 +5127,11 @@
    "lng": -77.2622224,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "ficpa-2026-venues-geo.json"
+    "fuente": "ficpa-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
@@ -5028,7 +5146,11 @@
    "lng": -75.6120795,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "mambe-2026-venues-geo.json"
+    "fuente": "mambe-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Biblioteca SENA - Florencia"
@@ -5441,8 +5563,18 @@
    "lat": 5.011258,
    "lng": -74.47023,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "siembrafest-2026.json (publicado)"
+    "nivel": "manual",
+    "url": "https://www.google.com/maps?q=5.011258,-74.47023",
+    "fecha": "2026-11-30",
+    "fuente": "experiencia itinerante «Mujeres que sostienen la vida» (SiembraFest)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "siembrafest-2026.json (publicado)"
+    },
+    "sin_ficha_google": {
+     "motivo": "no es un lugar",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Villeta y Sasaima - Villeta"
@@ -5451,7 +5583,8 @@
     "siembrafest-2026"
    ],
    "ciudad": "Villeta",
-   "corto": "Villeta y Sasaima"
+   "corto": "Villeta y Sasaima",
+   "coords_fecha": null
   },
   "s_72e761e5": {
    "nombre": "Finca La Manuela",
@@ -5652,11 +5785,18 @@
   },
   "s_77fb8213": {
    "nombre": "Bulevar del Oriente",
-   "lat": 3.4265621,
-   "lng": -76.4761659,
+   "lat": 3.4246808,
+   "lng": -76.48257620000001,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=9889123329209207016&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJqfZUquCnMI4R6AiL6UU5PYk",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH (tramo del bulevar) + ficha Bulevar de Oriente; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Comuna 14, entre la transversal 103 con calle 96 y calle 73 con transversal 73, entre los barrios Alfonso Bonilla Aragón y Marroquín 2",
    "alias": [
@@ -5666,15 +5806,26 @@
     "ficdeh-2026"
    ],
    "ciudad": "Cali",
-   "corto": "Bulevar del Oriente"
+   "corto": "Bulevar del Oriente",
+   "coords_fecha": null
   },
   "s_7826af67": {
    "nombre": "Parque Las Flores",
    "lat": 11.0386208,
    "lng": -74.8284037,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficica-2026-venues-geo.json"
+    "nivel": "manual",
+    "url": "https://www.google.com/maps?q=11.0386208,-74.8284037",
+    "fecha": "2026-11-30",
+    "fuente": "barrio Las Flores (FICICA, cancha)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficica-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio o vereda; el festival no dio sitio exacto",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Barrio Las Flores",
    "alias": [],
@@ -5685,7 +5836,8 @@
     "Cancha de básquet"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Parque Las Flores"
+   "corto": "Parque Las Flores",
+   "coords_fecha": null
   },
   "s_78a3e599": {
    "nombre": "Espectra",
@@ -6087,7 +6239,17 @@
    "lng": -76.0345245,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "cinetoro-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=4.681899,-76.0345245",
+    "fecha": "2026-11-30",
+    "fuente": "corregimiento San Francisco (Cinetoro)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "cinetoro-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio o vereda; el festival no dio sitio exacto",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Coliseo Corregimiento de San Francisco - Toro"
@@ -6096,7 +6258,8 @@
     "cinetoro-2026"
    ],
    "ciudad": "Toro",
-   "corto": "Coliseo Corregimiento de San Francisco"
+   "corto": "Coliseo Corregimiento de San Francisco",
+   "coords_fecha": null
   },
   "s_80a2590b": {
    "nombre": "AECID",
@@ -6218,11 +6381,18 @@
   },
   "s_854bd5a3": {
    "nombre": "Función Aire Libre",
-   "lat": 5.6912238,
+   "lat": 5.6912237999999995,
    "lng": -76.6619724,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=691631579859450084&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ4853-nKPSI4R5Pj26EErmQk",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH «Función Aire Libre - Malecón» = Malecón del Río Atrato; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "alias": [
     "Función Aire Libre - Malecón - Quibdó"
@@ -6231,7 +6401,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Quibdó",
-   "corto": "Función Aire Libre - Malecón"
+   "corto": "Función Aire Libre - Malecón",
+   "coords_fecha": null
   },
   "s_85744479": {
    "nombre": "Teatro La Concha",
@@ -6359,14 +6530,25 @@
    "lng": -75.4873125,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "ficma-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=5.0773125,-75.4873125",
+    "fecha": "2026-11-30",
+    "fuente": "barrio La Estrella (FICMA, Cine bajo la niebla)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficma-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio o vereda; el festival no dio sitio exacto",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
     "ficma-2026"
    ],
    "ciudad": "Manizales",
-   "corto": "Barrio La Estrella"
+   "corto": "Barrio La Estrella",
+   "coords_fecha": null
   },
   "s_86f5f95f": {
    "nombre": "Universidad Jorge Tadeo Lozano, Ed. Biblioteca",
@@ -6595,8 +6777,18 @@
    "lat": 10.9676945,
    "lng": -74.8215917,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=10.9676945,-74.8215917",
+    "fecha": "2026-11-30",
+    "fuente": "dirección FICDEH Dg. 75A #15D-67, geocodificada precisa",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Diagonal 75A # 15D-67",
    "alias": [
@@ -6606,7 +6798,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Centro Comunitario Nueva Colombia / Biblioteca Pa To Ma Suto"
+   "corto": "Centro Comunitario Nueva Colombia / Biblioteca Pa To Ma Suto",
+   "coords_fecha": null
   },
   "s_8d5d66e1": {
    "nombre": "Perpetua Lab",
@@ -7416,15 +7609,26 @@
    "lat": 3.440236,
    "lng": -76.508267,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficcali-2026-venues-geo.json"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=3.440236,-76.508267",
+    "fecha": "2026-11-30",
+    "fuente": "dirección FICCALI 2025 Cra. 18 #33F-80, geocodificada precisa",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficcali-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Carrera 18 #33F-80, Santa Fe (Comuna 8)",
    "alias": [],
    "festivales": [
     "ficcali-2026"
    ],
-   "ciudad": "Cali"
+   "ciudad": "Cali",
+   "coords_fecha": null
   },
   "s_9c496716": {
    "nombre": "Museo Comunitario",
@@ -7880,8 +8084,18 @@
    "lat": 3.448634,
    "lng": -76.534318,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "semanacine-2026-venues-geo.json"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=3.448634,-76.534318",
+    "fecha": "2026-11-30",
+    "fuente": "dirección de la lámina Cra. 8 #8-17, geocodificada precisa",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "semanacine-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Cra. 8 #8-17, piso 4, barrio Santa Rosa, Cali",
    "alias": [],
@@ -7889,7 +8103,8 @@
     "semanacine-2026"
    ],
    "ciudad": "Cali",
-   "corto": "Acajel"
+   "corto": "Acajel",
+   "coords_fecha": null
   },
   "s_a7d462a5": {
    "nombre": "Parque Santander",
@@ -7991,7 +8206,11 @@
     "nivel": "aproximado",
     "url": "https://www.google.com/maps/place/Hotel+Moncada+Barbosa+Santander/@5.9366303,-73.6137388,17z",
     "fecha": "2026-11-24",
-    "fuente": "PIN APROXIMADO: el Hotel Moncada, referencia de la lámina; Google Maps no tiene la casa taller"
+    "fuente": "PIN APROXIMADO: el Hotel Moncada, referencia de la lámina; Google Maps no tiene la casa taller",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Pasos arriba del Moncada, barrio Marsella",
    "alias": [
@@ -8031,7 +8250,11 @@
    "lng": -75.1626319,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "guatape-2026-venues-geo.json"
+    "fuente": "guatape-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Bahía Plus - Guatapé",
@@ -8071,15 +8294,26 @@
    "lat": 5.0425408,
    "lng": -75.4997759,
    "evidencia": {
-    "nivel": "nominatim",
-    "fuente": "ficma-2026-venues-geo.json"
+    "nivel": "manual",
+    "url": "https://www.google.com/maps?q=5.0425408,-75.4997759",
+    "fecha": "2026-11-30",
+    "fuente": "barrio Aranjuez (FICMA, Cine al barrio)",
+    "antes": {
+     "nivel": "nominatim",
+     "fuente": "ficma-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio o vereda; el festival no dio sitio exacto",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
     "ficma-2026"
    ],
    "ciudad": "Manizales",
-   "corto": "Aranjuez"
+   "corto": "Aranjuez",
+   "coords_fecha": null
   },
   "s_ad3086b0": {
    "nombre": "Grupo Central AA",
@@ -8132,8 +8366,15 @@
    "lat": 6.2323086,
    "lng": -75.1580168,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "guatape-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=15207669812974248197&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJF0oFsSsdRI4RBeHCBx9_DNM",
+    "fecha": "2026-11-30",
+    "fuente": "lámina Guatapé + ficha Biblioteca Pública de Guatapé; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "guatape-2026-venues-geo.json"
+    }
    },
    "alias": [
     "Biblioteca Municipal - Guatapé"
@@ -8142,7 +8383,8 @@
     "guatape-2026"
    ],
    "ciudad": "Guatapé",
-   "corto": "Biblioteca Municipal"
+   "corto": "Biblioteca Municipal",
+   "coords_fecha": null
   },
   "s_af437f4a": {
    "nombre": "Universidad Jorge Tadeo Lozano Salón Oval",
@@ -8515,18 +8757,29 @@
   },
   "s_b7e0f2f4": {
    "nombre": "Torre del Cable",
-   "lat": 5.0572695,
-   "lng": -75.4860656,
+   "lat": 5.056158,
+   "lng": -75.486412,
    "evidencia": {
-    "nivel": "nominatim",
-    "fuente": "ficma-2026-venues-geo.json"
+    "nivel": "manual",
+    "url": "https://www.google.com/maps?q=5.056158,-75.486412",
+    "fecha": "2026-11-30",
+    "fuente": "Torre de Herveo (antigua torre del cable), OSM nodo 581100723 + Google",
+    "antes": {
+     "nivel": "nominatim",
+     "fuente": "ficma-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "sin ficha con ese nombre",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
     "ficma-2026"
    ],
    "ciudad": "Manizales",
-   "corto": "Torre del Cable"
+   "corto": "Torre del Cable",
+   "coords_fecha": null
   },
   "s_b7eadc36": {
    "nombre": "Alianza Francesa",
@@ -8869,7 +9122,11 @@
    "lng": -74.857826,
    "evidencia": {
     "nivel": "aproximado",
-    "fuente": "ficica-2026-venues-geo.json"
+    "fuente": "ficica-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Carrera 9C con Calle 136, Villas de San Pablo",
    "alias": [],
@@ -8910,8 +9167,18 @@
    "lat": 4.606567,
    "lng": -74.067801,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "anibia-2026-venues-geo.json"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=4.606567,-74.067801",
+    "fecha": "2026-11-30",
+    "fuente": "dirección anibia Cra. 4 #22-40, geocodificada precisa",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "anibia-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Cra. 4 # 22-40 (entrada calle 23)",
    "alias": [],
@@ -8923,7 +9190,8 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Universidad Jorge Tadeo Lozano, Módulo 4",
-   "institucion": "i_6ff39c43"
+   "institucion": "i_6ff39c43",
+   "coords_fecha": null
   },
   "s_bf8a2fa2": {
    "nombre": "Universidad Jorge Tadeo Lozano, Edificio Fabio Lozano",
@@ -8958,8 +9226,18 @@
    "lat": 3.4018453,
    "lng": -76.5511452,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficcali-2026-venues-geo.json"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=3.4018453,-76.5511452",
+    "fecha": "2026-11-30",
+    "fuente": "dirección Cra. 63A #2A-89, geocodificada precisa",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficcali-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Cra. 63A #2A-89, Cuarto de Legua",
    "alias": [],
@@ -8967,7 +9245,8 @@
     "ficcali-2026"
    ],
    "ciudad": "Cali",
-   "corto": "Cine Club El Ventanal"
+   "corto": "Cine Club El Ventanal",
+   "coords_fecha": null
   },
   "s_bfd4ab42": {
    "nombre": "Batuta",
@@ -9336,11 +9615,18 @@
   },
   "s_cc663c68": {
    "nombre": "Book Times",
-   "lat": 10.9790026,
-   "lng": -74.7960474,
+   "lat": 10.9925707,
+   "lng": -74.7901121,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=12248250544660502061&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJtdX1TwAt9I4RLVZ58vmG-qk",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH dirección a 39 m de la ficha Bookstime; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Calle 54 # 53-76",
    "alias": [
@@ -9350,7 +9636,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Book Times"
+   "corto": "Book Times",
+   "coords_fecha": null
   },
   "s_cd218eeb": {
    "nombre": "Institución Educativa Ágora",
@@ -9398,11 +9685,18 @@
   },
   "s_ce6a3ac5": {
    "nombre": "Cine Bajo las Estrellas programa de exhibición y circulación",
-   "lat": 4.5360491,
-   "lng": -75.6691458,
+   "lat": 4.5360546,
+   "lng": -75.6690313,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5715127219702550633&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJkX8Hoqz1OI4RaVCJIO01UE8",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH: la función fue en el Parque Sucre; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "alias": [
     "Cine Bajo las Estrellas programa de exhibición y circulación - Armenia"
@@ -9411,7 +9705,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Armenia",
-   "corto": "Cine Bajo las Estrellas programa de exhibición y circulación"
+   "corto": "Cine Bajo las Estrellas programa de exhibición y circulación",
+   "coords_fecha": null
   },
   "s_ce9371b5": {
    "nombre": "Universidad Nacional · Palogrande",
@@ -9868,11 +10163,21 @@
   },
   "s_db1dfa76": {
    "nombre": "Academia Municipal Girardota",
-   "lat": 6.3755727,
-   "lng": -75.4480894,
+   "lat": 6.3755607,
+   "lng": -75.4468312,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "cinemancia-2025.json (publicado)"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=6.3755607,-75.4468312",
+    "fecha": "2026-11-30",
+    "fuente": "dirección Cinemancia Cra. 14 #8-37, geocodificada precisa",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "cinemancia-2025.json (publicado)"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Carrera 14 #8-37",
    "alias": [],
@@ -9880,7 +10185,8 @@
     "cinemancia-2025"
    ],
    "ciudad": "Girardota",
-   "corto": "Academia Artes Girardota"
+   "corto": "Academia Artes Girardota",
+   "coords_fecha": null
   },
   "s_dbb94309": {
    "nombre": "Cine club Cine 40",
@@ -9888,7 +10194,11 @@
    "lng": -74.1165712,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "midbo-2026-venues-geo.json"
+    "fuente": "midbo-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
@@ -9899,11 +10209,18 @@
   },
   "s_dbbed1c0": {
    "nombre": "Cinemateca de Tunja",
-   "lat": 5.5327848,
-   "lng": -73.3709906,
+   "lat": 5.531688099999999,
+   "lng": -73.368673,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=14766721739840891707&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJkeAzhoh9ao4ROytBWC_v7cw",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH (nombre) + ficha Cinemateca de Tunja; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "alias": [
     "Cinemateca de Tunja - Tunja"
@@ -9912,7 +10229,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Tunja",
-   "corto": "Cinemateca de Tunja"
+   "corto": "Cinemateca de Tunja",
+   "coords_fecha": null
   },
   "s_dc6b1f28": {
    "nombre": "CEFE Cometas",
@@ -10178,8 +10496,15 @@
    "lat": 4.8092321,
    "lng": -75.6964031,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=9134602808402152682&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ3e__oUaHOI4R6owYZ9ugxH4",
+    "fecha": "2026-11-30",
+    "fuente": "FICDEH: la función fue en el Parque Olaya Herrera; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Parque Olaya Herrera",
    "alias": [
@@ -10189,31 +10514,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Pereira",
-   "corto": "Cine a la Calle"
-  },
-  "s_e046a622": {
-   "nombre": "La Maloca Cultural",
-   "lat": 10.9984824,
-   "lng": -74.8126315,
-   "evidencia": {
-    "nivel": "maps",
-    "url": "https://maps.google.com/?cid=7095771145949399958&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "place_id": "ChIJGYbCIw8t9I4RlsvHIUM-eWI",
-    "fecha": "2026-11-28",
-    "fuente": "Google Places, tanda de deuda (antes: manual)",
-    "antes": {
-     "nivel": "manual",
-     "fuente": "ficidi-2026-venues-geo.json"
-    }
-   },
-   "address": "Carrera 46 #79-82",
-   "alias": [],
-   "festivales": [
-    "ficidi-2026"
-   ],
-   "ciudad": "Barranquilla",
-   "corto": "La Maloca Cultural",
-   "coords_fecha": "2026-11-28"
+   "corto": "Cine a la Calle",
+   "coords_fecha": null
   },
   "s_e1521829": {
    "nombre": "Coocine",
@@ -10359,7 +10661,17 @@
    "lng": -76.0609688,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "cinetoro-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=4.5925149,-76.0609688",
+    "fecha": "2026-11-30",
+    "fuente": "corregimiento San Antonio (Cinetoro)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "cinetoro-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio o vereda; el festival no dio sitio exacto",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Polideportivo San Antonio - Toro"
@@ -10368,7 +10680,8 @@
     "cinetoro-2026"
    ],
    "ciudad": "Toro",
-   "corto": "Polideportivo San Antonio"
+   "corto": "Polideportivo San Antonio",
+   "coords_fecha": null
   },
   "s_e5a9771f": {
    "nombre": "Centro Cultural 25 de Mayo",
@@ -10425,7 +10738,11 @@
    "lng": -75.1617247,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "guatape-2026-venues-geo.json"
+    "fuente": "guatape-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Auditorio Centro día Gerontológico",
@@ -10571,7 +10888,17 @@
    "lng": -75.1941958,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "fecibac-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=7.9831804,-75.1941958",
+    "fecha": "2026-11-30",
+    "fuente": "orilla del río, barrio Las Vegas (IG FECIBAC)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "fecibac-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio o vereda; el festival no dio sitio exacto",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Playa Río Cauca",
@@ -10581,15 +10908,23 @@
     "fecibac-2026"
    ],
    "ciudad": "Caucasia",
-   "corto": "Playa Río Cauca, Barrio Las Vegas"
+   "corto": "Playa Río Cauca, Barrio Las Vegas",
+   "coords_fecha": null
   },
   "s_ec96d903": {
    "nombre": "Colegio agrícola",
-   "lat": 4.6078384,
+   "lat": 4.6078383999999994,
    "lng": -76.0724431,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "cinetoro-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=6131141898238056968&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJu205bgBrOI4RCFr-fxIxFlU",
+    "fecha": "2026-11-30",
+    "fuente": "web Cinetoro + ficha I.E. Técnica Agropecuaria de Toro; cierre de deuda (criterio Juan 30 nov)",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "cinetoro-2026-venues-geo.json"
+    }
    },
    "address": "Cl. 18 #1-123, Toro, Valle del Cauca",
    "alias": [
@@ -10602,7 +10937,8 @@
     "Salón audiovisuales"
    ],
    "ciudad": "Toro",
-   "corto": "Colegio agrícola"
+   "corto": "Colegio agrícola",
+   "coords_fecha": null
   },
   "s_ecea4a9b": {
    "nombre": "Escuela Rural Santa Ana",
@@ -10835,7 +11171,11 @@
    "lng": -74.8070963,
    "evidencia": {
     "nivel": "aproximado",
-    "fuente": "ficica-2026-venues-geo.json"
+    "fuente": "ficica-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Carrera 4 Sur #144, sobre la vía Cordialidad",
    "alias": [],
@@ -10909,7 +11249,11 @@
    "lng": -77.2829544,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "ficpa-2026-venues-geo.json"
+    "fuente": "ficpa-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [],
    "festivales": [
@@ -11136,7 +11480,11 @@
    "lng": -74.2062933,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "funza-2026-venues-geo.json"
+    "fuente": "funza-2026-venues-geo.json",
+    "sin_ficha_google": {
+     "motivo": "sin confirmar: preguntar al festival en su próxima edición",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Ciudad Universitaria, Funza",
    "alias": [],
@@ -11173,11 +11521,21 @@
   },
   "s_fb44dd3d": {
    "nombre": "Muelle Corona",
-   "lat": 6.2356097,
-   "lng": -75.1626319,
+   "lat": 6.2358148,
+   "lng": -75.1621804,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "guatape-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=6.2358148,-75.1621804",
+    "fecha": "2026-11-30",
+    "fuente": "lámina «Muelle Corona - Malecón» + OSM «El muelle»",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "guatape-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "sin ficha con ese nombre",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "alias": [
     "Muelle Corona - Guatapé",
@@ -11187,7 +11545,8 @@
     "guatape-2026"
    ],
    "ciudad": "Guatapé",
-   "corto": "Muelle Corona"
+   "corto": "Muelle Corona",
+   "coords_fecha": null
   },
   "s_fb486b4f": {
    "nombre": "Casona La Tulipana",
@@ -11292,15 +11651,26 @@
    "lat": 3.443104,
    "lng": -76.487205,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficcali-2026-venues-geo.json"
+    "nivel": "direccion",
+    "url": "https://www.google.com/maps?q=3.443104,-76.487205",
+    "fecha": "2026-11-30",
+    "fuente": "dirección de los organizadores Cra. 22 #72B-64, geocodificada precisa",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficcali-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "una sola fuente: la dirección del festival",
+     "decide": "Juan (criterio 30 nov 2026)"
+    }
    },
    "address": "Carrera 22 #72B-64, Ulpiano Lloreda",
    "alias": [],
    "festivales": [
     "ficcali-2026"
    ],
-   "ciudad": "Cali"
+   "ciudad": "Cali",
+   "coords_fecha": null
   },
   "s_fd497563": {
    "nombre": "Colegio de Valores Humanos Sathya Sai",
@@ -11558,6 +11928,7 @@
   "s_39f180cc": "s_f7766586",
   "s_3a1a80bb": "s_c82c47d7",
   "s_3c0f5d1e": "s_c82c47d7",
+  "s_3c174214": "s_27e8f3e2",
   "s_3c2eefb3": "s_1347d668",
   "s_3c634695": "s_f7766586",
   "s_3d1492cb": "s_a8672cd3",
@@ -11965,6 +12336,7 @@
   "s_debfd09f": "s_7aa97950",
   "s_df852d61": "s_7aa97950",
   "s_df8e3070": "s_0655bb7b",
+  "s_e046a622": "s_2f988a5e",
   "s_e114d377": "s_5ce71f2b",
   "s_e1632480": "s_a8672cd3",
   "s_e18be7fe": "s_17a71d8b",
@@ -12361,6 +12733,16 @@
     "Auditorio Roberto Vélez Correa",
     "Universidad de Caldas",
     "FICDEH: Universidad de Caldas - Auditorio Roberto Vélez Correa, Cl. 65 #26-10; FICMA: Sala Roberto Vélez Correa – U. de Caldas. Juan, 30 nov 2026"
+   ],
+   [
+    "Shorts Theater at Spring Studios",
+    "Spring Studios",
+    "Tribeca: los dos en 50 Varick St, misma ficha de Google. Criterio de Juan, 30 nov 2026"
+   ],
+   [
+    "La Maloca Cultural",
+    "Maloka Cultural",
+    "FICDEH Cra. 46 #79-18 a 76 m de la ficha La Maloca Cultural (Cra. 46 #79-82): misma casa cultural. Criterio de Juan, 30 nov 2026"
    ]
   ],
   "distintos": [
@@ -12564,65 +12946,29 @@
  "_deuda": {
   "sin_url": [
    "s_0a4d1410",
-   "s_1b1244a2",
-   "s_36b34e66",
    "s_3c28b8d0",
    "s_3e183821",
-   "s_439272df",
-   "s_49d684d9",
-   "s_4bf2bfa4",
-   "s_4ea5f87b",
-   "s_54536669",
    "s_5f0c609d",
-   "s_63acec57",
    "s_643e6771",
    "s_68138fbc",
    "s_68a263f4",
    "s_6a28357a",
    "s_74e18f6b",
-   "s_7826af67",
-   "s_80974dfb",
-   "s_86bebcba",
-   "s_9c38c3bf",
-   "s_a788828f",
    "s_ab91ad2b",
-   "s_acff4c50",
-   "s_ae7f3b59",
    "s_b655ef88",
-   "s_b7e0f2f4",
    "s_bf32b45a",
-   "s_bf5c6a6a",
-   "s_bfb2e06b",
    "s_dbb94309",
-   "s_e4f61235",
    "s_e6b32b7f",
-   "s_ec2796d0",
-   "s_ec96d903",
    "s_f21094a3",
    "s_f24df433",
    "s_f52bd37d",
    "s_f6ec1bbd",
-   "s_f9f4208c",
-   "s_fb44dd3d",
-   "s_fd423d59"
+   "s_f9f4208c"
   ],
   "importados": [
    "s_0cc0d8e2",
-   "s_2056aff0",
    "s_24c3ac31",
-   "s_27e8f3e2",
-   "s_2f988a5e",
-   "s_30a8fc5c",
-   "s_4cdb95d4",
-   "s_72d9a1aa",
-   "s_77fb8213",
-   "s_854bd5a3",
-   "s_8d369c94",
-   "s_cc663c68",
-   "s_ce6a3ac5",
-   "s_db1dfa76",
-   "s_dbbed1c0",
-   "s_e034e3f9"
+   "s_30a8fc5c"
   ]
  }
 }
