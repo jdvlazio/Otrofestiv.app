@@ -259,13 +259,20 @@
   },
   "s_0237c113": {
    "nombre": "Casa Aparte",
-   "lat": 4.5453739,
-   "lng": -75.6744517,
+   "lat": 4.543340199999999,
+   "lng": -75.6745536,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=4765083409036577685&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ68JG_Fb1OI4RlYu7MB36IEI",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026/ficdeh-prog-v2.json), dirección geocodificada a 16 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Cra. 23d # 11-25",
+   "address": "Cra. 23D #11-25",
    "alias": [
     "Casa Aparte - Armenia"
    ],
@@ -273,7 +280,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Armenia",
-   "corto": "Casa Aparte"
+   "corto": "Casa Aparte",
+   "coords_fecha": null
   },
   "s_0344094c": {
    "nombre": "Fundación Gilberto Álzate Avendaño",
@@ -1246,15 +1254,23 @@
    "lat": 3.4866219,
    "lng": -76.5036238,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficcali-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17794034441998287009&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJSTUmAWKpMI4RocBfVAwc8fY",
+    "fecha": "2026-11-30",
+    "fuente": "posts de Calimateca + OSM (Bosque Urbano El Sendero) + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficcali-2026-venues-geo.json"
+    }
    },
    "address": "Bosque Urbano El Sendero Calima, Carrera 9 Norte #67-03, Calima (Comuna 4)",
    "alias": [],
    "festivales": [
     "ficcali-2026"
    ],
-   "ciudad": "Cali"
+   "ciudad": "Cali",
+   "coords_fecha": null
   },
   "s_14bca442": {
    "nombre": "Casa de la Juventud El Frailejón",
@@ -1481,11 +1497,18 @@
   },
   "s_19daa131": {
    "nombre": "Uniamazonia Sede Centro",
-   "lat": 1.6068188,
-   "lng": -75.6062179,
+   "lat": 1.6068187999999999,
+   "lng": -75.60621789999999,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "mambe-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=18190151471117396731&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ6dLjBhNOJI4R-2qALmNmcPw",
+    "fecha": "2026-11-30",
+    "fuente": "láminas de Mambe «Uniamazonia Sede Centro» + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "mambe-2026-venues-geo.json"
+    }
    },
    "alias": [
     "Uniamazonia (Centro Idema) · Edificio Yapura - Sala 17, piso 7",
@@ -1504,7 +1527,8 @@
    ],
    "ciudad": "Florencia",
    "corto": "Uniamazonia Sede Centro",
-   "institucion": "i_7fb48a56"
+   "institucion": "i_7fb48a56",
+   "coords_fecha": null
   },
   "s_1a11bba5": {
    "nombre": "Carpa Cinema",
@@ -1986,11 +2010,18 @@
   },
   "s_23463670": {
    "nombre": "Village East by Angelika",
-   "lat": 40.7285,
-   "lng": -73.9876,
+   "lat": 40.73095550000001,
+   "lng": -73.98621170000001,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "tribeca-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=15384945027930877356&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJy_q2gZ5ZwokRrG27bv1NgtU",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/tribeca-2026.json, dirección geocodificada ROOFTOP a 0 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "tribeca-2026.json (publicado)"
+    }
    },
    "address": "181-189 2nd Ave, New York, NY 10003",
    "alias": [],
@@ -1999,7 +2030,8 @@
    ],
    "corto": "Village East",
    "ciudad": "Nueva York",
-   "_ciudad_fijada": "Nominatim reverso"
+   "_ciudad_fijada": "Nominatim reverso",
+   "coords_fecha": null
   },
   "s_23554cca": {
    "nombre": "Museo del Zócalo",
@@ -3029,11 +3061,18 @@
   },
   "s_3c174214": {
    "nombre": "Spring Studios",
-   "lat": 40.7253,
-   "lng": -74.0055,
+   "lat": 40.720873399999995,
+   "lng": -74.0060041,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "tribeca-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8807912842672787877&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJd4Ht1IpZwokRpdEcaBD-O3o",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/tribeca-2026.json, 50 Varick St geocodificada a 36 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "tribeca-2026.json (publicado)"
+    }
    },
    "address": "50 Varick St, New York, NY 10013",
    "alias": [],
@@ -3042,7 +3081,8 @@
    ],
    "corto": "Spring Studios",
    "ciudad": "Nueva York",
-   "_ciudad_fijada": "Nominatim reverso"
+   "_ciudad_fijada": "Nominatim reverso",
+   "coords_fecha": null
   },
   "s_3c28b8d0": {
    "nombre": "Secretaría de la Mujer y Equidad de Género",
@@ -3271,11 +3311,18 @@
   },
   "s_3facd89f": {
    "nombre": "Le Poisson Rouge",
-   "lat": 40.7281,
-   "lng": -74.0005,
+   "lat": 40.7285022,
+   "lng": -74.00004249999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "tribeca-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=7935546649788585675&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJgx_u75FZwokRy5YwN6K5IG4",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/tribeca-2026.json, dirección ROOFTOP a 4 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "tribeca-2026.json (publicado)"
+    }
    },
    "address": "158 Bleecker St, New York, NY 10012",
    "alias": [],
@@ -3284,7 +3331,8 @@
    ],
    "corto": "Le Poisson Rouge",
    "ciudad": "Nueva York",
-   "_ciudad_fijada": "Nominatim reverso"
+   "_ciudad_fijada": "Nominatim reverso",
+   "coords_fecha": null
   },
   "s_401a944e": {
    "nombre": "Institución Educativa La Independencia",
@@ -4571,10 +4619,17 @@
   "s_6183659b": {
    "nombre": "Aduana de Barranquilla",
    "lat": 10.9883467,
-   "lng": -74.7789565,
+   "lng": -74.77895649999999,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficidi-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=16943224705933845165&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJd1lkx9Yz9I4RrSLP2hltIus",
+    "fecha": "2026-11-30",
+    "fuente": "calendario FICIDI «Sala CIMU · Aduana de Barranquilla» = ficha Museo CIMU + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "ficidi-2026-venues-geo.json"
+    }
    },
    "address": "Vía 40 #36-135",
    "alias": [],
@@ -4585,7 +4640,8 @@
     "Sala CIMU"
    ],
    "ciudad": "Barranquilla",
-   "corto": "Aduana de Barranquilla"
+   "corto": "Aduana de Barranquilla",
+   "coords_fecha": null
   },
   "s_6184f4b5": {
    "nombre": "Centro Integral de Justicia Campo Verde",
@@ -5455,8 +5511,15 @@
    "lat": 4.6140704,
    "lng": -74.1975551,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=1450184697195674403&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJURIhfRSeP44RIzsOd0wXIBQ",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026/ficdeh-prog-v2.json), dirección a 0 m (Perros Sin Raza) + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Diagonal 73B Sur # 82F-34",
    "alias": [
@@ -5466,7 +5529,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Casa Cultural y Comunitaria Casa Sin Raza"
+   "corto": "Casa Cultural y Comunitaria Casa Sin Raza",
+   "coords_fecha": null
   },
   "s_74e18f6b": {
    "nombre": "I.E. Luis Carlos Galán",
@@ -5803,8 +5867,15 @@
    "lat": 7.9918236,
    "lng": -75.2014378,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "fecibac-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5489510783198124722&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJj58GGABvW44Rsloz__ioLkw",
+    "fecha": "2026-11-30",
+    "fuente": "IG de FECIBAC + OCR de la lámina + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "fecibac-2026-venues-geo.json"
+    }
    },
    "address": "Cl. 28 #201, Caucasia",
    "alias": [
@@ -5819,7 +5890,8 @@
    ],
    "ciudad": "Caucasia",
    "corto": "UdeA Campus Caucasia",
-   "institucion": "i_b40f78bd"
+   "institucion": "i_b40f78bd",
+   "coords_fecha": null
   },
   "s_7de8bddf": {
    "nombre": "Mediateca Municipal",
@@ -6586,11 +6658,18 @@
   },
   "s_8d94ab1d": {
    "nombre": "Mambo House",
-   "lat": 4.5926679,
+   "lat": 4.5926678999999995,
    "lng": -76.0611898,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "cinetoro-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=7004652689177304909&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJzwgqWwBrOI4RTd9lMYKGNWE",
+    "fecha": "2026-11-30",
+    "fuente": "programación Cinetoro «Mambo House, San Antonio» + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "cinetoro-2026-venues-geo.json"
+    }
    },
    "alias": [
     "Mambo House - Toro"
@@ -6599,7 +6678,8 @@
     "cinetoro-2026"
    ],
    "ciudad": "Toro",
-   "corto": "Mambo House"
+   "corto": "Mambo House",
+   "coords_fecha": null
   },
   "s_8da0fd42": {
    "nombre": "Unibac",
@@ -6718,13 +6798,20 @@
   },
   "s_928f01a3": {
    "nombre": "Cine Club Alef",
-   "lat": 4.8161526,
-   "lng": -75.6885385,
+   "lat": 4.8060791,
+   "lng": -75.689903,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=3858543925064357747&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ61SGvg2HOI4Rc9ezo0FNjDU",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/ficdeh-2026.json «Cine Club Alef - Casa Hoja», dirección a 3 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Calle 12 bis # 16-18, Av. Circunvalar",
+   "address": "Casa Hoja, Cl. 12 bis #16-18",
    "alias": [
     "Cine Club Alef - Casa Hoja - Pereira"
    ],
@@ -6732,7 +6819,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Pereira",
-   "corto": "Cine Club Alef - Casa Hoja"
+   "corto": "Cine Club Alef - Casa Hoja",
+   "coords_fecha": null
   },
   "s_92e9bbf4": {
    "nombre": "Scotiabank Theatre Toronto",
@@ -6781,8 +6869,15 @@
    "lat": 6.2456401,
    "lng": -75.5630864,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "fantasmagoria-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=75478619250706402&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ9zPH-nkpRI4R4keTgGcnDAE",
+    "fecha": "2026-11-30",
+    "fuente": "dirección de Fantasmagoría = la de la ficha (Silencio y Ruido), a 0 m + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "fantasmagoria-2026-venues-geo.json"
+    }
    },
    "address": "Cra. 42A #48-53, La Candelaria",
    "alias": [],
@@ -6790,7 +6885,8 @@
     "fantasmagoria-2026"
    ],
    "ciudad": "Medellín",
-   "corto": "Silencio"
+   "corto": "Silencio",
+   "coords_fecha": null
   },
   "s_93f52f8a": {
    "nombre": "Manzana del Cuidado Mochuelo",
@@ -6905,13 +7001,20 @@
   },
   "s_968bdbf4": {
    "nombre": "Lember Cinéma",
-   "lat": 4.4346758,
-   "lng": -75.2128494,
+   "lat": 4.4305319999999995,
+   "lng": -75.21396899999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=13354435993571838246&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJHWlwN4vFOI4RJkmKBMh8VLk",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026/ficdeh-prog-v2.json), dirección = la de la ficha + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Calle 42 # 3-45",
+   "address": "Cl. 42 #3-45",
    "alias": [
     "Lember Cinéma - Ibagué"
    ],
@@ -6919,7 +7022,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Ibagué",
-   "corto": "Lember Cinéma"
+   "corto": "Lember Cinéma",
+   "coords_fecha": null
   },
   "s_9717417e": {
    "nombre": "Teatro El Parque",
@@ -7163,11 +7267,18 @@
   },
   "s_9a119b45": {
    "nombre": "MON",
-   "lat": -25.410392,
-   "lng": -49.265944,
+   "lat": -25.4098994,
+   "lng": -49.2670599,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "olhar-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17722311454565219310&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJFWlvqB_k3JQR7jsyAF9M8vU",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/olhar-2026.json, dirección ROOFTOP a 26 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "olhar-2026.json (publicado)"
+    }
    },
    "address": "R. Mal. Hermes, 999 - Centro Cívico",
    "alias": [
@@ -7177,7 +7288,8 @@
     "olhar-2026"
    ],
    "ciudad": "Curitiba",
-   "corto": "MON"
+   "corto": "MON",
+   "coords_fecha": null
   },
   "s_9af60335": {
    "nombre": "Cámara de Comercio de Medellín para Antioquia",
@@ -7230,11 +7342,18 @@
   },
   "s_9bd9d312": {
    "nombre": "Cine Arte Cacodelphia",
-   "lat": -34.6079213,
-   "lng": -58.3736329,
+   "lat": -34.6032569,
+   "lng": -58.382876700000004,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "finca-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=15152549084063606270&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJGZXlD5zLvJUR_iVIPRyrSNI",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/finca-2026.json, dirección ROOFTOP a 0 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "finca-2026.json (publicado)"
+    }
    },
    "address": "Av. Roque Sáenz Peña 1150, CABA",
    "alias": [
@@ -7244,7 +7363,8 @@
     "finca-2026"
    ],
    "ciudad": "Buenos Aires",
-   "corto": "Cacodelphia"
+   "corto": "Cacodelphia",
+   "coords_fecha": null
   },
   "s_9bf6896c": {
    "nombre": "Casa Occio",
@@ -7333,11 +7453,18 @@
   },
   "s_9cd42c9a": {
    "nombre": "Universidad Minuto de Dios",
-   "lat": 4.699716,
-   "lng": -74.09075,
+   "lat": 4.6982833,
+   "lng": -74.08949129999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=4277134395245437411&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJNVhtzjGbP44R46E1PRJvWzs",
+    "fecha": "2026-11-30",
+    "fuente": "dirección FICDEH (Dg. 81F #72C-1) en el campus de la ficha + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Diagonal 81F # 72 C-1",
    "alias": [
@@ -7350,7 +7477,8 @@
     "Auditorio C202"
    ],
    "ciudad": "Bogotá",
-   "corto": "Universidad Minuto de Dios"
+   "corto": "Universidad Minuto de Dios",
+   "coords_fecha": null
   },
   "s_9d2019dc": {
    "nombre": "Universidad Central",
@@ -8451,11 +8579,18 @@
   },
   "s_b9e0404b": {
    "nombre": "Uniamazonia Sede Porvenir",
-   "lat": 1.620127,
+   "lat": 1.6201269999999999,
    "lng": -75.6042556,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "mambe-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=3366969898336704199&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJr7KjByNOJI4Rx9bKl0jhuS4",
+    "fecha": "2026-11-30",
+    "fuente": "láminas de Mambe «Uniamazonia (Porvenir)» + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "mambe-2026-venues-geo.json"
+    }
    },
    "alias": [
     "Lugar: Uniamazonia (Porvenir) · Auditorio Angel Cuniberti",
@@ -8471,7 +8606,8 @@
    ],
    "ciudad": "Florencia",
    "corto": "Uniamazonia Sede Porvenir",
-   "institucion": "i_7fb48a56"
+   "institucion": "i_7fb48a56",
+   "coords_fecha": null
   },
   "s_b9fca4a4": {
    "nombre": "Parque Principal",
@@ -8658,13 +8794,20 @@
   },
   "s_bc53ff29": {
    "nombre": "Universidad Tecnológica de Pereira -UTP",
-   "lat": 4.7943151,
-   "lng": -75.6888918,
+   "lat": 4.7933774,
+   "lng": -75.68887289999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5073286169425433532&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJPYwvlxKHOI4RvFOBROTuZ0Y",
+    "fecha": "2026-11-30",
+    "fuente": "programación FICDEH «UTP - BLOQUE 7A / 118» + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "UNIVERSIDAD TECNOLÓGICA DE PEREIRA - BLOQUE 7A / 118",
+   "address": "Bloque 7A, sala 118",
    "alias": [
     "Universidad Tecnológica de Pereira -UTP - Pereira"
    ],
@@ -8676,7 +8819,8 @@
     "Bloque 7A / 118"
    ],
    "ciudad": "Pereira",
-   "corto": "Universidad Tecnológica de Pereira -UTP"
+   "corto": "Universidad Tecnológica de Pereira -UTP",
+   "coords_fecha": null
   },
   "s_bde21274": {
    "nombre": "IED Rural San Bernardo",
@@ -9299,11 +9443,18 @@
   },
   "s_cefad4d8": {
    "nombre": "OKX Theater at BMCC TPAC",
-   "lat": 40.7156,
-   "lng": -74.0087,
+   "lat": 40.7178742,
+   "lng": -74.0117827,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "tribeca-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=838113687539539938&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJq6pqfx5awokR4t8vU_WToQs",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/tribeca-2026.json; la ficha de BMCC TPAC trae 199 Chambers St + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "tribeca-2026.json (publicado)"
+    }
    },
    "address": "199 Chambers St, New York, NY 10007",
    "alias": [],
@@ -9312,7 +9463,8 @@
    ],
    "corto": "OKX Theater",
    "ciudad": "Nueva York",
-   "_ciudad_fijada": "Nominatim reverso"
+   "_ciudad_fijada": "Nominatim reverso",
+   "coords_fecha": null
   },
   "s_cf6efa76": {
    "nombre": "Museo Arqueológico Jaime Hincapié Santa María",
@@ -10636,11 +10788,18 @@
   },
   "s_f1eeffaa": {
    "nombre": "Cinemateca",
-   "lat": -25.424779,
-   "lng": -49.276579,
+   "lat": -25.4247373,
+   "lng": -49.2765152,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "olhar-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17343205988963885232&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJRZb7qQ_k3JQRsKCebvVxr_A",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/olhar-2026.json, dirección a 1 m + Google; tanda 4",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "olhar-2026.json (publicado)"
+    }
    },
    "address": "R. Presidente Carlos Cavalcanti, 1174 - São Francisco",
    "alias": [],
@@ -10648,7 +10807,8 @@
     "olhar-2026"
    ],
    "ciudad": "Curitiba",
-   "corto": "Cinemateca"
+   "corto": "Cinemateca",
+   "coords_fecha": null
   },
   "s_f21094a3": {
    "nombre": "Auditorio Juan Carlos Escobar",
@@ -10792,11 +10952,18 @@
   },
   "s_f6cc0705": {
    "nombre": "Maloca Huitoto",
-   "lat": 1.6344962,
+   "lat": 1.6344961999999998,
    "lng": -75.5841374,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "mambe-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=10112487151761739112&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ5cwj7PJRJI4RaM11fHzFVow",
+    "fecha": "2026-11-30",
+    "fuente": "lámina de Mambe «Maloka Uitoto vereda el Manantial» + Google; tanda 4",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "mambe-2026-venues-geo.json"
+    }
    },
    "alias": [
     "Maloca Huitoto - Florencia",
@@ -10806,7 +10973,8 @@
     "mambe-2026"
    ],
    "ciudad": "Florencia",
-   "corto": "Maloca Huitoto"
+   "corto": "Maloca Huitoto",
+   "coords_fecha": null
   },
   "s_f6ec1bbd": {
    "nombre": "Royal Films Plaza Arrayanes",
@@ -12396,8 +12564,6 @@
  "_deuda": {
   "sin_url": [
    "s_0a4d1410",
-   "s_148dd95b",
-   "s_19daa131",
    "s_1b1244a2",
    "s_36b34e66",
    "s_3c28b8d0",
@@ -12408,7 +12574,6 @@
    "s_4ea5f87b",
    "s_54536669",
    "s_5f0c609d",
-   "s_6183659b",
    "s_63acec57",
    "s_643e6771",
    "s_68138fbc",
@@ -12416,11 +12581,8 @@
    "s_6a28357a",
    "s_74e18f6b",
    "s_7826af67",
-   "s_7dac69ba",
    "s_80974dfb",
    "s_86bebcba",
-   "s_8d94ab1d",
-   "s_936e7c22",
    "s_9c38c3bf",
    "s_a788828f",
    "s_ab91ad2b",
@@ -12428,7 +12590,6 @@
    "s_ae7f3b59",
    "s_b655ef88",
    "s_b7e0f2f4",
-   "s_b9e0404b",
    "s_bf32b45a",
    "s_bf5c6a6a",
    "s_bfb2e06b",
@@ -12440,42 +12601,28 @@
    "s_f21094a3",
    "s_f24df433",
    "s_f52bd37d",
-   "s_f6cc0705",
    "s_f6ec1bbd",
    "s_f9f4208c",
    "s_fb44dd3d",
    "s_fd423d59"
   ],
   "importados": [
-   "s_0237c113",
    "s_0cc0d8e2",
    "s_2056aff0",
-   "s_23463670",
    "s_24c3ac31",
    "s_27e8f3e2",
    "s_2f988a5e",
    "s_30a8fc5c",
-   "s_3c174214",
-   "s_3facd89f",
    "s_4cdb95d4",
    "s_72d9a1aa",
-   "s_73e47185",
    "s_77fb8213",
    "s_854bd5a3",
    "s_8d369c94",
-   "s_928f01a3",
-   "s_968bdbf4",
-   "s_9a119b45",
-   "s_9bd9d312",
-   "s_9cd42c9a",
-   "s_bc53ff29",
    "s_cc663c68",
    "s_ce6a3ac5",
-   "s_cefad4d8",
    "s_db1dfa76",
    "s_dbbed1c0",
-   "s_e034e3f9",
-   "s_f1eeffaa"
+   "s_e034e3f9"
   ]
  }
 }
