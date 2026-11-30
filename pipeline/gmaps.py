@@ -18,7 +18,7 @@ coordenadas, y `sedes.py --refrescar` las vuelve a pedir antes de que venzan.
 Cuatro preguntas, un solo dueño:
     buscar_lugar(nombre, ciudad, centro, radio_m) → candidatos de Places
     detalle(place_id)                             → el lugar por su id
-    geocodificar(direccion, ciudad)               → la dirección, con su precisión
+    geocodificar(direccion, ciudad, pais)         → la dirección, con su precisión
     ciudad_de(lat, lng)                           → el municipio de un punto
 
 `_http` es inyectable: las pruebas corren con respuestas grabadas, sin red.
@@ -81,10 +81,27 @@ def _lugar(p):
             'lng': loc.get('longitude'), 'tipos': p.get('types') or [], 'url': p.get('googleMapsUri', '')}
 
 
-def buscar_lugar(nombre, ciudad='', centro=None, radio_m=30000, http=None):
+def pais_de(fid, raiz=None):
+    """El país (ISO-2) del festival según `country` en src/config.js; 'CO' si no lo declara.
+    Tribeca es US, FINCA AR, Olhar BR: con 'CO' fijo Google devolvía el centro de Colombia."""
+    raiz = raiz or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    try:
+        cfg = open(os.path.join(raiz, 'src', 'config.js'), encoding='utf-8').read()
+    except OSError:
+        return 'CO'
+    m = re.search(r"['\"]?%s['\"]?\s*:\s*\{(.*?)\n\s*\}" % re.escape(fid), cfg, re.S)
+    p = m and re.search(r"country\s*:\s*['\"]([A-Za-z]{2})['\"]", m.group(1))
+    return p.group(1).upper() if p else 'CO'
+
+
+# lo que Google devuelve cuando no encontró la dirección y cae al país o la región
+DEMASIADO_AMPLIO = {'country', 'administrative_area_level_1', 'administrative_area_level_2'}
+
+
+def buscar_lugar(nombre, ciudad='', centro=None, radio_m=30000, http=None, pais='CO'):
     """Places Text Search, sesgado a la ciudad del festival. → [lugar…]"""
     body = {'textQuery': ', '.join(x for x in (nombre, ciudad) if x), 'languageCode': 'es',
-            'regionCode': 'CO', 'pageSize': 5}
+            'regionCode': (pais or 'CO').upper(), 'pageSize': 5}
     if centro:
         body['locationBias'] = {'circle': {'center': {'latitude': centro[0], 'longitude': centro[1]},
                                            'radius': min(float(radio_m), 50000.0)}}
@@ -101,17 +118,26 @@ def detalle(place_id, http=None):
     return _lugar(r)
 
 
-def geocodificar(direccion, ciudad='', http=None):
-    """La dirección → {lat, lng, precisa, parcial, direccion} o None."""
+def geocodificar(direccion, ciudad='', http=None, pais='CO'):
+    """La dirección → {lat, lng, precisa, amplio, direccion, place_id} o None.
+    `pais` (ISO-2) acota la búsqueda: con el país equivocado Google NO falla, cae
+    en el centro del país (~4.57,-74.30 para CO). Un resultado que es el país, el
+    departamento o el municipio entero sale con `amplio` y nunca `precisa`."""
     q = urllib.parse.urlencode({'address': ', '.join(x for x in (direccion, ciudad) if x),
-                                'components': 'country:CO', 'language': 'es', 'key': clave()})
+                                'components': f'country:{(pais or "CO").upper()}', 'language': 'es',
+                                'key': clave()})
     r = (http or _http)(f'{GEOCODE}?{q}')
     if r.get('status') != 'OK' or not r.get('results'):
         return None
     x = r['results'][0]
     g = x['geometry']
-    return {'lat': g['location']['lat'], 'lng': g['location']['lng'],
-            'precisa': g.get('location_type') in PRECISA and not x.get('partial_match'),
+    amplio = bool(set(x.get('types') or []) & DEMASIADO_AMPLIO)
+    if amplio:
+        print(f'⚠ Geocoding: «{direccion}» cayó en «{x.get("formatted_address", "")}» '
+              f'({"/".join(x.get("types") or [])}), no en la dirección — ¿país {pais} correcto?',
+              file=sys.stderr)
+    return {'lat': g['location']['lat'], 'lng': g['location']['lng'], 'amplio': amplio,
+            'precisa': g.get('location_type') in PRECISA and not x.get('partial_match') and not amplio,
             'direccion': x.get('formatted_address', ''), 'place_id': x.get('place_id')}
 
 
