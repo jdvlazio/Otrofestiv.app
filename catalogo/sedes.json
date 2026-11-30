@@ -7327,9 +7327,20 @@
    "lng": -75.5628949,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "mamut-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=6.2549874,-75.5628949",
+    "fecha": "2026-11-29",
+    "fuente": "Juan (29 nov 2026): la sala histórica, cerrada, abrió solo para la función de Mamut; mismo lugar de siempre. Esquina según la lámina del festival y El Colombiano",
+    "sin_ficha_google": {
+     "motivo": "sala cerrada desde 2008, sin ficha activa",
+     "fecha": "2026-11-29",
+     "decide": "Juan"
+    },
+    "antes": {
+     "nivel": "manual",
+     "fuente": "mamut-2026-venues-geo.json"
+    }
    },
-   "address": "Av. Oriental (Cra. 46) con Ecuador (Cra. 48)",
+   "address": "Av. Oriental con Av. Ecuador, Centro",
    "alias": [],
    "festivales": [
     "mamut-2026"
@@ -12315,7 +12326,6 @@
    "s_8d94ab1d",
    "s_936e7c22",
    "s_9c38c3bf",
-   "s_9daa0da4",
    "s_a788828f",
    "s_ab91ad2b",
    "s_acff4c50",
