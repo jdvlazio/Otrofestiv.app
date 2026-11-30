@@ -1617,19 +1617,27 @@
   },
   "s_1d996547": {
    "nombre": "Procinal Parque Fabricato",
-   "lat": 6.32434,
-   "lng": -75.55926,
+   "lat": 6.3252346,
+   "lng": -75.55823099999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "cinemancia-2025.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=843100304344572510&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJsQPZZ_ooRI4RXmJ7hkJLsws",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/cinemancia-2025.json (dirección geocodificada a 15 m) + Google; tanda 2",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "cinemancia-2025.json (publicado)"
+    }
    },
-   "address": "Carrera 50 #38a-185",
+   "address": "Cra. 50 #38A-185",
    "alias": [],
    "festivales": [
     "cinemancia-2025"
    ],
    "ciudad": "Bello",
-   "corto": "Cineprox Fabricato"
+   "corto": "Cineprox Fabricato",
+   "coords_fecha": null
   },
   "s_1e0b7f79": {
    "nombre": "BlackGround",
@@ -2958,13 +2966,20 @@
   },
   "s_3bb9f4df": {
    "nombre": "Auditorio Tulio Gómez Estrada, Facultad de Ciencias Jurídicas y Sociales",
-   "lat": 5.0637592,
-   "lng": -75.4959969,
+   "lat": 5.0612680999999995,
+   "lng": -75.4903456,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5122556804824415910&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJiekGhYdvR44Rpr5RBUb6Fkc",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICDEH (fuentes/ficdeh-2026) + agenda U. de Caldas + Google; tanda 2",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Av. Santander # 57-58",
+   "address": "Av. Santander #57-58, sede Palogrande U. de Caldas",
    "alias": [
     "Auditorio Tulio Gómez Estrada, Facultad de Ciencias Jurídicas y Sociales - Manizales"
    ],
@@ -2972,7 +2987,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Manizales",
-   "corto": "Auditorio Tulio Gómez Estrada, Facultad de Ciencias Jurídicas y Sociales"
+   "corto": "Auditorio Tulio Gómez Estrada, Facultad de Ciencias Jurídicas y Sociales",
+   "coords_fecha": null
   },
   "s_3c174214": {
    "nombre": "Spring Studios",
@@ -5793,19 +5809,27 @@
   },
   "s_7e3dd06f": {
    "nombre": "Teatro Baggenuff",
-   "lat": 6.3461,
-   "lng": -75.50803,
+   "lat": 6.3483443,
+   "lng": -75.5038697,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "cinemancia-2025.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=15251706572664250116&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJNc69NhUlRI4RBJ8kIlLyqNM",
+    "fecha": "2026-11-30",
+    "fuente": "festivals/cinemancia-2025.json (dirección geocodificada a 10 m) + Google; tanda 2",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "cinemancia-2025.json (publicado)"
+    }
    },
-   "address": "Calle 50 #43-84",
+   "address": "Cl. 50 #43-84",
    "alias": [],
    "festivales": [
     "cinemancia-2025"
    ],
    "ciudad": "Copacabana",
-   "corto": "Baggenuff"
+   "corto": "Baggenuff",
+   "coords_fecha": null
   },
   "s_7ecef455": {
    "nombre": "Facultad de Artes Unicauca",
