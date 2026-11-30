@@ -1717,18 +1717,29 @@
   },
   "s_1ee22222": {
    "nombre": "Bosques del Norte",
-   "lat": 5.0829919,
-   "lng": -75.4892998,
+   "lat": 5.0831328,
+   "lng": -75.4888129,
    "evidencia": {
-    "nivel": "nominatim",
-    "fuente": "ficma-2026-venues-geo.json"
+    "nivel": "manual",
+    "url": "https://www.google.com/maps?q=5.0831328,-75.4888129",
+    "fecha": "2026-11-30",
+    "fuente": "programa FICMA pg-07 + Nominatim + I.E. Bosques del Norte en Google a 55 m; tanda 2",
+    "antes": {
+     "nivel": "nominatim",
+     "fuente": "ficma-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "proyección de barrio (Cine al barrio), sitio exacto no publicado",
+     "decide": "Juan"
+    }
    },
    "alias": [],
    "festivales": [
     "ficma-2026"
    ],
    "ciudad": "Manizales",
-   "_ciudad_fijada": "lugar vecino del almacén a 112 m"
+   "_ciudad_fijada": "lugar vecino del almacén a 112 m",
+   "coords_fecha": null
   },
   "s_1f206eab": {
    "nombre": "Parque de Cristo Rey",
@@ -2812,6 +2823,8 @@
     "place_id": "ChIJx--_p2RlR44Rtq9poy6e4sE"
    },
    "alias": [
+    "Auditorio Roberto Vélez Correa",
+    "Auditorio Roberto Vélez Correa - Universidad de Caldas",
     "Universidad de Caldas - Auditorio Roberto Vélez Correa - Manizales"
    ],
    "festivales": [
@@ -4655,24 +4668,6 @@
    "ciudad": "Florencia",
    "corto": "Inspección de Policía Santuario"
   },
-  "s_63ca461f": {
-   "nombre": "Universidad Nacional de Colombia",
-   "lat": 5.064816,
-   "lng": -75.5094002,
-   "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
-   },
-   "address": "Carrera 27 # 64-60",
-   "alias": [
-    "Universidad Nacional de Colombia - Auditorio Juan Hurtado - Manizales"
-   ],
-   "festivales": [
-    "ficdeh-2026"
-   ],
-   "ciudad": "Manizales",
-   "corto": "Universidad Nacional de Colombia - Auditorio Juan Hurtado"
-  },
   "s_63e34462": {
    "nombre": "CCEBA",
    "lat": -34.5950787,
@@ -5400,8 +5395,18 @@
    "lat": 4.915146,
    "lng": -74.41883,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "siembrafest-2026.json (publicado)"
+    "nivel": "manual",
+    "url": "https://www.google.com/maps?q=4.915146,-74.41883",
+    "fecha": "2026-11-30",
+    "fuente": "PDF de Sasaima (SiembraFest) + caserío de la vereda en OSM; tanda 2",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "siembrafest-2026.json (publicado)"
+    },
+    "sin_ficha_google": {
+     "motivo": "salón comunal de vereda sin ficha en Google",
+     "decide": "Juan"
+    }
    },
    "alias": [
     "Salón Comunal Vda. San Bernardo - Sasaima"
@@ -5410,7 +5415,8 @@
     "siembrafest-2026"
    ],
    "ciudad": "Sasaima",
-   "corto": "Salón Comunal Vda. San Bernardo"
+   "corto": "Salón Comunal Vda. San Bernardo",
+   "coords_fecha": null
   },
   "s_73e47185": {
    "nombre": "Casa Cultural y Comunitaria Casa Sin Raza",
@@ -5453,7 +5459,17 @@
    "lng": -75.4492673,
    "evidencia": {
     "nivel": "manual",
-    "fuente": "girardota-2026-venues-geo.json"
+    "url": "https://www.google.com/maps?q=6.3756709,-75.4492673",
+    "fecha": "2026-11-30",
+    "fuente": "el festival a Juan (29 sep) + reel @girardotaescultura + OSM; tanda 2",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "girardota-2026-venues-geo.json"
+    },
+    "sin_ficha_google": {
+     "motivo": "barrio Palmas del Llano, no un local",
+     "decide": "Juan"
+    }
    },
    "address": "Calle Mall Palmas del Llano, Cl. 10A #16A",
    "alias": [],
@@ -5461,24 +5477,8 @@
     "girardota-2026"
    ],
    "ciudad": "Girardota",
-   "corto": "Palmas del Llano"
-  },
-  "s_7585ad81": {
-   "nombre": "Auditorio Juan Hurtado",
-   "lat": 5.0568793,
-   "lng": -75.4913791,
-   "evidencia": {
-    "nivel": "nominatim",
-    "fuente": "ficma-2026-venues-geo.json"
-   },
-   "alias": [
-    "Auditorio Juan Hurtado - Universidad Nacional"
-   ],
-   "festivales": [
-    "ficma-2026"
-   ],
-   "ciudad": "Manizales",
-   "_ciudad_fijada": "lugar vecino del almacén a 202 m"
+   "corto": "Palmas del Llano",
+   "coords_fecha": null
   },
   "s_76882a90": {
    "nombre": "Teatro Colombia",
@@ -9232,14 +9232,22 @@
     "fuente": "verificado en Google Maps",
     "place_id": "ChIJeRtsn3xlR44R4qfcNpsCDE4"
    },
-   "alias": [],
+   "alias": [
+    "Auditorio Juan Hurtado",
+    "Auditorio Juan Hurtado - Universidad Nacional",
+    "Universidad Nacional de Colombia",
+    "Universidad Nacional de Colombia - Auditorio Juan Hurtado - Manizales"
+   ],
    "festivales": [
+    "ficdeh-2026",
     "ficma-2026"
    ],
    "ciudad": "Manizales",
    "_ciudad_fijada": "lugar vecino del almacén a 202 m",
    "institucion": "i_22f00e34",
-   "coords_fecha": "2026-11-27"
+   "coords_fecha": "2026-11-27",
+   "corto": "Universidad Nacional de Colombia - Auditorio Juan Hurtado",
+   "address": "Carrera 27 # 64-60"
   },
   "s_cefad4d8": {
    "nombre": "OKX Theater at BMCC TPAC",
@@ -10827,8 +10835,18 @@
    "lat": 5.01144,
    "lng": -74.410313,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "siembrafest-2026.json (publicado)"
+    "nivel": "manual",
+    "url": "https://www.google.com/maps?q=5.01144,-74.410313",
+    "fecha": "2026-11-30",
+    "fuente": "Plus Code 2H6Q+HV dado por Juan + OSM (vereda vecina Ilo Grande); tanda 2",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "siembrafest-2026.json (publicado)"
+    },
+    "sin_ficha_google": {
+     "motivo": "vereda, sin ficha en Google",
+     "decide": "Juan"
+    }
    },
    "alias": [
     "Vereda Ilo Alto - Sasaima"
@@ -10837,7 +10855,8 @@
     "siembrafest-2026"
    ],
    "ciudad": "Sasaima",
-   "corto": "Vereda Ilo Alto"
+   "corto": "Vereda Ilo Alto",
+   "coords_fecha": null
   },
   "s_f95d634b": {
    "nombre": "Universidad Católica Luis Amigó",
@@ -11078,23 +11097,6 @@
    "ciudad": "Funza",
    "corto": "Colegio de Valores Humanos Sathya Sai",
    "coords_fecha": "2026-11-27"
-  },
-  "s_fe8d7da8": {
-   "nombre": "Auditorio Roberto Vélez Correa",
-   "lat": 5.0559375,
-   "lng": -75.4929375,
-   "evidencia": {
-    "nivel": "manual",
-    "fuente": "ficma-2026-venues-geo.json"
-   },
-   "alias": [
-    "Auditorio Roberto Vélez Correa - Universidad de Caldas"
-   ],
-   "festivales": [
-    "ficma-2026"
-   ],
-   "ciudad": "Manizales",
-   "_ciudad_fijada": "lugar vecino del almacén a 0 m"
   },
   "s_febabd56": {
    "nombre": "Paraninfo Universidad de Antioquia",
@@ -11468,6 +11470,7 @@
   "s_74039584": "s_66915e12",
   "s_7422c73f": "s_99915661",
   "s_7517febd": "s_6a3d6ea4",
+  "s_7585ad81": "s_ce9371b5",
   "s_75a49f8e": "s_384e68d5",
   "s_75f70e3f": "s_99915661",
   "s_76fa9e21": "s_0655bb7b",
@@ -11820,6 +11823,7 @@
   "s_fd2b436e": "s_a8672cd3",
   "s_fd630b5a": "s_20a122a7",
   "s_fdace4e0": "s_5c62c6c3",
+  "s_fe8d7da8": "s_384e68d5",
   "s_fec3edcd": "s_12ebb5ae",
   "s_ff209a82": "s_c564ed7b",
   "s_ff4ef7c6": "s_17a71d8b",
@@ -12118,6 +12122,21 @@
     "Universidad Nacional",
     "Universidad Nacional, Edificio 303 (NEA)",
     "Cineautopsia proyecta en el 303C Espacios para las Artes (Cinemateca de Bogotá, salas asociadas)"
+   ],
+   [
+    "Auditorio Juan Hurtado",
+    "Universidad Nacional · Palogrande",
+    "FICMA y FICDEH programan «Tierra que habla» 14 ago 18:00 en el Auditorio Juan Hurtado – U. Nacional; FICDEH da Cra 27 #64-60, dentro del campus Palogrande. Juan, 30 nov 2026"
+   ],
+   [
+    "Universidad Nacional de Colombia",
+    "Universidad Nacional · Palogrande",
+    "misma sala (FICDEH: U. Nacional - Auditorio Juan Hurtado, Cra 27 #64-60). Juan, 30 nov 2026"
+   ],
+   [
+    "Auditorio Roberto Vélez Correa",
+    "Universidad de Caldas",
+    "FICDEH: Universidad de Caldas - Auditorio Roberto Vélez Correa, Cl. 65 #26-10; FICMA: Sala Roberto Vélez Correa – U. de Caldas. Juan, 30 nov 2026"
    ]
   ],
   "distintos": [
@@ -12324,7 +12343,6 @@
    "s_148dd95b",
    "s_19daa131",
    "s_1b1244a2",
-   "s_1ee22222",
    "s_36b34e66",
    "s_3c28b8d0",
    "s_3e183821",
@@ -12341,8 +12359,6 @@
    "s_68a263f4",
    "s_6a28357a",
    "s_74e18f6b",
-   "s_756703ef",
-   "s_7585ad81",
    "s_7826af67",
    "s_7dac69ba",
    "s_80974dfb",
@@ -12373,15 +12389,13 @@
    "s_f6ec1bbd",
    "s_f9f4208c",
    "s_fb44dd3d",
-   "s_fd423d59",
-   "s_fe8d7da8"
+   "s_fd423d59"
   ],
   "importados": [
    "s_010ecd16",
    "s_0237c113",
    "s_0a0f2470",
    "s_0cc0d8e2",
-   "s_1d996547",
    "s_2056aff0",
    "s_23463670",
    "s_24c3ac31",
@@ -12389,18 +12403,14 @@
    "s_2f988a5e",
    "s_301651c3",
    "s_30a8fc5c",
-   "s_3bb9f4df",
    "s_3c174214",
    "s_3d810f53",
    "s_3facd89f",
    "s_4cdb95d4",
-   "s_63ca461f",
    "s_72d9a1aa",
-   "s_73cac39d",
    "s_73e47185",
    "s_77fb8213",
    "s_7d5e0def",
-   "s_7e3dd06f",
    "s_854bd5a3",
    "s_8d369c94",
    "s_928f01a3",
@@ -12416,8 +12426,7 @@
    "s_db1dfa76",
    "s_dbbed1c0",
    "s_e034e3f9",
-   "s_f1eeffaa",
-   "s_f81e2500"
+   "s_f1eeffaa"
   ]
  }
 }
