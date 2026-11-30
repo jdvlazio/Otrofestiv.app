@@ -181,29 +181,46 @@
  "sedes": {
   "s_00cb56fc": {
    "nombre": "Auditorio nido",
-   "lat": 10.391,
-   "lng": -75.4794,
+   "lat": 10.423485999999999,
+   "lng": -75.5506614,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficci-65.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5268672809623065691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJQfL19J8v9o4RW5RXdwEWHkk",
+    "fecha": "2026-11-29",
+    "fuente": "https://ficcifestival.com/sites/default/files/2026-04/Digital-PM65_vf.pdf (dirección) + Google Places a 68 m de ella",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficci-65.json (publicado)"
+    }
    },
-   "address": "Cartagena",
-   "alias": [],
+   "address": "Palacio de la Proclamación, Cl. 34 #3-89",
+   "alias": [
+    "Auditorio Nido"
+   ],
    "festivales": [
     "ficci-65"
    ],
    "ciudad": "Cartagena",
-   "corto": "Auditorio Nido"
+   "corto": "Auditorio Nido",
+   "coords_fecha": null
   },
   "s_00e7323f": {
    "nombre": "Casa de la Juventud Ayelen",
-   "lat": 4.5537767,
-   "lng": -74.1431784,
+   "lat": 4.5526678,
+   "lng": -74.139153,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=12052039922047963447&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJV1u8cVmfP44RN9F-ZHRyQac",
+    "fecha": "2026-11-29",
+    "fuente": "programación FICDEH = ficha de Google (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Calle 65A Sur # 17C-30",
+   "address": "Cl. 65A Sur #17C-30, Lucero Bajo",
    "alias": [
     "Casa de la Juventud Ayelen - Bogotá"
    ],
@@ -211,7 +228,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Casa de la Juventud Ayelen"
+   "corto": "Casa de la Juventud Ayelen",
+   "coords_fecha": null
   },
   "s_010ecd16": {
    "nombre": "Casa Cultural El Bordillo",
@@ -651,11 +669,18 @@
   },
   "s_0bbb84e5": {
    "nombre": "Plaza de la Proclamación",
-   "lat": 10.423,
-   "lng": -75.548,
+   "lat": 10.423485999999999,
+   "lng": -75.5506614,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficci-65.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=5268672809623065691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJQfL19J8v9o4RW5RXdwEWHkk",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 296 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficci-65.json (publicado)"
+    }
    },
    "alias": [
     "Plaza Proclamación"
@@ -664,7 +689,8 @@
     "ficci-65"
    ],
    "ciudad": "Cartagena",
-   "corto": "Plaza Proclamación"
+   "corto": "Plaza Proclamación",
+   "coords_fecha": null
   },
   "s_0bdf6316": {
    "nombre": "Hotel Plaza Mayor",
@@ -927,11 +953,17 @@
     "place_id": "ChIJh0Az7-CbP44Rjj4fJLwa7uE"
    },
    "address": "Av. Cra. 30 # 45-03",
-   "alias": [],
+   "alias": [
+    "Cinemateca Sala Alterna, Universidad Nacional de Colombia, Auditorio 422. Edficio 303C. NEA.",
+    "Universidad Nacional",
+    "Universidad Nacional - Bogotá"
+   ],
    "festivales": [
-    "anibia-2026"
+    "anibia-2026",
+    "cineautopsia-2026"
    ],
    "salas": [
+    "Auditorio 422",
     "Bloque A, Aula Múltiple 105",
     "Bloque C, Auditorio 422"
    ],
@@ -1232,11 +1264,18 @@
   },
   "s_15e48dad": {
    "nombre": "Cinemateca de Salento",
-   "lat": 4.6347422,
-   "lng": -75.5736999,
+   "lat": 4.639500099999999,
+   "lng": -75.5683586,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficmontanas-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=3520366203558057254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJsTHjWkiNOI4RJlVeEmna2jA",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 794 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficmontanas-2026.json (publicado)"
+    }
    },
    "address": "Calle 12 # 6-43, Salento, Quindío",
    "alias": [],
@@ -1244,7 +1283,8 @@
     "ficmontanas-2026"
    ],
    "ciudad": "Salento",
-   "corto": "Cinemateca"
+   "corto": "Cinemateca",
+   "coords_fecha": null
   },
   "s_15ec15df": {
    "nombre": "SENA Salomia",
@@ -1402,18 +1442,26 @@
   },
   "s_1992e58d": {
    "nombre": "CEFE El Tunal",
-   "lat": 4.5718773,
-   "lng": -74.1341131,
+   "lat": 4.5714993999999995,
+   "lng": -74.1382266,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "tercertiempo-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8192724520694773451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJpTngOcOfP44Ry_akbotnsnE",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 458 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "tercertiempo-2026.json (publicado)"
+    }
    },
    "alias": [],
    "festivales": [
     "tercertiempo-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "CEFE El Tunal"
+   "corto": "CEFE El Tunal",
+   "coords_fecha": null
   },
   "s_19daa131": {
    "nombre": "Uniamazonia Sede Centro",
@@ -1444,13 +1492,20 @@
   },
   "s_1a11bba5": {
    "nombre": "Carpa Cinema",
-   "lat": 4.6372361,
-   "lng": -75.5698171,
+   "lat": 4.6371836,
+   "lng": -75.5697776,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficmontanas-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=1810170854370132093&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJSyQ2zLWNOI4RfUB_Jc0EHxk",
+    "fecha": "2026-11-29",
+    "fuente": "festivals/ficmontanas-2026.json (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficmontanas-2026.json (publicado)"
+    }
    },
-   "address": "Parque Principal (Plaza de Bolívar), Salento, Quindío",
+   "address": "Parque Principal, Cra. 7",
    "alias": [
     "Carpa Cinema - Parque Salento"
    ],
@@ -1458,7 +1513,8 @@
     "ficmontanas-2026"
    ],
    "ciudad": "Salento",
-   "corto": "Carpa Cinema"
+   "corto": "Carpa Cinema",
+   "coords_fecha": null
   },
   "s_1b1244a2": {
    "nombre": "I.E San Antonio",
@@ -1758,21 +1814,29 @@
   },
   "s_205f3363": {
    "nombre": "COMFAMA",
-   "lat": 6.2922203,
-   "lng": -75.5558029,
+   "lat": 6.3323906999999995,
+   "lng": -75.55689579999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=14160276153769442314&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJR0IvM6cvRI4RCrzcMiNog8Q",
+    "fecha": "2026-11-29",
+    "fuente": "programación FICDEH = ficha de Google (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Cra. 49 #46-57",
+   "address": "Comfama Bello Sede Centro, Cra. 49 #46-57",
    "alias": [
     "COMFAMA - Cineclub Bello - Medellín"
    ],
    "festivales": [
     "ficdeh-2026"
    ],
-   "ciudad": "Medellín",
-   "corto": "COMFAMA - Capilla del Claustro"
+   "ciudad": "Bello",
+   "corto": "COMFAMA - Capilla del Claustro",
+   "coords_fecha": null
   },
   "s_20a122a7": {
    "nombre": "Terko",
@@ -2177,10 +2241,17 @@
   "s_298b07a2": {
    "nombre": "Co.Laboratorio",
    "lat": 4.6215012,
-   "lng": -74.0724229,
+   "lng": -74.07242289999999,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "bhff-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=6417010693502243531&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJPxTb4IOZP44Ry5IVGjrNDVk",
+    "fecha": "2026-11-29",
+    "fuente": "festivals/bhff-2026.json (IG del festival + Canal Trece) (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "bhff-2026-venues-geo.json"
+    }
    },
    "address": "Cra. 17 #32A-34, Teusaquillo",
    "alias": [],
@@ -2188,17 +2259,25 @@
     "bhff-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Co.Laboratorio"
+   "corto": "Co.Laboratorio",
+   "coords_fecha": null
   },
   "s_2a85b8da": {
    "nombre": "Casa de la Juventud Chapinero",
-   "lat": 4.697615,
-   "lng": -74.1239484,
+   "lat": 4.6464208,
+   "lng": -74.0541666,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=657983013166223430&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJCe0PoS2bP44RRpADeBCgIQk",
+    "fecha": "2026-11-29",
+    "fuente": "programación FICDEH (fuentes/ficdeh-2026) (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Calle 65A # 1-40",
+   "address": "Cl. 65A #1-40, Chapinero Alto",
    "alias": [
     "Casa de la Juventud Chapinero - Bogotá"
    ],
@@ -2206,7 +2285,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Casa de la Juventud Chapinero"
+   "corto": "Casa de la Juventud Chapinero",
+   "coords_fecha": null
   },
   "s_2b03fa90": {
    "nombre": "Contacto Escuela de Fotografía",
@@ -2552,19 +2632,27 @@
   },
   "s_3324b403": {
    "nombre": "Salón 1 ‒ Miguel Sebastián Guerrero, unibac",
-   "lat": 10.4,
-   "lng": -75.507,
+   "lat": 10.428161,
+   "lng": -75.5473187,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficci-65.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8869500390844071191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ7eZRN5kv9o4RF_1y45zLFns",
+    "fecha": "2026-11-29",
+    "fuente": "https://ficcifestival.com/sites/default/files/2026-04/Digital-PM65_vf.pdf (dirección) + Google Places a 5 m de ella",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficci-65.json (publicado)"
+    }
    },
-   "address": "Universidad de Cartagena, Cartagena",
+   "address": "Unibac, Cra. 9 #39-12, San Diego",
    "alias": [],
    "festivales": [
     "ficci-65"
    ],
    "ciudad": "Cartagena",
-   "corto": "UNIBAC"
+   "corto": "UNIBAC",
+   "coords_fecha": null
   },
   "s_3327940f": {
    "nombre": "Biblioteca Pública La Paz",
@@ -2750,11 +2838,18 @@
   },
   "s_39107202": {
    "nombre": "Fundación Universitaria Agraria UNIAGRARIA",
-   "lat": 4.7528545,
-   "lng": -74.0510679,
+   "lat": 4.7542802,
+   "lng": -74.0533574,
    "evidencia": {
-    "nivel": "nominatim",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=16216130255953783415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJG7fzfpiFP44Rd-qWEY1EC-E",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 299 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "nominatim",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Avenida Calle 170",
    "alias": [
@@ -2764,7 +2859,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "UNIAGRARIA"
+   "corto": "UNIAGRARIA",
+   "coords_fecha": null
   },
   "s_39a0cbb2": {
    "nombre": "Escuela Vereda El Placer",
@@ -3154,11 +3250,18 @@
   },
   "s_4156e8d0": {
    "nombre": "Casa LGBTIQ Sebastián Romero",
-   "lat": 4.6538268,
-   "lng": -74.0999662,
+   "lat": 4.6320573,
+   "lng": -74.06850399999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8599455711518209767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ1_UBGwCbP44R5za_YmhnV3c",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 4245 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Calle 44 # 14-60",
    "alias": [
@@ -3168,7 +3271,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Casa LGBTIQ Sebastián Romero"
+   "corto": "Casa LGBTIQ Sebastián Romero",
+   "coords_fecha": null
   },
   "s_4285aa18": {
    "nombre": "John Bassett Theatre",
@@ -3374,21 +3478,29 @@
   },
   "s_47a90dcc": {
    "nombre": "Rueda Libre (La Ceja)",
-   "lat": 6.030433,
+   "lat": 6.0304329999999995,
    "lng": -75.4333412,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=15763131651532225792&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJPYqD3lKXRo4RAH1Lbbjkwdo",
+    "fecha": "2026-11-29",
+    "fuente": "programación FICDEH (fuentes/ficdeh-2026) (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Teatro Municipal Juan de Dios Aranzazu: Cra. 22 #18-77",
+   "address": "Teatro Municipal Juan de Dios Aranzazu, Cra. 22 #18-77",
    "alias": [
     "Rueda Libre (La Ceja) - Medellín"
    ],
    "festivales": [
     "ficdeh-2026"
    ],
-   "ciudad": "Medellín",
-   "corto": "Rueda Libre (La Ceja)"
+   "ciudad": "La Ceja",
+   "corto": "Rueda Libre (La Ceja)",
+   "coords_fecha": null
   },
   "s_49d684d9": {
    "nombre": "Placa deportiva Simón Bolívar",
@@ -3812,17 +3924,25 @@
    "lat": 6.2464191,
    "lng": -75.564178,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "midbo-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8232039456262318154&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJT1tOo1coRI4RSuiDL0UUPnI",
+    "fecha": "2026-11-29",
+    "fuente": "fichas MIDBO 2026 («Sala de cine Paraninfo») (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "midbo-2026-venues-geo.json"
+    }
    },
-   "address": "Cra. 44 #48-72",
+   "address": "Edificio Paraninfo, Cra. 44 #48-72",
    "alias": [],
    "festivales": [
     "midbo-2026"
    ],
    "ciudad": "Medellín",
    "_ciudad_fijada": "lugar vecino del almacén a 0 m",
-   "institucion": "i_b40f78bd"
+   "institucion": "i_b40f78bd",
+   "coords_fecha": null
   },
   "s_538b1159": {
    "nombre": "Biblioteca Pública La Marichuela",
@@ -3966,13 +4086,20 @@
   },
   "s_55ba19eb": {
    "nombre": "Cinefilo",
-   "lat": 10.3566029,
-   "lng": -75.4924962,
+   "lat": 10.4260126,
+   "lng": -75.54942989999999,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=10054541343441946830&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJsXXDsG8v9o4RzghWoxToiIs",
+    "fecha": "2026-11-29",
+    "fuente": "programación FICDEH = ficha de Google (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
-   "address": "Cra. 6, Calle de la Universidad # 36-100",
+   "address": "Claustro San Agustín, Cra. 6 #36-100",
    "alias": [
     "Cinefilo - UdeC San Agustín, Patio de Humanidades - Cartagena"
    ],
@@ -3980,7 +4107,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Cartagena",
-   "corto": "Cinefilo - UdeC San Agustín, Patio de Humanidades"
+   "corto": "Cinefilo - UdeC San Agustín, Patio de Humanidades",
+   "coords_fecha": null
   },
   "s_55f3a489": {
    "nombre": "Punto de Turismo",
@@ -4108,17 +4236,25 @@
    "lat": 6.4357587,
    "lng": -75.3294538,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "cinemancia-2025.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=13095422011327777835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJPz6hfxAWRI4RKwwG0e9IvLU",
+    "fecha": "2026-11-29",
+    "fuente": "https://culturantioquia.gov.co/wp-content/uploads/2022/12/directorio-bibliotecas-publicas-municipales-2021.pdf (dirección) + Google Places a 13 m de ella",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "cinemancia-2025.json (publicado)"
+    }
    },
-   "address": "Calle 16 #10-50",
+   "address": "Biblioteca Isolda Echavarría, Cl. 15 #10-50",
    "alias": [],
    "festivales": [
     "cinemancia-2025"
    ],
    "corto": "Biblioteca Barbosa",
    "ciudad": "Barbosa",
-   "_ciudad_fijada": "Nominatim reverso"
+   "_ciudad_fijada": "Nominatim reverso",
+   "coords_fecha": null
   },
   "s_59792218": {
    "nombre": "Alpamanda Peña Cultural",
@@ -4939,11 +5075,18 @@
   },
   "s_6c6c37df": {
    "nombre": "Nueva Villa de Aburrá",
-   "lat": 6.2353651,
-   "lng": -75.6018571,
+   "lat": 6.235881,
+   "lng": -75.60407719999999,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "fantasmagoria-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=9838914933791551928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJu0sHGJEpRI4RuHHu4wDZiog",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 252 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "fantasmagoria-2026-venues-geo.json"
+    }
    },
    "address": "Cra. 80A #32B-26, Belén, Medellín",
    "alias": [],
@@ -4951,7 +5094,8 @@
     "fantasmagoria-2026"
    ],
    "ciudad": "Medellín",
-   "corto": "Nueva Villa de Aburrá"
+   "corto": "Nueva Villa de Aburrá",
+   "coords_fecha": null
   },
   "s_6c7c3da9": {
    "nombre": "Casa de la Juventud Antonio Nariño",
@@ -5028,8 +5172,15 @@
    "lat": 4.6203473,
    "lng": -74.0734075,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "bhff-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=15414030560961198582&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ_-qct4OZP44R9nkbzyCj6dU",
+    "fecha": "2026-11-29",
+    "fuente": "festivals/bhff-2026.json (Canal Trece; TripAdvisor) (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "bhff-2026-venues-geo.json"
+    }
    },
    "address": "Av. Calle 32 #17-61, Teusaquillo",
    "alias": [],
@@ -5037,7 +5188,8 @@
     "bhff-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Casa 32"
+   "corto": "Casa 32",
+   "coords_fecha": null
   },
   "s_6f419691": {
    "nombre": "Biblioteca Pública Manuel Zapata Olivella",
@@ -6344,11 +6496,18 @@
   },
   "s_8d82c9c5": {
    "nombre": "Ágora Casa Cultural (La Ceja)",
-   "lat": 6.2217344,
-   "lng": -75.5822126,
+   "lat": 6.0307949999999995,
+   "lng": -75.434034,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=10709136317683626027&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ5xehLDOXRo4RK3DE0r1-npQ",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 26817 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Cl. 19 # 23-15",
    "alias": [
@@ -6357,8 +6516,9 @@
    "festivales": [
     "ficdeh-2026"
    ],
-   "ciudad": "Medellín",
-   "corto": "Ágora Casa Cultural (La Ceja)"
+   "ciudad": "La Ceja",
+   "corto": "Ágora Casa Cultural (La Ceja)",
+   "coords_fecha": null
   },
   "s_8d94ab1d": {
    "nombre": "Mambo House",
@@ -6379,18 +6539,27 @@
   },
   "s_8da0fd42": {
    "nombre": "Unibac",
-   "lat": 10.418,
-   "lng": -75.507,
+   "lat": 10.428161,
+   "lng": -75.5473187,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficci-65.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=8869500390844071191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ7eZRN5kv9o4RF_1y45zLFns",
+    "fecha": "2026-11-29",
+    "fuente": "https://ficcifestival.com/sites/default/files/2026-04/Digital-PM65_vf.pdf (dirección) + Google Places a 5 m de ella",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficci-65.json (publicado)"
+    }
    },
    "alias": [],
    "festivales": [
     "ficci-65"
    ],
    "ciudad": "Cartagena",
-   "corto": "Unibac"
+   "corto": "Unibac",
+   "address": "Unibac, Cra. 9 #39-12, San Diego",
+   "coords_fecha": null
   },
   "s_901a0a59": {
    "nombre": "Catedral Basílica Metropolitana",
@@ -7766,11 +7935,18 @@
   },
   "s_af437f4a": {
    "nombre": "Universidad Jorge Tadeo Lozano Salón Oval",
-   "lat": 4.607911,
-   "lng": -74.0673108,
+   "lat": 4.6071225,
+   "lng": -74.0690206,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficdeh-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=2595256056029136858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ_xE-m5iZP44R2kfM-KEzBCQ",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 209 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficdeh-2026.json (publicado)"
+    }
    },
    "address": "Universidad Jorge Tadeo Lozano Salón Oval",
    "alias": [
@@ -7780,7 +7956,8 @@
     "ficdeh-2026"
    ],
    "ciudad": "Bogotá",
-   "corto": "Universidad Jorge Tadeo Lozano Salón Oval"
+   "corto": "Universidad Jorge Tadeo Lozano Salón Oval",
+   "coords_fecha": null
   },
   "s_afbde4e6": {
    "nombre": "Cámara de Comercio de Pereira",
@@ -8077,11 +8254,18 @@
   },
   "s_b75b331b": {
    "nombre": "Fundación Universitaria Bellas Artes",
-   "lat": 6.248511,
-   "lng": -75.5614556,
+   "lat": 6.245815899999999,
+   "lng": -75.5628601,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "vartex-2026.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=11908570743634439927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJS1ougFcoRI4R967wPP-9Q6U",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 338 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "vartex-2026.json (publicado)"
+    }
    },
    "address": "Calle 52 # 42–08, Medellín, Antioquia",
    "alias": [
@@ -8091,7 +8275,8 @@
     "vartex-2026"
    ],
    "ciudad": "Medellín",
-   "corto": "Instituto de Bellas Artes"
+   "corto": "Instituto de Bellas Artes",
+   "coords_fecha": null
   },
   "s_b7930658": {
    "nombre": "Universidad Nacional, Edificio 301",
@@ -8359,28 +8544,6 @@
    "ciudad": "Medellín",
    "corto": "La Comarca",
    "coords_fecha": "2026-11-28"
-  },
-  "s_bbbdcb1f": {
-   "nombre": "Universidad Nacional",
-   "lat": 4.6387426,
-   "lng": -74.0852375,
-   "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "cineautopsia-2026.json (publicado)"
-   },
-   "address": "Auditorio 422, edificio 303C",
-   "alias": [
-    "Cinemateca Sala Alterna, Universidad Nacional de Colombia, Auditorio 422. Edficio 303C. NEA.",
-    "Universidad Nacional - Bogotá"
-   ],
-   "festivales": [
-    "cineautopsia-2026"
-   ],
-   "salas": [
-    "Auditorio 422"
-   ],
-   "ciudad": "Bogotá",
-   "corto": "U. Nacional"
   },
   "s_bc531678": {
    "nombre": "Banco de la República",
@@ -8984,11 +9147,18 @@
   },
   "s_cdc0ebb9": {
    "nombre": "Teatro Adolfo Mejía",
-   "lat": 10.4238,
-   "lng": -75.5503,
+   "lat": 10.426611099999999,
+   "lng": -75.5511837,
    "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficci-65.json (publicado)"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=15860227633401996699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJT_NgWJ8v9o4Rm6XCYQDZGtw",
+    "fecha": "2026-11-29",
+    "fuente": "Google Places; pin previo a 327 m, Juan aprobó tomar el de Google",
+    "antes": {
+     "nivel": "aproximado",
+     "fuente": "ficci-65.json (publicado)"
+    }
    },
    "address": "Calle del Tablón #14-34",
    "alias": [],
@@ -8996,7 +9166,8 @@
     "ficci-65"
    ],
    "ciudad": "Cartagena",
-   "corto": "Teatro Adolfo Mejía"
+   "corto": "Teatro Adolfo Mejía",
+   "coords_fecha": null
   },
   "s_ce6a3ac5": {
    "nombre": "Cine Bajo las Estrellas programa de exhibición y circulación",
@@ -9883,10 +10054,17 @@
    "lat": 6.2514575,
    "lng": -75.5650598,
    "evidencia": {
-    "nivel": "manual",
-    "fuente": "miradas-2026-venues-geo.json"
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=385054242729469424&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJ__8Xr_koRI4R8KUlLcv8VwU",
+    "fecha": "2026-11-29",
+    "fuente": "programa de Miradas 2026 (dirección) + Google; búsqueda cruzada de la tanda 1",
+    "antes": {
+     "nivel": "manual",
+     "fuente": "miradas-2026-venues-geo.json"
+    }
    },
-   "address": "Calle 53 # 47-44, La Candelaria, Medellín",
+   "address": "Calle 53 #47-44, La Candelaria",
    "alias": [
     "Casa TEA - Medellín",
     "Sede cultural Casa TEA (calle 53 # 47-44, La Candelaria)"
@@ -9895,7 +10073,8 @@
     "miradas-2026"
    ],
    "ciudad": "Medellín",
-   "corto": "Casa TEA"
+   "corto": "Casa TEA",
+   "coords_fecha": null
   },
   "s_e4ad0263": {
    "nombre": "Centro Cultural Banco de la República",
@@ -10009,22 +10188,6 @@
    ],
    "ciudad": "Guatapé",
    "corto": "Centro Día Gerontológico"
-  },
-  "s_e84293c6": {
-   "nombre": "Auditorio Nido",
-   "lat": 10.425,
-   "lng": -75.5481,
-   "evidencia": {
-    "nivel": "aproximado",
-    "fuente": "ficci-65.json (publicado)"
-   },
-   "alias": [],
-   "festivales": [
-    "ficci-65"
-   ],
-   "ciudad": "Cartagena",
-   "corto": "Auditorio Nido",
-   "address": "Cartagena"
   },
   "s_e8c35b78": {
    "nombre": "Comfama",
@@ -11457,6 +11620,7 @@
   "s_bae6f59a": "s_891e8481",
   "s_bb21cddd": "s_2f75a36e",
   "s_bbafcaec": "s_c82c47d7",
+  "s_bbbdcb1f": "s_11433c3f",
   "s_bbc8f0b7": "s_1347d668",
   "s_bc055e86": "s_1e559a7c",
   "s_bc48cba7": "s_98bbb7e0",
@@ -11568,6 +11732,7 @@
   "s_e7caf76e": "s_1347d668",
   "s_e7e65534": "s_6a3d6ea4",
   "s_e836b5f3": "s_384e68d5",
+  "s_e84293c6": "s_00cb56fc",
   "s_e863294a": "s_b5d25cab",
   "s_e876407d": "s_b5d25cab",
   "s_e8cf2218": "s_34d4a9cf",
@@ -11913,6 +12078,11 @@
     "Universidad del Atlántico",
     "Universidad del Atlántico, sede Norte",
     "Google da el mismo lugar (mismo place_id) y las dos direcciones son la Ciudadela Universitaria de Puerto Colombia"
+   ],
+   [
+    "Universidad Nacional",
+    "Universidad Nacional, Edificio 303 (NEA)",
+    "Cineautopsia proyecta en el 303C Espacios para las Artes (Cinemateca de Bogotá, salas asociadas)"
    ]
   ],
   "distintos": [
@@ -12070,6 +12240,31 @@
     "Auditorio Cultural Diego Echavarría Misas",
     "Centro Cultural Echavarría Misas",
     "el Auditorio ya es un lugar aparte del Centro; aprobado por Juan el 26 nov 2026 (fase 5: festivales pasados)"
+   ],
+   [
+    "Auditorio nido",
+    "Plaza de la Proclamación",
+    "El auditorio está dentro del Palacio de la Proclamación (programa FICCI 65); la plaza es el espacio abierto de enfrente"
+   ],
+   [
+    "Auditorio Principal",
+    "Fundación Universitaria Agraria UNIAGRARIA",
+    "Auditorio Principal es una sala del edificio; sin confirmar de qué institución, se deja aparte"
+   ],
+   [
+    "Biblioteca Comfama Bello Centro",
+    "COMFAMA",
+    "Misma sede Comfama Bello Centro; el cineclub y la biblioteca son espacios distintos"
+   ],
+   [
+    "Salón 1 ‒ Miguel Sebastián Guerrero, unibac",
+    "Unibac",
+    "El Salón Miguel Sebastián Guerrero es una sala dentro de Unibac (programa FICCI 65)"
+   ],
+   [
+    "Fundación Universitaria Bellas Artes",
+    "Silencio",
+    "Dos lugares distintos a 32 m, en La Candelaria"
    ]
   ],
   "sala_igual": [
@@ -12095,7 +12290,6 @@
    "s_19daa131",
    "s_1b1244a2",
    "s_1ee22222",
-   "s_298b07a2",
    "s_36b34e66",
    "s_3c28b8d0",
    "s_3e183821",
@@ -12103,7 +12297,6 @@
    "s_49d684d9",
    "s_4bf2bfa4",
    "s_4ea5f87b",
-   "s_526f7636",
    "s_54536669",
    "s_5f0c609d",
    "s_6183659b",
@@ -12112,8 +12305,6 @@
    "s_68138fbc",
    "s_68a263f4",
    "s_6a28357a",
-   "s_6c6c37df",
-   "s_6ee94d4a",
    "s_74e18f6b",
    "s_756703ef",
    "s_7585ad81",
@@ -12137,7 +12328,6 @@
    "s_bfb2e06b",
    "s_d278bee5",
    "s_dbb94309",
-   "s_e2717fd7",
    "s_e4f61235",
    "s_e6b32b7f",
    "s_ec2796d0",
@@ -12153,37 +12343,23 @@
    "s_fe8d7da8"
   ],
   "importados": [
-   "s_00cb56fc",
-   "s_00e7323f",
    "s_010ecd16",
    "s_0237c113",
    "s_0a0f2470",
-   "s_0bbb84e5",
    "s_0cc0d8e2",
-   "s_15e48dad",
-   "s_1992e58d",
-   "s_1a11bba5",
    "s_1d996547",
    "s_2056aff0",
-   "s_205f3363",
    "s_23463670",
    "s_24c3ac31",
    "s_27e8f3e2",
-   "s_2a85b8da",
    "s_2f988a5e",
    "s_301651c3",
    "s_30a8fc5c",
-   "s_3324b403",
-   "s_39107202",
    "s_3bb9f4df",
    "s_3c174214",
    "s_3d810f53",
    "s_3facd89f",
-   "s_4156e8d0",
-   "s_47a90dcc",
    "s_4cdb95d4",
-   "s_55ba19eb",
-   "s_57fda933",
    "s_63ca461f",
    "s_72d9a1aa",
    "s_73cac39d",
@@ -12193,26 +12369,19 @@
    "s_7e3dd06f",
    "s_854bd5a3",
    "s_8d369c94",
-   "s_8d82c9c5",
-   "s_8da0fd42",
    "s_928f01a3",
    "s_968bdbf4",
    "s_9a119b45",
    "s_9bd9d312",
    "s_9cd42c9a",
    "s_a3e4479d",
-   "s_af437f4a",
-   "s_b75b331b",
-   "s_bbbdcb1f",
    "s_bc53ff29",
    "s_cc663c68",
-   "s_cdc0ebb9",
    "s_ce6a3ac5",
    "s_cefad4d8",
    "s_db1dfa76",
    "s_dbbed1c0",
    "s_e034e3f9",
-   "s_e84293c6",
    "s_f1eeffaa",
    "s_f81e2500"
   ]
