@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "MAMM (fichas del ciclo) + láminas de @aleste.colombia (3, 5 y 10 nov 2026) + web oficial programa2026 (16 nov, Bogotá)",
-  "capturado": "2026-11-28",
+  "capturado": "2026-11-30",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "_por_que_secciones": "16 nov 2026: las secciones son las de la web oficial (alestfestival.com/programa2026), tal cual. Se retiran «Al Este en el MAMM / en la Cinemateca», que eran rótulos nuestros por sede. «Fokus: Las grietas en el muro» (lámina IG) pasa a «del muro», como dice la web, que es la fuente más nueva. Emojis y nombres en inglés: propuesta, a confirmar con Juan.",
@@ -1845,7 +1845,7 @@
    },
    "lbSlug": "here-elsewhere-2026",
    "tmdb_id": 1657855,
-   "synopsis_en": "July 2023. Nagorno-Karabakh has been under siege by Azerbaijan for seven months. As war draws nearer, Comes Chahbazian asks his friend Artziv to f ilm his daily life with his wife Tatev and their five children.",
+   "synopsis_en": "July 2023. Nagorno-Karabakh has been under siege by Azerbaijan for seven months. As war draws nearer, Comes Chahbazian asks his friend Artziv to film his daily life with his wife Tatev and their five children.",
    "title_en": "Here, Elsewhere",
    "_fid": "f_3a6030b537",
    "id": "f_3a6030b537",
@@ -3592,7 +3592,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-11-28T08:04:43",
+  "fecha": "2026-11-30T21:15:14",
   "plan_sha": "fecb3533d2345434",
   "paso": 9,
   "cmd": "python3 pipeline/aleste-2026-verificar.py"
