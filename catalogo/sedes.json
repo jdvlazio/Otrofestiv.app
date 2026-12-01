@@ -181,7 +181,7 @@
  "sedes": {
   "s_00cb56fc": {
    "nombre": "Auditorio nido",
-   "lat": 10.423485999999999,
+   "lat": 10.423486,
    "lng": -75.5506614,
    "evidencia": {
     "nivel": "maps",
@@ -203,7 +203,7 @@
    ],
    "ciudad": "Cartagena",
    "corto": "Auditorio Nido",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_00e7323f": {
    "nombre": "Casa de la Juventud Ayelen",
@@ -229,7 +229,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Casa de la Juventud Ayelen",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_010ecd16": {
    "nombre": "Casa Cultural El Bordillo",
@@ -255,11 +255,11 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Casa Cultural El Bordillo",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_0237c113": {
    "nombre": "Casa Aparte",
-   "lat": 4.543340199999999,
+   "lat": 4.5433402,
    "lng": -75.6745536,
    "evidencia": {
     "nivel": "maps",
@@ -281,7 +281,7 @@
    ],
    "ciudad": "Armenia",
    "corto": "Casa Aparte",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_0344094c": {
    "nombre": "Fundación Gilberto Álzate Avendaño",
@@ -577,7 +577,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Fundación Alianza Tecnologica y Desarrollo Educativo - ALITIC",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_0a4d1410": {
    "nombre": "Bar Yenyeré",
@@ -697,7 +697,7 @@
   },
   "s_0bbb84e5": {
    "nombre": "Plaza de la Proclamación",
-   "lat": 10.423485999999999,
+   "lat": 10.423486,
    "lng": -75.5506614,
    "evidencia": {
     "nivel": "maps",
@@ -718,7 +718,7 @@
    ],
    "ciudad": "Cartagena",
    "corto": "Plaza Proclamación",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_0bdf6316": {
    "nombre": "Hotel Plaza Mayor",
@@ -1278,7 +1278,7 @@
     "ficcali-2026"
    ],
    "ciudad": "Cali",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_14bca442": {
    "nombre": "Casa de la Juventud El Frailejón",
@@ -1304,7 +1304,7 @@
   },
   "s_15e48dad": {
    "nombre": "Cinemateca de Salento",
-   "lat": 4.639500099999999,
+   "lat": 4.6395001,
    "lng": -75.5683586,
    "evidencia": {
     "nivel": "maps",
@@ -1324,7 +1324,7 @@
    ],
    "ciudad": "Salento",
    "corto": "Cinemateca",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_15ec15df": {
    "nombre": "SENA Salomia",
@@ -1482,7 +1482,7 @@
   },
   "s_1992e58d": {
    "nombre": "CEFE El Tunal",
-   "lat": 4.5714993999999995,
+   "lat": 4.5714994,
    "lng": -74.1382266,
    "evidencia": {
     "nivel": "maps",
@@ -1501,12 +1501,12 @@
    ],
    "ciudad": "Bogotá",
    "corto": "CEFE El Tunal",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_19daa131": {
    "nombre": "Uniamazonia Sede Centro",
-   "lat": 1.6068187999999999,
-   "lng": -75.60621789999999,
+   "lat": 1.6068188,
+   "lng": -75.6062179,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=18190151471117396731&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -1536,7 +1536,7 @@
    "ciudad": "Florencia",
    "corto": "Uniamazonia Sede Centro",
    "institucion": "i_7fb48a56",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_1a11bba5": {
    "nombre": "Carpa Cinema",
@@ -1562,12 +1562,12 @@
    ],
    "ciudad": "Salento",
    "corto": "Carpa Cinema",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_1b1244a2": {
    "nombre": "I.E San Antonio",
    "lat": 5.596552,
-   "lng": -75.81393349999999,
+   "lng": -75.8139335,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=5717381266653215848&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -1584,7 +1584,7 @@
     "jardin-2026"
    ],
    "ciudad": "Jardín",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_1b7d9bf0": {
    "nombre": "Cámara de Comercio de Bogotá",
@@ -1674,7 +1674,7 @@
   "s_1d996547": {
    "nombre": "Procinal Parque Fabricato",
    "lat": 6.3252346,
-   "lng": -75.55823099999999,
+   "lng": -75.558231,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=843100304344572510&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -1693,7 +1693,7 @@
    ],
    "ciudad": "Bello",
    "corto": "Cineprox Fabricato",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_1e0b7f79": {
    "nombre": "BlackGround",
@@ -1893,12 +1893,12 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Auditorio Principal - UNIAGRARIA",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_205f3363": {
    "nombre": "COMFAMA",
-   "lat": 6.3323906999999995,
-   "lng": -75.55689579999999,
+   "lat": 6.3323907,
+   "lng": -75.5568958,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=14160276153769442314&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -1919,7 +1919,7 @@
    ],
    "ciudad": "Bello",
    "corto": "COMFAMA - Capilla del Claustro",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_20a122a7": {
    "nombre": "Terko",
@@ -2034,8 +2034,8 @@
   },
   "s_23463670": {
    "nombre": "Village East by Angelika",
-   "lat": 40.73095550000001,
-   "lng": -73.98621170000001,
+   "lat": 40.7309555,
+   "lng": -73.9862117,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=15384945027930877356&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -2055,7 +2055,7 @@
    "corto": "Village East",
    "ciudad": "Nueva York",
    "_ciudad_fijada": "Nominatim reverso",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_23554cca": {
    "nombre": "Museo del Zócalo",
@@ -2296,7 +2296,7 @@
   },
   "s_27e8f3e2": {
    "nombre": "Shorts Theater at Spring Studios",
-   "lat": 40.720873399999995,
+   "lat": 40.7208734,
    "lng": -74.0060041,
    "evidencia": {
     "nivel": "maps",
@@ -2319,7 +2319,7 @@
    "corto": "Shorts Theater",
    "ciudad": "Nueva York",
    "_ciudad_fijada": "Nominatim reverso",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_2807be45": {
    "nombre": "Casa de la Juventud El Cacma",
@@ -2346,7 +2346,7 @@
   "s_298b07a2": {
    "nombre": "Co.Laboratorio",
    "lat": 4.6215012,
-   "lng": -74.07242289999999,
+   "lng": -74.0724229,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=6417010693502243531&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -2365,7 +2365,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Co.Laboratorio",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_2a85b8da": {
    "nombre": "Casa de la Juventud Chapinero",
@@ -2391,7 +2391,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Casa de la Juventud Chapinero",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_2b03fa90": {
    "nombre": "Contacto Escuela de Fotografía",
@@ -2590,7 +2590,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Maloka Cultural",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_2f9c41f8": {
    "nombre": "Donde Robin",
@@ -2619,7 +2619,7 @@
   },
   "s_301651c3": {
    "nombre": "Cinema Local",
-   "lat": 3.4269328999999997,
+   "lat": 3.4269329,
    "lng": -76.5475146,
    "evidencia": {
     "nivel": "maps",
@@ -2641,7 +2641,7 @@
    ],
    "ciudad": "Cali",
    "corto": "Cinema Local",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_30a5d6b9": {
    "nombre": "Potocine",
@@ -2779,7 +2779,7 @@
    ],
    "ciudad": "Cartagena",
    "corto": "UNIBAC",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_3327940f": {
    "nombre": "Biblioteca Pública La Paz",
@@ -2903,7 +2903,7 @@
    ],
    "ciudad": "Manizales",
    "_ciudad_fijada": "lugar vecino del almacén a 1957 m",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_3704da4c": {
    "nombre": "Lubianka",
@@ -2997,7 +2997,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "UNIAGRARIA",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_39a0cbb2": {
    "nombre": "Escuela Vereda El Placer",
@@ -3095,7 +3095,7 @@
   },
   "s_3bb9f4df": {
    "nombre": "Auditorio Tulio Gómez Estrada, Facultad de Ciencias Jurídicas y Sociales",
-   "lat": 5.0612680999999995,
+   "lat": 5.0612681,
    "lng": -75.4903456,
    "evidencia": {
     "nivel": "maps",
@@ -3117,7 +3117,7 @@
    ],
    "ciudad": "Manizales",
    "corto": "Auditorio Tulio Gómez Estrada, Facultad de Ciencias Jurídicas y Sociales",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_3c28b8d0": {
    "nombre": "Secretaría de la Mujer y Equidad de Género",
@@ -3211,7 +3211,7 @@
   },
   "s_3d810f53": {
    "nombre": "CasArte3962",
-   "lat": 10.988549299999999,
+   "lat": 10.9885493,
    "lng": -74.8106292,
    "evidencia": {
     "nivel": "maps",
@@ -3233,7 +3233,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "CasArte3962",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_3d933a6f": {
    "nombre": "Escuela Jahel Peláez Montoya",
@@ -3355,7 +3355,7 @@
   "s_3facd89f": {
    "nombre": "Le Poisson Rouge",
    "lat": 40.7285022,
-   "lng": -74.00004249999999,
+   "lng": -74.0000425,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=7935546649788585675&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -3375,7 +3375,7 @@
    "corto": "Le Poisson Rouge",
    "ciudad": "Nueva York",
    "_ciudad_fijada": "Nominatim reverso",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_401a944e": {
    "nombre": "Institución Educativa La Independencia",
@@ -3403,7 +3403,7 @@
   "s_4156e8d0": {
    "nombre": "Casa LGBTIQ Sebastián Romero",
    "lat": 4.6320573,
-   "lng": -74.06850399999999,
+   "lng": -74.068504,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=8599455711518209767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -3424,7 +3424,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Casa LGBTIQ Sebastián Romero",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_4285aa18": {
    "nombre": "John Bassett Theatre",
@@ -3501,7 +3501,7 @@
    ],
    "ciudad": "Guatapé",
    "corto": "1811 Gelatería",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_445eff6c": {
    "nombre": "AMC 19th St. East 6",
@@ -3638,7 +3638,7 @@
   },
   "s_47a90dcc": {
    "nombre": "Rueda Libre (La Ceja)",
-   "lat": 6.0304329999999995,
+   "lat": 6.030433,
    "lng": -75.4333412,
    "evidencia": {
     "nivel": "maps",
@@ -3660,7 +3660,7 @@
    ],
    "ciudad": "La Ceja",
    "corto": "Rueda Libre (La Ceja)",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_49d684d9": {
    "nombre": "Placa deportiva Simón Bolívar",
@@ -3758,7 +3758,7 @@
    ],
    "ciudad": "Medellín",
    "corto": "Teatro UVA Tricentenario",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_4c2461fa": {
    "nombre": "Universidad de Ibagué",
@@ -3888,7 +3888,7 @@
   },
   "s_4cdb95d4": {
    "nombre": "Sena Galán",
-   "lat": 4.541112399999999,
+   "lat": 4.5411124,
    "lng": -75.6681764,
    "evidencia": {
     "nivel": "maps",
@@ -3910,7 +3910,7 @@
    ],
    "ciudad": "Armenia",
    "corto": "Sena Galán",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_4d15085b": {
    "nombre": "Cine Club La Florida",
@@ -4139,7 +4139,7 @@
    "ciudad": "Medellín",
    "_ciudad_fijada": "lugar vecino del almacén a 0 m",
    "institucion": "i_b40f78bd",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_538b1159": {
    "nombre": "Biblioteca Pública La Marichuela",
@@ -4295,7 +4295,7 @@
   "s_55ba19eb": {
    "nombre": "Cinefilo",
    "lat": 10.4260126,
-   "lng": -75.54942989999999,
+   "lng": -75.5494299,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=10054541343441946830&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -4316,7 +4316,7 @@
    ],
    "ciudad": "Cartagena",
    "corto": "Cinefilo - UdeC San Agustín, Patio de Humanidades",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_55f3a489": {
    "nombre": "Punto de Turismo",
@@ -4462,7 +4462,7 @@
    "corto": "Biblioteca Barbosa",
    "ciudad": "Barbosa",
    "_ciudad_fijada": "Nominatim reverso",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_59792218": {
    "nombre": "Alpamanda Peña Cultural",
@@ -4718,7 +4718,7 @@
   "s_6183659b": {
    "nombre": "Aduana de Barranquilla",
    "lat": 10.9883467,
-   "lng": -74.77895649999999,
+   "lng": -74.7789565,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=16943224705933845165&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -4740,7 +4740,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Aduana de Barranquilla",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_6184f4b5": {
    "nombre": "Centro Integral de Justicia Campo Verde",
@@ -5297,7 +5297,7 @@
   "s_6c6c37df": {
    "nombre": "Nueva Villa de Aburrá",
    "lat": 6.235881,
-   "lng": -75.60407719999999,
+   "lng": -75.6040772,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=9838914933791551928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -5316,7 +5316,7 @@
    ],
    "ciudad": "Medellín",
    "corto": "Nueva Villa de Aburrá",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_6c7c3da9": {
    "nombre": "Casa de la Juventud Antonio Nariño",
@@ -5410,7 +5410,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Casa 32",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_6f419691": {
    "nombre": "Biblioteca Pública Manuel Zapata Olivella",
@@ -5663,7 +5663,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Casa Cultural y Comunitaria Casa Sin Raza",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_74e18f6b": {
    "nombre": "I.E. Luis Carlos Galán",
@@ -5786,7 +5786,7 @@
   "s_77fb8213": {
    "nombre": "Bulevar del Oriente",
    "lat": 3.4246808,
-   "lng": -76.48257620000001,
+   "lng": -76.4825762,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=9889123329209207016&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -5807,7 +5807,7 @@
    ],
    "ciudad": "Cali",
    "corto": "Bulevar del Oriente",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_7826af67": {
    "nombre": "Parque Las Flores",
@@ -6012,7 +6012,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Museo de Arte Moderno - MAMB",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_7dac69ba": {
    "nombre": "UdeA Campus Caucasia",
@@ -6043,7 +6043,7 @@
    "ciudad": "Caucasia",
    "corto": "UdeA Campus Caucasia",
    "institucion": "i_b40f78bd",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_7de8bddf": {
    "nombre": "Mediateca Municipal",
@@ -6093,7 +6093,7 @@
    ],
    "ciudad": "Copacabana",
    "corto": "Baggenuff",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_7ecef455": {
    "nombre": "Facultad de Artes Unicauca",
@@ -6381,7 +6381,7 @@
   },
   "s_854bd5a3": {
    "nombre": "Función Aire Libre",
-   "lat": 5.6912237999999995,
+   "lat": 5.6912238,
    "lng": -76.6619724,
    "evidencia": {
     "nivel": "maps",
@@ -6402,7 +6402,7 @@
    ],
    "ciudad": "Quibdó",
    "corto": "Función Aire Libre - Malecón",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_85744479": {
    "nombre": "Teatro La Concha",
@@ -6825,7 +6825,7 @@
   },
   "s_8d82c9c5": {
    "nombre": "Ágora Casa Cultural (La Ceja)",
-   "lat": 6.0307949999999995,
+   "lat": 6.030795,
    "lng": -75.434034,
    "evidencia": {
     "nivel": "maps",
@@ -6847,11 +6847,11 @@
    ],
    "ciudad": "La Ceja",
    "corto": "Ágora Casa Cultural (La Ceja)",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_8d94ab1d": {
    "nombre": "Mambo House",
-   "lat": 4.5926678999999995,
+   "lat": 4.5926679,
    "lng": -76.0611898,
    "evidencia": {
     "nivel": "maps",
@@ -6872,7 +6872,7 @@
    ],
    "ciudad": "Toro",
    "corto": "Mambo House",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_8da0fd42": {
    "nombre": "Unibac",
@@ -6896,7 +6896,7 @@
    "ciudad": "Cartagena",
    "corto": "Unibac",
    "address": "Unibac, Cra. 9 #39-12, San Diego",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_901a0a59": {
    "nombre": "Catedral Basílica Metropolitana",
@@ -7013,7 +7013,7 @@
    ],
    "ciudad": "Pereira",
    "corto": "Cine Club Alef - Casa Hoja",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_92e9bbf4": {
    "nombre": "Scotiabank Theatre Toronto",
@@ -7079,7 +7079,7 @@
    ],
    "ciudad": "Medellín",
    "corto": "Silencio",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_93f52f8a": {
    "nombre": "Manzana del Cuidado Mochuelo",
@@ -7194,8 +7194,8 @@
   },
   "s_968bdbf4": {
    "nombre": "Lember Cinéma",
-   "lat": 4.4305319999999995,
-   "lng": -75.21396899999999,
+   "lat": 4.430532,
+   "lng": -75.213969,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=13354435993571838246&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -7216,7 +7216,7 @@
    ],
    "ciudad": "Ibagué",
    "corto": "Lember Cinéma",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_9717417e": {
    "nombre": "Teatro El Parque",
@@ -7482,7 +7482,7 @@
    ],
    "ciudad": "Curitiba",
    "corto": "MON",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_9af60335": {
    "nombre": "Cámara de Comercio de Medellín para Antioquia",
@@ -7536,7 +7536,7 @@
   "s_9bd9d312": {
    "nombre": "Cine Arte Cacodelphia",
    "lat": -34.6032569,
-   "lng": -58.382876700000004,
+   "lng": -58.3828767,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=15152549084063606270&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -7557,7 +7557,7 @@
    ],
    "ciudad": "Buenos Aires",
    "corto": "Cacodelphia",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_9bf6896c": {
    "nombre": "Casa Occio",
@@ -7658,7 +7658,7 @@
   "s_9cd42c9a": {
    "nombre": "Universidad Minuto de Dios",
    "lat": 4.6982833,
-   "lng": -74.08949129999999,
+   "lng": -74.0894913,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=4277134395245437411&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -7682,7 +7682,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Universidad Minuto de Dios",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_9d2019dc": {
    "nombre": "Universidad Central",
@@ -7866,7 +7866,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Caas Morón",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_a49e5821": {
    "nombre": "Cartel Urbano (San Felipe)",
@@ -8384,7 +8384,7 @@
    ],
    "ciudad": "Guatapé",
    "corto": "Biblioteca Municipal",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_af437f4a": {
    "nombre": "Universidad Jorge Tadeo Lozano Salón Oval",
@@ -8410,7 +8410,7 @@
    ],
    "ciudad": "Bogotá",
    "corto": "Universidad Jorge Tadeo Lozano Salón Oval",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_afbde4e6": {
    "nombre": "Cámara de Comercio de Pereira",
@@ -8707,7 +8707,7 @@
   },
   "s_b75b331b": {
    "nombre": "Fundación Universitaria Bellas Artes",
-   "lat": 6.245815899999999,
+   "lat": 6.2458159,
    "lng": -75.5628601,
    "evidencia": {
     "nivel": "maps",
@@ -8729,7 +8729,7 @@
    ],
    "ciudad": "Medellín",
    "corto": "Instituto de Bellas Artes",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_b7930658": {
    "nombre": "Universidad Nacional, Edificio 301",
@@ -8832,7 +8832,7 @@
   },
   "s_b9e0404b": {
    "nombre": "Uniamazonia Sede Porvenir",
-   "lat": 1.6201269999999999,
+   "lat": 1.620127,
    "lng": -75.6042556,
    "evidencia": {
     "nivel": "maps",
@@ -8860,7 +8860,7 @@
    "ciudad": "Florencia",
    "corto": "Uniamazonia Sede Porvenir",
    "institucion": "i_7fb48a56",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_b9fca4a4": {
    "nombre": "Parque Principal",
@@ -9048,7 +9048,7 @@
   "s_bc53ff29": {
    "nombre": "Universidad Tecnológica de Pereira -UTP",
    "lat": 4.7933774,
-   "lng": -75.68887289999999,
+   "lng": -75.6888729,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=5073286169425433532&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -9073,7 +9073,7 @@
    ],
    "ciudad": "Pereira",
    "corto": "Universidad Tecnológica de Pereira -UTP",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_bde21274": {
    "nombre": "IED Rural San Bernardo",
@@ -9637,7 +9637,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Book Times",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_cd218eeb": {
    "nombre": "Institución Educativa Ágora",
@@ -9661,7 +9661,7 @@
   },
   "s_cdc0ebb9": {
    "nombre": "Teatro Adolfo Mejía",
-   "lat": 10.426611099999999,
+   "lat": 10.4266111,
    "lng": -75.5511837,
    "evidencia": {
     "nivel": "maps",
@@ -9681,7 +9681,7 @@
    ],
    "ciudad": "Cartagena",
    "corto": "Teatro Adolfo Mejía",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_ce6a3ac5": {
    "nombre": "Cine Bajo las Estrellas programa de exhibición y circulación",
@@ -9706,7 +9706,7 @@
    ],
    "ciudad": "Armenia",
    "corto": "Cine Bajo las Estrellas programa de exhibición y circulación",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_ce9371b5": {
    "nombre": "Universidad Nacional · Palogrande",
@@ -9759,7 +9759,7 @@
    "corto": "OKX Theater",
    "ciudad": "Nueva York",
    "_ciudad_fijada": "Nominatim reverso",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_cf6efa76": {
    "nombre": "Museo Arqueológico Jaime Hincapié Santa María",
@@ -9881,8 +9881,8 @@
   },
   "s_d278bee5": {
    "nombre": "Plazoleta La Maceta",
-   "lat": 3.4470001999999997,
-   "lng": -76.54054339999999,
+   "lat": 3.4470002,
+   "lng": -76.5405434,
    "evidencia": {
     "nivel": "maps",
     "url": "https://maps.google.com/?cid=17782850546368166934&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -9901,7 +9901,7 @@
    ],
    "ciudad": "Cali",
    "corto": "Plazoleta La Maceta",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_d478c93a": {
    "nombre": "Biblioteca Pública San Luis I",
@@ -10209,7 +10209,7 @@
   },
   "s_dbbed1c0": {
    "nombre": "Cinemateca de Tunja",
-   "lat": 5.531688099999999,
+   "lat": 5.5316881,
    "lng": -73.368673,
    "evidencia": {
     "nivel": "maps",
@@ -10230,7 +10230,7 @@
    ],
    "ciudad": "Tunja",
    "corto": "Cinemateca de Tunja",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_dc6b1f28": {
    "nombre": "CEFE Cometas",
@@ -10515,7 +10515,7 @@
    ],
    "ciudad": "Pereira",
    "corto": "Cine a la Calle",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_e1521829": {
    "nombre": "Coocine",
@@ -10627,7 +10627,7 @@
    ],
    "ciudad": "Medellín",
    "corto": "Casa TEA",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_e4ad0263": {
    "nombre": "Centro Cultural Banco de la República",
@@ -10913,7 +10913,7 @@
   },
   "s_ec96d903": {
    "nombre": "Colegio agrícola",
-   "lat": 4.6078383999999994,
+   "lat": 4.6078384,
    "lng": -76.0724431,
    "evidencia": {
     "nivel": "maps",
@@ -10938,7 +10938,7 @@
    ],
    "ciudad": "Toro",
    "corto": "Colegio agrícola",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_ecea4a9b": {
    "nombre": "Escuela Rural Santa Ana",
@@ -11144,7 +11144,7 @@
    ],
    "ciudad": "Curitiba",
    "corto": "Cinemateca",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_f21094a3": {
    "nombre": "Auditorio Juan Carlos Escobar",
@@ -11296,7 +11296,7 @@
   },
   "s_f6cc0705": {
    "nombre": "Maloca Huitoto",
-   "lat": 1.6344961999999998,
+   "lat": 1.6344962,
    "lng": -75.5841374,
    "evidencia": {
     "nivel": "maps",
@@ -11318,7 +11318,7 @@
    ],
    "ciudad": "Florencia",
    "corto": "Maloca Huitoto",
-   "coords_fecha": null
+   "coords_fecha": "2026-12-01"
   },
   "s_f6ec1bbd": {
    "nombre": "Royal Films Plaza Arrayanes",
