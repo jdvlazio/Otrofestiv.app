@@ -416,7 +416,7 @@ export const FESTIVAL_CONFIG={
     name:'FICC Moravia',displayName:'FICC Moravia',fullName:'Festival Internacional de Cine Comunitario de Moravia',shortName:'FICC MORAVIA',
     city:'Medellín',country:'CO',
     dates:'2–5 DIC',dates_en:'DEC 2–5',year:2026,timezoneOffset:'-05:00',
-    keyArt:'/assets/keyart/ficcmoravia2026.jpg',
+    keyArt:'/assets/keyart/ficcmoravia2026-v2.jpg',
     tagline:'Festival Internacional de Cine Comunitario de Moravia',
     instagram:'ficcmoravia', storageKey:'ficcmoravia2026_',festivalStartStr:'2026-12-02T00:00:00',festivalEndStr:'2026-12-05T23:59:00',
     festivalDates:{'2026-12-02':'2026-12-02','2026-12-03':'2026-12-03','2026-12-04':'2026-12-04','2026-12-05':'2026-12-05'},
