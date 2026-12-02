@@ -1,0 +1,20 @@
+{
+ "titulo_original": {
+  "fuente": "festival:ficcmoravia-2026",
+  "regla": "el título que más festivales imprimen"
+ },
+ "directores": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-02"
+ },
+ "anio": {
+  "fuente": "festival",
+  "regla": "único"
+ },
+ "paises": {
+  "fuente": "festival",
+  "regla": "pais-union"
+ }
+}

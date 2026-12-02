@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "Instagram @ficcmoravia — carrusel oficial de programación (9 láminas)",
-  "capturado": "2026-12-01",
+  "capturado": "2026-12-02",
   "que_aporta": "la programación entera: día, hora, lugar y actividad",
   "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
   "metodo": "transcripción a ojo lámina por lámina"
@@ -88,11 +88,42 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 1
+    "lamina": 1,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "titulo": "Guardianes del territorio",
    "seccion": "Proyección inaugural",
-   "duracion_min": 60
+   "duracion_min": 60,
+   "obras": [
+    {
+     "titulo": "Soy territorio",
+     "director": "Cine del Río – Espora Media"
+    },
+    {
+     "titulo": "El río que siempre se va",
+     "director": "Kamila Moreno Zabala"
+    },
+    {
+     "titulo": "Yatsi y el espíritu del río",
+     "director": "Rous Condori y Valeria Salinas"
+    },
+    {
+     "titulo": "Rio Profundo",
+     "director": "Pasolini en Medellín"
+    },
+    {
+     "titulo": "Cuando el río suena",
+     "director": "Daniel Araujo – Lab Flotante"
+    },
+    {
+     "titulo": "Caminos de agua y redes de memoria",
+     "director": "Colectivo Bogá"
+    },
+    {
+     "titulo": "La tinaja",
+     "director": "Madre Monte"
+    }
+   ]
   },
   {
    "dia": "2026-12-02",
@@ -187,11 +218,46 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 2
+    "lamina": 2,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "titulo": "Semillas – Programa 1",
    "seccion": "Semillas",
-   "duracion_min": 60
+   "duracion_min": 60,
+   "obras": [
+    {
+     "titulo": "La isla de la basura",
+     "director": "La Lunita Producciones Audiovisuales"
+    },
+    {
+     "titulo": "En el mar",
+     "director": "Every Think"
+    },
+    {
+     "titulo": "Shinye Jenay",
+     "director": "Escuela Audiovisual Tabanok"
+    },
+    {
+     "titulo": "El niño y el burro",
+     "director": "FECISLA"
+    },
+    {
+     "titulo": "Oficios de isleñas",
+     "director": "FECISLA"
+    },
+    {
+     "titulo": "El monstruo de la basura",
+     "director": "FECISLA"
+    },
+    {
+     "titulo": "Yatsi y el espíritu del río",
+     "director": "Rous Condori y Valeria Salinas"
+    },
+    {
+     "titulo": "La guardiana dorada",
+     "director": "FICCTerra"
+    }
+   ]
   },
   {
    "dia": "2026-12-03",
@@ -267,10 +333,34 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 3
+    "lamina": 3,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "titulo": "Semillas – Programa 2",
-   "seccion": "Semillas"
+   "seccion": "Semillas",
+   "sinopsis": "Puntos de encuentro a las 6:30 p. m.: Centro de Desarrollo Cultural de Moravia (Cl 82A #52-25) y Estación del Metro Caribe, salida hacia Moravia.",
+   "obras": [
+    {
+     "titulo": "Río de caracoles",
+     "director": "Máquina Espía"
+    },
+    {
+     "titulo": "Cinco soles más de agua",
+     "director": "Chaski Comunicación Audiovisual"
+    },
+    {
+     "titulo": "¿Y el agua?",
+     "director": "Chaski"
+    },
+    {
+     "titulo": "Mayu Willaq (El río habla)",
+     "director": "Chaski"
+    },
+    {
+     "titulo": "Sueño del río",
+     "director": "Muyuna fest"
+    }
+   ]
   },
   {
    "dia": "2026-12-05",
@@ -331,11 +421,50 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 4
+    "lamina": 4,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "titulo": "Luces, cámara Moravia – Procesos de cine comunitario",
    "seccion": "Muestra de laboratorio",
-   "duracion_min": 60
+   "duracion_min": 60,
+   "obras": [
+    {
+     "titulo": "La leyenda del Gualabao",
+     "director": "Ojo al Sancocho"
+    },
+    {
+     "titulo": "Memorias de Belén",
+     "director": "Muyuna fest"
+    },
+    {
+     "titulo": "Un lindo atardecer",
+     "director": "Cine que resiste y se encuentra"
+    },
+    {
+     "titulo": "Sueño dignidad",
+     "director": "Corporación mi comuna – la trébol rosa"
+    },
+    {
+     "titulo": "Memoria Análoga",
+     "director": "La Rotativa"
+    },
+    {
+     "titulo": "Antes que el río muera",
+     "director": "Myuna fest"
+    },
+    {
+     "titulo": "Puerto Concordia Gente Berraca",
+     "director": "festival Güejari"
+    },
+    {
+     "titulo": "Resultado Luces, Cámara, Moravia",
+     "director": "FICCMoravia – Colectivo Sotoboche"
+    },
+    {
+     "titulo": "Pueblo viejo, guardianes de la montaña",
+     "director": "Escuela Audiovisual Tabanok"
+    }
+   ]
   },
   {
    "dia": "2026-12-05",

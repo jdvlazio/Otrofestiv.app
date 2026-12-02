@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "Instagram @ficcmoravia — carrusel oficial de programación (9 láminas)",
-  "capturado": "2026-12-01",
+  "capturado": "2026-12-02",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "name": "FICC Moravia",
@@ -370,9 +370,11 @@
    "id": "f_86cefd8ff1"
   },
   {
-   "title": "Guardianes del territorio",
+   "title": "Guardianes del Territorio",
    "type": "film",
    "section": "🎬 Proyección Inaugural",
+   "country": "Peru",
+   "flags": "🇵🇪",
    "duration": "60 min",
    "_ancla": [
     "Parque de la Virgen Moravia - Medellín",
@@ -387,9 +389,54 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 1
+    "lamina": 1,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Soy territorio",
+     "director": "Cine del Río – Espora Media"
+    },
+    {
+     "title": "El río que siempre se va",
+     "director": "Kamila Moreno Zabala"
+    },
+    {
+     "title": "Yatsi y el espíritu del río",
+     "director": "Rous Condori y Valeria Salinas",
+     "poster": "/assets/ficcmoravia-2026/yatsi-y-el-espiritu-del-rio.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "yatsi-and-the-spirit-of-the-river",
+     "tmdb_id": 1321232,
+     "synopsis": "En un futuro distópico donde todo está deforestado y contaminado, existe un pueblo donde vive Yatsi, una niña que junto a su abuelo sobreviven en medio de la Amazonía. Un día algo se quiebra en su abuelo y Yatsi tendrá que ir en búsqueda de un fruto misterioso que podría salvarlo. Ella hará un viaje a través de un río tóxico, pero en el camino se encontrará con seres fluviales que la persiguen. Yatsi tendrá que confiar en los símbolos de sus sueños para poder llegar a su destino.",
+     "synopsis_en": "In a dystopian future where everything is deforested and polluted, there is a village where Yatsi lives, a girl who survives with her grandfather in the middle of the Amazon. One day something breaks in him and Yatsi will have to go in search of a mysterious fruit that could save him. She will journey through a toxic river, but on the way, she will meet river beings who pursue her. Yatsi will have to rely on the symbols of her dreams to reach her destination.",
+     "title_en": "Yatsi and the Spirit of the River",
+     "genre": "Animación",
+     "country": "Peru",
+     "year": 2024,
+     "synopsis_lang": "es",
+     "duration": "8 min",
+     "flags": "🇵🇪"
+    },
+    {
+     "title": "Rio Profundo",
+     "director": "Pasolini en Medellín"
+    },
+    {
+     "title": "Cuando el río suena",
+     "director": "Daniel Araujo – Lab Flotante"
+    },
+    {
+     "title": "Caminos de agua y redes de memoria",
+     "director": "Colectivo Bogá"
+    },
+    {
+     "title": "La tinaja",
+     "director": "Madre Monte"
+    }
+   ],
    "_fid": "f_73094f4fc5",
    "id": "f_73094f4fc5"
   },
@@ -531,6 +578,8 @@
    "title": "Semillas – Programa 1",
    "type": "film",
    "section": "🌱 Semillas",
+   "country": "Peru",
+   "flags": "🇵🇪",
    "duration": "60 min",
    "_ancla": [
     "Centro de Desarrollo Cultural de Moravia - Medellín",
@@ -546,9 +595,58 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 2
+    "lamina": 2,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "La isla de la basura",
+     "director": "La Lunita Producciones Audiovisuales"
+    },
+    {
+     "title": "En el mar",
+     "director": "Every Think"
+    },
+    {
+     "title": "Shinye Jenay",
+     "director": "Escuela Audiovisual Tabanok"
+    },
+    {
+     "title": "El niño y el burro",
+     "director": "FECISLA"
+    },
+    {
+     "title": "Oficios de isleñas",
+     "director": "FECISLA"
+    },
+    {
+     "title": "El monstruo de la basura",
+     "director": "FECISLA"
+    },
+    {
+     "title": "Yatsi y el espíritu del río",
+     "director": "Rous Condori y Valeria Salinas",
+     "poster": "/assets/ficcmoravia-2026/yatsi-y-el-espiritu-del-rio.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "yatsi-and-the-spirit-of-the-river",
+     "tmdb_id": 1321232,
+     "synopsis": "En un futuro distópico donde todo está deforestado y contaminado, existe un pueblo donde vive Yatsi, una niña que junto a su abuelo sobreviven en medio de la Amazonía. Un día algo se quiebra en su abuelo y Yatsi tendrá que ir en búsqueda de un fruto misterioso que podría salvarlo. Ella hará un viaje a través de un río tóxico, pero en el camino se encontrará con seres fluviales que la persiguen. Yatsi tendrá que confiar en los símbolos de sus sueños para poder llegar a su destino.",
+     "synopsis_en": "In a dystopian future where everything is deforested and polluted, there is a village where Yatsi lives, a girl who survives with her grandfather in the middle of the Amazon. One day something breaks in him and Yatsi will have to go in search of a mysterious fruit that could save him. She will journey through a toxic river, but on the way, she will meet river beings who pursue her. Yatsi will have to rely on the symbols of her dreams to reach her destination.",
+     "title_en": "Yatsi and the Spirit of the River",
+     "genre": "Animación",
+     "country": "Peru",
+     "year": 2024,
+     "synopsis_lang": "es",
+     "duration": "8 min",
+     "flags": "🇵🇪"
+    },
+    {
+     "title": "La guardiana dorada",
+     "director": "FICCTerra"
+    }
+   ],
    "_fid": "f_2877c518a2",
    "id": "f_2877c518a2"
   },
@@ -699,9 +797,35 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 3
+    "lamina": 3,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Río de caracoles",
+     "director": "Máquina Espía"
+    },
+    {
+     "title": "Cinco soles más de agua",
+     "director": "Chaski Comunicación Audiovisual"
+    },
+    {
+     "title": "¿Y el agua?",
+     "director": "Chaski"
+    },
+    {
+     "title": "Mayu Willaq (El río habla)",
+     "director": "Chaski"
+    },
+    {
+     "title": "Sueño del río",
+     "director": "Muyuna fest"
+    }
+   ],
+   "description": "Puntos de encuentro a las 6:30 p. m.: Centro de Desarrollo Cultural de Moravia (Cl 82A #52-25) y Estación del Metro Caribe, salida hacia Moravia.",
+   "description_lang": "es",
    "_fid": "f_e999318d80",
    "id": "f_e999318d80"
   },
@@ -787,7 +911,7 @@
    "id": "f_0ec416751e"
   },
   {
-   "title": "Luces, cámara Moravia – Procesos de cine comunitario",
+   "title": "Luces, Cámara Moravia – Procesos de Cine Comunitario",
    "type": "film",
    "section": "🎥 Muestra de Laboratorio",
    "duration": "60 min",
@@ -804,9 +928,49 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
     "date": "2026-11-30",
-    "lamina": 4
+    "lamina": 4,
+    "obras": "https://www.instagram.com/p/Dgc4mBTkbzR/"
    },
    "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "La leyenda del Gualabao",
+     "director": "Ojo al Sancocho"
+    },
+    {
+     "title": "Memorias de Belén",
+     "director": "Muyuna fest"
+    },
+    {
+     "title": "Un lindo atardecer",
+     "director": "Cine que resiste y se encuentra"
+    },
+    {
+     "title": "Sueño dignidad",
+     "director": "Corporación mi comuna – la trébol rosa"
+    },
+    {
+     "title": "Memoria Análoga",
+     "director": "La Rotativa"
+    },
+    {
+     "title": "Antes que el río muera",
+     "director": "Myuna fest"
+    },
+    {
+     "title": "Puerto Concordia Gente Berraca",
+     "director": "festival Güejari"
+    },
+    {
+     "title": "Resultado Luces, Cámara, Moravia",
+     "director": "FICCMoravia – Colectivo Sotoboche"
+    },
+    {
+     "title": "Pueblo viejo, guardianes de la montaña",
+     "director": "Escuela Audiovisual Tabanok"
+    }
+   ],
    "_fid": "f_dfb6fe1d0c",
    "id": "f_dfb6fe1d0c"
   },
@@ -837,7 +1001,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-01T20:09:10",
+  "fecha": "2026-12-02T14:58:50",
   "plan_sha": "764eedb2dcd3d65e",
   "paso": 5,
   "cmd": "python3 pipeline/ficcmoravia-2026-verificar.py"
