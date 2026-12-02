@@ -1,0 +1,122 @@
+{
+ "_provenance": {
+  "fuente": "TMDB + letterboxd.com/tmdb/<id>, emparejado con ficha_verifica() (director + año ±1 o duración ±3 min). Lo que no verifica no entra.",
+  "capturado": "2026-12-01"
+ },
+ "obras": [
+  {
+   "titulo": "El silencio de los palafitos",
+   "tmdb_id": 1564842,
+   "titulo_original": "El silencio de los palafitos",
+   "poster_path": "/o1tA3mRxSo1qI40eRypTehFVS2X.jpg",
+   "synopsis_es": "Elías es un joven pescador que intenta persuadir a su esposa Margot, para abandonar el pueblo palafito en el que viven en medio de la ciénaga. Ante la negativa de la mujer, el pescador abandona el pueblo en busca de un mejor futuro; pero la presencia de un grupo subversivo desaloja a los pobladores al cometer una masacre en el lugar. Al enterarse de la noticia, Elías regresa y enloquece aferrado a los recuerdos de su esposa desaparecida; pero la fuerza de la música y su tenacidad le devolverán la esperanza al lugar.",
+   "synopsis_en": "Elías is a young fisherman who tries to persuade his wife Margot to leave the stilt village where they live in the middle of the swamp. When she refuses, the fisherman leaves the village in search of a better future, but a subversive group drives the villagers out by committing a massacre there. Upon hearing the news, Elías returns and goes mad, clinging to memories of his missing wife, but the power of music and his tenacity will restore hope to the place.",
+   "genero": "Drama",
+   "anio_tmdb": 2024,
+   "duracion_tmdb": 98,
+   "pais_tmdb": "Colombia",
+   "lbSlug": "el-silencio-de-los-palafitos",
+   "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
+   "_director": "Yull Núñez",
+   "_sondeado": "2026-12-01",
+   "poster": "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg",
+   "posterSource": "tmdb",
+   "pais_heredado": "Colombia, México",
+   "_heredado": {
+    "pais_heredado": "catálogo w_R4HGZYCG45JP (ficcmoravia-2026, ficdeh-2026)"
+   }
+  },
+  {
+   "titulo": "La creciente",
+   "tmdb_id": 1779631,
+   "titulo_original": "La Creciente",
+   "poster_path": "/tuDmoPX1mv2gV5eHPztI27KBrrK.jpg",
+   "synopsis_es": "En el corazón del río Magdalena, una comunidad enfrenta cada año el avance del agua y el abandono institucional. El documental observa la relación entre territorio, inundación, dignidad y resistencia comunitaria.",
+   "synopsis_en": "In the heart of the Magdalena River region, a community confronts the encroaching waters and institutional neglect year after year. The documentary examines the relationship between territory, flooding, dignity, and community resistance.",
+   "genero": "Documental",
+   "anio_tmdb": 2026,
+   "duracion_tmdb": 89,
+   "pais_tmdb": "",
+   "lbSlug": "la-creciente",
+   "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
+   "_director": "Pablo Andrés Muñoz Castrillón",
+   "_sondeado": "2026-12-01",
+   "poster": "/assets/ficcmoravia-2026/la-creciente.jpg",
+   "posterSource": "tmdb",
+   "_heredado": {
+    "synopsis_es": "catálogo w_R4KARND2806N (fecibac-2026, festicinerio-2026, ficcmoravia-2026, jardin-2026)",
+    "pais_heredado": "catálogo w_R4KARND2806N (fecibac-2026, festicinerio-2026, ficcmoravia-2026, jardin-2026)"
+   },
+   "pais_heredado": "Colombia"
+  }
+ ],
+ "verificadas": {
+  "El silencio de los palafitos": {
+   "tmdb_id": 1564842,
+   "titulo_original": "El silencio de los palafitos",
+   "poster_path": "/o1tA3mRxSo1qI40eRypTehFVS2X.jpg",
+   "synopsis_es": "Elías es un joven pescador que intenta persuadir a su esposa Margot, para abandonar el pueblo palafito en el que viven en medio de la ciénaga. Ante la negativa de la mujer, el pescador abandona el pueblo en busca de un mejor futuro; pero la presencia de un grupo subversivo desaloja a los pobladores al cometer una masacre en el lugar. Al enterarse de la noticia, Elías regresa y enloquece aferrado a los recuerdos de su esposa desaparecida; pero la fuerza de la música y su tenacidad le devolverán la esperanza al lugar.",
+   "synopsis_en": "Elías is a young fisherman who tries to persuade his wife Margot to leave the stilt village where they live in the middle of the swamp. When she refuses, the fisherman leaves the village in search of a better future, but a subversive group drives the villagers out by committing a massacre there. Upon hearing the news, Elías returns and goes mad, clinging to memories of his missing wife, but the power of music and his tenacity will restore hope to the place.",
+   "genero": "Drama",
+   "anio_tmdb": 2024,
+   "duracion_tmdb": 98,
+   "pais_tmdb": "Colombia",
+   "lbSlug": "el-silencio-de-los-palafitos",
+   "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
+   "_director": "Yull Núñez",
+   "_sondeado": "2026-12-01",
+   "poster": "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg",
+   "posterSource": "tmdb",
+   "pais_heredado": "Colombia, México",
+   "_heredado": {
+    "pais_heredado": "catálogo w_R4HGZYCG45JP (ficcmoravia-2026, ficdeh-2026)"
+   }
+  },
+  "La creciente": {
+   "tmdb_id": 1779631,
+   "titulo_original": "La Creciente",
+   "poster_path": "/tuDmoPX1mv2gV5eHPztI27KBrrK.jpg",
+   "synopsis_es": "En el corazón del río Magdalena, una comunidad enfrenta cada año el avance del agua y el abandono institucional. El documental observa la relación entre territorio, inundación, dignidad y resistencia comunitaria.",
+   "synopsis_en": "In the heart of the Magdalena River region, a community confronts the encroaching waters and institutional neglect year after year. The documentary examines the relationship between territory, flooding, dignity, and community resistance.",
+   "genero": "Documental",
+   "anio_tmdb": 2026,
+   "duracion_tmdb": 89,
+   "pais_tmdb": "",
+   "lbSlug": "la-creciente",
+   "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
+   "_director": "Pablo Andrés Muñoz Castrillón",
+   "_sondeado": "2026-12-01",
+   "poster": "/assets/ficcmoravia-2026/la-creciente.jpg",
+   "posterSource": "tmdb",
+   "_heredado": {
+    "synopsis_es": "catálogo w_R4KARND2806N (fecibac-2026, festicinerio-2026, ficcmoravia-2026, jardin-2026)",
+    "pais_heredado": "catálogo w_R4KARND2806N (fecibac-2026, festicinerio-2026, ficcmoravia-2026, jardin-2026)"
+   },
+   "pais_heredado": "Colombia"
+  }
+ },
+ "sin_ficha": [
+  "Guardianes del territorio",
+  "Luces, cámara Moravia – Procesos de cine comunitario",
+  "Semillas – Programa 1",
+  "Semillas – Programa 2"
+ ],
+ "_sin_ficha_sondeo": {
+  "Guardianes del territorio": {
+   "director": "",
+   "fecha": "2026-12-01"
+  },
+  "Luces, cámara Moravia – Procesos de cine comunitario": {
+   "director": "",
+   "fecha": "2026-12-01"
+  },
+  "Semillas – Programa 1": {
+   "director": "",
+   "fecha": "2026-12-01"
+  },
+  "Semillas – Programa 2": {
+   "director": "",
+   "fecha": "2026-12-01"
+  }
+ }
+}

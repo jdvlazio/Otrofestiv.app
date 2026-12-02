@@ -6239,6 +6239,15 @@
   "veredicto": "fiel",
   "verifica": "verificador B 26 nov"
  },
+ "w_R4HGZYCG45JP": {
+  "comprobado": "a mano: festivals/ficdeh-2026.json en main (sinopsis es del programa oficial de FICDEH 2026), leído campo a campo",
+  "contra": "TMDB 1564842 (ficha y créditos), festivals/ficdeh-2026.json, afiche local",
+  "fecha": "2026-12-01",
+  "huella": "0281854d5162",
+  "redacta": "Claude (sesión FICC Moravia)",
+  "veredicto": "fiel",
+  "verifica": "subagente verificador independiente"
+ },
  "w_R4HGZYH4PDB2": {
   "comprobado": "máquina: fuentes/midbo-2026/pelicula.json",
   "contra": "fuentes/midbo-2026/fichas/si-la-escombrera-hablara.html",

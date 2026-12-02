@@ -18,5 +18,135 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HGZYCG45JP",
+  "campo": "sinopsis.es",
+  "valor": "Abrumado por los pocos ingresos que deja un desastre ambiental en su pueblo palafito, Elías, joven pescador con una gaita heredada de su padre, pierde la cordura al no poder revivir los peces muertos de la ciénaga y se aferra al recuerdo de Margot, su esposa desaparecida a manos de los insurgentes. La música y su tenacidad devolverán la esperanza.",
+  "motivo": "Juan, 1 dic 2026: es la obra de FICDEH; el almacén manda (ficha, afiche y sinopsis)",
+  "fecha": "2026-12-01",
+  "quien": "Juan",
+  "antes": {
+   "ficcmoravia-2026": "Elías es un joven pescador que intenta persuadir a su esposa Margot, para abandonar el pueblo palafito en el que viven en medio de la ciénaga. Ante la negativa de la mujer, el pescador abandona el pueblo en busca de un mejor futuro; pero la presencia de un grupo subversivo desaloja a los pobladores al cometer una masacre en el lugar. Al enterarse de la noticia, Elías regresa y enloquece aferrado a los recuerdos de su esposa desaparecida; pero la fuerza de la música y su tenacidad le devolverán la esperanza al lugar.",
+   "ficdeh-2026": "Abrumado por no obtener suficientes ingresos debido a un desastre ambiental en el pueblo palafito donde vive, Elías, un joven pescador que posee una gaita heredada de su padre, pierde la cordura al fracasar en sus intentos de revivir los peces muertos de la ciénaga, aferrándose a los recuerdos de su esposa Margot, desaparecida a manos de los insurgentes. Pero el poder de la música y su tenacidad devolverán la esperanza al lugar."
+  },
+  "vistas": [
+   "674848161e69",
+   "e91896af9434"
+  ],
+  "original_de": [
+   "ficcmoravia-2026",
+   "ficdeh-2026"
+  ],
+  "titulo": "El silencio de los palafitos",
+  "original": "Abrumado por no obtener suficientes ingresos debido a un desastre ambiental en el pueblo palafito donde vive, Elías, un joven pescador que posee una gaita heredada de su padre, pierde la cordura al fracasar en sus intentos de revivir los peces muertos de la ciénaga, aferrándose a los recuerdos de su esposa Margot, desaparecida a manos de los insurgentes. Pero el poder de la música y su tenacidad devolverán la esperanza al lugar.",
+  "sintesis": {
+   "redacta": "Claude (sesión FICC Moravia)",
+   "verifica": "subagente verificador",
+   "veredicto": "fiel",
+   "fecha": "2026-12-01",
+   "huella": "9dee3c7429a8"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYCG45JP",
+  "campo": "sinopsis.en",
+  "valor": "Overwhelmed by the meager income left by an environmental disaster in his stilt village, Elías, a young fisherman with a gaita flute inherited from his father, loses his mind trying to revive the dead fish of the swamp and clings to the memory of Margot, his wife, vanished at the hands of insurgents. Music and his tenacity will bring back hope.",
+  "motivo": "traducción de la corta en español verificada como fiel (1 dic 2026)",
+  "fecha": "2026-12-01",
+  "quien": "Claude",
+  "antes": {
+   "ficcmoravia-2026": "Elías is a young fisherman who tries to persuade his wife Margot to leave the stilt village where they live in the middle of the swamp. When she refuses, the fisherman leaves the village in search of a better future, but a subversive group drives the villagers out by committing a massacre there. Upon hearing the news, Elías returns and goes mad, clinging to memories of his missing wife, but the power of music and his tenacity will restore hope to the place.",
+   "ficdeh-2026": "Overwhelmed by not getting enough source of income due to an environmental disaster in the stilt village where he lives, ELÍAS; a young fisherman who owns a bagpipe inherited by his father, loses his sanity by failing in his attempts to revive the dead fish of the swamp, clinging to the memories of his wife MARGOT, who disappeared at the hands of the insurgents. But the power of music and its tenacity will bring hope back to the place."
+  },
+  "anteriores": [
+   {
+    "valor": "Overwhelmed by not getting enough source of income due to an environmental disaster in the stilt village where he lives, ELÍAS; a young fisherman who owns a bagpipe inherited by his father, loses his sanity by failing in his attempts to revive the dead fish of the swamp, clinging to the memories of his wife MARGOT, who disappeared at the hands of the insurgents. But the power of music and its tenacity will bring hope back to the place.",
+    "motivo": "Juan, 1 dic 2026: es la obra de FICDEH; el almacén manda (ficha, afiche y sinopsis)",
+    "fecha": "2026-12-01",
+    "quien": "Juan"
+   },
+   {
+    "valor": "Overwhelmed by the meager income left by an environmental disaster in his stilt village, Elías, a young fisherman with a bagpipe inherited from his father, loses his mind when he fails to revive the dead fish of the swamp and clings to the memory of Margot, his wife who disappeared at the hands of the insurgents. Music and his tenacity will bring back hope.",
+    "motivo": "traducción de la corta en español verificada como fiel (1 dic 2026)",
+    "fecha": "2026-12-01",
+    "quien": "Claude"
+   }
+  ]
+ },
+ {
+  "work_id": "w_R4HGZYCG45JP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/el-silencio-de-los-palafitos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "Juan, 1 dic 2026: es la obra de FICDEH; el almacén manda",
+  "fecha": "2026-12-01",
+  "quien": "Juan",
+  "antes": {
+   "ficcmoravia-2026": "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg",
+   "ficdeh-2026": "/assets/ficdeh/el-silencio-de-los-palafitos.jpg"
+  },
+  "a_mano": true,
+  "vistas": [
+   "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4HGZYCG45JP",
+  "campo": "directores",
+  "valor": [
+   "Yull Núñez"
+  ],
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01",
+  "quien": "Juan (1 dic 2026: las dos son las del almacén)",
+  "sembrada": true,
+  "antes": {
+   "ficcmoravia-2026": "Yull Núñez",
+   "ficdeh-2026": "Yull Núñez"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYCG45JP",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01",
+  "quien": "Juan (1 dic 2026: las dos son las del almacén)",
+  "sembrada": true,
+  "antes": {
+   "ficcmoravia-2026": "2024",
+   "ficdeh-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYCG45JP",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01",
+  "quien": "Juan (1 dic 2026: las dos son las del almacén)",
+  "sembrada": true,
+  "antes": {
+   "ficcmoravia-2026": "Drama",
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYCG45JP",
+  "campo": "xref.letterboxd",
+  "valor": "el-silencio-de-los-palafitos",
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01",
+  "quien": "Juan (1 dic 2026: las dos son las del almacén)",
+  "sembrada": true,
+  "antes": {
+   "ficcmoravia-2026": "el-silencio-de-los-palafitos",
+   "ficdeh-2026": "el-silencio-de-los-palafitos"
+  }
  }
 ]

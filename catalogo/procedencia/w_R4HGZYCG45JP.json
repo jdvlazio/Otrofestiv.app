@@ -1,15 +1,19 @@
 {
  "titulo_original": {
-  "fuente": "festival:ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026",
+  "fuente": "festival:ficcmoravia-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026,ficdeh-2026",
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
-  "fuente": "festival",
-  "regla": "la grafía más completa que acreditan los festivales"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01"
  },
  "anio": {
-  "fuente": "tmdb:1564842",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01"
  },
  "paises": {
   "fuente": "humano",
@@ -18,13 +22,39 @@
   "fecha": "2026-11-24"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01"
  },
  "xref.tmdb": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "la lleva su página de Letterboxd; dirección comprobada contra TMDB",
   "fecha": "2026-11-24"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Juan, 1 dic 2026: es la obra de FICDEH; el almacén manda (ficha, afiche y sinopsis)",
+  "fecha": "2026-12-01"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "traducción de la corta en español verificada como fiel (1 dic 2026)",
+  "fecha": "2026-12-01"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Juan, 1 dic 2026: es la obra de FICDEH; el almacén manda",
+  "fecha": "2026-12-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-01"
  }
 }
