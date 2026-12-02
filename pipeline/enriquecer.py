@@ -516,6 +516,18 @@ def main():
     # cascada (ver cascada_tmdb). El festival propio se excluye.
     publicadas = obras_publicadas(REPO, excluir=(fid,))
     _obs = catalogo.obras()
+    # UNA OBRA SIN DIRECTOR QUE EL ALMACÉN YA TIENE no se da por igual (solo el
+    # título no basta), pero se AVISA: declarar su director la reconoce.
+    for t, f in sorted(obras.items()):
+        if t in declaradas:
+            continue
+        for wid in catalogo.homonimas_sin_corroborar(_obs, t, f.get('director') or '',
+                                                    f.get('anio'), f.get('duracion_min'), excluir=fid):
+            w = _obs[wid]
+            print(f'  ⚠ «{t}» llega sin director y el almacén tiene '
+                  f'{wid} ({", ".join(w.get("directores") or []) or "sin director"}, '
+                  f'{w.get("anio") or "s.f."}; {", ".join(w["presentaciones"])}). '
+                  'Si es la misma, pon su director en el crudo.')
     ok, sin, sin_sondeo, reuso = {}, [], {}, 0
     for i, (t, f) in enumerate(sorted(obras.items()), 1):
         _dir = (f.get('director') or '').strip()
