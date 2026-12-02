@@ -1,7 +1,7 @@
 // ── Strings.kt — textos del reloj Wear OS ─────────────────────────────────────
 // Espejo de native/ios/OtrofestivWatch Watch App/WatchStrings.swift: las MISMAS
 // frases aprobadas por Juan. Lo único distinto: «iPhone» → «teléfono», porque acá
-// el reloj se empareja con un Android (copy por aprobar, ver native/android/README).
+// el reloj se empareja con un Android (aprobado por Juan, 2 dic 2026).
 // El reloj sigue el idioma del sistema: inglés si el dispositivo está en inglés.
 
 package app.otrofestiv.wear

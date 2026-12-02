@@ -66,6 +66,4 @@ La web ya habla con el plugin (`src/controller/watch-bridge.js`, `_toWatch`).
 - Complication y Tile (la próxima función en la esfera).
 - Ongoing Activity (lo que en iPhone es la Live Activity).
 - Marcar el retraso con la corona giratoria (hoy solo con − y +).
-- Copy por aprobar: «conectando con tu teléfono…», «Abrí Otrofestiv en tu
-  teléfono», «Inicia sesión en Otrofestiv en tu teléfono» (en iPhone dicen «iPhone»).
 - Prueba en un reloj físico.
