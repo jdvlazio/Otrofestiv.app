@@ -1,771 +1,782 @@
 {
- "_que": "Fase 2 del catálogo (docs/CATALOGO-OBRAS.md): las decisiones de la primera revisión, por título de obra porque los ids todavía no existen. catalogo_construir.py las convierte en decisiones.json al asignar ids (fase 3).",
- "fecha": "2026-10-12",
- "quien": "Claude, por encargo de Juan («haz la revisión vos y toma la mejor decisión»)",
- "reglas": [
-  {
-   "regla": "tmdb-manda",
-   "que": "Si la obra tiene ficha TMDB, su año y su país mandan sobre los de los festivales. El director también, salvo cuando TMDB lo escribe sin tildes: entonces se queda la grafía con tildes que acreditan los festivales.",
-   "casos": 85
-  },
-  {
-   "regla": "pais-union",
-   "que": "Si un festival da un país y otro una lista que lo incluye, se queda la lista completa.",
-   "casos": 21
-  },
-  {
-   "regla": "duracion-por-version",
-   "que": "La duración no se unifica: cada presentación guarda la de su versión proyectada.",
-   "casos": 13
-  },
-  {
-   "regla": "anio-mas-temprano",
-   "que": "Sin TMDB, el año es el más temprano que publica un festival: los festivales posteriores tienden a escribir el año de su propia edición.",
-   "casos": 6
-  }
- ],
- "identidad": [
-  {
-   "a": [
-    "ficfusa-2026",
-    "Sinfonía incompleta de oficios del fonce"
-   ],
-   "b": [
-    "provinciadevelez-2026",
-    "Sinfonía incompleta de oficios del Fonce"
-   ],
-   "misma": true,
-   "motivo": "mismo título y 16 min; FICFUSA no trae dirección; TMDB 1817245 de Nelson Silva (Nelson Omar Silva Sánchez en SiembraFest) es la única ficha (misma_obra, 19 nov 2026)"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "Canción para mi tierra"
-   ],
-   "b": [
-    "jardin-2026",
-    "Una canción para mi tierra"
-   ],
-   "misma": false,
-   "motivo": "60 min al aire libre (Ficcali) frente a 96 min de Mauricio Albornoz (Jardín), y el título difiere"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "Quimera"
-   ],
-   "b": [
-    "villadelcine-2026",
-    "Quimera"
-   ],
-   "misma": false,
-   "motivo": "en Ficcali va en Animá Ve (muestra de animación); en Villa del Cine es ficción con actores, de Santiago Rincón"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "Caída libre"
-   ],
-   "b": [
-    "qaff-2026",
-    "Caída Libre"
-   ],
-   "misma": true,
-   "motivo": "Wilson Borja es animador (Annecy 2022) y Ficcali la programa en su muestra de animación; TMDB 1487969",
-   "xref": {
-    "tmdb": 1487969
-   }
-  },
-  {
-   "a": [
-    "ficdeh-2026",
-    "Después del frío"
-   ],
-   "b": [
-    "narrarelfuturo-2026",
-    "Después del frío"
-   ],
-   "misma": true,
-   "motivo": "misma directora y 84 min; TMDB 1369339 la fecha en 2024",
-   "xref": {
-    "tmdb": 1369339
-   },
-   "anio": 2024
-  },
-  {
-   "a": [
-    "ficpa-2026",
-    "El Perdón"
-   ],
-   "b": [
-    "leviza-2026",
-    "Perdón"
-   ],
-   "misma": false,
-   "motivo": "en LEVIZA es un filminuto de la clausura; en FICPA un largo español de 83 min"
-  },
-  {
-   "a": [
-    "cinemancia-2025",
-    "Amor en los tiempos de lo que sea que se llame el presente"
-   ],
-   "b": [
-    "popayan-2026",
-    "Amor en los tiempos de como sea que se llame el presente"
-   ],
-   "misma": true,
-   "motivo": "misma directora, año y duración; sin fuente externa, el título de la obra es el de la publicación más reciente (Popayán) y el otro queda como alias",
-   "titulo_original": "Amor en los tiempos de como sea que se llame el presente"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "La fabulosa máquina del tiempo"
-   ],
-   "b": [
-    "ficci-65",
-    "A Fabulosa Máquina do Tempo"
-   ],
-   "misma": true,
-   "motivo": "misma directora y duración; TMDB 1599779, título original en portugués",
-   "xref": {
-    "tmdb": 1599779
-   },
-   "titulo_original": "A Fabulosa Máquina do Tempo"
-  },
-  {
-   "a": [
-    "ficdeh-2026",
-    "Floresmiro"
-   ],
-   "b": [
-    "siembrafest-2026",
-    "Flores Miro"
-   ],
-   "misma": true,
-   "motivo": "mismo director, año y duración; TMDB 1738416 la titula «Floresmiro»",
-   "xref": {
-    "tmdb": 1738416
-   },
-   "titulo_original": "Floresmiro"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Decaer"
-   ],
-   "b": [
-    "ficica-2026",
-    "Decaer"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "Alivios"
-   ],
-   "b": [
-    "ficica-2026",
-    "Alivios"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "El bitcoin de oro"
-   ],
-   "b": [
-    "ficica-2026",
-    "El bitcoin de oro"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "El maestro de la piqueria"
-   ],
-   "b": [
-    "ficica-2026",
-    "El maestro de la piquería"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "Khazana"
-   ],
-   "b": [
-    "ficica-2026",
-    "Khazana"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "Quinto primera"
-   ],
-   "b": [
-    "ficica-2026",
-    "Quinto primera"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Belleza letal"
-   ],
-   "b": [
-    "ficica-2026",
-    "Belleza letal"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficica-2026",
-    "Dientes de yuca"
-   ],
-   "b": [
-    "popayan-2026",
-    "Dientes de yuca"
-   ],
-   "misma": true,
-   "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
-   "fecha": "2026-10-18",
-   "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Kuagro"
-   ],
-   "b": [
-    "ficcali-2026",
-    "Kuagro"
-   ],
-   "misma": true,
-   "por_que": "corto colombiano con el mismo título en los dos festivales; FICCI 65 no da director y FICCALI sí (Diego Casseres, IG del festival DenDhbtmnyO)",
-   "fecha": "2026-10-17",
-   "quien": "Claude, con el OK general de Juan («vamos con el OK de todo», 17 oct)"
-  },
-  {
-   "a": [
-    "ficica-2026",
-    "Compraventa"
-   ],
-   "b": [
-    "miradas-2026",
-    "Compraventa"
-   ],
-   "misma": true,
-   "por_que": "corto argentino con el mismo título en los dos festivales; FICICA lo da sin director (Una Mirada Latina, Argentina) y Miradas lo acredita a Tomás Murphy, Argentina, 2025, 11 min (PDF oficial, pág. 29; TMDB 1469673)",
-   "fecha": "2026-10-27",
-   "quien": "Claude, recomendación — la confirma Juan al aprobar el PR de Miradas 2026"
-  },
-  {
-   "a": [
-    "ficcali-2026",
-    "Tapir Memories"
-   ],
-   "b": [
-    "mambe-2026",
-    "Tapir Memories"
-   ],
-   "misma": true,
-   "por_que": "mismo título en inglés, las dos sin director; FICCALI la da como Colombia y MAMBE (festival ambiental del Caquetá) la proyecta junto a dos documentales de fauna amazónica: lo más probable es la misma obra",
-   "fecha": "2026-11-02",
-   "quien": "Claude, recomendación — la confirma Juan al aprobar el re-montaje de MAMBE"
-  },
-  {
-   "a": [
-    "cineautopsia-2026",
-    "Anoche a media noche"
-   ],
-   "b": [
-    "festicinerio-2026",
-    "Anoche a la Media Noche"
-   ],
-   "misma": true,
-   "por_que": "mismo director, Ricardo Muñoz Izquierdo, mismo año y 15 min; cruce confirmado por Juan",
-   "fecha": "2026-11-05",
-   "quien": "Juan"
-  },
-  {
-   "a": [
-    "villadelcine-2026",
-    "Protecting Our Territory 360"
-   ],
-   "b": [
-    "narrarelfuturo-2026",
-    "Protegiendo nuestro territorio"
-   ],
-   "misma": true,
-   "por_que": "mismo director (Christopher Boulton), Perú y Estados Unidos, 8 min, VR 360 con estudiantes peruanos y la compañera imaginaria «Cachufina»; el título es la traducción",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "w_50XGVBRY17Z7"
-   ],
-   "b": [
-    "tiff-2026",
-    "The End",
-    "Niki Lindroth von Bahr"
-   ],
-   "misma": false,
-   "por_que": "dos cortos distintos con el mismo título en TIFF: Pelechian (Armenia, 1992, 8 min, Letterboxd end-1992) y Lindroth von Bahr (Suecia, 2026, 17 min, TMDB 1472669)",
-   "motivo": "dos cortos distintos con el mismo título en TIFF: Pelechian (Armenia, 1992, 8 min) y Lindroth von Bahr (2026, 17 min, TMDB 1472669)",
-   "fecha": "2026-11-23",
-   "quien": "Claude, por encargo de Juan"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Piedras preciosas"
-   ],
-   "b": [
-    "aff-2026",
-    "Piedras preciosas"
-   ],
-   "misma": true,
-   "por_que": "Simón Vélez, 2026, 70 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Frío metal"
-   ],
-   "b": [
-    "mamut-2026",
-    "Frío metal"
-   ],
-   "misma": true,
-   "por_que": "Clemente Castor, 2025, 102 y 105 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Puntos de fuga"
-   ],
-   "b": [
-    "ficfusa-2026",
-    "Puntos de fuga"
-   ],
-   "misma": true,
-   "por_que": "Lina Rodríguez, 2025, 72 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Crocodile"
-   ],
-   "b": [
-    "tribeca-2026",
-    "Crocodile"
-   ],
-   "misma": true,
-   "por_que": "The Critics y Pietra Brettkelly, 100 y 101 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Les Voyageurs"
-   ],
-   "b": [
-    "under-2026",
-    "Les Voyageurs"
-   ],
-   "misma": true,
-   "por_que": "David Bingong, 2025, 61 y 60 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Lo demás es ruido"
-   ],
-   "b": [
-    "filcmar-2026",
-    "Lo demás es ruido"
-   ],
-   "misma": true,
-   "por_que": "Nicolás Pereda, 2026, 70 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "ficci-65",
-    "Como Nasce um Rio"
-   ],
-   "b": [
-    "anibia-2026",
-    "Cómo Nace un Río"
-   ],
-   "misma": true,
-   "por_que": "Luma Flôres, 2025, 8 y 9 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "festicineantioquia-2026",
-    "Aitana"
-   ],
-   "b": [
-    "cortoscali-2026",
-    "Aitana"
-   ],
-   "misma": true,
-   "por_que": "Isabella Cárdenas (Marín), documental drag; mismo título y la misma persona con nombre más largo",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "festicineantioquia-2026",
-    "Make up: El arte de amar"
-   ],
-   "b": [
-    "siembrafest-2026",
-    "Make Up: el arte de amar"
-   ],
-   "misma": true,
-   "por_que": "Daniel (Eduardo) Calderón (Arana); 20 y 19 min",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "festicineantioquia-2026",
-    "Animero son de la muerte"
-   ],
-   "b": [
-    "siembrafest-2026",
-    "Animero: son de la muerte"
-   ],
-   "misma": true,
-   "por_que": "Nadine Holguín (Urrego); 11 min en las dos",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "festicineantioquia-2026",
-    "Suelo"
-   ],
-   "b": [
-    "festicinerio-2026",
-    "Suelo"
-   ],
-   "misma": true,
-   "por_que": "Eduar Yosniel Pájaro (Peña); animación colombiana 2026",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "festicineantioquia-2026",
-    "No te despiertes"
-   ],
-   "b": [
-    "leviza-2026",
-    "No Te Despiertes"
-   ],
-   "misma": true,
-   "por_que": "mismo título y Hernán Velásquez; TMDB 1536959",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "festicineantioquia-2026",
-    "Made to Shine"
-   ],
-   "b": [
-    "ficidi-2026",
-    "Made to Shine"
-   ],
-   "misma": false,
-   "por_que": "la de Festicine no trae dirección y dura 5 min (Débora Arango); la de FICIDI es de Mariana Gutiérrez, 8 min: ninguna fuente dice que sean la misma",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación",
-   "motivo": "la de Festicine no trae dirección y dura 5 min (Débora Arango); la de FICIDI es de Mariana Gutiérrez, 8 min: ninguna fuente dice que sean la misma"
-  },
-  {
-   "a": [
-    "festicineantioquia-2026",
-    "Animero son de la muerte"
-   ],
-   "b": [
-    "fecibac-2026",
-    "Animero"
-   ],
-   "misma": true,
-   "por_que": "Nadine Holguín, 2025, 11 min en las dos",
-   "fecha": "2026-11-24",
-   "quien": "Claude, recomendación"
-  },
-  {
-   "a": [
-    "w_6XS3AQYJD1FJ"
-   ],
-   "b": [
-    "w_9SSQYG2QVCME"
-   ],
-   "misma": true,
-   "motivo": "mismo corto de Julián Andrés Gómez Reyes (2025, misma sinopsis): Medellín Horror lo imprime en inglés, FICICA en español"
-  },
-  {
-   "a": [
-    "ficcmoravia-2026",
-    "La creciente"
-   ],
-   "b": [
-    "fecibac-2026",
-    "La Creciente"
-   ],
-   "misma": true,
-   "por_que": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»",
-   "fecha": "2026-12-01",
-   "quien": "Juan",
-   "motivo": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»"
-  },
-  {
-   "a": [
-    "ficcmoravia-2026",
-    "El silencio de los palafitos"
-   ],
-   "b": [
-    "ficdeh-2026",
-    "El silencio de los palafitos"
-   ],
-   "misma": true,
-   "por_que": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»",
-   "fecha": "2026-12-01",
-   "quien": "Juan",
-   "motivo": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»"
-  }
- ],
- "datos": [
-  {
-   "obra": "HDLT",
-   "campo": "directores",
-   "valor": [
-    "Colectivo Artefactum Suba"
-   ],
-   "motivo": "la forma completa, en dos de los tres festivales"
-  },
-  {
-   "obra": "HDLT",
-   "campo": "anio",
-   "valor": 2025,
-   "motivo": "regla anio-mas-temprano (2 de 3 festivales)"
-  },
-  {
-   "obra": "Pawa",
-   "campo": "directores",
-   "valor": [
-    "Marbel Ina Vanegas Jusayu"
-   ],
-   "motivo": "TMDB 1668893"
-  },
-  {
-   "obra": "Pawa",
-   "campo": "xref.tmdb",
-   "valor": 1668893,
-   "motivo": "TMDB, misma directora"
-  },
-  {
-   "obra": "La noche está marchándose ya",
-   "campo": "directores",
-   "valor": [
-    "Ramiro Sonzini",
-    "Ezequiel Salinas"
-   ],
-   "motivo": "TMDB 1554544: codirección"
-  },
-  {
-   "obra": "La noche está marchándose ya",
-   "campo": "xref.tmdb",
-   "valor": 1554544,
-   "motivo": "TMDB"
-  },
-  {
-   "obra": "La independencia",
-   "campo": "directores",
-   "valor": [
-    "John Agudelo Suárez"
-   ],
-   "motivo": "la grafía con tildes de los festivales; TMDB 1595081 la escribe sin tildes"
-  },
-  {
-   "obra": "La independencia",
-   "campo": "anio",
-   "valor": 2025,
-   "motivo": "TMDB 1595081 (estreno 8 dic 2025)"
-  },
-  {
-   "obra": "La independencia",
-   "campo": "xref.tmdb",
-   "valor": 1595081,
-   "motivo": "TMDB"
-  },
-  {
-   "obra": "XIE. Defensa de la vida",
-   "campo": "directores",
-   "valor": [
-    "Adriana Bernal-Mor",
-    "Paola Zuluaga"
-   ],
-   "motivo": "TMDB 1739023"
-  },
-  {
-   "obra": "XIE. Defensa de la vida",
-   "campo": "anio",
-   "valor": 2026,
-   "motivo": "TMDB 1739023"
-  },
-  {
-   "obra": "XIE. Defensa de la vida",
-   "campo": "xref.tmdb",
-   "valor": 1739023,
-   "motivo": "TMDB"
-  },
-  {
-   "obra": "Relatos del camino",
-   "campo": "directores",
-   "valor": [
-    "Daniel Prieto Muriel"
-   ],
-   "motivo": "nombre completo, en 3 de 4 festivales"
-  },
-  {
-   "obra": "Deus Ex Necro Machina",
-   "campo": "directores",
-   "valor": [
-    "Mateo Montoya Correa"
-   ],
-   "motivo": "nombre completo (Jardín lo abrevia «Mateo M. Correa»)"
-  },
-  {
-   "obra": "De: Saúl",
-   "campo": "directores",
-   "valor": [
-    "Santiago Gomxz",
-    "Cristian Rojas"
-   ],
-   "motivo": "Jardín acredita la codirección; Vartex solo al primero"
-  },
-  {
-   "obra": "Refugiar el Gesto",
-   "campo": "directores",
-   "valor": [
-    "Adrián Villa-Dávila",
-    "Andrés Prado"
-   ],
-   "motivo": "TMDB 1713804, con tildes"
-  },
-  {
-   "obra": "Refugiar el Gesto",
-   "campo": "xref.tmdb",
-   "valor": 1713804,
-   "motivo": "TMDB"
-  },
-  {
-   "obra": "Un nuevo amanecer",
-   "campo": "anio",
-   "valor": 2024,
-   "motivo": "regla anio-mas-temprano; Priscila Padilla, sin ficha TMDB (las homónimas son de otros directores)"
-  },
-  {
-   "obra": "Un nuevo amanecer",
-   "campo": "paises",
-   "valor": [
-    "CO",
-    "BO",
-    "FR"
-   ],
-   "motivo": "regla pais-union (FICDEH: Colombia, Bolivia, Francia)"
-  },
-  {
-   "obra": "Nunkui",
-   "campo": "anio",
-   "valor": 2026,
-   "motivo": "TMDB 1243032 (92 min, estreno 21 abr 2026); la «Nunkui» de 2022 es otro corto, «La historia de Nunkui»"
-  },
-  {
-   "obra": "Nunkui",
-   "campo": "paises",
-   "valor": [
-    "EC",
-    "CL",
-    "DE"
-   ],
-   "motivo": "TMDB 1243032"
-  },
-  {
-   "obra": "Nunkui",
-   "campo": "xref.tmdb",
-   "valor": 1243032,
-   "motivo": "TMDB"
-  },
-  {
-   "obra": "Floresmiro",
-   "campo": "directores",
-   "valor": [
-    "John Agudelo Suárez"
-   ],
-   "motivo": "la grafía con tildes de los festivales; TMDB la escribe «John Edicson Agudelo Suarez»"
-  },
-  {
-   "obra": "6 de diciembre",
-   "campo": "anio",
-   "valor": 2025,
-   "motivo": "regla anio-mas-temprano"
-  },
-  {
-   "obra": "Catatumbo: Casa del trueno, memoria y dignidad",
-   "campo": "anio",
-   "valor": 2025,
-   "motivo": "regla anio-mas-temprano"
-  }
- ]
+  "_que": "Fase 2 del catálogo (docs/CATALOGO-OBRAS.md): las decisiones de la primera revisión, por título de obra porque los ids todavía no existen. catalogo_construir.py las convierte en decisiones.json al asignar ids (fase 3).",
+  "fecha": "2026-10-12",
+  "quien": "Claude, por encargo de Juan («haz la revisión vos y toma la mejor decisión»)",
+  "reglas": [
+    {
+      "regla": "tmdb-manda",
+      "que": "Si la obra tiene ficha TMDB, su año y su país mandan sobre los de los festivales. El director también, salvo cuando TMDB lo escribe sin tildes: entonces se queda la grafía con tildes que acreditan los festivales.",
+      "casos": 85
+    },
+    {
+      "regla": "pais-union",
+      "que": "Si un festival da un país y otro una lista que lo incluye, se queda la lista completa.",
+      "casos": 21
+    },
+    {
+      "regla": "duracion-por-version",
+      "que": "La duración no se unifica: cada presentación guarda la de su versión proyectada.",
+      "casos": 13
+    },
+    {
+      "regla": "anio-mas-temprano",
+      "que": "Sin TMDB, el año es el más temprano que publica un festival: los festivales posteriores tienden a escribir el año de su propia edición.",
+      "casos": 6
+    }
+  ],
+  "identidad": [
+    {
+      "a": [
+        "ficfusa-2026",
+        "Sinfonía incompleta de oficios del fonce"
+      ],
+      "b": [
+        "provinciadevelez-2026",
+        "Sinfonía incompleta de oficios del Fonce"
+      ],
+      "misma": true,
+      "motivo": "mismo título y 16 min; FICFUSA no trae dirección; TMDB 1817245 de Nelson Silva (Nelson Omar Silva Sánchez en SiembraFest) es la única ficha (misma_obra, 19 nov 2026)"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "Canción para mi tierra"
+      ],
+      "b": [
+        "jardin-2026",
+        "Una canción para mi tierra"
+      ],
+      "misma": false,
+      "motivo": "60 min al aire libre (Ficcali) frente a 96 min de Mauricio Albornoz (Jardín), y el título difiere"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "Quimera"
+      ],
+      "b": [
+        "villadelcine-2026",
+        "Quimera"
+      ],
+      "misma": false,
+      "motivo": "en Ficcali va en Animá Ve (muestra de animación); en Villa del Cine es ficción con actores, de Santiago Rincón"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "Caída libre"
+      ],
+      "b": [
+        "qaff-2026",
+        "Caída Libre"
+      ],
+      "misma": true,
+      "motivo": "Wilson Borja es animador (Annecy 2022) y Ficcali la programa en su muestra de animación; TMDB 1487969",
+      "xref": {
+        "tmdb": 1487969
+      }
+    },
+    {
+      "a": [
+        "ficdeh-2026",
+        "Después del frío"
+      ],
+      "b": [
+        "narrarelfuturo-2026",
+        "Después del frío"
+      ],
+      "misma": true,
+      "motivo": "misma directora y 84 min; TMDB 1369339 la fecha en 2024",
+      "xref": {
+        "tmdb": 1369339
+      },
+      "anio": 2024
+    },
+    {
+      "a": [
+        "ficpa-2026",
+        "El Perdón"
+      ],
+      "b": [
+        "leviza-2026",
+        "Perdón"
+      ],
+      "misma": false,
+      "motivo": "en LEVIZA es un filminuto de la clausura; en FICPA un largo español de 83 min"
+    },
+    {
+      "a": [
+        "cinemancia-2025",
+        "Amor en los tiempos de lo que sea que se llame el presente"
+      ],
+      "b": [
+        "popayan-2026",
+        "Amor en los tiempos de como sea que se llame el presente"
+      ],
+      "misma": true,
+      "motivo": "misma directora, año y duración; sin fuente externa, el título de la obra es el de la publicación más reciente (Popayán) y el otro queda como alias",
+      "titulo_original": "Amor en los tiempos de como sea que se llame el presente"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "La fabulosa máquina del tiempo"
+      ],
+      "b": [
+        "ficci-65",
+        "A Fabulosa Máquina do Tempo"
+      ],
+      "misma": true,
+      "motivo": "misma directora y duración; TMDB 1599779, título original en portugués",
+      "xref": {
+        "tmdb": 1599779
+      },
+      "titulo_original": "A Fabulosa Máquina do Tempo"
+    },
+    {
+      "a": [
+        "ficdeh-2026",
+        "Floresmiro"
+      ],
+      "b": [
+        "siembrafest-2026",
+        "Flores Miro"
+      ],
+      "misma": true,
+      "motivo": "mismo director, año y duración; TMDB 1738416 la titula «Floresmiro»",
+      "xref": {
+        "tmdb": 1738416
+      },
+      "titulo_original": "Floresmiro"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Decaer"
+      ],
+      "b": [
+        "ficica-2026",
+        "Decaer"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "Alivios"
+      ],
+      "b": [
+        "ficica-2026",
+        "Alivios"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "El bitcoin de oro"
+      ],
+      "b": [
+        "ficica-2026",
+        "El bitcoin de oro"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "El maestro de la piqueria"
+      ],
+      "b": [
+        "ficica-2026",
+        "El maestro de la piquería"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "Khazana"
+      ],
+      "b": [
+        "ficica-2026",
+        "Khazana"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "Quinto primera"
+      ],
+      "b": [
+        "ficica-2026",
+        "Quinto primera"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Belleza letal"
+      ],
+      "b": [
+        "ficica-2026",
+        "Belleza letal"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficica-2026",
+        "Dientes de yuca"
+      ],
+      "b": [
+        "popayan-2026",
+        "Dientes de yuca"
+      ],
+      "misma": true,
+      "motivo": "mismo título; una fuente sin director; mismo título en programas equivalentes (Cine accesible / Retrospectiva del corto colombiano)",
+      "fecha": "2026-10-18",
+      "quien": "Juan («Push y merge», 18 oct), sobre la recomendación de Claude"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Kuagro"
+      ],
+      "b": [
+        "ficcali-2026",
+        "Kuagro"
+      ],
+      "misma": true,
+      "por_que": "corto colombiano con el mismo título en los dos festivales; FICCI 65 no da director y FICCALI sí (Diego Casseres, IG del festival DenDhbtmnyO)",
+      "fecha": "2026-10-17",
+      "quien": "Claude, con el OK general de Juan («vamos con el OK de todo», 17 oct)"
+    },
+    {
+      "a": [
+        "ficica-2026",
+        "Compraventa"
+      ],
+      "b": [
+        "miradas-2026",
+        "Compraventa"
+      ],
+      "misma": true,
+      "por_que": "corto argentino con el mismo título en los dos festivales; FICICA lo da sin director (Una Mirada Latina, Argentina) y Miradas lo acredita a Tomás Murphy, Argentina, 2025, 11 min (PDF oficial, pág. 29; TMDB 1469673)",
+      "fecha": "2026-10-27",
+      "quien": "Claude, recomendación — la confirma Juan al aprobar el PR de Miradas 2026"
+    },
+    {
+      "a": [
+        "ficcali-2026",
+        "Tapir Memories"
+      ],
+      "b": [
+        "mambe-2026",
+        "Tapir Memories"
+      ],
+      "misma": true,
+      "por_que": "mismo título en inglés, las dos sin director; FICCALI la da como Colombia y MAMBE (festival ambiental del Caquetá) la proyecta junto a dos documentales de fauna amazónica: lo más probable es la misma obra",
+      "fecha": "2026-11-02",
+      "quien": "Claude, recomendación — la confirma Juan al aprobar el re-montaje de MAMBE"
+    },
+    {
+      "a": [
+        "cineautopsia-2026",
+        "Anoche a media noche"
+      ],
+      "b": [
+        "festicinerio-2026",
+        "Anoche a la Media Noche"
+      ],
+      "misma": true,
+      "por_que": "mismo director, Ricardo Muñoz Izquierdo, mismo año y 15 min; cruce confirmado por Juan",
+      "fecha": "2026-11-05",
+      "quien": "Juan"
+    },
+    {
+      "a": [
+        "villadelcine-2026",
+        "Protecting Our Territory 360"
+      ],
+      "b": [
+        "narrarelfuturo-2026",
+        "Protegiendo nuestro territorio"
+      ],
+      "misma": true,
+      "por_que": "mismo director (Christopher Boulton), Perú y Estados Unidos, 8 min, VR 360 con estudiantes peruanos y la compañera imaginaria «Cachufina»; el título es la traducción",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "w_50XGVBRY17Z7"
+      ],
+      "b": [
+        "tiff-2026",
+        "The End",
+        "Niki Lindroth von Bahr"
+      ],
+      "misma": false,
+      "por_que": "dos cortos distintos con el mismo título en TIFF: Pelechian (Armenia, 1992, 8 min, Letterboxd end-1992) y Lindroth von Bahr (Suecia, 2026, 17 min, TMDB 1472669)",
+      "motivo": "dos cortos distintos con el mismo título en TIFF: Pelechian (Armenia, 1992, 8 min) y Lindroth von Bahr (2026, 17 min, TMDB 1472669)",
+      "fecha": "2026-11-23",
+      "quien": "Claude, por encargo de Juan"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Piedras preciosas"
+      ],
+      "b": [
+        "aff-2026",
+        "Piedras preciosas"
+      ],
+      "misma": true,
+      "por_que": "Simón Vélez, 2026, 70 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Frío metal"
+      ],
+      "b": [
+        "mamut-2026",
+        "Frío metal"
+      ],
+      "misma": true,
+      "por_que": "Clemente Castor, 2025, 102 y 105 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Puntos de fuga"
+      ],
+      "b": [
+        "ficfusa-2026",
+        "Puntos de fuga"
+      ],
+      "misma": true,
+      "por_que": "Lina Rodríguez, 2025, 72 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Crocodile"
+      ],
+      "b": [
+        "tribeca-2026",
+        "Crocodile"
+      ],
+      "misma": true,
+      "por_que": "The Critics y Pietra Brettkelly, 100 y 101 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Les Voyageurs"
+      ],
+      "b": [
+        "under-2026",
+        "Les Voyageurs"
+      ],
+      "misma": true,
+      "por_que": "David Bingong, 2025, 61 y 60 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Lo demás es ruido"
+      ],
+      "b": [
+        "filcmar-2026",
+        "Lo demás es ruido"
+      ],
+      "misma": true,
+      "por_que": "Nicolás Pereda, 2026, 70 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "ficci-65",
+        "Como Nasce um Rio"
+      ],
+      "b": [
+        "anibia-2026",
+        "Cómo Nace un Río"
+      ],
+      "misma": true,
+      "por_que": "Luma Flôres, 2025, 8 y 9 min; el catálogo oficial de FICCI 65 corrige la dirección que las separaba",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "festicineantioquia-2026",
+        "Aitana"
+      ],
+      "b": [
+        "cortoscali-2026",
+        "Aitana"
+      ],
+      "misma": true,
+      "por_que": "Isabella Cárdenas (Marín), documental drag; mismo título y la misma persona con nombre más largo",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "festicineantioquia-2026",
+        "Make up: El arte de amar"
+      ],
+      "b": [
+        "siembrafest-2026",
+        "Make Up: el arte de amar"
+      ],
+      "misma": true,
+      "por_que": "Daniel (Eduardo) Calderón (Arana); 20 y 19 min",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "festicineantioquia-2026",
+        "Animero son de la muerte"
+      ],
+      "b": [
+        "siembrafest-2026",
+        "Animero: son de la muerte"
+      ],
+      "misma": true,
+      "por_que": "Nadine Holguín (Urrego); 11 min en las dos",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "festicineantioquia-2026",
+        "Suelo"
+      ],
+      "b": [
+        "festicinerio-2026",
+        "Suelo"
+      ],
+      "misma": true,
+      "por_que": "Eduar Yosniel Pájaro (Peña); animación colombiana 2026",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "festicineantioquia-2026",
+        "No te despiertes"
+      ],
+      "b": [
+        "leviza-2026",
+        "No Te Despiertes"
+      ],
+      "misma": true,
+      "por_que": "mismo título y Hernán Velásquez; TMDB 1536959",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "festicineantioquia-2026",
+        "Made to Shine"
+      ],
+      "b": [
+        "ficidi-2026",
+        "Made to Shine"
+      ],
+      "misma": false,
+      "por_que": "la de Festicine no trae dirección y dura 5 min (Débora Arango); la de FICIDI es de Mariana Gutiérrez, 8 min: ninguna fuente dice que sean la misma",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación",
+      "motivo": "la de Festicine no trae dirección y dura 5 min (Débora Arango); la de FICIDI es de Mariana Gutiérrez, 8 min: ninguna fuente dice que sean la misma"
+    },
+    {
+      "a": [
+        "festicineantioquia-2026",
+        "Animero son de la muerte"
+      ],
+      "b": [
+        "fecibac-2026",
+        "Animero"
+      ],
+      "misma": true,
+      "por_que": "Nadine Holguín, 2025, 11 min en las dos",
+      "fecha": "2026-11-24",
+      "quien": "Claude, recomendación"
+    },
+    {
+      "a": [
+        "w_6XS3AQYJD1FJ"
+      ],
+      "b": [
+        "w_9SSQYG2QVCME"
+      ],
+      "misma": true,
+      "motivo": "mismo corto de Julián Andrés Gómez Reyes (2025, misma sinopsis): Medellín Horror lo imprime en inglés, FICICA en español"
+    },
+    {
+      "a": [
+        "ficcmoravia-2026",
+        "La creciente"
+      ],
+      "b": [
+        "fecibac-2026",
+        "La Creciente"
+      ],
+      "misma": true,
+      "por_que": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»",
+      "fecha": "2026-12-01",
+      "quien": "Juan",
+      "motivo": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»"
+    },
+    {
+      "a": [
+        "ficcmoravia-2026",
+        "El silencio de los palafitos"
+      ],
+      "b": [
+        "ficdeh-2026",
+        "El silencio de los palafitos"
+      ],
+      "misma": true,
+      "por_que": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»",
+      "fecha": "2026-12-01",
+      "quien": "Juan",
+      "motivo": "Juan, 1 dic 2026: «Estoy seguro que La Creciente es la misma de Jardín, y la otra, nunca va a tener homónima»"
+    },
+    {
+      "a": [
+        "w_95X3R1BJBMYH"
+      ],
+      "b": [
+        "ficcmoravia-2026",
+        "El río que siempre se va"
+      ],
+      "misma": true,
+      "motivo": "Título distintivo; ambos festivales colombianos de tema ambiental (MAMBE 2026 sin crédito, FICC Moravia: Kamila Moreno Zabala). 2 dic 2026"
+    }
+  ],
+  "datos": [
+    {
+      "obra": "HDLT",
+      "campo": "directores",
+      "valor": [
+        "Colectivo Artefactum Suba"
+      ],
+      "motivo": "la forma completa, en dos de los tres festivales"
+    },
+    {
+      "obra": "HDLT",
+      "campo": "anio",
+      "valor": 2025,
+      "motivo": "regla anio-mas-temprano (2 de 3 festivales)"
+    },
+    {
+      "obra": "Pawa",
+      "campo": "directores",
+      "valor": [
+        "Marbel Ina Vanegas Jusayu"
+      ],
+      "motivo": "TMDB 1668893"
+    },
+    {
+      "obra": "Pawa",
+      "campo": "xref.tmdb",
+      "valor": 1668893,
+      "motivo": "TMDB, misma directora"
+    },
+    {
+      "obra": "La noche está marchándose ya",
+      "campo": "directores",
+      "valor": [
+        "Ramiro Sonzini",
+        "Ezequiel Salinas"
+      ],
+      "motivo": "TMDB 1554544: codirección"
+    },
+    {
+      "obra": "La noche está marchándose ya",
+      "campo": "xref.tmdb",
+      "valor": 1554544,
+      "motivo": "TMDB"
+    },
+    {
+      "obra": "La independencia",
+      "campo": "directores",
+      "valor": [
+        "John Agudelo Suárez"
+      ],
+      "motivo": "la grafía con tildes de los festivales; TMDB 1595081 la escribe sin tildes"
+    },
+    {
+      "obra": "La independencia",
+      "campo": "anio",
+      "valor": 2025,
+      "motivo": "TMDB 1595081 (estreno 8 dic 2025)"
+    },
+    {
+      "obra": "La independencia",
+      "campo": "xref.tmdb",
+      "valor": 1595081,
+      "motivo": "TMDB"
+    },
+    {
+      "obra": "XIE. Defensa de la vida",
+      "campo": "directores",
+      "valor": [
+        "Adriana Bernal-Mor",
+        "Paola Zuluaga"
+      ],
+      "motivo": "TMDB 1739023"
+    },
+    {
+      "obra": "XIE. Defensa de la vida",
+      "campo": "anio",
+      "valor": 2026,
+      "motivo": "TMDB 1739023"
+    },
+    {
+      "obra": "XIE. Defensa de la vida",
+      "campo": "xref.tmdb",
+      "valor": 1739023,
+      "motivo": "TMDB"
+    },
+    {
+      "obra": "Relatos del camino",
+      "campo": "directores",
+      "valor": [
+        "Daniel Prieto Muriel"
+      ],
+      "motivo": "nombre completo, en 3 de 4 festivales"
+    },
+    {
+      "obra": "Deus Ex Necro Machina",
+      "campo": "directores",
+      "valor": [
+        "Mateo Montoya Correa"
+      ],
+      "motivo": "nombre completo (Jardín lo abrevia «Mateo M. Correa»)"
+    },
+    {
+      "obra": "De: Saúl",
+      "campo": "directores",
+      "valor": [
+        "Santiago Gomxz",
+        "Cristian Rojas"
+      ],
+      "motivo": "Jardín acredita la codirección; Vartex solo al primero"
+    },
+    {
+      "obra": "Refugiar el Gesto",
+      "campo": "directores",
+      "valor": [
+        "Adrián Villa-Dávila",
+        "Andrés Prado"
+      ],
+      "motivo": "TMDB 1713804, con tildes"
+    },
+    {
+      "obra": "Refugiar el Gesto",
+      "campo": "xref.tmdb",
+      "valor": 1713804,
+      "motivo": "TMDB"
+    },
+    {
+      "obra": "Un nuevo amanecer",
+      "campo": "anio",
+      "valor": 2024,
+      "motivo": "regla anio-mas-temprano; Priscila Padilla, sin ficha TMDB (las homónimas son de otros directores)"
+    },
+    {
+      "obra": "Un nuevo amanecer",
+      "campo": "paises",
+      "valor": [
+        "CO",
+        "BO",
+        "FR"
+      ],
+      "motivo": "regla pais-union (FICDEH: Colombia, Bolivia, Francia)"
+    },
+    {
+      "obra": "Nunkui",
+      "campo": "anio",
+      "valor": 2026,
+      "motivo": "TMDB 1243032 (92 min, estreno 21 abr 2026); la «Nunkui» de 2022 es otro corto, «La historia de Nunkui»"
+    },
+    {
+      "obra": "Nunkui",
+      "campo": "paises",
+      "valor": [
+        "EC",
+        "CL",
+        "DE"
+      ],
+      "motivo": "TMDB 1243032"
+    },
+    {
+      "obra": "Nunkui",
+      "campo": "xref.tmdb",
+      "valor": 1243032,
+      "motivo": "TMDB"
+    },
+    {
+      "obra": "Floresmiro",
+      "campo": "directores",
+      "valor": [
+        "John Agudelo Suárez"
+      ],
+      "motivo": "la grafía con tildes de los festivales; TMDB la escribe «John Edicson Agudelo Suarez»"
+    },
+    {
+      "obra": "6 de diciembre",
+      "campo": "anio",
+      "valor": 2025,
+      "motivo": "regla anio-mas-temprano"
+    },
+    {
+      "obra": "Catatumbo: Casa del trueno, memoria y dignidad",
+      "campo": "anio",
+      "valor": 2025,
+      "motivo": "regla anio-mas-temprano"
+    }
+  ]
 }

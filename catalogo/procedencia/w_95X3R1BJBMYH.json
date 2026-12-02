@@ -1,11 +1,13 @@
 {
  "titulo_original": {
-  "fuente": "festival:mambe-2026",
+  "fuente": "festival:ficcmoravia-2026,mambe-2026",
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
-  "fuente": "festival",
-  "regla": "la grafía más completa que acreditan los festivales"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcmoravia-2026",
+  "fecha": "2026-12-02"
  },
  "anio": {
   "fuente": "festival",

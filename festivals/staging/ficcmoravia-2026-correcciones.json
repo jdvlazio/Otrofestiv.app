@@ -1,85 +1,169 @@
 {
- "_provenance": {
-  "fuente": "revisión manual de las láminas de IG p/DgWXeAfjEpo",
-  "capturado": "2026-12-01"
- },
- "fichas": {
-  "La creciente": {
-   "tmdb": 1779631,
-   "_fuente": "https://www.themoviedb.org/movie/1779631",
-   "_por_que": "altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
-   "_registro": "ficcmoravia-2026-altas.json"
+  "_provenance": {
+    "fuente": "revisión manual de las láminas de IG p/DgWXeAfjEpo",
+    "capturado": "2026-12-01"
   },
-  "El silencio de los palafitos": {
-   "tmdb": 1564842,
-   "_fuente": "https://www.themoviedb.org/movie/1564842",
-   "_por_que": "altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
-   "_registro": "ficcmoravia-2026-altas.json"
+  "fichas": {
+    "La creciente": {
+      "tmdb": 1779631,
+      "_fuente": "https://www.themoviedb.org/movie/1779631",
+      "_por_que": "altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
+      "_registro": "ficcmoravia-2026-altas.json"
+    },
+    "El silencio de los palafitos": {
+      "tmdb": 1564842,
+      "_fuente": "https://www.themoviedb.org/movie/1564842",
+      "_por_que": "altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
+      "_registro": "ficcmoravia-2026-altas.json"
+    }
+  },
+  "sin_afiche": {
+    "Guardianes del territorio": {
+      "_por_que": "proyección inaugural sin título de obra ni créditos en las láminas; las láminas de @ficcmoravia (p/DgWXeAfjEpo) no traen afiche de la obra"
+    },
+    "Semillas – Programa 1": {
+      "_por_que": "es un PROGRAMA cuyas obras no nombran las láminas; sin afiche propio"
+    },
+    "Semillas – Programa 2": {
+      "_por_que": "es un PROGRAMA cuyas obras no nombran las láminas; sin afiche propio"
+    },
+    "Luces, cámara Moravia – Procesos de cine comunitario": {
+      "_por_que": "actividad recurrente del festival, no una obra; sin afiche"
+    }
+  },
+  "sin_sinopsis": {
+    "Guardianes del territorio": {
+      "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede",
+      "fuentes": [
+        "https://www.instagram.com/p/DgWXeAfjEpo/"
+      ]
+    },
+    "Semillas – Programa 1": {
+      "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede; es un programa sin obras nombradas",
+      "fuentes": [
+        "https://www.instagram.com/p/DgWXeAfjEpo/"
+      ]
+    },
+    "Semillas – Programa 2": {
+      "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede; es un programa sin obras nombradas",
+      "fuentes": [
+        "https://www.instagram.com/p/DgWXeAfjEpo/"
+      ]
+    },
+    "Luces, cámara Moravia – Procesos de cine comunitario": {
+      "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede; actividad, no obra",
+      "fuentes": [
+        "https://www.instagram.com/p/DgWXeAfjEpo/"
+      ]
+    }
+  },
+  "sin_pais": {
+    "Guardianes del territorio": {
+      "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
+    },
+    "Semillas – Programa 1": {
+      "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
+    },
+    "Semillas – Programa 2": {
+      "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
+    },
+    "Luces, cámara Moravia – Procesos de cine comunitario": {
+      "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
+    },
+    "Soy territorio": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "El río que siempre se va": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Yatsi y el espíritu del río": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Rio Profundo": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Cuando el río suena": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Caminos de agua y redes de memoria": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "La tinaja": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "La isla de la basura": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "En el mar": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Shinye Jenay": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "El niño y el burro": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Oficios de isleñas": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "El monstruo de la basura": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "La guardiana dorada": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Río de caracoles": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Cinco soles más de agua": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "¿Y el agua?": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Mayu Willaq (El río habla)": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Sueño del río": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "La leyenda del Gualabao": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Memorias de Belén": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Un lindo atardecer": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Sueño dignidad": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Memoria Análoga": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Antes que el río muera": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Puerto Concordia Gente Berraca": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Resultado Luces, Cámara, Moravia": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    },
+    "Pueblo viejo, guardianes de la montaña": {
+      "_por_que": "el post del programa (Dgc4mBTkbzR, 2 dic) no da país; cine comunitario sin ficha pública"
+    }
+  },
+  "sin_duracion": {
+    "Cyklotimia (Rap)": {
+      "_por_que": "la lámina da solo la hora de inicio, sin hora de fin"
+    },
+    "Semillas – Programa 2": {
+      "_por_que": "la lámina da solo la hora de inicio, sin hora de fin"
+    },
+    "Sebastián Zaque, Melimela, Ña": {
+      "_por_que": "la lámina da solo la hora de inicio, sin hora de fin"
+    }
   }
- },
- "sin_afiche": {
-  "Guardianes del territorio": {
-   "_por_que": "proyección inaugural sin título de obra ni créditos en las láminas; las láminas de @ficcmoravia (p/DgWXeAfjEpo) no traen afiche de la obra"
-  },
-  "Semillas – Programa 1": {
-   "_por_que": "es un PROGRAMA cuyas obras no nombran las láminas; sin afiche propio"
-  },
-  "Semillas – Programa 2": {
-   "_por_que": "es un PROGRAMA cuyas obras no nombran las láminas; sin afiche propio"
-  },
-  "Luces, cámara Moravia – Procesos de cine comunitario": {
-   "_por_que": "actividad recurrente del festival, no una obra; sin afiche"
-  }
- },
- "sin_sinopsis": {
-  "Guardianes del territorio": {
-   "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede",
-   "fuentes": [
-    "https://www.instagram.com/p/DgWXeAfjEpo/"
-   ]
-  },
-  "Semillas – Programa 1": {
-   "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede; es un programa sin obras nombradas",
-   "fuentes": [
-    "https://www.instagram.com/p/DgWXeAfjEpo/"
-   ]
-  },
-  "Semillas – Programa 2": {
-   "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede; es un programa sin obras nombradas",
-   "fuentes": [
-    "https://www.instagram.com/p/DgWXeAfjEpo/"
-   ]
-  },
-  "Luces, cámara Moravia – Procesos de cine comunitario": {
-   "_por_que": "las 9 láminas del programa (única fuente del festival: sin web; bio de IG pendiente) dan solo título, hora y sede; actividad, no obra",
-   "fuentes": [
-    "https://www.instagram.com/p/DgWXeAfjEpo/"
-   ]
-  }
- },
- "sin_pais": {
-  "Guardianes del territorio": {
-   "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
-  },
-  "Semillas – Programa 1": {
-   "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
-  },
-  "Semillas – Programa 2": {
-   "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
-  },
-  "Luces, cámara Moravia – Procesos de cine comunitario": {
-   "_por_que": "las láminas del programa (única fuente del festival) no dan país; sin ficha pública confirmada (1 dic)"
-  }
- },
- "sin_duracion": {
-  "Cyklotimia (Rap)": {
-   "_por_que": "la lámina da solo la hora de inicio, sin hora de fin"
-  },
-  "Semillas – Programa 2": {
-   "_por_que": "la lámina da solo la hora de inicio, sin hora de fin"
-  },
-  "Sebastián Zaque, Melimela, Ña": {
-   "_por_que": "la lámina da solo la hora de inicio, sin hora de fin"
-  }
- }
 }

@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "TMDB + letterboxd.com/tmdb/<id>, emparejado con ficha_verifica() (director + año ±1 o duración ±3 min). Lo que no verifica no entra.",
-  "capturado": "2026-12-01"
+  "capturado": "2026-12-02"
  },
  "obras": [
   {
@@ -18,7 +18,7 @@
    "lbSlug": "el-silencio-de-los-palafitos",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
    "_director": "Yull Núñez",
-   "_sondeado": "2026-12-01",
+   "_sondeado": "2026-12-02",
    "poster": "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Colombia, México",
@@ -40,7 +40,7 @@
    "lbSlug": "la-creciente",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
    "_director": "Pablo Andrés Muñoz Castrillón",
-   "_sondeado": "2026-12-01",
+   "_sondeado": "2026-12-02",
    "poster": "/assets/ficcmoravia-2026/la-creciente.jpg",
    "posterSource": "tmdb",
    "_heredado": {
@@ -48,6 +48,47 @@
     "pais_heredado": "catálogo w_R4KARND2806N (fecibac-2026, festicinerio-2026, ficcmoravia-2026, jardin-2026)"
    },
    "pais_heredado": "Colombia"
+  },
+  {
+   "titulo": "Yatsi y el espíritu del río",
+   "tmdb_id": 1321232,
+   "titulo_original": "Yatsi y el Espíritu del Río",
+   "poster_path": "/v0mqYiWKm42PoHkLsk2nKamX3lJ.jpg",
+   "synopsis_es": "En un futuro distópico donde todo está deforestado y contaminado, existe un pueblo donde vive Yatsi, una niña que junto a su abuelo sobreviven en medio de la Amazonía. Un día algo se quiebra en su abuelo y Yatsi tendrá que ir en búsqueda de un fruto misterioso que podría salvarlo. Ella hará un viaje a través de un río tóxico, pero en el camino se encontrará con seres fluviales que la persiguen. Yatsi tendrá que confiar en los símbolos de sus sueños para poder llegar a su destino.",
+   "synopsis_en": "In a dystopian future where everything is deforested and polluted, there is a village where Yatsi lives, a girl who survives with her grandfather in the middle of the Amazon. One day something breaks in him and Yatsi will have to go in search of a mysterious fruit that could save him. She will journey through a toxic river, but on the way, she will meet river beings who pursue her. Yatsi will have to rely on the symbols of her dreams to reach her destination.",
+   "genero": "Animación",
+   "anio_tmdb": 2024,
+   "duracion_tmdb": 8,
+   "pais_tmdb": "Peru",
+   "title_en": "Yatsi and the Spirit of the River",
+   "lbSlug": "yatsi-and-the-spirit-of-the-river",
+   "_verificado": "el catálogo ya la tiene (w_ZR5EJJ44H4RP, bhff-2026)",
+   "work_id": "w_ZR5EJJ44H4RP",
+   "_director": "Rous Condori y Valeria Salinas",
+   "_sondeado": "2026-12-02",
+   "_ya_publicada": [
+    {
+     "festival": "bhff-2026",
+     "titulo": "Yatsi y el Espíritu del Río",
+     "tmdb_id": 1321232,
+     "poster": "/assets/bhff-2026/yatsi-y-el-espiritu-del-rio.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "yatsi-and-the-spirit-of-the-river",
+     "country": "Perú",
+     "year": 2025,
+     "duration": "9 min",
+     "genre": "Animación",
+     "synopsis_en": "In a dystopian future where everything is deforested and polluted, there is a village where Yatsi lives, a girl who survives with her grandfather in the middle of the Amazon. One day something breaks in him and Yatsi will have to go in search of a mysterious fruit that could save him. She will journey through a toxic river, but on the way, she will meet river beings who pursue her. Yatsi will have to rely on the symbols of her dreams to reach her destination.",
+     "sinopsis": "En un futuro distópico donde todo está deforestado y contaminado, existe un pueblo donde vive Yatsi, una niña que junto a su abuelo sobreviven en medio de la Amazonía. Un día algo se quiebra en su abuelo y Yatsi tendrá que ir en búsqueda de un fruto misterioso que podría salvarlo. Ella hará un viaje a través de un río tóxico, pero en el camino se encontrará con seres fluviales que la persiguen. Yatsi tendrá que confiar en los símbolos de sus sueños para poder llegar a su destino."
+    }
+   ],
+   "_sinopsis_de": "ya publicada en bhff-2026",
+   "poster": "/assets/ficcmoravia-2026/yatsi-y-el-espiritu-del-rio.jpg",
+   "posterSource": "tmdb",
+   "pais_heredado": "Perú",
+   "_heredado": {
+    "pais_heredado": "catálogo w_ZR5EJJ44H4RP (bhff-2026, ficcmoravia-2026)"
+   }
   }
  ],
  "verificadas": {
@@ -64,7 +105,7 @@
    "lbSlug": "el-silencio-de-los-palafitos",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
    "_director": "Yull Núñez",
-   "_sondeado": "2026-12-01",
+   "_sondeado": "2026-12-02",
    "poster": "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Colombia, México",
@@ -85,7 +126,7 @@
    "lbSlug": "la-creciente",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
    "_director": "Pablo Andrés Muñoz Castrillón",
-   "_sondeado": "2026-12-01",
+   "_sondeado": "2026-12-02",
    "poster": "/assets/ficcmoravia-2026/la-creciente.jpg",
    "posterSource": "tmdb",
    "_heredado": {
@@ -93,30 +134,185 @@
     "pais_heredado": "catálogo w_R4KARND2806N (fecibac-2026, festicinerio-2026, ficcmoravia-2026, jardin-2026)"
    },
    "pais_heredado": "Colombia"
+  },
+  "Yatsi y el espíritu del río": {
+   "tmdb_id": 1321232,
+   "titulo_original": "Yatsi y el Espíritu del Río",
+   "poster_path": "/v0mqYiWKm42PoHkLsk2nKamX3lJ.jpg",
+   "synopsis_es": "En un futuro distópico donde todo está deforestado y contaminado, existe un pueblo donde vive Yatsi, una niña que junto a su abuelo sobreviven en medio de la Amazonía. Un día algo se quiebra en su abuelo y Yatsi tendrá que ir en búsqueda de un fruto misterioso que podría salvarlo. Ella hará un viaje a través de un río tóxico, pero en el camino se encontrará con seres fluviales que la persiguen. Yatsi tendrá que confiar en los símbolos de sus sueños para poder llegar a su destino.",
+   "synopsis_en": "In a dystopian future where everything is deforested and polluted, there is a village where Yatsi lives, a girl who survives with her grandfather in the middle of the Amazon. One day something breaks in him and Yatsi will have to go in search of a mysterious fruit that could save him. She will journey through a toxic river, but on the way, she will meet river beings who pursue her. Yatsi will have to rely on the symbols of her dreams to reach her destination.",
+   "genero": "Animación",
+   "anio_tmdb": 2024,
+   "duracion_tmdb": 8,
+   "pais_tmdb": "Peru",
+   "title_en": "Yatsi and the Spirit of the River",
+   "lbSlug": "yatsi-and-the-spirit-of-the-river",
+   "_verificado": "el catálogo ya la tiene (w_ZR5EJJ44H4RP, bhff-2026)",
+   "work_id": "w_ZR5EJJ44H4RP",
+   "_director": "Rous Condori y Valeria Salinas",
+   "_sondeado": "2026-12-02",
+   "_ya_publicada": [
+    {
+     "festival": "bhff-2026",
+     "titulo": "Yatsi y el Espíritu del Río",
+     "tmdb_id": 1321232,
+     "poster": "/assets/bhff-2026/yatsi-y-el-espiritu-del-rio.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "yatsi-and-the-spirit-of-the-river",
+     "country": "Perú",
+     "year": 2025,
+     "duration": "9 min",
+     "genre": "Animación",
+     "synopsis_en": "In a dystopian future where everything is deforested and polluted, there is a village where Yatsi lives, a girl who survives with her grandfather in the middle of the Amazon. One day something breaks in him and Yatsi will have to go in search of a mysterious fruit that could save him. She will journey through a toxic river, but on the way, she will meet river beings who pursue her. Yatsi will have to rely on the symbols of her dreams to reach her destination.",
+     "sinopsis": "En un futuro distópico donde todo está deforestado y contaminado, existe un pueblo donde vive Yatsi, una niña que junto a su abuelo sobreviven en medio de la Amazonía. Un día algo se quiebra en su abuelo y Yatsi tendrá que ir en búsqueda de un fruto misterioso que podría salvarlo. Ella hará un viaje a través de un río tóxico, pero en el camino se encontrará con seres fluviales que la persiguen. Yatsi tendrá que confiar en los símbolos de sus sueños para poder llegar a su destino."
+    }
+   ],
+   "_sinopsis_de": "ya publicada en bhff-2026",
+   "poster": "/assets/ficcmoravia-2026/yatsi-y-el-espiritu-del-rio.jpg",
+   "posterSource": "tmdb",
+   "pais_heredado": "Perú",
+   "_heredado": {
+    "pais_heredado": "catálogo w_ZR5EJJ44H4RP (bhff-2026, ficcmoravia-2026)"
+   }
   }
  },
  "sin_ficha": [
-  "Guardianes del territorio",
-  "Luces, cámara Moravia – Procesos de cine comunitario",
-  "Semillas – Programa 1",
-  "Semillas – Programa 2"
+  "Antes que el río muera",
+  "Caminos de agua y redes de memoria",
+  "Cinco soles más de agua",
+  "Cuando el río suena",
+  "El monstruo de la basura",
+  "El niño y el burro",
+  "El río que siempre se va",
+  "En el mar",
+  "La guardiana dorada",
+  "La isla de la basura",
+  "La leyenda del Gualabao",
+  "La tinaja",
+  "Mayu Willaq (El río habla)",
+  "Memoria Análoga",
+  "Memorias de Belén",
+  "Oficios de isleñas",
+  "Pueblo viejo, guardianes de la montaña",
+  "Puerto Concordia Gente Berraca",
+  "Resultado Luces, Cámara, Moravia",
+  "Rio Profundo",
+  "Río de caracoles",
+  "Shinye Jenay",
+  "Soy territorio",
+  "Sueño del río",
+  "Sueño dignidad",
+  "Un lindo atardecer",
+  "¿Y el agua?"
  ],
  "_sin_ficha_sondeo": {
-  "Guardianes del territorio": {
-   "director": "",
-   "fecha": "2026-12-01"
+  "Antes que el río muera": {
+   "director": "Myuna fest",
+   "fecha": "2026-12-02"
   },
-  "Luces, cámara Moravia – Procesos de cine comunitario": {
-   "director": "",
-   "fecha": "2026-12-01"
+  "Caminos de agua y redes de memoria": {
+   "director": "Colectivo Bogá",
+   "fecha": "2026-12-02"
   },
-  "Semillas – Programa 1": {
-   "director": "",
-   "fecha": "2026-12-01"
+  "Cinco soles más de agua": {
+   "director": "Chaski Comunicación Audiovisual",
+   "fecha": "2026-12-02"
   },
-  "Semillas – Programa 2": {
-   "director": "",
-   "fecha": "2026-12-01"
+  "Cuando el río suena": {
+   "director": "Daniel Araujo – Lab Flotante",
+   "fecha": "2026-12-02"
+  },
+  "El monstruo de la basura": {
+   "director": "FECISLA",
+   "fecha": "2026-12-02"
+  },
+  "El niño y el burro": {
+   "director": "FECISLA",
+   "fecha": "2026-12-02"
+  },
+  "El río que siempre se va": {
+   "director": "Kamila Moreno Zabala",
+   "fecha": "2026-12-02"
+  },
+  "En el mar": {
+   "director": "Every Think",
+   "fecha": "2026-12-02"
+  },
+  "La guardiana dorada": {
+   "director": "FICCTerra",
+   "fecha": "2026-12-02"
+  },
+  "La isla de la basura": {
+   "director": "La Lunita Producciones Audiovisuales",
+   "fecha": "2026-12-02"
+  },
+  "La leyenda del Gualabao": {
+   "director": "Ojo al Sancocho",
+   "fecha": "2026-12-02"
+  },
+  "La tinaja": {
+   "director": "Madre Monte",
+   "fecha": "2026-12-02"
+  },
+  "Mayu Willaq (El río habla)": {
+   "director": "Chaski",
+   "fecha": "2026-12-02"
+  },
+  "Memoria Análoga": {
+   "director": "La Rotativa",
+   "fecha": "2026-12-02"
+  },
+  "Memorias de Belén": {
+   "director": "Muyuna fest",
+   "fecha": "2026-12-02"
+  },
+  "Oficios de isleñas": {
+   "director": "FECISLA",
+   "fecha": "2026-12-02"
+  },
+  "Pueblo viejo, guardianes de la montaña": {
+   "director": "Escuela Audiovisual Tabanok",
+   "fecha": "2026-12-02"
+  },
+  "Puerto Concordia Gente Berraca": {
+   "director": "festival Güejari",
+   "fecha": "2026-12-02"
+  },
+  "Resultado Luces, Cámara, Moravia": {
+   "director": "FICCMoravia – Colectivo Sotoboche",
+   "fecha": "2026-12-02"
+  },
+  "Rio Profundo": {
+   "director": "Pasolini en Medellín",
+   "fecha": "2026-12-02"
+  },
+  "Río de caracoles": {
+   "director": "Máquina Espía",
+   "fecha": "2026-12-02"
+  },
+  "Shinye Jenay": {
+   "director": "Escuela Audiovisual Tabanok",
+   "fecha": "2026-12-02"
+  },
+  "Soy territorio": {
+   "director": "Cine del Río – Espora Media",
+   "fecha": "2026-12-02"
+  },
+  "Sueño del río": {
+   "director": "Muyuna fest",
+   "fecha": "2026-12-02"
+  },
+  "Sueño dignidad": {
+   "director": "Corporación mi comuna – la trébol rosa",
+   "fecha": "2026-12-02"
+  },
+  "Un lindo atardecer": {
+   "director": "Cine que resiste y se encuentra",
+   "fecha": "2026-12-02"
+  },
+  "¿Y el agua?": {
+   "director": "Chaski",
+   "fecha": "2026-12-02"
   }
  }
 }

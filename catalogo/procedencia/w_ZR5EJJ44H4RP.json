@@ -1,6 +1,6 @@
 {
  "titulo_original": {
-  "fuente": "festival:bhff-2026",
+  "fuente": "festival:ficcmoravia-2026,ficcmoravia-2026",
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
@@ -36,8 +36,8 @@
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde bhff-2026",
-  "fecha": "2026-11-25"
+  "motivo": "síntesis ≤350 de la versión inglesa, paralela a la española verificada como fiel (2 dic 2026)",
+  "fecha": "2026-12-02"
  },
  "xref.tmdb": {
   "fuente": "humano",

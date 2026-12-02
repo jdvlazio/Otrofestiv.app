@@ -63,6 +63,49 @@ DIRECTOR = {'La creciente': 'Pablo Andrés Muñoz Castrillón',
             'El silencio de los palafitos': 'Yull Núñez'}
 DIRECTOR_FUENTE = 'Juan, 1 dic 2026'
 
+# Obras de cada programa: post oficial p/Dgc4mBTkbzR (2 dic 2026), una lámina por
+# programa, títulos y créditos tal cual. «director» = el crédito que da la lámina
+# (persona o colectivo). Ojo: esta lámina de Guardianes ya no trae «La creciente»
+# ni «El silencio de los palafitos», que siguen con función propia (3 y 4 dic).
+URL_OBRAS = 'https://www.instagram.com/p/Dgc4mBTkbzR/'
+OBRAS = {
+ ('02', 'Guardianes del territorio'): [
+  ('Soy territorio', 'Cine del Río – Espora Media'),
+  ('El río que siempre se va', 'Kamila Moreno Zabala'),
+  ('Yatsi y el espíritu del río', 'Rous Condori y Valeria Salinas'),
+  ('Rio Profundo', 'Pasolini en Medellín'),
+  ('Cuando el río suena', 'Daniel Araujo – Lab Flotante'),
+  ('Caminos de agua y redes de memoria', 'Colectivo Bogá'),
+  ('La tinaja', 'Madre Monte')],
+ ('03', 'Semillas – Programa 1'): [
+  ('La isla de la basura', 'La Lunita Producciones Audiovisuales'),
+  ('En el mar', 'Every Think'),
+  ('Shinye Jenay', 'Escuela Audiovisual Tabanok'),
+  ('El niño y el burro', 'FECISLA'),
+  ('Oficios de isleñas', 'FECISLA'),
+  ('El monstruo de la basura', 'FECISLA'),
+  ('Yatsi y el espíritu del río', 'Rous Condori y Valeria Salinas'),
+  ('La guardiana dorada', 'FICCTerra')],
+ ('04', 'Semillas – Programa 2'): [
+  ('Río de caracoles', 'Máquina Espía'),
+  ('Cinco soles más de agua', 'Chaski Comunicación Audiovisual'),
+  ('¿Y el agua?', 'Chaski'),
+  ('Mayu Willaq (El río habla)', 'Chaski'),
+  ('Sueño del río', 'Muyuna fest')],
+ ('05', 'Luces, cámara Moravia – Procesos de cine comunitario'): [
+  ('La leyenda del Gualabao', 'Ojo al Sancocho'),
+  ('Memorias de Belén', 'Muyuna fest'),
+  ('Un lindo atardecer', 'Cine que resiste y se encuentra'),
+  ('Sueño dignidad', 'Corporación mi comuna – la trébol rosa'),
+  ('Memoria Análoga', 'La Rotativa'),
+  ('Antes que el río muera', 'Myuna fest'),
+  ('Puerto Concordia Gente Berraca', 'festival Güejari'),
+  ('Resultado Luces, Cámara, Moravia', 'FICCMoravia – Colectivo Sotoboche'),
+  ('Pueblo viejo, guardianes de la montaña', 'Escuela Audiovisual Tabanok')],
+}
+NOTAS[('04', '19:00', 'Semillas – Programa 2')] = ('Puntos de encuentro a las 6:30 p. m.: Centro de Desarrollo Cultural '
+    'de Moravia (Cl 82A #52-25) y Estación del Metro Caribe, salida hacia Moravia.')
+
 KIND_APP = {'laboratorio': 'taller', 'minga del pensamiento': 'encuentro'}
 
 
@@ -84,6 +127,9 @@ def main():
             r.update(has_qa=True, qa_type='team')  # lámina 3: «Proyección y conversatorio con el director»
         if kind == 'laboratorio':
             r['is_recurring'] = tit == 'Luces, cámara, Moravia'
+        if (dia, tit) in OBRAS:
+            r['obras'] = [{'titulo': t, 'director': d} for t, d in OBRAS[(dia, tit)]]
+            r['_src']['obras'] = URL_OBRAS
         fs.append(r)
     fs.sort(key=lambda f: (f['dia'], f['hora'], f['sede'], f['titulo']))
     io.open(OUT, 'w', encoding='utf-8').write(json.dumps({

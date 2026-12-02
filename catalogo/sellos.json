@@ -7799,6 +7799,15 @@
   "veredicto": "fiel",
   "verifica": "agente segunda lectura (migración)"
  },
+ "w_ZR5EJJ44H4RP": {
+  "comprobado": "a mano: festivals/staging/bhff-2026-sinopsis.json: captura literal de la ficha del Festival de Lima 2024, hecha en el onboarding de BHFF",
+  "contra": "https://festivaldelima.com/2024/pelicula/yatsi-y-el-espiritu-del-rio/",
+  "fecha": "2026-12-02",
+  "huella": "38f949d37668",
+  "redacta": "claude-opus",
+  "veredicto": "fiel",
+  "verifica": "subagente-verificador"
+ },
  "w_ZR5FE4J5AM6C": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/anibia-2026/fichas/3617.html — tras «Replay (Dir. Simón Matallana Nossa, 2026)»",
   "contra": "fuentes/anibia-2026/fichas/3617.html",
