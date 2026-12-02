@@ -267,6 +267,27 @@ def reconocer(obs, titulo, director='', anio=None, duracion=None, excluir=None):
     return (hits.pop(), 'coincide') if len(hits) == 1 else (None, None)
 
 
+def homonimas_sin_corroborar(obs, titulo, director='', anio=None, duracion=None, excluir=None):
+    """Las obras del almacén con la MISMA huella de título que `reconocer` no
+    pudo dar por iguales porque a la obra que llega le falta con qué
+    corroborar: sin director, y el año o la duración (si vienen) no
+    alcanzaron. No se adivina —un título solo cuelga homónimos (lección
+    Tribeca)—, pero tampoco se calla: quien monta lo ve y declara el director
+    (Moravia, 1 dic 2026: «La creciente» y «El silencio de los palafitos»
+    llegaron sin director y estaban guardadas; «La creciente» traía 120 min,
+    la casilla de la función, y la obra dura 89)."""
+    if (director or '').strip():
+        return []
+    if reconocer(obs, titulo, director, anio, duracion, excluir)[0]:
+        return []
+    h = huella(titulo)
+    if not h:
+        return []
+    return [wid for wid, o in obs.items()
+            if [p for p in o.get('presentaciones') or [] if p != excluir]
+            and h in {huella(o['titulo_original'])} | {huella(a['titulo']) for a in o.get('aliases') or []}]
+
+
 def enlazar(d, fid, obs, ix=None):
     """Pone `work_id` a cada obra del festival (también las de un programa de
     cortos; las actividades no). Devuelve los títulos que no resolvieron: obras
