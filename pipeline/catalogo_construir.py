@@ -22,6 +22,7 @@ Un candidato NUNCA se une solo: queda en candidatos.json hasta que Juan decida.
 Re-correrlo es idempotente: cada grupo conserva el id de la obra que ya lo
 contenía (catalogo.obra_de), y las decisiones ya guardadas mandan.
 """
+import datetime
 import difflib
 import glob
 import io
@@ -372,7 +373,10 @@ def materializar(R, grupos, key, cache):
                                                                for r in regs for t in [r['titulo']] + r['anteriores']) if w and w not in dados}))
         wid = viejos[0] if viejos else None
         for w in viejos[1:]:            # dos obras de ayer son hoy la misma: un id nunca se borra, se redirige
-            fus.append({'absorbido': w, 'superviviente': wid, 'fecha': hoy, 'motivo': 'el constructor las reconoce como la misma obra'})
+            # la fecha es la de HOY, no la de la revisión (rev['fecha'], 12 oct): Moravia
+            # fusionó el 1 dic y quedó escrito «2026-10-12» (Juan: «no tiene sentido»)
+            fus.append({'absorbido': w, 'superviviente': wid, 'fecha': datetime.date.today().isoformat(),
+                        'motivo': 'el constructor las reconoce como la misma obra'})
         if not wid or wid in usados:
             wid = catalogo.nuevo_id()
             while wid in usados or wid in obs_viejas:
