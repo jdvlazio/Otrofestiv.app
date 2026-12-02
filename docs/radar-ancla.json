@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-11-23",
+ "_actualizado": "2026-12-02",
  "festivales": [
   {
    "clave": "fecisla",
@@ -6901,6 +6901,12 @@
       "fecha": "2026-11-28",
       "resultado": "nada",
       "nota": "solo la edición 2025; nada de 2026 (vigía 28 nov 09:00)"
+     },
+     {
+      "url": "https://ficgofestival.com",
+      "fecha": "2026-12-02",
+      "resultado": "nada",
+      "nota": "solo la edición 2025"
      }
     ],
     "redes": [
@@ -6908,6 +6914,12 @@
       "url": "https://www.instagram.com/ficgo_oficial/",
       "fecha": "2026-11-25",
       "resultado": "nada"
+     },
+     {
+      "url": "https://www.instagram.com/p/DgQ6pEZpi5K/",
+      "fecha": "2026-12-02",
+      "resultado": "encontro",
+      "nota": "imagen oficial 2026: 9–12 dic, entrada gratis (Apify)"
      }
     ],
     "sede": [
@@ -7027,6 +7039,12 @@
       "fecha": "2026-11-28",
       "resultado": "nada",
       "nota": "Wix sin texto de 2026"
+     },
+     {
+      "url": "https://changuitovisual.wixsite.com",
+      "fecha": "2026-12-02",
+      "resultado": "nada",
+      "nota": "Wix sin texto útil de 2026"
      }
     ],
     "redes": [
@@ -7092,6 +7110,12 @@
       "fecha": "2026-11-27",
       "resultado": "encontro",
       "nota": "Festhome: 17 dic 2026, un solo día, descentralizado en el Valle del Cauca; inscripción cerró 17 nov. Sin selección publicada."
+     },
+     {
+      "url": "https://filmmakers.festhome.com/",
+      "fecha": "2026-12-02",
+      "resultado": "extracto",
+      "nota": "solo resultado de búsqueda: Festhome da 17 dic 2026, no competitivo"
      }
     ]
    }
@@ -7339,6 +7363,12 @@
       "fecha": "2026-11-29",
       "resultado": "ilegible",
       "nota": "la página no entrega texto (desafío anti-bot)"
+     },
+     {
+      "url": "https://www.tengofefilms.com/",
+      "fecha": "2026-12-02",
+      "resultado": "nada",
+      "nota": "nada de la edición 2026"
      }
     ],
     "redes": [
@@ -7346,6 +7376,12 @@
       "url": "https://www.instagram.com/p/DgJTDdhqcbC/",
       "fecha": "2026-11-25",
       "resultado": "nada"
+     },
+     {
+      "url": "https://www.instagram.com/tengofefilmfestival/",
+      "fecha": "2026-12-02",
+      "resultado": "nada",
+      "nota": "Apify: sin publicar desde el 25 oct"
      }
     ],
     "sede": [
@@ -7461,6 +7497,12 @@
       "fecha": "2026-11-29",
       "resultado": "nada",
       "nota": "lo último de Cine Chicú sigue siendo la Res. 131 (convocatoria, 7–12 dic); sin resolución de seleccionados ni programación"
+     },
+     {
+      "url": "https://tenjoculturayturismo.gov.co/normativa-entidad",
+      "fecha": "2026-12-02",
+      "resultado": "nada",
+      "nota": "sin resolución de seleccionados ni programación de Cine Chicú"
      }
     ],
     "redes": [
@@ -7469,6 +7511,12 @@
       "fecha": "2026-11-25",
       "resultado": "nada",
       "nota": "posts nuevos desde el 22 nov; sin programa"
+     },
+     {
+      "url": "https://www.instagram.com/imct.tenjo/",
+      "fecha": "2026-12-02",
+      "resultado": "nada",
+      "nota": "5 posts nuevos (Apify, 29 nov–2 dic), institucionales; nada de Cine Chicú"
      }
     ],
     "sede": [
