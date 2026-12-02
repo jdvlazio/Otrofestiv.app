@@ -1249,7 +1249,8 @@ if (skErrors.length) {
   // valores numéricos de atributos (coordenadas/tamaños — cambian legítimamente
   // si un ordinal es más ancho) y las corridas de dígitos del texto (el ordinal
   // mismo). Queda la estructura, el orden de elementos, los colores y las
-  // strings — que es exactamente lo que define «la misma composición».
+  // strings — que es exactamente lo que define «la misma composición». La
+  // duración no entra: es dato de cada función, no de la serie.
   if (makeProgramPoster) {
     const _mockState = { snapshot: () => ({ FILMS: [] }) };
     const _mascara = (svg) => decodeURIComponent(String(svg))
@@ -1268,7 +1269,9 @@ if (skErrors.length) {
         if (miembros.length < 2) continue;
         const vistos = new Map(); // svg enmascarado → primer título
         for (const p of miembros) {
-          const m = _mascara(makeProgramPoster(_mockState, p.title, p.duration || '', p.section || ''));
+          // La duración es dato de CADA función, como el ordinal: un programa sin
+          // hora de fin en la fuente (FICC Moravia, 2 dic 2026) no rompe la serie.
+          const m = _mascara(makeProgramPoster(_mockState, p.title, '', p.section || ''));
           if (!vistos.size) { vistos.set(m, p.title); continue; }
           if (!vistos.has(m)) {
             r.errors.push(`[poster-serie-consistente] la serie «${clave.split('::')[1]}» (${clave.split('::')[0]}) se rompe: «${p.title}» no comparte composición con «${[...vistos.values()][0]}»`);
