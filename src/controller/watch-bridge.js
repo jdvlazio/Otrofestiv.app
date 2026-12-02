@@ -11,17 +11,23 @@
 //      un pase de un solo uso y se lo devolvemos al native por
 //      webkit.messageHandlers.watchAuth.postMessage → WCSession → reloj.
 //
-// Dormido en web/Android: nadie llama __otfWatchAuthRequest ahí. _sb/_sbUser vía
-// STATE BRIDGE (se leen al momento de la invocación, ya inicializados).
+// Android + Wear OS (dic 2026): el mismo flujo por el plugin de Capacitor
+// OtfWatch (native/android/phone/OtfWatchPlugin.java). _toWatch manda cada mensaje
+// por el canal que exista; en la web sin envoltorio no hay ninguno y no pasa nada.
+// _sb/_sbUser vía STATE BRIDGE (se leen al momento de la invocación, ya inicializados).
 
 import { storage } from '../storage/storage.js';
+
+// Un solo punto de salida hacia el reloj: iPhone (WKWebView) o Android (Capacitor).
+function _toWatch(msg){
+  try{ window.webkit?.messageHandlers?.watchAuth?.postMessage(msg); }catch(e){ /* no-op */ }
+  try{ window.Capacitor?.Plugins?.OtfWatch?.post?.(msg)?.catch?.(() => {}); }catch(e){ /* no-op */ }
+}
 
 export function initWatchBridge(){
   // Definir SIEMPRE el handler global — es inerte hasta que el envoltorio nativo lo llame.
   window.__otfWatchAuthRequest = async (requestId) => {
-    const reply = (msg) => {
-      try{ window.webkit?.messageHandlers?.watchAuth?.postMessage(msg); }catch(e){ /* no-op */ }
-    };
+    const reply = _toWatch;
     try{
       if(!_sb || !_sbUser || _sbUser.is_anonymous || !_sbUser.email){
         throw new Error('sin sesión de email en el teléfono');
@@ -37,7 +43,7 @@ export function initWatchBridge(){
   // Empujar el festival EN CURSO al reloj (mismo canal watchAuth, multiplexado por
   // type). El wrapper lo guarda con updateApplicationContext; el reloj consulta ESE
   // festival en vez de adivinar por la fila más reciente. Se llama al boot y cada
-  // vez que se cambia de festival (loader.loadFestival). Inerte en web/Android.
+  // vez que se cambia de festival (loader.loadFestival). Inerte en la web sin envoltorio.
   //
   // REINTENTO (jul 2026): al entrar desde el splash (cold boot) la WCSession del
   // wrapper puede NO estar activada todavía → el primer postMessage se pierde y el
@@ -48,7 +54,7 @@ export function initWatchBridge(){
   const _pushFest = () => {
     try{
       const fid = storage.getActiveFestId();
-      if(fid) window.webkit?.messageHandlers?.watchAuth?.postMessage({ type:'festival', id: fid });
+      if(fid) _toWatch({ type:'festival', id: fid });
     }catch(e){ /* no-op */ }
   };
   window.__otfPushWatchFestival = () => {
@@ -60,9 +66,9 @@ export function initWatchBridge(){
   // el upsert exitoso de saved_agenda —no antes: el reloj relee la nube, y si se
   // le avisa antes de que la fila esté escrita, lee la vieja. No lleva el plan.
   // Requiere wrapper + reloj con el receptor (build del 21 sep); versiones
-  // anteriores ignoran el type desconocido. Inerte en web/Android.
+  // anteriores ignoran el type desconocido. Inerte en la web sin envoltorio.
   window.__otfPushWatchPlan = (fid) => {
-    try{ if(fid) window.webkit?.messageHandlers?.watchAuth?.postMessage({ type:'plan', id: fid }); }catch(e){ /* no-op */ }
+    if(fid) _toWatch({ type:'plan', id: fid });
   };
   // Re-empujar al volver a primer plano (el usuario abre la app en la sede) — garantiza
   // que el reloj tenga el festival activo aunque el push del boot se haya perdido.
