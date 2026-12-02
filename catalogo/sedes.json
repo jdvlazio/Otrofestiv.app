@@ -5900,7 +5900,8 @@
    "festivales": [
     "ficcmoravia-2026"
    ],
-   "ciudad": "Medellín"
+   "ciudad": "Medellín",
+   "corto": "Barrio Moravia"
   },
   "s_797f44ee": {
    "nombre": "Samaria",
@@ -8039,7 +8040,8 @@
    "festivales": [
     "ficcmoravia-2026"
    ],
-   "ciudad": "Medellín"
+   "ciudad": "Medellín",
+   "corto": "Corserba"
   },
   "s_a6e0e0b3": {
    "nombre": "Cine Colombia Multiplex Avenida Chile",
@@ -8445,21 +8447,21 @@
   },
   "s_af27a671": {
    "nombre": "Parque de la Virgen",
-   "lat": 6.2781026,
-   "lng": -75.56697,
+   "lat": 6.2795102,
+   "lng": -75.5667971,
    "evidencia": {
     "nivel": "maps",
-    "url": "https://maps.google.com/?cid=17941470218533093841",
-    "place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
-    "fecha": "2026-12-01",
-    "fuente": "Google Places (criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio)"
+    "url": "https://www.google.com/maps/search/?api=1&query=6.2795102,-75.5667971",
+    "fecha": "2026-12-02",
+    "fuente": "verificado en Google Maps"
    },
    "coords_fecha": "2026-12-01",
    "alias": [],
    "festivales": [
     "ficcmoravia-2026"
    ],
-   "ciudad": "Medellín"
+   "ciudad": "Medellín",
+   "address": "Cra. 58 #85B"
   },
   "s_af437f4a": {
    "nombre": "Universidad Jorge Tadeo Lozano Salón Oval",
@@ -8626,7 +8628,8 @@
    "festivales": [
     "ficcmoravia-2026"
    ],
-   "ciudad": "Medellín"
+   "ciudad": "Medellín",
+   "corto": "Parque La Bermejala"
   },
   "s_b3c7c07a": {
    "nombre": "Las Américas",
@@ -11352,7 +11355,9 @@
    "festivales": [
     "ficcmoravia-2026"
    ],
-   "ciudad": "Medellín"
+   "ciudad": "Medellín",
+   "corto": "I. E. Fe y Alegría Luis Amigó",
+   "address": "Cra. 58 #84-40"
   },
   "s_f52bd37d": {
    "nombre": "Parque Central de Chachagüí",

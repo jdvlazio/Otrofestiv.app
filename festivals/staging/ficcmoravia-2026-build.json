@@ -167,30 +167,22 @@
   "Parque de la Virgen Moravia - Medellín": {
    "short": "Parque de la Virgen Moravia",
    "city": "Medellín",
-   "_prec": "maps",
-   "_cascada": {
-    "1 almacén": "no está",
-    "2 Google por nombre": "solo un homónimo fuera de Moravia: Parque de la Virgen — Cl. 49B #76 A, Laureles - Estadio, Medellín, Laureles, Medellín, Ant — fuera de Moravia (otro lugar con el mismo nombre)",
-    "3 dirección publicada": "el festival no la publicó",
-    "4 variantes del nombre": "no hay otra forma del nombre"
-   },
-   "_buscar_web": [
-    "\"Parque de la Virgen\" Moravia Medellín"
-   ],
-   "_todo": "paso 5: buscar en la web la dirección (python3 pipeline/geocodificar.py ficcmoravia-2026 --pendientes)",
+   "_prec": "direccion",
    "n": 8,
-   "_descartado": "Parque de la Virgen — Cl. 49B #76 A, Laureles - Estadio, Medellín, Laureles, Medellín, Ant — fuera de Moravia (otro lugar con el mismo nombre)",
    "_web": [
     "Google Places: solo el Parque de la Virgen de Laureles (otro). Web: Alcaldía de Medellín, medellin.travel, prensa: ninguno ubica un Parque de la Virgen en Moravia; la lámina no da dirección"
    ],
-   "lat": 6.2781026,
-   "lng": -75.56697,
+   "lat": 6.2795102,
+   "lng": -75.5667971,
    "_place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
    "_maps_url": "https://maps.google.com/?cid=17941470218533093841",
    "_match": "Moravia (barrio), Aranjuez, Medellín — centro del barrio",
-   "_por": "criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio",
+   "_por": "dirección publicada por el festival (lámina «Dirección: Cr 58 #85B») + Google Geocoding",
    "sin_ficha_google": "parque del barrio Moravia sin ficha en Google (solo homónimo en Laureles) ni dirección publicada → centro del barrio (criterio Juan 30 nov 2026)",
-   "_matriz": "s_af27a671"
+   "_matriz": "s_af27a671",
+   "address": "Cra. 58 #85B",
+   "ciudad": "Medellín",
+   "_fuente": "https://www.instagram.com/p/Dgc4mBTkbzR/"
   },
   "Corserba - Medellín": {
    "short": "Corserba",
@@ -242,9 +234,12 @@
    "_place_id": "ChIJo9Qpd9ooRI4Ri8nNWvz2rFg",
    "_maps_url": "https://maps.google.com/?cid=6389753535047518603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "_match": "I.E. Fe y Alegría - Luis Amigó — Cra. 58 #84-40, Aranjuez, Medellín, Aranjuez, Medellín, A",
-   "_por": "nombre + ciudad",
+   "_por": "dirección publicada por el festival (lámina «Dir: Cra 58 #84-40»); coincide con Google Places",
    "n": 1,
-   "_matriz": "s_f4d621f9"
+   "_matriz": "s_f4d621f9",
+   "address": "Cra. 58 #84-40",
+   "ciudad": "Medellín",
+   "_fuente": "https://www.instagram.com/p/DgddNlYKwu_/"
   },
   "El Morro de Moravia - Medellín": {
    "short": "El Morro de Moravia",
@@ -1001,9 +996,14 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-02T14:58:50",
+  "fecha": "2026-12-02T17:50:49",
   "plan_sha": "764eedb2dcd3d65e",
-  "paso": 5,
-  "cmd": "python3 pipeline/ficcmoravia-2026-verificar.py"
+  "paso": 4,
+  "cmd": "python3 pipeline/ig-lecturas.py DgWXeAfjEpo",
+  "fallo": {
+   "paso": 5,
+   "cmd": "python3 pipeline/ficcmoravia-2026-verificar.py",
+   "fecha": "2026-12-02T17:50:49"
+  }
  }
 }
