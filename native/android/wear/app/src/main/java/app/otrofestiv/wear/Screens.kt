@@ -225,7 +225,8 @@ fun FilmDetail(m: WatchModel, initial: ScheduleItem) {
     ScalingLazyColumn(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Color.Black)) {
         item { PosterLarge(item) }
         item {
-            Column(Modifier.fillMaxWidth().padding(horizontal = 8.dp)) {
+            // Más margen que en las filas: en pantalla redonda el borde se come el texto.
+            Column(Modifier.fillMaxWidth().padding(horizontal = 14.dp)) {
                 if (PlanCompute.isLive(item, now))
                     Text(L.now, color = OT.green, fontSize = 9.sp, fontWeight = FontWeight.Bold)
                 Text(item.title, color = OT.warm, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)

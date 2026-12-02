@@ -18,6 +18,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        intent?.getStringExtra("demo")?.let { model.startDemo(it) }   // solo versión de prueba
         setContent {
             MaterialTheme {
                 val nav = rememberSwipeDismissableNavController()

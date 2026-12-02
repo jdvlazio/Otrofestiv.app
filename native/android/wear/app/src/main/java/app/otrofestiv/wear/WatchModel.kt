@@ -78,8 +78,41 @@ class WatchModel(app: Application) : AndroidViewModel(app) {
 
     override fun onCleared() { link.stop() }
 
+    // ── Demo (SOLO versión de prueba) ─────────────────────────────────────────
+    // El emulador no tiene teléfono emparejado: sin esto no pasa de «Abrí
+    // Otrofestiv». Arma un plan con funciones reales del catálogo publicado: de
+    // hoy (incluida la que está en curso, si hay) y de mañana. No toca la nube.
+    //   adb shell am start -n app.otrofestiv.mobile/app.otrofestiv.wear.MainActivity --es demo bogoshorts2026
+    private var demo = false
+    fun startDemo(fid: String) {
+        if (!BuildConfig.DEBUG || demo) return
+        demo = true
+        saveFestival(fid)
+        auth = AuthStatus.Authenticated
+        viewModelScope.launch {
+            planState = LoadState.Loading
+            loadCatalog(fid, force = true)
+            val c = catalogFor(fid) ?: run { planState = LoadState.Error("sin catálogo"); return@launch }
+            val now = Instant.now()
+            val today = PlanCompute.dayKey(now)
+            val todays = PlanCompute.sortedByStart(c.films.filter { it.dayStr == today })
+            val live = todays.firstOrNull { PlanCompute.isLive(it, now) }
+            // Las que traen afiche primero, para ver pósters (el JSON trae pocos).
+            val withPoster = c.films.filter { !it.poster.isNullOrEmpty() && it.dayStr != null && it.dayStr!! >= today }.take(3)
+            val picks = (listOfNotNull(live) + withPoster + todays.filter { it != live }.filterIndexed { i, _ -> i % 4 == 0 }.take(4) +
+                PlanCompute.sortedByStart(c.films.filter { it.dayStr != null && it.dayStr!! > today }).filterIndexed { i, _ -> i % 5 == 0 }.take(4))
+                .distinctBy { it.id }
+            festival = fid
+            sections = PlanCompute.groupedByDay(picks)
+            defaultDay = PlanCompute.defaultDayIndex(sections, now)
+            planState = if (sections.isEmpty()) LoadState.Empty else LoadState.Loaded
+        }
+    }
+
     // ── Sesión ────────────────────────────────────────────────────────────────
     private suspend fun bootstrap() {
+        delay(300)          // deja que MainActivity pida el demo antes del handoff
+        if (demo) return
         link.readActiveFestival()?.takeIf { it.isNotEmpty() }?.let { saveFestival(it) }
         if (sb.hasSession) { auth = AuthStatus.Authenticated; afterAuth(); return }
         requestHandoff()
@@ -119,6 +152,7 @@ class WatchModel(app: Application) : AndroidViewModel(app) {
 
     // Al volver al primer plano: el plan en silencio y el catálogo si envejeció.
     fun onResume() {
+        if (demo) return
         if (auth != AuthStatus.Authenticated || planState != LoadState.Loaded) return
         viewModelScope.launch { loadPlan(silent = true) }
         viewModelScope.launch { refreshCatalogIfStale() }
@@ -183,6 +217,7 @@ class WatchModel(app: Application) : AndroidViewModel(app) {
                 if (PlanCompute.delayKey(i) == key) i.copy(delayMin = if (mins > 0) mins else null) else i
             })
         }
+        if (demo) return
         val fest = festival
         delayJobs[key]?.cancel()
         delayJobs[key] = viewModelScope.launch {
