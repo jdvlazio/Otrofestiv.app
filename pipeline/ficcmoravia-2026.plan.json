@@ -1,0 +1,114 @@
+{
+  "_nota": "FICC Moravia 2026 — 3.er Festival Internacional de Cine Comunitario de Moravia, «Hidronarrativas del cine latinoamericano: Historias del agua» (Moravia, Medellín, 2–5 dic). Organizan Tricilab, FICC y Oasis Urbano. La programación entera sale del carrusel oficial de @ficcmoravia (p/DgWXeAfjEpo, 30 nov, 9 láminas). Las láminas no dan créditos de las obras.",
+  "radar": null,
+  "radar_nota": "Entró por pedido de Juan (1 dic 2026), un día antes de empezar. Los cambios los vigila el vigía diario.",
+  "pasos": [
+    {
+      "cmd": "python3 pipeline/ficcmoravia-2026-crudo.py",
+      "que": "las láminas → crudo"
+    },
+    {
+      "cmd": "python3 pipeline/ensamblar.py ficcmoravia-2026",
+      "que": "crudo + plan → build"
+    },
+    {
+      "cmd": "python3 pipeline/enriquecer.py ficcmoravia-2026 --posters",
+      "que": "fichas TMDB (La creciente y El silencio de los palafitos, enlazadas por Juan el 1 dic) + pósters"
+    },
+    {
+      "cmd": "python3 pipeline/ig-lecturas.py DgWXeAfjEpo",
+      "que": "verificador: cuatro lecturas independientes de las 9 láminas (1 dic: títulos, horas y sedes coinciden con el crudo; las diferencias son ruido de OCR y el lema «Historias del agua»)"
+    },
+    {
+      "cmd": "python3 pipeline/ficcmoravia-2026-verificar.py",
+      "que": "segunda lectura: OCR de las láminas contra las horas del crudo"
+    }
+  ],
+  "fuentes_vivas": [],
+  "_nota_fuentes_vivas": "Sin fuente web viva: la programación sale de las láminas de Instagram (p/DgWXeAfjEpo). El festival no tiene web con programación. Los cambios los vigila el vigía diario.",
+  "festival": {
+    "crudo": "festivals/staging/ficcmoravia-2026-crudo.json",
+    "geo": "festivals/staging/ficcmoravia-2026-venues-geo.json",
+    "sedes": {
+      "Centro de Desarrollo Cultural de Moravia": [
+        "Centro de Desarrollo Cultural de Moravia - Medellín",
+        ""
+      ],
+      "Auditorio Centro de Desarrollo Cultural de Moravia": [
+        "Centro de Desarrollo Cultural de Moravia - Medellín",
+        "Auditorio"
+      ],
+      "Barrio Moravia": [
+        "Barrio Moravia - Medellín",
+        ""
+      ],
+      "Parque de la Virgen": [
+        "Parque de la Virgen Moravia - Medellín",
+        ""
+      ],
+      "Corserba": [
+        "Corserba - Medellín",
+        ""
+      ],
+      "Parque La Bermejala": [
+        "Parque La Bermejala - Medellín",
+        ""
+      ],
+      "I. E. Fe y Alegría Luis Amigó": [
+        "I. E. Fe y Alegría Luis Amigó - Medellín",
+        ""
+      ],
+      "El Morro": [
+        "El Morro de Moravia - Medellín",
+        ""
+      ]
+    },
+    "secciones": {
+      "Proyección inaugural": {
+        "emoji": "🎬",
+        "en": "Opening Screening",
+        "archetype": "Apertura / Gala"
+      },
+      "Guardianes del territorio": {
+        "emoji": "🌊",
+        "en": "Guardians of the Territory",
+        "archetype": "Muestra / País"
+      },
+      "Semillas": {
+        "emoji": "🌱",
+        "en": "Seeds",
+        "archetype": "Muestra / País"
+      },
+      "Muestra de laboratorio": {
+        "emoji": "🎥",
+        "en": "Lab Showcase",
+        "archetype": "Especiales / Eventos"
+      },
+      "Actividades": {
+        "emoji": "🎪",
+        "en": "Activities",
+        "archetype": "Especiales / Eventos"
+      }
+    },
+    "name": "FICC Moravia",
+    "displayName": "FICC Moravia",
+    "fullName": "Festival Internacional de Cine Comunitario de Moravia",
+    "shortName": "FICC MORAVIA",
+    "tagline": "Festival Internacional de Cine Comunitario de Moravia",
+    "city": "Medellín",
+    "country": "CO",
+    "dates": "2–5 DIC",
+    "dates_en": "DEC 2–5",
+    "year": 2026,
+    "timezoneOffset": "-05:00",
+    "storageKey": "ficcmoravia2026_",
+    "festivalStartStr": "2026-12-02T00:00:00",
+    "festivalEndStr": "2026-12-05T23:59:00",
+    "sharedSlotIsOneScreening": false,
+    "mes_es": "diciembre",
+    "dias_vacios": [],
+    "_por_que_acceso": "Sin ticketing_model: ninguna fuente anuncia pago. Va en _acceso del crudo.",
+    "instagram": "ficcmoravia",
+    "enriquecido": "festivals/staging/ficcmoravia-2026-enriquecido.json"
+  }
+}

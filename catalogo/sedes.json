@@ -1758,10 +1758,12 @@
    },
    "address": "Cl. 82A #52-25",
    "alias": [
+    "Auditorio Centro de Desarrollo Cultural de Moravia",
     "Centro de Desarrollo Cultural de Moravia - Medellín"
    ],
    "festivales": [
     "fantasmagoria-2026",
+    "ficcmoravia-2026",
     "miradas-2026"
    ],
    "salas": [
@@ -3912,6 +3914,25 @@
    "corto": "Sena Galán",
    "coords_fecha": "2026-12-01"
   },
+  "s_4d0bb902": {
+   "nombre": "El Morro",
+   "lat": 6.2771457,
+   "lng": -75.5679078,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=2902172655833729268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ32opLNooRI4R9EjSc6eWRig",
+    "fecha": "2026-12-01",
+    "fuente": "Google Places (dirección publicada + ficha «Morro de Moravia»)"
+   },
+   "address": "Cra. 60 #82-59, Aranjuez, Medellín",
+   "coords_fecha": "2026-12-01",
+   "alias": [],
+   "festivales": [
+    "ficcmoravia-2026"
+   ],
+   "ciudad": "Medellín"
+  },
   "s_4d15085b": {
    "nombre": "Cine Club La Florida",
    "lat": 4.7592674,
@@ -5862,6 +5883,24 @@
    "ciudad": "Cali",
    "corto": "Espectra",
    "coords_fecha": "2026-11-28"
+  },
+  "s_79167fee": {
+   "nombre": "Barrio Moravia",
+   "lat": 6.2781026,
+   "lng": -75.56697,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17941470218533093841",
+    "place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
+    "fecha": "2026-12-01",
+    "fuente": "Google Places (criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio)"
+   },
+   "coords_fecha": "2026-12-01",
+   "alias": [],
+   "festivales": [
+    "ficcmoravia-2026"
+   ],
+   "ciudad": "Medellín"
   },
   "s_797f44ee": {
    "nombre": "Samaria",
@@ -7984,6 +8023,24 @@
    "corto": "Sala Gaitán Antigua Cinemateca",
    "coords_fecha": "2026-11-27"
   },
+  "s_a6abcb3a": {
+   "nombre": "Corserba",
+   "lat": 6.2802937,
+   "lng": -75.5677549,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=11463553419556829115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJM-5S98kpRI4RuzdmPBm5Fp8",
+    "fecha": "2026-12-01",
+    "fuente": "Google Places (nombre + ciudad)"
+   },
+   "coords_fecha": "2026-12-01",
+   "alias": [],
+   "festivales": [
+    "ficcmoravia-2026"
+   ],
+   "ciudad": "Medellín"
+  },
   "s_a6e0e0b3": {
    "nombre": "Cine Colombia Multiplex Avenida Chile",
    "lat": 4.6571677,
@@ -8386,6 +8443,24 @@
    "corto": "Biblioteca Municipal",
    "coords_fecha": "2026-12-01"
   },
+  "s_af27a671": {
+   "nombre": "Parque de la Virgen",
+   "lat": 6.2781026,
+   "lng": -75.56697,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17941470218533093841",
+    "place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
+    "fecha": "2026-12-01",
+    "fuente": "Google Places (criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio)"
+   },
+   "coords_fecha": "2026-12-01",
+   "alias": [],
+   "festivales": [
+    "ficcmoravia-2026"
+   ],
+   "ciudad": "Medellín"
+  },
   "s_af437f4a": {
    "nombre": "Universidad Jorge Tadeo Lozano Salón Oval",
    "lat": 4.6071225,
@@ -8534,6 +8609,24 @@
    "ciudad": "Bogotá",
    "corto": "Bodega Insurgesta",
    "coords_fecha": "2026-11-27"
+  },
+  "s_b3a04624": {
+   "nombre": "Parque La Bermejala",
+   "lat": 6.2781026,
+   "lng": -75.56697,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=17941470218533093841",
+    "place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
+    "fecha": "2026-12-01",
+    "fuente": "Google Places (criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio)"
+   },
+   "coords_fecha": "2026-12-01",
+   "alias": [],
+   "festivales": [
+    "ficcmoravia-2026"
+   ],
+   "ciudad": "Medellín"
   },
   "s_b3c7c07a": {
    "nombre": "Las Américas",
@@ -11243,6 +11336,24 @@
    "corto": "Curiplaya",
    "coords_fecha": "2026-11-28"
   },
+  "s_f4d621f9": {
+   "nombre": "I. E. Fe y Alegría Luis Amigó",
+   "lat": 6.2790177,
+   "lng": -75.5663617,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=6389753535047518603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJo9Qpd9ooRI4Ri8nNWvz2rFg",
+    "fecha": "2026-12-01",
+    "fuente": "Google Places (nombre + ciudad)"
+   },
+   "coords_fecha": "2026-12-01",
+   "alias": [],
+   "festivales": [
+    "ficcmoravia-2026"
+   ],
+   "ciudad": "Medellín"
+  },
   "s_f52bd37d": {
    "nombre": "Parque Central de Chachagüí",
    "lat": 1.358433,
@@ -12925,6 +13036,21 @@
     "Fundación Universitaria Bellas Artes",
     "Silencio",
     "Dos lugares distintos a 32 m, en La Candelaria"
+   ],
+   [
+    "Barrio Moravia",
+    "Parque de la Virgen",
+    "lugares distintos de Moravia sin sitio exacto; los tres van al centro del barrio (criterio de Juan 30 nov 2026)"
+   ],
+   [
+    "Barrio Moravia",
+    "Parque La Bermejala",
+    "lugares distintos de Moravia sin sitio exacto; los tres van al centro del barrio (criterio de Juan 30 nov 2026)"
+   ],
+   [
+    "Parque La Bermejala",
+    "Parque de la Virgen",
+    "lugares distintos de Moravia sin sitio exacto; los tres van al centro del barrio (criterio de Juan 30 nov 2026)"
    ]
   ],
   "sala_igual": [

@@ -1,0 +1,150 @@
+{
+ "Auditorio Centro de Desarrollo Cultural de Moravia": {
+  "lat": 6.2764212,
+  "lng": -75.5645804,
+  "_prec": "maps",
+  "_place_id": "ChIJg_HzHNsoRI4RMICnJAcn6Ek",
+  "_maps_url": "https://maps.google.com/?cid=5325549470998822960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "_match": "Centro de Desarrollo Cultural de Moravia — Cl. 82a #52 - 25, Aranjuez, Medellín, Aranjuez,",
+  "_por": "nombre + ciudad",
+  "n": 2,
+  "_matriz": "s_1e670050"
+ },
+ "Barrio Moravia": {
+  "n": 2,
+  "_prec": "maps",
+  "_cascada": {
+   "1 almacén": "no está",
+   "2 Google por nombre": "«Moravia» es un barrio o una ciudad",
+   "3 dirección publicada": "el festival no la publicó",
+   "4 variantes del nombre": "no hay otra forma del nombre"
+  },
+  "_buscar_web": [
+   "\"Barrio Moravia\"  dirección",
+   "\"Barrio Moravia\"",
+   "Barrio Moravia  alcaldía OR casa de la cultura OR instagram"
+  ],
+  "_todo": "paso 5: buscar en la web la dirección (python3 pipeline/geocodificar.py ficcmoravia-2026 --pendientes)",
+  "_web": [
+   "Es un recorrido por el barrio; la lámina no da punto de partida (un comentario del post lo pregunta). Google solo ubica el barrio entero"
+  ],
+  "lat": 6.2781026,
+  "lng": -75.56697,
+  "_place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
+  "_maps_url": "https://maps.google.com/?cid=17941470218533093841",
+  "_match": "Moravia (barrio), Aranjuez, Medellín — centro del barrio",
+  "_por": "criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio",
+  "sin_ficha_google": "recorrido por el barrio; la lámina no da punto de partida → centro del barrio (criterio Juan 30 nov 2026)",
+  "_matriz": "s_79167fee"
+ },
+ "Centro de Desarrollo Cultural de Moravia": {
+  "lat": 6.2764212,
+  "lng": -75.5645804,
+  "_prec": "matriz",
+  "_matriz": "s_1e670050",
+  "_match": "almacén de sedes: Centro de Desarrollo Cultural de Moravia (maps)",
+  "address": "Cl. 82A #52-25",
+  "ciudad": "Medellín",
+  "corto": "Centro de Desarrollo Cultural de Moravia",
+  "salas": [
+   "Auditorio"
+  ],
+  "n": 2
+ },
+ "Corserba": {
+  "lat": 6.2802937,
+  "lng": -75.5677549,
+  "_prec": "maps",
+  "_place_id": "ChIJM-5S98kpRI4RuzdmPBm5Fp8",
+  "_maps_url": "https://maps.google.com/?cid=11463553419556829115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "_match": "Corserba — Cl. 86aa, Aranjuez, Medellín, Aranjuez, Medellín, Antioquia",
+  "_por": "nombre + ciudad",
+  "n": 2,
+  "_matriz": "s_a6abcb3a"
+ },
+ "El Morro": {
+  "n": 1,
+  "_prec": "maps",
+  "_cascada": {
+   "1 almacén": "no está",
+   "2 Google por nombre": "«El Morro» fuera de la ciudad; «El Morro» fuera de la ciudad",
+   "3 dirección publicada": "el festival no la publicó",
+   "4 variantes del nombre": "no hay otra forma del nombre"
+  },
+  "lat": 6.2771457,
+  "lng": -75.5679078,
+  "_place_id": "ChIJ32opLNooRI4R9EjSc6eWRig",
+  "address": "Cra. 60 #82-59, Aranjuez, Medellín",
+  "_fuente": "https://www.google.com/maps/search/Morro+de+Moravia",
+  "_por": "dirección publicada + ficha «Morro de Moravia»",
+  "_maps_url": "https://maps.google.com/?cid=2902172655833729268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "_matriz": "s_4d0bb902"
+ },
+ "I. E. Fe y Alegría Luis Amigó": {
+  "lat": 6.2790177,
+  "lng": -75.5663617,
+  "_prec": "maps",
+  "_place_id": "ChIJo9Qpd9ooRI4Ri8nNWvz2rFg",
+  "_maps_url": "https://maps.google.com/?cid=6389753535047518603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "_match": "I.E. Fe y Alegría - Luis Amigó — Cra. 58 #84-40, Aranjuez, Medellín, Aranjuez, Medellín, A",
+  "_por": "nombre + ciudad",
+  "n": 1,
+  "_matriz": "s_f4d621f9"
+ },
+ "Parque La Bermejala": {
+  "_prec": "maps",
+  "_cascada": {
+   "1 almacén": "no está",
+   "2 Google por nombre": "solo un homónimo fuera de Moravia: Cancha La Bermejala — La Estrella, Antioquia — fuera de Moravia (otro lugar con el mismo nombre)",
+   "3 dirección publicada": "el festival no la publicó",
+   "4 variantes del nombre": "no hay otra forma del nombre"
+  },
+  "_buscar_web": [
+   "\"Parque La Bermejala\" Moravia Medellín"
+  ],
+  "_todo": "paso 5: buscar en la web la dirección (python3 pipeline/geocodificar.py ficcmoravia-2026 --pendientes)",
+  "n": 3,
+  "_descartado": "Cancha La Bermejala — La Estrella, Antioquia — fuera de Moravia (otro lugar con el mismo nombre)",
+  "_web": [
+   "Google Places: solo La Bermejala de La Estrella (otra). Web: Alcaldía, Telemedellín, prensa: sin dirección del sector La Bermejala de Moravia"
+  ],
+  "lat": 6.2781026,
+  "lng": -75.56697,
+  "_place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
+  "_maps_url": "https://maps.google.com/?cid=17941470218533093841",
+  "_match": "Moravia (barrio), Aranjuez, Medellín — centro del barrio",
+  "_por": "criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio",
+  "sin_ficha_google": "sector de Moravia sin ficha en Google (solo homónimo en La Estrella) ni dirección publicada → centro del barrio (criterio Juan 30 nov 2026)",
+  "_matriz": "s_b3a04624"
+ },
+ "Parque de la Virgen": {
+  "_prec": "maps",
+  "_cascada": {
+   "1 almacén": "no está",
+   "2 Google por nombre": "solo un homónimo fuera de Moravia: Parque de la Virgen — Cl. 49B #76 A, Laureles - Estadio, Medellín, Laureles, Medellín, Ant — fuera de Moravia (otro lugar con el mismo nombre)",
+   "3 dirección publicada": "el festival no la publicó",
+   "4 variantes del nombre": "no hay otra forma del nombre"
+  },
+  "_buscar_web": [
+   "\"Parque de la Virgen\" Moravia Medellín"
+  ],
+  "_todo": "paso 5: buscar en la web la dirección (python3 pipeline/geocodificar.py ficcmoravia-2026 --pendientes)",
+  "n": 8,
+  "_descartado": "Parque de la Virgen — Cl. 49B #76 A, Laureles - Estadio, Medellín, Laureles, Medellín, Ant — fuera de Moravia (otro lugar con el mismo nombre)",
+  "_web": [
+   "Google Places: solo el Parque de la Virgen de Laureles (otro). Web: Alcaldía de Medellín, medellin.travel, prensa: ninguno ubica un Parque de la Virgen en Moravia; la lámina no da dirección"
+  ],
+  "lat": 6.2781026,
+  "lng": -75.56697,
+  "_place_id": "ChIJ4yZRPNooRI4R0UHqExvo_Pg",
+  "_maps_url": "https://maps.google.com/?cid=17941470218533093841",
+  "_match": "Moravia (barrio), Aranjuez, Medellín — centro del barrio",
+  "_por": "criterio de Juan 30 nov: barrio/parque sin sitio exacto → centro del barrio",
+  "sin_ficha_google": "parque del barrio Moravia sin ficha en Google (solo homónimo en Laureles) ni dirección publicada → centro del barrio (criterio Juan 30 nov 2026)",
+  "_matriz": "s_af27a671"
+ },
+ "_provenance": {
+  "fuente": "Google Maps (Places + Geocoding) con la regla fija de gmaps.elegir: nombre distintivo + ciudad + nunca un barrio + dirección publicada. _prec:manual intocable.",
+  "capturado": "2026-12-01"
+ }
+}

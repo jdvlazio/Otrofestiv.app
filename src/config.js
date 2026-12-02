@@ -141,6 +141,12 @@ export const SECTION_COLORS = {
 //  · Tribeca se omite entero: sus secciones ya están en inglés.
 //  · "Impact Hits"/"Industry Days" (AFF) ya están en inglés → se omiten.
 export const SECTION_EN = {
+  // FICC Moravia (2026-12-01, alta-festival.py): del plan
+  '🎪 Actividades': 'Activities',
+  '🎬 Proyección Inaugural': 'Opening Screening',
+  '🌱 Semillas': 'Seeds',
+  '🌊 Guardianes del Territorio': 'Guardians of the Territory',
+  '🎥 Muestra de Laboratorio': 'Lab Showcase',
   // Medellín Horror Fest (2026-11-25, alta-festival.py): del plan
   '👻 Selección Oficial': 'Official Selection',
   // BOGOSHORTS (2026-11-23, alta-festival.py): del plan
@@ -404,6 +410,24 @@ export const NOTICES=[
 //
 // Al agregar festival: también actualizar FESTIVALS en tools/enricher.html
 export const FESTIVAL_CONFIG={
+  'ficcmoravia2026': {
+    // Alta con pipeline/alta-festival.py (2026-12-01): lo editorial sale de
+    // pipeline/ficcmoravia-2026.plan.json; los días, de festivalStartStr/festivalEndStr.
+    name:'FICC Moravia',displayName:'FICC Moravia',fullName:'Festival Internacional de Cine Comunitario de Moravia',shortName:'FICC MORAVIA',
+    city:'Medellín',country:'CO',
+    dates:'2–5 DIC',dates_en:'DEC 2–5',year:2026,timezoneOffset:'-05:00',
+    keyArt:'/assets/keyart/ficcmoravia2026.jpg',
+    tagline:'Festival Internacional de Cine Comunitario de Moravia',
+    instagram:'ficcmoravia', storageKey:'ficcmoravia2026_',festivalStartStr:'2026-12-02T00:00:00',festivalEndStr:'2026-12-05T23:59:00',
+    festivalDates:{'2026-12-02':'2026-12-02','2026-12-03':'2026-12-03','2026-12-04':'2026-12-04','2026-12-05':'2026-12-05'},
+    days:[{k:'2026-12-02',d:2,lbl:'MIÉ'},{k:'2026-12-03',d:3,lbl:'JUE'},{k:'2026-12-04',d:4,lbl:'VIE'},{k:'2026-12-05',d:5,lbl:'SÁB'}],
+    dayKeys:['2026-12-02','2026-12-03','2026-12-04','2026-12-05'],
+    dayShort:{'2026-12-02':'MIÉ 2','2026-12-03':'JUE 3','2026-12-04':'VIE 4','2026-12-05':'SÁB 5'},
+    dayShort_en:{'2026-12-02':'WED 2','2026-12-03':'THU 3','2026-12-04':'FRI 4','2026-12-05':'SAT 5'},
+    dayLong:{'2026-12-02':'Miércoles 2 de diciembre','2026-12-03':'Jueves 3 de diciembre','2026-12-04':'Viernes 4 de diciembre','2026-12-05':'Sábado 5 de diciembre'},
+    prioLimit:5,eventPosterLabel:['EVENTO',''],
+    films:null,posters:null,lbSlugs:{}
+  },
   'medellinhorror2026': {
     // Alta con pipeline/alta-festival.py (2026-11-25): lo editorial sale de
     // pipeline/medellinhorror-2026.plan.json; los días, de festivalStartStr/festivalEndStr.
@@ -1612,6 +1636,11 @@ export const ARCHETYPE_COLORS = {
 // Cada sección de cada festival → su arquetipo. Generado por scripts/classify-posters
 // (arquetipos) + decisiones de diseño. Sección nueva sin entrada → gate lo caza.
 export const SECTION_ARCHETYPES = {
+  // FICC Moravia (2026-12-01, alta-festival.py): del plan
+  '🎬 Proyección Inaugural': 'Apertura / Gala',
+  '🌱 Semillas': 'Muestra / País',
+  '🌊 Guardianes del Territorio': 'Muestra / País',
+  '🎥 Muestra de Laboratorio': 'Especiales / Eventos',
   // Medellín Horror Fest (2026-11-25, alta-festival.py): del plan
   '👻 Selección Oficial': 'Cortos / Programas',
   // BOGOSHORTS (2026-11-23, alta-festival.py): del plan

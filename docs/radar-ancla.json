@@ -8148,6 +8148,35 @@
    "verificado_el": "2026-11-23",
    "origen": null,
    "copias": null
+  },
+  {
+   "clave": "ficc-moravia",
+   "nombre": "FICC Moravia — Festival Internacional de Cine Comunitario de Moravia",
+   "sigla": null,
+   "ciudad": "Medellín",
+   "departamento": null,
+   "region": null,
+   "mes": 12,
+   "mes_texto": null,
+   "fechas_2026": "2–5 DIC",
+   "web": null,
+   "ig": "@ficcmoravia",
+   "estado": "en_app",
+   "id_config": [
+    "ficcmoravia2026"
+   ],
+   "issue": [],
+   "apoyo": null,
+   "fuente": [
+    "https://www.instagram.com/ficcmoravia/"
+   ],
+   "nota": null,
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": null,
+   "origen": null,
+   "copias": null
   }
  ]
 }
