@@ -9,5 +9,15 @@
   "_sin_web": "sin web propia: búsqueda web 1 dic 2026 solo da una tesis de la U. Católica Luis Amigó; la programación sale de las láminas de IG p/DgWXeAfjEpo",
   "_sin_bio": "la bio de @ficcmoravia no se lee sin sesión de IG (regla ig-sin-sesion); pendiente de que Juan la mire"
  },
- "items": {}
+ "items": {
+  "https://www.instagram.com/p/DgWXeAfjEpo/": {
+   "tipo": "post-ig",
+   "visto_en": "https://www.instagram.com/ficcmoravia/",
+   "primera_vez": "2026-12-01T19:00",
+   "ultima_vez": "2026-12-01T19:00",
+   "estado": "usada",
+   "_por_que": "láminas 00–08: programación completa 2–5 dic, sin aviso de cobro",
+   "revisado": "2026-12-01T19:00"
+  }
+ }
 }
