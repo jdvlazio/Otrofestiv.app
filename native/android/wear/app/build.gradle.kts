@@ -19,8 +19,30 @@ android {
         versionCode = 1_000_001
         versionName = "1.0"
     }
+    // Firma: la MISMA llave del teléfono (si no, el Data Layer no los conecta), leída
+    // igual que en ~/Otrofestiv.app/android: keystore y alias de ~/.gradle/gradle.properties,
+    // contraseñas del Llavero de macOS. Nunca en archivos.
+    val storeFilePath = findProperty("OTF_STORE_FILE") as String?
+    fun keychain(what: String): String? {
+        val p = ProcessBuilder("security", "find-generic-password", "-s",
+            "IntelliJ Platform APK Signing Keystore Step — $what", "-w").start()
+        val out = p.inputStream.bufferedReader().readText().trim()
+        return if (p.waitFor() == 0) out else null
+    }
+    signingConfigs {
+        if (storeFilePath != null) create("release") {
+            val alias = findProperty("OTF_KEY_ALIAS") as String
+            storeFile = file(storeFilePath)
+            keyAlias = alias
+            storePassword = keychain("KEY_STORE_PASSWORD__$storeFilePath")
+            keyPassword = keychain("KEY_PASSWORD__${storeFilePath}__$alias")
+        }
+    }
     buildTypes {
-        release { isMinifyEnabled = false }
+        release {
+            isMinifyEnabled = false
+            if (storeFilePath != null) signingConfig = signingConfigs.getByName("release")
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
