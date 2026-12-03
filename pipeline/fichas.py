@@ -25,7 +25,7 @@ Qué hace con cada post:
 Comandos:
   fichas.py --fichar <sc>… [--festival <fid>]   lee y ficha (idempotente)
   fichas.py --ver <sc>                          la ficha, con lo abierto
-  fichas.py --cerrar <sc> <id,id…> aplicado --pr N
+  fichas.py --cerrar <sc> <id,id-id…> aplicado --pr N
   fichas.py --cerrar <sc> <id,id…> no_aplica --motivo "…"
   fichas.py --ilegible <sc> --motivo "…"        el post ya no existe / no baja
   fichas.py --cobertura [--festival <fid>]      todo post guardado de un
@@ -89,9 +89,40 @@ def plano(s):
     return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]+', ' ', s)).strip()
 
 
+# El OCR a veces devuelve letras cirílicas idénticas a las latinas: «6:00 р.м.»
+# se leía como las 6 de la mañana porque «р.м» no es «p.m».
+_CIRILICO = str.maketrans('АВЕКМНОРСТХаеморсух', 'ABEKMHOPCTXaemopcyx')
+
+
+def _latin(s):
+    return (s or '').translate(_CIRILICO)
+
+
+_RE_SOLA = re.compile(r'^\s*(\d{1,2}):00\s*[|.]?\s*$')
+
+
+def eje(lineas):
+    """Índices de las líneas que son el EJE de una grilla horaria (9:00, 10:00,
+    11:00… una por línea, de hora en hora): no son la hora de ninguna función."""
+    out, i = set(), 0
+    while i < len(lineas):
+        j, prev = i, None
+        while j < len(lineas):
+            m = _RE_SOLA.match(lineas[j])
+            if not m or (prev is not None and int(m.group(1)) != prev + 1):
+                break
+            prev = int(m.group(1))
+            j += 1
+        if j - i >= 3:
+            out.update(range(i, j))
+        i = max(j, i + 1)
+    return out
+
+
 def horas(linea):
     """Horas de una línea, a HH:MM. Un número suelto no es hora: exige minutos o am/pm/h."""
     out = []
+    linea = _latin(linea)
     for m in RE_HORA.finditer(linea):
         h, mi, suf = int(m.group(1)), m.group(2), (m.group(3) or '').lower().replace('.', '').replace(' ', '')
         if mi is None and suf not in ('am', 'pm'):
@@ -248,12 +279,17 @@ def datos_de(parte, app):
     funcs = app['funcs'] if app else []
     for o in obras:
         dato('obra', o, next((x for x in lin if plano(o) in plano(x)), o), 'coincide', 'está en la app')
+    grilla = eje(lin)
     for i, l in enumerate(lin):
-        for h in horas(l):
+        for h in ([] if i in grilla else horas(l)):
             ctx = ' '.join(lin[max(0, i - 3):i + 4])
             cand = [f for f in funcs if f['time'] == h and (not dias or f['day'] in dias)]
+            # título cortado por la lámina («Manifiesto y aper…»): vale como comienzo del título
+            cerca = [plano(x) for x in [l] + lin[i + 1:i + 3]]
+            cerca = [re.sub(r'^(\d+ )+', '', x) for x in cerca]
             mias = [f for f in cand if f['title'] in obras or any(x in obras for x in f['hijos'])
-                    or (len(plano(f['title'] or '')) >= 4 and plano(f['title']) in plano(todo))]
+                    or (len(plano(f['title'] or '')) >= 4 and plano(f['title']) in plano(todo))
+                    or any(len(x) >= 8 and plano(f['title'] or '').startswith(x) for x in cerca)]
             if not app:
                 dato('hora', h, l, 'abierto', 'festival sin JSON publicado: no hay contra qué comparar')
             elif mias:
@@ -286,6 +322,14 @@ def datos_de(parte, app):
                 continue
             estado, contra = 'abierto', 'sin comparación automática: mirar la lámina y cerrar'
             mias = [f for f in funcs if f['title'] in obras]
+            if campo == 'invitado':
+                pl = plano(l)
+                if pl == plano(rx.search(l).group(0)):
+                    continue              # la palabra sola («TALLER») es un rótulo, no un dato
+                dueño = next((of for n, of in (app['titulos'] if app else {}).items()
+                              if len(pl) >= 8 and (pl in n or n in plano(' '.join(lin[i:i + 2])))), None)
+                if dueño:
+                    estado, contra = 'coincide', f'es la actividad «{dueño}», que está en la app'
             if campo == 'precio' and re.search(r'libre|gratuit|gratis|sin costo', l, re.I) and mias \
                     and all(f['is_free'] for f in mias):
                 estado, contra = 'coincide', 'la app la marca gratis: ' + ', '.join(sorted({f['title'] for f in mias}))
@@ -328,10 +372,16 @@ def fichar(post, fid, ahora, bajar=True):
     vieja = cargar(post['shortCode']) or {}
     cierres = {(d['lamina'], d['campo'], d['valor']): d for d in vieja.get('datos', [])
                if d['estado'] in CIERRES}
-    datos = []
+    datos, vistos = [], set()
     for parte in lectura['laminas']:
         for d in datos_de(parte, app):
             d['lamina'] = parte['n']
+            if str(parte['n']).startswith('v'):
+                # un video son muchos cuadros del mismo texto: el dato se ficha una vez
+                llave = (str(parte['n']).split('-')[0], d['campo'], d['valor'], d['estado'])
+                if llave in vistos:
+                    continue
+                vistos.add(llave)
             previo = cierres.get((d['lamina'], d['campo'], d['valor']))
             if previo and d['estado'] == 'abierto':
                 d.update({k: previo[k] for k in ('estado', 'pr', 'motivo', 'cerrado') if k in previo})
@@ -344,6 +394,15 @@ def fichar(post, fid, ahora, bajar=True):
         f['ilegible'] = vieja['ilegible']
     guardar(f)
     return f
+
+
+def _ids(texto):
+    """'3,7-9' → [3, 7, 8, 9]"""
+    out = []
+    for x in texto.split(','):
+        a, _, b = x.partition('-')
+        out.extend(range(int(a), int(b or a) + 1))
+    return out
 
 
 def abiertos(f):
@@ -514,7 +573,7 @@ def main(argv=None):
             f = cargar(sc)
             if f is None:
                 raise ValueError(f'{sc} no tiene ficha')
-            guardar(cerrar(f, [int(x) for x in ids.split(',')], cierre, a.pr, a.motivo, ahora))
+            guardar(cerrar(f, _ids(ids), cierre, a.pr, a.motivo, ahora))
             pinta(f)
             return 0
         if a.ilegible:

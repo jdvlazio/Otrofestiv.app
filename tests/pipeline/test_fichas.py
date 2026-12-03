@@ -35,6 +35,17 @@ class Lectura(unittest.TestCase):
         self.assertEqual(fi.horas('Edición 12 del festival, 2026'), [])
         self.assertEqual(fi.horas('3 de diciembre'), [])
 
+    def test_pm_en_cirilico_sigue_siendo_pm(self):
+        self.assertEqual(fi.horas('6:00 р.м'), ['18:00'])
+
+    def test_eje_de_grilla_no_es_hora_de_funcion(self):
+        lin = ['9:00', '10:00', '11:00', '10:00', 'Deriva sonora', '12:00', '13:00|', '14:00', '15:00']
+        self.assertEqual(fi.eje(lin), {0, 1, 2, 5, 6, 7, 8})
+        self.assertEqual(fi.eje(['7:00', '9:00', '10:00']), set())      # dos funciones, no un eje
+
+    def test_rango_de_ids(self):
+        self.assertEqual(fi._ids('3,7-9'), [3, 7, 8, 9])
+
     def test_fechas(self):
         self.assertEqual(fi.fechas('Jueves 3 de diciembre', 2026), ['2026-12-03'])
         self.assertEqual(fi.fechas('DIC 4 · 5 dic', 2026), ['2026-12-04', '2026-12-05'])
