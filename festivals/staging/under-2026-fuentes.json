@@ -1,9 +1,11 @@
 {
  "_provenance": {
   "fuente": "pipeline/fuentes_descubrir.py",
-  "capturado": "2026-11-24T09:38",
+  "capturado": "2026-12-03T09:05",
   "paginas_leidas": 1,
-  "errores": []
+  "errores": [
+   "https://drive.google.com/file/d/1s1sWC1d7qJwKCufKUZpCppDtkQuJSsXj/view: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  ]
  },
  "raices": {
   "_sin_web": "el festival no tiene web; programa oficial por correo (18 nov)",
@@ -14,7 +16,7 @@
    "tipo": "drive",
    "visto_en": "raíz bio",
    "primera_vez": "2026-11-24T09:38",
-   "ultima_vez": "2026-11-24T09:38",
+   "ultima_vez": "2026-12-03T09:05",
    "estado": "usada",
    "_por_que": "idéntico (md5) al PDF del correo del 18 nov, ya leído (vigía 24 nov)",
    "revisado": "2026-11-24T09:38"
