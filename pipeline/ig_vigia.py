@@ -736,6 +736,20 @@ def main():
             for v in ahora_toca:
                 if v['cuenta'] == c:
                     bandeja.ingresar(bandeja.RUTA, v['id'], v['fin'], it, ahora)
+                    # Ficha (3 dic 2026): se leen TODAS las láminas ya, mientras la
+                    # dirección de la imagen sirve (vence en horas). Lo que no se
+                    # pudo leer sale en el informe, no se calla.
+                    try:
+                        import fichas
+                        _f = fichas.fichar(it, v['id'], ahora)
+                        if _f['sin_leer']:
+                            informe.setdefault('LAMINAS_SIN_LEER', {})[it['shortCode']] = _f['sin_leer']
+                        _ab = fichas.abiertos(_f)
+                        if _ab:
+                            informe.setdefault('DATOS_ABIERTOS', {})[it['shortCode']] = [
+                                f'#{d["id"]} {d["campo"]}={d["valor"]} (lám. {d["lamina"]})' for d in _ab]
+                    except Exception as e:
+                        informe.setdefault('LAMINAS_SIN_LEER', {})[it['shortCode']] = [f'la ficha falló: {e}']
             anotar_enlaces(informe, [v['id'] for v in ahora_toca if v['cuenta'] == c],
                            f"https://www.instagram.com/p/{it['shortCode']}/", it.get('caption') or '')
     informe['NO_PUDE_LEER'] = sin_leer
