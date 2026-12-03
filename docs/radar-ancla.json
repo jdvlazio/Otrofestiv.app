@@ -8151,12 +8151,14 @@
     "https://www.viveelmeta.com/festival-internacional-de-cine-pele-el-ojo-llevara-el-septimo-arte-a-la-carcel-de-villavicencio-51445/",
     "https://filmfreeway.com/FICPO"
    ],
-   "nota": "También Cabuyaro, Mesetas y Vista Hermosa. El cierre sale de FilmFreeway, leído solo en el resumen de búsqueda.",
+   "nota": "También Cabuyaro, Mesetas y Vista Hermosa. El cierre sale de FilmFreeway, leído solo en el resumen de búsqueda. · 3 dic 2026: el «25–28 oct» que trajo el descubridor era la edición 2025 (Las2orillas, 28 oct 2025), no la de 2026. El 4–7 ago no coincide con el 58º Torneo Internacional del Joropo (13–17 ago 2026).",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": null,
-   "verificado_el": "2026-11-23",
-   "origen": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ],
    "copias": null
   },
   {
@@ -8351,6 +8353,757 @@
    "verificado_el": "2026-12-03",
    "origen": [
     "descubridor 26 nov y 3 dic; Juan 3 dic"
+   ]
+  },
+  {
+   "clave": "cult-archive",
+   "nombre": "Cult Archive Fest",
+   "sigla": null,
+   "ciudad": "Cali",
+   "departamento": "Valle del Cauca",
+   "region": "Pacífica",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": "@cultarchivefest",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.instagram.com/cultarchivefest/",
+    "https://filmfreeway.com/CultArchiveFest"
+   ],
+   "nota": "Dudoso. El 15 ago 2026 en el Museo Caliwood sale solo del resumen de FilmFreeway: sin verificar. Perfil pequeño (868 seguidores), últimas publicaciones 14–15 sep 2026. Sin programa ni prensa.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "festicinekids",
+   "nombre": "FesticineKids Cartagena",
+   "sigla": "FesticineKids",
+   "ciudad": "Cartagena",
+   "departamento": "Bolívar",
+   "region": "Caribe",
+   "mes": 9,
+   "mes_texto": "septiembre",
+   "fechas_2026": "22–27 SEP 2026 (28ª)",
+   "web": null,
+   "ig": "@festicinekids",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/502",
+    "https://www.eluniversal.com.co/cultural/2026/09/10/festicinekids-llega-a-su-edicion-28-y-trae-novedades-para-los-mas-pequenos/"
+   ],
+   "nota": "Cine infantil y juvenil, gratis, en Cine Colombia del C.C. Caribe Plaza (Festhome y El Universal, 10 sep 2026). Su web festicinekids.org muestra enlaces a casinos: parece comprometida, no se guarda.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "we-cam-fest",
+   "nombre": "We Cam Fest · Festival de Cine Incluyente y Accesible de Colombia",
+   "sigla": null,
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": "20–30 OCT 2026 (según su bio de IG, única fuente)",
+   "web": "https://wecamfest.com",
+   "ig": "@wecamfest",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.instagram.com/wecamfest/",
+    "https://www.cali.gov.co/calendario/8411/festival-internacional-de-cine-de-cali/",
+    "https://filmmakers.festhome.com/f/5787"
+   ],
+   "nota": "Fundación Cine Social. Tuvo función dentro del FICCALI el 24 oct 2026 (9 cortos, Alcaldía de Cali). Sin programa propio publicado.",
+   "discrepancias": "Las fechas de Festhome son incoherentes entre sí; la edición propia 20–30 oct sale solo de la bio de Instagram.",
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "festmedallo",
+   "nombre": "FestMedallo · Festival Internacional de Cine de Medellín",
+   "sigla": "FestMedallo",
+   "ciudad": "Medellín",
+   "departamento": "Antioquia",
+   "region": "Andina",
+   "mes": 2,
+   "mes_texto": "febrero",
+   "fechas_2026": null,
+   "web": "https://festmedallo.wixsite.com/festmedallo",
+   "ig": "@festmedallo",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://festmedallo.wixsite.com/festmedallo",
+    "https://www.instagram.com/festmedallo/"
+   ],
+   "nota": "Dudoso. Su web anuncia la 12ª edición para el 15–17 FEB 2027. Instagram sin actividad desde 2017 (18 seguidores). Sin sede, programa ni prensa.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ficnor",
+   "nombre": "Festival Internacional de Cine de Norte de Santander",
+   "sigla": "FICNOR",
+   "ciudad": "Cúcuta",
+   "departamento": "Norte de Santander",
+   "region": "Andina",
+   "mes": 8,
+   "mes_texto": "agosto",
+   "fechas_2026": "28 AGO–3 SEP 2026 (Festhome)",
+   "web": null,
+   "ig": "@profronterafilms",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/en/festival/5983",
+    "https://filmmakers.festhome.com/festival/ficnor"
+   ],
+   "nota": "Corporación Frontera Films. Sin prensa de la edición 2026. Web ficnorfestival.com caída: no se guarda.",
+   "discrepancias": "Otra vista de Festhome dice 4–8 SEP 2026.",
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "sftf",
+   "nombre": "SFTF · Sci-Fi and Fantasy Film Festival",
+   "sigla": "SFTF",
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": "@sftffilmfestival",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/en/festival/5003",
+    "https://www.instagram.com/sftffilmfestival/"
+   ],
+   "nota": "Dudoso. 6ª edición con tres fechas distintas y sin sede, programa ni prensa. Según su bio estaría ocurriendo del 1 al 6 dic 2026.",
+   "discrepancias": "FilmFreeway (solo resumen): 25–31 OCT 2026 · Festhome: 17–22 NOV 2026 · bio de Instagram (#SFTF2026): 1–6 DIC 2026.",
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "bugarte",
+   "nombre": "Festival de Cine y Artes Visuales Bugarte",
+   "sigla": "Bugarte",
+   "ciudad": "Buga",
+   "departamento": "Valle del Cauca",
+   "region": "Pacífica",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": null,
+   "web": "https://bugartefestival.org/",
+   "ig": "@festivalbugarte",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/festival-de-cine-y-artes-visuales-bugarte",
+    "https://bugartefestival.org/"
+   ],
+   "nota": "Sin edición 2026: Festhome marca la 18ª como aplazada («Postponed») al 26–30 NOV 2027; antes figuraba para el 17–22 OCT 2026.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "enfocados",
+   "nombre": "Festival de Cine Enfocados",
+   "sigla": null,
+   "ciudad": "Bucaramanga",
+   "departamento": "Santander",
+   "region": "Andina",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": "20–21 OCT 2026 (4ª)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/10/20/hoy-y-manana-en-la-udes-se-cumple-el-festival-de-cine-enfoncados/",
+    "https://www.vanguardia.com/entretenimiento/cultura/magazin-cultural/2026/10/08/enfocados-reunira-historias-de-santander-y-cine-gratuito-en-bucaramanga/"
+   ],
+   "nota": "Muestra universitaria de dos días en la UDES, gratis. Sin web ni Instagram propios.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "fipaz",
+   "nombre": "Festival Juvenil de Cine Ideas para la Paz",
+   "sigla": "FIPAZ",
+   "ciudad": "Armenia",
+   "departamento": "Quindío",
+   "region": "Andina",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": "9–13 NOV 2026 (VII; solo Festhome)",
+   "web": "https://www.ymcaquindio.org/proyectosyprogramas/paza-la-paz/fipaz-festival-ideas-para-la-paz/",
+   "ig": "@ymcaquindio",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/8271",
+    "https://www.ymcaquindio.org/proyectosyprogramas/paza-la-paz/fipaz-festival-ideas-para-la-paz/"
+   ],
+   "nota": "YMCA Quindío; cortos juveniles, chico. La fecha sale solo de Festhome (ficha descuidada), sin prensa. El Instagram es el de la organización.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ficcu",
+   "nombre": "Festival Internacional de Cine de Cúcuta",
+   "sigla": "FICCU",
+   "ciudad": "Cúcuta",
+   "departamento": "Norte de Santander",
+   "region": "Andina",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": "@ficcu_cine",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/1831"
+   ],
+   "nota": "Dudoso. 11ª edición solo en Festhome, sin prensa ni rastro de que ocurriera. Web festival-cucuta.com caída: no se guarda.",
+   "discrepancias": "La misma ficha de Festhome da 20–24 OCT 2026 y 20–24 SEP 2026.",
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ficemb",
+   "nombre": "Festival Itinerante Cine en Mi Barrio Popayán",
+   "sigla": "FICEMB",
+   "ciudad": "Popayán",
+   "departamento": "Cauca",
+   "region": "Pacífica",
+   "mes": 8,
+   "mes_texto": "agosto",
+   "fechas_2026": "25–29 AGO 2026 (XIII; Festhome)",
+   "web": null,
+   "ig": "@ficembpopayan",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/f/9741/1/1",
+    "https://filmmakers.festhome.com/f/2214"
+   ],
+   "nota": "Cortos de 7 a 30 min. 2024 y 2025 fueron en noviembre. Dominio cineenmibarrio.com perdido: no se guarda.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "co-cine",
+   "nombre": "Co-cine Cine & Gastronomía",
+   "sigla": null,
+   "ciudad": "Popayán",
+   "departamento": "Cauca",
+   "region": "Pacífica",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": "22–25 OCT 2026 (3ª)",
+   "web": null,
+   "ig": "@GastronomicoPop",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/8897",
+    "https://radionacional.co/regiones/congreso-gastronomico-popayan-2026"
+   ],
+   "nota": "No es festival: muestra no competitiva dentro del 24º Congreso Gastronómico de Popayán. Candidato a descarte: lo decide Juan.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "mucipi",
+   "nombre": "Muestra de Cine de Pijao",
+   "sigla": "MUCIPI",
+   "ciudad": "Pijao",
+   "departamento": "Quindío",
+   "region": "Andina",
+   "mes": 2,
+   "mes_texto": "febrero",
+   "fechas_2026": "7–8 FEB 2026 (solo Festhome)",
+   "web": "https://fundaciondeltoro.co/mucipi",
+   "ig": "@teatroroman",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/mucipi",
+    "https://fundaciondeltoro.co/mucipi"
+   ],
+   "nota": "Muestra no competitiva de dos días, Fundación del Toro. Candidato a descarte: lo decide Juan.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ficy",
+   "nombre": "Festival Internacional de Cine de Yopal",
+   "sigla": "FICY",
+   "ciudad": "Yopal",
+   "departamento": "Casanare",
+   "region": "Orinoquía",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": null,
+   "web": "https://www.ficyfestival.com",
+   "ig": "@ficyfestival",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.ficyfestival.com",
+    "https://filmmakers.festhome.com/festival/festival-internacional-de-cine-de-yopal-ficy-festival"
+   ],
+   "nota": "Sin edición 2026 encontrada. La de 2025 fue del 2 al 6 oct («más de 70 películas»).",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "cine-upar",
+   "nombre": "Festival Internacional de Cine de Valledupar",
+   "sigla": "Cine Upar",
+   "ciudad": "Valledupar",
+   "departamento": "Cesar",
+   "region": "Caribe",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/3467"
+   ],
+   "nota": "Señal muy débil: sin edición 2026 encontrada, sin web; el Instagram enlazado es el de una productora (@marinesfilms). La de 2025 fue del 31 oct al 3 nov.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ficgs",
+   "nombre": "Festival Internacional de Cine del Gran Santander",
+   "sigla": "FICGS",
+   "ciudad": "Bucaramanga",
+   "departamento": "Santander",
+   "region": "Andina",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": "@festivalficgs",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/9454"
+   ],
+   "nota": "Solo consta la 1ª edición, 1–4 oct 2025 (Bucaramanga y Cúcuta; 198 producciones de 13 países, con MinTIC). Sin edición 2026 encontrada. Dominio festivalficgs.com perdido: no se guarda.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "latente",
+   "nombre": "Latente Cine Fest",
+   "sigla": null,
+   "ciudad": "Ocaña",
+   "departamento": "Norte de Santander",
+   "region": "Andina",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://radionacional.co/cultura/cine/latente-cine-fest-en-ocana"
+   ],
+   "nota": "Solo hay rastro de 2024 (5–10 nov; unos 24 cortos y 13 largos; Corporación Errante Lab). Sin edición 2025 ni 2026 encontradas.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "fica-arauca",
+   "nombre": "Festival Internacional de Cine de Arauca",
+   "sigla": "FICA",
+   "ciudad": "Arauca",
+   "departamento": "Arauca",
+   "region": "Orinoquía",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://radionacional.co/cultura/cine/festival-internacional-de-cine-de-arauca-programacion-y-eventos",
+    "https://alairenoticias.com/cultura/arranca-el-festival-internacional-de-cine-de-arauca/"
+   ],
+   "nota": "Última edición verificada: 5ª, 27–30 sep 2023. Sin edición 2026 encontrada. Su Facebook anunciaría una 6ª sin fecha (solo resumen de buscador, sin verificar).",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "encarrete-isleno",
+   "nombre": "Encarrete Isleño · Festival Sanandresano de Cine y Televisión",
+   "sigla": "FESACTV",
+   "ciudad": "San Andrés",
+   "departamento": "San Andrés y Providencia",
+   "region": "Caribe",
+   "mes": 5,
+   "mes_texto": "mayo",
+   "fechas_2026": null,
+   "web": "https://fesactv.wixsite.com/fesactv",
+   "ig": "@fesactv",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.proimagenescolombia.com/secciones/eventos/evento_interna.php?ntd=875"
+   ],
+   "nota": "Última edición verificada: XV, 23–28 may 2022 (Proimágenes). Sin edición 2026 encontrada. Su Facebook menciona una 18ª «del 28 de mayo al 2 de junio» sin año (solo resumen de buscador, sin verificar).",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "guejari",
+   "nombre": "Festival Itinerante de Cine Comunitario Güejarí",
+   "sigla": null,
+   "ciudad": "Mesetas",
+   "departamento": "Meta",
+   "region": "Orinoquía",
+   "mes": 9,
+   "mes_texto": "septiembre",
+   "fechas_2026": "24–27 SEP 2026 (3ª)",
+   "web": null,
+   "ig": "@festivalguejari",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://elcuartomosquetero.com/sur-del-meta-festival-itinerante-cine-comunitario-guejari-mesetas/",
+    "https://radionacional.co/cine/cine-comunitario-sur-meta"
+   ],
+   "nota": "Itinerante por el sur del Meta: 2024 Puerto Rico, 2025 Puerto Concordia, 2026 Mesetas; sede 2027 sin anunciar. Entrada libre, proyecciones al aire libre, organiza Corporación Juventud Sur del Meta. El Instagram sale de la prensa; no se abrió el perfil.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ficamazonia",
+   "nombre": "Festival Internacional de Cine y Ambiente Itinerante de la Amazonía",
+   "sigla": "FICAMAZONÍA",
+   "ciudad": null,
+   "departamento": null,
+   "region": "Amazonía",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://canaltrece.com.co/noticias/la-tercera-edicion-del-ficamazonia-pone-el-ojo-sobre-la-crisis-ambiental-del-planeta-desde-el-cine/",
+    "https://www.eltiempo.com/colombia/cali/ficamazonia-el-festival-de-cine-que-le-apunta-a-resaltar-producciones-elaboradas-por-comunidades-amazonicas-3394384"
+   ],
+   "nota": "Itinerante (Mocoa, San Vicente del Caguán, Florencia en 2021; Cali en la COP16, 29–31 oct 2024). Sin edición 2025 ni 2026 encontradas. Su web ficamazonia.com abre vacía: no se guarda.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ficc-hek",
+   "nombre": "Festival Internacional de Cine Comunitario Historias en Kilómetros",
+   "sigla": "FICC HEK",
+   "ciudad": "Manaure",
+   "departamento": "Cesar",
+   "region": "Caribe",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": "https://historiasenkilometros.com",
+   "ig": "@historiasenkm",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/7952",
+    "https://historiasenkilometros.com"
+   ],
+   "nota": "Itinerante «Sur a Sur»; base en Tierra Grata (Manaure, Cesar). Última edición verificada: 2ª, 3 sep–4 oct 2025. Sin edición 2026 encontrada. Ojo: el FAGA Perijá (14–16 nov 2026, Tierra Grata) es otro evento, no la 3ª edición.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ecos-shorts",
+   "nombre": "Ecos Shorts Festival",
+   "sigla": null,
+   "ciudad": "Pereira",
+   "departamento": "Risaralda",
+   "region": "Andina",
+   "mes": 2,
+   "mes_texto": "febrero",
+   "fechas_2026": "21 FEB 2026 (una muestra, Casa Hoja)",
+   "web": "https://shortsfest.wixsite.com/ecoshortsfestival",
+   "ig": "@ecos_fest",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/9613",
+    "https://www.plancpereira.com/muestra-de-ecos-shorts-festival/"
+   ],
+   "nota": "Más que festival, son muestras de cortos de un día en un café cultural, con convocatoria en plataformas. Candidato a descarte: lo decide Juan. No confundir con Ciclos Shorts Fest de Riosucio (fichas Festhome 9185 y 9480).",
+   "discrepancias": "Festhome da además 29 MAR 2026 y FilmFreeway 8 MAY 2026 (solo resumen, sin verificar).",
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "celebra-el-mundo",
+   "nombre": "Celebra el Mundo",
+   "sigla": null,
+   "ciudad": "Popayán",
+   "departamento": "Cauca",
+   "region": "Pacífica",
+   "mes": 1,
+   "mes_texto": "enero",
+   "fechas_2026": "12–13 ENE 2026",
+   "web": "https://celebraelmundo.wordpress.com/",
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/5362",
+    "https://celebraelmundo.wordpress.com/"
+   ],
+   "nota": "Muestra no competitiva de dos días sobre fiestas y carnavales, ligada a las Fiestas de Pubenza. Sin parrilla publicada; edición 2027 sin anunciar. Candidato a descarte: lo decide Juan.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "ituango",
+   "nombre": "Festival de Cine Ituango",
+   "sigla": null,
+   "ciudad": "Ituango",
+   "departamento": "Antioquia",
+   "region": "Andina",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": null,
+   "web": null,
+   "ig": "@cineituango",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/4889",
+    "https://infolocal.comfenalcoantioquia.com/index.php/agenda/festicine-ituango-2024"
+   ],
+   "nota": "Última edición verificada: 12ª, 6–10 nov 2024, gratuita, con competencias de largos y cortos. Sin edición 2025 ni 2026 encontradas.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "fiafest",
+   "nombre": "FIAFest Comsabana · Festival Internacional Audiovisual",
+   "sigla": "FIAFest",
+   "ciudad": "Chía",
+   "departamento": "Cundinamarca",
+   "region": "Andina",
+   "mes": 4,
+   "mes_texto": "abril",
+   "fechas_2026": "7–9 ABR 2026 (XII)",
+   "web": "https://www.unisabana.edu.co/programas/unidades-academicas/facultad-de-comunicacion/fiafest",
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.unisabana.edu.co/programas/unidades-academicas/facultad-de-comunicacion/fiafest",
+    "https://www.unisabana.edu.co/noticias/al-dia/fiafest-comsabana-2027-abre-su-convocatoria-internacional-para-cortometrajes",
+    "https://revistasono.com/2026/02/17/fiafest-2026-cine-universitario-chia/"
+   ],
+   "nota": "Universitario de cortos estudiantiles, Universidad de La Sabana (campus Puente del Común). XII: 30 obras latinoamericanas y 27 internacionales. La XIII es en 2027; FilmFreeway daría 9–11 MAR 2027 (solo resumen, sin verificar).",
+   "discrepancias": "Cierre de inscripciones de la XIII: 9 NOV 2026 según la universidad, 13 FEB 2027 según el resumen de FilmFreeway.",
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 3 dic"
    ]
   }
  ]
