@@ -646,6 +646,30 @@
    "id": "f_2877c518a2"
   },
   {
+   "title": "Natillada de la memoria",
+   "type": "event",
+   "section": "🎪 Actividades",
+   "_ancla": [
+    "Parque de la Virgen Moravia - Medellín",
+    "2026-12-03",
+    "18:30"
+   ],
+   "day": "2026-12-03",
+   "time": "18:30",
+   "day_order": 1,
+   "venue": "Parque de la Virgen Moravia - Medellín",
+   "event_kind": "evento",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.instagram.com/p/Dgf54dmjHcj/",
+    "date": "2026-12-03",
+    "lamina": 1
+   },
+   "is_free": true,
+   "_fid": "f_f5961359c9",
+   "id": "f_f5961359c9"
+  },
+  {
    "title": "El silencio de los palafitos",
    "type": "film",
    "section": "🌊 Guardianes del Territorio",
@@ -996,7 +1020,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-03T17:26:01",
+  "fecha": "2026-12-03T18:08:54",
   "plan_sha": "764eedb2dcd3d65e",
   "paso": 5,
   "cmd": "python3 pipeline/ficcmoravia-2026-verificar.py"

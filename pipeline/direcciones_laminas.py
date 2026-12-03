@@ -245,6 +245,15 @@ def main():
             continue
         cargada = clave(sedes[nombre]['address'] or '')
         if not misma(e['clave'], cargada):
+            # `atar` elige por palabras compartidas, y una lámina sin nombre de sede
+            # puede caer en la sede equivocada. Si la dirección ES la de otra sede del
+            # festival, está cargada: el cruce era falso (Under, 3 dic 2026: la lámina
+            # de Perpetua Lab quedó atada a Librería Antimateria).
+            dueña = [n for n, s in sedes.items()
+                     if n != nombre and misma(e['clave'], clave(s['address'] or '') or '')]
+            if dueña:
+                print(f'  ✓ {dueña[0]}: {sedes[dueña[0]]["address"]}  ({e["sc"]}, por dirección)')
+                continue
             fallas.append(f'{nombre}: la lámina dice «{e["linea"]}» ({e["sc"]} {e["donde"]}); '
                           f'el almacén {sedes[nombre]["sid"]} tiene «{sedes[nombre]["address"] or "—"}»')
         else:
