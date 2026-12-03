@@ -13,6 +13,7 @@ from lib import provenance  # noqa: E402
 
 OUT = f'{REPO}/festivals/staging/ficcmoravia-2026-crudo.json'
 URL = 'https://www.instagram.com/p/DgWXeAfjEpo/'
+URL_HIDRO = 'https://www.instagram.com/p/Dgf54dmjHcj/'
 CDCM = 'Centro de Desarrollo Cultural de Moravia'
 AUD = 'Auditorio Centro de Desarrollo Cultural de Moravia'
 PV = 'Parque de la Virgen'
@@ -30,7 +31,7 @@ P = [
  ('03', '10:00', '13:00', 2, 'Deriva sonora de escuchas activas', 'recorrido', ACT, 'Barrio Moravia', 'Colectiva Ancestra'),
  ('03', '14:00', '17:00', 2, 'Luces, cámara, Moravia', 'laboratorio', ACT, 'Corserba', 'Colectivo Sotoboche'),
  ('03', '14:00', '17:00', 2, 'Cianotipia y fotobordado', 'laboratorio', ACT, BERM, 'La Rotativa'),
- ('03', '16:00', '18:00', 2, 'Hidrocorpografía tránsitos del agua', 'minga del pensamiento', ACT, PV, 'Colectiva La Matera'),
+ ('03', '15:00', '18:30', 2, 'Hidrocorpografía tránsitos del agua', 'minga del pensamiento', ACT, PV, 'Colectiva La Matera'),
  ('03', '18:00', '19:00', 2, 'Semillas – Programa 1', None, 'Semillas', AUD, ''),
  ('03', '19:00', None, 2, 'El silencio de los palafitos', None, 'Guardianes del territorio', 'I. E. Fe y Alegría Luis Amigó', ''),
  ('04', '14:00', '17:00', 3, 'Luces, cámara, Moravia', 'laboratorio', ACT, 'Corserba', 'Colectivo Sotoboche'),
@@ -114,6 +115,10 @@ def main():
     for dia, hora, fin, lam, tit, kind, sec, sede, quien in P:
         r = {'dia': f'2026-12-{dia}', 'hora': hora, 'sede': sede, 'acceso': 'Entrada libre',
              '_src': {'url': URL, 'date': '2026-11-30', 'lamina': lam}, 'titulo': tit, 'seccion': sec}
+        if (dia, tit) == ('03', 'Hidrocorpografía tránsitos del agua'):
+            # vigía 3 dic: el post del día (p/Dgf54dmjHcj, lám. 1) la corre a «3:00 A 6:30 P.M.»
+            # (la lám. 2 del carrusel decía 4:00–6:00); manda el post más nuevo
+            r['_src'] = {'url': URL_HIDRO, 'date': '2026-12-03', 'lamina': 1}
         if kind:
             r.update(tipo='evento', event_kind=KIND_APP.get(kind, 'evento'))
         if fin:
