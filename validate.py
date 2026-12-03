@@ -4135,6 +4135,11 @@ try:
         ('aleste-2026', '2026-11-20|19:00|Centro Colombo Americano - Medellín'),   # Fokus Wajda + Al Este Especial
         ('aleste-2026', '2026-11-26|17:00|Cinemateca de Bogotá - Bogotá'),   # Histeria + The Souffleur (IG DfsHqtAlpmC, dos láminas)
         ('cinetoro-2026', '2026-11-14|18:30|Coliseo Institución Educativa Fray José Joaquín Escobar - Toro'),   # Programa 7 + resultados del taller de Nicole Antebi (IG Dfu8yxaI1ws, lámina 1: dos entradas)
+        # Provincia de Vélez 2026 (3 dic): el post de las batallas (p/Dgd0cVlkSH4, dos láminas) dice
+        # «desde las 8:00 de la noche» en el mismo lugar donde la programación pone el largo de
+        # las 8:00; son dos actividades de la misma noche, no una función. El orden real no está publicado
+        ('provinciadevelez-2026', '2026-12-05|20:00|Parque Emilio Ulloa - Barbosa'),   # Tres lunas nuevas + Batalla Freestyle
+        ('provinciadevelez-2026', '2026-12-06|20:00|Estación del Tren - Barbosa'),     # Ayuno y cenizas + Batalla Final · Premiación
     }
     _viol = []
     for _fname in _ACTIVE:
