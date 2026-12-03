@@ -77,5 +77,43 @@
   "antes": {
    "festicineantioquia-2026": "/assets/festicineantioquia-2026/ma-despierta.jpg"
   }
+ },
+ {
+  "work_id": "w_8BX71T0M316C",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03",
+  "quien": "Juan, 3 dic 2026: publicar todo",
+  "sembrada": true,
+  "antes": {
+   "festicineantioquia-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_8BX71T0M316C",
+  "campo": "xref.tmdb",
+  "valor": 1844709,
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03",
+  "quien": "Juan, 3 dic 2026: publicar todo",
+  "sembrada": true,
+  "antes": {
+   "festicineantioquia-2026": "1844709"
+  }
+ },
+ {
+  "work_id": "w_8BX71T0M316C",
+  "campo": "xref.letterboxd",
+  "valor": "ma-despierta",
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03",
+  "quien": "Juan, 3 dic 2026: publicar todo",
+  "sembrada": true,
+  "antes": {
+   "festicineantioquia-2026": "ma-despierta"
+  }
  }
 ]

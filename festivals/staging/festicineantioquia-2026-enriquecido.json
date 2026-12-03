@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "TMDB + letterboxd.com/tmdb/<id>, emparejado con ficha_verifica() (director + año ±1 o duración ±3 min). Lo que no verifica no entra.",
-  "capturado": "2026-11-25"
+  "capturado": "2026-12-03"
  },
  "obras": [
   {
@@ -57,7 +57,7 @@
    "lbSlug": "the-date-is-at-9",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «The Date is At 9» de Carlos Ospina, 18 min = PDF",
    "_director": "Carlos Ospina",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/a-las-9-es-la-cita.jpg",
    "posterSource": "oficial",
    "_afiche": "declarado: https://feelsales.com/wp-content/uploads/2024/06/Poster-A-las-9-es-la-cita.jpg (afiche oficial, Feelsales)",
@@ -239,7 +239,7 @@
    "lbSlug": "alpha-2024-3",
    "_verificado": "declarada a mano: altas.py --sondar: tmdb_director: TMDB 1318803 «Alpha.» — director ✓ y año/duración ✓",
    "_director": "Jan-Willem van Ewijk",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/alpha.jpg",
    "posterSource": "tmdb"
   },
@@ -259,7 +259,7 @@
    "_verificado": "el catálogo ya la tiene (w_8BX765Y6HDGR, festicineantioquia-2026)",
    "work_id": "w_8BX765Y6HDGR",
    "_director": "Uli Decker",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/anima-die-kleider-meines-vaters.jpg",
    "posterSource": "tmdb"
   },
@@ -850,7 +850,7 @@
    "lbSlug": "the-crossing-2021-1",
    "_verificado": "declarada a mano: altas.py --sondar: tmdb_titulo: TMDB 586945 «The Crossing» — director ✓ y año/duración ✓",
    "_director": "Florence Miailhe",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/die-odyssee.jpg",
    "posterSource": "tmdb"
   },
@@ -934,7 +934,7 @@
    "_verificado": "el catálogo ya la tiene (w_8BX7BQFR0V88, festicineantioquia-2026)",
    "work_id": "w_8BX7BQFR0V88",
    "_director": "Camilo Vega",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/el-rey-de-la-montana.jpg",
    "posterSource": "tmdb"
   },
@@ -974,6 +974,25 @@
    "posterSource": "tmdb"
   },
   {
+   "titulo": "Fang i vidre",
+   "tmdb_id": 1844710,
+   "titulo_original": "Fang i vidre",
+   "poster_path": "/d6w1mPioAKKPi4OUh4PBobubqYE.jpg",
+   "synopsis_es": "Después de la DANA de 2024, Enrique, un superviviente de la riada de 1957, enfrenta sus traumas del pasado por medio de la relación con Pau, su sobrino nieto, quien tiene apenas 8 años y es un superviviente de la actual catástrofe.",
+   "synopsis_en": "After the 2024 DANA storm, Enrique, a survivor of the 1957 flood, confronts his past traumas through his relationship with Pau, his great-nephew, barely eight, who survived the current catastrophe.",
+   "genero": "Documental",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 79,
+   "pais_tmdb": "",
+   "lbSlug": "fang-i-vidre",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Fang i vidre",
+   "_director": "Alberto Martínez",
+   "_sondeado": "2026-12-03",
+   "poster": "/assets/festicineantioquia-2026/fang-i-vidre.jpg",
+   "posterSource": "tmdb"
+  },
+  {
    "titulo": "Fiebre",
    "tmdb_id": 743512,
    "titulo_original": "Fiebre",
@@ -988,7 +1007,7 @@
    "lbSlug": "fever-2022-1",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «Fiebre» de Elisa Eliash, CL/PE/BR; 84 min según Cineteca Nacional y Wikipedia, 80 CinemaChile",
    "_director": "Elisa Eliash",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/fiebre.jpg",
    "posterSource": "tmdb"
   },
@@ -1006,7 +1025,7 @@
    "lbSlug": "forest-2024-1",
    "_verificado": "declarada a mano: altas.py --sondar: tmdb_director: TMDB 1258640 «Forest» — director ✓ y año/duración ✓",
    "_director": "Lidia Duda",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/forest.jpg",
    "posterSource": "tmdb"
   },
@@ -1178,7 +1197,7 @@
    "lbSlug": "a-miss",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «A Miss» de Daniel Porto, 2026, 106 min = PDF; afiche de la web del festival «A MISS, um filme de Daniel Porto»",
    "_director": "Daniel Porto",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "sinopsis": "Una ex reina de belleza sueña con que su hija continúe la tradición familiar y gane un certamen de belleza. Sin embargo, ella no tiene ni la aptitud ni el interés para hacerlo. Por otro lado, su hijo parece tener más talento para conquistar la banda y la corona.",
    "_sinopsis": "https://www.mixfilmfest.com/programacion-festival-mix-2026/panorama-mix-2026/largometrajes/558-la-senorita",
    "poster": "/assets/festicineantioquia-2026/la-miss.jpg",
@@ -1832,6 +1851,25 @@
    "posterSource": "tmdb"
   },
   {
+   "titulo": "Ma, despierta",
+   "tmdb_id": 1844709,
+   "titulo_original": "Ma, despierta",
+   "poster_path": "/jJ6dpcOPurlsLZA94u53kpi79dO.jpg",
+   "synopsis_es": "Esther, una mujer con síndrome de Down, enfrenta por primera vez la vida de manera independiente tras perder a su madre sobreprotectora. Inspirada en un caso real ocurrido en Puerto Rico, la historia explora la soledad, la superación y el descubrimiento personal.",
+   "synopsis_en": "Esther, a woman with Down syndrome, faces life on her own for the first time after losing her overprotective mother. Inspired by a true case in Puerto Rico, the story explores loneliness, overcoming hardship and self-discovery.",
+   "genero": "Drama",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 117,
+   "pais_tmdb": "",
+   "lbSlug": "ma-despierta",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Ma, despierta",
+   "_director": "Rolando Gil",
+   "_sondeado": "2026-12-03",
+   "poster": "/assets/festicineantioquia-2026/ma-despierta.jpg",
+   "posterSource": "tmdb"
+  },
+  {
    "titulo": "Make Way for Tomorrow",
    "tmdb_id": 41059,
    "titulo_original": "Make Way for Tomorrow",
@@ -1861,14 +1899,19 @@
      "country": "Colombia",
      "year": 2025,
      "duration": "19 min",
-     "genre": "Drama"
+     "genre": "Drama",
+     "synopsis_en": "Gerardo and Leticia are a couple whose unbreakable bond is about to be tested. Gerardo, a man with a huge heart, sets out to give Leticia back the joy and confidence that always defined her, and embarks on a journey into the world of makeup. With Milex, a well-known influencer, they will discover that beauty goes beyond the surface.",
+     "sinopsis": "Gerardo y Leticia son una pareja cuya conexión inquebrantable será puesta a prueba. Gerardo, un hombre de corazón gigante, decide devolverle a Leticia la alegría y la seguridad que siempre la caracterizaron, y se embarca en un viaje al mundo del maquillaje. Con Milex, reconocida influencer, descubrirán que la belleza va más allá de lo superficial."
     }
    ],
-   "_verificado": "ya publicada en siembrafest-2026: se reusan sus datos",
+   "_sinopsis_de": "ya publicada en siembrafest-2026",
+   "_verificado": "ya publicada en siembrafest-2026: se reusa su sinopsis",
+   "sinopsis": "Gerardo y Leticia son una pareja cuya conexión inquebrantable será puesta a prueba. Gerardo, un hombre de corazón gigante, decide devolverle a Leticia la alegría y la seguridad que siempre la caracterizaron, y se embarca en un viaje al mundo del maquillaje. Con Milex, reconocida influencer, descubrirán que la belleza va más allá de lo superficial.",
    "pais": "Colombia",
    "anio": 2025,
    "duracion_tmdb": 19,
-   "genero": "Drama"
+   "genero": "Drama",
+   "synopsis_en": "Gerardo and Leticia are a couple whose unbreakable bond is about to be tested. Gerardo, a man with a huge heart, sets out to give Leticia back the joy and confidence that always defined her, and embarks on a journey into the world of makeup. With Milex, a well-known influencer, they will discover that beauty goes beyond the surface."
   },
   {
    "titulo": "Maleza",
@@ -2276,7 +2319,7 @@
    "lbSlug": "poker-2011",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «Poker» de Juan Sebastián Valencia, 2011, 76 min = PDF",
    "_director": "Juan Sebastián Valencia",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/poker.jpg",
    "posterSource": "tmdb"
   },
@@ -2891,7 +2934,7 @@
    "_verificado": "el catálogo ya la tiene (w_8BX72CTQS5PJ, festicineantioquia-2026)",
    "work_id": "w_8BX72CTQS5PJ",
    "_director": "Janna Ji Wonders",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/walchensee-forever.jpg",
    "posterSource": "tmdb"
   },
@@ -2914,22 +2957,6 @@
    "_sondeado": "2026-11-24",
    "poster": "/assets/festicineantioquia-2026/yo-y-las-bestias.jpg",
    "posterSource": "tmdb"
-  },
-  {
-   "titulo": "Fang i vidre",
-   "poster": "/assets/festicineantioquia-2026/fang-i-vidre.jpg",
-   "posterSource": "oficial",
-   "_afiche": "declarado: https://festicineantioquia.org/wp-content/uploads/2026/11/03.Fang-i-vidre.jpg (afiche oficial, página Óperas Primas del festival)",
-   "sinopsis": "Después de la DANA de 2024, Enrique, un superviviente de la riada de 1957, enfrenta sus traumas del pasado por medio de la relación con Pau, su sobrino nieto, quien tiene apenas 8 años y es un superviviente de la actual catástrofe.",
-   "_sinopsis": "https://docsvalencia.com/peliculas/fang-i-vidre/"
-  },
-  {
-   "titulo": "Ma, despierta",
-   "poster": "/assets/festicineantioquia-2026/ma-despierta.jpg",
-   "posterSource": "oficial",
-   "_afiche": "declarado: https://festicineantioquia.org/wp-content/uploads/2026/11/06.Ma-despierta.jpg (afiche oficial, página Óperas Primas del festival)",
-   "sinopsis": "La trama sigue a Esther, una mujer con síndrome de Down que, tras la pérdida de su madre sobreprotectora, enfrenta la vida de manera independiente por primera vez. Inspirada en un caso real ocurrido en Puerto Rico, la historia explora temas de soledad, superación y descubrimiento personal.",
-   "_sinopsis": "https://www.nacionsocial.com/entretenimiento/pelicula-ma-despierta-llega-al-festival-de-cine-de-venecia/"
   },
   {
    "titulo": "Discómanos",
@@ -2994,7 +3021,7 @@
    "lbSlug": "the-date-is-at-9",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «The Date is At 9» de Carlos Ospina, 18 min = PDF",
    "_director": "Carlos Ospina",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/a-las-9-es-la-cita.jpg",
    "posterSource": "oficial",
    "_afiche": "declarado: https://feelsales.com/wp-content/uploads/2024/06/Poster-A-las-9-es-la-cita.jpg (afiche oficial, Feelsales)",
@@ -3152,7 +3179,7 @@
    "lbSlug": "alpha-2024-3",
    "_verificado": "declarada a mano: altas.py --sondar: tmdb_director: TMDB 1318803 «Alpha.» — director ✓ y año/duración ✓",
    "_director": "Jan-Willem van Ewijk",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/alpha.jpg",
    "posterSource": "tmdb"
   },
@@ -3171,7 +3198,7 @@
    "_verificado": "el catálogo ya la tiene (w_8BX765Y6HDGR, festicineantioquia-2026)",
    "work_id": "w_8BX765Y6HDGR",
    "_director": "Uli Decker",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/anima-die-kleider-meines-vaters.jpg",
    "posterSource": "tmdb"
   },
@@ -3718,7 +3745,7 @@
    "lbSlug": "the-crossing-2021-1",
    "_verificado": "declarada a mano: altas.py --sondar: tmdb_titulo: TMDB 586945 «The Crossing» — director ✓ y año/duración ✓",
    "_director": "Florence Miailhe",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/die-odyssee.jpg",
    "posterSource": "tmdb"
   },
@@ -3800,7 +3827,7 @@
    "_verificado": "el catálogo ya la tiene (w_8BX7BQFR0V88, festicineantioquia-2026)",
    "work_id": "w_8BX7BQFR0V88",
    "_director": "Camilo Vega",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/el-rey-de-la-montana.jpg",
    "posterSource": "tmdb"
   },
@@ -3838,6 +3865,24 @@
    "poster": "/assets/festicineantioquia-2026/estancia.jpg",
    "posterSource": "tmdb"
   },
+  "Fang i vidre": {
+   "tmdb_id": 1844710,
+   "titulo_original": "Fang i vidre",
+   "poster_path": "/d6w1mPioAKKPi4OUh4PBobubqYE.jpg",
+   "synopsis_es": "Después de la DANA de 2024, Enrique, un superviviente de la riada de 1957, enfrenta sus traumas del pasado por medio de la relación con Pau, su sobrino nieto, quien tiene apenas 8 años y es un superviviente de la actual catástrofe.",
+   "synopsis_en": "After the 2024 DANA storm, Enrique, a survivor of the 1957 flood, confronts his past traumas through his relationship with Pau, his great-nephew, barely eight, who survived the current catastrophe.",
+   "genero": "Documental",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 79,
+   "pais_tmdb": "",
+   "lbSlug": "fang-i-vidre",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Fang i vidre",
+   "_director": "Alberto Martínez",
+   "_sondeado": "2026-12-03",
+   "poster": "/assets/festicineantioquia-2026/fang-i-vidre.jpg",
+   "posterSource": "tmdb"
+  },
   "Fiebre": {
    "tmdb_id": 743512,
    "titulo_original": "Fiebre",
@@ -3852,7 +3897,7 @@
    "lbSlug": "fever-2022-1",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «Fiebre» de Elisa Eliash, CL/PE/BR; 84 min según Cineteca Nacional y Wikipedia, 80 CinemaChile",
    "_director": "Elisa Eliash",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/fiebre.jpg",
    "posterSource": "tmdb"
   },
@@ -3869,7 +3914,7 @@
    "lbSlug": "forest-2024-1",
    "_verificado": "declarada a mano: altas.py --sondar: tmdb_director: TMDB 1258640 «Forest» — director ✓ y año/duración ✓",
    "_director": "Lidia Duda",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/forest.jpg",
    "posterSource": "tmdb"
   },
@@ -4036,7 +4081,7 @@
    "lbSlug": "a-miss",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «A Miss» de Daniel Porto, 2026, 106 min = PDF; afiche de la web del festival «A MISS, um filme de Daniel Porto»",
    "_director": "Daniel Porto",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "sinopsis": "Una ex reina de belleza sueña con que su hija continúe la tradición familiar y gane un certamen de belleza. Sin embargo, ella no tiene ni la aptitud ni el interés para hacerlo. Por otro lado, su hijo parece tener más talento para conquistar la banda y la corona.",
    "_sinopsis": "https://www.mixfilmfest.com/programacion-festival-mix-2026/panorama-mix-2026/largometrajes/558-la-senorita",
    "poster": "/assets/festicineantioquia-2026/la-miss.jpg",
@@ -4679,6 +4724,24 @@
    "poster": "/assets/festicineantioquia-2026/lagrimas-de-fuego.jpg",
    "posterSource": "tmdb"
   },
+  "Ma, despierta": {
+   "tmdb_id": 1844709,
+   "titulo_original": "Ma, despierta",
+   "poster_path": "/jJ6dpcOPurlsLZA94u53kpi79dO.jpg",
+   "synopsis_es": "Esther, una mujer con síndrome de Down, enfrenta por primera vez la vida de manera independiente tras perder a su madre sobreprotectora. Inspirada en un caso real ocurrido en Puerto Rico, la historia explora la soledad, la superación y el descubrimiento personal.",
+   "synopsis_en": "Esther, a woman with Down syndrome, faces life on her own for the first time after losing her overprotective mother. Inspired by a true case in Puerto Rico, the story explores loneliness, overcoming hardship and self-discovery.",
+   "genero": "Drama",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 117,
+   "pais_tmdb": "",
+   "lbSlug": "ma-despierta",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Ma, despierta",
+   "_director": "Rolando Gil",
+   "_sondeado": "2026-12-03",
+   "poster": "/assets/festicineantioquia-2026/ma-despierta.jpg",
+   "posterSource": "tmdb"
+  },
   "Make Way for Tomorrow": {
    "tmdb_id": 41059,
    "titulo_original": "Make Way for Tomorrow",
@@ -5093,7 +5156,7 @@
    "lbSlug": "poker-2011",
    "_verificado": "declarada a mano: altas.py --ficha: TMDB «Poker» de Juan Sebastián Valencia, 2011, 76 min = PDF",
    "_director": "Juan Sebastián Valencia",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/poker.jpg",
    "posterSource": "tmdb"
   },
@@ -5673,7 +5736,7 @@
    "_verificado": "el catálogo ya la tiene (w_8BX72CTQS5PJ, festicineantioquia-2026)",
    "work_id": "w_8BX72CTQS5PJ",
    "_director": "Janna Ji Wonders",
-   "_sondeado": "2026-11-25",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/festicineantioquia-2026/walchensee-forever.jpg",
    "posterSource": "tmdb"
   },
@@ -5714,14 +5777,12 @@
   "El universo de los cortos: Caja de Pandora",
   "Entre patas y sentimientos",
   "Espacios de película: lo que el cine nos enseña sobre los lugares que habitamos",
-  "Fang i vidre",
   "Gente de bien",
   "La barbería",
   "La máquina de los sueños",
   "La sombra del zaguán",
   "La unión hace la industria",
   "Los ignorantes",
-  "Ma, despierta",
   "Made to Shine",
   "Make up: El arte de amar",
   "Mi caballo",
@@ -5747,183 +5808,175 @@
  "_sin_ficha_sondeo": {
   "Aitana": {
    "director": "Isabella Cárdenas Marín",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Animero son de la muerte": {
    "director": "Nadine Holguín Urrego",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Banda Paniagua: 200 años, legado y tradición": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Concierto de Navidad: Escuela de Música Jorge Robledo Ortiz": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Consejo departamental de cinematografía": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Conversando con los actores: María Helena Doering, Patricia Ércole, Ángela Cano, Viviana Santos, Gastón Pauls y Julio Sánchez Coccaro, con Samuel Castro": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Cuando el set se vuelve familia: los vínculos que nacen haciendo cine": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Discómanos": {
    "director": "Luis Montealegre",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Donde todo termina": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Dos realidades, una oportunidad": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "El amor no olvida": {
    "director": "Anselmo Calvo",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "El arte de escribir comedias: por qué necesitamos historias que nos hagan reír": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "El ritmo de un círculo": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "El universo de los cortos: Caja de Pandora": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Entre patas y sentimientos": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Espacios de película: lo que el cine nos enseña sobre los lugares que habitamos": {
    "director": "",
-   "fecha": "2026-11-24"
-  },
-  "Fang i vidre": {
-   "director": "Alberto Martínez",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Gente de bien": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "La barbería": {
    "director": "Juan Esteban Aristizábal",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "La máquina de los sueños": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "La sombra del zaguán": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "La unión hace la industria": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Los ignorantes": {
    "director": "",
-   "fecha": "2026-11-24"
-  },
-  "Ma, despierta": {
-   "director": "Rolando Gil",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Made to Shine": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Make up: El arte de amar": {
    "director": "Daniel Eduardo Calderón Arana",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Mi caballo": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Mácula": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Persiguiendo sueños": {
    "director": "Chhamber, Lexx",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Rescatar por amor": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Sexta versión del Encuentro Artístico y Cultural \"Entre ritmos, danzas y colores\"": {
    "director": "",
-   "fecha": "2026-11-25"
+   "fecha": "2026-12-03"
   },
   "Socios en las buenas y en las malas: el vínculo entre el mánager y el artista": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Subterráneo": {
    "director": "David Berrío, Alejandro Alzate",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Suelo": {
    "director": "Eduar Yosniel Pájaro Peña",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Taller de actuación: \"Actuar es confiar\"": {
    "director": "",
-   "fecha": "2026-11-25"
+   "fecha": "2026-12-03"
   },
   "Taller del Consejo de Cultura: Guion de ficción para cortometraje": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Taller del Consejo de Cultura: Producción para cortometrajes": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Tómate un café con Gastón Pauls, actor, y Samuel Castro": {
    "director": "",
-   "fecha": "2026-11-25"
+   "fecha": "2026-12-03"
   },
   "Tómate un café con Julio Sánchez Cóccaro y Samuel Castro": {
    "director": "",
-   "fecha": "2026-11-25"
+   "fecha": "2026-12-03"
   },
   "Tómate un café con Riccardo Gabrielli y Samuel Castro": {
    "director": "",
-   "fecha": "2026-11-25"
+   "fecha": "2026-12-03"
   },
   "Tómate un café con la actriz María Helena Doering y Samuel Castro": {
    "director": "",
-   "fecha": "2026-11-25"
+   "fecha": "2026-12-03"
   },
   "Una mujer de rostro ya olvidado": {
    "director": "Miguel Solano J",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Una segunda oportunidad": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "Vástago": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   },
   "¿Por qué me olvidaste?": {
    "director": "",
-   "fecha": "2026-11-24"
+   "fecha": "2026-12-03"
   }
  }
 }
