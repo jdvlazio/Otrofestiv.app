@@ -17,8 +17,11 @@ class Bandeja(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.ruta = os.path.join(self.dir.name, 'sub', 'bandeja.json')
+        # la ficha tiene sus propias pruebas (test_fichas.py); aquí deja pasar
+        self._imp, bj._impedimento = bj._impedimento, lambda sc, decision=None: None
 
     def tearDown(self):
+        bj._impedimento = self._imp
         self.dir.cleanup()
 
     def guardian(self, ahora):
@@ -46,6 +49,26 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(self.guardian(T0 + timedelta(hours=5)), 1)
         self.assertEqual(self.cli('--aplicado', 'DfzcCpZm2Uq', '--pr', '1520'), 0)
         self.assertEqual(self.guardian(T0 + timedelta(hours=5)), 0)
+
+    def test_la_ficha_frena_decidir_y_aplicar(self):
+        bj.ingresar(self.ruta, 'x2026', '2026-11-20', POST, T0)
+        bj._impedimento = lambda sc, decision=None: '2 lámina(s) sin leer'
+        self.assertEqual(self.cli('--decidir', 'DfzcCpZm2Uq', 'sin_dato', '--evidencia', 'lámina 1: afiche',
+                                  '--por-que', 'promo'), 2)
+        self.assertEqual(bj.cargar(self.ruta)['posts']['DfzcCpZm2Uq']['estado'], 'pendiente')
+        bj._impedimento = lambda sc, decision=None: None if decision != 'aplicado' else 'dato #3 abierto'
+        self.assertEqual(self.cli('--decidir', 'DfzcCpZm2Uq', 'programacion', '--evidencia', 'lámina 1: 7 pm'), 0)
+        self.assertEqual(self.cli('--aplicado', 'DfzcCpZm2Uq', '--pr', '9'), 2)
+        self.assertEqual(bj.cargar(self.ruta)['posts']['DfzcCpZm2Uq']['estado'], 'decidido')
+
+    def test_decision_nueva_que_la_ficha_ya_no_sostiene_frena(self):
+        despues = datetime(2026, 12, 4, 9, 0)
+        bj.ingresar(self.ruta, 'x2026', '2026-12-20', POST, despues)
+        self.cli('--decidir', 'DfzcCpZm2Uq', 'sin_dato', '--evidencia', 'lámina 1: afiche', '--por-que', 'promo',
+                 ahora=despues)
+        self.assertEqual(self.guardian(despues), 0)
+        bj._impedimento = lambda sc, decision=None: '1 dato(s) abiertos'
+        self.assertEqual(self.guardian(despues), 1)
 
     def test_reglas_de_decision(self):
         bj.ingresar(self.ruta, 'vdc', '2026-11-15', POST, T0)
