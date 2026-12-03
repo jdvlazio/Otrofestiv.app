@@ -18,8 +18,10 @@ const fs   = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
 
+// BUILD=<12 dígitos> conserva un número ya publicado (publicación de solo datos,
+// ver scripts/decidir-build.sh): la copia sale idéntica y ninguna app recarga.
 const now   = new Date();
-const build = [
+const build = /^\d{12}$/.test(process.env.BUILD || '') ? process.env.BUILD : [
   now.getFullYear(),
   String(now.getMonth() + 1).padStart(2, '0'),
   String(now.getDate()).padStart(2, '0'),
