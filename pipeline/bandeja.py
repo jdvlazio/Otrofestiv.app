@@ -30,6 +30,16 @@ PLAZO_H = 4        # horas que un post puede quedar pendiente o decidido sin apl
 CON_DATO = ('palmares', 'programacion')
 DECISIONES = CON_DATO + ('sin_dato',)
 CIERRES = ('palmares_cargado', 'no_compite', 'sin_palmares_publicado')
+# Desde este día una decisión exige FICHA (pipeline/fichas.py): todas las
+# láminas leídas por máquina y cada dato cerrado. Lo decidido antes no se toca.
+CORTE_FICHA = '2026-12-03'
+
+
+def _impedimento(sc, decision=None):
+    """Por qué la ficha no deja decidir (None si deja). Punto único: las
+    pruebas lo reemplazan; nadie más."""
+    import fichas
+    return fichas.impedimento(sc, decision)
 
 
 def _iso(d):
@@ -85,6 +95,9 @@ def decidir(b, sc, decision, evidencia, por_que, ahora):
         raise ValueError('--evidencia es obligatoria: qué dice la lámina («lámina N dice…»)')
     if decision == 'sin_dato' and not (por_que or '').strip():
         raise ValueError('sin_dato exige --por-que')
+    freno = _impedimento(sc, decision)
+    if freno:
+        raise ValueError(f'{sc}: {freno}')
     p = b['posts'][sc]
     p.update({'estado': 'sin_dato' if decision == 'sin_dato' else 'decidido',
               'decision': decision, 'evidencia': evidencia.strip(), 'decidido': _iso(ahora)})
@@ -101,6 +114,9 @@ def aplicado(b, sc, pr, ahora):
         raise ValueError(f'{sc} no está decidido como palmares/programacion (está «{p["estado"]}»)')
     if not pr:
         raise ValueError('--pr es obligatorio')
+    freno = _impedimento(sc, 'aplicado')
+    if freno:
+        raise ValueError(f'{sc}: {freno}')
     p.update({'estado': 'aplicado', 'pr': int(pr), 'aplicado': _iso(ahora)})
     return p
 
@@ -131,6 +147,12 @@ def problemas(b, ahora):
             out.append(f'SIN_DATO SIN POR QUÉ: {tag}')
         if p['estado'] == 'decidido' and ahora - datetime.fromisoformat(p['decidido']) > limite:
             out.append(f'DECIDIDO {p["decision"]} SIN APLICAR >{PLAZO_H} h: {tag} {p["url"]}')
+        # una decisión nueva tiene que seguir sosteniéndose contra su ficha:
+        # atrapa el registro editado a mano y la ficha que se re-leyó después
+        if (p.get('decidido') or '') >= CORTE_FICHA and p['estado'] in ('sin_dato', 'aplicado'):
+            freno = _impedimento(sc, 'sin_dato' if p['estado'] == 'sin_dato' else 'aplicado')
+            if freno:
+                out.append(f'{p["estado"].upper()} QUE LA FICHA NO SOSTIENE: {tag} — {freno}')
     hoy = ahora.date()
     for fid, f in sorted(b['festivales'].items()):
         fin = f.get('fin')

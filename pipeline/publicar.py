@@ -291,6 +291,19 @@ def publicar(fid, forzar=False, ensayo=False):
             _frena('direcciones en láminas', f'✗ NO se publica {fid}:\n' + _r.stdout.strip()
                    + f'\n  python3 pipeline/direcciones_laminas.py {fid}')
 
+    # ── todo post guardado del festival está en la bandeja (3 dic 2026) ──
+    # 22 posts de festivales vigilados estaban guardados y nunca entraron a la
+    # bandeja: nadie los decidió. Los que falten ENTRAN aquí como pendientes y
+    # la publicación frena una vez, para que se fichen antes de dar el dato por
+    # completo. Volver a correr pasa: no tranca el arreglo.
+    import fichas as _fichas
+    from datetime import datetime as _dt
+    _falt = _fichas.cobertura(_dt.now(), fid)
+    if _falt:
+        _frena('posts fuera de la bandeja', f'✗ NO se publica {fid}: {len(_falt)} post(s) guardados nunca '
+               'entraron a la bandeja (ya entraron como pendientes): ' + ', '.join(sc for _, sc in _falt)
+               + '\n  python3 pipeline/fichas.py --fichar ' + ' '.join(sc for _, sc in _falt))
+
     rep = collections.Counter()
     out = {k: v for k, v in b.items() if k not in ('films', 'venues', 'sections')}
     out = limpio(out)
