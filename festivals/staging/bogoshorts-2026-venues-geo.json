@@ -100,5 +100,17 @@
   "lng": -74.0818546,
   "address": "Diagonal 19a #19b-66",
   "_matriz": "s_e023fd68"
+ },
+ "Consulado de las Ánimas - Bogotá": {
+  "lat": 4.6515707,
+  "lng": -74.0709294,
+  "_prec": "maps",
+  "_place_id": "ChIJgSidNc6bP44RClWLlnD_4X0",
+  "_maps_url": "https://maps.google.com/?cid=9070811983528023306&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "_match": "consulado de las animas — Cra. 22 #63-78, Barrios Unidos, Bogotá, Cundinamarca",
+  "_por": "nombre + ciudad",
+  "n": 1,
+  "address": "Cra. 22 #63-78",
+  "_matriz": "s_4ee8550c"
  }
 }

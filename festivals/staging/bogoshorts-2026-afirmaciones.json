@@ -529,13 +529,14 @@
   {
    "funcion": "f_3587c9ac67",
    "casilla": "entrada",
-   "valor": "boleta",
+   "valor": "libre",
    "fuente": {
-    "tipo": "festival-pdf",
-    "url": "https://info.bogoshorts.com/sccs/prensa/2026/docs_2026/24BSFF_acreditaciones2026.pdf",
-    "fecha": "2026-11-25"
+    "tipo": "festival-ig",
+    "url": "https://www.instagram.com/p/DgIbXZKFSLp/",
+    "fecha": "2026-12-03",
+    "publicado": "2026-11-24"
    },
-   "evidencia": "pág. 5: Alianza Francesa está entre las salas con pago; ni el catálogo (pág. 32) da entrada libre, hereda la sede"
+   "evidencia": "lámina 2 del post (coautoría de @bogoshorts y @afbogota): «3 de Diciembre 6:30pm, Alianza Francesa Centro, sala Jules Verne. Entrada libre con inscripción en el formulario de la descripción». Reemplaza la inferencia anterior (acreditaciones pág. 5: Alianza Francesa entre las salas con pago), que hablaba de la sede y no de esta función"
   },
   {
    "funcion": "f_6e17a91f7c",
@@ -756,6 +757,28 @@
     "fecha": "2026-11-25"
    },
    "evidencia": "respuesta por correo a hola@ de Miguel Morales, asistente de dirección (25 nov 2026), que enlaza esta programación: «Es a las 8:00pm»"
+  },
+  {
+   "funcion": "f_cd2bb0c567",
+   "casilla": "requires_registration",
+   "valor": true,
+   "fuente": {
+    "tipo": "festival-ig",
+    "url": "https://www.instagram.com/p/DgbXIBiR1pm/",
+    "fecha": "2026-12-02"
+   },
+   "evidencia": "pie del post del 2 dic: «Entrada con manilla. Si no está acreditado, regístrese aquí: https://bit.ly/NocheFrankenstein10»"
+  },
+  {
+   "funcion": "f_cd2bb0c567",
+   "casilla": "registration_url",
+   "valor": "https://bit.ly/NocheFrankenstein10",
+   "fuente": {
+    "tipo": "festival-ig",
+    "url": "https://www.instagram.com/p/DgbXIBiR1pm/",
+    "fecha": "2026-12-02"
+   },
+   "evidencia": "pie del post del 2 dic: «Entrada con manilla. Si no está acreditado, regístrese aquí: https://bit.ly/NocheFrankenstein10»"
   }
  ]
 }

@@ -41,6 +41,8 @@ def toks_crudo():
     for f in d['funciones']:
         if 'catalogo2026' in f['_src']['url']:
             continue                                  # no es celda de la grilla (Entrega clave IMAGINATÓN, del catálogo)
+        if 'DgcsNLNvcJ1' in f['_src']['url']:
+            continue                                  # tampoco: la Noche de cine animado, anunciada en IG el 2 dic
         import datetime as _dt
         dia, fin = f['dia'], f.get('hasta') or f['dia']
         while dia < fin:        # la VR va en un tramo (`hasta`): se abre día por día para comparar

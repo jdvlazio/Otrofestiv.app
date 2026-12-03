@@ -4062,6 +4062,27 @@
    "corto": "Biblioteca Pública La Victoria",
    "coords_fecha": "2026-11-27"
   },
+  "s_4ee8550c": {
+   "nombre": "Consulado de las Ánimas",
+   "lat": 4.6515707,
+   "lng": -74.0709294,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=9070811983528023306&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJgSidNc6bP44RClWLlnD_4X0",
+    "fecha": "2026-12-03",
+    "fuente": "Google Places (nombre + ciudad)"
+   },
+   "address": "Cra. 22 #63-78",
+   "coords_fecha": "2026-12-03",
+   "alias": [
+    "Consulado de las Ánimas - Bogotá"
+   ],
+   "festivales": [
+    "bogoshorts-2026"
+   ],
+   "ciudad": "Bogotá"
+  },
   "s_4f01e23d": {
    "nombre": "Comfama Aranjuez",
    "lat": 6.2832593,

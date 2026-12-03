@@ -390,6 +390,15 @@ def main():
                       'descripcion': 'Acceso exclusivo para acreditados de las categorías: Aliado, Industria BFM y Participante.',
                       'acceso': 'Entrada con invitación (solo acreditados Aliado, Industria BFM y Participante)',
                       '_src': {'url': 'https://www.instagram.com/p/DgGg1WOu3FA/', 'date': '2026-11-23', 'tipo': 'festival-ig'}})
+    # La Noche de cine animado en el Consulado de las Ánimas no está en la grilla ni en el catálogo:
+    # el festival la anunció el 2 dic (IG). La lámina la titula «NOCHE DE CINE ANIMADO» y dice
+    # «7 cortometrajes en competencia», sin nombrarlos: va sin lista de obras. Solo hay hora de inicio.
+    funciones.append({'dia': '2026-12-04', 'hora': '17:30', 'sede': 'Consulado de las Ánimas', 'sala': '', 'ciudad': 'Bogotá',
+                      'texto_grilla': 'Noche de cine animado', 'titulo': 'Noche de cine animado', 'seccion': 'Eventos especiales',
+                      'tipo': 'evento', 'type': 'event', 'event_kind': 'evento', 'has_qa': False,
+                      'descripcion': 'Selección de cortometrajes de la Competencia Nacional de Animación y conversatorio. Entrada libre antes de las 8:00 p. m.',
+                      'acceso': 'Entrada libre antes de las 8:00 p. m.',
+                      '_src': {'url': 'https://www.instagram.com/p/DgcsNLNvcJ1/', 'date': '2026-12-02', 'tipo': 'festival-ig'}})
     # VR abierta varios días: UNA función info por tramo continuo del mismo horario ([abierta-varios-dias])
     vr = [f for f in funciones if f.get('codigo') == 'CVR']
     for desde, hasta in (('2026-12-02', '2026-12-04'), ('2026-12-05', '2026-12-06')):
