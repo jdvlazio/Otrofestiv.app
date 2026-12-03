@@ -1851,6 +1851,7 @@ export const SECTION_ARCHETYPES = {
   '🌍 Franja Internacional': 'Cortos / Programas',   // Bogotá Horror 8
   '🌙 Clausura': 'Clausura',   // Bogotá Horror 8
   '🎙️ Comunicaciones': 'Charlas / Industria',
+  '🎤 Batalla Freestyle': 'Especiales / Eventos',   // Provincia de Vélez 2026 (rótulo de las láminas del festival)
   // ── Festival de Cine de Jardín 11 · Jardín, Antioquia ──────────────────
   '🎬 Muestra Central': 'Muestra / País',
   '🔮 Caleidoscopio': 'Competencia',
