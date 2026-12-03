@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-02",
+ "_actualizado": "2026-12-03",
  "festivales": [
   {
    "clave": "fecisla",
@@ -6874,7 +6874,7 @@
     "ancla_2026-10-11": null,
     "fuentes_lista_2026-10-20": null
    },
-   "inicio_2026": "2026-11-28",
+   "inicio_2026": "2026-12-09",
    "conclusion": "esperando",
    "fuentes_miradas": {
     "web": [
@@ -6907,6 +6907,12 @@
       "fecha": "2026-12-02",
       "resultado": "nada",
       "nota": "solo la edición 2025"
+     },
+     {
+      "url": "https://ficgofestival.com",
+      "fecha": "2026-12-03",
+      "resultado": "nada",
+      "nota": "solo la edición 2025"
      }
     ],
     "redes": [
@@ -6920,6 +6926,12 @@
       "fecha": "2026-12-02",
       "resultado": "encontro",
       "nota": "imagen oficial 2026: 9–12 dic, entrada gratis (Apify)"
+     },
+     {
+      "url": "https://www.instagram.com/ficgo_oficial/",
+      "fecha": "2026-12-03",
+      "resultado": "nada",
+      "nota": "sin posts nuevos desde el 2 dic"
      }
     ],
     "sede": [
@@ -6982,6 +6994,12 @@
       "fecha": "2026-11-27",
       "resultado": "encontro",
       "nota": "Festhome dice 9–12 dic 2026; contradice el inicio 28 nov del ancla (extracto FilmFreeway). Sin programación."
+     },
+     {
+      "url": "https://filmmakers.festhome.com/festival/festival-internacional-de-cine-golfo-de-morrosquillo-ficgo",
+      "fecha": "2026-12-03",
+      "resultado": "extracto",
+      "nota": "buscador: Festhome dice 28 nov–1 dic 2026; el IG del festival (DgQ6pEZpi5K) dice 9–12 dic y manda"
      }
     ]
    }
@@ -7045,6 +7063,12 @@
       "fecha": "2026-12-02",
       "resultado": "nada",
       "nota": "Wix sin texto útil de 2026"
+     },
+     {
+      "url": "https://changuitovisual.wixsite.com/changuitovisual",
+      "fecha": "2026-12-03",
+      "resultado": "nada",
+      "nota": "Wix sin fechas ni programa; convocatoria «Sé una sede»"
      }
     ],
     "redes": [
@@ -7059,6 +7083,12 @@
       "fecha": "2026-11-28",
       "resultado": "nada",
       "nota": "perfil personal sin publicaciones públicas"
+     },
+     {
+      "url": "https://www.instagram.com/changuitofilmfestival/",
+      "fecha": "2026-12-03",
+      "resultado": "nada",
+      "nota": "sin posts nuevos"
      }
     ],
     "sede": [
@@ -7116,6 +7146,12 @@
       "fecha": "2026-12-02",
       "resultado": "extracto",
       "nota": "solo resultado de búsqueda: Festhome da 17 dic 2026, no competitivo"
+     },
+     {
+      "url": "https://filmmakers.festhome.com/festival/10141",
+      "fecha": "2026-12-03",
+      "resultado": "extracto",
+      "nota": "buscador: festival 17 dic, notificación 8 dic; sin sede ni programa"
      }
     ]
    }
@@ -7369,6 +7405,12 @@
       "fecha": "2026-12-02",
       "resultado": "nada",
       "nota": "nada de la edición 2026"
+     },
+     {
+      "url": "https://www.tengofefilms.com/",
+      "fecha": "2026-12-03",
+      "resultado": "nada",
+      "nota": "nada de la edición 2026"
      }
     ],
     "redes": [
@@ -7382,6 +7424,12 @@
       "fecha": "2026-12-02",
       "resultado": "nada",
       "nota": "Apify: sin publicar desde el 25 oct"
+     },
+     {
+      "url": "https://www.instagram.com/p/DgdY4n_qtOW/",
+      "fecha": "2026-12-03",
+      "resultado": "encontro",
+      "nota": "post 2 dic: taller Laboratorio de Cine Hecho con Celular, 4 dic 2–6 pm, Parque Las Nieves; 9.ª edición / 4.ª en Barranquilla. Sin fechas del festival ni programación."
      }
     ],
     "sede": [
@@ -7435,6 +7483,12 @@
       "fecha": "2026-11-27",
       "resultado": "nada",
       "nota": "Sin programación ni fechas confirmadas en buscador."
+     },
+     {
+      "url": "https://radionacional.co/noticias-colombia/festival-de-cine-hecho-con-celular-entregara-premios-de-10-millones",
+      "fecha": "2026-12-03",
+      "resultado": "extracto",
+      "nota": "buscador: 8–12 dic, máx. 30 cortos en Cinépolis VIP Barranquilla; sin programación"
      }
     ],
     "obras": [
@@ -7503,6 +7557,12 @@
       "fecha": "2026-12-02",
       "resultado": "nada",
       "nota": "sin resolución de seleccionados ni programación de Cine Chicú"
+     },
+     {
+      "url": "https://tenjoculturayturismo.gov.co/sites/default/files/2026-11/resolucion-143-de-2026.pdf",
+      "fecha": "2026-12-03",
+      "resultado": "encontro",
+      "nota": "Res. 143 (30 nov): 7–12 dic confirmado; 143 postulaciones; seleccionados se publican 5 dic; exhibición + foro IA 7–12 dic, III Encuentro de audiovisuales de Tenjo y premiación 12 dic. Sin sedes ni horas."
      }
     ],
     "redes": [
@@ -7517,6 +7577,18 @@
       "fecha": "2026-12-02",
       "resultado": "nada",
       "nota": "5 posts nuevos (Apify, 29 nov–2 dic), institucionales; nada de Cine Chicú"
+     },
+     {
+      "url": "https://www.instagram.com/p/DgdO_UVo3ig/",
+      "fecha": "2026-12-03",
+      "resultado": "nada",
+      "nota": "Agenda Diciembre 2026 del IMCTT (2 dic): no lista Cine Chicú"
+     },
+     {
+      "url": "https://www.instagram.com/imct.tenjo/",
+      "fecha": "2026-12-03",
+      "resultado": "nada",
+      "nota": "posts 28 nov–3 dic sin Cine Chicú"
      }
     ],
     "sede": [
