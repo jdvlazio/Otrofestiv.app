@@ -170,7 +170,7 @@
    "fechas_2026": "23–27 FEB 2026 (10ª)",
    "web": "https://www.sanfici.com/",
    "ig": "@sanficifestival",
-   "estado": "pasado_2026",
+   "estado": "radar",
    "id_config": null,
    "issue": null,
    "apoyo": null,
@@ -178,13 +178,14 @@
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=9",
     "https://filmmakers.festhome.com/festival/4227",
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?tipo=1&pagina=5",
-    "https://www.sanfici.com/"
+    "https://www.sanfici.com/",
+    "https://www.instagram.com/p/DY0lSnHDilD/"
    ],
-   "nota": "9ª edición en 2025 (Teatro Santander); la de 2026 sería la 10ª. Sin crónica de la edición 2026 ya hecha.",
+   "nota": "9ª edición en 2025 (Teatro Santander); la de 2026 sería la 10ª. Sin crónica de la edición 2026 ya hecha. · 3 dic 2026: la 11ª edición es en febrero de 2027 (Juan, con el post del festival instagram.com/p/DY0lSnHDilD/); Festhome da 22–26 FEB 2027. La 10ª (23–27 FEB 2026) ya pasó.",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 2,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-03",
    "origen": [
     "ancla 11 oct: calendario 11 oct",
     "lista de fuentes/ (20 oct)"
@@ -8297,6 +8298,60 @@
    "verificado_el": null,
    "origen": null,
    "copias": null
+  },
+  {
+   "clave": "terra",
+   "nombre": "TERRA Film Festival",
+   "sigla": null,
+   "ciudad": "Medellín",
+   "departamento": "Antioquia",
+   "region": "Andina",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": null,
+   "web": null,
+   "ig": "@terrafilmfest",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.instagram.com/terrafilmfest/"
+   ],
+   "nota": "Juan, 3 dic 2026: «ya pasó hace unas semanas». Fecha exacta sin verificar. El descubridor traía 11 dic (Teatro Lumière) desde FilmFreeway: no es la fecha de la edición 2026.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 26 nov y 3 dic; Juan 3 dic"
+   ]
+  },
+  {
+   "clave": "entelekia",
+   "nombre": "Festival de Cine Breve Entelekia",
+   "sigla": null,
+   "ciudad": "Ipiales",
+   "departamento": "Nariño",
+   "region": "Andina",
+   "mes": 12,
+   "mes_texto": "diciembre",
+   "fechas_2026": "11 DIC (premiación y muestra, según prensa local)",
+   "web": null,
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [],
+   "nota": null,
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 3 dic 2026: queda por fuera; muy pequeño y grabados con celular.",
+   "importancia": null,
+   "verificado_el": "2026-12-03",
+   "origen": [
+    "descubridor 26 nov y 3 dic; Juan 3 dic"
+   ]
   }
  ]
 }
