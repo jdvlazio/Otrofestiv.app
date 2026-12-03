@@ -41,7 +41,7 @@ DOS TRABAJOS, Y EL SEGUNDO ES EL QUE DUELE.
     python3 pipeline/publicar.py <id> --forzar   # sí, quiero perder esos datos / publicar sin sello
     python3 pipeline/publicar.py <id> --ensayo   # corre TODAS las compuertas, no escribe nada
 """
-import json, os, sys, collections
+import json, os, subprocess, sys, collections
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib
@@ -276,6 +276,20 @@ def publicar(fid, forzar=False, ensayo=False):
     if _sp:
         _frena('sedes sin pin verificado', f'✗ NO se publica {fid}: sedes sin pin verificado:\n  · ' + '\n  · '.join(_sp)
                + f'\n  python3 pipeline/geocodificar.py {fid} --pendientes')
+
+    # ── toda dirección publicada en una lámina, leída y cargada (3 dic 2026) ──
+    # FICC Moravia ponía la dirección exacta de cada sede DENTRO de la lámina de
+    # cada función; leí pies y programación general y no abrí las demás. Este
+    # guardián abre todas las láminas de la cuenta del festival y frena si una
+    # quedó sin leer o si su dirección no es la del almacén. Ni con --forzar.
+    import direcciones_laminas as _dl
+    _cta = _dl.cuenta_de(fid)
+    if _cta:
+        _r = subprocess.run([sys.executable, f'{REPO}/pipeline/direcciones_laminas.py', fid],
+                            capture_output=True, text=True)
+        if _r.returncode:
+            _frena('direcciones en láminas', f'✗ NO se publica {fid}:\n' + _r.stdout.strip()
+                   + f'\n  python3 pipeline/direcciones_laminas.py {fid}')
 
     rep = collections.Counter()
     out = {k: v for k, v in b.items() if k not in ('films', 'venues', 'sections')}
