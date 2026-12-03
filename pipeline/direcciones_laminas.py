@@ -105,25 +105,37 @@ def urls_de(post):
     return imgs or ([post['displayUrl']] if post.get('displayUrl') else [])
 
 
-def laminas_de(post, bajar=True):
-    """[(ruta|None, url)] — None si no está en disco y no se pudo bajar."""
+def laminas_de(post, bajar=True, fid=None):
+    """[(ruta|None, url)] — None si no está en disco y no se pudo bajar.
+
+    Una carpeta puede venir numerada desde 00 (bajadas viejas) o desde 01: se
+    mira cuál es antes de buscar, o se lee la lámina vecina y la última «falta».
+    También vale la copia que el onboarding dejó en fuentes/<festival>/ig/<sc>/.
+    """
     sc = post['shortCode']
+    urls = urls_de(post)
+    carpetas = [f'{LAMINAS}/{sc}'] + ([f'{REPO}/fuentes/{fid}/ig/{sc}'] if fid else [])
     out = []
-    for i, url in enumerate(urls_de(post), 1):
-        ruta = f'{LAMINAS}/{sc}/{i:02d}.jpg'
-        if not os.path.exists(ruta):
-            alt = sorted(glob.glob(f'{LAMINAS}/{sc}/{i}.jpg') + glob.glob(f'{LAMINAS}/{sc}/{i:02d}.*'))
+    for i, url in enumerate(urls, 1):
+        ruta = None
+        for c in carpetas:
+            base0 = bool(glob.glob(f'{c}/00.*')) and not glob.glob(f'{c}/{len(urls):02d}.*')
+            n = i - 1 if base0 else i
+            alt = sorted(glob.glob(f'{c}/{n:02d}.jp*g') + glob.glob(f'{c}/{n:02d}.png') +
+                         glob.glob(f'{c}/{n:02d}.webp') + ([] if base0 else glob.glob(f'{c}/{n}.jpg')))
             if alt:
                 ruta = alt[0]
-            elif bajar:
-                try:
-                    os.makedirs(os.path.dirname(ruta), exist_ok=True)
-                    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-                    data = urllib.request.urlopen(req, timeout=30).read()
-                    open(ruta, 'wb').write(data)
-                except Exception:
-                    ruta = None
-            else:
+                break
+        if ruta is None and bajar:
+            ruta = f'{LAMINAS}/{sc}/{i:02d}.jpg'
+            if glob.glob(f'{LAMINAS}/{sc}/00.*'):
+                ruta = f'{LAMINAS}/{sc}/{i - 1:02d}.jpg'
+            try:
+                os.makedirs(os.path.dirname(ruta), exist_ok=True)
+                req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+                data = urllib.request.urlopen(req, timeout=30).read()
+                open(ruta, 'wb').write(data)
+            except Exception:
                 ruta = None
         out.append((ruta, url))
     return out
@@ -170,7 +182,7 @@ def hallazgos(fid, cuenta, bajar=True):
             posts.append(p)
     sin_leer, encontradas, rutas = [], [], {}
     for p in posts:
-        for ruta, url in laminas_de(p, bajar):
+        for ruta, url in laminas_de(p, bajar, fid):
             if ruta is None:
                 sin_leer.append((p['shortCode'], url))
             else:
