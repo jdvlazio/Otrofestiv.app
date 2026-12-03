@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "https://info.bogoshorts.com/sccs/prensa/2026/docs_2026/24BSFF_programacion2026.pdf",
-  "capturado": "2026-11-27",
+  "capturado": "2026-12-03",
   "metodo": "pdftotext -bbox: columna por x del encabezado, fila por la hora más cercana dentro del espacio"
  },
  "funciones": [
@@ -13101,6 +13101,27 @@
    "_src": {
     "url": "https://www.instagram.com/p/DgGg1WOu3FA/",
     "date": "2026-11-23",
+    "tipo": "festival-ig"
+   }
+  },
+  {
+   "dia": "2026-12-04",
+   "hora": "17:30",
+   "sede": "Consulado de las Ánimas",
+   "sala": "",
+   "ciudad": "Bogotá",
+   "texto_grilla": "Noche de cine animado",
+   "titulo": "Noche de cine animado",
+   "seccion": "Eventos especiales",
+   "tipo": "evento",
+   "type": "event",
+   "event_kind": "evento",
+   "has_qa": false,
+   "descripcion": "Selección de cortometrajes de la Competencia Nacional de Animación y conversatorio. Entrada libre antes de las 8:00 p. m.",
+   "acceso": "Entrada libre antes de las 8:00 p. m.",
+   "_src": {
+    "url": "https://www.instagram.com/p/DgcsNLNvcJ1/",
+    "date": "2026-12-02",
     "tipo": "festival-ig"
    }
   }

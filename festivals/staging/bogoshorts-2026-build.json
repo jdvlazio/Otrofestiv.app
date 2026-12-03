@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "https://info.bogoshorts.com/sccs/prensa/2026/docs_2026/24BSFF_programacion2026.pdf",
-  "capturado": "2026-11-27",
+  "capturado": "2026-12-03",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "radar": 575,
@@ -358,6 +358,20 @@
    "lng": -74.0818546,
    "address": "Diagonal 19a #19b-66",
    "_matriz": "s_e023fd68"
+  },
+  "Consulado de las Ánimas - Bogotá": {
+   "short": "Consulado de las Ánimas",
+   "city": "Bogotá",
+   "lat": 4.6515707,
+   "lng": -74.0709294,
+   "_prec": "maps",
+   "_place_id": "ChIJgSidNc6bP44RClWLlnD_4X0",
+   "_maps_url": "https://maps.google.com/?cid=9070811983528023306&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "_match": "consulado de las animas — Cra. 22 #63-78, Barrios Unidos, Bogotá, Cundinamarca",
+   "_por": "nombre + ciudad",
+   "n": 1,
+   "address": "Cra. 22 #63-78",
+   "_matriz": "s_4ee8550c"
   }
  },
  "_avisos_id": [],
@@ -6212,7 +6226,7 @@
    "description_lang": "es",
    "_fid": "f_3587c9ac67",
    "id": "f_3587c9ac67",
-   "is_free": false,
+   "is_free": true,
    "_procedencia": {
     "day": {
      "tipo": "festival-web",
@@ -6231,9 +6245,10 @@
      "fecha": "2026-11-13"
     },
     "entrada": {
-     "tipo": "festival-pdf",
-     "fecha": "2026-11-25",
-     "url": "https://info.bogoshorts.com/sccs/prensa/2026/docs_2026/24BSFF_acreditaciones2026.pdf"
+     "tipo": "festival-ig",
+     "fecha": "2026-12-03",
+     "publicado": "2026-11-24",
+     "url": "https://www.instagram.com/p/DgIbXZKFSLp/"
     },
     "requires_registration": {
      "tipo": "festival-web",
@@ -14558,6 +14573,8 @@
    "_fid": "f_cd2bb0c567",
    "id": "f_cd2bb0c567",
    "is_free": true,
+   "requires_registration": true,
+   "registration_url": "https://bit.ly/NocheFrankenstein10",
    "_procedencia": {
     "day": {
      "tipo": "festival-web",
@@ -14579,6 +14596,16 @@
      "tipo": "festival-web",
      "fecha": "2026-11-24",
      "url": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/011_aliens.html"
+    },
+    "requires_registration": {
+     "tipo": "festival-ig",
+     "fecha": "2026-12-02",
+     "url": "https://www.instagram.com/p/DgbXIBiR1pm/"
+    },
+    "registration_url": {
+     "tipo": "festival-ig",
+     "fecha": "2026-12-02",
+     "url": "https://www.instagram.com/p/DgbXIBiR1pm/"
     },
     "has_qa": {
      "tipo": "festival-web",
@@ -22777,6 +22804,71 @@
     }
    },
    "duration": "60 min"
+  },
+  {
+   "title": "Noche de cine animado",
+   "type": "event",
+   "section": "🎉 Eventos Especiales",
+   "_ancla": [
+    "Consulado de las Ánimas - Bogotá",
+    "2026-12-04",
+    "17:30"
+   ],
+   "day": "2026-12-04",
+   "time": "17:30",
+   "day_order": 3,
+   "venue": "Consulado de las Ánimas - Bogotá",
+   "event_kind": "evento",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.instagram.com/p/DgcsNLNvcJ1/",
+    "date": "2026-12-02",
+    "tipo": "festival-ig"
+   },
+   "description": "Selección de cortometrajes de la Competencia Nacional de Animación y conversatorio. Entrada libre antes de las 8:00 p. m.",
+   "description_lang": "es",
+   "_fid": "f_445ea3c6e0",
+   "id": "f_445ea3c6e0",
+   "is_free": true,
+   "_procedencia": {
+    "day": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "time": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "venue": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "entrada": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "has_qa": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "title": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "type": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "event_kind": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-02"
+    },
+    "duration": {
+     "tipo": "regla",
+     "marca": "estimado"
+    }
+   },
+   "duration": "60 min"
   }
  ],
  "_avisos_duracion": [
@@ -22785,8 +22877,8 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-11-27T14:29:51",
-  "plan_sha": "c7ef5255110fedd6",
+  "fecha": "2026-12-03T06:56:47",
+  "plan_sha": "359edf861b367e4a",
   "paso": 11,
   "cmd": "python3 pipeline/encuadrar-posters.py bogoshorts-2026 --aplicar --desde festivals/staging/bogoshorts-2026-build.json"
  }
