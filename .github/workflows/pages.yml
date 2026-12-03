@@ -58,6 +58,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # decidir-build.sh compara contra el commit de producción
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
@@ -67,7 +69,8 @@ jobs:
         env:
           TZ: America/Bogota
         run: |
-          node scripts/bump-version.js
+          # Solo datos desde lo publicado → mismo build: nadie recarga (3 dic 2026)
+          BUILD=$(sh scripts/decidir-build.sh) node scripts/bump-version.js
           # qué commit se publica: lo lee el job `vigilar`
           node -e "const f='version.json',v=require('./'+f);v.commit=process.env.GITHUB_SHA;require('fs').writeFileSync(f,JSON.stringify(v,null,2)+'\\n')"
           echo "build: $(node -p "require('./version.json').android") · commit: $GITHUB_SHA"
