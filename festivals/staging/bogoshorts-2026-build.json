@@ -14447,7 +14447,7 @@
     "17:00"
    ],
    "day": "2026-12-05",
-   "time": "17:00",
+   "time": "16:00",
    "day_order": 4,
    "venue": "Teatro al aire libre La Media Torta - Bogotá",
    "has_qa": false,
@@ -14581,8 +14581,9 @@
      "fecha": "2026-11-13"
     },
     "time": {
-     "tipo": "festival-web",
-     "fecha": "2026-11-13"
+     "tipo": "juan",
+     "fecha": "2026-12-03",
+     "frase": "Ellos nunca respondieron, así que pongamos la más temprano, para que la gente no llegue tarde en caso tal (regla del 17 oct 2026, aplicada sin preguntar cada vez)"
     },
     "venue": {
      "tipo": "festival-web",
@@ -22877,7 +22878,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-03T06:56:47",
+  "fecha": "2026-12-03T07:24:42",
   "plan_sha": "359edf861b367e4a",
   "paso": 11,
   "cmd": "python3 pipeline/encuadrar-posters.py bogoshorts-2026 --aplicar --desde festivals/staging/bogoshorts-2026-build.json"
