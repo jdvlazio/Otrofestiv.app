@@ -53,7 +53,20 @@ FUNCIONES = {
 EVENTOS = [
            {'titulo': 'Conversatorio: La realidad y el destino', 'dia': '2026-12-05', 'hora': '19:30',
             'sede': 'Parque Emilio Ulloa', 'seccion': 'Conversatorios', 'tipo': 'evento',
-            'event_kind': 'conversatorio', 'invitados': 'Rodrigo Dimaté, María Jimena Barreto y Luis Carlos Torres'}]
+            'event_kind': 'conversatorio', 'invitados': 'Rodrigo Dimaté, María Jimena Barreto y Luis Carlos Torres'},
+           # IG Dgd0cVlkSH4 (3 dic, pie vacío, 3 láminas; la 3.ª repite la 2.ª byte a byte). Título, sede, día y
+           # hora tal cual pintados. Lámina 1: «BATALLA FREESTYLE · RAGNAROK LEAGUE · PARQUE EMILIO ULLOA ·
+           # 5 DE DICIEMBRE · DESDE LAS 8:00 DE LA NOCHE» (y, cortado abajo, «CIERRE FESTIVAL DE CINE»).
+           # Lámina 2: «BATALLA FINAL FREESTYLE · RAGNAROK LEAGUE · PREMIACIÓN · ESCENARIO ESTACIÓN DEL
+           # FERROCARRIL, PLAZA DE MERCADO · 6 DE DICIEMBRE · DESDE LAS 8:00 DE LA NOCHE».
+           # La «Estación del Ferrocarril, Plaza de Mercado» es la sede que ya está como «Estación del Tren».
+           # Sin duración ni inscripción: las láminas no las dan.
+           {'titulo': 'Batalla Freestyle Ragnarok League', 'dia': '2026-12-05', 'hora': '20:00',
+            'sede': 'Parque Emilio Ulloa', 'seccion': 'Batalla Freestyle', 'tipo': 'evento', 'event_kind': 'evento',
+            '_src': {'url': f'{IG}Dgd0cVlkSH4/', 'date': '2026-12-03', 'tipo': 'festival-ig', 'lamina': 1}},
+           {'titulo': 'Batalla Final Freestyle Ragnarok League · Premiación', 'dia': '2026-12-06', 'hora': '20:00',
+            'sede': 'Estación del Tren', 'seccion': 'Batalla Freestyle', 'tipo': 'evento', 'event_kind': 'evento',
+            '_src': {'url': f'{IG}Dgd0cVlkSH4/', 'date': '2026-12-03', 'tipo': 'festival-ig', 'lamina': 2}}]
 INICIO, FIN = '2026-11-30', '2026-12-06'   # programación del festival (FB, 27 nov)
 assert all(INICIO <= d <= FIN for d, _ in FUNCIONES), 'función fuera de los días oficiales'
 CAMPOS = ('director', 'pais', 'anio', 'duracion_min', 'sinopsis', 'synopsis_en')
@@ -90,7 +103,8 @@ def main():
             f['has_qa'] = True
         out.append(f)
     for e in EVENTOS:
-        out.append({**e, 'acceso': 'Entrada libre', '_src': {'url': CORREO, 'date': '2026-11-27', 'tipo': 'festival'}})
+        out.append({**{k: v for k, v in e.items() if k != '_src'}, 'acceso': 'Entrada libre',
+                    '_src': e.get('_src') or {'url': CORREO, 'date': '2026-11-27', 'tipo': 'festival'}})
     out.sort(key=lambda f: (f['dia'], f['hora']))
     json.dump({'_provenance': provenance('IG @9_festcineprovinciadevelez (láminas) vía provinciadevelez-2026-catalogo.json'),
                'funciones': out}, io.open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

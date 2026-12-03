@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "IG @9_festcineprovinciadevelez (láminas) vía provinciadevelez-2026-catalogo.json",
-  "capturado": "2026-11-29"
+  "capturado": "2026-12-03"
  },
  "funciones": [
   {
@@ -384,6 +384,22 @@
    "sinopsis": "Cuenta cómo abrir una pequeña puerta en la juventud puede traer problemas enormes: quien siembra vientos cosecha tempestades."
   },
   {
+   "titulo": "Batalla Freestyle Ragnarok League",
+   "dia": "2026-12-05",
+   "hora": "20:00",
+   "sede": "Parque Emilio Ulloa",
+   "seccion": "Batalla Freestyle",
+   "tipo": "evento",
+   "event_kind": "evento",
+   "acceso": "Entrada libre",
+   "_src": {
+    "url": "https://www.instagram.com/p/Dgd0cVlkSH4/",
+    "date": "2026-12-03",
+    "tipo": "festival-ig",
+    "lamina": 1
+   }
+  },
+  {
    "titulo": "El fantástico Sr. Fox",
    "dia": "2026-12-06",
    "hora": "18:00",
@@ -441,6 +457,22 @@
    "director": "Rodrigo Dimaté",
    "sinopsis": "Lleva la tragedia de Edipo Rey a las tragedias urbanas de los jóvenes colombianos de hoy.",
    "has_qa": true
+  },
+  {
+   "titulo": "Batalla Final Freestyle Ragnarok League · Premiación",
+   "dia": "2026-12-06",
+   "hora": "20:00",
+   "sede": "Estación del Tren",
+   "seccion": "Batalla Freestyle",
+   "tipo": "evento",
+   "event_kind": "evento",
+   "acceso": "Entrada libre",
+   "_src": {
+    "url": "https://www.instagram.com/p/Dgd0cVlkSH4/",
+    "date": "2026-12-03",
+    "tipo": "festival-ig",
+    "lamina": 2
+   }
   }
  ]
 }

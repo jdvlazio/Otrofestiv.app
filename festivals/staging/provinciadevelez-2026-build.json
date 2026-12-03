@@ -2,10 +2,10 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "IG @9_festcineprovinciadevelez (láminas) vía provinciadevelez-2026-catalogo.json",
-  "capturado": "2026-11-29",
+  "capturado": "2026-12-03",
   "ensamblador": "pipeline/ensamblar.py"
  },
- "_por_que_secciones": "Rótulos de las láminas y la web: «SELECCIÓN OFICIAL 2026», «FRANJA INFANTIL», «MUESTRA ESPECIAL». PROPUESTA para Juan. «Muestra Central» se suma cuando tenga función.",
+ "_por_que_secciones": "Rótulos de las láminas y la web: «SELECCIÓN OFICIAL 2026», «FRANJA INFANTIL», «MUESTRA ESPECIAL». PROPUESTA para Juan. «Muestra Central» se suma cuando tenga función. «Batalla Freestyle» (3 dic): rótulo de las dos láminas de IG Dgd0cVlkSH4; PROPUESTA para Juan.",
  "name": "Provincia de Vélez",
  "displayName": "Provincia de Vélez",
  "fullName": "9.º Festival de Cine Provincia de Vélez",
@@ -142,6 +142,11 @@
    "en": "Central Showcase",
    "archetype": "Muestra / País",
    "order": 5
+  },
+  "🎤 Batalla Freestyle": {
+   "en": "Freestyle Battle",
+   "archetype": "Especiales / Eventos",
+   "order": 6
   }
  },
  "venues": {
@@ -1303,6 +1308,70 @@
    }
   },
   {
+   "title": "Batalla Freestyle Ragnarok League",
+   "type": "event",
+   "section": "🎤 Batalla Freestyle",
+   "_ancla": [
+    "Parque Emilio Ulloa - Barbosa",
+    "2026-12-05",
+    "20:00"
+   ],
+   "day": "2026-12-05",
+   "time": "20:00",
+   "day_order": 5,
+   "venue": "Parque Emilio Ulloa - Barbosa",
+   "event_kind": "evento",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.instagram.com/p/Dgd0cVlkSH4/",
+    "date": "2026-12-03",
+    "tipo": "festival-ig",
+    "lamina": 1
+   },
+   "_fid": "f_071ca49970",
+   "id": "f_071ca49970",
+   "is_free": true,
+   "_procedencia": {
+    "day": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "time": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "venue": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "entrada": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "has_qa": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "title": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "type": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "event_kind": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "duration": {
+     "tipo": "regla",
+     "marca": "estimado"
+    }
+   },
+   "duration": "60 min"
+  },
+  {
    "title": "El fantástico Sr. Fox",
    "type": "film",
    "section": "🧒 Franja Infantil",
@@ -1532,12 +1601,76 @@
      "fecha": "2026-11-27"
     }
    }
+  },
+  {
+   "title": "Batalla Final Freestyle Ragnarok League · Premiación",
+   "type": "event",
+   "section": "🎤 Batalla Freestyle",
+   "_ancla": [
+    "Estación del Tren - Barbosa",
+    "2026-12-06",
+    "20:00"
+   ],
+   "day": "2026-12-06",
+   "time": "20:00",
+   "day_order": 6,
+   "venue": "Estación del Tren - Barbosa",
+   "event_kind": "evento",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.instagram.com/p/Dgd0cVlkSH4/",
+    "date": "2026-12-03",
+    "tipo": "festival-ig",
+    "lamina": 2
+   },
+   "_fid": "f_860a5b849d",
+   "id": "f_860a5b849d",
+   "is_free": true,
+   "_procedencia": {
+    "day": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "time": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "venue": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "entrada": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "has_qa": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "title": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "type": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "event_kind": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-03"
+    },
+    "duration": {
+     "tipo": "regla",
+     "marca": "estimado"
+    }
+   },
+   "duration": "60 min"
   }
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-11-29T11:20:07",
-  "plan_sha": "254aa265ad13e76d",
+  "fecha": "2026-12-03T06:35:14",
+  "plan_sha": "c8ed81e8f6824e28",
   "paso": 7,
   "cmd": "python3 pipeline/provinciadevelez-2026-verificar.py"
  }

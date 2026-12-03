@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "ensamblar.py: ids estables de las funciones (docs/FUNCION.md C1)",
-  "capturado": "2026-11-27"
+  "capturado": "2026-12-03"
  },
  "funciones": {
   "f_cac93d6177": {
@@ -67,6 +67,13 @@
    "sala": "",
    "titulo": "tres lunas nuevas"
   },
+  "f_071ca49970": {
+   "sede": "Parque Emilio Ulloa - Barbosa",
+   "dia": "2026-12-05",
+   "hora": "20:00",
+   "sala": "",
+   "titulo": "batalla freestyle ragnarok league"
+  },
   "f_3cc9c10da9": {
    "sede": "Estación del Tren - Barbosa",
    "dia": "2026-12-06",
@@ -87,6 +94,13 @@
    "hora": "20:00",
    "sala": "",
    "titulo": "ayuno y cenizas"
+  },
+  "f_860a5b849d": {
+   "sede": "Estación del Tren - Barbosa",
+   "dia": "2026-12-06",
+   "hora": "20:00",
+   "sala": "",
+   "titulo": "batalla final freestyle ragnarok league premiacion"
   },
   "f_5eaefa317b": {
    "sede": "La Tante Boutique - Barbosa",
