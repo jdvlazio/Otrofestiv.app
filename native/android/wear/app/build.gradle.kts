@@ -16,8 +16,8 @@ android {
         targetSdk = 36
         // Play exige un versionCode distinto por formato: el del reloj vive en otro
         // rango que el del teléfono para que nunca choquen.
-        versionCode = 1_000_001
-        versionName = "1.0"
+        versionCode = 1_000_002
+        versionName = "1.0.1"
     }
     // Firma: la MISMA llave del teléfono (si no, el Data Layer no los conecta), leída
     // igual que en ~/Otrofestiv.app/android: keystore y alias de ~/.gradle/gradle.properties,
@@ -63,6 +63,9 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("com.google.android.gms:play-services-wearable:18.2.0")
+    // play-services-wearable arrastra androidx.fragment 1.1.0, que Play marca como
+    // obsoleta (aviso 2 dic 2026). Se fuerza una versión vigente.
+    implementation("androidx.fragment:fragment:1.8.5")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
