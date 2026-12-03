@@ -21,6 +21,12 @@
   "motivo": "alta desde festicineantioquia-2026",
   "fecha": "2026-11-24"
  },
+ "generos": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03"
+ },
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
@@ -38,5 +44,17 @@
   "regla": "decisión",
   "motivo": "alta desde festicineantioquia-2026",
   "fecha": "2026-11-24"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03"
  }
 }

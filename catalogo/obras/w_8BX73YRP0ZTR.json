@@ -12,11 +12,17 @@
   "es": "Después de la DANA de 2024, Enrique, un superviviente de la riada de 1957, enfrenta sus traumas del pasado por medio de la relación con Pau, su sobrino nieto, quien tiene apenas 8 años y es un superviviente de la actual catástrofe.",
   "en": "After the 2024 DANA storm, Enrique, a survivor of the 1957 flood, confronts his past traumas through his relationship with Pau, his great-nephew, barely eight, who survived the current catastrophe."
  },
+ "generos": [
+  "Documental"
+ ],
  "afiche": {
   "archivo": "/assets/festicineantioquia-2026/fang-i-vidre.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1844710,
+  "letterboxd": "fang-i-vidre"
+ },
  "versiones": [
   {
    "etiqueta": "79 min",

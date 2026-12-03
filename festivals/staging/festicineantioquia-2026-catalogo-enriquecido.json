@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "TMDB + letterboxd.com/tmdb/<id>, con el MISMO candado de enriquecer.py: director ✓ y (año ±1 o duración ±3 min). Lo que no verifica no entra.",
-  "capturado": "2026-11-25"
+  "capturado": "2026-12-03"
  },
  "_origen": "festicineantioquia-2026-catalogo.json",
  "obras": [
@@ -133,7 +133,7 @@
      "titulo": "Soñé su nombre",
      "tmdb_id": 1454365,
      "poster": "/assets/ficma/soñé-su-nombre.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "i-dreamed-his-name",
      "country": "Colombia",
      "year": 2025,
@@ -240,7 +240,7 @@
      "year": 2025,
      "duration": "80 min",
      "genre": "Drama",
-     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. Honest, tender, and occasionally funny.",
+     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. With humor and no taboos.",
      "sinopsis": "Una cineasta colombiana en la antesala de la vejez busca a sus dos hermanas —una en Francia, otra en Israel— para explorar cómo cada una enfrenta el envejecimiento y la muerte. Con humor y sin tabúes."
     },
     {
@@ -254,7 +254,7 @@
      "year": 2025,
      "duration": "79 min",
      "genre": "Drama",
-     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. Honest, tender, and occasionally funny.",
+     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. With humor and no taboos.",
      "sinopsis": "Una cineasta colombiana en la antesala de la vejez busca a sus dos hermanas —una en Francia, otra en Israel— para explorar cómo cada una enfrenta el envejecimiento y la muerte. Con humor y sin tabúes."
     }
    ],
@@ -470,6 +470,21 @@
    "work_id": "w_8BX7199Q7TVW"
   },
   {
+   "titulo": "Ma, despierta",
+   "tmdb_id": 1844709,
+   "titulo_original": "Ma, despierta",
+   "poster_path": "/jJ6dpcOPurlsLZA94u53kpi79dO.jpg",
+   "synopsis_es": "Esther, una mujer con síndrome de Down, enfrenta por primera vez la vida de manera independiente tras perder a su madre sobreprotectora. Inspirada en un caso real ocurrido en Puerto Rico, la historia explora la soledad, la superación y el descubrimiento personal.",
+   "synopsis_en": "Esther, a woman with Down syndrome, faces life on her own for the first time after losing her overprotective mother. Inspired by a true case in Puerto Rico, the story explores loneliness, overcoming hardship and self-discovery.",
+   "genero": "Drama",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 117,
+   "pais_tmdb": "",
+   "lbSlug": "ma-despierta",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Ma, despierta"
+  },
+  {
    "titulo": "Alpha",
    "tmdb_id": 1318803,
    "titulo_original": "Alpha.",
@@ -603,7 +618,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -617,7 +632,7 @@
      "year": 2026,
      "duration": "82 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -631,7 +646,7 @@
      "year": 2026,
      "duration": "90 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -645,7 +660,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -659,7 +674,7 @@
      "year": 2026,
      "duration": "105 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -673,7 +688,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -687,7 +702,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -701,7 +716,7 @@
      "year": 2026,
      "duration": "82 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -715,7 +730,7 @@
      "year": 2026,
      "duration": "82 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     }
    ],
@@ -736,6 +751,21 @@
    "lbSlug": "toni-erdmann",
    "_verificado": "el catálogo ya la tiene (w_8BX73EXJ0BM5, festicineantioquia-2026)",
    "work_id": "w_8BX73EXJ0BM5"
+  },
+  {
+   "titulo": "Fang i vidre",
+   "tmdb_id": 1844710,
+   "titulo_original": "Fang i vidre",
+   "poster_path": "/d6w1mPioAKKPi4OUh4PBobubqYE.jpg",
+   "synopsis_es": "Después de la DANA de 2024, Enrique, un superviviente de la riada de 1957, enfrenta sus traumas del pasado por medio de la relación con Pau, su sobrino nieto, quien tiene apenas 8 años y es un superviviente de la actual catástrofe.",
+   "synopsis_en": "After the 2024 DANA storm, Enrique, a survivor of the 1957 flood, confronts his past traumas through his relationship with Pau, his great-nephew, barely eight, who survived the current catastrophe.",
+   "genero": "Documental",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 79,
+   "pais_tmdb": "",
+   "lbSlug": "fang-i-vidre",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Fang i vidre"
   },
   {
    "titulo": "La sinfonía de los bichos raros",
@@ -916,25 +946,25 @@
      "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "125 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     },
     {
      "festival": "funza-2026",
      "titulo": "Horizonte",
      "tmdb_id": 1265716,
      "poster": "/assets/funza-2026/horizonte.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "125 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     },
     {
      "festival": "guatape-2026",
@@ -944,11 +974,11 @@
      "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "125 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     },
     {
      "festival": "mambe-2026",
@@ -958,14 +988,14 @@
      "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "180 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     }
    ],
-   "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan.",
+   "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención.",
    "_sinopsis_de": "ya publicada en cineparalapaz-2026"
   },
   {
@@ -1020,7 +1050,7 @@
      "titulo": "Llueve sobre Babel",
      "tmdb_id": 1388977,
      "poster": "/assets/ficma/llueve-sobre-babel.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "rains-over-babel",
      "country": "Colombia, Estados Unidos, España",
      "year": 2025,
@@ -1392,8 +1422,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "cortoscali-2026",
@@ -1406,8 +1436,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficcali-2026",
@@ -1420,8 +1450,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficdeh-2026",
@@ -1434,8 +1464,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficfusa-2026",
@@ -1448,8 +1478,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "popayan-2026",
@@ -1462,8 +1492,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficpa-2026",
@@ -1476,11 +1506,11 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     }
    ],
-   "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas.",
+   "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan.",
    "_sinopsis_de": "ya publicada en aff-2026"
   },
   {
@@ -1772,7 +1802,7 @@
      "titulo": "La Habitación del Macho Cabrío",
      "tmdb_id": 1554728,
      "poster": "/assets/bhff-2026/la-habitacion-del-macho-cabrio.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "the-devil-room",
      "country": "Colombia",
      "year": 2025,
@@ -1840,7 +1870,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -1854,7 +1884,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -1868,7 +1898,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -1882,7 +1912,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -1896,7 +1926,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -1910,7 +1940,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -1924,7 +1954,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -1938,7 +1968,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     }
    ],
@@ -1956,9 +1986,13 @@
      "country": "Colombia",
      "year": 2025,
      "duration": "19 min",
-     "genre": "Drama"
+     "genre": "Drama",
+     "synopsis_en": "Gerardo and Leticia are a couple whose unbreakable bond is about to be tested. Gerardo, a man with a huge heart, sets out to give Leticia back the joy and confidence that always defined her, and embarks on a journey into the world of makeup. With Milex, a well-known influencer, they will discover that beauty goes beyond the surface.",
+     "sinopsis": "Gerardo y Leticia son una pareja cuya conexión inquebrantable será puesta a prueba. Gerardo, un hombre de corazón gigante, decide devolverle a Leticia la alegría y la seguridad que siempre la caracterizaron, y se embarca en un viaje al mundo del maquillaje. Con Milex, reconocida influencer, descubrirán que la belleza va más allá de lo superficial."
     }
-   ]
+   ],
+   "sinopsis": "Gerardo y Leticia son una pareja cuya conexión inquebrantable será puesta a prueba. Gerardo, un hombre de corazón gigante, decide devolverle a Leticia la alegría y la seguridad que siempre la caracterizaron, y se embarca en un viaje al mundo del maquillaje. Con Milex, reconocida influencer, descubrirán que la belleza va más allá de lo superficial.",
+   "_sinopsis_de": "ya publicada en siembrafest-2026"
   },
   {
    "titulo": "Animero son de la muerte",
@@ -2200,7 +2234,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2214,7 +2248,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2228,7 +2262,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2242,7 +2276,7 @@
      "year": 2025,
      "duration": "60 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2256,7 +2290,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2270,7 +2304,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2284,7 +2318,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2298,7 +2332,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -2312,7 +2346,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     }
    ],
@@ -2844,7 +2878,7 @@
      "titulo": "Soñé su nombre",
      "tmdb_id": 1454365,
      "poster": "/assets/ficma/soñé-su-nombre.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "i-dreamed-his-name",
      "country": "Colombia",
      "year": 2025,
@@ -2950,7 +2984,7 @@
      "year": 2025,
      "duration": "80 min",
      "genre": "Drama",
-     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. Honest, tender, and occasionally funny.",
+     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. With humor and no taboos.",
      "sinopsis": "Una cineasta colombiana en la antesala de la vejez busca a sus dos hermanas —una en Francia, otra en Israel— para explorar cómo cada una enfrenta el envejecimiento y la muerte. Con humor y sin tabúes."
     },
     {
@@ -2964,7 +2998,7 @@
      "year": 2025,
      "duration": "79 min",
      "genre": "Drama",
-     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. Honest, tender, and occasionally funny.",
+     "synopsis_en": "A Colombian filmmaker approaching old age seeks out her two sisters — one in France, one in Israel — to explore how each faces aging and death. With humor and no taboos.",
      "sinopsis": "Una cineasta colombiana en la antesala de la vejez busca a sus dos hermanas —una en Francia, otra en Israel— para explorar cómo cada una enfrenta el envejecimiento y la muerte. Con humor y sin tabúes."
     }
    ],
@@ -3171,6 +3205,20 @@
    "_verificado": "el catálogo ya la tiene (w_8BX7199Q7TVW, festicineantioquia-2026)",
    "work_id": "w_8BX7199Q7TVW"
   },
+  "Ma, despierta": {
+   "tmdb_id": 1844709,
+   "titulo_original": "Ma, despierta",
+   "poster_path": "/jJ6dpcOPurlsLZA94u53kpi79dO.jpg",
+   "synopsis_es": "Esther, una mujer con síndrome de Down, enfrenta por primera vez la vida de manera independiente tras perder a su madre sobreprotectora. Inspirada en un caso real ocurrido en Puerto Rico, la historia explora la soledad, la superación y el descubrimiento personal.",
+   "synopsis_en": "Esther, a woman with Down syndrome, faces life on her own for the first time after losing her overprotective mother. Inspired by a true case in Puerto Rico, the story explores loneliness, overcoming hardship and self-discovery.",
+   "genero": "Drama",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 117,
+   "pais_tmdb": "",
+   "lbSlug": "ma-despierta",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Ma, despierta"
+  },
   "Alpha": {
    "tmdb_id": 1318803,
    "titulo_original": "Alpha.",
@@ -3298,7 +3346,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3312,7 +3360,7 @@
      "year": 2026,
      "duration": "82 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3326,7 +3374,7 @@
      "year": 2026,
      "duration": "90 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3340,7 +3388,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3354,7 +3402,7 @@
      "year": 2026,
      "duration": "105 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3368,7 +3416,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3382,7 +3430,7 @@
      "year": 2026,
      "duration": "81 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3396,7 +3444,7 @@
      "year": 2026,
      "duration": "82 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     },
     {
@@ -3410,7 +3458,7 @@
      "year": 2026,
      "duration": "82 min",
      "genre": "Animación",
-     "synopsis_en": "When her brother is kidnapped by Mu-Ki-Ra, Cleo ventures into a monster-plagued jungle with unlikely allies.",
+     "synopsis_en": "In a land stalked by monsters made of vegetation, Cleo ventures into the jungle to rescue her brother Martín. Joined by Iolo, a magical old woman, and a funny anteater, she must catch the monster that took him, but soon discovers that these creatures hide a surprising secret.",
      "sinopsis": "En una tierra acechada por monstruos hechos de vegetación, Cleo se adentra en la selva para rescatar a su hermano Martín. Acompañada por Iolo, una anciana mágica, y una divertida osa hormiguera, deberá atrapar al monstruo que se lo llevó, pero pronto descubrirá que estas criaturas esconden un sorprendente secreto."
     }
    ],
@@ -3430,6 +3478,20 @@
    "lbSlug": "toni-erdmann",
    "_verificado": "el catálogo ya la tiene (w_8BX73EXJ0BM5, festicineantioquia-2026)",
    "work_id": "w_8BX73EXJ0BM5"
+  },
+  "Fang i vidre": {
+   "tmdb_id": 1844710,
+   "titulo_original": "Fang i vidre",
+   "poster_path": "/d6w1mPioAKKPi4OUh4PBobubqYE.jpg",
+   "synopsis_es": "Después de la DANA de 2024, Enrique, un superviviente de la riada de 1957, enfrenta sus traumas del pasado por medio de la relación con Pau, su sobrino nieto, quien tiene apenas 8 años y es un superviviente de la actual catástrofe.",
+   "synopsis_en": "After the 2024 DANA storm, Enrique, a survivor of the 1957 flood, confronts his past traumas through his relationship with Pau, his great-nephew, barely eight, who survived the current catastrophe.",
+   "genero": "Documental",
+   "anio_tmdb": 0,
+   "duracion_tmdb": 79,
+   "pais_tmdb": "",
+   "lbSlug": "fang-i-vidre",
+   "_verificado": "director✓ + año/duración",
+   "_busqueda": "Fang i vidre"
   },
   "La sinfonía de los bichos raros": {
    "tmdb_id": 1776754,
@@ -3600,25 +3662,25 @@
      "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "125 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     },
     {
      "festival": "funza-2026",
      "titulo": "Horizonte",
      "tmdb_id": 1265716,
      "poster": "/assets/funza-2026/horizonte.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "125 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     },
     {
      "festival": "guatape-2026",
@@ -3628,11 +3690,11 @@
      "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "125 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     },
     {
      "festival": "mambe-2026",
@@ -3642,14 +3704,14 @@
      "posterSource": "oficial",
      "lbSlug": "horizon-2024-4",
      "country": "Chile, Colombia, Francia, Alemania, Luxemburgo",
-     "year": 2025,
+     "year": 2024,
      "duration": "180 min",
      "genre": "Drama",
-     "synopsis_en": "It is about two ghosts, a mother and son, search for the boy’s missing father on a journey, both physical and spiritual, through a world ravaged by war. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
-     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan."
+     "synopsis_en": "Two ghosts, a mother and son, search for the missing father on a journey, both physical and spiritual, through a world ravaged by war. Basilio, a criminal in life, must relive his acts with his mother as witness. Only through great sacrifice will they mend the fragile bonds that bind them and perhaps find redemption.",
+     "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención."
     }
    ],
-   "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido del muchacho en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio encontrarán la redención que buscan.",
+   "sinopsis": "Dos fantasmas, una madre y su hijo, buscan al padre desaparecido en un viaje físico y espiritual por un mundo arrasado por la guerra. Basilio, que en vida fue un criminal, debe revivir sus actos con su madre como testigo. Solo a través de un gran sacrificio podrán reparar los frágiles lazos que los unen y quizá encontrar la redención.",
    "_sinopsis_de": "ya publicada en cineparalapaz-2026"
   },
   "Campeones": {
@@ -3701,7 +3763,7 @@
      "titulo": "Llueve sobre Babel",
      "tmdb_id": 1388977,
      "poster": "/assets/ficma/llueve-sobre-babel.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "rains-over-babel",
      "country": "Colombia, Estados Unidos, España",
      "year": 2025,
@@ -4045,8 +4107,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "cortoscali-2026",
@@ -4059,8 +4121,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficcali-2026",
@@ -4073,8 +4135,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficdeh-2026",
@@ -4087,8 +4149,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficfusa-2026",
@@ -4101,8 +4163,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "popayan-2026",
@@ -4115,8 +4177,8 @@
      "year": 2025,
      "duration": "13 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     },
     {
      "festival": "ficpa-2026",
@@ -4129,11 +4191,11 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Fantasía",
-     "synopsis_en": "Kari, an Emberá Indigenous girl, is afraid to laugh. Kera, a young mestiza, tells her the myth of Kiraparamia, a woman who, the elders say, was punished by the gods for laughing at her husband, and reinterprets it: laughter actually set her free. Inspired, Kari decides to confront with laughter the children who oppress her and her friends.",
-     "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas."
+     "synopsis_en": "Kari, an Indigenous girl who is afraid to laugh, meets Kera, who tells her the myth of Kiraparamia, a woman punished by the gods for laughing at her husband. Kera reinterprets it and tells her that laughter set her free. Inspired, Kari uses laughter to stand up to those who bother her.",
+     "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan."
     }
    ],
-   "sinopsis": "Kari, una niña indígena emberá, teme reír. Kera, una joven mestiza, le cuenta el mito de Kiraparamia, una mujer que, según los ancianos, fue castigada por los dioses por reírse de su esposo, y lo reinterpreta: la risa, en realidad, la liberó. Inspirada, Kari decide confrontar con la risa a los niños que las oprimen a ella y a sus amigas.",
+   "sinopsis": "Kari, una niña indígena que tiene miedo de reír, conoce a Kera, quien le comparte el mito de Kiraparamia, mujer castigada por los dioses por reírse de su esposo. Kera lo reinterpreta y le dice que reír la liberó. Inspirada, Kari usa la risa para enfrentarse a quienes la molestan.",
    "_sinopsis_de": "ya publicada en aff-2026"
   },
   "Cayenas libertarias": {
@@ -4421,7 +4483,7 @@
      "titulo": "La Habitación del Macho Cabrío",
      "tmdb_id": 1554728,
      "poster": "/assets/bhff-2026/la-habitacion-del-macho-cabrio.jpg",
-     "posterSource": "tmdb",
+     "posterSource": "oficial",
      "lbSlug": "the-devil-room",
      "country": "Colombia",
      "year": 2025,
@@ -4488,7 +4550,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -4502,7 +4564,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -4516,7 +4578,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -4530,7 +4592,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -4544,7 +4606,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -4558,7 +4620,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -4572,7 +4634,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     },
     {
@@ -4586,7 +4648,7 @@
      "year": 2025,
      "duration": "18 min",
      "genre": "Drama",
-     "synopsis_en": "In the damp and dusty village of La Hondura, La Mona is ready to sacrifice everything to maintain her authority even if loneliness is the price she must pay. Her body, however, refuses to toe the line.",
+     "synopsis_en": "La Mona is willing to make any sacrifice to secure her authority in La Hondura, even if the price she pays is loneliness.",
      "sinopsis": "La Mona está dispuesta a cualquier sacrificio para garantizar su autoridad en La Hondura, aunque el precio que pague sea la soledad."
     }
    ],
@@ -4802,7 +4864,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4816,7 +4878,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4830,7 +4892,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4844,7 +4906,7 @@
      "year": 2025,
      "duration": "60 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4858,7 +4920,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4872,7 +4934,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4886,7 +4948,7 @@
      "year": 2025,
      "duration": "14 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4900,7 +4962,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     },
     {
@@ -4914,7 +4976,7 @@
      "year": 2025,
      "duration": "15 min",
      "genre": "Aventura",
-     "synopsis_en": "Pablo loves to play the top. He must rescue his friend Pascualina from the clutches of Don Chucho, the town's loan shark. To do this he will face Felipe, the best spinning top player in the region. However, winning is not enough. Pablo with the other children of the town will make this great feat in an act of solidarity, friendship and teamwork.",
+     "synopsis_en": "Pablo needs to rescue his friend Pascualina, a laying hen kidnapped by the town shopkeeper after the boy broke the tray of eggs he was taking to him to pay off a family debt.",
      "sinopsis": "Pablo necesita rescatar a su amiga Pascualina, una gallina ponedora que termina secuestrada por el tendero del pueblo, después de que el niño quebrara la cubeta de huevos que llevaba para pagarle una deuda de su familia."
     }
    ],
@@ -5310,13 +5372,11 @@
   "El amor no olvida",
   "El ritmo de un círculo",
   "Entre patas y sentimientos",
-  "Fang i vidre",
   "Gente de bien",
   "La barbería",
   "La máquina de los sueños",
   "La sombra del zaguán",
   "Los ignorantes",
-  "Ma, despierta",
   "Make up: El arte de amar",
   "Mi caballo",
   "Mácula",

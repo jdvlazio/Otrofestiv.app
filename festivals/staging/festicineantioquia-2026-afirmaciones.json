@@ -1,0 +1,15 @@
+{
+  "_provenance": {
+    "fuente": "https://www.instagram.com/p/DggCaWrmDn-/",
+    "capturado": "2026-12-03",
+    "metodo": "lectura de las láminas de taller del carrusel del 3 dic"
+  },
+  "afirmaciones": [
+    {"funcion": "f_c533b63ef0", "casilla": "requires_registration", "valor": true,
+     "fuente": {"tipo": "festival-ig", "url": "https://www.instagram.com/p/DggCaWrmDn-/", "fecha": "2026-12-03"},
+     "evidencia": "lámina del taller: INSCRIPCIÓN REQUERIDA"},
+    {"funcion": "f_e68c82e603", "casilla": "requires_registration", "valor": true,
+     "fuente": {"tipo": "festival-ig", "url": "https://www.instagram.com/p/DggCaWrmDn-/", "fecha": "2026-12-03"},
+     "evidencia": "lámina del taller: INSCRIPCIÓN REQUERIDA"}
+  ]
+}

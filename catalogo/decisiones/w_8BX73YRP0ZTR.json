@@ -77,5 +77,43 @@
   "antes": {
    "festicineantioquia-2026": "/assets/festicineantioquia-2026/fang-i-vidre.jpg"
   }
+ },
+ {
+  "work_id": "w_8BX73YRP0ZTR",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03",
+  "quien": "Juan, 3 dic 2026: publicar todo",
+  "sembrada": true,
+  "antes": {
+   "festicineantioquia-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_8BX73YRP0ZTR",
+  "campo": "xref.tmdb",
+  "valor": 1844710,
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03",
+  "quien": "Juan, 3 dic 2026: publicar todo",
+  "sembrada": true,
+  "antes": {
+   "festicineantioquia-2026": "1844710"
+  }
+ },
+ {
+  "work_id": "w_8BX73YRP0ZTR",
+  "campo": "xref.letterboxd",
+  "valor": "fang-i-vidre",
+  "motivo": "alta desde festicineantioquia-2026",
+  "fecha": "2026-12-03",
+  "quien": "Juan, 3 dic 2026: publicar todo",
+  "sembrada": true,
+  "antes": {
+   "festicineantioquia-2026": "fang-i-vidre"
+  }
  }
 ]
