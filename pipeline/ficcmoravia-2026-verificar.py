@@ -14,6 +14,8 @@ from ocr import leer  # noqa: E402
 
 crudo = json.load(io.open(f'{REPO}/festivals/staging/ficcmoravia-2026-crudo.json', encoding='utf-8'))['funciones']
 rutas = [f'{REPO}/fuentes/ficcmoravia-2026/lamina-{n:02d}.jpg' for n in range(1, 9)]
+# vigía 3 dic: el post del día (p/Dgf54dmjHcj, lám. 1) corre Hidrocorpografía a «3:00 A 6:30 P.M.»
+rutas.append(f'{REPO}/fuentes/ficcmoravia-2026/post-Dgf54dmjHcj-01.jpg')
 lec = leer(rutas)
 # El número del día lo lee mal la OCR («O2#», o nada): se agrupa por el día de la semana.
 SEMANA = {'RCOLES': '02', 'UEVES': '03', 'IERNES': '04', 'BADO': '05'}  # raíces: la OCR leyó «STUEVES»
@@ -21,7 +23,8 @@ SEMANA = {'RCOLES': '02', 'UEVES': '03', 'IERNES': '04', 'BADO': '05'}  # raíce
 por_dia = {}
 for r in rutas:
     t = lec.get(r, [])
-    sem = next((d for x in t[:4] for k, d in SEMANA.items() if k in x.upper()), None)
+    cab = t if 'post-' in r else t[:4]   # en la pieza del post el día va a media lámina, no en la cabecera
+    sem = next((d for x in cab for k, d in SEMANA.items() if k in x.upper()), None)
     if sem:
         d = sem
         por_dia[d] = por_dia.get(d, '') + re.sub(r'\s+', '', ' '.join(t)).upper()

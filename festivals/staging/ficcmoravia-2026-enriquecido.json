@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "TMDB + letterboxd.com/tmdb/<id>, emparejado con ficha_verifica() (director + año ±1 o duración ±3 min). Lo que no verifica no entra.",
-  "capturado": "2026-12-02"
+  "capturado": "2026-12-03"
  },
  "obras": [
   {
@@ -18,7 +18,7 @@
    "lbSlug": "el-silencio-de-los-palafitos",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
    "_director": "Yull Núñez",
-   "_sondeado": "2026-12-02",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Colombia, México",
@@ -40,7 +40,7 @@
    "lbSlug": "la-creciente",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
    "_director": "Pablo Andrés Muñoz Castrillón",
-   "_sondeado": "2026-12-02",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/ficcmoravia-2026/la-creciente.jpg",
    "posterSource": "tmdb",
    "_heredado": {
@@ -105,7 +105,7 @@
    "lbSlug": "el-silencio-de-los-palafitos",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la de FICDEH, sin homónima",
    "_director": "Yull Núñez",
-   "_sondeado": "2026-12-02",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/ficcmoravia-2026/el-silencio-de-los-palafitos.jpg",
    "posterSource": "tmdb",
    "pais_heredado": "Colombia, México",
@@ -126,7 +126,7 @@
    "lbSlug": "la-creciente",
    "_verificado": "declarada a mano: altas.py --ficha: Juan, 1 dic 2026: la misma de Jardín",
    "_director": "Pablo Andrés Muñoz Castrillón",
-   "_sondeado": "2026-12-02",
+   "_sondeado": "2026-12-03",
    "poster": "/assets/ficcmoravia-2026/la-creciente.jpg",
    "posterSource": "tmdb",
    "_heredado": {

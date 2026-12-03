@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "Instagram @ficcmoravia — carrusel oficial de programación (9 láminas)",
-  "capturado": "2026-12-02",
+  "capturado": "2026-12-03",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "name": "FICC Moravia",
@@ -546,22 +546,22 @@
    "title": "Hidrocorpografía tránsitos del agua",
    "type": "event",
    "section": "🎪 Actividades",
-   "duration": "120 min",
+   "duration": "210 min",
    "_ancla": [
     "Parque de la Virgen Moravia - Medellín",
     "2026-12-03",
-    "16:00"
+    "15:00"
    ],
    "day": "2026-12-03",
-   "time": "16:00",
+   "time": "15:00",
    "day_order": 1,
    "venue": "Parque de la Virgen Moravia - Medellín",
    "event_kind": "encuentro",
    "has_qa": false,
    "_src": {
-    "url": "https://www.instagram.com/p/DgWXeAfjEpo/",
-    "date": "2026-11-30",
-    "lamina": 2
+    "url": "https://www.instagram.com/p/Dgf54dmjHcj/",
+    "date": "2026-12-03",
+    "lamina": 1
    },
    "is_free": true,
    "description": "Con Colectiva La Matera.",
@@ -996,14 +996,9 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-02T17:50:49",
+  "fecha": "2026-12-03T17:26:01",
   "plan_sha": "764eedb2dcd3d65e",
-  "paso": 4,
-  "cmd": "python3 pipeline/ig-lecturas.py DgWXeAfjEpo",
-  "fallo": {
-   "paso": 5,
-   "cmd": "python3 pipeline/ficcmoravia-2026-verificar.py",
-   "fecha": "2026-12-02T17:50:49"
-  }
+  "paso": 5,
+  "cmd": "python3 pipeline/ficcmoravia-2026-verificar.py"
  }
 }
