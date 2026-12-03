@@ -41,7 +41,7 @@ for f in b:
     if f'{d}dediciembre' not in t and f'{d}denoviembre' not in t and not (
             f['_src']['url'] == FICHAS and SEMANA[d] in t):
         err.append(f'{f["title"]}: el día {d} no se lee')
-    if not re.search(rf'(?<!\d){h}(:\d\d)?\s*(P\.?\s?M|DE LA TARDE)', txt, re.I):
+    if not re.search(rf'(?<!\d){h}(:\d\d)?\s*(P\.?\s?M|DE LA TARDE|DE LA NOCHE)', txt, re.I):
         err.append(f'{f["title"]}: la hora {h} no se lee')
     for o in f.get('film_list') or [f]:
         i = IMPRESO.get(o['title'], o['title'])

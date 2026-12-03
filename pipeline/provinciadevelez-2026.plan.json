@@ -54,7 +54,7 @@
   "crudo": "festivals/staging/provinciadevelez-2026-crudo.json",
   "enriquecido": "festivals/staging/provinciadevelez-2026-enriquecido.json",
   "geo": "festivals/staging/provinciadevelez-2026-venues-geo.json",
-  "_por_que_secciones": "Rótulos de las láminas y la web: «SELECCIÓN OFICIAL 2026», «FRANJA INFANTIL», «MUESTRA ESPECIAL». PROPUESTA para Juan. «Muestra Central» se suma cuando tenga función.",
+  "_por_que_secciones": "Rótulos de las láminas y la web: «SELECCIÓN OFICIAL 2026», «FRANJA INFANTIL», «MUESTRA ESPECIAL». PROPUESTA para Juan. «Muestra Central» se suma cuando tenga función. «Batalla Freestyle» (3 dic): rótulo de las dos láminas de IG Dgd0cVlkSH4; PROPUESTA para Juan.",
   "secciones": {
    "Selección Oficial": {
     "emoji": "🏆",
@@ -80,6 +80,11 @@
     "emoji": "💬",
     "en": "Talks",
     "archetype": "Charlas / Industria"
+   },
+   "Batalla Freestyle": {
+    "emoji": "🎤",
+    "en": "Freestyle Battle",
+    "archetype": "Especiales / Eventos"
    }
   },
   "sedes": {
