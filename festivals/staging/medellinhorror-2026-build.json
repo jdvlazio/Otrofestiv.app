@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "https://medellinhorrorfest.com/wp-content/uploads/2026/11/Revista-Digital-edicion-01-Medellin-Horror-Fest-2026.pdf",
-  "capturado": "2026-11-25",
+  "capturado": "2026-12-04",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "name": "Medellín Horror Fest",
@@ -105,7 +105,8 @@
    "address": "Cra. 80 #33-41, Laureles",
    "_prec": "manual",
    "_match": "Google Maps (18 nov 2026): «La House Of Demons» — https://www.google.com/maps/place/La+House+Of+Demons/@6.2394033,-75.6004126,17z",
-   "_maps": "https://www.google.com/maps/place/La+House+Of+Demons/@6.2394033,-75.6004126,17z"
+   "_maps": "https://www.google.com/maps/place/La+House+Of+Demons/@6.2394033,-75.6004126,17z",
+   "_matriz": "s_065b13d4"
   },
   "Plaza Mayor - Medellín": {
    "short": "Plaza Mayor",
@@ -115,7 +116,8 @@
    "_prec": "manual",
    "_match": "Google Maps (18 nov 2026): «Centro de Convenciones Plaza Mayor» — https://www.google.com/maps/place/Centro+de+Convenciones+Plaza+Mayor/@6.2416086,-75.5763781,17z",
    "_maps": "https://www.google.com/maps/place/Centro+de+Convenciones+Plaza+Mayor/@6.2416086,-75.5763781,17z",
-   "_nota": "Comic Con Medellín 2026 (27–29 nov) se hace en Plaza Mayor (medellin.comicconcolombia.com); ahí está Hero Academy, donde van los 13 cortos"
+   "_nota": "Comic Con Medellín 2026 (27–29 nov) se hace en Plaza Mayor (medellin.comicconcolombia.com); ahí está Hero Academy, donde van los 13 cortos",
+   "_matriz": "s_ecedd1d7"
   }
  },
  "_avisos_id": [],
@@ -513,7 +515,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-11-25T11:59:13",
+  "fecha": "2026-12-04T13:18:20",
   "plan_sha": "6946398774daaac2",
   "paso": 5,
   "cmd": "python3 pipeline/medellinhorror-2026-verificar.py"
