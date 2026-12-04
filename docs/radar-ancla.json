@@ -8140,24 +8140,26 @@
    "region": "Orinoquía",
    "mes": 8,
    "mes_texto": null,
-   "fechas_2026": "desde el 4 AGO 2026 (6ª); cierre 7 AGO sin confirmar",
+   "fechas_2026": "4–7 AGO 2026 (6.ª; bases de la convocatoria)",
    "web": null,
-   "ig": null,
+   "ig": "@festivalpeleelojo",
    "estado": "pasado_2026",
    "id_config": [],
    "issue": [],
    "apoyo": null,
    "fuente": [
     "https://www.viveelmeta.com/festival-internacional-de-cine-pele-el-ojo-llevara-el-septimo-arte-a-la-carcel-de-villavicencio-51445/",
+    "https://filmfreeway.com/FICPO",
     "https://filmfreeway.com/FICPO"
    ],
    "nota": "También Cabuyaro, Mesetas y Vista Hermosa. El cierre sale de FilmFreeway, leído solo en el resumen de búsqueda. · 3 dic 2026: el «25–28 oct» que trajo el descubridor era la edición 2025 (Las2orillas, 28 oct 2025), no la de 2026. El 4–7 ago no coincide con el 58º Torneo Internacional del Joropo (13–17 ago 2026).",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": null,
-   "verificado_el": "2026-12-03",
+   "verificado_el": "2026-12-04",
    "origen": [
-    "descubridor 3 dic"
+    "descubridor 3 dic",
+    "Juan, 4 dic 2026: cuentas que sigue el IG de Otrofestiv, para el radar 2027"
    ],
    "copias": null
   },
@@ -8827,25 +8829,27 @@
    "ciudad": "Ocaña",
    "departamento": "Norte de Santander",
    "region": "Andina",
-   "mes": null,
-   "mes_texto": null,
+   "mes": 11,
+   "mes_texto": "noviembre",
    "fechas_2026": null,
    "web": null,
-   "ig": null,
-   "estado": "radar",
+   "ig": "@latentecinefest",
+   "estado": "pasado_2026",
    "id_config": null,
    "issue": null,
    "apoyo": null,
    "fuente": [
-    "https://radionacional.co/cultura/cine/latente-cine-fest-en-ocana"
+    "https://radionacional.co/cultura/cine/latente-cine-fest-en-ocana",
+    "https://www.vanguardia.com/entretenimiento/cultura/2024/10/28/latente-cine-fest-ocana-se-prepara-para-su-primer-festival-iberoamericano-de-cine-y-audiovisual/"
    ],
-   "nota": "Solo hay rastro de 2024 (5–10 nov; unos 24 cortos y 13 largos; Corporación Errante Lab). Sin edición 2025 ni 2026 encontradas.",
+   "nota": "Solo hay rastro de 2024 (5–10 nov; unos 24 cortos y 13 largos; Corporación Errante Lab). Sin edición 2025 ni 2026 encontradas. · 1.ª edición 5–10 NOV 2024 en Ocaña (Corporación Errante Lab). Edición 2026 sin confirmar. Juan, 3 dic 2026: «para el año entrante».",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": null,
-   "verificado_el": "2026-12-03",
+   "verificado_el": "2026-12-04",
    "origen": [
-    "descubridor 3 dic"
+    "descubridor 3 dic",
+    "Juan, 4 dic 2026: cuentas que sigue el IG de Otrofestiv, para el radar 2027"
    ]
   },
   {
@@ -9109,6 +9113,64 @@
    "verificado_el": "2026-12-03",
    "origen": [
     "descubridor 3 dic"
+   ]
+  },
+  {
+   "clave": "contracorriente",
+   "nombre": "Festival de Cine Espiritual Contracorriente",
+   "sigla": null,
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 7,
+   "mes_texto": "julio",
+   "fechas_2026": "27–31 JUL 2026 (13.ª, híbrido)",
+   "web": "https://festivaldecinecontracorriente.com",
+   "ig": "@festivaldecinecontracorriente",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/f/360/1/1",
+    "https://filmfreeway.com/SpiritualFilmContracorriente"
+   ],
+   "nota": "Fechas de Festhome. Usuario de IG cortado en la captura («festivaldecineco…»): confirmar.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-04",
+   "origen": [
+    "Juan, 4 dic 2026: cuentas que sigue el IG de Otrofestiv, para el radar 2027"
+   ]
+  },
+  {
+   "clave": "bogmvf",
+   "nombre": "Bogotá Music Video Festival",
+   "sigla": "BOGMVF",
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": "6–13 NOV 2026 (11.ª)",
+   "web": null,
+   "ig": "@bogmvfest",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/bogota-music-video-festival",
+    "https://filmfreeway.com/BMVF"
+   ],
+   "nota": "Festival de videoclips. Fechas de Festhome; sin web oficial encontrada.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-04",
+   "origen": [
+    "Juan, 4 dic 2026: cuentas que sigue el IG de Otrofestiv, para el radar 2027"
    ]
   }
  ]
