@@ -783,14 +783,14 @@
   {
    "funcion": "f_cd2bb0c567",
    "casilla": "time",
-   "valor": "16:00",
-   "contra": "17:00",
+   "valor": "17:00",
+   "contra": "16:00",
    "fuente": {
-    "tipo": "juan",
-    "fecha": "2026-12-03",
-    "frase": "Ellos nunca respondieron, así que pongamos la más temprano, para que la gente no llegue tarde en caso tal (regla del 17 oct 2026, aplicada sin preguntar cada vez)"
+    "tipo": "festival-ig",
+    "url": "https://www.instagram.com/p/DgkVre2EWA5/",
+    "fecha": "2026-12-05"
    },
-   "evidencia": "la lámina del post del 2 dic (https://www.instagram.com/p/DgbXIBiR1pm/) dice «SÁBADO 5 DE DICIEMBRE 4:00 PM»; el pie del mismo post, la grilla PDF y el boletín 011 dicen 5:00 p. m. Contradicción del festival sin aclarar: va la más temprana."
+   "evidencia": "post del 5 dic, portada «SÁBADO 5 DIC / Día 5 / Programación», lámina 9: «Teatro al aire libre: La Media Torta — Noche de Frankenstein Vol. 10* … De 5:00 P.M. a 8:30 P.M.». El post más reciente del festival confirma las 5:00 p. m. que ya traían el pie del post del 2 dic, la grilla PDF y el boletín 011; queda sin efecto la lámina del 2 dic (4:00 PM) y la regla de la más temprana que se le aplicó el 3 dic."
   }
  ]
 }
