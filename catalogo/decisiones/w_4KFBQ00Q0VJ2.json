@@ -102,5 +102,29 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/cartas-a-daniel-apostol.jpg"
   }
+ },
+ {
+  "work_id": "w_4KFBQ00Q0VJ2",
+  "campo": "xref.tmdb",
+  "valor": 1841538,
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "1841538"
+  }
+ },
+ {
+  "work_id": "w_4KFBQ00Q0VJ2",
+  "campo": "xref.letterboxd",
+  "valor": "letters-to-apostle-daniel",
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "letters-to-apostle-daniel"
+  }
  }
 ]

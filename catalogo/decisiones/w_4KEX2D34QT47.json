@@ -92,5 +92,29 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/on-nait-seul-on-meurt-seul.jpg"
   }
+ },
+ {
+  "work_id": "w_4KEX2D34QT47",
+  "campo": "xref.tmdb",
+  "valor": 1860508,
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "1860508"
+  }
+ },
+ {
+  "work_id": "w_4KEX2D34QT47",
+  "campo": "xref.letterboxd",
+  "valor": "we-are-born-alone-we-die-alone",
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "we-are-born-alone-we-die-alone"
+  }
  }
 ]

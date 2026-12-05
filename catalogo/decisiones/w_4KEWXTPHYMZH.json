@@ -91,5 +91,29 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/pececin.jpg"
   }
+ },
+ {
+  "work_id": "w_4KEWXTPHYMZH",
+  "campo": "xref.tmdb",
+  "valor": 1852268,
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "1852268"
+  }
+ },
+ {
+  "work_id": "w_4KEWXTPHYMZH",
+  "campo": "xref.letterboxd",
+  "valor": "pececin",
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "pececin"
+  }
  }
 ]
