@@ -102,5 +102,29 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/el-alto-de-los-buitres.jpg"
   }
+ },
+ {
+  "work_id": "w_4KEX04Q5XST3",
+  "campo": "xref.tmdb",
+  "valor": 1860496,
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "1860496"
+  }
+ },
+ {
+  "work_id": "w_4KEX04Q5XST3",
+  "campo": "xref.letterboxd",
+  "valor": "vulture-heights",
+  "motivo": "alta desde bogoshorts-2026",
+  "fecha": "2026-12-05",
+  "quien": "Claude (altas TMDB, 5 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "bogoshorts-2026": "vulture-heights"
+  }
  }
 ]
