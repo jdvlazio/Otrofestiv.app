@@ -91,7 +91,25 @@ class Facebook(unittest.TestCase):
                  {'error': 'blocked', 'inputUrl': 'https://www.facebook.com/otra'}]
         nuevos, sin_leer = v.clasificar_fb(items, self.PAG, est)
         self.assertEqual([i['postId'] for i in nuevos['fz']], ['nuevo'])
-        self.assertIn('*', sin_leer)
+        self.assertEqual(sin_leer, {})  # el error de OTRA página no tumba esta
+
+    def test_error_sin_url_solo_a_la_que_no_llego(self):
+        pags = self.PAG + [{'id': 'mh', 'url': 'https://www.facebook.com/mh'}]
+        items = [{'error': 'not_available', 'errorDescription': 'no disponible'},
+                 {'inputUrl': 'https://www.facebook.com/pagina', 'time': '2026-10-21T12:00:00Z', 'postId': 'p'}]
+        nuevos, sin_leer = v.clasificar_fb(items, pags, {})
+        self.assertEqual(len(nuevos['fz']), 1)
+        self.assertEqual(list(sin_leer), ['mh'])
+
+    def test_posts_y_fila_de_error_de_la_misma_pagina(self):
+        items = [{'error': 'http', 'inputUrl': 'https://www.facebook.com/pagina', 'errorDescription': 'GraphQL'},
+                 {'inputUrl': 'https://www.facebook.com/pagina', 'time': '2026-10-21T12:00:00Z', 'postId': 'p'}]
+        nuevos, sin_leer = v.clasificar_fb(items, self.PAG, {})
+        self.assertEqual(len(nuevos['fz']), 1)
+        self.assertEqual(sin_leer, {})
+
+    def test_cero_items_es_fallo(self):
+        self.assertIn('*', v.clasificar_fb([], self.PAG, {})[1])
 
     def test_facebook_cuenta_como_cuenta(self):
         cfg = v.festivales_config(CONFIG)
