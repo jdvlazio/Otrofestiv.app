@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2FDVY15NXK",
+  "campo": "directores",
+  "valor": [
+   "Fátima Correa Hurtado"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Fátima Correa Hurtado"
+  }
+ },
+ {
+  "work_id": "w_5T2FDVY15NXK",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia"
+  }
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/arrullos-de-sol.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial con créditos; mismo archivo que FICGO bajó, se queda el ya publicado de Popayán",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/arrullos-de-sol.jpg",
+   "popayan-2026": "/assets/popayan-2026/arrullos-de-sol.jpg"
+  },
+  "vistas": [
+   "/assets/ficgo-2026/arrullos-de-sol.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "directores",
+  "valor": [
+   "Juan José Posso"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Juan José Posso",
+   "popayan-2026": "Juan José Posso"
+  }
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2025",
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Drama",
+   "popayan-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "sinopsis.es",
+  "valor": "Tras perder a su hijo en un accidente, Sol enfrenta el duelo mientras lidia con los rituales funerarios de la familia de su esposo. Una presencia desconocida la confronta con su mayor temor: creer que fue culpable.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Tras perder a su hijo en un accidente, Sol enfrenta el duelo mientras lidia con los rituales funerarios de la familia de su esposo. Una presencia desconocida la confronta con su mayor temor: creer que fue culpable.",
+   "popayan-2026": "Tras perder a su hijo en un accidente, Sol enfrenta el duelo mientras lidia con los rituales funerarios de la familia de su esposo. Una presencia desconocida la confronta con su mayor temor: creer que fue culpable."
+  }
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "sinopsis.en",
+  "valor": "After losing her son in an accident, Sol faces her grief while dealing with her in-laws’ funerary rituals. A mysterious presence forces her to confront her greatest fear: it might have been her fault.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "After losing her son in an accident, Sol faces her grief while dealing with her in-laws’ funerary rituals. A mysterious presence forces her to confront her greatest fear: it might have been her fault.",
+   "popayan-2026": "After losing her son in an accident, Sol faces her grief while dealing with her in-laws’ funerary rituals. A mysterious presence forces her to confront her greatest fear: it might have been her fault."
+  }
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "xref.tmdb",
+  "valor": 1594469,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1594469",
+   "popayan-2026": "1594469"
+  }
+ },
+ {
+  "work_id": "w_R4MWGZXV83SV",
+  "campo": "xref.letterboxd",
+  "valor": "sols-lullabies",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "sols-lullabies",
+   "popayan-2026": "sols-lullabies"
+  }
+ }
+]

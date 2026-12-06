@@ -1,0 +1,38 @@
+{
+ "_provenance": {
+  "fuente": "pipeline/fuentes_descubrir.py",
+  "capturado": "2026-12-06T08:41",
+  "paginas_leidas": 15,
+  "errores": [
+   "https://www.ficgofestival.com/_api/wix-code-public-dispatcher-ng/siteview: HTTP Error 404: Not Found",
+   "https://www.ficgofestival.com/_api/members/v1/santa-members: HTTP Error 404: Not Found",
+   "https://www.ficgofestival.com/true: HTTP Error 404: Not Found",
+   "https://www.ficgofestival.com/_api/cloud-data: HTTP Error 404: Not Found",
+   "https://www.ficgofestival.com/post/nuestra-quinta-edición-llegó: 'ascii' codec can't encode character '\\xf3' in position 30: ordinal not in range"
+  ]
+ },
+ "raices": {
+  "web": "https://www.ficgofestival.com",
+  "bio": "https://www.instagram.com/ficgo_oficial/"
+ },
+ "items": {
+  "https://www.ficgofestival.com/_files/ugd/fea132_bea7bc28235746c0861e8cfb0b59e5c3.pdf": {
+   "tipo": "pdf",
+   "visto_en": "https://www.ficgofestival.com",
+   "primera_vez": "2026-12-06T08:41",
+   "ultima_vez": "2026-12-06T08:41",
+   "estado": "descartada",
+   "_por_que": "programación de la edición 2025 (30 nov–4 dic 2025), no 2026",
+   "revisado": "2026-12-06T08:41"
+  },
+  "https://www.ficgofestival.com/programacion-2026": {
+   "tipo": "pagina-programa",
+   "visto_en": "https://www.ficgofestival.com",
+   "primera_vez": "2026-12-06T08:41",
+   "ultima_vez": "2026-12-06T08:41",
+   "estado": "usada",
+   "_por_que": "página del programa 2026; su embed es la fuente del crudo",
+   "revisado": "2026-12-06T08:41"
+  }
+ }
+}

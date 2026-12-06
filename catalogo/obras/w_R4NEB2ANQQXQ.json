@@ -11,6 +11,12 @@
  "directores": [
   "Jorge Thielen Armand"
  ],
+ "aliases": [
+  {
+   "titulo": "Pasta Negra",
+   "tipo": "festival"
+  }
+ ],
  "sinopsis": {
   "es": "Tres mujeres venezolanas cruzan la frontera hacia Colombia para comprar un paquete de pasta.",
   "en": "Three Venezuelan women cross the border into Colombia to buy a packet of pasta."
@@ -28,12 +34,17 @@
  },
  "versiones": [
   {
+   "etiqueta": "14 min",
+   "duracion_min": 14
+  },
+  {
    "etiqueta": "15 min",
    "duracion_min": 15
   }
  ],
  "presentaciones": [
   "cortoscali-2026",
+  "ficgo-2026",
   "siembrafest-2026"
  ]
 }

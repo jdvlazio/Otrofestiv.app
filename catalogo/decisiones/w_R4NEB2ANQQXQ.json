@@ -49,5 +49,92 @@
   "vistas": [
    "4cd462d12d13"
   ]
+ },
+ {
+  "work_id": "w_R4NEB2ANQQXQ",
+  "campo": "directores",
+  "valor": [
+   "Jorge Thielen Armand"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Jorge Thielen Armand",
+   "ficgo-2026": "Jorge Thielen Armand",
+   "siembrafest-2026": "Jorge Thielen Armand"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2ANQQXQ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025",
+   "ficgo-2026": "2025",
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2ANQQXQ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Drama",
+   "ficgo-2026": "Drama",
+   "siembrafest-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2ANQQXQ",
+  "campo": "sinopsis.en",
+  "valor": "Three Venezuelan women cross the border into Colombia to buy a packet of pasta.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Three Venezuelan women cross the border into Colombia to buy a packet of pasta.",
+   "ficgo-2026": "Three Venezuelan women cross the border into Colombia to buy a packet of pasta.",
+   "siembrafest-2026": "Three Venezuelan women cross the border into Colombia to buy a packet of pasta."
+  }
+ },
+ {
+  "work_id": "w_R4NEB2ANQQXQ",
+  "campo": "xref.tmdb",
+  "valor": 1403488,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1403488",
+   "ficgo-2026": "1403488"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2ANQQXQ",
+  "campo": "xref.letterboxd",
+  "valor": "pasta-negra",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "pasta-negra",
+   "ficgo-2026": "pasta-negra",
+   "siembrafest-2026": "pasta-negra"
+  }
  }
 ]

@@ -1,0 +1,78 @@
+[
+ {
+  "work_id": "w_5T2GQ1WBKTRW",
+  "campo": "directores",
+  "valor": [
+   "Guadalupe Granados Basabe"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Guadalupe Granados Basabe"
+  }
+ },
+ {
+  "work_id": "w_5T2GQ1WBKTRW",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5T2GQ1WBKTRW",
+  "campo": "sinopsis.es",
+  "valor": "Tenchin es una alebrije con cara de dragón a la que le encanta cantar huapango, pero cada vez que canta prende un incendio. Con la ayuda de Watsibi, su mejor amigo, aprenderá a cantar sin provocar incendios.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Tenchin es una alebrije con cara de dragón a la que le encanta cantar huapango, pero cada vez que canta prende un incendio. Con la ayuda de Watsibi, su mejor amigo, aprenderá a cantar sin provocar incendios."
+  }
+ },
+ {
+  "work_id": "w_5T2GQ1WBKTRW",
+  "campo": "sinopsis.en",
+  "valor": "Tenchin is a dragon-faced alebrije who loves to sing Huapango, but every time she sings she starts a fire. With the help of Watsibi, her best friend, she will learn to sing without causing fires.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Tenchin is a dragon-faced alebrije who loves to sing Huapango, but every time she sings she starts a fire. With the help of Watsibi, her best friend, she will learn to sing without causing fires."
+  }
+ },
+ {
+  "work_id": "w_5T2GQ1WBKTRW",
+  "campo": "xref.tmdb",
+  "valor": 1340107,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1340107"
+  }
+ },
+ {
+  "work_id": "w_5T2GQ1WBKTRW",
+  "campo": "xref.letterboxd",
+  "valor": "huapango-on-fire",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "huapango-on-fire"
+  }
+ }
+]

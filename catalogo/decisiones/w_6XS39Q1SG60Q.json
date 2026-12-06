@@ -46,5 +46,93 @@
   "vistas": [
    "393037da0994"
   ]
+ },
+ {
+  "work_id": "w_6XS39Q1SG60Q",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2024",
+   "ficica-2026": "2024",
+   "villadeleyvaiff-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_6XS39Q1SG60Q",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia",
+   "ficica-2026": "Colombia",
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_6XS39Q1SG60Q",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Animación",
+   "ficica-2026": "Animación",
+   "villadeleyvaiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_6XS39Q1SG60Q",
+  "campo": "sinopsis.en",
+  "valor": "Yan searches for the best ballet shoes in the world because she believes they are the key to success as a dancer. When she fails to find them, she goes with Lu to visit her grandparents Adolfo and Rodolfo, who reenact an iconic scene from the movie Singin' in the Rain, and together they learn that the most important thing is to dance with your heart.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Yan searches for the best ballet shoes in the world because she believes they are the key to success as a dancer. When she fails to find them, she goes with Lu to visit her grandparents Adolfo and Rodolfo, who reenact an iconic scene from the movie Singin' in the Rain, and together they learn that the most important thing is to dance with your heart.",
+   "ficica-2026": "Yan searches for the best ballet shoes in the world because she believes they are the key to success as a dancer. When she fails to find them, she goes with Lu to visit her grandparents Adolfo and Rodolfo, who reenact an iconic scene from the movie Singin' in the Rain, and together they learn that the most important thing is to dance with your heart.",
+   "villadeleyvaiff-2026": "Yan searches for the best ballet shoes in the world because she believes they are the key to success as a dancer. When she fails to find them, she goes with Lu to visit her grandparents Adolfo and Rodolfo, who reenact an iconic scene from the movie Singin' in the Rain, and together they learn that the most important thing is to dance with your heart."
+  }
+ },
+ {
+  "work_id": "w_6XS39Q1SG60Q",
+  "campo": "xref.tmdb",
+  "valor": 1424641,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1424641",
+   "ficica-2026": "1424641",
+   "villadeleyvaiff-2026": "1424641"
+  }
+ },
+ {
+  "work_id": "w_6XS39Q1SG60Q",
+  "campo": "xref.letterboxd",
+  "valor": "las-zapatillas-magicas",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "las-zapatillas-magicas",
+   "ficica-2026": "las-zapatillas-magicas",
+   "villadeleyvaiff-2026": "las-zapatillas-magicas"
+  }
  }
 ]

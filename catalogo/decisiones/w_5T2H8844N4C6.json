@@ -1,0 +1,170 @@
+[
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "directores",
+  "valor": [
+   "Jesús Armando Ek Ley"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Jesús Armando Ek Ley"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "sinopsis.es",
+  "valor": "Una inmersión en la lucha libre mexicana, en los cuadriláteros de Yucatán, junto a Aztlán 13, un veterano con más de dieciocho años en la lucha profesional. Un viaje visceral que revela cómo este espectáculo se vuelve una forma de vida absoluta: en la lucha, como en la existencia, la pasión no tiene límite de tiempo.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Una inmersión en la espectacular tradición de la lucha libre mexicana, llevada a los cuadriláteros de Yucatán, para seguir a Aztlán 13, un veterano con más de dieciocho años en la lucha profesional. Un viaje visceral que revela cómo este espectáculo se vuelve una forma de vida absoluta y demuestra que en la lucha, como en la existencia misma, la pasión no tiene límite de tiempo."
+  },
+  "vistas": [
+   "06cfb34c7bcd"
+  ],
+  "original_de": [
+   "ficgo-2026"
+  ],
+  "titulo": "Sin límite de tiempo",
+  "original": "Una inmersión en la espectacular tradición de la lucha libre mexicana, llevada a los cuadriláteros de Yucatán, para seguir a Aztlán 13, un veterano con más de dieciocho años en la lucha profesional. Un viaje visceral que revela cómo este espectáculo se vuelve una forma de vida absoluta y demuestra que en la lucha, como en la existencia misma, la pasión no tiene límite de tiempo.",
+  "sintesis": {
+   "redacta": "claude-opus-ficgo",
+   "verifica": "agente-verificador-ae5b26e8",
+   "veredicto": "fiel",
+   "fecha": "2026-12-06",
+   "huella": "d8f1e0b95a3b"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "sinopsis.en",
+  "valor": "Sin Límite de Tiempo (No Time Limit) immerses us in the spectacular tradition of Mexican lucha libre, bringing it directly to the rings of Yucatán to follow Aztlán 13, a veteran with more than eighteen years of experience in professional wrestling. It takes us on a visceral journey that reveals how this spectacle becomes an absolute way of life, proving that in wrestling, as in existence itself, passion has no time limit.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Sin Límite de Tiempo (No Time Limit) immerses us in the spectacular tradition of Mexican lucha libre, bringing it directly to the rings of Yucatán to follow Aztlán 13, a veteran with more than eighteen years of experience in professional wrestling. It takes us on a visceral journey that reveals how this spectacle becomes an absolute way of life, proving that in wrestling, as in existence itself, passion has no time limit."
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "xref.tmdb",
+  "valor": 1710548,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1710548"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "xref.letterboxd",
+  "valor": "no-time-limit",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "no-time-limit"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/sin-limite-de-tiempo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/sin-limite-de-tiempo.jpg"
+  }
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "directores",
+  "valor": [
+   "Jesús Armando Ek Ley",
+   "Daniel Miranda"
+  ],
+  "motivo": "TMDB acredita dos directores; el programa imprime uno (https://www.themoviedb.org/movie/1710548); verificador independiente 6 dic",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "antes": {
+   "almacen": [
+    "Jesús Armando Ek Ley"
+   ]
+  },
+  "reemplaza": 0
+ },
+ {
+  "work_id": "w_5T2H8844N4C6",
+  "campo": "sinopsis.en",
+  "valor": "No Time Limit immerses us in Mexican lucha libre, in the rings of Yucatán, following Aztlán 13, a veteran with more than eighteen years in professional wrestling. It is a visceral journey revealing how this spectacle becomes an absolute way of life: in wrestling, as in existence itself, passion has no time limit.",
+  "motivo": "síntesis ≤350 para la app (sello_obra exige ≤350)",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sintesis": {
+   "redacta": "claude-opus-ficgo",
+   "verifica": "agente-verificador-aa973623",
+   "veredicto": "fiel",
+   "fecha": "2026-12-06"
+  },
+  "antes": {
+   "almacen": "Sin Límite de Tiempo (No Time Limit) immerses us in the spectacular tradition of Mexican lucha libre, bringing it directly to the rings of Yucatán to follow Aztlán 13, a veteran with more than eighteen years of experience in professional wrestling. It takes us on a visceral journey that reveals how this spectacle becomes an absolute way of life, proving that in wrestling, as in existence itself, passion has no time limit."
+  },
+  "reemplaza": 5
+ }
+]

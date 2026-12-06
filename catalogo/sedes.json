@@ -2463,6 +2463,22 @@
    "_ciudad_fijada": "Nominatim reverso",
    "coords_fecha": "2026-11-27"
   },
+  "s_2c7d9565": {
+   "nombre": "Kiosco Costa Azul",
+   "lat": 9.69896,
+   "lng": -75.614538,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://www.google.com/maps?cid=3844010337710753633",
+    "fecha": "2026-12-06",
+    "fuente": "verificado en Google Maps"
+   },
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Golfo de Morrosquillo"
+  },
   "s_2c894bd8": {
    "nombre": "Universidad del Quindío",
    "lat": 4.5539405,
@@ -3710,6 +3726,24 @@
    "corto": "Persona",
    "coords_fecha": "2026-11-27"
   },
+  "s_4a5f3de3": {
+   "nombre": "Playa Sector La Punta",
+   "lat": 9.763797,
+   "lng": -75.640913,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=11452402667340830395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ_77q7pX5WI4RuxaWa4wb754",
+    "fecha": "2026-12-06",
+    "fuente": "Google Places (nombre + ciudad)"
+   },
+   "coords_fecha": "2026-12-06",
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Golfo de Morrosquillo"
+  },
   "s_4a79ccdf": {
    "nombre": "Teatro Comfama Alfonso Restrepo Moreno",
    "lat": 6.2456661,
@@ -4081,7 +4115,8 @@
    "festivales": [
     "bogoshorts-2026"
    ],
-   "ciudad": "Bogotá"
+   "ciudad": "Bogotá",
+   "corto": "Consulado de las Ánimas"
   },
   "s_4f01e23d": {
    "nombre": "Comfama Aranjuez",
@@ -4108,6 +4143,22 @@
    "corto": "Comfama Aranjuez",
    "institucion": "i_0b12d8c2",
    "coords_fecha": "2026-11-27"
+  },
+  "s_5001f46b": {
+   "nombre": "Casa de la Cultura Brisas de Diciembre",
+   "lat": 9.5283808,
+   "lng": -75.5825271,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://www.google.com/maps?cid=15185387215012110975",
+    "fecha": "2026-12-06",
+    "fuente": "verificado en Google Maps"
+   },
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Golfo de Morrosquillo"
   },
   "s_51ff4c81": {
    "nombre": "I.E. Pedro Luis Álvarez Caldas",
@@ -8090,6 +8141,24 @@
    "corto": "Cine Colombia Multiplex Avenida Chile",
    "coords_fecha": "2026-11-27"
   },
+  "s_a6fa151c": {
+   "nombre": "Teatro Cinema",
+   "lat": 9.73578,
+   "lng": -75.5300216,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=12008200298049761450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJPfSvaQD7WI4RqvD-hIyypaY",
+    "fecha": "2026-12-06",
+    "fuente": "Google Places (nombre + ciudad)"
+   },
+   "coords_fecha": "2026-12-06",
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Golfo de Morrosquillo"
+  },
   "s_a7342bf5": {
    "nombre": "Parque Sagrado Corazón",
    "lat": 10.9933967,
@@ -9463,6 +9532,24 @@
    "corto": "Institución Educativa Pío XII",
    "coords_fecha": "2026-11-27"
   },
+  "s_c1087e74": {
+   "nombre": "Polideportivo Barrio Obrero",
+   "lat": 9.3713729,
+   "lng": -75.7587152,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=3656622525353696075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJ1wOedhGnWY4RSxtmLdDuvjI",
+    "fecha": "2026-12-06",
+    "fuente": "Google Places (nombre + ciudad)"
+   },
+   "coords_fecha": "2026-12-06",
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Golfo de Morrosquillo"
+  },
   "s_c160e346": {
    "nombre": "Junta de Acción Comunal El Faro",
    "lat": 6.2545467,
@@ -10376,6 +10463,24 @@
    "corto": "CEFE Cometas",
    "coords_fecha": "2026-11-28"
   },
+  "s_dd311553": {
+   "nombre": "Centro Vacacional Costa Azul",
+   "lat": 9.4474613,
+   "lng": -75.6194483,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://maps.google.com/?cid=10624348882706506666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "place_id": "ChIJH0YM698FWY4RqiOKwwRFcZM",
+    "fecha": "2026-12-06",
+    "fuente": "Google Places (nombre + ciudad)"
+   },
+   "coords_fecha": "2026-12-06",
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Golfo de Morrosquillo"
+  },
   "s_dd71de11": {
    "nombre": "Universidad Santiago de Cali",
    "lat": 3.4033961,
@@ -10874,6 +10979,22 @@
    ],
    "ciudad": "Guatapé",
    "corto": "Centro Día Gerontológico"
+  },
+  "s_e8a25eba": {
+   "nombre": "Casa del Adulto Mayor",
+   "lat": 9.5240131,
+   "lng": -75.58419409999999,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://www.google.com/maps?cid=14455083736031571265",
+    "fecha": "2026-12-06",
+    "fuente": "verificado en Google Maps"
+   },
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Golfo de Morrosquillo"
   },
   "s_e8c35b78": {
    "nombre": "Comfama",

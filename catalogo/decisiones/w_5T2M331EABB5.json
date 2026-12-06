@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_5T2M331EABB5",
+  "campo": "directores",
+  "valor": [
+   "Manuelly Leshika N'landou-Tchibindat"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Manuelly Leshika N'landou-Tchibindat"
+  }
+ },
+ {
+  "work_id": "w_5T2M331EABB5",
+  "campo": "paises",
+  "valor": [
+   "CG",
+   "CI"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Congo, Costa de Marfil"
+  }
+ }
+]

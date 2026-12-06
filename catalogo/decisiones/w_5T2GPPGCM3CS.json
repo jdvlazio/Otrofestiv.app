@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_5T2GPPGCM3CS",
+  "campo": "directores",
+  "valor": [
+   "Jesús Gallego",
+   "Emilio Gallego"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Jesús Gallego, Emilio Gallego"
+  }
+ },
+ {
+  "work_id": "w_5T2GPPGCM3CS",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "España"
+  }
+ }
+]

@@ -77,5 +77,37 @@
    "filcmar-2026": "In a crowded city, a mechanical robot lives its routine until the glass helmet protecting its head breaks. Forced to find a replacement, it sets out on a journey and slowly realizes that what the glass was hiding may not be something to fear after all.",
    "siembrafest-2026": "In a crowded city, a mechanical robot lives its routine until the glass helmet protecting its head breaks. Forced to find a replacement, it sets out on a journey and slowly realizes that what the glass was hiding may not be something to fear after all."
   }
+ },
+ {
+  "work_id": "w_R4JK2FZ3Y9X2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025",
+   "ficgo-2026": "2025",
+   "filcmar-2026": "2025",
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JK2FZ3Y9X2",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación",
+   "ficgo-2026": "Animación",
+   "filcmar-2026": "Animación",
+   "siembrafest-2026": "Animación"
+  }
  }
 ]

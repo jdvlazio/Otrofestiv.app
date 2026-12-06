@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2GNVFC9STR",
+  "campo": "directores",
+  "valor": [
+   "Juan Marsan"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Juan Marsan"
+  }
+ },
+ {
+  "work_id": "w_5T2GNVFC9STR",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "México"
+  }
+ }
+]

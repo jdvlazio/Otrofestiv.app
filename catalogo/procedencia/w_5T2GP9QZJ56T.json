@@ -1,0 +1,22 @@
+{
+ "titulo_original": {
+  "fuente": "festival:ficgo-2026",
+  "regla": "el título que más festivales imprimen"
+ },
+ "directores": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "anio": {
+  "fuente": "festival",
+  "regla": "único"
+ },
+ "paises": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ }
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "directores",
+  "valor": [
+   "Manuel José Martínez Arcos"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Manuel José Martínez Arcos"
+  }
+ },
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "sinopsis.es",
+  "valor": "Desde su silla, Jesús mira las cometas que bailan en el cielo. Con anhelo, escribe un deseo en un papel: «Quiero elevar una cometa». Sus amigos, movidos por una fe inocente, suben la nota por el hilo de la cometa, pero el mensaje se pierde en el cielo.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Desde su silla, Jesús mira las cometas que bailan en el cielo. Con anhelo, escribe un deseo en un papel: «Quiero elevar una cometa». Sus amigos, movidos por una fe inocente, suben la nota por el hilo de la cometa, pero el mensaje se pierde en el cielo."
+  }
+ },
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "sinopsis.en",
+  "valor": "From his chair, Jesús watches the kites dancing in the sky. Longingly, he writes a wish on a piece of paper: “I want to fly a kite.” His friends, moved by innocent faith, send the note up on the kite’s string, but the message is lost in the sky.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "From his chair, Jesús watches the kites dancing in the sky. Longingly, he writes a wish on a piece of paper: “I want to fly a kite.” His friends, moved by innocent faith, send the note up on the kite’s string, but the message is lost in the sky."
+  }
+ },
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "xref.tmdb",
+  "valor": 1746351,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1746351"
+  }
+ },
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "xref.letterboxd",
+  "valor": "hilo-al-cielo",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "hilo-al-cielo"
+  }
+ },
+ {
+  "work_id": "w_5T2M4MJP5K8R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/hilo-al-cielo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/hilo-al-cielo.jpg"
+  }
+ }
+]

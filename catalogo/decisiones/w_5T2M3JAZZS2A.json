@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2M3JAZZS2A",
+  "campo": "directores",
+  "valor": [
+   "Frank Zapata Chiroque"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Frank Zapata Chiroque"
+  }
+ },
+ {
+  "work_id": "w_5T2M3JAZZS2A",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Perú"
+  }
+ }
+]

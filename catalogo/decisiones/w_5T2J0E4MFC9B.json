@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2J0E4MFC9B",
+  "campo": "directores",
+  "valor": [
+   "Juan Calderón"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Juan Calderón"
+  }
+ },
+ {
+  "work_id": "w_5T2J0E4MFC9B",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia"
+  }
+ }
+]

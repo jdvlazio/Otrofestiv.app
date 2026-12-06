@@ -6869,8 +6869,10 @@
    "fechas_2026": "9–12 DIC 2026 (6.ª, Festhome)",
    "web": "https://ficgofestival.com",
    "ig": "@ficgo_oficial",
-   "estado": "radar",
-   "id_config": null,
+   "estado": "en_app",
+   "id_config": [
+    "ficgo2026"
+   ],
    "issue": [
     1439
    ],

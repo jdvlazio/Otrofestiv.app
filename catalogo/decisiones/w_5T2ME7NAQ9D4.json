@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2ME7NAQ9D4",
+  "campo": "directores",
+  "valor": [
+   "Nico Romano"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Nico Romano"
+  }
+ },
+ {
+  "work_id": "w_5T2ME7NAQ9D4",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Argentina"
+  }
+ }
+]

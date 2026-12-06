@@ -1,0 +1,994 @@
+{
+ "_etapa": "build generado por pipeline/ensamblar.py",
+ "_provenance": {
+  "fuente": "ficgofestival.com/programacion-2026 (embed, arreglos FUNCS y ARTS)",
+  "capturado": "2026-12-06",
+  "ensamblador": "pipeline/ensamblar.py"
+ },
+ "name": "FICGO",
+ "displayName": "FICGO",
+ "fullName": "Festival Internacional de Cine Golfo de Morrosquillo",
+ "shortName": "FICGO",
+ "tagline": "Festival Internacional de Cine Golfo de Morrosquillo",
+ "_por_que_copy": "Sigla del festival; el subtítulo expande la sigla (regla del splash). PROPUESTA para Juan.",
+ "city": "Golfo de Morrosquillo",
+ "country": "CO",
+ "dates": "9–12 DIC",
+ "dates_en": "DEC 9–12",
+ "year": 2026,
+ "timezoneOffset": "-05:00",
+ "storageKey": "ficgo2026_",
+ "festivalStartStr": "2026-12-09T00:00:00",
+ "festivalEndStr": "2026-12-12T23:59:00",
+ "sharedSlotIsOneScreening": false,
+ "dias_vacios": [],
+ "instagram": "ficgo_oficial",
+ "prioLimit": 3,
+ "dias": [
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12"
+ ],
+ "festivalDates": {
+  "2026-12-09": "2026-12-09",
+  "2026-12-10": "2026-12-10",
+  "2026-12-11": "2026-12-11",
+  "2026-12-12": "2026-12-12"
+ },
+ "days": [
+  {
+   "k": "2026-12-09",
+   "d": 9,
+   "lbl": "MIÉ"
+  },
+  {
+   "k": "2026-12-10",
+   "d": 10,
+   "lbl": "JUE"
+  },
+  {
+   "k": "2026-12-11",
+   "d": 11,
+   "lbl": "VIE"
+  },
+  {
+   "k": "2026-12-12",
+   "d": 12,
+   "lbl": "SÁB"
+  }
+ ],
+ "dayKeys": [
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12"
+ ],
+ "dayShort": {
+  "2026-12-09": "MIÉ 9",
+  "2026-12-10": "JUE 10",
+  "2026-12-11": "VIE 11",
+  "2026-12-12": "SÁB 12"
+ },
+ "dayShort_en": {
+  "2026-12-09": "WED 9",
+  "2026-12-10": "THU 10",
+  "2026-12-11": "FRI 11",
+  "2026-12-12": "SAT 12"
+ },
+ "dayLong": {
+  "2026-12-09": "Miércoles 9 de diciembre",
+  "2026-12-10": "Jueves 10 de diciembre",
+  "2026-12-11": "Viernes 11 de diciembre",
+  "2026-12-12": "Sábado 12 de diciembre"
+ },
+ "sections": {
+  "🥁 Lanzamiento": {
+   "en": "Launch",
+   "archetype": "Especiales / Eventos",
+   "order": 1
+  },
+  "🎉 Noche de Inauguración": {
+   "en": "Opening Night",
+   "archetype": "Apertura / Gala",
+   "order": 2
+  },
+  "🌴 Función al Aire Libre": {
+   "en": "Open-Air Screening",
+   "archetype": "Cortos / Programas",
+   "order": 3
+  },
+  "☀️ Función Matinal": {
+   "en": "Morning Screening",
+   "archetype": "Cortos / Programas",
+   "order": 4
+  },
+  "🎬 Función": {
+   "en": "Screening",
+   "archetype": "Cortos / Programas",
+   "order": 5
+  }
+ },
+ "venues": {
+  "Casa de la Cultura Brisas de Diciembre - Tolú": {
+   "short": "Casa de la Cultura Brisas de Diciembre",
+   "city": "Tolú",
+   "lat": 9.5283808,
+   "lng": -75.5825271,
+   "_prec": "exacto",
+   "_match": "Casa de la Cultura Tolu, Cl. 20 #2-2, Santiago de Tolú (Google Maps)",
+   "_matriz": "s_5001f46b"
+  },
+  "Centro Vacacional Costa Azul - Coveñas": {
+   "short": "Centro Vacacional Costa Azul",
+   "city": "Coveñas",
+   "lat": 9.4474613,
+   "lng": -75.6194483,
+   "_prec": "maps",
+   "_place_id": "ChIJH0YM698FWY4RqiOKwwRFcZM",
+   "_maps_url": "https://maps.google.com/?cid=10624348882706506666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "_match": "Centro Vacacional PRESENTE Costazul — Tolu - Lorica, Santiago de Tolú, Sucre",
+   "_por": "nombre + ciudad",
+   "n": 1,
+   "_matriz": "s_dd311553"
+  },
+  "Playa Sector La Punta - Rincón del Mar": {
+   "short": "Playa Sector La Punta",
+   "city": "Rincón del Mar",
+   "lat": 9.763797,
+   "lng": -75.640913,
+   "_prec": "maps",
+   "_place_id": "ChIJ_77q7pX5WI4RuxaWa4wb754",
+   "_maps_url": "https://maps.google.com/?cid=11452402667340830395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "_match": "Playa de Rincón del Mar — Cl. 18, Rincón del Mar, San Onofre, Sucre",
+   "_por": "nombre + ciudad",
+   "n": 3,
+   "_matriz": "s_4a5f3de3"
+  },
+  "Kiosco Costa Azul - Berrugas": {
+   "short": "Kiosco Costa Azul",
+   "city": "Berrugas",
+   "lat": 9.69896,
+   "lng": -75.614538,
+   "_prec": "aproximado",
+   "_nota": "PIN APROXIMADO: centro de Berrugas; sin dirección publicada.",
+   "_match": "Berrugas, San Onofre, Sucre, Colombia",
+   "_matriz": "s_2c7d9565"
+  },
+  "Teatro Cinema - San Onofre": {
+   "short": "Teatro Cinema",
+   "city": "San Onofre",
+   "lat": 9.73578,
+   "lng": -75.5300216,
+   "_prec": "maps",
+   "_place_id": "ChIJPfSvaQD7WI4RqvD-hIyypaY",
+   "_maps_url": "https://maps.google.com/?cid=12008200298049761450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "_match": "Teatro Cinema — Cra. 20 #22-20, San Onofre, Sucre",
+   "_por": "nombre + ciudad",
+   "n": 1,
+   "_matriz": "s_a6fa151c"
+  },
+  "Casa del Adulto Mayor - Tolú": {
+   "short": "Casa del Adulto Mayor",
+   "city": "Tolú",
+   "lat": 9.5240131,
+   "lng": -75.58419409999999,
+   "_prec": "aproximado",
+   "_nota": "PIN APROXIMADO: parque principal de Tolú; sin dirección publicada.",
+   "_match": "Parque principal Santiago de Tolú, Cl. 15 #22 a 110, Santiago de Tolú, Sucre, Colombia",
+   "_matriz": "s_e8a25eba"
+  },
+  "Polideportivo Barrio Obrero - San Antero": {
+   "short": "Polideportivo Barrio Obrero",
+   "city": "San Antero",
+   "lat": 9.3713729,
+   "lng": -75.7587152,
+   "_prec": "maps",
+   "_place_id": "ChIJ1wOedhGnWY4RSxtmLdDuvjI",
+   "_maps_url": "https://maps.google.com/?cid=3656622525353696075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "_match": "polideportivo barrio obrero — Cl. 1b Sur #12-56, San Antero, Córdoba",
+   "_por": "nombre + ciudad",
+   "n": 1,
+   "_matriz": "s_c1087e74"
+  }
+ },
+ "_avisos_id": [],
+ "films": [
+  {
+   "title": "Lanzamiento FICGO 2026",
+   "type": "event",
+   "section": "🥁 Lanzamiento",
+   "duration": "180 min",
+   "_ancla": [
+    "Casa de la Cultura Brisas de Diciembre - Tolú",
+    "2026-12-09",
+    "09:00"
+   ],
+   "day": "2026-12-09",
+   "time": "09:00",
+   "day_order": 0,
+   "venue": "Casa de la Cultura Brisas de Diciembre - Tolú",
+   "event_kind": "evento",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival"
+   },
+   "is_free": true,
+   "description": "Muestra final de Bullerengue y exposición fotográfica.",
+   "description_lang": "es",
+   "_fid": "f_96e4188150",
+   "id": "f_96e4188150"
+  },
+  {
+   "title": "Chiribiquete Corazón Jaguar + 6 Obras",
+   "type": "film",
+   "section": "🎉 Noche de Inauguración",
+   "country": "Colombia, Brasil, Francia, Irán",
+   "flags": "🇨🇴🇧🇷🇫🇷🇮🇷",
+   "duration": "150 min",
+   "_ancla": [
+    "Centro Vacacional Costa Azul - Coveñas",
+    "2026-12-09",
+    "19:00"
+   ],
+   "day": "2026-12-09",
+   "time": "19:00",
+   "day_order": 0,
+   "venue": "Centro Vacacional Costa Azul - Coveñas",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 1
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Chiribiquete corazón jaguar",
+     "director": "Fátima Correa Hurtado",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "12 min"
+    },
+    {
+     "title": "Tenemos pan casero",
+     "director": "Val Rocha Pires",
+     "country": "Brasil",
+     "flags": "🇧🇷",
+     "duration": "15 min",
+     "poster": "/assets/ficgo-2026/tenemos-pan-casero.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "temos-pao-caseiro",
+     "tmdb_id": 1553295,
+     "synopsis": "En un barrio popular de Curitiba, Maria Emília, una niña de siete años, empieza la escuela y se frustra porque su abuela Francisca, de 65, se resiste a ayudarle con las tareas. Lo que Emília no sabe es que su abuela no aprendió a leer ni a escribir. Cuando lo descubre, la niña arma un plan para ayudarla a descubrir el mundo de las letras.",
+     "synopsis_en": "In a working-class neighborhood of Curitiba, seven-year-old Maria Emília starts school and is frustrated when her 65-year-old grandmother, Francisca, resists helping with her homework. What Emília doesn't know is that her grandmother never learned to read or write. When she finds out, the girl makes a plan to help her discover the world of letters.",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Mal tiempo",
+     "director": "Mathias Monet",
+     "country": "Francia",
+     "flags": "🇫🇷",
+     "duration": "14 min"
+    },
+    {
+     "title": "Estratósfera",
+     "director": "Mahmood Pouyandeh",
+     "country": "Irán",
+     "flags": "🇮🇷",
+     "duration": "12 min",
+     "poster": "/assets/ficgo-2026/estratosfera.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "stratosphere-2024",
+     "tmdb_id": 1352886,
+     "synopsis": "Priya, instructora de danza para niños de 20 años, vive con Paya, su hermano de 7. Desde que sus padres murieron hace dos años, ella sola se hace cargo de él. Al ver lo bien que le va a Paya en primero, Priya decide inscribirlo para segundo en un colegio público de élite. Pero la entrevista con las directivas no saldrá como esperaban.",
+     "synopsis_en": "Priya, a 20-year-old dance instructor for children, lives with her 7-year-old brother Paya. After the loss of their parents two years ago, Priya took on the responsibility for her brother alone. Seeing Paya's high performance in the first grade, Priya decides to enroll her brother in an elite state-run school for the second grade. However, the interview with the school administrators will not go as they expected.",
+     "genre": "Drama",
+     "year": 2024,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Tuktu, Padre Maíz",
+     "director": "Mauricio Prieto Muriel",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "14 min",
+     "poster": "/assets/ficgo-2026/tuktu-padre-maiz.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "tuktu-father-maize",
+     "tmdb_id": 1592955,
+     "synopsis": "En las montañas de Colombia, Juan, un niño indígena campesino de 13 años, se ve obligado a huir del monstruo de la guerra. En su escape, entre el silbido de las balas y la guía de sus ancestros, despierta un poder ancestral que lo transforma en Tuktu: un Taita de fuerza extraordinaria destinado a volver para sembrar la paz en la tierra.",
+     "synopsis_en": "In the mountains of Colombia, Juan, a 13-year-old indigenous peasant boy, is forced to flee from the monster of war. In his escape, between the whistling of bullets and the guidance of his ancestors, he awakens an ancestral power that transforms him into Tuktu: a Taita of extraordinary strength destined to return to sow the peace of the earth.",
+     "title_en": "Tuktu, Father Maize",
+     "genre": "Animación",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Arrullos de Sol",
+     "director": "Juan José Posso",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "14 min",
+     "poster": "/assets/ficgo-2026/arrullos-de-sol.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "sols-lullabies",
+     "tmdb_id": 1594469,
+     "synopsis": "Tras perder a su hijo en un accidente, Sol enfrenta el duelo mientras lidia con los rituales funerarios de la familia de su esposo. Una presencia desconocida la confronta con su mayor temor: creer que fue culpable.",
+     "synopsis_en": "After losing her son in an accident, Sol faces her grief while dealing with her in-laws’ funerary rituals. A mysterious presence forces her to confront her greatest fear: it might have been her fault.",
+     "title_en": "Sol's Lullabies",
+     "genre": "Drama",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Brujas & Bodas",
+     "director": "Raven Lewis Jones",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "6 min"
+    }
+   ],
+   "_fid": "f_24a9c5e103",
+   "id": "f_24a9c5e103"
+  },
+  {
+   "title": "Brujitas, Pociones y Otras Creaciones + 4 Obras",
+   "type": "film",
+   "section": "🌴 Función al Aire Libre",
+   "country": "Colombia, México, Brasil",
+   "flags": "🇨🇴🇲🇽🇧🇷",
+   "duration": "120 min",
+   "_ancla": [
+    "Playa Sector La Punta - Rincón del Mar",
+    "2026-12-09",
+    "19:00"
+   ],
+   "day": "2026-12-09",
+   "time": "19:00",
+   "day_order": 0,
+   "venue": "Playa Sector La Punta - Rincón del Mar",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 2
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Brujitas, pociones y otras creaciones",
+     "director": "Diego Alejandro Hernandez",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "5 min"
+    },
+    {
+     "title": "Las zapatillas mágicas",
+     "director": "Luber Yesid Zúñiga Ordóñez",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "9 min",
+     "poster": "/assets/ficgo-2026/las-zapatillas-magicas.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "las-zapatillas-magicas",
+     "tmdb_id": 1424641,
+     "synopsis": "Yan busca cómo conseguir las mejores zapatillas de ballet del mundo porque cree que son la clave del éxito como bailarina. Al no conseguirlos, acude con Lu con sus abuelos Adolfo y Rodolfo, quienes reviven una escena icónica de la película Cantando bajo la lluvia y aprenden juntos que lo más importante es bailar con el corazón.",
+     "synopsis_en": "Yan searches for the best ballet shoes in the world because she believes they are the key to success as a dancer. When she fails to find them, she goes with Lu to visit her grandparents Adolfo and Rodolfo, who reenact an iconic scene from the movie Singin' in the Rain, and together they learn that the most important thing is to dance with your heart.",
+     "genre": "Animación",
+     "year": 2024,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Viaje fugaz",
+     "director": "Melissa Nieves",
+     "country": "México",
+     "flags": "🇲🇽",
+     "duration": "6 min",
+     "poster": "/assets/ficgo-2026/viaje-fugaz.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "viaje-fugaz",
+     "tmdb_id": 1721893,
+     "synopsis": "Una alien se niega a quitarse un casco que lleva puesto por miedo a que su amiga la vea llorar; sólo después de los esfuerzos y compañía de su amiga a lo largo de un viaje cósmico, es que finalmente toma el valor para quitárselo.",
+     "synopsis_en": "An alien refuses to take off the helmet she is wearing for fear that her friend will see her cry; only after her friend's efforts and company throughout a cosmic journey does she finally find the courage to take it off.",
+     "year": 2026,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "La Araña Gigante de Dos Cabezas Escupe Fuego",
+     "director": "Juan Marsan",
+     "country": "México",
+     "flags": "🇲🇽",
+     "duration": "7 min"
+    },
+    {
+     "title": "Carrito de balineras - Una aventura a alta velocidad",
+     "director": "Rafael de Rolimã",
+     "country": "Brasil",
+     "flags": "🇧🇷",
+     "duration": "15 min"
+    }
+   ],
+   "_fid": "f_abd3087c22",
+   "id": "f_abd3087c22"
+  },
+  {
+   "title": "Monito Elfo Samurai + 5 Obras",
+   "type": "film",
+   "section": "☀️ Función Matinal",
+   "country": "España, México, Colombia, Perú",
+   "flags": "🇪🇸🇲🇽🇨🇴🇵🇪",
+   "duration": "120 min",
+   "_ancla": [
+    "Kiosco Costa Azul - Berrugas",
+    "2026-12-10",
+    "10:00"
+   ],
+   "day": "2026-12-10",
+   "time": "10:00",
+   "day_order": 1,
+   "venue": "Kiosco Costa Azul - Berrugas",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 3
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Monito Elfo Samurai",
+     "director": "Jesús Gallego, Emilio Gallego",
+     "country": "España",
+     "flags": "🇪🇸",
+     "duration": "5 min"
+    },
+    {
+     "title": "Huapango en llamas",
+     "director": "Guadalupe Granados Basabe",
+     "country": "México",
+     "flags": "🇲🇽",
+     "duration": "12 min",
+     "lbSlug": "huapango-on-fire",
+     "tmdb_id": 1340107,
+     "synopsis": "Tenchin es una alebrije con cara de dragón a la que le encanta cantar huapango, pero cada vez que canta prende un incendio. Con la ayuda de Watsibi, su mejor amigo, aprenderá a cantar sin provocar incendios.",
+     "synopsis_en": "Tenchin is a dragon-faced alebrije who loves to sing Huapango, but every time she sings she starts a fire. With the help of Watsibi, her best friend, she will learn to sing without causing fires.",
+     "title_en": "Huapango On Fire",
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Sin límite de tiempo",
+     "director": "Jesús Armando Ek Ley, Daniel Miranda",
+     "country": "México",
+     "flags": "🇲🇽",
+     "duration": "8 min",
+     "poster": "/assets/ficgo-2026/sin-limite-de-tiempo.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "no-time-limit",
+     "tmdb_id": 1710548,
+     "synopsis": "Una inmersión en la espectacular tradición de la lucha libre mexicana, llevada a los cuadriláteros de Yucatán, para seguir a Aztlán 13, un veterano con más de dieciocho años en la lucha profesional. Un viaje visceral que revela cómo este espectáculo se vuelve una forma de vida absoluta y demuestra que en la lucha, como en la existencia misma, la pasión no tiene límite de tiempo.",
+     "synopsis_en": "Sin Límite de Tiempo (No Time Limit) immerses us in the spectacular tradition of Mexican lucha libre, bringing it directly to the rings of Yucatán to follow Aztlán 13, a veteran with more than eighteen years of experience in professional wrestling. It takes us on a visceral journey that reveals how this spectacle becomes an absolute way of life, proving that in wrestling, as in existence itself, passion has no time limit.",
+     "title_en": "No Time Limit",
+     "genre": "Documental",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Los fritos de Cachaca",
+     "director": "Brandon Pérez",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "10 min"
+    },
+    {
+     "title": "Lele, entre aires y letras",
+     "director": "Jairo Barreto",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "11 min"
+    },
+    {
+     "title": "Sana",
+     "director": "Manuel Larios",
+     "country": "Perú",
+     "flags": "🇵🇪",
+     "duration": "10 min",
+     "poster": "/assets/ficgo-2026/sana.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "heal-2025",
+     "tmdb_id": 1475724,
+     "synopsis": "Un joven hecho de barro, fragmentado por el abandono emocional de su padre, se refugia en un escenario imaginario donde intenta reconstruirse a través de su propio dolor, sanar sus heridas y buscar respuestas. Ópera prima del director, cortometraje 3D ganador de los estímulos económicos 2022 de la DAFO (Perú).",
+     "synopsis_en": "A young man made of clay, fragmented by his father's emotional abandonment, takes refuge in an imaginary world where he tries to rebuild himself through his own pain, heal his wounds, and search for answers.",
+     "title_en": "Heal",
+     "genre": "Animación",
+     "year": 2025,
+     "synopsis_lang": "es"
+    }
+   ],
+   "_fid": "f_b145d127e0",
+   "id": "f_b145d127e0"
+  },
+  {
+   "title": "A Todos los que me Estén Escuchando + 6 Obras",
+   "type": "film",
+   "section": "🎬 Función",
+   "country": "Colombia, España, Canadá, Venezuela, Italia",
+   "flags": "🇨🇴🇪🇸🇨🇦🇻🇪🇮🇹",
+   "duration": "150 min",
+   "_ancla": [
+    "Teatro Cinema - San Onofre",
+    "2026-12-10",
+    "19:00"
+   ],
+   "day": "2026-12-10",
+   "time": "19:00",
+   "day_order": 1,
+   "venue": "Teatro Cinema - San Onofre",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 4
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "A todos los que me estén escuchando",
+     "director": "Juan Calderón",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "12 min"
+    },
+    {
+     "title": "Sequía",
+     "director": "Daniel Gil",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "15 min"
+    },
+    {
+     "title": "Si no fuera por mí",
+     "director": "Sergi González, Diego Pérez González",
+     "country": "España",
+     "flags": "🇪🇸",
+     "duration": "10 min",
+     "poster": "/assets/ficgo-2026/si-no-fuera-por-mi.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "si-no-fuera-por-mi",
+     "tmdb_id": 1477024,
+     "synopsis": "Javier va casi todos los días a comer a casa de su madre. Se hace mayor y así la tiene contenta. Pero esa rutina de aparente normalidad, esconde un profundo secreto. Hay veces en las que el fin justifica los medios.",
+     "synopsis_en": "Javier goes to his mother's house almost every day to eat. He is getting older and this makes her happy. But this seemingly normal routine hides a deep secret. Sometimes the end justifies the means.",
+     "genre": "Drama",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Refugiar el gesto",
+     "director": "Adrián Villa Dávila",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "11 min",
+     "poster": "/assets/ficgo-2026/refugiar-el-gesto.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "sheltering-gestures",
+     "tmdb_id": 1713804,
+     "synopsis": "Un grupo de jóvenes bailarines vio desaparecer poco a poco la tradicional Danza de las Tabliteras. Decididos a revivirla, aprendieron sus ritmos y su coreografía de los cuatro mayores que aún la llevaban en el cuerpo. Hoy esos gestos vuelven a evocar los que hace décadas llenaron de orgullo, vitalidad y espíritu colectivo a San Antonio, Bolívar.",
+     "synopsis_en": "A group of young dancers witnessed the gradual disappearance of the traditional Danza de las Tabliteras. Determined to bring it back to life, they learned its rhythms and choreography from the four remaining elders who still carried the dance in their bodies. Once again, these gestures echo the movements that decades ago filled the community of San Antonio, Bolívar, with pride, vitality, and collective spirit.",
+     "title_en": "Sheltering Gestures",
+     "genre": "Documental",
+     "year": 2026,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "La Casa",
+     "director": "Jesús Murillo",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "5 min"
+    },
+    {
+     "title": "Pasta Negra",
+     "director": "Jorge Thielen Armand",
+     "country": "Canadá, Venezuela, Italia, Colombia",
+     "flags": "🇨🇦🇻🇪🇮🇹🇨🇴",
+     "duration": "14 min",
+     "poster": "/assets/ficgo-2026/pasta-negra.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "pasta-negra",
+     "tmdb_id": 1403488,
+     "synopsis": "Tres mujeres venezolanas cruzan la frontera hacia Colombia para comprar un paquete de pasta.",
+     "synopsis_en": "Three Venezuelan women cross the border into Colombia to buy a packet of pasta.",
+     "genre": "Drama",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Herederos del Bejuco Colorao",
+     "director": "Karen Nieto",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "8 min"
+    }
+   ],
+   "_fid": "f_cabd8e47bc",
+   "id": "f_cabd8e47bc"
+  },
+  {
+   "title": "Jericó, el Infinito Vuelo de los Días + 2 Obras",
+   "type": "film",
+   "section": "🎬 Función",
+   "country": "Colombia, Francia",
+   "flags": "🇨🇴🇫🇷",
+   "duration": "120 min",
+   "_ancla": [
+    "Casa del Adulto Mayor - Tolú",
+    "2026-12-11",
+    "10:00"
+   ],
+   "day": "2026-12-11",
+   "time": "10:00",
+   "day_order": 2,
+   "venue": "Casa del Adulto Mayor - Tolú",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 5
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Jericó, el infinito vuelo de los días",
+     "director": "Catalina Mesa",
+     "country": "Colombia, Francia",
+     "flags": "🇨🇴🇫🇷",
+     "duration": "78 min",
+     "poster": "/assets/ficgo-2026/jerico-el-infinito-vuelo-de-los-dias.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "jerico-the-infinite-flight-of-days",
+     "tmdb_id": 427002,
+     "synopsis": "Umbral entre documental y ficción, Jericó, el infinito vuelo de los días es un caleidoscopio de retratos íntimos de mujeres del pueblo de Jericó en Antioquia, Colombia. A través de un itinerario sensible y musical se tejen los encuentros y las conversaciones entre ellas, de edades y condiciones sociales diferentes. Una a una se van revelando sus historias de vida, sus espacios interiores, su sentido del humor y su sabiduría.  Facetas profundas y auténticas del espíritu femenino de nuestra cultura que celebran y preservan el patrimonio inmaterial colombiano.  Te invitamos a unirte a este vuelo lleno de sabiduría femenina para saborearse la vida.",
+     "synopsis_en": "A colorful, poetic and lush journey in this beautiful Colombian village Jericó through the eyes of eight women of all ages and social conditions.",
+     "title_en": "Jerico: The Infinite Flight of Days",
+     "genre": "Documental",
+     "year": 2016,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "La guerra de los tomates",
+     "director": "Juan Carlos Gutiérrez",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "15 min",
+     "poster": "/assets/ficgo-2026/la-guerra-de-los-tomates.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "la-guerra-de-los-tomates",
+     "tmdb_id": 1753830,
+     "synopsis": "Dos grupos de niños, locales y migrantes, representarán al barrio en un torneo, idea que desatará una guerra de tomates. Una niña carismática sacará lo mejor de cada quien al intentar unir a un equipo improbable contra un rival inesperado.",
+     "synopsis_en": "Two groups of local and migrant children will represent the neighborhood in a tournament, an idea that will spark a tomato fight; a charismatic girl will bring out the best in everyone as she tries to unite an unlikely team against an unexpected rival.",
+     "year": 2026,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Relatos del camino",
+     "director": "Daniel Prieto",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "12 min",
+     "poster": "/assets/ficgo-2026/relatos-del-camino.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "relatos-del-camino",
+     "tmdb_id": 1796541,
+     "synopsis": "Relatos del Camino es un cortometraje documental animado que reconstruye la memoria de Alberto, un hombre que creció en el campo colombiano en medio de la violencia, el trabajo forzado y el desplazamiento. A través de conversaciones con su hijo Daniel, sus recuerdos cobran vida mediante dibujos y animación, dando forma a un relato íntimo sobre la infancia, la migración y la resistencia. La película entrelaza pasado y presente para explorar cómo las historias familiares se convierten en memoria colectiva de un país marcado por el conflicto.",
+     "synopsis_en": "Animated documentary short that reconstructs the memory of Alberto, a man who grew up in the Colombian countryside amid violence, forced labour and displacement. In conversations with his son Daniel, his memories come to life in drawings, exploring how family stories become the collective memory of a country in conflict.",
+     "genre": "Animación",
+     "year": 2025,
+     "synopsis_lang": "es"
+    }
+   ],
+   "_fid": "f_dfe5dc02a1",
+   "id": "f_dfe5dc02a1"
+  },
+  {
+   "title": "Pueblo Yagua - Sí, Yagua Soy + 4 Obras",
+   "type": "film",
+   "section": "🌴 Función al Aire Libre",
+   "country": "Colombia, Brasil, China",
+   "flags": "🇨🇴🇧🇷🇨🇳",
+   "duration": "120 min",
+   "_ancla": [
+    "Playa Sector La Punta - Rincón del Mar",
+    "2026-12-11",
+    "19:00"
+   ],
+   "day": "2026-12-11",
+   "time": "19:00",
+   "day_order": 2,
+   "venue": "Playa Sector La Punta - Rincón del Mar",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 6
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Pueblo Yagua - Sí, Yagua soy",
+     "director": "Luis Pujimuy",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "9 min"
+    },
+    {
+     "title": "Ybyra Aú: Espíritu del bosque",
+     "director": "Miu Yuná",
+     "country": "Brasil",
+     "flags": "🇧🇷",
+     "duration": "10 min"
+    },
+    {
+     "title": "Cartas a la Tierra",
+     "director": "Erika Andrea David",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "11 min",
+     "poster": "/assets/ficgo-2026/cartas-a-la-tierra.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "cartas-a-la-tierra",
+     "tmdb_id": 1737971,
+     "synopsis": "Una mujer campesina, que ha dedicado su vida a preservar el territorio mediante la agroecología, huye de su hogar por la llegada de grupos armados y encuentra refugio en Usme, el corazón rural de Bogotá. A través de cartas a mujeres de la zona, comparte su visión sobre la importancia de la tierra y el agua para sostener la vida. Este documental recorre la ruralidad Usmeña, mientras las palabras de la protagonista resuenan como un llamado a preservar el medio ambiente.",
+     "synopsis_en": "A peasant leader who has taken refuge in Usme is calling for the protection of the land, water, and rural life as the foundation of existence through letters she writes to women in the area.",
+     "genre": "Documental",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Soy Li Yangqiao",
+     "director": "Qianai Lin, Yiqian Ma, Xihan Yin, Zhiyan Chen, Junqi Long, Ruizhe Pan",
+     "country": "China",
+     "flags": "🇨🇳",
+     "duration": "12 min",
+     "poster": "/assets/ficgo-2026/soy-li-yangqiao.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "im-li-yangqiao",
+     "tmdb_id": 1746233,
+     "synopsis": "La película se centra en las fantasías y los monólogos interiores de Li Yangqiao, un minero dinamitero atrapado bajo tierra mientras espera el rescate. Lleva al público a las duras y peligrosas condiciones de trabajo de los mineros, y también a su mundo interior.",
+     "synopsis_en": "This film centers on the fantasies and inner monologues of Li Yangqiao, a blasting miner trapped underground awaiting rescue. It draws the audience into the harsh and dangerous working conditions of miners, as well as their inner worlds.",
+     "title_en": "I'm Li Yangqiao",
+     "genre": "Animación",
+     "year": 2026,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "La pecera",
+     "director": "Angela Tatiana Fonseca Galvez",
+     "country": "China, Colombia",
+     "flags": "🇨🇳🇨🇴",
+     "duration": "8 min",
+     "poster": "/assets/filcmar-2026/la-pecera.jpg",
+     "synopsis": "En una ciudad abarrotada, un robot mecánico vive su vida rutinaria, hasta que el casco de cristal que protege su cabeza se rompe. Obligado a encontrar un reemplazo, el robot se embarca en un viaje, solo para darse cuenta poco a poco de que lo que el cristal ocultaba podría no ser algo a lo que temer después de todo.",
+     "synopsis_en": "In a crowded city, a mechanical robot lives its routine until the glass helmet protecting its head breaks. Forced to find a replacement, it sets out on a journey and slowly realizes that what the glass was hiding may not be something to fear after all.",
+     "genre": "Animación",
+     "year": 2025,
+     "posterSource": "oficial",
+     "synopsis_lang": "es"
+    }
+   ],
+   "_fid": "f_6bd8d4856a",
+   "id": "f_6bd8d4856a"
+  },
+  {
+   "title": "Remedio para las Nanas + 4 Obras",
+   "type": "film",
+   "section": "🌴 Función al Aire Libre",
+   "country": "México, Colombia, Reino Unido, Brasil, Congo, Costa de Marfil",
+   "flags": "🇲🇽🇨🇴🇬🇧🇧🇷🇨🇬🇨🇮",
+   "duration": "120 min",
+   "_ancla": [
+    "Playa Sector La Punta - Rincón del Mar",
+    "2026-12-12",
+    "19:00"
+   ],
+   "day": "2026-12-12",
+   "time": "19:00",
+   "day_order": 3,
+   "venue": "Playa Sector La Punta - Rincón del Mar",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 7
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "Remedio para las nanas",
+     "director": "Ragüel Pallares Andrade",
+     "country": "México",
+     "flags": "🇲🇽",
+     "duration": "10 min"
+    },
+    {
+     "title": "Un dulce milagro",
+     "director": "Sergio Rodríguez",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "7 min"
+    },
+    {
+     "title": "Tú, yo y el humo",
+     "director": "Rachel Shiloach",
+     "country": "Reino Unido",
+     "flags": "🇬🇧",
+     "duration": "8 min",
+     "poster": "/assets/ficgo-2026/tu-yo-y-el-humo.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "me-and-you-and-smoke-2025",
+     "tmdb_id": 1444169,
+     "synopsis": "Se desata un incendio, y las fantasías de un muchacho sobre una chica se disuelven en una realidad inquietante de la que no puede escapar.",
+     "synopsis_en": "A fire ignites, and a boy’s fantasies about a girl dissolve into a haunting reality he can’t escape.",
+     "genre": "Animación",
+     "year": 2025,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "El sueño del niño Benjamín",
+     "director": "Rodolpho Pinotti",
+     "country": "Brasil",
+     "flags": "🇧🇷",
+     "duration": "14 min",
+     "poster": "/assets/ficgo-2026/el-sueno-del-nino-benjamin.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "o-sonho-do-menino-benjamim",
+     "tmdb_id": 1731691,
+     "synopsis": "Nacido libre, hijo de una mujer esclavizada y de un capitão do mato, cazador de esclavos, un niño negro ve cambiar su destino cuando lo encantan el arte y la libertad de un circo ambulante. Entre el trabajo duro y la magia, Benjamim sueña con ser el payaso negro más importante de Brasil. Una fábula sobre la resistencia y el arte.",
+     "synopsis_en": "Born free, the son of an enslaved woman and a slave catcher, a Black boy sees his destiny change when he falls under the spell of the art and freedom of a traveling circus. Between hard work and magic, Benjamim dreams of becoming Brazil's most important Black clown. A fable about resistance and art.",
+     "genre": "Animación",
+     "year": 2026,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Mis pequeñas historias: La máscara burlona (doblada al español)",
+     "director": "Manuelly Leshika N'landou-Tchibindat",
+     "country": "Congo, Costa de Marfil",
+     "flags": "🇨🇬🇨🇮",
+     "duration": "6 min"
+    }
+   ],
+   "_fid": "f_fda37925b8",
+   "id": "f_fda37925b8"
+  },
+  {
+   "title": "El Espejo de la Vida + 6 Obras",
+   "type": "film",
+   "section": "🎬 Función",
+   "country": "Colombia, Perú, Irán, Argentina",
+   "flags": "🇨🇴🇵🇪🇮🇷🇦🇷",
+   "duration": "120 min",
+   "_ancla": [
+    "Polideportivo Barrio Obrero - San Antero",
+    "2026-12-12",
+    "19:00"
+   ],
+   "day": "2026-12-12",
+   "time": "19:00",
+   "day_order": 3,
+   "venue": "Polideportivo Barrio Obrero - San Antero",
+   "has_qa": false,
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 8
+   },
+   "is_free": true,
+   "is_cortos": true,
+   "film_list": [
+    {
+     "title": "El espejo de la vida",
+     "director": "Simón Sánchez",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "9 min",
+     "poster": "/assets/ficgo-2026/el-espejo-de-la-vida.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "the-mirror-of-life",
+     "tmdb_id": 1791654,
+     "synopsis": "En una noche oscura, un niño sigue una señal que lo lleva a una misteriosa máquina expendedora de dulces escondida en un bar prohibido. Para alcanzarla, deberá armarse de valor y afrontar desafíos que pondrán a prueba su ingenio, valentía y determinación.",
+     "synopsis_en": "On a dark night, a boy follows a sign leading him to a mysterious candy machine hidden inside a forbidden bar. To reach it, he must summon his courage and face challenges that will test his wit, bravery, and determination.",
+     "title_en": "The mirror of life",
+     "genre": "Drama",
+     "year": 2026,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Comercio",
+     "director": "Frank Zapata Chiroque",
+     "country": "Perú",
+     "flags": "🇵🇪",
+     "duration": "10 min"
+    },
+    {
+     "title": "Obstáculo",
+     "director": "Mehdi Nazari",
+     "country": "Irán",
+     "flags": "🇮🇷",
+     "duration": "6 min"
+    },
+    {
+     "title": "No cierres la puerta",
+     "director": "Julio Caloggero",
+     "country": "Argentina",
+     "flags": "🇦🇷",
+     "duration": "15 min"
+    },
+    {
+     "title": "Hilo al cielo",
+     "director": "Manuel José Martínez Arcos",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "10 min",
+     "poster": "/assets/ficgo-2026/hilo-al-cielo.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "hilo-al-cielo",
+     "tmdb_id": 1746351,
+     "synopsis": "Desde su silla, Jesús mira las cometas que bailan en el cielo. Con anhelo, escribe un deseo en un papel: «Quiero elevar una cometa». Sus amigos, movidos por una fe inocente, suben la nota por el hilo de la cometa, pero el mensaje se pierde en el cielo.",
+     "synopsis_en": "From his chair, Jesús watches the kites dancing in the sky. Longingly, he writes a wish on a piece of paper: “I want to fly a kite.” His friends, moved by innocent faith, send the note up on the kite’s string, but the message is lost in the sky.",
+     "year": 2026,
+     "synopsis_lang": "es"
+    },
+    {
+     "title": "Agente W: Misión desmantelar secta",
+     "director": "Nico Romano",
+     "country": "Argentina",
+     "flags": "🇦🇷",
+     "duration": "12 min"
+    },
+    {
+     "title": "decaer",
+     "director": "Juan Camilo González",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "7 min",
+     "poster": "/assets/ficgo-2026/decaer.jpg",
+     "posterSource": "tmdb",
+     "lbSlug": "decay-2026",
+     "tmdb_id": 1668881,
+     "synopsis": "Gracias a los chinos por la pólvora, parece que la hubieran hecho para mí. Su invención sucede como un accidente, pensada inicialmente para espantar los espíritus malos. Esta película inicia en China, luego un evento en Cartagena y se acaba siglos después en Bogotá.",
+     "synopsis_en": "I am grateful to the Chinese for the invention of gunpowder — it feels as if they made it for me. Its discovery happened by accident, originally conceived as a way to ward off evil spirits. This film begins in China, then moves to an event in Cartagena, and ends centuries later in Bogotá.",
+     "title_en": "decay",
+     "genre": "Animación",
+     "year": 2026,
+     "synopsis_lang": "es"
+    }
+   ],
+   "_fid": "f_6474fd492a",
+   "id": "f_6474fd492a"
+  }
+ ],
+ "_corrido": {
+  "por": "pipeline/correr.py",
+  "fecha": "2026-12-06T09:27:39",
+  "plan_sha": "bef25a7928986f73",
+  "paso": 5,
+  "cmd": "python3 pipeline/ficgo-2026-verificar.py"
+ }
+}

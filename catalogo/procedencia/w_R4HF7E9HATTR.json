@@ -4,25 +4,57 @@
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
-  "fuente": "festival",
-  "regla": "la grafía más completa que acreditan los festivales"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "misma obra (TMDB 1737971) ya curada en FICDEH; FICGO la toma igual",
+  "fecha": "2026-12-06"
  },
  "anio": {
-  "fuente": "tmdb:1737971",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
  },
  "paises": {
-  "fuente": "tmdb:1737971",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
  },
  "xref.tmdb": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "la lleva su página de Letterboxd; dirección comprobada contra TMDB",
   "fecha": "2026-11-24"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "síntesis ≤350 para la app (sello_obra exige ≤350)",
+  "fecha": "2026-12-06"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "afiche oficial con créditos (Reves Audiovisual), el de FICDEH",
+  "fecha": "2026-12-06"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
  }
 }

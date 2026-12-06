@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2M4AWW7WBZ",
+  "campo": "directores",
+  "valor": [
+   "Julio Caloggero"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Julio Caloggero"
+  }
+ },
+ {
+  "work_id": "w_5T2M4AWW7WBZ",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Argentina"
+  }
+ }
+]

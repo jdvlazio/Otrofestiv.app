@@ -1,6 +1,6 @@
 {
  "id": "w_R4MWGZXV83SV",
- "titulo_original": "Arrullos de sol",
+ "titulo_original": "Arrullos de Sol",
  "anio": 2025,
  "paises": [
   "CO"
@@ -9,6 +9,10 @@
   "Juan José Posso"
  ],
  "aliases": [
+  {
+   "titulo": "Arrullos de sol",
+   "tipo": "festival"
+  },
   {
    "titulo": "Sol's Lullabies",
    "idioma": "en",
@@ -34,9 +38,14 @@
   {
    "etiqueta": "13 min",
    "duracion_min": 13
+  },
+  {
+   "etiqueta": "14 min",
+   "duracion_min": 14
   }
  ],
  "presentaciones": [
+  "ficgo-2026",
   "popayan-2026"
  ]
 }

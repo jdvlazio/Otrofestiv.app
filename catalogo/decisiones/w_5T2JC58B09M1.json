@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2JC58B09M1",
+  "campo": "directores",
+  "valor": [
+   "Jesús Murillo"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Jesús Murillo"
+  }
+ },
+ {
+  "work_id": "w_5T2JC58B09M1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia"
+  }
+ }
+]

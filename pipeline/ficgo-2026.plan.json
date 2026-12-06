@@ -1,0 +1,117 @@
+{
+ "_nota": "FICGO 2026, 6.ª edición (Golfo de Morrosquillo, Sucre, 9–12 dic). Fuente: ficgofestival.com/programacion-2026, embed con FUNCS (8 funciones, 45 obras) y ARTS (lanzamiento). Entrada libre. Secciones = rótulo de cada función, tal cual. Nombre y secciones: PROPUESTA para Juan.",
+ "pasos": [
+  {
+   "cmd": "python3 pipeline/ficgo-2026-crudo.py",
+   "que": "embed oficial → crudo (8 funciones + lanzamiento)"
+  },
+  {
+   "cmd": "python3 pipeline/enriquecer.py ficgo-2026 --posters",
+   "que": "TMDB + cascada + afiches; lee las sinopsis traducidas de festivals/staging/ficgo-2026-sinopsis.json"
+  },
+  {
+   "cmd": "python3 pipeline/ensamblar.py ficgo-2026",
+   "que": "crudo + plan → build"
+  },
+  {
+   "cmd": "python3 pipeline/encuadrar-posters.py ficgo-2026 --aplicar --desde festivals/staging/ficgo-2026-build.json",
+   "que": "afiches a 2:3"
+  },
+  {
+   "cmd": "python3 pipeline/ficgo-2026-verificar.py",
+   "que": "lo publicado contra el embed oficial"
+  }
+ ],
+ "fuentes_vivas": [
+  {
+   "archivo": "fuentes/ficgo-2026/programacion-embed.html",
+   "url": "https://www-ficgofestival-com.filesusr.com/html/fea132_11b39126719d77e206e5532b499d08cc.html",
+   "como": "pagina",
+   "debe_contener": "const FUNCS",
+   "que": "la programación oficial (embed de la web)"
+  }
+ ],
+ "_nota_fuentes_vivas": "Además IG @ficgo_oficial y Facebook, por el vigía.",
+ "radar": 1439,
+ "festival": {
+  "crudo": "festivals/staging/ficgo-2026-crudo.json",
+  "enriquecido": "festivals/staging/ficgo-2026-enriquecido.json",
+  "geo": "festivals/staging/ficgo-2026-venues-geo.json",
+  "secciones": {
+   "Noche de Inauguración": {
+    "emoji": "🎉",
+    "en": "Opening Night",
+    "archetype": "Apertura / Gala"
+   },
+   "Función al aire libre": {
+    "emoji": "🌴",
+    "en": "Open-Air Screening",
+    "archetype": "Cortos / Programas"
+   },
+   "Función matinal": {
+    "emoji": "☀️",
+    "en": "Morning Screening",
+    "archetype": "Cortos / Programas"
+   },
+   "Función": {
+    "emoji": "🎬",
+    "en": "Screening",
+    "archetype": "Cortos / Programas"
+   },
+   "Lanzamiento": {
+    "emoji": "🥁",
+    "en": "Launch",
+    "archetype": "Especiales / Eventos"
+   }
+  },
+  "sedes": {
+   "Centro Vacacional Costa Azul": [
+    "Centro Vacacional Costa Azul - Coveñas",
+    ""
+   ],
+   "Playa Sector La Punta": [
+    "Playa Sector La Punta - Rincón del Mar",
+    ""
+   ],
+   "Kiosco Costa Azul": [
+    "Kiosco Costa Azul - Berrugas",
+    ""
+   ],
+   "Teatro Cinema": [
+    "Teatro Cinema - San Onofre",
+    ""
+   ],
+   "Casa del Adulto Mayor": [
+    "Casa del Adulto Mayor - Tolú",
+    ""
+   ],
+   "Polideportivo Barrio Obrero": [
+    "Polideportivo Barrio Obrero - San Antero",
+    ""
+   ],
+   "Casa de la Cultura Brisas de Diciembre": [
+    "Casa de la Cultura Brisas de Diciembre - Tolú",
+    ""
+   ]
+  },
+  "name": "FICGO",
+  "displayName": "FICGO",
+  "fullName": "Festival Internacional de Cine Golfo de Morrosquillo",
+  "shortName": "FICGO",
+  "tagline": "Festival Internacional de Cine Golfo de Morrosquillo",
+  "_por_que_copy": "Sigla del festival; el subtítulo expande la sigla (regla del splash). PROPUESTA para Juan.",
+  "city": "Golfo de Morrosquillo",
+  "country": "CO",
+  "dates": "9–12 DIC",
+  "dates_en": "DEC 9–12",
+  "year": 2026,
+  "timezoneOffset": "-05:00",
+  "storageKey": "ficgo2026_",
+  "festivalStartStr": "2026-12-09T00:00:00",
+  "festivalEndStr": "2026-12-12T23:59:00",
+  "sharedSlotIsOneScreening": false,
+  "mes_es": "diciembre",
+  "dias_vacios": [],
+  "instagram": "ficgo_oficial"
+ }
+}

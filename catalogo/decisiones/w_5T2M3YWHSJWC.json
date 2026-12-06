@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2M3YWHSJWC",
+  "campo": "directores",
+  "valor": [
+   "Mehdi Nazari"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Mehdi Nazari"
+  }
+ },
+ {
+  "work_id": "w_5T2M3YWHSJWC",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Irán"
+  }
+ }
+]
