@@ -1,0 +1,136 @@
+[
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "directores",
+  "valor": [
+   "Catalina Mesa"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Catalina Mesa"
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "anio",
+  "valor": 2016,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2016"
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "FR"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia, Francia"
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "sinopsis.es",
+  "valor": "Entre el documental y la ficción, un caleidoscopio de retratos íntimos de mujeres de Jericó, en Antioquia, de edades y condiciones sociales diferentes. En un itinerario sensible y musical, sus encuentros y conversaciones revelan una a una sus historias de vida, sus espacios interiores, su humor y su sabiduría.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Umbral entre documental y ficción, Jericó, el infinito vuelo de los días es un caleidoscopio de retratos íntimos de mujeres del pueblo de Jericó en Antioquia, Colombia. A través de un itinerario sensible y musical se tejen los encuentros y las conversaciones entre ellas, de edades y condiciones sociales diferentes. Una a una se van revelando sus historias de vida, sus espacios interiores, su sentido del humor y su sabiduría.  Facetas profundas y auténticas del espíritu femenino de nuestra cultura que celebran y preservan el patrimonio inmaterial colombiano.  Te invitamos a unirte a este vuelo lleno de sabiduría femenina para saborearse la vida."
+  },
+  "vistas": [
+   "ab322e36d0bf"
+  ],
+  "original_de": [
+   "ficgo-2026"
+  ],
+  "titulo": "Jericó, el infinito vuelo de los días",
+  "original": "Umbral entre documental y ficción, Jericó, el infinito vuelo de los días es un caleidoscopio de retratos íntimos de mujeres del pueblo de Jericó en Antioquia, Colombia. A través de un itinerario sensible y musical se tejen los encuentros y las conversaciones entre ellas, de edades y condiciones sociales diferentes. Una a una se van revelando sus historias de vida, sus espacios interiores, su sentido del humor y su sabiduría.  Facetas profundas y auténticas del espíritu femenino de nuestra cultura que celebran y preservan el patrimonio inmaterial colombiano.  Te invitamos a unirte a este vuelo lleno de sabiduría femenina para saborearse la vida.",
+  "sintesis": {
+   "redacta": "claude-opus-ficgo",
+   "verifica": "agente-verificador-ae5b26e8",
+   "veredicto": "fiel",
+   "fecha": "2026-12-06",
+   "huella": "2f275ea55348"
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "sinopsis.en",
+  "valor": "A colorful, poetic and lush journey in this beautiful Colombian village Jericó through the eyes of eight women of all ages and social conditions.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "A colorful, poetic and lush journey in this beautiful Colombian village Jericó through the eyes of eight women of all ages and social conditions."
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "xref.tmdb",
+  "valor": 427002,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "427002"
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "xref.letterboxd",
+  "valor": "jerico-the-infinite-flight-of-days",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "jerico-the-infinite-flight-of-days"
+  }
+ },
+ {
+  "work_id": "w_5T2JCYMSHHA1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/jerico-el-infinito-vuelo-de-los-dias.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/jerico-el-infinito-vuelo-de-los-dias.jpg"
+  }
+ }
+]

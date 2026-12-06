@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "directores",
+  "valor": [
+   "Rodolpho Pinotti"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Rodolpho Pinotti"
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "xref.tmdb",
+  "valor": 1731691,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1731691"
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "xref.letterboxd",
+  "valor": "o-sonho-do-menino-benjamim",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "o-sonho-do-menino-benjamim"
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/el-sueno-del-nino-benjamin.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/el-sueno-del-nino-benjamin.jpg"
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "sinopsis.es",
+  "valor": "Nacido libre, hijo de una mujer esclavizada y de un capitão do mato, cazador de esclavos, un niño negro ve cambiar su destino cuando lo encantan el arte y la libertad de un circo ambulante. Entre el trabajo duro y la magia, Benjamim sueña con ser el payaso negro más importante de Brasil. Una fábula sobre la resistencia y el arte.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Nacido libre, hijo de una mujer esclavizada y de un capitão do mato, cazador de esclavos, un niño negro ve cambiar su destino cuando lo encantan el arte y la libertad de un circo ambulante. Entre el trabajo duro y la magia, Benjamim sueña con ser el payaso negro más importante de Brasil. Una fábula sobre la resistencia y el arte."
+  }
+ },
+ {
+  "work_id": "w_5T2KRJ0DV6H1",
+  "campo": "sinopsis.en",
+  "valor": "Born free, the son of an enslaved woman and a slave catcher, a Black boy sees his destiny change when he falls under the spell of the art and freedom of a traveling circus. Between hard work and magic, Benjamim dreams of becoming Brazil's most important Black clown. A fable about resistance and art.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Born free, the son of an enslaved woman and a slave catcher, a Black boy sees his destiny change when he falls under the spell of the art and freedom of a traveling circus. Between hard work and magic, Benjamim dreams of becoming Brazil's most important Black clown. A fable about resistance and art."
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "directores",
+  "valor": [
+   "Rachel Shiloach"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Rachel Shiloach"
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "sinopsis.es",
+  "valor": "Se desata un incendio, y las fantasías de un muchacho sobre una chica se disuelven en una realidad inquietante de la que no puede escapar.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Se desata un incendio, y las fantasías de un muchacho sobre una chica se disuelven en una realidad inquietante de la que no puede escapar."
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "sinopsis.en",
+  "valor": "A fire ignites, and a boy’s fantasies about a girl dissolve into a haunting reality he can’t escape.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "A fire ignites, and a boy’s fantasies about a girl dissolve into a haunting reality he can’t escape."
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "xref.tmdb",
+  "valor": 1444169,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1444169"
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "xref.letterboxd",
+  "valor": "me-and-you-and-smoke-2025",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "me-and-you-and-smoke-2025"
+  }
+ },
+ {
+  "work_id": "w_5T2KAMSATZSQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/tu-yo-y-el-humo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/tu-yo-y-el-humo.jpg"
+  }
+ }
+]

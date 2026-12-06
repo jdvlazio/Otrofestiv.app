@@ -8,16 +8,22 @@
  "directores": [
   "Erika David"
  ],
+ "aliases": [
+  {
+   "titulo": "Cartas a la Tierra",
+   "tipo": "festival"
+  }
+ ],
  "sinopsis": {
-  "es": "Una mujer campesina, que ha dedicado su vida a preservar el territorio mediante la agroecología, huye de su hogar por la llegada de grupos armados y encuentra refugio en Usme, el corazón rural de Bogotá. A través de cartas a mujeres de la zona, comparte su visión sobre la importancia de la tierra y el agua para sostener la vida. Este documental recorre la ruralidad Usmeña, mientras las palabras de la protagonista resuenan como un llamado a preservar el medio ambiente.",
-  "en": "A peasant woman who has spent her life protecting her land through agroecology flees home when armed groups arrive, and finds refuge in Usme, the rural heart of Bogotá. In letters to the women of the area, she shares what land and water mean for sustaining life. The documentary travels through Usme's countryside as her words resound like a call to protect the environment."
+  "es": "Una campesina que ha dedicado su vida a la agroecología huye de su hogar por la llegada de grupos armados y se refugia en Usme, zona rural de Bogotá. En cartas a mujeres de la zona comparte la importancia de la tierra y el agua para sostener la vida. Sus palabras recorren la ruralidad usmeña como un llamado a cuidar el medio ambiente.",
+  "en": "A peasant woman who spent her life protecting her land through agroecology flees when armed groups arrive and finds refuge in Usme, the rural heart of Bogotá. In letters to women there, she shares what land and water mean for sustaining life. The documentary travels Usme's countryside as her words resound as a call to protect the environment."
  },
  "generos": [
   "Documental"
  ],
  "afiche": {
   "archivo": "/assets/ficdeh/cartas-a-la-tierra.jpg",
-  "veredicto": "oficial-festival"
+  "veredicto": "oficial"
  },
  "xref": {
   "tmdb": 1737971,
@@ -30,6 +36,7 @@
   }
  ],
  "presentaciones": [
-  "ficdeh-2026"
+  "ficdeh-2026",
+  "ficgo-2026"
  ]
 }

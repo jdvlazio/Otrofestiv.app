@@ -39,5 +39,77 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4MYH1FJ6Q71",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2026",
+   "ficica-2026": "2026",
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MYH1FJ6Q71",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia",
+   "ficica-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MYH1FJ6Q71",
+  "campo": "sinopsis.en",
+  "valor": "Two groups of local and migrant children will represent the neighborhood in a tournament, an idea that will spark a tomato fight; a charismatic girl will bring out the best in everyone as she tries to unite an unlikely team against an unexpected rival.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Two groups of local and migrant children will represent the neighborhood in a tournament, an idea that will spark a tomato fight; a charismatic girl will bring out the best in everyone as she tries to unite an unlikely team against an unexpected rival.",
+   "ficica-2026": "Two groups of local and migrant children will represent the neighborhood in a tournament, an idea that will spark a tomato fight; a charismatic girl will bring out the best in everyone as she tries to unite an unlikely team against an unexpected rival.",
+   "popayan-2026": "Two groups of local and migrant children will represent the neighborhood in a tournament, an idea that will spark a tomato fight; a charismatic girl will bring out the best in everyone as she tries to unite an unlikely team against an unexpected rival."
+  }
+ },
+ {
+  "work_id": "w_R4MYH1FJ6Q71",
+  "campo": "xref.tmdb",
+  "valor": 1753830,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1753830",
+   "ficica-2026": "1753830",
+   "popayan-2026": "1753830"
+  }
+ },
+ {
+  "work_id": "w_R4MYH1FJ6Q71",
+  "campo": "xref.letterboxd",
+  "valor": "la-guerra-de-los-tomates",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "la-guerra-de-los-tomates",
+   "ficica-2026": "la-guerra-de-los-tomates",
+   "popayan-2026": "la-guerra-de-los-tomates"
+  }
  }
 ]

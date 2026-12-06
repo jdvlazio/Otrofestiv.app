@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2J0WCTDFZT",
+  "campo": "directores",
+  "valor": [
+   "Daniel Gil"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Daniel Gil"
+  }
+ },
+ {
+  "work_id": "w_5T2J0WCTDFZT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia"
+  }
+ }
+]

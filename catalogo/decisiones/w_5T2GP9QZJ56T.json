@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2GP9QZJ56T",
+  "campo": "directores",
+  "valor": [
+   "Rafael de Rolimã"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Rafael de Rolimã"
+  }
+ },
+ {
+  "work_id": "w_5T2GP9QZJ56T",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Brasil"
+  }
+ }
+]

@@ -7,5 +7,152 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/cartas-a-la-tierra/"
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "directores",
+  "valor": [
+   "Erika David"
+  ],
+  "motivo": "misma obra (TMDB 1737971) ya curada en FICDEH; FICGO la toma igual",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "antes": {
+   "ficdeh-2026": "Erika David",
+   "ficgo-2026": "Erika Andrea David"
+  }
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "sinopsis.en",
+  "valor": "A peasant woman who has spent her life protecting her land through agroecology flees home when armed groups arrive, and finds refuge in Usme, the rural heart of Bogotá. In letters to the women of the area, she shares what land and water mean for sustaining life. The documentary travels through Usme's countryside as her words resound like a call to protect the environment.",
+  "motivo": "misma obra (TMDB 1737971) ya curada en FICDEH; FICGO la toma igual",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "antes": {
+   "ficdeh-2026": "A peasant woman who has spent her life protecting her land through agroecology flees home when armed groups arrive, and finds refuge in Usme, the rural heart of Bogotá. In letters to the women of the area, she shares what land and water mean for sustaining life. The documentary travels through Usme's countryside as her words resound like a call to protect the environment.",
+   "ficgo-2026": "A peasant leader who has taken refuge in Usme is calling for the protection of the land, water, and rural life as the foundation of existence through letters she writes to women in the area."
+  }
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/cartas-a-la-tierra.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial con créditos (Reves Audiovisual), el de FICDEH",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/cartas-a-la-tierra.jpg",
+   "ficgo-2026": "/assets/ficgo-2026/cartas-a-la-tierra.jpg"
+  },
+  "vistas": [
+   "/assets/ficgo-2026/cartas-a-la-tierra.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025",
+   "ficgo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia",
+   "ficgo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "ficgo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "sinopsis.es",
+  "valor": "Una campesina que ha dedicado su vida a la agroecología huye de su hogar por la llegada de grupos armados y se refugia en Usme, zona rural de Bogotá. En cartas a mujeres de la zona comparte la importancia de la tierra y el agua para sostener la vida. Sus palabras recorren la ruralidad usmeña como un llamado a cuidar el medio ambiente.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Una mujer campesina, que ha dedicado su vida a preservar el territorio mediante la agroecología, huye de su hogar por la llegada de grupos armados y encuentra refugio en Usme, el corazón rural de Bogotá. A través de cartas a mujeres de la zona, comparte su visión sobre la importancia de la tierra y el agua para sostener la vida. Este documental recorre la ruralidad Usmeña, mientras las palabras de la protagonista resuenan como un llamado a preservar el medio ambiente.",
+   "ficgo-2026": "Una mujer campesina, que ha dedicado su vida a preservar el territorio mediante la agroecología, huye de su hogar por la llegada de grupos armados y encuentra refugio en Usme, el corazón rural de Bogotá. A través de cartas a mujeres de la zona, comparte su visión sobre la importancia de la tierra y el agua para sostener la vida. Este documental recorre la ruralidad Usmeña, mientras las palabras de la protagonista resuenan como un llamado a preservar el medio ambiente."
+  },
+  "vistas": [
+   "f3f19b26ffb7"
+  ],
+  "original_de": [
+   "ficdeh-2026",
+   "ficgo-2026"
+  ],
+  "titulo": "Cartas a la Tierra",
+  "original": "Una mujer campesina, que ha dedicado su vida a preservar el territorio mediante la agroecología, huye de su hogar por la llegada de grupos armados y encuentra refugio en Usme, el corazón rural de Bogotá. A través de cartas a mujeres de la zona, comparte su visión sobre la importancia de la tierra y el agua para sostener la vida. Este documental recorre la ruralidad Usmeña, mientras las palabras de la protagonista resuenan como un llamado a preservar el medio ambiente.",
+  "sintesis": {
+   "redacta": "claude-opus-ficgo",
+   "verifica": "agente-verificador-ae5b26e8",
+   "veredicto": "fiel",
+   "fecha": "2026-12-06",
+   "huella": "c28f5db5a30b"
+  }
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "xref.letterboxd",
+  "valor": "cartas-a-la-tierra",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "cartas-a-la-tierra",
+   "ficgo-2026": "cartas-a-la-tierra"
+  }
+ },
+ {
+  "work_id": "w_R4HF7E9HATTR",
+  "campo": "sinopsis.en",
+  "valor": "A peasant woman who spent her life protecting her land through agroecology flees when armed groups arrive and finds refuge in Usme, the rural heart of Bogotá. In letters to women there, she shares what land and water mean for sustaining life. The documentary travels Usme's countryside as her words resound as a call to protect the environment.",
+  "motivo": "síntesis ≤350 para la app (sello_obra exige ≤350)",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sintesis": {
+   "redacta": "claude-opus-ficgo",
+   "verifica": "agente-verificador-aa973623",
+   "veredicto": "fiel",
+   "fecha": "2026-12-06"
+  },
+  "antes": {
+   "almacen": "A peasant woman who has spent her life protecting her land through agroecology flees home when armed groups arrive, and finds refuge in Usme, the rural heart of Bogotá. In letters to the women of the area, she shares what land and water mean for sustaining life. The documentary travels through Usme's countryside as her words resound like a call to protect the environment."
+  },
+  "reemplaza": 2
  }
 ]

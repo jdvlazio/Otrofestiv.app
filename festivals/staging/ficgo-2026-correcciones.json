@@ -1,0 +1,324 @@
+{
+ "fichas": {
+  "Tenemos pan casero": {
+   "tmdb": 1553295,
+   "_fuente": "https://www.themoviedb.org/movie/1553295",
+   "_por_que": "altas.py --ficha: TMDB 1553295 Temos pão caseiro 2025 BR, director Val Rocha Pires; Mostra As Telas São Delas 14 min",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Soy Li Yangqiao": {
+   "tmdb": 1746233,
+   "_fuente": "https://www.themoviedb.org/movie/1746233",
+   "_por_que": "altas.py --ficha: TMDB 1746233 I'm Li Yangqiao 2026 CN, mismos 6 directores; Annecy 2026 Graduation Films",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "El sueño del niño Benjamín": {
+   "tmdb": 1731691,
+   "_fuente": "https://www.themoviedb.org/movie/1731691",
+   "_por_que": "altas.py --ficha: TMDB 1731691 O sonho do menino Benjamim 2026 BR, dir. Rodolpho Pinotti; productora Centopeia confirma",
+   "_registro": "ficgo-2026-altas.json"
+  }
+ },
+ "sin_afiche": {
+  "A todos los que me estén escuchando": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Agente W: Misión desmantelar secta": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Brujas & Bodas": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Brujitas, pociones y otras creaciones": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Carrito de balineras - Una aventura a alta velocidad": {
+   "_por_que": "registro de altas 6 dic: Kinoforum 2025 solo publica stills; no se halló afiche. TMDB 1554418 lo acredita a Rafael Ferreira (no coincide). Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Chiribiquete corazón jaguar": {
+   "_por_que": "registro de altas 6 dic: TMDB 1464209/1496965 son de otros directores; búsqueda web sin afiche de esta obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Comercio": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Herederos del Bejuco Colorao": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "La Araña Gigante de Dos Cabezas Escupe Fuego": {
+   "_por_que": "registro de altas 6 dic: afiche original encontrado pero chico (283x425, IMDb tt45381564). Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "La Casa": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "La pecera": {
+   "_por_que": "registro de altas 6 dic: las fichas IMDb/TMDB con ese título son de otros directores; sin afiche. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Lele, entre aires y letras": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Los fritos de Cachaca": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Mal tiempo": {
+   "_por_que": "registro de altas 6 dic: el Mauvais Temps de IMDb/Unifrance es Folimage 2006, no de Mathias Monet; sin afiche. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Mis pequeñas historias: La máscara burlona (doblada al español)": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Monito Elfo Samurai": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "No cierres la puerta": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Obstáculo": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Pueblo Yagua - Sí, Yagua soy": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Remedio para las nanas": {
+   "_por_que": "registro de altas 6 dic: solo un tráiler con título A Cure for Grannies (TMDB 1397416 ya da 404); sin afiche. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Sequía": {
+   "_por_que": "registro de altas 6 dic: IMDb tt45383423 y TMDB 1515501 son otras obras (México); sin afiche de la de Daniel Gil. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Un dulce milagro": {
+   "_por_que": "registro de altas 6 dic: sin rastro de la obra en IMDb, TMDB ni búsqueda web; el festival no publica afiche por obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Ybyra Aú: Espíritu del bosque": {
+   "_por_que": "registro de altas 6 dic: TMDB 1722645 acredita a Jonny Cansado, no a Miu Yuná; no se halló afiche verificado de la obra. Pedido al festival",
+   "_registro": "ficgo-2026-altas.json"
+  },
+  "Huapango en llamas": {
+   "_por_que": "TMDB 1340107 (director verificado) sin pósters ni imágenes al 6 dic. Pedido al festival"
+  }
+ },
+ "sin_sinopsis": {
+  "Chiribiquete corazón jaguar": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Tenemos pan casero": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Mal tiempo": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Brujas & Bodas": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Brujitas, pociones y otras creaciones": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "La Araña Gigante de Dos Cabezas Escupe Fuego": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Carrito de balineras - Una aventura a alta velocidad": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Monito Elfo Samurai": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Los fritos de Cachaca": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Lele, entre aires y letras": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "A todos los que me estén escuchando": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Sequía": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "La Casa": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Herederos del Bejuco Colorao": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Pueblo Yagua - Sí, Yagua soy": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Ybyra Aú: Espíritu del bosque": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Remedio para las nanas": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Un dulce milagro": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "El sueño del niño Benjamín": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Mis pequeñas historias: La máscara burlona (doblada al español)": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Comercio": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Obstáculo": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "No cierres la puerta": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  },
+  "Agente W: Misión desmantelar secta": {
+   "_por_que": "el festival publica el programa sin sinopsis y no hay sinopsis en TMDB (es ni en); pedida al festival por correo",
+   "fuentes": [
+    "https://www.ficgofestival.com/programacion-2026 (6 dic 2026): solo título, director, país y hora",
+    "TMDB: búsqueda por título y director (registro festivals/staging/ficgo-2026-altas.json, 6 dic 2026)"
+   ]
+  }
+ },
+ "_provenance": {
+  "fuente": "ficgofestival.com/programacion-2026 (embed FUNCS/ARTS) y registro de altas TMDB; correcciones a mano 6 dic 2026",
+  "capturado": "2026-12-06"
+ },
+ "no_es_abierta": {
+  "Lanzamiento FICGO 2026": {
+   "_por_que": "es el acto de lanzamiento con hora publicada (9:00–12:00) y una muestra de bullerengue; la exposición fotográfica lo acompaña, no es una sala abierta todo el día"
+  }
+ },
+ "direccion": {
+  "Sin límite de tiempo": {
+   "director": "Jesús Armando Ek Ley, Daniel Miranda",
+   "lamina": "Jesús Armando Ek Ley",
+   "_fuente": [
+    "https://www.themoviedb.org/movie/1710548"
+   ],
+   "_por_que": "TMDB acredita dos directores; el programa imprime solo uno (verificador 6 dic)"
+  },
+  "Si no fuera por mí": {
+   "director": "Sergi González, Diego Pérez González",
+   "lamina": "Sergi González",
+   "_fuente": [
+    "https://www.themoviedb.org/movie/1477024"
+   ],
+   "_por_que": "TMDB acredita dos directores; el programa imprime solo uno (verificador 6 dic)"
+  },
+  "Soy Li Yangqiao": {
+   "director": "Qianai Lin, Yiqian Ma, Xihan Yin, Zhiyan Chen, Junqi Long, Ruizhe Pan",
+   "lamina": "Qianai Qianai, Yiqian Ma, Xihan Yin, Zhiyan Chen, Junqi Long, Ruizhe Pan",
+   "_fuente": [
+    "https://www.themoviedb.org/movie/1746233"
+   ],
+   "_por_que": "el programa duplica el nombre (Qianai Qianai); TMDB: Lin Qianai (verificador 6 dic)"
+  }
+ }
+}

@@ -189,6 +189,7 @@
     "festicineantioquia-2026",
     "ficci-65",
     "ficfusa-2026",
+    "ficgo-2026",
     "ficica-2026",
     "mamut-2026",
     "midbo-2026",
@@ -269,6 +270,7 @@
    "usado_en": [
     "cortoscali-2026",
     "ficfusa-2026",
+    "ficgo-2026",
     "ficmontanas-2026",
     "ficpa-2026",
     "jardin-2026",
@@ -793,6 +795,7 @@
    "veredicto": "afiche",
    "usado_en": [
     "fecibac-2026",
+    "ficgo-2026",
     "qaff-2026",
     "siembrafest-2026",
     "villadelcine-2026"
@@ -1309,6 +1312,13 @@
     "midbo-2026"
    ]
   },
+  "/assets/ficdeh/cartas-a-la-tierra.jpg": {
+   "sha1": "71dee03ac1a6f16de6bf1a6fc489d4cf92ccf220",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficgo-2026"
+   ]
+  },
   "/assets/ficdeh/el-silencio-de-los-palafitos.jpg": {
    "sha1": "93d5146bcc3700223a6bd222fa8e976556f651d9",
    "veredicto": "afiche",
@@ -1595,6 +1605,7 @@
     "cortoscali-2026",
     "ficdeh-2026",
     "ficfusa-2026",
+    "ficgo-2026",
     "ficmontanas-2026",
     "ficpa-2026",
     "popayan-2026",
@@ -1721,7 +1732,8 @@
    "veredicto": "afiche",
    "usado_en": [
     "festicinerio-2026",
-    "ficfusa-2026"
+    "ficfusa-2026",
+    "ficgo-2026"
    ]
   },
   "/assets/filcmar-2026/el-pesebre.jpg": {
@@ -1772,6 +1784,7 @@
    "veredicto": "afiche",
    "usado_en": [
     "anibia-2026",
+    "ficgo-2026",
     "siembrafest-2026"
    ]
   },
@@ -2189,6 +2202,13 @@
     "cinemancia-2025"
    ]
   },
+  "/assets/popayan-2026/arrullos-de-sol.jpg": {
+   "sha1": "46a8570d36e83c7ffb9949411dd967c91e263115",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficgo-2026"
+   ]
+  },
   "/assets/popayan-2026/cayenas-libertarias.jpg": {
    "sha1": "b66663b1a909223fc347f60d49904b29e92d9f29",
    "veredicto": "afiche",
@@ -2248,6 +2268,7 @@
    "sha1": "f8cf238f7c30d6d2b3986f7e02424ac5753e1cb1",
    "veredicto": "afiche",
    "usado_en": [
+    "ficgo-2026",
     "ficica-2026"
    ]
   },
@@ -2411,6 +2432,7 @@
    "sha1": "0a7d2479a1fed5ffaa4f764a76a64c64cc029f8e",
    "veredicto": "afiche",
    "usado_en": [
+    "ficgo-2026",
     "ficica-2026"
    ]
   },

@@ -1,6 +1,6 @@
 {
  "titulo_original": {
-  "fuente": "festival:filcmar-2026,siembrafest-2026,siembrafest-2026",
+  "fuente": "festival:ficgo-2026,filcmar-2026,siembrafest-2026,siembrafest-2026",
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
@@ -10,8 +10,10 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
  },
  "paises": {
   "fuente": "humano",
@@ -20,8 +22,10 @@
   "fecha": "2026-11-24"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
  },
  "afiche": {
   "fuente": "humano",

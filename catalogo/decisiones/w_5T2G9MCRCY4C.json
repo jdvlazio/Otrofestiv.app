@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "directores",
+  "valor": [
+   "Melissa Nieves"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Melissa Nieves"
+  }
+ },
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "sinopsis.es",
+  "valor": "Una alien se niega a quitarse un casco que lleva puesto por miedo a que su amiga la vea llorar; sólo después de los esfuerzos y compañía de su amiga a lo largo de un viaje cósmico, es que finalmente toma el valor para quitárselo.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Una alien se niega a quitarse un casco que lleva puesto por miedo a que su amiga la vea llorar; sólo después de los esfuerzos y compañía de su amiga a lo largo de un viaje cósmico, es que finalmente toma el valor para quitárselo."
+  }
+ },
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "xref.tmdb",
+  "valor": 1721893,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1721893"
+  }
+ },
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "xref.letterboxd",
+  "valor": "viaje-fugaz",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "viaje-fugaz"
+  }
+ },
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/viaje-fugaz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/viaje-fugaz.jpg"
+  }
+ },
+ {
+  "work_id": "w_5T2G9MCRCY4C",
+  "campo": "sinopsis.en",
+  "valor": "An alien refuses to take off the helmet she is wearing for fear that her friend will see her cry; only after her friend's efforts and company throughout a cosmic journey does she finally find the courage to take it off.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "An alien refuses to take off the helmet she is wearing for fear that her friend will see her cry; only after her friend's efforts and company throughout a cosmic journey does she finally find the courage to take it off."
+  }
+ }
+]

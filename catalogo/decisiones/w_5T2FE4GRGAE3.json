@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "directores",
+  "valor": [
+   "Val Rocha Pires"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Val Rocha Pires"
+  }
+ },
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "xref.tmdb",
+  "valor": 1553295,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1553295"
+  }
+ },
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "xref.letterboxd",
+  "valor": "temos-pao-caseiro",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "temos-pao-caseiro"
+  }
+ },
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/tenemos-pan-casero.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/tenemos-pan-casero.jpg"
+  }
+ },
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "sinopsis.es",
+  "valor": "En un barrio popular de Curitiba, Maria Emília, una niña de siete años, empieza la escuela y se frustra porque su abuela Francisca, de 65, se resiste a ayudarle con las tareas. Lo que Emília no sabe es que su abuela no aprendió a leer ni a escribir. Cuando lo descubre, la niña arma un plan para ayudarla a descubrir el mundo de las letras.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "En un barrio popular de Curitiba, Maria Emília, una niña de siete años, empieza la escuela y se frustra porque su abuela Francisca, de 65, se resiste a ayudarle con las tareas. Lo que Emília no sabe es que su abuela no aprendió a leer ni a escribir. Cuando lo descubre, la niña arma un plan para ayudarla a descubrir el mundo de las letras."
+  }
+ },
+ {
+  "work_id": "w_5T2FE4GRGAE3",
+  "campo": "sinopsis.en",
+  "valor": "In a working-class neighborhood of Curitiba, seven-year-old Maria Emília starts school and is frustrated when her 65-year-old grandmother, Francisca, resists helping with her homework. What Emília doesn't know is that her grandmother never learned to read or write. When she finds out, the girl makes a plan to help her discover the world of letters.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "In a working-class neighborhood of Curitiba, seven-year-old Maria Emília starts school and is frustrated when her 65-year-old grandmother, Francisca, resists helping with her homework. What Emília doesn't know is that her grandmother never learned to read or write. When she finds out, the girl makes a plan to help her discover the world of letters."
+  }
+ }
+]

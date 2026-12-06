@@ -1,0 +1,151 @@
+[
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "directores",
+  "valor": [
+   "Qianai Qianai",
+   "Yiqian Ma",
+   "Xihan Yin",
+   "Zhiyan Chen",
+   "Junqi Long",
+   "Ruizhe Pan"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Qianai Qianai, Yiqian Ma, Xihan Yin, Zhiyan Chen, Junqi Long, Ruizhe Pan"
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "sinopsis.es",
+  "valor": "La película se centra en las fantasías y los monólogos interiores de Li Yangqiao, un minero dinamitero atrapado bajo tierra mientras espera el rescate. Lleva al público a las duras y peligrosas condiciones de trabajo de los mineros, y también a su mundo interior.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "La película se centra en las fantasías y los monólogos interiores de Li Yangqiao, un minero dinamitero atrapado bajo tierra mientras espera el rescate. Lleva al público a las duras y peligrosas condiciones de trabajo de los mineros, y también a su mundo interior."
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "sinopsis.en",
+  "valor": "This film centers on the fantasies and inner monologues of Li Yangqiao, a blasting miner trapped underground awaiting rescue. It draws the audience into the harsh and dangerous working conditions of miners, as well as their inner worlds.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "This film centers on the fantasies and inner monologues of Li Yangqiao, a blasting miner trapped underground awaiting rescue. It draws the audience into the harsh and dangerous working conditions of miners, as well as their inner worlds."
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "xref.tmdb",
+  "valor": 1746233,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1746233"
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "xref.letterboxd",
+  "valor": "im-li-yangqiao",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "im-li-yangqiao"
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/soy-li-yangqiao.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/soy-li-yangqiao.jpg"
+  }
+ },
+ {
+  "work_id": "w_5T2JZ41MBFDC",
+  "campo": "directores",
+  "valor": [
+   "Qianai Lin",
+   "Yiqian Ma",
+   "Xihan Yin",
+   "Zhiyan Chen",
+   "Junqi Long",
+   "Ruizhe Pan"
+  ],
+  "motivo": "el programa duplica el nombre (Qianai Qianai); TMDB: Lin Qianai (https://www.themoviedb.org/movie/1746233); verificador independiente 6 dic",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "antes": {
+   "almacen": [
+    "Qianai Qianai",
+    "Yiqian Ma",
+    "Xihan Yin",
+    "Zhiyan Chen",
+    "Junqi Long",
+    "Ruizhe Pan"
+   ]
+  },
+  "reemplaza": 0
+ }
+]

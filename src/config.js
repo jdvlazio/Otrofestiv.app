@@ -410,6 +410,24 @@ export const NOTICES=[
 //
 // Al agregar festival: también actualizar FESTIVALS en tools/enricher.html
 export const FESTIVAL_CONFIG={
+  'ficgo2026': {
+    // Alta con pipeline/alta-festival.py (2026-12-06): lo editorial sale de
+    // pipeline/ficgo-2026.plan.json; los días, de festivalStartStr/festivalEndStr.
+    name:'FICGO',displayName:'FICGO',fullName:'Festival Internacional de Cine Golfo de Morrosquillo',shortName:'FICGO',
+    city:'Golfo de Morrosquillo',country:'CO',
+    dates:'9–12 DIC',dates_en:'DEC 9–12',year:2026,timezoneOffset:'-05:00',
+    keyArt:'/assets/keyart/ficgo2026.jpg',
+    tagline:'Festival Internacional de Cine Golfo de Morrosquillo',
+    instagram:'ficgo_oficial', storageKey:'ficgo2026_',festivalStartStr:'2026-12-09T00:00:00',festivalEndStr:'2026-12-12T23:59:00',
+    festivalDates:{'2026-12-09':'2026-12-09','2026-12-10':'2026-12-10','2026-12-11':'2026-12-11','2026-12-12':'2026-12-12'},
+    days:[{k:'2026-12-09',d:9,lbl:'MIÉ'},{k:'2026-12-10',d:10,lbl:'JUE'},{k:'2026-12-11',d:11,lbl:'VIE'},{k:'2026-12-12',d:12,lbl:'SÁB'}],
+    dayKeys:['2026-12-09','2026-12-10','2026-12-11','2026-12-12'],
+    dayShort:{'2026-12-09':'MIÉ 9','2026-12-10':'JUE 10','2026-12-11':'VIE 11','2026-12-12':'SÁB 12'},
+    dayShort_en:{'2026-12-09':'WED 9','2026-12-10':'THU 10','2026-12-11':'FRI 11','2026-12-12':'SAT 12'},
+    dayLong:{'2026-12-09':'Miércoles 9 de diciembre','2026-12-10':'Jueves 10 de diciembre','2026-12-11':'Viernes 11 de diciembre','2026-12-12':'Sábado 12 de diciembre'},
+    prioLimit:5,eventPosterLabel:['EVENTO',''],
+    films:null,posters:null,lbSlugs:{}
+  },
   'ficcmoravia2026': {
     // Alta con pipeline/alta-festival.py (2026-12-01): lo editorial sale de
     // pipeline/ficcmoravia-2026.plan.json; los días, de festivalStartStr/festivalEndStr.
@@ -1636,6 +1654,12 @@ export const ARCHETYPE_COLORS = {
 // Cada sección de cada festival → su arquetipo. Generado por scripts/classify-posters
 // (arquetipos) + decisiones de diseño. Sección nueva sin entrada → gate lo caza.
 export const SECTION_ARCHETYPES = {
+  // FICGO (2026-12-06): del plan
+  '🥁 Lanzamiento': 'Especiales / Eventos',
+  '🎉 Noche de Inauguración': 'Apertura / Gala',
+  '🌴 Función al Aire Libre': 'Cortos / Programas',
+  '☀️ Función Matinal': 'Cortos / Programas',
+  '🎬 Función': 'Cortos / Programas',
   // FICC Moravia (2026-12-01, alta-festival.py): del plan
   '🎬 Proyección Inaugural': 'Apertura / Gala',
   '🌱 Semillas': 'Muestra / País',

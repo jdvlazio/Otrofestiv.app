@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2HM287C72F",
+  "campo": "directores",
+  "valor": [
+   "Brandon Pérez"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Brandon Pérez"
+  }
+ },
+ {
+  "work_id": "w_5T2HM287C72F",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Colombia"
+  }
+ }
+]

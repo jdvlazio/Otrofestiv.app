@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "directores",
+  "valor": [
+   "Manuel Larios"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Manuel Larios"
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "sinopsis.es",
+  "valor": "Un joven hecho de barro, fragmentado por el abandono emocional de su padre, se refugia en un escenario imaginario donde intenta reconstruirse a través de su propio dolor, sanar sus heridas y buscar respuestas. Ópera prima del director, cortometraje 3D ganador de los estímulos económicos 2022 de la DAFO (Perú).",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Un joven hecho de barro, fragmentado por el abandono emocional de su padre, se refugia en un escenario imaginario donde intenta reconstruirse a través de su propio dolor, sanar sus heridas y buscar respuestas. Ópera prima del director, cortometraje 3D ganador de los estímulos económicos 2022 de la DAFO (Perú)."
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "sinopsis.en",
+  "valor": "A young man made of clay, fragmented by his father's emotional abandonment, takes refuge in an imaginary world where he tries to rebuild himself through his own pain, heal his wounds, and search for answers.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "A young man made of clay, fragmented by his father's emotional abandonment, takes refuge in an imaginary world where he tries to rebuild himself through his own pain, heal his wounds, and search for answers."
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "xref.tmdb",
+  "valor": 1475724,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1475724"
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "xref.letterboxd",
+  "valor": "heal-2025",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "heal-2025"
+  }
+ },
+ {
+  "work_id": "w_5T2HMV61FKYZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/sana.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/sana.jpg"
+  }
+ }
+]

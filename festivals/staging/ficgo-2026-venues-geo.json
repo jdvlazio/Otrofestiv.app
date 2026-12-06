@@ -1,0 +1,73 @@
+{
+  "Casa de la Cultura Brisas de Diciembre": {
+    "lat": 9.5283808,
+    "lng": -75.5825271,
+    "_prec": "exacto",
+    "_match": "Casa de la Cultura Tolu, Cl. 20 #2-2, Santiago de Tolú (Google Maps)",
+    "_matriz": "s_5001f46b"
+  },
+  "Casa del Adulto Mayor": {
+    "lat": 9.5240131,
+    "lng": -75.58419409999999,
+    "_prec": "aproximado",
+    "_nota": "PIN APROXIMADO: parque principal de Tolú; sin dirección publicada.",
+    "_match": "Parque principal Santiago de Tolú, Cl. 15 #22 a 110, Santiago de Tolú, Sucre, Colombia",
+    "_matriz": "s_e8a25eba"
+  },
+  "Centro Vacacional Costa Azul": {
+    "lat": 9.4474613,
+    "lng": -75.6194483,
+    "_prec": "maps",
+    "_place_id": "ChIJH0YM698FWY4RqiOKwwRFcZM",
+    "_maps_url": "https://maps.google.com/?cid=10624348882706506666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "_match": "Centro Vacacional PRESENTE Costazul — Tolu - Lorica, Santiago de Tolú, Sucre",
+    "_por": "nombre + ciudad",
+    "n": 1,
+    "_matriz": "s_dd311553"
+  },
+  "Kiosco Costa Azul": {
+    "lat": 9.69896,
+    "lng": -75.614538,
+    "_prec": "aproximado",
+    "_nota": "PIN APROXIMADO: centro de Berrugas; sin dirección publicada.",
+    "_match": "Berrugas, San Onofre, Sucre, Colombia",
+    "_matriz": "s_2c7d9565"
+  },
+  "Playa Sector La Punta": {
+    "lat": 9.763797,
+    "lng": -75.640913,
+    "_prec": "maps",
+    "_place_id": "ChIJ_77q7pX5WI4RuxaWa4wb754",
+    "_maps_url": "https://maps.google.com/?cid=11452402667340830395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "_match": "Playa de Rincón del Mar — Cl. 18, Rincón del Mar, San Onofre, Sucre",
+    "_por": "nombre + ciudad",
+    "n": 3,
+    "_matriz": "s_4a5f3de3"
+  },
+  "Polideportivo Barrio Obrero": {
+    "lat": 9.3713729,
+    "lng": -75.7587152,
+    "_prec": "maps",
+    "_place_id": "ChIJ1wOedhGnWY4RSxtmLdDuvjI",
+    "_maps_url": "https://maps.google.com/?cid=3656622525353696075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "_match": "polideportivo barrio obrero — Cl. 1b Sur #12-56, San Antero, Córdoba",
+    "_por": "nombre + ciudad",
+    "n": 1,
+    "_matriz": "s_c1087e74"
+  },
+  "Teatro Cinema": {
+    "lat": 9.73578,
+    "lng": -75.5300216,
+    "_prec": "maps",
+    "_place_id": "ChIJPfSvaQD7WI4RqvD-hIyypaY",
+    "_maps_url": "https://maps.google.com/?cid=12008200298049761450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "_match": "Teatro Cinema — Cra. 20 #22-20, San Onofre, Sucre",
+    "_por": "nombre + ciudad",
+    "n": 1,
+    "_matriz": "s_a6fa151c"
+  },
+  "_provenance": {
+    "fuente": "Google Maps (Places + Geocoding) con la regla fija de gmaps.elegir: nombre distintivo + ciudad + nunca un barrio + dirección publicada. _prec:manual intocable.",
+    "capturado": "2026-12-06"
+  }
+}

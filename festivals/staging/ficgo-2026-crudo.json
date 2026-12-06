@@ -1,0 +1,457 @@
+{
+ "_provenance": {
+  "fuente": "ficgofestival.com/programacion-2026 (embed, arreglos FUNCS y ARTS)",
+  "capturado": "2026-12-06"
+ },
+ "funciones": [
+  {
+   "titulo": "Lanzamiento FICGO 2026",
+   "dia": "2026-12-09",
+   "hora": "09:00",
+   "sede": "Casa de la Cultura Brisas de Diciembre",
+   "ciudad": "Tolú",
+   "seccion": "Lanzamiento",
+   "tipo": "evento",
+   "event_kind": "evento",
+   "duracion_min": 180,
+   "acceso": "Entrada libre",
+   "sinopsis": "Muestra final de Bullerengue y exposición fotográfica.",
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival"
+   }
+  },
+  {
+   "titulo": "Chiribiquete corazón jaguar + 6 Obras",
+   "dia": "2026-12-09",
+   "hora": "19:00",
+   "sede": "Centro Vacacional Costa Azul",
+   "ciudad": "Coveñas",
+   "seccion": "Noche de Inauguración",
+   "duracion_min": 150,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "Chiribiquete corazón jaguar",
+     "director": "Fátima Correa Hurtado",
+     "pais": "Colombia",
+     "duracion_min": 12
+    },
+    {
+     "titulo": "Tenemos pan casero",
+     "director": "Val Rocha Pires",
+     "pais": "Brasil",
+     "duracion_min": 15,
+     "titulo_original": "Temos Pão Caseiro"
+    },
+    {
+     "titulo": "Mal tiempo",
+     "director": "Mathias Monet",
+     "pais": "Francia",
+     "duracion_min": 14,
+     "titulo_original": "Mauvais Temps"
+    },
+    {
+     "titulo": "Estratósfera",
+     "director": "Mahmood Pouyandeh",
+     "pais": "Irán",
+     "duracion_min": 12,
+     "titulo_original": "Stratosphere"
+    },
+    {
+     "titulo": "Tuktu, Padre Maíz",
+     "director": "Mauricio Prieto Muriel",
+     "pais": "Colombia",
+     "duracion_min": 14
+    },
+    {
+     "titulo": "Arrullos de Sol",
+     "director": "Juan José Posso",
+     "pais": "Colombia",
+     "duracion_min": 14
+    },
+    {
+     "titulo": "Brujas & Bodas",
+     "director": "Raven Lewis Jones",
+     "pais": "Colombia",
+     "duracion_min": 6
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 1
+   }
+  },
+  {
+   "titulo": "Brujitas, pociones y otras creaciones + 4 Obras",
+   "dia": "2026-12-09",
+   "hora": "19:00",
+   "sede": "Playa Sector La Punta",
+   "ciudad": "Rincón del Mar",
+   "seccion": "Función al aire libre",
+   "duracion_min": 120,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "Brujitas, pociones y otras creaciones",
+     "director": "Diego Alejandro Hernandez",
+     "pais": "Colombia",
+     "duracion_min": 5
+    },
+    {
+     "titulo": "Las zapatillas mágicas",
+     "director": "Luber Yesid Zúñiga Ordóñez",
+     "pais": "Colombia",
+     "duracion_min": 9
+    },
+    {
+     "titulo": "Viaje fugaz",
+     "director": "Melissa Nieves",
+     "pais": "México",
+     "duracion_min": 6
+    },
+    {
+     "titulo": "La Araña Gigante de Dos Cabezas Escupe Fuego",
+     "director": "Juan Marsan",
+     "pais": "México",
+     "duracion_min": 7
+    },
+    {
+     "titulo": "Carrito de balineras - Una aventura a alta velocidad",
+     "director": "Rafael de Rolimã",
+     "pais": "Brasil",
+     "duracion_min": 15,
+     "titulo_original": "Carrinho de Rolimã - Uma aventura em alta velocidade"
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 2
+   }
+  },
+  {
+   "titulo": "Monito Elfo Samurai + 5 Obras",
+   "dia": "2026-12-10",
+   "hora": "10:00",
+   "sede": "Kiosco Costa Azul",
+   "ciudad": "Berrugas",
+   "seccion": "Función matinal",
+   "duracion_min": 120,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "Monito Elfo Samurai",
+     "director": "Jesús Gallego, Emilio Gallego",
+     "pais": "España",
+     "duracion_min": 5
+    },
+    {
+     "titulo": "Huapango en llamas",
+     "director": "Guadalupe Granados Basabe",
+     "pais": "México",
+     "duracion_min": 12
+    },
+    {
+     "titulo": "Sin límite de tiempo",
+     "director": "Jesús Armando Ek Ley, Daniel Miranda",
+     "pais": "México",
+     "duracion_min": 8,
+     "_director_lamina": "Jesús Armando Ek Ley"
+    },
+    {
+     "titulo": "Los fritos de Cachaca",
+     "director": "Brandon Pérez",
+     "pais": "Colombia",
+     "duracion_min": 10
+    },
+    {
+     "titulo": "Lele, entre aires y letras",
+     "director": "Jairo Barreto",
+     "pais": "Colombia",
+     "duracion_min": 11
+    },
+    {
+     "titulo": "Sana",
+     "director": "Manuel Larios",
+     "pais": "Perú",
+     "duracion_min": 10
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 3
+   }
+  },
+  {
+   "titulo": "A todos los que me estén escuchando + 6 Obras",
+   "dia": "2026-12-10",
+   "hora": "19:00",
+   "sede": "Teatro Cinema",
+   "ciudad": "San Onofre",
+   "seccion": "Función",
+   "duracion_min": 150,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "A todos los que me estén escuchando",
+     "director": "Juan Calderón",
+     "pais": "Colombia",
+     "duracion_min": 12
+    },
+    {
+     "titulo": "Sequía",
+     "director": "Daniel Gil",
+     "pais": "Colombia",
+     "duracion_min": 15
+    },
+    {
+     "titulo": "Si no fuera por mí",
+     "director": "Sergi González, Diego Pérez González",
+     "pais": "España",
+     "duracion_min": 10,
+     "_director_lamina": "Sergi González"
+    },
+    {
+     "titulo": "Refugiar el gesto",
+     "director": "Adrián Villa Dávila",
+     "pais": "Colombia",
+     "duracion_min": 11
+    },
+    {
+     "titulo": "La Casa",
+     "director": "Jesús Murillo",
+     "pais": "Colombia",
+     "duracion_min": 5
+    },
+    {
+     "titulo": "Pasta Negra",
+     "director": "Jorge Thielen Armand",
+     "pais": "Canadá, Venezuela, Italia, Colombia",
+     "duracion_min": 14
+    },
+    {
+     "titulo": "Herederos del Bejuco Colorao",
+     "director": "Karen Nieto",
+     "pais": "Colombia",
+     "duracion_min": 8
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 4
+   }
+  },
+  {
+   "titulo": "Jericó, el infinito vuelo de los días + 2 Obras",
+   "dia": "2026-12-11",
+   "hora": "10:00",
+   "sede": "Casa del Adulto Mayor",
+   "ciudad": "Tolú",
+   "seccion": "Función",
+   "duracion_min": 120,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "Jericó, el infinito vuelo de los días",
+     "director": "Catalina Mesa",
+     "pais": "Colombia, Francia",
+     "duracion_min": 78
+    },
+    {
+     "titulo": "La guerra de los tomates",
+     "director": "Juan Carlos Gutiérrez",
+     "pais": "Colombia",
+     "duracion_min": 15
+    },
+    {
+     "titulo": "Relatos del camino",
+     "director": "Daniel Prieto",
+     "pais": "Colombia",
+     "duracion_min": 12
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 5
+   }
+  },
+  {
+   "titulo": "Pueblo Yagua - Sí, Yagua soy + 4 Obras",
+   "dia": "2026-12-11",
+   "hora": "19:00",
+   "sede": "Playa Sector La Punta",
+   "ciudad": "Rincón del Mar",
+   "seccion": "Función al aire libre",
+   "duracion_min": 120,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "Pueblo Yagua - Sí, Yagua soy",
+     "director": "Luis Pujimuy",
+     "pais": "Colombia",
+     "duracion_min": 9,
+     "titulo_original": "Pueblo Yagua - Tiiṭanho Nijaamü (Sí, Yagua soy)"
+    },
+    {
+     "titulo": "Ybyra Aú: Espíritu del bosque",
+     "director": "Miu Yuná",
+     "pais": "Brasil",
+     "duracion_min": 10,
+     "titulo_original": "Ybyra Aú: Espírito da Floresta"
+    },
+    {
+     "titulo": "Cartas a la Tierra",
+     "director": "Erika Andrea David",
+     "pais": "Colombia",
+     "duracion_min": 11
+    },
+    {
+     "titulo": "Soy Li Yangqiao",
+     "director": "Qianai Lin, Yiqian Ma, Xihan Yin, Zhiyan Chen, Junqi Long, Ruizhe Pan",
+     "pais": "China",
+     "duracion_min": 12,
+     "titulo_original": "I am Li Yangqiao",
+     "_director_lamina": "Qianai Qianai, Yiqian Ma, Xihan Yin, Zhiyan Chen, Junqi Long, Ruizhe Pan"
+    },
+    {
+     "titulo": "La pecera",
+     "director": "Angela Tatiana Fonseca Galvez",
+     "pais": "China, Colombia",
+     "duracion_min": 8,
+     "titulo_original": "The Fishbowl"
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 6
+   }
+  },
+  {
+   "titulo": "Remedio para las nanas + 4 Obras",
+   "dia": "2026-12-12",
+   "hora": "19:00",
+   "sede": "Playa Sector La Punta",
+   "ciudad": "Rincón del Mar",
+   "seccion": "Función al aire libre",
+   "duracion_min": 120,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "Remedio para las nanas",
+     "director": "Ragüel Pallares Andrade",
+     "pais": "México",
+     "duracion_min": 10
+    },
+    {
+     "titulo": "Un dulce milagro",
+     "director": "Sergio Rodríguez",
+     "pais": "Colombia",
+     "duracion_min": 7
+    },
+    {
+     "titulo": "Tú, yo y el humo",
+     "director": "Rachel Shiloach",
+     "pais": "Reino Unido",
+     "duracion_min": 8,
+     "titulo_original": "Me and You and Smoke"
+    },
+    {
+     "titulo": "El sueño del niño Benjamín",
+     "director": "Rodolpho Pinotti",
+     "pais": "Brasil",
+     "duracion_min": 14,
+     "titulo_original": "O sonho do menino Benjamim"
+    },
+    {
+     "titulo": "Mis pequeñas historias: La máscara burlona (doblada al español)",
+     "director": "Manuelly Leshika N'landou-Tchibindat",
+     "pais": "Congo, Costa de Marfil",
+     "duracion_min": 6,
+     "titulo_original": "Mis pequeñas historias: La máscara burlona"
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 7
+   }
+  },
+  {
+   "titulo": "El espejo de la vida + 6 Obras",
+   "dia": "2026-12-12",
+   "hora": "19:00",
+   "sede": "Polideportivo Barrio Obrero",
+   "ciudad": "San Antero",
+   "seccion": "Función",
+   "duracion_min": 120,
+   "acceso": "Entrada libre",
+   "obras": [
+    {
+     "titulo": "El espejo de la vida",
+     "director": "Simón Sánchez",
+     "pais": "Colombia",
+     "duracion_min": 9,
+     "titulo_original": "The mirror of life"
+    },
+    {
+     "titulo": "Comercio",
+     "director": "Frank Zapata Chiroque",
+     "pais": "Perú",
+     "duracion_min": 10
+    },
+    {
+     "titulo": "Obstáculo",
+     "director": "Mehdi Nazari",
+     "pais": "Irán",
+     "duracion_min": 6,
+     "titulo_original": "مانع (Obstacle)"
+    },
+    {
+     "titulo": "No cierres la puerta",
+     "director": "Julio Caloggero",
+     "pais": "Argentina",
+     "duracion_min": 15,
+     "titulo_original": "Don’t Close the Door"
+    },
+    {
+     "titulo": "Hilo al cielo",
+     "director": "Manuel José Martínez Arcos",
+     "pais": "Colombia",
+     "duracion_min": 10
+    },
+    {
+     "titulo": "Agente W: Misión desmantelar secta",
+     "director": "Nico Romano",
+     "pais": "Argentina",
+     "duracion_min": 12
+    },
+    {
+     "titulo": "decaer",
+     "director": "Juan Camilo González",
+     "pais": "Colombia",
+     "duracion_min": 7
+    }
+   ],
+   "_src": {
+    "url": "https://www.ficgofestival.com/programacion-2026",
+    "date": "2026-12-06",
+    "tipo": "festival",
+    "funcion": 8
+   }
+  }
+ ]
+}

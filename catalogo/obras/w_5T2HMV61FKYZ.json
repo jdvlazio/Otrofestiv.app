@@ -1,0 +1,43 @@
+{
+ "id": "w_5T2HMV61FKYZ",
+ "titulo_original": "Sana",
+ "anio": 2025,
+ "paises": [
+  "PE"
+ ],
+ "directores": [
+  "Manuel Larios"
+ ],
+ "aliases": [
+  {
+   "titulo": "Heal",
+   "idioma": "en",
+   "tipo": "traduccion"
+  }
+ ],
+ "sinopsis": {
+  "es": "Un joven hecho de barro, fragmentado por el abandono emocional de su padre, se refugia en un escenario imaginario donde intenta reconstruirse a través de su propio dolor, sanar sus heridas y buscar respuestas. Ópera prima del director, cortometraje 3D ganador de los estímulos económicos 2022 de la DAFO (Perú).",
+  "en": "A young man made of clay, fragmented by his father's emotional abandonment, takes refuge in an imaginary world where he tries to rebuild himself through his own pain, heal his wounds, and search for answers."
+ },
+ "generos": [
+  "Animación"
+ ],
+ "afiche": {
+  "archivo": "/assets/ficgo-2026/sana.jpg",
+  "veredicto": "oficial",
+  "fuente": "tmdb"
+ },
+ "xref": {
+  "tmdb": 1475724,
+  "letterboxd": "heal-2025"
+ },
+ "versiones": [
+  {
+   "etiqueta": "10 min",
+   "duracion_min": 10
+  }
+ ],
+ "presentaciones": [
+  "ficgo-2026"
+ ]
+}

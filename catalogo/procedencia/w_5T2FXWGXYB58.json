@@ -1,0 +1,60 @@
+{
+ "titulo_original": {
+  "fuente": "festival:ficgo-2026",
+  "regla": "el título que más festivales imprimen"
+ },
+ "directores": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "anio": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "paises": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "generos": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "síntesis ≤350 para la app (sello_obra exige ≤350)",
+  "fecha": "2026-12-06"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ }
+}

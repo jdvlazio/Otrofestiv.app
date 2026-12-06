@@ -12,6 +12,11 @@
   {
    "titulo": "El Espejo de la Vida",
    "tipo": "festival"
+  },
+  {
+   "titulo": "The mirror of life",
+   "idioma": "en",
+   "tipo": "traduccion"
   }
  ],
  "sinopsis": {
@@ -38,6 +43,7 @@
  "presentaciones": [
   "festicinerio-2026",
   "ficfusa-2026",
+  "ficgo-2026",
   "filcmar-2026"
  ]
 }

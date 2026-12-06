@@ -2396,6 +2396,114 @@
   "veredicto": "fiel",
   "verifica": "agente segunda lectura (migración)"
  },
+ "w_5T2FE4GRGAE3": {
+  "comprobado": "máquina: TMDB 1553295",
+  "contra": "https://www.themoviedb.org/movie/1553295?language=pt-BR",
+  "fecha": "2026-12-06",
+  "huella": "142e4adb780d",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2FXWGXYB58": {
+  "comprobado": "máquina: TMDB 1352886",
+  "contra": "https://www.themoviedb.org/movie/1352886",
+  "fecha": "2026-12-06",
+  "huella": "1775a5916952",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2G9MCRCY4C": {
+  "comprobado": "máquina: TMDB 1721893",
+  "contra": "https://www.themoviedb.org/movie/1721893?language=es-ES",
+  "fecha": "2026-12-06",
+  "huella": "1819de10db26",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2GQ1WBKTRW": {
+  "comprobado": "máquina: TMDB 1340107",
+  "contra": "https://www.themoviedb.org/movie/1340107",
+  "fecha": "2026-12-06",
+  "huella": "cb135adea355",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2H8844N4C6": {
+  "comprobado": "máquina: TMDB 1710548",
+  "contra": "https://www.themoviedb.org/movie/1710548",
+  "fecha": "2026-12-06",
+  "huella": "1241ca9ef685",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2HMV61FKYZ": {
+  "comprobado": "máquina: TMDB 1475724",
+  "contra": "https://www.themoviedb.org/movie/1475724",
+  "fecha": "2026-12-06",
+  "huella": "b2b21dfed834",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2J19JBD1EN": {
+  "comprobado": "máquina: TMDB 1477024",
+  "contra": "https://www.themoviedb.org/movie/1477024?language=es-ES",
+  "fecha": "2026-12-06",
+  "huella": "135b674544a5",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2JCYMSHHA1": {
+  "comprobado": "máquina: TMDB 427002",
+  "contra": "https://www.themoviedb.org/movie/427002?language=es-ES",
+  "fecha": "2026-12-06",
+  "huella": "03edfd55c664",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2JZ41MBFDC": {
+  "comprobado": "máquina: TMDB 1746233",
+  "contra": "https://www.themoviedb.org/movie/1746233?language=zh-CN",
+  "fecha": "2026-12-06",
+  "huella": "22490d19fc31",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2KAMSATZSQ": {
+  "comprobado": "máquina: TMDB 1444169",
+  "contra": "https://www.themoviedb.org/movie/1444169",
+  "fecha": "2026-12-06",
+  "huella": "841e5664da49",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2KRJ0DV6H1": {
+  "comprobado": "máquina: TMDB 1731691",
+  "contra": "https://www.themoviedb.org/movie/1731691?language=pt-BR",
+  "fecha": "2026-12-06",
+  "huella": "27873e70dd8e",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
+ "w_5T2M4MJP5K8R": {
+  "comprobado": "máquina: TMDB 1746351",
+  "contra": "https://www.themoviedb.org/movie/1746351",
+  "fecha": "2026-12-06",
+  "huella": "913913394724",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
+ },
  "w_5X2WMY98HTJN": {
   "comprobado": "máquina: http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
   "contra": "http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
@@ -6139,6 +6247,15 @@
   "redacta": "agente extractor (FICCI 65)",
   "veredicto": "fiel",
   "verifica": "agente verificador (FICCI 65)"
+ },
+ "w_R4HF7E9HATTR": {
+  "comprobado": "máquina: TMDB 1737971",
+  "contra": "https://www.themoviedb.org/movie/1737971?language=es-ES",
+  "fecha": "2026-12-06",
+  "huella": "e6bd76214360",
+  "redacta": "claude-opus-ficgo",
+  "veredicto": "fiel",
+  "verifica": "agente-verificador-a9f14715"
  },
  "w_R4HF7EGE1AP7": {
   "comprobado": "máquina: https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=284",

@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5T2K9SS0YJKE",
+  "campo": "directores",
+  "valor": [
+   "Ragüel Pallares Andrade"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Ragüel Pallares Andrade"
+  }
+ },
+ {
+  "work_id": "w_5T2K9SS0YJKE",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "México"
+  }
+ }
+]

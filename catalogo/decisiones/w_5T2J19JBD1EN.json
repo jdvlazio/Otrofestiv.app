@@ -1,0 +1,137 @@
+[
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "directores",
+  "valor": [
+   "Sergi González"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Sergi González"
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "sinopsis.es",
+  "valor": "Javier va casi todos los días a comer a casa de su madre. Se hace mayor y así la tiene contenta. Pero esa rutina de aparente normalidad, esconde un profundo secreto. Hay veces en las que el fin justifica los medios.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Javier va casi todos los días a comer a casa de su madre. Se hace mayor y así la tiene contenta. Pero esa rutina de aparente normalidad, esconde un profundo secreto. Hay veces en las que el fin justifica los medios."
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "sinopsis.en",
+  "valor": "Javier goes to his mother's house almost every day to eat. He is getting older and this makes her happy. But this seemingly normal routine hides a deep secret. Sometimes the end justifies the means.",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "Javier goes to his mother's house almost every day to eat. He is getting older and this makes her happy. But this seemingly normal routine hides a deep secret. Sometimes the end justifies the means."
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "xref.tmdb",
+  "valor": 1477024,
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "1477024"
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "xref.letterboxd",
+  "valor": "si-no-fuera-por-mi",
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "si-no-fuera-por-mi"
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficgo-2026/si-no-fuera-por-mi.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "sembrada": true,
+  "antes": {
+   "ficgo-2026": "/assets/ficgo-2026/si-no-fuera-por-mi.jpg"
+  }
+ },
+ {
+  "work_id": "w_5T2J19JBD1EN",
+  "campo": "directores",
+  "valor": [
+   "Sergi González",
+   "Diego Pérez González"
+  ],
+  "motivo": "TMDB acredita dos directores; el programa imprime uno (https://www.themoviedb.org/movie/1477024); verificador independiente 6 dic",
+  "fecha": "2026-12-06",
+  "quien": "Claude (montaje FICGO, 6 dic)",
+  "antes": {
+   "almacen": [
+    "Sergi González"
+   ]
+  },
+  "reemplaza": 0
+ }
+]
