@@ -182,25 +182,44 @@ def apify_fb(urls, desde_iso, token):
 
 
 def clasificar_fb(items, paginas, estado):
-    """Agrupa por página los posts nuevos (por inputUrl/facebookUrl) y marca las que fallaron."""
+    """Agrupa por página los posts nuevos (por inputUrl/facebookUrl) y marca las que fallaron.
+
+    Una página que trajo algún post (o «sin posts nuevos») está LEÍDA aunque la
+    misma respuesta traiga además una fila de error suya: Bright Data lo hace.
+    Un error sin URL (Apify «content isn't available» de UNA página) se carga
+    solo a las páginas que no llegaron; antes iba a '*' y tumbaba las 7 (6 dic 2026)."""
     norm = lambda u: (u or '').rstrip('/').lower()
     por_url = {norm(p['url']): p['id'] for p in paginas}
     nuevos = {p['id']: [] for p in paginas}
-    sin_leer = {}
+    leidas, errores, huerfanos = set(), {}, []
     for it in items:
         pid = por_url.get(norm(it.get('inputUrl'))) or por_url.get(norm(it.get('facebookUrl')))
         if it.get('error') == 'no_items':
+            if pid:
+                leidas.add(pid)
             continue  # sin posts nuevos desde la fecha: no es un fallo
         if it.get('error'):
-            sin_leer[pid or '*'] = str(it.get('errorDescription') or it.get('error'))
+            msg = str(it.get('errorDescription') or it.get('error'))
+            if pid:
+                errores.setdefault(pid, msg)
+            else:
+                huerfanos.append(msg)
             continue
         if not pid:
             continue
+        leidas.add(pid)
         ult = estado.get('fb:' + pid, {}).get('ultimo_post')
         ts = (it.get('time') or '').replace('Z', '').split('.')[0][:19]
         if ult and ts <= ult:
             continue
         nuevos[pid].append(it)
+    sin_leer = {pid: m for pid, m in errores.items() if pid not in leidas}
+    if huerfanos:
+        for p in paginas:
+            if p['id'] not in leidas and p['id'] not in sin_leer:
+                sin_leer[p['id']] = huerfanos[0]
+    if not items and paginas:
+        sin_leer['*'] = 'la fuente devolvió 0 ítems'
     return nuevos, sin_leer
 
 
