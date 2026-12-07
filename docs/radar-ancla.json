@@ -20,7 +20,7 @@
    "fechas_2026": "sin confirmar",
    "web": "https://fecisla.org",
    "ig": "@fecisla",
-   "estado": "radar",
+   "estado": "descartado",
    "id_config": null,
    "issue": null,
    "apoyo": null,
@@ -29,9 +29,9 @@
    ],
    "nota": "Última edición encontrada: 9ª, 17–22 ENE 2023. No hallé 2024–2026 (el ancla decía 2024: 18–22 ENE, no lo pude confirmar). Web viva.",
    "discrepancias": null,
-   "motivo_descarte": null,
+   "motivo_descarte": "Inactivo: su IG y su web lo dan como «2015–2024»; última edición confirmada 17–22 ENE 2023 (Festhome, Proimágenes). Revisado 7 dic 2026.",
    "importancia": 1,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-07",
    "origen": [
     "ancla 11 oct: calendario 11 oct"
    ],
@@ -75,8 +75,8 @@
    "ciudad": "Bogotá",
    "departamento": "Bogotá D.C.",
    "region": "Andina",
-   "mes": 1,
-   "mes_texto": "enero",
+   "mes": 6,
+   "mes_texto": "junio",
    "fechas_2026": "15–24 ENE (sin confirmar)",
    "web": null,
    "ig": null,
@@ -87,11 +87,11 @@
    "fuente": [
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=10"
    ],
-   "nota": "Web responde con página de espera anti-bot; no la pude leer. Laboratorio de proyectos, no exhibición.",
+   "nota": "Web responde con página de espera anti-bot; no la pude leer. Laboratorio de proyectos, no exhibición. Juan, 7 dic 2026: es a mitad de año, no en enero (mes aproximado).",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 1,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-07",
    "origen": [
     "ancla 11 oct: calendario 11 oct"
    ],
@@ -5915,7 +5915,7 @@
    "fechas_2026": "según issue #1271: «FECSINE — Festival de Cine de la Sierra Nevada, Santa Marta / Minca / Palomino, ¿DIC 2026? (por confirmar)»",
    "web": "https://festivaldecinesierranevada.com/",
    "ig": null,
-   "estado": "radar",
+   "estado": "pasado_2026",
    "id_config": null,
    "issue": [
     1271
@@ -5927,11 +5927,11 @@
     "https://festivaldecinesierranevada.com/",
     "https://github.com/jdvlazio/Otrofestiv.app/issues/1271"
    ],
-   "nota": "FECSINE (Fundación Cine Jaguar): 3ª edición, 11–15 DIC, sin año visible (Radio Nacional). La web responde, sin IG enlazado. 3ª edición fue 11–15 DIC 2025.",
+   "nota": "FECSINE (Fundación Cine Jaguar): 3ª edición, 11–15 DIC, sin año visible (Radio Nacional). La web responde, sin IG enlazado. 3ª edición fue 11–15 DIC 2025. 7 dic 2026: sin rastro de edición 2026 en web, prensa del Magdalena, Alcaldía, Gobernación, Unimagdalena, Festhome ni Concertación; la web solo trae 2025 (11–16 DIC, Minca). IG real: @festivaldecinesierranevada. Para 2027.",
    "discrepancias": "web: valores distintos entre copias ['https://festivaldecinesierranevada.com/', 'https://www.fecsine.com']; se toma 'https://festivaldecinesierranevada.com/' (la lista de fuentes/, 20 oct, es más reciente que el ancla del 11 oct).",
    "motivo_descarte": null,
    "importancia": 1,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-07",
    "origen": [
     "ancla 11 oct: calendario 11 oct",
     "lista de fuentes/ (20 oct)"
@@ -6159,11 +6159,11 @@
     "https://github.com/jdvlazio/Otrofestiv.app/issues/1272",
     "FDC 2026 — Lista de beneficiarios, modalidad «Circulación de películas a través de muestras y festivales de cine»"
    ],
-   "nota": "Ninguna búsqueda lo encuentra fuera del listado de Proimágenes. No pude confirmar que exista. 2ª edición fue 2–10 DIC 2025. Anunciado \"Diciembre 2026\", sin días (vista previa de su web). Pistas: IG @fundacion_cinerama_cc, FB cineramacclub.",
+   "nota": "Ninguna búsqueda lo encuentra fuera del listado de Proimágenes. No pude confirmar que exista. 2ª edición fue 2–10 DIC 2025. Anunciado \"Diciembre 2026\", sin días (vista previa de su web). Pistas: IG @fundacion_cinerama_cc, FB cineramacclub. 7 dic 2026: 3.ª edición anunciada solo en su web de vista previa (aguileracogollo-cell.github.io/mal-de-ojo-preview-2026): «Diciembre 2026, programación muy pronto, entrada libre»; sin días, sedes ni obras. Vigilar a diario; si no publica esta semana, fuera este año.",
    "discrepancias": "El ancla decía «no pude confirmar que exista»; existe: es beneficiario FDC 2026 (Fundación Cinerama Contracultural) y el issue #1272 cita su 2.ª edición 2–10 DIC 2025 (El Heraldo).",
    "motivo_descarte": null,
    "importancia": 1,
-   "verificado_el": "2026-10-28",
+   "verificado_el": "2026-12-07",
    "origen": [
     "ancla 11 oct: calendario 11 oct",
     "lista de fuentes/ (20 oct)"
@@ -7534,11 +7534,11 @@
     "https://noticiascoopercom.co/con-un-celular-y-una-historia-tengo-fe-film-festival-abre-convocatoria-y-entregara-10-millones-en-premios/",
     "https://www.radionacional.co/noticias-colombia/festival-de-cine-hecho-con-celular-entregara-premios-de-10-millones"
    ],
-   "nota": "Cine hecho con celular, máximo 30 cortos. Convocatoria abierta hasta el 30 nov: sin selección ni programación al 23 nov. 9–13 DIC (El Heraldo, Coopercom) o 8–12 (Radio Nacional, 22 nov); convocatoria abierta hasta el 30 nov. Sede: Cinépolis VIP Barranquilla y barrios.",
+   "nota": "Cine hecho con celular, máximo 30 cortos. Convocatoria abierta hasta el 30 nov: sin selección ni programación al 23 nov. 9–13 DIC (El Heraldo, Coopercom) o 8–12 (Radio Nacional, 22 nov); convocatoria abierta hasta el 30 nov. Sede: Cinépolis VIP Barranquilla y barrios. 7 dic 2026: sin programación ni obras; fechas solo de prensa (9–13 El Heraldo/Coopercom/La Libertad; 8–12 Radio Nacional). Programación se anunciará en @tengofefilmfestival (último post propio 24 nov). Vigilar a diario.",
    "discrepancias": "El Heraldo y Coopercom: 9–13 dic; Radio Nacional: 8–12 dic",
    "motivo_descarte": null,
    "importancia": null,
-   "verificado_el": "2026-11-23",
+   "verificado_el": "2026-12-07",
    "origen": null,
    "copias": null,
    "inicio_2026": "2026-12-08",
@@ -7786,7 +7786,7 @@
    "fechas_2026": "7–12 DIC 2026 (7ª; Resolución 131 del IMCTT)",
    "web": null,
    "ig": null,
-   "estado": "radar",
+   "estado": "descartado",
    "id_config": [],
    "issue": [
     1585
@@ -7797,9 +7797,9 @@
    ],
    "nota": "Presencial. Organiza el Instituto Municipal de Cultura y Turismo de Tenjo. Seleccionados: 26 nov. 7–12 DIC confirmado por la Resolución 131 de 2026 del IMCTT. Seleccionados el 26 nov en https://tenjoculturayturismo.gov.co/normativa-entidad.",
    "discrepancias": null,
-   "motivo_descarte": null,
+   "motivo_descarte": "Juan, 7 dic 2026: extremadamente pequeño, no justifica montarlo.",
    "importancia": null,
-   "verificado_el": "2026-11-23",
+   "verificado_el": "2026-12-07",
    "origen": null,
    "copias": null,
    "inicio_2026": "2026-12-07",
