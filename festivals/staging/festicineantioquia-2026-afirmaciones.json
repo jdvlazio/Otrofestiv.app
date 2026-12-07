@@ -10,6 +10,18 @@
      "evidencia": "lámina del taller: INSCRIPCIÓN REQUERIDA"},
     {"funcion": "f_e68c82e603", "casilla": "requires_registration", "valor": true,
      "fuente": {"tipo": "festival-ig", "url": "https://www.instagram.com/p/DggCaWrmDn-/", "fecha": "2026-12-03"},
-     "evidencia": "lámina del taller: INSCRIPCIÓN REQUERIDA"}
+     "evidencia": "lámina del taller: INSCRIPCIÓN REQUERIDA"},
+    {"funcion": "f_c533b63ef0", "casilla": "registration_url", "valor": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
+     "fuente": {"tipo": "festival-web", "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform", "fecha": "2026-12-07"},
+     "evidencia": "formulario «Formulario de inscripción a talleres – Festival de Cine de Santa Fe de Antioquia», enlazado en la bio de @festicineantioquia, leído el 7 dic: taller «Espacios de película», Aula 201 UdeA, sábado 5 dic 3:00 p. m."},
+    {"funcion": "f_e68c82e603", "casilla": "registration_url", "valor": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
+     "fuente": {"tipo": "festival-web", "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform", "fecha": "2026-12-07"},
+     "evidencia": "formulario «Formulario de inscripción a talleres – Festival de Cine de Santa Fe de Antioquia», enlazado en la bio de @festicineantioquia, leído el 7 dic: taller «Actuar es confiar», Aula 201 UdeA, domingo 6 dic 10:00 a. m."},
+    {"funcion": "f_75ef823dc8", "casilla": "registration_url", "valor": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
+     "fuente": {"tipo": "festival-web", "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform", "fecha": "2026-12-07"},
+     "evidencia": "formulario «Formulario de inscripción a talleres – Festival de Cine de Santa Fe de Antioquia», enlazado en la bio de @festicineantioquia, leído el 7 dic: taller «Guion de ficción para cortometraje», Aula 201 UdeA, lunes 7 dic 10:00 a. m."},
+    {"funcion": "f_f47c7ae9f7", "casilla": "registration_url", "valor": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
+     "fuente": {"tipo": "festival-web", "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform", "fecha": "2026-12-07"},
+     "evidencia": "formulario «Formulario de inscripción a talleres – Festival de Cine de Santa Fe de Antioquia», enlazado en la bio de @festicineantioquia, leído el 7 dic: taller «Producción para cortometrajes», Aula 201 UdeA Seccional Occidente, martes 8 dic 10:00 a. m."}
   ]
 }

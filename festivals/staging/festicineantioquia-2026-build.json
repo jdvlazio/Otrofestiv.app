@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "PDF de programación vía festicineantioquia-2026-catalogo.json",
-  "capturado": "2026-12-03",
+  "capturado": "2026-12-07",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "_por_que_secciones": "Los rótulos del PDF, en Título. PROPUESTA para Juan.",
@@ -1221,6 +1221,7 @@
    "id": "f_c533b63ef0",
    "is_free": true,
    "requires_registration": true,
+   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
    "_procedencia": {
     "day": {
      "tipo": "festival-web",
@@ -1246,6 +1247,11 @@
      "tipo": "festival-ig",
      "fecha": "2026-12-03",
      "url": "https://www.instagram.com/p/DggCaWrmDn-/"
+    },
+    "registration_url": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-07",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform"
     },
     "has_qa": {
      "tipo": "festival-web",
@@ -2394,6 +2400,7 @@
    "id": "f_e68c82e603",
    "is_free": true,
    "requires_registration": true,
+   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
    "_procedencia": {
     "day": {
      "tipo": "festival-web",
@@ -2419,6 +2426,11 @@
      "tipo": "festival-ig",
      "fecha": "2026-12-03",
      "url": "https://www.instagram.com/p/DggCaWrmDn-/"
+    },
+    "registration_url": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-07",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform"
     },
     "has_qa": {
      "tipo": "festival-web",
@@ -4126,6 +4138,7 @@
    "_fid": "f_75ef823dc8",
    "id": "f_75ef823dc8",
    "is_free": true,
+   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
    "_procedencia": {
     "day": {
      "tipo": "festival-web",
@@ -4150,6 +4163,11 @@
     "requires_registration": {
      "tipo": "festival-web",
      "fecha": "2026-11-24"
+    },
+    "registration_url": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-07",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform"
     },
     "has_qa": {
      "tipo": "festival-web",
@@ -5597,6 +5615,7 @@
    "_fid": "f_f47c7ae9f7",
    "id": "f_f47c7ae9f7",
    "is_free": true,
+   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform",
    "_procedencia": {
     "day": {
      "tipo": "festival-web",
@@ -5621,6 +5640,11 @@
     "requires_registration": {
      "tipo": "festival-web",
      "fecha": "2026-11-24"
+    },
+    "registration_url": {
+     "tipo": "festival-web",
+     "fecha": "2026-12-07",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSddOGhZgBvK48tO9UJMFUR-0o_igxrRhjmdsYPvvPotNnVlTw/viewform"
     },
     "has_qa": {
      "tipo": "festival-web",
@@ -6541,7 +6565,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-03T18:39:03",
+  "fecha": "2026-12-07T09:13:36",
   "plan_sha": "ff8a253da40bc4d4",
   "paso": 7,
   "cmd": "python3 pipeline/festicineantioquia-2026-verificar.py"
