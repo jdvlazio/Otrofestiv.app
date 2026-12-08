@@ -1,0 +1,21 @@
+{
+ "_provenance": {
+  "fuente": "post de programación de FICGO del 7 dic 2026 y Juan",
+  "capturado": "2026-12-08",
+  "metodo": "una afirmación por casilla, con su fuente (docs/FUNCION.md)"
+ },
+ "afirmaciones": [
+  {
+   "funcion": "f_dfe5dc02a1",
+   "casilla": "time",
+   "valor": "17:00",
+   "contra": "10:00",
+   "fuente": {
+    "tipo": "festival-ig",
+    "url": "https://www.instagram.com/p/DgqPpLTlmiG/",
+    "fecha": "2026-12-07"
+   },
+   "evidencia": "post de programación del 7 dic, lámina 6: «Tardeo de largometraje», viernes 11, Casa del Adulto Mayor de Tolú, 5:00–7:00 p. m. La web del festival decía 10:00–12:00. Manda el post más reciente; Juan lo confirmó el 8 dic: «seguramente es las 5»."
+  }
+ ]
+}
