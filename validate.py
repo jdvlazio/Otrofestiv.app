@@ -7533,7 +7533,7 @@ check = 'obra-al-dia'
 try:
     import obra_al_dia as _oad
     _ciega = _oad.autoprueba()
-    _mal = _oad.problemas(_fests)
+    _mal = _oad.problemas(_fests) + _oad.titulo_y_duracion(_fests)
     if _ciega:
         fail(check, 'regla ciega: ' + ' · '.join(_ciega[:4]))
     elif _mal:

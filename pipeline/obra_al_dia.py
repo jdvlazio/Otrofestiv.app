@@ -94,6 +94,54 @@ def _recorrer(festivales=None, obras=None):
                         yield fid, p['work_id'], c, p.get(c)
 
 
+def _minutos(v):
+    import re
+    m = re.search(r'\d+', str(v or ''))
+    return int(m.group()) if m else None
+
+
+def titulo_y_duracion(festivales=None, obras=None):
+    """Título y duración publicados contra la obra (8 dic 2026). Juan: «¿y las obras? ¿también
+    pasan siempre por el almacén?». Una mutación del título o de la duración de una obra de FICGO
+    pasaba en verde: nada los comparaba. Sin deuda: al escribirlo, cero diferencias en todos.
+
+    - Título: su huella tiene que ser la del título original o la de un alias de la obra. Un
+      título nuevo se agrega como alias en la obra, no en el festival.
+    - Duración: los minutos tienen que ser los de una versión de la obra. Una función con otro
+      corte agrega la versión en la obra. Sin versiones en la obra no hay con qué comparar.
+    → [texto]"""
+    import catalogo
+    out = []
+    fs, obs = _festivales_y_obras(festivales, obras)
+    for fid, d in sorted(fs.items()):
+        for f in (d or {}).get('films') or []:
+            for p in catalogo.obras_de(f):
+                o = obs.get(p.get('work_id'))
+                if not o:
+                    continue
+                tits = [o.get('titulo_original')] + [a.get('titulo') if isinstance(a, dict) else a for a in o.get('aliases') or []]
+                if p.get('title') and catalogo.huella(p['title']) not in {catalogo.huella(t) for t in tits if t}:
+                    out.append(f'{fid} · {p["work_id"]} · título «{p["title"]}» no es el de la obra ni un alias')
+                vs = {v.get('duracion_min') for v in o.get('versiones') or []} - {None}
+                m = _minutos(p.get('duration'))
+                if vs and m is not None and m not in vs:
+                    out.append(f'{fid} · {p["work_id"]} · duración {p.get("duration")}: la obra solo tiene {sorted(vs)} min')
+    return out
+
+
+def _festivales_y_obras(festivales=None, obras=None):
+    if festivales is None:
+        from obra_unica import _festivales
+        festivales = _festivales()
+    if obras is None:
+        obras = {}
+        for p in glob.glob(os.path.join(REPO, 'catalogo', 'obras', '*.json')):
+            with open(p, encoding='utf-8') as fh:
+                o = json.load(fh)
+            obras[o['id']] = o
+    return festivales, obras
+
+
 def _leer():
     if not os.path.exists(DEUDA):
         return set()
@@ -133,6 +181,13 @@ def autoprueba():
         mal.append('deja pasar un festival del almacén que no da cero')
     if not problemas(f(year=1998), {'w_1': o}, anotada, {'a'}):
         mal.append('deja cambiar una diferencia anotada por otra')
+    o2 = dict(o, titulo_original='Obra', aliases=[{'titulo': 'The Work'}], versiones=[{'duracion_min': 12}])
+    g = lambda **k: {'a': {'films': [dict(dict(p, title='Obra', duration='12 min'), **k)]}}
+    if titulo_y_duracion(g(), {'w_1': o2}) or titulo_y_duracion(g(title='The work'), {'w_1': o2}):
+        mal.append('frena un título o una duración de la obra')
+    for k in ({'title': 'Otra cosa'}, {'duration': '45 min'}):
+        if not titulo_y_duracion(g(**k), {'w_1': o2}):
+            mal.append(f'no ve {k}')
     return mal
 
 
