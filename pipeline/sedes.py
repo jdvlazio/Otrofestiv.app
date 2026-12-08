@@ -590,6 +590,43 @@ def vivo(fid, raiz=REPO):
     return bool(fin) and fin >= date.today().isoformat()
 
 
+def publicadas_fuera(raiz=REPO):
+    """El JSON PUBLICADO contra el almacén (8 dic 2026). Juan: «lugar nuevo que
+    aparezca debería pasar por el almacén… y el festival llama desde allí». Ese
+    día corregí 4 pines de FICGO a mano en festivals/ficgo-2026.json y nada
+    frenó: los demás guardianes miran los venues-geo, no lo publicado. Toda sede
+    de un festival vivo tiene que ser un lugar del almacén (nombre o alias, con
+    el festival anotado) y tener SU pin, a menos de TOLERANCIA_M.
+    Devuelve [(fid, clave, motivo)]."""
+    m = leer(raiz)
+    S, D = m.get('sedes') or {}, m.get('_divergentes') or {}
+    out = []
+    for p in sorted(glob.glob(f'{raiz}/festivals/*.json')):
+        fid = os.path.basename(p)[:-5]
+        if not vivo(fid, raiz):
+            continue
+        try:
+            vs = (json.load(open(p, encoding='utf-8')) or {}).get('venues')
+        except (ValueError, AttributeError):
+            continue
+        for k, v in (vs or {}).items() if isinstance(vs, dict) else ():
+            if not isinstance(v, dict) or v.get('lat') is None:
+                continue
+            lng = v.get('lng') if v.get('lng') is not None else v.get('lon')
+            n = plano(nombre_de(k))
+            cand = [(sid, e) for sid, e in S.items() if fid in (e.get('festivales') or [])
+                    and n in {plano(nombre_de(a)) for a in [e['nombre']] + e.get('alias', [])}]
+            if not cand:
+                out.append((fid, k, 'no está en el almacén'))
+                continue
+            if any(sid in D or e.get('campus') for sid, e in cand):
+                continue
+            d = min(round(metros((e['lat'], e['lng']), (v['lat'], lng))) for _, e in cand)
+            if d > TOLERANCIA_M:
+                out.append((fid, k, f'a {d} m de su pin en el almacén'))
+    return out
+
+
 def apartados(raiz=REPO, solo_vivos=True):
     """Pines de festival que se apartan de su lugar resuelto: [(fid, clave, sid, m)].
     Solo festivales vivos: un archivado con un pin viejo no se reescribe (la

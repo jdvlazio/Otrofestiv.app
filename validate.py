@@ -5697,6 +5697,9 @@ try:
         _se = _sm.sin_enlace()
         if _se:   # desde #1507 todo pin vivo está enlazado: uno nuevo sin enlace frena
             _p.append(f'{len(_se)} pin(es) de festivales vivos sin enlace al almacén (python3 pipeline/sedes.py --construir && --enlazar): ' + ', '.join(f'{a}:{b}' for a, b in _se[:5]))
+        _pf = _sm.publicadas_fuera()
+        if _pf:   # 8 dic 2026: lo PUBLICADO también llama desde el almacén; un pin a mano en festivals/*.json frena
+            _p.append(f'{len(_pf)} sede(s) publicada(s) fuera del almacén (corregir con sedes.py --evidencia y volver a ensamblar, nunca a mano en el JSON): ' + ', '.join(f'{a}:{b} ({c})' for a, b, c in _pf[:5]))
         _hu = _sm.huerfanas()
         if _hu:
             _p.append(f'{len(_hu)} lugar(es) que apuntan a una institución que no existe (sedes.py --instituciones): ' + ', '.join(_hu[:5]))
