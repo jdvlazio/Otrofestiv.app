@@ -384,13 +384,27 @@ fun StatusScreen(text: String) {
 
 @Composable
 fun FailScreen(reason: String, retry: () -> Unit) {
-    Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterVertically),
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var sent by remember { mutableStateOf(false) }
+    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 16.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically),
         horizontalAlignment = Alignment.CenterHorizontally) {
-        Text("⚠", color = OT.amber, fontSize = 20.sp)
+        Text("⚠", color = OT.amber, fontSize = 18.sp)
         Text(reason, color = OT.secondary, fontSize = 11.sp, textAlign = TextAlign.Center)
-        Button(onClick = retry, colors = ButtonDefaults.primaryButtonColors(backgroundColor = OT.amber)) {
-            Text(L.retry, color = androidx.compose.ui.graphics.Color.Black, fontSize = 13.sp,
-                modifier = Modifier.padding(horizontal = 12.dp))
-        }
+        androidx.wear.compose.material.CompactChip(onClick = retry,
+            colors = androidx.wear.compose.material.ChipDefaults.primaryChipColors(backgroundColor = OT.amber),
+            label = { Text(L.retry, color = androidx.compose.ui.graphics.Color.Black, fontSize = 13.sp, maxLines = 1) })
+        // Sin sesión el reloj no sirve solo: lleva al teléfono (la app, o su ficha en Play).
+        if (sent) Text(L.checkPhone, color = OT.warm, fontSize = 11.sp, textAlign = TextAlign.Center)
+        else androidx.wear.compose.material.CompactChip(onClick = { openOnPhone(context); sent = true },
+            colors = androidx.wear.compose.material.ChipDefaults.secondaryChipColors(),
+            label = { Text(L.openOnPhone, color = OT.amber, fontSize = 12.sp, maxLines = 1) })
     }
+}
+
+fun openOnPhone(context: android.content.Context) {
+    val intent = android.content.Intent(android.content.Intent.ACTION_VIEW)
+        .addCategory(android.content.Intent.CATEGORY_BROWSABLE)
+        .setData(android.net.Uri.parse("market://details?id=app.otrofestiv.mobile"))
+    runCatching { androidx.wear.remote.interactions.RemoteActivityHelper(context).startRemoteActivity(intent) }
 }
