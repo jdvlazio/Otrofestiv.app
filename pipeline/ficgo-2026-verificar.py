@@ -8,6 +8,9 @@ programa publicado que no esté en el embed (salvo el lanzamiento, que viene de 
 """
 import io, json, os, re, sys, unicodedata
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import funcion
+
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EMB = f'{REPO}/fuentes/ficgo-2026/programacion-embed.html'
 PUB = f'{REPO}/festivals/ficgo-2026.json'
@@ -26,6 +29,13 @@ def hhmm(h):
 
 F = json.loads(re.search(r'const FUNCS = (\[.*?\]);\s*\n', io.open(EMB, encoding='utf-8').read(), re.S)[1])
 pub = json.load(io.open(PUB, encoding='utf-8'))['films']
+# Las afirmaciones (docs/FUNCION.md) corrigen a propósito lo que dice el embed: se
+# compara el embed contra lo publicado SIN ellas, y cada una tiene que estar aplicada.
+for a in funcion.cargar('ficgo-2026') or []:
+    x = next((x for x in pub if x.get('id') == a['funcion']), None)
+    if x is None or x.get(a['casilla']) != a['valor']:
+        sys.exit(f"✗ afirmación sin aplicar: {a['funcion']} {a['casilla']}={a['valor']}")
+    x[a['casilla']] = a['contra']
 fallos, vistos = [], set()
 for f in F:
     clave = (f"2026-12-{f['date']:02d}", hhmm(f['hora'].split('–')[0]))
