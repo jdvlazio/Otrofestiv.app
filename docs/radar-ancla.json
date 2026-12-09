@@ -6139,8 +6139,8 @@
    "mes_texto": "diciembre",
    "fechas_2026": "según issue #1272: «Mal de Ojo — Festival Internacional de Cine y del Caribe, Barranquilla, ¿DIC 2026? (por confirmar)»",
    "web": null,
-   "ig": null,
-   "estado": "radar",
+   "ig": "@fundacion_cinerama_cc",
+   "estado": "pasado_2026",
    "id_config": null,
    "issue": [
     1272
@@ -6159,11 +6159,11 @@
     "https://github.com/jdvlazio/Otrofestiv.app/issues/1272",
     "FDC 2026 — Lista de beneficiarios, modalidad «Circulación de películas a través de muestras y festivales de cine»"
    ],
-   "nota": "Ninguna búsqueda lo encuentra fuera del listado de Proimágenes. No pude confirmar que exista. 2ª edición fue 2–10 DIC 2025. Anunciado \"Diciembre 2026\", sin días (vista previa de su web). Pistas: IG @fundacion_cinerama_cc, FB cineramacclub. 7 dic 2026: 3.ª edición anunciada solo en su web de vista previa (aguileracogollo-cell.github.io/mal-de-ojo-preview-2026): «Diciembre 2026, programación muy pronto, entrada libre»; sin días, sedes ni obras. Vigilar a diario; si no publica esta semana, fuera este año.",
+   "nota": "Ninguna búsqueda lo encuentra fuera del listado de Proimágenes. No pude confirmar que exista. 2ª edición fue 2–10 DIC 2025. Anunciado \"Diciembre 2026\", sin días (vista previa de su web). Pistas: IG @fundacion_cinerama_cc, FB cineramacclub. 7 dic 2026: 3.ª edición anunciada solo en su web de vista previa (aguileracogollo-cell.github.io/mal-de-ojo-preview-2026): «Diciembre 2026, programación muy pronto, entrada libre»; sin días, sedes ni obras. Vigilar a diario; si no publica esta semana, fuera este año. 9 dic 2026: Juan, mirando el IG de la Fundación Cinerama: «ya pasó». Fuera de 2026.",
    "discrepancias": "El ancla decía «no pude confirmar que exista»; existe: es beneficiario FDC 2026 (Fundación Cinerama Contracultural) y el issue #1272 cita su 2.ª edición 2–10 DIC 2025 (El Heraldo).",
    "motivo_descarte": null,
    "importancia": 1,
-   "verificado_el": "2026-12-07",
+   "verificado_el": "2026-12-09",
    "origen": [
     "ancla 11 oct: calendario 11 oct",
     "lista de fuentes/ (20 oct)"
@@ -6207,7 +6207,7 @@
      "notas": "2ª edición fue 2–10 DIC 2025."
     }
    },
-   "conclusion": "esperando",
+   "conclusion": "paso",
    "fuentes_miradas": {
     "web": [
      {
@@ -7155,7 +7155,7 @@
    "fechas_2026": "17 DIC 2026 (2.ª, Festhome)",
    "web": "https://changuitovisual.wixsite.com",
    "ig": "@changuitofilmfestival",
-   "estado": "radar",
+   "estado": "descartado",
    "id_config": null,
    "issue": [
     1440
@@ -7166,9 +7166,9 @@
    ],
    "nota": "Un día. Dice ser descentralizado, sin sedes listadas.",
    "discrepancias": null,
-   "motivo_descarte": null,
+   "motivo_descarte": "Juan, 9 dic 2026: Instagram totalmente inactivo; sin canal activo a 8 días y fechas solo de Festhome. Fuera este año.",
    "importancia": null,
-   "verificado_el": "2026-11-09",
+   "verificado_el": "2026-12-09",
    "origen": [
     "issue #1440 (descubridor semanal, 9 nov 2026)"
    ],
@@ -7177,7 +7177,7 @@
     "fuentes_lista_2026-10-20": null
    },
    "inicio_2026": "2026-12-17",
-   "conclusion": "esperando",
+   "conclusion": "paso",
    "fuentes_miradas": {
     "web": [
      {
