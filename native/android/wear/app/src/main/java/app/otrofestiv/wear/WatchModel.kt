@@ -68,7 +68,13 @@ class WatchModel(app: Application) : AndroidViewModel(app) {
     }
 
     init {
-        link.onActiveFestival = { fid -> viewModelScope.launch { setActiveFestival(fid) } }
+        link.onActiveFestival = { fid ->
+            viewModelScope.launch {
+                setActiveFestival(fid)
+                // El teléfono acaba de abrir la app: es el momento de pedir el pase.
+                if (auth is AuthStatus.Failed) requestHandoff(quiet = true)
+            }
+        }
         link.onPlanChanged = {
             viewModelScope.launch { if (planState == LoadState.Loaded) loadPlan(silent = true) }
         }
@@ -120,14 +126,33 @@ class WatchModel(app: Application) : AndroidViewModel(app) {
 
     fun retryHandoff() { viewModelScope.launch { requestHandoff() } }
 
-    private suspend fun requestHandoff() {
-        auth = AuthStatus.WaitingForPhone
+    // quiet: reintento automático; la pantalla no parpadea a «esperando».
+    private var handoffBusy = false
+    private suspend fun requestHandoff(quiet: Boolean = false) {
+        if (handoffBusy) return
+        handoffBusy = true
+        if (!quiet) auth = AuthStatus.WaitingForPhone
         try {
             sb.verify(link.requestAuth())
             auth = AuthStatus.Authenticated
             afterAuth()
         } catch (e: Exception) {
             auth = AuthStatus.Failed(e.message ?: "error")
+            scheduleAutoRetry()
+        } finally {
+            handoffBusy = false
+        }
+    }
+
+    // Sin sesión, el reloj sigue intentando mientras está en primer plano: basta
+    // con abrir Otrofestiv en el teléfono y se conecta solo (rechazo de Play, dic 2026).
+    private var autoRetry: Job? = null
+    var foreground = true
+    private fun scheduleAutoRetry() {
+        if (autoRetry?.isActive == true) return
+        autoRetry = viewModelScope.launch {
+            delay(8_000)
+            if (foreground && auth is AuthStatus.Failed) requestHandoff(quiet = true)
         }
     }
 
@@ -150,9 +175,13 @@ class WatchModel(app: Application) : AndroidViewModel(app) {
         if (changed || fid != festival) loadPlan()
     }
 
+    fun onPause() { foreground = false }
+
     // Al volver al primer plano: el plan en silencio y el catálogo si envejeció.
     fun onResume() {
         if (demo) return
+        foreground = true
+        if (auth is AuthStatus.Failed) { viewModelScope.launch { requestHandoff(quiet = true) }; return }
         if (auth != AuthStatus.Authenticated || planState != LoadState.Loaded) return
         viewModelScope.launch { loadPlan(silent = true) }
         viewModelScope.launch { refreshCatalogIfStale() }

@@ -43,4 +43,9 @@ class MainActivity : ComponentActivity() {
         super.onResume()
         model.onResume()
     }
+
+    override fun onPause() {
+        super.onPause()
+        model.onPause()
+    }
 }
