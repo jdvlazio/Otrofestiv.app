@@ -1,14 +1,14 @@
 {
  "_provenance": {
   "fuente": "pipeline/fuentes_descubrir.py",
-  "capturado": "2026-12-03T09:05",
+  "capturado": "2026-12-08T21:24",
   "paginas_leidas": 31,
   "errores": [
    "https://www.facebook.com/FesticineSantaFeDeAntioquia: HTTP Error 400: Bad Request",
-   "https://festicineantioquia.org/wp-content/uploads: HTTP Error 403: Forbidden",
+   "https://festicineantioquia.org/wp-admin/admin-ajax.php: HTTP Error 400: Bad Request",
    "https://festicineantioquia.org/wp-content/plugins/elementor/assets: HTTP Error 403: Forbidden",
-   "https://festicineantioquia.org/wp-content/themes/blocksy/static/bundle: HTTP Error 403: Forbidden",
-   "https://festicineantioquia.org/wp-admin/admin-ajax.php: HTTP Error 400: Bad Request"
+   "https://festicineantioquia.org/wp-content/uploads: HTTP Error 403: Forbidden",
+   "https://festicineantioquia.org/wp-content/themes/blocksy/static/bundle: HTTP Error 403: Forbidden"
   ]
  },
  "raices": {
@@ -30,7 +30,7 @@
    "tipo": "formulario",
    "visto_en": "https://festicineantioquia.org/crea-con-contenido/",
    "primera_vez": "2026-11-24T21:24",
-   "ultima_vez": "2026-12-03T09:05",
+   "ultima_vez": "2026-12-08T21:24",
    "estado": "descartada",
    "_por_que": "inscripción al taller Crea con Contenido (sábados desde el 16 may 2026), ya pasó; abierto: no es una actividad del 4–8 dic ni habla de su acceso",
    "revisado": "2026-11-24T21:25"
@@ -39,7 +39,7 @@
    "tipo": "boleteria",
    "visto_en": "https://festicineantioquia.org/cinema-regiones-comfenalco-antioquia/",
    "primera_vez": "2026-11-24T21:24",
-   "ultima_vez": "2026-12-03T09:05",
+   "ultima_vez": "2026-12-08T21:24",
    "estado": "descartada",
    "_por_que": "boletas sin costo de Cinema Regiones Comfenalco (otros municipios, sep–nov); no es el festival",
    "revisado": "2026-11-24T21:25"
@@ -48,7 +48,7 @@
    "tipo": "pdf",
    "visto_en": "https://festicineantioquia.org/27-festival-de-cine-de-santa-fe-de-antioquia/",
    "primera_vez": "2026-12-03T09:05",
-   "ultima_vez": "2026-12-03T09:05",
+   "ultima_vez": "2026-12-08T21:24",
    "estado": "usada",
    "_por_que": "3 dic vigía: misma programación que el PDF del 27 nov (79 funciones: hora, título, sede y presencia iguales), ahora con texto",
    "revisado": "2026-12-03T09:08"

@@ -1,9 +1,13 @@
 {
  "_provenance": {
   "fuente": "pipeline/fuentes_descubrir.py",
-  "capturado": "2026-12-05T09:45",
+  "capturado": "2026-12-08T21:23",
   "paginas_leidas": 60,
-  "errores": []
+  "errores": [
+   "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/014_seleccion_oficial_esp.html: <urlopen error _ssl.c:1064: The handshake operation timed out>",
+   "https://festival.bogoshorts.com/escenarios: The read operation timed out",
+   "https://festival.bogoshorts.com/categoria/33: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+  ]
  },
  "raices": {
   "web": "https://festival.bogoshorts.com/",
@@ -20,7 +24,7 @@
    "tipo": "formulario",
    "visto_en": "https://festival.bogoshorts.com/",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "suscripción al newsletter, no es inscripción a una actividad",
    "revisado": "2026-11-23T10:11"
@@ -29,7 +33,7 @@
    "tipo": "drive",
    "visto_en": "https://festival.bogoshorts.com/prensa",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "catálogo de la edición 23 (2025)",
    "revisado": "2026-11-23T10:11"
@@ -38,7 +42,7 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/escenarios",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T13:06",
    "estado": "descartada",
    "_por_que": "escenarios de 2025; sedes 2026 en el catálogo",
    "revisado": "2026-11-23T10:11"
@@ -47,7 +51,7 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/prensa",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "textos de Al Tablero BFM y sinopsis de Furia",
    "revisado": "2026-11-23T10:54"
@@ -56,7 +60,7 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/interna/9",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "duración de Al Tablero BFM (10:00 a.m. - 12:00 m.); el resto es industria con acreditación",
    "revisado": "2026-11-23T10:11"
@@ -65,7 +69,7 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "pág. 5: las salas con pago, las gratuitas y la Sala VR; leídas las 9 páginas",
    "revisado": "2026-11-25T05:51"
@@ -74,7 +78,7 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "cortos, sinopsis, actividades, sedes y acceso",
    "revisado": "2026-11-23T10:11"
@@ -83,7 +87,7 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "la grilla",
    "revisado": "2026-11-23T10:11"
@@ -92,7 +96,7 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/",
    "primera_vez": "2026-11-23T10:01",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "términos de la web",
    "revisado": "2026-11-23T10:11"
@@ -101,7 +105,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/universo/004_actividades_bam.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "acreditación BFM de la edición 22 (2024)",
    "revisado": "2026-11-25T05:51"
@@ -110,7 +114,7 @@
    "tipo": "drive",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/003_poster_oficial.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "Poster 2000px de ancho Sin logos.png: imagen, sin programación",
    "revisado": "2026-11-25T05:51"
@@ -119,7 +123,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/004_acreditaciones_24bsff.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "formulario de acreditación del boletín 004: exige sesión (HTTP 401), sin leer; las mismas condiciones están en el PDF de acreditaciones, leído",
    "revisado": "2026-11-25T05:51"
@@ -128,7 +132,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/004_acreditaciones_24bsff.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "formulario de acreditación del boletín 004: exige sesión (HTTP 401), sin leer; las mismas condiciones están en el PDF de acreditaciones, leído",
    "revisado": "2026-11-25T05:51"
@@ -137,7 +141,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "inscripción de una charla Al Tablero: leída 25 nov, día y hora iguales a lo publicado",
    "revisado": "2026-11-25T05:51"
@@ -146,7 +150,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "inscripción de una charla Al Tablero: leída 25 nov, día y hora iguales a lo publicado",
    "revisado": "2026-11-25T05:51"
@@ -155,7 +159,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/004_acreditaciones_24bsff.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "formulario de acreditación del boletín 004: exige sesión (HTTP 401), sin leer; las mismas condiciones están en el PDF de acreditaciones, leído",
    "revisado": "2026-11-25T05:51"
@@ -164,7 +168,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "inscripción de una charla Al Tablero: leída 25 nov, día y hora iguales a lo publicado",
    "revisado": "2026-11-25T05:51"
@@ -173,7 +177,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "inscripción de una charla Al Tablero: leída 25 nov, día y hora iguales a lo publicado",
    "revisado": "2026-11-25T05:51"
@@ -182,7 +186,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "inscripción de una charla Al Tablero: leída 25 nov, día y hora iguales a lo publicado",
    "revisado": "2026-11-25T05:51"
@@ -191,7 +195,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "inscripción de una charla Al Tablero: leída 25 nov, día y hora iguales a lo publicado",
    "revisado": "2026-11-25T05:51"
@@ -200,7 +204,7 @@
    "tipo": "formulario",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "inscripción de una charla Al Tablero: leída 25 nov, día y hora iguales a lo publicado",
    "revisado": "2026-11-25T05:51"
@@ -209,7 +213,7 @@
    "tipo": "pagina-programa",
    "visto_en": "https://festival.bogoshorts.com/",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "boletín de la selección oficial: sin funciones ni acceso, leído 25 nov",
    "revisado": "2026-11-25T05:51"
@@ -218,7 +222,7 @@
    "tipo": "pdf",
    "visto_en": "https://info.bogoshorts.com/sccs/prensa/2026/24bsff/027_al_tablero.html",
    "primera_vez": "2026-11-25T05:45",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "usada",
    "_por_que": "bases de IMAGINATÓN, vistas 25 nov: horas, inscripción y precio",
    "revisado": "2026-11-25T05:51"
@@ -227,7 +231,7 @@
    "tipo": "formulario",
    "visto_en": "raíz bio_3",
    "primera_vez": "2026-11-25T10:04",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "formulario de inscripción de IMAGINATÓN enlazado en la bio: no abre sin sesión de Google y son dos distintos, no se sabe cuál corresponde a cada función; las bases en PDF sí se usaron",
    "revisado": "2026-11-25T10:04"
@@ -236,7 +240,7 @@
    "tipo": "formulario",
    "visto_en": "raíz bio_2",
    "primera_vez": "2026-11-25T10:04",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "formulario de inscripción de IMAGINATÓN enlazado en la bio: no abre sin sesión de Google y son dos distintos, no se sabe cuál corresponde a cada función; las bases en PDF sí se usaron",
    "revisado": "2026-11-25T10:04"
@@ -263,10 +267,46 @@
    "tipo": "pdf",
    "visto_en": "https://festival.bogoshorts.com/",
    "primera_vez": "2026-12-05T09:44",
-   "ultima_vez": "2026-12-05T09:45",
+   "ultima_vez": "2026-12-08T21:23",
    "estado": "descartada",
    "_por_que": "clave del concurso Imaginatón (enlace de la bio): no trae funciones ni cambios de programación; leído 5 dic",
    "revisado": "2026-12-05T09:44"
+  },
+  "https://festival.bogoshorts.com/pdf/0-Acta_constituci%C3%B3n.pdf": {
+   "tipo": "pdf",
+   "visto_en": "https://festival.bogoshorts.com/interna/1/regimen-tributario",
+   "primera_vez": "2026-12-08T21:23",
+   "ultima_vez": "2026-12-08T21:23",
+   "estado": "descartada",
+   "_por_que": "Acta de constitución de la corporación: documento institucional, no trae programación",
+   "revisado": "2026-12-08T21:26"
+  },
+  "https://festival.bogoshorts.com/pdf/MIEMBROS_FUNDADORES.pdf": {
+   "tipo": "pdf",
+   "visto_en": "https://festival.bogoshorts.com/interna/1/regimen-tributario",
+   "primera_vez": "2026-12-08T21:23",
+   "ultima_vez": "2026-12-08T21:23",
+   "estado": "descartada",
+   "_por_que": "Lista de miembros fundadores: documento institucional, no trae programación",
+   "revisado": "2026-12-08T21:26"
+  },
+  "https://info.bogoshorts.com/sccs/prensa/2026/docs_2026/Reglamento_24BS_ESP.pdf": {
+   "tipo": "pdf",
+   "visto_en": "https://festival.bogoshorts.com/interna/1/462",
+   "primera_vez": "2026-12-08T21:23",
+   "ultima_vez": "2026-12-08T21:23",
+   "estado": "descartada",
+   "_por_que": "Reglamento de la convocatoria 2026 (ES/EN): reglas de inscripción, no programación de funciones",
+   "revisado": "2026-12-08T21:26"
+  },
+  "https://info.bogoshorts.com/sccs/prensa/2026/docs_2026/Reglamento_24BS_ING.pdf": {
+   "tipo": "pdf",
+   "visto_en": "https://festival.bogoshorts.com/interna/1/463",
+   "primera_vez": "2026-12-08T21:23",
+   "ultima_vez": "2026-12-08T21:23",
+   "estado": "descartada",
+   "_por_que": "Reglamento de la convocatoria 2026 (ES/EN): reglas de inscripción, no programación de funciones",
+   "revisado": "2026-12-08T21:26"
   }
  }
 }
