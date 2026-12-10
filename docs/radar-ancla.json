@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-03",
+ "_actualizado": "2026-12-10",
  "festivales": [
   {
    "clave": "fecisla",
@@ -191,7 +191,7 @@
     "https://www.sanfici.com/",
     "https://www.instagram.com/p/DY0lSnHDilD/"
    ],
-   "nota": "9ª edición en 2025 (Teatro Santander); la de 2026 sería la 10ª. Sin crónica de la edición 2026 ya hecha. · 3 dic 2026: la 11ª edición es en febrero de 2027 (Juan, con el post del festival instagram.com/p/DY0lSnHDilD/); Festhome da 22–26 FEB 2027. La 10ª (23–27 FEB 2026) ya pasó.",
+   "nota": "9ª edición en 2025 (Teatro Santander); la de 2026 sería la 10ª. Sin crónica de la edición 2026 ya hecha. · 3 dic 2026: la 11ª edición es en febrero de 2027 (Juan, con el post del festival instagram.com/p/DY0lSnHDilD/); Festhome da 22–26 FEB 2027. La 10ª (23–27 FEB 2026) ya pasó. 2027: convocatoria hasta 10 ENE, sin fechas del festival.",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 2,
@@ -508,7 +508,7 @@
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=8",
     "https://filmmakers.festhome.com/en/festival/8051"
    ],
-   "nota": "2025: 30 MAY–2 JUN por varios municipios de Córdoba. Fichas Festhome contradictorias (9ª vs 11ª); próxima anunciada 21–24 ABR 2027. Sin web oficial encontrada.",
+   "nota": "2025: 30 MAY–2 JUN por varios municipios de Córdoba. Fichas Festhome contradictorias (9ª vs 11ª); próxima anunciada 21–24 ABR 2027. Sin web oficial encontrada. 2027: 21–24 ABR (Festhome, descubridor 10 dic).",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 1,
@@ -9682,6 +9682,166 @@
    "origen": [
     "Juan, 4 dic 2026: cuentas que sigue el IG de Otrofestiv, para el radar 2027"
    ]
+  },
+  {
+   "clave": "2490fc",
+   "nombre": "24·90 FC — Festival de Cine de Fútbol",
+   "sigla": "24·90 FC",
+   "ciudad": "Medellín",
+   "departamento": "Antioquia",
+   "region": "Andina",
+   "mes": 3,
+   "mes_texto": null,
+   "fechas_2026": "4–7 MAR 2027 (1.ª; convocatoria hasta 15 dic)",
+   "web": "https://2490fc.com",
+   "ig": "@2490festicine",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/en/festival/10648"
+   ],
+   "nota": "Festival propio de Juan: va en la app (Juan, 10 dic 2026). No es Tercer Tiempo Fest.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-10",
+   "origen": [
+    "descubridor semanal, 10 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "latido-en-la-luna",
+   "nombre": "Latido en la Luna — Chía Film Fest",
+   "sigla": null,
+   "ciudad": "Chía",
+   "departamento": "Cundinamarca",
+   "region": "Andina",
+   "mes": 9,
+   "mes_texto": null,
+   "fechas_2026": "11–12 SEP 2027 (1.ª, Alcaldía de Chía)",
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/LatidoenlaLuna"
+   ],
+   "nota": "Solo FilmFreeway (403 al abrir).",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-10",
+   "origen": [
+    "descubridor semanal, 10 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "cinea-fest",
+   "nombre": "CINEA FEST — Festival Internacional de Cine y Artes Audiovisuales",
+   "sigla": "CINEA FEST",
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 10,
+   "mes_texto": null,
+   "fechas_2026": "15–21 OCT 2027 (reglamento: 15–20)",
+   "web": "https://cineafest.com",
+   "ig": "@cineafest",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/10495"
+   ],
+   "nota": "DUDOSO: la ficha dice 1.ª y 2.ª edición a la vez.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-10",
+   "origen": [
+    "descubridor semanal, 10 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "ficca-kunta-kinte",
+   "nombre": "FICCA Kunta Kinte — Festival Internacional de Cine Comunitario Afro",
+   "sigla": "FICCA",
+   "ciudad": "Medellín",
+   "departamento": "Antioquia",
+   "region": "Andina",
+   "mes": 9,
+   "mes_texto": null,
+   "fechas_2026": "2–6 SEP 2026 (10.ª, Festhome)",
+   "web": "https://carabantu.org",
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/festival/2166"
+   ],
+   "nota": "Organiza Carabantú; sedes previas Moravia y Teatro Lido.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-10",
+   "origen": [
+    "descubridor semanal, 10 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "mafic",
+   "nombre": "MAFIC — Festival Internacional de Cine en García Rovira",
+   "sigla": "MAFIC",
+   "ciudad": "Málaga, Miranda, Concepción",
+   "departamento": "Santander",
+   "region": "Andina",
+   "mes": 8,
+   "mes_texto": null,
+   "fechas_2026": "9–15 AGO 2026 (DUDOSO: Festhome trae fechas contradictorias)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmmakers.festhome.com/en/festival/4264"
+   ],
+   "nota": "FB facebook.com/mafictufestival.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-10",
+   "origen": [
+    "descubridor semanal, 10 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
   }
  ]
 }
