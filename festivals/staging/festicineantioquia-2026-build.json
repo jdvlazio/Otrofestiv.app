@@ -6541,7 +6541,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-11T09:11:06",
+  "fecha": "2026-12-11T13:07:02",
   "plan_sha": "ff8a253da40bc4d4",
   "paso": 7,
   "cmd": "python3 pipeline/festicineantioquia-2026-verificar.py"
