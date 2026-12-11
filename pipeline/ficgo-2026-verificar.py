@@ -13,7 +13,7 @@ import funcion
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EMB = f'{REPO}/fuentes/ficgo-2026/programacion-embed.html'
-PUB = f'{REPO}/festivals/ficgo-2026.json'
+PUB = f'{REPO}/festivals/staging/ficgo-2026-build.json'  # lo que se va a publicar: corre antes de publicar.py (10 dic)
 
 
 def pal(s):

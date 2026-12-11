@@ -60,7 +60,7 @@ def main():
                     'duracion_min': minutos(fin) - a, 'acceso': 'Entrada libre',
                     'obras': obras, '_src': {**src, 'funcion': f['n']}})
     # ARTS: un solo evento, escrito en JS sin comillas en las claves
-    assert s.count('evento:"Lanzamiento FICGO 2026"') == 1
+    assert len(re.findall(r'evento:"Lanzamiento (?:oficial )?FICGO 2026"', s)) == 1  # la web lo renombró el 10 dic
     out.append({'titulo': 'Lanzamiento FICGO 2026', 'dia': '2026-12-09', 'hora': '09:00',
                 'sede': 'Casa de la Cultura Brisas de Diciembre', 'ciudad': 'Tolú',
                 'seccion': 'Lanzamiento', 'tipo': 'evento', 'event_kind': 'evento',

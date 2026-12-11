@@ -2369,6 +2369,23 @@
    "corto": "Co.Laboratorio",
    "coords_fecha": "2026-12-01"
   },
+  "s_2a31542f": {
+   "nombre": "Playa de Mamallena Beachside",
+   "lat": 9.7659257,
+   "lng": -75.6413083,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://www.google.com/maps/place/Mamallena+Beachside,+Rincon+del+Mar/@9.765931,-75.6438832,17z/data=!3m1!4b1!4m9!3m8!1s0x8e58f9e72c4dec35:0xf5dd8a9a4f5d4521!5m2!4m1!1i2!8m2!3d9.7659257!4d-75.6413083!16s%2Fg%2F11c609j0rm",
+    "fecha": "2026-12-10",
+    "fuente": "verificado en Google Maps"
+   },
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Rincón del Mar",
+   "corto": "Playa de Mamallena Beachside"
+  },
   "s_2a85b8da": {
    "nombre": "Casa de la Juventud Chapinero",
    "lat": 4.6464208,
@@ -10059,6 +10076,23 @@
    "ciudad": "Cali",
    "corto": "Yawa",
    "coords_fecha": "2026-11-28"
+  },
+  "s_d1c39116": {
+   "nombre": "Playa del Restaurante El Clemón",
+   "lat": 9.7694269,
+   "lng": -75.6430576,
+   "evidencia": {
+    "nivel": "maps",
+    "url": "https://www.google.com/maps/place/Restaurante+y+Cocteleria+el+CLEMON/@9.7694322,-75.6456325,17z/data=!3m1!4b1!4m6!3m5!1s0x8e58f9266f1df73b:0xe1eff33d5f819dd1!8m2!3d9.7694269!4d-75.6430576!16s%2Fg%2F11ptlp1vvn",
+    "fecha": "2026-12-10",
+    "fuente": "verificado en Google Maps"
+   },
+   "alias": [],
+   "festivales": [
+    "ficgo-2026"
+   ],
+   "ciudad": "Rincón del Mar",
+   "corto": "Playa del Restaurante El Clemón"
   },
   "s_d241f4f3": {
    "nombre": "Universidad Alexander von Humboldt",

@@ -1,7 +1,7 @@
 {
  "_provenance": {
   "fuente": "ficgofestival.com/programacion-2026 (embed, arreglos FUNCS y ARTS)",
-  "capturado": "2026-12-08"
+  "capturado": "2026-12-10"
  },
  "funciones": [
   {
@@ -89,7 +89,7 @@
    "titulo": "Brujitas, pociones y otras creaciones + 4 Obras",
    "dia": "2026-12-09",
    "hora": "19:00",
-   "sede": "Playa Sector La Punta",
+   "sede": "Playa del Restaurante El Clemón",
    "ciudad": "Rincón del Mar",
    "seccion": "Función al aire libre",
    "duracion_min": 120,
@@ -135,7 +135,7 @@
    }
   },
   {
-   "titulo": "Monito Elfo Samurai + 5 Obras",
+   "titulo": "Monito Elfo Samurai + 4 Obras",
    "dia": "2026-12-10",
    "hora": "10:00",
    "sede": "Kiosco Costa Azul",
@@ -161,13 +161,7 @@
      "director": "Jesús Armando Ek Ley, Daniel Miranda",
      "pais": "México",
      "duracion_min": 8,
-     "_director_lamina": "Jesús Armando Ek Ley"
-    },
-    {
-     "titulo": "Los fritos de Cachaca",
-     "director": "Brandon Pérez",
-     "pais": "Colombia",
-     "duracion_min": 10
+     "_director_lamina": "Daniel Miranda, Armando Ek Ley"
     },
     {
      "titulo": "Lele, entre aires y letras",
@@ -190,7 +184,7 @@
    }
   },
   {
-   "titulo": "A todos los que me estén escuchando + 6 Obras",
+   "titulo": "A todos los que me estén escuchando + 7 Obras",
    "dia": "2026-12-10",
    "hora": "19:00",
    "sede": "Teatro Cinema",
@@ -241,6 +235,12 @@
      "director": "Karen Nieto",
      "pais": "Colombia",
      "duracion_min": 8
+    },
+    {
+     "titulo": "Los fritos de Cachaca",
+     "director": "Brandon Pérez",
+     "pais": "Colombia",
+     "duracion_min": 10
     }
    ],
    "_src": {
@@ -290,7 +290,7 @@
    "titulo": "Pueblo Yagua - Sí, Yagua soy + 4 Obras",
    "dia": "2026-12-11",
    "hora": "19:00",
-   "sede": "Playa Sector La Punta",
+   "sede": "Playa de Mamallena Beachside",
    "ciudad": "Rincón del Mar",
    "seccion": "Función al aire libre",
    "duracion_min": 120,

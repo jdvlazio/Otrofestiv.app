@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "ficgofestival.com/programacion-2026 (embed, arreglos FUNCS y ARTS)",
-  "capturado": "2026-12-08",
+  "capturado": "2026-12-10",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "name": "FICGO",
@@ -132,17 +132,15 @@
    "n": 1,
    "_matriz": "s_dd311553"
   },
-  "Playa Sector La Punta - Rincón del Mar": {
-   "short": "Playa Sector La Punta",
+  "Playa del Restaurante El Clemón - Rincón del Mar": {
+   "short": "Playa del Restaurante El Clemón",
    "city": "Rincón del Mar",
-   "lat": 9.7727558,
-   "lng": -75.6451929,
+   "lat": 9.7694269,
+   "lng": -75.6430576,
    "_prec": "maps",
-   "_maps_url": "https://www.google.com/maps/place/Dos+Aguas+Lodge/@9.7727611,-75.6477678,17z/data=!3m1!4b1!4m9!3m8!1s0x8e58f91e66139917:0x6334ba09cb3358a5!5m2!4m1!1i2!8m2!3d9.7727558!4d-75.6451929!16s%2Fg%2F11fk19jyqd",
-   "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
-   "_por": "nombre + ciudad",
-   "n": 3,
-   "_matriz": "s_4a5f3de3"
+   "_maps_url": "https://www.google.com/maps/place/Restaurante+y+Cocteleria+el+CLEMON/@9.7694322,-75.6456325,17z/data=!3m1!4b1!4m6!3m5!1s0x8e58f9266f1df73b:0xe1eff33d5f819dd1!8m2!3d9.7694269!4d-75.6430576!16s%2Fg%2F11ptlp1vvn",
+   "_match": "Enlace de Google Maps de la web del festival (10 dic 2026)",
+   "_matriz": "s_d1c39116"
   },
   "Kiosco Costa Azul - Berrugas": {
    "short": "Kiosco Costa Azul",
@@ -175,6 +173,28 @@
    "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
    "_matriz": "s_e8a25eba",
    "_maps_url": "https://www.google.com/maps/place/Santiago+de+Tol%C3%BA,+Sucre/@9.5192323,-75.5826161,7a,75y,11.57h,88.37t/data=!3m7!1e1!3m5!1sZuZxCgW9ifFtwpETzqtZTg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tac"
+  },
+  "Playa de Mamallena Beachside - Rincón del Mar": {
+   "short": "Playa de Mamallena Beachside",
+   "city": "Rincón del Mar",
+   "lat": 9.7659257,
+   "lng": -75.6413083,
+   "_prec": "maps",
+   "_maps_url": "https://www.google.com/maps/place/Mamallena+Beachside,+Rincon+del+Mar/@9.765931,-75.6438832,17z/data=!3m1!4b1!4m9!3m8!1s0x8e58f9e72c4dec35:0xf5dd8a9a4f5d4521!5m2!4m1!1i2!8m2!3d9.7659257!4d-75.6413083!16s%2Fg%2F11c609j0rm",
+   "_match": "Enlace de Google Maps de la web del festival (10 dic 2026)",
+   "_matriz": "s_2a31542f"
+  },
+  "Playa Sector La Punta - Rincón del Mar": {
+   "short": "Playa Sector La Punta",
+   "city": "Rincón del Mar",
+   "lat": 9.7727558,
+   "lng": -75.6451929,
+   "_prec": "maps",
+   "_maps_url": "https://www.google.com/maps/place/Dos+Aguas+Lodge/@9.7727611,-75.6477678,17z/data=!3m1!4b1!4m9!3m8!1s0x8e58f91e66139917:0x6334ba09cb3358a5!5m2!4m1!1i2!8m2!3d9.7727558!4d-75.6451929!16s%2Fg%2F11fk19jyqd",
+   "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
+   "_por": "nombre + ciudad",
+   "n": 3,
+   "_matriz": "s_4a5f3de3"
   },
   "Polideportivo Barrio Obrero - San Antero": {
    "short": "Polideportivo Barrio Obrero",
@@ -419,14 +439,14 @@
    "flags": "🇨🇴🇲🇽🇧🇷",
    "duration": "120 min",
    "_ancla": [
-    "Playa Sector La Punta - Rincón del Mar",
+    "Playa del Restaurante El Clemón - Rincón del Mar",
     "2026-12-09",
     "19:00"
    ],
    "day": "2026-12-09",
    "time": "19:00",
    "day_order": 0,
-   "venue": "Playa Sector La Punta - Rincón del Mar",
+   "venue": "Playa del Restaurante El Clemón - Rincón del Mar",
    "has_qa": false,
    "_src": {
     "url": "https://www.ficgofestival.com/programacion-2026",
@@ -532,7 +552,7 @@
    }
   },
   {
-   "title": "Monito Elfo Samurai + 5 Obras",
+   "title": "Monito Elfo Samurai + 4 Obras",
    "type": "film",
    "section": "☀️ Función Matinal",
    "country": "España, México, Colombia, Perú",
@@ -592,13 +612,6 @@
      "genre": "Documental",
      "year": 2025,
      "synopsis_lang": "es"
-    },
-    {
-     "title": "Los fritos de Cachaca",
-     "director": "Brandon Pérez",
-     "country": "Colombia",
-     "flags": "🇨🇴",
-     "duration": "10 min"
     },
     {
      "title": "Lele, entre aires y letras",
@@ -668,7 +681,7 @@
    }
   },
   {
-   "title": "A Todos los que me Estén Escuchando + 6 Obras",
+   "title": "A Todos los que me Estén Escuchando + 7 Obras",
    "type": "film",
    "section": "🎬 Función",
    "country": "Colombia, España, Canadá, Venezuela, Italia",
@@ -768,6 +781,13 @@
      "country": "Colombia",
      "flags": "🇨🇴",
      "duration": "8 min"
+    },
+    {
+     "title": "Los fritos de Cachaca",
+     "director": "Brandon Pérez",
+     "country": "Colombia",
+     "flags": "🇨🇴",
+     "duration": "10 min"
     }
    ],
    "_fid": "f_cabd8e47bc",
@@ -937,14 +957,14 @@
    "flags": "🇨🇴🇧🇷🇨🇳",
    "duration": "120 min",
    "_ancla": [
-    "Playa Sector La Punta - Rincón del Mar",
+    "Playa de Mamallena Beachside - Rincón del Mar",
     "2026-12-11",
     "19:00"
    ],
    "day": "2026-12-11",
    "time": "19:00",
    "day_order": 2,
-   "venue": "Playa Sector La Punta - Rincón del Mar",
+   "venue": "Playa de Mamallena Beachside - Rincón del Mar",
    "has_qa": false,
    "_src": {
     "url": "https://www.ficgofestival.com/programacion-2026",
@@ -1327,9 +1347,9 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-08T10:17:16",
-  "plan_sha": "bef25a7928986f73",
-  "paso": 5,
-  "cmd": "python3 pipeline/ficgo-2026-verificar.py"
+  "fecha": "2026-12-10T21:33:54",
+  "plan_sha": "9dd9b391fe609574",
+  "paso": 3,
+  "cmd": "python3 pipeline/ensamblar.py ficgo-2026"
  }
 }
