@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "PDF de programación vía festicineantioquia-2026-catalogo.json",
-  "capturado": "2026-12-03",
+  "capturado": "2026-12-11",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "_por_que_secciones": "Los rótulos del PDF, en Título. PROPUESTA para Juan.",
@@ -6541,7 +6541,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-12-03T18:39:03",
+  "fecha": "2026-12-11T09:11:06",
   "plan_sha": "ff8a253da40bc4d4",
   "paso": 7,
   "cmd": "python3 pipeline/festicineantioquia-2026-verificar.py"
