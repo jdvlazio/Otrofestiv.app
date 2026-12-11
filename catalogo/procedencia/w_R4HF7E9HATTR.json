@@ -33,12 +33,6 @@
   "motivo": "la lleva su página de Letterboxd; dirección comprobada contra TMDB",
   "fecha": "2026-11-24"
  },
- "sinopsis.en": {
-  "fuente": "humano",
-  "regla": "decisión",
-  "motivo": "síntesis ≤350 para la app (sello_obra exige ≤350)",
-  "fecha": "2026-12-06"
- },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
@@ -55,6 +49,12 @@
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde ficgo-2026",
+  "fecha": "2026-12-06"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "síntesis ≤350 para la app (sello_obra exige ≤350)",
   "fecha": "2026-12-06"
  }
 }
