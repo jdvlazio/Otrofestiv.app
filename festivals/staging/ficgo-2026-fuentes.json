@@ -1,13 +1,13 @@
 {
  "_provenance": {
   "fuente": "pipeline/fuentes_descubrir.py",
-  "capturado": "2026-12-08T21:25",
-  "paginas_leidas": 15,
+  "capturado": "2026-12-10T21:22",
+  "paginas_leidas": 16,
   "errores": [
-   "https://www.ficgofestival.com/_api/members/v1/santa-members: HTTP Error 404: Not Found",
-   "https://www.ficgofestival.com/_api/wix-code-public-dispatcher-ng/siteview: HTTP Error 404: Not Found",
-   "https://www.ficgofestival.com/true: HTTP Error 404: Not Found",
    "https://www.ficgofestival.com/_api/cloud-data: HTTP Error 404: Not Found",
+   "https://www.ficgofestival.com/_api/members/v1/santa-members: HTTP Error 404: Not Found",
+   "https://www.ficgofestival.com/true: HTTP Error 404: Not Found",
+   "https://www.ficgofestival.com/_api/wix-code-public-dispatcher-ng/siteview: HTTP Error 404: Not Found",
    "https://www.ficgofestival.com/post/nuestra-quinta-edición-llegó: 'ascii' codec can't encode character '\\xf3' in position 30: ordinal not in range"
   ]
  },
@@ -30,7 +30,7 @@
    "tipo": "pagina-programa",
    "visto_en": "https://www.ficgofestival.com",
    "primera_vez": "2026-12-06T08:41",
-   "ultima_vez": "2026-12-08T21:25",
+   "ultima_vez": "2026-12-10T21:22",
    "estado": "usada",
    "_por_que": "página del programa 2026; su embed es la fuente del crudo",
    "revisado": "2026-12-06T08:41"

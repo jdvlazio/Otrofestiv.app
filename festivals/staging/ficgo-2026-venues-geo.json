@@ -1,71 +1,87 @@
 {
-  "Casa de la Cultura Brisas de Diciembre": {
-    "lat": 9.5283808,
-    "lng": -75.5825271,
-    "_prec": "exacto",
-    "_match": "Casa de la Cultura Tolu, Cl. 20 #2-2, Santiago de Tolú (Google Maps)",
-    "_matriz": "s_5001f46b"
-  },
-  "Casa del Adulto Mayor": {
-    "lat": 9.5192323,
-    "lng": -75.5826161,
-    "_prec": "maps",
-    "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
-    "_matriz": "s_e8a25eba",
-    "_maps_url": "https://www.google.com/maps/place/Santiago+de+Tol%C3%BA,+Sucre/@9.5192323,-75.5826161,7a,75y,11.57h,88.37t/data=!3m7!1e1!3m5!1sZuZxCgW9ifFtwpETzqtZTg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tac"
-  },
-  "Centro Vacacional Costa Azul": {
-    "lat": 9.4474613,
-    "lng": -75.6194483,
-    "_prec": "maps",
-    "_place_id": "ChIJH0YM698FWY4RqiOKwwRFcZM",
-    "_maps_url": "https://maps.google.com/?cid=10624348882706506666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "_match": "Centro Vacacional PRESENTE Costazul — Tolu - Lorica, Santiago de Tolú, Sucre",
-    "_por": "nombre + ciudad",
-    "n": 1,
-    "_matriz": "s_dd311553"
-  },
-  "Kiosco Costa Azul": {
-    "lat": 9.69609,
-    "lng": -75.616172,
-    "_prec": "maps",
-    "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
-    "_matriz": "s_2c7d9565",
-    "_maps_url": "https://www.google.com/maps/search/9.696090,+-75.616172"
-  },
-  "Playa Sector La Punta": {
-    "lat": 9.7727558,
-    "lng": -75.6451929,
-    "_prec": "maps",
-    "_maps_url": "https://www.google.com/maps/place/Dos+Aguas+Lodge/@9.7727611,-75.6477678,17z/data=!3m1!4b1!4m9!3m8!1s0x8e58f91e66139917:0x6334ba09cb3358a5!5m2!4m1!1i2!8m2!3d9.7727558!4d-75.6451929!16s%2Fg%2F11fk19jyqd",
-    "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
-    "_por": "nombre + ciudad",
-    "n": 3,
-    "_matriz": "s_4a5f3de3"
-  },
-  "Polideportivo Barrio Obrero": {
-    "lat": 9.3713729,
-    "lng": -75.7587152,
-    "_prec": "maps",
-    "_place_id": "ChIJ1wOedhGnWY4RSxtmLdDuvjI",
-    "_maps_url": "https://maps.google.com/?cid=3656622525353696075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "_match": "polideportivo barrio obrero — Cl. 1b Sur #12-56, San Antero, Córdoba",
-    "_por": "nombre + ciudad",
-    "n": 1,
-    "_matriz": "s_c1087e74"
-  },
-  "Teatro Cinema": {
-    "lat": 9.736984,
-    "lng": -75.523785,
-    "_prec": "maps",
-    "_maps_url": "https://www.google.com/maps/search/9.736984,+-75.523785",
-    "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
-    "_por": "nombre + ciudad",
-    "n": 1,
-    "_matriz": "s_a6fa151c"
-  },
-  "_provenance": {
-    "fuente": "Google Maps (Places + Geocoding) con la regla fija de gmaps.elegir: nombre distintivo + ciudad + nunca un barrio + dirección publicada. _prec:manual intocable.",
-    "capturado": "2026-12-06"
-  }
+ "Casa de la Cultura Brisas de Diciembre": {
+  "lat": 9.5283808,
+  "lng": -75.5825271,
+  "_prec": "exacto",
+  "_match": "Casa de la Cultura Tolu, Cl. 20 #2-2, Santiago de Tolú (Google Maps)",
+  "_matriz": "s_5001f46b"
+ },
+ "Casa del Adulto Mayor": {
+  "lat": 9.5192323,
+  "lng": -75.5826161,
+  "_prec": "maps",
+  "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
+  "_matriz": "s_e8a25eba",
+  "_maps_url": "https://www.google.com/maps/place/Santiago+de+Tol%C3%BA,+Sucre/@9.5192323,-75.5826161,7a,75y,11.57h,88.37t/data=!3m7!1e1!3m5!1sZuZxCgW9ifFtwpETzqtZTg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tac"
+ },
+ "Centro Vacacional Costa Azul": {
+  "lat": 9.4474613,
+  "lng": -75.6194483,
+  "_prec": "maps",
+  "_place_id": "ChIJH0YM698FWY4RqiOKwwRFcZM",
+  "_maps_url": "https://maps.google.com/?cid=10624348882706506666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "_match": "Centro Vacacional PRESENTE Costazul — Tolu - Lorica, Santiago de Tolú, Sucre",
+  "_por": "nombre + ciudad",
+  "n": 1,
+  "_matriz": "s_dd311553"
+ },
+ "Kiosco Costa Azul": {
+  "lat": 9.69609,
+  "lng": -75.616172,
+  "_prec": "maps",
+  "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
+  "_matriz": "s_2c7d9565",
+  "_maps_url": "https://www.google.com/maps/search/9.696090,+-75.616172"
+ },
+ "Playa Sector La Punta": {
+  "lat": 9.7727558,
+  "lng": -75.6451929,
+  "_prec": "maps",
+  "_maps_url": "https://www.google.com/maps/place/Dos+Aguas+Lodge/@9.7727611,-75.6477678,17z/data=!3m1!4b1!4m9!3m8!1s0x8e58f91e66139917:0x6334ba09cb3358a5!5m2!4m1!1i2!8m2!3d9.7727558!4d-75.6451929!16s%2Fg%2F11fk19jyqd",
+  "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
+  "_por": "nombre + ciudad",
+  "n": 3,
+  "_matriz": "s_4a5f3de3"
+ },
+ "Polideportivo Barrio Obrero": {
+  "lat": 9.3713729,
+  "lng": -75.7587152,
+  "_prec": "maps",
+  "_place_id": "ChIJ1wOedhGnWY4RSxtmLdDuvjI",
+  "_maps_url": "https://maps.google.com/?cid=3656622525353696075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "_match": "polideportivo barrio obrero — Cl. 1b Sur #12-56, San Antero, Córdoba",
+  "_por": "nombre + ciudad",
+  "n": 1,
+  "_matriz": "s_c1087e74"
+ },
+ "Teatro Cinema": {
+  "lat": 9.736984,
+  "lng": -75.523785,
+  "_prec": "maps",
+  "_maps_url": "https://www.google.com/maps/search/9.736984,+-75.523785",
+  "_match": "Enlace de Google Maps de la web del festival (7 dic 2026)",
+  "_por": "nombre + ciudad",
+  "n": 1,
+  "_matriz": "s_a6fa151c"
+ },
+ "_provenance": {
+  "fuente": "Google Maps (Places + Geocoding) con la regla fija de gmaps.elegir: nombre distintivo + ciudad + nunca un barrio + dirección publicada. _prec:manual intocable.",
+  "capturado": "2026-12-06"
+ },
+ "Playa de Mamallena Beachside": {
+  "lat": 9.7659257,
+  "lng": -75.6413083,
+  "_prec": "maps",
+  "_maps_url": "https://www.google.com/maps/place/Mamallena+Beachside,+Rincon+del+Mar/@9.765931,-75.6438832,17z/data=!3m1!4b1!4m9!3m8!1s0x8e58f9e72c4dec35:0xf5dd8a9a4f5d4521!5m2!4m1!1i2!8m2!3d9.7659257!4d-75.6413083!16s%2Fg%2F11c609j0rm",
+  "_match": "Enlace de Google Maps de la web del festival (10 dic 2026)",
+  "_matriz": "s_2a31542f"
+ },
+ "Playa del Restaurante El Clemón": {
+  "lat": 9.7694269,
+  "lng": -75.6430576,
+  "_prec": "maps",
+  "_maps_url": "https://www.google.com/maps/place/Restaurante+y+Cocteleria+el+CLEMON/@9.7694322,-75.6456325,17z/data=!3m1!4b1!4m6!3m5!1s0x8e58f9266f1df73b:0xe1eff33d5f819dd1!8m2!3d9.7694269!4d-75.6430576!16s%2Fg%2F11ptlp1vvn",
+  "_match": "Enlace de Google Maps de la web del festival (10 dic 2026)",
+  "_matriz": "s_d1c39116"
+ }
 }
