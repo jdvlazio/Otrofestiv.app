@@ -55,5 +55,6 @@ fuentes
 *.psd
 
 # Claude Code (config local de harness, no del proyecto)
-.claude/
+.claude/*
+!.claude/skills/
 fuentes/
