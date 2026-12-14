@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-10",
+ "_actualizado": "2026-12-14",
  "festivales": [
   {
    "clave": "fecisla",
@@ -9837,6 +9837,98 @@
    "verificado_el": "2026-12-10",
    "origen": [
     "descubridor semanal, 10 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "escaletafest",
+   "nombre": "EscaletaFEST",
+   "sigla": null,
+   "ciudad": "Pereira",
+   "departamento": "Risaralda",
+   "region": "Andina",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": "sin confirmar",
+   "web": null,
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/EscaletaFEST"
+   ],
+   "nota": "Premio universitario de Areandina dentro de D-CON.",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 14 dic 2026: no es un festival.",
+   "importancia": null,
+   "verificado_el": "2026-12-14",
+   "origen": [
+    "descubridor, 14 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "salon-cinemateca-caribe",
+   "nombre": "Salón Audiovisual 40 años de la Cinemateca del Caribe",
+   "sigla": null,
+   "ciudad": "Barranquilla",
+   "departamento": "Atlántico",
+   "region": "Caribe",
+   "mes": 10,
+   "mes_texto": null,
+   "fechas_2026": "28–31 OCT 2026",
+   "web": null,
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [],
+   "nota": "Salón.",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 14 dic 2026: no es un festival.",
+   "importancia": null,
+   "verificado_el": "2026-12-14",
+   "origen": [
+    "descubridor, 14 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "salon-cineteca-santander",
+   "nombre": "III Salón Audiovisual de la Cineteca Pública de Santander",
+   "sigla": null,
+   "ciudad": "Bucaramanga",
+   "departamento": "Santander",
+   "region": "Andina",
+   "mes": 12,
+   "mes_texto": null,
+   "fechas_2026": "5 DIC 2026",
+   "web": null,
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [],
+   "nota": "Exposición.",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 14 dic 2026: no es un festival.",
+   "importancia": null,
+   "verificado_el": "2026-12-14",
+   "origen": [
+    "descubridor, 14 dic 2026"
    ],
    "copias": {
     "ancla_2026-10-11": null,
