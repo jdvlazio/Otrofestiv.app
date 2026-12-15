@@ -29,3 +29,9 @@ table{width:100%;border-collapse:collapse;font-size:var(--t-sm);color:var(--whit
 th{color:var(--white-60);font-weight:var(--w-semi)}
 td,th{text-align:left;padding:var(--sp-3) var(--sp-1);border-top:1px solid var(--bdr-l)}
 td+td,th+th{text-align:right}
+/* La nota ya dada es más chica que la de la hoja: se lee, no se toca. */
+.nota{margin-bottom:var(--sp-1)}
+.nota .pv-star{width:28px;height:28px}
+.nota .pv-star svg{width:24px;height:24px}
+.guardada{color:var(--white);order:-1}
+.mplan-ri>.dw-stars{margin-top:var(--sp-1)}

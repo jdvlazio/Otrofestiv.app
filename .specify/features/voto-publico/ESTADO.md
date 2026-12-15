@@ -21,3 +21,9 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 3. Revisar «Vista» en la hoja de calificar: se ve grande, porque la app no define tamaño para `.ctx-eyebrow`.
 4. Comparar lado a lado con la app en vivo. No se hizo: levantar un servidor para capturarla fue denegado; no repetirlo sin OK de Juan.
 5. Después: Wallet (le interesa, sin confirmar como siguiente paso). Más adelante: WhatsApp, cortos, notificaciones y panel completo.
+
+## Prueba en iPhone y iPad (15 dic)
+- Pase, cámara, voto y cambio de nota funcionaron en iPhone 15 Pro (asistente) y iPad mini (voluntario), por Tailscale: `VOTO_IP=<ip de Tailscale> npm run iniciar`.
+- Juan pidió la nota en estrellas arriba, sin «Le diste N». Hecho con dos revisores; falta su visto bueno.
+- Por mejorar: en el lector, «Listo» dura 1,5 s y enseguida sale «Ya entró», que parece error.
+- Errores anteriores, hallados por lectura y sin arreglar: (1) obra ya votada en otra función: el pase oculta la nota u ofrece «Cambiar» y al guardar lo rechaza; (2) si la votación cierra con la hoja abierta, dice «Intentá de nuevo»; (3) «Falta confirmar tu entrada» se pierde al recargar.

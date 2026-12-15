@@ -29,11 +29,15 @@ export const seccion = (nombre, titulo, ...fin) => el('h2', { className: 'sec-hd
 export const boletaPoster = (titulo, clase = 'lb-poster') => el('img', { className: clase, alt: '', src: _posterForma({ forma: 'boleta', title: titulo }) });
 // Estrella de la hoja de calificar (sheets-controller.js, _pvStarSVG); la vacía usa opacity como atributo por la CSP.
 export const estrella = llena => svg('pv-star', `<svg width="34" height="34" viewBox="0 0 24 24"${llena ? '' : ' opacity=".15"'}><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="${llena ? 'var(--amber)' : 'none'}" stroke="var(--amber)" stroke-width="1.75" stroke-linejoin="round"/></svg>`);
-export const vacio = (nombre, titulo, sub, ...fin) => el('div', { className: 'empty-state-hero' }, icono(nombre, 'empty-state-icon'),
+// La calificación ya dada, siempre en estrellas: grandes en la hoja, chicas (las del Diario) en una lista.
+const CINCO = [1, 2, 3, 4, 5], leida = (clase, n, hijos) => el('div', { className: clase, role: 'img', 'aria-label': `Tu calificación: ${n} de 5` }, hijos);
+export const nota = n => leida('pv-stars-row nota', n, CINCO.map(i => estrella(i <= n)));
+export const notaChica = n => leida('dw-stars', n, CINCO.map(i => icono('starFill', `dw-star${i <= n ? ' on' : ''}`)));
+export const vacio = (arriba, titulo, sub, ...fin) => el('div', { className: 'empty-state-hero' }, typeof arriba === 'string' ? icono(arriba, 'empty-state-icon') : arriba,
   el('h1', { className: 'empty-state-title' }, titulo), sub && el('p', { className: 'empty-state-sub', role: 'status' }, sub), ...fin);
 // Fila de Mi Plan (agenda.js): hora, estado, título, sala y la acción al final.
 export const fila = (f, estado, accion, pasada) => el('div', { className: 'mplan-row' }, boletaPoster(f.titulo),
-  el('div', { className: 'mplan-ri' }, el('div', { className: `mplan-t1${pasada ? ' mp-past' : ''}` }, hora(f.inicio)), estado && el('div', { className: 'mplan-t2' }, estado),
-    el('div', { className: 'mplan-rtitle' }, el('span', { className: 'mplan-rtitle-txt' }, f.titulo)), el('div', { className: 'mplan-rvenue' }, icono('pin'), ` ${f.sala}`)),
+  el('div', { className: 'mplan-ri' }, el('div', { className: `mplan-t1${pasada ? ' mp-past' : ''}` }, hora(f.inicio)), typeof estado === 'string' && el('div', { className: 'mplan-t2' }, estado),
+    el('div', { className: 'mplan-rtitle' }, el('span', { className: 'mplan-rtitle-txt' }, f.titulo)), el('div', { className: 'mplan-rvenue' }, icono('pin'), ` ${f.sala}`), typeof estado !== 'string' && estado),
   accion && el('div', { className: 'col-end' }, accion));
 export const filas = lista => el('div', { id: 'ag-result' }, lista.flatMap((x, i) => i ? [el('div', { className: 'mplan-div' }), x] : [x]));

@@ -56,7 +56,8 @@ try {
   const estrellas = a.getByRole('slider', { name: 'Calificación' }), guardarVoto = a.getByRole('button', { name: 'Guardar', exact: true });
   await estrellas.waitFor(); assert.ok(await guardarVoto.isDisabled(), 'sin estrellas no se guarda');
   await estrellas.fill('4'); await a.getByText('4 de 5', { exact: true }).waitFor(); await foto(a, '5-votar'); await ancho(a);
-  await guardarVoto.click(); await a.getByText(/Le diste 4/).waitFor(); await foto(a, '6-votado');
+  await guardarVoto.click(); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
+  const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor(); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
   await pulsar('Sumar 12 de prueba');
   await c.getByPlaceholder('¿Cuántos entraron?').first().fill('20'); await pulsar('Guardar');
   await c.getByText('Cuenta para el premio').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);
