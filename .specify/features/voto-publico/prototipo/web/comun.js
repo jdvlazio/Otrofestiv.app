@@ -41,12 +41,12 @@ export const fila = (f, estado, accion, pasada) => el('div', { className: 'mplan
     el('div', { className: 'mplan-rtitle' }, el('span', { className: 'mplan-rtitle-txt' }, f.titulo)), el('div', { className: 'mplan-rvenue' }, icono('pin'), ` ${f.sala}`), estado && el('div', { className: 'mplan-t2' }, estado)),
   accion && el('div', { className: 'col-end' }, accion));
 export const filas = lista => el('div', { id: 'ag-result' }, lista.flatMap((x, i) => i ? [el('div', { className: 'mplan-div' }), x] : [x]));
-// La obra con el orden de la ficha de la app (pel-sheet): qué vi, de quién, cuándo, dónde; debajo, en qué va el voto.
+// La obra con el orden de la ficha de la app (pel-sheet): qué vi, de quién, cuándo, dónde y en qué va; debajo, a todo el ancho, solo la acción.
 const mayus = t => t[0].toUpperCase() + t.slice(1);
-export const ficha = (f, grande, ...estado) => el('article', { className: `ficha${grande ? ' grande' : ''}` },
+export const ficha = (f, grande, estado, accion) => el('article', { className: `ficha${grande ? ' grande' : ''}` },
   // Regla de la ficha: si el título está al lado, el afiche generado no lo repite.
   boletaPoster(grande ? '' : f.titulo, 'pel-sheet-poster'),
   el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo), f.direccion && el('div', { className: 'pel-sheet-metaline' }, f.direccion),
-    el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), f.sala)), !grande && estado),
-  grande && el('div', { className: 'ficha-estado' }, estado));
+    el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), f.sala)), estado && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
+  grande && accion && el('div', { className: 'ficha-accion' }, accion));
 export const confirmado = t => el('div', { className: 'confirmado' }, icono('check'), t);

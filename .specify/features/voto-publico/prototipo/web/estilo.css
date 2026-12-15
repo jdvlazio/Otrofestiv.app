@@ -61,15 +61,16 @@ td+td,th+th{text-align:right}
 .grande .pel-sheet-metaline{font-size:var(--t-base);margin:0}
 .grande .ficha-funcion{margin-top:var(--sp-2)}
 .grande :is(.ficha-hora,.ficha-sala){font-size:var(--t-base)}
-.ficha-estado{grid-column:1/-1;display:grid;gap:var(--sp-2);justify-items:center;text-align:center}
-.ficha-estado>*{margin:0}
-.ficha-estado .texto{font-size:var(--t-base)}
-.ficha-estado button{width:100%}
-.ficha .dw-stars{margin-top:var(--sp-1)}
-.ficha-estado .dw-stars{margin:0 0 var(--sp-1);gap:var(--sp-1)}
-.ficha-estado .dw-stars svg{width:24px;height:24px}
+.ficha-estado{display:grid;gap:var(--sp-1);margin-top:var(--sp-1)}
+.ficha-estado>*,.ficha-accion>*{margin:0}
+.grande .ficha-estado{margin-top:var(--sp-2)}
+.grande :is(.ficha-estado,.ficha-accion) .texto{font-size:var(--t-base)}
+.grande .dw-stars{gap:var(--sp-1)}
+.grande .dw-stars svg{width:20px;height:20px}
+.ficha-accion{grid-column:1/-1;display:grid;gap:var(--sp-2);text-align:center}
+.ficha-accion button{width:100%}
 .ficha .pel-sheet-meta>.pv-btn-later{flex:none;align-self:flex-start;min-height:44px;margin-top:var(--sp-1);padding:0 var(--sp-5)}
 /* Confirmación de entrada en el pase: el mismo check en círculo verde del lector. */
-.confirmado{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--t-md);font-weight:var(--w-bold);color:var(--green)}
-.confirmado .icono{width:24px;height:24px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:var(--black)}
-.confirmado .icono svg{width:14px;height:14px}
+.confirmado{display:flex;align-items:center;gap:var(--sp-1);font-size:var(--t-base);font-weight:var(--w-bold);color:var(--green)}
+.confirmado .icono{width:16px;height:16px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:var(--black)}
+.confirmado .icono svg{width:10px;height:10px}

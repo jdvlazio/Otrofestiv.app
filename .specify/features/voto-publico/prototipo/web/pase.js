@@ -31,12 +31,12 @@ async function pase(sesion) {
   const grandes = obras.some(pendiente) ? obras.filter(pendiente).sort((x, y) => (y.estado === 'abierta') - (x.estado === 'abierta')) : obras.slice(0, 1);
   const linea = t => el('p', { className: 'texto' }, t), boton = (f, clase, t) => el('button', { className: clase, onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, t);
   const estado = f => f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Calificá ${desde(f.abre)}`)]
-    : f.estado === 'cerrada' ? [f.puntaje && notaChica(f.puntaje), linea('Votación cerrada')]
-    : f.puntaje ? [notaChica(f.puntaje), boton(f, 'pv-btn-later', 'Cambiar')]
-    : [boton(f, 'auth-send-btn', 'Calificar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)];
+    : f.estado === 'cerrada' ? [f.puntaje && notaChica(f.puntaje), linea('Votación cerrada')] : f.puntaje && [notaChica(f.puntaje)];
+  const accion = f => f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
+    : [boton(f, 'auth-send-btn', 'Calificar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
   pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
     el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.')),
-    grandes.map(f => ficha(f, true, ...estado(f))), obras.filter(f => !grandes.includes(f)).map(f => ficha(f, false, ...estado(f)))));
+    grandes.map(f => ficha(f, true, estado(f), accion(f))), obras.filter(f => !grandes.includes(f)).map(f => ficha(f, false, estado(f), accion(f)))));
 }
 const s = cajon.leer('voto.sesion');
 s ? pase(s) : inscripcion();

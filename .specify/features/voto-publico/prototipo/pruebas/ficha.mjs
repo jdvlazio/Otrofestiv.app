@@ -15,9 +15,9 @@ for (const w of [375, 393, 430]) for (const [caso, funciones] of Object.entries(
     Object.fromEntries(T.map((t, i) => [t[0], `data:image/*;base64,${readFileSync(afiches[i]).toString('base64')}`])));
   await p.waitForTimeout(400);
   const m = await p.evaluate(() => { const q = n => n.getBoundingClientRect(), f = document.querySelector('.ficha.grande'), tinta = n => { const r = document.createRange(); r.selectNodeContents(n); return q(r); };
-    const img = q(f.querySelector('img')), meta = f.querySelector('.pel-sheet-meta'), caja = q(f), t = [...meta.querySelectorAll('h3,.pel-sheet-metaline,.ficha-hora,.ficha-sala')].map(n => tinta(n).left);
+    const img = q(f.querySelector('img')), meta = f.querySelector('.pel-sheet-meta'), caja = q(f), t = [...meta.querySelectorAll('h3,.pel-sheet-metaline,.ficha-hora,.ficha-sala,.ficha-estado>*')].map(n => tinta(n).left);
     return { afiche: `${img.width}x${img.height}`, izquierda: img.left - 16, derecha: innerWidth - 16 - caja.right, textosEnFila: Math.max(...t) - Math.min(...t), vertical: (tinta(meta).top + tinta(meta).bottom - img.top - img.bottom) / 2,
-      centros: [...f.querySelector('.ficha-estado').children].map(n => { const r = n.matches('button') ? q(n) : tinta(n); return +((r.left + r.right) / 2 - innerWidth / 2).toFixed(2); }), sobra: document.documentElement.scrollWidth - innerWidth }; });
+      centros: [...(f.querySelector('.ficha-accion')?.children ?? [])].map(n => { const r = n.matches('button') ? q(n) : tinta(n); return +((r.left + r.right) / 2 - innerWidth / 2).toFixed(2); }), sobra: document.documentElement.scrollWidth - innerWidth }; });
   const ok = [m.izquierda, m.derecha, m.textosEnFila, ...m.centros, m.sobra].every(v => Math.abs(v) <= 1) && Math.abs(m.vertical) <= 4; if (!ok) mal++;
   console.log(w, caso, ok ? 'ok' : 'MAL', JSON.stringify(m));
   if (w === 393) await p.screenshot({ path: `${carpeta}/ficha-${caso}.png`, fullPage: true });
