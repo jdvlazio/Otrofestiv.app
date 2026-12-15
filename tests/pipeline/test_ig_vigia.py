@@ -217,9 +217,6 @@ class Cascada(unittest.TestCase):
         self.assertNotIn('apify', nombres)
 
 
-if __name__ == '__main__':
-    unittest.main()
-
 
 class LobstrUnaVezAlDia(unittest.TestCase):
     """9 nov 2026: Bright Data no leía una cuenta y lobstr (100/mes) se gastó en 8 días."""
@@ -245,3 +242,39 @@ class LobstrUnaVezAlDia(unittest.TestCase):
         v.lobstr_una_vez_al_dia(['a'], estado, AHORA, 'k')
         v.lobstr_una_vez_al_dia(['a'], estado, AHORA.replace(day=22), 'k')
         self.assertEqual(self.llamadas, [['a'], ['a']])
+
+
+class Salas(unittest.TestCase):
+    """15 dic 2026: las salas se miran una vez al día y aparte de los festivales."""
+    SALA = {'nombre': 'MAMBO', 'ciudad': 'Bogotá', 'cuenta': 'mambogota'}
+
+    def lee(self, estado, fuente):
+        informe = {}
+        v.vigilar_salas([self.SALA], estado, AHORA, fuente, informe)
+        return informe
+
+    def test_una_vez_al_dia_y_sin_repetir_festival(self):
+        j = {'salas': [self.SALA, {'nombre': 'Solo web', 'ciudad': 'X', 'web': True}]}
+        self.assertEqual(v.salas_que_tocan(j, [], {}, AHORA), [self.SALA])
+        hoy = {'mambogota': {'consultado': '2026-10-21T09:00:00'}}
+        self.assertEqual(v.salas_que_tocan(j, [], hoy, AHORA), [])
+        self.assertEqual(v.salas_que_tocan(j, [{'cuenta': 'mambogota'}], {}, AHORA), [])
+        self.assertEqual(v.salas_que_tocan({}, [], {}, AHORA), [])
+
+    def test_post_nuevo_sale_y_no_se_repite(self):
+        post = [{'ownerUsername': 'mambogota', 'timestamp': '2026-10-21T10:00:00Z', 'shortCode': 'x', 'caption': 'Festival'}]
+        estado, fuente = {}, [('brightdata', lambda cs, es, ah: post)]
+        self.assertEqual([p['post'][-3:] for p in self.lee(estado, fuente)['nuevos_salas']], ['/x/'])
+        self.assertEqual(self.lee(estado, fuente)['nuevos_salas'], [])
+
+    def test_fallo_se_declara_y_no_marca_consultada(self):
+        estado = {}
+        caida = [('brightdata', lambda cs, es, ah: [{'error': 'http', 'errorDescription': 'caída', 'username': c} for c in cs])]
+        self.assertIn('mambogota', self.lee(estado, caida)['NO_PUDE_LEER_SALAS'])
+        self.assertIn('2 seguidas', self.lee(estado, caida)['NO_PUDE_LEER_SALAS']['mambogota'])
+        self.assertNotIn('consultado', estado['mambogota'])
+        self.assertIn('BRIGHTDATA', self.lee({}, [])['NO_PUDE_LEER_SALAS']['mambogota'])
+
+
+if __name__ == '__main__':
+    unittest.main()

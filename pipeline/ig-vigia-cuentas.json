@@ -1,5 +1,12 @@
 {
-  "_nota": "Cuentas de IG que vigila pipeline/ig_vigia.py. 'festivales': id de FESTIVAL_CONFIG → cuenta, solo para los que no traen `instagram:` en src/config.js (ese campo manda). 'preonboarding': festivales aún sin config, con sus fechas oficiales. 'facebook': festivales que se comunican por Facebook y no por IG ({id,url,inicio,fin}); los lee el actor apify~facebook-posts-scraper.",
+  "_nota": "Cuentas de IG que vigila pipeline/ig_vigia.py. 'festivales': id de FESTIVAL_CONFIG → cuenta, solo para los que no traen `instagram:` en src/config.js (ese campo manda). 'preonboarding': festivales aún sin config, con sus fechas oficiales. 'facebook': festivales que se comunican por Facebook y no por IG ({id,url,inicio,fin}); los lee el actor apify~facebook-posts-scraper. 'salas': salas que se vigilan para enterarse de festivales; con `cuenta` las lee ig_vigia.py una vez al día (solo Bright Data), con `web` las mira la tarea salas-agenda-festivales; `sede` es su id en catalogo/sedes.json. Qué sala falta: pipeline/salas_cobertura.py.",
+  "salas": [
+    {"nombre": "Cinemateca de Bogotá", "ciudad": "Bogotá", "sede": "s_17a71d8b", "web": true},
+    {"nombre": "Centro Colombo Americano", "ciudad": "Medellín", "sede": "s_b5d25cab", "web": true},
+    {"nombre": "MAMM", "ciudad": "Medellín", "sede": "s_99915661", "web": true},
+    {"nombre": "Cinemateca del Caribe", "ciudad": "Barranquilla", "sede": "s_dfa5f4a5", "web": true},
+    {"nombre": "MAMBO", "ciudad": "Bogotá", "cuenta": "mambogota"}
+  ],
   "festivales": {
     "cajica2026": "insculturacajica",
     "semanacine2026": "semanadelcinecolombiano",
