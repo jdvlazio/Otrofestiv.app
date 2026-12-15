@@ -1,4 +1,4 @@
-import { $, pedir, el, icono, hora, alas, cajon, encabezado, vista, seccion, vacio, fila, filas } from '/comun.js';
+import { $, pedir, el, icono, alas, cajon, encabezado, vista, seccion, vacio, ficha } from '/comun.js';
 const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
@@ -30,19 +30,24 @@ const AYUDA = 'Si no lee, que suba el brillo.', LECTURA = {
 const abre = f => +new Date(f.inicio) - 30 * 60e3, cierra = f => +new Date(f.inicio) + 20 * 60e3;
 function estado() {
   const n = $('#cuenta'); if (!n || !funcion) return;
-  n.textContent = `Entraron: ${Object.keys(g.vistos[funcion.id] || {}).length}${g.cola.length ? ` · Sin subir: ${g.cola.length}. No cerrés esta página.` : ''}`;
+  n.textContent = `Entraron: ${Object.keys(g.vistos[funcion.id] || {}).length}`;
+  $('#pendientes').textContent = g.cola.length ? `Sin subir: ${g.cola.length}. No cerrés esta página.` : '';
 }
+// Igual que en el pase: lo que se puede escanear ahora va grande y primero; si no hay nada abierto, la próxima. El resto, en chico.
 function elegir(d) {
+  const t = ahora(), antes = f => t < abre(f), tarde = f => t > cierra(f), abiertas = d.funciones.filter(f => !antes(f) && !tarde(f)), proximas = d.funciones.filter(antes);
+  const grandes = abiertas.length ? abiertas : proximas.slice(0, 1), resto = [...proximas, ...d.funciones.filter(tarde)].filter(f => !grandes.includes(f));
+  const texto = f => (antes(f) || tarde(f)) && el('p', { className: 'texto' }, antes(f) ? `Abre ${alas(abre(f))}` : 'Entrada cerrada');
+  const accion = f => abiertas.includes(f) && el('button', { className: 'auth-send-btn', onclick: () => escanear(f) }, 'Escanear');
   app.replaceChildren(encabezado(), vista(seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, 'Elegí tu función.'),
-    filas(d.funciones.map(f => { const antes = ahora() < abre(f), tarde = ahora() > cierra(f);
-      return fila(f, antes ? `Abre ${alas(abre(f))}` : tarde && 'Entrada cerrada', !antes && !tarde && el('button', { className: 'auth-send-btn', onclick: () => escanear(f) }, 'Escanear'), tarde); }))));
+    grandes.map(f => ficha(f, true, texto(f), accion(f))), resto.map(f => ficha(f, false, texto(f)))));
 }
 async function escanear(f) {
   funcion = f; g.vistos[f.id] ??= {};
   const video = el('video', { playsInline: true, muted: true }), sello = el('div', { className: 'sello', 'aria-hidden': 'true' }), marco = el('div', { className: 'camara' }, video, sello), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al pase'), pista = el('p', { className: 'texto aviso' }, AYUDA);
   let viva = true, flujo, vigilia;
   const salir = async () => { viva = false; vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(await cargar()); };
-  app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, filas([fila(f)]), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'cuenta', className: 'texto aviso' }),
+  app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, ficha(f, false, el('p', { id: 'cuenta', className: 'texto' })), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'pendientes', className: 'texto aviso' }),
     el('button', { className: 'auth-signout-btn', onclick: salir }, 'Cambiar de función'))));
   estado();
   try { flujo = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); if (!viva) return flujo.getTracks().forEach(t => t.stop()); video.srcObject = flujo; await video.play(); navigator.wakeLock?.request('screen').then(w => viva ? vigilia = w : w.release()).catch(() => {}); }

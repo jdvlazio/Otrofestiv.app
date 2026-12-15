@@ -33,7 +33,13 @@ button,input,select{font-family:var(--font)}
 .ya .sello .icono{background:var(--black);color:var(--green);border:6px solid var(--green)}
 .raro .sello .icono{background:var(--amber)}.no .sello .icono{background:var(--red)}
 .lectura{display:grid;gap:var(--sp-1)}.lectura>*{margin:0}
+.lectura .texto{font-size:var(--t-base)}
 .aviso{text-align:center}
+/* El renglón existe aunque esté vacío: el botón de abajo no salta cuando algo queda sin subir. */
+#pendientes{min-height:1.6em}
+.sec-hdr+.texto{margin:0 0 var(--sp-3)}
+.bloque>.ficha{border-top:0;padding:var(--sp-3) 0 0}
+#cuenta{color:var(--white);font-weight:var(--w-semi)}
 table{width:100%;border-collapse:collapse;font-size:var(--t-sm);color:var(--white);background:var(--bg)}
 th{color:var(--white-60);font-weight:var(--w-semi)}
 td,th{text-align:left;padding:var(--sp-3) var(--sp-1);border-top:1px solid var(--bdr-l)}

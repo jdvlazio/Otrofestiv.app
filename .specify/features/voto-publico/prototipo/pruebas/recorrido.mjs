@@ -46,7 +46,7 @@ try {
   await l.context().setOffline(true); // la sala no tiene señal
   await l.getByRole('button', { name: 'Escanear' }).first().click();
   await l.locator('.camara.ok').waitFor({ timeout: 15000 }); await foto(l, '4-listo');
-  assert.match(await l.locator('#cuenta').textContent(), /Entraron: 1 · Sin subir: 1/);
+  assert.equal(await l.locator('#cuenta').textContent(), 'Entraron: 1'); assert.match(await l.locator('#pendientes').textContent(), /^Sin subir: 1\./);
   await l.waitForTimeout(2500); assert.equal(await l.locator('.camara.ok').count(), 1, 'el mismo pase quieto sigue en Registrado');
   await l.getByText('Apuntá al pase').waitFor({ timeout: 8000 });
   await l.locator('.camara.ya').waitFor({ timeout: 8000 }); await l.setViewportSize({ width: 744, height: 1133 }); await l.waitForTimeout(150);
@@ -54,13 +54,13 @@ try {
   const ejes = await l.evaluate(() => { const x = (r => (r.left + r.right) / 2), y = (r => (r.top + r.bottom) / 2), caja = q => document.querySelector(q).getBoundingClientRect();
     const tinta = q => { const r = document.createRange(); r.selectNodeContents(document.querySelector(q)); return r.getBoundingClientRect(); }, m = caja('.camara');
     return { circulo: [x(caja('.sello .icono')) - x(m), y(caja('.sello .icono')) - y(m)], dibujo: [x(caja('.sello path')) - x(m), y(caja('.sello path')) - y(m)],
-      titulo: [x(tinta('.lectura .aviso')) - x(m)], sub: [x(tinta('.lectura .texto')) - x(m)], cuenta: [x(tinta('#cuenta')) - x(m)], pantalla: [x(m) - innerWidth / 2] }; });
+      titulo: [x(tinta('.lectura .aviso')) - x(m)], sub: [x(tinta('.lectura .texto')) - x(m)], pendientes: [x(tinta('#pendientes')) - x(m)], pantalla: [x(m) - innerWidth / 2] }; });
   console.log('EJES', JSON.stringify(ejes)); assert.ok(Object.values(ejes).flat().every(v => Math.abs(v) <= 1), 'algo fuera de eje');
   await l.screenshot({ path: `${FOTOS}/4b-ya-ipad.png` }); await l.setViewportSize({ width: 390, height: 844 });
   await l.locator('.camara.raro').waitFor({ timeout: 5000 }); await foto(l, '4c-ajeno'); await ancho(l);
-  assert.match(await l.locator('#cuenta').textContent(), /Entraron: 1 · Sin subir: 1/);
+  assert.equal(await l.locator('#cuenta').textContent(), 'Entraron: 1'); assert.match(await l.locator('#pendientes').textContent(), /^Sin subir: 1\./);
   await l.context().setOffline(false);
-  await l.waitForFunction(() => document.querySelector('#cuenta').textContent === 'Entraron: 1', null, { timeout: 15000 });
+  await l.waitForFunction(() => document.querySelector('#pendientes').textContent === '', null, { timeout: 15000 });
 
   await a.getByText(/Calificá desde/).waitFor({ timeout: 9000 }); await a.getByText('Entrada registrada', { exact: true }).waitFor();
   for (const w of [375, 393, 430]) { await a.setViewportSize({ width: w, height: 844 });
