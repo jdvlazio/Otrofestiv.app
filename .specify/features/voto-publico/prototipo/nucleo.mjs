@@ -141,9 +141,10 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
         revisar: await q(`select e.pase,e.funcion,e.hora,e.motivo,v.nombre,o.titulo from voto.escaneo e join voto.voluntario v on v.id=e.voluntario
           join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra where e.estado='revisar' order by e.hora`),
         // Función equivocada: qué escaneó cada quien, y cuántos pases pasarían a cada otra función.
-        corregibles: await q(`select x.voluntario,x.de,x.total,f.id a,(select count(*) from voto.por_corregir(x.voluntario,x.de,f.id))::int pases
+        corregibles: await q(`select x.voluntario,x.de,x.total,f.id a,y.pases,y.horas,y.dudoso
           from (select voluntario,funcion de,count(*)::int total from voto.escaneo where estado in('ok','revisar') group by 1,2) x
-          join voto.funcion f on f.id<>x.de and not f.cancelada order by f.inicio`),
+          join voto.funcion f on f.id<>x.de and not f.cancelada cross join lateral
+            (select count(*)::int pases,json_agg(p.hora order by p.hora) horas,bool_or(p.aca) dudoso from voto.por_corregir(x.voluntario,x.de,f.id) p) y order by f.inicio`),
         correccion: (await uno(`select c.id,c.pases,c.a,v.nombre from voto.correccion c join voto.voluntario v on v.id=c.voluntario
           where not c.deshecha order by c.id desc limit 1`)) ?? null,
         mensajes: await q(`select id,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test' order by id desc limit 40`) };
@@ -156,7 +157,10 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
       await q(`insert into voto.auditoria(hora,accion,detalle) values($1,'conteo',$2)`, [ahora(), JSON.stringify({ funcion: f, conteo: n })]);
       return { ok: true };
     },
-    async reasignar(v, de, a) { return (await uno('select voto.reasignar($1,$2,$3,$4) r', [v, de, a, ahora()])).r; },
+    async reasignar(v, de, a, desde, hasta) {
+      const t = x => Number.isFinite(x) ? new Date(x) : null;
+      return (await uno('select voto.reasignar($1,$2,$3,$4,$5,$6) r', [v, de, a, ahora(), t(desde), t(hasta)])).r;
+    },
     async deshacer(id) { return Number.isInteger(id) ? (await uno('select voto.deshacer($1,$2) r', [id, ahora()])).r : { error: 'ya cambió' }; },
     async resolver(p, f, si) { return (await uno('select voto.resolver($1,$2,$3,$4) r', [p, f, si, ahora()])).r; },
     async acta() { return (await uno('select voto.acta($1) r', [ahora()])).r; },

@@ -1,4 +1,4 @@
-import { $, pedir, el, icono, alas, cajon, encabezado, vista, seccion, vacio, ficha } from '/comun.js';
+import { $, pedir, el, icono, alas, cajon, encabezado, vista, seccion, vacio, ficha, cargando } from '/comun.js';
 const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
@@ -8,9 +8,11 @@ let llave = null, subiendo = false, funcion = null;
 async function cargar() {
   try { const t0 = Date.now(), d = await pedir('lector', { token }); if (d.error) return d;
     g.desfase = d.hora - (t0 + Date.now()) / 2; g.datos = d; guardar(); } catch { /* sin señal: lo guardado */ }
+  await abrirLlave(); return g.datos || { error: 'conexión' };
+}
+async function abrirLlave() {
   if (g.datos && !llave) try { llave = await crypto.subtle.importKey('spki', Uint8Array.from(atob(g.datos.publica), c => c.charCodeAt(0)), 'Ed25519', false, ['verify']); }
     catch { llave = null; } // teléfono viejo: la firma la revisa el servidor al subir
-  return g.datos || { error: 'conexión' };
 }
 async function valido(t) {
   const p = t.split('|'); if (p.length !== 5 || p[0] !== 'OV1' || p[2] !== g.datos.festival) return false;
@@ -46,7 +48,7 @@ async function escanear(f) {
   funcion = f; g.vistos[f.id] ??= {};
   const video = el('video', { playsInline: true, muted: true }), sello = el('div', { className: 'sello', 'aria-hidden': 'true' }), marco = el('div', { className: 'camara' }, video, sello), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al pase'), pista = el('p', { className: 'texto aviso' }, AYUDA);
   let viva = true, flujo, vigilia;
-  const salir = async () => { viva = false; vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(await cargar()); };
+  const salir = async () => { viva = false; vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(g.datos); };
   app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, ficha(f, false, el('p', { id: 'cuenta', className: 'texto' })), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'pendientes', className: 'texto aviso' }),
     el('button', { className: 'auth-signout-btn', onclick: salir }, 'Cambiar de función'))));
   estado();
@@ -77,7 +79,9 @@ async function escanear(f) {
     mostrar(t, 'ok'); estado(); subir();
   }
 }
+// Con la lista guardada no se espera a la red: la fila no para.
+if (g.datos) { await abrirLlave(); elegir(g.datos); } else app.replaceChildren(encabezado(), cargando());
 const d = await cargar();
-d.error ? app.replaceChildren(encabezado(), vacio(d.error === 'conexión' ? 'alert' : 'link', d.error === 'conexión' ? 'Sin conexión' : 'La invitación no funciona', d.error === 'conexión' ? 'Intentá de nuevo.' : 'Pedile otra a quien coordina.')) : elegir(d);
+if (!funcion) d.error ? app.replaceChildren(encabezado(), vacio(d.error === 'conexión' ? 'alert' : 'link', d.error === 'conexión' ? 'Sin conexión' : 'La invitación no funciona', d.error === 'conexión' ? 'Intentá de nuevo.' : 'Pedile otra a quien coordina.')) : elegir(d);
 setInterval(subir, 4000); addEventListener('online', subir);
 setInterval(async () => { if (!funcion) { const x = await cargar(); if (!funcion && !x.error) elegir(x); } }, 5000);

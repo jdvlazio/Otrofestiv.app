@@ -250,3 +250,11 @@ test('una base que ya existía recibe las reglas nuevas sin perder datos', async
     await b.db.close();
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
+test('corregir con horarios cruzados: solo se mueve el tramo elegido', async () => {
+  const m = await mundo(), [p, r, s] = await m.pases(3); await m.q(`insert into voto.funcion values('f7','B','S',$1,90)`, [H('10T19:05')]); m.hora('10T19:10');
+  await m.escanear(m.ana, 'f1', p, '10T18:55'); await m.escanear(m.ana, 'f1', r, '10T19:02'); await m.escanear(m.ana, 'f1', s, '10T19:08');
+  const x = (await m.coordinador()).corregibles.find(y => y.de === 'f1' && y.a === 'f7'); assert.equal(x.dudoso, true); assert.equal(x.horas.length, 3);
+  assert.equal((await m.reasignar(m.ana.id, 'f1', 'f7', +H('10T19:02'), +H('10T19:02') + 59999)).escaneos, 1);
+  assert.ok(await escaneo(m, r, 'f7')); assert.equal((await escaneo(m, p, 'f1')).estado, 'ok'); assert.equal((await escaneo(m, s, 'f1')).estado, 'ok');
+  await m.deshacer((await m.coordinador()).correccion.id); assert.equal((await escaneo(m, r, 'f1')).estado, 'ok');
+});

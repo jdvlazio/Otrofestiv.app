@@ -2,12 +2,12 @@ import { $, pedir, el, hora, alas, desde, dia, encabezado, vista, seccion, vacio
 import qrcode from '/qrcode.js';
 const app = $('#app'), clave = location.hash.slice(1); let invitacion = null, acta = null, huella = '', turno = 0, ocupado = false, quieto = 0, armado = 0, sinRed = false;
 // Lo escrito y sin guardar vive acá, no en la pantalla: redibujar no lo borra.
-const limpio = () => ({ conteo: {}, cambiar: {}, quien: '', sin: {}, vol: '', de: '', a: '' }); let borrador = limpio();
+const limpio = () => ({ conteo: {}, cambiar: {}, quien: '', sin: {}, vol: '', de: '', a: '', desde: '', hasta: '' }); let borrador = limpio();
 // Los códigos del servidor no salen a pantalla: acá se dicen en palabras simples.
 const DICHO = { red: 'Sin conexión. Intentá de nuevo.', cancelada: 'función cancelada', 'número': 'Ingresá un número.', 'función': 'Elegí otra función.', 'acta cerrada': 'El acta ya cerró.', 'sin pases': 'No hay pases para corregir.', 'ya cambió': 'Eso ya cambió. Revisá de nuevo.', 'no hay nada por revisar': 'Ya estaba revisado.',
   'primero invita a un voluntario': 'Primero invitá a alguien.', 'pase creado después de la entrada': 'pase creado tarde', 'voluntario dado de baja': 'voluntario retirado', 'puerta no asignada': 'no era su función', 'fuera de horario': 'fuera de hora',
   'sin escaneos': 'ningún pase escaneado', 'escaneos por revisar': 'hay pases por revisar', 'falta el conteo de asistentes': 'falta contar asistentes', 'más escaneos que asistentes': 'hay más pases que asistentes' };
-const c = (r, b = {}) => pedir(`coord/${r}`, { ...b, clave }).catch(() => ({ error: 'red' }));
+const c = (r, b = {}) => pedir(`coord/${r}`, { ...b, clave }).catch(e => ({ error: e.servidor ? 'servidor' : 'red' }));
 // El aviso de la app, fijo en pantalla: se ve desde donde se tocó.
 const toast = el('div', { className: 'prio-toast', role: 'status', hidden: true }); document.body.append(toast); let reloj;
 const avisar = (t, mal, queda) => { clearTimeout(reloj); toast.className = `prio-toast${mal ? ' warn' : ''}`; toast.textContent = t; toast.hidden = !t; if (t && !queda) reloj = setTimeout(() => { toast.hidden = true; if (sinRed) avisar('Sin conexión', true, true); }, 5000); };
@@ -46,7 +46,7 @@ async function ver(forzar) {
   const boton = (t, onclick) => el('button', { className: 'pv-btn-later', onclick }, t), cta = (t, onclick) => el('button', { className: 'auth-send-btn', onclick }, t), botones = (...n) => el('div', { className: 'botones' }, ...n);
   const salto = (t, x) => boton(t, () => hacer('reloj', { hora: x })), f1 = d.funciones[0], medio = +new Date(f1.cierra);
   // Los selectores arrancan vacíos: nadie corrige por dejar lo que venía puesto.
-  const elegir = (rotulo, campo, filas) => { const s = el('select', { className: 'sheet-input', 'aria-label': rotulo, onchange: e => { B[campo] = e.target.value; ver(true); } }, el('option', { value: '' }, 'Elegí'), ...filas.map(([v, t]) => el('option', { value: v }, t))); s.value = B[campo]; if (!s.value) B[campo] = s.value = ''; return el('label', { className: 'campo' }, rotulo, s); };
+  const elegir = (rotulo, campo, filas) => { const s = el('select', { className: 'sheet-input', 'aria-label': rotulo, onchange: e => { B[campo] = e.target.value; if (['vol', 'de', 'a'].includes(campo)) B.desde = B.hasta = ''; ver(true); } }, el('option', { value: '' }, 'Elegí'), ...filas.map(([v, t]) => el('option', { value: v }, t))); s.value = B[campo]; if (!s.value) B[campo] = s.value = ''; return el('label', { className: 'campo' }, rotulo, s); };
   const lista = d.funciones.map(f => [f.id, nombre(f.id)]);
   const quien = el('input', { className: 'sheet-input', value: B.quien, maxLength: 60, oninput: e => { B.quien = e.target.value; } });
   const marcas = d.funciones.map(f => el('input', { type: 'checkbox', value: f.id, checked: !B.sin[f.id], onchange: e => { B.sin[f.id] = !e.target.checked; } }));
@@ -58,13 +58,19 @@ async function ver(forzar) {
   // Función equivocada: cada pregunta ofrece solo lo posible según la anterior.
   const pases = n => `${n} ${n === 1 ? 'pase' : 'pases'}`, deQuien = d.corregibles.filter(x => x.voluntario === B.vol), opciones = deQuien.filter(x => x.de === B.de);
   const sinRepetir = (filas, campo) => [...new Map(filas.map(x => [x[campo], x])).values()];
+  // Si las dos funciones se cruzan, la hora del escaneo no dice cuál pase está mal: se pregunta el tramo.
+  // Se calcula también al tocar «Corregir»: una respuesta recién cambiada no puede usar el tramo anterior.
+  const MIN = 60e3, tramo = () => { const par = opciones.find(y => y.a === B.a), horas = (par?.horas ?? []).map(h => Math.floor(+new Date(h) / MIN) * MIN), minutos = [...new Set(horas)];
+    return { minutos, cruce: !!par?.dudoso && minutos.length > 1, entre: (x, y) => horas.filter(h => h >= x && h <= y).length }; };
+  const { minutos, cruce, entre } = tramo();
   const corregir = () => {
-    const v = d.voluntarios.find(x => x.id === B.vol), x = opciones.find(y => y.a === B.a); if (!v || !x) return avisar('Respondé las tres preguntas.', true);
-    const de = deId(x.de), a = deId(x.a), quedan = x.total - x.pases;
-    confirmar('Corregir función', `${pases(x.pases)} de ${v.nombre}`, [`Tenía abierta: ${nombre(de.id)}`, `La gente entró a: ${nombre(a.id)}`,
+    const { minutos, cruce, entre } = tramo();
+    const v = d.voluntarios.find(x => x.id === B.vol), x = opciones.find(y => y.a === B.a); if (!v || !x || (cruce && (!B.desde || !B.hasta))) return avisar('Respondé todas las preguntas.', true);
+    const t0 = cruce ? +B.desde : minutos[0], t1 = cruce ? +B.hasta : minutos.at(-1), van = entre(t0, t1), de = deId(x.de), a = deId(x.a), quedan = x.total - van;
+    confirmar('Corregir función', `${pases(van)} de ${v.nombre}`, [`Tenía abierta: ${nombre(de.id)}`, `La gente entró a: ${nombre(a.id)}`,
       quedan > 0 && `Por la hora, ${quedan === 1 ? 'otro pase se queda' : `otros ${quedan} pases se quedan`} en ${de.titulo}.`,
       de.obra !== a.obra && `Esas personas van a calificar ${a.titulo}. Si ya calificaron ${de.titulo}, esa nota no cuenta.`].filter(Boolean), 'Corregir',
-      () => hacer('reasignar', { voluntario: v.id, de: de.id, a: a.id }, r => { B.vol = B.de = B.a = ''; return `Corregido: ${pases(r.escaneos)} en ${a.titulo}`; }));
+      () => hacer('reasignar', { voluntario: v.id, de: de.id, a: a.id, desde: t0, hasta: t1 + MIN - 1 }, r => { B.vol = B.de = B.a = B.desde = B.hasta = ''; return `Corregido: ${pases(r.escaneos)} en ${a.titulo}`; }));
   };
   // Grande y primero, solo una: la primera que ya empezó y falta contar; si no hay, la próxima. El resto, en chico.
   const viva = f => !f.cancelada, abre = f => +new Date(f.inicio) - 30 * 60e3, empezo = f => d.ahora >= +new Date(f.inicio);
@@ -97,6 +103,8 @@ async function ver(forzar) {
         d.corregibles.length > 0 && elegir('¿Quién escaneó?', 'vol', d.voluntarios.filter(v => d.corregibles.some(x => x.voluntario === v.id)).map(v => [v.id, v.nombre])),
         B.vol && elegir('¿Qué función tenía abierta?', 'de', sinRepetir(deQuien, 'de').map(x => [x.de, `${nombre(x.de)} · ${pases(x.total)}`])),
         B.vol && B.de && elegir('¿A qué función entró la gente?', 'a', opciones.map(x => [x.a, nombre(x.a)])),
+        cruce && elegir('¿Desde qué hora?', 'desde', minutos.map(h => [h, hora(h)])),
+        cruce && B.desde && elegir('¿Hasta qué hora?', 'hasta', minutos.filter(h => h >= +B.desde).map(h => [h, `${hora(h)} · ${pases(entre(+B.desde, h))}`])),
         B.vol && B.de && B.a && boton('Corregir', corregir),
         d.correccion && parr(el('b', {}, 'Última corrección'), el('br'), `${pases(d.correccion.pases)} de ${d.correccion.nombre}, ahora en ${nombre(d.correccion.a)}`),
         d.correccion && boton('Deshacer', () => hacer('deshacer', { id: d.correccion.id }, () => 'Corrección deshecha'))),

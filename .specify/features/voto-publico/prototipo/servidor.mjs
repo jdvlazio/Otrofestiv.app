@@ -65,7 +65,7 @@ const coord = {
   ver: () => api.coordinador(), acta: () => api.acta(), reiniciar, relleno: b => relleno(b.funcion),
   invitar: async b => { const v = await api.invitar(String(b.nombre || 'Voluntario').slice(0, 60), b.funciones); return { enlace: `${URL_BASE}/lector.html#${v.token}` }; },
   baja: async b => { await api.q('update voto.voluntario set activo=false where id=$1', [b.id]); return { ok: true }; },
-  conteo: b => api.conteo(b.funcion, b.conteo), reasignar: b => api.reasignar(b.voluntario, b.de, b.a), deshacer: b => api.deshacer(b.id),
+  conteo: b => api.conteo(b.funcion, b.conteo), reasignar: b => api.reasignar(b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: b => api.deshacer(b.id),
   resolver: b => api.resolver(b.pase, b.funcion, b.acepta === true),
   reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
 };

@@ -1,8 +1,14 @@
 import { ICONS, _posterForma } from '/src/view/components.js';
 export const $ = s => document.querySelector(s);
 export async function pedir(ruta, datos = {}) {
-  const r = await fetch(`/api/${ruta}`, { method: 'POST', body: JSON.stringify(datos) });
-  return r.json();
+  // Una red que no responde cuenta como sin red: a los 8 segundos se suelta. Un error del servidor también falla acá:
+  // no es una respuesta, y nadie debe leerlo como «tu pase no sirve».
+  const corte = new AbortController(), reloj = setTimeout(() => corte.abort(), 8000);
+  try {
+    const r = await fetch(`/api/${ruta}`, { method: 'POST', body: JSON.stringify(datos), signal: corte.signal });
+    if (!r.ok) throw Object.assign(new Error('servidor'), { servidor: true });
+    return await r.json();
+  } finally { clearTimeout(reloj); }
 }
 // Arma nodos con textContent: nada de lo que llega del servidor se interpreta como HTML.
 export function el(etiqueta, props = {}, ...hijos) {
@@ -43,4 +49,6 @@ export const ficha = (f, grande, estado, accion) => el('article', { className: `
   el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo), f.direccion && el('div', { className: 'pel-sheet-metaline' }, f.direccion),
     el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), f.sala)), estado && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
   grande && accion && el('div', { className: 'ficha-accion' }, accion));
+// Mientras llega la primera respuesta: aparece solo si tarda (estilo.css).
+export const cargando = () => el('p', { className: 'texto cargando', role: 'status' }, 'Cargando…');
 export const confirmado = t => el('div', { className: 'confirmado' }, icono('check'), t);

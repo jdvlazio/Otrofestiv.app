@@ -106,14 +106,17 @@ end $$;
 -- los que por la hora solo pueden ser de la primera se quedan; si ninguno es de la hora de la segunda, pasan todos.
 create or replace function voto.cabe(h timestamptz, f text) returns boolean language sql stable as $$
   select h between inicio-interval '30 min' and inicio+interval '20 min' from voto.funcion where id=f $$;
-create or replace function voto.por_corregir(p_vol text, p_de text, p_a text) returns table(pase text) language sql stable as $$
-  with s as (select e.pase, voto.cabe(e.hora,p_de) aca, voto.cabe(e.hora,p_a) alla from voto.escaneo e
+-- «aca»: a esa hora la función de origen también estaba abierta, así que la hora sola no prueba el error.
+drop function if exists voto.por_corregir(text,text,text);
+drop function if exists voto.reasignar(text,text,text,timestamptz);
+create function voto.por_corregir(p_vol text, p_de text, p_a text) returns table(pase text, hora timestamptz, aca boolean) language sql stable as $$
+  with s as (select e.pase, e.hora, voto.cabe(e.hora,p_de) aca, voto.cabe(e.hora,p_a) alla from voto.escaneo e
     where e.voluntario=p_vol and e.funcion=p_de and e.estado in('ok','revisar'))
-  select s.pase from s where s.alla or not s.aca or not exists(select 1 from s where s.alla) $$;
+  select s.pase, s.hora, s.aca from s where s.alla or not s.aca or not exists(select 1 from s where s.alla) $$;
 
 -- Lo dudoso llega dudoso, salvo que la duda fuera la hora o la puerta y en la función correcta estén bien.
 -- Un rechazo en el destino se respeta.
-create or replace function voto.reasignar(p_vol text, p_de text, p_a text, p_ahora timestamptz)
+create or replace function voto.reasignar(p_vol text, p_de text, p_a text, p_ahora timestamptz, p_desde timestamptz default null, p_hasta timestamptz default null)
 returns jsonb language plpgsql as $$
 declare a voto.funcion; b voto.funcion; n int; anulados int:=0; recuperados int:=0; hasta timestamptz; puerta boolean; nro bigint;
 begin
@@ -121,7 +124,8 @@ begin
   if a.id is null or b.id is null or a.id=b.id then return jsonb_build_object('error','función'); end if;
   if b.cancelada then return jsonb_build_object('error','cancelada'); end if;
   if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
-  create temp table mov on commit drop as select pase from voto.por_corregir(p_vol,p_de,p_a);
+  create temp table mov on commit drop as select pase from voto.por_corregir(p_vol,p_de,p_a) c
+    where (p_desde is null or c.hora>=p_desde) and (p_hasta is null or c.hora<=p_hasta);
   select count(*) into n from mov;
   if n=0 then drop table mov; return jsonb_build_object('error','sin pases'); end if;
   puerta := exists(select 1 from voto.asignacion where voluntario=p_vol and funcion=p_a)

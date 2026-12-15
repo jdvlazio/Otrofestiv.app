@@ -1,11 +1,11 @@
-import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, notaChica } from '/comun.js';
+import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, notaChica, vacio, cargando } from '/comun.js';
 import qrcode from '/qrcode.js';
-const app = $('#app'); let correo = '', ultimo = '';
+const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
 const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.';
 const pintar = (...n) => app.replaceChildren(...n);
 
 // Hoja de entrada de la app: se abre sobre la vista.
-const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', { className: 'auth-sheet open', style: 'display:flex' }, el('form', { className: 'auth-sheet-inner', onsubmit: async e => { e.preventDefault(); await alEnviar(); } },
+const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', { className: 'auth-sheet open', style: 'display:flex' }, el('form', { className: 'auth-sheet-inner', onsubmit: async e => { e.preventDefault(); const b = e.target.querySelector('.auth-send-btn'); if (b.disabled) return; b.disabled = true; b.textContent = 'Enviando…'; await alEnviar(); } },
   el('h1', { className: 'auth-sheet-title' }, titulo), el('p', { className: 'auth-sheet-sub' }, sub), campo, el('button', { className: 'auth-send-btn' }, boton), error && el('p', { className: 'auth-msg', role: 'alert' }, error), ...fin));
 function inscripcion(error) {
   const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
@@ -15,14 +15,20 @@ function inscripcion(error) {
 function codigo(error) {
   const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 6, required: true, 'aria-label': 'Código' });
   pintar(encabezado(), hoja('Ingresá el código', `Lo enviamos a ${correo}.`, async () => { const r = await enviar('entrar', { correo, codigo: campo.value });
-    if (!r.sesion) return codigo(r.error === 'red' ? SIN_RED : 'Código incorrecto o expirado. Intentá de nuevo.'); cajon.poner('voto.sesion', r.sesion); pase(r.sesion); }, campo, error, 'Entrar',
+    if (!r.sesion) return codigo(r.error === 'red' ? SIN_RED : 'Código incorrecto o expirado. Intentá de nuevo.'); cajon.poner('voto.pase', ''); ultimo = ''; cajon.poner('voto.sesion', r.sesion); pase(r.sesion); }, campo, error, 'Entrar',
   el('button', { type: 'button', className: 'auth-cancel', onclick: () => inscripcion() }, 'Volver')));
   campo.focus();
 }
 async function pase(sesion) {
-  let d; try { d = await pedir('pase', { sesion }); cajon.poner('voto.pase', JSON.stringify(d)); }
-  catch { d = JSON.parse(cajon.leer('voto.pase') || 'null'); } // sin señal: el último pase guardado
-  if (!d || d.error) { ultimo = ''; return inscripcion(); }
+  // Primero el pase guardado, sin esperar a la red; después, lo nuevo si llega.
+  const guardado = JSON.parse(cajon.leer('voto.pase') || 'null'), hay = guardado?.qr; hay ? mostrar(guardado) : pintar(encabezado(), cargando());
+  let d; pidiendo = true; try { d = await pedir('pase', { sesion }); } catch { /* sin red: queda el guardado */ } finally { pidiendo = false; }
+  if (!d) return hay || pintar(encabezado(), vacio('alert', 'Sin conexión', null, el('button', { className: 'empty-state-cta', onclick: () => pase(sesion) }, 'Reintentar')));
+  // Solo una sesión que el servidor ya no reconoce vuelve a pedir el email.
+  if (d.error) { ultimo = ''; cajon.poner('voto.pase', ''); cajon.poner('voto.sesion', ''); return inscripcion(); }
+  cajon.poner('voto.pase', JSON.stringify(d)); mostrar(d);
+}
+function mostrar(d) {
   const huella = JSON.stringify(d); if (huella === ultimo) return; ultimo = huella;
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
   const marco = el('div', { className: 'qr', role: 'img', 'aria-label': 'Código de tu pase' }); marco.innerHTML = q.createSvgTag({ scalable: true, margin: 0 });
@@ -40,4 +46,5 @@ async function pase(sesion) {
 }
 const s = cajon.leer('voto.sesion');
 s ? pase(s) : inscripcion();
-setInterval(() => { const x = cajon.leer('voto.sesion'); if (x && ultimo) pase(x); }, 5000);
+// Un pedido viejo no pisa al que está en curso.
+setInterval(() => { const x = cajon.leer('voto.sesion'); if (x && ultimo && !pidiendo) pase(x); }, 5000);
