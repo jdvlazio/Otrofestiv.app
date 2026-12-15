@@ -13,8 +13,13 @@ button,input,select{font-family:var(--font)}
 .texto a{color:var(--amber)}
 .botones{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-2)}
 .botones>:last-child:nth-child(odd){grid-column:1/-1}
-.marca{display:flex;align-items:center;gap:var(--sp-2);min-height:var(--sp-6);font-size:var(--t-base);color:var(--white)}
-.marca input{accent-color:var(--amber)}
+.marca{display:flex;align-items:center;gap:var(--sp-2);min-height:44px;font-size:var(--t-base);color:var(--white)}
+.marca input{accent-color:var(--amber);width:20px;height:20px;flex:none}
+.campo{display:grid;gap:var(--sp-1);font-size:var(--t-sm);color:var(--gray)}
+.campo .sheet-input{margin:0}
+.bloque>.pv-btn-later,.botones>.pv-btn-later{min-height:44px}
+.auth-delete-btn{min-height:44px}.auth-delete-btn.armado{font-weight:var(--w-bold)}
+.prio-toast{bottom:calc(max(env(safe-area-inset-bottom),20px))}.prio-toast[hidden]{display:none}
 .pv-stars-area:has(.pv-range:focus-visible){outline:2px solid var(--amber);outline-offset:-2px}
 .auth-email-inp:focus-visible,.sheet-input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .qr{background:#fff;border-radius:var(--r-lg);padding:var(--sp-4);width:100%;margin:0 auto}

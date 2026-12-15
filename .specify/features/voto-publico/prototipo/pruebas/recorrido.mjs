@@ -68,7 +68,7 @@ try {
       return { izquierda: i.left - q(document.querySelector('.pel-sheet-title')).left, textoVertical: medio(t) - medio(i), dibujoX: s.left + s.width / 2 - i.left - i.width / 2, dibujoY: medio(s) - medio(i), renglones: r.getClientRects().length }; });
     console.log('ENTRADA', w, JSON.stringify(g)); const { renglones, ...ejes } = g; assert.equal(renglones, 1); assert.ok(Object.values(ejes).every(v => Math.abs(v) <= 1), 'confirmación fuera de eje'); await ancho(a); }
   await a.setViewportSize({ width: 390, height: 844 }); await a.locator('.confirmado').scrollIntoViewIfNeeded(); await foto(a, '4d-entrada-registrada');
-  const pulsar = async t => { const r = c.waitForResponse(x => x.url().endsWith('/coord/ver') && x.ok()); await c.getByRole('button', { name: t, exact: true }).first().click(); await r; await c.waitForTimeout(400); };
+  const pulsar = async t => { const r = c.waitForResponse(x => x.url().endsWith('/coord/ver') && x.ok()); await c.getByRole('button', { name: t, exact: true }).first().click(); await r; await c.waitForTimeout(800); };
   await pulsar('Abrir votación');
   await c.getByRole('link', { name: /./ }).first().waitFor({ timeout: 9000 });
   await a.goto(await c.getByRole('link').first().getAttribute('href'));
