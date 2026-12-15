@@ -23,7 +23,7 @@ async function ver(aviso, abrir, guardada) {
   if (d.error) return pintar(vacio('link', 'El enlace no funciona', 'Abrilo desde el mensaje que te enviamos.'));
   const abierta = d.estado === 'abierta'; elegido ||= d.puntaje || 0;
   const mensaje = aviso ?? (d.estado === 'espera' ? `Calificá ${desde(d.abre)}` : d.estado === 'cancelada' ? 'Función cancelada' : !abierta ? 'Votación cerrada'
-    : d.puntaje ? `Podés cambiar tu calificación hasta el ${dia(d.cierra)} ${alas(d.cierra)}` : `Hasta el ${dia(d.cierra)} ${alas(d.cierra)}`);
+    : d.puntaje ? `Podés cambiar tu calificación\nhasta el ${dia(d.cierra)} ${alas(d.cierra)}` : `Hasta el ${dia(d.cierra)} ${alas(d.cierra)}`);
   const fondo = () => pintar(vacio(d.puntaje ? nota(d.puntaje) : 'star', d.titulo, mensaje, guardada && el('p', { className: 'empty-state-sub guardada', role: 'status' }, 'Calificación guardada'), el('p', { className: 'empty-state-sub' }, `Pase de ${d.correo}`),
     abierta && el('button', { className: d.puntaje ? 'empty-state-cta-sec' : 'empty-state-cta', onclick: mostrar }, d.puntaje ? 'Cambiar' : 'Calificar')));
   const mostrar = () => { elegido ||= d.puntaje || 0; fondo(); app.append(...hoja(d, () => { elegido = d.puntaje || 0; fondo(); })); };

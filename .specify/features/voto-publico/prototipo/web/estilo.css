@@ -41,7 +41,8 @@ td+td,th+th{text-align:right}
 /* La nota ya dada es más chica que la de la hoja: se lee, no se toca. */
 /* La vacía se tiene que ver: si no, el ojo centra solo las llenas y la fila parece corrida. */
 .nota .pv-star svg[opacity]{opacity:.5}
-.empty-state-sub{text-wrap:balance}
+/* El corte va antes de la preposición o conjunción: se escribe con \n en el texto. */
+.empty-state-sub{text-wrap:balance;white-space:pre-line}
 .nota .pv-star{width:28px;height:28px}
 .nota .pv-star svg{width:24px;height:24px}
 .guardada{color:var(--white);order:-1}
