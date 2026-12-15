@@ -8,7 +8,7 @@ const casos = { antes: [[f(0, 90), f(1, 200), f(2, 300)], [1, 0, 0]], dia: [[f(0
   varias: [[f(0, -200), f(1, -100), f(2, -50, 0, null, 'cancelada')], [1, 0, 0]], cerrada: [[f(0, -200, 13, 20, null), f(1, -100)], [0, 0]] };
 for (const w of [375, 393, 430]) for (const [caso, [funciones, tamanos]] of Object.entries(casos)) {
   const c = await b.newContext({ viewport: { width: w, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true, locale: 'es-CO' }), p = await c.newPage(), errores = []; p.on('pageerror', e => errores.push(e.message));
-  await p.route('**/api/coord/ver', r => r.fulfill({ json: { ahora: ya, festival: { nombre: 'Festival de prueba' }, funciones, cierre: ya + (caso === 'cerrada' ? -1 : 1440) * M, voluntarios: [{ id: 'v', nombre: 'Beto' }],
+  await p.route('**/api/coord/ver', r => r.fulfill({ json: { ahora: ya, festival: { nombre: 'Festival de prueba' }, funciones, cierre: ya + (caso === 'cerrada' ? -1 : 1440) * M, voluntarios: [{ id: 'v', nombre: 'Beto' }], corregibles: [], correccion: null,
     revisar: caso === 'dia' ? [{ titulo: T[0], hora: ya, nombre: 'Beto', motivo: 'fuera de horario' }] : [], mensajes: [{ creado: ya, correo: 'prueba@ejemplo.test', texto: 'Tu código es 000000' }] } }));
   await p.goto(`${origen}/coordinador.html#simulado`); await p.locator('.ficha').first().waitFor();
   if (afiches.length) await p.evaluate(m => document.querySelectorAll('.ficha').forEach(x => { x.querySelector('img').src = m[x.querySelector('h3').textContent]; }),

@@ -4,7 +4,7 @@ const app = $('#app'), clave = location.hash.slice(1); let invitacion = null, ac
 // Lo escrito y sin guardar vive acá, no en la pantalla: redibujar no lo borra.
 const limpio = () => ({ conteo: {}, cambiar: {}, quien: '', sin: {}, vol: '', de: '', a: '' }); let borrador = limpio();
 // Los códigos del servidor no salen a pantalla: acá se dicen en palabras simples.
-const DICHO = { red: 'Sin conexión. Intentá de nuevo.', cancelada: 'función cancelada', 'número': 'Ingresá un número.', 'función': 'Elegí otra función.', 'acta cerrada': 'El acta ya cerró.', 'no hay nada por revisar': 'Ya estaba revisado.',
+const DICHO = { red: 'Sin conexión. Intentá de nuevo.', cancelada: 'función cancelada', 'número': 'Ingresá un número.', 'función': 'Elegí otra función.', 'acta cerrada': 'El acta ya cerró.', 'sin pases': 'No hay pases para corregir.', 'ya cambió': 'Eso ya cambió. Revisá de nuevo.', 'no hay nada por revisar': 'Ya estaba revisado.',
   'primero invita a un voluntario': 'Primero invitá a alguien.', 'pase creado después de la entrada': 'pase creado tarde', 'voluntario dado de baja': 'voluntario retirado', 'puerta no asignada': 'no era su función', 'fuera de horario': 'fuera de hora',
   'sin escaneos': 'ningún pase escaneado', 'escaneos por revisar': 'hay pases por revisar', 'falta el conteo de asistentes': 'falta contar asistentes', 'más escaneos que asistentes': 'hay más pases que asistentes' };
 const c = (r, b = {}) => pedir(`coord/${r}`, { ...b, clave }).catch(() => ({ error: 'red' }));
@@ -45,8 +45,8 @@ async function ver(forzar) {
   const sec = (ic, t, ...n) => el('section', {}, seccion(ic, t), el('div', { className: 'bloque' }, ...n)), parr = (...n) => el('p', { className: 'texto' }, ...n);
   const boton = (t, onclick) => el('button', { className: 'pv-btn-later', onclick }, t), cta = (t, onclick) => el('button', { className: 'auth-send-btn', onclick }, t), botones = (...n) => el('div', { className: 'botones' }, ...n);
   const salto = (t, x) => boton(t, () => hacer('reloj', { hora: x })), f1 = d.funciones[0], medio = +new Date(f1.cierra);
-  // Los selectores arrancan vacíos: nadie mueve pases por dejar lo que venía puesto.
-  const elegir = (rotulo, campo, filas) => { const s = el('select', { className: 'sheet-input', 'aria-label': rotulo, onchange: e => { B[campo] = e.target.value; } }, el('option', { value: '' }, 'Elegí'), ...filas.map(([v, t]) => el('option', { value: v }, t))); s.value = B[campo]; return el('label', { className: 'campo' }, rotulo, s); };
+  // Los selectores arrancan vacíos: nadie corrige por dejar lo que venía puesto.
+  const elegir = (rotulo, campo, filas) => { const s = el('select', { className: 'sheet-input', 'aria-label': rotulo, onchange: e => { B[campo] = e.target.value; ver(true); } }, el('option', { value: '' }, 'Elegí'), ...filas.map(([v, t]) => el('option', { value: v }, t))); s.value = B[campo]; if (!s.value) B[campo] = s.value = ''; return el('label', { className: 'campo' }, rotulo, s); };
   const lista = d.funciones.map(f => [f.id, nombre(f.id)]);
   const quien = el('input', { className: 'sheet-input', value: B.quien, maxLength: 60, oninput: e => { B.quien = e.target.value; } });
   const marcas = d.funciones.map(f => el('input', { type: 'checkbox', value: f.id, checked: !B.sin[f.id], onchange: e => { B.sin[f.id] = !e.target.checked; } }));
@@ -55,10 +55,16 @@ async function ver(forzar) {
     if (!n) return avisar('Escribí el nombre.', true); if (d.voluntarios.some(v => v.nombre.toLowerCase() === n.toLowerCase())) return avisar('Ese nombre ya está. Usá otro.', true); if (!fs.length) return avisar('Elegí una función.', true);
     await hacer('invitar', { nombre: n, funciones: fs }, r => { invitacion = { nombre: n, enlace: r.enlace }; B.quien = ''; B.sin = {}; });
   };
-  const mover = () => {
-    const v = d.voluntarios.find(x => x.id === B.vol), de = deId(B.de), a = deId(B.a); if (!v) return avisar('Elegí un voluntario.', true); if (!de || !a) return avisar('Elegí las dos funciones.', true); if (de === a) return avisar('Elegí otra función.', true);
-    confirmar('Corregir función', v.nombre, [`De: ${nombre(de.id)}`, `A: ${nombre(a.id)}`, ...(de.obra !== a.obra ? ['Los votos de esos pases dejan de contar.', 'Si los movés de vuelta, se recuperan.'] : [])], 'Mover pases',
-      () => hacer('reasignar', { voluntario: v.id, de: de.id, a: a.id }, r => { B.vol = B.de = B.a = ''; return `Pases movidos: ${r.escaneos}. Votos anulados: ${r.votos_anulados}.${r.votos_recuperados ? ` Votos recuperados: ${r.votos_recuperados}.` : ''}`; }));
+  // Función equivocada: cada pregunta ofrece solo lo posible según la anterior.
+  const pases = n => `${n} ${n === 1 ? 'pase' : 'pases'}`, deQuien = d.corregibles.filter(x => x.voluntario === B.vol), opciones = deQuien.filter(x => x.de === B.de);
+  const sinRepetir = (filas, campo) => [...new Map(filas.map(x => [x[campo], x])).values()];
+  const corregir = () => {
+    const v = d.voluntarios.find(x => x.id === B.vol), x = opciones.find(y => y.a === B.a); if (!v || !x) return avisar('Respondé las tres preguntas.', true);
+    const de = deId(x.de), a = deId(x.a), quedan = x.total - x.pases;
+    confirmar('Corregir función', `${pases(x.pases)} de ${v.nombre}`, [`Tenía abierta: ${nombre(de.id)}`, `La gente entró a: ${nombre(a.id)}`,
+      quedan > 0 && `Por la hora, ${quedan === 1 ? 'otro pase se queda' : `otros ${quedan} pases se quedan`} en ${de.titulo}.`,
+      de.obra !== a.obra && `Esas personas van a calificar ${a.titulo}. Si ya calificaron ${de.titulo}, esa nota no cuenta.`].filter(Boolean), 'Corregir',
+      () => hacer('reasignar', { voluntario: v.id, de: de.id, a: a.id }, r => { B.vol = B.de = B.a = ''; return `Corregido: ${pases(r.escaneos)} en ${a.titulo}`; }));
   };
   // Grande y primero, solo una: la primera que ya empezó y falta contar; si no hay, la próxima. El resto, en chico.
   const viva = f => !f.cancelada, abre = f => +new Date(f.inicio) - 30 * 60e3, empezo = f => d.ahora >= +new Date(f.inicio);
@@ -87,7 +93,13 @@ async function ver(forzar) {
       sec('user', 'Invitar voluntario', el('label', { className: 'campo' }, 'Nombre del voluntario', quien), el('div', {}, ...marcas.map(m => el('label', { className: 'marca' }, m, nombre(m.value)))), boton('Crear invitación', invitar),
         invitacion && parr(el('b', {}, invitacion.nombre), el('br'), 'Que la escanee con su cámara.'), invitacion && qr(invitacion.enlace, `Invitación de ${invitacion.nombre}`)),
       sec('ticket', 'Pase del público', parr('Escanealo con el otro teléfono.'), qr(`${location.origin}/`, 'Pase del público')),
-      d.voluntarios.length > 0 && !cerrada && sec('switch', 'Corregir función', elegir('Voluntario', 'vol', d.voluntarios.map(v => [v.id, v.nombre])), elegir('Función equivocada', 'de', lista), elegir('Función correcta', 'a', lista), boton('Mover pases', mover)),
+      !cerrada && (d.corregibles.length > 0 || d.correccion) && sec('switch', 'Función equivocada', parr('Usalo si alguien escaneó con otra función abierta.'),
+        d.corregibles.length > 0 && elegir('¿Quién escaneó?', 'vol', d.voluntarios.filter(v => d.corregibles.some(x => x.voluntario === v.id)).map(v => [v.id, v.nombre])),
+        B.vol && elegir('¿Qué función tenía abierta?', 'de', sinRepetir(deQuien, 'de').map(x => [x.de, `${nombre(x.de)} · ${pases(x.total)}`])),
+        B.vol && B.de && elegir('¿A qué función entró la gente?', 'a', opciones.map(x => [x.a, nombre(x.a)])),
+        B.vol && B.de && B.a && boton('Corregir', corregir),
+        d.correccion && parr(el('b', {}, 'Última corrección'), el('br'), `${pases(d.correccion.pases)} de ${d.correccion.nombre}, ahora en ${nombre(d.correccion.a)}`),
+        d.correccion && boton('Deshacer', () => hacer('deshacer', { id: d.correccion.id }, () => 'Corrección deshecha'))),
       sec('award', 'Acta', (cerrada && !acta ? cta : boton)('Ver acta', async () => { const x = await c('acta'); if (x.error) return avisar(DICHO[x.error] ?? 'Algo salió mal. Intentá de nuevo.', true); acta = x; ver(true); }), acta && !acta.listo && parr(`Disponible el ${dia(acta.desde)} ${alas(acta.desde)}`),
         acta?.listo && el('table', {}, el('tr', {}, ['Obra', 'Votos', 'Promedio', 'Puntaje'].map(t => el('th', {}, t))), ...acta.obras.map(o => el('tr', {}, el('td', {}, `${o.puesto ? `${o.puesto}. ` : ''}${o.obra}`), el('td', {}, o.votos ?? `Menos de ${acta.minimo}`), el('td', {}, num(o.promedio)), el('td', {}, num(o.ajustado))))),
         ...fuera.map(x => parr(el('b', {}, nombre(x.funcion)), el('br'), `No cuenta: ${DICHO[x.no_suma] ?? x.no_suma}`))),

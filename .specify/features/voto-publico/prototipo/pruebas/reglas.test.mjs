@@ -117,8 +117,9 @@ test('lector en la función equivocada: otra obra anula y reabre; misma obra con
   assert.deepEqual(await m.voto(p, 'f2', 2), { ok: true, pendiente: false }, 'reabierto 24 h');
   const n = await mundo(), k = await n.sacar('a@x.co'); n.hora('10T19:00');
   await n.escanear(n.ana, 'f1', k, '10T19:00'); n.hora('10T22:00'); await n.voto(k, 'f1', 5);
-  assert.equal((await n.reasignar(n.ana.id, 'f1', 'f4')).votos_anulados, 0);
-  assert.equal((await n.q('select funcion from voto.voto'))[0].funcion, 'f4');
+  await n.q(`insert into voto.funcion values('f5','A','T',$1,90)`, [H('10T19:00')]);
+  assert.equal((await n.reasignar(n.ana.id, 'f1', 'f5')).votos_anulados, 0);
+  assert.equal((await n.q('select funcion from voto.voto'))[0].funcion, 'f5');
 });
 test('avisos: uno al abrir, uno a las 9 solo a quien falta, nunca repetidos', async () => {
   const m = await mundo(), [p, r] = await m.pases(2); m.hora('10T19:00');
@@ -138,7 +139,8 @@ test('acta: oculta hasta el final, exige conteo, y más escaneos que gente no su
   assert.equal((await m.acta()).listo, false);
   assert.ok(!JSON.stringify(await m.coordinador()).includes('promedio'));
   await m.conteo('f1', 40); await m.conteo('f2', 5); // 6 escaneos para 5 personas
-  m.hora('11T18:00');
+  m.hora('11T18:30'); assert.equal((await m.acta()).listo, false, 'una hora más para revisar dudosos');
+  m.hora('11T19:00');
   const a = await m.acta(); assert.equal(a.listo, true);
   const [A, B] = ['Obra A', 'Obra B'].map(o => a.obras.find(x => x.obra === o));
   assert.equal(A.votos, 6); assert.equal(A.puesto, 1);
@@ -151,7 +153,7 @@ test('acta: con menos de cinco votos no se muestra ninguna cifra', async () => {
   await m.q(`update voto.funcion set cancelada=true where id<>'f1'`); m.hora('10T19:00');
   for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T19:00');
   m.hora('10T22:00'); for (const p of ps) await m.voto(p, 'f1', 5);
-  await m.conteo('f1', 30); m.hora('11T18:00');
+  await m.conteo('f1', 30); m.hora('11T19:00');
   const x = (await m.acta()).obras.find(o => o.obra === 'Obra A');
   assert.deepEqual([x.votos, x.promedio, x.ajustado, x.puesto], [null, null, null, null]);
 });
@@ -194,6 +196,35 @@ test('mover pases de vuelta devuelve los votos, sin pisar uno más nuevo', async
   assert.deepEqual(await m.reasignar(m.ana.id, 'f2', 'f1'), { ok: true, escaneos: 2, votos_anulados: 1, votos_recuperados: 1 });
   assert.deepEqual(await notas(), [{ pase: r, obra: 'A', funcion: 'f1', puntaje: 3 }, { pase: p, obra: 'A', funcion: 'f1', puntaje: 5 }]);
   assert.equal((await m.reasignar(m.ana.id, 'f1', 'f2')).votos_recuperados, 1, 'el voto de la otra obra tampoco se perdió');
+});
+test('corregir: si el voluntario olvidó cambiar de función, los pases buenos de antes se quedan', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2);
+  await m.q(`insert into voto.funcion values('f6','B','S',$1,90)`, [H('10T21:30')]); await m.q(`insert into voto.asignacion values($1,'f6')`, [m.ana.id]);
+  m.hora('10T21:40'); await m.escanear(m.ana, 'f1', p, '10T19:00'); assert.equal((await m.escanear(m.ana, 'f1', r, '10T21:30')).estado, 'revisar');
+  const x = (await m.coordinador()).corregibles.find(y => y.de === 'f1' && y.a === 'f6'); assert.deepEqual([x.total, x.pases], [2, 1]);
+  assert.equal((await m.reasignar(m.ana.id, 'f1', 'f6')).escaneos, 1);
+  assert.equal((await escaneo(m, p, 'f1')).estado, 'ok');
+  assert.deepEqual(await escaneo(m, r, 'f6'), { estado: 'ok', motivo: 'reasignado' }, 'a su hora y en su puerta ya no hay duda');
+});
+test('deshacer deja todo como estaba y no toca lo que el voluntario ya tenía bien', async () => {
+  const m = await mundo(), [p, r, s] = await m.pases(3); await m.q(`insert into voto.asignacion values($1,'f2')`, [m.ana.id]); m.hora('10T19:05');
+  await m.escanear(m.ana, 'f1', p, '10T19:00'); await m.escanear(m.ana, 'f1', r, '10T19:00');
+  await m.escanear(m.ana, 'f2', s, '10T19:05'); await m.escanear(m.ana, 'f2', r, '10T19:05');
+  m.hora('10T22:00'); await m.voto(p, 'f1', 5); await m.voto(s, 'f2', 2); await m.voto(r, 'f2', 3);
+  const foto = async () => [await m.q('select * from voto.voto order by pase,obra'), await m.q('select pase,funcion,voluntario,hora,estado,motivo,decidido from voto.escaneo order by pase,funcion')];
+  const antes = await foto(); await m.reasignar(m.ana.id, 'f1', 'f2'); await m.voto(p, 'f2', 1);
+  const { id } = (await m.coordinador()).correccion; assert.equal((await m.deshacer(id + 1)).error, 'ya cambió');
+  m.hora('10T22:30'); assert.deepEqual(await m.deshacer(id), { ok: true, escaneos: 2 }); assert.deepEqual(await foto(), antes);
+  assert.equal((await m.deshacer(id)).error, 'ya cambió'); assert.equal((await m.coordinador()).correccion, null);
+  m.hora('11T12:20'); assert.deepEqual(await m.voto(r, 'f1', 4), { ok: true, pendiente: false }, 'recupera la media hora del error');
+  m.hora('11T12:31'); assert.equal((await m.voto(r, 'f1', 5)).error, 'cerrado');
+  await m.reasignar(m.ana.id, 'f1', 'f2'); assert.equal((await m.q(`select puntaje from voto.voto where pase=$1 and funcion='f2'`, [p]))[0].puntaje, 1, 'lo votado en la otra obra quedó guardado');
+});
+test('deshacer en la misma obra conserva la nota más nueva', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); await m.q(`insert into voto.funcion values('f5','A','T',$1,90)`, [H('10T19:00')]); m.hora('10T19:00');
+  await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('10T22:00'); await m.voto(p, 'f1', 5); await m.reasignar(m.ana.id, 'f1', 'f5'); await m.voto(p, 'f5', 2);
+  await m.deshacer((await m.coordinador()).correccion.id);
+  assert.deepEqual(await m.q('select funcion,puntaje from voto.voto'), [{ funcion: 'f1', puntaje: 2 }]);
 });
 test('un pase rechazado por la coordinación no vuelve a valer con otro escaneo', async () => {
   const m = await mundo(), [p, r] = await m.pases(2); m.hora('10T20:00');

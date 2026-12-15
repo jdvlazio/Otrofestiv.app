@@ -92,7 +92,8 @@ Toda la lógica en funciones de la base, dentro de una transacción; nada en la 
 
 ## 7. Organización
 - Acceso con cuenta invitada por Otrofestiv. Una persona responsable revisa las alertas.
-- Puede reasignar un bloque de escaneos (voluntario + rango de hora) a otra función si hubo error; los votos afectados se anulan. Queda auditado.
+- Puede reasignar un bloque de escaneos a otra función si el voluntario tenía abierta la equivocada. Los pases que por la hora eran de la primera se quedan. Si es otra obra, esas notas no cuentan y la persona tiene 24 h para calificar la correcta. La última corrección se puede deshacer. Queda auditado.
+- Desde las 18:00 hay una hora más, solo para revisar lo dudoso, contar y corregir. El acta sale a las 19:00, o más tarde si una corrección reabrió votos.
 - Resultados ocultos hasta que cierre la última función que participa. Si el premio se anuncia en la clausura, la organización elige al activar el voto hasta qué función participa, para que todas cierren antes. Ninguna cifra con menos de 5 votos.
 - Alertas (sin identificar personas; se revisan y se declaran, nunca anulan solas): pases creados el mismo día que votan una sola obra; escaneos distintos a menos de 3 s; mismo pase en dos salas a la vez; picos de un voluntario.
 - Acta: por obra → votos, promedio, % de entradas que votaron, asistentes contados por el festival frente a escaneados, alertas, funciones sin puerta. Sin datos personales.

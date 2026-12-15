@@ -38,7 +38,7 @@ const api = await crear({ dir: de('db').pathname, llaves, ahora: () => new Date(
 if (!(await api.q('select 1 from voto.festival')).length) await sembrar(api, api.ahora());
 
 async function reiniciar() {
-  await api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.mensaje,voto.auditoria');
+  await api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria');
   reloj(0); await sembrar(api, api.ahora()); return { ok: true };
 }
 // Público ficticio, solo para que el acta tenga con qué probarse. Entra por fuera de las reglas a propósito.
@@ -65,7 +65,7 @@ const coord = {
   ver: () => api.coordinador(), acta: () => api.acta(), reiniciar, relleno: b => relleno(b.funcion),
   invitar: async b => { const v = await api.invitar(String(b.nombre || 'Voluntario').slice(0, 60), b.funciones); return { enlace: `${URL_BASE}/lector.html#${v.token}` }; },
   baja: async b => { await api.q('update voto.voluntario set activo=false where id=$1', [b.id]); return { ok: true }; },
-  conteo: b => api.conteo(b.funcion, b.conteo), reasignar: b => api.reasignar(b.voluntario, b.de, b.a),
+  conteo: b => api.conteo(b.funcion, b.conteo), reasignar: b => api.reasignar(b.voluntario, b.de, b.a), deshacer: b => api.deshacer(b.id),
   resolver: b => api.resolver(b.pase, b.funcion, b.acepta === true),
   reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
 };
