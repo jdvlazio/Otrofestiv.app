@@ -1,0 +1,67 @@
+// Recorrido completo en navegador: correo → pase → cámara (simulada, QR real) → sin señal → voto → acta.
+import { chromium } from 'playwright';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import assert from 'node:assert/strict';
+import qrcode from 'qrcode-generator';
+const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), FOTOS = process.env.FOTOS || T;
+const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_DATOS: T, VOTO_IP: '127.0.0.1', PORT: '8555' }, stdio: ['ignore', 'pipe', 'inherit'] });
+const abiertos = [];
+try {
+  await new Promise((r, x) => { s.stdout.on('data', r); s.on('exit', () => x(new Error('no arrancó'))); });
+  const [coor, asis] = fs.readFileSync(`${T}/enlaces.txt`, 'utf8').match(/https:\S+/g);
+  const movil = async (args = []) => { const b = await chromium.launch({ args }); abiertos.push(b);
+    const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true, locale: 'es-CO', permissions: args.length ? ['camera'] : [] });
+    const p = await c.newPage(); p.errores = []; p.on('pageerror', e => p.errores.push(e.message)); p.on('console', m => m.type() === 'error' && !/ERR_INTERNET|Failed to load/.test(m.text()) && p.errores.push(m.text())); return p; };
+  // Arriba, sin foco de teclado y con las transiciones terminadas: lo que ve quien toca la pantalla.
+  const foto = async (p, n) => {
+    await p.evaluate(() => { document.activeElement?.blur(); scrollTo(0, 0); }); await p.waitForTimeout(400);
+    await p.screenshot({ path: `${FOTOS}/${n}.png`, fullPage: true });
+  };
+  const ancho = async p => assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'se sale de ancho');
+
+  const a = await movil(), c = await movil(); await c.goto(coor);
+  await a.goto(asis); await foto(a, '1-inscripcion'); await ancho(a);
+  await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click();
+  await a.getByRole('heading', { name: 'Ingresá el código' }).waitFor();
+  const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 8000 })).match(/\b\d{6}\b/)[0];
+  await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Entrar' }).click();
+  await a.locator('.qr svg').waitFor(); await foto(a, '2-pase'); await ancho(a);
+  const qr = JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr;
+
+  await c.getByLabel('Nombre del voluntario').fill('Ana'); await c.getByRole('button', { name: 'Crear invitación' }).click();
+  await c.getByText('Que la escanee').waitFor();
+  const inv = await c.evaluate(async k => (await (await fetch('/api/coord/invitar', { method: 'POST', body: JSON.stringify({ clave: k, nombre: 'Beto', funciones: ['f1', 'f2', 'f3'] }) })).json()).enlace, coor.split('#')[1]);
+
+  // Video Y4M en blanco y negro con el QR centrado.
+  const q = qrcode(0, 'M'); q.addData(qr); q.make(); const W = 640, H = 480, n = q.getModuleCount(), e = Math.floor(400 / n), x0 = (W - n * e) >> 1, y0 = (H - n * e) >> 1;
+  const Y = Buffer.alloc(W * H, 235); for (let y = 0; y < n * e; y++) for (let x = 0; x < n * e; x++) if (q.isDark(Math.floor(y / e), Math.floor(x / e))) Y[(y + y0) * W + x + x0] = 16;
+  const cuadro = Buffer.concat([Buffer.from('FRAME\n'), Y, Buffer.alloc(W * H / 2, 128)]);
+  fs.writeFileSync(`${T}/qr.y4m`, Buffer.concat([Buffer.from(`YUV4MPEG2 W${W} H${H} F10:1 Ip A1:1 C420jpeg\n`), ...Array(10).fill(cuadro)]));
+  const l = await movil(['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-video-capture=${T}/qr.y4m`]);
+  await l.goto(inv); await l.getByRole('button', { name: 'Escanear' }).first().waitFor(); await foto(l, '3-lector'); await ancho(l);
+  await l.context().setOffline(true); // la sala no tiene señal
+  await l.getByRole('button', { name: 'Escanear' }).first().click();
+  await l.locator('.camara.ok').waitFor({ timeout: 15000 }); await foto(l, '4-listo');
+  assert.match(await l.locator('#cuenta').textContent(), /Entraron: 1 · Sin subir: 1/);
+  await l.locator('.camara.ya').waitFor({ timeout: 8000 });
+  await l.context().setOffline(false);
+  await l.waitForFunction(() => document.querySelector('#cuenta').textContent === 'Entraron: 1', null, { timeout: 15000 });
+
+  await a.getByText(/Calificá desde/).waitFor({ timeout: 9000 });
+  const pulsar = async t => { const r = c.waitForResponse(x => x.url().endsWith('/coord/ver') && x.ok()); await c.getByRole('button', { name: t, exact: true }).first().click(); await r; await c.waitForTimeout(400); };
+  await pulsar('Abrir votación');
+  await c.getByRole('link', { name: /./ }).first().waitFor({ timeout: 9000 });
+  await a.goto(await c.getByRole('link').first().getAttribute('href'));
+  const estrellas = a.getByRole('slider', { name: 'Calificación' }), guardarVoto = a.getByRole('button', { name: 'Guardar', exact: true });
+  await estrellas.waitFor(); assert.ok(await guardarVoto.isDisabled(), 'sin estrellas no se guarda');
+  await estrellas.fill('4'); await a.getByText('4 de 5', { exact: true }).waitFor(); await foto(a, '5-votar'); await ancho(a);
+  await guardarVoto.click(); await a.getByText(/Le diste 4/).waitFor(); await foto(a, '6-votado');
+  await pulsar('Sumar 12 de prueba');
+  await c.getByPlaceholder('¿Cuántos entraron?').first().fill('20'); await pulsar('Guardar');
+  await c.getByText('Cuenta para el premio').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);
+  await pulsar('Cerrar acta'); await c.getByRole('button', { name: 'Ver acta' }).click(); await c.locator('table').waitFor();
+  console.log(await c.locator('table').innerText()); await c.locator('table').screenshot({ path: `${FOTOS}/8-acta.png` });
+  for (const p of [a, c, l]) assert.deepEqual(p.errores, []);
+  console.log('RECORRIDO OK');
+} finally { for (const b of abiertos) await b.close(); s.kill(); fs.rmSync(T, { recursive: true, force: true }); }

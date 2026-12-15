@@ -1,0 +1,160 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { crear, llavesNuevas, normalizar } from '../nucleo.mjs';
+
+const H = s => new Date(`2027-03-${s}:00-05:00`); // '10T19:00'
+async function mundo() {
+  let t = H('10T12:00');
+  const m = await crear({ llaves: llavesNuevas(), ahora: () => t });
+  m.hora = s => { t = H(s); };
+  await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
+  await m.q(`insert into voto.obra values('A','Obra A','a'),('B','Obra B','b')`);
+  // f1 y f4 = obra A; f2 = obra B; f3 cruza la medianoche
+  for (const [i, o, h, d] of [['f1', 'A', '10T19:00', 90], ['f2', 'B', '10T19:00', 90], ['f3', 'B', '10T23:30', 100], ['f4', 'A', '11T15:00', 90]])
+    await m.q('insert into voto.funcion(id,obra,sala,inicio,duracion) values($1,$2,$3,$4,$5)', [i, o, 'S', H(h), d]);
+  m.ana = await m.invitar('Ana', ['f1', 'f3', 'f4']);
+  m.beto = await m.invitar('Beto', ['f2']);
+  m.codigo = async c => (await m.q('select texto from voto.mensaje where correo=$1 and tipo=$2 order by id desc limit 1', [c, 'codigo']))[0].texto.match(/\d{6}/)[0];
+  m.sacar = async c => { assert.deepEqual(await m.pedirCodigo(c), { ok: true }); const r = await m.entrar(c, await m.codigo(c)); assert.ok(r.sesion); return m.deSesion(r.sesion); };
+  m.pases = async n => { const r = []; for (let i = 0; i < n; i++) r.push(await m.sacar(`p${i}@x.co`)); return r; };
+  m.escanear = async (v, f, p, h) => (await m.subir(v.token, [{ qr: await m.qrDe(p), funcion: f, hora: +H(h) }])).resultados[0];
+  m.voto = (p, f, n) => m.votar(m.boleta(p, f), n);
+  return m;
+}
+
+test('el mismo correo recupera el mismo pase; alias y puntos no crean otro', async () => {
+  const m = await mundo();
+  const a = await m.sacar('Juana.Perez+cine@gmail.com');
+  m.hora('10T12:05');
+  assert.equal(await m.sacar('juanaperez@gmail.com'), a);
+  assert.equal(normalizar('no-es-correo'), null);
+});
+test('código: espera de 60 s, cinco intentos, vence a los 10 min y sirve una vez', async () => {
+  const m = await mundo();
+  await m.pedirCodigo('a@x.co');
+  assert.equal((await m.pedirCodigo('a@x.co')).error, 'espera');
+  const c = await m.codigo('a@x.co'), malo = c === '000000' ? '111111' : '000000';
+  for (let i = 0; i < 5; i++) assert.equal((await m.entrar('a@x.co', malo)).error, 'codigo');
+  assert.equal((await m.entrar('a@x.co', c)).error, 'codigo', 'agotó intentos');
+  m.hora('10T12:02'); await m.pedirCodigo('a@x.co'); const d = await m.codigo('a@x.co');
+  assert.ok((await m.entrar('a@x.co', d)).sesion);
+  assert.equal((await m.entrar('a@x.co', d)).error, 'codigo', 'no se reutiliza');
+  m.hora('10T12:04'); await m.pedirCodigo('a@x.co'); const e = await m.codigo('a@x.co');
+  m.hora('10T12:15'); assert.equal((await m.entrar('a@x.co', e)).error, 'codigo', 'vencido');
+});
+test('un QR inventado o alterado no entra', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'), b = await m.sacar('b@x.co');
+  m.hora('10T18:50');
+  const falso = (await m.qrDe(p)).replace(p, b);
+  const r = await m.subir(m.ana.token, [{ qr: falso, funcion: 'f1', hora: +H('10T18:50') }, { qr: 'hola', funcion: 'f1', hora: 1 }, null]);
+  assert.ok(r.resultados.every(x => x.estado === 'no'));
+  assert.equal((await m.subir('otro', [])).error, 'invitación');
+});
+test('escanear dos veces el mismo pase cuenta una', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T18:50');
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:50')).estado, 'ok');
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:51')).estado, 'repetido');
+  assert.equal((await m.coordinador()).funciones.find(f => f.id === 'f1').escaneos, 1);
+});
+test('pase creado después de la entrada no sirve, ni con la hora falsificada', async () => {
+  const m = await mundo(); m.hora('10T20:00');
+  const p = await m.sacar('tarde@x.co');
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T19:05')).estado, 'no');
+  m.hora('10T21:30');
+  assert.equal((await m.voto(p, 'f1', 5)).error, 'sin_entrada');
+});
+test('fuera de horario o en puerta ajena queda por revisar y frena la función', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2); m.hora('10T20:00');
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T19:45')).estado, 'revisar');
+  assert.equal((await m.escanear(m.beto, 'f1', r, '10T19:00')).estado, 'revisar');
+  const motivo = async () => (await m.coordinador()).funciones.find(f => f.id === 'f1').motivo;
+  assert.equal(await motivo(), 'escaneos por revisar');
+  await m.resolver(p, 'f1', true); await m.resolver(r, 'f1', false);
+  await m.conteo('f1', 1); assert.equal(await motivo(), null);
+});
+test('el voto abre 30 min después del fin y cierra al mediodía siguiente', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T19:10');
+  await m.escanear(m.ana, 'f1', p, '10T19:10'); // fin estimado 20:40, abre 21:10
+  m.hora('10T21:09'); assert.equal((await m.voto(p, 'f1', 4)).error, 'cerrado_aun');
+  m.hora('10T21:10'); assert.deepEqual(await m.voto(p, 'f1', 4), { ok: true, pendiente: false });
+  m.hora('11T11:59'); assert.ok((await m.voto(p, 'f1', 2)).ok);
+  m.hora('11T12:00'); assert.equal((await m.voto(p, 'f1', 5)).error, 'cerrado');
+  assert.deepEqual((await m.q('select puntaje from voto.voto')), [{ puntaje: 2 }]);
+});
+test('función que cruza la medianoche cierra al mediodía del día siguiente a su inicio', async () => {
+  const m = await mundo();
+  assert.equal(+(await m.uno(`select voto.cierra('f3') c`)).c, +H('11T12:00'));
+});
+test('voto pendiente: cuenta si el escaneo sin señal llega antes de las 18:00', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2);
+  m.hora('10T22:00');
+  assert.equal((await m.voto(p, 'f1', 5)).pendiente, true); await m.voto(r, 'f1', 5);
+  m.hora('11T17:59'); assert.equal((await m.escanear(m.ana, 'f1', p, '10T19:00')).estado, 'ok');
+  m.hora('11T18:01'); assert.equal((await m.escanear(m.ana, 'f1', r, '10T19:00')).motivo, 'tarde');
+});
+test('misma obra dos veces: vale la primera función en que votó', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T19:00');
+  await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('10T22:00'); await m.voto(p, 'f1', 3);
+  m.hora('11T15:00'); await m.escanear(m.ana, 'f4', p, '11T15:00'); m.hora('11T18:00');
+  assert.equal((await m.voto(p, 'f4', 5)).error, 'ya_voto_obra');
+  assert.equal((await m.q('select * from voto.voto')).length, 1);
+});
+test('un enlace alterado no vota; puntajes raros tampoco', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'), r = await m.sacar('b@x.co');
+  m.hora('10T22:00');
+  assert.equal((await m.votar(m.boleta(p, 'f1').replace(p, r), 5)).error, 'enlace');
+  for (const n of [0, 6, 2.5, '5', null]) assert.equal((await m.voto(p, 'f1', n)).error, 'puntaje');
+});
+test('lector en la función equivocada: otra obra anula y reabre; misma obra conserva', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T19:00');
+  await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('10T22:00'); await m.voto(p, 'f1', 5);
+  m.hora('11T13:00');
+  assert.deepEqual(await m.reasignar(m.ana.id, 'f1', 'f2'), { ok: true, escaneos: 1, votos_anulados: 1 });
+  assert.equal((await m.voto(p, 'f1', 5)).error, 'cerrado');
+  assert.deepEqual(await m.voto(p, 'f2', 2), { ok: true, pendiente: false }, 'reabierto 24 h');
+  const n = await mundo(), k = await n.sacar('a@x.co'); n.hora('10T19:00');
+  await n.escanear(n.ana, 'f1', k, '10T19:00'); n.hora('10T22:00'); await n.voto(k, 'f1', 5);
+  assert.equal((await n.reasignar(n.ana.id, 'f1', 'f4')).votos_anulados, 0);
+  assert.equal((await n.q('select funcion from voto.voto'))[0].funcion, 'f4');
+});
+test('avisos: uno al abrir, uno a las 9 solo a quien falta, nunca repetidos', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2); m.hora('10T19:00');
+  for (const x of [p, r]) await m.escanear(m.ana, 'f1', x, '10T19:00');
+  assert.equal(await m.avisar(), 0);
+  m.hora('10T21:10'); assert.equal(await m.avisar(), 2); assert.equal(await m.avisar(), 0);
+  await m.voto(p, 'f1', 4);
+  m.hora('11T09:00'); assert.equal(await m.avisar(), 1); assert.equal(await m.avisar(), 0);
+});
+test('acta: oculta hasta el final, exige conteo, y más escaneos que gente no suma', async () => {
+  const m = await mundo(), ps = await m.pases(6);
+  await m.q(`update voto.funcion set cancelada=true where id in('f3','f4')`);
+  m.hora('10T19:00');
+  for (const p of ps) { await m.escanear(m.ana, 'f1', p, '10T19:00'); await m.escanear(m.beto, 'f2', p, '10T19:00'); }
+  m.hora('10T22:00');
+  for (const p of ps) { await m.voto(p, 'f1', 4); await m.voto(p, 'f2', 5); }
+  assert.equal((await m.acta()).listo, false);
+  assert.ok(!JSON.stringify(await m.coordinador()).includes('promedio'));
+  await m.conteo('f1', 40); await m.conteo('f2', 5); // 6 escaneos para 5 personas
+  m.hora('11T18:00');
+  const a = await m.acta(); assert.equal(a.listo, true);
+  const [A, B] = ['Obra A', 'Obra B'].map(o => a.obras.find(x => x.obra === o));
+  assert.equal(A.votos, 6); assert.equal(A.puesto, 1);
+  assert.equal(B.votos, null); assert.equal(B.promedio, null);
+  assert.equal(a.funciones.find(f => f.funcion === 'f2').no_suma, 'más escaneos que asistentes');
+  assert.equal((await m.conteo('f2', 100)).error, 'acta cerrada', 'nadie arregla el conteo después de ver el acta');
+});
+test('acta: con menos de cinco votos no se muestra ninguna cifra', async () => {
+  const m = await mundo(), ps = await m.pases(4);
+  await m.q(`update voto.funcion set cancelada=true where id<>'f1'`); m.hora('10T19:00');
+  for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T19:00');
+  m.hora('10T22:00'); for (const p of ps) await m.voto(p, 'f1', 5);
+  await m.conteo('f1', 30); m.hora('11T18:00');
+  const x = (await m.acta()).obras.find(o => o.obra === 'Obra A');
+  assert.deepEqual([x.votos, x.promedio, x.ajustado, x.puesto], [null, null, null, null]);
+});
+test('función cancelada: ni escaneo ni voto', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co');
+  await m.q(`update voto.funcion set cancelada=true where id='f1'`); m.hora('10T19:00');
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T19:00')).estado, 'no');
+  m.hora('10T22:00'); assert.equal((await m.voto(p, 'f1', 5)).error, 'cancelada');
+});

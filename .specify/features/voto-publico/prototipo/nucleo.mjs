@@ -1,0 +1,172 @@
+// Núcleo del voto del público: identidad, firma y puerta a las reglas de esquema.sql.
+// El reloj se inyecta para poder probar una noche entera en segundos.
+import { PGlite } from '@electric-sql/pglite';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+
+const b64 = b => Buffer.from(b).toString('base64url');
+const azar = (n = 16) => b64(crypto.randomBytes(n));
+const ESQUEMA = new URL('./esquema.sql', import.meta.url);
+
+export function normalizar(correo) {
+  const c = String(correo ?? '').trim().toLowerCase();
+  if (c.length > 200 || !/^[^\s@|]+@[^\s@|]+\.[^\s@|]+$/.test(c)) return null;
+  let [u, d] = c.split('@');
+  u = u.split('+')[0];
+  if (d === 'googlemail.com') d = 'gmail.com';
+  if (d === 'gmail.com') u = u.replaceAll('.', '');
+  return u ? `${u}@${d}` : null;
+}
+
+export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } = {}) {
+  const db = new PGlite(dir);
+  const q = async (s, p = []) => (await db.query(s, p)).rows;
+  const uno = async (s, p) => (await q(s, p))[0];
+  if (!(await uno(`select to_regnamespace('voto') as n`)).n) await db.exec(fs.readFileSync(ESQUEMA, 'utf8'));
+  const { privada, publica, secreto } = llaves;
+  const hash = t => crypto.createHmac('sha256', secreto).update(String(t)).digest('base64url');
+  const fest = async () => (await uno('select * from voto.festival'));
+
+  async function qrDe(pase) {
+    const base = `OV1|k1|${(await fest()).id}|${pase}`;
+    return `${base}|${b64(crypto.sign(null, Buffer.from(base), privada))}`;
+  }
+  async function leerQr(txt) {
+    const p = String(txt ?? '').split('|');
+    if (p.length !== 5 || p[0] !== 'OV1' || p[1] !== 'k1' || p[2] !== (await fest()).id) return null;
+    const ok = crypto.verify(null, Buffer.from(p.slice(0, 4).join('|')), publica, Buffer.from(p[4], 'base64url'));
+    return ok ? p[3] : null;
+  }
+  const boleta = (pase, funcion) => `${pase}.${funcion}.${hash(`votar|${pase}|${funcion}`)}`;
+  function leerBoleta(t) {
+    const [pase, funcion, firma] = String(t ?? '').split('.');
+    const buena = hash(`votar|${pase}|${funcion}`);
+    return firma?.length === buena.length && crypto.timingSafeEqual(Buffer.from(firma), Buffer.from(buena)) ? { pase, funcion } : null;
+  }
+  const mandar = (correo, tipo, texto, x = {}) => q(
+    `insert into voto.mensaje(correo,pase,funcion,tipo,texto,enlace,creado) values($1,$2,$3,$4,$5,$6,$7) on conflict do nothing`,
+    [correo, x.pase ?? null, x.funcion ?? null, tipo, texto, x.enlace ?? null, ahora()]);
+
+  const api = {
+    db, q, uno, qrDe, leerQr, boleta, leerBoleta, ahora,
+
+    async pedirCodigo(correo) {
+      const n = normalizar(correo), t = ahora();
+      if (!n) return { error: 'correo' };
+      const previo = await uno('select creado from voto.codigo where correo_norm=$1', [n]);
+      if (previo && t - previo.creado < 60000 && t >= previo.creado) return { error: 'espera', segundos: Math.ceil(60 - (t - previo.creado) / 1000) };
+      const codigo = String(crypto.randomInt(0, 1e6)).padStart(6, '0');
+      await q(`insert into voto.codigo values($1,$2,$3,$4,0) on conflict(correo_norm) do update
+        set hash=excluded.hash,creado=excluded.creado,vence=excluded.vence,intentos=0`, [n, hash(`${n}|${codigo}`), t, new Date(+t + 600000)]);
+      await mandar(String(correo).trim(), 'codigo', `Tu código es ${codigo}`);
+      return { ok: true };
+    },
+    async entrar(correo, codigo) {
+      const n = normalizar(correo), t = ahora();
+      // El intento se gasta ANTES de comparar: dos pedidos a la vez no regalan intentos.
+      const c = n && await uno('update voto.codigo set intentos=intentos+1 where correo_norm=$1 and vence>$2 and intentos<5 returning hash', [n, t]);
+      if (!c || c.hash !== hash(`${n}|${String(codigo).trim()}`)) return { error: 'codigo' };
+      const usado = await uno('delete from voto.codigo where correo_norm=$1 and hash=$2 returning 1 as x', [n, c.hash]);
+      if (!usado) return { error: 'codigo' };
+      await q('insert into voto.pase values($1,$2,$3,$4) on conflict(correo_norm) do nothing', [azar(9), String(correo).trim(), n, t]);
+      const { id } = await uno('select id from voto.pase where correo_norm=$1', [n]);
+      const sesion = azar(24);
+      await q('insert into voto.sesion values($1,$2)', [hash(sesion), id]);
+      return { sesion };
+    },
+    async deSesion(s) { return (await uno('select pase from voto.sesion where hash=$1', [hash(s ?? '')]))?.pase ?? null; },
+
+    async verPase(pase) {
+      const p = await uno('select id,correo from voto.pase where id=$1', [pase]);
+      const t = ahora();
+      const funciones = await q(`select f.id,o.titulo,o.direccion,f.sala,f.inicio,voto.abre(f.id) abre,voto.cierra_para(e.pase,f.id) cierra,
+          v.puntaje from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra
+          left join voto.voto v on v.pase=e.pase and v.obra=f.obra
+        where e.pase=$1 and e.estado='ok' and not f.cancelada order by f.inicio`, [pase]);
+      return { correo: p.correo, qr: await qrDe(pase), festival: (await fest()).nombre,
+        funciones: funciones.map(f => ({ ...f, estado: t < f.abre ? 'espera' : t < f.cierra ? 'abierta' : 'cerrada', boleta: boleta(pase, f.id) })) };
+    },
+    async verBoleta(t) {
+      const b = leerBoleta(t); if (!b) return { error: 'enlace' };
+      const x = await uno(`select p.correo,o.titulo,o.direccion,f.sala,f.inicio,f.cancelada,voto.abre(f.id) abre,voto.cierra_para(p.id,f.id) cierra,v.puntaje
+        from voto.pase p, voto.funcion f join voto.obra o on o.id=f.obra left join voto.voto v on v.obra=f.obra and v.pase=$1
+        where p.id=$1 and f.id=$2`, [b.pase, b.funcion]);
+      if (!x) return { error: 'enlace' };
+      return { ...x, estado: x.cancelada ? 'cancelada' : ahora() < x.abre ? 'espera' : ahora() < x.cierra ? 'abierta' : 'cerrada' };
+    },
+    async votar(t, puntaje) {
+      const b = leerBoleta(t); if (!b) return { error: 'enlace' };
+      if (!Number.isInteger(puntaje)) return { error: 'puntaje' };
+      return (await uno('select voto.votar($1,$2,$3,$4) r', [b.pase, b.funcion, puntaje, ahora()])).r;
+    },
+
+    async voluntario(token) { return uno('select id,nombre,activo from voto.voluntario where token_hash=$1', [hash(token ?? '')]); },
+    async invitar(nombre, funciones) {
+      const id = azar(6), token = azar(18);
+      await q('insert into voto.voluntario(id,nombre,token_hash) values($1,$2,$3)', [id, nombre, hash(token)]);
+      for (const f of funciones) await q('insert into voto.asignacion values($1,$2)', [id, f]);
+      return { id, token };
+    },
+    async verLector(token) {
+      const v = await api.voluntario(token); if (!v?.activo) return { error: 'invitación' };
+      return { nombre: v.nombre, festival: (await fest()).id, publica: publica.export({ format: 'der', type: 'spki' }).toString('base64'),
+        hora: +ahora(), funciones: await q(`select f.id,o.titulo,f.sala,f.inicio from voto.asignacion a join voto.funcion f on f.id=a.funcion
+          join voto.obra o on o.id=f.obra where a.voluntario=$1 and not f.cancelada order by f.inicio`, [v.id]) };
+    },
+    async subir(token, lista) {
+      const v = await api.voluntario(token); if (!v) return { error: 'invitación' };
+      const r = [];
+      for (const e of lista.slice(0, 200)) {
+        const pase = await leerQr(e?.qr), h = new Date(e?.hora);
+        r.push(!pase || isNaN(h) ? { estado: 'no', motivo: 'código inválido' }
+          : (await uno('select voto.escanear($1,$2,$3,$4,$5) r', [v.id, e.funcion, pase, h, ahora()])).r);
+      }
+      return { resultados: r };
+    },
+
+    async avisar() {
+      const lista = await q('select * from voto.avisos($1)', [ahora()]);
+      for (const a of lista) await mandar(a.correo, a.tipo,
+        a.tipo === 'califica' ? `¿Cuánto te gustó ${a.titulo}?` : `Calificá ${a.titulo} antes del mediodía.`,
+        { pase: a.pase, funcion: a.funcion, enlace: `${url}/votar.html#${boleta(a.pase, a.funcion)}` });
+      return lista.length;
+    },
+    // Durante el festival el coordinador ve asistencia, nunca promedios.
+    async coordinador() {
+      return { ahora: +ahora(), festival: await fest(), cierre: (await uno('select voto.cierre_general() c')).c,
+        funciones: await q(`select e.*,o.titulo,q.motivo,voto.abre(e.id) abre,voto.cierra(e.id) cierra from voto.estado_funcion e
+          join voto.obra o on o.id=e.obra join voto.por_que_no_suma q on q.id=e.id order by e.inicio`),
+        voluntarios: await q(`select v.id,v.nombre,v.activo,coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') funciones
+          from voto.voluntario v left join voto.asignacion a on a.voluntario=v.id group by v.id order by v.nombre`),
+        revisar: await q(`select e.pase,e.funcion,e.hora,e.motivo,v.nombre,o.titulo from voto.escaneo e join voto.voluntario v on v.id=e.voluntario
+          join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra where e.estado='revisar' order by e.hora`),
+        mensajes: await q(`select id,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test' order by id desc limit 40`) };
+    },
+    async conteo(f, n) {
+      if (!Number.isInteger(n) || n < 0) return { error: 'número' };
+      if (ahora() >= (await uno('select voto.cierre_general() c')).c) return { error: 'acta cerrada' };
+      const r = await uno('update voto.funcion set conteo=$2 where id=$1 returning id', [f, n]);
+      if (!r) return { error: 'función' };
+      await q(`insert into voto.auditoria(hora,accion,detalle) values($1,'conteo',$2)`, [ahora(), JSON.stringify({ funcion: f, conteo: n })]);
+      return { ok: true };
+    },
+    async reasignar(v, de, a) { return (await uno('select voto.reasignar($1,$2,$3,$4) r', [v, de, a, ahora()])).r; },
+    async resolver(p, f, si) { return (await uno('select voto.resolver($1,$2,$3,$4) r', [p, f, si, ahora()])).r; },
+    async acta() { return (await uno('select voto.acta($1) r', [ahora()])).r; },
+  };
+  return api;
+}
+
+export function llavesNuevas() {
+  const { privateKey, publicKey } = crypto.generateKeyPairSync('ed25519');
+  return { privada: privateKey, publica: publicKey, secreto: azar(32) };
+}
+
+// Datos ficticios: la primera función empieza ahora, en la sala de la casa.
+export async function sembrar(api, base) {
+  const { q } = api, min = n => new Date(+base + n * 60000);
+  await q(`insert into voto.festival values('prueba','Festival de prueba','America/Bogota',10,5)`);
+  await q(`insert into voto.obra values('o1','Obra de prueba A','Dirección A'),('o2','Obra de prueba B','Dirección B')`);
+  for (const [id, o, s, i] of [['f1', 'o1', 'Sala 1', 5], ['f2', 'o2', 'Sala 2', 10], ['f3', 'o1', 'Sala 2', 180]])
+    await q('insert into voto.funcion(id,obra,sala,inicio,duracion) values($1,$2,$3,$4,90)', [id, o, s, min(i)]);
+}

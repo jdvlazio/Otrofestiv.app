@@ -90,6 +90,7 @@ La lista y su estado NO se copian acá: cambian a diario. Se consultan en vivo c
 ### Features activas (desde `.specify/features/`)
 
 - `mesa-de-luz/` — fase actual: **spec**
+- `voto-publico/` — fase actual: **vacío**
 
 ---
 

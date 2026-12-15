@@ -1,0 +1,37 @@
+import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, fila, filas } from '/comun.js';
+import qrcode from '/qrcode.js';
+const app = $('#app'); let correo = '', ultimo = '';
+const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.';
+const pintar = (...n) => app.replaceChildren(...n);
+
+// Hoja de entrada de la app: se abre sobre la vista.
+const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', { className: 'auth-sheet open', style: 'display:flex' }, el('form', { className: 'auth-sheet-inner', onsubmit: async e => { e.preventDefault(); await alEnviar(); } },
+  el('h1', { className: 'auth-sheet-title' }, titulo), el('p', { className: 'auth-sheet-sub' }, sub), campo, el('button', { className: 'auth-send-btn' }, boton), error && el('p', { className: 'auth-msg', role: 'alert' }, error), ...fin));
+function inscripcion(error) {
+  const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
+  pintar(encabezado(), hoja('Votá por la mejor obra', 'Un solo pase para todas las funciones.', async () => { correo = campo.value; const r = await enviar('codigo', { correo });
+    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : inscripcion(r.error === 'red' ? SIN_RED : 'Revisá tu email.'); }, campo, error, 'Enviar código'));
+}
+function codigo(error) {
+  const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 6, required: true, 'aria-label': 'Código' });
+  pintar(encabezado(), hoja('Ingresá el código', `Lo enviamos a ${correo}.`, async () => { const r = await enviar('entrar', { correo, codigo: campo.value });
+    if (!r.sesion) return codigo(r.error === 'red' ? SIN_RED : 'Código incorrecto o expirado. Intentá de nuevo.'); cajon.poner('voto.sesion', r.sesion); pase(r.sesion); }, campo, error, 'Entrar',
+  el('button', { type: 'button', className: 'auth-cancel', onclick: () => inscripcion() }, 'Volver')));
+  campo.focus();
+}
+async function pase(sesion) {
+  let d; try { d = await pedir('pase', { sesion }); cajon.poner('voto.pase', JSON.stringify(d)); }
+  catch { d = JSON.parse(cajon.leer('voto.pase') || 'null'); } // sin señal: el último pase guardado
+  if (!d || d.error) { ultimo = ''; return inscripcion(); }
+  const huella = JSON.stringify(d); if (huella === ultimo) return; ultimo = huella;
+  const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
+  const marco = el('div', { className: 'qr', role: 'img', 'aria-label': 'Código de tu pase' }); marco.innerHTML = q.createSvgTag({ scalable: true, margin: 0 });
+  const texto = f => f.estado === 'espera' ? `Calificá ${desde(f.abre)}` : f.estado === 'cerrada' ? (f.puntaje ? `Le diste ${f.puntaje}.` : 'Votación cerrada')
+    : f.puntaje ? `Le diste ${f.puntaje}.` : `Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`;
+  pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
+    el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.')),
+    d.funciones.length > 0 && filas(d.funciones.map(f => fila(f, texto(f), f.estado === 'abierta' && el('button', { className: f.puntaje ? 'pv-btn-later' : 'auth-send-btn', onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, f.puntaje ? 'Cambiar' : 'Calificar'), f.estado === 'cerrada')))));
+}
+const s = cajon.leer('voto.sesion');
+s ? pase(s) : inscripcion();
+setInterval(() => { const x = cajon.leer('voto.sesion'); if (x && ultimo) pase(x); }, 5000);

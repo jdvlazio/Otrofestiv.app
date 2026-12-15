@@ -1,0 +1,14 @@
+{
+  "name": "voto-publico-prototipo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "iniciar": "node servidor.mjs",
+    "probar": "node --test pruebas/*.test.mjs && node pruebas/recorrido.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "2.0.4"
+  }
+}

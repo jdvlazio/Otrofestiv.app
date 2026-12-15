@@ -1,0 +1,31 @@
+/* Solo lo que la app no tiene. Todo lo demás llega de /app.css, que sale en vivo de index.html. */
+:root{color-scheme:dark}
+main{max-width:430px;margin:0 auto}
+body.ancho main{max-width:900px}
+button,input,select{font-family:var(--font)}
+.mplan-row,.mplan-t1,.hdr-fest-bar,.hdr-fest-selector{cursor:default}
+.icono{display:inline-flex;vertical-align:middle;flex-shrink:0}
+.sec-hdr>.icono{color:var(--amber)}
+.bloque{display:grid;gap:var(--sp-3);margin-bottom:var(--sp-5);min-width:0}
+.bloque>*{min-width:0;margin-top:0;margin-bottom:0}
+.texto{font-size:var(--t-sm);color:var(--gray);line-height:1.6;overflow-wrap:anywhere}
+.texto b{color:var(--white);font-weight:var(--w-semi)}
+.texto a{color:var(--amber)}
+.botones{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.marca{display:flex;align-items:center;gap:var(--sp-2);min-height:var(--sp-6);font-size:var(--t-base);color:var(--white)}
+.marca input{accent-color:var(--amber)}
+.col-end{align-self:center}
+.col-end .auth-send-btn{width:auto;padding-left:var(--sp-4);padding-right:var(--sp-4)}
+.pv-stars-area:has(.pv-range:focus-visible){outline:2px solid var(--amber);outline-offset:-2px}
+.auth-email-inp:focus-visible,.sheet-input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.qr{background:#fff;border-radius:var(--r-lg);padding:var(--sp-4);width:100%;margin:0 auto}
+.bloque>.qr{max-width:240px}
+.qr svg{display:block;width:100%;height:auto}
+.camara{aspect-ratio:1;border-radius:var(--r-lg);overflow:hidden;background:var(--black);border:6px solid var(--bdr)}
+.camara video{display:block;width:100%;height:100%;object-fit:cover}
+.camara.ok{border-color:var(--green)}.camara.ya{border-color:var(--amber)}.camara.no{border-color:var(--red)}
+.aviso{text-align:center}
+table{width:100%;border-collapse:collapse;font-size:var(--t-sm);color:var(--white);background:var(--bg)}
+th{color:var(--white-60);font-weight:var(--w-semi)}
+td,th{text-align:left;padding:var(--sp-3) var(--sp-1);border-top:1px solid var(--bdr-l)}
+td+td,th+th{text-align:right}

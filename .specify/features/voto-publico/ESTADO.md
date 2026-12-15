@@ -1,0 +1,23 @@
+# Voto del público: estado al 15 dic 2026
+
+Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No se mergea a `main`: `pages.yml` publica toda la raíz y quedaría público.
+
+## Decidido por Juan
+- Califican asistentes, con pase QR de inscripción única. Sin tarjeta impresa, sin geolocalización y con poco celular en sala.
+- El voto cierra a las 12:00 del día siguiente.
+- El diseño debe lucir exactamente igual a la app: usa su CSS, fuentes e iconos servidos en vivo, sin copiarlos.
+- Modelos sencillos contra trampas. Textos cortos, con la voz de la app.
+
+## Reglas construidas
+- Un voto por pase y obra, estrellas enteras de 1 a 5. Lector abierto de 30 min antes a 20 min después.
+- El voto abre 30 min después del fin. Mínimo 5 votos. Acta tras el cierre general.
+
+## Probar
+`cd prototipo && npm ci && npm run probar` (15 dic: 16/16 reglas y RECORRIDO OK).
+
+## Falta
+1. Probar en iPhone real: cámara, Safari y deslizar las estrellas. Juan tiene dos iPhone y no tiene Android.
+2. Que Juan apruebe los textos. Nuevo: título «Funciones» en el coordinador.
+3. Revisar «Vista» en la hoja de calificar: se ve grande, porque la app no define tamaño para `.ctx-eyebrow`.
+4. Comparar lado a lado con la app en vivo. No se hizo: levantar un servidor para capturarla fue denegado; no repetirlo sin OK de Juan.
+5. Después: Wallet (le interesa, sin confirmar como siguiente paso). Más adelante: WhatsApp, cortos, notificaciones y panel completo.
