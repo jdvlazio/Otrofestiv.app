@@ -1,4 +1,4 @@
-import { $, pedir, el, hora, alas, cajon, encabezado, vista, seccion, vacio, fila, filas } from '/comun.js';
+import { $, pedir, el, icono, hora, alas, cajon, encabezado, vista, seccion, vacio, fila, filas } from '/comun.js';
 const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
@@ -23,6 +23,10 @@ async function subir() {
   try { const r = await pedir('escaneos', { token, lista: lote }); if (r.resultados) { g.cola.splice(0, lote.length); guardar(); } } catch { /* se queda en cola */ }
   subiendo = false; estado();
 }
+// Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el pase no lo lleva.
+const AYUDA = 'Si no lee, que suba el brillo.', LECTURA = {
+  ok: ['ok', 'check', 'Registrado', 'Puede entrar.'], ya: ['ya', 'check', 'Ya registrado', 'Puede entrar. No se suma otra vez.'],
+  ajeno: ['raro', 'alert', 'No es un pase de este festival', 'Puede entrar, pero no vota.'], lleno: ['no', 'alert', 'No se guardó', 'Escanealo con otro teléfono.'] };
 const abre = f => +new Date(f.inicio) - 30 * 60e3, cierra = f => +new Date(f.inicio) + 20 * 60e3;
 function estado() {
   const n = $('#cuenta'); if (!n || !funcion) return;
@@ -35,33 +39,37 @@ function elegir(d) {
 }
 async function escanear(f) {
   funcion = f; g.vistos[f.id] ??= {};
-  const video = el('video', { playsInline: true, muted: true }), marco = el('div', { className: 'camara' }, video), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al pase');
-  let viva = true, flujo;
-  const salir = async () => { viva = false; flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(await cargar()); };
-  app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, filas([fila(f)]), marco, aviso, el('p', { id: 'cuenta', className: 'texto aviso' }),
+  const video = el('video', { playsInline: true, muted: true }), sello = el('div', { className: 'sello', 'aria-hidden': 'true' }), marco = el('div', { className: 'camara' }, video, sello), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al pase'), pista = el('p', { className: 'texto aviso' }, AYUDA);
+  let viva = true, flujo, vigilia;
+  const salir = async () => { viva = false; vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(await cargar()); };
+  app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, filas([fila(f)]), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'cuenta', className: 'texto aviso' }),
     el('button', { className: 'auth-signout-btn', onclick: salir }, 'Cambiar de función'))));
   estado();
-  try { flujo = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); if (!viva) return flujo.getTracks().forEach(t => t.stop()); video.srcObject = flujo; await video.play(); }
-  catch { aviso.textContent = 'Permití usar la cámara'; return; }
+  try { flujo = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); if (!viva) return flujo.getTracks().forEach(t => t.stop()); video.srcObject = flujo; await video.play(); navigator.wakeLock?.request('screen').then(w => viva ? vigilia = w : w.release()).catch(() => {}); }
+  catch { aviso.textContent = 'Permití usar la cámara'; pista.textContent = ''; return; }
   const lienzo = document.createElement('canvas'), c = lienzo.getContext('2d', { willReadFrequently: true });
-  let previo = '', hasta = 0;
-  const mostrar = (cl, t) => { marco.className = `camara ${cl}`; aviso.textContent = t; hasta = Date.now() + 1500; };
+  // Mientras la cámara siga viendo el mismo pase, el resultado no cambia; otro pase lo reemplaza al instante.
+  let actual = '', minimo = 0; const ultima = new Map(), dicho = new Map();
+  const mostrar = (t, r) => { const [cl, dibujo, titulo, sub] = LECTURA[r]; actual = t; minimo = Date.now() + 1200; dicho.set(t, r);
+    marco.className = `camara ${cl}`; sello.replaceChildren(icono(dibujo)); aviso.textContent = titulo; pista.textContent = sub; };
   while (viva) {
     await new Promise(r => setTimeout(r, 120));
     if (ahora() > cierra(f)) { salir(); break; }
-    if (hasta && Date.now() > hasta) { marco.className = 'camara'; aviso.textContent = 'Apuntá al pase'; hasta = 0; previo = ''; }
+    if (actual && Date.now() > Math.max(minimo, ultima.get(actual) + 800)) { marco.className = 'camara'; sello.replaceChildren(); aviso.textContent = 'Apuntá al pase'; pista.textContent = AYUDA; actual = ''; }
     if (!video.videoWidth) continue;
     const e = Math.min(1, 640 / video.videoWidth); lienzo.width = video.videoWidth * e; lienzo.height = video.videoHeight * e;
     c.drawImage(video, 0, 0, lienzo.width, lienzo.height);
     const r = window.jsQR(c.getImageData(0, 0, lienzo.width, lienzo.height).data, lienzo.width, lienzo.height, { inversionAttempts: 'dontInvert' });
-    if (!r?.data || r.data === previo) continue;
-    previo = r.data;
-    if (!await valido(r.data)) { mostrar('no', 'Pase no válido'); continue; }
+    if (!r?.data) continue;
+    const t = r.data, antes = ultima.get(t) || 0; ultima.set(t, Date.now());
+    if (t === actual) continue;
+    if (Date.now() - antes < 3000) { mostrar(t, dicho.get(t)); continue; } // el pulso tembló: es la misma lectura
+    if (!await valido(t)) { mostrar(t, 'ajeno'); continue; }
     const pase = r.data.split('|')[3];
-    if (g.vistos[f.id][pase]) { mostrar('ya', 'Ya entró'); continue; }
+    if (g.vistos[f.id][pase]) { mostrar(t, 'ya'); continue; }
     g.vistos[f.id][pase] = 1; g.cola.push({ qr: r.data, funcion: f.id, hora: Math.round(ahora()) });
-    if (!guardar()) { mostrar('no', 'Sin espacio en el teléfono'); continue; }
-    mostrar('ok', 'Listo'); estado(); subir();
+    if (!guardar()) { delete g.vistos[f.id][pase]; g.cola.pop(); mostrar(t, 'lleno'); continue; }
+    mostrar(t, 'ok'); estado(); subir();
   }
 }
 const d = await cargar();

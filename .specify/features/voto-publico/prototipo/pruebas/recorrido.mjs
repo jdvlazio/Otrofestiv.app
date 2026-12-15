@@ -34,17 +34,31 @@ try {
   const inv = await c.evaluate(async k => (await (await fetch('/api/coord/invitar', { method: 'POST', body: JSON.stringify({ clave: k, nombre: 'Beto', funciones: ['f1', 'f2', 'f3'] }) })).json()).enlace, coor.split('#')[1]);
 
   // Video Y4M en blanco y negro con el QR centrado.
-  const q = qrcode(0, 'M'); q.addData(qr); q.make(); const W = 640, H = 480, n = q.getModuleCount(), e = Math.floor(400 / n), x0 = (W - n * e) >> 1, y0 = (H - n * e) >> 1;
-  const Y = Buffer.alloc(W * H, 235); for (let y = 0; y < n * e; y++) for (let x = 0; x < n * e; x++) if (q.isDark(Math.floor(y / e), Math.floor(x / e))) Y[(y + y0) * W + x + x0] = 16;
-  const cuadro = Buffer.concat([Buffer.from('FRAME\n'), Y, Buffer.alloc(W * H / 2, 128)]);
-  fs.writeFileSync(`${T}/qr.y4m`, Buffer.concat([Buffer.from(`YUV4MPEG2 W${W} H${H} F10:1 Ip A1:1 C420jpeg\n`), ...Array(10).fill(cuadro)]));
+  const W = 640, H = 480, cuadro = texto => { const Y = Buffer.alloc(W * H, 235); if (texto) {
+  const q = qrcode(0, 'M'); q.addData(texto); q.make(); const n = q.getModuleCount(), e = Math.floor(400 / n), x0 = (W - n * e) >> 1, y0 = (H - n * e) >> 1;
+  for (let y = 0; y < n * e; y++) for (let x = 0; x < n * e; x++) if (q.isDark(Math.floor(y / e), Math.floor(x / e))) Y[(y + y0) * W + x + x0] = 16;
+  } return Buffer.concat([Buffer.from('FRAME\n'), Y, Buffer.alloc(W * H / 2, 128)]); };
+  // La fila, a 5 cuadros por segundo: el pase quieto 6 s, nadie, el mismo pase otra vez, y pegado a él un código ajeno.
+  const fila = [[qr, 30], ['', 23], [qr, 12], ['https://ejemplo.test/entrada', 12], ['', 8]].flatMap(([t, k]) => Array(k).fill(cuadro(t)));
+  fs.writeFileSync(`${T}/qr.y4m`, Buffer.concat([Buffer.from(`YUV4MPEG2 W${W} H${H} F5:1 Ip A1:1 C420jpeg\n`), ...fila]));
   const l = await movil(['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-video-capture=${T}/qr.y4m`]);
   await l.goto(inv); await l.getByRole('button', { name: 'Escanear' }).first().waitFor(); await foto(l, '3-lector'); await ancho(l);
   await l.context().setOffline(true); // la sala no tiene señal
   await l.getByRole('button', { name: 'Escanear' }).first().click();
   await l.locator('.camara.ok').waitFor({ timeout: 15000 }); await foto(l, '4-listo');
   assert.match(await l.locator('#cuenta').textContent(), /Entraron: 1 · Sin subir: 1/);
-  await l.locator('.camara.ya').waitFor({ timeout: 8000 });
+  await l.waitForTimeout(2500); assert.equal(await l.locator('.camara.ok').count(), 1, 'el mismo pase quieto sigue en Registrado');
+  await l.getByText('Apuntá al pase').waitFor({ timeout: 8000 });
+  await l.locator('.camara.ya').waitFor({ timeout: 8000 }); await l.setViewportSize({ width: 744, height: 1133 }); await l.waitForTimeout(150);
+  // En el iPad mini: círculo, dibujo y textos sobre el mismo eje que la cámara (tinta, no contenedor).
+  const ejes = await l.evaluate(() => { const x = (r => (r.left + r.right) / 2), y = (r => (r.top + r.bottom) / 2), caja = q => document.querySelector(q).getBoundingClientRect();
+    const tinta = q => { const r = document.createRange(); r.selectNodeContents(document.querySelector(q)); return r.getBoundingClientRect(); }, m = caja('.camara');
+    return { circulo: [x(caja('.sello .icono')) - x(m), y(caja('.sello .icono')) - y(m)], dibujo: [x(caja('.sello path')) - x(m), y(caja('.sello path')) - y(m)],
+      titulo: [x(tinta('.lectura .aviso')) - x(m)], sub: [x(tinta('.lectura .texto')) - x(m)], cuenta: [x(tinta('#cuenta')) - x(m)], pantalla: [x(m) - innerWidth / 2] }; });
+  console.log('EJES', JSON.stringify(ejes)); assert.ok(Object.values(ejes).flat().every(v => Math.abs(v) <= 1), 'algo fuera de eje');
+  await l.screenshot({ path: `${FOTOS}/4b-ya-ipad.png` }); await l.setViewportSize({ width: 390, height: 844 });
+  await l.locator('.camara.raro').waitFor({ timeout: 5000 }); await foto(l, '4c-ajeno'); await ancho(l);
+  assert.match(await l.locator('#cuenta').textContent(), /Entraron: 1 · Sin subir: 1/);
   await l.context().setOffline(false);
   await l.waitForFunction(() => document.querySelector('#cuenta').textContent === 'Entraron: 1', null, { timeout: 15000 });
 
