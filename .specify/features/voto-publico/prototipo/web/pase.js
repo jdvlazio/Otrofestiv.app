@@ -30,7 +30,8 @@ async function pase(sesion) {
     : `Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`;
   pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
     el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.')),
-    d.funciones.length > 0 && filas(d.funciones.map(f => fila(f, texto(f), f.estado === 'abierta' && el('button', { className: f.puntaje ? 'pv-btn-later' : 'auth-send-btn', onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, f.puntaje ? 'Cambiar' : 'Calificar'), f.estado === 'cerrada')))));
+    d.funciones.length > 0 && filas(d.funciones.map(f => fila(f, texto(f), f.estado === 'abierta' && el('button', { className: f.puntaje ? 'pv-btn-later' : 'auth-send-btn', onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, f.puntaje ? 'Cambiar' : 'Calificar'), f.estado === 'cerrada',
+      f.estado === 'espera' && 'Entrada registrada')))));
 }
 const s = cajon.leer('voto.sesion');
 s ? pase(s) : inscripcion();

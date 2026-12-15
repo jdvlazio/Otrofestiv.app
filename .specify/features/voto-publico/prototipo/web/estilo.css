@@ -47,3 +47,7 @@ td+td,th+th{text-align:right}
 .nota .pv-star svg{width:24px;height:24px}
 .guardada{color:var(--white);order:-1}
 .mplan-ri>.dw-stars{margin-top:var(--sp-1)}
+/* Confirmación de entrada en el pase: el mismo check en círculo verde del lector, en chico. */
+.confirmado{display:flex;align-items:center;gap:var(--sp-2);margin-top:var(--sp-2);font-size:var(--t-sm);font-weight:var(--w-bold);color:var(--green)}
+.confirmado .icono{width:20px;height:20px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:var(--black)}
+.confirmado .icono svg{width:12px;height:12px}

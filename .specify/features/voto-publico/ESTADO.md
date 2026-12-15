@@ -25,5 +25,6 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 ## Prueba en iPhone y iPad (15 dic)
 - Pase, cámara, voto y cambio de nota funcionaron en iPhone 15 Pro (asistente) y iPad mini (voluntario), por Tailscale: `VOTO_IP=<ip de Tailscale> npm run iniciar`.
 - Juan pidió la nota en estrellas arriba, sin «Le diste N». Hecho con dos revisores; falta su visto bueno.
-- Lector rehecho tras la prueba: círculo con check, el resultado queda mientras la cámara vea el mismo pase y otro pase lo reemplaza al instante. Sin correo en pantalla (`recorrido.md` §10). Falta el visto bueno de Juan y probarlo en el iPad.
+- Lector rehecho tras la prueba: círculo con check, el resultado queda mientras la cámara vea el mismo pase y otro pase lo reemplaza al instante. Sin correo en pantalla (`recorrido.md` §10). Juan lo aprobó y confirmó que va sin correo (15 dic).
+- El pase del asistente dice «Entrada registrada» con el check verde cuando el registro sube, hasta que abre la votación. Falta verlo en el iPhone.
 - Errores anteriores, hallados por lectura y sin arreglar: (1) obra ya votada en otra función: el pase oculta la nota u ofrece «Cambiar» y al guardar lo rechaza; (2) si la votación cierra con la hoja abierta, dice «Intentá de nuevo»; (3) «Falta confirmar tu entrada» se pierde al recargar.
