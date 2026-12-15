@@ -65,7 +65,7 @@ try {
   await a.getByText(/Calificá desde/).waitFor({ timeout: 9000 }); await a.getByText('Entrada registrada', { exact: true }).waitFor();
   for (const w of [375, 393, 430]) { await a.setViewportSize({ width: w, height: 844 });
     const g = await a.evaluate(() => { const q = n => n.getBoundingClientRect(), medio = r => r.top + r.height / 2, c = document.querySelector('.confirmado'), i = q(c.querySelector('.icono')), s = q(c.querySelector('svg')), r = document.createRange(); r.selectNode(c.lastChild); const t = r.getBoundingClientRect();
-      return { izquierda: i.left - q(document.querySelector('.mplan-rtitle')).left, textoVertical: medio(t) - medio(i), dibujoX: s.left + s.width / 2 - i.left - i.width / 2, dibujoY: medio(s) - medio(i), renglones: r.getClientRects().length }; });
+      return { centro: (i.left + t.right - innerWidth) / 2, textoVertical: medio(t) - medio(i), dibujoX: s.left + s.width / 2 - i.left - i.width / 2, dibujoY: medio(s) - medio(i), renglones: r.getClientRects().length }; });
     console.log('ENTRADA', w, JSON.stringify(g)); const { renglones, ...ejes } = g; assert.equal(renglones, 1); assert.ok(Object.values(ejes).every(v => Math.abs(v) <= 1), 'confirmación fuera de eje'); await ancho(a); }
   await a.setViewportSize({ width: 390, height: 844 }); await a.locator('.confirmado').scrollIntoViewIfNeeded(); await foto(a, '4d-entrada-registrada');
   const pulsar = async t => { const r = c.waitForResponse(x => x.url().endsWith('/coord/ver') && x.ok()); await c.getByRole('button', { name: t, exact: true }).first().click(); await r; await c.waitForTimeout(400); };

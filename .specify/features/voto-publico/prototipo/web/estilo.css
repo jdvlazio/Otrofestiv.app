@@ -46,8 +46,30 @@ td+td,th+th{text-align:right}
 .nota .pv-star{width:28px;height:28px}
 .nota .pv-star svg{width:24px;height:24px}
 .guardada{color:var(--white);order:-1}
-.mplan-ri>.dw-stars{margin-top:var(--sp-1)}
-/* Confirmación de entrada en el pase: el mismo check en círculo verde del lector, en chico. */
-.confirmado{display:flex;align-items:center;gap:var(--sp-2);margin-top:var(--sp-2);font-size:var(--t-sm);font-weight:var(--w-bold);color:var(--green)}
-.confirmado .icono{width:20px;height:20px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:var(--black)}
-.confirmado .icono svg{width:12px;height:12px}
+/* La obra en el pase: la cabecera de la ficha de la app, con el afiche un cuarto más grande y el voto a todo el ancho. */
+.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--sp-3);padding:var(--sp-4) 0;border-top:1px solid var(--bdr-l)}
+.ficha .pel-sheet-poster{width:var(--poster-xs-w);height:var(--poster-xs-h)}
+.ficha .pel-sheet-title{margin:0;overflow-wrap:anywhere}
+.ficha .pel-sheet-title::before{content:none}
+.ficha-funcion{display:grid;gap:var(--sp-1)}
+.ficha-hora{font-size:var(--t-caption);font-weight:var(--w-bold);color:var(--amber)}
+.ficha-sala{display:flex;align-items:center;gap:var(--sp-1);font-size:var(--t-caption);color:var(--gray)}
+.ficha.grande{gap:var(--sp-4);padding:var(--sp-5) 0}
+.grande .pel-sheet-poster{width:calc(var(--poster-lg-w)*1.25);height:calc(var(--poster-lg-h)*1.25)}
+.grande .pel-sheet-meta{align-self:center;gap:var(--sp-2)}
+.grande .pel-sheet-title{font-size:var(--t-lg);line-height:1.15;text-wrap:balance}
+.grande .pel-sheet-metaline{font-size:var(--t-base);margin:0}
+.grande .ficha-funcion{margin-top:var(--sp-2)}
+.grande :is(.ficha-hora,.ficha-sala){font-size:var(--t-base)}
+.ficha-estado{grid-column:1/-1;display:grid;gap:var(--sp-2);justify-items:center;text-align:center}
+.ficha-estado>*{margin:0}
+.ficha-estado .texto{font-size:var(--t-base)}
+.ficha-estado button{width:100%}
+.ficha .dw-stars{margin-top:var(--sp-1)}
+.ficha-estado .dw-stars{margin:0 0 var(--sp-1);gap:var(--sp-1)}
+.ficha-estado .dw-stars svg{width:24px;height:24px}
+.ficha .pel-sheet-meta>.pv-btn-later{flex:none;align-self:flex-start;min-height:44px;margin-top:var(--sp-1);padding:0 var(--sp-5)}
+/* Confirmación de entrada en el pase: el mismo check en círculo verde del lector. */
+.confirmado{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--t-md);font-weight:var(--w-bold);color:var(--green)}
+.confirmado .icono{width:24px;height:24px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:var(--black)}
+.confirmado .icono svg{width:14px;height:14px}

@@ -1,4 +1,4 @@
-import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, fila, filas, notaChica } from '/comun.js';
+import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, notaChica } from '/comun.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '';
 const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.';
@@ -26,12 +26,17 @@ async function pase(sesion) {
   const huella = JSON.stringify(d); if (huella === ultimo) return; ultimo = huella;
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
   const marco = el('div', { className: 'qr', role: 'img', 'aria-label': 'Código de tu pase' }); marco.innerHTML = q.createSvgTag({ scalable: true, margin: 0 });
-  const texto = f => f.estado === 'espera' ? `Calificá ${desde(f.abre)}` : f.puntaje ? notaChica(f.puntaje) : f.estado === 'cerrada' ? 'Votación cerrada'
-    : `Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`;
+  // Lo pendiente va grande y primero; si no hay nada pendiente, la última obra. El resto, en chico.
+  const pendiente = f => f.estado === 'espera' || (f.estado === 'abierta' && !f.puntaje), obras = [...d.funciones].reverse();
+  const grandes = obras.some(pendiente) ? obras.filter(pendiente).sort((x, y) => (y.estado === 'abierta') - (x.estado === 'abierta')) : obras.slice(0, 1);
+  const linea = t => el('p', { className: 'texto' }, t), boton = (f, clase, t) => el('button', { className: clase, onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, t);
+  const estado = f => f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Calificá ${desde(f.abre)}`)]
+    : f.estado === 'cerrada' ? [f.puntaje && notaChica(f.puntaje), linea('Votación cerrada')]
+    : f.puntaje ? [notaChica(f.puntaje), boton(f, 'pv-btn-later', 'Cambiar')]
+    : [boton(f, 'auth-send-btn', 'Calificar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)];
   pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
     el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.')),
-    d.funciones.length > 0 && filas(d.funciones.map(f => fila(f, texto(f), f.estado === 'abierta' && el('button', { className: f.puntaje ? 'pv-btn-later' : 'auth-send-btn', onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, f.puntaje ? 'Cambiar' : 'Calificar'), f.estado === 'cerrada',
-      f.estado === 'espera' && 'Entrada registrada')))));
+    grandes.map(f => ficha(f, true, ...estado(f))), obras.filter(f => !grandes.includes(f)).map(f => ficha(f, false, ...estado(f)))));
 }
 const s = cajon.leer('voto.sesion');
 s ? pase(s) : inscripcion();

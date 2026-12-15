@@ -35,10 +35,18 @@ export const nota = n => leida('pv-stars-row nota', n, CINCO.map(i => estrella(i
 export const notaChica = n => leida('dw-stars', n, CINCO.map(i => icono('starFill', `dw-star${i <= n ? ' on' : ''}`)));
 export const vacio = (arriba, titulo, sub, ...fin) => el('div', { className: 'empty-state-hero' }, typeof arriba === 'string' ? icono(arriba, 'empty-state-icon') : arriba,
   el('h1', { className: 'empty-state-title' }, titulo), sub && el('p', { className: 'empty-state-sub', role: 'status' }, sub), ...fin);
-// Fila de Mi Plan (agenda.js): hora, estado, título, sala y la acción al final.
-export const fila = (f, estado, accion, pasada, confirmado) => el('div', { className: 'mplan-row' }, boletaPoster(f.titulo),
-  el('div', { className: 'mplan-ri' }, el('div', { className: `mplan-t1${pasada ? ' mp-past' : ''}` }, hora(f.inicio)), typeof estado === 'string' && el('div', { className: 'mplan-t2' }, estado),
-    el('div', { className: 'mplan-rtitle' }, el('span', { className: 'mplan-rtitle-txt' }, f.titulo)), el('div', { className: 'mplan-rvenue' }, icono('pin'), ` ${f.sala}`), typeof estado !== 'string' && estado,
-    confirmado && el('div', { className: 'confirmado' }, icono('check'), confirmado)),
+// Fila de Mi Plan (agenda.js): hora, título, sala, estado y la acción al final.
+export const fila = (f, estado, accion, pasada) => el('div', { className: 'mplan-row' }, boletaPoster(f.titulo),
+  el('div', { className: 'mplan-ri' }, el('div', { className: `mplan-t1${pasada ? ' mp-past' : ''}` }, hora(f.inicio)),
+    el('div', { className: 'mplan-rtitle' }, el('span', { className: 'mplan-rtitle-txt' }, f.titulo)), el('div', { className: 'mplan-rvenue' }, icono('pin'), ` ${f.sala}`), estado && el('div', { className: 'mplan-t2' }, estado)),
   accion && el('div', { className: 'col-end' }, accion));
 export const filas = lista => el('div', { id: 'ag-result' }, lista.flatMap((x, i) => i ? [el('div', { className: 'mplan-div' }), x] : [x]));
+// La obra con el orden de la ficha de la app (pel-sheet): qué vi, de quién, cuándo, dónde; debajo, en qué va el voto.
+const mayus = t => t[0].toUpperCase() + t.slice(1);
+export const ficha = (f, grande, ...estado) => el('article', { className: `ficha${grande ? ' grande' : ''}` },
+  // Regla de la ficha: si el título está al lado, el afiche generado no lo repite.
+  boletaPoster(grande ? '' : f.titulo, 'pel-sheet-poster'),
+  el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo), f.direccion && el('div', { className: 'pel-sheet-metaline' }, f.direccion),
+    el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), f.sala)), !grande && estado),
+  grande && el('div', { className: 'ficha-estado' }, estado));
+export const confirmado = t => el('div', { className: 'confirmado' }, icono('check'), t);
