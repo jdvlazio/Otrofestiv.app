@@ -35,12 +35,6 @@ export const nota = n => leida('pv-stars-row nota', n, CINCO.map(i => estrella(i
 export const notaChica = n => leida('dw-stars', n, CINCO.map(i => icono('starFill', `dw-star${i <= n ? ' on' : ''}`)));
 export const vacio = (arriba, titulo, sub, ...fin) => el('div', { className: 'empty-state-hero' }, typeof arriba === 'string' ? icono(arriba, 'empty-state-icon') : arriba,
   el('h1', { className: 'empty-state-title' }, titulo), sub && el('p', { className: 'empty-state-sub', role: 'status' }, sub), ...fin);
-// Fila de Mi Plan (agenda.js): hora, título, sala, estado y la acción al final.
-export const fila = (f, estado, accion, pasada) => el('div', { className: 'mplan-row' }, boletaPoster(f.titulo),
-  el('div', { className: 'mplan-ri' }, el('div', { className: `mplan-t1${pasada ? ' mp-past' : ''}` }, hora(f.inicio)),
-    el('div', { className: 'mplan-rtitle' }, el('span', { className: 'mplan-rtitle-txt' }, f.titulo)), el('div', { className: 'mplan-rvenue' }, icono('pin'), ` ${f.sala}`), estado && el('div', { className: 'mplan-t2' }, estado)),
-  accion && el('div', { className: 'col-end' }, accion));
-export const filas = lista => el('div', { id: 'ag-result' }, lista.flatMap((x, i) => i ? [el('div', { className: 'mplan-div' }), x] : [x]));
 // La obra con el orden de la ficha de la app (pel-sheet): qué vi, de quién, cuándo, dónde y en qué va; debajo, a todo el ancho, solo la acción.
 const mayus = t => t[0].toUpperCase() + t.slice(1);
 export const ficha = (f, grande, estado, accion) => el('article', { className: `ficha${grande ? ' grande' : ''}` },

@@ -78,7 +78,7 @@ try {
   await guardarVoto.click(); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
   const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor(); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
   await pulsar('Sumar 12 de prueba');
-  await c.getByPlaceholder('¿Cuántos entraron?').first().fill('20'); await pulsar('Guardar');
+  await c.getByLabel(/^Asistentes en/).first().fill('20'); await pulsar('Guardar');
   await c.getByText('Cuenta para el premio').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);
   await pulsar('Cerrar acta'); await c.getByRole('button', { name: 'Ver acta' }).click(); await c.locator('table').waitFor();
   console.log(await c.locator('table').innerText()); await c.locator('table').screenshot({ path: `${FOTOS}/8-acta.png` });
