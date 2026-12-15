@@ -38,6 +38,7 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
   - Textos nuevos, aprobados por Juan (15 dic): «¿Desde qué hora?», «¿Hasta qué hora?», «Respondé todas las preguntas.», «Cargando…», «Guardando…».
   - Límite: si dentro del mismo tramo hay pases buenos y malos mezclados, se mueven todos los de ese tramo.
   - La app publicada tenía la misma falla de estrellas: corregida y publicada el 15 dic (PR 1817).
-  - iPhone de Juan, Safari (15 dic): marcó 3, la cambió a 5 y guardó. Falta en aparatos reales: sin internet, y el voluntario en el iPad.
+  - iPhone de Juan, Safari (15 dic): marcó 3, la cambió a 5 y guardó. Falta en aparatos reales: sin internet, y repetir la lectura del voluntario.
+  - iPad de Juan, voluntario (15 dic): registró el pase una sola vez, pero al mostrarlo de nuevo repetía «Registrado» si pasaban menos de 3 segundos. Corregido: ahora el plazo es 1,5 segundos, el mismo con que la pantalla vuelve a «Apuntá al pase». Falta verlo en el iPad.
 - Coordinador, PENDIENTE en el servidor (hallado por los revisores, sin corregir): corregir una función puede aplazar el acta sin tope; aceptar un pase después del mediodía no le reabre el voto; el conteo no tiene tope en el servidor; «Mensajes» y «Sumar 12» solo deben existir en modo prueba.
 - Coordinador, decide Juan: tope de aplazamiento, botón para retirar voluntarios (la ruta `baja` existe) y los textos nuevos.

@@ -38,8 +38,8 @@ try {
   const q = qrcode(0, 'M'); q.addData(texto); q.make(); const n = q.getModuleCount(), e = Math.floor(400 / n), x0 = (W - n * e) >> 1, y0 = (H - n * e) >> 1;
   for (let y = 0; y < n * e; y++) for (let x = 0; x < n * e; x++) if (q.isDark(Math.floor(y / e), Math.floor(x / e))) Y[(y + y0) * W + x + x0] = 16;
   } return Buffer.concat([Buffer.from('FRAME\n'), Y, Buffer.alloc(W * H / 2, 128)]); };
-  // La fila, a 5 cuadros por segundo: el pase quieto 6 s, nadie, el mismo pase otra vez, y pegado a él un código ajeno.
-  const fila = [[qr, 30], ['', 23], [qr, 12], ['https://ejemplo.test/entrada', 12], ['', 8]].flatMap(([t, k]) => Array(k).fill(cuadro(t)));
+  // La fila, a 5 cuadros por segundo: el pase quieto 6 s, 2 s sin nadie, el mismo pase otra vez (ya no repite «Registrado»), y pegado a él un código ajeno.
+  const fila = [[qr, 30], ['', 10], [qr, 12], ['https://ejemplo.test/entrada', 12], ['', 8]].flatMap(([t, k]) => Array(k).fill(cuadro(t)));
   fs.writeFileSync(`${T}/qr.y4m`, Buffer.concat([Buffer.from(`YUV4MPEG2 W${W} H${H} F5:1 Ip A1:1 C420jpeg\n`), ...fila]));
   const l = await movil(['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-video-capture=${T}/qr.y4m`]);
   await l.goto(inv); await l.getByRole('button', { name: 'Escanear' }).first().waitFor(); await foto(l, '3-lector'); await ancho(l);

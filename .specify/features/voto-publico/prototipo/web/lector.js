@@ -56,13 +56,14 @@ async function escanear(f) {
   catch { aviso.textContent = 'Permití usar la cámara'; pista.textContent = ''; return; }
   const lienzo = document.createElement('canvas'), c = lienzo.getContext('2d', { willReadFrequently: true });
   // Mientras la cámara siga viendo el mismo pase, el resultado no cambia; otro pase lo reemplaza al instante.
-  let actual = '', minimo = 0; const ultima = new Map(), dicho = new Map();
-  const mostrar = (t, r) => { const [cl, dibujo, titulo, sub] = LECTURA[r]; actual = t; minimo = Date.now() + 1200; dicho.set(t, r);
+  // Un solo plazo: si la pantalla ya volvió a «Apuntá al pase», la próxima lectura es nueva. Con dos plazos, un pase mostrado otra vez repetía «Registrado».
+  const PULSO = 1500; let actual = ''; const ultima = new Map(), dicho = new Map();
+  const mostrar = (t, r) => { const [cl, dibujo, titulo, sub] = LECTURA[r]; actual = t; dicho.set(t, r);
     marco.className = `camara ${cl}`; sello.replaceChildren(icono(dibujo)); aviso.textContent = titulo; pista.textContent = sub; };
   while (viva) {
     await new Promise(r => setTimeout(r, 120));
     if (ahora() > cierra(f)) { salir(); break; }
-    if (actual && Date.now() > Math.max(minimo, ultima.get(actual) + 800)) { marco.className = 'camara'; sello.replaceChildren(); aviso.textContent = 'Apuntá al pase'; pista.textContent = AYUDA; actual = ''; }
+    if (actual && Date.now() - ultima.get(actual) >= PULSO) { marco.className = 'camara'; sello.replaceChildren(); aviso.textContent = 'Apuntá al pase'; pista.textContent = AYUDA; actual = ''; }
     if (!video.videoWidth) continue;
     const e = Math.min(1, 640 / video.videoWidth); lienzo.width = video.videoWidth * e; lienzo.height = video.videoHeight * e;
     c.drawImage(video, 0, 0, lienzo.width, lienzo.height);
@@ -70,7 +71,7 @@ async function escanear(f) {
     if (!r?.data) continue;
     const t = r.data, antes = ultima.get(t) || 0; ultima.set(t, Date.now());
     if (t === actual) continue;
-    if (Date.now() - antes < 3000) { mostrar(t, dicho.get(t)); continue; } // el pulso tembló: es la misma lectura
+    if (Date.now() - antes < PULSO) { mostrar(t, dicho.get(t)); continue; } // el pulso tembló: es la misma lectura
     if (!await valido(t)) { mostrar(t, 'ajeno'); continue; }
     const pase = r.data.split('|')[3];
     if (g.vistos[f.id][pase]) { mostrar(t, 'ya'); continue; }
