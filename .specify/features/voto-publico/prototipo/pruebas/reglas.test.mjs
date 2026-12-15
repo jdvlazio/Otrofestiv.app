@@ -1,5 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { crear, llavesNuevas, normalizar } from '../nucleo.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`); // '10T19:00'
@@ -109,7 +112,7 @@ test('lector en la función equivocada: otra obra anula y reabre; misma obra con
   const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T19:00');
   await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('10T22:00'); await m.voto(p, 'f1', 5);
   m.hora('11T13:00');
-  assert.deepEqual(await m.reasignar(m.ana.id, 'f1', 'f2'), { ok: true, escaneos: 1, votos_anulados: 1 });
+  assert.deepEqual(await m.reasignar(m.ana.id, 'f1', 'f2'), { ok: true, escaneos: 1, votos_anulados: 1, votos_recuperados: 0 });
   assert.equal((await m.voto(p, 'f1', 5)).error, 'cerrado');
   assert.deepEqual(await m.voto(p, 'f2', 2), { ok: true, pendiente: false }, 'reabierto 24 h');
   const n = await mundo(), k = await n.sacar('a@x.co'); n.hora('10T19:00');
@@ -157,4 +160,62 @@ test('función cancelada: ni escaneo ni voto', async () => {
   await m.q(`update voto.funcion set cancelada=true where id='f1'`); m.hora('10T19:00');
   assert.equal((await m.escanear(m.ana, 'f1', p, '10T19:00')).estado, 'no');
   m.hora('10T22:00'); assert.equal((await m.voto(p, 'f1', 5)).error, 'cancelada');
+});
+const escaneo = (m, p, f) => m.uno('select estado,motivo from voto.escaneo where pase=$1 and funcion=$2', [p, f]);
+test('mover pases: lo que estaba por revisar sigue por revisar', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T20:00');
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T19:45')).estado, 'revisar');
+  assert.equal((await m.reasignar(m.ana.id, 'f1', 'f2')).escaneos, 1);
+  assert.deepEqual(await escaneo(m, p, 'f2'), { estado: 'revisar', motivo: 'fuera de horario' });
+  assert.equal((await m.coordinador()).funciones.find(f => f.id === 'f2').por_revisar, 1);
+  assert.ok((await m.resolver(p, 'f2', true)).ok);
+});
+test('mover pases: no revive uno rechazado en la función de destino, ni lo mueve desde el origen', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2); m.hora('10T20:00');
+  await m.escanear(m.ana, 'f1', p, '10T19:00'); await m.escanear(m.beto, 'f2', p, '10T19:45'); await m.resolver(p, 'f2', false);
+  await m.escanear(m.ana, 'f1', r, '10T19:45'); await m.resolver(r, 'f1', false);
+  assert.equal((await m.reasignar(m.ana.id, 'f1', 'f2')).escaneos, 1);
+  assert.equal((await escaneo(m, p, 'f2')).estado, 'no');
+  assert.equal((await escaneo(m, r, 'f1')).estado, 'no'); assert.equal(await escaneo(m, r, 'f2'), undefined);
+});
+test('mover pases: uno dudoso no baja al que ya estaba bien en el destino', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T20:00');
+  await m.escanear(m.ana, 'f1', p, '10T19:45'); await m.escanear(m.beto, 'f2', p, '10T19:00');
+  await m.reasignar(m.ana.id, 'f1', 'f2');
+  assert.equal((await escaneo(m, p, 'f2')).estado, 'ok');
+});
+test('mover pases de vuelta devuelve los votos, sin pisar uno más nuevo', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2), notas = () => m.q('select pase,obra,funcion,puntaje from voto.voto order by puntaje'); m.hora('10T19:00');
+  for (const x of [p, r]) await m.escanear(m.ana, 'f1', x, '10T19:00');
+  m.hora('10T22:00'); await m.voto(p, 'f1', 5); await m.voto(r, 'f1', 4);
+  assert.equal((await m.reasignar(m.ana.id, 'f1', 'f2')).votos_anulados, 2);
+  assert.deepEqual(await notas(), []);
+  await m.voto(p, 'f2', 1); await m.voto(r, 'f1', 3); // r vuelve a calificar la obra A mientras tanto
+  assert.deepEqual(await m.reasignar(m.ana.id, 'f2', 'f1'), { ok: true, escaneos: 2, votos_anulados: 1, votos_recuperados: 1 });
+  assert.deepEqual(await notas(), [{ pase: r, obra: 'A', funcion: 'f1', puntaje: 3 }, { pase: p, obra: 'A', funcion: 'f1', puntaje: 5 }]);
+  assert.equal((await m.reasignar(m.ana.id, 'f1', 'f2')).votos_recuperados, 1, 'el voto de la otra obra tampoco se perdió');
+});
+test('un pase rechazado por la coordinación no vuelve a valer con otro escaneo', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2); m.hora('10T20:00');
+  for (const x of [p, r]) await m.escanear(m.ana, 'f1', x, '10T19:45');
+  await m.resolver(p, 'f1', false);
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T19:00')).estado, 'repetido');
+  assert.equal((await escaneo(m, p, 'f1')).estado, 'no');
+  assert.equal((await m.escanear(m.ana, 'f1', r, '10T19:00')).estado, 'ok', 'sin decisión, el escaneo bueno sí lo arregla');
+  m.hora('10T22:00'); assert.equal((await m.voto(p, 'f1', 5)).error, 'sin_entrada');
+});
+test('una base que ya existía recibe las reglas nuevas sin perder datos', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), llaves = llavesNuevas();
+  try {
+    const a = await crear({ dir, llaves });
+    await a.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
+    await a.db.exec(`drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
+      create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text, p_hora timestamptz, p_ahora timestamptz) returns jsonb language sql as $$ select '{"estado":"vieja"}'::jsonb $$;`);
+    await a.db.close();
+    const b = await crear({ dir, llaves });
+    assert.equal((await b.q('select * from voto.festival')).length, 1);
+    assert.equal((await b.uno(`select voto.escanear('x','x','x',now(),now()) r`)).r.motivo, 'desconocido');
+    assert.deepEqual(await b.q('select * from voto.voto_anulado'), []); await b.q('select decidido from voto.escaneo');
+    await b.db.close();
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });

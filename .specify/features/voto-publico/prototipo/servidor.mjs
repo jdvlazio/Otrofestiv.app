@@ -38,7 +38,7 @@ const api = await crear({ dir: de('db').pathname, llaves, ahora: () => new Date(
 if (!(await api.q('select 1 from voto.festival')).length) await sembrar(api, api.ahora());
 
 async function reiniciar() {
-  await api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.mensaje,voto.auditoria');
+  await api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.mensaje,voto.auditoria');
   reloj(0); await sembrar(api, api.ahora()); return { ok: true };
 }
 // Público ficticio, solo para que el acta tenga con qué probarse. Entra por fuera de las reglas a propósito.

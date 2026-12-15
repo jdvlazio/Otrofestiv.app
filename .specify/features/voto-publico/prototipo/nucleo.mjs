@@ -22,7 +22,7 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
   const db = new PGlite(dir);
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
-  if (!(await uno(`select to_regnamespace('voto') as n`)).n) await db.exec(fs.readFileSync(ESQUEMA, 'utf8'));
+  await db.transaction(tx => tx.exec(fs.readFileSync(ESQUEMA, 'utf8')));
   const { privada, publica, secreto } = llaves;
   const hash = t => crypto.createHmac('sha256', secreto).update(String(t)).digest('base64url');
   const fest = async () => (await uno('select * from voto.festival'));

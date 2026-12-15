@@ -57,8 +57,8 @@ async function ver(forzar) {
   };
   const mover = () => {
     const v = d.voluntarios.find(x => x.id === B.vol), de = deId(B.de), a = deId(B.a); if (!v) return avisar('Elegí un voluntario.', true); if (!de || !a) return avisar('Elegí las dos funciones.', true); if (de === a) return avisar('Elegí otra función.', true);
-    confirmar('Corregir función', v.nombre, [`De: ${nombre(de.id)}`, `A: ${nombre(a.id)}`, ...(de.obra !== a.obra ? ['Los votos de esos pases se borran.', 'No se puede deshacer.'] : [])], 'Mover pases',
-      () => hacer('reasignar', { voluntario: v.id, de: de.id, a: a.id }, r => { B.vol = B.de = B.a = ''; return `Pases movidos: ${r.escaneos}. Votos anulados: ${r.votos_anulados}.`; }));
+    confirmar('Corregir función', v.nombre, [`De: ${nombre(de.id)}`, `A: ${nombre(a.id)}`, ...(de.obra !== a.obra ? ['Los votos de esos pases dejan de contar.', 'Si los movés de vuelta, se recuperan.'] : [])], 'Mover pases',
+      () => hacer('reasignar', { voluntario: v.id, de: de.id, a: a.id }, r => { B.vol = B.de = B.a = ''; return `Pases movidos: ${r.escaneos}. Votos anulados: ${r.votos_anulados}.${r.votos_recuperados ? ` Votos recuperados: ${r.votos_recuperados}.` : ''}`; }));
   };
   // Grande y primero, solo una: la primera que ya empezó y falta contar; si no hay, la próxima. El resto, en chico.
   const viva = f => !f.cancelada, abre = f => +new Date(f.inicio) - 30 * 60e3, empezo = f => d.ahora >= +new Date(f.inicio);
