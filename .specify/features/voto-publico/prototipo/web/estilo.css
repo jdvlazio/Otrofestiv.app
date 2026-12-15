@@ -30,7 +30,9 @@ th{color:var(--white-60);font-weight:var(--w-semi)}
 td,th{text-align:left;padding:var(--sp-3) var(--sp-1);border-top:1px solid var(--bdr-l)}
 td+td,th+th{text-align:right}
 /* La nota ya dada es más chica que la de la hoja: se lee, no se toca. */
-.nota{margin-bottom:var(--sp-1)}
+/* La vacía se tiene que ver: si no, el ojo centra solo las llenas y la fila parece corrida. */
+.nota .pv-star svg[opacity]{opacity:.5}
+.empty-state-sub{text-wrap:balance}
 .nota .pv-star{width:28px;height:28px}
 .nota .pv-star svg{width:24px;height:24px}
 .guardada{color:var(--white);order:-1}
