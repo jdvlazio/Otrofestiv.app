@@ -24,7 +24,9 @@ export const cajon = { leer(k) { try { return localStorage.getItem(k); } catch {
 
 // ── Piezas de la app: mismas clases y mismos dibujos que index.html y src/view ──
 const svg = (clase, marca) => { const n = el('span', { className: clase, 'aria-hidden': 'true' }); n.innerHTML = marca; return n; };
-export const icono = (nombre, clase = 'icono') => svg(clase, ICONS[nombre]);
+// El doble check es de Lucide (check-check) y la app todavía no lo tiene.
+const DIBUJOS = { ...ICONS, checkDoble: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg>' };
+export const icono = (nombre, clase = 'icono') => svg(clase, DIBUJOS[nombre]);
 export const encabezado = (festival, fechas) => el('header', { className: 'topbar' }, el('div', { className: 'hdr' },
   el('div', { className: 'hdr-top' }, el('div', { className: 'hdr-wordmark' }, 'Otro', el('span', {}, 'festiv'))),
   festival && el('div', { className: 'hdr-fest-bar' }, el('div', { className: 'hdr-fest-selector' }, el('div', { className: 'hdr-fest-left' },

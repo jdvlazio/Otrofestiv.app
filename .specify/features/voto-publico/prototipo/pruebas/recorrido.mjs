@@ -49,11 +49,14 @@ try {
   assert.equal(await l.locator('#cuenta').textContent(), 'Entraron: 1'); assert.match(await l.locator('#pendientes').textContent(), /^Sin subir: 1\./);
   await l.waitForTimeout(2500); assert.equal(await l.locator('.camara.ok').count(), 1, 'el mismo pase quieto sigue en Registrado');
   await l.getByText('Apuntá al pase').waitFor({ timeout: 8000 });
-  await l.locator('.camara.ya').waitFor({ timeout: 8000 }); await l.setViewportSize({ width: 744, height: 1133 }); await l.waitForTimeout(150);
+  await l.locator('.camara.ya').waitFor({ timeout: 8000 }); assert.match(await l.locator('.lectura .texto').textContent(), /^Registrado a las? \d+:\d\d\s[ap]\.\sm\. Puede entrar\.$/, 'el repetido dice la hora de la primera lectura');
+  assert.equal(await l.locator('.sello svg path').count(), 2, 'el repetido lleva doble check'); await foto(l, '4b-ya-movil');
+  await l.setViewportSize({ width: 744, height: 1133 }); await l.waitForTimeout(150);
   // En el iPad mini: círculo, dibujo y textos sobre el mismo eje que la cámara (tinta, no contenedor).
   const ejes = await l.evaluate(() => { const x = (r => (r.left + r.right) / 2), y = (r => (r.top + r.bottom) / 2), caja = q => document.querySelector(q).getBoundingClientRect();
     const tinta = q => { const r = document.createRange(); r.selectNodeContents(document.querySelector(q)); return r.getBoundingClientRect(); }, m = caja('.camara');
-    return { circulo: [x(caja('.sello .icono')) - x(m), y(caja('.sello .icono')) - y(m)], dibujo: [x(caja('.sello path')) - x(m), y(caja('.sello path')) - y(m)],
+    const p = [...document.querySelectorAll('.sello path')].map(n => n.getBoundingClientRect()), de = (f, k) => Math[f](...p.map(r => r[k])), trazos = { left: de('min', 'left'), right: de('max', 'right'), top: de('min', 'top'), bottom: de('max', 'bottom') };
+    return { circulo: [x(caja('.sello .icono')) - x(m), y(caja('.sello .icono')) - y(m)], dibujo: [x(trazos) - x(m), y(trazos) - y(m)],
       titulo: [x(tinta('.lectura .aviso')) - x(m)], sub: [x(tinta('.lectura .texto')) - x(m)], pendientes: [x(tinta('#pendientes')) - x(m)], pantalla: [x(m) - innerWidth / 2] }; });
   console.log('EJES', JSON.stringify(ejes)); assert.ok(Object.values(ejes).flat().every(v => Math.abs(v) <= 1), 'algo fuera de eje');
   await l.screenshot({ path: `${FOTOS}/4b-ya-ipad.png` }); await l.setViewportSize({ width: 390, height: 844 });

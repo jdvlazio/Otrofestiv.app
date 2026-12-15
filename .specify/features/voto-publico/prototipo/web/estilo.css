@@ -30,13 +30,14 @@ button,input,select{font-family:var(--font)}
 .camara{aspect-ratio:1;border-radius:var(--r-lg);overflow:hidden;background:var(--black);border:6px solid var(--bdr)}
 .camara video{display:block;width:100%;height:100%;object-fit:cover}
 .camara{position:relative}
-.camara.ok,.camara.ya{border-color:var(--green)}.camara.raro{border-color:var(--amber)}.camara.no{border-color:var(--red)}
+.camara.ok{border-color:var(--green)}.camara.ya{border-color:var(--white)}.camara.raro{border-color:var(--amber)}.camara.no{border-color:var(--red)}
 /* El resultado se lee de lejos y en una fila: círculo grande sobre la cámara, que sigue leyendo debajo. */
 .sello{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.6)}
 .sello:empty{display:none}
 .sello .icono{width:128px;height:128px;border-radius:50%;align-items:center;justify-content:center;background:var(--green);color:var(--black)}
 .sello .icono svg{width:72px;height:72px}
-.ya .sello .icono{background:var(--black);color:var(--green);border:6px solid var(--green)}
+/* Todo bien, pero no es la primera vez: cambian el color y el dibujo, no solo el texto. */
+.ya .sello .icono{background:var(--white)}
 .raro .sello .icono{background:var(--amber)}.no .sello .icono{background:var(--red)}
 .lectura{display:grid;gap:var(--sp-1)}.lectura>*{margin:0}
 .lectura .texto{font-size:var(--t-base)}

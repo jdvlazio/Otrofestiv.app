@@ -27,7 +27,7 @@ async function subir() {
 }
 // Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el pase no lo lleva.
 const AYUDA = 'Si no lee, que suba el brillo.', LECTURA = {
-  ok: ['ok', 'check', 'Registrado', 'Puede entrar.'], ya: ['ya', 'check', 'Ya registrado', 'Puede entrar. No se suma otra vez.'],
+  ok: ['ok', 'check', 'Registrado', 'Puede entrar.'], ya: ['ya', 'checkDoble', 'Ya registrado', 'Puede entrar.'],
   ajeno: ['raro', 'alert', 'No es un pase de este festival', 'Puede entrar, pero no vota.'], lleno: ['no', 'alert', 'No se guardó', 'Escanealo con otro teléfono.'] };
 const abre = f => +new Date(f.inicio) - 30 * 60e3, cierra = f => +new Date(f.inicio) + 20 * 60e3;
 function estado() {
@@ -58,8 +58,8 @@ async function escanear(f) {
   // Mientras la cámara siga viendo el mismo pase, el resultado no cambia; otro pase lo reemplaza al instante.
   // Un solo plazo: si la pantalla ya volvió a «Apuntá al pase», la próxima lectura es nueva. Con dos plazos, un pase mostrado otra vez repetía «Registrado».
   const PULSO = 1500; let actual = ''; const ultima = new Map(), dicho = new Map();
-  const mostrar = (t, r) => { const [cl, dibujo, titulo, sub] = LECTURA[r]; actual = t; dicho.set(t, r);
-    marco.className = `camara ${cl}`; sello.replaceChildren(icono(dibujo)); aviso.textContent = titulo; pista.textContent = sub; };
+  const mostrar = (t, r, cuando) => { const [cl, dibujo, titulo, sub] = LECTURA[r]; actual = t; dicho.set(t, [r, cuando]);
+    marco.className = `camara ${cl}`; sello.replaceChildren(icono(dibujo)); aviso.textContent = titulo; pista.textContent = cuando ? `Registrado ${alas(cuando)} ${sub}` : sub; };
   while (viva) {
     await new Promise(r => setTimeout(r, 120));
     if (ahora() > cierra(f)) { salir(); break; }
@@ -71,11 +71,12 @@ async function escanear(f) {
     if (!r?.data) continue;
     const t = r.data, antes = ultima.get(t) || 0; ultima.set(t, Date.now());
     if (t === actual) continue;
-    if (Date.now() - antes < PULSO) { mostrar(t, dicho.get(t)); continue; } // el pulso tembló: es la misma lectura
+    if (Date.now() - antes < PULSO) { mostrar(t, ...dicho.get(t)); continue; } // el pulso tembló: es la misma lectura
     if (!await valido(t)) { mostrar(t, 'ajeno'); continue; }
     const pase = r.data.split('|')[3];
-    if (g.vistos[f.id][pase]) { mostrar(t, 'ya'); continue; }
-    g.vistos[f.id][pase] = 1; g.cola.push({ qr: r.data, funcion: f.id, hora: Math.round(ahora()) });
+    const previa = g.vistos[f.id][pase]; // la hora de la primera lectura en este aparato; las guardadas antes solo tienen un 1
+    if (previa) { mostrar(t, 'ya', previa > 1 && previa); continue; }
+    const leido = Math.round(ahora()); g.vistos[f.id][pase] = leido; g.cola.push({ qr: r.data, funcion: f.id, hora: leido });
     if (!guardar()) { delete g.vistos[f.id][pase]; g.cola.pop(); mostrar(t, 'lleno'); continue; }
     mostrar(t, 'ok'); estado(); subir();
   }

@@ -58,7 +58,7 @@ La puerta escanea todas igual. La persona escoge la que prefiera:
 
 **Escaneo** (pitido + vibración; nadie se detiene):
 - ✓ Registrado (verde).
-- ✓ Ya registrado (verde; no suma).
+- ✓✓ Ya registrado (blanco; con la hora de la primera lectura en ese aparato; no suma).
 - ⚠ No se lee / otro festival (amarillo): entra igual. «Si no lee, que suba el brillo.»
 
 Varios voluntarios pueden escanear la misma función. Contador en pantalla y aviso «N escaneos sin subir» si se cortó la señal; no deja cerrar sesión con escaneos pendientes.
