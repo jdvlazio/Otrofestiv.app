@@ -497,7 +497,7 @@
    "region": "Caribe",
    "mes": 4,
    "mes_texto": "abril",
-   "fechas_2026": "22–25 ABR 2026 (anunciado, sin confirmar que ocurrió)",
+   "fechas_2026": "22–25 ABR 2026 (ocurrió: jurados 22 abr y ganadores 29 abr en su Facebook)",
    "web": null,
    "ig": null,
    "estado": "radar",
@@ -506,13 +506,14 @@
    "apoyo": null,
    "fuente": [
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=8",
-    "https://filmmakers.festhome.com/en/festival/8051"
+    "https://filmmakers.festhome.com/en/festival/8051",
+   "https://www.facebook.com/profile.php?id=100091473804929"
    ],
-   "nota": "2025: 30 MAY–2 JUN por varios municipios de Córdoba. Fichas Festhome contradictorias (9ª vs 11ª); próxima anunciada 21–24 ABR 2027. Sin web oficial encontrada. 2027: 21–24 ABR (Festhome, descubridor 10 dic).",
+   "nota": "2025: 30 MAY–2 JUN por varios municipios de Córdoba. Fichas Festhome contradictorias (9ª vs 11ª); próxima anunciada 21–24 ABR 2027. Sin web oficial; su canal es Facebook (Instagram no disponible). 2026 confirmado en Facebook (jurados, ganadores, funciones). 11ª edición: convocatoria abierta hasta el 15 FEB 2027 (post del 2 dic); fechas 21–24 ABR 2027 solo en Festhome. Revisado 15 dic.",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 1,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-15",
    "origen": [
     "ancla 11 oct: calendario 11 oct"
    ],
@@ -8967,7 +8968,7 @@
    "fechas_2026": null,
    "web": "https://festmedallo.wixsite.com/festmedallo",
    "ig": "@festmedallo",
-   "estado": "radar",
+   "estado": "descartado",
    "id_config": null,
    "issue": null,
    "apoyo": null,
@@ -8977,11 +8978,12 @@
    ],
    "nota": "Dudoso. Su web anuncia la 12ª edición para el 15–17 FEB 2027. Instagram sin actividad desde 2017 (18 seguidores). Sin sede, programa ni prensa.",
    "discrepancias": null,
-   "motivo_descarte": null,
+   "motivo_descarte": "Juan, 15 dic 2026: sospechoso de estafa. FilMedellín lo advirtió en 2022 como «festival fantasma» (cobraba inscripciones, sin proyecciones ni ceremonia); solo existe su sitio Wix; sin prensa, sede ni programa de ninguna edición.",
    "importancia": null,
-   "verificado_el": "2026-12-03",
+   "verificado_el": "2026-12-15",
    "origen": [
-    "descubridor 3 dic"
+    "descubridor 3 dic",
+    "revisión 15 dic 2026"
    ]
   },
   {
