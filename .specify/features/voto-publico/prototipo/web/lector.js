@@ -41,7 +41,7 @@ function elegir(d) {
   const grandes = abiertas.length ? abiertas : proximas.slice(0, 1), resto = [...proximas, ...d.funciones.filter(tarde)].filter(f => !grandes.includes(f));
   const texto = f => (antes(f) || tarde(f)) && el('p', { className: 'texto' }, antes(f) ? `Abre ${alas(abre(f))}` : 'Entrada cerrada');
   const accion = f => abiertas.includes(f) && el('button', { className: 'auth-send-btn', onclick: () => escanear(f) }, 'Escanear');
-  app.replaceChildren(encabezado(), vista(seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, 'Elegí tu función.'),
+  app.replaceChildren(encabezado(), vista(seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, abiertas.length ? 'Elegí tu función.' : proximas.length ? 'Todavía no podés escanear.' : 'Ya no quedan funciones por escanear.'),
     grandes.map(f => ficha(f, true, texto(f), accion(f))), resto.map(f => ficha(f, false, texto(f)))));
 }
 async function escanear(f) {

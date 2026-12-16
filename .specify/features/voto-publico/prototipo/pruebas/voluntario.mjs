@@ -20,6 +20,8 @@ for (const w of [375, 393, 430]) for (const [caso, funciones] of Object.entries(
     console.log(w, pantalla, ok ? 'ok' : 'MAL', JSON.stringify(m)); if (w === 393) await p.screenshot({ path: `${carpeta}/vol-${pantalla}.png`, fullPage: true }); };
   await p.goto(`${origen}/lector.html#simulado`); await p.locator('.ficha').first().waitFor();
   await medir(caso, { una: 1, dos: 2, ninguna: 1, cerradas: 0 }[caso]);
+  const dice = await p.locator('.sec-hdr+.texto').textContent(), debe = { ninguna: 'Todavía no podés escanear.', cerradas: 'Ya no quedan funciones por escanear.' }[caso] || 'Elegí tu función.';
+  if (dice !== debe) { mal++; console.log(w, caso, 'MAL texto:', dice); }
   if (caso === 'una') { await p.getByRole('button', { name: 'Escanear' }).click(); await p.getByText('Apuntá al pase').waitFor(); await medir('camara', 0); }
   await c.close();
 }
