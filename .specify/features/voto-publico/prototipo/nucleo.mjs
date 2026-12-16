@@ -6,6 +6,8 @@ import fs from 'node:fs';
 
 const b64 = b => Buffer.from(b).toString('base64url');
 const azar = (n = 16) => b64(crypto.randomBytes(n));
+// Ya calificó esta obra en otra función a la que sí entró: ahí queda su voto (la misma regla que voto.votar).
+const EN_OTRA = `coalesce(v.funcion<>f.id and exists(select 1 from voto.escaneo z where z.pase=v.pase and z.funcion=v.funcion and z.estado='ok'),false) en_otra`;
 const ESQUEMA = new URL('./esquema.sql', import.meta.url);
 
 export function normalizar(correo) {
@@ -80,7 +82,7 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
       const p = await uno('select id,correo from voto.pase where id=$1', [pase]);
       const t = ahora();
       const funciones = await q(`select f.id,o.titulo,o.direccion,f.sala,f.inicio,voto.abre(f.id) abre,voto.cierra_para(e.pase,f.id) cierra,
-          v.puntaje from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra
+          v.puntaje,${EN_OTRA} from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra
           left join voto.voto v on v.pase=e.pase and v.obra=f.obra
         where e.pase=$1 and e.estado='ok' and not f.cancelada order by f.inicio`, [pase]);
       return { correo: p.correo, qr: await qrDe(pase), festival: (await fest()).nombre,
@@ -88,7 +90,8 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
     },
     async verBoleta(t) {
       const b = leerBoleta(t); if (!b) return { error: 'enlace' };
-      const x = await uno(`select p.correo,o.titulo,o.direccion,f.sala,f.inicio,f.cancelada,voto.abre(f.id) abre,voto.cierra_para(p.id,f.id) cierra,v.puntaje
+      const x = await uno(`select p.correo,o.titulo,o.direccion,f.sala,f.inicio,f.cancelada,voto.abre(f.id) abre,voto.cierra_para(p.id,f.id) cierra,v.puntaje,${EN_OTRA},
+          (select estado from voto.escaneo where pase=p.id and funcion=f.id) entrada
         from voto.pase p, voto.funcion f join voto.obra o on o.id=f.obra left join voto.voto v on v.obra=f.obra and v.pase=$1
         where p.id=$1 and f.id=$2`, [b.pase, b.funcion]);
       if (!x) return { error: 'enlace' };
@@ -131,9 +134,9 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
         { pase: a.pase, funcion: a.funcion, enlace: `${url}/votar.html#${boleta(a.pase, a.funcion)}` });
       return lista.length;
     },
-    // Durante el festival el coordinador ve asistencia, nunca promedios.
-    async coordinador() {
-      return { ahora: +ahora(), festival: await fest(), cierre: (await uno('select voto.cierre_general() c')).c,
+    // Durante el festival el coordinador ve asistencia, nunca promedios. Los emails (con sus códigos) solo se ven en modo prueba.
+    async coordinador({ prueba = false } = {}) {
+      return { ahora: +ahora(), prueba, festival: await fest(), cierre: (await uno('select voto.cierre_general() c')).c,
         funciones: await q(`select e.*,o.titulo,q.motivo,voto.abre(e.id) abre,voto.cierra(e.id) cierra from voto.estado_funcion e
           join voto.obra o on o.id=e.obra join voto.por_que_no_suma q on q.id=e.id order by e.inicio`),
         voluntarios: await q(`select v.id,v.nombre,v.activo,coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') funciones
@@ -147,10 +150,10 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
             (select count(*)::int pases,json_agg(p.hora order by p.hora) horas,bool_or(p.aca) dudoso from voto.por_corregir(x.voluntario,x.de,f.id) p) y order by f.inicio`),
         correccion: (await uno(`select c.id,c.pases,c.a,v.nombre from voto.correccion c join voto.voluntario v on v.id=c.voluntario
           where not c.deshecha order by c.id desc limit 1`)) ?? null,
-        mensajes: await q(`select id,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test' order by id desc limit 40`) };
+        mensajes: !prueba ? [] : await q(`select id,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test' order by id desc limit 40`) };
     },
     async conteo(f, n) {
-      if (!Number.isInteger(n) || n < 0) return { error: 'número' };
+      if (!Number.isInteger(n) || n < 0 || n > 99999) return { error: 'número' };
       if (ahora() >= (await uno('select voto.cierre_general() c')).c) return { error: 'acta cerrada' };
       const r = await uno('update voto.funcion set conteo=$2 where id=$1 returning id', [f, n]);
       if (!r) return { error: 'función' };

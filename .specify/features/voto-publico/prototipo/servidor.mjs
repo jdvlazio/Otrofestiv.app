@@ -21,6 +21,9 @@ const ipDeSalida = () => new Promise(r => {
 const ip = process.env.VOTO_IP || await ipDeSalida();
 const URL_BASE = `https://${ip}:${PUERTO}`;
 
+// Reloj, relleno, emails a la vista y borrar todo: solo existen si se pide el modo prueba al arrancar.
+const PRUEBA = process.env.VOTO_PRUEBA === '1';
+
 const guardar = (n, t) => fs.writeFileSync(de(n), t, { mode: 0o600 });
 if (!fs.existsSync(de('llaves.json'))) {
   const l = llavesNuevas();
@@ -33,7 +36,7 @@ if (!fs.existsSync(de(`cert-${ip}.pem`))) execFileSync('openssl', ['req', '-x509
   '-keyout', de(`llave-${ip}.pem`).pathname, '-out', de(`cert-${ip}.pem`).pathname], { stdio: 'ignore' });
 fs.chmodSync(de(`llave-${ip}.pem`), 0o600);
 
-let desfase = fs.existsSync(de('reloj')) ? +fs.readFileSync(de('reloj'), 'utf8') : 0;
+let desfase = PRUEBA && fs.existsSync(de('reloj')) ? +fs.readFileSync(de('reloj'), 'utf8') : 0;
 const reloj = ms => { desfase = ms; guardar('reloj', String(ms)); };
 const api = await crear({ dir: de('db').pathname, llaves, ahora: () => new Date(Date.now() + desfase), url: URL_BASE });
 if (!(await api.q('select 1 from voto.festival')).length) await sembrar(api, api.ahora());
@@ -77,13 +80,16 @@ const rutas = {
   lector: b => api.verLector(b.token), escaneos: b => Array.isArray(b.lista) ? api.subir(b.token, b.lista) : { error: 'lista' },
 };
 const coord = {
-  ver: () => api.coordinador(), acta: () => api.acta(), reiniciar, relleno: b => relleno(b.funcion),
+  ver: () => api.coordinador({ prueba: PRUEBA }), acta: () => api.acta(),
   invitar: async b => { const v = await api.invitar(String(b.nombre || 'Voluntario').slice(0, 60), b.funciones); return { enlace: `${URL_BASE}/lector.html#${v.token}` }; },
   baja: async b => { await api.q('update voto.voluntario set activo=false where id=$1', [b.id]); return { ok: true }; },
   conteo: b => api.conteo(b.funcion, b.conteo), reasignar: b => api.reasignar(b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: b => api.deshacer(b.id),
   resolver: b => api.resolver(b.pase, b.funcion, b.acepta === true),
-  reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
 };
+if (PRUEBA) Object.assign(coord, {
+  reiniciar, relleno: b => relleno(b.funcion),
+  reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
+});
 const igual = (a, b) => { const h = x => crypto.createHash('sha256').update(String(x)).digest(); return crypto.timingSafeEqual(h(a), h(b)); };
 
 const raizRepo = '../../../../', MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', woff2: 'font/woff2', svg: 'image/svg+xml' };

@@ -37,12 +37,13 @@ function mostrar(d) {
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
   const marco = el('div', { className: 'qr', role: 'img', 'aria-label': 'Código de tu pase' }); marco.innerHTML = q.createSvgTag({ scalable: true, margin: 0 });
   // Lo pendiente va grande y primero; si no hay nada pendiente, la última obra. El resto, en chico.
-  const pendiente = f => f.estado === 'espera' || (f.estado === 'abierta' && !f.puntaje), obras = [...d.funciones].reverse();
+  const pendiente = f => !f.en_otra && (f.estado === 'espera' || (f.estado === 'abierta' && !f.puntaje)), obras = [...d.funciones].reverse();
   const grandes = obras.some(pendiente) ? obras.filter(pendiente).sort((x, y) => (y.estado === 'abierta') - (x.estado === 'abierta')) : obras.slice(0, 1);
   const linea = t => el('p', { className: 'texto' }, t), boton = (f, clase, t) => el('button', { className: clase, onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, t);
-  const estado = f => f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Calificá ${desde(f.abre)}`)]
+  const estado = f => f.en_otra ? [notaChica(f.puntaje), linea('Ya calificaste esta obra.')]
+    : f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Calificá ${desde(f.abre)}`)]
     : f.estado === 'cerrada' ? [f.puntaje && notaChica(f.puntaje), linea('Votación cerrada')] : f.puntaje && [notaChica(f.puntaje)];
-  const accion = f => f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
+  const accion = f => !f.en_otra && f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
     : [boton(f, 'auth-send-btn', 'Calificar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
   pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
     el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet(APPLE), d.google && /Android/.test(navigator.userAgent) && aWallet(GOOGLE)),

@@ -4,7 +4,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0'; const B = 'America/Bogota';
 assert.equal(rango('2026-12-15T20:00-05:00', '2026-12-20T23:30-05:00', B), '15–20 dic'); assert.equal(rango('2026-11-30T20:00-05:00', '2026-12-04T20:00-05:00', B), '30 nov–4 dic'); assert.equal(rango('2026-09-15T10:00-05:00', '2026-09-15T20:00-05:00', B), '15 sep');
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), U = 'https://127.0.0.1:8557/';
-const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_DATOS: T, VOTO_IP: '127.0.0.1', PORT: '8557' }, stdio: ['ignore', 'pipe', 'inherit'] }); let b;
+const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_PRUEBA: '1', VOTO_DATOS: T, VOTO_IP: '127.0.0.1', PORT: '8557' }, stdio: ['ignore', 'pipe', 'inherit'] }); let b;
 const api = async (r, x) => (await fetch(`${U}api/${r}`, { method: 'POST', body: JSON.stringify(x) })).json();
 try {
   await new Promise((r, x) => { s.stdout.on('data', r); s.on('exit', () => x(new Error('no arrancó'))); });

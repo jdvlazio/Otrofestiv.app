@@ -258,3 +258,19 @@ test('corregir con horarios cruzados: solo se mueve el tramo elegido', async () 
   assert.ok(await escaneo(m, r, 'f7')); assert.equal((await escaneo(m, p, 'f1')).estado, 'ok'); assert.equal((await escaneo(m, s, 'f1')).estado, 'ok');
   await m.deshacer((await m.coordinador()).correccion.id); assert.equal((await escaneo(m, r, 'f1')).estado, 'ok');
 });
+test('la obra ya votada en otra función lo dice en el pase y en la boleta', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T19:00'); await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('10T22:00'); await m.voto(p, 'f1', 4);
+  m.hora('11T15:00'); await m.escanear(m.ana, 'f4', p, '11T15:00'); m.hora('11T18:00');
+  assert.deepEqual((await m.verPase(p)).funciones.map(f => [f.id, f.puntaje, f.en_otra]), [['f1', 4, false], ['f4', 4, true]]);
+  const b = await m.verBoleta(m.boleta(p, 'f4')); assert.deepEqual([b.puntaje, b.en_otra, b.entrada], [4, true, 'ok']); assert.equal((await m.voto(p, 'f4', 1)).error, 'ya_voto_obra');
+});
+test('un voto hecho en otra función sin entrada sí se puede mover: no se bloquea', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T22:00'); assert.equal((await m.voto(p, 'f1', 4)).pendiente, true);
+  assert.deepEqual([(await m.verBoleta(m.boleta(p, 'f1'))).puntaje, (await m.verBoleta(m.boleta(p, 'f1'))).entrada], [4, null], 'lo que falta confirmar se sabe al recargar');
+  m.hora('11T15:00'); await m.escanear(m.ana, 'f4', p, '11T15:00'); m.hora('11T18:00');
+  assert.equal((await m.verPase(p)).funciones.find(f => f.id === 'f4').en_otra, false); assert.deepEqual(await m.voto(p, 'f4', 2), { ok: true, pendiente: false });
+});
+test('el conteo tiene tope y los emails con códigos solo se ven en modo prueba', async () => {
+  const m = await mundo(); await m.sacar('a@x.co'); assert.equal((await m.conteo('f1', 100000)).error, 'número'); assert.ok(!(await m.conteo('f1', 99999)).error);
+  assert.deepEqual((await m.coordinador()).mensajes, []); assert.ok((await m.coordinador({ prueba: true })).mensajes.length > 0);
+});

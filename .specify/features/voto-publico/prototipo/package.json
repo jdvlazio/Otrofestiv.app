@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "iniciar": "node servidor.mjs",
+    "iniciar": "VOTO_PRUEBA=1 node servidor.mjs",
     "probar": "node --test pruebas/*.test.mjs && node pruebas/recorrido.mjs"
   },
   "dependencies": {

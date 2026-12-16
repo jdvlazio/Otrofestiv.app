@@ -4,7 +4,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), W = `${T}/llaves-wallet`, U = 'https://127.0.0.1:8558/', { publicKey, privateKey } = crypto.generateKeyPairSync('rsa', { modulusLength: 2048 });
 fs.mkdirSync(W); fs.writeFileSync(`${W}/wallet-google.json`, JSON.stringify({ client_email: 'prueba@otrofestiv-wallet.iam.gserviceaccount.com', private_key: privateKey.export({ type: 'pkcs8', format: 'pem' }) })); fs.writeFileSync(`${W}/wallet-google-emisor.txt`, '3388000000012345678\n');
-const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_DATOS: T, VOTO_WALLET: W, VOTO_IP: '127.0.0.1', PORT: '8558' }, stdio: ['ignore', 'pipe', 'inherit'] }); let b;
+const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_PRUEBA: '1', VOTO_DATOS: T, VOTO_WALLET: W, VOTO_IP: '127.0.0.1', PORT: '8558' }, stdio: ['ignore', 'pipe', 'inherit'] }); let b;
 const api = async (r, x) => (await fetch(`${U}api/${r}`, { method: 'POST', body: JSON.stringify(x) })).json();
 try {
   await new Promise((r, x) => { s.stdout.on('data', r); s.on('exit', () => x(new Error('no arrancó'))); });

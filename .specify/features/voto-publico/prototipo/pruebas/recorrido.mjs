@@ -5,7 +5,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 import assert from 'node:assert/strict';
 import qrcode from 'qrcode-generator';
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), FOTOS = process.env.FOTOS || T;
-const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_DATOS: T, VOTO_IP: '127.0.0.1', PORT: '8555' }, stdio: ['ignore', 'pipe', 'inherit'] });
+const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_PRUEBA: '1', VOTO_DATOS: T, VOTO_IP: '127.0.0.1', PORT: '8555' }, stdio: ['ignore', 'pipe', 'inherit'] });
 const abiertos = [];
 try {
   await new Promise((r, x) => { s.stdout.on('data', r); s.on('exit', () => x(new Error('no arrancó'))); });

@@ -91,7 +91,7 @@ async function ver(forzar) {
   const borrar = el('button', { className: 'auth-delete-btn', onclick: () => { const t = Date.now() - armado; if (t < 600) return; if (t > 4000) { armado = Date.now(); pintar(); return setTimeout(pintar, 4050); } armado = 0; pintar(); invitacion = null; borrador = limpio(); hacer('reiniciar', {}, () => 'Se borró todo'); } });
   const pintar = () => { const si = Date.now() - armado < 4000; borrar.textContent = si ? 'Tocá de nuevo para confirmar' : 'Borrar y empezar de nuevo'; borrar.classList.toggle('armado', si); }; pintar(); if (armado) setTimeout(pintar, Math.max(0, armado + 4050 - Date.now()));
   const fuera = acta?.listo ? (acta.funciones ?? []).filter(x => x.no_suma) : [];
-  app.replaceChildren(encabezado(d.festival.nombre, `Prueba · ${dia(d.ahora)}, ${hora(d.ahora)}`),
+  app.replaceChildren(encabezado(d.festival.nombre, `${d.prueba ? 'Prueba · ' : ''}${dia(d.ahora)}, ${hora(d.ahora)}`),
     vista(
       d.revisar.length > 0 && sec('alert', 'Por revisar', ...d.revisar.map(r => el('div', { className: 'bloque' }, parr(el('b', {}, r.titulo), el('br'), `${hora(r.hora)} · ${r.nombre} · ${DICHO[r.motivo] ?? r.motivo}`),
         cerrada ? parr('El acta ya cerró.') : botones(resolver(r, true), resolver(r, false))))),
@@ -112,7 +112,7 @@ async function ver(forzar) {
         acta?.listo && el('table', {}, el('tr', {}, ['Obra', 'Votos', 'Promedio', 'Puntaje'].map(t => el('th', {}, t))), ...acta.obras.map(o => el('tr', {}, el('td', {}, `${o.puesto ? `${o.puesto}. ` : ''}${o.obra}`), el('td', {}, o.votos ?? `Menos de ${acta.minimo}`), el('td', {}, num(o.promedio)), el('td', {}, num(o.ajustado))))),
         ...fuera.map(x => parr(el('b', {}, nombre(x.funcion)), el('br'), `No cuenta: ${DICHO[x.no_suma] ?? x.no_suma}`))),
       // Todo lo que no existirá en el producto va junto y al final.
-      sec('clock', 'Solo para la prueba', botones(salto('Abrir votación', f1.abre), salto('Mañana, 9 a. m.', medio - 3 * 36e5), salto('Mañana, mediodía', medio), salto('Cerrar acta', d.cierre), salto('Ahora', Date.now())),
+      d.prueba && sec('clock', 'Solo para la prueba', botones(salto('Abrir votación', f1.abre), salto('Mañana, 9 a. m.', medio - 3 * 36e5), salto('Mañana, mediodía', medio), salto('Cerrar acta', d.cierre), salto('Ahora', Date.now())),
         ...(cerrada ? [] : d.funciones.filter(f => viva(f) && empezo(f)).flatMap(f => [parr(nombre(f.id)), boton('Sumar 12 de prueba', () => hacer('relleno', { funcion: f.id }, () => 'Listo'))])),
         parr('En la prueba, los emails llegan acá.'), ...d.mensajes.map(m => parr(`${hora(m.creado)} · ${m.correo} · `, m.enlace ? el('a', { href: m.enlace, target: '_blank', rel: 'noreferrer' }, m.texto) : m.texto)), borrar)));
 }
