@@ -9,13 +9,15 @@ const pg = await prender(); let fn, sitio, b, registro = '';
 try {
   // Datos inventados, puestos con el mismo rol que usa la función.
   const base = await pg.nueva(), llaves = llavesNuevas(), sql = pg.como(base, 'voto_servidor', { max: 1 }), jefe = pg.como(base, 'postgres', { max: 1 }); await sembrar(await crear({ db: conexion(sql), llaves }), new Date());
-  execFileSync('node', ['compilar.mjs', API, WEB, `${T}/sitio`], { cwd: raiz });
+  execFileSync('node', ['compilar.mjs', API, WEB, `${T}/sitio`], { cwd: raiz, env: { ...process.env, VOTO_ROBOTS_SITIO: '1x00000000000000000000AA' } });
   // Como GitHub Pages: archivos tal cual, sin cabeceras de protección propias.
   sitio = http.createServer((q, r) => { const a = path.join(`${T}/sitio`, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.existsSync(a) ? r.writeHead(200, { 'content-type': MIME[a.split('.').pop()] ?? 'text/plain' }).end(fs.readFileSync(a)) : r.writeHead(404).end(); }).listen(8561, '127.0.0.1');
-  const env = { PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: COORD, VOTO_PRUEBA: '1', VOTO_LIMITES: '{"red":2}' };
+  const env = { PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: COORD, VOTO_PRUEBA: '1', VOTO_ROBOTS_SECRETA: '1x0000000000000000000000000000000AA', VOTO_LIMITES: '{"red":2}' };
   const deno = e => spawn('deno', ['run', '--no-check', '--allow-env', '--allow-net', '--allow-read', '--allow-sys', 'funcion/index.ts'], { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] });
   // Con cualquier otro usuario de la base, no arranca.
   const mala = deno({ ...env, VOTO_DB_URL: env.VOTO_DB_URL.replace('voto_servidor', 'postgres') }); let dijo = ''; mala.stderr.on('data', d => { dijo += d; }); assert.notEqual(await new Promise(r => mala.on('exit', r)), 0); assert.match(dijo, /tiene que entrar como voto_servidor/);
+  // Con una clave antirobots de prueba y una base que no es de este computador, tampoco.
+  const floja = deno({ ...env, VOTO_DB_URL: env.VOTO_DB_URL.replace('127.0.0.1', 'base.test') }); let dice = ''; floja.stderr.on('data', d => { dice += d; }); assert.notEqual(await new Promise(r => floja.on('exit', r)), 0); assert.match(dice, /es una clave de prueba/);
   fn = deno(env); await new Promise((r, x) => { for (const s of [fn.stdout, fn.stderr]) s.on('data', d => { registro += d; if (/Listening/.test(registro)) r(); }); fn.on('exit', () => x(new Error(registro))); });
 
   // Puertas cerradas.
@@ -28,8 +30,10 @@ try {
   assert.deepEqual(await json('avisar', { clave: COORD }), { error: 'clave' }); assert.deepEqual(await json('avisar', { clave: AVISOS }), { avisos: 0 });
   assert.equal((await llamar('pase', {}, { method: 'GET', body: undefined })).status, 405); assert.equal((await llamar('pase', {}, { body: '{' })).status, 400); assert.equal((await llamar('pase', {}, { body: `"${'x'.repeat(200001)}"` })).status, 413); assert.equal((await llamar('pase', {}, { method: 'OPTIONS', body: undefined })).status, 204);
 
+  // Sin la prueba antirobots no sale ningún código.
+  assert.deepEqual(await json('codigo', { correo: 't1@ejemplo.test' }), { error: 'robot' });
   // El tope por red usa la dirección de Cloudflare; la que inventa el visitante no cuenta.
-  const desde = (correo, ip, otra) => json('codigo', { correo, ip: otra }, { headers: { origin: WEB, 'cf-connecting-ip': ip, 'x-forwarded-for': otra } });
+  const desde = (correo, ip, otra) => json('codigo', { correo, ip: otra, robots: 'XXXX.DUMMY.TOKEN.XXXX' }, { headers: { origin: WEB, 'cf-connecting-ip': ip, 'x-forwarded-for': otra } });
   assert.ok((await desde('t1@ejemplo.test', '190.1.1.1', '5.5.5.1')).ok); assert.ok((await desde('t2@ejemplo.test', '190.1.1.1', '5.5.5.2')).ok);
   assert.equal((await desde('t3@ejemplo.test', '190.1.1.1', '5.5.5.3')).error, 'limite'); assert.ok((await desde('t3@ejemplo.test', '190.1.1.2', '5.5.5.3')).ok);
 

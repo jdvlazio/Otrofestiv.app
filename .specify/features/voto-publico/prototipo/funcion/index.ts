@@ -6,6 +6,7 @@ import postgres from 'npm:postgres@4.3.0';
 import { crear } from '../nucleo.mjs';
 import { conexion } from '../db-postgres.mjs';
 import { publicas, coordinacion, atender, igual, TOPE } from '../api.mjs';
+import { robots, dePrueba } from '../robots.mjs';
 
 const falta = (n: string) => { throw new Error(`Falta ${n}`); };
 // En Supabase todo va en un solo secreto, VOTO_CONFIG: estos mismos nombres en JSON y base64. Así se pega una sola vez.
@@ -24,11 +25,15 @@ const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.cr
   limites: JSON.parse(leerla('VOTO_LIMITES') || '{}'),
   // Apagados: cada recordatorio es otro correo.
   recordatorios: leerla('VOTO_RECORDATORIOS') === '1' });
+const claveRobots = leerla('VOTO_ROBOTS_SECRETA');
+if (!claveRobots) console.error('Sin VOTO_ROBOTS_SECRETA: los códigos salen sin control antirobots');
+else if (dePrueba(claveRobots) && !local) throw new Error('VOTO_ROBOTS_SECRETA es una clave de prueba');
+const humano = robots({ clave: claveRobots, sitio: new URL(origen).hostname });
 let avisoRed = false;
 const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
 const responder = atender({
   // La llama una tarea programada, con su propia clave.
-  rutas: { ...publicas(api), avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
+  rutas: { ...publicas(api, humano), avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
   coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }), clave: secreto('VOTO_CLAVE_COORD'),
 });
 

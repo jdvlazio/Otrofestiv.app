@@ -94,3 +94,6 @@ td+td,th+th{text-align:right}
 .confirmado{display:flex;align-items:center;gap:var(--sp-1);font-size:var(--t-base);font-weight:var(--w-bold);color:var(--green)}
 .confirmado .icono{width:16px;height:16px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:var(--black)}
 .confirmado .icono svg{width:10px;height:10px}
+/* Control antirobots: no ocupa lugar salvo que haya que tocar la casilla. */
+/* Cloudflare exige 300 de ancho: en pantallas de 320 se centra y usa parte del margen. */
+.control.a-la-vista{width:max(100%,300px);margin:0 0 var(--sp-3) calc((100% - max(100%,300px))/2);line-height:0}

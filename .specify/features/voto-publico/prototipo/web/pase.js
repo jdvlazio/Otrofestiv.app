@@ -1,17 +1,20 @@
 import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, notaChica, vacio, cargando, alDia } from '/comun.js';
+import { control } from '/robots.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
-const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.';
+const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.', NO_SE_PUDO = 'No se pudo. Intentá de nuevo.';
 const falta = m => m > 60 ? `${Math.ceil(m / 60)} h` : `${m} min`;
 const pintar = (...n) => app.replaceChildren(...n);
 
 // Hoja de entrada de la app: se abre sobre la vista.
 const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', { className: 'auth-sheet open', style: 'display:flex' }, el('form', { className: 'auth-sheet-inner', onsubmit: async e => { e.preventDefault(); const b = e.target.querySelector('.auth-send-btn'); if (b.disabled) return; b.disabled = true; b.textContent = 'Enviando…'; await alEnviar(); } },
-  el('h1', { className: 'auth-sheet-title' }, titulo), el('p', { className: 'auth-sheet-sub' }, sub), campo, el('button', { className: 'auth-send-btn' }, boton), error && el('p', { className: 'auth-msg', role: 'alert' }, error), ...fin));
+  el('h1', { className: 'auth-sheet-title' }, titulo), el('p', { className: 'auth-sheet-sub' }, sub), ...[campo].flat(), el('button', { className: 'auth-send-btn' }, boton), error && el('p', { className: 'auth-msg', role: 'alert' }, error), ...fin));
 function inscripcion(error) {
+  const humano = control(si => { const b = $('.auth-send-btn'); if (b) b.disabled = si; });
   const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
-  pintar(encabezado(), hoja('Votá por la mejor obra', 'Un solo pase para todas las funciones.', async () => { correo = campo.value; const r = await enviar('codigo', { correo });
-    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : 'Revisá tu email.'); }, campo, error, 'Enviar código'));
+  pintar(encabezado(), hoja('Votá por la mejor obra', 'Un solo pase para todas las funciones.', async () => { correo = campo.value; const robots = await humano.prueba();
+    const r = robots === null ? { error: navigator.onLine ? 'robot' : 'red' } : await enviar('codigo', { correo, robots }); humano.quitar();
+    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : r.error === 'robot' ? NO_SE_PUDO : 'Revisá tu email.'); }, [campo, humano.caja], error, 'Enviar código'));
 }
 function codigo(error) {
   const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 6, required: true, 'aria-label': 'Código' });
@@ -32,7 +35,7 @@ async function pase(sesion) {
 // Apple en iPhone, Google en Android. Las insignias son los archivos originales (español de Latinoamérica): no se redibujan, no se recolorean ni se atenúan.
 const APPLE = ['wallet', '/agregar-a-apple-wallet.svg', 'Agregar a Apple Wallet', 151], GOOGLE = ['google', '/agregar-a-google-wallet.svg', 'Agregar a la Billetera de Google', 209];
 const aWallet = ([ruta, src, alt, width]) => { const aviso = el('p', { className: 'auth-msg', role: 'alert' }); return [el('button', { className: 'insignia', onclick: async e => { const b = e.currentTarget; b.disabled = true; aviso.textContent = '';
-  const r = await enviar(ruta, { sesion: cajon.leer('voto.sesion') }); b.disabled = false; r.enlace ? location.href = r.enlace : aviso.textContent = r.error === 'red' ? SIN_RED : 'No se pudo. Intentá de nuevo.'; } }, el('img', { src, alt, width, height: 48 })), aviso]; };
+  const r = await enviar(ruta, { sesion: cajon.leer('voto.sesion') }); b.disabled = false; r.enlace ? location.href = r.enlace : aviso.textContent = r.error === 'red' ? SIN_RED : NO_SE_PUDO; } }, el('img', { src, alt, width, height: 48 })), aviso]; };
 function mostrar(d) {
   const huella = JSON.stringify(d); if (huella === ultimo) return; ultimo = huella;
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();

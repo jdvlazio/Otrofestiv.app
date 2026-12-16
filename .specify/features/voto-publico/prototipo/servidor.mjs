@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { llavesNuevas, sembrar } from './nucleo.mjs'; import { abrir } from './db-local.mjs';
-import { publicas, coordinacion, atender, TOPE } from './api.mjs'; import { paginas } from './paginas.mjs';
+import { publicas, coordinacion, atender, TOPE } from './api.mjs'; import { paginas, CSP_ROBOTS } from './paginas.mjs'; import { robots } from './robots.mjs';
 import { pasarela, rango } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
 
 const aca = r => new URL(r, import.meta.url);
@@ -74,18 +74,21 @@ async function datosWallet(pase) {
 const paseWallet = async t => { const v = vales.get(t); return armar && v && v.vence > Date.now() ? armar(await datosWallet(v.pase)) : null; };
 // Google Wallet: el enlace ya lleva el pase firmado y lo abre Google.
 const enlaceGoogle = async p => armarGoogle ? { enlace: armarGoogle(await datosWallet(p)) } : { error: 'wallet' };
-const rutas = { ...publicas(api), wallet: b => sesion(b, valeWallet), google: b => sesion(b, enlaceGoogle),
+// Opcional en el computador: VOTO_ROBOTS_SITIO (clave pública) y VOTO_ROBOTS_SECRETA, siempre las dos.
+const { VOTO_ROBOTS_SITIO: robotsSitio, VOTO_ROBOTS_SECRETA: robotsSecreta } = process.env;
+if (!robotsSitio !== !robotsSecreta) throw new Error('Faltan VOTO_ROBOTS_SITIO o VOTO_ROBOTS_SECRETA');
+const rutas = { ...publicas(api, robots({ clave: robotsSecreta, sitio: ip })), wallet: b => sesion(b, valeWallet), google: b => sesion(b, enlaceGoogle),
   pase: b => sesion(b, async p => ({ ...await api.verPase(p), wallet: !!armar, google: !!armarGoogle })) };
 const coord = coordinacion(api, { prueba: PRUEBA, controles: PRUEBA, url: URL_BASE });
 if (PRUEBA) Object.assign(coord, {
   reiniciar, relleno: b => relleno(b.funcion),
   reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
 });
-const responder = atender({ rutas, coord, clave: g.coord }), sitio = paginas();
+const responder = atender({ rutas, coord, clave: g.coord }), sitio = paginas({ robots: robotsSitio });
 
 https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readFileSync(de(`cert-${ip}.pem`)) }, async (req, res) => {
   const dar = (c, t, cuerpo) => res.writeHead(c, { 'content-type': t, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer', 'x-content-type-options': 'nosniff',
-    'content-security-policy': "default-src 'self'; img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'" }).end(cuerpo);
+    'content-security-policy': `default-src 'self'; ${robotsSitio ? CSP_ROBOTS : ''}img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'` }).end(cuerpo);
   try {
     const ruta = req.url.split('?')[0];
     if (req.method === 'GET') {

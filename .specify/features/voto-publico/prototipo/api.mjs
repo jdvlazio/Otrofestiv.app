@@ -1,11 +1,13 @@
 // Las rutas del voto, iguales en el servidor del computador y en la función de internet.
 import crypto from 'node:crypto';
+import { normalizar } from './nucleo.mjs';
 
 export const TOPE = 200000;
 export const igual = (a, b) => { const h = x => crypto.createHash('sha256').update(String(x)).digest(); return crypto.timingSafeEqual(h(a), h(b)); };
 
-export const publicas = api => ({
-  codigo: (b, ip) => api.pedirCodigo(b.correo, ip), entrar: b => api.entrar(b.correo, b.codigo),
+// humano: la comprobación de robots.mjs, o null. Un email mal escrito no la gasta: cada prueba sirve una sola vez.
+export const publicas = (api, humano) => ({
+  codigo: async (b, ip) => humano && normalizar(b.correo) && !await humano(b.robots) ? { error: 'robot' } : api.pedirCodigo(b.correo, ip), entrar: b => api.entrar(b.correo, b.codigo),
   pase: async b => { const p = await api.deSesion(b.sesion); return p ? { ...await api.verPase(p), wallet: false, google: false } : { error: 'sesion' }; },
   boleta: b => api.verBoleta(b.boleta), votar: b => api.votar(b.boleta, b.puntaje),
   lector: b => api.verLector(b.token), escaneos: b => Array.isArray(b.lista) ? api.subir(b.token, b.lista) : { error: 'lista' },
