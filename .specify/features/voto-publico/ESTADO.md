@@ -38,7 +38,9 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
   - Textos nuevos, aprobados por Juan (15 dic): «¿Desde qué hora?», «¿Hasta qué hora?», «Respondé todas las preguntas.», «Cargando…», «Guardando…».
   - Límite: si dentro del mismo tramo hay pases buenos y malos mezclados, se mueven todos los de ese tramo.
   - La app publicada tenía la misma falla de estrellas: corregida y publicada el 15 dic (PR 1817).
-  - iPhone de Juan, Safari (15 dic): marcó 3, la cambió a 5 y guardó. Falta en aparatos reales: sin internet, y repetir la lectura del voluntario.
+  - iPhone de Juan, Safari (15 dic): marcó 3, la cambió a 5 y guardó. Falta en aparatos reales: el pase del asistente sin internet.
+  - iPad de Juan, voluntario sin internet (15 dic): reconoció un pase ya leído y registró uno nuevo; al volver la conexión se fue «Sin subir: 1» y la función pasó de 1 a 2 entradas, sin nada por revisar.
+  - Por resolver: sin funciones abiertas, el lector igual dice «Elegí tu función.» y no hay nada que tocar; a Juan lo confundió. Texto por aprobar.
   - iPad de Juan, voluntario (15 dic): registró el pase una sola vez, pero al mostrarlo de nuevo repetía «Registrado» si pasaban menos de 3 segundos. Corregido: ahora el plazo es 1,5 segundos, el mismo con que la pantalla vuelve a «Apuntá al pase». Confirmado en el iPad.
   - «Ya registrado» se distingue a simple vista (opción A de Juan, 15 dic): marco y círculo blancos, doble check y «Registrado a las 10:36 a. m. Puede entrar.». No va en amarillo porque ese color es «No es un pase de este festival». La hora es la de la primera lectura en ese aparato: si lo leyó otro, dice «Registrado», y la entrada se cuenta una sola vez. Juan confirmó en el iPad que se distingue. Sonido: sin hacer.
 - Coordinador, PENDIENTE en el servidor (hallado por los revisores, sin corregir): corregir una función puede aplazar el acta sin tope; aceptar un pase después del mediodía no le reabre el voto; el conteo no tiene tope en el servidor; «Mensajes» y «Sumar 12» solo deben existir en modo prueba.
