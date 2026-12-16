@@ -74,7 +74,7 @@ Varios voluntarios pueden escanear la misma función. Contador en pantalla y avi
 Nada.
 
 ## 5. Votar
-- El voto se abre **30 min después del fin programado**, y los avisos salen a esa hora: si la función se alarga, nadie recibe un aviso en plena película.
+- El voto se abre **30 min después del fin programado**, y los avisos salen a esa hora: si la función se alarga, nadie recibe un aviso en plena película. (Avisos apagados desde el 16 dic: se califica desde el pase.)
 - Con app: tarjeta en el Plan + notificación si las tiene.
 - A todo pase digital: correo (o WhatsApp) «Califica <obra>» con enlace firmado de un solo uso que abre el voto sin pedir código.
 - 1 a 5, un toque; se puede cambiar hasta el cierre.

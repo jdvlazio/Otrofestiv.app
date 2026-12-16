@@ -15,7 +15,7 @@ export const contenido = ({ pase, qr, correo, festival, fechas }) => ({
   backgroundColor: 'rgb(11,10,8)', foregroundColor: 'rgb(240,237,232)', labelColor: 'rgb(245,158,11)',
   barcodes: [{ format: 'PKBarcodeFormatQR', message: qr, messageEncoding: 'iso-8859-1' }],
   storeCard: { headerFields: [{ key: 'fechas', value: fechas }], secondaryFields: [{ key: 'festival', label: 'Tu pase', value: festival }],
-    backFields: [{ key: 'despues', label: 'Tu pase', value: 'Mostralo en la entrada. Después te escribimos para calificar.' }, { key: 'email', label: 'Email', value: correo }] } });
+    backFields: [{ key: 'despues', label: 'Tu pase', value: 'Mostralo en la entrada. Al terminar la función, abrí tu pase en la web para calificar.' }, { key: 'email', label: 'Email', value: correo }] } });
 
 // «15–20 dic», «30 nov–4 dic» o «15 dic», en la hora del festival.
 export function rango(desde, hasta, tz) {

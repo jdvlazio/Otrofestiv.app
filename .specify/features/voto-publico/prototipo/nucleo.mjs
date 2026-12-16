@@ -21,8 +21,9 @@ export function normalizar(correo) {
   return u ? `${u}@${d}` : null;
 }
 
-// Códigos por hora. El de la red es amplio a propósito: en un festival mucha gente sale a internet por la misma dirección.
-export const LIMITES = { correo: 20, correoRed: 5, red: 300, total: 2000 };
+// Códigos por hora, y `dia` por día: Resend gratis envía 100 correos diarios y los códigos de la app salen de la misma cuenta.
+// El de la red es amplio a propósito: en un festival mucha gente sale a internet por la misma dirección.
+export const LIMITES = { correo: 20, correoRed: 5, red: 300, dia: 80 };
 // IPv4 entera; en IPv6, la red de la casa o del operador (/64), porque cada aparato puede cambiar el resto cuando quiera.
 export function red(ip) {
   const x = String(ip ?? '').trim().split('%')[0].replace(/^::ffff:(?=\d+\.)/i, '');
@@ -31,7 +32,7 @@ export function red(ip) {
   return (b ? [...a, ...Array(8 - a.length - b.length).fill('0'), ...b] : a).slice(0, 4).join(':');
 }
 
-export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES } = {}) {
+export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
   const { privada, publica, secreto } = llaves;
@@ -68,7 +69,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       if (!n) return { error: 'correo' };
       const codigo = String(crypto.randomInt(0, 1e6)).padStart(6, '0');
       return (await uno('select voto.pedir_codigo($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) r', [n, String(correo).trim(), hash(`${n}|${codigo}`), `Tu código es ${codigo}`,
-        r && hash(`red|${r}`), ahora(), tope.correo, tope.correoRed, tope.red, tope.total])).r;
+        r && hash(`red|${r}`), ahora(), tope.correo, tope.correoRed, tope.red, tope.dia])).r;
     },
     async entrar(correo, codigo) {
       const n = normalizar(correo), t = ahora();
@@ -138,9 +139,11 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return { resultados: r };
     },
 
+    // Sin recordatorios (lo normal), el único correo es el del código: se califica desde el pase.
     async avisar() {
       const t = ahora();
-      await q('delete from voto.pedido where hora<=$1', [new Date(+t - 36e5)]);
+      await q('delete from voto.pedido where hora<=$1 and hora<date_trunc(\'day\',$2::timestamptz,\'UTC\')', [new Date(+t - 36e5), t]);
+      if (!recordatorios) return 0;
       const lista = await q('select * from voto.avisos($1)', [t]);
       if (lista.length) await q(`insert into voto.mensaje(correo,pase,funcion,tipo,texto,enlace,creado)
         select correo,pase,funcion,tipo,texto,enlace,$2 from jsonb_to_recordset($1::text::jsonb)

@@ -18,7 +18,7 @@
 1. **Cómo se gana.** Promedio ajustado: (votos × promedio + m × media del festival) / (votos + m). m se fija en el reglamento antes de empezar. Ejemplo con m = 30 y media 4,0: 20 votos de 4,9 quedan en 4,36; 300 votos de 4,6 quedan en 4,55.
 2. **Enlace del voto.** Sirve hasta el cierre, no una sola vez. Abrirlo no vota; solo el toque. Muestra de quién es el pase.
 3. **Cuándo se abre.** 30 min después del fin real estimado (último escaneo de entrada + duración), nunca antes del fin programado + 30 min.
-4. **Recordatorio.** Uno, a las 9 a. m., solo a quien fue escaneado y no ha votado.
+4. **Recordatorio.** Uno, a las 9 a. m., solo a quien fue escaneado y no ha votado. (Apagado desde el 16 dic: un solo correo por persona, el código.)
 5. **Conteo aparte.** Alguien distinto del voluntario cuenta asistentes. Si hay más escaneos que personas, esa función no suma hasta que se aclare. Reemplaza las alertas automáticas.
 6. **Escaneo sin señal.** La ventana usa la hora del celular corregida con la del servidor; votos y cierre usan la del servidor.
 7. **A quién se le escribe.** Solo a pases escaneados. Si el escaneo no ha subido, la persona puede votar desde su pase y queda pendiente.

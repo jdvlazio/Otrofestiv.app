@@ -50,8 +50,8 @@ try {
   // La función no tiene reloj de prueba: se corre la obra dos horas y media atrás, como si ya hubiera terminado.
   await jefe.unsafe(`update voto.funcion set inicio=inicio-interval '150 min'; update voto.escaneo set hora=hora-interval '150 min'; update voto.pase set creado=creado-interval '1 day'`);
   // Cerca de la medianoche el plazo (mediodía siguiente) sigue abierto, porque la obra empezó hace menos de tres horas.
-  assert.deepEqual(await json('avisar', { clave: AVISOS }), { avisos: 1 }); const v = (await json('coord/ver', { clave: COORD })).mensajes.find(x => x.tipo === 'califica').enlace; assert.ok(v.startsWith(`${WEB}/votar.html#`));
-  await a.goto(v); await a.getByRole('slider', { name: 'Calificación' }).fill('4'); await a.getByRole('button', { name: 'Guardar', exact: true }).click(); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor();
+  assert.deepEqual(await json('avisar', { clave: AVISOS }), { avisos: 0 }); assert.deepEqual((await json('coord/ver', { clave: COORD })).mensajes.filter(x => /votar\.html/.test(x.enlace) || x.tipo !== 'codigo'), [], 'el único correo es el código');
+  await alDia(a); await a.getByRole('button', { name: 'Calificar', exact: true }).click(); await a.getByRole('slider', { name: 'Calificación' }).fill('4'); await a.getByRole('button', { name: 'Guardar', exact: true }).click(); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor();
   assert.deepEqual((await sql.unsafe('select puntaje,funcion from voto.voto')).map(x => ({ ...x })), [{ puntaje: 4, funcion: 'f1' }]);
   // Sin internet vuelve a abrir con lo guardado.
   await a.goto(`${WEB}/`); await a.locator('.qr svg').waitFor(); await a.waitForFunction(() => navigator.serviceWorker.controller); assert.deepEqual(errores, []);

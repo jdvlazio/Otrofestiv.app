@@ -1,4 +1,4 @@
-// Recorrido completo en navegador: correo → pase → cámara (simulada, QR real) → sin señal → voto → acta.
+// Recorrido completo en navegador: correo → pase → cámara (simulada, QR real) → sin señal → voto desde el pase → acta.
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
@@ -74,8 +74,10 @@ try {
   await a.setViewportSize({ width: 390, height: 844 }); await a.locator('.confirmado').scrollIntoViewIfNeeded(); await foto(a, '4d-entrada-registrada');
   const pulsar = async t => { const r = c.waitForResponse(x => x.url().endsWith('/coord/ver') && x.ok()); await c.getByRole('button', { name: t, exact: true }).first().click(); await r; await c.waitForTimeout(800); };
   await pulsar('Abrir votación');
-  await c.getByRole('link', { name: /./ }).first().waitFor({ timeout: 14000 });
-  await a.goto(await c.getByRole('link').first().getAttribute('href'));
+  // Nadie escribe para avisar: el botón aparece en el pase.
+  assert.equal(await c.locator('a[href*="votar.html"]').count(), 0, 'el único correo es el código');
+  await a.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); const calificar = a.getByRole('button', { name: 'Calificar', exact: true });
+  await calificar.waitFor({ timeout: 9000 }); await foto(a, '4e-calificar'); await ancho(a); await calificar.click();
   const estrellas = a.getByRole('slider', { name: 'Calificación' }), guardarVoto = a.getByRole('button', { name: 'Guardar', exact: true });
   await estrellas.waitFor(); assert.ok(await guardarVoto.isDisabled(), 'sin estrellas no se guarda');
   await estrellas.fill('4'); await a.getByText('4 de 5', { exact: true }).waitFor(); await foto(a, '5-votar'); await ancho(a);

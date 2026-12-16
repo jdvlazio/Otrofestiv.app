@@ -8,7 +8,7 @@ const campo = id => ({ firstValue: { fields: [{ fieldPath: `object.textModulesDa
 
 // Lo que es igual para todos va en la plantilla, que se crea una sola vez (node wallet-google.mjs): el enlace entero no debería pasar de 1800 caracteres.
 export const clase = emisor => ({ id: `${emisor}.voto`, classTemplateInfo: { cardTemplateOverride: { cardRowTemplateInfos: [{ oneItem: { item: campo('fechas') } }] } },
-  textModulesData: [{ id: 'despues', header: 'Tu pase', body: 'Mostralo en la entrada. Después te escribimos para calificar.' }] });
+  textModulesData: [{ id: 'despues', header: 'Tu pase', body: 'Mostralo en la entrada. Al terminar la función, abrí tu pase en la web para calificar.' }] });
 // El email no va: estos datos viajan dentro de la dirección del enlace.
 export const objeto = (emisor, { pase, qr, festival, fechas }) => ({
   id: `${emisor}.${crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32)}`, classId: `${emisor}.voto`, genericType: 'GENERIC_ENTRY_TICKET', state: 'ACTIVE',

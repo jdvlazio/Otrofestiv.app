@@ -2,6 +2,7 @@ import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, fich
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
 const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.';
+const falta = m => m > 60 ? `${Math.ceil(m / 60)} h` : `${m} min`;
 const pintar = (...n) => app.replaceChildren(...n);
 
 // Hoja de entrada de la app: se abre sobre la vista.
@@ -10,7 +11,7 @@ const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', {
 function inscripcion(error) {
   const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
   pintar(encabezado(), hoja('Votá por la mejor obra', 'Un solo pase para todas las funciones.', async () => { correo = campo.value; const r = await enviar('codigo', { correo });
-    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${r.minutos} min.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${r.minutos} min.`) : inscripcion(r.error === 'red' ? SIN_RED : 'Revisá tu email.'); }, campo, error, 'Enviar código'));
+    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : 'Revisá tu email.'); }, campo, error, 'Enviar código'));
 }
 function codigo(error) {
   const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 6, required: true, 'aria-label': 'Código' });
@@ -46,7 +47,7 @@ function mostrar(d) {
   const accion = f => !f.en_otra && f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
     : [boton(f, 'auth-send-btn', 'Calificar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
   pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
-    el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet(APPLE), d.google && /Android/.test(navigator.userAgent) && aWallet(GOOGLE)),
+    el('p', { className: 'texto' }, 'Mostralo en la entrada. Al terminar la función, calificá desde acá.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet(APPLE), d.google && /Android/.test(navigator.userAgent) && aWallet(GOOGLE)),
     grandes.map(f => ficha(f, true, estado(f), accion(f))), obras.filter(f => !grandes.includes(f)).map(f => ficha(f, false, estado(f), accion(f)))));
 }
 const s = cajon.leer('voto.sesion');

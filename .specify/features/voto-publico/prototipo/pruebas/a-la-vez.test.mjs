@@ -61,13 +61,13 @@ test('veinte intentos de código a la vez gastan cinco, y un código sirve una v
   assert.equal(r.filter(x => x.sesion).length, 1); assert.equal(await cuenta(m, `voto.pase where correo_norm='a@x.co'`), 1);
 });
 test('pedidos de código a la vez: ninguno pasa la espera ni los topes', async () => {
-  const { s, m } = await mundo({ limites: { red: 10, total: 25 } }), ok = r => r.filter(x => x.ok).length;
+  const { s, m } = await mundo({ limites: { red: 10, dia: 25 } }), ok = r => r.filter(x => x.ok).length;
   assert.equal(ok(await Promise.all(Array.from({ length: 20 }, (_, i) => s[i % 4].pedirCodigo('a@x.co', '9.9.9.9')))), 1);
   assert.equal(ok(await Promise.all(Array.from({ length: 40 }, (_, i) => s[i % 4].pedirCodigo(`b${i}@x.co`, '1.1.1.1')))), 10);
   assert.equal(ok(await Promise.all(Array.from({ length: 40 }, (_, i) => s[i % 4].pedirCodigo(`c${i}@x.co`, `2.2.2.${i}`)))), 14);
   assert.equal(await cuenta(m, 'voto.mensaje'), 25); assert.equal(await cuenta(m, 'voto.pedido'), 25);
 });
 test('dos tareas de avisos a la vez no mandan dos veces el mismo', async () => {
-  const { s, m, v, lote, hora } = await mundo(); hora('10T18:56'); await m.subir(v.token, await lote('f1')); hora('10T21:30');
+  const { s, m, v, lote, hora } = await mundo({ recordatorios: true }); hora('10T18:56'); await m.subir(v.token, await lote('f1')); hora('10T21:30');
   await Promise.all(s.map(x => x.avisar())); assert.equal(await cuenta(m, `voto.mensaje where tipo='califica'`), N);
 });

@@ -21,7 +21,9 @@ const db = conexion(sql);
 const privada = crypto.createPrivateKey(secreto('VOTO_LLAVE').replaceAll('\\n', '\n'));
 const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') },
   // Opcional, en JSON: cambia los topes de códigos sin tocar el programa.
-  limites: JSON.parse(leerla('VOTO_LIMITES') || '{}') });
+  limites: JSON.parse(leerla('VOTO_LIMITES') || '{}'),
+  // Apagados: cada recordatorio es otro correo.
+  recordatorios: leerla('VOTO_RECORDATORIOS') === '1' });
 let avisoRed = false;
 const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
 const responder = atender({

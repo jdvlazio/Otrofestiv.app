@@ -88,16 +88,18 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 **Antes del ensayo: falta, cada paso con el sí de Juan**
 - Verificar el dominio en la cuenta de GitHub (TXT `_github-pages-challenge-jdvlazio`). Al retirar la dirección, borrar primero el DNS.
 - Decidir si se borra el espacio `voto` de prueba (datos inventados) que quedó en el proyecto de la app.
-- Tarea programada de avisos: sin crear; por ahora `avisar` se llama a mano.
+- Tarea programada de avisos: ya no hace falta, los recordatorios están apagados.
 - Cargar funciones con horarios del día del ensayo.
 - Solo correos inventados, modo prueba apagado al terminar.
 
 **Antes del piloto**
-- Límites al pedir códigos: hechos y probados en el computador (16 dic, `limites.sql`, `LIMITES` en `nucleo.mjs`). Por hora: 5 por email desde una misma red, 20 por email en total, 300 por red, 2000 en total; sigue la espera de 60 s. Los números son una propuesta, sin medir. SIN DESPLEGAR.
+- Límites al pedir códigos: hechos y probados en el computador (16 dic, `limites.sql`, `LIMITES` en `nucleo.mjs`). Por hora: 5 por email desde una misma red, 20 por email en total, 300 por red; sigue la espera de 60 s. En total, **80 por día**, de 7 p. m. a 7 p. m. en Colombia (medianoche UTC, cuando Resend reinicia su cuota). SIN DESPLEGAR.
+  - Por qué 80: Resend gratis permite 100 correos por día y 3.000 por mes (resend.com/pricing, 16 dic), y los códigos de la app salen de la misma cuenta. Decisión de Juan: todo gratis hasta que haya festivales. El tope por mes no se controla: 80 diarios lo pasan en unos 38 días seguidos, sin contar los de la app. Sin confirmar que la cuenta siga en el plan gratis. El voto todavía no está conectado a Resend.
+  - **Un solo correo por persona**: el código. Se califica desde el botón del pase. Los recordatorios quedaron apagados (`VOTO_RECORDATORIOS=1` los enciende) y la tarea programada de avisos ya no hace falta.
   - Para ponerlo en internet, en este orden: `migracion-limites.sql` (nunca durante una función: bloquea las tablas un momento), páginas, función. Una base nueva necesita las dos migraciones. Al desplegar, comprobar que `cf-connecting-ip` llega y que el visitante no puede inventarlo: Supabase no lo documenta. Si falta, la función lo deja en el registro.
   - Los topes se cambian con `VOTO_LIMITES` (JSON) sin tocar el programa.
-  - Queda abierto: quien tenga unas 7 redes puede llenar el total y dejar a todos sin códigos por una hora. Falta decidir un control antirobots y un aviso al acercarse al tope. Comparar 300 por red con el aforo si la sala tiene un solo wifi.
-  - Textos nuevos, por aprobar por Juan: «Usá el último código enviado. Podés pedir otro en N min.» y «No podemos enviarte un código ahora. Probá en N min.»
+  - Queda abierto: una sola persona puede gastar los 80 del día con emails inventados (300 por red es más que 80) y dejar a los demás sin códigos hasta las 7 p. m. Antes de un piloto hace falta un control antirobots. Idea para crecer gratis: quien ya entró a la app con su email no necesitaría otro código.
+  - Textos por aprobar por Juan: «Usá el último código enviado. Podés pedir otro en N h.», «No podemos enviarte un código ahora. Probá en N h.» (minutos si falta una hora o menos), «Mostralo en la entrada. Al terminar la función, calificá desde acá.» y, en Wallet, «Mostralo en la entrada. Al terminar la función, abrí tu pase en la web para calificar.»
 - `voto.sesion` con vencimiento y cierre; un acceso por coordinador.
 - iPhone: Safari puede borrar lo guardado tras siete días de uso sin abrir el sitio; hace falta Wallet o QR por correo.
 - Autorización de datos personales (sin revisar la ley), plazo de borrado, no guardar códigos en claro, `voto` en el respaldo.
