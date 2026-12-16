@@ -14,7 +14,7 @@ export const contenido = ({ pase, qr, correo, festival, fechas }) => ({
   serialNumber: crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32), sharingProhibited: true,
   backgroundColor: 'rgb(11,10,8)', foregroundColor: 'rgb(240,237,232)', labelColor: 'rgb(245,158,11)',
   barcodes: [{ format: 'PKBarcodeFormatQR', message: qr, messageEncoding: 'iso-8859-1' }],
-  storeCard: { headerFields: [{ key: 'fechas', label: 'Fechas', value: fechas }], secondaryFields: [{ key: 'festival', label: 'Tu pase', value: festival }],
+  storeCard: { headerFields: [{ key: 'fechas', value: fechas }], secondaryFields: [{ key: 'festival', label: 'Tu pase', value: festival }],
     backFields: [{ key: 'despues', label: 'Tu pase', value: 'Mostralo en la entrada. Después te escribimos para calificar.' }, { key: 'email', label: 'Email', value: correo }] } });
 
 // Zip sin comprimir: son pocos archivos chicos.
