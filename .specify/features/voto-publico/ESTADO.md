@@ -78,9 +78,10 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 **En internet desde el 16 dic (con el sí de Juan)**
 - `https://voto.otrofestiv.app`: repositorio público `jdvlazio/voto.otrofestiv.app`, solo con la salida de `compilar.mjs`; CNAME `voto` → `jdvlazio.github.io` en Porkbun; HTTPS obligatorio. Las cuatro páginas abren en 390×844 y el pase reabre sin conexión.
 - Páginas conectadas con la función `voto` de ese proyecto (`verify_jwt=false`, us-east-2), que entra a la base como `voto_servidor` por `aws-1-us-east-2.pooler.supabase.com:6543` con el certificado verificado. Sus claves van en un solo secreto, `VOTO_CONFIG`, que guardó Juan; la copia local está en `.local/internet.json`, fuera del repositorio.
-- **Recorrido probado en internet** (Chromium, 390×844, cámara simulada): inscripción, pase, escaneo, aviso, voto de 4 estrellas guardado en la base y pase sin conexión. También rechaza otros sitios y claves malas. El escaneo llegó directo a la función y el reloj se adelantó cambiando los horarios en la base. Sin probar allá: «Función equivocada», deshacer, acta, teléfonos reales.
+- **Recorrido probado en internet** (Chromium, 390×844, cámara simulada): inscripción, pase, escaneo, aviso, voto de 4 estrellas guardado en la base y pase sin conexión. También rechaza otros sitios y claves malas. El escaneo llegó directo a la función y el reloj se adelantó cambiando los horarios en la base.
+- **Correcciones y acta probadas en internet (16 dic)** con 12 personas inventadas, desde la pantalla del coordinador en Chromium 390×844: «Función equivocada» con horarios cruzados movió 8 de 12 pases y anuló 3 votos; «Deshacer» dejó entradas y votos como antes; corregido otra vez, el acta esperó al cierre y dio los mismos votos, promedios y puntajes que un cálculo aparte. Después del cierre rechazó deshacer, cambiar el conteo y votar. Escaneos y votos llegaron directo a la función, y los horarios se corrieron en la base. Sin probar allá: resolver pases dudosos.
 - **Ensayo con aparatos de Juan por internet (16 dic):** iPhone como asistente e iPad como voluntario; inscripción, pase, escaneo con cámara y voto de 5 estrellas, comprobados en la base. El código se lo pasó Claude y el horario se adelantó en la base. En el iPhone, con Safari cerrado y en modo avión, el pase volvió a abrir (lo confirmó Juan). Falta lo mismo con el lector en el iPad.
-- Quedaron los datos inventados de esa prueba (un festival, un pase, un voto), con los horarios corridos: hay que cargarlos de nuevo antes del ensayo. No se envían correos: el código se lee en el coordinador, en modo prueba.
+- Quedaron los datos inventados de esa prueba y de la del acta (14 pases), con los horarios corridos y el acta cerrada: hay que cargarlos de nuevo antes del ensayo. No se envían correos: el código se lee en el coordinador, en modo prueba.
 - Proyecto de Supabase propio: `otrofestiv-voto` (`isyvfjjnlgyewkpufcjs`, us-east-2, plan gratis), con `migracion-propuesta.sql` instalada (migración `voto_publico`). Comprobado: las 13 funciones son idénticas a las locales, 14 tablas con RLS, sin acceso para `anon`, `authenticated` ni `service_role`, y cero avisos de seguridad de Supabase. La función y los datos van ahí, no en el proyecto de la app.
 - El límite gratis es de dos proyectos activos por persona dueña o administradora, sumando todas sus organizaciones (documentación de Supabase).
 
@@ -88,7 +89,6 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 - Verificar el dominio en la cuenta de GitHub (TXT `_github-pages-challenge-jdvlazio`). Al retirar la dirección, borrar primero el DNS.
 - Decidir si se borra el espacio `voto` de prueba (datos inventados) que quedó en el proyecto de la app.
 - Tarea programada de avisos: sin crear; por ahora `avisar` se llama a mano.
-- Probar allá «Función equivocada», deshacer y el acta.
 - Cargar funciones con horarios del día del ensayo.
 - Solo correos inventados, modo prueba apagado al terminar.
 
