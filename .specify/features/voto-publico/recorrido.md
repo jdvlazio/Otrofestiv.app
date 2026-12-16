@@ -11,6 +11,9 @@ El escaneo nunca frena a nadie: solo registra.
 - **Juan, 15 dic:** Apple Wallet y Google Wallet entran, más opciones prácticas para los menos tecnológicos.
 - **Juan, 15 dic:** el voto de cada función cierra a las 12:00 del día siguiente (hora del festival).
 - **Juan, 15 dic:** sin tarjeta impresa ni papeleta; todo va por celular.
+- **Juan, 16 dic:** en la app, el pase vive en Mi Plan. Si ya está en la billetera del teléfono, que se abra directo ahí. Lugar exacto: por definir con diseño.
+- **Propuesto a Juan, 16 dic (sin decidir):** fila «Tu pase para votar» (texto provisional) primera en Mi Plan, o debajo de la función. Maqueta medida a 390, 375 y 360: `maqueta-mi-plan/maqueta.mjs`.
+- **Abrir la billetera, según la documentación:** iPhone, `containsPass` y `passURL` de PassKit: pide código nativo y versión nueva. Android, enlace `pay.google.com/gp/v/object/{emisor}.{objeto}`, documentado para tarjetas de regalo: falta probarlo con el pase genérico y dentro de la app. Google avisa guardados y borrados por `callbackOptions`. Si no hay certeza de que el pase está, se abre el QR en la app.
 
 ## 0. Antes del festival
 1. Otrofestiv activa el voto y marca las funciones que participan. Sala y hora salen del programa publicado en la app y se congelan 24 h antes.
