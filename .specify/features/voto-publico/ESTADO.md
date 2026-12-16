@@ -77,18 +77,19 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 
 **En internet desde el 16 dic (con el sí de Juan)**
 - `https://voto.otrofestiv.app`: repositorio público `jdvlazio/voto.otrofestiv.app`, solo con la salida de `compilar.mjs`; CNAME `voto` → `jdvlazio.github.io` en Porkbun; HTTPS obligatorio. Las cuatro páginas abren en 390×844 y el pase reabre sin conexión.
-- Se compiló con `https://voto.otrofestiv.app/api`, que no existe: todo pedido de datos responde «Sin conexión». Es lo esperado hasta conectar la función.
-- Proyecto de Supabase propio: `otrofestiv-voto` (`isyvfjjnlgyewkpufcjs`, us-east-2, plan gratis), con `migracion-propuesta.sql` instalada (migración `voto_publico`) y sin datos. Comprobado: las 13 funciones son idénticas a las locales, 14 tablas con RLS, sin acceso para `anon`, `authenticated` ni `service_role`, y cero avisos de seguridad de Supabase. La función y los datos van ahí, no en el proyecto de la app.
+- Páginas conectadas con la función `voto` de ese proyecto (`verify_jwt=false`, us-east-2), que entra a la base como `voto_servidor` por `aws-1-us-east-2.pooler.supabase.com:6543` con el certificado verificado. Sus claves van en un solo secreto, `VOTO_CONFIG`, que guardó Juan; la copia local está en `.local/internet.json`, fuera del repositorio.
+- **Recorrido probado en internet** (Chromium, 390×844, cámara simulada): inscripción, pase, escaneo, aviso, voto de 4 estrellas guardado en la base y pase sin conexión. También rechaza otros sitios y claves malas. El escaneo llegó directo a la función y el reloj se adelantó cambiando los horarios en la base. Sin probar allá: «Función equivocada», deshacer, acta, teléfonos reales.
+- Quedaron los datos inventados de esa prueba (un festival, un pase, un voto), con los horarios corridos: hay que cargarlos de nuevo antes del ensayo. No se envían correos: el código se lee en el coordinador, en modo prueba.
+- Proyecto de Supabase propio: `otrofestiv-voto` (`isyvfjjnlgyewkpufcjs`, us-east-2, plan gratis), con `migracion-propuesta.sql` instalada (migración `voto_publico`). Comprobado: las 13 funciones son idénticas a las locales, 14 tablas con RLS, sin acceso para `anon`, `authenticated` ni `service_role`, y cero avisos de seguridad de Supabase. La función y los datos van ahí, no en el proyecto de la app.
 - El límite gratis es de dos proyectos activos por persona dueña o administradora, sumando todas sus organizaciones (documentación de Supabase).
 
 **Antes del ensayo: falta, cada paso con el sí de Juan**
 - Verificar el dominio en la cuenta de GitHub (TXT `_github-pages-challenge-jdvlazio`). Al retirar la dirección, borrar primero el DNS.
-- Publicar de nuevo las páginas con la dirección real de la función.
 - Decidir si se borra el espacio `voto` de prueba (datos inventados) que quedó en el proyecto de la app.
-- Aplicar el ingreso de `voto_servidor` (`funcion/ingreso.sql`, sin aplicar) y cerrar su acceso a `net`, sin resolver.
-- Desplegar la función (`verify_jwt=false`, región us-east-2), sus secretos y la tarea programada de avisos.
-- Probar allá lo que el computador no puede: pooler en modo transacción, certificado de la base y permiso para tablas temporales, que usan corregir, deshacer y el acta.
-- Solo correos inventados, clave de coordinador nueva, modo prueba apagado al terminar.
+- Tarea programada de avisos: sin crear; por ahora `avisar` se llama a mano.
+- Probar allá «Función equivocada», deshacer y el acta.
+- Cargar funciones con horarios del día del ensayo.
+- Solo correos inventados, modo prueba apagado al terminar.
 
 **Antes del piloto**
 - Límites por IP, por correo y totales al pedir código (`nucleo.mjs:55`); hoy solo hay espera de 60 s por correo.
