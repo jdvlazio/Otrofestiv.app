@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { crear, llavesNuevas, sembrar } from './nucleo.mjs';
-import { pasarela, rango } from './wallet.mjs';
+import { pasarela, rango } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
 
 const aca = r => new URL(r, import.meta.url);
 const LOCAL = new URL(process.env.VOTO_DATOS ? `file://${process.env.VOTO_DATOS}/` : './.local/', import.meta.url);
@@ -57,20 +57,22 @@ async function relleno(f) {
 }
 const sesion = async (b, f) => { const p = await api.deSesion(b.sesion); return p ? f(p) : { error: 'sesion' }; };
 // Apple Wallet: la página pide un enlace que vence en dos minutos y el iPhone lo abre. La sesión nunca va en la dirección.
-const armar = pasarela(), vales = new Map();
+const armar = pasarela(), armarGoogle = pasarelaGoogle(URL_BASE), vales = new Map();
 const valeWallet = p => {
   if (!armar) return { error: 'wallet' };
   for (const [k, v] of vales) if (v.vence < Date.now()) vales.delete(k);
   const t = crypto.randomBytes(18).toString('base64url'); vales.set(t, { pase: p, vence: Date.now() + 120000 }); return { enlace: `/pase.pkpass?v=${t}` };
 };
-async function paseWallet(t) {
-  const v = vales.get(t); if (!armar || !v || v.vence < Date.now()) return null;
-  const { correo, qr, festival } = await api.verPase(v.pase), f = await api.uno('select min(f.inicio) a,max(f.inicio) b,(select tz from voto.festival) tz from voto.funcion f where not cancelada');
-  return armar({ pase: v.pase, qr, correo, festival, fechas: rango(f.a, f.b, f.tz) });
+async function datosWallet(pase) {
+  const { correo, qr, festival } = await api.verPase(pase), f = await api.uno('select min(f.inicio) a,max(f.inicio) b,(select tz from voto.festival) tz from voto.funcion f where not cancelada');
+  return { pase, qr, correo, festival, fechas: rango(f.a, f.b, f.tz) };
 }
+const paseWallet = async t => { const v = vales.get(t); return armar && v && v.vence > Date.now() ? armar(await datosWallet(v.pase)) : null; };
+// Google Wallet: el enlace ya lleva el pase firmado y lo abre Google.
+const enlaceGoogle = async p => armarGoogle ? { enlace: armarGoogle(await datosWallet(p)) } : { error: 'wallet' };
 const rutas = {
   codigo: b => api.pedirCodigo(b.correo), entrar: b => api.entrar(b.correo, b.codigo),
-  pase: b => sesion(b, async p => ({ ...await api.verPase(p), wallet: !!armar })), wallet: b => sesion(b, valeWallet),
+  pase: b => sesion(b, async p => ({ ...await api.verPase(p), wallet: !!armar, google: !!armarGoogle })), wallet: b => sesion(b, valeWallet), google: b => sesion(b, enlaceGoogle),
   boleta: b => api.verBoleta(b.boleta), votar: b => api.votar(b.boleta, b.puntaje),
   lector: b => api.verLector(b.token), escaneos: b => Array.isArray(b.lista) ? api.subir(b.token, b.lista) : { error: 'lista' },
 };
