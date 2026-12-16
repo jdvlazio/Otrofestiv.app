@@ -2345,11 +2345,24 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .ctx-next-title-row{display:flex;align-items:center;gap:var(--sp-2);margin-bottom:3px}
 .ctx-next-detail{font-size:var(--t-sm);color:var(--gray)}
 .ctx-next-badge{display:inline-flex;align-items:center;gap:var(--sp-1);background:var(--amber);color:var(--black);border-radius:var(--r-pill);padding:3px 10px;font-size:var(--t-sm);font-weight:var(--w-bold)}
-.ctx-next-badge.ending{background:var(--surf);color:var(--white-60);border:1px solid var(--bdr)}
-/* Ventana del Q&A: borde propio (la base no tiene border, así que border-color
-   solo no pinta nada) y va DESPUÉS de .ending para no depender del orden de
-   clases en el markup. */
-.ctx-next-badge.qa-only{background:var(--amber-10);color:var(--amber);border:1px solid var(--amber-30)}
+/* Función de Mi Plan, compacta (Juan, 16 dic 2026): el calendario va primero. El
+   estado, lo que falta y el ajuste de hora comparten UNA línea; la barra y el − / +
+   aparecen al tocarla. En curso la línea mide 44px: es el área táctil del ajuste y
+   no pisa el título. */
+.ctx-header.ctx-funcion{padding:var(--sp-2) var(--sp-4);margin-bottom:var(--sp-2)}
+.ctx-funcion .ctx-aviso{margin-bottom:0;white-space:nowrap}
+.ctx-funcion .ctx-next-row{margin-top:var(--sp-2)}
+.ctx-header.ctx-funcion.en-curso{padding-top:0}
+.ctx-funcion.en-curso .ctx-aviso{height:44px}
+.ctx-funcion.en-curso .ctx-next-row{margin-top:0}
+.ctx-resta{color:var(--white)}
+.ctx-resta.qa-only{color:var(--amber)}
+.ctx-tarde{margin-left:auto;height:44px;min-width:44px;display:flex;align-items:center;justify-content:flex-end;gap:var(--sp-1);background:none;border:0;padding:0;font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);color:var(--white-60);cursor:pointer}
+.ctx-tarde.on{color:var(--amber)}
+.abierta .ctx-tarde span{display:none}
+.abierta .ctx-tarde svg{transform:rotate(180deg)}
+.ctx-header:not(.abierta) .ctx-ajuste{display:none}
+.ctx-funcion .delay-warn{margin-top:var(--sp-2)}
 
 .ctx-suggest-card{display:flex;align-items:center;gap:var(--sp-3);background:var(--surf-2);border:1px solid var(--green-30);border-radius:var(--r);padding:var(--sp-3)}
 .ctx-suggest-badge{background:var(--green-10);border:1px solid var(--green-30);border-radius:var(--r-md);padding:var(--sp-1) var(--sp-2);font-size:var(--t-sm);font-weight:var(--w-display);color:var(--green);flex-shrink:0;text-align:center;line-height:1.3;min-width:46px}

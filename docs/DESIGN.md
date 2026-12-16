@@ -439,6 +439,10 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
 - **Verde / rojo = estado, no pedido.** Verde: en curso (`.ctx-aviso.grn`). Rojo:
   lo grave — retraso confirmado, severidad alta (`.delay-warn`, `.aviso-pill.sev-red`).
 - **Blanco = matiz dentro de una ficha** (`.aviso-txt`).
+- **En Mi Plan el calendario va primero** (Juan, 16 dic 2026): nada nuevo encima de
+  él. La función (`.ctx-funcion`) usa una sola línea: estado, lo que falta
+  (`.ctx-resta`, blanco) y el ajuste de hora (`.ctx-tarde`, gris; ámbar si ya hay
+  retraso marcado). La barra y el − / + se abren al tocarla.
 - **La pastilla y el toast son superficie**, no texto teñido: ahí el fondo ES el
   componente (`.aviso-pill`, `.prio-toast.warn`).
 - **Por qué existe la regla** (Juan, 18 ago 2026): «Plan desactualizado» salió en
