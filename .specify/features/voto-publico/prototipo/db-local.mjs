@@ -6,6 +6,6 @@ import { crear } from './nucleo.mjs';
 
 export async function abrir({ dir, ...resto } = {}) {
   const db = new PGlite(dir);
-  await db.transaction(tx => tx.exec(fs.readFileSync(new URL('./esquema.sql', import.meta.url), 'utf8')));
+  for (const f of ['esquema', 'limites']) await db.transaction(tx => tx.exec(fs.readFileSync(new URL(`./${f}.sql`, import.meta.url), 'utf8')));
   return crear({ db, ...resto });
 }

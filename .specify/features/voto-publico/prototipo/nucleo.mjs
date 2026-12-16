@@ -3,6 +3,7 @@
 // o Postgres en la función (funcion/index.ts). Basta con que tenga query(sql, parámetros) → { rows }. Acá no se crea el esquema.
 import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
+import { isIP } from 'node:net';
 
 const b64 = b => Buffer.from(b).toString('base64url');
 const azar = (n = 16) => b64(crypto.randomBytes(n));
@@ -20,7 +21,17 @@ export function normalizar(correo) {
   return u ? `${u}@${d}` : null;
 }
 
-export async function crear({ db, llaves, ahora = () => new Date(), url = '' } = {}) {
+// Códigos por hora. El de la red es amplio a propósito: en un festival mucha gente sale a internet por la misma dirección.
+export const LIMITES = { correo: 20, correoRed: 5, red: 300, total: 2000 };
+// IPv4 entera; en IPv6, la red de la casa o del operador (/64), porque cada aparato puede cambiar el resto cuando quiera.
+export function red(ip) {
+  const x = String(ip ?? '').trim().split('%')[0].replace(/^::ffff:(?=\d+\.)/i, '');
+  if (isIP(x) !== 6) return isIP(x) ? x : null;
+  const [a, b] = new URL(`http://[${x}]`).hostname.slice(1, -1).split('::').map(y => y ? y.split(':') : []);
+  return (b ? [...a, ...Array(8 - a.length - b.length).fill('0'), ...b] : a).slice(0, 4).join(':');
+}
+
+export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
   const { privada, publica, secreto } = llaves;
@@ -47,19 +58,17 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '' } =
     `insert into voto.mensaje(correo,pase,funcion,tipo,texto,enlace,creado) values($1,$2,$3,$4,$5,$6,$7) on conflict do nothing`,
     [correo, x.pase ?? null, x.funcion ?? null, tipo, texto, x.enlace ?? null, ahora()]);
 
+  const tope = { ...LIMITES, ...limites };
   const api = {
     db, q, uno, qrDe, leerQr, boleta, leerBoleta, ahora,
 
-    async pedirCodigo(correo) {
-      const n = normalizar(correo), t = ahora();
+    // ip: la dirección que vio el servidor, nunca un dato que mande la página. Se guarda solo un resumen con secreto.
+    async pedirCodigo(correo, ip) {
+      const n = normalizar(correo), r = red(ip);
       if (!n) return { error: 'correo' };
-      const previo = await uno('select creado from voto.codigo where correo_norm=$1', [n]);
-      if (previo && t - previo.creado < 60000 && t >= previo.creado) return { error: 'espera', segundos: Math.ceil(60 - (t - previo.creado) / 1000) };
       const codigo = String(crypto.randomInt(0, 1e6)).padStart(6, '0');
-      await q(`insert into voto.codigo values($1,$2,$3,$4,0) on conflict(correo_norm) do update
-        set hash=excluded.hash,creado=excluded.creado,vence=excluded.vence,intentos=0`, [n, hash(`${n}|${codigo}`), t, new Date(+t + 600000)]);
-      await mandar(String(correo).trim(), 'codigo', `Tu código es ${codigo}`);
-      return { ok: true };
+      return (await uno('select voto.pedir_codigo($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) r', [n, String(correo).trim(), hash(`${n}|${codigo}`), `Tu código es ${codigo}`,
+        r && hash(`red|${r}`), ahora(), tope.correo, tope.correoRed, tope.red, tope.total])).r;
     },
     async entrar(correo, codigo) {
       const n = normalizar(correo), t = ahora();
@@ -130,7 +139,9 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '' } =
     },
 
     async avisar() {
-      const t = ahora(), lista = await q('select * from voto.avisos($1)', [t]);
+      const t = ahora();
+      await q('delete from voto.pedido where hora<=$1', [new Date(+t - 36e5)]);
+      const lista = await q('select * from voto.avisos($1)', [t]);
       if (lista.length) await q(`insert into voto.mensaje(correo,pase,funcion,tipo,texto,enlace,creado)
         select correo,pase,funcion,tipo,texto,enlace,$2 from jsonb_to_recordset($1::text::jsonb)
           as x(correo text,pase text,funcion text,tipo text,texto text,enlace text) on conflict do nothing`,

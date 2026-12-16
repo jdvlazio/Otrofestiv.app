@@ -13,7 +13,7 @@ export async function prender() {
   await pg.initialise(); await pg.start();
   const entrar = (base, o = {}, quien = 'postgres') => postgres(`postgres://${quien}:local@127.0.0.1:${port}/${base}`, { prepare: false, max: 3, onnotice() {}, ...o }), jefe = entrar('postgres', { max: 1 });
   await jefe.unsafe('create role anon; create role authenticated; create role service_role'); await jefe.unsafe('create database plantilla');
-  const p = entrar('plantilla', { max: 1 }); await p.begin(t => t.unsafe(leer('../migracion-propuesta.sql'))); await p.unsafe(leer('../funcion/ingreso.sql')); await p.unsafe(`alter role voto_servidor password 'local'`); await p.end();
+  const p = entrar('plantilla', { max: 1 }); await p.begin(t => t.unsafe(leer('../migracion-propuesta.sql'))); await p.begin(t => t.unsafe(leer('../migracion-limites.sql'))); await p.unsafe(leer('../funcion/ingreso.sql')); await p.unsafe(`alter role voto_servidor password 'local'`); await p.end();
   let n = 0; const abiertas = [];
   return { port, jefe,
     nueva: async () => { const b = `b${++n}`; await jefe.unsafe(`create database ${b} template plantilla`); return b; },

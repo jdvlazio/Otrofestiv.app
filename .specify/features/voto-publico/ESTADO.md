@@ -93,7 +93,11 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 - Solo correos inventados, modo prueba apagado al terminar.
 
 **Antes del piloto**
-- Límites por IP, por correo y totales al pedir código (`nucleo.mjs:55`); hoy solo hay espera de 60 s por correo.
+- Límites al pedir códigos: hechos y probados en el computador (16 dic, `limites.sql`, `LIMITES` en `nucleo.mjs`). Por hora: 5 por email desde una misma red, 20 por email en total, 300 por red, 2000 en total; sigue la espera de 60 s. Los números son una propuesta, sin medir. SIN DESPLEGAR.
+  - Para ponerlo en internet, en este orden: `migracion-limites.sql` (nunca durante una función: bloquea las tablas un momento), páginas, función. Una base nueva necesita las dos migraciones. Al desplegar, comprobar que `cf-connecting-ip` llega y que el visitante no puede inventarlo: Supabase no lo documenta. Si falta, la función lo deja en el registro.
+  - Los topes se cambian con `VOTO_LIMITES` (JSON) sin tocar el programa.
+  - Queda abierto: quien tenga unas 7 redes puede llenar el total y dejar a todos sin códigos por una hora. Falta decidir un control antirobots y un aviso al acercarse al tope. Comparar 300 por red con el aforo si la sala tiene un solo wifi.
+  - Textos nuevos, por aprobar por Juan: «Usá el último código enviado. Podés pedir otro en N min.» y «No podemos enviarte un código ahora. Probá en N min.»
 - `voto.sesion` con vencimiento y cierre; un acceso por coordinador.
 - iPhone: Safari puede borrar lo guardado tras siete días de uso sin abrir el sitio; hace falta Wallet o QR por correo.
 - Autorización de datos personales (sin revisar la ley), plazo de borrado, no guardar códigos en claro, `voto` en el respaldo.

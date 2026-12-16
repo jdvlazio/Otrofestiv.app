@@ -8,10 +8,10 @@ before(async () => { pg = await prender(); }); after(() => pg.apagar(), { timeou
 
 // Cuatro servidores distintos sobre la misma base, tres conexiones cada uno: 12 de las 15 que el rol permite. Se cierran antes de la siguiente.
 let abiertas = [];
-async function mundo() {
+async function mundo(x = {}) {
   await Promise.all(abiertas.map(x => x.end({ timeout: 2 }))); abiertas = [];
   let t = H('10T18:00'); const b = await pg.nueva(), llaves = llavesNuevas();
-  const s = await Promise.all([0, 1, 2, 3].map(() => { const x = pg.como(b, 'voto_servidor', { max: 3 }); abiertas.push(x); return crear({ db: conexion(x), llaves, ahora: () => t }); })), m = s[0];
+  const s = await Promise.all([0, 1, 2, 3].map(() => { const c = pg.como(b, 'voto_servidor', { max: 3 }); abiertas.push(c); return crear({ db: conexion(c), llaves, ahora: () => t, ...x }); })), m = s[0];
   await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`); await m.q(`insert into voto.obra values('A','Obra A','a'),('B','Obra B','b')`);
   for (const [f, o] of [['f1', 'A'], ['f2', 'B']]) await m.q('insert into voto.funcion(id,obra,sala,inicio,duracion) values($1,$2,$3,$4,90)', [f, o, 'S', H('10T19:00')]);
   await m.q(`insert into voto.pase select 'p'||i,'p'||i||'@x.co','p'||i||'@x.co',$1 from generate_series(1,${N}) i`, [t]);
@@ -59,6 +59,13 @@ test('veinte intentos de código a la vez gastan cinco, y un código sirve una v
   await Promise.all(Array.from({ length: 20 }, (_, i) => s[i % 4].entrar('a@x.co', malo))); assert.equal((await m.uno('select intentos from voto.codigo')).intentos, 5); assert.equal((await m.entrar('a@x.co', c)).error, 'codigo');
   hora('10T18:05'); await m.pedirCodigo('a@x.co'); const d = await codigo('a@x.co'), r = await Promise.all(s.map(x => x.entrar('a@x.co', d)));
   assert.equal(r.filter(x => x.sesion).length, 1); assert.equal(await cuenta(m, `voto.pase where correo_norm='a@x.co'`), 1);
+});
+test('pedidos de código a la vez: ninguno pasa la espera ni los topes', async () => {
+  const { s, m } = await mundo({ limites: { red: 10, total: 25 } }), ok = r => r.filter(x => x.ok).length;
+  assert.equal(ok(await Promise.all(Array.from({ length: 20 }, (_, i) => s[i % 4].pedirCodigo('a@x.co', '9.9.9.9')))), 1);
+  assert.equal(ok(await Promise.all(Array.from({ length: 40 }, (_, i) => s[i % 4].pedirCodigo(`b${i}@x.co`, '1.1.1.1')))), 10);
+  assert.equal(ok(await Promise.all(Array.from({ length: 40 }, (_, i) => s[i % 4].pedirCodigo(`c${i}@x.co`, `2.2.2.${i}`)))), 14);
+  assert.equal(await cuenta(m, 'voto.mensaje'), 25); assert.equal(await cuenta(m, 'voto.pedido'), 25);
 });
 test('dos tareas de avisos a la vez no mandan dos veces el mismo', async () => {
   const { s, m, v, lote, hora } = await mundo(); hora('10T18:56'); await m.subir(v.token, await lote('f1')); hora('10T21:30');

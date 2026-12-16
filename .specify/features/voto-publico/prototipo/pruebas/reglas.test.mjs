@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { llavesNuevas, normalizar } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { base, POSTGRES } from './motor.mjs';
+import { llavesNuevas, normalizar, red } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { base, POSTGRES } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`); // '10T19:00'
-async function mundo() {
+async function mundo(x = {}) {
   let t = H('10T12:00');
-  const m = await base({ llaves: llavesNuevas(), ahora: () => t });
+  const m = await base({ llaves: llavesNuevas(), ahora: () => t, ...x });
   m.hora = s => { t = H(s); };
   await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
   await m.q(`insert into voto.obra values('A','Obra A','a'),('B','Obra B','b')`);
@@ -44,6 +44,35 @@ test('código: espera de 60 s, cinco intentos, vence a los 10 min y sirve una ve
   assert.equal((await m.entrar('a@x.co', d)).error, 'codigo', 'no se reutiliza');
   m.hora('10T12:04'); await m.pedirCodigo('a@x.co'); const e = await m.codigo('a@x.co');
   m.hora('10T12:15'); assert.equal((await m.entrar('a@x.co', e)).error, 'codigo', 'vencido');
+});
+test('límites: por correo, por red y en total, cada uno por una hora', async () => {
+  const pedir = (m, c, ip) => m.pedirCodigo(c, ip);
+  let m = await mundo({ limites: { correoRed: 2 } });
+  await pedir(m, 'a+1@x.co'); m.hora('10T12:02'); await pedir(m, 'a+2@x.co'); m.hora('10T12:04');
+  assert.deepEqual(await pedir(m, 'a@x.co'), { error: 'limite', minutos: 56, vigente: true }, 'el alias no da más pedidos');
+  assert.ok((await m.entrar('a@x.co', await m.codigo('a+2@x.co'))).sesion, 'el último código sigue sirviendo');
+  assert.equal((await pedir(m, 'a@x.co')).vigente, false);
+  assert.ok((await pedir(m, 'a@x.co', '9.9.9.9')).ok, 'desde otra red todavía puede'); m.hora('10T12:06'); await pedir(m, 'a@x.co', '9.9.9.9');
+  for (let i = 0; i < 5; i++) await m.entrar('a@x.co', 'nada');
+  m.hora('10T12:08'); assert.equal((await pedir(m, 'a@x.co', '9.9.9.9')).vigente, false, 'sin intentos, el código no sirve');
+  m.hora('10T12:59'); assert.equal((await pedir(m, 'a@x.co')).minutos, 1); m.hora('10T13:00'); assert.ok((await pedir(m, 'a@x.co')).ok);
+  m = await mundo({ limites: { red: 2 } });
+  for (const c of ['a', 'b']) assert.ok((await pedir(m, `${c}@x.co`, '190.1.1.1')).ok);
+  assert.deepEqual(await pedir(m, 'c@x.co', '::ffff:190.1.1.1'), { error: 'limite', minutos: 60, vigente: false });
+  assert.ok((await pedir(m, 'c@x.co', '190.1.1.2')).ok); assert.ok((await pedir(m, 'd@x.co')).ok, 'sin dirección no hay tope por red');
+  assert.equal((await m.q(`select 1 from voto.pedido where red like '%190%'`)).length, 0, 'la dirección no queda a la vista');
+  m.hora('10T13:00'); assert.ok((await pedir(m, 'e@x.co', '190.1.1.1')).ok); assert.equal((await m.q('select 1 from voto.pedido')).length, 1, 'lo viejo se borra');
+  m.hora('10T14:00'); await m.avisar(); assert.equal((await m.q('select 1 from voto.pedido')).length, 0, 'también lo borra la tarea de avisos');
+  m = await mundo({ limites: { correo: 2 } });
+  for (const i of [1, 2]) { m.hora(`10T12:0${i * 2}`); assert.ok((await pedir(m, 'a@x.co', `1.1.1.${i}`)).ok); }
+  m.hora('10T12:06'); assert.equal((await pedir(m, 'a@x.co', '1.1.1.3')).error, 'limite', 'tope del email entre todas las redes');
+  m = await mundo({ limites: { total: 2 } });
+  await pedir(m, 'a@x.co', '1.1.1.1'); await pedir(m, 'b@x.co', '2.2.2.2'); assert.equal((await pedir(m, 'c@x.co', '3.3.3.3')).error, 'limite');
+  assert.equal((await m.q('select 1 from voto.mensaje')).length, 2, 'lo rechazado no manda nada');
+});
+test('red: IPv4 entera, IPv6 por /64, lo demás nada', () => {
+  assert.equal(red('190.1.1.1'), '190.1.1.1'); assert.equal(red('2800:E2:1:2:aaaa::1'), red('2800:e2:1:2:b:c:d:e')); assert.notEqual(red('2800:e2:1:2::1'), red('2800:e2:1:3::1'));
+  assert.equal(red('fe80::1%en0'), red('fe80::2')); assert.equal(red('::1'), '0:0:0:0'); for (const x of [null, '', 'hola', '1.1.1.1, 2.2.2.2']) assert.equal(red(x), null);
 });
 test('un QR inventado o alterado no entra', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'), b = await m.sacar('b@x.co');

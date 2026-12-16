@@ -12,7 +12,7 @@ try {
   execFileSync('node', ['compilar.mjs', API, WEB, `${T}/sitio`], { cwd: raiz });
   // Como GitHub Pages: archivos tal cual, sin cabeceras de protección propias.
   sitio = http.createServer((q, r) => { const a = path.join(`${T}/sitio`, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.existsSync(a) ? r.writeHead(200, { 'content-type': MIME[a.split('.').pop()] ?? 'text/plain' }).end(fs.readFileSync(a)) : r.writeHead(404).end(); }).listen(8561, '127.0.0.1');
-  const env = { PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: COORD, VOTO_PRUEBA: '1' };
+  const env = { PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: COORD, VOTO_PRUEBA: '1', VOTO_LIMITES: '{"red":2}' };
   const deno = e => spawn('deno', ['run', '--no-check', '--allow-env', '--allow-net', '--allow-read', '--allow-sys', 'funcion/index.ts'], { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] });
   // Con cualquier otro usuario de la base, no arranca.
   const mala = deno({ ...env, VOTO_DB_URL: env.VOTO_DB_URL.replace('voto_servidor', 'postgres') }); let dijo = ''; mala.stderr.on('data', d => { dijo += d; }); assert.notEqual(await new Promise(r => mala.on('exit', r)), 0); assert.match(dijo, /tiene que entrar como voto_servidor/);
@@ -27,6 +27,11 @@ try {
   for (const r of ['wallet', 'google', 'constructor', '']) assert.deepEqual(await json(r), { error: 'ruta' }, r);
   assert.deepEqual(await json('avisar', { clave: COORD }), { error: 'clave' }); assert.deepEqual(await json('avisar', { clave: AVISOS }), { avisos: 0 });
   assert.equal((await llamar('pase', {}, { method: 'GET', body: undefined })).status, 405); assert.equal((await llamar('pase', {}, { body: '{' })).status, 400); assert.equal((await llamar('pase', {}, { body: `"${'x'.repeat(200001)}"` })).status, 413); assert.equal((await llamar('pase', {}, { method: 'OPTIONS', body: undefined })).status, 204);
+
+  // El tope por red usa la dirección de Cloudflare; la que inventa el visitante no cuenta.
+  const desde = (correo, ip, otra) => json('codigo', { correo, ip: otra }, { headers: { origin: WEB, 'cf-connecting-ip': ip, 'x-forwarded-for': otra } });
+  assert.ok((await desde('t1@ejemplo.test', '190.1.1.1', '5.5.5.1')).ok); assert.ok((await desde('t2@ejemplo.test', '190.1.1.1', '5.5.5.2')).ok);
+  assert.equal((await desde('t3@ejemplo.test', '190.1.1.1', '5.5.5.3')).error, 'limite'); assert.ok((await desde('t3@ejemplo.test', '190.1.1.2', '5.5.5.3')).ok);
 
   // Las tres páginas en el navegador, con la protección que llevan adentro.
   b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] }); const errores = [];

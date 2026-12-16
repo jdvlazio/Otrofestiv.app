@@ -10,7 +10,7 @@ const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', {
 function inscripcion(error) {
   const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
   pintar(encabezado(), hoja('Votá por la mejor obra', 'Un solo pase para todas las funciones.', async () => { correo = campo.value; const r = await enviar('codigo', { correo });
-    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : inscripcion(r.error === 'red' ? SIN_RED : 'Revisá tu email.'); }, campo, error, 'Enviar código'));
+    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${r.minutos} min.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${r.minutos} min.`) : inscripcion(r.error === 'red' ? SIN_RED : 'Revisá tu email.'); }, campo, error, 'Enviar código'));
 }
 function codigo(error) {
   const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 6, required: true, 'aria-label': 'Código' });

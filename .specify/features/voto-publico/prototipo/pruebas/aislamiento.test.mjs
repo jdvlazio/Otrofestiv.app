@@ -6,22 +6,26 @@ import { execFileSync } from 'node:child_process';
 import { PGlite } from '@electric-sql/pglite';
 
 const sql = execFileSync('node', [new URL('../migracion.mjs', import.meta.url).pathname], { encoding: 'utf8' });
+const limites = execFileSync('node', [new URL('../migracion.mjs', import.meta.url).pathname, 'limites'], { encoding: 'utf8' });
 async function base() {
   const db = new PGlite();
   await db.exec('create role anon; create role authenticated; create role service_role; create table public.de_la_app(x int)');
   await db.transaction(tx => tx.exec(sql));
+  await db.transaction(tx => tx.exec(limites));
   return db;
 }
 const no = (db, q) => assert.rejects(db.query(q), /permission denied/);
 
 test('la migración guardada es la que sale de los dos archivos', () =>
   assert.equal(fs.readFileSync(new URL('../migracion-propuesta.sql', import.meta.url), 'utf8'), sql));
+test('la de los límites también', () =>
+  assert.equal(fs.readFileSync(new URL('../migracion-limites.sql', import.meta.url), 'utf8'), limites));
 
 test('solo voto_servidor entra a voto, y no lee la app ni borra el registro', async () => {
   const db = await base();
   for (const r of ['anon', 'authenticated', 'service_role']) {
     await db.exec('reset role; set role ' + r);
-    await no(db, 'select * from voto.pase'); await no(db, 'select voto.cierre_general()');
+    await no(db, 'select * from voto.pase'); await no(db, 'select voto.cierre_general()'); await no(db, 'select * from voto.pedido');
   }
   await db.exec('reset role; set role voto_servidor');
   await db.query('select * from voto.pase');

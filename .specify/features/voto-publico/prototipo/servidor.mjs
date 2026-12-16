@@ -43,7 +43,7 @@ const api = await abrir({ dir: de('db').pathname, llaves, ahora: () => new Date(
 if (!(await api.q('select 1 from voto.festival')).length) await sembrar(api, api.ahora());
 
 async function reiniciar() {
-  await api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria');
+  await api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.pedido,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria');
   reloj(0); await sembrar(api, api.ahora()); return { ok: true };
 }
 // Público ficticio, solo para que el acta tenga con qué probarse. Entra por fuera de las reglas a propósito.
@@ -94,7 +94,7 @@ https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readF
     }
     let txt = ''; for await (const t of req) { txt += t; if (txt.length > TOPE) return dar(413, 'text/plain', 'Demasiado'); }
     const b = JSON.parse(txt || '{}'), [, , uno, dos] = ruta.split('/');
-    const r = await responder(uno, dos, b);
+    const r = await responder(uno, dos, b, req.socket.remoteAddress);
     dar(200, 'application/json', JSON.stringify(r));
   } catch (e) { console.error(e.message); if (!res.headersSent) dar(500, 'application/json', '{"error":"servidor"}'); }
 }).listen(PUERTO, () => {

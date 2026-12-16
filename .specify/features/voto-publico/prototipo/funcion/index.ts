@@ -19,7 +19,10 @@ const sql = postgres(direccion.href, { prepare: false, max: 3, idle_timeout: 20,
 const db = conexion(sql);
 
 const privada = crypto.createPrivateKey(secreto('VOTO_LLAVE').replaceAll('\\n', '\n'));
-const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') } });
+const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') },
+  // Opcional, en JSON: cambia los topes de códigos sin tocar el programa.
+  limites: JSON.parse(leerla('VOTO_LIMITES') || '{}') });
+let avisoRed = false;
 const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
 const responder = atender({
   // La llama una tarea programada, con su propia clave.
@@ -40,6 +43,10 @@ Deno.serve({ port: +(Deno.env.get('PORT') || 8000) }, async req => {
     let b; try { b = JSON.parse(txt || '{}'); } catch { return dar(400, { error: 'datos' }); }
     // En Supabase la dirección llega con el nombre de la función adelante: /voto/pase.
     const partes = new URL(req.url).pathname.split('/').filter(Boolean); if (partes[0] === 'voto') partes.shift();
-    return dar(200, await responder(partes[0], partes[1], b));
+    // Solo el encabezado de Cloudflare, que está delante de Supabase: x-forwarded-for lo puede inventar el visitante.
+    // Si falta, quedan el tope por correo y el total. Al desplegar, probar que uno inventado no llegue hasta acá.
+    const ip = req.headers.get('cf-connecting-ip');
+    if (!ip && partes[0] === 'codigo' && !avisoRed) { avisoRed = true; console.error('Sin cf-connecting-ip: el tope por red no funciona'); }
+    return dar(200, await responder(partes[0], partes[1], b, ip));
   } catch (e) { console.error((e as Error).message); return dar(500, { error: 'servidor' }); }
 });
