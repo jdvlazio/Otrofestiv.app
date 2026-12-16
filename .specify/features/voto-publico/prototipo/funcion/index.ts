@@ -8,8 +8,10 @@ import { conexion } from '../db-postgres.mjs';
 import { publicas, coordinacion, atender, igual, TOPE } from '../api.mjs';
 
 const falta = (n: string) => { throw new Error(`Falta ${n}`); };
-const secreto = (n: string) => Deno.env.get(n) || falta(n);
-const direccion = new URL(secreto('VOTO_DB_URL')), origen = new URL(secreto('VOTO_ORIGEN')).origin, ca = Deno.env.get('VOTO_DB_CA');
+// En Supabase todo va en un solo secreto, VOTO_CONFIG: estos mismos nombres en JSON y base64. Así se pega una sola vez.
+const caja = JSON.parse(atob(Deno.env.get('VOTO_CONFIG') || 'e30='));
+const leerla = (n: string): string | undefined => caja[n] ?? Deno.env.get(n), secreto = (n: string) => leerla(n) || falta(n);
+const direccion = new URL(secreto('VOTO_DB_URL')), origen = new URL(secreto('VOTO_ORIGEN')).origin, ca = leerla('VOTO_DB_CA');
 if (!/^voto_servidor(\.|$)/.test(direccion.username)) throw new Error('VOTO_DB_URL tiene que entrar como voto_servidor');
 const local = ['127.0.0.1', 'localhost'].includes(direccion.hostname);
 // El pooler en modo transacción no admite sentencias preparadas.
@@ -22,7 +24,7 @@ const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
 const responder = atender({
   // La llama una tarea programada, con su propia clave.
   rutas: { ...publicas(api), avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
-  coord: coordinacion(api, { prueba: Deno.env.get('VOTO_PRUEBA') === '1', controles: false, url: origen }), clave: secreto('VOTO_CLAVE_COORD'),
+  coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }), clave: secreto('VOTO_CLAVE_COORD'),
 });
 
 const fijas = { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', vary: 'Origin' };
