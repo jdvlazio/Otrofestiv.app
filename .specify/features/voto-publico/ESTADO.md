@@ -50,9 +50,10 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 
 ## Espacio de votación en internet (16 dic)
 
-- Juan decidió usar la base de la app, en un esquema aparte (`voto`) y con datos inventados. **Sin aplicar todavía**: rechazó la primera ventana por el aviso de «destructive operations» y pidió una revisión senior.
+- Juan decidió usar la base de la app, en un esquema aparte (`voto`) y con datos inventados. **Aplicada el 16 dic** como `0011_voto_publico_prueba`, con su sí. Copia en `supabase/migrations/`; desde ahora los cambios van en una migración nueva.
+- Probado allá como `voto_servidor` con 4 pases inventados: entrada, repetido, a deshora, cancelada, votos, rechazos y acta. La app quedó igual (huellas de permisos y funciones, conteos). Sin probar allá: «Función equivocada», deshacer y avisos.
 - `node migracion.mjs > migracion-propuesta.sql` arma la migración desde `esquema.sql` + `aislar.sql`; `pruebas/aislamiento.test.mjs` la aplica entera y prueba quién entra.
 - Revisión independiente: nada bloquea. Corregido: rol reutilizado en silencio, carreras entre escanear/resolver/votar y las correcciones en bloque, índice de escaneos, acta sin festival o sin funciones, un solo festival exigido, registro sin borrar.
-- Sin probar: dos conexiones a la vez y Postgres 17 real (PGlite trae otra versión).
+- Sin probar: dos conexiones a la vez.
 - Antes del primer festival real: sumar `voto` al respaldo; congelar el acta al cerrar; ingreso propio para `voto_servidor`. En producción ese rol alcanzaría también `net` (cola y respuestas de pg_net), abierto a todos los roles por Supabase: resolver antes de darle ingreso.
 - Falta decidir dónde se alojan las páginas: una Edge Function no sirve HTML en el dominio por defecto.
