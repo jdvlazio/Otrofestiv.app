@@ -75,15 +75,23 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 - El pase consulta al volver a la página y cada 60 s (antes 5 s); el coordinador, cada 10 s (antes 3 s). Los escaneos van en lotes de 20 y una sola consulta.
 - `pruebas/internet.mjs` corre las páginas en una dirección, la función en otra y un Postgres real: inscripción, escaneo, aviso, voto y abrir sin conexión.
 
+**En internet desde el 16 dic (con el sí de Juan)**
+- `https://voto.otrofestiv.app`: repositorio público `jdvlazio/voto.otrofestiv.app`, solo con la salida de `compilar.mjs`; CNAME `voto` → `jdvlazio.github.io` en Porkbun; HTTPS obligatorio. Las cuatro páginas abren en 390×844 y el pase reabre sin conexión.
+- Se compiló con `https://voto.otrofestiv.app/api`, que no existe: todo pedido de datos responde «Sin conexión». Es lo esperado hasta conectar la función.
+- Proyecto de Supabase propio: `otrofestiv-voto` (`isyvfjjnlgyewkpufcjs`, us-east-2, plan gratis), vacío. La función y los datos van ahí, no en el proyecto de la app.
+- El límite gratis es de dos proyectos activos por persona dueña o administradora, sumando todas sus organizaciones (documentación de Supabase).
+
 **Antes del ensayo: falta, cada paso con el sí de Juan**
-- Verificar el dominio en GitHub, agregarlo al repositorio de las páginas y después crear el DNS; al retirar, borrar primero el DNS.
+- Instalar `migracion-propuesta.sql` en `otrofestiv-voto`: se intentó el 16 dic, la confirmación de Supabase venció y no quedó nada aplicado.
+- Verificar el dominio en la cuenta de GitHub (TXT `_github-pages-challenge-jdvlazio`). Al retirar la dirección, borrar primero el DNS.
+- Publicar de nuevo las páginas con la dirección real de la función.
+- Decidir si se borra el espacio `voto` de prueba (datos inventados) que quedó en el proyecto de la app.
 - Aplicar el ingreso de `voto_servidor` (`funcion/ingreso.sql`, sin aplicar) y cerrar su acceso a `net`, sin resolver.
 - Desplegar la función (`verify_jwt=false`, región us-east-2), sus secretos y la tarea programada de avisos.
 - Probar allá lo que el computador no puede: pooler en modo transacción, certificado de la base y permiso para tablas temporales, que usan corregir, deshacer y el acta.
 - Solo correos inventados, clave de coordinador nueva, modo prueba apagado al terminar.
 
 **Antes del piloto**
-- Proyecto de Supabase aparte: toda función recibe por defecto llaves de toda la base del proyecto (docs de secretos de Edge Functions).
 - Límites por IP, por correo y totales al pedir código (`nucleo.mjs:55`); hoy solo hay espera de 60 s por correo.
 - `voto.sesion` con vencimiento y cierre; un acceso por coordinador.
 - iPhone: Safari puede borrar lo guardado tras siete días de uso sin abrir el sitio; hace falta Wallet o QR por correo.
