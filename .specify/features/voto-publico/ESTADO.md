@@ -78,11 +78,10 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 **En internet desde el 16 dic (con el sí de Juan)**
 - `https://voto.otrofestiv.app`: repositorio público `jdvlazio/voto.otrofestiv.app`, solo con la salida de `compilar.mjs`; CNAME `voto` → `jdvlazio.github.io` en Porkbun; HTTPS obligatorio. Las cuatro páginas abren en 390×844 y el pase reabre sin conexión.
 - Se compiló con `https://voto.otrofestiv.app/api`, que no existe: todo pedido de datos responde «Sin conexión». Es lo esperado hasta conectar la función.
-- Proyecto de Supabase propio: `otrofestiv-voto` (`isyvfjjnlgyewkpufcjs`, us-east-2, plan gratis), vacío. La función y los datos van ahí, no en el proyecto de la app.
+- Proyecto de Supabase propio: `otrofestiv-voto` (`isyvfjjnlgyewkpufcjs`, us-east-2, plan gratis), con `migracion-propuesta.sql` instalada (migración `voto_publico`) y sin datos. Comprobado: las 13 funciones son idénticas a las locales, 14 tablas con RLS, sin acceso para `anon`, `authenticated` ni `service_role`, y cero avisos de seguridad de Supabase. La función y los datos van ahí, no en el proyecto de la app.
 - El límite gratis es de dos proyectos activos por persona dueña o administradora, sumando todas sus organizaciones (documentación de Supabase).
 
 **Antes del ensayo: falta, cada paso con el sí de Juan**
-- Instalar `migracion-propuesta.sql` en `otrofestiv-voto`: se intentó el 16 dic, la confirmación de Supabase venció y no quedó nada aplicado.
 - Verificar el dominio en la cuenta de GitHub (TXT `_github-pages-challenge-jdvlazio`). Al retirar la dirección, borrar primero el DNS.
 - Publicar de nuevo las páginas con la dirección real de la función.
 - Decidir si se borra el espacio `voto` de prueba (datos inventados) que quedó en el proyecto de la app.
