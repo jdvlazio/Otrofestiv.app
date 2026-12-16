@@ -13,7 +13,7 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - El voto abre 30 min después del fin. Mínimo 5 votos. Acta tras el cierre general.
 
 ## Probar
-`cd prototipo && npm ci && npm run probar` (16 dic: 29/29 reglas y RECORRIDO OK).
+`cd prototipo && npm ci && npm run probar` (16 dic: 33/33 pruebas y RECORRIDO OK).
 
 ## Falta
 1. Probar en iPhone real: cámara, Safari y deslizar las estrellas. Juan tiene dos iPhone y no tiene Android.
@@ -48,5 +48,11 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - Coordinador, en el servidor: corregido el 16 dic el tope del conteo (99.999) y lo de prueba, que solo existe en modo prueba. PENDIENTE: corregir una función puede aplazar el acta sin tope; aceptar un pase después del mediodía no le reabre el voto.
 - Coordinador, decide Juan: tope de aplazamiento, cuánto se reabre el voto a un pase aceptado tarde, botón para retirar voluntarios (la ruta `baja` existe) y los textos nuevos.
 
-## Servidor de prueba en internet (16 dic)
-- Juan autorizó crearlo en su cuenta de Supabase, separado de la app. No se creó: el plan gratis admite 2 proyectos activos y ya están `Otrofestiv.app` y `la-primada`. Falta que Juan elija: plan pago (desde $45 al mes en total, con 3 proyectos), o liberar un lugar.
+## Espacio de votación en internet (16 dic)
+
+- Juan decidió usar la base de la app, en un esquema aparte (`voto`) y con datos inventados. **Sin aplicar todavía**: rechazó la primera ventana por el aviso de «destructive operations» y pidió una revisión senior.
+- `node migracion.mjs > migracion-propuesta.sql` arma la migración desde `esquema.sql` + `aislar.sql`; `pruebas/aislamiento.test.mjs` la aplica entera y prueba quién entra.
+- Revisión independiente: nada bloquea. Corregido: rol reutilizado en silencio, carreras entre escanear/resolver/votar y las correcciones en bloque, índice de escaneos, acta sin festival o sin funciones, un solo festival exigido, registro sin borrar.
+- Sin probar: dos conexiones a la vez y Postgres 17 real (PGlite trae otra versión).
+- Antes del primer festival real: sumar `voto` al respaldo; congelar el acta al cerrar; ingreso propio para `voto_servidor`. En producción ese rol alcanzaría también `net` (cola y respuestas de pg_net), abierto a todos los roles por Supabase: resolver antes de darle ingreso.
+- Falta decidir dónde se alojan las páginas: una Edge Function no sirve HTML en el dominio por defecto.

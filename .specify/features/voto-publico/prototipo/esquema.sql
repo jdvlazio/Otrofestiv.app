@@ -40,6 +40,10 @@ create table if not exists voto.mensaje(id bigint generated always as identity p
 create table if not exists voto.auditoria(id bigint generated always as identity primary key, hora timestamptz not null,
   accion text not null, detalle jsonb not null);
 
+create index if not exists escaneo_funcion on voto.escaneo(funcion,estado,hora);
+-- Todo supone un solo festival por base: que la base lo exija.
+create unique index if not exists festival_unico on voto.festival((true));
+
 -- Horas de una función. Abre 30 min después del fin real estimado, nunca antes del programado.
 create or replace function voto.abre(f text) returns timestamptz language sql stable as $$
   select greatest(x.inicio, coalesce((select max(e.hora) from voto.escaneo e
@@ -56,11 +60,14 @@ create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text
 returns jsonb language plpgsql as $$
 declare x voto.funcion; pa voto.pase; v voto.voluntario; est text:='ok'; mot text; ya voto.escaneo;
 begin
+  -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
+  perform pg_advisory_xact_lock_shared(hashtext('voto'));
+  perform 1 from voto.pase where id=p_pase for update;
   select * into v from voto.voluntario where id=p_vol;
   select * into x from voto.funcion where id=p_funcion;
   select * into pa from voto.pase where id=p_pase;
   if v.id is null or x.id is null or pa.id is null then return jsonb_build_object('estado','no','motivo','desconocido'); end if;
-  if p_ahora > voto.cierra(x.id)+interval '6 hours' then return jsonb_build_object('estado','no','motivo','tarde'); end if;
+  if (p_ahora <= voto.cierra(x.id)+interval '6 hours') is not true then return jsonb_build_object('estado','no','motivo','tarde'); end if;
   if pa.creado > x.inicio+interval '20 min' then est:='no'; mot:='pase creado después de la entrada';
   elsif x.cancelada then est:='no'; mot:='función cancelada';
   elsif not v.activo then est:='revisar'; mot:='voluntario dado de baja';
@@ -73,7 +80,9 @@ begin
     return jsonb_build_object('estado','repetido'); end if;
   insert into voto.escaneo values(p_pase,p_funcion,p_vol,p_hora,p_ahora,est,mot,null)
   on conflict(pase,funcion) do update set voluntario=excluded.voluntario,hora=excluded.hora,
-    recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo;
+    recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo
+    where not escaneo.decidido and escaneo.estado<>'ok';
+  if not found then return jsonb_build_object('estado','repetido'); end if;
   return jsonb_build_object('estado',est,'motivo',mot);
 end $$;
 
@@ -81,12 +90,15 @@ create or replace function voto.votar(p_pase text, p_funcion text, p_puntaje int
 returns jsonb language plpgsql as $$
 declare x voto.funcion; ya voto.voto; entro boolean;
 begin
+  -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
+  perform pg_advisory_xact_lock_shared(hashtext('voto'));
+  perform 1 from voto.pase where id=p_pase for update;
   select * into x from voto.funcion where id=p_funcion;
   if x.id is null or not exists(select 1 from voto.pase where id=p_pase) then return jsonb_build_object('error','desconocido'); end if;
   if p_puntaje is null or p_puntaje not between 1 and 5 then return jsonb_build_object('error','puntaje'); end if;
   if x.cancelada then return jsonb_build_object('error','cancelada'); end if;
   if p_ahora < voto.abre(x.id) then return jsonb_build_object('error','cerrado_aun'); end if;
-  if p_ahora >= voto.cierra_para(p_pase,x.id) then return jsonb_build_object('error','cerrado'); end if;
+  if (p_ahora < voto.cierra_para(p_pase,x.id)) is not true then return jsonb_build_object('error','cerrado'); end if;
   if exists(select 1 from voto.escaneo where pase=p_pase and funcion=p_funcion and estado='no') then
     return jsonb_build_object('error','sin_entrada'); end if;
   entro := exists(select 1 from voto.escaneo where pase=p_pase and funcion=p_funcion and estado='ok');
@@ -120,6 +132,7 @@ create or replace function voto.reasignar(p_vol text, p_de text, p_a text, p_aho
 returns jsonb language plpgsql as $$
 declare a voto.funcion; b voto.funcion; n int; anulados int:=0; recuperados int:=0; hasta timestamptz; puerta boolean; nro bigint;
 begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
   select * into a from voto.funcion where id=p_de; select * into b from voto.funcion where id=p_a;
   if a.id is null or b.id is null or a.id=b.id then return jsonb_build_object('error','función'); end if;
   if b.cancelada then return jsonb_build_object('error','cancelada'); end if;
@@ -174,6 +187,7 @@ end $$;
 create or replace function voto.deshacer(p_id bigint, p_ahora timestamptz) returns jsonb language plpgsql as $$
 declare c voto.correccion; misma boolean; n int;
 begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
   if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
   select * into c from voto.correccion where not deshecha order by id desc limit 1 for update;
   if c.id is null or c.id<>p_id then return jsonb_build_object('error','ya cambió'); end if;
@@ -228,7 +242,7 @@ create or replace view voto.por_que_no_suma as
 create or replace function voto.acta(p_ahora timestamptz) returns jsonb language plpgsql as $$
 declare r jsonb; t voto.festival; media numeric;
 begin
-  if p_ahora < voto.cierre_general() then return jsonb_build_object('listo',false,'desde',voto.cierre_general()); end if;
+  if (p_ahora >= voto.cierre_general()) is not true then return jsonb_build_object('listo',false,'desde',voto.cierre_general()); end if;
   select * into t from voto.festival;
   create temp table val on commit drop as select v.* from voto.voto v
     join voto.escaneo e on e.pase=v.pase and e.funcion=v.funcion and e.estado='ok'
@@ -265,6 +279,9 @@ language sql stable as $$
 create or replace function voto.resolver(p_pase text, p_funcion text, p_acepta boolean, p_ahora timestamptz)
 returns jsonb language plpgsql as $$
 begin
+  -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
+  perform pg_advisory_xact_lock_shared(hashtext('voto'));
+  perform 1 from voto.pase where id=p_pase for update;
   if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
   update voto.escaneo set estado=case when p_acepta then 'ok' else 'no' end, decidido=true where pase=p_pase and funcion=p_funcion and estado='revisar';
   if not found then return jsonb_build_object('error','no hay nada por revisar'); end if;

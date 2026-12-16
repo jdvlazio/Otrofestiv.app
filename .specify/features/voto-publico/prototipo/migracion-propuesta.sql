@@ -1,0 +1,317 @@
+-- Generada por migracion.mjs. No editar a mano.
+-- Voto del público · reglas del prototipo. Todo vive acá, nada en la pantalla.
+-- La hora SIEMPRE entra como p_ahora desde el servidor (en producción será now()).
+-- Se aplica en cada arranque: lo que ya existe se conserva y las reglas quedan al día.
+create schema voto;
+
+create table if not exists voto.festival(id text primary key, nombre text not null, tz text not null,
+  m int not null check(m>0), minimo int not null check(minimo>0));
+create table if not exists voto.obra(id text primary key, titulo text not null, direccion text not null);
+create table if not exists voto.funcion(id text primary key, obra text not null references voto.obra,
+  sala text not null, inicio timestamptz not null, duracion int not null check(duracion>0),
+  cancelada boolean not null default false, conteo int check(conteo>=0));
+create table if not exists voto.voluntario(id text primary key, nombre text not null, token_hash text unique not null,
+  activo boolean not null default true);
+create table if not exists voto.asignacion(voluntario text references voto.voluntario, funcion text references voto.funcion,
+  primary key(voluntario,funcion));
+create table if not exists voto.pase(id text primary key, correo text not null, correo_norm text unique not null,
+  creado timestamptz not null);
+create table if not exists voto.codigo(correo_norm text primary key, hash text not null, creado timestamptz not null,
+  vence timestamptz not null, intentos int not null default 0);
+create table if not exists voto.sesion(hash text primary key, pase text not null references voto.pase);
+create table if not exists voto.escaneo(pase text references voto.pase, funcion text references voto.funcion,
+  voluntario text not null references voto.voluntario, hora timestamptz not null, recibido timestamptz not null,
+  estado text not null check(estado in('ok','revisar','no')), motivo text, reabre_hasta timestamptz,
+  primary key(pase,funcion));
+create table if not exists voto.voto(pase text references voto.pase, obra text references voto.obra,
+  funcion text not null references voto.funcion, puntaje int not null check(puntaje between 1 and 5),
+  cambiado timestamptz not null, primary key(pase,obra));
+-- Decidido por la coordinación: ningún escaneo posterior lo cambia.
+alter table voto.escaneo add column if not exists decidido boolean not null default false;
+-- Votos que dejó sin efecto una corrección: vuelven si el pase vuelve a una función de esa obra.
+create table if not exists voto.voto_anulado(pase text references voto.pase, obra text references voto.obra,
+  puntaje int not null, cambiado timestamptz not null, primary key(pase,obra));
+-- Cada corrección de «Función equivocada», con la foto de antes para poder deshacerla.
+create table if not exists voto.correccion(id bigint generated always as identity primary key, hora timestamptz not null,
+  voluntario text not null references voto.voluntario, de text not null references voto.funcion, a text not null references voto.funcion,
+  pases int not null, escaneos jsonb not null, votos jsonb not null, deshecha boolean not null default false);
+create table if not exists voto.mensaje(id bigint generated always as identity primary key, correo text not null,
+  pase text, funcion text, tipo text not null, texto text not null, enlace text, creado timestamptz not null,
+  unique(pase,funcion,tipo));
+create table if not exists voto.auditoria(id bigint generated always as identity primary key, hora timestamptz not null,
+  accion text not null, detalle jsonb not null);
+
+create index if not exists escaneo_funcion on voto.escaneo(funcion,estado,hora);
+-- Todo supone un solo festival por base: que la base lo exija.
+create unique index if not exists festival_unico on voto.festival((true));
+
+-- Horas de una función. Abre 30 min después del fin real estimado, nunca antes del programado.
+create or replace function voto.abre(f text) returns timestamptz language sql stable as $$
+  select greatest(x.inicio, coalesce((select max(e.hora) from voto.escaneo e
+    where e.funcion=f and e.estado='ok' and e.hora<=x.inicio+interval '20 min'), x.inicio))
+    + make_interval(mins=>x.duracion+30) from voto.funcion x where x.id=f $$;
+-- Mediodía del día siguiente a la fecha de INICIO, en hora del festival.
+create or replace function voto.cierra(f text) returns timestamptz language sql stable as $$
+  select ((x.inicio at time zone t.tz)::date + 1 + time '12:00') at time zone t.tz
+  from voto.funcion x, voto.festival t where x.id=f $$;
+create or replace function voto.cierra_para(p text, f text) returns timestamptz language sql stable as $$
+  select greatest(voto.cierra(f), (select reabre_hasta from voto.escaneo where pase=p and funcion=f)) $$;
+
+create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text, p_hora timestamptz, p_ahora timestamptz)
+returns jsonb language plpgsql as $$
+declare x voto.funcion; pa voto.pase; v voto.voluntario; est text:='ok'; mot text; ya voto.escaneo;
+begin
+  -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
+  perform pg_advisory_xact_lock_shared(hashtext('voto'));
+  perform 1 from voto.pase where id=p_pase for update;
+  select * into v from voto.voluntario where id=p_vol;
+  select * into x from voto.funcion where id=p_funcion;
+  select * into pa from voto.pase where id=p_pase;
+  if v.id is null or x.id is null or pa.id is null then return jsonb_build_object('estado','no','motivo','desconocido'); end if;
+  if (p_ahora <= voto.cierra(x.id)+interval '6 hours') is not true then return jsonb_build_object('estado','no','motivo','tarde'); end if;
+  if pa.creado > x.inicio+interval '20 min' then est:='no'; mot:='pase creado después de la entrada';
+  elsif x.cancelada then est:='no'; mot:='función cancelada';
+  elsif not v.activo then est:='revisar'; mot:='voluntario dado de baja';
+  elsif not exists(select 1 from voto.asignacion where voluntario=p_vol and funcion=p_funcion) then est:='revisar'; mot:='puerta no asignada';
+  elsif p_hora < x.inicio-interval '30 min' or p_hora > x.inicio+interval '20 min' or p_hora > p_ahora+interval '2 min'
+    then est:='revisar'; mot:='fuera de horario';
+  end if;
+  select * into ya from voto.escaneo where pase=p_pase and funcion=p_funcion;
+  if ya.decidido or ya.estado='ok' or (ya.estado is not null and est<>'ok') then
+    return jsonb_build_object('estado','repetido'); end if;
+  insert into voto.escaneo values(p_pase,p_funcion,p_vol,p_hora,p_ahora,est,mot,null)
+  on conflict(pase,funcion) do update set voluntario=excluded.voluntario,hora=excluded.hora,
+    recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo
+    where not escaneo.decidido and escaneo.estado<>'ok';
+  if not found then return jsonb_build_object('estado','repetido'); end if;
+  return jsonb_build_object('estado',est,'motivo',mot);
+end $$;
+
+create or replace function voto.votar(p_pase text, p_funcion text, p_puntaje int, p_ahora timestamptz)
+returns jsonb language plpgsql as $$
+declare x voto.funcion; ya voto.voto; entro boolean;
+begin
+  -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
+  perform pg_advisory_xact_lock_shared(hashtext('voto'));
+  perform 1 from voto.pase where id=p_pase for update;
+  select * into x from voto.funcion where id=p_funcion;
+  if x.id is null or not exists(select 1 from voto.pase where id=p_pase) then return jsonb_build_object('error','desconocido'); end if;
+  if p_puntaje is null or p_puntaje not between 1 and 5 then return jsonb_build_object('error','puntaje'); end if;
+  if x.cancelada then return jsonb_build_object('error','cancelada'); end if;
+  if p_ahora < voto.abre(x.id) then return jsonb_build_object('error','cerrado_aun'); end if;
+  if (p_ahora < voto.cierra_para(p_pase,x.id)) is not true then return jsonb_build_object('error','cerrado'); end if;
+  if exists(select 1 from voto.escaneo where pase=p_pase and funcion=p_funcion and estado='no') then
+    return jsonb_build_object('error','sin_entrada'); end if;
+  entro := exists(select 1 from voto.escaneo where pase=p_pase and funcion=p_funcion and estado='ok');
+  select * into ya from voto.voto where pase=p_pase and obra=x.obra for update;
+  -- Un voto por obra. Cuenta la primera función en que votó; solo se mueve si en esa no hubo entrada.
+  if ya.pase is not null and ya.funcion<>p_funcion then
+    if exists(select 1 from voto.escaneo where pase=p_pase and funcion=ya.funcion and estado='ok')
+      then return jsonb_build_object('error','ya_voto_obra'); end if;
+    if not entro then return jsonb_build_object('error','sin_entrada'); end if;
+  end if;
+  insert into voto.voto values(p_pase,x.obra,p_funcion,p_puntaje,p_ahora)
+  on conflict(pase,obra) do update set puntaje=excluded.puntaje,funcion=excluded.funcion,cambiado=excluded.cambiado;
+  return jsonb_build_object('ok',true,'pendiente',not entro);
+end $$;
+
+-- Un voluntario dejó abierta otra función. Qué pases suyos se corrigen al pasar de una a otra:
+-- los que por la hora solo pueden ser de la primera se quedan; si ninguno es de la hora de la segunda, pasan todos.
+create or replace function voto.cabe(h timestamptz, f text) returns boolean language sql stable as $$
+  select h between inicio-interval '30 min' and inicio+interval '20 min' from voto.funcion where id=f $$;
+-- «aca»: a esa hora la función de origen también estaba abierta, así que la hora sola no prueba el error.
+create function voto.por_corregir(p_vol text, p_de text, p_a text) returns table(pase text, hora timestamptz, aca boolean) language sql stable as $$
+  with s as (select e.pase, e.hora, voto.cabe(e.hora,p_de) aca, voto.cabe(e.hora,p_a) alla from voto.escaneo e
+    where e.voluntario=p_vol and e.funcion=p_de and e.estado in('ok','revisar'))
+  select s.pase, s.hora, s.aca from s where s.alla or not s.aca or not exists(select 1 from s where s.alla) $$;
+
+-- Lo dudoso llega dudoso, salvo que la duda fuera la hora o la puerta y en la función correcta estén bien.
+-- Un rechazo en el destino se respeta.
+create or replace function voto.reasignar(p_vol text, p_de text, p_a text, p_ahora timestamptz, p_desde timestamptz default null, p_hasta timestamptz default null)
+returns jsonb language plpgsql as $$
+declare a voto.funcion; b voto.funcion; n int; anulados int:=0; recuperados int:=0; hasta timestamptz; puerta boolean; nro bigint;
+begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
+  select * into a from voto.funcion where id=p_de; select * into b from voto.funcion where id=p_a;
+  if a.id is null or b.id is null or a.id=b.id then return jsonb_build_object('error','función'); end if;
+  if b.cancelada then return jsonb_build_object('error','cancelada'); end if;
+  if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
+  create temp table mov on commit drop as select pase from voto.por_corregir(p_vol,p_de,p_a) c
+    where (p_desde is null or c.hora>=p_desde) and (p_hasta is null or c.hora<=p_hasta);
+  select count(*) into n from mov;
+  if n=0 then drop table mov; return jsonb_build_object('error','sin pases'); end if;
+  puerta := exists(select 1 from voto.asignacion where voluntario=p_vol and funcion=p_a)
+    and exists(select 1 from voto.voluntario where id=p_vol and activo);
+  -- La foto de antes: con ella «Deshacer» deja todo como estaba.
+  insert into voto.correccion(hora,voluntario,de,a,pases,escaneos,votos) values(p_ahora,p_vol,p_de,p_a,n,
+    (select jsonb_agg(to_jsonb(e)) from voto.escaneo e join mov using(pase) where e.funcion in(p_de,p_a)),
+    (select coalesce(jsonb_agg(to_jsonb(v)),'[]') from voto.voto v join mov using(pase) where v.funcion=p_de)) returning id into nro;
+  if a.obra=b.obra then
+    update voto.voto set funcion=p_a where funcion=p_de and pase in(select pase from mov);
+  else
+    with fuera as (delete from voto.voto where funcion=p_de and pase in(select pase from mov) returning *)
+    insert into voto.voto_anulado select pase,obra,puntaje,cambiado from fuera
+      on conflict(pase,obra) do update set puntaje=excluded.puntaje,cambiado=excluded.cambiado;
+    get diagnostics anulados = row_count;
+    hasta := p_ahora+interval '24 hours';
+  end if;
+  insert into voto.escaneo as d select e.pase,p_a,e.voluntario,e.hora,e.recibido,
+      case when bien then 'ok' else e.estado end, case when bien or e.estado='ok' then 'reasignado' else e.motivo end,
+      greatest(hasta,e.reabre_hasta),e.decidido
+    from (select x.*, x.estado='revisar' and x.motivo in('fuera de horario','puerta no asignada') and puerta
+        and voto.cabe(x.hora,p_a) and x.hora<=x.recibido+interval '2 min'
+        and p.creado<=b.inicio+interval '20 min' bien
+      from voto.escaneo x join voto.pase p on p.id=x.pase join mov on mov.pase=x.pase where x.funcion=p_de) e
+    on conflict(pase,funcion) do update set
+      estado=case when 'ok' in(d.estado,excluded.estado) then 'ok' else 'revisar' end,
+      motivo=case when excluded.estado='ok' then excluded.motivo else d.motivo end,
+      reabre_hasta=greatest(d.reabre_hasta,excluded.reabre_hasta)
+    where d.estado<>'no';
+  -- Vuelven los votos guardados de esta obra; si la persona ya votó de nuevo, vale el nuevo.
+  create temp table vuelve on commit drop as select v.* from voto.voto_anulado v
+    join voto.escaneo e on e.pase=v.pase and e.funcion=p_a and e.estado<>'no'
+    where v.obra=b.obra and v.pase in(select pase from mov);
+  insert into voto.voto select pase,obra,p_a,puntaje,cambiado from vuelve on conflict do nothing;
+  get diagnostics recuperados = row_count;
+  delete from voto.voto_anulado v using vuelve w where v.pase=w.pase and v.obra=w.obra;
+  drop table vuelve;
+  delete from voto.escaneo where funcion=p_de and pase in(select pase from mov);
+  drop table mov;
+  insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'reasignar',
+    jsonb_build_object('correccion',nro,'voluntario',p_vol,'de',p_de,'a',p_a,'escaneos',n,'votos_anulados',anulados,'votos_recuperados',recuperados));
+  return jsonb_build_object('ok',true,'escaneos',n,'votos_anulados',anulados,'votos_recuperados',recuperados);
+end $$;
+
+-- Deshace la última corrección: solo toca los pases que ella movió. Lo votado después en la otra obra queda guardado.
+create or replace function voto.deshacer(p_id bigint, p_ahora timestamptz) returns jsonb language plpgsql as $$
+declare c voto.correccion; misma boolean; n int;
+begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
+  if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
+  select * into c from voto.correccion where not deshecha order by id desc limit 1 for update;
+  if c.id is null or c.id<>p_id then return jsonb_build_object('error','ya cambió'); end if;
+  misma := (select x.obra=y.obra from voto.funcion x, voto.funcion y where x.id=c.de and y.id=c.a);
+  create temp table antes on commit drop as select * from jsonb_populate_recordset(null::voto.escaneo,c.escaneos);
+  create temp table notas on commit drop as select * from jsonb_populate_recordset(null::voto.voto,c.votos);
+  -- Pases que ya estaban en la función de destino por su cuenta: ahí se quedan, con su voto.
+  create temp table propios on commit drop as select pase from antes where funcion=c.a;
+  if misma then
+    update voto.voto v set funcion=c.de where v.funcion=c.a and v.pase in(select pase from antes)
+      and (v.pase not in(select pase from propios) or v.pase in(select pase from notas));
+  else
+    with fuera as (delete from voto.voto where funcion=c.a and pase in(select pase from antes)
+        and pase not in(select pase from propios) returning *)
+    insert into voto.voto_anulado select pase,obra,puntaje,cambiado from fuera
+      on conflict(pase,obra) do update set puntaje=excluded.puntaje,cambiado=excluded.cambiado;
+    insert into voto.voto select * from notas on conflict do nothing;
+    delete from voto.voto_anulado v using notas w where v.pase=w.pase and v.obra=w.obra;
+  end if;
+  delete from voto.escaneo where funcion=c.a and pase in(select pase from antes) and pase not in(select pase from propios);
+  update voto.escaneo e set estado=x.estado,motivo=x.motivo,reabre_hasta=x.reabre_hasta from antes x
+    where x.funcion=c.a and e.funcion=c.a and e.pase=x.pase and (x.decidido or not e.decidido);
+  -- Si el voto seguía abierto, se devuelve el tiempo que duró el error.
+  insert into voto.escaneo as d select pase,funcion,voluntario,hora,recibido,estado,motivo,
+      case when misma then reabre_hasta when c.hora<greatest(voto.cierra(c.de),reabre_hasta)
+        then greatest(voto.cierra(c.de),reabre_hasta)+(p_ahora-c.hora) else reabre_hasta end,decidido
+    from antes where funcion=c.de
+    on conflict(pase,funcion) do update set estado=excluded.estado,motivo=excluded.motivo,
+      reabre_hasta=excluded.reabre_hasta,decidido=excluded.decidido where d.estado='revisar' and not d.decidido;
+  select count(*) into n from antes where funcion=c.de;
+  drop table antes; drop table notas; drop table propios;
+  update voto.correccion set deshecha=true where id=c.id;
+  insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'deshacer',jsonb_build_object('correccion',c.id,'escaneos',n));
+  return jsonb_build_object('ok',true,'escaneos',n);
+end $$;
+
+-- El acta solo existe cuando ya no puede entrar ni un voto ni un escaneo, y pasó una hora más para revisar los dudosos.
+create or replace function voto.cierre_general() returns timestamptz language sql stable as $$
+  select greatest((select max(voto.cierra(id))+interval '7 hours' from voto.funcion where not cancelada),
+                  (select max(reabre_hasta) from voto.escaneo)) $$;
+
+create or replace view voto.estado_funcion as
+  select f.id, f.obra, f.sala, f.inicio, f.duracion, f.cancelada, f.conteo,
+    (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='ok')::int escaneos,
+    (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='revisar')::int por_revisar
+  from voto.funcion f;
+create or replace view voto.por_que_no_suma as
+  select id, case when cancelada then 'cancelada' when escaneos=0 and por_revisar=0 then 'sin escaneos'
+    when por_revisar>0 then 'escaneos por revisar' when conteo is null then 'falta el conteo de asistentes'
+    when escaneos>conteo then 'más escaneos que asistentes' end motivo from voto.estado_funcion;
+
+create or replace function voto.acta(p_ahora timestamptz) returns jsonb language plpgsql as $$
+declare r jsonb; t voto.festival; media numeric;
+begin
+  if (p_ahora >= voto.cierre_general()) is not true then return jsonb_build_object('listo',false,'desde',voto.cierre_general()); end if;
+  select * into t from voto.festival;
+  create temp table val on commit drop as select v.* from voto.voto v
+    join voto.escaneo e on e.pase=v.pase and e.funcion=v.funcion and e.estado='ok'
+    join voto.por_que_no_suma q on q.id=v.funcion and q.motivo is null;
+  select avg(puntaje) into media from val;
+  with o as (select ob.id,ob.titulo,ob.direccion,count(val.puntaje)::int votos,avg(val.puntaje) prom
+      from voto.obra ob left join val on val.obra=ob.id group by ob.id),
+    a as (select *, case when votos>=t.minimo then (votos*prom+t.m*media)/(votos+t.m) end aj from o),
+    p as (select *, case when aj is not null then rank() over(order by aj desc nulls last, votos desc) end puesto from a)
+  select jsonb_agg(jsonb_build_object('obra',titulo,'direccion',direccion,'votos',case when aj is not null then votos end,
+    'promedio',case when aj is not null then round(prom,2) end,'ajustado',round(aj,2),'puesto',puesto)
+    order by puesto nulls last,titulo) into r from p;
+  drop table val;
+  return jsonb_build_object('listo',true,'m',t.m,'minimo',t.minimo,'obras',r,
+    'funciones',(select jsonb_agg(jsonb_build_object('funcion',e.id,'escaneos',e.escaneos,'conteo',e.conteo,'no_suma',q.motivo) order by e.inicio)
+      from voto.estado_funcion e join voto.por_que_no_suma q using(id)));
+end $$;
+
+-- A quién toca escribirle ahora: solo a quien entró y no ha votado.
+create or replace function voto.avisos(p_ahora timestamptz) returns table(pase text, correo text, funcion text, titulo text, tipo text)
+language sql stable as $$
+  with base as (select e.pase,p.correo,f.id,o.titulo,voto.cierra_para(e.pase,f.id) cierra,
+      voto.cierra(f.id)-interval '3 hours' nueve, voto.abre(f.id) abre
+    from voto.escaneo e join voto.pase p on p.id=e.pase join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra
+    where e.estado='ok' and not f.cancelada
+      and not exists(select 1 from voto.voto v where v.pase=e.pase and v.obra=f.obra))
+  select b.pase,b.correo,b.id,b.titulo,k.tipo from base b cross join (values('califica'),('recordatorio')) k(tipo)
+  where p_ahora>=b.abre and p_ahora<b.cierra
+    and (k.tipo='califica' or (p_ahora>=b.nueve and exists(select 1 from voto.mensaje m
+         where m.pase=b.pase and m.funcion=b.id and m.tipo='califica' and m.creado<b.nueve)))
+    and not exists(select 1 from voto.mensaje m where m.pase=b.pase and m.funcion=b.id and m.tipo=k.tipo) $$;
+
+-- El coordinador decide los escaneos dudosos, uno por uno.
+create or replace function voto.resolver(p_pase text, p_funcion text, p_acepta boolean, p_ahora timestamptz)
+returns jsonb language plpgsql as $$
+begin
+  -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
+  perform pg_advisory_xact_lock_shared(hashtext('voto'));
+  perform 1 from voto.pase where id=p_pase for update;
+  if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
+  update voto.escaneo set estado=case when p_acepta then 'ok' else 'no' end, decidido=true where pase=p_pase and funcion=p_funcion and estado='revisar';
+  if not found then return jsonb_build_object('error','no hay nada por revisar'); end if;
+  insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'resolver',
+    jsonb_build_object('pase',p_pase,'funcion',p_funcion,'acepta',p_acepta));
+  return jsonb_build_object('ok',true);
+end $$;
+
+-- Aísla la votación dentro de la base de la app. Se aplica después de esquema.sql.
+-- Nadie entra por la API pública; solo el rol voto_servidor, que no tiene permisos sobre las tablas de la app.
+create role voto_servidor nologin noinherit;
+-- postgres solo puede ponerse ese rol para probarlo; no hereda nada.
+grant voto_servidor to postgres with inherit false, set true;
+revoke all on schema voto from public, anon, authenticated, service_role;
+revoke all on all tables in schema voto from public, anon, authenticated, service_role;
+revoke all on all sequences in schema voto from public, anon, authenticated, service_role;
+revoke all on all functions in schema voto from public, anon, authenticated, service_role;
+grant usage on schema voto to voto_servidor;
+grant select, insert, update, delete on all tables in schema voto to voto_servidor;
+-- El registro de correcciones solo crece.
+revoke update, delete on voto.auditoria from voto_servidor;
+grant execute on all functions in schema voto to voto_servidor;
+do $$ declare x record; begin
+  for x in select c.oid::regclass t from pg_class c where c.relnamespace='voto'::regnamespace and c.relkind='r' loop
+    execute format('alter table %s enable row level security', x.t);
+    execute format('create policy servidor on %s for all to voto_servidor using (true) with check (true)', x.t);
+  end loop;
+  for x in select c.oid::regclass t from pg_class c where c.relnamespace='voto'::regnamespace and c.relkind='v' loop
+    execute format('alter view %s set (security_invoker=true)', x.t);
+  end loop;
+  for x in select p.oid::regprocedure f from pg_proc p where p.pronamespace='voto'::regnamespace loop
+    execute format('alter function %s set search_path to pg_catalog, pg_temp', x.f);
+  end loop;
+end $$;
