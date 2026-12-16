@@ -57,3 +57,10 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - Sin probar: dos conexiones a la vez.
 - Antes del primer festival real: sumar `voto` al respaldo; congelar el acta al cerrar; ingreso propio para `voto_servidor`. En producción ese rol alcanzaría también `net` (cola y respuestas de pg_net), abierto a todos los roles por Supabase: resolver antes de darle ingreso.
 - Falta decidir dónde se alojan las páginas: una Edge Function no sirve HTML en el dominio por defecto.
+
+## Propuesta: dónde se abren las páginas (16 dic, sin decidir)
+- **Recomendado:** `voto.otrofestiv.app`, sitio aparte de la app; las páginas en un repositorio propio con GitHub Pages y los datos por una función de Supabase (solo JSON).
+- **Descartado `otrofestiv.app/votar`:** comparte `sw.js`, almacenamiento y publicación con la app.
+- **Descartado todo en Supabase:** sin dominio propio, el HTML sale como texto (docs de límites de Edge Functions).
+- **Límite:** GitHub Pages no admite servicios comerciales (SaaS). Sirve para el ensayo; antes de venderlo se cambia el alojamiento y queda la misma dirección.
+- **Trabajo:** pasar `servidor.mjs` de PGlite a Postgres como función, ingreso propio para `voto_servidor`, permitir solo el origen de las páginas, `/app.css` y `/sw.js` generados al publicar, tarea programada para los avisos. `wallet.mjs` firma con un programa externo (`execFileSync`): hay que reescribirlo para Apple Wallet.
