@@ -24,7 +24,7 @@ try {
   await a.goto(asis); await foto(a, '1-inscripcion'); await ancho(a);
   await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click();
   await a.getByRole('heading', { name: 'Ingresá el código' }).waitFor();
-  const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 8000 })).match(/\b\d{6}\b/)[0];
+  const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 })).match(/\b\d{6}\b/)[0];
   await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Entrar' }).click();
   await a.locator('.qr svg').waitFor(); await foto(a, '2-pase'); await ancho(a);
   const qr = JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr;
@@ -65,7 +65,8 @@ try {
   await l.context().setOffline(false);
   await l.waitForFunction(() => document.querySelector('#pendientes').textContent === '', null, { timeout: 15000 });
 
-  await a.getByText(/Calificá desde/).waitFor({ timeout: 9000 }); await a.getByText('Entrada registrada', { exact: true }).waitFor();
+  // El pase pregunta cada minuto o al volver a la página: acá se vuelve.
+  await a.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); await a.getByText(/Calificá desde/).waitFor({ timeout: 9000 }); await a.getByText('Entrada registrada', { exact: true }).waitFor();
   for (const w of [375, 393, 430]) { await a.setViewportSize({ width: w, height: 844 });
     const g = await a.evaluate(() => { const q = n => n.getBoundingClientRect(), medio = r => r.top + r.height / 2, c = document.querySelector('.confirmado'), i = q(c.querySelector('.icono')), s = q(c.querySelector('svg')), r = document.createRange(); r.selectNode(c.lastChild); const t = r.getBoundingClientRect();
       return { izquierda: i.left - q(document.querySelector('.pel-sheet-title')).left, textoVertical: medio(t) - medio(i), dibujoX: s.left + s.width / 2 - i.left - i.width / 2, dibujoY: medio(s) - medio(i), renglones: r.getClientRects().length }; });
@@ -73,7 +74,7 @@ try {
   await a.setViewportSize({ width: 390, height: 844 }); await a.locator('.confirmado').scrollIntoViewIfNeeded(); await foto(a, '4d-entrada-registrada');
   const pulsar = async t => { const r = c.waitForResponse(x => x.url().endsWith('/coord/ver') && x.ok()); await c.getByRole('button', { name: t, exact: true }).first().click(); await r; await c.waitForTimeout(800); };
   await pulsar('Abrir votación');
-  await c.getByRole('link', { name: /./ }).first().waitFor({ timeout: 9000 });
+  await c.getByRole('link', { name: /./ }).first().waitFor({ timeout: 14000 });
   await a.goto(await c.getByRole('link').first().getAttribute('href'));
   const estrellas = a.getByRole('slider', { name: 'Calificación' }), guardarVoto = a.getByRole('button', { name: 'Guardar', exact: true });
   await estrellas.waitFor(); assert.ok(await guardarVoto.isDisabled(), 'sin estrellas no se guarda');

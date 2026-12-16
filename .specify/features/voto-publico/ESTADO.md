@@ -13,7 +13,7 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - El voto abre 30 min después del fin. Mínimo 5 votos. Acta tras el cierre general.
 
 ## Probar
-`cd prototipo && npm ci && npm run probar` (16 dic: 33/33 pruebas y RECORRIDO OK).
+`cd prototipo && npm ci && npm run probar` (16 dic: 39/39 reglas; con Postgres real 28 pasan y 1 se salta a propósito; RECORRIDO OK e INTERNET OK). Necesita Deno para `pruebas/internet.mjs`.
 
 ## Falta
 1. Probar en iPhone real: cámara, Safari y deslizar las estrellas. Juan tiene dos iPhone y no tiene Android.
@@ -54,7 +54,7 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - Probado allá como `voto_servidor` con 4 pases inventados: entrada, repetido, a deshora, cancelada, votos, rechazos y acta. La app quedó igual (huellas de permisos y funciones, conteos). Sin probar allá: «Función equivocada», deshacer y avisos.
 - `node migracion.mjs > migracion-propuesta.sql` arma la migración desde `esquema.sql` + `aislar.sql`; `pruebas/aislamiento.test.mjs` la aplica entera y prueba quién entra.
 - Revisión independiente: nada bloquea. Corregido: rol reutilizado en silencio, carreras entre escanear/resolver/votar y las correcciones en bloque, índice de escaneos, acta sin festival o sin funciones, un solo festival exigido, registro sin borrar.
-- Sin probar: dos conexiones a la vez.
+- Dos conexiones a la vez: probado en un Postgres real en el computador (`pruebas/a-la-vez.test.mjs`): lotes cruzados, votos repetidos, corregir y deshacer mientras entran datos, códigos y avisos. No se probó en Supabase.
 - Antes del primer festival real: sumar `voto` al respaldo; congelar el acta al cerrar; ingreso propio para `voto_servidor`. En producción ese rol alcanzaría también `net` (cola y respuestas de pg_net), abierto a todos los roles por Supabase: resolver antes de darle ingreso.
 - Falta decidir dónde se alojan las páginas: una Edge Function no sirve HTML en el dominio por defecto.
 
@@ -63,20 +63,23 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - **Descartado `otrofestiv.app/votar`:** comparte `sw.js`, almacenamiento y publicación con la app.
 - **Descartado todo en Supabase:** sin dominio propio, el HTML sale como texto (docs de límites de Edge Functions).
 - **Límite:** GitHub Pages no admite servicios comerciales (SaaS). Sirve para el ensayo; antes de venderlo se cambia el alojamiento y queda la misma dirección.
-- **Trabajo:** pasar `servidor.mjs` de PGlite a Postgres como función, ingreso propio para `voto_servidor`, permitir solo el origen de las páginas, `/app.css` y `/sw.js` generados al publicar, tarea programada para los avisos. `wallet.mjs` firma con un programa externo (`execFileSync`): hay que reescribirlo para Apple Wallet.
+- **Trabajo:** ver «Antes del ensayo». `wallet.mjs` firma con un programa externo (`execFileSync`): hay que reescribirlo para Apple Wallet.
 
 ### Revisión independiente de seguridad y funcionamiento (16 dic)
 Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 
-**Antes del ensayo**
-- No aplicar `esquema.sql` al arrancar (`nucleo.mjs:27`): el rol limitado no puede. «Reiniciar» (`truncate`) tampoco puede ir por la función.
-- Sacar de la memoria el reloj de prueba y los vales de Wallet; llaves en secretos; avisos con tarea programada; sin Apple Wallet.
-- «Deshacer»: convertir `correccion.id` (bigint puede llegar como texto; `nucleo.mjs:167` exige entero). Correr las pruebas contra Postgres real.
-- Ingreso propio de `voto_servidor`, pooler en modo transacción, sin sentencias preparadas, tope de conexiones y de tiempo; cerrar su acceso a `net`. Nunca `SUPABASE_DB_URL` con `set role`.
-- `verify_jwt=false`, CORS solo para el subdominio (no es una defensa contra scripts), URL absoluta en `comun.js`.
-- Consulta del pase cada 5 s (`web/pase.js:55`): 1.000 pases abiertos son 720.000 llamadas por hora; la cuota gratis es 500.000 al mes por organización. Consultar al volver a la página y cada 60 s o más.
-- Escaneos: una sola llamada SQL por lote, lotes de 20, función en la región de la base (us-east-2).
-- Dominio: verificarlo en GitHub, agregarlo al repositorio y después crear el DNS; al retirar, borrar primero el DNS.
+**Antes del ensayo: hecho y probado en el computador (16 dic, con el sí de Juan)**
+- El servidor quedó en partes: `nucleo.mjs` (reglas), `api.mjs` (rutas), `db-local.mjs` (PGlite) y `db-postgres.mjs` (Postgres). Ya no aplica el esquema en internet; reloj, «Sumar 12», reiniciar y Wallet solo existen en el computador.
+- `funcion/index.ts` es la función para Supabase: solo JSON, un solo origen, claves separadas para coordinación y avisos, y se niega a arrancar si el usuario de la base no es `voto_servidor`.
+- `node compilar.mjs <api> <web> [carpeta]` deja las páginas listas para publicar. No publica nada.
+- El pase consulta al volver a la página y cada 60 s (antes 5 s); el coordinador, cada 10 s (antes 3 s). Los escaneos van en lotes de 20 y una sola consulta.
+- `pruebas/internet.mjs` corre las páginas en una dirección, la función en otra y un Postgres real: inscripción, escaneo, aviso, voto y abrir sin conexión.
+
+**Antes del ensayo: falta, cada paso con el sí de Juan**
+- Verificar el dominio en GitHub, agregarlo al repositorio de las páginas y después crear el DNS; al retirar, borrar primero el DNS.
+- Aplicar el ingreso de `voto_servidor` (`funcion/ingreso.sql`, sin aplicar) y cerrar su acceso a `net`, sin resolver.
+- Desplegar la función (`verify_jwt=false`, región us-east-2), sus secretos y la tarea programada de avisos.
+- Probar allá lo que el computador no puede: pooler en modo transacción, certificado de la base y permiso para tablas temporales, que usan corregir, deshacer y el acta.
 - Solo correos inventados, clave de coordinador nueva, modo prueba apagado al terminar.
 
 **Antes del piloto**

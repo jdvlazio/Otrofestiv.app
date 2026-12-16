@@ -28,7 +28,7 @@ for (const [w, h] of [[375, 667], [390, 844], [430, 932], [744, 1133]]) {
   await p.goto(origen); await p.evaluate(() => localStorage.setItem('voto.sesion', 's'));
   e.modo = 'cuelga'; await p.reload(); await p.getByText('Cargando…').waitFor(); await p.waitForTimeout(1600); await foto(p, 'cargando'); await p.getByRole('button', { name: 'Reintentar' }).waitFor({ timeout: 9500 }); await foto(p, 'pase-sin-red');
   e.modo = 'bien'; await p.getByRole('button', { name: 'Reintentar' }).click(); const qr = p.locator('.qr svg'); await qr.waitFor();
-  e.modo = 'cae'; const n = e.n; await p.reload(); await qr.waitFor(); while (e.n < n + 2) await p.waitForTimeout(300); await p.waitForTimeout(300); assert.ok(await qr.isVisible(), 'un error pasajero no quita el pase'); assert.equal(await p.getByLabel('Tu email').count(), 0);
+  e.modo = 'cae'; const n = e.n; await p.reload(); await qr.waitFor(); while (e.n < n + 1) await p.waitForTimeout(100); await p.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); while (e.n < n + 2) await p.waitForTimeout(100); await p.waitForTimeout(300); assert.ok(await qr.isVisible(), 'un error pasajero no quita el pase'); assert.equal(await p.getByLabel('Tu email').count(), 0);
   e.modo = 'cuelga'; await p.reload(); await qr.waitFor({ timeout: 1500 });
   e.modo = 'bien'; sesion = false; await p.reload(); await p.getByLabel('Tu email').waitFor(); assert.equal(await p.evaluate(() => localStorage.getItem('voto.sesion')), '');
   const k = await red(p, 'codigo', () => ({ ok: true })); k.modo = 'cuelga'; await p.getByLabel('Tu email').fill('prueba@ejemplo.test'); await p.getByRole('button', { name: 'Enviar código' }).click(); await p.getByRole('button', { name: 'Enviando…' }).waitFor(); await p.getByText('Sin conexión. Intentá de nuevo.').waitFor({ timeout: 9500 }); assert.equal(await p.getByLabel('Tu email').inputValue(), 'prueba@ejemplo.test'); await p.context().close(); }
@@ -58,6 +58,6 @@ for (const [w, h] of [[375, 667], [390, 844], [430, 932], [744, 1133]]) {
   await p.evaluate(() => scrollTo(0, 1e4)); await foto(p, 'pase-votada-en-otra'); await p.context().close(); }
 // 6. Fuera del modo prueba, el coordinador no ve nada de la prueba.
 { const p = await movil(), f = { id: '1', obra: '1', titulo: 'Obra A', sala: 'Sala 1', inicio: iso(-5), abre: iso(90), cierra: iso(1440), escaneos: 4, conteo: null, cancelada: false, motivo: null }; let prueba = false;
-  await red(p, 'coord/ver', () => ({ ahora: Date.now(), prueba, festival: { nombre: 'Festival' }, funciones: [f], cierre: ya + 1440 * M, voluntarios: [], corregibles: [], correccion: null, revisar: [], mensajes: [] }));
+  await red(p, 'coord/ver', () => ({ ahora: Date.now(), prueba, controles: prueba, festival: { nombre: 'Festival' }, funciones: [f], cierre: ya + 1440 * M, voluntarios: [], corregibles: [], correccion: null, revisar: [], mensajes: [] }));
   for (prueba of [false, true]) { await p.goto('about:blank'); await p.goto(`${origen}/coordinador.html#s`); await p.getByRole('heading', { name: 'Acta' }).waitFor(); for (const t of ['Solo para la prueba', 'Sumar 12 de prueba', 'Borrar y empezar de nuevo', /^Prueba · /]) assert.equal(await p.getByText(t).count(), prueba ? 1 : 0, `${t}`); } await p.context().close(); }
 assert.deepEqual(errores, []); await b.close(); console.log('GRAVES OK');

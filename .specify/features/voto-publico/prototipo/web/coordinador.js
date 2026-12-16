@@ -1,4 +1,4 @@
-import { $, pedir, el, hora, alas, desde, dia, encabezado, vista, seccion, vacio, ficha, confirmado } from '/comun.js';
+import { $, pedir, el, hora, alas, desde, dia, encabezado, vista, seccion, vacio, ficha, confirmado, alDia } from '/comun.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'), clave = location.hash.slice(1); let invitacion = null, acta = null, huella = '', turno = 0, ocupado = false, quieto = 0, armado = 0, sinRed = false;
 // Lo escrito y sin guardar vive acá, no en la pantalla: redibujar no lo borra.
@@ -112,8 +112,8 @@ async function ver(forzar) {
         acta?.listo && el('table', {}, el('tr', {}, ['Obra', 'Votos', 'Promedio', 'Puntaje'].map(t => el('th', {}, t))), ...acta.obras.map(o => el('tr', {}, el('td', {}, `${o.puesto ? `${o.puesto}. ` : ''}${o.obra}`), el('td', {}, o.votos ?? `Menos de ${acta.minimo}`), el('td', {}, num(o.promedio)), el('td', {}, num(o.ajustado))))),
         ...fuera.map(x => parr(el('b', {}, nombre(x.funcion)), el('br'), `No cuenta: ${DICHO[x.no_suma] ?? x.no_suma}`))),
       // Todo lo que no existirá en el producto va junto y al final.
-      d.prueba && sec('clock', 'Solo para la prueba', botones(salto('Abrir votación', f1.abre), salto('Mañana, 9 a. m.', medio - 3 * 36e5), salto('Mañana, mediodía', medio), salto('Cerrar acta', d.cierre), salto('Ahora', Date.now())),
-        ...(cerrada ? [] : d.funciones.filter(f => viva(f) && empezo(f)).flatMap(f => [parr(nombre(f.id)), boton('Sumar 12 de prueba', () => hacer('relleno', { funcion: f.id }, () => 'Listo'))])),
-        parr('En la prueba, los emails llegan acá.'), ...d.mensajes.map(m => parr(`${hora(m.creado)} · ${m.correo} · `, m.enlace ? el('a', { href: m.enlace, target: '_blank', rel: 'noreferrer' }, m.texto) : m.texto)), borrar)));
+      d.prueba && sec('clock', 'Solo para la prueba', d.controles && botones(salto('Abrir votación', f1.abre), salto('Mañana, 9 a. m.', medio - 3 * 36e5), salto('Mañana, mediodía', medio), salto('Cerrar acta', d.cierre), salto('Ahora', Date.now())),
+        ...(cerrada || !d.controles ? [] : d.funciones.filter(f => viva(f) && empezo(f)).flatMap(f => [parr(nombre(f.id)), boton('Sumar 12 de prueba', () => hacer('relleno', { funcion: f.id }, () => 'Listo'))])),
+        parr('En la prueba, los emails llegan acá.'), ...d.mensajes.map(m => parr(`${hora(m.creado)} · ${m.correo} · `, m.enlace ? el('a', { href: m.enlace, target: '_blank', rel: 'noreferrer' }, m.texto) : m.texto)), d.controles && borrar)));
 }
-ver(true); setInterval(() => ver(), 3000);
+ver(true); alDia(() => ver(), 10e3);

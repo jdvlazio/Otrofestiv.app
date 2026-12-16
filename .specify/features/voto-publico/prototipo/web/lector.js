@@ -1,12 +1,12 @@
-import { $, pedir, el, icono, alas, cajon, encabezado, vista, seccion, vacio, ficha, cargando } from '/comun.js';
+import { $, pedir, el, icono, alas, cajon, encabezado, vista, seccion, vacio, ficha, cargando, alDia } from '/comun.js';
 const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
 const ahora = () => Date.now() + (g.desfase || 0);
-let llave = null, subiendo = false, funcion = null;
+let llave = null, subiendo = false, funcion = null, rota = false;
 
 async function cargar() {
-  try { const t0 = Date.now(), d = await pedir('lector', { token }); if (d.error) return d;
+  try { const t0 = Date.now(), d = await pedir('lector', { token }); rota = !!d.error; if (rota) return d;
     g.desfase = d.hora - (t0 + Date.now()) / 2; g.datos = d; guardar(); } catch { /* sin señal: lo guardado */ }
   await abrirLlave(); return g.datos || { error: 'conexión' };
 }
@@ -21,8 +21,8 @@ async function valido(t) {
 }
 async function subir() {
   if (subiendo || !g.cola.length) return; subiendo = true;
-  const lote = g.cola.slice(0, 100);
-  try { const r = await pedir('escaneos', { token, lista: lote }); if (r.resultados) { g.cola.splice(0, lote.length); guardar(); } } catch { /* se queda en cola */ }
+  // Lotes chicos y seguidos: con mala señal, cada uno que llega ya queda guardado.
+  try { while (g.cola.length) { const lote = g.cola.slice(0, 20), r = await pedir('escaneos', { token, lista: lote }); if (!r.resultados) break; g.cola.splice(0, lote.length); guardar(); estado(); } } catch { /* se queda en cola */ }
   subiendo = false; estado();
 }
 // Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el pase no lo lleva.
@@ -86,4 +86,6 @@ if (g.datos) { await abrirLlave(); elegir(g.datos); } else app.replaceChildren(e
 const d = await cargar();
 if (!funcion) d.error ? app.replaceChildren(encabezado(), vacio(d.error === 'conexión' ? 'alert' : 'link', d.error === 'conexión' ? 'Sin conexión' : 'La invitación no funciona', d.error === 'conexión' ? 'Intentá de nuevo.' : 'Pedile otra a quien coordina.')) : elegir(d);
 setInterval(subir, 4000); addEventListener('online', subir);
-setInterval(async () => { if (!funcion) { const x = await cargar(); if (!funcion && !x.error) elegir(x); } }, 5000);
+// Las puertas abren y cierran por la hora del teléfono; al servidor se le pregunta cada minuto.
+setInterval(() => { if (!funcion && !rota && g.datos) elegir(g.datos); }, 5000);
+alDia(async () => { if (!funcion) { const x = await cargar(); if (!funcion && !x.error) elegir(x); } });

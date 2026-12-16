@@ -1,0 +1,43 @@
+// El voto en internet: solo datos (JSON), nunca páginas. Corre como función de Supabase; sin publicar.
+// Entra a la base con el rol voto_servidor. Nunca usa SUPABASE_DB_URL ni las llaves que Supabase pone por defecto.
+// No tiene reloj de prueba, relleno ni borrar todo: eso solo existe en el computador.
+import crypto from 'node:crypto';
+import postgres from 'npm:postgres@4.3.0';
+import { crear } from '../nucleo.mjs';
+import { conexion } from '../db-postgres.mjs';
+import { publicas, coordinacion, atender, igual, TOPE } from '../api.mjs';
+
+const falta = (n: string) => { throw new Error(`Falta ${n}`); };
+const secreto = (n: string) => Deno.env.get(n) || falta(n);
+const direccion = new URL(secreto('VOTO_DB_URL')), origen = new URL(secreto('VOTO_ORIGEN')).origin, ca = Deno.env.get('VOTO_DB_CA');
+if (!/^voto_servidor(\.|$)/.test(direccion.username)) throw new Error('VOTO_DB_URL tiene que entrar como voto_servidor');
+const local = ['127.0.0.1', 'localhost'].includes(direccion.hostname);
+// El pooler en modo transacción no admite sentencias preparadas.
+const sql = postgres(direccion.href, { prepare: false, max: 3, idle_timeout: 20, connect_timeout: 8, ssl: local ? false : ca ? { ca } : 'require' });
+const db = conexion(sql);
+
+const privada = crypto.createPrivateKey(secreto('VOTO_LLAVE').replaceAll('\\n', '\n'));
+const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') } });
+const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
+const responder = atender({
+  // La llama una tarea programada, con su propia clave.
+  rutas: { ...publicas(api), avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
+  coord: coordinacion(api, { prueba: Deno.env.get('VOTO_PRUEBA') === '1', controles: false, url: origen }), clave: secreto('VOTO_CLAVE_COORD'),
+});
+
+const fijas = { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', vary: 'Origin' };
+Deno.serve({ port: +(Deno.env.get('PORT') || 8000) }, async req => {
+  const pide = req.headers.get('origin'), dar = (codigo: number, r: unknown) => new Response(JSON.stringify(r), { status: codigo, headers: pide === origen ? { ...fijas, 'access-control-allow-origin': origen } : fijas });
+  // No reemplaza a las claves: solo evita que otra página use esta función desde el navegador de alguien.
+  if (pide && pide !== origen) return dar(403, { error: 'origen' });
+  if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'access-control-allow-origin': origen, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'Origin' } });
+  if (req.method !== 'POST') return dar(405, { error: 'ruta' });
+  try {
+    let txt = ''; const leer = new TextDecoder();
+    for await (const t of req.body ?? []) { txt += leer.decode(t, { stream: true }); if (txt.length > TOPE) return dar(413, { error: 'tamaño' }); }
+    let b; try { b = JSON.parse(txt || '{}'); } catch { return dar(400, { error: 'datos' }); }
+    // En Supabase la dirección llega con el nombre de la función adelante: /voto/pase.
+    const partes = new URL(req.url).pathname.split('/').filter(Boolean); if (partes[0] === 'voto') partes.shift();
+    return dar(200, await responder(partes[0], partes[1], b));
+  } catch (e) { console.error((e as Error).message); return dar(500, { error: 'servidor' }); }
+});

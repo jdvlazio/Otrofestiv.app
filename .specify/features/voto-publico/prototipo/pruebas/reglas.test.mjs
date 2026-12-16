@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { crear, llavesNuevas, normalizar } from '../nucleo.mjs';
+import { llavesNuevas, normalizar } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { base, POSTGRES } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`); // '10T19:00'
 async function mundo() {
   let t = H('10T12:00');
-  const m = await crear({ llaves: llavesNuevas(), ahora: () => t });
+  const m = await base({ llaves: llavesNuevas(), ahora: () => t });
   m.hora = s => { t = H(s); };
   await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
   await m.q(`insert into voto.obra values('A','Obra A','a'),('B','Obra B','b')`);
@@ -235,15 +235,15 @@ test('un pase rechazado por la coordinación no vuelve a valer con otro escaneo'
   assert.equal((await m.escanear(m.ana, 'f1', r, '10T19:00')).estado, 'ok', 'sin decisión, el escaneo bueno sí lo arregla');
   m.hora('10T22:00'); assert.equal((await m.voto(p, 'f1', 5)).error, 'sin_entrada');
 });
-test('una base que ya existía recibe las reglas nuevas sin perder datos', async () => {
+test('una base que ya existía recibe las reglas nuevas sin perder datos', { skip: POSTGRES && 'solo del computador' }, async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), llaves = llavesNuevas();
   try {
-    const a = await crear({ dir, llaves });
+    const a = await abrir({ dir, llaves });
     await a.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
     await a.db.exec(`drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
       create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text, p_hora timestamptz, p_ahora timestamptz) returns jsonb language sql as $$ select '{"estado":"vieja"}'::jsonb $$;`);
     await a.db.close();
-    const b = await crear({ dir, llaves });
+    const b = await abrir({ dir, llaves });
     assert.equal((await b.q('select * from voto.festival')).length, 1);
     assert.equal((await b.uno(`select voto.escanear('x','x','x',now(),now()) r`)).r.motivo, 'desconocido');
     assert.deepEqual(await b.q('select * from voto.voto_anulado'), []); await b.q('select decidido from voto.escaneo');

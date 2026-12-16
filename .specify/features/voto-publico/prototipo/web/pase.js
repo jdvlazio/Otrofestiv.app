@@ -1,4 +1,4 @@
-import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, notaChica, vacio, cargando } from '/comun.js';
+import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, notaChica, vacio, cargando, alDia } from '/comun.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
 const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.';
@@ -52,4 +52,4 @@ function mostrar(d) {
 const s = cajon.leer('voto.sesion');
 s ? pase(s) : inscripcion();
 // Un pedido viejo no pisa al que está en curso.
-setInterval(() => { const x = cajon.leer('voto.sesion'); if (x && ultimo && !pidiendo) pase(x); }, 5000);
+alDia(() => { const x = cajon.leer('voto.sesion'); if (x && ultimo && !pidiendo) pase(x); });

@@ -1,0 +1,30 @@
+// Qué archivos forman las páginas del voto. Los usan el servidor del computador y compilar.mjs, para que no haya dos listas.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+
+const aca = r => new URL(r, import.meta.url), raizRepo = '../../../../';
+const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', woff2: 'font/woff2', svg: 'image/svg+xml' };
+const cambiar = (t, a, b) => { if (t.split(a).length !== 2) throw Error(`no encontré una sola vez: ${a}`); return t.replace(a, () => b); };
+
+// Sin opciones: las páginas tal cual, con la API en la misma dirección.
+// Con { api }: para publicarlas aparte. La función está en otra dirección y la protección (CSP) va dentro de cada página.
+export function paginas({ api } = {}) {
+  const origen = { '/jsqr.js': 'node_modules/jsqr/dist/jsQR.js', '/qrcode.js': 'node_modules/qrcode-generator/dist/qrcode.mjs' };
+  for (const f of fs.readdirSync(aca('./web'))) origen[`/${f}`] = `web/${f}`;
+  // Fuentes, módulos y estilo salen de la app misma, en lista cerrada: nunca una copia.
+  for (const p of [400, 500, 600, 700, 800]) origen[`/fonts/plus-jakarta-sans-latin-${p}-normal.woff2`] = `${raizRepo}fonts/plus-jakarta-sans-latin-${p}-normal.woff2`;
+  for (const m of ['view/components', 'config', 'fichas', 'storage/storage', 'domain/time', 'domain/film', 'i18n/i18n', 'state/state']) origen[`/src/${m}.js`] = `${raizRepo}src/${m}.js`;
+  origen['/'] = 'web/index.html';
+  const csp = api && `default-src 'self'; connect-src 'self' ${new URL(api).origin}; img-src 'self' data:; media-src 'self' blob:; object-src 'none'; form-action 'self'; base-uri 'none'`;
+  const sitio = { '/app.css': { tipo: MIME.css, leer: () => [...fs.readFileSync(aca(`${raizRepo}index.html`), 'utf8').matchAll(/^<style[^>]*>([\s\S]*?)<\/style>/gm)].slice(0, 2).map(m => m[1]).join('\n') } };
+  for (const [ruta, archivo] of Object.entries(origen)) {
+    const ext = archivo.split('.').pop(), crudo = () => fs.readFileSync(aca(archivo));
+    sitio[ruta] = { tipo: MIME[ext], leer: !api ? crudo
+      : ext === 'html' ? () => cambiar(String(crudo()), '<meta name="robots" content="noindex">', `<meta http-equiv="Content-Security-Policy" content="${csp}">\n<meta name="robots" content="noindex">`)
+      : ruta === '/comun.js' ? () => cambiar(String(crudo()), "const API = '/api';", `const API = ${JSON.stringify(api.replace(/\/$/, ''))};`) : crudo };
+  }
+  const guardadas = Object.keys(sitio).filter(r => r !== '/sw.js'), plantilla = sitio['/sw.js'].leer;
+  sitio['/sw.js'].leer = () => { const h = crypto.createHash('sha256'); for (const r of guardadas) h.update(r).update(sitio[r].leer());
+    return String(plantilla()).replace('VERSION', h.digest('hex').slice(0, 12)).replace('LISTA = []', `LISTA = ${JSON.stringify(guardadas)}`); };
+  return sitio;
+}

@@ -1,14 +1,14 @@
 // Núcleo del voto del público: identidad, firma y puerta a las reglas de esquema.sql.
-// El reloj se inyecta para poder probar una noche entera en segundos.
-import { PGlite } from '@electric-sql/pglite';
+// El reloj se inyecta para poder probar una noche entera en segundos. La base también: PGlite en el computador (db-local.mjs)
+// o Postgres en la función (funcion/index.ts). Basta con que tenga query(sql, parámetros) → { rows }. Acá no se crea el esquema.
 import crypto from 'node:crypto';
-import fs from 'node:fs';
+import { Buffer } from 'node:buffer';
 
 const b64 = b => Buffer.from(b).toString('base64url');
 const azar = (n = 16) => b64(crypto.randomBytes(n));
 // Ya calificó esta obra en otra función a la que sí entró: ahí queda su voto (la misma regla que voto.votar).
 const EN_OTRA = `coalesce(v.funcion<>f.id and exists(select 1 from voto.escaneo z where z.pase=v.pase and z.funcion=v.funcion and z.estado='ok'),false) en_otra`;
-const ESQUEMA = new URL('./esquema.sql', import.meta.url);
+const ANIO = 366 * 864e5, POR_LOTE = 100;
 
 export function normalizar(correo) {
   const c = String(correo ?? '').trim().toLowerCase();
@@ -20,11 +20,9 @@ export function normalizar(correo) {
   return u ? `${u}@${d}` : null;
 }
 
-export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } = {}) {
-  const db = new PGlite(dir);
+export async function crear({ db, llaves, ahora = () => new Date(), url = '' } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
-  await db.transaction(tx => tx.exec(fs.readFileSync(ESQUEMA, 'utf8')));
   const { privada, publica, secreto } = llaves;
   const hash = t => crypto.createHmac('sha256', secreto).update(String(t)).digest('base64url');
   const fest = async () => (await uno('select * from voto.festival'));
@@ -33,9 +31,9 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
     const base = `OV1|k1|${(await fest()).id}|${pase}`;
     return `${base}|${b64(crypto.sign(null, Buffer.from(base), privada))}`;
   }
-  async function leerQr(txt) {
+  async function leerQr(txt, id) {
     const p = String(txt ?? '').split('|');
-    if (p.length !== 5 || p[0] !== 'OV1' || p[1] !== 'k1' || p[2] !== (await fest()).id) return null;
+    if (p.length !== 5 || p[0] !== 'OV1' || p[1] !== 'k1' || p[2] !== (id ?? (await fest()).id)) return null;
     const ok = crypto.verify(null, Buffer.from(p.slice(0, 4).join('|')), publica, Buffer.from(p[4], 'base64url'));
     return ok ? p[3] : null;
   }
@@ -118,25 +116,32 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
     },
     async subir(token, lista) {
       const v = await api.voluntario(token); if (!v) return { error: 'invitación' };
-      const r = [];
-      for (const e of lista.slice(0, 200)) {
-        const pase = await leerQr(e?.qr), h = new Date(e?.hora);
-        r.push(!pase || isNaN(h) ? { estado: 'no', motivo: 'código inválido' }
-          : (await uno('select voto.escanear($1,$2,$3,$4,$5) r', [v.id, e.funcion, pase, h, ahora()])).r);
+      if (lista.length > POR_LOTE) return { error: 'lista' };
+      const t = ahora(), id = (await fest()).id, buenos = [], r = lista.map(() => ({ estado: 'no', motivo: 'código inválido' }));
+      for (const [i, e] of lista.entries()) {
+        const pase = await leerQr(e?.qr, id), h = new Date(e?.hora);
+        if (pase && Math.abs(h - t) < ANIO && /^[\w-]{1,80}$/.test(e.funcion)) buenos.push({ i, pase, funcion: e.funcion, hora: h });
       }
+      // Todo el lote en una consulta. Siempre en orden de pase: dos lotes con los mismos pases no se traban entre sí.
+      if (buenos.length) for (const x of await q(`select x.i,voto.escanear($1,x.funcion,x.pase,x.hora,$2) r from
+        (select * from jsonb_to_recordset($3::text::jsonb) as y(i int,funcion text,pase text,hora timestamptz) order by y.pase,y.i) x`,
+      [v.id, t, JSON.stringify(buenos)])) r[x.i] = x.r;
       return { resultados: r };
     },
 
     async avisar() {
-      const lista = await q('select * from voto.avisos($1)', [ahora()]);
-      for (const a of lista) await mandar(a.correo, a.tipo,
-        a.tipo === 'califica' ? `¿Cuánto te gustó ${a.titulo}?` : `Calificá ${a.titulo} antes del mediodía.`,
-        { pase: a.pase, funcion: a.funcion, enlace: `${url}/votar.html#${boleta(a.pase, a.funcion)}` });
+      const t = ahora(), lista = await q('select * from voto.avisos($1)', [t]);
+      if (lista.length) await q(`insert into voto.mensaje(correo,pase,funcion,tipo,texto,enlace,creado)
+        select correo,pase,funcion,tipo,texto,enlace,$2 from jsonb_to_recordset($1::text::jsonb)
+          as x(correo text,pase text,funcion text,tipo text,texto text,enlace text) on conflict do nothing`,
+      [JSON.stringify(lista.map(a => ({ correo: a.correo, pase: a.pase, funcion: a.funcion, tipo: a.tipo, enlace: `${url}/votar.html#${boleta(a.pase, a.funcion)}`,
+        texto: a.tipo === 'califica' ? `¿Cuánto te gustó ${a.titulo}?` : `Calificá ${a.titulo} antes del mediodía.` }))), t]);
       return lista.length;
     },
-    // Durante el festival el coordinador ve asistencia, nunca promedios. Los emails (con sus códigos) solo se ven en modo prueba.
-    async coordinador({ prueba = false } = {}) {
-      return { ahora: +ahora(), prueba, festival: await fest(), cierre: (await uno('select voto.cierre_general() c')).c,
+    // Durante el festival el coordinador ve asistencia, nunca promedios. Los emails (con sus códigos) solo se ven en modo prueba;
+    // los controles (reloj, relleno, borrar) solo existen en el computador.
+    async coordinador({ prueba = false, controles = false } = {}) {
+      return { ahora: +ahora(), prueba, controles, festival: await fest(), cierre: (await uno('select voto.cierre_general() c')).c,
         funciones: await q(`select e.*,o.titulo,q.motivo,voto.abre(e.id) abre,voto.cierra(e.id) cierra from voto.estado_funcion e
           join voto.obra o on o.id=e.obra join voto.por_que_no_suma q on q.id=e.id order by e.inicio`),
         voluntarios: await q(`select v.id,v.nombre,v.activo,coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') funciones
@@ -148,16 +153,16 @@ export async function crear({ dir, llaves, ahora = () => new Date(), url = '' } 
           from (select voluntario,funcion de,count(*)::int total from voto.escaneo where estado in('ok','revisar') group by 1,2) x
           join voto.funcion f on f.id<>x.de and not f.cancelada cross join lateral
             (select count(*)::int pases,json_agg(p.hora order by p.hora) horas,bool_or(p.aca) dudoso from voto.por_corregir(x.voluntario,x.de,f.id) p) y order by f.inicio`),
-        correccion: (await uno(`select c.id,c.pases,c.a,v.nombre from voto.correccion c join voto.voluntario v on v.id=c.voluntario
+        correccion: (await uno(`select c.id::int,c.pases,c.a,v.nombre from voto.correccion c join voto.voluntario v on v.id=c.voluntario
           where not c.deshecha order by c.id desc limit 1`)) ?? null,
-        mensajes: !prueba ? [] : await q(`select id,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test' order by id desc limit 40`) };
+        mensajes: !prueba ? [] : await q(`select id::int,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test' order by id desc limit 40`) };
     },
     async conteo(f, n) {
       if (!Number.isInteger(n) || n < 0 || n > 99999) return { error: 'número' };
       if (ahora() >= (await uno('select voto.cierre_general() c')).c) return { error: 'acta cerrada' };
       const r = await uno('update voto.funcion set conteo=$2 where id=$1 returning id', [f, n]);
       if (!r) return { error: 'función' };
-      await q(`insert into voto.auditoria(hora,accion,detalle) values($1,'conteo',$2)`, [ahora(), JSON.stringify({ funcion: f, conteo: n })]);
+      await q(`insert into voto.auditoria(hora,accion,detalle) values($1,'conteo',$2::text::jsonb)`, [ahora(), JSON.stringify({ funcion: f, conteo: n })]);
       return { ok: true };
     },
     async reasignar(v, de, a, desde, hasta) {
