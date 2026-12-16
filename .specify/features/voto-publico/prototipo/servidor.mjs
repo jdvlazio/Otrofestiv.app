@@ -84,7 +84,7 @@ const coord = {
 };
 const igual = (a, b) => { const h = x => crypto.createHash('sha256').update(String(x)).digest(); return crypto.timingSafeEqual(h(a), h(b)); };
 
-const raizRepo = '../../../../', MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', woff2: 'font/woff2' };
+const raizRepo = '../../../../', MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', woff2: 'font/woff2', svg: 'image/svg+xml' };
 const archivos = { '/jsqr.js': 'node_modules/jsqr/dist/jsQR.js', '/qrcode.js': 'node_modules/qrcode-generator/dist/qrcode.mjs' };
 for (const f of fs.readdirSync(aca('./web'))) archivos[`/${f}`] = `web/${f}`;
 // Fuentes, módulos y estilo salen de la app misma, en lista cerrada: nunca una copia.

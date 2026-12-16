@@ -27,6 +27,9 @@ button,input,select{font-family:var(--font)}
 .qr{background:#fff;border-radius:var(--r-lg);padding:var(--sp-4);width:100%;margin:0 auto}
 .bloque>.qr{max-width:240px}
 .qr svg{display:block;width:100%;height:auto}
+.insignia{justify-self:center;padding:0;border:0;background:none;cursor:pointer;border-radius:var(--r-lg)}
+.insignia img{display:block;height:48px;width:auto}
+.insignia:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
 .camara{aspect-ratio:1;border-radius:var(--r-lg);overflow:hidden;background:var(--black);border:6px solid var(--bdr)}
 .camara video{display:block;width:100%;height:100%;object-fit:cover}
 .camara{position:relative}

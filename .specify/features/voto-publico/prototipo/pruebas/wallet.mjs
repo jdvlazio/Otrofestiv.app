@@ -16,6 +16,12 @@ try {
     const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, userAgent: ua, ignoreHTTPSErrors: true, serviceWorkers: 'block' });
     await p.goto(U); await p.evaluate(x => localStorage.setItem('voto.sesion', x), sesion); await p.reload(); await p.locator('.qr svg').waitFor();
     assert.equal(await p.getByRole('button', boton).count(), hay); if (!hay) continue;
+    for (const width of [390, 375]) { // la insignia de Apple: cargada, sin deformar, centrada con el QR, alto táctil y aire
+      await p.setViewportSize({ width, height: 844 }); await p.waitForFunction(() => document.querySelector('.insignia img').naturalWidth);
+      const m = await p.evaluate(() => { const c = s => document.querySelector(s).getBoundingClientRect(), i = c('.insignia img'), q = c('.qr'), t = document.querySelector('.insignia').previousElementSibling.getBoundingClientRect(); return { ancho: i.width, alto: i.height, boton: c('.insignia').height, corrido: i.x + i.width / 2 - q.x - q.width / 2, aire: i.y - t.bottom }; });
+      console.log(width, JSON.stringify(m)); assert.ok(m.boton >= 44 && Math.abs(m.ancho / m.alto - 110.902 / 35.167) < .02 && Math.abs(m.corrido) < 1 && m.aire >= m.alto * .1);
+    }
+    await p.setViewportSize({ width: 390, height: 844 });
     if (process.env.FOTOS) await p.screenshot({ path: `${process.env.FOTOS}/pase-con-wallet.png` });
     const [d] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', boton).click()]); archivo = `${T}/p.pkpass`; await d.saveAs(archivo);
   }

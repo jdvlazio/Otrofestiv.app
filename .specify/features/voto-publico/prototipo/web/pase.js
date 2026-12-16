@@ -28,9 +28,9 @@ async function pase(sesion) {
   if (d.error) { ultimo = ''; cajon.poner('voto.pase', ''); cajon.poner('voto.sesion', ''); return inscripcion(); }
   cajon.poner('voto.pase', JSON.stringify(d)); mostrar(d);
 }
-// Solo en iPhone. El botón de marca de Apple reemplaza a este antes de publicar.
-const aWallet = () => { const aviso = el('p', { className: 'auth-msg', role: 'alert' }); return [el('button', { className: 'pv-btn-later', onclick: async e => { const b = e.target; b.disabled = true; aviso.textContent = '';
-  const r = await enviar('wallet', { sesion: cajon.leer('voto.sesion') }); b.disabled = false; r.enlace ? location.href = r.enlace : aviso.textContent = r.error === 'red' ? SIN_RED : 'No se pudo. Intentá de nuevo.'; } }, 'Agregar a Apple Wallet'), aviso]; };
+// Solo en iPhone. La insignia es el archivo original de Apple (español de Latinoamérica): no se redibuja, no se recolorea ni se atenúa.
+const aWallet = () => { const aviso = el('p', { className: 'auth-msg', role: 'alert' }); return [el('button', { className: 'insignia', onclick: async e => { const b = e.currentTarget; b.disabled = true; aviso.textContent = '';
+  const r = await enviar('wallet', { sesion: cajon.leer('voto.sesion') }); b.disabled = false; r.enlace ? location.href = r.enlace : aviso.textContent = r.error === 'red' ? SIN_RED : 'No se pudo. Intentá de nuevo.'; } }, el('img', { src: '/agregar-a-apple-wallet.svg', alt: 'Agregar a Apple Wallet', width: 151, height: 48 })), aviso]; };
 function mostrar(d) {
   const huella = JSON.stringify(d); if (huella === ultimo) return; ultimo = huella;
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
