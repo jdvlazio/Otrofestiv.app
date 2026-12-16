@@ -93,7 +93,7 @@ import {
 
 // ── Step 6f: view/agenda.js — render de agenda+miplan (18 fns). ───────────────
 import {
-  renderAgenda, renderMiPlanCalendar,  renderFilmAlternatives, renderContextualHeader, renderPrioStrip, renderFilmListHTML, renderSavedAgendaHTML, renderAvBlocks, updateCardState, updateHorarioPrioBtn, _fixStickyOffset, _scrollMiPlanToNow,
+  renderAgenda, renderMiPlanCalendar,  renderFilmAlternatives, renderContextualHeader, renderPrioStrip, renderFilmListHTML, renderSavedAgendaHTML, renderAvBlocks, updateCardState, updateHorarioPrioBtn, _fixStickyOffset, _scrollMiPlanToNow, toggleAjusteHora,
   getSuggestions,
 } from './view/agenda.js';
 
@@ -198,6 +198,7 @@ const ACTION_REGISTRY = {
   confirmReplace:     (el)    => confirmReplace(el.dataset.rmtitle, el.dataset.newtitle, el.dataset.day, el.dataset.time, !!el.closest('#ag-result')),
   removeFromAgenda:   (el)    => removeFromAgenda(el.dataset.title),
   planFixNotice:      (el)    => _planFixNotice(el.dataset.title),
+  toggleAjusteHora:   (el)    => toggleAjusteHora(el),
   setDelay:           (el)    => setDelay(el.dataset.title, el.dataset.day, el.dataset.time, +el.dataset.mins, el.dataset.venue),
   clearDelay:         (el)    => clearDelay(el.dataset.title, el.dataset.day, el.dataset.time, el.dataset.venue),
   undoDelay:          (el)    => undoDelay(el.dataset.title, el.dataset.day, el.dataset.time, el.dataset.venue),
