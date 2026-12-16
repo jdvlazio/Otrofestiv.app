@@ -12,7 +12,8 @@ El escaneo nunca frena a nadie: solo registra.
 - **Juan, 15 dic:** el voto de cada función cierra a las 12:00 del día siguiente (hora del festival).
 - **Juan, 15 dic:** sin tarjeta impresa ni papeleta; todo va por celular.
 - **Juan, 16 dic:** en la app, el pase vive en Mi Plan. Si ya está en la billetera del teléfono, que se abra directo ahí. Lugar exacto: por definir con diseño.
-- **Propuesto a Juan, 16 dic (sin decidir):** fila «Tu pase para votar» (texto provisional) primera en Mi Plan, o debajo de la función. Maqueta medida a 390, 375 y 360: `maqueta-mi-plan/maqueta.mjs`.
+- **Juan, 16 dic:** nada más encima del calendario de Mi Plan; el acceso es el ícono QR y la palabra «Votar», junto a la lupa. Reemplaza la fila en Mi Plan (descartada).
+- **Propuesto, sin aprobar:** «Votar» en la barra del festival (solo si el festival tiene voto; la fecha va sin año) y función compacta de tres líneas, con el ajuste de retraso plegado detrás de «¿Empezó tarde?». El calendario pasa de y=346 a 207 en curso y de 252 a 207 antes de la función. Maqueta: `maqueta-mi-plan/maqueta.mjs`.
 - **Abrir la billetera, según la documentación:** iPhone, `containsPass` y `passURL` de PassKit: pide código nativo y versión nueva. Android, enlace `pay.google.com/gp/v/object/{emisor}.{objeto}`, documentado para tarjetas de regalo: falta probarlo con el pase genérico y dentro de la app. Google avisa guardados y borrados por `callbackOptions`. Si no hay certeza de que el pase está, se abre el QR en la app.
 
 ## 0. Antes del festival
