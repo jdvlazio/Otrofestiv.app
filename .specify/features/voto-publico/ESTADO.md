@@ -39,7 +39,8 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
   - Límite: si dentro del mismo tramo hay pases buenos y malos mezclados, se mueven todos los de ese tramo.
   - La app publicada tenía la misma falla de estrellas: corregida y publicada el 15 dic (PR 1817).
   - iPhone de Juan, Safari (15 dic): marcó 3, la cambió a 5 y guardó.
-  - iPhone de Juan, pase sin internet (15 dic): con la página ya abierta, el lector del iPad lo leyó («Ya registrado»). Sin internet la página no vuelve a abrir si se cierra o se recarga: sin resolver.
+  - iPhone de Juan, pase sin internet (15 dic): con la página ya abierta, el lector del iPad lo leyó («Ya registrado»). Faltaba poder cerrar y volver a abrir sin internet:
+  - Las páginas se guardan en el celular (`web/sw.js`, OK de Juan, 15 dic): después de abrirlas una vez con internet, el pase y el lector abren sin conexión. `pruebas/sin-internet.mjs` cierra el navegador, apaga el servidor y vuelve a abrir. Exige certificado de confianza: con el propio del prototipo el navegador no guarda nada. Falta en aparatos reales. Un cambio en `web/` ahora se ve en la segunda recarga.
   - iPad de Juan, voluntario sin internet (15 dic): reconoció un pase ya leído y registró uno nuevo; al volver la conexión se fue «Sin subir: 1» y la función pasó de 1 a 2 entradas, sin nada por revisar.
   - Sin funciones abiertas, el lector ya no dice «Elegí tu función.» (a Juan lo confundió): dice «Todavía no podés escanear.» o «Ya no quedan funciones por escanear.» Textos aprobados por Juan.
   - iPad de Juan, voluntario (15 dic): registró el pase una sola vez, pero al mostrarlo de nuevo repetía «Registrado» si pasaban menos de 3 segundos. Corregido: ahora el plazo es 1,5 segundos, el mismo con que la pantalla vuelve a «Apuntá al pase». Confirmado en el iPad.

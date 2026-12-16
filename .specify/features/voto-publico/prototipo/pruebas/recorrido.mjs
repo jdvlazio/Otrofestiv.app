@@ -10,7 +10,7 @@ const abiertos = [];
 try {
   await new Promise((r, x) => { s.stdout.on('data', r); s.on('exit', () => x(new Error('no arrancó'))); });
   const [coor, asis] = fs.readFileSync(`${T}/enlaces.txt`, 'utf8').match(/https:\S+/g);
-  const movil = async (args = []) => { const b = await chromium.launch({ args }); abiertos.push(b);
+  const movil = async (args = []) => { const b = await chromium.launch({ args: ['--ignore-certificate-errors', ...args] }); abiertos.push(b);
     const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true, locale: 'es-CO', permissions: args.length ? ['camera'] : [] });
     const p = await c.newPage(); p.errores = []; p.on('pageerror', e => p.errores.push(e.message)); p.on('console', m => m.type() === 'error' && !/ERR_INTERNET|Failed to load/.test(m.text()) && p.errores.push(m.text())); return p; };
   // Arriba, sin foco de teclado y con las transiciones terminadas: lo que ve quien toca la pantalla.

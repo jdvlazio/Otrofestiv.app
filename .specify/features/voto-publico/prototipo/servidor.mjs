@@ -79,6 +79,9 @@ for (const p of [400, 500, 600, 700, 800]) archivos[`/fonts/plus-jakarta-sans-la
 for (const m of ['view/components', 'config', 'fichas', 'storage/storage', 'domain/time', 'domain/film', 'i18n/i18n', 'state/state']) archivos[`/src/${m}.js`] = `${raizRepo}src/${m}.js`;
 const cssApp = () => [...fs.readFileSync(aca(`${raizRepo}index.html`), 'utf8').matchAll(/^<style[^>]*>([\s\S]*?)<\/style>/gm)].slice(0, 2).map(m => m[1]).join('\n');
 archivos['/'] = 'web/index.html';
+const guardadas = ['/app.css', ...Object.keys(archivos).filter(r => r !== '/sw.js')];
+const sw = () => { const h = crypto.createHash('sha256').update(cssApp()); for (const r of guardadas.slice(1)) h.update(r).update(fs.readFileSync(aca(archivos[r])));
+  return fs.readFileSync(aca('web/sw.js'), 'utf8').replace('VERSION', h.digest('hex').slice(0, 12)).replace('LISTA = []', `LISTA = ${JSON.stringify(guardadas)}`); };
 
 https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readFileSync(de(`cert-${ip}.pem`)) }, async (req, res) => {
   const dar = (c, t, cuerpo) => res.writeHead(c, { 'content-type': t, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer', 'x-content-type-options': 'nosniff',
@@ -87,6 +90,7 @@ https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readF
     const ruta = req.url.split('?')[0];
     if (req.method === 'GET') {
       if (ruta === '/app.css') return dar(200, MIME.css, cssApp());
+      if (ruta === '/sw.js') return dar(200, MIME.js, sw());
       const a = Object.hasOwn(archivos, ruta) && archivos[ruta];
       return a ? dar(200, MIME[a.split('.').pop()] ?? MIME.js, fs.readFileSync(aca(a))) : dar(404, 'text/plain', 'No está');
     }

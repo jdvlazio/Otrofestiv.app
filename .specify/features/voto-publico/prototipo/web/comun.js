@@ -1,4 +1,6 @@
 import { ICONS, _posterForma } from '/src/view/components.js';
+// Sin certificado de confianza el navegador no lo permite: la página funciona igual, pero sin internet no vuelve a abrir.
+navigator.serviceWorker?.register('/sw.js').catch(() => {});
 export const $ = s => document.querySelector(s);
 export async function pedir(ruta, datos = {}) {
   // Una red que no responde cuenta como sin red: a los 8 segundos se suelta. Un error del servidor también falla acá:
