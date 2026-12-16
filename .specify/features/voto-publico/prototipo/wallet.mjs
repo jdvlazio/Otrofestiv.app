@@ -5,16 +5,17 @@ import { execFileSync } from 'node:child_process';
 
 const DIR = process.env.VOTO_WALLET || path.join(os.homedir(), '.otrofestiv');
 const CERT = path.join(DIR, 'wallet-voto.pem'), LLAVE = path.join(DIR, 'wallet-voto.key'), INTERMEDIO = path.join(DIR, 'wwdrg4.pem');
-const IMAGENES = ['icon', 'logo'].flatMap(n => ['', '@2x', '@3x'].map(e => `${n}${e}.png`));
+const IMAGENES = ['icon', 'logo', 'strip'].flatMap(n => ['', '@2x', '@3x'].map(e => `${n}${e}.png`));
 
-export const contenido = ({ pase, qr, correo, festival }) => ({
+// Formato «tarjeta de tienda», el de Starbucks y Dunkin': cabecera, banda, un dato y el QR. El tamaño del QR y del pase los fija el iPhone.
+export const contenido = ({ pase, qr, correo, festival, fechas }) => ({
   formatVersion: 1, passTypeIdentifier: 'pass.app.otrofestiv.voto', teamIdentifier: 'SA6AP6G8L7', organizationName: 'Otrofestiv', description: 'Tu pase',
   // El identificador interno no se repite en claro: ya va dentro del QR.
   serialNumber: crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32), sharingProhibited: true,
   backgroundColor: 'rgb(11,10,8)', foregroundColor: 'rgb(240,237,232)', labelColor: 'rgb(245,158,11)',
-  barcodes: [{ format: 'PKBarcodeFormatQR', message: qr, messageEncoding: 'iso-8859-1', altText: 'Mostralo en la entrada' }],
-  generic: { primaryFields: [{ key: 'festival', label: 'Tu pase', value: festival }], secondaryFields: [{ key: 'email', label: 'Email', value: correo }],
-    backFields: [{ key: 'despues', label: 'Tu pase', value: 'Mostralo en la entrada. Después te escribimos para calificar.' }] } });
+  barcodes: [{ format: 'PKBarcodeFormatQR', message: qr, messageEncoding: 'iso-8859-1' }],
+  storeCard: { headerFields: [{ key: 'fechas', label: 'Fechas', value: fechas }], secondaryFields: [{ key: 'festival', label: 'Tu pase', value: festival }],
+    backFields: [{ key: 'despues', label: 'Tu pase', value: 'Mostralo en la entrada. Después te escribimos para calificar.' }, { key: 'email', label: 'Email', value: correo }] } });
 
 // Zip sin comprimir: son pocos archivos chicos.
 export function zip(archivos) {
