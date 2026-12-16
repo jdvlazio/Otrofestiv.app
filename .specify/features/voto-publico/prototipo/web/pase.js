@@ -28,6 +28,9 @@ async function pase(sesion) {
   if (d.error) { ultimo = ''; cajon.poner('voto.pase', ''); cajon.poner('voto.sesion', ''); return inscripcion(); }
   cajon.poner('voto.pase', JSON.stringify(d)); mostrar(d);
 }
+// Solo en iPhone. El botón de marca de Apple reemplaza a este antes de publicar.
+const aWallet = () => { const aviso = el('p', { className: 'auth-msg', role: 'alert' }); return [el('button', { className: 'pv-btn-later', onclick: async e => { const b = e.target; b.disabled = true; aviso.textContent = '';
+  const r = await enviar('wallet', { sesion: cajon.leer('voto.sesion') }); b.disabled = false; r.enlace ? location.href = r.enlace : aviso.textContent = r.error === 'red' ? SIN_RED : 'No se pudo. Intentá de nuevo.'; } }, 'Agregar a Apple Wallet'), aviso]; };
 function mostrar(d) {
   const huella = JSON.stringify(d); if (huella === ultimo) return; ultimo = huella;
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
@@ -41,7 +44,7 @@ function mostrar(d) {
   const accion = f => f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
     : [boton(f, 'auth-send-btn', 'Calificar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
   pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
-    el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.')),
+    el('p', { className: 'texto' }, 'Mostralo en la entrada. Después te escribimos para calificar.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet()),
     grandes.map(f => ficha(f, true, estado(f), accion(f))), obras.filter(f => !grandes.includes(f)).map(f => ficha(f, false, estado(f), accion(f)))));
 }
 const s = cajon.leer('voto.sesion');

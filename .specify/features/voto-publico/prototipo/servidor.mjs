@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { crear, llavesNuevas, sembrar } from './nucleo.mjs';
+import { pasarela, rango } from './wallet.mjs';
 
 const aca = r => new URL(r, import.meta.url);
 const LOCAL = new URL(process.env.VOTO_DATOS ? `file://${process.env.VOTO_DATOS}/` : './.local/', import.meta.url);
@@ -55,9 +56,21 @@ async function relleno(f) {
   return { ok: true };
 }
 const sesion = async (b, f) => { const p = await api.deSesion(b.sesion); return p ? f(p) : { error: 'sesion' }; };
+// Apple Wallet: la página pide un enlace que vence en dos minutos y el iPhone lo abre. La sesión nunca va en la dirección.
+const armar = pasarela(), vales = new Map();
+const valeWallet = p => {
+  if (!armar) return { error: 'wallet' };
+  for (const [k, v] of vales) if (v.vence < Date.now()) vales.delete(k);
+  const t = crypto.randomBytes(18).toString('base64url'); vales.set(t, { pase: p, vence: Date.now() + 120000 }); return { enlace: `/pase.pkpass?v=${t}` };
+};
+async function paseWallet(t) {
+  const v = vales.get(t); if (!armar || !v || v.vence < Date.now()) return null;
+  const { correo, qr, festival } = await api.verPase(v.pase), f = await api.uno('select min(f.inicio) a,max(f.inicio) b,(select tz from voto.festival) tz from voto.funcion f where not cancelada');
+  return armar({ pase: v.pase, qr, correo, festival, fechas: rango(f.a, f.b, f.tz) });
+}
 const rutas = {
   codigo: b => api.pedirCodigo(b.correo), entrar: b => api.entrar(b.correo, b.codigo),
-  pase: b => sesion(b, p => api.verPase(p)),
+  pase: b => sesion(b, async p => ({ ...await api.verPase(p), wallet: !!armar })), wallet: b => sesion(b, valeWallet),
   boleta: b => api.verBoleta(b.boleta), votar: b => api.votar(b.boleta, b.puntaje),
   lector: b => api.verLector(b.token), escaneos: b => Array.isArray(b.lista) ? api.subir(b.token, b.lista) : { error: 'lista' },
 };
@@ -91,6 +104,7 @@ https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readF
     if (req.method === 'GET') {
       if (ruta === '/app.css') return dar(200, MIME.css, cssApp());
       if (ruta === '/sw.js') return dar(200, MIME.js, sw());
+      if (ruta === '/pase.pkpass') { const p = await paseWallet(new URL(req.url, URL_BASE).searchParams.get('v')); return p ? dar(200, 'application/vnd.apple.pkpass', p) : dar(404, 'text/plain; charset=utf-8', 'El enlace venció. Volvé a tu pase.'); }
       const a = Object.hasOwn(archivos, ruta) && archivos[ruta];
       return a ? dar(200, MIME[a.split('.').pop()] ?? MIME.js, fs.readFileSync(aca(a))) : dar(404, 'text/plain', 'No está');
     }

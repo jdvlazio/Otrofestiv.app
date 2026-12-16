@@ -17,6 +17,12 @@ export const contenido = ({ pase, qr, correo, festival, fechas }) => ({
   storeCard: { headerFields: [{ key: 'fechas', value: fechas }], secondaryFields: [{ key: 'festival', label: 'Tu pase', value: festival }],
     backFields: [{ key: 'despues', label: 'Tu pase', value: 'Mostralo en la entrada. Después te escribimos para calificar.' }, { key: 'email', label: 'Email', value: correo }] } });
 
+// «15–20 dic», «30 nov–4 dic» o «15 dic», en la hora del festival.
+export function rango(desde, hasta, tz) {
+  const [a, b] = [desde, hasta].map(d => { const p = Object.fromEntries(new Intl.DateTimeFormat('es-CO', { day: 'numeric', month: 'short', timeZone: tz }).formatToParts(new Date(d)).map(x => [x.type, x.value])); return [p.day, p.month.replace('.', '').slice(0, 3)]; });
+  return a.join() === b.join() ? a.join(' ') : a[1] === b[1] ? `${a[0]}–${b.join(' ')}` : `${a.join(' ')}–${b.join(' ')}`;
+}
+
 // Zip sin comprimir: son pocos archivos chicos.
 export function zip(archivos) {
   const partes = [], indice = []; let pos = 0;
