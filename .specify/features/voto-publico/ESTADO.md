@@ -38,7 +38,8 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
   - Textos nuevos, aprobados por Juan (15 dic): «¿Desde qué hora?», «¿Hasta qué hora?», «Respondé todas las preguntas.», «Cargando…», «Guardando…».
   - Límite: si dentro del mismo tramo hay pases buenos y malos mezclados, se mueven todos los de ese tramo.
   - La app publicada tenía la misma falla de estrellas: corregida y publicada el 15 dic (PR 1817).
-  - iPhone de Juan, Safari (15 dic): marcó 3, la cambió a 5 y guardó. Falta en aparatos reales: el pase del asistente sin internet.
+  - iPhone de Juan, Safari (15 dic): marcó 3, la cambió a 5 y guardó.
+  - iPhone de Juan, pase sin internet (15 dic): con la página ya abierta, el lector del iPad lo leyó («Ya registrado»). Sin internet la página no vuelve a abrir si se cierra o se recarga: sin resolver.
   - iPad de Juan, voluntario sin internet (15 dic): reconoció un pase ya leído y registró uno nuevo; al volver la conexión se fue «Sin subir: 1» y la función pasó de 1 a 2 entradas, sin nada por revisar.
   - Sin funciones abiertas, el lector ya no dice «Elegí tu función.» (a Juan lo confundió): dice «Todavía no podés escanear.» o «Ya no quedan funciones por escanear.» Textos aprobados por Juan.
   - iPad de Juan, voluntario (15 dic): registró el pase una sola vez, pero al mostrarlo de nuevo repetía «Registrado» si pasaban menos de 3 segundos. Corregido: ahora el plazo es 1,5 segundos, el mismo con que la pantalla vuelve a «Apuntá al pase». Confirmado en el iPad.
