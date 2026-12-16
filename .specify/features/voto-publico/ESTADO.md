@@ -58,9 +58,31 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - Antes del primer festival real: sumar `voto` al respaldo; congelar el acta al cerrar; ingreso propio para `voto_servidor`. En producción ese rol alcanzaría también `net` (cola y respuestas de pg_net), abierto a todos los roles por Supabase: resolver antes de darle ingreso.
 - Falta decidir dónde se alojan las páginas: una Edge Function no sirve HTML en el dominio por defecto.
 
-## Propuesta: dónde se abren las páginas (16 dic, sin decidir)
+## Dónde se abren las páginas (16 dic: a Juan le parece bien `voto.otrofestiv.app`; nada creado)
 - **Recomendado:** `voto.otrofestiv.app`, sitio aparte de la app; las páginas en un repositorio propio con GitHub Pages y los datos por una función de Supabase (solo JSON).
 - **Descartado `otrofestiv.app/votar`:** comparte `sw.js`, almacenamiento y publicación con la app.
 - **Descartado todo en Supabase:** sin dominio propio, el HTML sale como texto (docs de límites de Edge Functions).
 - **Límite:** GitHub Pages no admite servicios comerciales (SaaS). Sirve para el ensayo; antes de venderlo se cambia el alojamiento y queda la misma dirección.
 - **Trabajo:** pasar `servidor.mjs` de PGlite a Postgres como función, ingreso propio para `voto_servidor`, permitir solo el origen de las páginas, `/app.css` y `/sw.js` generados al publicar, tarea programada para los avisos. `wallet.mjs` firma con un programa externo (`execFileSync`): hay que reescribirlo para Apple Wallet.
+
+### Revisión independiente de seguridad y funcionamiento (16 dic)
+Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
+
+**Antes del ensayo**
+- No aplicar `esquema.sql` al arrancar (`nucleo.mjs:27`): el rol limitado no puede. «Reiniciar» (`truncate`) tampoco puede ir por la función.
+- Sacar de la memoria el reloj de prueba y los vales de Wallet; llaves en secretos; avisos con tarea programada; sin Apple Wallet.
+- «Deshacer»: convertir `correccion.id` (bigint puede llegar como texto; `nucleo.mjs:167` exige entero). Correr las pruebas contra Postgres real.
+- Ingreso propio de `voto_servidor`, pooler en modo transacción, sin sentencias preparadas, tope de conexiones y de tiempo; cerrar su acceso a `net`. Nunca `SUPABASE_DB_URL` con `set role`.
+- `verify_jwt=false`, CORS solo para el subdominio (no es una defensa contra scripts), URL absoluta en `comun.js`.
+- Consulta del pase cada 5 s (`web/pase.js:55`): 1.000 pases abiertos son 720.000 llamadas por hora; la cuota gratis es 500.000 al mes por organización. Consultar al volver a la página y cada 60 s o más.
+- Escaneos: una sola llamada SQL por lote, lotes de 20, función en la región de la base (us-east-2).
+- Dominio: verificarlo en GitHub, agregarlo al repositorio y después crear el DNS; al retirar, borrar primero el DNS.
+- Solo correos inventados, clave de coordinador nueva, modo prueba apagado al terminar.
+
+**Antes del piloto**
+- Proyecto de Supabase aparte: toda función recibe por defecto llaves de toda la base del proyecto (docs de secretos de Edge Functions).
+- Límites por IP, por correo y totales al pedir código (`nucleo.mjs:55`); hoy solo hay espera de 60 s por correo.
+- `voto.sesion` con vencimiento y cierre; un acceso por coordinador.
+- iPhone: Safari puede borrar lo guardado tras siete días de uso sin abrir el sitio; hace falta Wallet o QR por correo.
+- Autorización de datos personales (sin revisar la ley), plazo de borrado, no guardar códigos en claro, `voto` en el respaldo.
+- Alojamiento que permita servicios comerciales y encabezados propios (Cloudflare Pages es candidato).
