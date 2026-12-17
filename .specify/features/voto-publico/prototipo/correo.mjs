@@ -4,20 +4,24 @@ const URL_RESEND = 'https://api.resend.com/emails', DE = 'Otrofestiv <codigo@sen
 // Terminaciones reservadas para pruebas: no existen, y cada envío gastaría cuota y rebotaría.
 export const inventado = correo => /(@|\.)(test|example|invalid|localhost)$/i.test(correo) || /[@.]example\.(com|net|org)$/i.test(correo);
 
-// Los colores y medidas son los de la hoja «Ingresá el código» de la app. Fondo propio y logo opaco: si el teléfono aclara el correo, el logo no se pierde.
-const LOGO = 'https://voto.otrofestiv.app/logo-correo.png', LETRA = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+// Gmail en iPhone, con el teléfono en oscuro, da vuelta los colores y no toca las imágenes: un correo oscuro sale claro y el logo queda recortado
+// (foto de Juan, 16 dic). Por eso la base es clara: Gmail la oscurece solo. Donde se admite, el modo oscuro lleva los colores de la app.
+// La franja del logo es toda de imágenes, de lado a lado: se ve igual en cualquier modo.
+const WEB = 'https://voto.otrofestiv.app/', LETRA = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+const OSCURO = '@media (prefers-color-scheme:dark){.f{background-color:#0B0A08!important}.t{color:#F0EDE8!important}.c{background-color:#1B1917!important;border-color:#2B2825!important;color:#F59E0B!important}.s{color:#A8A29A!important}}';
 export function carta(codigo) {
   const titulo = 'Tu código para votar', uso = 'Ingresalo en la página donde lo pediste.\nVence en 10 minutos.', ajeno = 'Si no lo pediste, ignorá este correo.';
-  const fila = (t, e, celda = '') => `<tr><td ${celda} style="${LETRA};${e}">${t}</td></tr>`;
+  const fila = (t, clase, e, celda = '') => `<tr><td class="${clase}" ${celda} style="${LETRA};${e}">${t}</td></tr>`;
   return { subject: `${codigo} es tu código para votar`, text: `Otrofestiv\n\n${titulo}\n\n${codigo}\n\n${uso}\n\n${ajeno}\n`,
-    html: `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark"><meta name="format-detection" content="telephone=no"><title>${titulo}</title></head>`
-      + '<body bgcolor="#0B0A08" style="margin:0;padding:0;background-color:#0B0A08"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0B0A08" style="background-color:#0B0A08"><tr><td align="center" style="padding:24px 12px 48px">'
+    html: `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="color-scheme" content="light dark"><meta name="supported-color-schemes" content="light dark"><meta name="format-detection" content="telephone=no"><title>${titulo}</title><style>${OSCURO}</style></head>`
+      + '<body class="f" bgcolor="#FFFFFF" style="margin:0;padding:0;background-color:#FFFFFF"><table role="presentation" class="f" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="background-color:#FFFFFF"><tr><td align="center" style="padding:0 0 48px">'
       + '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:424px;text-align:left">'
-      + fila(`<img src="${LOGO}" width="160" height="48" alt="Otrofestiv" style="display:block;border:0;color:#F59E0B;font-size:24px;line-height:32px;font-weight:800">`, 'padding:0 0 40px')
-      + fila(`<h1 style="margin:0;font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.5px;color:#F0EDE8">${titulo}</h1>`, 'padding:0 12px 24px')
-      + '<tr><td style="padding:0 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate">' + fila(codigo, 'padding:24px 0;background-color:#1B1917;border:1px solid #2B2825;border-radius:12px;text-align:center;font-size:40px;line-height:48px;font-weight:800;letter-spacing:6px;text-indent:6px;color:#F59E0B', 'align="center" bgcolor="#1B1917"') + '</table></td></tr>'
-      + fila(uso.replace('\n', '<br>'), 'padding:24px 12px 0;font-size:16px;line-height:24px;color:#F0EDE8')
-      + fila(ajeno, 'padding:16px 12px 0;font-size:14px;line-height:24px;color:#A8A29A')
+      + `<tr><td style="padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed"><tr><td width="176" style="width:176px;padding:0;line-height:0"><img src="${WEB}correo-logo.png" width="176" height="64" alt="Otrofestiv" style="display:block;border:0;${LETRA};color:#B45309;font-size:24px;line-height:64px;font-weight:800;text-indent:24px"></td>`
+      + `<td style="padding:0;line-height:0"><img src="${WEB}correo-franja.png" width="100%" height="64" alt="" style="display:block;border:0;width:100%;height:64px"></td></tr></table></td></tr>`
+      + fila(`<h1 class="t" style="margin:0;font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.5px;color:#1B1917">${titulo}</h1>`, 't', 'padding:32px 24px 24px')
+      + '<tr><td style="padding:0 24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate">' + fila(codigo, 'c', 'padding:24px 0;background-color:#F5F3F0;border:1px solid #DDD8D1;border-radius:12px;text-align:center;font-size:40px;line-height:48px;font-weight:800;letter-spacing:6px;text-indent:6px;color:#B45309', 'align="center" bgcolor="#F5F3F0"') + '</table></td></tr>'
+      + fila(uso.replace('\n', '<br>'), 't', 'padding:24px 24px 0;font-size:16px;line-height:24px;color:#1B1917')
+      + fila(ajeno, 's', 'padding:16px 24px 0;font-size:14px;line-height:24px;color:#6B655D')
       + '</table></td></tr></table></body></html>' };
 }
 
