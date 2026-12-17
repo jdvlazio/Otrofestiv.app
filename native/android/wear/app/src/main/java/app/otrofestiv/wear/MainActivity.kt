@@ -8,7 +8,11 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.viewModels
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.compose.ui.unit.em
+import androidx.wear.compose.material.LocalTextStyle
 import androidx.wear.compose.material.MaterialTheme
+import androidx.wear.compose.material.ProvideTextStyle
 import androidx.wear.compose.navigation.SwipeDismissableNavHost
 import androidx.wear.compose.navigation.composable
 import androidx.wear.compose.navigation.rememberSwipeDismissableNavController
@@ -17,10 +21,14 @@ class MainActivity : ComponentActivity() {
     private val model: WatchModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen()   // antes de super: lo pide WO-V15
         super.onCreate(savedInstanceState)
         intent?.getStringExtra("demo")?.let { model.startDemo(it) }   // solo versión de prueba
         setContent {
             MaterialTheme {
+              // Interlineado proporcional a cada letra: el del tema es fijo y con letra
+              // grande estiraba las tarjetas más que la pantalla.
+              ProvideTextStyle(LocalTextStyle.current.copy(lineHeight = 1.2.em)) {
                 val nav = rememberSwipeDismissableNavController()
                 SwipeDismissableNavHost(navController = nav, startDestination = "plan") {
                     composable("plan") {
@@ -35,6 +43,7 @@ class MainActivity : ComponentActivity() {
                         model.selected?.let { FilmDetail(model, it) }
                     }
                 }
+              }
             }
         }
     }
