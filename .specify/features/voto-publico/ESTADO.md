@@ -124,3 +124,5 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 - iPhone: Safari puede borrar lo guardado tras siete días de uso sin abrir el sitio; hace falta Wallet o QR por correo.
 - Autorización de datos personales (sin revisar la ley), plazo de borrado, no guardar códigos en claro, `voto` en el respaldo.
 - Alojamiento que permita servicios comerciales y encabezados propios (Cloudflare Pages es candidato).
+
+- Pase único: análisis y recomendación en `PASE-UNICO.md` (16 dic), pendiente de la decisión de Juan.
