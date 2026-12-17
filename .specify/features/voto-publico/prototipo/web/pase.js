@@ -14,7 +14,7 @@ function inscripcion(error) {
   const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
   pintar(encabezado(), hoja('Votá por la mejor obra', 'Un solo pase para todas las funciones.', async () => { correo = campo.value; const robots = await humano.prueba();
     const r = robots === null ? { error: navigator.onLine ? 'robot' : 'red' } : await enviar('codigo', { correo, robots }); humano.quitar();
-    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : r.error === 'robot' ? NO_SE_PUDO : 'Revisá tu email.'); }, [campo, humano.caja], error, 'Enviar código'));
+    r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : ['robot', 'envio'].includes(r.error) ? NO_SE_PUDO : 'Revisá tu email.'); }, [campo, humano.caja], error, 'Enviar código'));
 }
 function codigo(error) {
   const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 6, required: true, 'aria-label': 'Código' });

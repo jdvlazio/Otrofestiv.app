@@ -7,6 +7,7 @@ import { crear } from '../nucleo.mjs';
 import { conexion } from '../db-postgres.mjs';
 import { publicas, coordinacion, atender, igual, TOPE } from '../api.mjs';
 import { robots, dePrueba } from '../robots.mjs';
+import { correo } from '../correo.mjs';
 
 const falta = (n: string) => { throw new Error(`Falta ${n}`); };
 // En Supabase todo va en un solo secreto, VOTO_CONFIG: estos mismos nombres en JSON y base64. Así se pega una sola vez.
@@ -19,10 +20,14 @@ const local = ['127.0.0.1', 'localhost'].includes(direccion.hostname);
 const sql = postgres(direccion.href, { prepare: false, max: 3, idle_timeout: 20, connect_timeout: 8, ssl: local ? false : ca ? { ca } : 'require' });
 const db = conexion(sql);
 
+const claveCorreo = leerla('VOTO_RESEND_CLAVE');
+if (!claveCorreo) console.error('Sin VOTO_RESEND_CLAVE: no sale ningún correo, el código queda en el coordinador');
 const privada = crypto.createPrivateKey(secreto('VOTO_LLAVE').replaceAll('\\n', '\n'));
 const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') },
   // Opcional, en JSON: cambia los topes de códigos sin tocar el programa.
   limites: JSON.parse(leerla('VOTO_LIMITES') || '{}'),
+  // Otra dirección de envío solo se admite en este computador, para probar sin Resend.
+  enviar: correo({ clave: claveCorreo, url: (local && leerla('VOTO_RESEND_URL')) || undefined }),
   // Apagados: cada recordatorio es otro correo.
   recordatorios: leerla('VOTO_RECORDATORIOS') === '1' });
 const claveRobots = leerla('VOTO_ROBOTS_SECRETA');

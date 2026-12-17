@@ -4,6 +4,7 @@
 import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { isIP } from 'node:net';
+import { inventado } from './correo.mjs';
 
 const b64 = b => Buffer.from(b).toString('base64url');
 const azar = (n = 16) => b64(crypto.randomBytes(n));
@@ -32,7 +33,7 @@ export function red(ip) {
   return (b ? [...a, ...Array(8 - a.length - b.length).fill('0'), ...b] : a).slice(0, 4).join(':');
 }
 
-export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false } = {}) {
+export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
   const { privada, publica, secreto } = llaves;
@@ -67,9 +68,15 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     async pedirCodigo(correo, ip) {
       const n = normalizar(correo), r = red(ip);
       if (!n) return { error: 'correo' };
-      const codigo = String(crypto.randomInt(0, 1e6)).padStart(6, '0');
-      return (await uno('select voto.pedir_codigo($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) r', [n, String(correo).trim(), hash(`${n}|${codigo}`), `Tu código es ${codigo}`,
+      const codigo = String(crypto.randomInt(0, 1e6)).padStart(6, '0'), para = String(correo).trim(), h = hash(`${n}|${codigo}`);
+      // Si sale por correo, el código no queda escrito en la base. Los emails inventados nunca salen: se leen en el coordinador.
+      const sale = enviar && !inventado(para);
+      const r1 = (await uno('select voto.pedir_codigo($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) r', [n, para, h, sale ? 'Código por correo' : `Tu código es ${codigo}`,
         r && hash(`red|${r}`), ahora(), tope.correo, tope.correoRed, tope.red, tope.dia])).r;
+      if (!r1.ok || !sale || await enviar(para, codigo)) return r1;
+      // No salió: se borra ese código, para que volver a intentar no responda «Ya te enviamos». El pedido sí cuenta para los topes.
+      await q('delete from voto.codigo where correo_norm=$1 and hash=$2', [n, h]);
+      return { error: 'envio' };
     },
     async entrar(correo, codigo) {
       const n = normalizar(correo), t = ahora();
