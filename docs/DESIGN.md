@@ -946,6 +946,7 @@ riel de afiches de la entrada y una lista de texto (miniaturas de 27px) en el sh
   tiene render propio — delega en `_renderSplashRailHTML` y solo cambia la acción. La 1ª
   iteración inventó estructura propia (3 encabezados de grupo + un rótulo por card)
   cuando el splash ya lo resolvía mejor: **un** riel con divisor vertical "ANTERIORES"
+  (siempre que haya pasados, también sin vigentes: ahí abre el riel — 17 dic 2026)
   + el bloque `.splash-info` de 4 líneas (nombre / descriptor / CIUDAD con punto verde
   si está en curso / FECHAS), que se actualiza con la card centrada al desplazar.
   `_fillFestInfo(festId, scope)` sirve a las dos superficies (busca por CLASE dentro

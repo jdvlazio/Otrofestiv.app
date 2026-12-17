@@ -24,8 +24,7 @@ export function _renderFestivalSelector(activeFestId){
   const info=document.getElementById('fs-info');
   // Centrar la card activa (misma razón que el splash: si el centro del scroll y la
   // marca .on divergen, el próximo gesto pisa lo que se está mostrando).
-  const onCard=rail&&rail.querySelector('.splash-card.on');
-  if(onCard) onCard.scrollIntoView({inline:'center',block:'nearest'});
+  _centrarRiel(rail);
   if(info) _fillFestInfo(activeFestId||rail?.querySelector('.splash-card')?.dataset.fest||null, info);
   // Scroll → actualizar el info con la card centrada. Mismo GATE DE GESTO del splash:
   // solo un arrastre real del usuario cuenta, para que el re-snap programático del
@@ -122,6 +121,14 @@ function _fillSplashInfo(festId){
   return _fillFestInfo(festId, document.getElementById('otrofestiv-splash')||document);
 }
 
+// _centrarRiel — deja al centro la card elegida o, sin elección, la PRIMERA (la que
+// describe el info). Sin vigentes el riel arranca con el divisor «Anteriores», que
+// de otro modo ocuparía el centro. Solo mueve el scroll: no elige nada.
+function _centrarRiel(rail){
+  const card=rail&&(rail.querySelector('.splash-card.on')||rail.querySelector('.splash-card'));
+  if(card) card.scrollIntoView({inline:'center',block:'nearest'});
+}
+
 // _centeredCard — la card más cercana al centro del riel. Ignora el divisor (no es
 // card). FUENTE ÚNICA para las dos superficies con riel: el splash (donde centrar =
 // elegir) y el sheet "cambiar festival" (donde centrar = previsualizar).
@@ -157,8 +164,7 @@ export function _renderSplashRail(activeFestId){
     // Re-render con selección (p.ej. setLang): re-centrar la card .on para que
     // el centro del scroll y la selección queden alineados. selectSplashFest ya
     // centra, pero aquí la marca .on vino del HTML (activeFestId), no de un tap.
-    const onCard=rail.querySelector('.splash-card.on');
-    if(onCard) onCard.scrollIntoView({inline:'center',block:'nearest'});
+    _centrarRiel(rail);
     if(!rail.dataset.snapWired){
       rail.dataset.snapWired='1';
       // GATE DE GESTO: solo un ARRASTRE real del usuario (pointer/touch sobre el

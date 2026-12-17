@@ -54,7 +54,12 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
       // invariante de tiering: ningún vigente aparece DESPUÉS de un pasado
       tieringOk: firstPastIdx === -1 || lastCurrentIdx < firstPastIdx,
       firstIsCurrent: cls[0] !== 'past',
-      dividerPresent: !!document.querySelector('#splash-rail .splash-rail-div'),
+      desvioCentro: (() => {
+        const rail = document.querySelector('#splash-rail');
+        const b = (rail.querySelector('.splash-card.on') || rail.querySelector('.splash-card')).getBoundingClientRect();
+        const c = rail.getBoundingClientRect();
+        return Math.abs(b.left + b.width / 2 - (c.left + c.width / 2));
+      })(),
       // Desde el divisor PRÓXIMOS puede haber DOS: se cuentan, no se asume uno.
       divisores: [...document.querySelectorAll('#splash-rail .splash-rail-div')].map(d => d.textContent.trim()),
       hasUpcoming: cls.some(c => c === 'upcoming'),
@@ -73,11 +78,8 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
         const idxCard = hijos.findIndex(el => el.dataset && el.dataset.fest === id);
         return {
           id,
-          // Sin ningún vigente no hay divisor (separa DOS grupos): todo el riel
-          // es «anteriores» (28 sep 2026, sin festivales en curso). Si la bisagra
-          // se apagara, el aplazado volvería a vigente y el divisor aparecería
-          // ANTES de él → sigue fallando donde debe.
-          enPasados: idxCard !== -1 && (idxDiv === -1 ? !hijos.some(el => el.classList.contains('splash-rail-div')) : idxCard > idxDiv),
+          // «Anteriores» está siempre que haya pasados (17 dic 2026).
+          enPasados: idxDiv !== -1 && idxCard > idxDiv,
           marcado: !!document.querySelector(`#splash-rail .splash-card[data-fest="${id}"].postponed`),
         };
       }),
@@ -98,16 +100,15 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
   expect(r.revisionAlFinal, 'las cards en revisión van al final del riel').toBe(true);
   expect(r.tieringOk).toBe(true); // vigentes siempre antes que pasados
   if (r.hasCurrent) expect(r.firstIsCurrent).toBe(true); // un vigente encabeza
-  // El divisor "ANTERIORES" existe EXACTAMENTE cuando hay AMBOS grupos (si todos
-  // los festivales ya pasaron, p.ej. tras el 19 JUL, no se emite → no falla el CI).
-  expect(r.dividerPresent).toBe((r.hasCurrent && r.hasPast) || r.hayRevision);
-  // Un divisor SEPARA dos grupos: se emite exactamente cuando hay algo de los dos
-  // lados. Colgar uno de primero descentraría el snap inicial, que es de lo que
-  // depende la preselección.
+  // "ANTERIORES" existe siempre que haya pasados, aunque abra el riel (Juan, 17 dic
+  // 2026). Los otros dos SEPARAN: salen solo si hay algo de los dos lados.
+  expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast);
+  // Con el divisor de primero, el centro sigue siendo una card (la que describe el info).
+  expect(r.desvioCentro, 'la card elegida o la primera queda al centro').toBeLessThan(2);
   // Cuarto sumando: «En revisión» separa ese grupo del resto, y se emite con la
   // misma regla —solo si hay algo antes—. Un festival en revisión existe pocos
   // días al año, así que este término es 0 casi siempre.
-  const esperados = (r.hasOngoing && r.hasUpcoming ? 1 : 0) + (r.hasCurrent && r.hasPast ? 1 : 0)
+  const esperados = (r.hasOngoing && r.hasUpcoming ? 1 : 0) + (r.hasPast ? 1 : 0)
     + (r.hayRevision && (r.hasCurrent || r.hasPast) ? 1 : 0);
   expect(r.divisores.length, `divisores: ${JSON.stringify(r.divisores)}`).toBe(esperados);
 });
