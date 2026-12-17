@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-14",
+ "_actualizado": "2026-12-17",
  "festivales": [
   {
    "clave": "fecisla",
@@ -294,27 +294,28 @@
    "clave": "animacion-comfama",
    "nombre": "Festival de Animación Comfama",
    "sigla": null,
-   "ciudad": "Medellín",
+   "ciudad": "El Retiro",
    "departamento": "Antioquia",
    "region": "Andina",
    "mes": 3,
    "mes_texto": "marzo",
-   "fechas_2026": "12–15 MAR 2026 (El Retiro)",
-   "web": null,
+   "fechas_2026": "11–14 MAR 2027 (4.ª, El Retiro)",
+   "web": "https://www.comfama.com/festivales/animacion/cortometrajes/",
    "ig": null,
-   "estado": "pasado_2026",
+   "estado": "radar",
    "id_config": null,
    "issue": null,
    "apoyo": null,
    "fuente": [
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=9",
-    "https://www.elcolombiano.com/cultura/festival-animacion-comfama-el-retiro-novedades-2026-FF34022171"
+    "https://www.elcolombiano.com/cultura/festival-animacion-comfama-el-retiro-novedades-2026-FF34022171",
+    "https://www.comfama.com/festivales/animacion/cortometrajes/"
    ],
-   "nota": "3ª edición, en El Retiro (no Medellín). +40 actividades, público familiar. La web no respondió a curl (puede bloquear bots).",
+   "nota": "3ª edición, en El Retiro (no Medellín). +40 actividades, público familiar. La web no respondió a curl (puede bloquear bots). · 17 dic 2026: 4ª edición 11–14 MAR 2027 en El Retiro; obras seleccionadas el 28 ENE 2027 (web de Comfama). La 3ª (12–15 MAR 2026) ya pasó.",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 2,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-17",
    "origen": [
     "ancla 11 oct: calendario 11 oct"
    ],
@@ -9932,6 +9933,39 @@
    "verificado_el": "2026-12-14",
    "origen": [
     "descubridor, 14 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "cine-francofono",
+   "nombre": "Festival de Cine Francófono",
+   "sigla": null,
+   "ciudad": "Bogotá y otras ciudades",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 3,
+   "mes_texto": "marzo",
+   "fechas_2026": "18–27 MAR 2026 (3.ª, Bogotá)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.technocio.com/la-alianza-francesa-de-bogota-celebra-el-mes-de-la-francofonia/",
+    "https://www.elcolombiano.com/cultura/programacion-festival-cine-francofono-en-medellin-EL26877021"
+   ],
+   "nota": "No es el Festival de Cine Francés (sept–oct). 2025: 2ª edición, 17–31 MAR, 16 ciudades (Bogotá, Medellín, Cali, Armenia…), del Instituto Francés y la Embajada de Francia. 2026: 3ª, en sedes de la Alianza Francesa de Bogotá. Fechas de prensa, sin canal propio encontrado. 2027: sin anunciar; mirar desde febrero.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": 2,
+   "verificado_el": "2026-12-17",
+   "origen": [
+    "descubridor, 17 dic 2026"
    ],
    "copias": {
     "ancla_2026-10-11": null,
