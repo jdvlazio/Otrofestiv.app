@@ -4,24 +4,29 @@ const URL_RESEND = 'https://api.resend.com/emails', DE = 'Otrofestiv <codigo@sen
 // Terminaciones reservadas para pruebas: no existen, y cada envío gastaría cuota y rebotaría.
 export const inventado = correo => /(@|\.)(test|example|invalid|localhost)$/i.test(correo) || /[@.]example\.(com|net|org)$/i.test(correo);
 
-// Gmail en iPhone, con el teléfono en oscuro, da vuelta los colores y no toca las imágenes: un correo oscuro sale claro y el logo queda recortado
-// (foto de Juan, 16 dic). Por eso la base es clara: Gmail la oscurece solo. Donde se admite, el modo oscuro lleva los colores de la app.
-// La franja del logo es toda de imágenes, de lado a lado: se ve igual en cualquier modo.
-const WEB = 'https://voto.otrofestiv.app/', LETRA = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
-const OSCURO = '@media (prefers-color-scheme:dark){.f{background-color:#0B0A08!important}.t{color:#F0EDE8!important}.c{background-color:#1B1917!important;border-color:#2B2825!important;color:#F59E0B!important}.s{color:#A8A29A!important}}';
+// Todo negro en cualquier teléfono (lo pidió Juan, 16 dic). Gmail en iPhone, en modo oscuro, da vuelta los colores de un correo oscuro: lo aclara.
+// No toca los degradados ni las imágenes: por eso los fondos van también como degradado de un solo color. Las letras se dan vuelta dos veces:
+// «d» las devuelve a blanco, «m» las tiñe del color de «a», y «a» las apoya sobre el fondo. Sin modo oscuro da el mismo resultado.
+// «u + .body» solo existe dentro de Gmail; los demás leen los colores de siempre. Si Gmail no lee la hoja de estilos, queda como antes: claro y legible.
+// Técnica: hteumeuleu.com/2021/fixing-gmail-dark-mode-css-blend-modes (blanco). El teñido es nuestro.
+const LOGO = 'https://voto.otrofestiv.app/logo-correo.png', LETRA = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+const FONDO = '#0B0A08', CAJA = '#1B1917', TINTAS = { t: '#F0EDE8', c: '#F59E0B', s: '#A8A29A' };
+const liso = c => `background-image:linear-gradient(${c},${c})`, G = 'u + .body ';
+const GMAIL = `${G}.f{${liso(FONDO)}}${G}.k{${liso(CAJA)};border:0!important}${G}.a{mix-blend-mode:screen}${G}.m{background:#000;mix-blend-mode:multiply}${G}.d{background:#000;mix-blend-mode:difference;color:#fff!important}`
+  + Object.entries(TINTAS).map(([n, c]) => `${G}.${n}{${liso(c)}}`).join('');
 export function carta(codigo) {
   const titulo = 'Tu código para votar', uso = 'Ingresalo en la página donde lo pediste.\nVence en 10 minutos.', ajeno = 'Si no lo pediste, ignorá este correo.';
-  const fila = (t, clase, e, celda = '') => `<tr><td class="${clase}" ${celda} style="${LETRA};${e}">${t}</td></tr>`;
+  const letra = (t, n, e, tag = 'div') => `<div class="a ${n}"><div class="m"><${tag} class="d" style="margin:0;${LETRA};${e};color:${TINTAS[n]}">${t}</${tag}></div></div>`;
+  const fila = (t, e, celda = '') => `<tr><td ${celda} style="${e}">${t}</td></tr>`;
   return { subject: `${codigo} es tu código para votar`, text: `Otrofestiv\n\n${titulo}\n\n${codigo}\n\n${uso}\n\n${ajeno}\n`,
-    html: `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="color-scheme" content="light dark"><meta name="supported-color-schemes" content="light dark"><meta name="format-detection" content="telephone=no"><title>${titulo}</title><style>${OSCURO}</style></head>`
-      + '<body class="f" bgcolor="#FFFFFF" style="margin:0;padding:0;background-color:#FFFFFF"><table role="presentation" class="f" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="background-color:#FFFFFF"><tr><td align="center" style="padding:0 0 48px">'
+    html: `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark"><meta name="format-detection" content="telephone=no"><title>${titulo}</title><style>${GMAIL}</style></head>`
+      + `<body class="body" bgcolor="${FONDO}" style="margin:0;padding:0;background-color:${FONDO}"><table role="presentation" class="f" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${FONDO}" style="background-color:${FONDO}"><tr><td align="center" style="padding:24px 12px 48px">`
       + '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:424px;text-align:left">'
-      + `<tr><td style="padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed"><tr><td width="176" style="width:176px;padding:0;line-height:0"><img src="${WEB}correo-logo.png" width="176" height="64" alt="Otrofestiv" style="display:block;border:0;${LETRA};color:#B45309;font-size:24px;line-height:64px;font-weight:800;text-indent:24px"></td>`
-      + `<td style="padding:0;line-height:0"><img src="${WEB}correo-franja.png" width="100%" height="64" alt="" style="display:block;border:0;width:100%;height:64px"></td></tr></table></td></tr>`
-      + fila(`<h1 class="t" style="margin:0;font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.5px;color:#1B1917">${titulo}</h1>`, 't', 'padding:32px 24px 24px')
-      + '<tr><td style="padding:0 24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate">' + fila(codigo, 'c', 'padding:24px 0;background-color:#F5F3F0;border:1px solid #DDD8D1;border-radius:12px;text-align:center;font-size:40px;line-height:48px;font-weight:800;letter-spacing:6px;text-indent:6px;color:#B45309', 'align="center" bgcolor="#F5F3F0"') + '</table></td></tr>'
-      + fila(uso.replace('\n', '<br>'), 't', 'padding:24px 24px 0;font-size:16px;line-height:24px;color:#1B1917')
-      + fila(ajeno, 's', 'padding:16px 24px 0;font-size:14px;line-height:24px;color:#6B655D')
+      + fila(`<img src="${LOGO}" width="160" height="48" alt="Otrofestiv" style="display:block;border:0;${LETRA};color:#F59E0B;font-size:24px;line-height:32px;font-weight:800">`, 'padding:0 0 40px')
+      + fila(letra(titulo, 't', 'font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.5px', 'h1'), 'padding:0 12px 24px')
+      + '<tr><td style="padding:0 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate">' + fila(letra(codigo, 'c', 'text-align:center;font-size:40px;line-height:48px;font-weight:800;letter-spacing:6px;text-indent:6px'), `padding:24px 0;background-color:${CAJA};border:1px solid #2B2825;border-radius:12px`, `class="k" align="center" bgcolor="${CAJA}"`) + '</table></td></tr>'
+      + fila(letra(uso.replace('\n', '<br>'), 't', 'font-size:16px;line-height:24px'), 'padding:24px 12px 0')
+      + fila(letra(ajeno, 's', 'font-size:14px;line-height:24px'), 'padding:16px 12px 0')
       + '</table></td></tr></table></body></html>' };
 }
 

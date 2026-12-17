@@ -5,7 +5,7 @@ const bien = { ok: true, status: 200 }, mal = (status, name) => ({ ok: false, st
 const con = (...rs) => { const v = []; return { v, enviar: correo({ clave: 're_x', pausa: 1, plazo: 200, pedir: async (u, o) => { v.push({ u, ...o, b: JSON.parse(o.body) }); const r = rs[v.length - 1]; if (r instanceof Error) throw r; return r; } }) }; };
 test('sin clave no hay envío', () => assert.equal(correo({}), null));
 test('la carta lleva el código y ningún link', () => { const c = carta('012345'); const visible = c.html.replace(/<[^>]+>/g, ' '); for (const t of [c.subject, c.text, visible]) { assert.match(t, /\b012345\b/); assert.doesNotMatch(t, /https?:|www\.|\.app/i); }
-  assert.doesNotMatch(c.html, /href/i); assert.deepEqual(c.html.match(/https?:[^"]+/g), ['https://voto.otrofestiv.app/correo-logo.png', 'https://voto.otrofestiv.app/correo-franja.png']); });
+  assert.doesNotMatch(c.html, /href/i); assert.deepEqual(c.html.match(/https?:[^"]+/g), ['https://voto.otrofestiv.app/logo-correo.png']); });
 test('sale a una sola persona, con todo lo que pide Resend', async () => { const { v, enviar } = con(bien); assert.equal(await enviar('a@b.co', '012345'), true); assert.equal(v.length, 1);
   assert.equal(v[0].u, 'https://api.resend.com/emails'); assert.deepEqual(v[0].b.to, ['a@b.co']); assert.equal(v[0].b.from, 'Otrofestiv <codigo@send.otrofestiv.app>'); assert.equal(v[0].headers.authorization, 'Bearer re_x'); assert.ok(v[0].headers['user-agent'] && v[0].headers['idempotency-key']); });
 test('reintenta una vez lo pasajero, con la misma marca', async () => {
