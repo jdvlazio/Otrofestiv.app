@@ -3,7 +3,7 @@
 Propuesta para decisión de Juan. **Nada construido.** Cuatro revisores independientes y una segunda ronda de réplica con dos de ellos (experiencia y seguridad).
 
 ## Recomendación: una identidad y una sola tarjeta neutra
-- Tarjeta de Wallet: «Otrofestiv · Tu pase» y una seña personal (iniciales). Sin festival ni fechas: no queda vieja.
+- Tarjeta de Wallet: «Otrofestiv · Voto del público» y una seña personal (iniciales). Sin festival ni fechas: no queda vieja.
 - El festival (nombre, marca, obras) aparece en la web y en el lector.
 - En el primer escaneo en otro festival se registra la entrada; la persona acepta participar con un toque en la web y ahí puede votar.
 - Los dos revisores preferían una tarjeta por festival y cambiaron a esta versión, con condiciones.
@@ -34,12 +34,13 @@ Un festival exige su marca en el Wallet, el abogado rechaza la autorización gen
 ## Sin dato
 Cuánta gente va a dos o más festivales, y si a los directores les importa tener su marca en el Wallet.
 
-## Nombre y estrategia (16 dic, propuesta; pendiente de Juan)
-Juan descartó «pase»: no da paso, sirve para votar. Propuesta: no crear otra marca.
-- Nombre: **Premio del Público** (si el festival lo llama distinto, en su web va su nombre).
-- Frase para el público: **«Tú decides el premio.»**, hermana de «Tú decides el festival» (título de la app, `index.html:85`).
+## Nombre y estrategia (decidido por Juan, 16 dic)
+**Calificar es para tu Diario; votar es para el festival.** No se mezclan las palabras.
+- Nombre: **Voto del público**. Frase: **«Tu voto cuenta.»** Objeto: «tu QR». Botón: **«Votar»** (con estrellas).
 - Promesa al festival: **«Solo vota quien entró a la sala.»** (el escaneo prueba la entrada, no que vio la obra completa).
-- Objeto: «tu QR». Acción: «Calificar», como en la app. Tarjeta: Otrofestiv · Tú decides el premio · iniciales · QR.
-- Evidencia: «Premio del Público» en Seminci, Málaga, Morelia, BAFICI, FICCI, BIFF y Bogoshorts. DocsMX 2025 anuló el suyo por unos 500 votos de correos inválidos (Infobae). Premios Macondo 2024: sospecha de fraude en la votación web (El Tiempo, solo extracto).
-- Competencia: Río, Valencia y SparqFest ya usan un QR de la función que escanea el asistente. Lo nuestro: QR personal leído en la puerta y reutilizable. No afirmar que somos los únicos.
-- Sin revisar: registro de marca. La búsqueda simple de la frase no mostró un uso igual.
+- Tarjeta, igual en todos los festivales: Otrofestiv · Voto del público · iniciales · QR.
+- Para qué se usa el voto lo dice cada festival en la web, en una línea bajo la obra (elige el premio, es parte de la decisión u opinión).
+- Descartados: «pase» (no da paso), «Premio del Público» y «Tú decides el premio» (no siempre hay premio ni decide solo el público).
+- Evidencia: DocsMX 2025 anuló un premio por unos 500 votos de correos inválidos (Infobae). En Málaga el público pesa 50 % en la sección principal (extracto de buscador).
+- Río, Valencia y SparqFest usan un QR de la función que escanea el asistente; el nuestro es personal, se lee en la puerta y es reutilizable. No afirmar que somos los únicos.
+- Sin revisar: registro de marca.
