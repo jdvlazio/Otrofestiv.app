@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 
 const aca = r => new URL(r, import.meta.url), raizRepo = '../../../../';
-const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', woff2: 'font/woff2', svg: 'image/svg+xml' };
+const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', woff2: 'font/woff2', svg: 'image/svg+xml', png: 'image/png' };
 const cambiar = (t, a, b) => { if (t.split(a).length !== 2) throw Error(`no encontré una sola vez: ${a}`); return t.replace(a, () => b); };
 
 export const CSP_ROBOTS = "script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; ";
