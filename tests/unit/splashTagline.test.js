@@ -58,11 +58,9 @@ test('festivalTagline — tagline localizado {es,en}', () => {
 // ── _renderSplashRailHTML: estructura ──
 const fakeState = (lang='es') => ({ snapshot: () => ({ _lang: lang }) });
 
-// El divisor "ANTERIORES" separa DOS grupos: solo se emite si hay vigentes Y pasados.
-// ANTES este test lo exigía siempre → era una BOMBA DE TIEMPO: estalló el 20 jul 2026,
-// cuando terminó el último festival vigente y el riel pasó a ser todo-pasados (el
-// código hace lo correcto al omitirlo). Ahora la aserción es condicional a la
-// partición real, así que el test mide la REGLA y no la fecha en que se corre.
+// "ANTERIORES" encabeza a los pasados SIEMPRE que los haya, también sin vigentes
+// (Juan, 17 dic 2026). Se mide contra la partición real, no contra la fecha en que
+// se corre.
 test('_renderSplashRailHTML — cards de los 8 festivales visibles + divisor condicional', () => {
   const html = C._renderSplashRailHTML(fakeState(), 'fantasofest2026');
   const cards = (html.match(/data-fest=/g) || []).length;
@@ -73,14 +71,13 @@ test('_renderSplashRailHTML — cards de los 8 festivales visibles + divisor con
   // _classifyFestival, Villa del Cine (aplazado, 23–26 sep) seguía contando como
   // vigente y el test esperaba un divisor que la app —bien— no dibuja (28 sep 2026).
   const esPasado = c => C._classifyFestival(c) === 'past' || C._postponedElapsed(c);
-  const anyCurrent = Object.entries(CFG)
-    .filter(([, c]) => c.name && c.group !== 'test')
-    .some(([, c]) => !esPasado(c));
   const anyPast = Object.entries(CFG)
     .filter(([, c]) => c.name && c.group !== 'test')
     .some(([, c]) => esPasado(c));
-  assert.strictEqual(html.includes('splash-rail-div'), anyCurrent && anyPast,
-    'divisor presente si y solo si hay vigentes Y pasados');
+  const iAnt = html.search(/srd-lbl">(splash_anteriores|Anteriores)</);
+  assert.strictEqual(iAnt !== -1, anyPast, 'divisor presente si y solo si hay pasados');
+  // Va justo antes del primer pasado: ni uno antes, ni un vigente después.
+  if (anyPast) assert.ok(html.search(/splash-card past/) > iAnt, 'ningún pasado antes del divisor');
   assert.ok(html.includes('data-fest="fantasofest2026"'), 'incluye el festival activo');
   assert.ok(!html.includes('cinemancia2025'), 'excluye group:test');
 });

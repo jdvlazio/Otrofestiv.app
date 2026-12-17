@@ -1490,8 +1490,9 @@ export function _renderSplashRailHTML(state, activeFestId, action='selectSplashF
   // FECHA del info, y solo si el año de ESE festival DIFIERE de la temporada
   // (festivalSeasonYear) — ver _fillSplashInfo. A FUTURO, cuando el riel mezcle años,
   // acá cabría un divisor de año (mismo patrón que "ANTERIORES", agrupando por año).
-  // Un divisor SEPARA dos grupos: se emite solo si hay algo de los dos lados. Colgar
-  // uno de primero descentra el snap inicial y rompe la auto-selección.
+  // «Próximos» y «En revisión» SEPARAN dos grupos: solo salen si hay algo de los dos
+  // lados. «Anteriores» además NOMBRA el suyo (ver abajo). Si queda de primero corre
+  // el snap inicial: por eso _centrarRiel (controller/festival.js) centra el afiche.
   const div=lbl=>`<span class="splash-rail-div" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${lbl}</span><span class="srd-bar"></span></span>`;
   const ongoing =current.filter(([,cfg])=>_classifyFestival(cfg)==='ongoing');
   const upcoming=current.filter(([,cfg])=>_classifyFestival(cfg)!=='ongoing');
@@ -1510,7 +1511,9 @@ export function _renderSplashRailHTML(state, activeFestId, action='selectSplashF
   if(ongoing.length && _upc.length) html+=div(t('fs_proximos'));
   html+=_upc.map(e=>mkCard(e,false)).join('');
   html+=_post.map(e=>mkCard(e,false)).join('');
-  if(current.length && past.length) html+=div(t('splash_anteriores'));
+  // «Anteriores» va SIEMPRE que haya pasados, aunque el riel arranque ahí (Juan,
+  // 17 dic 2026): sin vigentes desaparecía, y nada decía que todo había terminado.
+  if(past.length) html+=div(t('splash_anteriores'));
   html+=past.map(e=>mkCard(e,true)).join('');
   // Al FINAL de todo y con divisor propio: no compite con los vigentes ni se
   // confunde con un pasado. Un divisor separa dos grupos, así que solo se emite
