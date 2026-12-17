@@ -33,3 +33,13 @@ Un festival exige su marca en el Wallet, el abogado rechaza la autorización gen
 
 ## Sin dato
 Cuánta gente va a dos o más festivales, y si a los directores les importa tener su marca en el Wallet.
+
+## Nombre y estrategia (16 dic, propuesta; pendiente de Juan)
+Juan descartó «pase»: no da paso, sirve para votar. Propuesta: no crear otra marca.
+- Nombre: **Premio del Público** (si el festival lo llama distinto, en su web va su nombre).
+- Frase para el público: **«Tú decides el premio.»**, hermana de «Tú decides el festival» (título de la app, `index.html:85`).
+- Promesa al festival: **«Solo vota quien entró a la sala.»** (el escaneo prueba la entrada, no que vio la obra completa).
+- Objeto: «tu QR». Acción: «Calificar», como en la app. Tarjeta: Otrofestiv · Tú decides el premio · iniciales · QR.
+- Evidencia: «Premio del Público» en Seminci, Málaga, Morelia, BAFICI, FICCI, BIFF y Bogoshorts. DocsMX 2025 anuló el suyo por unos 500 votos de correos inválidos (Infobae). Premios Macondo 2024: sospecha de fraude en la votación web (El Tiempo, solo extracto).
+- Competencia: Río, Valencia y SparqFest ya usan un QR de la función que escanea el asistente. Lo nuestro: QR personal leído en la puerta y reutilizable. No afirmar que somos los únicos.
+- Sin revisar: registro de marca. La búsqueda simple de la frase no mostró un uso igual.
