@@ -3,7 +3,7 @@
 Propuesta para decisión de Juan. **Nada construido.** Cuatro revisores independientes y una segunda ronda de réplica con dos de ellos (experiencia y seguridad).
 
 ## Recomendación: una identidad y una sola tarjeta neutra
-- Tarjeta de Wallet: «Otrofestiv · Voto del público» y una seña personal (iniciales). Sin festival ni fechas: no queda vieja.
+- Tarjeta de Wallet: «Otrofestiv · Voto del público» y el QR. Sin nombre ni iniciales (Juan, 16 dic: solo se pide el correo), sin festival ni fechas: no queda vieja.
 - El festival (nombre, marca, obras) aparece en la web y en el lector.
 - En el primer escaneo en otro festival se registra la entrada; la persona acepta participar con un toque en la web y ahí puede votar.
 - Los dos revisores preferían una tarjeta por festival y cambiaron a esta versión, con condiciones.
@@ -38,7 +38,7 @@ Cuánta gente va a dos o más festivales, y si a los directores les importa tene
 **Calificar es para tu Diario; votar es para el festival.** No se mezclan las palabras.
 - Nombre: **Voto del público**. Frase: **«Tu voto cuenta.»** Objeto: «tu QR». Botón: **«Votar»** (con estrellas).
 - Promesa al festival: **«Solo vota quien entró a la sala.»** (el escaneo prueba la entrada, no que vio la obra completa).
-- Tarjeta, igual en todos los festivales: Otrofestiv · Voto del público · iniciales · QR.
+- Tarjeta, igual en todos los festivales: Otrofestiv · Voto del público · QR.
 - Para qué se usa el voto lo dice cada festival en la web, en una línea bajo la obra (elige el premio, es parte de la decisión u opinión).
 - Descartados: «pase» (no da paso), «Premio del Público» y «Tú decides el premio» (no siempre hay premio ni decide solo el público).
 - Evidencia: DocsMX 2025 anuló un premio por unos 500 votos de correos inválidos (Infobae). En Málaga el público pesa 50 % en la sección principal (extracto de buscador).
