@@ -4,9 +4,9 @@ const app = $('#app'), clave = location.hash.slice(1); let invitacion = null, ac
 // Lo escrito y sin guardar vive acá, no en la pantalla: redibujar no lo borra.
 const limpio = () => ({ conteo: {}, cambiar: {}, quien: '', sin: {}, vol: '', de: '', a: '', desde: '', hasta: '' }); let borrador = limpio();
 // Los códigos del servidor no salen a pantalla: acá se dicen en palabras simples.
-const DICHO = { red: 'Sin conexión. Intentá de nuevo.', cancelada: 'función cancelada', 'número': 'Ingresá un número.', 'función': 'Elegí otra función.', 'acta cerrada': 'El acta ya cerró.', 'sin pases': 'No hay pases para corregir.', 'ya cambió': 'Eso ya cambió. Revisá de nuevo.', 'no hay nada por revisar': 'Ya estaba revisado.',
-  'primero invita a un voluntario': 'Primero invitá a alguien.', 'pase creado después de la entrada': 'pase creado tarde', 'voluntario dado de baja': 'voluntario retirado', 'puerta no asignada': 'no era su función', 'fuera de horario': 'fuera de hora',
-  'sin escaneos': 'ningún pase escaneado', 'escaneos por revisar': 'hay pases por revisar', 'falta el conteo de asistentes': 'falta contar asistentes', 'más escaneos que asistentes': 'hay más pases que asistentes' };
+const DICHO = { red: 'Sin conexión. Intentá de nuevo.', cancelada: 'función cancelada', 'número': 'Ingresá un número.', 'función': 'Elegí otra función.', 'acta cerrada': 'El acta ya cerró.', 'sin pases': 'No hay entradas para corregir.', 'ya cambió': 'Eso ya cambió. Revisá de nuevo.', 'no hay nada por revisar': 'Ya estaba revisado.',
+  'primero invita a un voluntario': 'Primero invitá a alguien.', 'pase creado después de la entrada': 'QR creado tarde', 'voluntario dado de baja': 'voluntario retirado', 'puerta no asignada': 'no era su función', 'fuera de horario': 'fuera de hora',
+  'sin escaneos': 'ningún QR escaneado', 'escaneos por revisar': 'hay entradas por revisar', 'falta el conteo de asistentes': 'falta contar asistentes', 'más escaneos que asistentes': 'hay más QR que asistentes' };
 const c = (r, b = {}) => pedir(`coord/${r}`, { ...b, clave }).catch(e => ({ error: e.servidor ? 'servidor' : 'red' }));
 // El aviso de la app, fijo en pantalla: se ve desde donde se tocó.
 const toast = el('div', { className: 'prio-toast', role: 'status', hidden: true }); document.body.append(toast); let reloj;
@@ -56,7 +56,7 @@ async function ver(forzar) {
     await hacer('invitar', { nombre: n, funciones: fs }, r => { invitacion = { nombre: n, enlace: r.enlace }; B.quien = ''; B.sin = {}; });
   };
   // Función equivocada: cada pregunta ofrece solo lo posible según la anterior.
-  const pases = n => `${n} ${n === 1 ? 'pase' : 'pases'}`, deQuien = d.corregibles.filter(x => x.voluntario === B.vol), opciones = deQuien.filter(x => x.de === B.de);
+  const pases = n => `${n} ${n === 1 ? 'entrada' : 'entradas'}`, deQuien = d.corregibles.filter(x => x.voluntario === B.vol), opciones = deQuien.filter(x => x.de === B.de);
   const sinRepetir = (filas, campo) => [...new Map(filas.map(x => [x[campo], x])).values()];
   // Si las dos funciones se cruzan, la hora del escaneo no dice cuál pase está mal: se pregunta el tramo.
   // Se calcula también al tocar «Corregir»: una respuesta recién cambiada no puede usar el tramo anterior.
@@ -68,8 +68,8 @@ async function ver(forzar) {
     const v = d.voluntarios.find(x => x.id === B.vol), x = opciones.find(y => y.a === B.a); if (!v || !x || (cruce && (!B.desde || !B.hasta))) return avisar('Respondé todas las preguntas.', true);
     const t0 = cruce ? +B.desde : minutos[0], t1 = cruce ? +B.hasta : minutos.at(-1), van = entre(t0, t1), de = deId(x.de), a = deId(x.a), quedan = x.total - van;
     confirmar('Corregir función', `${pases(van)} de ${v.nombre}`, [`Tenía abierta: ${nombre(de.id)}`, `La gente entró a: ${nombre(a.id)}`,
-      quedan > 0 && `Por la hora, ${quedan === 1 ? 'otro pase se queda' : `otros ${quedan} pases se quedan`} en ${de.titulo}.`,
-      de.obra !== a.obra && `Esas personas van a calificar ${a.titulo}. Si ya calificaron ${de.titulo}, esa nota no cuenta.`].filter(Boolean), 'Corregir',
+      quedan > 0 && `Por la hora, ${quedan === 1 ? 'otra entrada se queda' : `otras ${quedan} entradas se quedan`} en ${de.titulo}.`,
+      de.obra !== a.obra && `Esas personas van a votar por\u00a0${a.titulo}. Si ya votaron por\u00a0${de.titulo}, ese voto no cuenta.`].filter(Boolean), 'Corregir',
       () => hacer('reasignar', { voluntario: v.id, de: de.id, a: a.id, desde: t0, hasta: t1 + MIN - 1 }, r => { B.vol = B.de = B.a = B.desde = B.hasta = ''; return `Corregido: ${pases(r.escaneos)} en ${a.titulo}`; }));
   };
   // Grande y primero, solo una: la primera que ya empezó y falta contar; si no hay, la próxima. El resto, en chico.
@@ -79,14 +79,14 @@ async function ver(forzar) {
   const tarjeta = f => {
     const g = f === grande; if (!viva(f)) return ficha(f, g, parr('Función cancelada')); if (d.ahora < abre(f)) return ficha(f, g, parr(`Abre ${alas(abre(f))}`));
     const contada = f.conteo != null, campo = !cerrada && empezo(f) && (!contada || B.cambiar[f.id]);
-    const estado = [empezo(f) && (f.motivo ? parr(`No cuenta: ${DICHO[f.motivo] ?? f.motivo}`) : confirmado('Cuenta para el premio')), parr(`Pases: ${f.escaneos}`), contada && parr(`Asistentes: ${f.conteo}`), d.ahora < +new Date(f.abre) && parr(`Votos ${desde(f.abre)}`)];
+    const estado = [empezo(f) && (f.motivo ? parr(`No cuenta: ${DICHO[f.motivo] ?? f.motivo}`) : confirmado('Cuenta para el resultado')), parr(`QR escaneados: ${f.escaneos}`), contada && parr(`Asistentes: ${f.conteo}`), d.ahora < +new Date(f.abre) && parr(`Votos ${desde(f.abre)}`)];
     const t = ficha(f, g, estado, contada && !campo && !cerrada && boton('Cambiar', () => { B.cambiar[f.id] = true; ver(true); })); if (!campo) return t;
     const n = el('input', { className: 'sheet-input', type: 'number', min: 0, inputMode: 'numeric', value: B.conteo[f.id] ?? f.conteo ?? '', 'aria-label': `Asistentes en ${nombre(f.id)}`, oninput: e => { B.conteo[f.id] = e.target.value; } });
     const guardar = () => { const x = Number(n.value); if (n.value === '' || !Number.isInteger(x) || x < 0 || x > 99999) return avisar('Ingresá un número.', true);
       hacer('conteo', { funcion: f.id, conteo: x }, () => { delete B.conteo[f.id]; delete B.cambiar[f.id]; return `Guardado: ${x} en ${f.titulo}`; }); };
     t.append(el('div', { className: 'ficha-accion conteo' }, parr('¿Cuántos entraron?'), n, g ? cta('Guardar', guardar) : boton('Guardar', guardar))); return t;
   };
-  const resolver = (r, acepta) => boton(acepta ? 'Aceptar' : 'Rechazar', () => hacer('resolver', { pase: r.pase, funcion: r.funcion, acepta }, () => acepta ? 'Pase aceptado' : 'Pase rechazado'));
+  const resolver = (r, acepta) => boton(acepta ? 'Aceptar' : 'Rechazar', () => hacer('resolver', { pase: r.pase, funcion: r.funcion, acepta }, () => acepta ? 'Entrada aceptada' : 'Entrada rechazada'));
   // Igual que «Eliminar cuenta» en la app: el mismo botón pide un segundo toque y a los 4 segundos se arrepiente solo.
   const borrar = el('button', { className: 'auth-delete-btn', onclick: () => { const t = Date.now() - armado; if (t < 600) return; if (t > 4000) { armado = Date.now(); pintar(); return setTimeout(pintar, 4050); } armado = 0; pintar(); invitacion = null; borrador = limpio(); hacer('reiniciar', {}, () => 'Se borró todo'); } });
   const pintar = () => { const si = Date.now() - armado < 4000; borrar.textContent = si ? 'Tocá de nuevo para confirmar' : 'Borrar y empezar de nuevo'; borrar.classList.toggle('armado', si); }; pintar(); if (armado) setTimeout(pintar, Math.max(0, armado + 4050 - Date.now()));
@@ -98,7 +98,7 @@ async function ver(forzar) {
       el('section', {}, seccion('film', 'Funciones', el('span', { className: 'count-badge cb-neutral' }, d.funciones.length)), el('div', { className: 'funciones' }, orden.map(tarjeta))),
       sec('user', 'Invitar voluntario', el('label', { className: 'campo' }, 'Nombre del voluntario', quien), el('div', {}, ...marcas.map(m => el('label', { className: 'marca' }, m, nombre(m.value)))), boton('Crear invitación', invitar),
         invitacion && parr(el('b', {}, invitacion.nombre), el('br'), 'Que la escanee con su cámara.'), invitacion && qr(invitacion.enlace, `Invitación de ${invitacion.nombre}`)),
-      sec('ticket', 'Pase del público', parr('Escanealo con el otro teléfono.'), qr(`${location.origin}/`, 'Pase del público')),
+      sec('ticket', 'Página del público', parr('Escanealo con el otro teléfono.'), qr(`${location.origin}/`, 'Página del público')),
       !cerrada && (d.corregibles.length > 0 || d.correccion) && sec('switch', 'Función equivocada', parr('Usalo si alguien escaneó con otra función abierta.'),
         d.corregibles.length > 0 && elegir('¿Quién escaneó?', 'vol', d.voluntarios.filter(v => d.corregibles.some(x => x.voluntario === v.id)).map(v => [v.id, v.nombre])),
         B.vol && elegir('¿Qué función tenía abierta?', 'de', sinRepetir(deQuien, 'de').map(x => [x.de, `${nombre(x.de)} · ${pases(x.total)}`])),

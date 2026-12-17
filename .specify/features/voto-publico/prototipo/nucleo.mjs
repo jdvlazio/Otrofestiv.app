@@ -40,15 +40,16 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
   const hash = t => crypto.createHmac('sha256', secreto).update(String(t)).digest('base64url');
   const fest = async () => (await uno('select * from voto.festival'));
 
+  // El QR sirve para cualquier festival: solo lleva un código al azar firmado. Qué festival es lo dice quien escanea.
   async function qrDe(pase) {
-    const base = `OV1|k1|${(await fest()).id}|${pase}`;
+    const { qr } = await uno('select qr from voto.pase where id=$1', [pase]), base = `OV2|k1|${qr}`;
     return `${base}|${b64(crypto.sign(null, Buffer.from(base), privada))}`;
   }
-  async function leerQr(txt, id) {
+  async function leerQr(txt) {
     const p = String(txt ?? '').split('|');
-    if (p.length !== 5 || p[0] !== 'OV1' || p[1] !== 'k1' || p[2] !== (id ?? (await fest()).id)) return null;
-    const ok = crypto.verify(null, Buffer.from(p.slice(0, 4).join('|')), publica, Buffer.from(p[4], 'base64url'));
-    return ok ? p[3] : null;
+    if (p.length !== 4 || p[0] !== 'OV2' || p[1] !== 'k1') return null;
+    const ok = crypto.verify(null, Buffer.from(p.slice(0, 3).join('|')), publica, Buffer.from(p[3], 'base64url'));
+    return ok ? (await uno('select id from voto.pase where qr=$1', [p[2]]))?.id ?? null : null;
   }
   const boleta = (pase, funcion) => `${pase}.${funcion}.${hash(`votar|${pase}|${funcion}`)}`;
   function leerBoleta(t) {
@@ -129,16 +130,16 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     },
     async verLector(token) {
       const v = await api.voluntario(token); if (!v?.activo) return { error: 'invitación' };
-      return { nombre: v.nombre, festival: (await fest()).id, publica: publica.export({ format: 'der', type: 'spki' }).toString('base64'),
+      return { nombre: v.nombre, publica: publica.export({ format: 'der', type: 'spki' }).toString('base64'),
         hora: +ahora(), funciones: await q(`select f.id,o.titulo,f.sala,f.inicio from voto.asignacion a join voto.funcion f on f.id=a.funcion
           join voto.obra o on o.id=f.obra where a.voluntario=$1 and not f.cancelada order by f.inicio`, [v.id]) };
     },
     async subir(token, lista) {
       const v = await api.voluntario(token); if (!v) return { error: 'invitación' };
       if (lista.length > POR_LOTE) return { error: 'lista' };
-      const t = ahora(), id = (await fest()).id, buenos = [], r = lista.map(() => ({ estado: 'no', motivo: 'código inválido' }));
+      const t = ahora(), buenos = [], r = lista.map(() => ({ estado: 'no', motivo: 'código inválido' }));
       for (const [i, e] of lista.entries()) {
-        const pase = await leerQr(e?.qr, id), h = new Date(e?.hora);
+        const pase = await leerQr(e?.qr), h = new Date(e?.hora);
         if (pase && Math.abs(h - t) < ANIO && /^[\w-]{1,80}$/.test(e.funcion)) buenos.push({ i, pase, funcion: e.funcion, hora: h });
       }
       // Todo el lote en una consulta. Siempre en orden de pase: dos lotes con los mismos pases no se traban entre sí.
@@ -148,7 +149,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return { resultados: r };
     },
 
-    // Sin recordatorios (lo normal), el único correo es el del código: se califica desde el pase.
+    // Sin recordatorios (lo normal), el único correo es el del código: se vota desde la web.
     async avisar() {
       const t = ahora();
       await q('delete from voto.pedido where hora<=$1 and hora<date_trunc(\'day\',$2::timestamptz,\'UTC\')', [new Date(+t - 36e5), t]);
@@ -158,7 +159,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
         select correo,pase,funcion,tipo,texto,enlace,$2 from jsonb_to_recordset($1::text::jsonb)
           as x(correo text,pase text,funcion text,tipo text,texto text,enlace text) on conflict do nothing`,
       [JSON.stringify(lista.map(a => ({ correo: a.correo, pase: a.pase, funcion: a.funcion, tipo: a.tipo, enlace: `${url}/votar.html#${boleta(a.pase, a.funcion)}`,
-        texto: a.tipo === 'califica' ? `¿Cuánto te gustó ${a.titulo}?` : `Calificá ${a.titulo} antes del mediodía.` }))), t]);
+        texto: a.tipo === 'califica' ? `¿Cuánto te gustó ${a.titulo}?` : `Votá por ${a.titulo} antes del mediodía.` }))), t]);
       return lista.length;
     },
     // Durante el festival el coordinador ve asistencia, nunca promedios. Los emails (con sus códigos) solo se ven en modo prueba;

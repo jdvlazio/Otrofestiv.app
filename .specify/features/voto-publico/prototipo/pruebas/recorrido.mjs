@@ -48,7 +48,7 @@ try {
   await l.locator('.camara.ok').waitFor({ timeout: 15000 }); await foto(l, '4-listo');
   assert.equal(await l.locator('#cuenta').textContent(), 'Entraron: 1'); assert.match(await l.locator('#pendientes').textContent(), /^Sin subir: 1\./);
   await l.waitForTimeout(2500); assert.equal(await l.locator('.camara.ok').count(), 1, 'el mismo pase quieto sigue en Registrado');
-  await l.getByText('Apuntá al pase').waitFor({ timeout: 8000 });
+  await l.getByText('Apuntá al QR').waitFor({ timeout: 8000 });
   await l.locator('.camara.ya').waitFor({ timeout: 8000 }); assert.match(await l.locator('.lectura .texto').textContent(), /^Registrado a las? \d+:\d\d\s[ap]\.\sm\. Puede entrar\.$/, 'el repetido dice la hora de la primera lectura');
   assert.equal(await l.locator('.sello svg path').count(), 2, 'el repetido lleva doble check'); await foto(l, '4b-ya-movil');
   await l.setViewportSize({ width: 744, height: 1133 }); await l.waitForTimeout(150);
@@ -66,7 +66,7 @@ try {
   await l.waitForFunction(() => document.querySelector('#pendientes').textContent === '', null, { timeout: 15000 });
 
   // El pase pregunta cada minuto o al volver a la página: acá se vuelve.
-  await a.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); await a.getByText(/Calificá desde/).waitFor({ timeout: 9000 }); await a.getByText('Entrada registrada', { exact: true }).waitFor();
+  await a.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); await a.getByText(/Votá desde/).waitFor({ timeout: 9000 }); await a.getByText('Entrada registrada', { exact: true }).waitFor();
   for (const w of [375, 393, 430]) { await a.setViewportSize({ width: w, height: 844 });
     const g = await a.evaluate(() => { const q = n => n.getBoundingClientRect(), medio = r => r.top + r.height / 2, c = document.querySelector('.confirmado'), i = q(c.querySelector('.icono')), s = q(c.querySelector('svg')), r = document.createRange(); r.selectNode(c.lastChild); const t = r.getBoundingClientRect();
       return { izquierda: i.left - q(document.querySelector('.pel-sheet-title')).left, textoVertical: medio(t) - medio(i), dibujoX: s.left + s.width / 2 - i.left - i.width / 2, dibujoY: medio(s) - medio(i), renglones: r.getClientRects().length }; });
@@ -76,16 +76,16 @@ try {
   await pulsar('Abrir votación');
   // Nadie escribe para avisar: el botón aparece en el pase.
   assert.equal(await c.locator('a[href*="votar.html"]').count(), 0, 'el único correo es el código');
-  await a.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); const calificar = a.getByRole('button', { name: 'Calificar', exact: true });
+  await a.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); const calificar = a.getByRole('button', { name: 'Votar', exact: true });
   await calificar.waitFor({ timeout: 9000 }); await foto(a, '4e-calificar'); await ancho(a); await calificar.click();
-  const estrellas = a.getByRole('slider', { name: 'Calificación' }), guardarVoto = a.getByRole('button', { name: 'Guardar', exact: true });
+  const estrellas = a.getByRole('slider', { name: 'Tu voto' }), guardarVoto = a.getByRole('button', { name: 'Guardar', exact: true });
   await estrellas.waitFor(); assert.ok(await guardarVoto.isDisabled(), 'sin estrellas no se guarda');
   await estrellas.fill('4'); await a.getByText('4 de 5', { exact: true }).waitFor(); await foto(a, '5-votar'); await ancho(a);
-  await guardarVoto.click(); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
-  const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor(); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
+  await guardarVoto.click(); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
+  const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
   await pulsar('Sumar 12 de prueba');
   await c.getByLabel(/^Asistentes en/).first().fill('20'); await pulsar('Guardar');
-  await c.getByText('Cuenta para el premio').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);
+  await c.getByText('Cuenta para el resultado').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);
   await pulsar('Cerrar acta'); await c.getByRole('button', { name: 'Ver acta' }).click(); await c.locator('table').waitFor();
   console.log(await c.locator('table').innerText()); await c.locator('table').screenshot({ path: `${FOTOS}/8-acta.png` });
   for (const p of [a, c, l]) assert.deepEqual(p.errores, []);

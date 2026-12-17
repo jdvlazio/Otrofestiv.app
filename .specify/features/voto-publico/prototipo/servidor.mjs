@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { llavesNuevas, sembrar } from './nucleo.mjs'; import { abrir } from './db-local.mjs';
 import { publicas, coordinacion, atender, TOPE } from './api.mjs'; import { paginas, CSP_ROBOTS } from './paginas.mjs'; import { robots } from './robots.mjs';
-import { pasarela, rango } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
+import { pasarela } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
 
 const aca = r => new URL(r, import.meta.url);
 const LOCAL = new URL(process.env.VOTO_DATOS ? `file://${process.env.VOTO_DATOS}/` : './.local/', import.meta.url);
@@ -68,8 +68,8 @@ const valeWallet = p => {
   const t = crypto.randomBytes(18).toString('base64url'); vales.set(t, { pase: p, vence: Date.now() + 120000 }); return { enlace: `/pase.pkpass?v=${t}` };
 };
 async function datosWallet(pase) {
-  const { correo, qr, festival } = await api.verPase(pase), f = await api.uno('select min(f.inicio) a,max(f.inicio) b,(select tz from voto.festival) tz from voto.funcion f where not cancelada');
-  return { pase, qr, correo, festival, fechas: rango(f.a, f.b, f.tz) };
+  const { correo, qr } = await api.verPase(pase);
+  return { pase, qr, correo };
 }
 const paseWallet = async t => { const v = vales.get(t); return armar && v && v.vence > Date.now() ? armar(await datosWallet(v.pase)) : null; };
 // Google Wallet: el enlace ya lleva el pase firmado y lo abre Google.
@@ -92,7 +92,7 @@ https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readF
   try {
     const ruta = req.url.split('?')[0];
     if (req.method === 'GET') {
-      if (ruta === '/pase.pkpass') { const p = await paseWallet(new URL(req.url, URL_BASE).searchParams.get('v')); return p ? dar(200, 'application/vnd.apple.pkpass', p) : dar(404, 'text/plain; charset=utf-8', 'El enlace venció. Volvé a tu pase.'); }
+      if (ruta === '/pase.pkpass') { const p = await paseWallet(new URL(req.url, URL_BASE).searchParams.get('v')); return p ? dar(200, 'application/vnd.apple.pkpass', p) : dar(404, 'text/plain; charset=utf-8', 'El enlace venció. Volvé a tu QR.'); }
       return Object.hasOwn(sitio, ruta) ? dar(200, sitio[ruta].tipo, sitio[ruta].leer()) : dar(404, 'text/plain', 'No está');
     }
     let txt = ''; for await (const t of req) { txt += t; if (txt.length > TOPE) return dar(413, 'text/plain', 'Demasiado'); }

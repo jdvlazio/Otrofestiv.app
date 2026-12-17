@@ -9,7 +9,7 @@ const casos = { espera: [obra(...T[0], 'espera')], abierta: [obra(...T[1], 'cerr
 for (const w of [375, 393, 430]) for (const [caso, funciones] of Object.entries(casos)) {
   const c = await b.newContext({ viewport: { width: w, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true, locale: 'es-CO' }), p = await c.newPage();
   await p.addInitScript(() => localStorage.setItem('voto.sesion', 'simulada'));
-  await p.route('**/api/pase', r => r.fulfill({ json: { correo: 'prueba@ejemplo.test', qr: 'OV1|prueba|prueba|prueba|' + 'x'.repeat(86), festival: 'Festival de prueba', funciones } }));
+  await p.route('**/api/pase', r => r.fulfill({ json: { correo: 'prueba@ejemplo.test', qr: 'OV2|k1|' + 'a1'.repeat(16) + '|' + 'x'.repeat(86), festival: 'Festival de prueba', funciones } }));
   await p.goto(`${origen}/`); await p.locator('.ficha.grande').first().waitFor();
   if (afiches.length) await p.evaluate(m => document.querySelectorAll('.ficha').forEach(f => { f.querySelector('img').src = m[f.querySelector('h3').textContent]; }),
     Object.fromEntries(T.map((t, i) => [t[0], `data:image/*;base64,${readFileSync(afiches[i]).toString('base64')}`])));

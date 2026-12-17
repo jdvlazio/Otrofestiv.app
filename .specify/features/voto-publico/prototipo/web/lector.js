@@ -15,9 +15,9 @@ async function abrirLlave() {
     catch { llave = null; } // teléfono viejo: la firma la revisa el servidor al subir
 }
 async function valido(t) {
-  const p = t.split('|'); if (p.length !== 5 || p[0] !== 'OV1' || p[2] !== g.datos.festival) return false;
+  const p = t.split('|'); if (p.length !== 4 || p[0] !== 'OV2') return false;
   if (!llave) return true;
-  try { return await crypto.subtle.verify('Ed25519', llave, Uint8Array.from(atob(p[4].replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0)), new TextEncoder().encode(p.slice(0, 4).join('|'))); } catch { return false; }
+  try { return await crypto.subtle.verify('Ed25519', llave, Uint8Array.from(atob(p[3].replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0)), new TextEncoder().encode(p.slice(0, 3).join('|'))); } catch { return false; }
 }
 async function subir() {
   if (subiendo || !g.cola.length) return; subiendo = true;
@@ -25,17 +25,17 @@ async function subir() {
   try { while (g.cola.length) { const lote = g.cola.slice(0, 20), r = await pedir('escaneos', { token, lista: lote }); if (!r.resultados) break; g.cola.splice(0, lote.length); guardar(); estado(); } } catch { /* se queda en cola */ }
   subiendo = false; estado();
 }
-// Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el pase no lo lleva.
+// Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el QR no lo lleva.
 const AYUDA = 'Si no lee, que suba el brillo.', LECTURA = {
   ok: ['ok', 'check', 'Registrado', 'Puede entrar.'], ya: ['ya', 'checkDoble', 'Ya registrado', 'Puede entrar.'],
-  ajeno: ['raro', 'alert', 'No es un pase de este festival', 'Puede entrar, pero no vota.'], lleno: ['no', 'alert', 'No se guardó', 'Escanealo con otro teléfono.'] };
+  ajeno: ['raro', 'alert', 'Este QR no es para votar', 'Puede entrar, pero no vota.'], lleno: ['no', 'alert', 'No se guardó', 'Escanealo con otro teléfono.'] };
 const abre = f => +new Date(f.inicio) - 30 * 60e3, cierra = f => +new Date(f.inicio) + 20 * 60e3;
 function estado() {
   const n = $('#cuenta'); if (!n || !funcion) return;
   n.textContent = `Entraron: ${Object.keys(g.vistos[funcion.id] || {}).length}`;
   $('#pendientes').textContent = g.cola.length ? `Sin subir: ${g.cola.length}. No cerrés esta página.` : '';
 }
-// Igual que en el pase: lo que se puede escanear ahora va grande y primero; si no hay nada abierto, la próxima. El resto, en chico.
+// Igual que en la pantalla del público: lo que se puede escanear ahora va grande y primero; si no hay nada abierto, la próxima. El resto, en chico.
 function elegir(d) {
   const t = ahora(), antes = f => t < abre(f), tarde = f => t > cierra(f), abiertas = d.funciones.filter(f => !antes(f) && !tarde(f)), proximas = d.funciones.filter(antes);
   const grandes = abiertas.length ? abiertas : proximas.slice(0, 1), resto = [...proximas, ...d.funciones.filter(tarde)].filter(f => !grandes.includes(f));
@@ -46,7 +46,7 @@ function elegir(d) {
 }
 async function escanear(f) {
   funcion = f; g.vistos[f.id] ??= {};
-  const video = el('video', { playsInline: true, muted: true }), sello = el('div', { className: 'sello', 'aria-hidden': 'true' }), marco = el('div', { className: 'camara' }, video, sello), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al pase'), pista = el('p', { className: 'texto aviso' }, AYUDA);
+  const video = el('video', { playsInline: true, muted: true }), sello = el('div', { className: 'sello', 'aria-hidden': 'true' }), marco = el('div', { className: 'camara' }, video, sello), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al QR'), pista = el('p', { className: 'texto aviso' }, AYUDA);
   let viva = true, flujo, vigilia;
   const salir = async () => { viva = false; vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(g.datos); };
   app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, ficha(f, false, el('p', { id: 'cuenta', className: 'texto' })), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'pendientes', className: 'texto aviso' }),
@@ -55,15 +55,15 @@ async function escanear(f) {
   try { flujo = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); if (!viva) return flujo.getTracks().forEach(t => t.stop()); video.srcObject = flujo; await video.play(); navigator.wakeLock?.request('screen').then(w => viva ? vigilia = w : w.release()).catch(() => {}); }
   catch { aviso.textContent = 'Permití usar la cámara'; pista.textContent = ''; return; }
   const lienzo = document.createElement('canvas'), c = lienzo.getContext('2d', { willReadFrequently: true });
-  // Mientras la cámara siga viendo el mismo pase, el resultado no cambia; otro pase lo reemplaza al instante.
-  // Un solo plazo: si la pantalla ya volvió a «Apuntá al pase», la próxima lectura es nueva. Con dos plazos, un pase mostrado otra vez repetía «Registrado».
+  // Mientras la cámara siga viendo el mismo QR, el resultado no cambia; otro QR lo reemplaza al instante.
+  // Un solo plazo: si la pantalla ya volvió a «Apuntá al QR», la próxima lectura es nueva. Con dos plazos, un QR mostrado otra vez repetía «Registrado».
   const PULSO = 1500; let actual = ''; const ultima = new Map(), dicho = new Map();
   const mostrar = (t, r, cuando) => { const [cl, dibujo, titulo, sub] = LECTURA[r]; actual = t; dicho.set(t, [r, cuando]);
     marco.className = `camara ${cl}`; sello.replaceChildren(icono(dibujo)); aviso.textContent = titulo; pista.textContent = cuando ? `Registrado ${alas(cuando)} ${sub}` : sub; };
   while (viva) {
     await new Promise(r => setTimeout(r, 120));
     if (ahora() > cierra(f)) { salir(); break; }
-    if (actual && Date.now() - ultima.get(actual) >= PULSO) { marco.className = 'camara'; sello.replaceChildren(); aviso.textContent = 'Apuntá al pase'; pista.textContent = AYUDA; actual = ''; }
+    if (actual && Date.now() - ultima.get(actual) >= PULSO) { marco.className = 'camara'; sello.replaceChildren(); aviso.textContent = 'Apuntá al QR'; pista.textContent = AYUDA; actual = ''; }
     if (!video.videoWidth) continue;
     const e = Math.min(1, 640 / video.videoWidth); lienzo.width = video.videoWidth * e; lienzo.height = video.videoHeight * e;
     c.drawImage(video, 0, 0, lienzo.width, lienzo.height);
@@ -73,7 +73,7 @@ async function escanear(f) {
     if (t === actual) continue;
     if (Date.now() - antes < PULSO) { mostrar(t, ...dicho.get(t)); continue; } // el pulso tembló: es la misma lectura
     if (!await valido(t)) { mostrar(t, 'ajeno'); continue; }
-    const pase = r.data.split('|')[3];
+    const pase = r.data.split('|')[2];
     const previa = g.vistos[f.id][pase]; // la hora de la primera lectura en este aparato; las guardadas antes solo tienen un 1
     if (previa) { mostrar(t, 'ya', previa > 1 && previa); continue; }
     const leido = Math.round(ahora()); g.vistos[f.id][pase] = leido; g.cola.push({ qr: r.data, funcion: f.id, hora: leido });

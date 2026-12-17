@@ -22,7 +22,7 @@ for (const w of [375, 393, 430]) for (const [caso, funciones] of Object.entries(
   await medir(caso, { una: 1, dos: 2, ninguna: 1, cerradas: 0 }[caso]);
   const dice = await p.locator('.sec-hdr+.texto').textContent(), debe = { ninguna: 'Todavía no podés escanear.', cerradas: 'Ya no quedan funciones por escanear.' }[caso] || 'Elegí tu función.';
   if (dice !== debe) { mal++; console.log(w, caso, 'MAL texto:', dice); }
-  if (caso === 'una') { await p.getByRole('button', { name: 'Escanear' }).click(); await p.getByText('Apuntá al pase').waitFor(); await medir('camara', 0); }
+  if (caso === 'una') { await p.getByRole('button', { name: 'Escanear' }).click(); await p.getByText('Apuntá al QR').waitFor(); await medir('camara', 0); }
   await c.close();
 }
 await b.close(); console.log(mal ? `${mal} FUERA DE GUÍA` : 'VOLUNTARIO OK'); process.exitCode = mal ? 1 : 0;

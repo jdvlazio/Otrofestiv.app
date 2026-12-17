@@ -10,7 +10,7 @@ try {
   const [coor, asis] = fs.readFileSync(`${T}/enlaces.txt`, 'utf8').match(/https:\S+/g), errores = [];
   const nueva = async () => { const c = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true, locale: 'es-CO' }), p = await c.newPage(); p.on('pageerror', e => errores.push(e.message)); return p; };
   const c = await nueva(), a = await nueva(); await c.goto(coor); await a.goto(asis);
-  const salir = a.locator('.auth-signout-btn'), id = async () => JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr.split('.').slice(0, -1).join('.');
+  const salir = a.locator('.auth-signout-btn'), id = async () => JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr.split('|')[2];
   const entrar = async () => {
     await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click(); await a.getByRole('heading', { name: 'Ingresá el código' }).waitFor();
     await c.reload(); const t = await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 });

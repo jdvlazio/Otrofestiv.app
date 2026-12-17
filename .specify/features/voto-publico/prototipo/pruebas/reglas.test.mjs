@@ -90,10 +90,22 @@ test('red: IPv4 entera, IPv6 por /64, lo demás nada', () => {
 test('un QR inventado o alterado no entra', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'), b = await m.sacar('b@x.co');
   m.hora('10T18:50');
-  const falso = (await m.qrDe(p)).replace(p, b);
+  const cod = async x => (await m.qrDe(x)).split('|')[2], falso = (await m.qrDe(p)).replace(await cod(p), await cod(b));
   const r = await m.subir(m.ana.token, [{ qr: falso, funcion: 'f1', hora: +H('10T18:50') }, { qr: 'hola', funcion: 'f1', hora: 1 }, null]);
   assert.ok(r.resultados.every(x => x.estado === 'no'));
   assert.equal((await m.subir('otro', [])).error, 'invitación');
+});
+test('el QR no lleva festival, persona ni correo, y sigue igual si el festival cambia', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'), qr = await m.qrDe(p); m.hora('10T18:50');
+  assert.match(qr, /^OV2\|k1\|[0-9a-f]{32}\|[\w-]{86}$/); assert.ok(!qr.includes(p) && !qr.includes('x.co'));
+  await m.q(`update voto.festival set id='otro', nombre='Otro festival'`);
+  assert.equal(await m.qrDe(p), qr); assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:50')).estado, 'ok');
+});
+test('si se cambia el código, el QR anterior deja de servir', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'), viejo = await m.qrDe(p); m.hora('10T18:50');
+  await m.q(`update voto.pase set qr='nuevo' where id=$1`, [p]);
+  assert.equal((await m.subir(m.ana.token, [{ qr: viejo, funcion: 'f1', hora: +H('10T18:50') }])).resultados[0].estado, 'no');
+  assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:50')).estado, 'ok');
 });
 test('escanear dos veces el mismo pase cuenta una', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T18:50');
@@ -282,13 +294,14 @@ test('una base que ya existía recibe las reglas nuevas sin perder datos', { ski
   try {
     const a = await abrir({ dir, llaves });
     await a.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
-    await a.db.exec(`drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
+    await a.db.exec(`alter table voto.pase drop column qr; insert into voto.pase values('1','a','a',now()),('2','b','b',now()); drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
       create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text, p_hora timestamptz, p_ahora timestamptz) returns jsonb language sql as $$ select '{"estado":"vieja"}'::jsonb $$;`);
     await a.db.close();
     const b = await abrir({ dir, llaves });
     assert.equal((await b.q('select * from voto.festival')).length, 1);
     assert.equal((await b.uno(`select voto.escanear('x','x','x',now(),now()) r`)).r.motivo, 'desconocido');
     assert.deepEqual(await b.q('select * from voto.voto_anulado'), []); await b.q('select decidido from voto.escaneo');
+    assert.equal((await b.q('select distinct qr from voto.pase')).length, 2);
     await b.db.close();
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });

@@ -1,8 +1,7 @@
 // El pase de Wallet de punta a punta: botón en iPhone, archivo firmado, huellas y firma válidas, y el mismo QR de la página.
 import { chromium } from 'playwright'; import { spawn, execFileSync } from 'node:child_process'; import crypto from 'node:crypto';
-import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import assert from 'node:assert/strict'; import { rango } from '../wallet.mjs';
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0'; const B = 'America/Bogota';
-assert.equal(rango('2026-12-15T20:00-05:00', '2026-12-20T23:30-05:00', B), '15–20 dic'); assert.equal(rango('2026-11-30T20:00-05:00', '2026-12-04T20:00-05:00', B), '30 nov–4 dic'); assert.equal(rango('2026-09-15T10:00-05:00', '2026-09-15T20:00-05:00', B), '15 sep');
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import assert from 'node:assert/strict';
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), U = 'https://127.0.0.1:8557/';
 const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_PRUEBA: '1', VOTO_DATOS: T, VOTO_IP: '127.0.0.1', PORT: '8557' }, stdio: ['ignore', 'pipe', 'inherit'] }); let b;
 const api = async (r, x) => (await fetch(`${U}api/${r}`, { method: 'POST', body: JSON.stringify(x) })).json();
@@ -31,5 +30,5 @@ try {
   for (const [n, x] of Object.entries(m)) assert.equal(crypto.createHash('sha1').update(fs.readFileSync(`${X}/${n}`)).digest('hex'), x, n);
   const raiz = `${T}/raiz.pem`; fs.writeFileSync(raiz, execFileSync('security', ['find-certificate', '-a', '-c', 'Apple Root CA', '-p', '/System/Library/Keychains/SystemRootCertificates.keychain']));
   execFileSync('openssl', ['smime', '-verify', '-binary', '-inform', 'DER', '-in', `${X}/signature`, '-content', `${X}/manifest.json`, '-CAfile', raiz, '-purpose', 'any'], { stdio: 'ignore' });
-  assert.equal(c.barcodes[0].message, (await api('pase', { sesion })).qr); console.log('WALLET OK', JSON.stringify(c.storeCard));
+  assert.equal(c.barcodes[0].message, (await api('pase', { sesion })).qr); assert.ok(!JSON.stringify(c).includes('Festival') && !c.storeCard.headerFields); console.log('WALLET OK', JSON.stringify(c.storeCard));
 } finally { await b?.close(); s.removeAllListeners('exit'); s.kill(); fs.rmSync(T, { recursive: true, force: true }); }

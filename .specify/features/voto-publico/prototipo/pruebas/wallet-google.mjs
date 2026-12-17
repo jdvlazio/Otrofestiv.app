@@ -28,5 +28,5 @@ try {
   const jwt = enlace.split('/save/')[1], [h, c, f] = jwt.split('.'), leer = x => JSON.parse(Buffer.from(x, 'base64url')), d = leer(c), o = d.payload.genericObjects[0];
   assert.ok(crypto.verify('RSA-SHA256', Buffer.from(`${h}.${c}`), publicKey, Buffer.from(f, 'base64url'))); assert.equal(leer(h).alg, 'RS256'); assert.equal(d.aud, 'google'); assert.equal(d.typ, 'savetowallet');
   assert.ok(jwt.length <= 1800, `${jwt.length} caracteres`); assert.ok(!JSON.stringify(d).includes(correo)); assert.match(o.id, /^\d+\.[\w.-]+$/); assert.equal(o.barcode.value, (await api('pase', { sesion })).qr);
-  console.log('GOOGLE OK', jwt.length, 'caracteres', JSON.stringify([o.cardTitle, o.subheader, o.header].map(x => x.defaultValue.value)), o.textModulesData[0].body, 'qr', o.barcode.value.length);
+  console.log('GOOGLE OK', jwt.length, 'caracteres', JSON.stringify([o.cardTitle, o.header].map(x => x.defaultValue.value)), 'qr', o.barcode.value.length);
 } finally { await b?.close(); s.removeAllListeners('exit'); s.kill(); fs.rmSync(T, { recursive: true, force: true }); }

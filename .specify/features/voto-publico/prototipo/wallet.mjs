@@ -1,4 +1,4 @@
-// El pase en Apple Wallet: el mismo QR de la página, firmado con el certificado de Otrofestiv (vence el 15 ene 2028).
+// El QR en Apple Wallet, igual para todos los festivales: el mismo QR de la página, firmado con el certificado de Otrofestiv (vence el 15 ene 2028).
 // La llave vive fuera del repositorio. Sin ella, pasarela() da null y la página sigue igual.
 import crypto from 'node:crypto'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import zlib from 'node:zlib';
 import { execFileSync } from 'node:child_process';
@@ -8,20 +8,14 @@ const CERT = path.join(DIR, 'wallet-voto.pem'), LLAVE = path.join(DIR, 'wallet-v
 const IMAGENES = ['icon', 'logo', 'strip'].flatMap(n => ['', '@2x', '@3x'].map(e => `${n}${e}.png`));
 
 // Formato «tarjeta de tienda», el de Starbucks y Dunkin': cabecera, banda, un dato y el QR. El tamaño del QR y del pase los fija el iPhone.
-export const contenido = ({ pase, qr, correo, festival, fechas }) => ({
-  formatVersion: 1, passTypeIdentifier: 'pass.app.otrofestiv.voto', teamIdentifier: 'SA6AP6G8L7', organizationName: 'Otrofestiv', description: 'Tu pase',
-  // El identificador interno no se repite en claro: ya va dentro del QR.
+export const contenido = ({ pase, qr, correo }) => ({
+  formatVersion: 1, passTypeIdentifier: 'pass.app.otrofestiv.voto', teamIdentifier: 'SA6AP6G8L7', organizationName: 'Otrofestiv', description: 'Voto del público',
+  // El identificador interno nunca va en claro.
   serialNumber: crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32), sharingProhibited: true,
   backgroundColor: 'rgb(11,10,8)', foregroundColor: 'rgb(240,237,232)', labelColor: 'rgb(245,158,11)',
   barcodes: [{ format: 'PKBarcodeFormatQR', message: qr, messageEncoding: 'iso-8859-1' }],
-  storeCard: { headerFields: [{ key: 'fechas', value: fechas }], secondaryFields: [{ key: 'festival', label: 'Tu pase', value: festival }],
-    backFields: [{ key: 'despues', label: 'Tu pase', value: 'Mostralo en la entrada. Al terminar la función, abrí tu pase en la web para calificar.' }, { key: 'email', label: 'Email', value: correo }] } });
-
-// «15–20 dic», «30 nov–4 dic» o «15 dic», en la hora del festival.
-export function rango(desde, hasta, tz) {
-  const [a, b] = [desde, hasta].map(d => { const p = Object.fromEntries(new Intl.DateTimeFormat('es-CO', { day: 'numeric', month: 'short', timeZone: tz }).formatToParts(new Date(d)).map(x => [x.type, x.value])); return [p.day, p.month.replace('.', '').slice(0, 3)]; });
-  return a.join() === b.join() ? a.join(' ') : a[1] === b[1] ? `${a[0]}–${b.join(' ')}` : `${a.join(' ')}–${b.join(' ')}`;
-}
+  storeCard: { secondaryFields: [{ key: 'voto', value: 'Voto del público' }],
+    backFields: [{ key: 'despues', label: 'Tu QR', value: 'Mostralo en la entrada. Al terminar la función, votá en la web.' }, { key: 'email', label: 'Email', value: correo }] } });
 
 // Zip sin comprimir: son pocos archivos chicos.
 export function zip(archivos) {

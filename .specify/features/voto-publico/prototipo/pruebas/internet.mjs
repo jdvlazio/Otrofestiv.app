@@ -57,7 +57,7 @@ try {
   await jefe.unsafe(`update voto.funcion set inicio=inicio-interval '150 min'; update voto.escaneo set hora=hora-interval '150 min'; update voto.pase set creado=creado-interval '1 day'`);
   // Cerca de la medianoche el plazo (mediodía siguiente) sigue abierto, porque la obra empezó hace menos de tres horas.
   assert.deepEqual(await json('avisar', { clave: AVISOS }), { avisos: 0 }); assert.deepEqual((await json('coord/ver', { clave: COORD })).mensajes.filter(x => /votar\.html/.test(x.enlace) || x.tipo !== 'codigo'), [], 'el único correo es el código');
-  await alDia(a); await a.getByRole('button', { name: 'Calificar', exact: true }).click(); await a.getByRole('slider', { name: 'Calificación' }).fill('4'); await a.getByRole('button', { name: 'Guardar', exact: true }).click(); await a.getByRole('img', { name: 'Tu calificación: 4 de 5' }).waitFor();
+  await alDia(a); await a.getByRole('button', { name: 'Votar', exact: true }).click(); await a.getByRole('slider', { name: 'Tu voto' }).fill('4'); await a.getByRole('button', { name: 'Guardar', exact: true }).click(); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor();
   assert.deepEqual((await sql.unsafe('select puntaje,funcion from voto.voto')).map(x => ({ ...x })), [{ puntaje: 4, funcion: 'f1' }]);
   // Los emails inventados no salen. Uno que podría ser real sí, una vez, y su código no queda en la base; con él se entra.
   assert.equal(cartas.length, 0); const e = await movil(); await e.goto(`${WEB}/`); const pide = async () => { await e.getByLabel('Tu email').fill('ana@voto.co'); await e.getByRole('button', { name: 'Enviar código' }).click(); };

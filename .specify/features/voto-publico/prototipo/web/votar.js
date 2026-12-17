@@ -5,7 +5,7 @@ const pintar = (...n) => app.replaceChildren(encabezado(), ...n.filter(Boolean))
 function hoja(d, cerrar) {
   const pista = el('div', { className: 'pv-question-hint' }), estrellas = el('div', { className: 'pv-stars-row', 'aria-hidden': 'true' });
   const guardar = el('button', { className: 'pv-btn-save', onclick: () => { guardar.textContent = 'Guardando…'; votar(elegido); } }, 'Guardar'), despues = el('button', { className: 'pv-btn-later', onclick: cerrar }, 'Después');
-  const rango = el('input', { type: 'range', className: 'pv-range', min: 0, max: 5, step: 1, value: elegido, 'aria-label': 'Calificación', oninput: () => { elegido = Number(rango.value); marcar(); } });
+  const rango = el('input', { type: 'range', className: 'pv-range', min: 0, max: 5, step: 1, value: elegido, 'aria-label': 'Tu voto', oninput: () => { elegido = Number(rango.value); marcar(); } });
   const marcar = () => { estrellas.replaceChildren(...[1, 2, 3, 4, 5].map(n => estrella(n <= elegido)));
     pista.textContent = elegido ? `${elegido} de 5` : 'Deslizá sobre las estrellas'; pista.style.color = elegido ? 'var(--amber)' : 'var(--gray)';
     rango.setAttribute('aria-valuetext', pista.textContent); guardar.disabled = !elegido; };
@@ -15,11 +15,11 @@ function hoja(d, cerrar) {
   const tocar = e => { if (rango.disabled) return; const r = estrellas.getBoundingClientRect(); elegido = Math.min(5, Math.max(1, Math.ceil((e.clientX - r.left) / (r.width / 5)))); rango.value = elegido; marcar(); };
   const zona = el('div', { className: 'pv-stars-area', onpointerdown: e => { if (e.button) return; zona.setPointerCapture(e.pointerId); tocar(e); }, onpointermove: e => zona.hasPointerCapture(e.pointerId) && tocar(e) }, estrellas, rango);
   const ojo = icono('check', 'pv-poster-check'); ojo.firstElementChild.setAttribute('width', 9); ojo.firstElementChild.setAttribute('height', 9); ojo.firstElementChild.setAttribute('stroke', 'var(--white)');
-  return [el('div', { className: 'pv-rating-overlay open', onclick: cerrar }), el('div', { className: 'pv-rating-sheet open', role: 'dialog', 'aria-label': 'Calificar' }, el('div', { className: 'pv-handle' }),
+  return [el('div', { className: 'pv-rating-overlay open', onclick: cerrar }), el('div', { className: 'pv-rating-sheet open', role: 'dialog', 'aria-label': 'Votar' }, el('div', { className: 'pv-handle' }),
     el('div', { className: 'pv-header' }, el('div', { className: 'pv-poster-wrap' }, boletaPoster(d.titulo, 'pv-poster-img'), ojo),
       el('div', { className: 'mplan-ri' }, el('div', { className: 'ctx-eyebrow' }, icono('eye'), 'Vista'), el('h1', { className: 'pv-film-title' }, d.titulo),
-        el('div', { className: 'pv-context' }, d.direccion), el('div', { className: 'pv-context' }, `Pase de ${d.correo}`))),
-    el('div', { className: 'pv-question' }, el('div', { className: 'pv-question-text' }, '¿La calificás?'), pista),
+        el('div', { className: 'pv-context' }, d.direccion), el('div', { className: 'pv-context' }, d.correo))),
+    el('div', { className: 'pv-question' }, el('div', { className: 'pv-question-text' }, '¿Cuánto te gustó?'), pista),
     zona, el('div', { className: 'pv-actions' }, guardar, despues))];
 }
 async function ver(aviso, abrir, guardada, conocida) {
@@ -27,11 +27,11 @@ async function ver(aviso, abrir, guardada, conocida) {
   if (!d) return pintar(vacio('alert', 'Sin conexión', null, el('button', { className: 'empty-state-cta', onclick: () => ver(null, abrir) }, 'Reintentar')));
   if (d.error) return pintar(vacio('link', 'El enlace no funciona', 'Abrilo desde el mensaje que te enviamos.'));
   ultima = d; const sinEntrada = d.entrada === 'no', falta = d.puntaje && d.entrada !== 'ok', abierta = d.estado === 'abierta' && !d.en_otra && !sinEntrada; elegido ||= d.puntaje || 0;
-  const mensaje = aviso ?? (d.estado === 'cancelada' ? 'Función cancelada' : d.en_otra ? 'Ya calificaste esta obra.' : sinEntrada ? 'No registramos tu entrada.'
-    : d.estado === 'espera' ? `Calificá ${desde(d.abre)}` : !abierta ? 'Votación cerrada' : falta ? 'Falta confirmar tu entrada.'
-    : d.puntaje ? `Podés cambiar tu calificación\nhasta el ${dia(d.cierra)} ${alas(d.cierra)}` : `Hasta el ${dia(d.cierra)} ${alas(d.cierra)}`);
-  const fondo = () => pintar(vacio(d.puntaje ? nota(d.puntaje) : 'star', d.titulo, mensaje, guardada && el('p', { className: 'empty-state-sub guardada', role: 'status' }, 'Calificación guardada'), el('p', { className: 'empty-state-sub' }, `Pase de ${d.correo}`),
-    abierta && el('button', { className: d.puntaje ? 'empty-state-cta-sec' : 'empty-state-cta', onclick: mostrar }, d.puntaje ? 'Cambiar' : 'Calificar')));
+  const mensaje = aviso ?? (d.estado === 'cancelada' ? 'Función cancelada' : d.en_otra ? 'Ya votaste por esta obra.' : sinEntrada ? 'No registramos tu entrada.'
+    : d.estado === 'espera' ? `Votá ${desde(d.abre)}` : !abierta ? 'Votación cerrada' : falta ? 'Falta confirmar tu entrada.'
+    : d.puntaje ? `Podés cambiar tu voto\nhasta el ${dia(d.cierra)} ${alas(d.cierra)}` : `Hasta el ${dia(d.cierra)} ${alas(d.cierra)}`);
+  const fondo = () => pintar(vacio(d.puntaje ? nota(d.puntaje) : 'star', d.titulo, mensaje, guardada && el('p', { className: 'empty-state-sub guardada', role: 'status' }, 'Voto guardado'), el('p', { className: 'empty-state-sub' }, d.correo),
+    abierta && el('button', { className: d.puntaje ? 'empty-state-cta-sec' : 'empty-state-cta', onclick: mostrar }, d.puntaje ? 'Cambiar' : 'Votar')));
   const mostrar = () => { elegido ||= d.puntaje || 0; fondo(); app.append(...hoja(d, () => { elegido = d.puntaje || 0; fondo(); })); };
   abierta && abrir && !falta ? mostrar() : fondo();
 }

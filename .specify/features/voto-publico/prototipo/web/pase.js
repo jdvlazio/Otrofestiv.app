@@ -12,7 +12,7 @@ const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', {
 function inscripcion(error) {
   const humano = control(si => { const b = $('.auth-send-btn'); if (b) b.disabled = si; });
   const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
-  pintar(encabezado(), hoja('Votá por la mejor obra', 'Un solo pase para todas las funciones.', async () => { correo = campo.value; const robots = await humano.prueba();
+  pintar(encabezado(), hoja('Tu voto cuenta.', 'Un solo QR para todos los festivales.', async () => { correo = campo.value; const robots = await humano.prueba();
     const r = robots === null ? { error: navigator.onLine ? 'robot' : 'red' } : await enviar('codigo', { correo, robots }); humano.quitar();
     r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : ['robot', 'envio'].includes(r.error) ? NO_SE_PUDO : 'Revisá tu email.'); }, [campo, humano.caja], error, 'Enviar código'));
 }
@@ -53,18 +53,18 @@ function cerrar() {
 function mostrar(d) {
   const huella = JSON.stringify(d); if (huella === ultimo) return; ultimo = huella;
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
-  const marco = el('div', { className: 'qr', role: 'img', 'aria-label': 'Código de tu pase' }); marco.innerHTML = q.createSvgTag({ scalable: true, margin: 0 });
+  const marco = el('div', { className: 'qr', role: 'img', 'aria-label': 'Tu QR para votar' }); marco.innerHTML = q.createSvgTag({ scalable: true, margin: 0 });
   // Lo pendiente va grande y primero; si no hay nada pendiente, la última obra. El resto, en chico.
   const pendiente = f => !f.en_otra && (f.estado === 'espera' || (f.estado === 'abierta' && !f.puntaje)), obras = [...d.funciones].reverse();
   const grandes = obras.some(pendiente) ? obras.filter(pendiente).sort((x, y) => (y.estado === 'abierta') - (x.estado === 'abierta')) : obras.slice(0, 1);
   const linea = t => el('p', { className: 'texto' }, t), boton = (f, clase, t) => el('button', { className: clase, onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, t);
-  const estado = f => f.en_otra ? [notaChica(f.puntaje), linea('Ya calificaste esta obra.')]
-    : f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Calificá ${desde(f.abre)}`)]
+  const estado = f => f.en_otra ? [notaChica(f.puntaje), linea('Ya votaste por esta obra.')]
+    : f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Votá ${desde(f.abre)}`)]
     : f.estado === 'cerrada' ? [f.puntaje && notaChica(f.puntaje), linea('Votación cerrada')] : f.puntaje && [notaChica(f.puntaje)];
   const accion = f => !f.en_otra && f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
-    : [boton(f, 'auth-send-btn', 'Calificar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
-  pintar(encabezado(d.festival), vista(seccion('ticket', 'Tu pase'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
-    el('p', { className: 'texto' }, 'Mostralo en la entrada. Al terminar la función, calificá desde acá.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet(APPLE), d.google && /Android/.test(navigator.userAgent) && aWallet(GOOGLE)),
+    : [boton(f, 'auth-send-btn', 'Votar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
+  pintar(encabezado(d.festival), vista(seccion('star', 'Voto del público'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
+    el('p', { className: 'texto' }, 'Mostralo en la entrada. Al terminar la función, votá desde acá.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet(APPLE), d.google && /Android/.test(navigator.userAgent) && aWallet(GOOGLE)),
     grandes.map(f => ficha(f, true, estado(f), accion(f))), obras.filter(f => !grandes.includes(f)).map(f => ficha(f, false, estado(f), accion(f))), cerrar()));
 }
 const s = cajon.leer('voto.sesion');
