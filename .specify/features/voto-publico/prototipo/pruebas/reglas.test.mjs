@@ -32,6 +32,13 @@ test('el mismo correo recupera el mismo pase; alias y puntos no crean otro', asy
   assert.equal(await m.sacar('juanaperez@gmail.com'), a);
   assert.equal(normalizar('no-es-correo'), null);
 });
+test('cerrar sesión olvida solo ese teléfono; el pase y el voto siguen', async () => {
+  const m = await mundo(), entrar = async () => { await m.pedirCodigo('a@x.co'); return (await m.entrar('a@x.co', await m.codigo('a@x.co'))).sesion; };
+  const uno = await entrar(); m.hora('10T12:05'); const dos = await entrar(), p = await m.deSesion(uno);
+  assert.deepEqual(await m.salir(uno), { ok: true }); assert.equal(await m.deSesion(uno), null); assert.equal(await m.deSesion(dos), p);
+  assert.deepEqual(await m.salir(uno), { ok: true }); assert.deepEqual(await m.salir(), { ok: true }); assert.equal(await m.deSesion(dos), p);
+  m.hora('10T12:10'); assert.equal(await m.deSesion(await entrar()), p);
+});
 test('código: espera de 60 s, cinco intentos, vence a los 10 min y sirve una vez', async () => {
   const m = await mundo();
   await m.pedirCodigo('a@x.co');
