@@ -13,7 +13,7 @@ Ciclo de un post:
   sin_dato   → `--decidir <sc> sin_dato --evidencia … --por-que …` (termina ahí)
 
 Cierre de festival: cuando sale de la ventana (fin + TERMINADO días),
-`--cierre <fid> palmares_cargado|no_compite|sin_palmares_publicado --evidencia …`.
+`--cierre <fid> palmares_cargado|no_compite|sin_palmares_publicado|descartado --evidencia …`.
 
 `--guardian` sale con código 1 si algo quedó colgado (ver `problemas`).
 La bandeja vive fuera del repo: ~/.otrofestiv/bandeja.json, o $OTROFESTIV_BANDEJA.
@@ -29,7 +29,9 @@ TERMINADO = 8      # mismo valor que ig_vigia.TERMINADO: no todo festival compit
 PLAZO_H = 4        # horas que un post puede quedar pendiente o decidido sin aplicar
 CON_DATO = ('palmares', 'programacion')
 DECISIONES = CON_DATO + ('sin_dato',)
-CIERRES = ('palmares_cargado', 'no_compite', 'sin_palmares_publicado')
+# descartado (21 dic): Juan decidió no montarlo; el vigía ya no lee su cuenta,
+# así que nadie puede probar los otros tres. La evidencia nombra el radar.
+CIERRES = ('palmares_cargado', 'no_compite', 'sin_palmares_publicado', 'descartado')
 # Desde este día una decisión exige FICHA (pipeline/fichas.py): todas las
 # láminas leídas por máquina y cada dato cerrado. Lo decidido antes no se toca.
 CORTE_FICHA = '2026-12-03'
@@ -126,6 +128,8 @@ def cierre(b, fid, motivo, evidencia, ahora):
         raise ValueError(f'cierre inválido: {motivo} (uno de {", ".join(CIERRES)})')
     if not (evidencia or '').strip():
         raise ValueError('--evidencia es obligatoria para el cierre')
+    if motivo == 'descartado' and 'radar #' not in evidencia:
+        raise ValueError('descartado exige en --evidencia quién y cuándo, y el «radar #N»')
     f = b['festivales'].setdefault(fid, {})
     f['cierre'] = {'motivo': motivo, 'evidencia': evidencia.strip(), 'fecha': _iso(ahora)}
     return f

@@ -92,6 +92,10 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 1)   # salió sin cierre
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite'), 2)    # sin evidencia
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite', '--evidencia', 'sin jurado en 2025 ni 2026'), 0)
+
+    def test_cierre_descartado_exige_el_radar(self):
+        self.assertEqual(self.cli('--cierre', 'tf', 'descartado', '--evidencia', 'Juan lo descartó'), 2)
+        self.assertEqual(self.cli('--cierre', 'tf', 'descartado', '--evidencia', 'Juan, 8 dic 2026, radar #1584'), 0)
         self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 0)
 
 
