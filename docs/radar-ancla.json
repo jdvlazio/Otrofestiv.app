@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-17",
+ "_actualizado": "2026-12-21",
  "festivales": [
   {
    "clave": "fecisla",
@@ -9966,6 +9966,39 @@
    "verificado_el": "2026-12-17",
    "origen": [
     "descubridor, 17 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "cine-teatro-ibague",
+   "nombre": "Festival de Cine y Teatro de Ibagué",
+   "sigla": null,
+   "ciudad": "Ibagué",
+   "departamento": "Tolima",
+   "region": "Andina",
+   "mes": 12,
+   "mes_texto": "diciembre",
+   "fechas_2026": "16–19 DIC 2026 (1.ª)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://ibague.gov.co/portal/prensa/public/noticia/23816-conozca-la-programacion-del-primer-festival-de-cine-y-teatro-de-ibague",
+    "https://www.proimagenescolombia.com/secciones/eventos/evento_interna.php?ntd=1363"
+   ],
+   "nota": "Mixto: cine (unas 13 películas) y teatro y títeres (unas 11 obras), gratis, unas 9 sedes. De la Alcaldía de Ibagué (Secretaría de Cultura), sin web ni IG propios (@alcaldiadeibague). Institucionalizado por el Acuerdo Municipal 005 de 2025: debería repetirse en DIC 2027. La programación 2026 salió el 15 dic, un día antes: mirar desde noviembre de 2027. Juan, 21 dic 2026: revisarlo para 2027.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": 2,
+   "verificado_el": "2026-12-21",
+   "origen": [
+    "descubridor, 21 dic 2026"
    ],
    "copias": {
     "ancla_2026-10-11": null,
