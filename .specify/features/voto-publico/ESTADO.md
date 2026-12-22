@@ -1,4 +1,7 @@
-# Voto del público: estado al 16 dic 2026
+# Voto del público: estado al 22 dic 2026
+
+**22 dic, con el sí de Juan:** textos aprobados y publicados en `voto.otrofestiv.app` el QR único y «Cerrar sesión» (migración `voto_qr`, función versión 9, páginas `f73b2f1`; archivos idénticos a los del computador). Comprobado en internet: las cuatro páginas abren a 390×844 sin errores, la función responde y rechaza robots, claves malas y otros sitios, 17 pases con 17 QR distintos, cero avisos de seguridad. Sin probar en internet: inscripción, escaneo y voto con el QR nuevo.
+**Falta la copia local de las claves:** `.local/internet.json` y `.local/robots.json` ya no están (la copia de trabajo `fix-ig-vigia-apify-14d19f`, donde estaban, no existe más). El sitio sigue: las claves están en los secretos de Supabase, que no se pueden volver a leer. Para entrar como coordinador hay que poner claves nuevas en `VOTO_CONFIG`.
 
 Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No se mergea a `main`: `pages.yml` publica toda la raíz y quedaría público.
 
@@ -112,12 +115,12 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
   - Diseño y texto **aprobados por Juan** (16 dic).
   - Sin probar: un Android real y otros proveedores de correo.
   - Hueco visto en la prueba: el pase no tiene forma de salir ni de cambiar de email. Juan quedó con el pase de `juan@ejemplo.test` y hubo que cerrar esa sesión en la base (solo la sesión; pase y votos intactos).
-  - «Cerrar sesión» (16 dic): hecho en el computador, **sin publicar** y sin el visto bueno de Juan. Va al final del pase, con el botón y los textos de la app («Cerrar sesión», «Tocá de nuevo para confirmar»). Borra solo la sesión de ese teléfono: con el mismo email vuelve el mismo pase. Sin red no cierra. Probado con `pruebas/salir.mjs` (390, 320 y 430) y 56 pruebas de reglas. Un pase ya guardado en Wallet y los enlaces de calificar del historial siguen sirviendo después de cerrar. Para publicarlo: primero la función, después las páginas.
-- Un solo QR para todos los festivales (16 dic): **hecho en el computador, sin publicar**.
+  - «Cerrar sesión» (16 dic): **publicado el 22 dic**. Va al final del pase, con el botón y los textos de la app («Cerrar sesión», «Tocá de nuevo para confirmar»). Borra solo la sesión de ese teléfono: con el mismo email vuelve el mismo pase. Sin red no cierra. Probado con `pruebas/salir.mjs` (390, 320 y 430) y 56 pruebas de reglas. Un pase ya guardado en Wallet y los enlaces de calificar del historial siguen sirviendo después de cerrar. Para publicarlo: primero la función, después las páginas.
+- Un solo QR para todos los festivales (16 dic): **publicado el 22 dic**.
   - El QR es `OV2|k1|código al azar|firma`: no lleva festival, email ni id. El código está en la columna nueva `voto.pase.qr`; cambiarlo anula el QR anterior en el servidor.
-  - Para publicar, en orden: `migracion-qr.sql`, la función y las páginas. Los QR viejos (`OV1`) dejan de servir; el nuevo aparece al abrir la página con conexión.
+  - Se publicó en orden: `migracion-qr.sql`, la función y las páginas. Los QR viejos (`OV1`) dejan de servir; el nuevo aparece al abrir la página con conexión.
   - Textos: «Voto del público», «Tu voto cuenta.», «Votar», «tu QR». Tarjeta: Otrofestiv · Voto del público · QR, sin nombre, festival ni fechas. La plantilla real de Google no se tocó.
-  - Derivados, falta el visto bueno de Juan: «Un solo QR para todos los festivales.», «¿Cuánto te gustó?», «Voto guardado», y en el coordinador «QR escaneados», «entradas», «Cuenta para el resultado», «Página del público».
+  - Derivados, aprobados por Juan (22 dic): «Un solo QR para todos los festivales.», «¿Cuánto te gustó?», «Voto guardado», y en el coordinador «QR escaneados», «entradas», «Cuenta para el resultado», «Página del público».
   - Sin hacer: varios festivales en la misma base (`festival_unico`), que el lector sin conexión conozca los códigos anulados, pantalla para cambiar un código y la línea que dice para qué usa el voto cada festival.
   - Probado: 58 pruebas de reglas y los guiones de pantalla, también a 320 y 430. Falta un iPhone y un Android reales.
 - Control antirobots: **exigido en internet** (16 dic, con el sí de Juan). Publicadas las páginas (`aa21f8f`) y la función (versión 4); Juan guardó la clave secreta y un pedido sin prueba ya da `robot` (4 de 4). Juan pidió un código a mano, sin que le apareciera la casilla, y el pedido pasó (`juanda@ejemplo.test` en `voto.pedido`): la clave está bien. Sin probar: el caso en que aparece la casilla, y en qué teléfono y navegador lo hizo Juan. Es Cloudflare Turnstile, plan gratis. Casi nadie lo ve; si Cloudflare duda, aparece una casilla debajo del email y «Enviar código» espera a que se toque. `robots.mjs` (servidor), `web/robots.js` (inscripción), `pruebas/robots.test.mjs` y `pruebas/robots.mjs`.

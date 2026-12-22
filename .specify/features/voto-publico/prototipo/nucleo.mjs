@@ -92,9 +92,9 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       await q('insert into voto.sesion values($1,$2)', [hash(sesion), id]);
       return { sesion };
     },
+    async deSesion(s) { return (await uno('select pase from voto.sesion where hash=$1', [hash(s ?? '')]))?.pase ?? null; },
     // Solo olvida este teléfono: el pase y los votos quedan, y con el mismo email se vuelve a entrar.
     async salir(s) { await q('delete from voto.sesion where hash=$1', [hash(s ?? '')]); return { ok: true }; },
-    async deSesion(s) { return (await uno('select pase from voto.sesion where hash=$1', [hash(s ?? '')]))?.pase ?? null; },
 
     async verPase(pase) {
       const p = await uno('select id,correo from voto.pase where id=$1', [pase]);
