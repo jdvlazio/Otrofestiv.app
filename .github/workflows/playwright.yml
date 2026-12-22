@@ -72,6 +72,10 @@ jobs:
         with:
           node-version: '20'
           cache: 'npm'
+      # La imagen de Playwright dejó de traer Python (1.66); lo usa el servidor de pruebas.
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - run: npm ci
       - name: Smoke, festivales, planificador, Mi Plan y recorrido (parte ${{ matrix.shard }} de 3)
         run: ./scripts/test.sh tests/smoke.spec.js tests/festivals.spec.js tests/planner.spec.js tests/miplan.spec.js tests/recorrido-festival.spec.js --shard=${{ matrix.shard }}/3 --fully-parallel
@@ -121,6 +125,10 @@ jobs:
         with:
           node-version: '20'
           cache: 'npm'
+      # La imagen de Playwright dejó de traer Python (1.66); lo usa el servidor de pruebas.
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - run: npm ci
       - name: Verificar navegadores de la imagen
         run: |
@@ -164,6 +172,10 @@ jobs:
         with:
           node-version: '20'
           cache: 'npm'
+      # La imagen de Playwright dejó de traer Python (1.66); lo usa el servidor de pruebas.
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - run: npm ci
       - name: Run visual audit
         run: |
