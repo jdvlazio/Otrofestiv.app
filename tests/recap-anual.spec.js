@@ -241,6 +241,7 @@ test('RA12 — la sesión no contesta: se avisa y se cierra, no se cuenta a medi
 test('RA9 — «Entrar» abre la cuenta encima, y atrás cierra de a una capa', async ({ page }) => {
   await abrir(page, {});
   await en(page, 'elegir');
+  expect((await page.locator('[data-ra="cuenta"]').boundingBox()).y, '«Entrar» a la vista sin bajar la lista').toBeLessThan(844);
   await page.locator('[data-ra="cuenta"]').click();
   await expect(page.locator('#auth-sheet')).toHaveClass(/open/);
   const encima = await page.evaluate(() => !!document.elementFromPoint(195, 760).closest('#auth-sheet'));

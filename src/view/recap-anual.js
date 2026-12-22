@@ -75,7 +75,7 @@ export function elegir(fests,cuenta){
   return _h1(t('ra_a_1'),t('ra_a_2'))+_sub(t('ra_a_sub'))
     +`<input class="ra-buscar" type="search" placeholder="${t('search_placeholder')}" aria-label="${t('search_placeholder')}" autocomplete="off">
     <div class="ra-lista">${fests.map(f=>`<button class="ra-fila" data-ra="marcar" data-id="${f.id}" data-busca="${escXML(f.busca)}"><span><b>${escXML(f.nombre)}</b><small>${escXML(f.ciudad)}</small></span><time>${escXML(f.fechas)}</time></button>`).join('')}</div>`
-    +(cuenta?'':`<div class="ra-pie"><button class="ra-link" data-ra="cuenta">${t('ra_cuenta')} <b>${t('ra_entrar')}</b></button></div>`);
+    +(cuenta?'':`<div class="ra-pie ra-pie-fijo"><button class="ra-link" data-ra="cuenta">${t('ra_cuenta')} <b>${t('ra_entrar')}</b></button></div>`);
 }
 export function marcar(nombre,items,afs){
   return _h1(t('ra_que_viste'),t(/^Festival /.test(nombre)?'ra_en_el':/^Semana /.test(nombre)?'ra_en_la':'ra_en',{festival:_nombre(nombre)}),_largo(nombre))+`<div class="ra-grilla">${items.map((o,i)=>
