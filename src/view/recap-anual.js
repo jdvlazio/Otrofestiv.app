@@ -9,7 +9,10 @@ export const uObras=n=>u(n,'recap_u_obra','recap_u_obras');
 export const uActividades=n=>u(n,'recap_u_actividad','recap_u_actividades');
 export const uFestivales=n=>u(n,'ra_u_festival','ra_u_festivales');
 const _cifra=p=>`${p.n} ${p.unidad}.`;
-const _h1=(a,b)=>`<h1 class="ra-h1">${a} <span>${b}</span></h1>`;
+const _h1=(a,b,largo)=>`<h1 class="ra-h1${largo?' largo':''}">${a} <span>${b}</span></h1>`;
+// Los nombres largos bajan un cuerpo y nunca cortan después de una preposición.
+const _largo=n=>n.length>16;
+const _nombre=n=>escXML(n).replace(/ (de|del|la|el|en|para|y) /g,' $1\u00a0');
 const _sub=s=>s?`<p class="ra-sub">${s}</p>`:'';
 const _partes=ps=>ps.map(p=>`<b>${p.n}</b> ${p.unidad}`).join(' · ');
 const _titulo=s=>escXML(parseProgramTitle(s).displayTitle);
@@ -52,7 +55,7 @@ export function festival(r,afs){
   const f=r.festivales[0], p=[];
   if(f.dias) p.push(u(f.dias,'recap_u_dia','recap_u_dias'));
   if(f.ciudades>1) p.push(u(f.ciudades,'recap_u_ciudad','recap_u_ciudades')); else if(f.sedes) p.push(u(f.sedes,'recap_u_sede','recap_u_sedes'));
-  return _h1(t('ra_tu_festival_fue'),escXML(f.nombre)+'.')+_sub(_partes(p))+_sueltos(afs);
+  return _h1(t('ra_tu_festival_fue'),_nombre(f.nombre)+'.',_largo(f.nombre))+_sub(_partes(p))+_sueltos(afs);
 }
 export const dia=(r,fecha,afs)=>_h1(t('ra_dia_1'),t('ra_dia_2'))+_sub(`<b>${fecha}</b> · ${escXML(r.dia.nombre)}`)+_sueltos(afs);
 
@@ -75,7 +78,7 @@ export function elegir(fests,cuenta){
     +(cuenta?'':`<div class="ra-pie"><button class="ra-link" data-ra="cuenta">${t('ra_cuenta')} <b>${t('ra_entrar')}</b></button></div>`);
 }
 export function marcar(nombre,items,afs){
-  return _h1(t('ra_que_viste'),t(/^Festival /.test(nombre)?'ra_en_el':/^Semana /.test(nombre)?'ra_en_la':'ra_en',{festival:escXML(nombre)}))+`<div class="ra-grilla">${items.map((o,i)=>
+  return _h1(t('ra_que_viste'),t(/^Festival /.test(nombre)?'ra_en_el':/^Semana /.test(nombre)?'ra_en_la':'ra_en',{festival:_nombre(nombre)}),_largo(nombre))+`<div class="ra-grilla">${items.map((o,i)=>
     `<button class="ra-marca${o.vista?' on':''}" data-ra="alternar" data-i="${i}" aria-pressed="${o.vista}" aria-label="${_titulo(o.title)}">${afiche(afs[i])}<i>${ICONS.check}</i></button>`).join('')}</div>
     <div class="ra-pie ra-pie-fijo"><button class="ra-cta" data-ra="ver">${t('ra_ver')}</button></div>`;
 }

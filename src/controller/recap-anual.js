@@ -33,7 +33,7 @@ export async function abrirRecapAnual(){
   raiz=document.createElement('div');
   raiz.id='recap-anual'; raiz.className='ra'; raiz.tabIndex=-1;
   raiz.setAttribute('role','dialog'); raiz.setAttribute('aria-modal','true'); raiz.setAttribute('aria-label',`${t('ra_titulo_1')} ${t('ra_titulo_2')}`);
-  raiz.innerHTML=`<div class="ra-barras" aria-hidden="true"></div><button class="ra-x" data-ra="cerrar" aria-label="${t('misc_cerrar')}">${ICONS.x}</button><div class="ra-p"></div>`;
+  raiz.innerHTML=`<div class="ra-barras" aria-hidden="true"></div><button class="ra-x" data-ra="cerrar" aria-label="${t('misc_cerrar')}">${ICONS.x}</button><div class="ra-p"></div><button class="sr-only ra-sig" data-ra="sigue" hidden>${t('ra_sig')}</button>`;
   document.body.appendChild(raiz); document.body.classList.add('ra-abierto');
   _escuchar();
   raiz.focus();
@@ -91,6 +91,10 @@ function _pintar(espera){
 function _poner(nombre,html){
   raiz.dataset.p=nombre;
   const c=_q('.ra-p'); c.innerHTML=html; c.scrollTop=0;
+  raiz.setAttribute('aria-modal','true');
+  // El foco va al titular: un lector de pantalla lee cada pantalla al llegar.
+  const h=c.querySelector('h1'); h.tabIndex=-1; h.focus({preventScroll:true});
+  _q('.ra-sig').hidden=!DURA[nombre]||!r;
   if(nombre==='elegir'||nombre==='marcar') _q('.ra-barras').innerHTML='';
 }
 // Cada afiche que cae suma uno a la cifra. Quieto, la cifra ya está completa.
@@ -170,7 +174,9 @@ function _cuenta(){
   if(!suscripcion&&_sb) suscripcion=_sb.auth.onAuthStateChange((ev,s)=>{
     if(ev==='SIGNED_IN'&&s&&s.user&&!s.user.is_anonymous&&raiz&&raiz.dataset.p==='elegir'){ _sbUser=s.user; setTimeout(_empezar,0); }
   }).data.subscription;
+  raiz.setAttribute('aria-modal','false'); // la hoja de cuenta vive afuera de este diálogo
   openAuthSheet();
+  document.querySelector('#auth-sheet input')?.focus();
 }
 // Tocar un festival abre su recuerdo: se entra como siempre y se va a Mi Plan.
 function _recuerdo(id){
@@ -188,7 +194,11 @@ const ACCION={
   corregir:()=>r.festivales.length===1?_marcar(r.festivales[0].id):_elegir(),
   alternar:el=>{ const si=D.alternarVista(festB,items[el.dataset.i].title); el.classList.toggle('on',si); el.setAttribute('aria-pressed',si); },
   calificar:()=>{ obrasNota.forEach((o,i)=>{ if(notas[i]) D.calificar(o.fest,o.title,notas[i]); }); D.subirCambios(); const aca=ix; r=D.resumen(); _rearmar(); _ir(aca); },
-  compartir:async el=>{ if(await _entregar(el._im.c,'otrofestiv-mi-2026.png',t('ra_mi'),el._im.blob)) showToast(t('toast_compartido'),'info'); },
+  compartir:async el=>{
+    el.disabled=true; // un segundo toque con el menú abierto lo tomaría por fallo y bajaría la imagen
+    try{ if(await _entregar(el._im.c,'otrofestiv-mi-2026.png',t('ra_mi'),el._im.blob)) showToast(t('toast_compartido'),'info'); }
+    finally{ el.disabled=false; }
+  },
 };
 function _escuchar(){
   let abajo=0, x0=0, y0=0;
@@ -228,5 +238,5 @@ function _escuchar(){
 function _foco(e){
   const f=[...raiz.querySelectorAll('button:not([disabled]):not([hidden]),input')]; if(!f.length) return;
   const a=document.activeElement, pri=f[0], ult=f[f.length-1];
-  if(e.shiftKey&&(a===pri||a===raiz)){ e.preventDefault(); ult.focus(); } else if(!e.shiftKey&&a===ult){ e.preventDefault(); pri.focus(); }
+  if(e.shiftKey&&(a===pri||a===raiz||a.tagName==='H1')){ e.preventDefault(); ult.focus(); } else if(!e.shiftKey&&a===ult){ e.preventDefault(); pri.focus(); }
 }

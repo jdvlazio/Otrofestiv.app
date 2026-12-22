@@ -52,7 +52,9 @@ export function _sbInit(){
       // saltándose la bajada. Acá, con la sesión ya lista, bajamos con guard y
       // suscribimos en vivo. No-op si el festival aún no cargó (loader lo hará).
       if(event==='INITIAL_SESSION' && session?.user && !session.user.is_anonymous){
-        await _cloudLoad({guard:true});
+        // Con el festival sin cargar el state está vacío: aplicar la fila guardaría ese
+        // vacío sobre lo del teléfono. loader.js baja al entrar.
+        if(FILMS.length) await _cloudLoad({guard:true});
         subscribePlanCloud();
         subscribeDelaysCloud();   // si el festival cargó antes, cambia el sondeo sin cuenta por el canal en vivo
         _renderAfterSync();

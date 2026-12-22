@@ -20,7 +20,7 @@ import { festivalShortName } from '../view/components.js';
 import { report } from '../telemetry.js';
 
 const _abiertos=new Map();   // id → {id, cfg, films, porTitulo, estado, rec}
-const _tocados=new Set();    // festivales con cambios hechos acá, por subir
+const _porSubir=new Map(); // id → {vistas:Map(título→visto), notas:Map(título→nota)}: lo hecho acá, sin subir
 
 export const nombreDe=id=>festivalShortName(FESTIVAL_CONFIG[id]);
 export const idsDelAnio=()=>festivalesDelAnio(FESTIVAL_CONFIG);
@@ -33,13 +33,18 @@ function _normal(e){
 }
 const _deFila=r=>({..._normal({watched:r.watched, notWatched:r.notwatched, watchedMeta:r.watched_meta, ratings:r.ratings, savedAgenda:r.saved_agenda}), updated_at:r.updated_at});
 
-// Las filas del año. Sin cuenta → vacío; si la nube no contesta → lanza (contar a
-// medias sería decir una cifra que no es).
+// Las filas del año. Sin cuenta → vacío. Si no se sabe si hay cuenta, o la nube no
+// contesta → lanza: contar a medias sería decir una cifra que no es.
 async function _filas(ids){
-  if(!_sb) return {};
-  // La sesión guardada puede no haber llegado todavía al abrir la app.
-  if(!_sbUser) await Promise.race([_sb.auth.getSession().then(({data})=>{ if(data&&data.session) _sbUser=data.session.user; }),new Promise(r=>setTimeout(r,3000))]);
+  if(!_sb){ if(storage.haySesion()) throw new Error('cuenta sin cliente'); return {}; }
+  if(!_sbUser){
+    const r=await Promise.race([_sb.auth.getSession(),new Promise(s=>setTimeout(s,6000))]);
+    if((!r||r.error)&&storage.haySesion()) throw new Error('la sesión no contestó');
+    if(r&&r.data&&r.data.session) _sbUser=r.data.session.user;
+  }
   if(!conCuenta()) return {};
+  await subirCambios(); // lo marcado antes de entrar a la cuenta
+  if(_porSubir.size) throw new Error('cambios sin subir');
   const {data,error}=await _sb.from('user_festival_state').select('festival_id,watched,notwatched,watched_meta,ratings,saved_agenda,updated_at')
     .eq('user_id',_sbUser.id).in('festival_id',ids);
   if(error) throw error;
@@ -124,36 +129,72 @@ export function alternarVista(id,title){
     if(!watchedMeta[title]&&fs.length===1) watchedMeta[title]={day:fs[0].day,time:fs[0].time,venue:fs[0].venue||''};
   }
   _guardar(f,{...e,watched,notWatched,watchedMeta});
+  _anotar(id).vistas.set(title,watched.has(title));
   return f.vistas.has(title);
 }
 export function calificar(id,title,nota){
   const f=_abiertos.get(id), ratings={...f.estado.ratings};
   if(nota) ratings[title]=nota; else delete ratings[title];
   _guardar(f,{...f.estado,ratings});
+  _anotar(id).notas.set(title,nota);
 }
 function _guardar(f,e){
   f.estado=e; _contar(f);
   storage.setVistasDe(f.cfg.storageKey,e);
-  _tocados.add(f.id);
 }
 
-// subirCambios() — a la cuenta va SOLO lo tocado acá (vistas y notas): el Plan, los
-// intereses y las boletas de esa fila no se mencionan, así que no pueden pisarse.
-// `cloud_at` no se mueve: al entrar al festival la fila se baja y queda igual.
-export async function subirCambios(){
-  const ids=[..._tocados]; _tocados.clear();
+const _anotar=id=>{ if(!_porSubir.has(id)) _porSubir.set(id,{vistas:new Map(),notas:new Map()}); return _porSubir.get(id); };
+
+// subirCambios() — a la cuenta va SOLO lo tocado acá, aplicado sobre la fila recién
+// releída: lo que otro aparato haya cambiado (Plan, otras vistas) no se pisa. Sin
+// fila todavía, se crea COMPLETA con lo del teléfono: una a medias parecería la
+// buena y taparía el Plan. De a una pasada por vez; lo que falla queda pendiente.
+let _cola=Promise.resolve();
+export function subirCambios(){ return _cola=_cola.then(_subirTodo); }
+async function _subirTodo(){
   if(!conCuenta()) return;
-  await Promise.all(ids.map(async id=>{
-    const f=_abiertos.get(id), k=f.cfg.storageKey, e=f.estado;
-    try{
-      const {error}=await _sb.from('user_festival_state').upsert({user_id:_sbUser.id, festival_id:id, watched:[...e.watched], notwatched:[...e.notWatched],
-        watched_meta:e.watchedMeta, ratings:e.ratings, updated_at:new Date().toISOString()},{onConflict:'user_id,festival_id'});
-      if(error) throw error;
-    }catch(err){
+  await Promise.all([..._porSubir].map(async ([id,p])=>{
+    _porSubir.delete(id);
+    try{ await _subirUno(id,p); }
+    catch(err){
       report(err,'recapAnual:subir');
-      _tocados.add(id);
-      if(storage.getCloudSyncedAt(k)) storage.setCloudDirty(true,k); // la app lo sube al entrar
+      const q=_anotar(id); // lo tocado mientras tanto es más nuevo
+      p.vistas.forEach((v,t)=>{ if(!q.vistas.has(t)) q.vistas.set(t,v); });
+      p.notas.forEach((v,t)=>{ if(!q.notas.has(t)) q.notas.set(t,v); });
+      globalThis.addEventListener('online',subirCambios,{once:true});
     }
   }));
 }
-export function olvidar(){ _abiertos.clear(); }
+async function _subirUno(id,p){
+  const f=_abiertos.get(id), k=f.cfg.storageKey, e=f.estado, yo=_sbUser.id, ts=new Date().toISOString();
+  const tabla=()=>_sb.from('user_festival_state');
+  const {data:fila,error}=await tabla().select('watched,notwatched,watched_meta,ratings,updated_at').eq('user_id',yo).eq('festival_id',id).maybeSingle();
+  if(error) throw error;
+  if(!fila){
+    const {error:e1}=await tabla().upsert({user_id:yo, festival_id:id, ...storage.getRestoDe(k), watched:[...e.watched], notwatched:[...e.notWatched],
+      watched_meta:e.watchedMeta, ratings:e.ratings, updated_at:ts},{onConflict:'user_id,festival_id'});
+    if(e1) throw e1;
+    storage.setCloudSyncedAt(ts,k); storage.setCloudDirty(false,k);
+    return;
+  }
+  const cambios={updated_at:ts};
+  if(p.vistas.size){
+    const vistas=_titulos(fila.watched), negadas=_titulos(fila.notwatched), meta={...fila.watched_meta};
+    p.vistas.forEach((v,t)=>{
+      if(v){ vistas.add(t); negadas.delete(t); if(e.watchedMeta[t]) meta[t]=e.watchedMeta[t]; }
+      else { vistas.delete(t); if(e.notWatched.has(t)) negadas.add(t); }
+    });
+    Object.assign(cambios,{watched:[...vistas], notwatched:[...negadas], watched_meta:meta});
+  }
+  if(p.notas.size){
+    cambios.ratings={...fila.ratings};
+    p.notas.forEach((n,t)=>{ if(n) cambios.ratings[t]=n; else delete cambios.ratings[t]; });
+  }
+  const {error:e2}=await tabla().update(cambios).eq('user_id',yo).eq('festival_id',id);
+  if(e2) throw e2;
+  // Si el teléfono ya estaba al día con esa fila, lo sigue estando.
+  const at=storage.getCloudSyncedAt(k);
+  if(at&&!storage.getCloudDirty(k)&&Date.parse(at)>=Date.parse(fila.updated_at)) storage.setCloudSyncedAt(ts,k);
+}
+// Al cerrar se suelta todo, menos lo que tenga algo sin subir.
+export function olvidar(){ [..._abiertos.keys()].forEach(id=>{ if(!_porSubir.has(id)) _abiertos.delete(id); }); }

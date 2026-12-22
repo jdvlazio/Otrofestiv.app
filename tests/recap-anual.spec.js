@@ -142,16 +142,31 @@ test('RA7 — con «menos movimiento» nada avanza solo', async ({ page }) => {
   await expect(page.locator('#recap-anual')).toHaveAttribute('data-p', 'obras');
 });
 
+// La nube simulada: filas por festival; anota cada escritura en __subidas.
+async function nube(page, filas) {
+  await page.evaluate((fs_) => {
+    window.__subidas = [];
+    _sbUser = { id: 'u1', is_anonymous: false };
+    const tabla = () => {
+      let fest = null, op = null, fila = null;
+      const q = {
+        select: () => q, eq: (c, v) => { if (c === 'festival_id') fest = v; return q; }, in: () => Promise.resolve({ data: fs_, error: null }),
+        maybeSingle: () => Promise.resolve(window.__sinRed ? { data: null, error: new Error('sin red') } : { data: fs_.find((f) => f.festival_id === fest) || null, error: null }),
+        update: (r) => { op = 'update'; fila = r; return q; }, upsert: (r) => { op = 'upsert'; fila = r; return q; },
+        then: (ok) => { window.__subidas.push({ op, fila }); return Promise.resolve({ error: null }).then(ok); },
+      };
+      return q;
+    };
+    _sb = { auth: { getSession: () => Promise.resolve({ data: { session: { user: _sbUser } } }) }, from: tabla };
+  }, filas);
+}
+
 // Cuenta simulada: la nube entra por el mismo cliente (_sb) que usa la app.
 test('RA8 — con cuenta: suma teléfono y nube, y al corregir sube solo vistas y notas', async ({ page }) => {
   const { b, datos } = dosFestivales(), t = obras('tiff2026', 6).slice(4);
   await abrir(page, datos, { entrar: false });
-  await page.evaluate((fila) => {
-    window.__subidas = [];
-    _sbUser = { id: 'u1', is_anonymous: false };
-    const q = { select: () => q, eq: () => q, in: () => Promise.resolve({ data: [fila], error: null }), upsert: (r) => { window.__subidas.push(r); return Promise.resolve({ error: null }); } };
-    _sb = { auth: { getSession: () => Promise.resolve({ data: { session: { user: _sbUser } } }) }, from: () => q };
-  }, { festival_id: 'tiff2026', watched: t.map((f) => f.title), notwatched: null, watched_meta: meta(t), ratings: {}, saved_agenda: null, updated_at: '2026-10-01T00:00:00Z' });
+  const jardin = { festival_id: 'jardin2026', watched: [...b.map((f) => f.title), 'Vista en el iPad'], notwatched: null, watched_meta: meta(b), ratings: {}, saved_agenda: null, updated_at: '2026-10-01T00:00:00Z' };
+  await nube(page, [jardin, { festival_id: 'tiff2026', watched: t.map((f) => f.title), notwatched: null, watched_meta: meta(t), ratings: {}, saved_agenda: null, updated_at: '2026-10-01T00:00:00Z' }]);
   await page.locator('#splash-recap').click();
   await en(page, 'obras');
   await expect(page.locator('#ra-cuenta')).toHaveText('9 obras.');
@@ -161,15 +176,66 @@ test('RA8 — con cuenta: suma teléfono y nube, y al corregir sube solo vistas 
   await expect(page.locator('[data-ra="cuenta"]')).toHaveCount(0);
   await page.locator('.ra-fila', { hasText: 'Jardín' }).click();
   await en(page, 'marcar');
-  await expect(page.locator('.ra-h1')).toContainText('en el Festival de Cine de Jardín?');
+  await expect(page.locator('.ra-h1')).toHaveText(/en el Festival de\s+Cine de\s+Jardín\?/);
   await page.locator('.ra-marca.on').first().click();
   await page.locator('[data-ra="ver"]').click();
   await en(page, 'obras');
   await expect(page.locator('#ra-cuenta')).toHaveText('8 obras.');
   const s = await page.evaluate(() => window.__subidas);
   expect(s.length).toBe(1);
-  expect(Object.keys(s[0]).sort()).toEqual(['festival_id', 'notwatched', 'ratings', 'updated_at', 'user_id', 'watched', 'watched_meta']);
-  expect(s[0].watched.length).toBe(b.length - 1);
+  expect(s[0].op).toBe('update');
+  expect(Object.keys(s[0].fila).sort(), 'ni Plan, ni Intereses, ni las notas que no se tocaron').toEqual(['notwatched', 'updated_at', 'watched', 'watched_meta']);
+  expect(s[0].fila.watched.length, 'sale la desmarcada').toBe(b.length);
+  expect(s[0].fila.watched, 'lo marcado en otro aparato sigue').toContain('Vista en el iPad');
+});
+
+test('RA10 — con cuenta y sin fila: se crea completa, con el Plan y los Intereses', async ({ page }) => {
+  const b = obras('jardin2026', 4), plan = { schedule: [{ ...b[2], _title: b[2].title }] };
+  await abrir(page, { jardin2026_watched: b.slice(0, 3).map((f) => f.title), jardin2026_wmeta: meta(b), jardin2026_wl: [b[3].title], jardin2026_saved: plan }, { entrar: false });
+  await nube(page, []);
+  await page.locator('#splash-recap').click();
+  await en(page, 'obras');
+  for (let i = 0; i < 4 && !(await page.locator('#recap-anual[data-p="calificar"]').count()); i++) { await sigue(page); await page.waitForTimeout(100); }
+  const c = await page.locator('.ra-estrellas').first().boundingBox();
+  await page.mouse.click(c.x + c.width * 0.75, c.y + c.height / 2);
+  await page.locator('.ra-cta').click();
+  await en(page, 'mejores');
+  const s = await page.evaluate(() => window.__subidas);
+  expect(s.map((x) => x.op)).toEqual(['upsert']);
+  expect(s[0].fila.watchlist).toEqual([b[3].title]);
+  expect(s[0].fila.saved_agenda.schedule.length).toBe(1);
+  expect(Object.keys(s[0].fila.ratings).length).toBe(1);
+  expect(await page.evaluate(() => localStorage.getItem('jardin2026_cloud_at'))).toBe(s[0].fila.updated_at);
+});
+
+test('RA11 — la subida falla: queda pendiente y sube al volver la señal, aun con el recap cerrado', async ({ page }) => {
+  const b = obras('jardin2026', 3);
+  await abrir(page, {}, { entrar: false });
+  await nube(page, []);
+  await page.locator('#splash-recap').click();
+  await en(page, 'elegir');
+  await page.locator('.ra-fila', { hasText: 'Jardín' }).click();
+  await en(page, 'marcar');
+  await page.locator('.ra-marca').first().click();
+  await page.evaluate(() => { window.__sinRed = true; });
+  await page.locator('.ra-x').click();
+  await expect(page.locator('#recap-anual')).toHaveCount(0);
+  await page.waitForTimeout(200);
+  expect(await page.evaluate(() => window.__subidas.length)).toBe(0);
+  await page.evaluate(() => { window.__sinRed = false; window.dispatchEvent(new Event('online')); });
+  await expect.poll(() => page.evaluate(() => window.__subidas.length)).toBe(1);
+  expect(b.length).toBe(3);
+});
+
+test('RA12 — la sesión no contesta: se avisa y se cierra, no se cuenta a medias', async ({ page }) => {
+  await abrir(page, dosFestivales().datos, { entrar: false });
+  await page.evaluate(() => {
+    localStorage.setItem('sb-prueba-auth-token', '{}');
+    _sbUser = null; _sb = { auth: { getSession: () => new Promise(() => {}) } };
+  });
+  await page.locator('#splash-recap').click();
+  await expect(page.locator('#prio-toast')).toBeVisible({ timeout: 12000 });
+  await expect(page.locator('#recap-anual')).toHaveCount(0);
 });
 
 test('RA9 — «Entrar» abre la cuenta encima, y atrás cierra de a una capa', async ({ page }) => {

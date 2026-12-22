@@ -111,6 +111,12 @@ export const storage = {
   // recorre todos sin entrar a ninguno. Mismas claves que los métodos de arriba.
   getVistasDe(key) { const j=(k,d)=>{ try { const r=localStorage.getItem(key+k); return (r&&JSON.parse(r))||d; } catch(e) { return d; } };
     return {watched:new Set(j('watched',[])), notWatched:new Set(j('notWatched',[])), watchedMeta:j('wmeta',{}), ratings:j('ratings',{}), savedAgenda:j('saved',null)}; },
+  // El resto de la fila de la cuenta (ver FESTIVAL_STATE), para CREARLA completa.
+  getRestoDe(key) { const j=(k,d)=>{ try { const r=localStorage.getItem(key+k); return (r&&JSON.parse(r))||d; } catch(e) { return d; } };
+    return {watchlist:j('wl',[]), prioritized:j('prio',[]), ticketed:j('tickets',[]), availability:j('av3',{}), saved_agenda:j('saved',null)}; },
+  // ¿Hay una sesión guardada en este teléfono? (clave propia de supabase-js) — para
+  // no confundir «no contestó» con «no tiene cuenta».
+  haySesion() { try { return Object.keys(localStorage).some(k=>/^sb-.+-auth-token$/.test(k)); } catch(e) { return false; } },
   setVistasDe(key, e) { try { localStorage.setItem(key+'watched', JSON.stringify([...e.watched])); localStorage.setItem(key+'notWatched', JSON.stringify([...e.notWatched]));
     localStorage.setItem(key+'wmeta', JSON.stringify(e.watchedMeta)); localStorage.setItem(key+'ratings', JSON.stringify(e.ratings)); } catch(err) {} },
 
