@@ -2541,6 +2541,9 @@ test('T104 — una función nueva NO se inyecta bajo los dedos: se ofrece, y el 
   await enterFestival(page, 'cineautopsia2026', '2026-08-25T10:00:00-05:00', { query: 'updPoll=400' });
   await expect(page.locator('#programa-list')).toContainText('Mediometrajes', { timeout: 8000 });
 
+  // La portada tiene que haberse ido: mientras tapa la lista, la app aplica lo
+  // nuevo en silencio (live-refresh.js, `_enSplash`) y el pill no sale nunca.
+  await page.waitForSelector('#otrofestiv-splash', { state: 'detached', timeout: 8000 });
   mutar = true;
   // Aparece el pill…
   await expect(page.locator('#prio-toast .toast-action-btn')).toBeVisible({ timeout: 8000 });
