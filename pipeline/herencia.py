@@ -12,6 +12,8 @@ mano»): por eso las dos llaman a `valor()`.
 Cada campo se hereda SOLO si el catálogo da UN valor: con dos géneros distintos
 o dos títulos en inglés, heredar uno sería elegir por los festivales.
 """
+import functools
+import json
 import os
 
 from lib import norm, tmdb_get, director_coincide
@@ -32,12 +34,19 @@ CAMPOS = {'genero': 'genre', 'title_en': 'title_en', 'lbSlug': 'lbSlug', 'anio':
           'tmdb_id': 'tmdb_id'}
 
 
+@functools.lru_cache(maxsize=None)
+def _tabla_iso(ruta):
+    """La tabla de países, leída UNA vez por corrida: releerla en cada obra eran
+    194.000 lecturas y dos tercios de la prueba más lenta (22 dic 2026)."""
+    with open(ruta, encoding='utf-8') as fh:
+        return json.load(fh)['iso']
+
+
 def _pais_es(codigos):
     """['CO', 'AR'] → 'Colombia, Argentina'; un código que la tabla no tiene → None.
     El nombre es el de ficha_obra.NOMBRE donde lo haya (Rumania, Palestina…)."""
-    import json
     from ficha_obra import HISTORICO, NOMBRE
-    iso = json.load(open(os.path.join(REPO, 'pipeline', 'paises.json'), encoding='utf-8'))['iso']
+    iso = _tabla_iso(os.path.join(REPO, 'pipeline', 'paises.json'))
     nombres = [NOMBRE.get(c) or HISTORICO.get(c) or (iso.get(c) or {}).get('es') for c in codigos]
     return ', '.join(nombres) if nombres and all(nombres) else None
 

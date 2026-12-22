@@ -82,6 +82,7 @@ costo). Dos reglas que ahora frenan solas:
 - **Afiche nuevo = archivo nuevo:** `[asset-write-once]` en validate.py frena
   cualquier imagen de `assets/` que cambie de contenido con el mismo nombre (el
   SW la guarda para siempre; quien vio la vieja no vería la nueva). Usar `-v2`.
+- **`[asset-peso]`** — una imagen nueva no entra con más de 400 KB; el mensaje trae el comando para achicarla.
 
 ## Fuentes vivas (20 oct 2026)
 
