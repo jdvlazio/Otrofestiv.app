@@ -64,7 +64,7 @@ jobs:
       matrix:
         shard: [1, 2, 3]
     container:
-      image: mcr.microsoft.com/playwright:v1.60.0-noble
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
       options: --user 1001
     steps:
       - uses: actions/checkout@v5
@@ -113,7 +113,7 @@ jobs:
       matrix:
         shard: [1, 2, 3, 4]
     container:
-      image: mcr.microsoft.com/playwright:v1.60.0-noble
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
       options: --user 1001
     steps:
       - uses: actions/checkout@v5
@@ -156,7 +156,7 @@ jobs:
     runs-on: ubuntu-latest
     name: Auditoría visual
     container:
-      image: mcr.microsoft.com/playwright:v1.60.0-noble
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
       options: --user 1001
     steps:
       - uses: actions/checkout@v5

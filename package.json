@@ -11,8 +11,8 @@
     "lint": "eslint src/"
   },
   "devDependencies": {
-    "@playwright/test": "^1.60.0",
-    "eslint": "^9.39.4",
-    "globals": "^17.6.0"
+    "@playwright/test": "^1.66.1",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.1"
   }
 }
