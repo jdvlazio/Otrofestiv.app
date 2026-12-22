@@ -1,9 +1,10 @@
 // Fotos del correo como lo muestra un lector común y como lo muestra Gmail en iPhone, en claro y en oscuro. Nada se envía.
+// Con OBRAS=1 u OBRAS=2, el recordatorio.
 // Uso: node pruebas/correo-marca.mjs <carpeta> [otro correo.mjs para comparar]
 // Gmail es una simulación calibrada con la foto de Juan (16 dic): cambia el doctype por <u>, da vuelta cada color y no toca degradados ni imágenes. No reemplaza al teléfono.
 import { chromium } from 'playwright'; import { pathToFileURL } from 'node:url'; import { resolve } from 'node:path';
-const [, , FOTOS, OTRO = new URL('../correo.mjs', import.meta.url).pathname] = process.argv, { carta } = await import(pathToFileURL(resolve(OTRO)));
-const logo = new URL('../web/logo-correo.png', import.meta.url).pathname, b = await chromium.launch(), html = carta('482913').html;
+const [, , FOTOS, OTRO = new URL('../correo.mjs', import.meta.url).pathname] = process.argv, { carta, cartaRecordatorio } = await import(pathToFileURL(resolve(OTRO)));
+const logo = new URL('../web/logo-correo.png', import.meta.url).pathname, b = await chromium.launch(), OBRAS = ['Obra de prueba A', 'Obra de prueba B con un título bastante más largo que el otro'].slice(0, +(process.env.OBRAS ?? 0)).map(titulo => ({ titulo, enlace: 'https://voto.otrofestiv.app/votar.html#x' })), html = (OBRAS.length ? cartaRecordatorio(OBRAS, 'hoy al mediodía') : carta('482913')).html;
 const enGmail = (h, estilo) => { const e = /<style>.*?<\/style>/s.exec(h)?.[0] ?? '', [, at, dentro] = /<body([^>]*)>(.*)<\/body>/s.exec(h); return `<body style="margin:0;padding:24px;background:${estilo === 'claro' ? '#fff' : '#131313'}">${estilo === 'sin-hoja' ? '' : e}<div><u></u><div ${at}>${dentro}</div></div></body>`; };
 for (const [n, w, modo] of [['comun', 390], ['320', 320], ['gmail-claro', 390, 'claro'], ['gmail-oscuro', 390, 'oscuro'], ['gmail-oscuro-total', 390, 'total'], ['gmail-sin-hoja', 390, 'sin-hoja'], ['guias', 390, 'oscuro']]) {
   const p = await b.newPage({ viewport: { width: w, height: 480 }, deviceScaleFactor: 2 }); await p.route('**/*.png', r => r.fulfill({ path: logo }));

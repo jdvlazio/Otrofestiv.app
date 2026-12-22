@@ -24,13 +24,21 @@ export function normalizar(correo) {
 
 // Códigos por hora, y `dia` por día: Resend gratis envía 100 correos diarios y los códigos de la app salen de la misma cuenta.
 // El de la red es amplio a propósito: en un festival mucha gente sale a internet por la misma dirección.
-export const LIMITES = { correo: 20, correoRed: 5, red: 300, dia: 80 };
+// `recordatorios` también es por día y sale de esos mismos `dia`: por más que falte gente por votar, queda lugar para los códigos.
+export const LIMITES = { correo: 20, correoRed: 5, red: 300, dia: 80, recordatorios: 40 };
 // IPv4 entera; en IPv6, la red de la casa o del operador (/64), porque cada aparato puede cambiar el resto cuando quiera.
 export function red(ip) {
   const x = String(ip ?? '').trim().split('%')[0].replace(/^::ffff:(?=\d+\.)/i, '');
   if (isIP(x) !== 6) return isIP(x) ? x : null;
   const [a, b] = new URL(`http://[${x}]`).hostname.slice(1, -1).split('::').map(y => y ? y.split(':') : []);
   return (b ? [...a, ...Array(8 - a.length - b.length).fill('0'), ...b] : a).slice(0, 4).join(':');
+}
+
+// Hasta cuándo se vota, en hora de Colombia: «hoy al mediodía», «mañana a las 9:15 p. m.».
+export function plazo(hasta, ahora) {
+  const de = (d, o) => new Intl.DateTimeFormat('es-CO', { timeZone: 'America/Bogota', ...o }).format(d), dia = d => de(d, { dateStyle: 'short' }), h = new Date(hasta), hora = de(h, { hour: 'numeric', minute: '2-digit', hour12: true });
+  const cuando = dia(h) === dia(ahora) ? 'hoy' : dia(h) === dia(new Date(+ahora + 864e5)) ? 'mañana' : `el ${de(h, { weekday: 'long' })}`;
+  return `${cuando} ${/^12:00\sp/.test(hora) ? 'al mediodía' : `a la${/^1:/.test(hora) ? '' : 's'} ${hora}`}`;
 }
 
 // Qué le falta a la programación de un festival nuevo, en palabras; null si está bien. Las horas van con su zona: 2027-03-10T19:00:00-05:00.
@@ -47,7 +55,7 @@ export function revisarFestival(d) {
   return repetido(d.funciones) ? 'función repetida' : null;
 }
 
-export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null } = {}) {
+export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null, recordar = null, pausa = 600 } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
   const { privada, publica, secreto } = llaves;
@@ -185,18 +193,29 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return { resultados: r };
     },
 
-    // Sin recordatorios (lo normal), el único correo es el del código: se vota desde la web.
+    // Sin recordatorios (lo normal), el único correo es el del código: se vota desde la web. Con ellos, uno por persona y por día de cierre.
     async avisar() {
       const t = ahora();
       await q('delete from voto.pedido where hora<=$1 and hora<date_trunc(\'day\',$2::timestamptz,\'UTC\')', [new Date(+t - 36e5), t]);
       if (!recordatorios) return 0;
-      const lista = await q('select * from voto.avisos($1)', [t]);
-      if (lista.length) await q(`insert into voto.mensaje(correo,pase,funcion,tipo,texto,enlace,creado)
-        select correo,pase,funcion,tipo,texto,enlace,$2 from jsonb_to_recordset($1::text::jsonb)
-          as x(correo text,pase text,funcion text,tipo text,texto text,enlace text) on conflict do nothing`,
-      [JSON.stringify(lista.map(a => ({ correo: a.correo, pase: a.pase, funcion: a.funcion, tipo: a.tipo, enlace: `${url}/votar.html#${boleta(a.pase, a.funcion)}`,
-        texto: a.tipo === 'califica' ? `¿Cuánto te gustó ${a.titulo}?` : `Votá por ${a.titulo} antes del mediodía.` }))), t]);
-      return lista.length;
+      const lista = await q('select * from voto.recordar($1,$2,$3)', [t, tope.dia, tope.recordatorios]), fallas = [];
+      const soltar = async l => { await q('delete from voto.mensaje where tipo=$1 and creado=$2 and pase=any($3::text[])', ['recordatorio', t, l.map(x => x.pase)]); await q('delete from voto.pedido where id=any($1::bigint[])', [l.map(x => x.pedido)]); };
+      let salieron = 0;
+      for (const [i, x] of lista.entries()) {
+        const obras = x.obras.map(o => ({ titulo: o.titulo, enlace: `${url}/votar.html#${boleta(x.pase, o.funcion)}` }));
+        // Los emails inventados nunca salen: se leen en el coordinador, con su enlace.
+        if (!recordar || inventado(x.correo)) {
+          for (const [j, o] of obras.entries()) await q('update voto.mensaje set texto=$1,enlace=$2 where tipo=$3 and pase=$4 and funcion=$5', [`¿Cuánto te gustó ${o.titulo}?`, o.enlace, 'recordatorio', x.pase, x.obras[j].funcion]);
+          salieron++; continue;
+        }
+        // La marca es la misma si hay que repetir: Resend no manda dos veces el mismo.
+        if (await recordar(x.correo, obras, plazo(x.hasta, t), hash(`recordar|${x.pase}|${x.obras.map(o => o.funcion)}`))) { salieron++; fallas.length = 0; }
+        // Una dirección que falla no se repite. Tres seguidas es que el envío está caído: esas y las que faltan quedan para la próxima.
+        else if (fallas.push(x) === 3) { await soltar([...fallas, ...lista.slice(i + 1)]); break; }
+        // Resend acepta pocos por segundo, y los códigos usan el mismo cupo.
+        if (i < lista.length - 1) await new Promise(r => setTimeout(r, pausa));
+      }
+      return salieron;
     },
     // Durante el festival el coordinador ve asistencia, nunca promedios. Los emails (con sus códigos) solo se ven en modo prueba;
     // los controles (reloj, relleno, borrar) solo existen en el computador.

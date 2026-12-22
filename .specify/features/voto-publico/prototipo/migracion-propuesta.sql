@@ -293,19 +293,31 @@ begin
       from voto.estado_funcion e join voto.por_que_no_suma q using(id) where e.festival=p_fest));
 end $$;
 
--- A quién toca escribirle ahora: solo a quien entró y no ha votado.
-create or replace function voto.avisos(p_ahora timestamptz) returns table(pase text, correo text, funcion text, titulo text, tipo text)
-language sql stable as $$
-  with base as (select e.pase,p.correo,f.id,o.titulo,voto.cierra_para(e.pase,f.id) cierra,
-      voto.cierra(f.id)-interval '3 hours' nueve, voto.abre(f.id) abre
-    from voto.escaneo e join voto.pase p on p.id=e.pase join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra
-    where e.estado='ok' and not f.cancelada
-      and not exists(select 1 from voto.voto v where v.pase=e.pase and v.obra=f.obra))
-  select b.pase,b.correo,b.id,b.titulo,k.tipo from base b cross join (values('califica'),('recordatorio')) k(tipo)
-  where p_ahora>=b.abre and p_ahora<b.cierra
-    and (k.tipo='califica' or (p_ahora>=b.nueve and exists(select 1 from voto.mensaje m
-         where m.pase=b.pase and m.funcion=b.id and m.tipo='califica' and m.creado<b.nueve)))
-    and not exists(select 1 from voto.mensaje m where m.pase=b.pase and m.funcion=b.id and m.tipo=k.tipo) $$;
+-- Recordatorio para votar: un solo email por persona con todo lo que le falta, desde las 9 a. m. del día en que cierra. Solo a quien entró y no votó.
+-- Los aparta antes de enviarlos: dos tareas a la vez no repiten. Cada uno ocupa un lugar del tope diario de emails, y nunca pasan de p_max al día, para que queden códigos.
+create or replace function voto.recordar(p_ahora timestamptz, p_dia int, p_max int) returns table(pase text, correo text, hasta timestamptz, pedido bigint, obras jsonb)
+language plpgsql as $$
+#variable_conflict use_column
+declare hoy timestamptz:=date_trunc('day',p_ahora,'UTC'); n int;
+begin
+  perform pg_advisory_xact_lock(hashtext('voto.codigo'));
+  n:=least(60, p_dia-(select count(*) from voto.pedido where hora>=hoy),
+    p_max-(select count(distinct (m.pase,m.creado)) from voto.mensaje m where m.tipo='recordatorio' and m.creado>=hoy));
+  if n<=0 then return; end if;
+  return query with base as materialized (select e.pase,f.id,f.obra,f.inicio,o.titulo,voto.cierra_para(e.pase,f.id) cierra
+      from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra
+      where e.estado='ok' and not f.cancelada and p_ahora>=voto.abre(f.id) and p_ahora>=voto.cierra(f.id)-interval '3 hours'
+        and p_ahora<voto.cierra_para(e.pase,f.id)-interval '15 min'
+        and not exists(select 1 from voto.voto v where v.pase=e.pase and v.obra=f.obra)
+        and not exists(select 1 from voto.mensaje m where m.pase=e.pase and m.funcion=f.id and m.tipo='recordatorio')),
+    quien as materialized (select b.pase,min(b.cierra) hasta from base b group by b.pase order by 2,1 limit n),
+    marca as (insert into voto.mensaje(correo,pase,funcion,tipo,texto,creado) select p.correo,b.pase,b.id,'recordatorio','Recordatorio por correo',p_ahora
+      from quien q join base b on b.pase=q.pase join voto.pase p on p.id=q.pase),
+    cupo as (insert into voto.pedido(correo_norm,hora) select p.correo_norm,p_ahora from quien q join voto.pase p on p.id=q.pase returning id,correo_norm)
+    select q.pase,p.correo,q.hasta,c.id,(select jsonb_agg(jsonb_build_object('funcion',x.id,'titulo',x.titulo) order by x.inicio,x.id)
+        from (select distinct on(b.obra) b.* from base b where b.pase=q.pase order by b.obra,b.cierra desc,b.id) x)
+      from quien q join voto.pase p on p.id=q.pase join cupo c on c.correo_norm=p.correo_norm order by q.hasta,q.pase;
+end $$;
 
 -- El coordinador decide los escaneos dudosos, uno por uno.
 create or replace function voto.resolver(p_fest text, p_pase text, p_funcion text, p_acepta boolean, p_ahora timestamptz)

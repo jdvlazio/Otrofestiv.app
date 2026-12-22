@@ -7,7 +7,7 @@ import { crear } from '../nucleo.mjs';
 import { conexion } from '../db-postgres.mjs';
 import { publicas, coordinacion, generales, atender, igual, TOPE } from '../api.mjs';
 import { robots, dePrueba } from '../robots.mjs';
-import { correo } from '../correo.mjs';
+import { correo, recordatorio } from '../correo.mjs';
 
 const falta = (n: string) => { throw new Error(`Falta ${n}`); };
 // En Supabase todo va en un solo secreto, VOTO_CONFIG: estos mismos nombres en JSON y base64. Así se pega una sola vez.
@@ -28,7 +28,8 @@ const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.cr
   limites: JSON.parse(leerla('VOTO_LIMITES') || '{}'),
   // Otra dirección de envío solo se admite en este computador, para probar sin Resend.
   enviar: correo({ clave: claveCorreo, url: (local && leerla('VOTO_RESEND_URL')) || undefined }),
-  // Apagados: cada recordatorio es otro correo.
+  // Apagados: cada recordatorio es otro correo del mismo cupo diario. Encenderlos pide también una tarea que llame a «avisar» cada tanto.
+  recordar: recordatorio({ clave: claveCorreo, url: (local && leerla('VOTO_RESEND_URL')) || undefined }),
   recordatorios: leerla('VOTO_RECORDATORIOS') === '1' });
 const claveRobots = leerla('VOTO_ROBOTS_SECRETA');
 if (!claveRobots) console.error('Sin VOTO_ROBOTS_SECRETA: los códigos salen sin control antirobots');

@@ -1,11 +1,18 @@
 // El envío del código, con un Resend simulado: acá no sale ningún correo.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { correo, carta, inventado } from '../correo.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { base } from './motor.mjs';
+import { correo, carta, recordatorio, cartaRecordatorio, inventado } from '../correo.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { base } from './motor.mjs';
 const bien = { ok: true, status: 200 }, mal = (status, name) => ({ ok: false, status, json: async () => ({ name }) });
 const con = (...rs) => { const v = []; return { v, enviar: correo({ clave: 're_x', pausa: 1, plazo: 200, pedir: async (u, o) => { v.push({ u, ...o, b: JSON.parse(o.body) }); const r = rs[v.length - 1]; if (r instanceof Error) throw r; return r; } }) }; };
 test('sin clave no hay envío', () => assert.equal(correo({}), null));
 test('la carta lleva el código y ningún link', () => { const c = carta('012345'); const visible = c.html.replace(/<[^>]+>/g, ' '); for (const t of [c.subject, c.text, visible]) { assert.match(t, /\b012345\b/); assert.doesNotMatch(t, /https?:|www\.|\.app/i); }
   assert.doesNotMatch(c.html, /href/i); assert.deepEqual(c.html.match(/https?:[^"]+/g), ['https://voto.otrofestiv.app/logo-correo.png']); });
+test('el recordatorio: cada link va dentro de su botón, nunca escrito, y un título raro no rompe nada', () => {
+  const L = n => `https://voto.otrofestiv.app/votar.html#${n}`, una = cartaRecordatorio([{ titulo: 'A <b>&"\n x', enlace: L(1) }], 'hoy al mediodía'), dos = cartaRecordatorio([{ titulo: 'A', enlace: L(1) }, { titulo: 'B', enlace: L(2) }], 'hoy al mediodía');
+  assert.equal(una.subject, '¿Cuánto te gustó A <b>&" x?'); assert.equal(dos.subject, 'Te faltan 2 obras por votar'); assert.doesNotMatch(una.html, /A <b>/);
+  assert.deepEqual([...dos.html.matchAll(/<a href="([^"]+)"/g)].map(x => x[1]), [L(1), L(2)]);
+  for (const c of [una, dos]) for (const t of [c.subject, c.text, c.html.replace(/<style>.*?<\/style>/s, '').replace(/<[^>]+>/g, ' ')]) assert.doesNotMatch(t, /https?:|www\.|\.app/i);
+});
+test('el recordatorio usa la marca que recibe', async () => { const v = [], e = recordatorio({ clave: 'x', pedir: async (u, o) => { v.push(o); return bien; } }); assert.equal(await e('a@b.co', [{ titulo: 'A', enlace: 'https://x.co' }], 'hoy al mediodía', 'm1'), true); assert.equal(v[0].headers['idempotency-key'], 'm1'); assert.ok(!('marca' in JSON.parse(v[0].body))); assert.equal(recordatorio({}), null); });
 test('sale a una sola persona, con todo lo que pide Resend', async () => { const { v, enviar } = con(bien); assert.equal(await enviar('a@b.co', '012345'), true); assert.equal(v.length, 1);
   assert.equal(v[0].u, 'https://api.resend.com/emails'); assert.deepEqual(v[0].b.to, ['a@b.co']); assert.equal(v[0].b.from, 'Otrofestiv <codigo@send.otrofestiv.app>'); assert.equal(v[0].headers.authorization, 'Bearer re_x'); assert.ok(v[0].headers['user-agent'] && v[0].headers['idempotency-key']); });
 test('reintenta una vez lo pasajero, con la misma marca', async () => {

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { llavesNuevas, normalizar, red } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { atar, base, POSTGRES } from './motor.mjs';
+import { llavesNuevas, normalizar, plazo, red } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { atar, base, POSTGRES } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`); // '10T19:00'
 async function mundo(x = {}) {
@@ -175,13 +175,42 @@ test('lector en la función equivocada: otra obra anula y reabre; misma obra con
   assert.equal((await n.reasignar(n.ana.id, 'f1', 'f5')).votos_anulados, 0);
   assert.equal((await n.q('select funcion from voto.voto'))[0].funcion, 'f5');
 });
-test('avisos: uno al abrir, uno a las 9 solo a quien falta, nunca repetidos; sin encenderlos, ninguno', async () => {
-  const m = await mundo({ recordatorios: true }), [p, r] = await m.pases(2); m.hora('10T19:00');
-  for (const x of [p, r]) await m.escanear(m.ana, 'f1', x, '10T19:00');
-  assert.equal(await m.avisar(), 0);
-  m.hora('10T21:10'); assert.equal(await m.avisar(), 2); assert.equal(await m.avisar(), 0);
-  await m.voto(p, 'f1', 4);
+test('recordatorio: uno por persona con todo lo que falta, a las 9, solo a quien entró y no votó, nunca repetido', async () => {
+  const v = [], m = await mundo({ recordatorios: true, pausa: 0, url: 'https://v.test', recordar: async (...x) => { v.push(x); return true; } }), [p, r, z] = await m.pases(3); m.hora('10T19:00');
+  for (const x of [p, r]) { await m.escanear(m.ana, 'f1', x, '10T19:00'); await m.escanear(m.beto, 'f2', x, '10T19:00'); }
+  m.hora('10T21:10'); assert.equal(await m.avisar(), 0, 'no escribe de noche'); await m.voto(p, 'f1', 4); await m.voto(p, 'f2', 4);
+  m.hora('11T08:59'); assert.equal(await m.avisar(), 0);
   m.hora('11T09:00'); assert.equal(await m.avisar(), 1); assert.equal(await m.avisar(), 0);
+  assert.equal(v.length, 1); const [para, obras, hasta] = v[0]; assert.equal(para, 'p1@x.co'); assert.equal(hasta, 'hoy al mediodía'); assert.deepEqual(obras.map(o => o.titulo), ['Obra A', 'Obra B']);
+  assert.ok((await m.votar(obras[0].enlace.split('#')[1], 5)).ok, 'el enlace vota'); assert.ok(z);
+  assert.equal((await m.q('select 1 from voto.mensaje where enlace is not null')).length, 0, 'el enlace de una persona real no queda en la base');
+});
+test('recordatorio: la misma obra vista dos veces va una vez, y tarde ya no sale', async () => {
+  const v = [], m = await mundo({ recordatorios: true, pausa: 0, recordar: async (...x) => { v.push(x); return true; } }), [p, r] = await m.pases(2);
+  await m.q(`insert into voto.funcion(id,obra,sala,inicio,duracion) values('f5','A','T',$1,30)`, [H('10T21:00')]); const eva = await m.invitar('Eva', ['f5']);
+  m.hora('10T19:00'); await m.escanear(m.ana, 'f1', p, '10T19:00'); await m.escanear(m.beto, 'f2', r, '10T19:00'); m.hora('10T21:00'); await m.escanear(eva, 'f5', p, '10T21:00');
+  await m.q(`update voto.funcion set cancelada=true where id='f2'`); m.hora('11T09:30'); assert.equal(await m.avisar(), 1); assert.equal(v[0][1].length, 1);
+  await m.q(`update voto.funcion set cancelada=false where id='f2'`); m.hora('11T11:46'); assert.equal(await m.avisar(), 0);
+});
+test('recordatorio: deja lugar para los códigos', async () => {
+  const con = async limites => { const m = await mundo({ recordatorios: true, pausa: 0, limites, recordar: async () => true }), ps = await m.pases(4); m.hora('10T19:00'); for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('11T09:00'); return m; };
+  const a = await con({ recordatorios: 3 }); assert.equal(await a.avisar(), 3); assert.equal(await a.avisar(), 0);
+  const b = await con({ dia: 5 }); for (let i = 0; i < 3; i++) assert.ok((await b.pedirCodigo(`n${i}@x.co`)).ok); assert.equal(await b.avisar(), 2); assert.equal((await b.pedirCodigo('n9@x.co')).error, 'limite');
+});
+test('recordatorio: una dirección mala no se repite; con el envío caído, queda todo para después', async () => {
+  let mal = x => x === 'p0@x.co'; const v = [], m = await mundo({ recordatorios: true, pausa: 0, recordar: async (...x) => { v.push(x); return !mal(x[0]); } }), ps = await m.pases(5); m.hora('10T19:00');
+  for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('11T09:00');
+  mal = () => true; assert.equal(await m.avisar(), 0); assert.equal(v.length, 3); assert.equal((await m.q(`select 1 from voto.mensaje where tipo='recordatorio'`)).length, 0);
+  assert.equal((await m.q('select 1 from voto.pedido where hora>=$1', [H('11T00:00')])).length, 0, 'lo que no salió no gasta cupo');
+  const marca = v[0][3]; mal = x => x === 'p0@x.co'; m.hora('11T09:05'); assert.equal(await m.avisar(), 4); assert.equal(await m.avisar(), 0); assert.equal(v.length, 8); assert.ok(v.slice(3).some(x => x[3] === marca), 'misma marca al repetir');
+});
+test('recordatorio: apagado no hace nada; los emails inventados quedan en el coordinador', async () => {
+  for (const [recordatorios, n] of [[false, 0], [true, 1]]) { const m = await mundo({ recordatorios, recordar: async () => assert.fail('no sale') }), p = await m.sacar('a@ejemplo.test'); m.hora('10T19:00'); await m.escanear(m.ana, 'f1', p, '10T19:00');
+    m.hora('11T09:00'); assert.equal(await m.avisar(), n); const x = await m.q(`select texto,enlace from voto.mensaje where tipo='recordatorio'`); assert.equal(x.length, n); if (n) assert.match(x[0].enlace, /votar\.html#/); }
+});
+test('hasta cuándo se vota, en palabras', () => {
+  const p = (a, b) => plazo(H(a), H(b)).replace(/\s/g, ' '); assert.equal(p('11T12:00', '11T09:00'), 'hoy al mediodía'); assert.equal(p('12T12:00', '11T23:30'), 'mañana al mediodía');
+  assert.equal(p('11T21:15', '11T09:00'), 'hoy a las 9:15 p. m.'); assert.equal(p('12T13:05', '11T09:00'), 'mañana a la 1:05 p. m.');
 });
 test('acta: oculta hasta el final, exige conteo, y más escaneos que gente no suma', async () => {
   const m = await mundo(), ps = await m.pases(6);

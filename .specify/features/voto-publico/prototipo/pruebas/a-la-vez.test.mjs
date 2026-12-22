@@ -68,6 +68,6 @@ test('pedidos de código a la vez: ninguno pasa la espera ni los topes', async (
   assert.equal(await cuenta(m, 'voto.mensaje'), 25); assert.equal(await cuenta(m, 'voto.pedido'), 25);
 });
 test('dos tareas de avisos a la vez no mandan dos veces el mismo', async () => {
-  const { s, m, v, lote, hora } = await mundo({ recordatorios: true }); hora('10T18:56'); await m.subir(v.token, await lote('f1')); hora('10T21:30');
-  await Promise.all(s.map(x => x.avisar())); assert.equal(await cuenta(m, `voto.mensaje where tipo='califica'`), N);
+  const { s, m, v, lote, hora } = await mundo({ recordatorios: true }); hora('10T18:56'); await m.subir(v.token, await lote('f1')); hora('11T09:00');
+  const r = await Promise.all(s.map(x => x.avisar())), van = Math.min(N, 40); assert.equal(r.reduce((a, b) => a + b, 0), van); assert.equal(await cuenta(m, `voto.mensaje where tipo='recordatorio'`), van);
 });
