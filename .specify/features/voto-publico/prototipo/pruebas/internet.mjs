@@ -14,7 +14,7 @@ try {
   sitio = http.createServer((q, r) => { const a = path.join(`${T}/sitio`, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.existsSync(a) ? r.writeHead(200, { 'content-type': MIME[a.split('.').pop()] ?? 'text/plain' }).end(fs.readFileSync(a)) : r.writeHead(404).end(); }).listen(8561, '127.0.0.1');
   // Resend simulado: ningún correo sale de este computador.
   const cartas = []; let resend = 200; buzon = http.createServer((q, r) => { let t = ''; q.on('data', d => { t += d; }).on('end', () => { cartas.push({ ...JSON.parse(t), clave: q.headers.authorization }); r.writeHead(resend, { 'content-type': 'application/json' }).end(JSON.stringify(resend === 200 ? { id: 'x' } : { name: 'daily_quota_exceeded' })); }); }).listen(8563, '127.0.0.1');
-  const env = { VOTO_RESEND_CLAVE: 're_inventada', VOTO_RESEND_URL: 'http://127.0.0.1:8563', PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: COORD, VOTO_PRUEBA: '1', VOTO_ROBOTS_SECRETA: '1x0000000000000000000000000000000AA', VOTO_LIMITES: '{"red":2}' };
+  const env = { VOTO_RESEND_CLAVE: 're_inventada', VOTO_RESEND_URL: 'http://127.0.0.1:8563', PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: COORD, VOTO_CONFIG: btoa(JSON.stringify({ VOTO_CLAVE_COORD: 'vieja' })), VOTO_PRUEBA: '1', VOTO_ROBOTS_SECRETA: '1x0000000000000000000000000000000AA', VOTO_LIMITES: '{"red":2}' };
   const deno = e => spawn('deno', ['run', '--no-check', '--allow-env', '--allow-net', '--allow-read', '--allow-sys', 'funcion/index.ts'], { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] });
   // Con cualquier otro usuario de la base, no arranca.
   const mala = deno({ ...env, VOTO_DB_URL: env.VOTO_DB_URL.replace('voto_servidor', 'postgres') }); let dijo = ''; mala.stderr.on('data', d => { dijo += d; }); assert.notEqual(await new Promise(r => mala.on('exit', r)), 0); assert.match(dijo, /tiene que entrar como voto_servidor/);
@@ -27,6 +27,8 @@ try {
   const ajeno = await llamar('coord/ver', { clave: COORD }, { headers: { origin: 'https://otra.test' } }); assert.equal(ajeno.status, 403); assert.equal(ajeno.headers.get('access-control-allow-origin'), null);
   assert.equal((await llamar('pase')).headers.get('access-control-allow-origin'), WEB);
   assert.deepEqual(await json('coord/ver', { clave: 'no' }), { error: 'clave' }); assert.deepEqual(await json('coord/ver'), { error: 'clave' });
+  // La clave aparte manda: la que quedó en VOTO_CONFIG ya no abre.
+  assert.deepEqual(await json('coord/ver', { clave: 'vieja' }), { error: 'clave' }); assert.ok((await json('coord/ver', { clave: COORD })).festival);
   for (const r of ['reiniciar', 'relleno', 'reloj', 'constructor']) assert.deepEqual(await json(`coord/${r}`, { clave: COORD }), { error: 'clave' }, r);
   for (const r of ['wallet', 'google', 'constructor', '']) assert.deepEqual(await json(r), { error: 'ruta' }, r);
   assert.deepEqual(await json('avisar', { clave: COORD }), { error: 'clave' }); assert.deepEqual(await json('avisar', { clave: AVISOS }), { avisos: 0 });

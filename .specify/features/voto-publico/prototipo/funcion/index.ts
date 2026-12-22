@@ -39,7 +39,9 @@ const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
 const responder = atender({
   // La llama una tarea programada, con su propia clave.
   rutas: { ...publicas(api, humano), avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
-  coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }), clave: secreto('VOTO_CLAVE_COORD'),
+  coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }),
+  // Un secreto aparte con este nombre manda sobre el de VOTO_CONFIG: así se renueva sin tocar las otras claves.
+  clave: Deno.env.get('VOTO_CLAVE_COORD') || secreto('VOTO_CLAVE_COORD'),
 });
 
 const fijas = { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', vary: 'Origin' };
