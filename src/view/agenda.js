@@ -382,7 +382,7 @@ function _filaBoleta(s){
 }
 
 export function renderMiPlanCalendar(state){
-  const {savedAgenda, FILMS, prioritized, watched, filmRatings, FESTIVAL_DATES} = state.snapshot();
+  const {savedAgenda, FILMS, prioritized, watched, filmRatings, FESTIVAL_DATES, _activeFestId} = state.snapshot();
   if(!savedAgenda||!savedAgenda.schedule.length) return'';
   const schedule=savedAgenda.schedule;
   const todayStr=simTodayStr();
@@ -1395,7 +1395,7 @@ export function renderSavedAgendaHTML(state, consensus){
 }
 
 function _renderSavedAgendaHTML(state, consensus){
-  const {savedAgenda, watched, watchlist, _activeFestId, FESTIVAL_DATES} = state.snapshot();
+  const {savedAgenda, watched, watchlist, _activeFestId, FESTIVAL_DATES, lastRemovedSlots} = state.snapshot();
   if(festivalEnded()){
     // ── Modo Recuerdo (RFC docs/RFC-modo-recuerdo.md) ──
     // El plan vivido NO desaparece: recap (si hay vistas) + calendario read-only
@@ -1489,7 +1489,7 @@ function _renderSavedAgendaHTML(state, consensus){
   // el camino que la propia pantalla le ofrece— el hueco no existe y el aviso
   // señala nada. Vivía SOLO de un setTimeout de 6s, y un temporizador no es un
   // estado: se apagaba por reloj, no porque el motivo desapareciera.
-  const _ultimoSacado=(typeof lastRemovedSlots!=='undefined'&&lastRemovedSlots)?lastRemovedSlots[0]:null;
+  const _ultimoSacado=lastRemovedSlots?lastRemovedSlots[0]:null;
   const _huecoTapado=!!(_ultimoSacado&&(savedAgenda&&savedAgenda.schedule||[]).some(s=>sameEntry(s,_ultimoSacado)));
   if(_ctaRemovedVisible&&!_huecoTapado){
     html+=`<div class="cta-ctx cta-ctx-b" data-action="navTo" data-tab="mnav-planner">

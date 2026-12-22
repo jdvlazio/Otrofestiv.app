@@ -18,7 +18,19 @@ Uso:
   python3 validate.py --strict  # falla si hay warnings además de errors
 """
 
-import re, json, os, sys
+import atexit, re, json, os, subprocess, sys, tempfile
+
+# Las pruebas del pipeline son lo más lento del validador: corren en paralelo con
+# todo lo demás y [funcion-tests] recoge el resultado. En serie, con el computador
+# cargado, se pasaban del límite y daban un rojo falso (22 dic 2026).
+_PRUEBAS_SALIDA = tempfile.TemporaryFile()
+_PRUEBAS_PIPELINE = subprocess.Popen(
+    [sys.executable, '-m', 'unittest', 'discover', '-s', 'tests/pipeline'],
+    stdout=_PRUEBAS_SALIDA, stderr=subprocess.STDOUT,
+    # como en CI, sin la configuración global de quien corre: dos tests pasaban
+    # aquí y caían allá por el usuario de git (25 nov 2026)
+    env={**os.environ, 'GIT_CONFIG_GLOBAL': '/dev/null', 'GIT_CONFIG_NOSYSTEM': '1'})
+atexit.register(lambda: _PRUEBAS_PIPELINE.poll() is None and _PRUEBAS_PIPELINE.kill())
 
 # ── Config ────────────────────────────────────────────────────────────────────
 INDEX_HTML   = 'index.html'
@@ -784,6 +796,7 @@ try:
         'DAYS_ES', 'DAYS_EN', 'var(--', 'replace(', 'toLowerCase(',
         'normTitle', '.json', 'regex', 'RegExp', 'https://',
         'console.', # mensajes a consola (developer-facing, no UI)
+        'new Error(', 'errors:[', 'errors.push(', 'cert.violations', # errores internos
         'Adolfo', 'SÁB 16', 'MIÉ 15', # venue/date literals en FESTIVAL_DATES Leviza
         'canvas vacío', # error interno, no UI visible
         'PROYECCIÓN SORPRESA', 'Valle de Aburrá', 'Plaza Proclamación', # venue/nombres Leviza
@@ -837,7 +850,9 @@ try:
         _cfgSrc = open('src/config.js', encoding='utf-8').read()
     except Exception:
         pass
-    _cfgLines = {l.strip() for l in _cfgSrc.split('\n') if l.strip()}
+    # Con y sin comentario final: el código que se revisa ya viene sin comentarios.
+    _cfgLines = {x for l in _cfgSrc.split('\n')
+                 for x in (l.strip(), _re3.sub(r'\s*//.*$', '', l).strip()) if x}
 
     # Extract only lines with Spanish chars from JS code
     dynamic_found = []
@@ -872,6 +887,10 @@ try:
                            r'obra|premio|award|section|seccion|venue|sala|city|'
                            r'ciudad|name|nombre|director|fest|id|key|slug)'
                            r'["\']?\s*:\s*$', _pre):
+                continue
+            # Clave de un mapa («'obra de títeres':{…») o su headerLabel, que ya
+            # viene en tablas separadas por idioma: tampoco es copy sin traducir.
+            if _re3.match(r'\s*:', line[m.end():]) or _pre.endswith('headerLabel:'):
                 continue
             # Skip if t() appears right before the quote
             pos = m.start()
@@ -1451,7 +1470,7 @@ try:
     PURE_FNS = [
         # Tier 1 originales (Fase 6a)
         'makeProgramPoster', 'makeEventPoster',
-        'renderUnconfirmed', '_renderSavedAgendaHTML',
+        '_renderSavedAgendaHTML',
         'renderContextualHeader', 'renderMiPlanCalendar',
         # Group A reclasificadas (Fase 6b — pure-ish, no side effects)
         'renderSavedAgendaHTML', 'renderFlowProgress',
@@ -1518,7 +1537,9 @@ try:
     for _fn in PURE_FNS:
         _result = _find_fn_body(_fn)
         if not _result:
-            _warnings_collected.append(f'{_fn}: NOT FOUND en index.html')
+            # FAIL y no aviso: dos nombres de funciones retiradas en #659 vivieron
+            # meses acá como «NOT FOUND» sin que el check mirara nada.
+            fail(check, f'{_fn}: no existe en src/ — actualizá PURE_FNS')
             continue
         _start, _end, _body = _result
 
@@ -1586,7 +1607,7 @@ try:
     CONTROLLER_FNS = [
         # Pequeños (6)
         'removeBlock', 'clearDelay', 'setDelay', 'undoDelay',
-        'checkinLaVi', 'savePVRating',
+        'savePVRating',
         # Medianos (8)
         'removeFromAgenda', 'confirmConflictReplace', 'toggleFullDay',
         'addBlock', 'markWatchedFromPlan', 'setLang', 'confirmAvBlock',
@@ -1624,7 +1645,7 @@ try:
     for _fn in CONTROLLER_FNS:
         _result = _find_fn_body_7a(_fn)
         if not _result:
-            _cp_warnings.append(f'{_fn}: NOT FOUND en index.html')
+            fail(check, f'{_fn}: no existe en src/ — actualizá CONTROLLER_FNS')
             continue
         _start, _end, _body = _result
         # Skip modal closures: find positions of showActionModal/showDestructiveModal/
@@ -4098,7 +4119,7 @@ def _festivalesVivos():
     import re as _r2, datetime as _d2, glob as _g3
     _cfg = open('src/config.js', encoding='utf-8').read()
     # Fecha de Colombia, no del runner (misma regla que el resto del repo).
-    _hoy = (_d2.datetime.utcnow() - _d2.timedelta(hours=5)).date().isoformat()
+    _hoy = (_d2.datetime.now(_d2.timezone.utc) - _d2.timedelta(hours=5)).date().isoformat()
     _vivos = []
     for _fid, _end in _r2.findall(r"'([a-z0-9]+)':\s*\{.*?festivalEndStr:\s*'(\d{4}-\d{2}-\d{2})", _cfg, _r2.S):
         if _end >= _hoy:
@@ -7599,17 +7620,16 @@ except Exception as _e:
 # atrapadas, 15 oct 2026). La autoprueba repite lo esencial en memoria.
 check = 'funcion-tests'
 try:
-    import os as _osf, subprocess as _spf
-    _rf = _spf.run([_sysc.executable, '-m', 'unittest', 'discover', '-s', 'tests/pipeline'],
-                   capture_output=True, text=True, timeout=120,
-                   # como en CI, sin la configuración global de quien corre: dos tests pasaban
-                   # aquí y caían allá por el usuario de git (25 nov 2026)
-                   env={**_osf.environ, 'GIT_CONFIG_GLOBAL': '/dev/null', 'GIT_CONFIG_NOSYSTEM': '1'})
-    if _rf.returncode:
-        fail(check, 'tests del modelo de la función en rojo: ' + (_rf.stderr.strip().splitlines() or ['?'])[-1])
+    # Arrancaron al principio (ver _PRUEBAS_PIPELINE): acá solo se recogen.
+    _codigo = _PRUEBAS_PIPELINE.wait(timeout=300)
+    _PRUEBAS_SALIDA.seek(0)
+    _texto = _PRUEBAS_SALIDA.read().decode('utf-8', 'replace')
+    if _codigo:
+        fail(check, 'tests del modelo de la función en rojo: ' + (_texto.strip().splitlines() or ['?'])[-1])
     else:
         ok(check, 'tests del modelo de la función en verde')
 except Exception as _e:
+    _PRUEBAS_PIPELINE.kill()
     fail(check, f'no pudo correr: {_e}')
 check = 'funcion-autoprueba'
 try:
@@ -8146,7 +8166,7 @@ try:
         _prob.append('campo(s) en los datos que el contrato no declara: ' + ', '.join(_sin[:6]))
     # Fecha de Colombia (UTC-5), no del runner: en UTC el día cambia cinco horas
     # antes y una excepción vencía distinto acá que en CI (misma regla de CLAUDE.md).
-    _hoyCO = (_dt.datetime.utcnow() - _dt.timedelta(hours=5)).date()
+    _hoyCO = (_dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=5)).date()
     _limite = (_hoyCO + _dt.timedelta(days=14)).isoformat()
     _hoy = _hoyCO.isoformat()
     _porvencer = []
