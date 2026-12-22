@@ -2,12 +2,14 @@ import { $, pedir, el, icono, alas, cajon, encabezado, vista, seccion, vacio, fi
 const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
+// La misma invitación puede estar abierta en dos pestañas: antes de cambiar algo se toma lo guardado, para que una no pise lo de la otra.
+const alCorriente = () => { const x = JSON.parse(cajon.leer(K) || 'null'); if (x) { g.cola = x.cola ?? []; g.vistos = x.vistos ?? {}; } };
 const ahora = () => Date.now() + (g.desfase || 0);
-let llave = null, subiendo = false, funcion = null, rota = false;
+let apagar = null, llave = null, subiendo = false, funcion = null, rota = false;
 
 async function cargar() {
   try { const t0 = Date.now(), d = await pedir('lector', { token }); rota = !!d.error; if (rota) return d;
-    g.desfase = d.hora - (t0 + Date.now()) / 2; g.datos = d; guardar(); } catch { /* sin señal: lo guardado */ }
+    alCorriente(); g.desfase = d.hora - (t0 + Date.now()) / 2; g.datos = d; guardar(); } catch { /* sin señal: lo guardado */ }
   await abrirLlave(); return g.datos || { error: 'conexión' };
 }
 async function abrirLlave() {
@@ -15,14 +17,16 @@ async function abrirLlave() {
     catch { llave = null; } // teléfono viejo: la firma la revisa el servidor al subir
 }
 async function valido(t) {
-  const p = t.split('|'); if (p.length !== 4 || p[0] !== 'OV2') return false;
+  // Largo fijo: en un teléfono que no puede revisar la firma, un QR enorme trababa lo que faltaba subir.
+  const p = t.split('|'); if (!/^OV2\|k1\|[\w-]{1,64}\|[\w-]{86}$/.test(t)) return false;
   if (!llave) return true;
   try { return await crypto.subtle.verify('Ed25519', llave, Uint8Array.from(atob(p[3].replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0)), new TextEncoder().encode(p.slice(0, 3).join('|'))); } catch { return false; }
 }
 async function subir() {
   if (subiendo || !g.cola.length) return; subiendo = true;
   // Lotes chicos y seguidos: con mala señal, cada uno que llega ya queda guardado.
-  try { while (g.cola.length) { const lote = g.cola.slice(0, 20), r = await pedir('escaneos', { token, lista: lote }); if (!r.resultados) break; g.cola.splice(0, lote.length); guardar(); estado(); } } catch { /* se queda en cola */ }
+  const clave = x => `${x.qr} ${x.funcion} ${x.hora}`;
+  try { while (g.cola.length) { const lote = g.cola.slice(0, 20), r = await pedir('escaneos', { token, lista: lote }); if (!r.resultados) break; const listos = new Set(lote.map(clave)); alCorriente(); g.cola = g.cola.filter(x => !listos.has(clave(x))); guardar(); estado(); } } catch { /* se queda en cola */ }
   subiendo = false; estado();
 }
 // Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el QR no lo lleva.
@@ -31,9 +35,8 @@ const AYUDA = 'Si no lee, que suba el brillo.', LECTURA = {
   ajeno: ['raro', 'alert', 'Este QR no es para votar', 'Puede entrar, pero no vota.'], lleno: ['no', 'alert', 'No se guardó', 'Escanealo con otro teléfono.'] };
 const abre = f => +new Date(f.inicio) - 30 * 60e3, cierra = f => +new Date(f.inicio) + 20 * 60e3;
 function estado() {
-  const n = $('#cuenta'); if (!n || !funcion) return;
-  n.textContent = `Entraron: ${Object.keys(g.vistos[funcion.id] || {}).length}`;
-  $('#pendientes').textContent = g.cola.length ? `Sin subir: ${g.cola.length}. No cerrés esta página.` : '';
+  const n = $('#cuenta'), p = $('#pendientes'); if (n && funcion) n.textContent = `Entraron: ${Object.keys(g.vistos[funcion.id] || {}).length}`;
+  if (p) p.textContent = g.cola.length ? `Sin subir: ${g.cola.length}. No cerrés esta página.` : '';
 }
 // Igual que en la pantalla del público: lo que se puede escanear ahora va grande y primero; si no hay nada abierto, la próxima. El resto, en chico.
 function elegir(d) {
@@ -41,18 +44,23 @@ function elegir(d) {
   const grandes = abiertas.length ? abiertas : proximas.slice(0, 1), resto = [...proximas, ...d.funciones.filter(tarde)].filter(f => !grandes.includes(f));
   const texto = f => (antes(f) || tarde(f)) && el('p', { className: 'texto' }, antes(f) ? `Abre ${alas(abre(f))}` : 'Entrada cerrada');
   const accion = f => abiertas.includes(f) && el('button', { className: 'auth-send-btn', onclick: () => escanear(f) }, 'Escanear');
-  app.replaceChildren(encabezado(), vista(seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, abiertas.length ? 'Elegí tu función.' : proximas.length ? 'Todavía no podés escanear.' : 'Ya no quedan funciones por escanear.'),
-    grandes.map(f => ficha(f, true, texto(f), accion(f))), resto.map(f => ficha(f, false, texto(f)))));
+  app.replaceChildren(encabezado(), vista(...[seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, abiertas.length ? 'Elegí tu función.' : proximas.length ? 'Todavía no podés escanear.' : 'Ya no quedan funciones por escanear.'), g.cola.length > 0 && el('p', { id: 'pendientes', className: 'texto' }),
+    grandes.map(f => ficha(f, true, texto(f), accion(f))), resto.map(f => ficha(f, false, texto(f)))].flat().filter(Boolean))); estado();
 }
 async function escanear(f) {
   funcion = f; g.vistos[f.id] ??= {};
   const video = el('video', { playsInline: true, muted: true }), sello = el('div', { className: 'sello', 'aria-hidden': 'true' }), marco = el('div', { className: 'camara' }, video, sello), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al QR'), pista = el('p', { className: 'texto aviso' }, AYUDA);
-  let viva = true, flujo, vigilia;
-  const salir = async () => { viva = false; vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(g.datos); };
+  let viva = true, flujo, vigilia, prendiendo = false;
+  const salir = async () => { viva = false; document.removeEventListener('visibilitychange', volver); vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(g.datos); };
   app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, ficha(f, false, el('p', { id: 'cuenta', className: 'texto' })), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'pendientes', className: 'texto aviso' }),
     el('button', { className: 'auth-signout-btn', onclick: salir }, 'Cambiar de función'))));
   estado();
-  try { flujo = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); if (!viva) return flujo.getTracks().forEach(t => t.stop()); video.srcObject = flujo; await video.play(); navigator.wakeLock?.request('screen').then(w => viva ? vigilia = w : w.release()).catch(() => {}); }
+  const despierta = () => navigator.wakeLock?.request('screen').then(w => viva ? vigilia = w : w.release()).catch(() => {});
+  const prender = async () => { const x = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); if (!viva) return x.getTracks().forEach(t => t.stop()); flujo = x; x.getTracks().forEach(t => t.addEventListener('ended', volver)); video.srcObject = x; await video.play(); };
+  // Una llamada o cambiar de aplicación puede cortar la cámara y dejar que la pantalla se apague: al volver se piden otra vez.
+  const volver = async () => { if (!viva || document.hidden || prendiendo) return; if (!vigilia || vigilia.released) despierta(); if (flujo?.getTracks().some(t => t.readyState === 'live')) return video.paused && video.play().catch(() => {});
+    prendiendo = true; try { await prender(); } catch { /* se intenta al volver otra vez */ } finally { prendiendo = false; } };
+  try { await prender(); if (!viva) return; despierta(); document.addEventListener('visibilitychange', volver); apagar = salir; }
   catch { aviso.textContent = 'Permití usar la cámara'; pista.textContent = ''; return; }
   const lienzo = document.createElement('canvas'), c = lienzo.getContext('2d', { willReadFrequently: true });
   // Mientras la cámara siga viendo el mismo QR, el resultado no cambia; otro QR lo reemplaza al instante.
@@ -74,18 +82,20 @@ async function escanear(f) {
     if (Date.now() - antes < PULSO) { mostrar(t, ...dicho.get(t)); continue; } // el pulso tembló: es la misma lectura
     if (!await valido(t)) { mostrar(t, 'ajeno'); continue; }
     const pase = r.data.split('|')[2];
-    const previa = g.vistos[f.id][pase]; // la hora de la primera lectura en este aparato; las guardadas antes solo tienen un 1
+    alCorriente(); g.vistos[f.id] ??= {}; const previa = g.vistos[f.id][pase]; // la hora de la primera lectura en este aparato; las guardadas antes solo tienen un 1
     if (previa) { mostrar(t, 'ya', previa > 1 && previa); continue; }
     const leido = Math.round(ahora()); g.vistos[f.id][pase] = leido; g.cola.push({ qr: r.data, funcion: f.id, hora: leido });
-    if (!guardar()) { delete g.vistos[f.id][pase]; g.cola.pop(); mostrar(t, 'lleno'); continue; }
+    if (!guardar()) { delete g.vistos[f.id][pase]; g.cola.pop(); guardar(); mostrar(t, 'lleno'); continue; }
     mostrar(t, 'ok'); estado(); subir();
   }
 }
 // Con la lista guardada no se espera a la red: la fila no para.
 if (g.datos) { await abrirLlave(); elegir(g.datos); } else app.replaceChildren(encabezado(), cargando());
 const d = await cargar();
-if (!funcion) d.error ? app.replaceChildren(encabezado(), vacio(d.error === 'conexión' ? 'alert' : 'link', d.error === 'conexión' ? 'Sin conexión' : 'La invitación no funciona', d.error === 'conexión' ? 'Intentá de nuevo.' : 'Pedile otra a quien coordina.')) : elegir(d);
+const sinServir = x => app.replaceChildren(encabezado(), vacio(x.error === 'conexión' ? 'alert' : 'link', x.error === 'conexión' ? 'Sin conexión' : 'La invitación no funciona', x.error === 'conexión' ? 'Intentá de nuevo.' : 'Pedile otra a quien coordina.'));
+if (!funcion) d.error ? sinServir(d) : elegir(d);
 setInterval(subir, 4000); addEventListener('online', subir);
 // Las puertas abren y cierran por la hora del teléfono; al servidor se le pregunta cada minuto.
 setInterval(() => { if (!funcion && !rota && g.datos) elegir(g.datos); }, 5000);
-alDia(async () => { if (!funcion) { const x = await cargar(); if (!funcion && !x.error) elegir(x); } });
+// Con la cámara abierta también: si dieron de baja la invitación, no se sigue diciendo «Registrado».
+alDia(async () => { const x = await cargar(); if (rota) { if (funcion) apagar?.(); return sinServir(x); } if (!funcion && !x.error) elegir(x); });

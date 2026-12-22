@@ -1,0 +1,45 @@
+// ¿Las pruebas se darían cuenta? Rompe una regla por vez, en una copia, y exige que alguna prueba falle.
+// Uso: node pruebas/mutaciones.mjs [parte del nombre]
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { spawn } from 'node:child_process';
+const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-mut-')), E = 'esquema.sql', L = 'limites.sql', N = 'nucleo.mjs', A = 'api.mjs';
+const roturas = [
+  ['se vota antes de tiempo', E, "if p_ahora < voto.abre(x.id) then", 'if false then'],
+  ['se vota después del cierre', E, 'if (p_ahora < voto.cierra_para(p_pase,x.id)) is not true then', 'if false then'],
+  ['dos votos por la misma obra', E, "then return jsonb_build_object('error','ya_voto_obra'); end if;", 'then null; end if;'],
+  ['votar en una función cancelada', E, "if x.cancelada then return jsonb_build_object('error','cancelada'); end if;", ''],
+  ['un puntaje de 6', E, 'p_puntaje not between 1 and 5', 'p_puntaje not between 1 and 6'],
+  ['escanear en otro festival', E, ' or v.festival is distinct from voto.festival_de(x.id)', ''],
+  ['voluntario dado de baja sigue contando', E, "elsif not v.activo then est:='revisar'", "elsif false then est:='revisar'"],
+  ['puerta no asignada sigue contando', E, 'elsif not exists(select 1 from voto.asignacion where voluntario=p_vol and funcion=p_funcion) then', 'elsif false then'],
+  ['fuera de horario sigue contando', E, "p_hora > x.inicio+interval '20 min' or", ''],
+  ['pase creado con la función empezada', E, "if pa.creado > x.inicio+interval '20 min' then", 'if false then'],
+  ['el acta antes de tiempo', E, 'if (p_ahora >= voto.cierre_general(p_fest)) is not true then', 'if false then'],
+  ['el acta suma sin conteo', E, "when conteo is null then 'falta el conteo de asistentes'", ''],
+  ['el acta suma con escaneos de más', E, "when escaneos>conteo then 'más escaneos que asistentes'", ''],
+  ['el acta mezcla festivales', E, 'join voto.obra b on b.id=v.obra and b.festival=p_fest', 'join voto.obra b on b.id=v.obra'],
+  ['el empate sin mirar votos', E, 'nulls last, votos desc)', 'nulls last)'],
+  ['deshacer borra la entrada propia', E, 'and e.tapado is not null;\n  if misma', 'and false;\n  if misma'],
+  ['un QR con firma falsa', N, 'return ok ? (await uno(', 'return true ? (await uno('],
+  ['un enlace de voto con firma falsa', N, 'crypto.timingSafeEqual(Buffer.from(firma), Buffer.from(buena)) ?', 'true ?'],
+  ['intentos de código sin límite', N, ' and intentos<5 returning hash', ' returning hash'],
+  ['el código no vence', N, 'and vence>$2 and', 'and $2::timestamptz is not null and'],
+  ['sin tope por día', L, '>=p_max_dia then', '>=p_max_dia*1000 then'],
+  ['la clave general abierta', A, 'return clave && igual(b.clave, clave) &&', 'return clave &&'],
+].filter(r => r[0].includes(process.argv[2] ?? ''));
+// Primero, sin romper nada: si algo ya falla, cualquier rotura parecería detectada.
+roturas.unshift(['sin romper nada', E, '', '']);
+const correr = async ([nombre, archivo, de, a], i) => {
+  const d = path.join(T, `${i}`, 'a', 'b', 'c', 'prototipo'); fs.mkdirSync(d, { recursive: true });
+  for (const f of fs.readdirSync(raiz)) if (!['node_modules', '.local', 'salida'].includes(f)) fs.cpSync(path.join(raiz, f), path.join(d, f), { recursive: true });
+  fs.symlinkSync(path.join(raiz, 'node_modules'), path.join(d, 'node_modules'));
+  const t = fs.readFileSync(path.join(d, archivo), 'utf8'); if (de && t.split(de).length !== 2) return [nombre, 'NO SE PUDO ROMPER: el texto cambió'];
+  fs.writeFileSync(path.join(d, archivo), t.replace(de, () => a));
+  // Alcanza con la primera que falle.
+  const quien = await new Promise(r => { const env = { ...process.env, NOCHES: '40' }; delete env.NODE_TEST_CONTEXT; const h = spawn('node', ['--test', '--test-reporter=tap', ...['reglas', 'festivales', 'azar'].map(x => `pruebas/${x}.test.mjs`).filter(x => fs.existsSync(path.join(d, x)))], { cwd: d, env, detached: true, stdio: ['ignore', 'pipe', 'ignore'] }); let s = '';
+    h.stdout.on('data', x => { s += x; const m = /^\s*not ok \d+ - (.*)\n/m.exec(s); if (m) { r(m[1]); try { process.kill(-h.pid); } catch {} } }); h.on('exit', () => r(null)); });
+  if (!de) return [nombre, quien && `ya falla «${quien}»`, 'nada'];
+  return [nombre, quien ? null : 'NINGUNA PRUEBA LO NOTÓ', quien];
+};
+const r = []; let i = 0; try { await Promise.all(Array.from({ length: Math.min(6, os.cpus().length >> 1) }, async () => { while (i < roturas.length) { const n = i++, x = await correr(roturas[n], n); r.push(x); console.log(x[1] ? `MAL   ${x[0]}: ${x[1]}` : `bien  ${x[0]} → la nota «${x[2]}»`); } })); }
+finally { fs.rmSync(T, { recursive: true, force: true }); }
+const mal = r.filter(x => x[1]).length; console.log(mal ? `${mal} mal` : `${r.length - 1} de ${r.length - 1} roturas detectadas`); process.exitCode = mal ? 1 : 0;

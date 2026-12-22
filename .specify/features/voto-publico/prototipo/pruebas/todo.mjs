@@ -1,0 +1,30 @@
+// Todas las pruebas con un solo comando, varias a la vez, y al final una lista corta de lo que anduvo y lo que no.
+// Uso: node pruebas/todo.mjs [--internet]   Con --internet revisa además lo publicado, solo mirando.
+import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-todo-')), PUERTO = 8571, ORIGEN = `https://127.0.0.1:${PUERTO}`, abiertos = new Set();
+// Cada una: qué comprueba, cuánto computador ocupa, y el comando.
+const u = (...x) => ['--test', '--test-reporter=tap', ...x.map(f => `pruebas/${f}.test.mjs`)], pg = { MOTOR: 'postgres' };
+const lista = [
+  ['Reglas', 1, u('reglas')], ['Reglas, en la base real', 1, u('reglas'), pg], ['Festivales que no se mezclan', 1, u('festivales')], ['Festivales, en la base real', 1, u('festivales'), pg],
+  ['Noches al azar', 1, u('azar')], ['Muchos a la vez', 2, u('a-la-vez')], ['Permisos, correo y antirobots', 1, u('aislamiento', 'correo', 'robots')],
+  ['Tres mil personas en una noche', 2, ['pruebas/carga.mjs']], ['Recorrido completo con cámara', 2, ['pruebas/recorrido.mjs']], ['Copia de internet en este computador', 2, ['pruebas/internet.mjs']],
+  ['Una noche con tropiezos', 1, ['pruebas/noche.mjs']], ['Control antirobots de verdad', 1, ['pruebas/robots.mjs']], ['Cerrar sesión', 1, ['pruebas/salir.mjs']], ['Sin internet', 1, ['pruebas/sin-internet.mjs']],
+  ['Fallas graves que no pueden volver', 1, ['pruebas/graves.mjs', ORIGEN]], ['Cuidados de quien coordina', 1, ['pruebas/cuidados.mjs', ORIGEN]],
+  ['Pantallas del público', 1, ['pruebas/ficha.mjs', ORIGEN, T]], ['Pantallas del voluntario', 1, ['pruebas/voluntario.mjs', ORIGEN, T]], ['Pantallas de quien coordina', 1, ['pruebas/coordinador.mjs', ORIGEN, T]],
+  ['Las pruebas notan los errores', 6, ['pruebas/mutaciones.mjs']], ...(process.argv.includes('--internet') ? [['Lo publicado en internet', 1, ['pruebas/vivo.mjs']]] : []),
+].filter(([, , c]) => c.filter(x => x.startsWith('pruebas/')).every(x => fs.existsSync(path.join(raiz, x))));
+const LARGAS = ['mutaciones', 'salir', 'cuidados', 'robots.mjs', 'graves', 'reglas', 'recorrido', 'noche', 'azar'], largo = ([, , c]) => { const i = LARGAS.findIndex(x => c.join().includes(x)); return i < 0 ? 0 : LARGAS.length - i; };
+const abrir = (args, env = {}) => { const e = { ...process.env, ...env }; delete e.NODE_TEST_CONTEXT; const h = spawn('node', args, { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] }); abiertos.add(h); h.on('exit', () => abiertos.delete(h)); return h; };
+const correr = ([nombre, , args, env]) => new Promise(r => { const a = Date.now(), h = abrir(args, env); let s = ''; for (const x of [h.stdout, h.stderr]) x.on('data', d => { s += d; });
+  const plazo = setTimeout(() => { s += '\nse pasó de 5 minutos'; h.kill(); }, 300e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
+const sitio = abrir(['servidor.mjs'], { VOTO_PRUEBA: '1', VOTO_DATOS: path.join(T, 'datos'), VOTO_IP: '127.0.0.1', PORT: `${PUERTO}` }); const r = [], inicio = Date.now();
+try {
+  await new Promise((ok, no) => { sitio.stdout.once('data', ok); sitio.once('exit', () => no(Error('el servidor de prueba no arrancó'))); });
+  // Lo que más demora primero, sin pasar de un cupo: que el computador siga sirviendo para otra cosa.
+  const cupo = Math.max(6, Math.floor(os.cpus().length * .6)), cola = [...lista].sort((x, y) => largo(y) - largo(x)); let uso = 0;
+  await new Promise(listo => { const seguir = () => { if (!cola.length && !uso) return listo(); for (let i = 0; i < cola.length;) { const p = cola[i], peso = Math.min(p[1], cupo); if (uso + peso > cupo) { i++; continue; } cola.splice(i, 1); uso += peso;
+    correr(p).then(x => { uso -= peso; r.push(x); console.log(`${x.bien ? 'bien ' : 'MAL  '} ${x.nombre} (${x.seg} s)`); seguir(); }); } }; seguir(); });
+} finally { for (const h of abiertos) h.kill(); }
+const mal = r.filter(x => !x.bien);
+for (const x of mal) { const f = path.join(T, `${x.nombre.replace(/\W+/g, '-')}.txt`); fs.writeFileSync(f, x.s); console.log(`\n${x.nombre}, completo en ${f}\n${x.s.split('\n').filter(l => /not ok|Error|MAL|error:|expected|actual/.test(l)).slice(0, 12).join('\n') || x.s.slice(-800)}`); }
+console.log(`\n${r.length - mal.length} de ${lista.length} bien, en ${Math.round((Date.now() - inicio) / 1000)} s`); if (!mal.length) fs.rmSync(T, { recursive: true, force: true }); process.exitCode = mal.length || r.length !== lista.length ? 1 : 0;

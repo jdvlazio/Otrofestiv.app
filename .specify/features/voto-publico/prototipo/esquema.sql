@@ -29,6 +29,8 @@ create table if not exists voto.voto(pase text references voto.pase, obra text r
   cambiado timestamptz not null, primary key(pase,obra));
 -- Decidido por la coordinación: ningún escaneo posterior lo cambia.
 alter table voto.escaneo add column if not exists decidido boolean not null default false;
+-- El escaneo propio que llegó cuando una corrección ya había puesto ahí a la persona: si se deshace, esa entrada queda.
+alter table voto.escaneo add column if not exists tapado jsonb;
 -- Votos que dejó sin efecto una corrección: vuelven si el pase vuelve a una función de esa obra.
 create table if not exists voto.voto_anulado(pase text references voto.pase, obra text references voto.obra,
   puntaje int not null, cambiado timestamptz not null, primary key(pase,obra));
@@ -89,6 +91,8 @@ begin
   if (p_ahora <= voto.cierra(x.id)+interval '6 hours') is not true then return jsonb_build_object('estado','no','motivo','tarde'); end if;
   if pa.creado > x.inicio+interval '20 min' then est:='no'; mot:='pase creado después de la entrada';
   elsif x.cancelada then est:='no'; mot:='función cancelada';
+  -- Alguien retirado no puede frenar una función que nunca fue suya. En las suyas queda por revisar: pudo escanear sin señal antes de la baja.
+  elsif not v.activo and not exists(select 1 from voto.asignacion where voluntario=p_vol and funcion=p_funcion) then return jsonb_build_object('estado','no','motivo','voluntario dado de baja');
   elsif not v.activo then est:='revisar'; mot:='voluntario dado de baja';
   elsif not exists(select 1 from voto.asignacion where voluntario=p_vol and funcion=p_funcion) then est:='revisar'; mot:='puerta no asignada';
   elsif p_hora < x.inicio-interval '30 min' or p_hora > x.inicio+interval '20 min' or p_hora > p_ahora+interval '2 min'
@@ -96,10 +100,12 @@ begin
   end if;
   select * into ya from voto.escaneo where pase=p_pase and funcion=p_funcion;
   if ya.decidido or ya.estado='ok' or (ya.estado is not null and est<>'ok') then
+    if est='ok' and ya.estado='ok' and ya.motivo='reasignado' and not ya.decidido then
+      update voto.escaneo set tapado=coalesce(tapado,jsonb_build_object('voluntario',p_vol,'hora',p_hora,'recibido',p_ahora)) where pase=p_pase and funcion=p_funcion; end if;
     return jsonb_build_object('estado','repetido'); end if;
   insert into voto.escaneo values(p_pase,p_funcion,p_vol,p_hora,p_ahora,est,mot,null)
   on conflict(pase,funcion) do update set voluntario=excluded.voluntario,hora=excluded.hora,
-    recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo
+    recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo,tapado=null
     where not escaneo.decidido and escaneo.estado<>'ok';
   if not found then return jsonb_build_object('estado','repetido'); end if;
   return jsonb_build_object('estado',est,'motivo',mot);
@@ -219,7 +225,8 @@ begin
   create temp table antes on commit drop as select * from jsonb_populate_recordset(null::voto.escaneo,c.escaneos);
   create temp table notas on commit drop as select * from jsonb_populate_recordset(null::voto.voto,c.votos);
   -- Pases que ya estaban en la función de destino por su cuenta: ahí se quedan, con su voto.
-  create temp table propios on commit drop as select pase from antes where funcion=c.a;
+  create temp table propios on commit drop as select pase from antes where funcion=c.a
+    union select e.pase from voto.escaneo e join antes x on x.pase=e.pase where e.funcion=c.a and e.tapado is not null;
   if misma then
     update voto.voto v set funcion=c.de where v.funcion=c.a and v.pase in(select pase from antes)
       and (v.pase not in(select pase from propios) or v.pase in(select pase from notas));
@@ -233,11 +240,14 @@ begin
   end if;
   delete from voto.escaneo where funcion=c.a and pase in(select pase from antes) and pase not in(select pase from propios);
   update voto.escaneo e set estado=x.estado,motivo=x.motivo,reabre_hasta=x.reabre_hasta from antes x
-    where x.funcion=c.a and e.funcion=c.a and e.pase=x.pase and (x.decidido or not e.decidido);
+    where x.funcion=c.a and e.funcion=c.a and e.pase=x.pase and (x.decidido or not e.decidido) and (e.tapado is null or x.estado='ok');
+  update voto.escaneo e set voluntario=e.tapado->>'voluntario',hora=(e.tapado->>'hora')::timestamptz,recibido=(e.tapado->>'recibido')::timestamptz,
+      estado='ok',motivo=null,decidido=false,tapado=null,reabre_hasta=(select x.reabre_hasta from antes x where x.funcion=c.a and x.pase=e.pase)
+    where e.funcion=c.a and e.tapado is not null and e.pase in(select pase from antes) and not exists(select 1 from antes x where x.funcion=c.a and x.pase=e.pase and x.estado='ok');
   -- Si el voto seguía abierto, se devuelve el tiempo que duró el error.
   insert into voto.escaneo as d select pase,funcion,voluntario,hora,recibido,estado,motivo,
       case when misma then reabre_hasta when c.hora<greatest(voto.cierra(c.de),reabre_hasta)
-        then greatest(voto.cierra(c.de),reabre_hasta)+(p_ahora-c.hora) else reabre_hasta end,decidido
+        then greatest(voto.cierra(c.de),reabre_hasta)+(p_ahora-c.hora) else reabre_hasta end,decidido,tapado
     from antes where funcion=c.de
     on conflict(pase,funcion) do update set estado=excluded.estado,motivo=excluded.motivo,
       reabre_hasta=excluded.reabre_hasta,decidido=excluded.decidido where d.estado='revisar' and not d.decidido;
@@ -266,7 +276,7 @@ create or replace view voto.por_que_no_suma as
     when escaneos>conteo then 'más escaneos que asistentes' end motivo from voto.estado_funcion;
 
 create or replace function voto.acta(p_fest text, p_ahora timestamptz) returns jsonb language plpgsql as $$
-declare r jsonb; t voto.festival; media numeric;
+declare r jsonb; t voto.festival; tn bigint; ts bigint;
 begin
   if (p_ahora >= voto.cierre_general(p_fest)) is not true then return jsonb_build_object('listo',false,'desde',voto.cierre_general(p_fest)); end if;
   select * into t from voto.festival where id=p_fest;
@@ -274,13 +284,14 @@ begin
     join voto.obra b on b.id=v.obra and b.festival=p_fest
     join voto.escaneo e on e.pase=v.pase and e.funcion=v.funcion and e.estado='ok'
     join voto.por_que_no_suma q on q.id=v.funcion and q.motivo is null;
-  select avg(puntaje) into media from val;
-  with o as (select ob.id,ob.titulo,ob.direccion,count(val.puntaje)::int votos,avg(val.puntaje) prom
+  select count(*),sum(puntaje) into tn,ts from val;
+  -- Todo con sumas enteras y una sola división: así un empate exacto es empate y el redondeo no se corre.
+  with o as (select ob.id,ob.titulo,ob.direccion,count(val.puntaje)::int votos,sum(val.puntaje) suma
       from voto.obra ob left join val on val.obra=ob.id where ob.festival=p_fest group by ob.id),
-    a as (select *, case when votos>=t.minimo then (votos*prom+t.m*media)/(votos+t.m) end aj from o),
+    a as (select *, case when votos>=t.minimo then round((suma*tn+t.m*ts)::numeric(60,30)/(tn*(votos+t.m)),30) end aj from o),
     p as (select *, case when aj is not null then rank() over(order by aj desc nulls last, votos desc) end puesto from a)
   select jsonb_agg(jsonb_build_object('obra',titulo,'direccion',direccion,'votos',case when aj is not null then votos end,
-    'promedio',case when aj is not null then round(prom,2) end,'ajustado',round(aj,2),'puesto',puesto)
+    'promedio',case when aj is not null then round(suma::numeric/votos,2) end,'ajustado',round(aj,2),'puesto',puesto)
     order by puesto nulls last,titulo) into r from p;
   drop table val;
   return jsonb_build_object('listo',true,'m',t.m,'minimo',t.minimo,'obras',r,

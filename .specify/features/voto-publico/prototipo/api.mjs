@@ -15,7 +15,7 @@ export const publicas = (api, humano) => ({
 });
 // Cada ruta recibe el festival que abrió la clave (f), nunca uno que mande la página.
 export const coordinacion = (api, { prueba, controles, url }) => ({
-  ver: (b, f) => api.coordinador(f, { prueba, controles }), acta: (b, f) => api.acta(f),
+  ver: (b, f) => api.coordinador(f, { prueba, controles, vol: String(b.vol ?? ''), de: String(b.de ?? '') }), acta: (b, f) => api.acta(f),
   invitar: async (b, f) => { const v = await api.invitar(f, String(b.nombre || 'Voluntario').slice(0, 60), b.funciones); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
   baja: (b, f) => api.baja(f, b.id),
   conteo: (b, f) => api.conteo(f, b.funcion, b.conteo), reasignar: (b, f) => api.reasignar(f, b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: (b, f) => api.deshacer(f, b.id),

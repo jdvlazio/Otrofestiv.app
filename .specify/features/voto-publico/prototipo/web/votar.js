@@ -15,7 +15,7 @@ function hoja(d, cerrar) {
   const tocar = e => { if (rango.disabled) return; const r = estrellas.getBoundingClientRect(); elegido = Math.min(5, Math.max(1, Math.ceil((e.clientX - r.left) / (r.width / 5)))); rango.value = elegido; marcar(); };
   const zona = el('div', { className: 'pv-stars-area', onpointerdown: e => { if (e.button) return; zona.setPointerCapture(e.pointerId); tocar(e); }, onpointermove: e => zona.hasPointerCapture(e.pointerId) && tocar(e) }, estrellas, rango);
   const ojo = icono('check', 'pv-poster-check'); ojo.firstElementChild.setAttribute('width', 9); ojo.firstElementChild.setAttribute('height', 9); ojo.firstElementChild.setAttribute('stroke', 'var(--white)');
-  return [el('div', { className: 'pv-rating-overlay open', onclick: cerrar }), el('div', { className: 'pv-rating-sheet open', role: 'dialog', 'aria-label': 'Votar' }, el('div', { className: 'pv-handle' }),
+  return [el('div', { className: 'pv-rating-overlay open', onclick: cerrar }), el('div', { className: 'pv-rating-sheet open', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Votar', tabIndex: -1, onkeydown: e => { if (e.key === 'Escape' && !guardar.textContent.endsWith('…')) cerrar(); } }, el('div', { className: 'pv-handle' }),
     el('div', { className: 'pv-header' }, el('div', { className: 'pv-poster-wrap' }, boletaPoster(d.titulo, 'pv-poster-img'), ojo),
       el('div', { className: 'mplan-ri' }, el('div', { className: 'ctx-eyebrow' }, icono('eye'), 'Vista'), el('h1', { className: 'pv-film-title' }, d.titulo),
         el('div', { className: 'pv-context' }, d.direccion), el('div', { className: 'pv-context' }, d.correo))),
@@ -32,8 +32,10 @@ async function ver(aviso, abrir, guardada, conocida) {
     : d.puntaje ? `Podés cambiar tu voto\nhasta el ${dia(d.cierra)} ${alas(d.cierra)}` : `Hasta el ${dia(d.cierra)} ${alas(d.cierra)}`);
   const fondo = () => pintar(vacio(d.puntaje ? nota(d.puntaje) : 'star', d.titulo, mensaje, guardada && el('p', { className: 'empty-state-sub guardada', role: 'status' }, 'Voto guardado'), el('p', { className: 'empty-state-sub' }, d.correo),
     abierta && el('button', { className: d.puntaje ? 'empty-state-cta-sec' : 'empty-state-cta', onclick: mostrar }, d.puntaje ? 'Cambiar' : 'Votar')));
-  const mostrar = () => { elegido ||= d.puntaje || 0; fondo(); app.append(...hoja(d, () => { elegido = d.puntaje || 0; fondo(); })); };
-  abierta && abrir && !falta ? mostrar() : fondo();
+  const mostrar = () => { elegido ||= d.puntaje || 0; fondo(); for (const n of app.children) n.inert = true;
+    app.append(...hoja(d, () => { elegido = d.puntaje || 0; fondo(); enfocar(); })); const h = $('.pv-rating-sheet'); h.style.outline = 'none'; h.focus({ preventScroll: true }); };
+  const enfocar = () => $('.empty-state-cta,.empty-state-cta-sec')?.focus({ preventScroll: true }), estaba = $('.pv-rating-sheet');
+  abierta && abrir && !falta ? mostrar() : fondo(); if (estaba) enfocar();
 }
 async function votar(n) {
   document.querySelectorAll('.pv-rating-sheet button,.pv-range').forEach(b => { b.disabled = true; });

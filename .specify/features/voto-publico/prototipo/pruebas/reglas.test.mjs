@@ -255,7 +255,7 @@ test('corregir: si el voluntario olvidó cambiar de función, los pases buenos d
   const m = await mundo(), [p, r] = await m.pases(2);
   await m.q(`insert into voto.funcion values('f6','B','S',$1,90)`, [H('10T21:30')]); await m.q(`insert into voto.asignacion values($1,'f6')`, [m.ana.id]);
   m.hora('10T21:40'); await m.escanear(m.ana, 'f1', p, '10T19:00'); assert.equal((await m.escanear(m.ana, 'f1', r, '10T21:30')).estado, 'revisar');
-  const x = (await m.coordinador()).corregibles.find(y => y.de === 'f1' && y.a === 'f6'); assert.deepEqual([x.total, x.pases], [2, 1]);
+  const x = (await m.coordinador({ vol: m.ana.id, de: 'f1' })).corregibles.find(y => y.de === 'f1' && y.a === 'f6'); assert.deepEqual([x.total, x.pases], [2, 1]);
   assert.equal((await m.reasignar(m.ana.id, 'f1', 'f6')).escaneos, 1);
   assert.equal((await escaneo(m, p, 'f1')).estado, 'ok');
   assert.deepEqual(await escaneo(m, r, 'f6'), { estado: 'ok', motivo: 'reasignado' }, 'a su hora y en su puerta ya no hay duda');
@@ -309,7 +309,7 @@ test('una base que ya existía recibe las reglas nuevas sin perder datos', { ski
 test('corregir con horarios cruzados: solo se mueve el tramo elegido', async () => {
   const m = await mundo(), [p, r, s] = await m.pases(3); await m.q(`insert into voto.funcion values('f7','B','S',$1,90)`, [H('10T19:05')]); m.hora('10T19:10');
   await m.escanear(m.ana, 'f1', p, '10T18:55'); await m.escanear(m.ana, 'f1', r, '10T19:02'); await m.escanear(m.ana, 'f1', s, '10T19:08');
-  const x = (await m.coordinador()).corregibles.find(y => y.de === 'f1' && y.a === 'f7'); assert.equal(x.dudoso, true); assert.equal(x.horas.length, 3);
+  const x = (await m.coordinador({ vol: m.ana.id, de: 'f1' })).corregibles.find(y => y.de === 'f1' && y.a === 'f7'); assert.equal(x.dudoso, true); assert.equal(x.horas.length, 3);
   assert.equal((await m.reasignar(m.ana.id, 'f1', 'f7', +H('10T19:02'), +H('10T19:02') + 59999)).escaneos, 1);
   assert.ok(await escaneo(m, r, 'f7')); assert.equal((await escaneo(m, p, 'f1')).estado, 'ok'); assert.equal((await escaneo(m, s, 'f1')).estado, 'ok');
   await m.deshacer((await m.coordinador()).correccion.id); assert.equal((await escaneo(m, r, 'f1')).estado, 'ok');
@@ -329,4 +329,20 @@ test('un voto hecho en otra función sin entrada sí se puede mover: no se bloqu
 test('el conteo tiene tope y los emails con códigos solo se ven en modo prueba', async () => {
   const m = await mundo(); await m.sacar('a@x.co'); assert.equal((await m.conteo('f1', 100000)).error, 'número'); assert.ok(!(await m.conteo('f1', 99999)).error);
   assert.deepEqual((await m.coordinador()).mensajes, []); assert.ok((await m.coordinador({ prueba: true, controles: true })).mensajes.length > 0);
+});
+test('voluntario dado de baja: lo que suba queda por revisar y no suma solo', async () => {
+  const m = await mundo(), [p, r] = await m.pases(2); m.hora('10T18:55'); assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:55')).estado, 'ok');
+  assert.ok((await m.baja(m.ana.id)).ok); assert.deepEqual(await m.escanear(m.ana, 'f1', r, '10T18:55'), { estado: 'revisar', motivo: 'voluntario dado de baja' });
+  assert.equal((await m.escanear(m.ana, 'f2', r, '10T18:55')).estado, 'no'); assert.equal((await m.coordinador()).funciones.find(f => f.id === 'f2').por_revisar, 0, 'no frena una función que no era suya');
+  m.hora('10T21:30'); assert.equal((await m.voto(p, 'f1', 4)).pendiente, false); assert.equal((await m.voto(r, 'f1', 5)).pendiente, true);
+});
+test('sin el conteo de asistentes la función no suma en el acta; con el conteo, sí', async () => {
+  for (const conteo of [null, 6]) { const m = await mundo(), ps = await m.pases(6); m.hora('10T18:55'); for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T18:55');
+    m.hora('10T21:30'); for (const p of ps) assert.ok((await m.voto(p, 'f1', 4)).ok); if (conteo) assert.ok((await m.conteo('f1', conteo)).ok);
+    m.hora('12T19:00'); const a = await m.acta(), o = a.obras.find(x => x.obra === 'Obra A'); assert.ok(a.listo); assert.equal(o.votos, conteo); assert.equal(o.puesto, conteo && 1);
+    assert.equal(a.funciones.find(x => x.funcion === 'f1').no_suma, conteo ? null : 'falta el conteo de asistentes'); }
+});
+test('un email con caracteres raros no recibe el código de otra persona ni saca pases de más', async () => {
+  const m = await mundo(); for (const c of ['ana+,malo@gmail.com', 'ana+x<malo@gmail.com', 'a<me@x.co>', '"a"<z@y.co>', 'a\0@x.co', 'an\u212A@gmail.com', 'a@x.co,b@x.co', 'a@@x.co', 'a@x..co']) assert.equal((await m.pedirCodigo(c)).error, 'correo', c);
+  for (const [c, n] of [["O'Brien+cine@Mi-Cine.com.co", "o'brien@mi-cine.com.co"], ['a.b_c%d-1@x.co', 'a.b_c%d-1@x.co']]) assert.equal(normalizar(c), n);
 });

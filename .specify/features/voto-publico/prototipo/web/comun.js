@@ -4,10 +4,10 @@ navigator.serviceWorker?.register('/sw.js').catch(() => {});
 // Al publicar las páginas aparte, compilar.mjs pone acá la dirección de la función.
 const API = '/api';
 export const $ = s => document.querySelector(s);
-export async function pedir(ruta, datos = {}) {
+export async function pedir(ruta, datos = {}, plazo = 8000) {
   // Una red que no responde cuenta como sin red: a los 8 segundos se suelta. Un error del servidor también falla acá:
   // no es una respuesta, y nadie debe leerlo como «tu QR no sirve».
-  const corte = new AbortController(), reloj = setTimeout(() => corte.abort(), 8000);
+  const corte = new AbortController(), reloj = setTimeout(() => corte.abort(), plazo);
   try {
     const r = await fetch(`${API}/${ruta}`, { method: 'POST', body: JSON.stringify(datos), signal: corte.signal });
     if (!r.ok) throw Object.assign(new Error('servidor'), { servidor: true });
@@ -29,7 +29,9 @@ const tz = 'America/Bogota';
 export const hora = d => new Date(d).toLocaleTimeString('es-CO', { hour: 'numeric', minute: '2-digit', timeZone: tz });
 export const alas = d => `${/^1:/.test(hora(d)) ? 'a la' : 'a las'} ${hora(d)}`, desde = d => `desde ${alas(d).slice(2)}`;
 export const dia = d => new Date(d).toLocaleDateString('es-CO', { weekday: 'long', day: 'numeric', timeZone: tz });
-export const cajon = { leer(k) { try { return localStorage.getItem(k); } catch { return null; } }, poner(k, v) { try { localStorage.setItem(k, v); return true; } catch { return false; } } };
+// Si el teléfono no deja guardar, queda en memoria mientras la página siga abierta; poner avisa con false.
+const memoria = new Map();
+export const cajon = { leer(k) { if (memoria.has(k)) return memoria.get(k); try { return localStorage.getItem(k); } catch { return null; } }, poner(k, v) { try { localStorage.setItem(k, v); memoria.delete(k); return true; } catch { memoria.set(k, v); return false; } } };
 
 // ── Piezas de la app: mismas clases y mismos dibujos que index.html y src/view ──
 const svg = (clase, marca) => { const n = el('span', { className: clase, 'aria-hidden': 'true' }); n.innerHTML = marca; return n; };

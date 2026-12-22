@@ -22,7 +22,7 @@ const hacer = async (r, b, bien) => {
 // La ventana de confirmación de la app (view/feedback.js), para lo que borra algo que no vuelve.
 const confirmar = (titulo, sujeto, textos, accion, si) => {
   const antes = document.activeElement, cerrar = () => { fondo.remove(); app.inert = false; antes?.isConnected && antes.focus(); }, no = el('button', { className: 'conflict-modal-btn cancel', onclick: cerrar }, 'Cancelar');
-  const fondo = el('div', { className: 'conflict-modal', role: 'alertdialog', 'aria-modal': 'true', 'aria-label': titulo, onkeydown: e => e.key === 'Escape' && cerrar(), onclick: e => e.target === fondo && cerrar() }, el('div', { className: 'conflict-modal-box' }, el('div', { className: 'conflict-modal-hdr' }, titulo),
+  const fondo = el('div', { className: 'conflict-modal', role: 'alertdialog', 'aria-modal': 'true', 'aria-label': titulo, onkeydown: e => { if (e.key === 'Escape') cerrar(); }, onclick: e => e.target === fondo && cerrar() }, el('div', { className: 'conflict-modal-box' }, el('div', { className: 'conflict-modal-hdr' }, titulo),
     el('div', { className: 'conflict-modal-body' }, el('div', { className: 'cm-subject' }, sujeto), ...textos.map(t => el('div', {}, t))), el('div', { className: 'conflict-modal-btns' }, el('button', { className: 'conflict-modal-btn confirm', onclick: () => { cerrar(); si(); } }, accion), no)));
   document.body.append(fondo); app.inert = true; no.focus();
 };
@@ -31,7 +31,7 @@ const num = n => n == null ? '–' : Number(n).toLocaleString('es-CO', { maximum
 const escribiendo = () => app.contains(document.activeElement) && /INPUT|SELECT/.test(document.activeElement.tagName) && document.activeElement.type !== 'checkbox';
 async function ver(forzar) {
   if (!forzar && (escribiendo() || ocupado)) return;
-  const mio = ++turno, d = await c('ver'); if (mio !== turno || (!forzar && escribiendo())) return;
+  const mio = ++turno, d = await c('ver', { vol: borrador.vol, de: borrador.de }); if (mio !== turno || (!forzar && escribiendo())) return;
   if (d.error) {
     huella = ''; if (d.error === 'clave') return app.replaceChildren(encabezado(), vacio('link', 'El enlace no funciona'));
     // Lo que ya estaba en pantalla se queda; solo se avisa.
@@ -56,7 +56,7 @@ async function ver(forzar) {
     await hacer('invitar', { nombre: n, funciones: fs }, r => { invitacion = { nombre: n, enlace: r.enlace }; B.quien = ''; B.sin = {}; });
   };
   // Función equivocada: cada pregunta ofrece solo lo posible según la anterior.
-  const pases = n => `${n} ${n === 1 ? 'entrada' : 'entradas'}`, deQuien = d.corregibles.filter(x => x.voluntario === B.vol), opciones = deQuien.filter(x => x.de === B.de);
+  const pases = n => `${n} ${n === 1 ? 'entrada' : 'entradas'}`, deQuien = d.corregibles.filter(x => x.voluntario === B.vol), opciones = deQuien.filter(x => x.de === B.de && x.a);
   const sinRepetir = (filas, campo) => [...new Map(filas.map(x => [x[campo], x])).values()];
   // Si las dos funciones se cruzan, la hora del escaneo no dice cuál pase está mal: se pregunta el tramo.
   // Se calcula también al tocar «Corregir»: una respuesta recién cambiada no puede usar el tramo anterior.

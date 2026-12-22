@@ -2,7 +2,7 @@ import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, fich
 import { control } from '/robots.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
-const enviar = (r, b) => pedir(r, b).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.', NO_SE_PUDO = 'No se pudo. Intentá de nuevo.';
+const enviar = (r, b, plazo) => pedir(r, b, plazo).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.', NO_SE_PUDO = 'No se pudo. Intentá de nuevo.';
 const falta = m => m > 60 ? `${Math.ceil(m / 60)} h` : `${m} min`;
 const pintar = (...n) => app.replaceChildren(...n);
 
@@ -17,8 +17,9 @@ function inscripcion(error) {
     r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : ['robot', 'envio'].includes(r.error) ? NO_SE_PUDO : 'Revisá tu email.'); }, [campo, humano.caja], error, 'Enviar código'));
 }
 function codigo(error) {
-  const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 6, required: true, 'aria-label': 'Código' });
-  pintar(encabezado(), hoja('Ingresá el código', `Lo enviamos a ${correo}.`, async () => { const r = await enviar('entrar', { correo, codigo: campo.value });
+  const campo = el('input', { className: 'pin-display auth-email-inp', inputMode: 'numeric', autocomplete: 'one-time-code', oninput: () => { campo.value = campo.value.replace(/\D/g, '').slice(0, 6); }, required: true, 'aria-label': 'Código' });
+  // Con señal lenta se espera más: el código sirve una sola vez, y soltarlo antes de la respuesta lo gastaba.
+  pintar(encabezado(), hoja('Ingresá el código', `Lo enviamos a ${correo}.`, async () => { const r = await enviar('entrar', { correo, codigo: campo.value }, 30e3);
     if (!r.sesion) return codigo(r.error === 'red' ? SIN_RED : 'Código incorrecto o expirado. Intentá de nuevo.'); cajon.poner('voto.pase', ''); ultimo = ''; cajon.poner('voto.sesion', r.sesion); pase(r.sesion); }, campo, error, 'Entrar',
   el('button', { type: 'button', className: 'auth-cancel', onclick: () => inscripcion() }, 'Volver')));
   campo.focus();

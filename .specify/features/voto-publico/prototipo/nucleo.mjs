@@ -13,9 +13,9 @@ const EN_OTRA = `coalesce(v.funcion<>f.id and exists(select 1 from voto.escaneo 
 const ANIO = 366 * 864e5, POR_LOTE = 100;
 
 export function normalizar(correo) {
-  const c = String(correo ?? '').trim().toLowerCase();
-  if (c.length > 200 || !/^[^\s@|]+@[^\s@|]+\.[^\s@|]+$/.test(c)) return null;
-  let [u, d] = c.split('@');
+  // Lista cerrada y sin acentos: una coma o un «<» harían que el código de una persona saliera hacia el email de otra.
+  const c = String(correo ?? '').trim(); if (c.length > 200 || !/^[a-z0-9._%+'-]+@([a-z0-9-]+\.)+[a-z0-9-]+$/i.test(c)) return null;
+  let [u, d] = c.toLowerCase().split('@');
   u = u.split('+')[0];
   if (d === 'googlemail.com') d = 'gmail.com';
   if (d === 'gmail.com') u = u.replaceAll('.', '');
@@ -200,7 +200,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     },
     // Durante el festival el coordinador ve asistencia, nunca promedios. Los emails (con sus códigos) solo se ven en modo prueba;
     // los controles (reloj, relleno, borrar) solo existen en el computador.
-    async coordinador(fest, { prueba = false, controles = false } = {}) {
+    async coordinador(fest, { prueba = false, controles = false, vol = null, de = null } = {}) {
       const festival = await uno('select id,nombre,prueba from voto.festival where id=$1', [fest]);
       prueba &&= festival.prueba; controles &&= festival.prueba;
       return { ahora: +ahora(), prueba, controles, festival: { id: festival.id, nombre: festival.nombre }, cierre: (await uno('select voto.cierre_general($1) c', [fest])).c,
@@ -210,11 +210,12 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
           from voto.voluntario v left join voto.asignacion a on a.voluntario=v.id where v.festival=$1 group by v.id order by v.nombre`, [fest]),
         revisar: await q(`select e.pase,e.funcion,e.hora,e.motivo,v.nombre,o.titulo from voto.escaneo e join voto.voluntario v on v.id=e.voluntario
           join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra where e.estado='revisar' and o.festival=$1 order by e.hora`, [fest]),
-        // Función equivocada: qué escaneó cada quien, y cuántos pases pasarían a cada otra función.
+        // Función equivocada: qué escaneó cada quien. A dónde pasaría cada pase, solo de lo elegido: de todos a la vez, un festival grande tumbaba el panel.
         corregibles: await q(`select x.voluntario,x.de,x.total,f.id a,y.pases,y.horas,y.dudoso
           from (select voluntario,funcion de,count(*)::int total from voto.escaneo where estado in('ok','revisar') and voluntario in(select id from voto.voluntario where festival=$1) group by 1,2) x
-          join voto.estado_funcion f on f.festival=$1 and f.id<>x.de and not f.cancelada cross join lateral
-            (select count(*)::int pases,json_agg(p.hora order by p.hora) horas,bool_or(p.aca) dudoso from voto.por_corregir(x.voluntario,x.de,f.id) p) y order by f.inicio`, [fest]),
+          left join voto.estado_funcion f on x.voluntario=$2 and x.de=$3 and f.festival=$1 and f.id<>x.de and not f.cancelada left join lateral
+            (select count(*)::int pases,json_agg(p.hora order by p.hora) horas,bool_or(p.aca) dudoso from voto.por_corregir(x.voluntario,x.de,f.id) p) y on f.id is not null
+          where exists(select 1 from voto.estado_funcion g where g.festival=$1 and g.id<>x.de and not g.cancelada) order by f.inicio,x.de`, [fest, vol, de]),
         correccion: (await uno(`select c.id::int,c.pases,c.a,v.nombre from voto.correccion c join voto.voluntario v on v.id=c.voluntario
           where not c.deshecha and v.festival=$1 order by c.id desc limit 1`, [fest])) ?? null,
         // Los emails son de todos los festivales: solo se ven los inventados; todos, únicamente en el computador.
