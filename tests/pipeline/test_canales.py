@@ -48,5 +48,15 @@ class Canales(unittest.TestCase):
         self.assertIn('DESECHAR', m(ultimo_post='2026-09-01', fechas={**BIEN['fechas'], 'inicio': '2026-12-01'}))
 
 
+    def test_el_radar_de_2027_entra_sin_preonboarding(self):
+        e = {'clave': 'san-fici', 'estado': 'radar', 'inicio': '2027-02-22', 'id_config': None}
+        hoy = date(2027, 2, 1)
+        r = c.del_radar([e], {'preonboarding': PRE})
+        self.assertEqual([x[:2] for x in c.faltas({'preonboarding': PRE}, hoy, (), r)], [('sanfici2027', 21)])
+        self.assertEqual(c.faltas({'preonboarding': PRE}, hoy, ('sanfici2027',), r), [])
+        self.assertEqual(c.del_radar([e], {'preonboarding': [{'id': 'sanfici2027', 'inicio': '2027-02-22'}]}), [])
+        self.assertEqual(c.del_radar([{**e, 'estado': 'descartado'}], {}), [])
+
+
 if __name__ == '__main__':
     unittest.main()

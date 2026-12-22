@@ -79,5 +79,27 @@ class RadarFuentes(unittest.TestCase):
             self.assertEqual(r.pendientes([e], HOY, 45, d), [])
 
 
+    def test_edicion_2027(self):
+        hoy = datetime.date(2027, 1, 8)
+        e = {'estado': 'radar', 'nombre': 'a', 'inicio': '2027-02-22'}
+        self.assertEqual(r.pendientes([e], hoy, 45)[0][0], 45)
+        self.assertEqual(r.pendientes([e], datetime.date(2027, 1, 7), 45), [])
+        # el campo nuevo manda sobre el viejo, y revive a uno que ya pasó este año
+        e.update(estado='pasado_2026', conclusion='paso', inicio_2026='2026-02-23')
+        self.assertEqual(len(r.pendientes([e], hoy, 45)), 1)
+        self.assertEqual(r.pendientes([{**e, 'inicio': None}], hoy, 45), [])
+        self.assertEqual(r.pendientes([{**e, 'estado': 'descartado'}], hoy, 45), [])
+        for malo in ('2027-02-31', 'feb 2027'):
+            self.assertTrue(r.forma({'inicio': malo}))
+
+    def test_la_edicion_anterior_publicada_no_tapa_la_nueva(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, 'festivals'))
+            j = {'festivalStartStr': '2026-02-23T00:00:00', 'films': [{'title': 'A', 'time': '20:00'}]}
+            json.dump(j, open(os.path.join(d, 'festivals', 'x-2026.json'), 'w'))
+            e = {'estado': 'en_app', 'nombre': 'x', 'id_config': ['x2026'], 'inicio': '2027-02-22'}
+            self.assertEqual(len(r.pendientes([e], datetime.date(2027, 2, 1), 45, d)), 1)
+
+
 if __name__ == '__main__':
     unittest.main()
