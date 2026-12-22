@@ -43,8 +43,24 @@ create table if not exists voto.auditoria(id bigint generated always as identity
   accion text not null, detalle jsonb not null);
 
 create index if not exists escaneo_funcion on voto.escaneo(funcion,estado,hora);
--- Todo supone un solo festival por base: que la base lo exija.
-create unique index if not exists festival_unico on voto.festival((true));
+-- Varios festivales en una misma base. El pase es de la persona y sirve en todos;
+-- obras, funciones, voluntarios, acta y clave de coordinación son de cada festival.
+drop index if exists voto.festival_unico;
+alter table voto.festival add column if not exists clave_hash text unique;
+-- Solo un festival de prueba deja ver los emails y los códigos en el coordinador.
+alter table voto.festival add column if not exists prueba boolean not null default false;
+alter table voto.obra add column if not exists festival text references voto.festival;
+alter table voto.voluntario add column if not exists festival text references voto.festival;
+-- Lo que ya existía es del único festival que había.
+update voto.obra set festival=(select id from voto.festival) where festival is null;
+update voto.voluntario set festival=(select id from voto.festival) where festival is null;
+alter table voto.obra alter column festival set not null;
+alter table voto.voluntario alter column festival set not null;
+create index if not exists obra_festival on voto.obra(festival);
+create index if not exists funcion_obra on voto.funcion(obra);
+create index if not exists voluntario_festival on voto.voluntario(festival);
+create or replace function voto.festival_de(f text) returns text language sql stable as $$
+  select o.festival from voto.funcion x join voto.obra o on o.id=x.obra where x.id=f $$;
 
 -- Horas de una función. Abre 30 min después del fin real estimado, nunca antes del programado.
 create or replace function voto.abre(f text) returns timestamptz language sql stable as $$
@@ -54,7 +70,7 @@ create or replace function voto.abre(f text) returns timestamptz language sql st
 -- Mediodía del día siguiente a la fecha de INICIO, en hora del festival.
 create or replace function voto.cierra(f text) returns timestamptz language sql stable as $$
   select ((x.inicio at time zone t.tz)::date + 1 + time '12:00') at time zone t.tz
-  from voto.funcion x, voto.festival t where x.id=f $$;
+  from voto.funcion x join voto.obra o on o.id=x.obra join voto.festival t on t.id=o.festival where x.id=f $$;
 create or replace function voto.cierra_para(p text, f text) returns timestamptz language sql stable as $$
   select greatest(voto.cierra(f), (select reabre_hasta from voto.escaneo where pase=p and funcion=f)) $$;
 
@@ -68,7 +84,8 @@ begin
   select * into v from voto.voluntario where id=p_vol;
   select * into x from voto.funcion where id=p_funcion;
   select * into pa from voto.pase where id=p_pase;
-  if v.id is null or x.id is null or pa.id is null then return jsonb_build_object('estado','no','motivo','desconocido'); end if;
+  -- Un voluntario solo registra entradas de su festival.
+  if v.id is null or x.id is null or pa.id is null or v.festival is distinct from voto.festival_de(x.id) then return jsonb_build_object('estado','no','motivo','desconocido'); end if;
   if (p_ahora <= voto.cierra(x.id)+interval '6 hours') is not true then return jsonb_build_object('estado','no','motivo','tarde'); end if;
   if pa.creado > x.inicio+interval '20 min' then est:='no'; mot:='pase creado después de la entrada';
   elsif x.cancelada then est:='no'; mot:='función cancelada';
@@ -123,6 +140,11 @@ create or replace function voto.cabe(h timestamptz, f text) returns boolean lang
 -- «aca»: a esa hora la función de origen también estaba abierta, así que la hora sola no prueba el error.
 drop function if exists voto.por_corregir(text,text,text);
 drop function if exists voto.reasignar(text,text,text,timestamptz);
+drop function if exists voto.reasignar(text,text,text,timestamptz,timestamptz,timestamptz);
+drop function if exists voto.deshacer(bigint,timestamptz);
+drop function if exists voto.resolver(text,text,boolean,timestamptz);
+drop function if exists voto.cierre_general();
+drop function if exists voto.acta(timestamptz);
 create function voto.por_corregir(p_vol text, p_de text, p_a text) returns table(pase text, hora timestamptz, aca boolean) language sql stable as $$
   with s as (select e.pase, e.hora, voto.cabe(e.hora,p_de) aca, voto.cabe(e.hora,p_a) alla from voto.escaneo e
     where e.voluntario=p_vol and e.funcion=p_de and e.estado in('ok','revisar'))
@@ -130,15 +152,15 @@ create function voto.por_corregir(p_vol text, p_de text, p_a text) returns table
 
 -- Lo dudoso llega dudoso, salvo que la duda fuera la hora o la puerta y en la función correcta estén bien.
 -- Un rechazo en el destino se respeta.
-create or replace function voto.reasignar(p_vol text, p_de text, p_a text, p_ahora timestamptz, p_desde timestamptz default null, p_hasta timestamptz default null)
+create or replace function voto.reasignar(p_fest text, p_vol text, p_de text, p_a text, p_ahora timestamptz, p_desde timestamptz default null, p_hasta timestamptz default null)
 returns jsonb language plpgsql as $$
 declare a voto.funcion; b voto.funcion; n int; anulados int:=0; recuperados int:=0; hasta timestamptz; puerta boolean; nro bigint;
 begin
   perform pg_advisory_xact_lock(hashtext('voto'));
   select * into a from voto.funcion where id=p_de; select * into b from voto.funcion where id=p_a;
-  if a.id is null or b.id is null or a.id=b.id then return jsonb_build_object('error','función'); end if;
+  if a.id is null or b.id is null or a.id=b.id or p_fest is null or voto.festival_de(a.id)<>p_fest or voto.festival_de(b.id)<>p_fest then return jsonb_build_object('error','función'); end if;
   if b.cancelada then return jsonb_build_object('error','cancelada'); end if;
-  if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
+  if p_ahora >= voto.cierre_general(p_fest) then return jsonb_build_object('error','acta cerrada'); end if;
   create temp table mov on commit drop as select pase from voto.por_corregir(p_vol,p_de,p_a) c
     where (p_desde is null or c.hora>=p_desde) and (p_hasta is null or c.hora<=p_hasta);
   select count(*) into n from mov;
@@ -186,12 +208,12 @@ begin
 end $$;
 
 -- Deshace la última corrección: solo toca los pases que ella movió. Lo votado después en la otra obra queda guardado.
-create or replace function voto.deshacer(p_id bigint, p_ahora timestamptz) returns jsonb language plpgsql as $$
+create or replace function voto.deshacer(p_fest text, p_id bigint, p_ahora timestamptz) returns jsonb language plpgsql as $$
 declare c voto.correccion; misma boolean; n int;
 begin
   perform pg_advisory_xact_lock(hashtext('voto'));
-  if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
-  select * into c from voto.correccion where not deshecha order by id desc limit 1 for update;
+  if p_ahora >= voto.cierre_general(p_fest) then return jsonb_build_object('error','acta cerrada'); end if;
+  select * into c from voto.correccion where not deshecha and voto.festival_de(de)=p_fest order by id desc limit 1 for update;
   if c.id is null or c.id<>p_id then return jsonb_build_object('error','ya cambió'); end if;
   misma := (select x.obra=y.obra from voto.funcion x, voto.funcion y where x.id=c.de and y.id=c.a);
   create temp table antes on commit drop as select * from jsonb_populate_recordset(null::voto.escaneo,c.escaneos);
@@ -227,31 +249,34 @@ begin
 end $$;
 
 -- El acta solo existe cuando ya no puede entrar ni un voto ni un escaneo, y pasó una hora más para revisar los dudosos.
-create or replace function voto.cierre_general() returns timestamptz language sql stable as $$
-  select greatest((select max(voto.cierra(id))+interval '7 hours' from voto.funcion where not cancelada),
-                  (select max(reabre_hasta) from voto.escaneo)) $$;
+create or replace function voto.cierre_general(p_fest text) returns timestamptz language sql stable as $$
+  with f as (select x.id,x.cancelada from voto.funcion x join voto.obra o on o.id=x.obra where o.festival=p_fest)
+  select greatest((select max(voto.cierra(id))+interval '7 hours' from f where not cancelada),
+                  (select max(e.reabre_hasta) from voto.escaneo e join f on f.id=e.funcion)) $$;
 
 create or replace view voto.estado_funcion as
   select f.id, f.obra, f.sala, f.inicio, f.duracion, f.cancelada, f.conteo,
     (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='ok')::int escaneos,
-    (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='revisar')::int por_revisar
-  from voto.funcion f;
+    (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='revisar')::int por_revisar,
+    o.festival
+  from voto.funcion f join voto.obra o on o.id=f.obra;
 create or replace view voto.por_que_no_suma as
   select id, case when cancelada then 'cancelada' when escaneos=0 and por_revisar=0 then 'sin escaneos'
     when por_revisar>0 then 'escaneos por revisar' when conteo is null then 'falta el conteo de asistentes'
     when escaneos>conteo then 'más escaneos que asistentes' end motivo from voto.estado_funcion;
 
-create or replace function voto.acta(p_ahora timestamptz) returns jsonb language plpgsql as $$
+create or replace function voto.acta(p_fest text, p_ahora timestamptz) returns jsonb language plpgsql as $$
 declare r jsonb; t voto.festival; media numeric;
 begin
-  if (p_ahora >= voto.cierre_general()) is not true then return jsonb_build_object('listo',false,'desde',voto.cierre_general()); end if;
-  select * into t from voto.festival;
+  if (p_ahora >= voto.cierre_general(p_fest)) is not true then return jsonb_build_object('listo',false,'desde',voto.cierre_general(p_fest)); end if;
+  select * into t from voto.festival where id=p_fest;
   create temp table val on commit drop as select v.* from voto.voto v
+    join voto.obra b on b.id=v.obra and b.festival=p_fest
     join voto.escaneo e on e.pase=v.pase and e.funcion=v.funcion and e.estado='ok'
     join voto.por_que_no_suma q on q.id=v.funcion and q.motivo is null;
   select avg(puntaje) into media from val;
   with o as (select ob.id,ob.titulo,ob.direccion,count(val.puntaje)::int votos,avg(val.puntaje) prom
-      from voto.obra ob left join val on val.obra=ob.id group by ob.id),
+      from voto.obra ob left join val on val.obra=ob.id where ob.festival=p_fest group by ob.id),
     a as (select *, case when votos>=t.minimo then (votos*prom+t.m*media)/(votos+t.m) end aj from o),
     p as (select *, case when aj is not null then rank() over(order by aj desc nulls last, votos desc) end puesto from a)
   select jsonb_agg(jsonb_build_object('obra',titulo,'direccion',direccion,'votos',case when aj is not null then votos end,
@@ -260,7 +285,7 @@ begin
   drop table val;
   return jsonb_build_object('listo',true,'m',t.m,'minimo',t.minimo,'obras',r,
     'funciones',(select jsonb_agg(jsonb_build_object('funcion',e.id,'escaneos',e.escaneos,'conteo',e.conteo,'no_suma',q.motivo) order by e.inicio)
-      from voto.estado_funcion e join voto.por_que_no_suma q using(id)));
+      from voto.estado_funcion e join voto.por_que_no_suma q using(id) where e.festival=p_fest));
 end $$;
 
 -- A quién toca escribirle ahora: solo a quien entró y no ha votado.
@@ -278,16 +303,62 @@ language sql stable as $$
     and not exists(select 1 from voto.mensaje m where m.pase=b.pase and m.funcion=b.id and m.tipo=k.tipo) $$;
 
 -- El coordinador decide los escaneos dudosos, uno por uno.
-create or replace function voto.resolver(p_pase text, p_funcion text, p_acepta boolean, p_ahora timestamptz)
+create or replace function voto.resolver(p_fest text, p_pase text, p_funcion text, p_acepta boolean, p_ahora timestamptz)
 returns jsonb language plpgsql as $$
 begin
   -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
   perform pg_advisory_xact_lock_shared(hashtext('voto'));
   perform 1 from voto.pase where id=p_pase for update;
-  if p_ahora >= voto.cierre_general() then return jsonb_build_object('error','acta cerrada'); end if;
+  if p_fest is null or voto.festival_de(p_funcion) is distinct from p_fest then return jsonb_build_object('error','no hay nada por revisar'); end if;
+  if p_ahora >= voto.cierre_general(p_fest) then return jsonb_build_object('error','acta cerrada'); end if;
   update voto.escaneo set estado=case when p_acepta then 'ok' else 'no' end, decidido=true where pase=p_pase and funcion=p_funcion and estado='revisar';
   if not found then return jsonb_build_object('error','no hay nada por revisar'); end if;
   insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'resolver',
     jsonb_build_object('pase',p_pase,'funcion',p_funcion,'acepta',p_acepta));
   return jsonb_build_object('ok',true);
 end $$;
+
+-- Un festival nuevo entra entero o no entra. Obras y funciones llevan adelante el nombre corto del festival:
+-- dos festivales pueden tener cada uno su «f1».
+create or replace function voto.crear_festival(p jsonb, p_clave_hash text, p_ahora timestamptz) returns jsonb language plpgsql as $$
+declare f text:=p->>'id';
+begin
+  insert into voto.festival(id,nombre,tz,m,minimo,clave_hash) values(f,p->>'nombre','America/Bogota',10,5,p_clave_hash);
+  insert into voto.obra(id,titulo,direccion,festival) select f||'-'||x.id,x.titulo,x.direccion,f
+    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text);
+  insert into voto.funcion(id,obra,sala,inicio,duracion) select f||'-'||x.id,f||'-'||x.obra,x.sala,x.inicio,x.duracion
+    from jsonb_to_recordset(p->'funciones') x(id text,obra text,sala text,inicio timestamptz,duracion int);
+  insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'crear festival',jsonb_build_object('festival',f));
+  return jsonb_build_object('ok',true);
+exception when unique_violation then return jsonb_build_object('error','ya existe');
+end $$;
+
+-- Dos festivales con el mismo nombre se verían como uno solo.
+create unique index if not exists festival_nombre on voto.festival(lower(nombre));
+-- La base exige lo mismo que las reglas, también para un arreglo hecho a mano: nada une a dos festivales.
+create unique index if not exists funcion_id_obra on voto.funcion(id,obra);
+do $$ begin
+  if not exists(select 1 from pg_constraint where conname='voto_funcion_obra' and conrelid='voto.voto'::regclass) then
+    alter table voto.voto add constraint voto_funcion_obra foreign key(funcion,obra) references voto.funcion(id,obra);
+  end if;
+end $$;
+create or replace function voto.mismo_festival() returns trigger language plpgsql as $$
+declare v text; f text; begin
+  if tg_table_name in('obra','voluntario') then
+    if new.festival is distinct from old.festival then raise exception 'no cambia de festival'; end if; return new;
+  end if;
+  if tg_table_name='funcion' then
+    if (select festival from voto.obra where id=new.obra) is distinct from (select festival from voto.obra where id=old.obra) then raise exception 'otro festival'; end if; return new;
+  end if;
+  select festival into v from voto.voluntario where id=new.voluntario;
+  if tg_table_name='correccion' then
+    if v is distinct from voto.festival_de(new.de) or v is distinct from voto.festival_de(new.a) then raise exception 'otro festival'; end if;
+  elsif v is distinct from voto.festival_de(new.funcion) then raise exception 'otro festival'; end if;
+  return new;
+end $$;
+create or replace trigger mismo before update of festival on voto.obra for each row execute function voto.mismo_festival();
+create or replace trigger mismo before update of festival on voto.voluntario for each row execute function voto.mismo_festival();
+create or replace trigger mismo before update of obra on voto.funcion for each row execute function voto.mismo_festival();
+create or replace trigger mismo before insert or update on voto.asignacion for each row execute function voto.mismo_festival();
+create or replace trigger mismo before insert or update of voluntario,funcion on voto.escaneo for each row execute function voto.mismo_festival();
+create or replace trigger mismo before insert or update of voluntario,de,a on voto.correccion for each row execute function voto.mismo_festival();

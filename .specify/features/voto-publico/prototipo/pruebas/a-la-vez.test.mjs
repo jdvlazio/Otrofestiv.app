@@ -1,7 +1,7 @@
 // Varias conexiones a la vez contra un Postgres real: lo que PGlite (una sola conexión) no puede probar.
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { crear, llavesNuevas } from '../nucleo.mjs'; import { conexion } from '../db-postgres.mjs'; import { prender } from './motor.mjs';
+import { crear, llavesNuevas } from '../nucleo.mjs'; import { conexion } from '../db-postgres.mjs'; import { atar, prender } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`), N = 60; let pg;
 before(async () => { pg = await prender(); }); after(() => pg.apagar(), { timeout: 20000 });
@@ -11,8 +11,8 @@ let abiertas = [];
 async function mundo(x = {}) {
   await Promise.all(abiertas.map(x => x.end({ timeout: 2 }))); abiertas = [];
   let t = H('10T18:00'); const b = await pg.nueva(), llaves = llavesNuevas();
-  const s = await Promise.all([0, 1, 2, 3].map(() => { const c = pg.como(b, 'voto_servidor', { max: 3 }); abiertas.push(c); return crear({ db: conexion(c), llaves, ahora: () => t, ...x }); })), m = s[0];
-  await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`); await m.q(`insert into voto.obra values('A','Obra A','a'),('B','Obra B','b')`);
+  const s = await Promise.all([0, 1, 2, 3].map(() => { const c = pg.como(b, 'voto_servidor', { max: 3 }); abiertas.push(c); return crear({ db: conexion(c), llaves, ahora: () => t, ...x }).then(x => atar(x, 'p')); })), m = s[0];
+  await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5,null,true)`); await m.q(`insert into voto.obra values('A','Obra A','a','p'),('B','Obra B','b','p')`);
   for (const [f, o] of [['f1', 'A'], ['f2', 'B']]) await m.q('insert into voto.funcion(id,obra,sala,inicio,duracion) values($1,$2,$3,$4,90)', [f, o, 'S', H('10T19:00')]);
   await m.q(`insert into voto.pase select 'p'||i,'p'||i||'@x.co','p'||i||'@x.co',$1 from generate_series(1,${N}) i`, [t]);
   const v = await m.invitar('Ana', ['f1', 'f2']), w = await m.invitar('Beto', ['f1', 'f2']), pases = Array.from({ length: N }, (_, i) => `p${i + 1}`);

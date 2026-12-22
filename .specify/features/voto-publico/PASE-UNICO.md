@@ -1,6 +1,6 @@
 # Un solo pase para todos los festivales — análisis (16 dic 2026)
 
-Aprobado por Juan (16 dic). **Publicados en la página de prueba (22 dic):** el QR sin festival, los textos y la tarjeta única. Varios festivales en una misma base: sin hacer. Cuatro revisores independientes y una segunda ronda de réplica con dos de ellos (experiencia y seguridad).
+Aprobado por Juan (16 dic). **Publicados en la página de prueba (22 dic):** el QR sin festival, los textos y la tarjeta única. Varios festivales en una misma base: hecho en el computador el 22 dic, sin publicar. Cuatro revisores independientes y una segunda ronda de réplica con dos de ellos (experiencia y seguridad).
 
 ## Recomendación: una identidad y una sola tarjeta neutra
 - Tarjeta de Wallet: «Otrofestiv · Voto del público» y el QR. Sin nombre ni iniciales (Juan, 16 dic: solo se pide el correo), sin festival ni fechas: no queda vieja.

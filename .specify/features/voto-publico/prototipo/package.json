@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "iniciar": "VOTO_PRUEBA=1 node servidor.mjs",
-    "probar": "node --test pruebas/*.test.mjs && MOTOR=postgres node --test pruebas/reglas.test.mjs && node pruebas/recorrido.mjs && node pruebas/internet.mjs && node pruebas/robots.mjs"
+    "probar": "node --test pruebas/*.test.mjs && MOTOR=postgres node --test pruebas/reglas.test.mjs pruebas/festivales.test.mjs && node pruebas/recorrido.mjs && node pruebas/internet.mjs && node pruebas/robots.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "0.6.1",

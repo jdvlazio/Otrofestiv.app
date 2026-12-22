@@ -87,6 +87,8 @@ td+td,th+th{text-align:right}
 .ficha-accion button{width:100%}
 .funciones{margin-bottom:var(--sp-5)}
 .funciones>.ficha:first-child{border-top:0;padding-top:var(--sp-3)}
+/* El nombre del festival ya separa: la primera obra no repite la línea. */
+.sec-hdr+.ficha{border-top:0}
 .conteo .texto{text-align:left}
 .conteo .pv-btn-later{min-height:44px}
 .ficha .pel-sheet-meta>.pv-btn-later{flex:none;align-self:flex-start;min-height:44px;margin-top:var(--sp-1);padding:0 var(--sp-5)}

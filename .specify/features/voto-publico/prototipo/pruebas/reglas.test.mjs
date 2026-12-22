@@ -3,15 +3,15 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { llavesNuevas, normalizar, red } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { base, POSTGRES } from './motor.mjs';
+import { llavesNuevas, normalizar, red } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { atar, base, POSTGRES } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`); // '10T19:00'
 async function mundo(x = {}) {
   let t = H('10T12:00');
-  const m = await base({ llaves: llavesNuevas(), ahora: () => t, ...x });
+  const m = atar(await base({ llaves: llavesNuevas(), ahora: () => t, ...x }), 'p');
   m.hora = s => { t = H(s); };
-  await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
-  await m.q(`insert into voto.obra values('A','Obra A','a'),('B','Obra B','b')`);
+  await m.q(`insert into voto.festival values('p','P','America/Bogota',10,5,null,true)`);
+  await m.q(`insert into voto.obra values('A','Obra A','a','p'),('B','Obra B','b','p')`);
   // f1 y f4 = obra A; f2 = obra B; f3 cruza la medianoche
   for (const [i, o, h, d] of [['f1', 'A', '10T19:00', 90], ['f2', 'B', '10T19:00', 90], ['f3', 'B', '10T23:30', 100], ['f4', 'A', '11T15:00', 90]])
     await m.q('insert into voto.funcion(id,obra,sala,inicio,duracion) values($1,$2,$3,$4,$5)', [i, o, 'S', H(h), d]);
@@ -95,10 +95,10 @@ test('un QR inventado o alterado no entra', async () => {
   assert.ok(r.resultados.every(x => x.estado === 'no'));
   assert.equal((await m.subir('otro', [])).error, 'invitación');
 });
-test('el QR no lleva festival, persona ni correo, y sigue igual si el festival cambia', async () => {
+test('el QR no lleva festival, persona ni correo, y sirve en otro festival', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'), qr = await m.qrDe(p); m.hora('10T18:50');
   assert.match(qr, /^OV2\|k1\|[0-9a-f]{32}\|[\w-]{86}$/); assert.ok(!qr.includes(p) && !qr.includes('x.co'));
-  await m.q(`update voto.festival set id='otro', nombre='Otro festival'`);
+  await m.q(`update voto.festival set nombre='Otro festival'`);
   assert.equal(await m.qrDe(p), qr); assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:50')).estado, 'ok');
 });
 test('si se cambia el código, el QR anterior deja de servir', async () => {
@@ -294,12 +294,13 @@ test('una base que ya existía recibe las reglas nuevas sin perder datos', { ski
   try {
     const a = await abrir({ dir, llaves });
     await a.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
-    await a.db.exec(`alter table voto.pase drop column qr; insert into voto.pase values('1','a','a',now()),('2','b','b',now()); drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
+    await a.db.exec(`insert into voto.obra values('o','O','D','p'); alter table voto.obra drop column festival cascade; create unique index festival_unico on voto.festival((true)); alter table voto.pase drop column qr; insert into voto.pase values('1','a','a',now()),('2','b','b',now()); drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
       create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text, p_hora timestamptz, p_ahora timestamptz) returns jsonb language sql as $$ select '{"estado":"vieja"}'::jsonb $$;`);
     await a.db.close();
     const b = await abrir({ dir, llaves });
     assert.equal((await b.q('select * from voto.festival')).length, 1);
     assert.equal((await b.uno(`select voto.escanear('x','x','x',now(),now()) r`)).r.motivo, 'desconocido');
+    assert.deepEqual(await b.q('select id,festival from voto.obra'), [{ id: 'o', festival: 'p' }]);
     assert.deepEqual(await b.q('select * from voto.voto_anulado'), []); await b.q('select decidido from voto.escaneo');
     assert.equal((await b.q('select distinct qr from voto.pase')).length, 2);
     await b.db.close();
@@ -327,5 +328,5 @@ test('un voto hecho en otra función sin entrada sí se puede mover: no se bloqu
 });
 test('el conteo tiene tope y los emails con códigos solo se ven en modo prueba', async () => {
   const m = await mundo(); await m.sacar('a@x.co'); assert.equal((await m.conteo('f1', 100000)).error, 'número'); assert.ok(!(await m.conteo('f1', 99999)).error);
-  assert.deepEqual((await m.coordinador()).mensajes, []); assert.ok((await m.coordinador({ prueba: true })).mensajes.length > 0);
+  assert.deepEqual((await m.coordinador()).mensajes, []); assert.ok((await m.coordinador({ prueba: true, controles: true })).mensajes.length > 0);
 });

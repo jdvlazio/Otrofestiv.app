@@ -57,6 +57,7 @@ function mostrar(d) {
   // Lo pendiente va grande y primero; si no hay nada pendiente, la última obra. El resto, en chico.
   const pendiente = f => !f.en_otra && (f.estado === 'espera' || (f.estado === 'abierta' && !f.puntaje)), obras = [...d.funciones].reverse();
   const grandes = obras.some(pendiente) ? obras.filter(pendiente).sort((x, y) => (y.estado === 'abierta') - (x.estado === 'abierta')) : obras.slice(0, 1);
+  const enOrden = [...grandes, ...obras.filter(f => !grandes.includes(f))];
   const linea = t => el('p', { className: 'texto' }, t), boton = (f, clase, t) => el('button', { className: clase, onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, t);
   const estado = f => f.en_otra ? [notaChica(f.puntaje), linea('Ya votaste por esta obra.')]
     : f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Votá ${desde(f.abre)}`)]
@@ -65,7 +66,8 @@ function mostrar(d) {
     : [boton(f, 'auth-send-btn', 'Votar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
   pintar(encabezado(d.festival), vista(seccion('star', 'Voto del público'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
     el('p', { className: 'texto' }, 'Mostralo en la entrada. Al terminar la función, votá desde acá.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet(APPLE), d.google && /Android/.test(navigator.userAgent) && aWallet(GOOGLE)),
-    grandes.map(f => ficha(f, true, estado(f), accion(f))), obras.filter(f => !grandes.includes(f)).map(f => ficha(f, false, estado(f), accion(f))), cerrar()));
+    // Con obras de varios festivales, cada grupo lleva el nombre del suyo; con uno solo, ya está arriba.
+    [...new Set(enOrden.map(f => f.festival))].map(t => [!d.festival && t && seccion('film', t), enOrden.filter(f => f.festival === t).map(f => ficha(f, grandes.includes(f), estado(f), accion(f)))]).flat(2), cerrar()));
 }
 const s = cajon.leer('voto.sesion');
 s ? pase(s) : inscripcion();

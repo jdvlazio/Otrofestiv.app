@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { llavesNuevas, sembrar } from './nucleo.mjs'; import { abrir } from './db-local.mjs';
-import { publicas, coordinacion, atender, TOPE } from './api.mjs'; import { paginas, CSP_ROBOTS } from './paginas.mjs'; import { robots } from './robots.mjs';
+import { publicas, coordinacion, generales, atender, TOPE } from './api.mjs'; import { paginas, CSP_ROBOTS } from './paginas.mjs'; import { robots } from './robots.mjs';
 import { pasarela } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
 
 const aca = r => new URL(r, import.meta.url);
@@ -31,6 +31,7 @@ if (!fs.existsSync(de('llaves.json'))) {
   guardar('llaves.json', JSON.stringify({ privada: l.privada.export({ type: 'pkcs8', format: 'pem' }), secreto: l.secreto, coord: crypto.randomBytes(18).toString('base64url') }));
 }
 const g = JSON.parse(fs.readFileSync(de('llaves.json')));
+if (!g.general) guardar('llaves.json', JSON.stringify(Object.assign(g, { general: crypto.randomBytes(18).toString('base64url') })));
 const privada = crypto.createPrivateKey(g.privada), llaves = { privada, publica: crypto.createPublicKey(privada), secreto: g.secreto };
 if (!fs.existsSync(de(`cert-${ip}.pem`))) execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-days', '90', '-subj', '/CN=Voto prueba',
   '-addext', `subjectAltName=IP:${ip},IP:127.0.0.1,DNS:localhost`, '-addext', 'extendedKeyUsage=serverAuth',
@@ -40,15 +41,22 @@ fs.chmodSync(de(`llave-${ip}.pem`), 0o600);
 let desfase = PRUEBA && fs.existsSync(de('reloj')) ? +fs.readFileSync(de('reloj'), 'utf8') : 0;
 const reloj = ms => { desfase = ms; guardar('reloj', String(ms)); };
 const api = await abrir({ dir: de('db').pathname, llaves, ahora: () => new Date(Date.now() + desfase), url: URL_BASE });
-if (!(await api.q('select 1 from voto.festival')).length) await sembrar(api, api.ahora());
+// La clave del festival de prueba se guarda acá: el enlace del coordinador sigue igual al apagar y prender.
+const claveDe = c => { g.coord = c; guardar('llaves.json', JSON.stringify(g)); };
+if (!(await api.q('select 1 from voto.festival')).length) claveDe(await sembrar(api, api.ahora()));
+await api.q(`update voto.festival set prueba=true where id='prueba'`); // bases locales de antes
+if (await api.festivalDe(g.coord) !== 'prueba') claveDe((await api.nuevaClave('prueba')).clave);
 
+const vaciar = () => api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.pedido,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria');
 async function reiniciar() {
-  await api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.pedido,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria');
-  reloj(0); await sembrar(api, api.ahora()); return { ok: true };
+  // La misma clave de antes: la página del coordinador queda abierta.
+  const { clave_hash: antes } = await api.uno(`select clave_hash from voto.festival where id='prueba'`);
+  await vaciar(); reloj(0); await sembrar(api, api.ahora());
+  await api.q(`update voto.festival set clave_hash=$1 where id='prueba'`, [antes]); return { ok: true };
 }
 // Público ficticio, solo para que el acta tenga con qué probarse. Entra por fuera de las reglas a propósito.
 async function relleno(f) {
-  const x = await api.uno('select * from voto.funcion where id=$1', [f]);
+  const x = await api.uno(`select * from voto.funcion where id=$1 and voto.festival_de(id)='prueba'`, [f]);
   const v = await api.uno('select voluntario id from voto.asignacion where funcion=$1 limit 1', [f]);
   if (!x || !v) return { error: 'primero invita a un voluntario' };
   for (let i = 0; i < 12; i++) {
@@ -80,11 +88,12 @@ if (!robotsSitio !== !robotsSecreta) throw new Error('Faltan VOTO_ROBOTS_SITIO o
 const rutas = { ...publicas(api, robots({ clave: robotsSecreta, sitio: ip })), wallet: b => sesion(b, valeWallet), google: b => sesion(b, enlaceGoogle),
   pase: b => sesion(b, async p => ({ ...await api.verPase(p), wallet: !!armar, google: !!armarGoogle })) };
 const coord = coordinacion(api, { prueba: PRUEBA, controles: PRUEBA, url: URL_BASE });
-if (PRUEBA) Object.assign(coord, {
+// Reloj, relleno y borrar tocan toda la base: solo desde el festival de prueba.
+if (PRUEBA) Object.assign(coord, Object.fromEntries(Object.entries({
   reiniciar, relleno: b => relleno(b.funcion),
   reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
-});
-const responder = atender({ rutas, coord, clave: g.coord }), sitio = paginas({ robots: robotsSitio });
+}).map(([n, hacer]) => [n, (b, f) => f === 'prueba' ? hacer(b) : { error: 'clave' }])));
+const responder = atender({ rutas, coord, general: generales(api, { url: URL_BASE }), clave: g.general, festivalDe: api.festivalDe }), sitio = paginas({ robots: robotsSitio });
 
 https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readFileSync(de(`cert-${ip}.pem`)) }, async (req, res) => {
   const dar = (c, t, cuerpo) => res.writeHead(c, { 'content-type': t, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer', 'x-content-type-options': 'nosniff',

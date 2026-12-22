@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import postgres from 'npm:postgres@4.3.0';
 import { crear } from '../nucleo.mjs';
 import { conexion } from '../db-postgres.mjs';
-import { publicas, coordinacion, atender, igual, TOPE } from '../api.mjs';
+import { publicas, coordinacion, generales, atender, igual, TOPE } from '../api.mjs';
 import { robots, dePrueba } from '../robots.mjs';
 import { correo } from '../correo.mjs';
 
@@ -36,12 +36,14 @@ else if (dePrueba(claveRobots) && !local) throw new Error('VOTO_ROBOTS_SECRETA e
 const humano = robots({ clave: claveRobots, sitio: new URL(origen).hostname });
 let avisoRed = false;
 const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
+// La clave de siempre sigue abriendo solo el festival de prueba.
+await api.heredarClave('prueba', Deno.env.get('VOTO_CLAVE_COORD') || leerla('VOTO_CLAVE_COORD'));
 const responder = atender({
   // La llama una tarea programada, con su propia clave.
   rutas: { ...publicas(api, humano), avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
-  coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }),
-  // Un secreto aparte con este nombre manda sobre el de VOTO_CONFIG: así se renueva sin tocar las otras claves.
-  clave: Deno.env.get('VOTO_CLAVE_COORD') || secreto('VOTO_CLAVE_COORD'),
+  coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }), general: generales(api, { url: origen }), festivalDe: api.festivalDe,
+  // Clave general, opcional: suma festivales y renueva sus claves; sin ella eso queda cerrado. Cada festival coordina con la suya, que está en la base (solo un resumen).
+  clave: leerla('VOTO_CLAVE_GENERAL'),
 });
 
 const fijas = { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', vary: 'Origin' };

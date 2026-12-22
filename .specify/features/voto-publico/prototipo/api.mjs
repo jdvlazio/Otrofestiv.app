@@ -13,16 +13,23 @@ export const publicas = (api, humano) => ({
   boleta: b => api.verBoleta(b.boleta), votar: b => api.votar(b.boleta, b.puntaje),
   lector: b => api.verLector(b.token), escaneos: b => Array.isArray(b.lista) ? api.subir(b.token, b.lista) : { error: 'lista' },
 });
+// Cada ruta recibe el festival que abrió la clave (f), nunca uno que mande la página.
 export const coordinacion = (api, { prueba, controles, url }) => ({
-  ver: () => api.coordinador({ prueba, controles }), acta: () => api.acta(),
-  invitar: async b => { const v = await api.invitar(String(b.nombre || 'Voluntario').slice(0, 60), b.funciones); return { enlace: `${url}/lector.html#${v.token}` }; },
-  baja: async b => { await api.q('update voto.voluntario set activo=false where id=$1', [b.id]); return { ok: true }; },
-  conteo: b => api.conteo(b.funcion, b.conteo), reasignar: b => api.reasignar(b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: b => api.deshacer(b.id),
-  resolver: b => api.resolver(b.pase, b.funcion, b.acepta === true),
+  ver: (b, f) => api.coordinador(f, { prueba, controles }), acta: (b, f) => api.acta(f),
+  invitar: async (b, f) => { const v = await api.invitar(f, String(b.nombre || 'Voluntario').slice(0, 60), b.funciones); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
+  baja: (b, f) => api.baja(f, b.id),
+  conteo: (b, f) => api.conteo(f, b.funcion, b.conteo), reasignar: (b, f) => api.reasignar(f, b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: (b, f) => api.deshacer(f, b.id),
+  resolver: (b, f) => api.resolver(f, b.pase, b.funcion, b.acepta === true),
 });
-// uno/dos: las dos partes de la dirección después de la base (p. ej. «coord/ver»). Sin clave configurada, la coordinación no abre.
-export const atender = ({ rutas, coord, clave }) => async (uno, dos, b, ip) => {
+// Lo de Otrofestiv: sumar festivales y renovar sus claves. Quien la tiene puede entrar a cualquiera renovando su clave (deja afuera a la anterior y queda en el registro): solo la guarda Otrofestiv.
+export const generales = (api, { url }) => {
+  const enlace = r => r.clave ? { enlace: `${url}/coordinador.html#${r.clave}` } : r;
+  return { ver: () => api.festivales(), crear: async b => enlace(await api.crearFestival(b.festival)), clave: async b => enlace(await api.nuevaClave(b.id)) };
+};
+// uno/dos: las dos partes de la dirección después de la base (p. ej. «coord/ver»). Sin clave configurada, lo general no abre.
+export const atender = ({ rutas, coord, general, clave, festivalDe }) => async (uno, dos, b, ip) => {
   if (!b || typeof b !== 'object') return { error: 'ruta' };
-  if (uno === 'coord') return clave && igual(b.clave, clave) && Object.hasOwn(coord, dos) ? coord[dos](b) : { error: 'clave' };
+  if (uno === 'coord') { const f = Object.hasOwn(coord, dos) && await festivalDe(b.clave); return f ? coord[dos](b, f) : { error: 'clave' }; }
+  if (uno === 'general') return clave && igual(b.clave, clave) && Object.hasOwn(general, dos) ? general[dos](b) : { error: 'clave' };
   return Object.hasOwn(rutas, uno) ? rutas[uno](b, ip) : { error: 'ruta' };
 };

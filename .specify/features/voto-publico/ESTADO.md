@@ -121,7 +121,7 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
   - Se publicó en orden: `migracion-qr.sql`, la función y las páginas. Los QR viejos (`OV1`) dejan de servir; el nuevo aparece al abrir la página con conexión.
   - Textos: «Voto del público», «Tu voto cuenta.», «Votar», «tu QR». Tarjeta: Otrofestiv · Voto del público · QR, sin nombre, festival ni fechas. La plantilla real de Google no se tocó.
   - Derivados, aprobados por Juan (22 dic): «Un solo QR para todos los festivales.», «¿Cuánto te gustó?», «Voto guardado», y en el coordinador «QR escaneados», «entradas», «Cuenta para el resultado», «Página del público».
-  - Sin hacer: varios festivales en la misma base (`festival_unico`), que el lector sin conexión conozca los códigos anulados, pantalla para cambiar un código y la línea que dice para qué usa el voto cada festival.
+  - Sin hacer: que el lector sin conexión conozca los códigos anulados, pantalla para cambiar un código y la línea que dice para qué usa el voto cada festival.
   - Probado: 58 pruebas de reglas y los guiones de pantalla, también a 320 y 430. Falta un Android real.
 - Ensayo completo en internet (22 dic): **bien**, con el QR de Juan. El lector del voluntario leyó el QR («Obra de prueba A», e3, 12:26:40, válido, recibido en el momento) y Juan votó a las 12:29; el voto quedó en la base unido a esa entrada.
   - Para no esperar, se corrieron 40 minutos hacia atrás la función e3 y ese escaneo, solo en los datos de prueba. La espera normal (duración + 30 min) no se vivió en tiempo real.
@@ -138,4 +138,11 @@ Ensayo: sí, con los arreglos. Piloto con personas reales: todavía no.
 - Autorización de datos personales (sin revisar la ley), plazo de borrado, no guardar códigos en claro, `voto` en el respaldo.
 - Alojamiento que permita servicios comerciales y encabezados propios (Cloudflare Pages es candidato).
 
+- Varios festivales en una misma base (22 dic): **hecho y probado en el computador, sin publicar**.
+  - Un solo QR y un solo email por persona. Obras, funciones, voluntarios, acta, cierre y clave de coordinación son de cada festival; el festival sale de la clave, nunca de lo que mande la página. La base también rechaza unir dos festivales a mano.
+  - En la página del público, con obras de un solo festival el nombre va arriba; con varios, encima de cada grupo.
+  - `VOTO_CLAVE_COORD` (la de siempre) sigue abriendo solo el festival de prueba. Sumar festivales y renovar claves (`general/ver|crear|clave`) pide otra, `VOTO_CLAVE_GENERAL`, que todavía no existe: sin ella esa parte queda cerrada. No hay pantalla para eso. Solo hora de Colombia.
+  - Publicar, en este orden: `migracion-festivales.sql` con el coordinador cerrado y sin funciones en curso (bloquea las tablas; si no puede en 5 s falla entera y se repite), función, páginas. Entre la migración y la función el público sigue bien y solo se cae el coordinador; al revés, el QR da error. Antes, confirmar que el festival de internet tiene id `prueba`.
+  - Revisión independiente: sin fugas entre festivales. Corregido lo que señaló (bloqueo de la migración, clave general aparte, emails reales nunca a la vista en internet, pruebas que pasaban por otro motivo, base local vieja).
+  - Por decidir antes de tener dos festivales a la vez: el tope de 80 códigos por día es uno solo para todos.
 - Pase único: análisis y recomendación en `PASE-UNICO.md` (16 dic). Juan decidió el nombre «Voto del público» y separar calificar (Diario) de votar (festival). Dibujo de la tarjeta y las pantallas mostrado a Juan; hecho en el computador, sin publicar.

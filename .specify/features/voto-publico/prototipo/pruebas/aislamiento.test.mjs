@@ -25,7 +25,7 @@ test('solo voto_servidor entra a voto, y no lee la app ni borra el registro', as
   const db = await base();
   for (const r of ['anon', 'authenticated', 'service_role']) {
     await db.exec('reset role; set role ' + r);
-    await no(db, 'select * from voto.pase'); await no(db, 'select voto.cierre_general()'); await no(db, 'select * from voto.pedido');
+    await no(db, 'select * from voto.pase'); await no(db, `select voto.cierre_general('a')`); await no(db, 'select * from voto.pedido');
   }
   await db.exec('reset role; set role voto_servidor');
   await db.query('select * from voto.pase');
@@ -41,13 +41,29 @@ test('si el rol ya existe, la migración falla entera', async () => {
   assert.equal((await db.query("select to_regnamespace('voto') n")).rows[0].n, null);
 });
 
-test('sin funciones o sin festival no hay acta ni se vota', async () => {
+test('sin funciones no hay acta, y toda obra es de un festival', async () => {
   const db = await base();
   const j = async q => (await db.query(`select ${q} r`)).rows[0].r;
-  assert.equal((await j('voto.acta(now())')).listo, false);
-  await db.exec(`insert into voto.obra values('o','O','D'); insert into voto.funcion values('f','o','S',now()-interval '5 hours',90);
-    insert into voto.pase values('p','a@x.test','a@x.test',now()-interval '1 day')`);
-  assert.equal((await j("voto.votar('p','f',5,now())")).error, 'cerrado');
-  await db.exec("insert into voto.festival values('a','A','America/Bogota',10,5)");
-  await assert.rejects(db.exec("insert into voto.festival values('b','B','America/Bogota',10,5)"), /festival_unico/);
+  assert.equal((await j("voto.acta('a',now())")).listo, false);
+  await assert.rejects(db.exec("insert into voto.obra values('o','O','D')"), /null value/);
+  await db.exec("insert into voto.festival values('a','A','America/Bogota',10,5),('b','B','America/Bogota',10,5)");
+  assert.equal((await j("voto.acta('a',now())")).listo, false);
+});
+
+// La base de internet, con sus datos: recibe varios festivales sin perder nada, sin abrir puertas y sin quedar a medias.
+test('la migración de varios festivales entra sobre lo ya publicado', async () => {
+  const viejo = (f, r = 'e27259743') => execFileSync('git', ['show', `${r}:./${f}`], { cwd: new URL('..', import.meta.url), encoding: 'utf8' });
+  const nueva = execFileSync('node', [new URL('../migracion.mjs', import.meta.url).pathname, 'festivales'], { encoding: 'utf8' });
+  assert.equal(fs.readFileSync(new URL('../migracion-festivales.sql', import.meta.url), 'utf8'), nueva);
+  const db = new PGlite(); await db.exec('create role anon; create role authenticated; create role service_role');
+  for (const f of ['migracion-propuesta.sql', 'migracion-limites.sql']) await db.transaction(tx => tx.exec(viejo(f)));
+  await db.exec(`insert into voto.festival values('prueba','P','America/Bogota',10,5); insert into voto.obra values('o','O','D'); insert into voto.funcion values('f','o','S',now(),90);
+    insert into voto.voluntario values('v','V','h'); insert into voto.pase values('p','a','a',now()-interval '1 day'); insert into voto.escaneo values('p','f','v',now(),now(),'ok'); insert into voto.voto values('p','o','f',4,now())`);
+  for (const _ of [1, 2]) await db.transaction(tx => tx.exec(nueva));
+  const uno = async s => (await db.query(s)).rows[0];
+  assert.deepEqual(await uno(`select o.festival a,v.festival b,t.prueba from voto.obra o,voto.voluntario v,voto.festival t`), { a: 'prueba', b: 'prueba', prueba: true });
+  assert.equal((await uno('select puntaje from voto.voto')).puntaje, 4); assert.ok((await uno(`select voto.cierre_general('prueba') c`)).c);
+  assert.deepEqual((await db.query(`select p.oid::regprocedure::text f from pg_proc p where pronamespace='voto'::regnamespace and (proconfig is null or has_function_privilege('anon',p.oid,'execute') or not has_function_privilege('voto_servidor',p.oid,'execute'))`)).rows, []);
+  assert.deepEqual((await db.query(`select proname from pg_proc where pronamespace='voto'::regnamespace group by 1 having count(*)>1`)).rows, [], 'no queda una versión vieja de ninguna regla');
+  await db.exec('set role anon'); await no(db, 'select * from voto.festival');
 });

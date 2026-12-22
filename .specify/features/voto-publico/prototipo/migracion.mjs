@@ -6,6 +6,11 @@ const cambiar = (s, a, b) => { if (!s.match(a)) throw Error('no encontré ' + a)
 if (process.argv[2] === 'limites') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n' + leer('limites.sql') + '\n' + leer('aislar.sql')); process.exit(); }
 // Con «qr»: el código del QR para la base ya instalada, node migracion.mjs qr > migracion-qr.sql
 if (process.argv[2] === 'qr') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n' + leer('esquema.sql').match(/^alter table voto\.pase add column .*$/m)[0] + '\n'); process.exit(); }
+// Con «festivales»: varios festivales en la base ya instalada, node migracion.mjs festivales > migracion-festivales.sql
+// Lleva todas las reglas (se pueden aplicar de nuevo) y los permisos. Entra entera o no entra.
+if (process.argv[2] === 'festivales') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n'
+  // Primero todas las tablas a la vez: si alguien las está usando, espera poco y falla entera, sin trabarse a medias. Se puede repetir.
+  + `set local lock_timeout='5s';\nlock table voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria in access exclusive mode;\n` + leer('esquema.sql') + "\nupdate voto.festival set prueba=true where id='prueba';\n" + leer('aislar.sql')); process.exit(); }
 let e = cambiar(leer('esquema.sql'), /^drop function if exists [^;]*;[ \t]*\n?/gim, '');
 e = cambiar(e, /create schema if not exists voto/i, 'create schema voto');
 // Si el rol ya existiera, que falle: nunca heredar permisos viejos.
