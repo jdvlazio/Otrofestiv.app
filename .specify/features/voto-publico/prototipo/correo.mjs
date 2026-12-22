@@ -38,7 +38,7 @@ export function cartaRecordatorio(obras, hasta) {
   const titulo = 'Tu voto cuenta', cierre = `Tenés hasta ${hasta}.`, ajeno = 'Te escribimos porque entraste a la sala\ny todavía no votaste.', varias = obras.length > 1;
   const boton = enlace => `<a href="${seguro(enlace)}" style="display:block;text-decoration:none;border-radius:8px;overflow:hidden;background-color:${TINTAS.c}" class="b"><div class="w"><div class="n"><div class="d" style="${LETRA};font-size:16px;line-height:24px;font-weight:800;padding:12px 0;text-align:center;color:#000000">Votar</div></div></div></a>`;
   return { subject: varias ? `Te faltan ${obras.length} obras por votar` : `¿Cuánto te gustó ${limpio(obras[0].titulo)}?`,
-    text: `Otrofestiv\n\n${titulo}\n\n${cierre}\n\n${obras.map(o => `¿Cuánto te gustó ${limpio(o.titulo)}?`).join('\n')}\n\n${ajeno}\n`,
+    text: `Otrofestiv\n\n${titulo}\n\n${cierre}\n\n${obras.map(o => `¿Cuánto te gustó ${limpio(o.titulo)}?\nVotar`).join('\n\n')}\n\n${ajeno}\n`,
     html: hoja(titulo, fila(letra(cierre, 't', 'font-size:16px;line-height:24px'), 'padding:0 12px 24px')
       + obras.map((o, i) => (i ? fila('', 'height:16px;line-height:16px;font-size:0') : '') + caja(letra(`¿Cuánto te gustó ${seguro(o.titulo)}?`, 't', 'font-size:16px;line-height:24px;font-weight:600') + '<div style="height:16px;line-height:16px;font-size:0"></div>' + boton(o.enlace), 'padding:16px')).join('')
       + fila(letra(ajeno.replace('\n', '<br>'), 's', 'font-size:14px;line-height:24px'), 'padding:24px 12px 0')) };
