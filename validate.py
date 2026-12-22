@@ -7797,6 +7797,34 @@ try:
 except Exception as _e:
     fail(check, f'no pudo medirse: {_e}')
 
+check = 'asset-peso'
+# Una imagen NUEVA no entra con más de 400 KB (22 dic 2026). Los assets son 436 de
+# los 509 MB del repo y Pages recomienda no pasar de 1 GB; un afiche de 780×1170
+# pesa 170 KB de mediana, y «Sin la luz» se publicó con 2,4 MB que baja cada
+# teléfono. Solo las nuevas: una ya publicada no se puede pisar (asset-write-once).
+try:
+    import subprocess as _spp
+    _nv = _spp.run(['git', 'diff', '--name-only', '-z', '--no-renames', '--diff-filter=A', 'origin/main...HEAD', '--', 'assets/'],
+                   capture_output=True, text=True, timeout=60)
+    _st = _spp.run(['git', 'ls-files', '-z', '--others', '--exclude-standard', '--', 'assets/'],
+                   capture_output=True, text=True, timeout=60)
+    _ix = _spp.run(['git', 'diff', '--cached', '--name-only', '-z', '--no-renames', '--diff-filter=A', '--', 'assets/'],
+                   capture_output=True, text=True, timeout=60)
+    if _nv.returncode or _st.returncode or _ix.returncode:
+        warn(check, f'no se pudo comparar contra origin/main: {(_nv.stderr or _st.stderr or _ix.stderr or "").strip()[:100]}')
+    else:
+        _pes = sorted({f for f in (_nv.stdout + _st.stdout + _ix.stdout).split('\0')
+                       if re.search(r'\.(jpe?g|png|webp|gif|avif)$', f, re.I)
+                       and os.path.isfile(f) and os.path.getsize(f) > 400_000})
+        if _pes:
+            fail(check, f'{len(_pes)} imagen(es) nueva(s) de más de 400 KB — achicala antes de publicarla: '
+                        'sips -Z 1170 -s format jpeg -s formatOptions 80 <archivo> --out <archivo .jpg> · '
+                        + ', '.join(f'{f} ({os.path.getsize(f) // 1000} KB)' for f in _pes[:6]))
+        else:
+            ok(check, 'ninguna imagen nueva pasa de 400 KB')
+except Exception as _e:
+    fail(check, f'no pudo medirse: {_e}')
+
 check = 'renombre-no-se-borra'
 # Un renombre de <fid>-titulos-anteriores.json es lo que deja a la app mover lo
 # que el usuario guardó bajo el título viejo. Si una edición lo saca, quien
