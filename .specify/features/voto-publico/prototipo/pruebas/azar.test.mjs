@@ -231,8 +231,8 @@ async function correr(n) {
         m.push(suyas.map(i => [i, M.entradas(i, 'ok').length, M.entradas(i, 'revisar').length, M.motivo(i), M.funciones[i].cierra]), suyas.reduce((s, i) => s + M.entradas(i, 'revisar').length, 0), pares);
       }
       for (let p = 0; p < n.pases.length; p++) {
-        b.push((await api.verPase(P(p))).funciones.map(f => [num(f.id), f.estado, f.puntaje, f.en_otra]).sort((x, y) => x[0] - y[0]));
-        m.push([...M.esc.values()].filter(e => e.p === p && e.estado === 'ok' && !M.funciones[e.f].cancelada).sort((x, y) => x.f - y.f).map(({ f }) => { const v = M.voto.get(`${p}|${M.funciones[f].obra}`); return [f, a.t < M.abre(f) ? 'espera' : a.t < M.cierraPara(p, f) ? 'abierta' : 'cerrada', v?.n ?? null, !!v && v.f !== f && M.esc.get(`${p}|${v.f}`)?.estado === 'ok']; }));
+        b.push((await api.verPase(P(p))).funciones.map(f => [num(f.id), f.estado, f.puntaje, f.en_otra, f.entrada]).sort((x, y) => x[0] - y[0]));
+        m.push([...M.esc.values()].filter(e => e.p === p && (e.estado !== 'no' || e.dec) && !M.funciones[e.f].cancelada).sort((x, y) => x.f - y.f).map(({ f, estado: entrada }) => { const v = M.voto.get(`${p}|${M.funciones[f].obra}`); return [f, a.t < M.abre(f) ? 'espera' : a.t < M.cierraPara(p, f) ? 'abierta' : 'cerrada', v?.n ?? null, !!v && v.f !== f && M.esc.get(`${p}|${v.f}`)?.estado === 'ok', entrada]; }));
       }
       return [b, m];
     },

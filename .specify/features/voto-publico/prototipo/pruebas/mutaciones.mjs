@@ -26,6 +26,8 @@ const roturas = [
   ['sin tope por día', L, '>=p_max_dia then', '>=p_max_dia*1000 then'],
   ['recordatorio a quien ya votó', E, 'and not exists(select 1 from voto.voto v where v.pase=e.pase and v.obra=f.obra)\n        and not exists(select 1 from voto.mensaje', 'and not exists(select 1 from voto.mensaje'],
   ['recordatorios sin tope', E, 'n:=least(60, p_dia-', 'n:=least(60, 1000+p_dia-'],
+  ['la entrada por revisar no se ve', N, "e.estado in('ok','revisar') or", "e.estado='ok' or"],
+  ['la entrada rechazada desaparece', N, " or (e.estado='no' and e.decidido)", ''],
   ['la clave general abierta', A, 'return clave && igual(b.clave, clave) &&', 'return clave &&'],
 ].filter(r => r[0].includes(process.argv[2] ?? ''));
 // Primero, sin romper nada: si algo ya falla, cualquier rotura parecería detectada.

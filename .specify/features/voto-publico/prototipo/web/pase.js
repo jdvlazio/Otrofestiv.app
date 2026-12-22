@@ -1,4 +1,4 @@
-import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, notaChica, vacio, cargando, alDia } from '/comun.js';
+import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, porConfirmar, notaChica, vacio, cargando, alDia, SIN_CONFIRMAR } from '/comun.js';
 import { control } from '/robots.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
@@ -56,14 +56,18 @@ function mostrar(d) {
   const q = qrcode(0, 'M'); q.addData(d.qr); q.make();
   const marco = el('div', { className: 'qr', role: 'img', 'aria-label': 'Tu QR para votar' }); marco.innerHTML = q.createSvgTag({ scalable: true, margin: 0 });
   // Lo pendiente va grande y primero; si no hay nada pendiente, la última obra. El resto, en chico.
-  const pendiente = f => !f.en_otra && (f.estado === 'espera' || (f.estado === 'abierta' && !f.puntaje)), obras = [...d.funciones].reverse();
+  const pendiente = f => !f.en_otra && f.entrada !== 'no' && (f.estado === 'espera' || (f.estado === 'abierta' && !f.puntaje)), obras = [...d.funciones].reverse();
   const grandes = obras.some(pendiente) ? obras.filter(pendiente).sort((x, y) => (y.estado === 'abierta') - (x.estado === 'abierta')) : obras.slice(0, 1);
   const enOrden = [...grandes, ...obras.filter(f => !grandes.includes(f))];
   const linea = t => el('p', { className: 'texto' }, t), boton = (f, clase, t) => el('button', { className: clase, onclick: () => { location.href = `/votar.html#${f.boleta}`; } }, t);
-  const estado = f => f.en_otra ? [notaChica(f.puntaje), linea('Ya votaste por esta obra.')]
+  // Entrada por revisar: se vota igual, y el voto cuenta si la coordinación la acepta.
+  const cuenta = () => el('p', { className: 'texto con-corte' }, SIN_CONFIRMAR);
+  const estado = f => f.entrada === 'no' ? [linea('No registramos tu entrada.')]
+    : f.entrada === 'revisar' && !f.en_otra && (f.puntaje || f.estado !== 'cerrada') ? [f.puntaje ? notaChica(f.puntaje) : porConfirmar(), f.estado === 'espera' ? linea(`Votá ${desde(f.abre)}`) : cuenta()]
+    : f.en_otra ? [notaChica(f.puntaje), linea('Ya votaste por esta obra.')]
     : f.estado === 'espera' ? [confirmado('Entrada registrada'), linea(`Votá ${desde(f.abre)}`)]
     : f.estado === 'cerrada' ? [f.puntaje && notaChica(f.puntaje), linea('Votación cerrada')] : f.puntaje && [notaChica(f.puntaje)];
-  const accion = f => !f.en_otra && f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
+  const accion = f => !f.en_otra && f.entrada !== 'no' && f.estado === 'abierta' && (f.puntaje ? [boton(f, 'pv-btn-later', 'Cambiar')]
     : [boton(f, 'auth-send-btn', 'Votar'), linea(`Hasta el ${dia(f.cierra)} ${alas(f.cierra)}`)]);
   pintar(encabezado(d.festival), vista(seccion('star', 'Voto del público'), el('div', { className: 'bloque pase' }, el('p', { className: 'texto' }, d.correo), marco,
     el('p', { className: 'texto' }, 'Mostralo en la entrada. Al terminar la función, votá desde acá.'), d.wallet && /iPhone/.test(navigator.userAgent) && aWallet(APPLE), d.google && /Android/.test(navigator.userAgent) && aWallet(GOOGLE)),

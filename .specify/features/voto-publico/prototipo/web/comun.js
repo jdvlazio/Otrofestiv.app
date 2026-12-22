@@ -64,4 +64,7 @@ export const ficha = (f, grande, estado, accion) => el('article', { className: `
   grande && accion && el('div', { className: 'ficha-accion' }, accion));
 // Mientras llega la primera respuesta: aparece solo si tarda (estilo.css).
 export const cargando = () => el('p', { className: 'texto cargando', role: 'status' }, 'Cargando…');
+// Dicho igual en el QR y en la hoja de votar. El corte va antes del verbo.
+export const SIN_CONFIRMAR = 'Tu voto cuenta cuando\nconfirmemos tu entrada.';
+export const porConfirmar = () => el('div', { className: 'confirmado por-confirmar' }, icono('clock'), 'Entrada por confirmar');
 export const confirmado = t => el('div', { className: 'confirmado' }, icono('check'), t);

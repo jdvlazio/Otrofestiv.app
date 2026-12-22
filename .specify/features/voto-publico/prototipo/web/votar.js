@@ -1,4 +1,4 @@
-import { $, pedir, el, alas, desde, dia, encabezado, icono, boletaPoster, estrella, nota, vacio, cargando } from '/comun.js';
+import { $, pedir, el, alas, desde, dia, encabezado, icono, boletaPoster, estrella, nota, vacio, cargando, SIN_CONFIRMAR } from '/comun.js';
 const app = $('#app'), boleta = location.hash.slice(1); let elegido = 0, ultima = null;
 const pintar = (...n) => app.replaceChildren(encabezado(), ...n.filter(Boolean));
 // La misma hoja de calificar de la app, con estrellas enteras.
@@ -28,7 +28,7 @@ async function ver(aviso, abrir, guardada, conocida) {
   if (d.error) return pintar(vacio('link', 'El enlace no funciona', 'Abrilo desde el mensaje que te enviamos.'));
   ultima = d; const sinEntrada = d.entrada === 'no', falta = d.puntaje && d.entrada !== 'ok', abierta = d.estado === 'abierta' && !d.en_otra && !sinEntrada; elegido ||= d.puntaje || 0;
   const mensaje = aviso ?? (d.estado === 'cancelada' ? 'Función cancelada' : d.en_otra ? 'Ya votaste por esta obra.' : sinEntrada ? 'No registramos tu entrada.'
-    : d.estado === 'espera' ? `Votá ${desde(d.abre)}` : !abierta ? 'Votación cerrada' : falta ? 'Falta confirmar tu entrada.'
+    : d.estado === 'espera' ? `Votá ${desde(d.abre)}` : falta ? SIN_CONFIRMAR : !abierta ? 'Votación cerrada'
     : d.puntaje ? `Podés cambiar tu voto\nhasta el ${dia(d.cierra)} ${alas(d.cierra)}` : `Hasta el ${dia(d.cierra)} ${alas(d.cierra)}`);
   const fondo = () => pintar(vacio(d.puntaje ? nota(d.puntaje) : 'star', d.titulo, mensaje, guardada && el('p', { className: 'empty-state-sub guardada', role: 'status' }, 'Voto guardado'), el('p', { className: 'empty-state-sub' }, d.correo),
     abierta && el('button', { className: d.puntaje ? 'empty-state-cta-sec' : 'empty-state-cta', onclick: mostrar }, d.puntaje ? 'Cambiar' : 'Votar')));
@@ -40,7 +40,7 @@ async function ver(aviso, abrir, guardada, conocida) {
 async function votar(n) {
   document.querySelectorAll('.pv-rating-sheet button,.pv-range').forEach(b => { b.disabled = true; });
   let r; try { r = await pedir('votar', { boleta, puntaje: n }); } catch { return ver('Sin conexión. Intentá de nuevo.', false, false, ultima); }
-  if (r.ok) { ultima = { ...ultima, puntaje: n, entrada: r.pendiente ? 'revisar' : 'ok' }; return ver(undefined, false, !r.pendiente); }
+  if (r.ok) { ultima = { ...ultima, puntaje: n, entrada: r.pendiente ? 'revisar' : 'ok' }; return ver(undefined, false, true); }
   // Algo cambió con la hoja abierta: la pantalla dice en qué quedó, sin invitar a reintentar lo que ya no se puede.
   const cambio = { cerrado: { estado: 'cerrada' }, cancelada: { estado: 'cancelada' }, ya_voto_obra: { en_otra: true }, sin_entrada: { entrada: 'no' } }[r.error];
   ultima = { ...ultima, ...cambio }; elegido = ultima.puntaje || 0;

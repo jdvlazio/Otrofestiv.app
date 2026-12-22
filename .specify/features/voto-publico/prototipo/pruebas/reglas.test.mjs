@@ -349,6 +349,16 @@ test('la obra ya votada en otra función lo dice en el pase y en la boleta', asy
   assert.deepEqual((await m.verPase(p)).funciones.map(f => [f.id, f.puntaje, f.en_otra]), [['f1', 4, false], ['f4', 4, true]]);
   const b = await m.verBoleta(m.boleta(p, 'f4')); assert.deepEqual([b.puntaje, b.en_otra, b.entrada], [4, true, 'ok']); assert.equal((await m.voto(p, 'f4', 1)).error, 'ya_voto_obra');
 });
+test('una entrada por revisar se ve en el QR, deja votar y cuenta al aceptarla; rechazada, lo dice', async () => {
+  const m = await mundo(), [p, r, s] = await m.pases(3), ve = async x => (await m.verPase(x)).funciones.map(f => [f.id, f.estado, f.puntaje, f.entrada]);
+  m.hora('10T19:30'); for (const x of [p, r]) assert.equal((await m.escanear(m.beto, 'f1', x, '10T19:00')).estado, 'revisar');
+  assert.deepEqual(await ve(p), [['f1', 'espera', null, 'revisar']]); assert.deepEqual(await ve(s), [], 'sin escaneo no aparece nada');
+  m.hora('10T21:30'); for (const x of [p, r]) assert.deepEqual(await m.votar((await m.verPase(x)).funciones[0].boleta, 4), { ok: true, pendiente: true });
+  assert.deepEqual(await ve(p), [['f1', 'abierta', 4, 'revisar']]);
+  await m.resolver(p, 'f1', true); await m.resolver(r, 'f1', false);
+  assert.deepEqual(await ve(p), [['f1', 'abierta', 4, 'ok']]); assert.deepEqual(await ve(r), [['f1', 'abierta', 4, 'no']]); assert.equal((await m.voto(r, 'f1', 5)).error, 'sin_entrada');
+  await m.conteo('f1', 1); m.hora('12T23:00'); assert.equal((await m.acta()).funciones.find(f => f.funcion === 'f1').escaneos, 1, 'solo suma la aceptada');
+});
 test('un voto hecho en otra función sin entrada sí se puede mover: no se bloquea', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T22:00'); assert.equal((await m.voto(p, 'f1', 4)).pendiente, true);
   assert.deepEqual([(await m.verBoleta(m.boleta(p, 'f1'))).puntaje, (await m.verBoleta(m.boleta(p, 'f1'))).entrada], [4, null], 'lo que falta confirmar se sabe al recargar');

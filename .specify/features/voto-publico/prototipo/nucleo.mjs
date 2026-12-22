@@ -121,9 +121,10 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const p = await uno('select id,correo from voto.pase where id=$1', [pase]);
       const t = ahora();
       const funciones = await q(`select f.id,o.titulo,o.direccion,f.sala,f.inicio,voto.abre(f.id) abre,voto.cierra_para(e.pase,f.id) cierra,
-          v.puntaje,${EN_OTRA},t.nombre festival from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra join voto.festival t on t.id=o.festival
+          v.puntaje,${EN_OTRA},e.estado entrada,t.nombre festival from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra join voto.festival t on t.id=o.festival
           left join voto.voto v on v.pase=e.pase and v.obra=f.obra
-        where e.pase=$1 and e.estado='ok' and not f.cancelada order by f.inicio`, [pase]);
+        -- La dudosa también se ve, y la que rechazó la coordinación: si no, la persona no sabría qué pasó.
+        where e.pase=$1 and (e.estado in('ok','revisar') or (e.estado='no' and e.decidido)) and not f.cancelada order by f.inicio`, [pase]);
       // El nombre va arriba solo si todo es de un mismo festival; con varios, cada obra dice el suyo.
       const suyos = new Set(funciones.map(f => f.festival));
       return { correo: p.correo, qr: await qrDe(pase), festival: suyos.size === 1 ? [...suyos][0] : null,
