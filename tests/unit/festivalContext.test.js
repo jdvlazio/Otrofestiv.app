@@ -182,3 +182,15 @@ test('deriveCloudMerge — remoto sin la columna (undefined/null) cae a local', 
   assert.deepStrictEqual(merged.watchlist, ['A'], 'columna remota undefined → local');
   assert.deepStrictEqual(merged.watched, ['B'], 'columna remota null → local');
 });
+
+// Todo lo que _applyCloudRow aplica en memoria tiene que quedar en el teléfono.
+// Faltaba notWatched: lo negado en otro aparato volvía a contar al reabrir (22 dic 2026).
+test('_applyCloudRow persiste cada estado que viene de la nube', () => {
+  const fs = require('node:fs'), path = require('node:path');
+  const leer = p => fs.readFileSync(path.join(__dirname, '../../src', p), 'utf8');
+  const tabla = leer('state/festival-context.js');
+  const cuerpo = leer('controller/persistence.js').split('export function _applyCloudRow')[1].split('\nexport ')[0];
+  const conNube = [...tabla.matchAll(/storage:'(\w+)',\s*cloud:'\w+'/g)].map(m => m[1]);
+  assert.ok(conNube.length >= 9, `solo encontré ${conNube.length} estados con nube`);
+  assert.deepStrictEqual(conNube.filter(n => !cuerpo.includes(`storage.set${n}(`)), []);
+});
