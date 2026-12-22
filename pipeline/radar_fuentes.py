@@ -7,7 +7,8 @@ de abrir no estaba montado: se había mirado una fuente. Sus horas estaban en la
 de su web y en la agenda de Comic Con, el evento anfitrión. "Sin información" se decía sin
 dejar escrito dónde se buscó.
 
-QUÉ GUARDA: en docs/radar-ancla.json, por festival, `inicio_2026` (AAAA-MM-DD) y
+QUÉ GUARDA: en docs/radar-ancla.json, por festival, `inicio` (AAAA-MM-DD, el de la próxima
+edición; `inicio_2026` es el nombre viejo y se sigue leyendo) y
 `fuentes_miradas`: {clase: [{url, fecha, resultado, nota?}]}.
   clases: web, redes, sede (recinto o sala), anfitrion (evento, alcaldía, universidad),
           boleteria, prensa, obras (realizadores, distribuidoras), convocatoria.
@@ -47,6 +48,25 @@ PREMONTAJE = 14     # a esta distancia el festival ya tiene archivo en festivals
 FECHA = re.compile(r'^\d{4}-\d\d-\d\d$')
 
 
+MISMA_EDICION = 180  # días: más lejos que esto, es otra edición
+
+
+def inicio(e):
+    """Primer día de la próxima edición, o None. El campo no lleva el año (22 dic 2026): con
+    `inicio_2026` los festivales de 2027 quedaban fuera de los dos controles, en silencio."""
+    if e.get('inicio'):
+        return str(e['inicio'])
+    viejos = [str(v) for k, v in e.items() if re.match(r'^inicio_20\d\d$', k) and v]
+    return max(viejos) if viejos else None
+
+
+def es_fecha(s):
+    try:
+        return bool(FECHA.match(s)) and bool(datetime.date.fromisoformat(s))
+    except ValueError:
+        return False
+
+
 def huecos(e):
     """Clases sin mirar."""
     m = e.get('fuentes_miradas') or {}
@@ -83,8 +103,9 @@ def propio_leido(e):
 def forma(e):
     """Errores de forma y conclusiones sin respaldo. No depende de la fecha de hoy."""
     err, c = [], e.get('conclusion')
-    if e.get('inicio_2026') and not FECHA.match(str(e['inicio_2026'])):
-        err.append('inicio_2026 no es AAAA-MM-DD')
+    for k, v in e.items():
+        if re.match(r'^inicio(_20\d\d)?$', k) and v and not es_fecha(str(v)):
+            err.append(f'{k} no es AAAA-MM-DD')
     if c is not None and c not in CONCLUSIONES:
         err.append(f'conclusion desconocida: {c}')
     for clase, xs in (e.get('fuentes_miradas') or {}).items():
@@ -128,12 +149,17 @@ def sin_hora(j):
 def pendientes(ents, hoy, dias, repo=REPO):
     out = []
     for e in ents:
-        if e['estado'] not in ('radar', 'en_app') or e.get('conclusion') == 'paso':
+        # `pasado_2026` con un `inicio` nuevo anotado vuelve a contar: es la edición que viene
+        if e['estado'] not in ('radar', 'en_app') and not (e.get('inicio') and e['estado'] != 'descartado'):
             continue
         j = publicado(e, repo)
-        ini = e.get('inicio_2026') or (j and str(j.get('festivalStartStr') or '')[:10])
-        if not ini or not FECHA.match(ini):
+        ini_j = j and str(j.get('festivalStartStr') or '')[:10]
+        ini = inicio(e) or ini_j
+        if not ini or not es_fecha(ini) or (e.get('conclusion') == 'paso' and not e.get('inicio')):
             continue
+        if j and es_fecha(ini_j) and (datetime.date.fromisoformat(ini)
+                                      - datetime.date.fromisoformat(ini_j)).days > MISMA_EDICION:
+            j = None    # lo publicado es la edición anterior: la nueva está sin montar
         falta = (datetime.date.fromisoformat(ini) - hoy).days
         if not 0 <= falta <= dias:
             continue
@@ -171,7 +197,7 @@ def main(argv):
     p = pendientes(ents, hoy, dias)
     for falta, n, que in p:
         print(f'· {n} (en {falta} días): ' + ' · '.join(que))
-    sin = [e['nombre'] for e in ents if e['estado'] == 'radar' and not e.get('inicio_2026')
+    sin = [e['nombre'] for e in ents if e['estado'] == 'radar' and not inicio(e)
            and e.get('conclusion') != 'paso' and e.get('mes') in (hoy.month, hoy.month % 12 + 1)]
     if sin:
         print('· de este mes o el próximo y sin día de inicio anotado: ' + ', '.join(sin))

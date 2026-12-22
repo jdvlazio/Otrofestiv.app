@@ -247,7 +247,7 @@ El radar ya no depende solo del calendario de Proimágenes. Dos archivos version
 
 Medellín Horror Fest llevaba meses en el radar y a un día de abrir no estaba montado: sus
 horas estaban en la revista de su web y en la agenda de Comic Con, el evento anfitrión.
-Desde entonces cada festival lleva en el ancla `inicio_2026`, `fuentes_miradas` (ocho clases:
+Desde entonces cada festival lleva en el ancla `inicio` (primer día de la próxima edición; `inicio_2026` es el nombre viejo), `fuentes_miradas` (ocho clases:
 web, redes, sede, anfitrión, boletería, prensa, obras, convocatoria) y `conclusion`.
 
 - `python3 pipeline/radar_fuentes.py` corre **cada día** en el vigía (09:00). Nombra lo que empieza en 45 días con fuentes sin mirar; lo que hay que releer (cada clase con su fecha: 7 días, o 2 cuando faltan 14 o menos); lo que está a 4 días sin publicar; lo publicado con obras sin hora; y lo de este mes o el próximo sin fecha de inicio.

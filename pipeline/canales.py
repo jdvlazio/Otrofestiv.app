@@ -14,6 +14,8 @@ antes, tiene ficha en `canales` (mismo archivo):
   fechas      {inicio, fin, fuente, publicado}: del propio festival; una ficha de
               convocatoria (Festhome, FilmFreeway) no confirma
   revisado    cuándo se miró
+También entran los del radar (docs/radar-ancla.json) con `inicio` anotado, aunque nadie
+los haya pasado a `preonboarding`; su ficha se llama <clave><año>, p. ej. sanfici2027.
 Con el tiempo se aprieta: a 30 días, una revisión; a 15, otra y con fechas
 confirmadas; a 7, cada 2 días. A 7 días sin canal activo: DESECHAR (decide Juan).
 
@@ -21,20 +23,39 @@ confirmadas; a 7, cada 2 días. A 7 días sin canal activo: DESECHAR (decide Jua
 """
 import json
 import os
+import re
 import sys
 from datetime import date, timedelta
 
 RUTA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ig-vigia-cuentas.json')
+ANCLA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'radar-ancla.json')
 NO_CONFIRMA = ('festhome', 'filmfreeway')
 MUDO_D = 30
 # (días que faltan, días máximos desde la última revisión)
 ESCALONES = ((7, 2), (15, 8), (30, 15))
 
 
-def faltas(cuentas, hoy, publicados=()):
+def del_radar(ents, cuentas):
+    """Festivales del radar con fecha que nadie pasó a `preonboarding` (22 dic 2026)."""
+    from radar_fuentes import es_fecha, inicio
+    ya = {re.sub(r'\W', '', p['id']) + '|' + p['inicio'][:4] for p in cuentas.get('preonboarding', [])}
+    ya |= {re.sub(r'20\d\d$', '', x.split('|')[0]) + '|' + x.split('|')[1] for x in ya}
+    out = []
+    for e in ents:
+        ini = inicio(e)
+        if e['estado'] == 'descartado' or not ini or not es_fecha(ini) \
+                or (e.get('conclusion') in ('paso', 'montado', 'sin_informacion') and not e.get('inicio')):
+            continue
+        ids = [re.sub(r'\W', '', e['clave'])] + [re.sub(r'20\d\d$', '', i) for i in e.get('id_config') or []]
+        if not any(f'{i}|{ini[:4]}' in ya for i in ids):
+            out.append({'id': ids[-1] + ini[:4], 'inicio': ini})
+    return out
+
+
+def faltas(cuentas, hoy, publicados=(), radar=()):
     """[(id, días que faltan, [problemas])] de los festivales por montar a ≤30 días."""
     canales, out, vistos = cuentas.get('canales', {}), [], set()
-    for p in sorted(cuentas.get('preonboarding', []), key=lambda x: x['inicio']):
+    for p in sorted([*cuentas.get('preonboarding', []), *radar], key=lambda x: x['inicio']):
         if p['id'] in vistos or p['id'] in publicados:
             continue
         vistos.add(p['id'])
@@ -84,7 +105,8 @@ def main():
     hoy = date.fromisoformat(sys.argv[sys.argv.index('--hoy') + 1]) if '--hoy' in sys.argv else date.today()
     import ig_vigia   # los que ya están en config los vigila ig_vigia.py
     pub = ig_vigia.festivales_config(open(ig_vigia.CONFIG, encoding='utf-8').read())
-    f = faltas(json.load(open(RUTA, encoding='utf-8')), hoy, pub)
+    cu = json.load(open(RUTA, encoding='utf-8'))
+    f = faltas(cu, hoy, pub, del_radar(json.load(open(ANCLA, encoding='utf-8'))['festivales'], cu))
     for fid, n, mal in f:
         print(f'✗ {fid} (en {n} días): ' + ' · '.join(mal))
     if not f:
