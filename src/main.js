@@ -37,6 +37,7 @@ import { LANGS, t, _applyI18nDOM } from './i18n/i18n.js';
 // ── Step 5: domain/ (funciones puras). Importan config (DEFAULT_DURATION_MIN,
 //   FESTIVAL_BUFFER, FESTIVAL_CONFIG) y leen festival-state vía bridge. El worker
 //   las consume vía fn.toString() (calc.js, sin eval desde el 26 oct); sus copias worker-local se quedan. ──
+import { recapVigente } from './domain/recap-anual.js';
 import { toMin, parseDur, minToStr, _festDate, simNow, simTodayStr, dayFullyPassed, festivalEnded } from './domain/time.js';
 import { _djb2, _titleSeed, _mulberry32, shuffle, scoreFilm, effectiveDuration, screeningPassed, _classifyTodayScreenings, _endedStats, normTitle } from './domain/film.js';
 import { sameEntry, screensConflict, isScreeningBlocked, plannableScreens, sortScreensByStrategy, computeScenarios, verifyPlan } from './domain/schedule.js';
@@ -326,6 +327,7 @@ const ACTION_REGISTRY = {
   submitOTP:        ()    => submitOTP(),
   deleteAccount:    ()    => deleteAccount(),
   signOutAndClose:  ()    => signOutAndClose(),
+  abrirRecapAnual:  ()    => import('./controller/recap-anual.js').then(m=>m.abrirRecapAnual()).catch(e=>{report(e,'recapAnual:abrir');showToast(t('toast_conexion'),'err');}),
 
   // ── G: Composite helpers (Patrones A-J multi-statement) (11) ──
   clearExpandedFilm:    ()      => _setExpandedFilm(''),
@@ -1401,6 +1403,9 @@ state.subscribeRender(
   }
   const _spEl=document.getElementById('otrofestiv-splash');
   if(_spEl&&!_previewFestId){
+    // Enero: «Tu 2026 en festivales» toma el lugar de la frase, y se va sola.
+    if(recapVigente(simNow())) _spEl.querySelector('.splash-tagline').innerHTML=
+      `<button class="splash-recap" id="splash-recap" data-action="abrirRecapAnual"><span data-i18n="ra_titulo_1">${t('ra_titulo_1')}</span> <b data-i18n="ra_titulo_2">${t('ra_titulo_2')}</b>${ICONS.chevronR}</button>`;
     requestAnimationFrame(function(){requestAnimationFrame(function(){
       _spEl.classList.add('splash-anim-in');
       // Hard-floor anti-invisible (lección del subsistema splash): la entrada anima

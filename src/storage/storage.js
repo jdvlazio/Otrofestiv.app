@@ -107,6 +107,13 @@ export const storage = {
   getViewmodes() { try { const r=localStorage.getItem(FESTIVAL_STORAGE_KEY+'viewmodes'); return r?JSON.parse(r):{}; } catch(e) { return {}; } },
   setViewmodes(o) { try { localStorage.setItem(FESTIVAL_STORAGE_KEY+'viewmodes', JSON.stringify(o)); } catch(e) {} },
 
+  // Lo visto en un festival CUALQUIERA, por su prefijo — para el recap del año, que
+  // recorre todos sin entrar a ninguno. Mismas claves que los métodos de arriba.
+  getVistasDe(key) { const j=(k,d)=>{ try { const r=localStorage.getItem(key+k); return (r&&JSON.parse(r))||d; } catch(e) { return d; } };
+    return {watched:new Set(j('watched',[])), notWatched:new Set(j('notWatched',[])), watchedMeta:j('wmeta',{}), ratings:j('ratings',{}), savedAgenda:j('saved',null)}; },
+  setVistasDe(key, e) { try { localStorage.setItem(key+'watched', JSON.stringify([...e.watched])); localStorage.setItem(key+'notWatched', JSON.stringify([...e.notWatched]));
+    localStorage.setItem(key+'wmeta', JSON.stringify(e.watchedMeta)); localStorage.setItem(key+'ratings', JSON.stringify(e.ratings)); } catch(err) {} },
+
   // ── Cloud-sync metadata (F0 — multi-dispositivo) ──
   // cloud_synced_at: el updated_at de la última fila que este dispositivo empujó
   //   o bajó con éxito. cloud_dirty: hay mutaciones locales aún sin subir.

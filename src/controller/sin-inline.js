@@ -16,7 +16,7 @@
 // en bucle. Y la imagen que falló o cargó ANTES de entrar al documento (armada
 // en un contenedor suelto) no avisa a `document`: un MutationObserver la
 // revisa al insertarse (complete + naturalWidth).
-import { _posterErr, _cortoSheetPosterErr, _edPosterErr } from './poster-err.js';
+import { _posterErr, _cortoSheetPosterErr, _edPosterErr, _recapPosterErr } from './poster-err.js';
 
 const AL_FALLAR = {
   ocultar: img => { img.style.visibility = 'hidden'; },
@@ -24,6 +24,7 @@ const AL_FALLAR = {
   poster:  _posterErr,
   corto:   _cortoSheetPosterErr,
   ed:      _edPosterErr,
+  recap:   _recapPosterErr,
 };
 const AL_CARGAR = { mostrar: img => { img.style.opacity = '1'; } };
 

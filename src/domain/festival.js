@@ -191,24 +191,33 @@ export function planRecap(){
 }
 
 export function festivalRecap(){
-  const vistas=[...effectiveWatched()];
+  return recuentoDe({films:FILMS, vistas:effectiveWatched(), schedule:savedAgenda&&savedAgenda.schedule,
+    meta:(typeof watchedMeta!=='undefined'&&watchedMeta)||{}, ratings:filmRatings,
+    venues:(FESTIVAL_CONFIG[_activeFestId]||{}).venues});
+}
+
+// recuentoDe — la cuenta de «Tu festival» sobre los datos de CUALQUIER festival.
+// Dueño único: festivalRecap la llama con el activo y el recap del año
+// (domain/recap-anual.js) con cada uno, para que no puedan dar cifras distintas.
+export function recuentoDe({films, vistas, schedule, meta, ratings, venues}){
   const _byTitle=new Map();
-  (FILMS||[]).forEach(f=>{ if(!_byTitle.has(f.title)) _byTitle.set(f.title,[]); _byTitle.get(f.title).push(f); });
+  (films||[]).forEach(f=>{ if(!_byTitle.has(f.title)) _byTitle.set(f.title,[]); _byTitle.get(f.title).push(f); });
   // Función conocida por título: el Plan manda (es la elección), luego watchedMeta.
   const _fn=new Map();
-  ((savedAgenda&&savedAgenda.schedule)||[]).forEach(s=>{ if(s&&s._title&&s.day&&!_fn.has(s._title)) _fn.set(s._title,{day:s.day,time:s.time||'',venue:s.venue||''}); });
-  Object.entries((typeof watchedMeta!=='undefined'&&watchedMeta)||{}).forEach(([t,m])=>{ if(m&&m.day&&!_fn.has(t)) _fn.set(t,m); });
-  const _vs=(FESTIVAL_CONFIG[_activeFestId]||{}).venues||{};
+  (schedule||[]).forEach(s=>{ if(s&&s._title&&s.day&&!_fn.has(s._title)) _fn.set(s._title,{day:s.day,time:s.time||'',venue:s.venue||''}); });
+  Object.entries(meta||{}).forEach(([t,m])=>{ if(m&&m.day&&!_fn.has(t)) _fn.set(t,m); });
+  const _vs=venues||{};
   const _city=v=>v?(_resolveVenue(v,_vs).city||''):'';
 
+  const funciones=[]; // {title, day, time, film}: cada vista con función conocida
   let peliculas=0, eventos=0, sinFuncion=0, conDur=0, minutos=0, basesDur=0;
   const dias=new Set(), sedes=new Set(), ciudades=new Set(), paises=new Set();
   const obras=[]; // {title, rating, day, time, poster-able film}
-  vistas.forEach(t=>{
+  [...vistas].forEach(t=>{
     const fs=_byTitle.get(t); if(!fs||!fs.length) return;
     const f=fs[0];
     const fn=_fn.get(t)||null;
-    if(fn){ dias.add(fn.day); if(fn.venue){ sedes.add(_resolveVenue(fn.venue,_vs).short||fn.venue); const c=_city(fn.venue); if(c) ciudades.add(c); } }
+    if(fn){ dias.add(fn.day); funciones.push({title:t, day:fn.day, time:fn.time||'', film:fs.find(x=>x.day===fn.day&&x.time===fn.time)||f}); if(fn.venue){ sedes.add(_resolveVenue(fn.venue,_vs).short||fn.venue); const c=_city(fn.venue); if(c) ciudades.add(c); } }
     else sinFuncion++;
     // Lo asistido: el evento cuenta como actividad. Lo visto: sus obras (obrasDe),
     // que pueden ser ninguna (una charla) o las que el festival declaró adentro.
@@ -218,7 +227,7 @@ export function festivalRecap(){
     peliculas+=items.length;
     items.forEach(it=>{
       String(it.country||(!esEvento&&it!==f?f.country:'')||'').split(/\s*[,/]\s*/).map(x=>x.trim()).filter(Boolean).forEach(c=>paises.add(c));
-      const r=filmRatings[it.title]||0;
+      const r=(ratings||{})[it.title]||0;
       obras.push({title:it.title, rating:r, day:fn?fn.day:'', time:fn?fn.time:'', film:it===f?f:{...it,_prog:f}});
     });
     // Horas en sala: lo que se proyectó. Obra o programa → su duración (la del
@@ -239,5 +248,6 @@ export function festivalRecap(){
     paises: paises.size||null,
     top: conEstrellas.slice(0,3),
     obras,
+    funciones, minutos, conDur, basesDur, listaPaises:[...paises],
   };
 }

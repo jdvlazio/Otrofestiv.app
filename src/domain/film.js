@@ -237,10 +237,12 @@ export function screeningBlockEndMin(s){ return toMin(s.time)+blockDuration(s); 
 // Dueño único del filtro "esta entrada del plan ya terminó": effectiveWatched y
 // _updateMiPlanBadge lo reconstruían por separado, y el "terminó hace X min"
 // usaba OTRO fin (blockDuration) en la misma frase que el filtro (effective).
-export function screeningEndDate(s){
-  const dateStr=FESTIVAL_DATES[s.day];
+// `dates` y `tz`: por defecto los del festival activo; el recap del año pasa los
+// de cada festival (domain/recap-anual.js).
+export function screeningEndDate(s,dates=FESTIVAL_DATES,tz=TZ_OFFSET){
+  const dateStr=dates[s.day];
   if(!dateStr) return null;
-  const end=_festDate(dateStr,s.time);
+  const end=_festDate(dateStr,s.time,tz);
   end.setMinutes(end.getMinutes()+effectiveDuration(s));
   return end;
 }
@@ -332,15 +334,20 @@ export function obrasDe(f){
 }
 
 export function effectiveWatched(){
-  const out=new Set(watched);
-  if(savedAgenda&&savedAgenda.schedule){
+  return vistasDe({watched, notWatched, savedAgenda});
+}
+// vistasDe — la regla de «vista» (marcada, o en el Plan y ya terminada, menos lo
+// negado) sobre el estado de CUALQUIER festival. effectiveWatched es esto con el activo.
+export function vistasDe(st,dates=FESTIVAL_DATES,tz=TZ_OFFSET){
+  const out=new Set(st.watched);
+  if(st.savedAgenda&&st.savedAgenda.schedule){
     const now=simNow();
-    savedAgenda.schedule.forEach(s=>{
-      const end=screeningEndDate(s);
+    st.savedAgenda.schedule.forEach(s=>{
+      const end=screeningEndDate(s,dates,tz);
       if(end&&end<now&&s._title) out.add(s._title);
     });
   }
-  notWatched.forEach(t=>out.delete(t));
+  st.notWatched.forEach(t=>out.delete(t));
   return out;
 }
 
