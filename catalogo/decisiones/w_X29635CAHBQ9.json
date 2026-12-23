@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "directores",
+  "valor": [
+   "Patricio Lagos"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Patricio Lagos"
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "sinopsis.es",
+  "valor": "Un documento contraficcional sobre los últimos días de un país con un mal sueño y las posibilidades que dejó atrás.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Un documento contraficcional sobre los últimos días de un país con un mal sueño y las posibilidades que dejó atrás."
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "sinopsis.en",
+  "valor": "A counter-fictional document about the last days of a country with a bad dream and the possibilities it left behind.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "A counter-fictional document about the last days of a country with a bad dream and the possibilities it left behind."
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "xref.tmdb",
+  "valor": 1719008,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1719008"
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "xref.letterboxd",
+  "valor": "sinforme-sinfinal",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "sinforme-sinfinal"
+  }
+ },
+ {
+  "work_id": "w_X29635CAHBQ9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/sinforme-sinfinal.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/sinforme-sinfinal.jpg"
+  }
+ }
+]

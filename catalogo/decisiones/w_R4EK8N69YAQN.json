@@ -57,5 +57,89 @@
    "cineautopsia-2026": "This experimental documentary circulates around interviews with four veterans who worked all their lives in analogue (=celluloid) film laboratories and animation studios in Mumbai, and who all lost their businesses and jobs around 2012–14, when the Hindi film industry went through a drastic shift to digital production. They reflect on the loss of their craftsmanship, but also on the philosophies of their handmade film practice versus readymade digital solutions. While the film drifts into various related and unrelated scenarios, shot on the streets of Mumbai, we learn about the art of living and working under precarious conditions in India and survival strategies in one of the most crowded and commercial cities in the world. Finally everything results in a futile collage of nostalgia and memories, mashed up with the absurd aesthetics of AI slop.  An expanded multi-genre documentary within the constraints of the so-called Masala Formula, popularly known from Indian cinema.",
    "under-2026": "This experimental documentary circulates around interviews with four veterans who worked all their lives in analogue (=celluloid) film laboratories and animation studios in Mumbai, and who all lost their businesses and jobs around 2012–14, when the Hindi film industry went through a drastic shift to digital production. They reflect on the loss of their craftsmanship, but also on the philosophies of their handmade film practice versus readymade digital solutions. While the film drifts into various related and unrelated scenarios, shot on the streets of Mumbai, we learn about the art of living and working under precarious conditions in India and survival strategies in one of the most crowded and commercial cities in the world. Finally everything results in a futile collage of nostalgia and memories, mashed up with the absurd aesthetics of AI slop.  An expanded multi-genre documentary within the constraints of the so-called Masala Formula, popularly known from Indian cinema."
   }
+ },
+ {
+  "work_id": "w_R4EK8N69YAQN",
+  "campo": "directores",
+  "valor": [
+   "Bernd Lützeler"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Bernd Lützeler",
+   "under-2026": "Bernd Lützeler"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N69YAQN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025",
+   "under-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N69YAQN",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "IN"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Alemania, India",
+   "under-2026": "Alemania, India"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N69YAQN",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N69YAQN",
+  "campo": "xref.tmdb",
+  "valor": 1543512,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1543512",
+   "under-2026": "1543512"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N69YAQN",
+  "campo": "xref.letterboxd",
+  "valor": "analogue-natives",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "analogue-natives",
+   "under-2026": "analogue-natives"
+  }
  }
 ]

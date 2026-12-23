@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_X294MP3TRKDY",
+  "campo": "directores",
+  "valor": [
+   "Meryem Lahlou"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Meryem Lahlou"
+  }
+ },
+ {
+  "work_id": "w_X294MP3TRKDY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X294MP3TRKDY",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_X294MP3TRKDY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/cut-your-wings-and-fly.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/cut-your-wings-and-fly.jpg"
+  }
+ }
+]

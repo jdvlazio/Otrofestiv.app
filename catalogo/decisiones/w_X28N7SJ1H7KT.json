@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "directores",
+  "valor": [
+   "Brian Gibson"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Brian Gibson"
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "sinopsis.es",
+  "valor": "Un acelerador de partículas de cuatro minutos y medio: colores, formas y sonidos animados en bucles desfasados que chocan, se estiran y se invierten en el tiempo.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Un acelerador de partículas de cuatro minutos y medio: colores, formas y sonidos animados en bucles desfasados que chocan, se estiran y se invierten en el tiempo."
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "sinopsis.en",
+  "valor": "A four-and-a-half-minute particle accelerator: colour, shapes, and sounds animated as out-of-phase loops that collide, stretch, and reverse in time.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "A four-and-a-half-minute particle accelerator: colour, shapes, and sounds animated as out-of-phase loops that collide, stretch, and reverse in time."
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "xref.tmdb",
+  "valor": 1821440,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1821440"
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "xref.letterboxd",
+  "valor": "cyclotron-2026",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "cyclotron-2026"
+  }
+ },
+ {
+  "work_id": "w_X28N7SJ1H7KT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/cyclotron.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/cyclotron.jpg"
+  }
+ }
+]

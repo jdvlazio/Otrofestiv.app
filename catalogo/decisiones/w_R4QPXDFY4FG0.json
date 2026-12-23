@@ -98,5 +98,17 @@
    "under-2026": "/assets/under-2026/cosmopoetica-el-ciclo-de-vida-de-una-estrella-masiva.jpg",
    "vartex-2026": "/assets/under-2026/cosmopoetica-el-ciclo-de-vida-de-una-estrella-masiva.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "xref.tmdb",
+  "valor": 1829504,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1829504"
+  }
  }
 ]

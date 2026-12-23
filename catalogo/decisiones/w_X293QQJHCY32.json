@@ -6,5 +6,97 @@
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_X293QQJHCY32",
+  "campo": "directores",
+  "valor": [
+   "Josh Weissbach"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Josh Weissbach"
+  }
+ },
+ {
+  "work_id": "w_X293QQJHCY32",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_X293QQJHCY32",
+  "campo": "paises",
+  "valor": [
+   "AL"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Albania"
+  }
+ },
+ {
+  "work_id": "w_X293QQJHCY32",
+  "campo": "sinopsis.es",
+  "valor": "Un vistazo y un soplo de la Antigüedad.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Un vistazo y un soplo de la Antigüedad."
+  }
+ },
+ {
+  "work_id": "w_X293QQJHCY32",
+  "campo": "xref.tmdb",
+  "valor": 1717072,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1717072"
+  }
+ },
+ {
+  "work_id": "w_X293QQJHCY32",
+  "campo": "xref.letterboxd",
+  "valor": "echoes-of-a-zephyr",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "echoes-of-a-zephyr"
+  }
+ },
+ {
+  "work_id": "w_X293QQJHCY32",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/echoes-of-a-zephyr.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/echoes-of-a-zephyr.jpg"
+  }
  }
 ]

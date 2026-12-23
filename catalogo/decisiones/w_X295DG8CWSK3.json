@@ -1,0 +1,59 @@
+[
+ {
+  "work_id": "w_X295DG8CWSK3",
+  "campo": "directores",
+  "valor": [
+   "Dmytro Grynov"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Dmytro Grynov"
+  }
+ },
+ {
+  "work_id": "w_X295DG8CWSK3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X295DG8CWSK3",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "UA"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Alemania, Ucrania"
+  }
+ },
+ {
+  "work_id": "w_X295DG8CWSK3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/shell-shock-o-k.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/shell-shock-o-k.jpg"
+  }
+ }
+]

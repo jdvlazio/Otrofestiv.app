@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "directores",
+  "valor": [
+   "Thorsten Fleisch"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Thorsten Fleisch"
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "sinopsis.es",
+  "valor": "Un falso documental febril que viaja de la inteligencia artificial a la bomba atómica, y de vuelta.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Un falso documental febril que viaja de la inteligencia artificial a la bomba atómica, y de vuelta."
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "sinopsis.en",
+  "valor": "A mockumentary fever dream that travels from artificial intelligence to the atomic bomb and back.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "A mockumentary fever dream that travels from artificial intelligence to the atomic bomb and back."
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "xref.tmdb",
+  "valor": 1829843,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1829843"
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "xref.letterboxd",
+  "valor": "atombombenabend",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "atombombenabend"
+  }
+ },
+ {
+  "work_id": "w_X291XTV9F70R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/atombombenabend.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/atombombenabend.jpg"
+  }
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_X28XQQAV03ZF",
+  "campo": "directores",
+  "valor": [
+   "Serafim Chikhladze"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Serafim Chikhladze"
+  }
+ },
+ {
+  "work_id": "w_X28XQQAV03ZF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28XQQAV03ZF",
+  "campo": "paises",
+  "valor": [
+   "RU"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Rusia"
+  }
+ },
+ {
+  "work_id": "w_X28XQQAV03ZF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/antifragility.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/antifragility.jpg"
+  }
+ }
+]
