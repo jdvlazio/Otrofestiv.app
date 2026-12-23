@@ -19,8 +19,11 @@ const CARA = `o.afiche,o.foto,o.piezas,o.seccion`, CARAS = `json_build_object('a
 // Una función con dos obras se nombra con las dos.
 // Lo que dura todo, para quien está en la puerta: las dos obras de una función doble sumadas; si de una no se sabe, no se dice.
 const DURA = `(o.datos->>'duracion')::int+(select case when count(*)=0 then 0 when count(y.datos->>'duracion')=count(*) then sum((y.datos->>'duracion')::int) end
-  from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and not x.cancelada)::int dura`;
-const JUNTAS = `o.titulo||coalesce((select string_agg(' + '||y.titulo,'' order by x.duracion) from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and not x.cancelada),'')`;
+  from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and x.programa is null and not x.cancelada)::int dura`;
+const JUNTAS = `o.titulo||coalesce((select string_agg(' + '||y.titulo,'' order by x.duracion) from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and x.programa is null and not x.cancelada),'')`;
+// De un programa: cuántas obras tiene, cuántas votó esta persona y cuántas de esas en otra función. Null si no es un programa.
+const PARTES = `(select case when count(*)>0 then json_build_object('obras',count(*),'votadas',count(w.puntaje),'en_otra',count(*) filter(where w.funcion<>x.id and exists(select 1 from voto.escaneo z where z.pase=w.pase and z.funcion=w.funcion and z.estado='ok'))) end
+  from voto.funcion x left join voto.voto w on w.pase=e.pase and w.obra=x.obra where x.programa=f.id and not x.cancelada) programa`;
 const REVISION = 120, ANIO = 366 * 864e5, POR_LOTE = 100;
 
 export function normalizar(correo) {
@@ -114,14 +117,14 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const p = await uno('select id,correo from voto.pase where id=$1', [pase]);
       const t = ahora();
       const funciones = await q(`select f.id,o.titulo,o.direccion,f.sala,f.inicio,voto.abre(f.id) abre,voto.cierra_para(e.pase,f.id) cierra,
-          v.puntaje,${EN_OTRA},e.estado entrada,t.nombre festival,${CARA} from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra join voto.festival t on t.id=o.festival
+          v.puntaje,${EN_OTRA},e.estado entrada,t.nombre festival,${CARA},${PARTES} from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra join voto.festival t on t.id=o.festival
           left join voto.voto v on v.pase=e.pase and v.obra=f.obra
         -- La dudosa también se ve, y la que rechazó la coordinación: si no, la persona no sabría qué pasó.
-        where e.pase=$1 and (e.estado in('ok','revisar') or (e.estado='no' and e.decidido)) and not f.cancelada order by f.inicio,f.duracion`, [pase]);
+        where e.pase=$1 and (e.estado in('ok','revisar') or (e.estado='no' and e.decidido)) and not f.cancelada and f.programa is null order by f.inicio,f.duracion`, [pase]);
       // El nombre va arriba solo si todo es de un mismo festival; con varios, cada obra dice el suyo.
       const suyos = new Set(funciones.map(f => f.festival));
       return { correo: p.correo, qr: await qrDe(pase), festival: suyos.size === 1 ? [...suyos][0] : null,
-        funciones: funciones.map(f => ({ ...f, estado: t < f.abre ? 'espera' : t < f.cierra ? 'abierta' : 'cerrada', boleta: boleta(pase, f.id) })) };
+        funciones: funciones.map(f => ({ ...f, en_otra: f.programa ? f.programa.en_otra === f.programa.obras : f.en_otra, estado: t < f.abre ? 'espera' : t < f.cierra ? 'abierta' : 'cerrada', boleta: boleta(pase, f.id) })) };
     },
     async verBoleta(t) {
       const b = leerBoleta(t); if (!b) return { error: 'enlace' };
@@ -130,7 +133,10 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
         from voto.pase p, voto.funcion f join voto.obra o on o.id=f.obra left join voto.voto v on v.obra=f.obra and v.pase=$1
         where p.id=$1 and f.id=$2`, [b.pase, b.funcion]);
       if (!x) return { error: 'enlace' };
-      return { ...x, estado: x.cancelada ? 'cancelada' : ahora() < x.abre ? 'espera' : ahora() < x.cierra ? 'abierta' : 'cerrada' };
+      // Un programa se abre con sus obras: se vota cada una con su propia boleta.
+      const partes = await q(`select f.id,o.titulo,o.direccion,${CARA},v.puntaje,${EN_OTRA} from voto.funcion f join voto.obra o on o.id=f.obra left join voto.voto v on v.obra=f.obra and v.pase=$1
+        where f.programa=$2 and not f.cancelada order by f.orden,f.id`, [b.pase, b.funcion]), obras = partes.length ? partes.map(o => ({ ...o, boleta: boleta(b.pase, o.id) })) : null;
+      return { ...x, obras, estado: x.cancelada ? 'cancelada' : ahora() < x.abre ? 'espera' : ahora() < x.cierra ? 'abierta' : 'cerrada' };
     },
     async votar(t, puntaje) {
       const b = leerBoleta(t); if (!b) return { error: 'enlace' };
@@ -151,7 +157,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     // La clave que ya usaba un festival sigue abriendo solo ese, mientras no se renueve.
     async heredarClave(id, clave) { if (clave) await q('update voto.festival set clave_hash=$2 where id=$1 and clave_hash is null', [id, hash(`coord|${clave}`)]); },
     async festivales() {
-      return { festivales: await q(`select t.id,t.nombre,t.prueba,(select count(*)::int from voto.estado_funcion e where e.festival=t.id) funciones,
+      return { festivales: await q(`select t.id,t.nombre,t.prueba,(select count(*)::int from voto.funcion f join voto.obra o on o.id=f.obra where o.festival=t.id and f.programa is null) funciones,
         (select coalesce(jsonb_agg(jsonb_build_object('correo',e.correo,'estado',case when not voto.vigente(e,$1) then 'venció' when e.entro is null then 'todavía no entró' else 'entró' end) order by e.correo),'[]') from voto.equipo e where e.festival=t.id and e.rol='coordinador' and e.activo) coordinadores,
         (select a.detalle-'festival' from voto.auditoria a where a.accion='programa' and a.detalle->>'festival'=t.id order by a.hora desc,a.id desc limit 1) programa from voto.festival t order by t.nombre`, [ahora()]) };
     },
@@ -171,7 +177,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const { festival: f, avisos, error } = convertir(datos, { id, nombre, dias }); if (error) return { error: 'datos', detalle: error };
       const r = await api.crearFestival({ ...f, prueba: !!dias, fuente: { festival, archivo: entrada.archivo, dias } });
       if (!r.error) await api.anotarPrograma(id, { archivo: entrada.archivo, avisos });
-      return r.error ? r : { ...r, id, nombre, obras: f.obras.length, funciones: f.funciones.length, avisos };
+      return r.error ? r : { ...r, id, nombre, obras: f.obras.length, funciones: f.funciones.filter(x => !x.programa).length, avisos };
     },
     // Se mira solo, cada dos minutos como mucho, cuando alguien del festival tiene su página abierta. Si el almacén no responde, todo sigue como estaba.
     async ponerAlDia(fest, { ya = false, forzar = false } = {}) {

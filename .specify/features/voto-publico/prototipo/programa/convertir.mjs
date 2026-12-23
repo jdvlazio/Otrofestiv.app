@@ -19,7 +19,7 @@ export function afiche(p, ancho = 342) {
 
 const pieza = x => { const src = afiche(x.poster, 185); return { t: limpio(x.title).slice(0, 80), ...(src && !src.startsWith('data:') && { src }), ...(fotoDe(x) && { foto: true }) }; };
 
-// Una obra es la misma en todas sus funciones. Un programa de cortos se vota entero, como una sola obra.
+// Una obra es la misma en todas sus funciones, sola o adentro de un programa.
 const idDe = (f, titulo) => sirve(f.work_id) ? f.work_id : f.work_id ? corto(String(f.work_id), 'w') : corto(titulo.toLowerCase(), 'p');
 // Lo que la ficha de la app dice de la obra además de su dirección. Un programa lleva las banderas de todas sus obras. Lo que no se sabe no va.
 function datosDe(f, partes, duracion) {
@@ -43,10 +43,16 @@ function unirDobles(funciones, obras, declaradas, avisos) {
   }
 }
 
+// Un programa se escanea una vez y no se vota: se vota cada una de sus obras, todas desde que está por terminar.
+function abrirProgramas(funciones, partesDe) {
+  return funciones.flatMap(f => [f, ...partesDe.get(f.id).map((obra, orden) =>
+    ({ id: corto(`${f.id}|${obra}`, 'o'), obra, sala: f.sala, inicio: f.inicio, duracion: f.duracion, con: f.con ?? f.id, programa: f.id, orden }))]);
+}
+
 // dias: corre todas las fechas. Con eso un festival que ya pasó sirve de ensayo.
 export function convertir(datos, { id, nombre, dias = 0 }) {
   if (datos.timezoneOffset !== '-05:00') return { error: 'zona horaria' };
-  const avisos = [], obras = new Map(), funciones = [], fechaDe = d => datos.festivalDates?.[d] ?? (/^\d{4}-\d\d-\d\d$/.test(d) ? d : null);
+  const avisos = [], obras = new Map(), partesDe = new Map(), sueltas = new Map(), funciones = [], fechaDe = d => datos.festivalDates?.[d] ?? (/^\d{4}-\d\d-\d\d$/.test(d) ? d : null);
   for (const f of explodeScreenings(Array.isArray(datos.films) ? datos.films.filter(Boolean) : [])) {
     const titulo = limpio(f.title).slice(0, 200), avisar = que => avisos.push(`${que}: ${titulo}`); if (!titulo || f.type === 'event' || f.info) continue; // charlas y talleres no se votan
     const a = avisoDe(f, datos); if (a?.type === 'cancelled') continue;
@@ -55,9 +61,15 @@ export function convertir(datos, { id, nombre, dias = 0 }) {
     const t = new Date(`${fecha}T${hora}:00-05:00`); t.setUTCDate(t.getUTCDate() + dias); if (isNaN(t)) { avisar('fecha'); continue; }
     const partes = Array.isArray(f.film_list) ? f.film_list.filter(x => limpio(x?.title)) : [], obra = idDe(f, titulo);
     let duracion = minutos(f.duration) || partes.reduce((n, x) => n + minutos(x.duration), 0); if (!obras.has(obra)) obras.set(obra, obraDe(f, obra, titulo, partes, datos, duracion <= 1440 && duracion));
+    const suyas = partes.map(x => [idDe(x, `${limpio(x.title)}|${limpio(x.director)}`), { ...x, section: f.section }]);
+    for (const [id, x] of suyas) if (!sueltas.has(id)) sueltas.set(id, obraDe(x, id, limpio(x.title).slice(0, 200), [], datos, minutos(x.duration) <= 1440 && minutos(x.duration)));
     if (!duracion || duracion > 1440) { avisar('sin duración, se tomó 90 min'); duracion = 90; }
-    funciones.push({ id: sirve(f.id) ? f.id : corto(`${titulo}|${fecha}|${hora}|${sede}`, 'f'), obra, sala: [sede, limpio(f.sala)].filter(Boolean).join(' ‒ ').slice(0, 100), inicio: t.toISOString(), duracion, titulo });
+    const suId = sirve(f.id) ? f.id : corto(`${titulo}|${fecha}|${hora}|${sede}`, 'f');
+    partesDe.set(suId, [...new Set(suyas.map(([x]) => x))]); // por función: un programa que se repite puede cambiar de obras
+    funciones.push({ id: suId, obra, sala: [sede, limpio(f.sala)].filter(Boolean).join(' ‒ ').slice(0, 100), inicio: t.toISOString(), duracion, titulo });
   }
   unirDobles(funciones, obras, datos.sharedSlotIsOneScreening === true, avisos);
-  return { festival: { id, nombre, obras: [...obras.values()], funciones: funciones.map(({ titulo, ...f }) => f) }, avisos };
+  // La que además se da sola conserva la ficha de esa función, que es la completa.
+  for (const [id, x] of sueltas) if (!obras.has(id)) obras.set(id, x);
+  return { festival: { id, nombre, obras: [...obras.values()], funciones: abrirProgramas(funciones, partesDe).map(({ titulo, ...f }) => f) }, avisos };
 }

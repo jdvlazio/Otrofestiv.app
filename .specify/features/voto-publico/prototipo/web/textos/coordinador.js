@@ -8,7 +8,7 @@ export const obras = n => varios(n, 'obra', 'obras');
 export const votos = n => varios(n, 'voto', 'votos');
 export const escaneados = n => n ? varios(n, 'QR escaneado', 'QR escaneados') : 'Ningún QR escaneado';
 
-export const VISTAS = { funciones: 'Funciones', voluntarios: 'Colaboradores', publico: 'Público', acta: 'Acta' };
+export const VISTAS = { funciones: 'Funciones', voluntarios: 'Equipo', publico: 'Público', acta: 'Acta' };
 export const GRUPOS = { entrando: 'Entrando ahora', proximas: 'Próximas', terminadas: 'Terminadas', canceladas: 'Canceladas' };
 
 export const T = {

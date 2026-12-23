@@ -16,6 +16,12 @@ const funcionBien = (x, obras) => corto(x?.id) && obras.has(x.obra) && texto(x.s
 // Una función doble apunta a la primera, que está en la misma sala y a la misma hora y no apunta a otra.
 const dobleBien = (x, por) => { if (falta(x.con)) return true; const y = por.get(x.con); return !!y && y !== x && falta(y.con) && y.sala === x.sala && +new Date(y.inicio) === +new Date(x.inicio); };
 
+// Una obra de un programa apunta a su programa, y las dos se escanean en el mismo lugar.
+const parteBien = (x, por) => {
+  if (falta(x.programa)) return falta(x.orden); const p = por.get(x.programa);
+  return !!p && p !== x && falta(p.programa) && Number.isInteger(x.orden) && x.orden >= 0 && x.con === (p.con ?? p.id);
+};
+
 export function revisarFestival(d, vacio = false) {
   if (!d || typeof d.id !== 'string' || !/^[a-z0-9]{1,30}$/.test(d.id)) return 'id: solo minúsculas y números';
   if (!texto(d.nombre, 80)) return 'nombre';
@@ -25,5 +31,5 @@ export function revisarFestival(d, vacio = false) {
   if (repetido(d.obras)) return 'obra repetida';
   const ids = new Set(d.obras.map(x => x.id)), f = d.funciones.findIndex(x => !funcionBien(x, ids)); if (f >= 0) return `función ${d.funciones[f]?.id}`;
   if (repetido(d.funciones)) return 'función repetida';
-  const por = new Map(d.funciones.map(x => [x.id, x])), c = d.funciones.find(x => !dobleBien(x, por)); return c ? `función doble ${c.id}` : null;
+  const por = new Map(d.funciones.map(x => [x.id, x])), c = d.funciones.find(x => !dobleBien(x, por) || !parteBien(x, por)); return c ? `función doble ${c.id}` : null;
 }
