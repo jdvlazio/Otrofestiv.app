@@ -15,12 +15,11 @@ if (process.argv[2] === 'festivales') { process.stdout.write('-- Generada por mi
 if (process.argv[2] === 'abre') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n' + ['abre','escanear','deshacer'].map(f => leer('esquema.sql').match(new RegExp(`^create or replace function voto\\.${f}\\([\\s\\S]*?\\$\\$;$`, 'm'))[0]).join('\n')
   // Reemplazar una función borra su search_path fijo: se vuelve a poner, como en aislar.sql.
   + '\nalter function voto.abre(text) set search_path to pg_catalog, pg_temp;\nalter function voto.escanear(text,text,text,timestamptz,timestamptz) set search_path to pg_catalog, pg_temp;\nalter function voto.deshacer(text,bigint,timestamptz) set search_path to pg_catalog, pg_temp;\n'); process.exit(); }
-// «almacen» y «equipo» ya se aplicaron: quedan como se aplicaron, en pruebas/publicado. Con «funciones»: sumar y quitar gente en una función, para la base ya instalada, node migracion.mjs funciones > migracion-funciones.sql
+// «almacen», «equipo» y «funciones» ya se aplicaron: quedan como se aplicaron, en pruebas/publicado. Con «ficha»: banderas, duración, género y año de cada obra, para la base ya instalada, node migracion.mjs ficha > migracion-ficha.sql
 // Lleva todas las reglas y los permisos, como «festivales»: se puede repetir y entra entera o no entra. La función publicada antes sigue andando con ella.
-if (process.argv[2] === 'funciones') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n'
+if (process.argv[2] === 'ficha') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n'
   + `set local lock_timeout='5s';\nlock table voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria in access exclusive mode;\n` + leer('esquema.sql') + '\n' + leer('aislar.sql')
-  // El nombre que se le ponía a quien borró su cuenta.
-  + "\nupdate voto.voluntario set nombre='Colaborador' where nombre='Voluntario';\n"); process.exit(); }
+  ); process.exit(); }
 let e = cambiar(leer('esquema.sql'), /^drop function if exists [^;]*;[ \t]*\n?/gim, '');
 e = cambiar(e, /create schema if not exists voto/i, 'create schema voto');
 // Si el rol ya existiera, que falle: nunca heredar permisos viejos.

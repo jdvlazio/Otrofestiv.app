@@ -10,10 +10,10 @@ export const asistentes = n => varios(n, 'asistente', 'asistentes');
 export const escaneados = n => n ? varios(n, 'QR escaneado', 'QR escaneados') : 'Ningún QR escaneado';
 
 export const VISTAS = { funciones: 'Funciones', voluntarios: 'Colaboradores', publico: 'Público', acta: 'Acta' };
-export const GRUPOS = { entrando: 'Entrando ahora', contarHoy: 'Por contar hoy', contar: 'Por contar', proximas: 'Próximas', terminadas: 'Terminadas', canceladas: 'Canceladas' };
+export const GRUPOS = { entrando: 'Entrando ahora', contar: 'Falta contar asistentes', proximas: 'Próximas', terminadas: 'Terminadas', canceladas: 'Canceladas' };
 
 export const T = {
-  vistas: 'Vistas', programa: 'Programa', porContar: 'Por contar', sala: 'Sala', todasLasSalas: 'Todas las salas', seccion: 'Sección', todasLasSecciones: 'Todas las secciones',
+  vistas: 'Vistas', programa: 'Programa', sala: 'Sala', todasLasSalas: 'Todas las salas', seccion: 'Sección', todasLasSecciones: 'Todas las secciones',
   prueba: 'Prueba · ', hoy: ', hoy', faltaContar: ', falta contar', enCurso: 'En curso', cancelar: 'Cancelar', cerrar: 'Cerrar', volver: 'Volver', listo: 'Listo', reintentar: 'Reintentar', cargando: 'Cargando…',
   quitarFiltro: t => `Quitar filtro ${t}`, porRevisarN: n => `${n} por revisar`,
   // Estados de toda la página
@@ -21,7 +21,7 @@ export const T = {
   enlaceMalo: 'El enlace no funciona', enlaceMaloQue: 'Pedí uno nuevo a Otrofestiv.', sinFunciones: 'Todavía no hay funciones', sinFuncionesQue: 'Van a aparecer acá cuando\u00a0tengamos el programa.\nYa podés invitar colaboradores.',
   // Funciones
   selloCancelada: 'CANCELADA', selloMovida: 'REPROG.', antes: t => `Antes: ${t}`, abre: t => `Abre ${t}`, noCuenta: t => `No cuenta: ${t}`, cuenta: 'Cuenta para el resultado',
-  contar: 'Contar', cambiar: 'Cambiar', contarEn: (t, donde) => `${t} asistentes en ${donde}`, nadaPorContar: 'Nada por contar', sinFuncionesEseDia: 'Sin funciones ese día',
+  contar: 'Contar', cambiar: 'Cambiar', contarEn: (t, donde) => `${t} asistentes en ${donde}`, sinFuncionesEseDia: 'Sin funciones ese día',
   cambioMucho: 'El programa cambió mucho', cambioMuchoQue: 'No lo actualizamos solos, para no borrar funciones por error. Hablá con Otrofestiv para\u00a0revisarlo.',
   porRevisar: 'Por revisar', actaCerro: 'El acta ya cerró.', aceptar: 'Aceptar', rechazar: 'Rechazar', aceptada: 'Entrada aceptada', rechazada: 'Entrada rechazada',
   cuantos: '¿Cuántos entraron?', cuantosQue: n => `Todas las personas de la sala, con QR o sin\u00a0QR.\n${escaneados(n)}.`,

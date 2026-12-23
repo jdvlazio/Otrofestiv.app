@@ -11,7 +11,7 @@ import { cuandoDonde, diaEntero } from './nombres.js';
 
 function antesDelCierre({ d, j }, a) {
   const vivas = d.funciones.filter(viva), cuentan = vivas.filter(f => f.escaneos > 0 && !f.motivo).length, otras = vivas.filter(f => paso(f, j.ahora) && f.escaneos > 0 && f.motivo && !j.falta(f));
-  const irAlDia = x => () => a.irA('funciones', { modo: 'programa', dia: x, sala: '' }), porDia = j.dias.map(x => [x, j.pendientes.filter(f => fecha(f.inicio) === x).length]).filter(x => x[1]);
+  const irAlDia = x => () => a.irA('funciones', { dia: x, sala: '' }), porDia = j.dias.map(x => [x, j.pendientes.filter(f => fecha(f.inicio) === x).length]).filter(x => x[1]);
   return [sec('award', T.acta, bloque(parrafo(T.disponible(dia(d.cierre), alas(d.cierre))), parrafo(T.cuentan(cuentan)))),
     j.pendientes.length + otras.length > 0 && listado('alert', T.todaviaNo, j.pendientes.length + otras.length, 'amber', [
       ...porDia.map(([x, n]) => fila({ titulo: diaEntero(x), metas: [T.porContarN(n)], alTocar: irAlDia(x) })),

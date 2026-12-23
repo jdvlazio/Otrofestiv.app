@@ -28,6 +28,14 @@ test('Todos los festivales publicados se convierten, o dicen por qué no', () =>
     const ids = r.festival.funciones.map(f => f.id); assert.equal(new Set(ids).size, ids.length, `${n}: función repetida`); assert.ok(r.festival.funciones.every(f => f.duracion > 0 && f.duracion <= 1440 && f.sala), n); bien++; }
   assert.ok(bien > 40);
 });
+test('La ficha lleva banderas, duración, género y año, y en una función doble cuánto dura todo', async () => {
+  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const { obras } = await s.api.afiches(F), o = Object.values(obras); assert.ok(o.every(x => x.datos.banderas && x.datos.duracion > 0));
+  const v = await s.api.invitar(F, 'Ana', { salas: [...new Set(FICCI.films.map(f => f.venue))].slice(0, 200) }), l = (await s.api.verLector(v.token)).funciones, suya = l.find(f => f.id === `${F}-${uno.id}`);
+  assert.ok(suya.datos.banderas); assert.equal(suya.dura, suya.datos.duracion); assert.equal(suya.propio, suya.titulo); assert.equal(typeof suya.direccion, 'string');
+  const dobles = await s.api.q('select con,array_agg((o.datos->>\'duracion\')::int) d from voto.funcion f join voto.obra o on o.id=f.obra where con is not null group by con'); assert.ok(dobles.length);
+  for (const { con, d } of dobles) { const f = l.find(x => x.id === con); assert.notEqual(f.propio, f.titulo); assert.equal(f.dura, f.datos.duracion + d.reduce((a, b) => a + b, 0)); }
+  await s.api.q('update voto.obra set datos=null where id=(select obra from voto.funcion where con=$1 limit 1)', [dobles[0].con]); assert.equal((await s.api.verLector(v.token)).funciones.find(x => x.id === dobles[0].con).dura, null, 'si falta una no se inventa');
+});
 test('Afiches: dirección completa y segura', () => {
   assert.equal(afiche('/assets/a/b.jpg'), 'https://otrofestiv.app/assets/a/b.jpg'); assert.equal(afiche('/abc.jpg'), 'https://image.tmdb.org/t/p/w342/abc.jpg'); assert.equal(afiche('https://image.tmdb.org/t/p/w185/a.jpg'), 'https://image.tmdb.org/t/p/w342/a.jpg');
   for (const x of ['javascript:alert(1)', 'data:text/html,x', 'data:image/svg+xml;base64,AAAA', '//x', null, '']) assert.ok(!afiche(x) || afiche(x).startsWith('https://'), x);

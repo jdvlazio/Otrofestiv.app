@@ -8,7 +8,7 @@ import { T, VISTAS } from '../../textos/coordinador.js';
 
 const ICONOS = { funciones: 'programa', voluntarios: 'user', publico: 'ticket', acta: 'award' };
 
-const pestana = (t, si, onclick, n) => el('button', { className: `pmode-tab${si ? ' on' : ''}`, 'aria-pressed': String(si), onclick }, t, n > 0 && el('span', { className: 'count-badge cb-amber' }, n));
+const titulo = t => el('span', { className: 'pmode-tab on' }, t);
 const barraDe = (izquierda, ...derecha) => el('div', { className: 'programa-mode-bar' }, izquierda, el('div', { className: 'pmode-spacer' }), el('div', { className: 'pmode-controls' }, derecha));
 // Un filtro es un botón de la barra de modos, como Lugar y Sección en la app; el elegido queda escrito debajo.
 const filtro = ({ clase, ic, t, todas, lista, conIcono, valor, poner }) => {
@@ -38,10 +38,8 @@ export function cabeza({ d, j, donde, partes, apartado }, a, barra) {
   const cab = encabezado(d.festival.nombre, `${d.prueba ? T.prueba : ''}${j.dias.length ? rango(j.dias[0], j.dias.at(-1)) : ''}`), sumar = (...n) => cab.append(...n.filter(Boolean));
   sumar(barra);
   if (donde === 'funciones' && j.dias.length) {
-    const modos = [pestana(T.programa, j.modo === 'programa', () => a.irA('funciones', { modo: 'programa' })),
-      !j.cerrada && pestana(T.porContar, j.modo === 'contar', () => a.irA('funciones', { modo: 'contar' }), j.pendientes.length)];
     const salas = j.salas.length > 1 && filtro({ clase: 'lugar-btn', ic: 'pin', conIcono: true, t: T.sala, todas: T.todasLasSalas, lista: contar(j.lasDe, f => f.sala), valor: j.sala, poner: a.verSala });
-    sumar(barraDe(modos, salas), activo(j.sala, () => a.verSala('', true)), j.modo === 'programa' && j.dias.length > 1 && diasDe(j, a));
+    sumar(barraDe(titulo(T.programa), salas), activo(j.sala, () => a.verSala('', true)), j.dias.length > 1 && diasDe(j, a));
   }
   if (partes.length > 1) sumar(
     barraDe(null, filtro({ clase: 'seccion-btn', ic: 'embudo', t: T.seccion, todas: T.todasLasSecciones, lista: partes, valor: apartado, poner: a.verSeccion })), activo(apartado, () => a.verSeccion('', true)));

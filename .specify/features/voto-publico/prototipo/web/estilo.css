@@ -58,14 +58,14 @@ button,input,select{font-family:var(--font)}
 .ficha .pel-sheet-poster{width:var(--poster-xs-w);height:var(--poster-xs-h)}
 .ficha .pel-sheet-title{margin:0;overflow-wrap:anywhere}
 .ficha .pel-sheet-title::before{content:none}
-.ficha-funcion{display:grid;gap:var(--sp-1)}
+.ficha-funcion{display:grid;gap:var(--sp-1);margin-top:var(--sp-1)}
 .ficha-hora{font-size:var(--t-caption);font-weight:var(--w-bold);color:var(--amber)}
 .ficha-sala{display:flex;align-items:center;gap:var(--sp-1);font-size:var(--t-caption);color:var(--gray)}
 .ficha.grande{gap:var(--sp-4);padding:var(--sp-5) 0}
 .grande .pel-sheet-poster{width:calc(var(--poster-lg-w)*1.25);height:calc(var(--poster-lg-h)*1.25)}
 .grande .pel-sheet-meta{align-self:center;gap:var(--sp-2)}
 .grande .pel-sheet-title{font-size:var(--t-lg);line-height:1.15;text-wrap:balance}
-.grande .pel-sheet-metaline{font-size:var(--t-base);margin:0}
+.grande :is(.pel-sheet-metaline,.pel-sheet-flags-dur){font-size:var(--t-base);margin:0}
 .grande .ficha-funcion{margin-top:var(--sp-2)}
 .grande :is(.ficha-hora,.ficha-sala){font-size:var(--t-base)}
 .ficha-estado{display:grid;gap:var(--sp-1);margin-top:var(--sp-1)}

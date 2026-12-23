@@ -34,7 +34,7 @@ export function acciones({ jornada, ver, redibujar }) {
   return {
     cerrar, abrir, redibujar, verSala: filtrar('sala'), verSeccion: filtrar('apartado'),
     irA(vista, x = {}) {
-      E.donde = vista; if ('modo' in x) E.modo = x.modo; if ('dia' in x) E.elDia = x.dia === jornada().deEntrada ? null : x.dia; if ('sala' in x) E.sala = x.sala;
+      E.donde = vista; if ('dia' in x) E.elDia = x.dia === jornada().deEntrada ? null : x.dia; if ('sala' in x) E.sala = x.sala;
       avisar(''); redibujar(); scrollTo(0, 0); ver(true);
     },
     anotar(campo, llave, valor) { if (llave == null) E.borrador[campo] = valor; else E.borrador[campo][llave] = valor; },

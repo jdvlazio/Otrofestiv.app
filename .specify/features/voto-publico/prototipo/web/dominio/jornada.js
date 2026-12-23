@@ -56,14 +56,14 @@ export function eleccion(j, b, antes) {
 
 export function jornada(d, elegido) {
   const { ahora } = d, hoy = fecha(ahora), cerrada = !!d.cierre && ahora >= +new Date(d.cierre), dias = unicos(d.funciones.map(f => fecha(f.inicio))).sort();
-  const salas = unicos(d.funciones.map(f => f.sala)).sort(porNombre), sala = salas.includes(elegido.sala) ? elegido.sala : '', modo = cerrada ? 'programa' : elegido.modo;
+  const salas = unicos(d.funciones.map(f => f.sala)).sort(porNombre), sala = salas.includes(elegido.sala) ? elegido.sala : '';
   const deEntrada = dias.find(x => x >= hoy) ?? dias.at(-1), esteDia = dias.includes(elegido.elDia) ? elegido.elDia : deEntrada;
   const falta = f => faltaContar(f, ahora, cerrada), pendientes = d.funciones.filter(falta);
-  const lasDe = modo === 'contar' ? pendientes : d.funciones.filter(f => fecha(f.inicio) === esteDia), delDia = lasDe.filter(f => !sala || f.sala === sala);
+  const lasDe = d.funciones.filter(f => fecha(f.inicio) === esteDia), delDia = lasDe.filter(f => !sala || f.sala === sala);
   const porVenir = d.funciones.filter(f => viva(f) && !paso(f, ahora)), activos = d.voluntarios.filter(v => v.activo !== false);
   const solas = porVenir.filter(f => !activos.some(v => cubre(v, f)));
   return {
-    ahora, hoy, cerrada, dias, salas, sala, modo, deEntrada, esteDia, falta, pendientes, lasDe, delDia, porVenir, activos, solas,
+    ahora, hoy, cerrada, dias, salas, sala, deEntrada, esteDia, falta, pendientes, lasDe, delDia, porVenir, activos, solas,
     salasVivas: salas.filter(x => porVenir.some(f => f.sala === x)), diasVivos: dias.filter(x => porVenir.some(f => fecha(f.inicio) === x)),
     salasSolas: salas.filter(x => solas.some(f => f.sala === x)), deId: id => d.funciones.find(x => x.id === id),
   };
