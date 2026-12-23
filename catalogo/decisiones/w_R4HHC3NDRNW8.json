@@ -18,5 +18,84 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/amalgama-1/"
+ },
+ {
+  "work_id": "w_R4HHC3NDRNW8",
+  "campo": "directores",
+  "valor": [
+   "Alejandra Wills"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Alejandra Wills"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3NDRNW8",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3NDRNW8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3NDRNW8",
+  "campo": "sinopsis.es",
+  "valor": "Alcira y Henry son víctimas del conflicto armado rural en Colombia. Con una profunda tristeza que los une, pasar tiempo juntos es una lucha irritante y dolorosa. Aún así, lo hacen para apaciguar su dolor. Alcira necesita perdonarlo. Henry necesita su perdón.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Alcira y Henry son víctimas del conflicto armado rural en Colombia. Con una profunda tristeza que los une, pasar tiempo juntos es una lucha irritante y dolorosa. Aún así, lo hacen para apaciguar su dolor. Alcira necesita perdonarlo. Henry necesita su perdón."
+  }
+ },
+ {
+  "work_id": "w_R4HHC3NDRNW8",
+  "campo": "sinopsis.en",
+  "valor": "Alcira and Henry are victims of Colombia's rural armed conflict. Bound by a deep sadness, spending time together is an irritating, painful struggle. They do it anyway, to ease their grief. Alcira needs to forgive him. Henry needs her forgiveness.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Alcira and Henry are victims of Colombia's rural armed conflict. Bound by a deep sadness, spending time together is an irritating, painful struggle. They do it anyway, to ease their grief. Alcira needs to forgive him. Henry needs her forgiveness."
+  }
+ },
+ {
+  "work_id": "w_R4HHC3NDRNW8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/amalgama.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/amalgama.jpg"
+  }
  }
 ]

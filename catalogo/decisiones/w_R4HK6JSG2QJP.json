@@ -7,5 +7,111 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/on-the-other-side-2021-1/"
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "directores",
+  "valor": [
+   "Iván Guarnizo"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Iván Guarnizo"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "ES"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia, España"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "sinopsis.es",
+  "valor": "Después de los acuerdos de paz, la guerra entre las FARC y el Estado parecía haber terminado, pero la situación dista mucho de ser estable. Iván y su hermano empiezan a investigar el secuestro de su madre, ocurrido años atrás. Al encontrar el diario que escribió durante su cautiverio, descubren una relación casi materno-filial que tuvo con su captor. Ahora que la mayoría de guerrilleros han entregado sus armas, deciden buscarlo y tal vez hablar de ese tiempo oscuro en sus vidas.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Después de los acuerdos de paz, la guerra entre las FARC y el Estado parecía haber terminado, pero la situación dista mucho de ser estable. Iván y su hermano empiezan a investigar el secuestro de su madre, ocurrido años atrás. Al encontrar el diario que escribió durante su cautiverio, descubren una relación casi materno-filial que tuvo con su captor. Ahora que la mayoría de guerrilleros han entregado sus armas, deciden buscarlo y tal vez hablar de ese tiempo oscuro en sus vidas."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "sinopsis.en",
+  "valor": "When director Iván Guarnizo's mother passes during the first days of peace talks with FARC-EP in Colombia, a door opens to explore a dark and painful past and, perhaps, find forgiveness. Iván's mother had been kidnapped by FARC-EP forces and held in captivity for 603 days. As they marched her through the jungles and mountains of the Colombian countryside, she was able to keep a diary that in great detail documented the places she was taken, her experiences and the names and descriptions of her captors.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "When director Iván Guarnizo's mother passes during the first days of peace talks with FARC-EP in Colombia, a door opens to explore a dark and painful past and, perhaps, find forgiveness. Iván's mother had been kidnapped by FARC-EP forces and held in captivity for 603 days. As they marched her through the jungles and mountains of the Colombian countryside, she was able to keep a diary that in great detail documented the places she was taken, her experiences and the names and descriptions of her captors."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "xref.letterboxd",
+  "valor": "on-the-other-side-2021-1",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "on-the-other-side-2021-1"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JSG2QJP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/del-otro-lado.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/del-otro-lado.jpg"
+  }
  }
 ]

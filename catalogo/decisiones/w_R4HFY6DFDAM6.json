@@ -28,5 +28,87 @@
   "antes": {
    "ficdeh-2026": "Ramiro is fired from his job after 19 years. As he goes through his solitary days, he meets Gustavo, Ernesto and Luis Eduardo, three unemployed men like him who get together to hang around and keep each other company, while they fantasize about taking revenge on their former employers, hoping to find their happiness one small triumph at a time, as a full-time job."
   }
+ },
+ {
+  "work_id": "w_R4HFY6DFDAM6",
+  "campo": "directores",
+  "valor": [
+   "David Rendón Peláez"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "David Rendón Peláez",
+   "popayan-2026": "David Rendón Peláez"
+  }
+ },
+ {
+  "work_id": "w_R4HFY6DFDAM6",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2024",
+   "popayan-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HFY6DFDAM6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HFY6DFDAM6",
+  "campo": "sinopsis.es",
+  "valor": "Ramiro es despedido del trabajo al que perteneció gran parte de su vida. En medio de su nueva y solitaria libertad conoce a tres desocupados como él, que se reúnen para matar el tiempo y hacerse compañía mientras fantasean con vengarse de sus antiguos empleadores y buscan, un pequeño triunfo a la vez, ser felices. Cada día, todos los días.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Ramiro es despedido del trabajo al que perteneció gran parte de su vida. En medio de su nueva y solitaria libertad conoce a tres desocupados como él, que se reúnen para matar el tiempo y hacerse compañía mientras fantasean con vengarse de sus antiguos empleadores y buscan, un pequeño triunfo a la vez, ser felices. Cada día, todos los días.",
+   "popayan-2026": "Ramiro es despedido del trabajo al que perteneció gran parte de su vida. En medio de su nueva y solitaria libertad conoce a tres desocupados como él, que se reúnen para matar el tiempo y hacerse compañía mientras fantasean con vengarse de sus antiguos empleadores y buscan, un pequeño triunfo a la vez, ser felices. Cada día, todos los días."
+  }
+ },
+ {
+  "work_id": "w_R4HFY6DFDAM6",
+  "campo": "xref.tmdb",
+  "valor": 1738004,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "1738004",
+   "popayan-2026": "1738004"
+  }
+ },
+ {
+  "work_id": "w_R4HFY6DFDAM6",
+  "campo": "xref.letterboxd",
+  "valor": "todos-los-dias",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "todos-los-dias",
+   "popayan-2026": "todos-los-dias"
+  }
  }
 ]

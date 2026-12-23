@@ -26,5 +26,84 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HK6JMMC2T3",
+  "campo": "directores",
+  "valor": [
+   "Jenifer de la Rosa"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Jenifer de la Rosa"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JMMC2T3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JMMC2T3",
+  "campo": "sinopsis.es",
+  "valor": "Adoptada en España tras la tragedia de Armero, Jenifer ha vivido treinta años con una pregunta que nunca ha dejado de perseguirla: ¿quién era su madre? La única pista que tiene sobre su origen la lleva de regreso a Colombia, al lugar donde la erupción del volcán Nevado del Ruiz sepultó un pueblo entero y cambió miles de vidas para siempre.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Adoptada en España tras la tragedia de Armero, Jenifer ha vivido treinta años con una pregunta que nunca ha dejado de perseguirla: ¿quién era su madre? La única pista que tiene sobre su origen la lleva de regreso a Colombia, al lugar donde la erupción del volcán Nevado del Ruiz sepultó un pueblo entero y cambió miles de vidas para siempre."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JMMC2T3",
+  "campo": "sinopsis.en",
+  "valor": "Adopted in Spain after the Armero tragedy, Jenifer has spent thirty years haunted by a question that never left her: who was her mother? The only clue to her origins leads her back to Colombia, to the place where the eruption of the Nevado del Ruiz volcano buried an entire town and forever changed thousands of lives.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Adopted in Spain after the Armero tragedy, Jenifer has spent thirty years haunted by a question that never left her: who was her mother? The only clue to her origins leads her back to Colombia, to the place where the eruption of the Nevado del Ruiz volcano buried an entire town and forever changed thousands of lives."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JMMC2T3",
+  "campo": "xref.letterboxd",
+  "valor": "daughter-of-the-volcano",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "daughter-of-the-volcano"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JMMC2T3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/hija-del-volcan.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/hija-del-volcan.jpg"
+  }
  }
 ]

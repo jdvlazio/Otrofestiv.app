@@ -7,5 +7,114 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/american-doctor/"
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "directores",
+  "valor": [
+   "Poh Si Teng"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Poh Si Teng"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "PS",
+   "QA",
+   "MY",
+   "DK"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Estados Unidos, Palestina, Catar, Malasia, Dinamarca"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "sinopsis.es",
+  "valor": "Cuando tres médicos estadounidenses —un palestino, un judío y un zoroastriano— entran en Gaza para salvar vidas, se ven atrapados entre la medicina y la política, arriesgándolo todo para sacar a la luz la verdad.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Cuando tres médicos estadounidenses —un palestino, un judío y un zoroastriano— entran en Gaza para salvar vidas, se ven atrapados entre la medicina y la política, arriesgándolo todo para sacar a la luz la verdad."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "sinopsis.en",
+  "valor": "When three heroic American doctors — Palestinian, Jewish, and Zoroastrian — enter Gaza to save lives in the middle of a genocide, they find themselves caught between medicine and politics, risking everything to expose the truth.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "When three heroic American doctors — Palestinian, Jewish, and Zoroastrian — enter Gaza to save lives in the middle of a genocide, they find themselves caught between medicine and politics, risking everything to expose the truth."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "xref.letterboxd",
+  "valor": "american-doctor",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "american-doctor"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GGHM0YR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/american-doctor-medico-estadounidense.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/american-doctor-medico-estadounidense.jpg"
+  }
  }
 ]

@@ -7,5 +7,112 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/jahias-summer/"
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "directores",
+  "valor": [
+   "Olivier Meys"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Olivier Meys"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "paises",
+  "valor": [
+   "BE",
+   "FR",
+   "LU"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Bélgica, Francia, Luxemburgo"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "sinopsis.es",
+  "valor": "En un centro de acogida belga, Jahia lleva una vida tranquila y reservada junto a su madre traumatizada. Todo cambia con la llegada de la vivaz Mila. Atraídas la una por la otra, las dos jóvenes forjan un vínculo frágil que aporta calidez y resiliencia a un entorno marcado por el miedo y la incertidumbre. Jahia empieza a cocinar para consolar a su madre, mientras Mila se enfrenta al inminente veredicto que decidirá su solicitud de asilo. Su amistad se convierte en un refugio, un espacio donde la esperanza puede respirar a pesar de las sombras del exilio.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "En un centro de acogida belga, Jahia lleva una vida tranquila y reservada junto a su madre traumatizada. Todo cambia con la llegada de la vivaz Mila. Atraídas la una por la otra, las dos jóvenes forjan un vínculo frágil que aporta calidez y resiliencia a un entorno marcado por el miedo y la incertidumbre. Jahia empieza a cocinar para consolar a su madre, mientras Mila se enfrenta al inminente veredicto que decidirá su solicitud de asilo. Su amistad se convierte en un refugio, un espacio donde la esperanza puede respirar a pesar de las sombras del exilio."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "sinopsis.en",
+  "valor": "Jahia keeps to herself at the asylum center, spending her evenings cooking for a mother still haunted by their escape from Burkina Faso. Then Mila arrives, and her forced but genuine optimism breaks through. The two build a friendship in a life with an expiration date — until the day Mila's family receives its verdict.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Jahia keeps to herself at the asylum center, spending her evenings cooking for a mother still haunted by their escape from Burkina Faso. Then Mila arrives, and her forced but genuine optimism breaks through. The two build a friendship in a life with an expiration date — until the day Mila's family receives its verdict."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "xref.letterboxd",
+  "valor": "jahias-summer",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "jahias-summer"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GTM6MHJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/el-verano-de-jahia-jahias-summer.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/el-verano-de-jahia-jahias-summer.jpg"
+  }
  }
 ]

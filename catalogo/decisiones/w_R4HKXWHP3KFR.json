@@ -7,5 +7,96 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/indiamenta/"
+ },
+ {
+  "work_id": "w_R4HKXWHP3KFR",
+  "campo": "directores",
+  "valor": [
+   "Carlos Nieto"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Carlos Nieto"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWHP3KFR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWHP3KFR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWHP3KFR",
+  "campo": "sinopsis.es",
+  "valor": "Dailyn quiere cambiar el mundo. En el camino, aprende que la lucha es constante, que la perseverancia da sus frutos, que los errores se convierten en oportunidades y que el verdadero valor de la vida reside en las personas con las que la construimos.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Dailyn quiere cambiar el mundo. En el camino, aprende que la lucha es constante, que la perseverancia da sus frutos, que los errores se convierten en oportunidades y que el verdadero valor de la vida reside en las personas con las que la construimos."
+  }
+ },
+ {
+  "work_id": "w_R4HKXWHP3KFR",
+  "campo": "sinopsis.en",
+  "valor": "Dailyn wants to change the world. Along the way she learns that the struggle never stops, that perseverance bears fruit, that mistakes turn into opportunities, and that the true worth of a life lies in the people we build it with.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Dailyn wants to change the world. Along the way she learns that the struggle never stops, that perseverance bears fruit, that mistakes turn into opportunities, and that the true worth of a life lies in the people we build it with."
+  }
+ },
+ {
+  "work_id": "w_R4HKXWHP3KFR",
+  "campo": "xref.letterboxd",
+  "valor": "indiamenta",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "indiamenta"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWHP3KFR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/indiamenta.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/indiamenta.jpg"
+  }
  }
 ]

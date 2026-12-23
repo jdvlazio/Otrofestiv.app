@@ -15,5 +15,98 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HK6JW3QBHP",
+  "campo": "directores",
+  "valor": [
+   "Pere Vilà Barceló"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Pere Vilà Barceló"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JW3QBHP",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JW3QBHP",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JW3QBHP",
+  "campo": "sinopsis.es",
+  "valor": "Tras sufrir una agresión sexual, Gaia debe convivir con el vacío, la confusión y las heridas invisibles que alteran su relación con el mundo y consigo misma. A través de su amistad con una profesora de arqueología y el apoyo de su padre, descubre cómo el trauma reconfigura su vida y a las personas que la rodean.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Tras sufrir una agresión sexual, Gaia debe convivir con el vacío, la confusión y las heridas invisibles que alteran su relación con el mundo y consigo misma. A través de su amistad con una profesora de arqueología y el apoyo de su padre, descubre cómo el trauma reconfigura su vida y a las personas que la rodean."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JW3QBHP",
+  "campo": "sinopsis.en",
+  "valor": "WHEN A RIVER BECOMES THE SEA After suffering a sexual assault, Gaia must live with the emptiness, confusion, and invisible wounds that alter her relationship with the world and with herself. Through her friendship with an archaeology professor and the support of her father, she discovers how trauma reshapes her life and the people around her.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "WHEN A RIVER BECOMES THE SEA After suffering a sexual assault, Gaia must live with the emptiness, confusion, and invisible wounds that alter her relationship with the world and with herself. Through her friendship with an archaeology professor and the support of her father, she discovers how trauma reshapes her life and the people around her."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JW3QBHP",
+  "campo": "xref.letterboxd",
+  "valor": "when-a-river-becomes-the-sea",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "when-a-river-becomes-the-sea"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JW3QBHP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/cuando-un-rio-se-convierte-en-mar.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/cuando-un-rio-se-convierte-en-mar.jpg"
+  }
  }
 ]

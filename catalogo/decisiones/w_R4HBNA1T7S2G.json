@@ -89,5 +89,79 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4HBNA1T7S2G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2026",
+   "ficdeh-2026": "2026",
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HBNA1T7S2G",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Colombia",
+   "ficdeh-2026": "Colombia",
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HBNA1T7S2G",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "ficdeh-2026": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HBNA1T7S2G",
+  "campo": "xref.tmdb",
+  "valor": 1665557,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1665557",
+   "ficdeh-2026": "1665557",
+   "midbo-2026": "1665557"
+  }
+ },
+ {
+  "work_id": "w_R4HBNA1T7S2G",
+  "campo": "xref.letterboxd",
+  "valor": "el-valor-de-la-palabra",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "el-valor-de-la-palabra",
+   "ficdeh-2026": "el-valor-de-la-palabra",
+   "midbo-2026": "el-valor-de-la-palabra"
+  }
  }
 ]

@@ -44,5 +44,74 @@
    "aleste-2026": "In an Andean village in Peru, in 1982, Tato, a 12-year-old boy is forced into exile when his family is threatened.",
    "ficdeh-2026": "In an Andean village in Peru, in 1982, Tato, a 12-year-old boy, is forced into exile when his family is threatened."
   }
+ },
+ {
+  "work_id": "w_R4HK6JWE15ZV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025",
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JWE15ZV",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Perú",
+   "ficdeh-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JWE15ZV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama",
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JWE15ZV",
+  "campo": "sinopsis.es",
+  "valor": "En un pueblo andino del Perú, en 1982, Tato, un niño de 12 años, se ve forzado al exilio cuando su familia es amenazada.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "En un pueblo andino del Perú, en 1982, Tato, un niño de 12 años, se ve forzado al exilio cuando su familia es amenazada.",
+   "ficdeh-2026": "En un pueblo andino del Perú, en 1982, Tato, un niño de 12 años, se ve forzado al exilio cuando su familia es amenazada."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JWE15ZV",
+  "campo": "xref.letterboxd",
+  "valor": "1982-2025",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1982-2025",
+   "ficdeh-2026": "1982-2025"
+  }
  }
 ]

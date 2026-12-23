@@ -7,5 +7,114 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/kings-of-the-world/"
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "directores",
+  "valor": [
+   "Laura Mora"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Laura Mora"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "LU",
+   "MX",
+   "FR",
+   "NO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia, Luxemburgo, México, Francia, Noruega"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "sinopsis.es",
+  "valor": "Rá (19), Culebro (16), Sere (14), Winny (12) Nano (13) cinco chicos de la calle de Medellín. Cinco reyes sin reino. En sus manos tienen unas viejas escrituras de una tierra heredada por Rá. Tras recibir una carta de la oficina de restitución de tierras del gobierno, notificando la devolución de los terrenos que le fueron arrebatados a su abuela, Rá decidirá emprender el viaje con sus amigos con la promesa de por fin cumplir un sueño: tener un lugar en el mundo donde ser libres, donde estar a salvo, donde construir su propio reino.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Rá (19), Culebro (16), Sere (14), Winny (12) Nano (13) cinco chicos de la calle de Medellín. Cinco reyes sin reino. En sus manos tienen unas viejas escrituras de una tierra heredada por Rá. Tras recibir una carta de la oficina de restitución de tierras del gobierno, notificando la devolución de los terrenos que le fueron arrebatados a su abuela, Rá decidirá emprender el viaje con sus amigos con la promesa de por fin cumplir un sueño: tener un lugar en el mundo donde ser libres, donde estar a salvo, donde construir su propio reino."
+  }
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "sinopsis.en",
+  "valor": "Five friends from the streets of Medellín set out on a perilous journey through Colombia to recover a piece of land that was bequeathed to one of them.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Five friends from the streets of Medellín set out on a perilous journey through Colombia to recover a piece of land that was bequeathed to one of them."
+  }
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "xref.letterboxd",
+  "valor": "kings-of-the-world",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "kings-of-the-world"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYF532N9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/los-reyes-del-mundo.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/los-reyes-del-mundo.jpg"
+  }
  }
 ]

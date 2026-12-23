@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/silenced-2026/"
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "directores",
+  "valor": [
+   "Selina Miles"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Selina Miles"
+  }
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "paises",
+  "valor": [
+   "AU"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Australia"
+  }
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "sinopsis.es",
+  "valor": "Después de que el movimiento #MeToo rompiera el silencio cultural sobre la violencia de género, las supervivientes se vieron rápidamente enfrentadas a un nuevo tipo de silenciamiento y miedo, a medida que las leyes contra la difamación se convertían en un arma utilizada contra las mujeres por alzar la voz.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Después de que el movimiento #MeToo rompiera el silencio cultural sobre la violencia de género, las supervivientes se vieron rápidamente enfrentadas a un nuevo tipo de silenciamiento y miedo, a medida que las leyes contra la difamación se convertían en un arma utilizada contra las mujeres por alzar la voz."
+  }
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "sinopsis.en",
+  "valor": "After #MeToo broke the cultural silence on gender violence, international human rights lawyer Jennifer Robinson fights against the weaponization of defamation laws to silence survivors.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "After #MeToo broke the cultural silence on gender violence, international human rights lawyer Jennifer Robinson fights against the weaponization of defamation laws to silence survivors."
+  }
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "xref.letterboxd",
+  "valor": "silenced-2026",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "silenced-2026"
+  }
+ },
+ {
+  "work_id": "w_R4HK6KY3EX4H",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/silenciada-silenced.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/silenciada-silenced.jpg"
+  }
  }
 ]

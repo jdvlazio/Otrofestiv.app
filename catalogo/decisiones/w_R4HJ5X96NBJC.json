@@ -52,5 +52,74 @@
    "ficdeh-2026": "A documentary celebrating peasant 'carranguera' music —voices, stories and instruments like the requinto, tiple and guacharaca— as the root of rural Colombian identity.",
    "siembrafest-2026": "A documentary celebrating peasant 'carranguera' music —voices, stories and instruments like the requinto, tiple and guacharaca— as the root of rural Colombian identity."
   }
+ },
+ {
+  "work_id": "w_R4HJ5X96NBJC",
+  "campo": "directores",
+  "valor": [
+   "Iván Acosta Rojas"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Iván Acosta Rojas",
+   "siembrafest-2026": "Iván Acosta Rojas"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X96NBJC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026",
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X96NBJC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X96NBJC",
+  "campo": "sinopsis.es",
+  "valor": "La música campesina ha transmitido durante generaciones las historias, costumbres y afectos de las comunidades rurales del interior colombiano. A través de coplas, ritmos e instrumentos tradicionales, jóvenes y mayores mantienen viva una herencia cultural nacida de la tierra, el trabajo y las fusiones musicales que dieron identidad a toda una región.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "La música campesina ha transmitido durante generaciones las historias, costumbres y afectos de las comunidades rurales del interior colombiano. A través de coplas, ritmos e instrumentos tradicionales, jóvenes y mayores mantienen viva una herencia cultural nacida de la tierra, el trabajo y las fusiones musicales que dieron identidad a toda una región.",
+   "siembrafest-2026": "La música campesina ha transmitido durante generaciones las historias, costumbres y afectos de las comunidades rurales del interior colombiano. A través de coplas, ritmos e instrumentos tradicionales, jóvenes y mayores mantienen viva una herencia cultural nacida de la tierra, el trabajo y las fusiones musicales que dieron identidad a toda una región."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X96NBJC",
+  "campo": "xref.letterboxd",
+  "valor": "herencia-los-cantos-de-la-tierra",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "herencia-los-cantos-de-la-tierra",
+   "siembrafest-2026": "herencia-los-cantos-de-la-tierra"
+  }
  }
 ]

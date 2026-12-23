@@ -17,5 +17,96 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HK6JNRCKF8",
+  "campo": "directores",
+  "valor": [
+   "Polina Piddubna"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Polina Piddubna"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JNRCKF8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JNRCKF8",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JNRCKF8",
+  "campo": "sinopsis.es",
+  "valor": "Alfyia, una joven llena de vida en Tayikistán en los años sesenta, practica paracaidismo y estudia para convertirse en comadrona, cuando recibe una llamada extraordinaria de su nieta en el año 2022. Ante la invasión de Ucrania, la nieta de Alfyia está profundamente preocupada por la seguridad de su abuela. En esta conversación intergeneracional que trasciende el tiempo y el espacio, la nieta intenta replantearse la memoria familiar y romper el ciclo interminable del trauma colectivo.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Alfyia, una joven llena de vida en Tayikistán en los años sesenta, practica paracaidismo y estudia para convertirse en comadrona, cuando recibe una llamada extraordinaria de su nieta en el año 2022. Ante la invasión de Ucrania, la nieta de Alfyia está profundamente preocupada por la seguridad de su abuela. En esta conversación intergeneracional que trasciende el tiempo y el espacio, la nieta intenta replantearse la memoria familiar y romper el ciclo interminable del trauma colectivo."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JNRCKF8",
+  "campo": "sinopsis.en",
+  "valor": "A granddaughter experiencing the invasion of Ukraine reflects about past generations, who were constantly going through deportations, different forms of wars and genocides.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "A granddaughter experiencing the invasion of Ukraine reflects about past generations, who were constantly going through deportations, different forms of wars and genocides."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JNRCKF8",
+  "campo": "xref.letterboxd",
+  "valor": "my-grandmother-is-a-skydiver",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "my-grandmother-is-a-skydiver"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JNRCKF8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/my-grandmother-is-a-skydiver.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/my-grandmother-is-a-skydiver.jpg"
+  }
  }
 ]

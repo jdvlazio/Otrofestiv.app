@@ -7,5 +7,111 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/republic-of-amnesia/"
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "directores",
+  "valor": [
+   "Kannan Arunasalam"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Kannan Arunasalam"
+  }
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "LK"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Reino Unido, Sri Lanka"
+  }
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "sinopsis.es",
+  "valor": "Republic of Amnesia sigue el ascenso y la caída del Aragalaya (“La Lucha”), el movimiento de protesta liderado por jóvenes que obligó al presidente autoritario de Sri Lanka, Gotabaya Rajapaksa, a huir del país en 2022. En el centro de la historia están jóvenes activistas como Melani, Buwanaka y Jeana, cuyo despertar político se desarrolla en tiempo real mientras organizan manifestaciones, enfrentan arrestos y desafían un sistema político construido para resistir el cambio.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Republic of Amnesia sigue el ascenso y la caída del Aragalaya (“La Lucha”), el movimiento de protesta liderado por jóvenes que obligó al presidente autoritario de Sri Lanka, Gotabaya Rajapaksa, a huir del país en 2022. En el centro de la historia están jóvenes activistas como Melani, Buwanaka y Jeana, cuyo despertar político se desarrolla en tiempo real mientras organizan manifestaciones, enfrentan arrestos y desafían un sistema político construido para resistir el cambio."
+  }
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "sinopsis.en",
+  "valor": "Republic of Amnesia follows the rise and fall of Sri Lanka’s Aragalaya (“The Struggle”), the youth-led protest movement that forced authoritarian president Gotabaya Rajapaksa to flee the country in 2022. At its heart are young activists such as Melani, Buwanaka and Jeana, whose political awakening unfolds in real time as they organise demonstrations, face arrest, and confront a political system built to endure.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Republic of Amnesia follows the rise and fall of Sri Lanka’s Aragalaya (“The Struggle”), the youth-led protest movement that forced authoritarian president Gotabaya Rajapaksa to flee the country in 2022. At its heart are young activists such as Melani, Buwanaka and Jeana, whose political awakening unfolds in real time as they organise demonstrations, face arrest, and confront a political system built to endure."
+  }
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "xref.letterboxd",
+  "valor": "republic-of-amnesia",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "republic-of-amnesia"
+  }
+ },
+ {
+  "work_id": "w_R4HK6J2VSJ24",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/republic-of-amnesia.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/republic-of-amnesia.jpg"
+  }
  }
 ]

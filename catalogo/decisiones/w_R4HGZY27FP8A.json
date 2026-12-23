@@ -67,5 +67,89 @@
     "quien": "Juan (hoja del paso 6)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4HGZY27FP8A",
+  "campo": "directores",
+  "valor": [
+   "Sienna McLean-LoGreco"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Sienna McLean-LoGreco",
+   "qaff-2026": "Sienna McLean-LoGreco"
+  }
+ },
+ {
+  "work_id": "w_R4HGZY27FP8A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026",
+   "qaff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HGZY27FP8A",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Estados Unidos",
+   "qaff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4HGZY27FP8A",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HGZY27FP8A",
+  "campo": "xref.tmdb",
+  "valor": 1616280,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "1616280",
+   "qaff-2026": "1616280"
+  }
+ },
+ {
+  "work_id": "w_R4HGZY27FP8A",
+  "campo": "xref.letterboxd",
+  "valor": "three-black-men",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "three-black-men",
+   "qaff-2026": "three-black-men"
+  }
  }
 ]

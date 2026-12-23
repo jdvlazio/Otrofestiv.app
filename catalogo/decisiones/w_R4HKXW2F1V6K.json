@@ -28,5 +28,70 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HKXW2F1V6K",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2F1V6K",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2F1V6K",
+  "campo": "sinopsis.es",
+  "valor": "¿Cómo avanza la implementación del Acuerdo de Paz entre el Gobierno Nacional y las FARC-EP? ¿Cómo han mejorado las condiciones de vida de las mujeres gracias a los compromisos de género establecidos en el Acuerdo? En 2023, en el corazón del Chocó, se creó el Comité Local de Monitoreo, un grupo de 15 lideresas defensoras de derechosn humanos que trabajan para convertir las promesas del Acuerdo en realidades tangibles para las mujeres de Bahía Solano, El Carmen de Atrato, Istmina, Medio San Juan y Quibdó.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "¿Cómo avanza la implementación del Acuerdo de Paz entre el Gobierno Nacional y las FARC-EP? ¿Cómo han mejorado las condiciones de vida de las mujeres gracias a los compromisos de género establecidos en el Acuerdo? En 2023, en el corazón del Chocó, se creó el Comité Local de Monitoreo, un grupo de 15 lideresas defensoras de derechosn humanos que trabajan para convertir las promesas del Acuerdo en realidades tangibles para las mujeres de Bahía Solano, El Carmen de Atrato, Istmina, Medio San Juan y Quibdó."
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2F1V6K",
+  "campo": "xref.letterboxd",
+  "valor": "juntas-por-la-paz-del-choco",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "juntas-por-la-paz-del-choco"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2F1V6K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/juntas-por-la-paz-del-choco.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/juntas-por-la-paz-del-choco.jpg"
+  }
  }
 ]

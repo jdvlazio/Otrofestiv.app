@@ -101,5 +101,31 @@
   "antes": {
    "ficdeh-2026": "Natalia cannot find work until a former teacher offers her a job working with ex-guerrilla members. The experience will confront her, head-on, with her own prejudices."
   }
+ },
+ {
+  "work_id": "w_R4HK6J8YDJZC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026",
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HK6J8YDJZC",
+  "campo": "xref.tmdb",
+  "valor": 1738917,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "1738917",
+   "popayan-2026": "1738917"
+  }
  }
 ]

@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/modern-women/"
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "directores",
+  "valor": [
+   "Hugo Santa Cruz"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Hugo Santa Cruz"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "sinopsis.es",
+  "valor": "Lily regresa a su piso compartido después de pasar varias semanas en un hospital psiquiátrico. Ruth es una poetisa callejera sin techo. Mónica es una madre soltera que vive en un hotel. Sus historias se entrelazan enrevesadamente en esta sátira pop sobre la crisis de la vivienda en Londres.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Lily regresa a su piso compartido después de pasar varias semanas en un hospital psiquiátrico. Ruth es una poetisa callejera sin techo. Mónica es una madre soltera que vive en un hotel. Sus historias se entrelazan enrevesadamente en esta sátira pop sobre la crisis de la vivienda en Londres."
+  }
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "sinopsis.en",
+  "valor": "The lives of 6 women suffering the consequences of the London Housing Crisis converge during the course of one day.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "The lives of 6 women suffering the consequences of the London Housing Crisis converge during the course of one day."
+  }
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "xref.letterboxd",
+  "valor": "modern-women",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "modern-women"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3QAVP61",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/mujeres-modernas.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/mujeres-modernas.jpg"
+  }
  }
 ]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4HKXVGZDYGJ",
+  "campo": "directores",
+  "valor": [
+   "Nora Ruzsics"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Nora Ruzsics"
+  }
+ },
+ {
+  "work_id": "w_R4HKXVGZDYGJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HKXVGZDYGJ",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Austria, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HKXVGZDYGJ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HKXVGZDYGJ",
+  "campo": "sinopsis.es",
+  "valor": "En febrero de 2026, un equipo internacional y miembros del pueblo Arhuaco ascendieron a la Sierra Nevada de Santa Marta para retirar los restos de un helicóptero accidentado en 1974, una perturbación en territorio sagrado. Acompañados por los Mamos, la recuperación se convierte en un acto de sanación espiritual. El aluminio recuperado dará forma a HUSO, una escultura de E. Weissenberger que simboliza paz, reconciliación, justicia ecológica y el vínculo entre humanidad y naturaleza.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "En febrero de 2026, un equipo internacional y miembros del pueblo Arhuaco ascendieron a la Sierra Nevada de Santa Marta para retirar los restos de un helicóptero accidentado en 1974, una perturbación en territorio sagrado. Acompañados por los Mamos, la recuperación se convierte en un acto de sanación espiritual. El aluminio recuperado dará forma a HUSO, una escultura de E. Weissenberger que simboliza paz, reconciliación, justicia ecológica y el vínculo entre humanidad y naturaleza."
+  }
+ },
+ {
+  "work_id": "w_R4HKXVGZDYGJ",
+  "campo": "sinopsis.en",
+  "valor": "In February 2026, an international team and members of the Arhuaco people journey into Colombia's Sierra Nevada to remove the remains of a helicopter that crashed in 1974 and still disturb a sacred site. Guided by Arhuaco spiritual leaders, the recovery becomes a symbolic act of healing. The salvaged aluminum will be transformed into HUSO, a sculpture representing peace, reconciliation, ecological justice, and the bond between humanity and nature.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "In February 2026, an international team and members of the Arhuaco people journey into Colombia's Sierra Nevada to remove the remains of a helicopter that crashed in 1974 and still disturb a sacred site. Guided by Arhuaco spiritual leaders, the recovery becomes a symbolic act of healing. The salvaged aluminum will be transformed into HUSO, a sculpture representing peace, reconciliation, ecological justice, and the bond between humanity and nature."
+  }
+ },
+ {
+  "work_id": "w_R4HKXVGZDYGJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/juntos-podemos-curar.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/juntos-podemos-curar.jpg"
+  }
+ }
+]

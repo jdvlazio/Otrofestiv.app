@@ -18,5 +18,86 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-forest-3/"
+ },
+ {
+  "work_id": "w_R4HJV37XXEPX",
+  "campo": "directores",
+  "valor": [
+   "Suneesh Vadakkumbadan"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Suneesh Vadakkumbadan"
+  }
+ },
+ {
+  "work_id": "w_R4HJV37XXEPX",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4HJV37XXEPX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HJV37XXEPX",
+  "campo": "sinopsis.es",
+  "valor": "Película simbólica en malayalam que explora el vínculo entre los seres humanos y la naturaleza. Ambientada en Kerala, refleja el desplazamiento de comunidades indígenas causado por la minería. La historia sigue a Chaman, un curandero tribal profundamente conectado con el bosque, y a su nieto Thaman. Cuando el nido de pájaros que protegen es destruido por la lluvia, se refleja la fragilidad de la vida. A medida que la minería obliga a la reubicación, Chaman se niega a marcharse. Su desaparición en el bosque y el nacimiento de dos polluelos reafirman el ciclo vital de la naturaleza.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Película simbólica en malayalam que explora el vínculo entre los seres humanos y la naturaleza. Ambientada en Kerala, refleja el desplazamiento de comunidades indígenas causado por la minería. La historia sigue a Chaman, un curandero tribal profundamente conectado con el bosque, y a su nieto Thaman. Cuando el nido de pájaros que protegen es destruido por la lluvia, se refleja la fragilidad de la vida. A medida que la minería obliga a la reubicación, Chaman se niega a marcharse. Su desaparición en el bosque y el nacimiento de dos polluelos reafirman el ciclo vital de la naturaleza."
+  }
+ },
+ {
+  "work_id": "w_R4HJV37XXEPX",
+  "campo": "sinopsis.en",
+  "valor": "Kaadu is a symbolic Malayalam film that reminds us of the inseparable bond between land and human beings. Set against the backdrop of Kerala, it deeply explores the reality of displacement faced by indigenous communities worldwide in the name of mining. The story follows Chaman, a seventy-year-old tribal healer and elder who shares a profound spiritual connection with the forest and its living beings, and his grandson Thaman, whose worldview is shaped by his grandfather's philosophy.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Kaadu is a symbolic Malayalam film that reminds us of the inseparable bond between land and human beings. Set against the backdrop of Kerala, it deeply explores the reality of displacement faced by indigenous communities worldwide in the name of mining. The story follows Chaman, a seventy-year-old tribal healer and elder who shares a profound spiritual connection with the forest and its living beings, and his grandson Thaman, whose worldview is shaped by his grandfather's philosophy."
+  }
+ },
+ {
+  "work_id": "w_R4HJV37XXEPX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/el-bosque.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/el-bosque.jpg"
+  }
  }
 ]

@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/night-light-2025/"
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "directores",
+  "valor": [
+   "Jenn Romano"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Jenn Romano"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "paises",
+  "valor": [
+   "PH"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Filipinas"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "sinopsis.es",
+  "valor": "Mientras Naga recuerda la tragedia del Puente Colgante de 1972, Doring, un devoto voyador, participa en la procesión fluvial de Peñafrancia mientras enfrenta el regreso de su hijo distanciado, Iván. Cuando el puente colapsa por la multitud, Iván desaparece entre los muertos y desaparecidos. Mientras Doring busca entre escombros, hospitales y autoridades indiferentes, se declara la Ley Marcial, convirtiendo su búsqueda en un retrato de duelo y pérdida nacional.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Mientras Naga recuerda la tragedia del Puente Colgante de 1972, Doring, un devoto voyador, participa en la procesión fluvial de Peñafrancia mientras enfrenta el regreso de su hijo distanciado, Iván. Cuando el puente colapsa por la multitud, Iván desaparece entre los muertos y desaparecidos. Mientras Doring busca entre escombros, hospitales y autoridades indiferentes, se declara la Ley Marcial, convirtiendo su búsqueda en un retrato de duelo y pérdida nacional."
+  }
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "sinopsis.en",
+  "valor": "Five days before the proclamation of Martial Law, the Colgante Bridge collapsed in Naga, forcing a father into a desperate search for his missing son.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Five days before the proclamation of Martial Law, the Colgante Bridge collapsed in Naga, forcing a father into a desperate search for his missing son."
+  }
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "xref.letterboxd",
+  "valor": "night-light-2025",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "night-light-2025"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3JNK65K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/padamlagan-night-lihgt.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/padamlagan-night-lihgt.jpg"
+  }
  }
 ]
