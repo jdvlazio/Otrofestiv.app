@@ -2,12 +2,20 @@
  {
   "work_id": "w_4RPM4K5DTTHR",
   "campo": "xref.letterboxd",
-  "valor": null,
-  "motivo": "la página ya no existe en Letterboxd",
-  "fecha": "2026-11-24",
-  "quien": "Juan («voy con las cinco»)",
+  "valor": "exilio-2026-1",
+  "motivo": "Letterboxd redirige /tmdb/1812216/ a este slug",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
   "antes": {
    "ficidi-2026": "exilio-2"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": null,
+    "motivo": "la página ya no existe en Letterboxd",
+    "fecha": "2026-11-24",
+    "quien": "Juan («voy con las cinco»)"
+   }
+  ]
  }
 ]

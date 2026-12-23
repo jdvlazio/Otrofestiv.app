@@ -17,6 +17,7 @@ import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
 import { blockDuration, delayMinOf } from '../domain/film.js';
+import { programarAvisoRecap } from './aviso-recap.js';
 import { posterModel, faltaBoleta, claveBoleta } from '../view/helpers.js';
 
 // Debounce timer de _cloudSave — module-local (solo _cloudSave lo usa).
@@ -286,7 +287,7 @@ export function _applyCloudRow(data, opts){
   // ya existe (en boot temprano no hay catálogo todavía; el loader la corre después).
   if(_u.savedAgenda&&_u.savedAgenda.schedule&&FILMS&&FILMS.length) sincronizarPlan(FILMS);
   // Persistir en local (identidad de arrays/Sets vía globals bridgeados).
-  storage.setWatchlist(watchlist);storage.setWatched(watched);storage.setWatchedMeta(watchedMeta);storage.setTicketed(ticketed);
+  storage.setWatchlist(watchlist);storage.setWatched(watched);storage.setNotWatched(notWatched);storage.setWatchedMeta(watchedMeta);storage.setTicketed(ticketed);
   storage.setPrioritized(prioritized);storage.setSavedAgenda(savedAgenda);
   storage.setAvailability(availability);storage.setFilmRatings(filmRatings);
   storage.setCloudSyncedAt(data.updated_at||new Date().toISOString());
@@ -658,6 +659,7 @@ export function pushLiveActivity(){
 
 async function _scheduleNotifications(){
   pushLiveActivity();
+  programarAvisoRecap();
   // iPhone (wrapper SwiftUI, sin Capacitor): el puente «notifications» programa
   // los avisos con UNUserNotificationCenter. Le pasamos la lista entera del
   // festival y él reemplaza la anterior (27 sep 2026).

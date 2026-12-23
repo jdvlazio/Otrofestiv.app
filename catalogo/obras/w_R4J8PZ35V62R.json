@@ -1,7 +1,7 @@
 {
  "id": "w_R4J8PZ35V62R",
  "titulo_original": "Favela Amarela",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "BR"
  ],
@@ -9,7 +9,18 @@
   "Thiago Tuchu",
   "Nicolas Lobato"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "Criado en las favelas de Río de Janeiro, Damião entra a una banda de narcos para pagarse la universidad. En un turno nocturno ve figuras encapuchadas que cruzan el bosque hacia una iglesia y descubre una ONG ligada a políticos poderosos que esconde rituales dedicados al Rey de Amarillo.",
+  "en": "Raised in the favelas of Rio de Janeiro, Damião joins a local drug gang to help pay for college. During a night shift, he spots hooded figures sneaking through the forest toward a church, uncovering an NGO tied to powerful politicians hiding rituals devoted to the King in Yellow."
+ },
+ "afiche": {
+  "archivo": "/assets/ficmontanas/tmdb-1653630.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1653630,
+  "letterboxd": "yellow-slum"
+ },
  "versiones": [
   {
    "etiqueta": "20 min",

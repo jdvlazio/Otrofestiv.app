@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "ficha-ok",
+  "valor": 1736947,
+  "motivo": "misma obra (Zombie YA!, 2024, Argentina, zombis que hacen domicilios en Super-8); TMDB acredita la dirección a «Emito Dip», que en español figura como Emilio López, uno de los nueve directores del festival",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)"
+ },
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "directores",
+  "valor": [
+   "Luciano Alvarez Curti",
+   "Joaquín Fernandez",
+   "Damian Ramos",
+   "Agustina Martínez Duranti",
+   "Catalina Moreno",
+   "Jazmin Levitán",
+   "Rodrigo Tintel",
+   "Julia Gouvert",
+   "Emilio López"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Luciano Alvarez Curti, Joaquín Fernandez, Damian Ramos, Agustina Martínez Duranti, Catalina Moreno, Jazmin Levitán, Rodrigo Tintel, Julia Gouvert, Emilio López"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "sinopsis.es",
+  "valor": "Un grupo de zombies hace deliverys. Filmado en Super-8.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Un grupo de zombies hace deliverys. Filmado en Super-8."
+  }
+ },
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "sinopsis.en",
+  "valor": "Tired of waiting for your orders only to have the food arrive cold? Download Zombie YA! now and try our excellent delivery service. Our Zombies are trained and controlled by the Voodoo sorcerer—a master manipulator of soulless bodies. Don't waste time with other apps; join the Zombie YA! community!",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Tired of waiting for your orders only to have the food arrive cold? Download Zombie YA! now and try our excellent delivery service. Our Zombies are trained and controlled by the Voodoo sorcerer—a master manipulator of soulless bodies. Don't waste time with other apps; join the Zombie YA! community!"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "xref.tmdb",
+  "valor": 1736947,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "1736947"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "xref.letterboxd",
+  "valor": "zombie-ya",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "zombie-ya"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYA4VGFX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/tmdb-1736947.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de la ficha de TMDB 1736947 (ficha-ok declarada): imagen revisada a ojo y por afiche_criterio, afiche vertical con título (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-zombie-ya.jpg"
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/fantasofest/corto-zombie-ya.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde fantasofest-2026",
+    "fecha": "2026-12-22",
+    "quien": "Claude, verificación (encargo de Juan)"
+   }
+  ],
+  "vistas": [
+   "/assets/fantasofest/corto-zombie-ya.jpg"
+  ]
+ }
+]

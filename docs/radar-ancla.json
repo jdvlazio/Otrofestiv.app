@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-14",
+ "_actualizado": "2026-12-22",
  "festivales": [
   {
    "clave": "fecisla",
@@ -178,6 +178,7 @@
    "mes": 2,
    "mes_texto": "febrero",
    "fechas_2026": "23–27 FEB 2026 (10ª)",
+   "inicio": "2027-02-22",
    "web": "https://www.sanfici.com/",
    "ig": "@sanficifestival",
    "estado": "radar",
@@ -191,7 +192,7 @@
     "https://www.sanfici.com/",
     "https://www.instagram.com/p/DY0lSnHDilD/"
    ],
-   "nota": "9ª edición en 2025 (Teatro Santander); la de 2026 sería la 10ª. Sin crónica de la edición 2026 ya hecha. · 3 dic 2026: la 11ª edición es en febrero de 2027 (Juan, con el post del festival instagram.com/p/DY0lSnHDilD/); Festhome da 22–26 FEB 2027. La 10ª (23–27 FEB 2026) ya pasó. 2027: convocatoria hasta 10 ENE, sin fechas del festival. Juan 10 dic: sigue vivo, revisarlo bien (fechas 2027).",
+   "nota": "9ª edición en 2025 (Teatro Santander); la de 2026 sería la 10ª. Sin crónica de la edición 2026 ya hecha. · 3 dic 2026: la 11ª edición es en febrero de 2027 (Juan, con el post del festival instagram.com/p/DY0lSnHDilD/); Festhome da 22–26 FEB 2027. La 10ª (23–27 FEB 2026) ya pasó. inicio 2027-02-22 SIN CONFIRMAR: solo Festhome (22 dic); se anota para que el aviso salga a tiempo. 2027: convocatoria cerró el 15 DIC; 10 ENE es la notificación a seleccionados (Festhome, 22 dic). Las fechas 22–26 FEB 2027 solo en Festhome; sanfici.com no las publica. Juan 10 dic: sigue vivo, revisarlo bien (fechas 2027).",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 2,
@@ -294,27 +295,29 @@
    "clave": "animacion-comfama",
    "nombre": "Festival de Animación Comfama",
    "sigla": null,
-   "ciudad": "Medellín",
+   "ciudad": "El Retiro",
    "departamento": "Antioquia",
    "region": "Andina",
    "mes": 3,
    "mes_texto": "marzo",
-   "fechas_2026": "12–15 MAR 2026 (El Retiro)",
-   "web": null,
+   "fechas_2026": "11–14 MAR 2027 (4.ª, El Retiro)",
+   "inicio": "2027-03-11",
+   "web": "https://www.comfama.com/festivales/animacion/cortometrajes/",
    "ig": null,
-   "estado": "pasado_2026",
+   "estado": "radar",
    "id_config": null,
    "issue": null,
    "apoyo": null,
    "fuente": [
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=9",
-    "https://www.elcolombiano.com/cultura/festival-animacion-comfama-el-retiro-novedades-2026-FF34022171"
+    "https://www.elcolombiano.com/cultura/festival-animacion-comfama-el-retiro-novedades-2026-FF34022171",
+    "https://www.comfama.com/festivales/animacion/cortometrajes/"
    ],
-   "nota": "3ª edición, en El Retiro (no Medellín). +40 actividades, público familiar. La web no respondió a curl (puede bloquear bots).",
+   "nota": "3ª edición, en El Retiro (no Medellín). +40 actividades, público familiar. La web no respondió a curl (puede bloquear bots). · 17 dic 2026: 4ª edición 11–14 MAR 2027 en El Retiro; obras seleccionadas el 28 ENE 2027 (web de Comfama). La 3ª (12–15 MAR 2026) ya pasó.",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 2,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-17",
    "origen": [
     "ancla 11 oct: calendario 11 oct"
    ],
@@ -416,6 +419,7 @@
    "mes": 4,
    "mes_texto": "abril",
    "fechas_2026": "14–19 ABR 2026 (65); 66ª anunciada 6–11 ABR 2027",
+   "inicio": "2027-04-06",
    "web": "https://ficcifestival.com/",
    "ig": "@ficcifestival",
    "estado": "en_app",
@@ -497,22 +501,24 @@
    "region": "Caribe",
    "mes": 4,
    "mes_texto": "abril",
-   "fechas_2026": "22–25 ABR 2026 (anunciado, sin confirmar que ocurrió)",
+   "fechas_2026": "22–25 ABR 2026 (ocurrió: jurados 22 abr y ganadores 29 abr en su Facebook)",
    "web": null,
-   "ig": null,
+   "ig": "@ficsanjorge",
    "estado": "radar",
    "id_config": null,
    "issue": null,
    "apoyo": null,
    "fuente": [
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=8",
-    "https://filmmakers.festhome.com/en/festival/8051"
+    "https://filmmakers.festhome.com/en/festival/8051",
+   "https://www.facebook.com/profile.php?id=100091473804929",
+   "https://www.instagram.com/ficsanjorge/"
    ],
-   "nota": "2025: 30 MAY–2 JUN por varios municipios de Córdoba. Fichas Festhome contradictorias (9ª vs 11ª); próxima anunciada 21–24 ABR 2027. Sin web oficial encontrada. 2027: 21–24 ABR (Festhome, descubridor 10 dic).",
+   "nota": "2025: 30 MAY–2 JUN por varios municipios de Córdoba. Fichas Festhome contradictorias (9ª vs 11ª); próxima anunciada 21–24 ABR 2027. Sin web oficial; canales: Instagram @ficsanjorge (el viejo @festcine_sanjorge ya no existe) y Facebook. 2026 confirmado en Instagram y Facebook (programación 16 abr, ganadores 28 abr; último post de IG 28 abr). 11ª edición: convocatoria abierta hasta el 15 FEB 2027 (post del 2 dic); fechas 21–24 ABR 2027 solo en Festhome. Revisado 15 dic.",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": 1,
-   "verificado_el": "2026-10-11",
+   "verificado_el": "2026-12-15",
    "origen": [
     "ancla 11 oct: calendario 11 oct"
    ],
@@ -6558,12 +6564,12 @@
    "ciudad": "Venecia",
    "departamento": "Antioquia",
    "region": "Andina",
-   "mes": null,
-   "mes_texto": null,
-   "fechas_2026": "sin confirmar",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": "30 OCT–2 NOV 2026 (7.ª)",
    "web": null,
-   "ig": null,
-   "estado": "radar",
+   "ig": "@venecia.festicine",
+   "estado": "pasado_2026",
    "id_config": null,
    "issue": [
     1320
@@ -6578,13 +6584,14 @@
    ],
    "fuente": [
     "https://github.com/jdvlazio/Otrofestiv.app/issues/1320",
+    "https://telemedellin.tv/festival-cine-rural-venecia-actividades/",
     "ICPA Antioquia — Resolución 422 de 2026 (18 ago 2026), Convocatoria Cinematografía y Audiovisuales"
    ],
-   "nota": null,
+   "nota": "La 7.ª edición (30 oct–2 nov 2026) pasó sin que la viéramos: estaba sin fechas ni IG. Vigilar 2027 desde septiembre (vigía del radar, 22 dic 2026).",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": null,
-   "verificado_el": "2026-10-28",
+   "verificado_el": "2026-12-22",
    "origen": [
     "issue #1320"
    ],
@@ -8737,7 +8744,7 @@
    "region": "Andina",
    "mes": 3,
    "mes_texto": null,
-   "fechas_2026": "sin confirmar (edición 2026 en abril)",
+   "fechas_2026": "1–5 ABR 2026 (FilmFreeway; reseñas de mayo 2026)",
    "web": null,
    "ig": null,
    "estado": "pasado_2026",
@@ -8748,11 +8755,11 @@
     "https://filmmakers.festhome.com/festival/8986",
     "https://filmfreeway.com/MCEPPB"
    ],
-   "nota": "Próxima: 21–28 MAR 2027 (Festhome).",
-   "discrepancias": "7ª en 2026, leído solo en resúmenes de búsqueda: FilmFreeway 1–5 abr, Festhome 25 abr–1 may",
+   "nota": "7ª muestra 2026 confirmada en FilmFreeway: 1–5 ABR, sedes Biblioteca Nacional, Café Cinema La Resistencia y Cinemateca de Bogotá; reseñas de realizadores de mayo 2026. Próxima: 21–28 MAR 2027 (FilmFreeway y Festhome coinciden; selección 5 mar). Sin Instagram ni web encontrados. No se monta (muestra).",
+   "discrepancias": null,
    "motivo_descarte": null,
    "importancia": null,
-   "verificado_el": "2026-11-23",
+   "verificado_el": "2026-12-15",
    "origen": null,
    "copias": null
   },
@@ -8967,7 +8974,7 @@
    "fechas_2026": null,
    "web": "https://festmedallo.wixsite.com/festmedallo",
    "ig": "@festmedallo",
-   "estado": "radar",
+   "estado": "descartado",
    "id_config": null,
    "issue": null,
    "apoyo": null,
@@ -8977,11 +8984,12 @@
    ],
    "nota": "Dudoso. Su web anuncia la 12ª edición para el 15–17 FEB 2027. Instagram sin actividad desde 2017 (18 seguidores). Sin sede, programa ni prensa.",
    "discrepancias": null,
-   "motivo_descarte": null,
+   "motivo_descarte": "Juan, 15 dic 2026: sospechoso de estafa. FilMedellín lo advirtió en 2022 como «festival fantasma» (cobraba inscripciones, sin proyecciones ni ceremonia); solo existe su sitio Wix; sin prensa, sede ni programa de ninguna edición.",
    "importancia": null,
-   "verificado_el": "2026-12-03",
+   "verificado_el": "2026-12-15",
    "origen": [
-    "descubridor 3 dic"
+    "descubridor 3 dic",
+    "revisión 15 dic 2026"
    ]
   },
   {
@@ -9692,7 +9700,8 @@
    "region": "Andina",
    "mes": 3,
    "mes_texto": null,
-   "fechas_2026": "4–7 MAR 2027 (1.ª; convocatoria hasta 15 dic)",
+   "fechas_2026": "4–7 MAR 2027 (1.ª; convocatoria hasta 30 dic, Selección Oficial 25 ene)",
+   "inicio": "2027-03-04",
    "web": "https://2490fc.com",
    "ig": "@2490festicine",
    "estado": "radar",
@@ -9700,7 +9709,8 @@
    "issue": null,
    "apoyo": null,
    "fuente": [
-    "https://filmmakers.festhome.com/en/festival/10648"
+    "https://filmmakers.festhome.com/en/festival/10648",
+    "https://2490fc.com"
    ],
    "nota": "Festival propio de Juan: va en la app (Juan, 10 dic 2026). No es Tercer Tiempo Fest.",
    "discrepancias": null,
@@ -9725,6 +9735,7 @@
    "mes": 9,
    "mes_texto": null,
    "fechas_2026": "11–12 SEP 2027 (1.ª, Alcaldía de Chía)",
+   "inicio": "2027-09-11",
    "web": null,
    "ig": null,
    "estado": "radar",
@@ -9757,6 +9768,7 @@
    "mes": 10,
    "mes_texto": null,
    "fechas_2026": "15–21 OCT 2027 (reglamento: 15–20)",
+   "inicio": "2027-10-15",
    "web": "https://cineafest.com",
    "ig": "@cineafest",
    "estado": "radar",
@@ -9929,6 +9941,72 @@
    "verificado_el": "2026-12-14",
    "origen": [
     "descubridor, 14 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "cine-francofono",
+   "nombre": "Festival de Cine Francófono",
+   "sigla": null,
+   "ciudad": "Bogotá y otras ciudades",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 3,
+   "mes_texto": "marzo",
+   "fechas_2026": "18–27 MAR 2026 (3.ª, Bogotá)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.technocio.com/la-alianza-francesa-de-bogota-celebra-el-mes-de-la-francofonia/",
+    "https://www.elcolombiano.com/cultura/programacion-festival-cine-francofono-en-medellin-EL26877021"
+   ],
+   "nota": "No es el Festival de Cine Francés (sept–oct). 2025: 2ª edición, 17–31 MAR, 16 ciudades (Bogotá, Medellín, Cali, Armenia…), del Instituto Francés y la Embajada de Francia. 2026: 3ª, en sedes de la Alianza Francesa de Bogotá. Fechas de prensa, sin canal propio encontrado. 2027: sin anunciar; mirar desde febrero.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": 2,
+   "verificado_el": "2026-12-17",
+   "origen": [
+    "descubridor, 17 dic 2026"
+   ],
+   "copias": {
+    "ancla_2026-10-11": null,
+    "fuentes_lista_2026-10-20": null
+   }
+  },
+  {
+   "clave": "cine-teatro-ibague",
+   "nombre": "Festival de Cine y Teatro de Ibagué",
+   "sigla": null,
+   "ciudad": "Ibagué",
+   "departamento": "Tolima",
+   "region": "Andina",
+   "mes": 12,
+   "mes_texto": "diciembre",
+   "fechas_2026": "16–19 DIC 2026 (1.ª)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://ibague.gov.co/portal/prensa/public/noticia/23816-conozca-la-programacion-del-primer-festival-de-cine-y-teatro-de-ibague",
+    "https://www.proimagenescolombia.com/secciones/eventos/evento_interna.php?ntd=1363"
+   ],
+   "nota": "Mixto: cine (unas 13 películas) y teatro y títeres (unas 11 obras), gratis, unas 9 sedes. De la Alcaldía de Ibagué (Secretaría de Cultura), sin web ni IG propios (@alcaldiadeibague). Institucionalizado por el Acuerdo Municipal 005 de 2025: debería repetirse en DIC 2027. La programación 2026 salió el 15 dic, un día antes: mirar desde noviembre de 2027. Juan, 21 dic 2026: revisarlo para 2027.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": 2,
+   "verificado_el": "2026-12-21",
+   "origen": [
+    "descubridor, 21 dic 2026"
    ],
    "copias": {
     "ancla_2026-10-11": null,

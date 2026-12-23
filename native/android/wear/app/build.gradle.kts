@@ -16,8 +16,8 @@ android {
         targetSdk = 36
         // Play exige un versionCode distinto por formato: el del reloj vive en otro
         // rango que el del teléfono para que nunca choquen.
-        versionCode = 1_000_003
-        versionName = "1.0.2"
+        versionCode = 1_000_004
+        versionName = "1.0.3"
     }
     // Firma: la MISMA llave del teléfono (si no, el Data Layer no los conecta), leída
     // igual que en ~/Otrofestiv.app/android: keystore y alias de ~/.gradle/gradle.properties,
@@ -59,6 +59,7 @@ dependencies {
     implementation("androidx.wear.compose:compose-material:1.4.1")
     implementation("androidx.wear.compose:compose-foundation:1.4.1")
     implementation("androidx.wear.compose:compose-navigation:1.4.1")
+    implementation("androidx.core:core-splashscreen:1.0.1")
     implementation("androidx.activity:activity-compose:1.9.3")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")

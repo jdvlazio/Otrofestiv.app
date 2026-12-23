@@ -698,6 +698,49 @@ def anotar_enlaces(informe, fids, post, texto):
             informe.setdefault('FUENTES_NUEVAS', {}).setdefault(fid_inventario(fid), []).extend(r)
 
 
+def salas_que_tocan(cuentas_json, vig, estado, ahora):
+    """Salas con cuenta de IG que se consultan en esta corrida: una vez al día,
+    y nunca si esa cuenta ya se mira como festival."""
+    de_festival = {v['cuenta'] for v in vig}
+    return [s for s in cuentas_json.get('salas', [])
+            if s.get('cuenta') and s['cuenta'] not in de_festival and toca({**s, 'tier': 'sala'}, estado, ahora)]
+
+
+def vigilar_salas(salas, estado, ahora, fuentes, informe):
+    """Cuentas de SALAS (15 dic 2026): sirven para enterarse de un festival que
+    la sala anuncia. Van aparte de los festivales: no entran en la bandeja ni
+    abren ficha, y solo gastan la fuente que reciben (main pasa Bright Data)."""
+    cuentas = [s['cuenta'] for s in salas]
+    informe['nuevos_salas'] = []
+    informe['NO_PUDE_LEER_SALAS'] = {}
+    if not cuentas:
+        return
+    if not fuentes:
+        informe['NO_PUDE_LEER_SALAS'] = {c: 'falta BRIGHTDATA_API_KEY' for c in cuentas}
+        return
+    nuevos, sin_leer, _ = cascada(cuentas, estado, ahora, fuentes)
+    for s in salas:
+        c = s['cuenta']
+        e = estado.setdefault(c, {})
+        if c in sin_leer or '*' in sin_leer:
+            e['fallos'] = e.get('fallos', 0) + 1
+            informe['NO_PUDE_LEER_SALAS'][c] = f"{sin_leer.get(c) or sin_leer['*']} ({e['fallos']} seguidas)"
+            continue
+        e['fallos'] = 0
+        e['consultado'] = ahora.isoformat(timespec='seconds')
+        for it in sorted(nuevos[c], key=lambda x: x.get('timestamp', '')):
+            ts = it['timestamp'].replace('Z', '').split('.')[0]
+            e['ultimo_post'] = max(e.get('ultimo_post', ''), ts)
+            informe['nuevos_salas'].append({'sala': s['nombre'], 'ciudad': s['ciudad'], 'cuenta': c, 'fecha': ts,
+                                            'post': f"https://www.instagram.com/p/{it['shortCode']}/",
+                                            'texto': it.get('caption') or ''})
+
+
+def guardar_estado(estado):
+    os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
+    json.dump(estado, open(ESTADO, 'w'), ensure_ascii=False, indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--simular', action='store_true')
@@ -715,6 +758,13 @@ def main():
                'consultadas': [f"{v['id']} @{v['cuenta']} ({v['tier']})" for v in ahora_toca],
                'saltadas_hoy_ya_vistas': [v['id'] for v in vig if v not in ahora_toca],
                'SIN_CUENTA_IG': faltan}
+    salas = salas_que_tocan(json.load(open(CUENTAS)), vig, estado, ahora)
+    informe['salas_consultadas'] = [f"{s['nombre']} @{s['cuenta']}" for s in salas]
+    if salas and not a.simular:
+        bd = os.environ.get('BRIGHTDATA_API_KEY')
+        vigilar_salas(salas, estado, ahora,
+                      [('brightdata', lambda cs, es, ah: brightdata_por_cuentas(cs, es, ah, bd))] if bd else [], informe)
+        guardar_estado(estado)  # ya: sin festivales en curso, main termina abajo
     if not cuentas:
         print(json.dumps(informe, ensure_ascii=False, indent=1))
         return
@@ -782,8 +832,7 @@ def main():
             if e['bd_fallos'] >= 3:
                 informe['BRIGHTDATA_NO_LEE'][c] = e['bd_fallos']
     vigilar_fb(json.load(open(CUENTAS)), estado, ahora, token, informe, saldo)
-    os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
-    json.dump(estado, open(ESTADO, 'w'), ensure_ascii=False, indent=1)
+    guardar_estado(estado)
     print(json.dumps(informe, ensure_ascii=False, indent=1))
 
 

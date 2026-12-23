@@ -7,5 +7,115 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/apps/"
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "directores",
+  "valor": [
+   "Sandra Arriagada",
+   "Camilo León",
+   "Lucio A. Rojas",
+   "José Miguel Zúñiga",
+   "Samot Márquez"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Sandra Arriagada, Camilo León, Lucio A. Rojas, José Miguel Zúñiga, Samot Márquez"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "paises",
+  "valor": [
+   "CL",
+   "AR"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Chile, Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "sinopsis.es",
+  "valor": "Cinco historias en donde una APP, abrirá las puertas a la fantasía y al horror. Una joven en las manos de un grupo de pervertidos, pertenecientes a una siniestra red de transmisiones online.Un voyerista que descubrirá que sus vecinos esconden oscuros secretos que desearía nunca haber…escuchado. Una joven mujer en una misteriosa app de citas. Un grupo de amigos en camino un festival de música, caerán en las manos de un siniestro grupo ocultista rural. Un pequeño niño, usado por su padre para concretar citas amorosas online, descubrirá un enorme poder para defenderse.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Cinco historias en donde una APP, abrirá las puertas a la fantasía y al horror. Una joven en las manos de un grupo de pervertidos, pertenecientes a una siniestra red de transmisiones online.Un voyerista que descubrirá que sus vecinos esconden oscuros secretos que desearía nunca haber…escuchado. Una joven mujer en una misteriosa app de citas. Un grupo de amigos en camino un festival de música, caerán en las manos de un siniestro grupo ocultista rural. Un pequeño niño, usado por su padre para concretar citas amorosas online, descubrirá un enorme poder para defenderse."
+  }
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "sinopsis.en",
+  "valor": "Five stories in which an app opens the door to fantasy and horror. A young woman in the hands of a group of predators from a sinister online broadcasting ring. A voyeur who discovers that his neighbors hide dark secrets he wishes he had never… heard. A young woman on a mysterious dating app. A group of friends heading to a music festival who fall into the hands of a sinister rural occult group. And a little boy, used by his father to line up online dates, who discovers an enormous power to defend himself.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Five stories in which an app opens the door to fantasy and horror. A young woman in the hands of a group of predators from a sinister online broadcasting ring. A voyeur who discovers that his neighbors hide dark secrets he wishes he had never… heard. A young woman on a mysterious dating app. A group of friends heading to a music festival who fall into the hands of a sinister rural occult group. And a little boy, used by his father to line up online dates, who discovers an enormous power to defend himself."
+  }
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "xref.letterboxd",
+  "valor": "apps",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "apps"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXH81P7Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/apps.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/apps.jpg"
+  }
  }
 ]

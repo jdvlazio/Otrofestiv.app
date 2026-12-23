@@ -1,0 +1,91 @@
+[
+ {
+  "work_id": "w_R4GTPXV82EXM",
+  "campo": "directores",
+  "valor": [
+   "Sebastián Sarmiento Bazzani"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Sebastián Sarmiento Bazzani"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXV82EXM",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXV82EXM",
+  "campo": "sinopsis.es",
+  "valor": "En un callejón, Simon, un oficinista, encuentra a Miguel, un hombre calvo en estado catatónico con un pequeño agujero en la cabeza por el que Simon ve su pasado y su futuro. Mira hasta que Miguel desaparece y el agujero pasa a su cabeza. Veinte años después, su esposa Carla descubre el secreto y le pide asomarse una sola vez.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "En un callejón, Simon, un oficinista, encuentra a Miguel, un hombre calvo en estado catatónico con un pequeño agujero en la cabeza por el que Simon ve su pasado y su futuro. Mira hasta que Miguel desaparece y el agujero pasa a su cabeza. Veinte años después, su esposa Carla descubre el secreto y le pide asomarse una sola vez."
+  }
+ },
+ {
+  "work_id": "w_R4GTPXV82EXM",
+  "campo": "sinopsis.en",
+  "valor": "In an alley, Simon, an office worker, finds Miguel, a bald man in a catatonic state with a small hole in his head through which Simon sees his own past and future. He keeps peeking until Miguel vanishes and the peephole moves to his own head. Twenty years later, his wife Carla discovers the secret and asks to peek just once.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "In an alley, Simon, an office worker, finds Miguel, a bald man in a catatonic state with a small hole in his head through which Simon sees his own past and future. He keeps peeking until Miguel vanishes and the peephole moves to his own head. Twenty years later, his wife Carla discovers the secret and asks to peek just once."
+  }
+ },
+ {
+  "work_id": "w_R4GTPXV82EXM",
+  "campo": "xref.tmdb",
+  "valor": 1736957,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "1736957"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXV82EXM",
+  "campo": "xref.letterboxd",
+  "valor": "peephole-2020",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "peephole-2020"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXV82EXM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/corto-peephole.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-peephole.jpg"
+  }
+ }
+]

@@ -3111,12 +3111,22 @@ test('T198 — retraso v2: tarjeta, calendario y fila muestran la hora REAL', as
     state.set('savedAgenda', { schedule: ['Bedford Park', 'I Play Rocky'].map(t => ({ ...f(t), _title: t })) }); saveSavedAgenda();
     switchMainNav('mnav-miplan'); showAgView();
   });
-  await page.waitForSelector('.delay-step', { timeout: 8000 });
+  // Plegado (Juan, 16 dic 2026): el calendario va primero; el ajuste se abre al tocar.
+  const tarde = page.locator('.ctx-tarde');
+  await expect(tarde).toHaveText('¿Empezó a tiempo?', { timeout: 8000 });
+  await expect(page.locator('.delay-step'), 'arranca plegado').toBeHidden();
+  const caja = await tarde.boundingBox(), fila = await page.locator('.ctx-next-row').boundingBox();
+  expect(Math.min(caja.width, caja.height), 'área táctil ≥44').toBeGreaterThanOrEqual(44);
+  expect(caja.y + caja.height, 'y no pisa el título').toBeLessThanOrEqual(fila.y + 0.5);
+  await tarde.click();
+  await expect(page.locator('.delay-step')).toBeVisible();
+  await expect(tarde).toHaveAttribute('aria-expanded', 'true');
   await expect(page.locator('.delay-ask-l')).toContainText('¿Empezó a tiempo?');
   await expect(page.locator('.delay-step button').first(), 'sin retraso, − está desactivado').toBeDisabled();
   const blk0 = await page.locator('.mplan-col-mobile .mplan-wk-block', { hasText: 'Bedford Park' }).first().boundingBox();
   for (let i = 0; i < 6; i++) { await page.locator('.delay-step button').last().click(); await page.waitForTimeout(150); }
   await expect(page.locator('.delay-step em')).toHaveText('30 min');
+  await expect(page.locator('.delay-step'), 'sigue abierto: cada + redibuja la tarjeta').toBeVisible();
   await expect(page.locator('.delay-ask-l')).toContainText('Empezó con retraso');
   await expect(page.locator('.ctx-ticks')).toContainText(/14:30\s*15:00/);
   await expect(page.locator('.ctx-ticks')).toContainText(/16:31\s*17:01/);
@@ -3127,6 +3137,9 @@ test('T198 — retraso v2: tarjeta, calendario y fila muestran la hora REAL', as
   await page.screenshot({ path: 'test-results/T198-retraso.png' });
   await page.locator('.delay-step button').first().click(); await page.waitForTimeout(200);
   await expect(page.locator('.delay-step em'), '− resta de a 5').toHaveText('25 min');
+  await tarde.click();
+  await expect(page.locator('.delay-step'), 'se pliega').toBeHidden();
+  await expect(tarde, 'y plegado dice el retraso marcado').toHaveText('Empezó 25 min tarde');
 });
 
 // ── T199 — Avisos del Plan: el mismo dueño para Android e iPhone ─────────────

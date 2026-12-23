@@ -44,7 +44,7 @@ export function abrirCompartirPlan(){
     {altLabel:t('share_calendario'), altCb:()=>sharePlan()});
 }
 
-async function _fuentes(){
+export async function _fuentes(){
   if(!document.fonts||!document.fonts.load) return;
   try{ await Promise.all(['500','700','800'].map(w=>document.fonts.load(`${w} 40px 'Plus Jakarta Sans'`))); }catch(e){}
 }
@@ -219,7 +219,7 @@ export function credito(cfg){
 // _fondo — el mismo fondo para la historia y la Grilla (Juan, 10 oct: «mejor
 // balance e identidad entre ellos»): negro cálido, resplandor ámbar arriba a la
 // derecha y grano fino. El grano sale de una semilla fija: la misma imagen cada vez.
-function _fondo(x,w,h){
+export function _fondo(x,w,h){
   x.fillStyle=BG; x.fillRect(0,0,w,h);
   const g=x.createRadialGradient(w*0.86,0,0,w*0.86,0,Math.min(620,w*0.58));
   g.addColorStop(0,'rgba(245,158,11,.22)'); g.addColorStop(1,'rgba(245,158,11,0)');
@@ -250,24 +250,31 @@ function _marca(x,px,py,w){
 async function _cierre(c,x,cfg,yFin,tipo,titulo){
   // cierre: wordmark bicolor + dominio, desde el final real de lo de arriba —
   // nunca dentro de la zona libre (geometría garantizada por _altoMosaico).
-  const yw=yFin+G_MARCA;
+  _pieMarca(x,yFin+G_MARCA);
+  const fname=`otrofestiv-${tipo}-${(cfg.shortName||'fest').toLowerCase().replace(/\s+/g,'-')}.png`;
+  if(await _entregar(c,fname,titulo)) _etiqueta(cfg);
+}
+export function _pieMarca(x,yw){
   x.font=`800 44px ${F}`; x.fillStyle=HUESO; const w1=x.measureText('Otro').width;
   x.fillText('Otro',M,yw); x.fillStyle=AMBAR; x.fillText('festiv',M+w1,yw);
   x.font=`500 28px ${F}`; x.fillStyle=GRIS2; x.textAlign='right'; x.fillText('otrofestiv.app',W-M,yw); x.textAlign='left';
-
-  const fname=`otrofestiv-${tipo}-${(cfg.shortName||'fest').toLowerCase().replace(/\s+/g,'-')}.png`;
+}
+// _entregar — la salida de la imagen; true = se compartió. `listo` es el blob ya
+// hecho: iOS solo deja compartir pegado al toque, y con el lienzo preparado de
+// antes no se gasta ese permiso en codificar el PNG.
+export async function _entregar(c,fname,titulo,listo){
   try{
-    const blob=await new Promise(r=>c.toBlob(r,'image/png'));
+    const blob=listo||await new Promise(r=>c.toBlob(r,'image/png'));
     const file=blob?new File([blob],fname,{type:'image/png'}):null;
     if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
       await navigator.share({files:[file],title:titulo});
-      _etiqueta(cfg);
-      return;
+      return true;
     }
-  }catch(e){ if(e&&e.name==='AbortError') return; }
+  }catch(e){ if(e&&e.name==='AbortError') return false; }
   const durl=c.toDataURL('image/png');
-  if(await _shareNativeImage(fname,durl,titulo)){ _etiqueta(cfg); return; }
+  if(await _shareNativeImage(fname,durl,titulo)) return true;
   _dlDirect(durl);
+  return false;
 }
 
 // Tras compartir, si el festival tiene Instagram en su config, sugerir la
@@ -280,12 +287,12 @@ function _etiqueta(cfg){
 }
 
 // ── helpers de dibujo ──
-function _tracked(x,txt,px,py,font,color,track){
+export function _tracked(x,txt,px,py,font,color,track){
   x.font=font; x.fillStyle=color; let cx=px;
   for(const ch of txt){ x.fillText(ch,cx,py); cx+=x.measureText(ch).width+track; }
 }
-function _rr(x,px,py,w,h,r){ x.beginPath(); x.moveTo(px+r,py); x.arcTo(px+w,py,px+w,py+h,r); x.arcTo(px+w,py+h,px,py+h,r); x.arcTo(px,py+h,px,py,r); x.arcTo(px,py,px+w,py,r); x.closePath(); }
-function _lineas(x,txt,max){
+export function _rr(x,px,py,w,h,r){ x.beginPath(); x.moveTo(px+r,py); x.arcTo(px+w,py,px+w,py+h,r); x.arcTo(px+w,py+h,px,py+h,r); x.arcTo(px,py+h,px,py,r); x.arcTo(px,py,px+w,py,r); x.closePath(); }
+export function _lineas(x,txt,max){
   const out=[]; let ln='';
   String(txt).split(/\s+/).forEach(w=>{ const tt=ln?ln+' '+w:w; if(x.measureText(tt).width>max&&ln){ out.push(ln); ln=w; } else ln=tt; });
   if(ln) out.push(ln);
@@ -318,7 +325,7 @@ function _cover(x,im,cx,cy,cw,ch,title){
 //   · fotograma 16:9 (editorial) → ENTERO, nunca recortado (regla «16:9
 //     intacto»), centrado sobre fondo cálido, sin filete
 //   · sin imagen → el póster generativo de la app (el mismo de la ficha)
-function _modeloAfiche(o){
+export function _modeloAfiche(o){
   const f=o.film||{};
   if(f._prog){
     // Dueño único del afiche de un corto (itemPosterParts): decide si es
@@ -333,7 +340,7 @@ function _modeloAfiche(o){
   if(m.kind==='empty') return {kind:'image', src:respaldo(), accent:''};
   return {kind:'image', src:m.src, accent:'', respaldo};
 }
-function _afiche(x,a,im,cx,cy,cw,ch){
+export function _afiche(x,a,im,cx,cy,cw,ch){
   if(a&&a.kind==='editorial'&&im&&im.width){
     x.save(); x.beginPath(); x.rect(cx,cy,cw,ch); x.clip();
     x.fillStyle='#1B1917'; x.fillRect(cx,cy,cw,ch);
@@ -351,7 +358,7 @@ function _afiche(x,a,im,cx,cy,cw,ch){
 // Un afiche que no se puede dibujar (servidor sin permiso cruzado — TIFF, medido —
 // o caído) no deja una celda vacía: cae al póster generativo de la app para esa
 // obra, el mismo que muestra cuando no hay imagen. Nunca un hueco.
-async function _cargarConRespaldo(afs){
+export async function _cargarConRespaldo(afs){
   const imgs=await Promise.all(afs.map(a=>cargarAfiche(a.src)));
   return Promise.all(imgs.map(async (im,i)=>{
     if(im&&im.width) return im;

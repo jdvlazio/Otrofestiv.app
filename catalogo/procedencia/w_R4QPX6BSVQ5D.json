@@ -18,5 +18,11 @@
  "generos": {
   "fuente": "festival",
   "regla": "todos los publicados, del más al menos frecuente"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "afiche oficial de TMDB 1675254 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23"
  }
 }

@@ -4,19 +4,49 @@
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
-  "fuente": "festival",
-  "regla": "la grafía más completa que acreditan los festivales"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "tmdb:1587212",
+  "regla": "tmdb-manda"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "afiche oficial de la ficha de TMDB 1587212: título exacto, dirección Emilio López (uno de los nueve del festival), 2025 = 2025, Argentina; imagen revisada a ojo y por afiche_criterio (22 dic 2026)",
+  "fecha": "2026-12-22"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22"
  }
 }

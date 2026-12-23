@@ -1,0 +1,17 @@
+[
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tiff-2026/tmdb-1709585.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1709585 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tiff-2026": "/assets/tiff-2026/tmdb-1709585.jpg"
+  },
+  "vistas": []
+ }
+]

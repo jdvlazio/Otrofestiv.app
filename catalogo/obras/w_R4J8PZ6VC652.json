@@ -1,7 +1,7 @@
 {
  "id": "w_R4J8PZ6VC652",
  "titulo_original": "Época de Plagas",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "EC",
   "ES",
@@ -10,7 +10,18 @@
  "directores": [
   "Gabriela Calvache"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "Mientras su padre está lejos, una niña oye ruidos extraños en el cuarto de su madre enferma. Mientras la naturaleza y las personas sufren por desechos ajenos, ella anhela ver a su madre, pero ¿está lista para lo que hay detrás de la puerta?",
+  "en": "While her father is away, a girl hears strange noises from her sick mother’s room. As nature and humans suffer from foreign waste, she longs to see her mother—but is she ready for what’s behind the door?"
+ },
+ "afiche": {
+  "archivo": "/assets/ficmontanas/tmdb-1501068.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1501068,
+  "letterboxd": "plague-season"
+ },
  "versiones": [
   {
    "etiqueta": "19 min",

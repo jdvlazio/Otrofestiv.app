@@ -11,6 +11,10 @@
  ],
  "aliases": [
   {
+   "titulo": "Coeur Bleu",
+   "tipo": "festival"
+  },
+  {
    "titulo": "Blue Heart",
    "idioma": "en",
    "tipo": "traduccion"
@@ -38,6 +42,7 @@
   }
  ],
  "presentaciones": [
+  "aff-2026",
   "miradas-2026"
  ]
 }

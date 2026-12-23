@@ -27,5 +27,20 @@
   },
   "fuente": "https://tribecafilm.com/films/insufficient-fare-2026",
   "titulo": "Insufficient Fare"
+ },
+ {
+  "work_id": "w_R4QPXBPHJNVA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tribeca-2026/tmdb-1702903.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1702903 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tribeca-2026": "/assets/tribeca-2026/tmdb-1702903.jpg"
+  },
+  "vistas": []
  }
 ]

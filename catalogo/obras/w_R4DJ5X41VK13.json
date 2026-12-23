@@ -1,7 +1,7 @@
 {
  "id": "w_R4DJ5X41VK13",
  "titulo_original": "Ixquic",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "GT"
  ],
@@ -9,13 +9,17 @@
   "Elvis Caj"
  ],
  "sinopsis": {
-  "es": "Ixquic, adolescente indígena guatemalteca que rechaza sus raíces, ve su mundo transformado cuando el río de su comunidad comienza a sangrar. Fuerzas ancestrales la guían."
+  "es": "Ixquic, adolescente indígena guatemalteca que rechaza sus raíces, ve su mundo transformado cuando el río de su comunidad comienza a sangrar. Fuerzas ancestrales la guían.",
+  "en": "Ixquic, an Indigenous Guatemalan teenager who rejects her roots, sees her world transformed when her community's river begins to bleed. Ancestral forces guide her."
  },
  "afiche": {
-  "archivo": "https://admin.alternativa.film/uploads/Captura_2025_04_10_170830_1_1_6_Elvis_Caj_ce74a05ab7.png",
-  "veredicto": "fotograma"
+  "archivo": "/assets/aff-2026/tmdb-1714900.jpg",
+  "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1714900,
+  "letterboxd": "ixquic"
+ },
  "versiones": [
   {
    "etiqueta": "25 min",

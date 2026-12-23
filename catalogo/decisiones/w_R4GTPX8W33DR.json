@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4GTPX8W33DR",
+  "campo": "directores",
+  "valor": [
+   "Reyson Velasquez"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Reyson Velasquez"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX8W33DR",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX8W33DR",
+  "campo": "sinopsis.es",
+  "valor": "Berenice, una joven de 23 años, oriunda de un pueblo perdido entre las selvas chocoanas, se ve en la necesidad de buscar una cura para salvar a sus dos hermanos quienes han ingerido accidentalmente una poción mortal, preparada con plantas y guardada bajo llave por su padre.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Berenice, una joven de 23 años, oriunda de un pueblo perdido entre las selvas chocoanas, se ve en la necesidad de buscar una cura para salvar a sus dos hermanos quienes han ingerido accidentalmente una poción mortal, preparada con plantas y guardada bajo llave por su padre."
+  }
+ },
+ {
+  "work_id": "w_R4GTPX8W33DR",
+  "campo": "sinopsis.en",
+  "valor": "Berenice, 23, from a remote village in the Chocó jungle, must find a cure to save her two younger siblings, who accidentally drank a deadly potion made from plants and kept under lock and key by their father.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Berenice, 23, from a remote village in the Chocó jungle, must find a cure to save her two younger siblings, who accidentally drank a deadly potion made from plants and kept under lock and key by their father."
+  }
+ },
+ {
+  "work_id": "w_R4GTPX8W33DR",
+  "campo": "xref.tmdb",
+  "valor": 1736961,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "1736961"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX8W33DR",
+  "campo": "xref.letterboxd",
+  "valor": "la-prueba-de-los-ancestros",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "la-prueba-de-los-ancestros"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX8W33DR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/tmdb-1736961.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de la ficha de TMDB 1736961: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-la-prueba.jpg"
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/fantasofest/corto-la-prueba.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde fantasofest-2026",
+    "fecha": "2026-12-22",
+    "quien": "Claude, verificación (encargo de Juan)"
+   }
+  ],
+  "vistas": [
+   "/assets/fantasofest/corto-la-prueba.jpg"
+  ]
+ }
+]

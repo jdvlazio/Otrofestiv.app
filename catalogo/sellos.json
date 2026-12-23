@@ -2549,6 +2549,15 @@
   "veredicto": "fiel",
   "verifica": "segunda lectura"
  },
+ "w_6XS2WZ41N037": {
+  "comprobado": "máquina: TMDB 1816632",
+  "contra": "https://www.themoviedb.org/movie/1816632",
+  "fecha": "2026-12-22",
+  "huella": "13a28dfe5ae3",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
  "w_6XS32SSNGKPZ": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/anibia-2026/fichas/3617.txt — línea 59, bajo el título \"APPOL-O\" (línea 57)",
   "contra": "fuentes/anibia-2026/fichas/3617.txt",
@@ -3260,13 +3269,13 @@
   "verifica": "segunda lectura"
  },
  "w_95X3RSKE52KQ": {
-  "comprobado": "a mano: investigador 26 nov: overview es-ES de TMDB 1837628, cuya dirección (Muriel Barra) confirma /credits; coincide con la obra",
+  "comprobado": "máquina: TMDB 1837628",
   "contra": "https://www.themoviedb.org/movie/1837628",
-  "fecha": "2026-11-26",
-  "huella": "c5b9218b566b",
-  "redacta": "Claude 26 nov",
+  "fecha": "2026-12-23",
+  "huella": "c3d0980ca815",
+  "redacta": "Claude (sesión de datos)",
   "veredicto": "fiel",
-  "verifica": "verificador independiente 26 nov"
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
  },
  "w_9K5ZAA4ZNBV7": {
   "comprobado": "máquina: https://info.bogoshorts.com/sccs/prensa/2026/docs_2026/24BSFF_catalogo2026.pdf#page=105 (copia guardada: fuentes/bogoshorts-2026/_anterior-15nov/bogoshorts-2026-cortos.json)",
@@ -3911,6 +3920,15 @@
   "veredicto": "fiel",
   "verifica": "verificador 26 nov"
  },
+ "w_R4DJ5X41VK13": {
+  "comprobado": "máquina: TMDB 1714900",
+  "contra": "https://www.themoviedb.org/movie/1714900",
+  "fecha": "2026-12-23",
+  "huella": "6eb749a7f011",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
  "w_R4DJ5XYQ7SV3": {
   "comprobado": "máquina: TMDB 1640216",
   "contra": "https://www.themoviedb.org/movie/1640216",
@@ -3937,6 +3955,15 @@
   "redacta": "primera lectura (migración)",
   "veredicto": "fiel",
   "verifica": "verificador + segundo lector 26 nov"
+ },
+ "w_R4DJX852D4KD": {
+  "comprobado": "máquina: TMDB 1647154",
+  "contra": "https://www.themoviedb.org/movie/1647154",
+  "fecha": "2026-12-23",
+  "huella": "da036aabc62a",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
  },
  "w_R4DJX92V1WS5": {
   "comprobado": "máquina: http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
@@ -4476,6 +4503,15 @@
   "veredicto": "fiel",
   "verifica": "primera lectura"
  },
+ "w_R4EVBDCQ8R6A": {
+  "comprobado": "máquina: https://cinemanciafestival.com/hanging-upside-down-in-the-branches/",
+  "contra": "https://cinemanciafestival.com/hanging-upside-down-in-the-branches/",
+  "fecha": "2026-12-23",
+  "huella": "5219eaebd0a2",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
  "w_R4EVBDPJHAXG": {
   "comprobado": "máquina: fuentes/aleste-2026/programa/todas-las-canciones-del-mundo.html",
   "contra": "fuentes/aleste-2026/programa/todas-las-canciones-del-mundo.html",
@@ -4577,11 +4613,11 @@
  "w_R4FA9W7P4RY6": {
   "comprobado": "máquina: TMDB 1663181",
   "contra": "https://www.themoviedb.org/movie/1663181",
-  "fecha": "2026-11-25",
-  "huella": "3c4a2f7ffdd6",
-  "redacta": "festival",
+  "fecha": "2026-12-23",
+  "huella": "8e338b8a8664",
+  "redacta": "Claude (sesión de datos)",
   "veredicto": "fiel",
-  "verifica": "primera lectura"
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
  },
  "w_R4FBMPTV0JG2": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/jardin-2026/futuros-luminosos.html — ficha Futuros luminosos, Ismael García Ramírez; Sinopsis",
@@ -4842,6 +4878,60 @@
   "redacta": "Claude 26 nov",
   "veredicto": "fiel",
   "verifica": "verificador independiente 26 nov"
+ },
+ "w_R4GTPX8W33DR": {
+  "comprobado": "máquina: TMDB 1736961",
+  "contra": "https://www.themoviedb.org/movie/1736961",
+  "fecha": "2026-12-22",
+  "huella": "b1efd7b5454b",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4GTPXCGTMGJ": {
+  "comprobado": "máquina: TMDB 1736992",
+  "contra": "https://www.themoviedb.org/movie/1736992",
+  "fecha": "2026-12-22",
+  "huella": "aa3603f307ab",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4GTPXV0BCJE": {
+  "comprobado": "máquina: TMDB 1736996",
+  "contra": "https://www.themoviedb.org/movie/1736996",
+  "fecha": "2026-12-22",
+  "huella": "652d4b6a2f18",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4GTPXV82EXM": {
+  "comprobado": "máquina: TMDB 1736957",
+  "contra": "https://www.themoviedb.org/movie/1736957",
+  "fecha": "2026-12-22",
+  "huella": "902a9b052ad4",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4GTPYA4VGFX": {
+  "comprobado": "máquina: TMDB 1736947",
+  "contra": "https://www.themoviedb.org/movie/1736947",
+  "fecha": "2026-12-22",
+  "huella": "84ca54ff49f5",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4GTPYN0CQNF": {
+  "comprobado": "máquina: TMDB 1587212",
+  "contra": "https://www.themoviedb.org/movie/1587212",
+  "fecha": "2026-12-22",
+  "huella": "ed25d0525ea6",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_R4GTPYZRA4KK": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/ficcali-2026/fichas/an-incomplete-calendar.html, ficha 'Un calendario incompleto' (Competencia largometraje internacional), sinopsis",
@@ -6653,6 +6743,24 @@
   "veredicto": "fiel",
   "verifica": "buscar_sinopsis + máquina 26 nov"
  },
+ "w_R4J7WZAT0ZGN": {
+  "comprobado": "máquina: TMDB 1709884",
+  "contra": "https://www.themoviedb.org/movie/1709884",
+  "fecha": "2026-12-23",
+  "huella": "0f78d16f1d9e",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
+ "w_R4J7WZCQATSK": {
+  "comprobado": "máquina: TMDB 1802687",
+  "contra": "https://www.themoviedb.org/movie/1802687",
+  "fecha": "2026-12-23",
+  "huella": "f2eef3991806",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
  "w_R4J7WZMZG6CQ": {
   "comprobado": "máquina: http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
   "contra": "http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
@@ -6661,6 +6769,15 @@
   "redacta": "primera lectura (migración)",
   "veredicto": "fiel",
   "verifica": "agente segunda lectura (migración)"
+ },
+ "w_R4J7WZRFPZYJ": {
+  "comprobado": "máquina: TMDB 1643250",
+  "contra": "https://www.themoviedb.org/movie/1643250",
+  "fecha": "2026-12-23",
+  "huella": "03194badcf77",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
  },
  "w_R4J7WZRP6QM7": {
   "comprobado": "máquina: fuentes/villadelcine-2026/obras/collective-memory.html",
@@ -6671,6 +6788,33 @@
   "veredicto": "fiel",
   "verifica": "primera lectura"
  },
+ "w_R4J7WZV1YYXH": {
+  "comprobado": "máquina: TMDB 1389850",
+  "contra": "https://www.themoviedb.org/movie/1389850",
+  "fecha": "2026-12-23",
+  "huella": "211d397990d2",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
+ "w_R4J7WZXCPZQN": {
+  "comprobado": "a mano: sinopsis ES leída literal en https://villadelcine.com/festival-2024-2/le-jeune-sofiane/ (bajo el título figura la productora Natacha Delmon Casanova; abajo, la bio de Fabien Ara); dirección Fabien Ara leída en https://www.clevelandfilm.org/films/the-young-sofiane-2025/ («Directed By Fabien Ara», Natacha Delmon Casanova en «Produced By») y TMDB 1745500",
+  "contra": "https://villadelcine.com/festival-2024-2/le-jeune-sofiane/",
+  "fecha": "2026-12-23",
+  "huella": "0865d656cf2c",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
+ "w_R4J7WZZ8GGPT": {
+  "comprobado": "máquina: TMDB 1719000",
+  "contra": "https://www.themoviedb.org/movie/1719000",
+  "fecha": "2026-12-23",
+  "huella": "d28dc69e5acb",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
  "w_R4J8B1Y13P37": {
   "comprobado": "máquina: TMDB 1796541",
   "contra": "https://www.themoviedb.org/movie/1796541",
@@ -6680,6 +6824,15 @@
   "veredicto": "fiel",
   "verifica": "agente segunda lectura (migración)"
  },
+ "w_R4J8B2E8QWM0": {
+  "comprobado": "máquina: TMDB 1753835",
+  "contra": "https://www.themoviedb.org/movie/1753835",
+  "fecha": "2026-12-23",
+  "huella": "9601aff98db0",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
  "w_R4J8B2WDYYV3": {
   "comprobado": "máquina: TMDB 1740149",
   "contra": "https://www.themoviedb.org/movie/1740149",
@@ -6688,6 +6841,24 @@
   "redacta": "festival",
   "veredicto": "fiel",
   "verifica": "primera lectura"
+ },
+ "w_R4J8PZ35V62R": {
+  "comprobado": "máquina: TMDB 1653630",
+  "contra": "https://www.themoviedb.org/movie/1653630",
+  "fecha": "2026-12-23",
+  "huella": "fe537c891f84",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
+ "w_R4J8PZ6VC652": {
+  "comprobado": "máquina: TMDB 1501068",
+  "contra": "https://www.themoviedb.org/movie/1501068",
+  "fecha": "2026-12-23",
+  "huella": "ff9901200b5a",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
  },
  "w_R4J8Q0CCTKZ3": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/cinetoro-2026/vector-imaginado-competencia-oficial-nacional.html, tras 'En su sombra fértil / Andrés Dávila / Pasto 2025'",
@@ -6993,6 +7164,15 @@
   "redacta": "festival",
   "veredicto": "fiel",
   "verifica": "primera lectura"
+ },
+ "w_R4KGMYE64A0A": {
+  "comprobado": "máquina: TMDB 1571836",
+  "contra": "https://www.themoviedb.org/movie/1571836",
+  "fecha": "2026-12-22",
+  "huella": "0d6314297a5c",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_R4KN0D6XG540": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/midbo-2026/fichas/no-menguara-el-fuego-de-esta-luna.html — ficha de la obra",
@@ -7533,6 +7713,15 @@
   "veredicto": "fiel",
   "verifica": "lector BOGOSHORTS E"
  },
+ "w_R4QPXDFY4FG0": {
+  "comprobado": "máquina: TMDB 1829504",
+  "contra": "https://www.themoviedb.org/movie/1829504",
+  "fecha": "2026-12-23",
+  "huella": "a67a5d1f04d9",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
  "w_R4QQ9SXJTYD9": {
   "comprobado": "máquina: fuentes/villadelcine-2026/obras/mucho-gusto.html",
   "contra": "fuentes/villadelcine-2026/obras/mucho-gusto.html",
@@ -7568,6 +7757,15 @@
   "redacta": "redactor 3 26 nov",
   "veredicto": "fiel",
   "verifica": "verificador 3 26 nov"
+ },
+ "w_SCS9C5E5NQ89": {
+  "comprobado": "máquina: TMDB 1837118",
+  "contra": "https://www.themoviedb.org/movie/1837118",
+  "fecha": "2026-12-22",
+  "huella": "bc1f8c35984b",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_SK216DYMW3MS": {
   "contra": "https://www.proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=3157",
@@ -7916,6 +8114,15 @@
   "veredicto": "fiel",
   "verifica": "agente segunda lectura (migración)"
  },
+ "w_ZJ3HSJCM0DS6": {
+  "comprobado": "máquina: TMDB 1466830",
+  "contra": "https://www.themoviedb.org/movie/1466830",
+  "fecha": "2026-12-23",
+  "huella": "adae3ce1b602",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente, 23 dic 2026)"
+ },
  "w_ZR5EJJ44H4RP": {
   "comprobado": "a mano: festivals/staging/bhff-2026-sinopsis.json: captura literal de la ficha del Festival de Lima 2024, hecha en el onboarding de BHFF",
   "contra": "https://festivaldelima.com/2024/pelicula/yatsi-y-el-espiritu-del-rio/",
@@ -7933,6 +8140,15 @@
   "redacta": "onboarding",
   "veredicto": "fiel",
   "verifica": "verificador + segundo lector 26 nov"
+ },
+ "w_ZR5G6V2HFN58": {
+  "comprobado": "máquina: TMDB 1873396",
+  "contra": "https://www.themoviedb.org/movie/1873396",
+  "fecha": "2026-12-22",
+  "huella": "b9f52b989f7a",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_ZR5J46WM80RV": {
   "comprobado": "máquina: fuentes/anibia-2026/fichas/3627.html",

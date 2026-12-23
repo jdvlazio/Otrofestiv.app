@@ -1,7 +1,7 @@
 {
  "id": "w_R4J7WZCQATSK",
  "titulo_original": "ADI, Filla da luz",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "ES",
   "ML"
@@ -9,10 +9,21 @@
  "directores": [
   "Horacio Cabilla"
  ],
+ "sinopsis": {
+  "es": "Adi nació en Mali con albinismo, y en su país sufrió rechazo y persecución. Siendo niña huyó como refugiada a Lugo, Galicia, donde a los 13 años la adoptó Lina. Allí encontró en el atletismo su pasión y su camino, hasta ganar oro y plata en los Juegos Paralímpicos de Tokio 2020.",
+  "en": "Adi was born in Mali with albinism and suffered rejection and persecution there. As a child she fled as a refugee to Lugo, Galicia, where at 13 she was adopted by Lina. There she found her passion and her path in athletics, going on to win gold and silver at the Tokyo 2020 Paralympic Games."
+ },
  "generos": [
   "Documental"
  ],
- "xref": {},
+ "afiche": {
+  "archivo": "/assets/ficmontanas/tmdb-1802687.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1802687,
+  "letterboxd": "adi-filla-da-luz"
+ },
  "presentaciones": [
   "ficmontanas-2026"
  ]

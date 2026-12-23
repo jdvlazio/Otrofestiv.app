@@ -987,7 +987,7 @@ test('T72 — el punto dice cuándo, el badge dice qué (y el póster conserva s
     const poster = document.querySelector('.poster-now');
     switchMainNav('mnav-miplan'); showAgView();
     await new Promise(r => setTimeout(r, 1000));
-    const b = document.querySelector('.ctx-next-badge');
+    const b = document.querySelector('.ctx-resta');
     return { fila: filaInfo,
       poster: poster && { txt: poster.textContent.trim(), qa: poster.classList.contains('qa-only') },
       plan: b && { txt: b.textContent.trim(), qa: b.classList.contains('qa-only') } };
@@ -1303,7 +1303,8 @@ test('T79 — Mi Plan: eyebrow pariente, hero que respira, botones anclados', as
       eyebrowPx: ey && getComputedStyle(ey).fontSize,
       eyebrowCaps: ey && getComputedStyle(ey).textTransform, tSm };
   });
-  expect(r.heroBanda, 'el hero respira sp-5 antes de la banda').toBe(24);
+  // 24 → 8 (Juan, 16 dic 2026): función compacta, el calendario va primero.
+  expect(r.heroBanda, 'el hero compacto respira sp-2 antes de la banda').toBe(8);
   expect(r.footDentro, 'las acciones son el footer DE la pieza, no flotan bajo ella').toBe(true);
   expect(r.eyebrowPx, 'el aviso habla el token t-sm del sistema').toBe(r.tSm);
   expect(r.eyebrowCaps, 'sin mayúsculas: es aviso, no separador').toBe('none');
@@ -1375,7 +1376,8 @@ test('T80 — el aviso del hero: un solo vestuario en sus cinco estados', async 
   expect(prox.banda, 'la banda del hero no existe más').toBe(false);
 
   const curso = await medir('2026-08-18T17:30:00-05:00');
-  expect(curso.txt).toBe('En curso');
+  // La línea lleva también lo que falta y el ajuste de hora (16 dic 2026).
+  expect(curso.txt).toMatch(/^En curso Termina en .+¿Empezó a tiempo\?$/);
   expect(curso.color, 'ahora = verde').not.toBe(AMBER);
   expect(curso.dot, 'y el punto dice que corre').toBe(true);
 
@@ -2539,6 +2541,9 @@ test('T104 — una función nueva NO se inyecta bajo los dedos: se ofrece, y el 
   await enterFestival(page, 'cineautopsia2026', '2026-08-25T10:00:00-05:00', { query: 'updPoll=400' });
   await expect(page.locator('#programa-list')).toContainText('Mediometrajes', { timeout: 8000 });
 
+  // La portada tiene que haberse ido: mientras tapa la lista, la app aplica lo
+  // nuevo en silencio (live-refresh.js, `_enSplash`) y el pill no sale nunca.
+  await page.waitForSelector('#otrofestiv-splash', { state: 'detached', timeout: 8000 });
   mutar = true;
   // Aparece el pill…
   await expect(page.locator('#prio-toast .toast-action-btn')).toBeVisible({ timeout: 8000 });

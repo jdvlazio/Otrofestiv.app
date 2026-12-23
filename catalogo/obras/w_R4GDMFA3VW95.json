@@ -11,7 +11,14 @@
  "sinopsis": {
   "es": "Un nuevo comienzo, un pasado trágico y la esperanza de ayudar terminan convirtiendo al protagonista en el causante de un problema sin solución. Sean Daniel Quinn envuelve un drama ordinario en fantasmas atemporales, regalándonos una mirada al pasado a través de una herida que nunca termina de cerrar."
  },
- "xref": {},
+ "afiche": {
+  "archivo": "/assets/fantasmagoria-2026/tmdb-1823363.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1823363,
+  "letterboxd": "the-neighbors-2025-2"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

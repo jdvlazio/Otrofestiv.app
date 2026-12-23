@@ -37,6 +37,8 @@ import { LANGS, t, _applyI18nDOM } from './i18n/i18n.js';
 // ── Step 5: domain/ (funciones puras). Importan config (DEFAULT_DURATION_MIN,
 //   FESTIVAL_BUFFER, FESTIVAL_CONFIG) y leen festival-state vía bridge. El worker
 //   las consume vía fn.toString() (calc.js, sin eval desde el 26 oct); sus copias worker-local se quedan. ──
+import { programarAvisoRecap, tocarAvisoRecap, esAvisoRecap } from './controller/aviso-recap.js';
+import { recapVigente } from './domain/recap-anual.js';
 import { toMin, parseDur, minToStr, _festDate, simNow, simTodayStr, dayFullyPassed, festivalEnded } from './domain/time.js';
 import { _djb2, _titleSeed, _mulberry32, shuffle, scoreFilm, effectiveDuration, screeningPassed, _classifyTodayScreenings, _endedStats, normTitle } from './domain/film.js';
 import { sameEntry, screensConflict, isScreeningBlocked, plannableScreens, sortScreensByStrategy, computeScenarios, verifyPlan } from './domain/schedule.js';
@@ -93,7 +95,7 @@ import {
 
 // ── Step 6f: view/agenda.js — render de agenda+miplan (18 fns). ───────────────
 import {
-  renderAgenda, renderMiPlanCalendar,  renderFilmAlternatives, renderContextualHeader, renderPrioStrip, renderFilmListHTML, renderSavedAgendaHTML, renderAvBlocks, updateCardState, updateHorarioPrioBtn, _fixStickyOffset, _scrollMiPlanToNow,
+  renderAgenda, renderMiPlanCalendar,  renderFilmAlternatives, renderContextualHeader, renderPrioStrip, renderFilmListHTML, renderSavedAgendaHTML, renderAvBlocks, updateCardState, updateHorarioPrioBtn, _fixStickyOffset, _scrollMiPlanToNow, toggleAjusteHora,
   getSuggestions,
 } from './view/agenda.js';
 
@@ -198,6 +200,7 @@ const ACTION_REGISTRY = {
   confirmReplace:     (el)    => confirmReplace(el.dataset.rmtitle, el.dataset.newtitle, el.dataset.day, el.dataset.time, !!el.closest('#ag-result')),
   removeFromAgenda:   (el)    => removeFromAgenda(el.dataset.title),
   planFixNotice:      (el)    => _planFixNotice(el.dataset.title),
+  toggleAjusteHora:   (el)    => toggleAjusteHora(el),
   setDelay:           (el)    => setDelay(el.dataset.title, el.dataset.day, el.dataset.time, +el.dataset.mins, el.dataset.venue),
   clearDelay:         (el)    => clearDelay(el.dataset.title, el.dataset.day, el.dataset.time, el.dataset.venue),
   undoDelay:          (el)    => undoDelay(el.dataset.title, el.dataset.day, el.dataset.time, el.dataset.venue),
@@ -325,6 +328,7 @@ const ACTION_REGISTRY = {
   submitOTP:        ()    => submitOTP(),
   deleteAccount:    ()    => deleteAccount(),
   signOutAndClose:  ()    => signOutAndClose(),
+  abrirRecapAnual:  ()    => _abrirRecapAnual(),
 
   // ── G: Composite helpers (Patrones A-J multi-statement) (11) ──
   clearExpandedFilm:    ()      => _setExpandedFilm(''),
@@ -1017,6 +1021,12 @@ window.addEventListener('popstate',function(e){
   }
 });
 
+function _abrirRecapAnual(){ return import('./controller/recap-anual.js').then(m=>m.abrirRecapAnual()).catch(e=>{report(e,'recapAnual:abrir');showToast(t('toast_conexion'),'err');}); }
+// Android: si el toque arrancó la app, puede llegar antes de que esté lista (el
+// iPhone reintenta por su cuenta desde el wrapper).
+function _avisoTocado(a, intentos=15){
+  try{ if(!window.__otfAbrirAviso(a)&&esAvisoRecap(a)&&intentos>1) setTimeout(()=>_avisoTocado(a,intentos-1),1000); }catch(e){}
+}
 // Botón ATRÁS de Android (APK v8, @capacitor/app — 28 sep 2026). Sin el plugin,
 // Capacitor entregaba el gesto a la Activity y la app se CERRABA con una ficha
 // abierta; al volver arrancaba de nuevo desde el splash (medido en el emulador,
@@ -1029,7 +1039,7 @@ try{
     _capApp.addListener('backButton',()=>{ if(!_closeTopSheet()) _capApp.minimizeApp?.(); });
     // Tocar un aviso que trae destino (el del día después: «Tu festival») abre Mi Plan.
     window.Capacitor.Plugins?.LocalNotifications?.addListener?.('localNotificationActionPerformed',
-      a=>{ try{ abrirAviso(a?.notification?.extra); }catch(e){} });
+      a=>_avisoTocado(a?.notification?.extra));
   }
 }catch(e){ /* sin plugin: comportamiento de siempre */ }
 
@@ -1400,6 +1410,9 @@ state.subscribeRender(
   }
   const _spEl=document.getElementById('otrofestiv-splash');
   if(_spEl&&!_previewFestId){
+    // Enero: «Tu 2026 en festivales» toma el lugar de la frase, y se va sola.
+    if(recapVigente(simNow())) _spEl.querySelector('.splash-tagline').innerHTML=
+      `<button class="splash-recap" id="splash-recap" data-action="abrirRecapAnual"><span data-i18n="ra_titulo_1">${t('ra_titulo_1')}</span> <b data-i18n="ra_titulo_2">${t('ra_titulo_2')}</b>${ICONS.chevronR}</button>`;
     requestAnimationFrame(function(){requestAnimationFrame(function(){
       _spEl.classList.add('splash-anim-in');
       // Hard-floor anti-invisible (lección del subsistema splash): la entrada anima
@@ -1563,7 +1576,7 @@ setDelaysRerender(function(){
 setOwnDelayCb((key, mins) => { if(applyOwnCloudDelay(key, mins) && activeMNav==='mnav-miplan' && activeView==='agenda') renderAgenda(); });
 // iOS: el wrapper (1.16+) pasa el destino del aviso tocado. Devuelve true si la
 // app ya estaba lista para atenderlo (si no, el wrapper reintenta).
-window.__otfAbrirAviso = (a) => { try{ return abrirAviso(a); }catch(e){ report(e,'abrirAviso'); return false; } };
+window.__otfAbrirAviso = (a) => { try{ return esAvisoRecap(a)?tocarAvisoRecap(_abrirRecapAnual):abrirAviso(a); }catch(e){ report(e,'abrirAviso'); return false; } };
 window.__otfWatchDelay = (m) => {
   try{
     if(!m || !m.key || (m.festival && m.festival!==_activeFestId)) return;
@@ -1622,6 +1635,7 @@ updateAgTab();render();
 // [data-app-ready="1"] para sincronizar contra JS-ready (no DOM estático),
 // cerrando races de interacción-antes-de-bootstrap (ej. flaky #splash-dropdown).
 document.documentElement.dataset.appReady = '1';
+programarAvisoRecap();
 
 // iOS nativo (Capacitor): ocultar el splash nativo recién cuando la app ya pintó
 // (oscura) → evita el flash blanco de la WebView durante la carga remota de

@@ -348,7 +348,6 @@ showConflictModal(conflicts, onConfirm)
 | `renderAgenda()` | Orquestador principal |
 | `renderContextualHeader()` | Panel de fase (próxima función, etc.) |
 | `renderNextStrip(schedule)` | Tira de próxima función con countdown |
-| `renderUnconfirmed(schedule)` | Check-ins pendientes |
 | `renderMiPlanList(schedule)` | Vista lista compacta |
 | `renderMiPlanCalendar()` | Vista calendario |
 
@@ -1302,7 +1301,6 @@ asumirlas, es lo que separa una excepción de una fuga.
 │   │   ├── agenda.js             ← renderAgenda (orquestador)
 │   │   ├── header.js             ← renderContextualHeader
 │   │   ├── strip.js              ← renderNextStrip
-│   │   ├── unconfirmed.js        ← renderUnconfirmed
 │   │   ├── list.js               ← renderMiPlanList
 │   │   └── calendar.js           ← renderMiPlanCalendar
 │   ├── programa/

@@ -19,5 +19,19 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3HSJCM0DS6",
+  "campo": "directores",
+  "valor": [
+   "Samuel Frantz Suffren"
+  ],
+  "motivo": "obras juntadas: nombre completo como lo acredita Miradas",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "aff-2026": "Samuel Suffren",
+   "miradas-2026": "Samuel Suffren"
+  }
  }
 ]

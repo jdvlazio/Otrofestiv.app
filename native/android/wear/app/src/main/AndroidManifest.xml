@@ -12,7 +12,8 @@
         <!-- No es independiente: la sesión llega desde el teléfono. -->
         <meta-data android:name="com.google.android.wearable.standalone" android:value="false" />
 
-        <activity android:name=".MainActivity" android:exported="true">
+        <activity android:name=".MainActivity" android:exported="true"
+            android:theme="@style/Theme.Otrofestiv.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

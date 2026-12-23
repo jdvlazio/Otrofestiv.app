@@ -17,5 +17,22 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS9A8EPRR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/olhar-2026/tmdb-1575136.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de la ficha de TMDB 1575136: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "olhar-2026": "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/373cf4a7-e024-4c06-a05e-91e449a3a4d7/4bf3e238-a644-4851-a3c4-a21d4553b045/promo_photo_1777311013614_4.png"
+  },
+  "vistas": [
+   "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/373cf4a7-e024-4c06-a05e-91e449a3a4d7/4bf3e238-a644-4851-a3c4-a21d4553b045/promo_photo_1777311013614_4.png"
+  ]
  }
 ]

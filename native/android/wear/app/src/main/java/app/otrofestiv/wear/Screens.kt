@@ -14,14 +14,19 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -31,23 +36,36 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.wear.compose.foundation.ExperimentalWearFoundationApi
 import androidx.wear.compose.foundation.lazy.ScalingLazyColumn
+import androidx.wear.compose.foundation.lazy.ScalingLazyListScope
 import androidx.wear.compose.foundation.lazy.items
+import androidx.wear.compose.foundation.lazy.rememberScalingLazyListState
+import androidx.wear.compose.foundation.rememberActiveFocusRequester
+import androidx.wear.compose.foundation.rotary.RotaryScrollableDefaults
+import androidx.wear.compose.foundation.rotary.rotaryScrollable
 import androidx.wear.compose.material.Button
 import androidx.wear.compose.material.ButtonDefaults
 import androidx.wear.compose.material.CircularProgressIndicator
+import androidx.wear.compose.material.PositionIndicator
+import androidx.wear.compose.material.Scaffold
 import androidx.wear.compose.material.Text
 import coil.compose.AsyncImage
 import kotlinx.coroutines.delay
@@ -64,6 +82,47 @@ fun rememberNow(): Instant {
         }
     }
     return now
+}
+
+// ── Pantalla redonda, letra grande y barra de desplazamiento ──────────────────
+// Google rechazó la 1.0.2 (17 dic 2026) por WO-V8 (sin barra) y WO-V1 (letra grande
+// cortada). Por eso TODO lo que se desliza pasa por Lista o por Centrada: las dos
+// traen la barra y los márgenes. No usar ScalingLazyColumn ni verticalScroll sueltos.
+
+// Margen lateral proporcional: en pantalla redonda el borde se come las esquinas.
+@Composable
+private fun margen(): Dp = (LocalConfiguration.current.screenWidthDp * 0.08f).dp
+
+// Con letra agrandada en el sistema el texto crece hacia abajo en vez de recortarse.
+@Composable
+private fun lineas(normal: Int): Int =
+    if (LocalConfiguration.current.fontScale > 1f) Int.MAX_VALUE else normal
+
+@Composable
+private fun Lista(content: ScalingLazyListScope.() -> Unit) {
+    val state = rememberScalingLazyListState()
+    val alto = LocalConfiguration.current.screenHeightDp
+    Scaffold(Modifier.background(Color.Black),
+        positionIndicator = { PositionIndicator(scalingLazyListState = state) }) {
+        ScalingLazyColumn(Modifier.fillMaxSize(), state = state,
+            contentPadding = PaddingValues(horizontal = margen(), vertical = (alto * 0.12f).dp), content = content)
+    }
+}
+
+// Mensajes: centrados si caben; si la letra es grande, se deslizan.
+@OptIn(ExperimentalWearFoundationApi::class)
+@Composable
+private fun Centrada(gap: Dp, content: @Composable ColumnScope.() -> Unit) {
+    val state = rememberScrollState()
+    val c = LocalConfiguration.current
+    Scaffold(positionIndicator = { PositionIndicator(scrollState = state) }) {
+        Column(Modifier.fillMaxSize()
+            .rotaryScrollable(RotaryScrollableDefaults.behavior(state), rememberActiveFocusRequester())
+            .verticalScroll(state)
+            .padding(horizontal = (c.screenWidthDp * 0.1f).dp, vertical = (c.screenHeightDp * 0.12f).dp),
+            verticalArrangement = Arrangement.spacedBy(gap, Alignment.CenterVertically),
+            horizontalAlignment = Alignment.CenterHorizontally, content = content)
+    }
 }
 
 // ── Raíz: estado de la sesión ─────────────────────────────────────────────────
@@ -89,16 +148,20 @@ private fun MiPlan(m: WatchModel, openProgram: () -> Unit, openDetail: (Schedule
             val pager = rememberPagerState(initialPage = m.defaultDay.coerceAtMost(m.sections.size - 1)) { m.sections.size }
             LaunchedEffect(m.defaultDay) { pager.scrollToPage(m.defaultDay.coerceIn(0, m.sections.size - 1)) }
             val now = rememberNow()
-            Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Color.Black)) {
+            Box(Modifier.fillMaxSize().background(Color.Black)) {
                 HorizontalPager(state = pager) { page ->
                     val section = m.sections[page]
-                    ScalingLazyColumn(Modifier.fillMaxSize()) {
+                    Lista {
                         item { Title(L.miPlan) }
                         item {
                             // Programa: un botón arriba, como el de la barra en el Apple Watch.
-                            Text(L.program, color = OT.amber, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
-                                modifier = Modifier.clip(RoundedCornerShape(50)).background(OT.card)
-                                    .clickable(onClick = openProgram).padding(horizontal = 14.dp, vertical = 6.dp))
+                            // Se toca en 48 dp de alto aunque la pastilla se vea más baja (WO-V2).
+                            Box(Modifier.clip(RoundedCornerShape(50)).clickable(onClick = openProgram).heightIn(min = 48.dp),
+                                contentAlignment = Alignment.Center) {
+                                Text(L.program, color = OT.amber, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
+                                    modifier = Modifier.clip(RoundedCornerShape(50)).background(OT.card)
+                                        .padding(horizontal = 14.dp, vertical = 6.dp))
+                            }
                         }
                         item { Eyebrow(section.label) }
                         items(section.items, key = { it.id }) { item ->
@@ -119,17 +182,17 @@ private fun LiveRow(item: ScheduleItem, now: Instant, onClick: () -> Unit) {
     RowCard(onClick, item.title) {
         PosterThumb(item, 46.dp)
         Column(Modifier.padding(start = 9.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            Text(L.now, color = OT.green, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+            Text(L.now, color = OT.green, fontSize = 12.sp, fontWeight = FontWeight.Bold)
             Text(item.title, color = OT.warm, fontSize = 15.sp, fontWeight = FontWeight.SemiBold,
-                maxLines = 2, overflow = TextOverflow.Ellipsis)
-            item.venue?.let { Text(it, color = OT.secondary, fontSize = 11.sp, maxLines = 1, overflow = TextOverflow.Ellipsis) }
+                maxLines = lineas(3), overflow = TextOverflow.Ellipsis)
+            item.venue?.let { Text(it, color = OT.secondary, fontSize = 12.sp, maxLines = lineas(2), overflow = TextOverflow.Ellipsis) }
             Spacer(Modifier.height(4.dp))
             LiveBar(PlanCompute.progress(item, now) ?: 0.0, wait = PlanCompute.waitFraction(item))
             PlanCompute.minutesLeft(item, now)?.let {
-                Text(L.endsIn(it), color = OT.warm, fontSize = 11.sp, fontWeight = FontWeight.Medium)
+                Text(L.endsIn(it), color = OT.warm, fontSize = 12.sp, fontWeight = FontWeight.Medium)
             }
             if (PlanCompute.delay(item) > 0)
-                Text(L.startedLate(PlanCompute.delay(item)), color = OT.amber, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
+                Text(L.startedLate(PlanCompute.delay(item)), color = OT.amber, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
         }
     }
 }
@@ -142,8 +205,8 @@ private fun PlanRow(item: ScheduleItem, onClick: () -> Unit) {
         Column(Modifier.padding(start = 9.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(item.time ?: "—", color = OT.amber, fontSize = 20.sp, fontWeight = FontWeight.Bold)
             Text(item.title, color = OT.warm, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
-                maxLines = 3, overflow = TextOverflow.Ellipsis)
-            item.venue?.let { Text(it, color = OT.secondary, fontSize = 11.sp, maxLines = 1, overflow = TextOverflow.Ellipsis) }
+                maxLines = lineas(3), overflow = TextOverflow.Ellipsis)
+            item.venue?.let { Text(it, color = OT.secondary, fontSize = 12.sp, maxLines = lineas(2), overflow = TextOverflow.Ellipsis) }
         }
     }
 }
@@ -162,12 +225,12 @@ fun ProgramScreen(m: WatchModel, openDetail: (ScheduleItem) -> Unit) {
             if (days.days.isEmpty()) { MessageView(L.noPlanTitle, null); return }
             val pager = rememberPagerState { days.days.size }
             val plan = m.planItems
-            Box(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Color.Black)) {
+            Box(Modifier.fillMaxSize().background(Color.Black)) {
                 HorizontalPager(state = pager) { page ->
                     val day = days.days[page]
                     val items = PlanCompute.program(c.films, day, if (day == days.todayKey) now else null)
                     val d = when (day) { days.todayKey -> L.today; days.tomorrowKey -> L.tomorrow; else -> c.shortDay(day) }
-                    ScalingLazyColumn(Modifier.fillMaxSize()) {
+                    Lista {
                         item { Title("${L.program} · $d") }
                         for (hour in PlanCompute.groupedByHour(items)) {
                             item(key = "h" + hour.id) { Eyebrow(hour.id) }
@@ -179,7 +242,7 @@ fun ProgramScreen(m: WatchModel, openDetail: (ScheduleItem) -> Unit) {
                         m.catalogFetchedAt?.let { f ->
                             val h = ((Instant.now().epochSecond - f.epochSecond) / 3600).toInt()
                             if (h >= WatchModel.MAX_AGE_SEC / 3600)
-                                item { Text(L.scheduleFrom(h), color = OT.faint, fontSize = 11.sp) }
+                                item { Text(L.scheduleFrom(h), color = OT.faint, fontSize = 12.sp) }
                         }
                     }
                 }
@@ -195,21 +258,22 @@ private fun ProgramRow(item: ScheduleItem, inPlan: Boolean, onClick: () -> Unit)
         Box {
             PosterThumb(item, 30.dp)
             // Lo que ya está en tu plan: ✓ ámbar sobre el póster.
-            if (inPlan) Box(Modifier.align(Alignment.TopEnd).size(13.dp).clip(CircleShape).background(OT.amber),
+            if (inPlan) Box(Modifier.align(Alignment.TopEnd).size(16.dp).clip(CircleShape).background(OT.amber),
                 contentAlignment = Alignment.Center) {
-                Text("✓", color = androidx.compose.ui.graphics.Color.Black, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                Text("✓", color = Color.Black, fontSize = 10.sp, fontWeight = FontWeight.Bold)
             }
         }
         Column(Modifier.padding(start = 8.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Text(item.title, color = OT.warm, fontSize = 14.sp, fontWeight = FontWeight.Medium,
-                maxLines = 3, overflow = TextOverflow.Ellipsis)
-            Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
-                Text(item.time ?: "—", color = OT.amber, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+                maxLines = lineas(3), overflow = TextOverflow.Ellipsis)
+            // Un solo texto: así la sede usa todo el ancho al pasar de renglón.
+            Text(buildAnnotatedString {
+                withStyle(SpanStyle(color = OT.amber, fontWeight = FontWeight.SemiBold)) { append(item.time ?: "—") }
                 (item.sala ?: item.venue)?.let {
-                    Text("·", color = OT.faint, fontSize = 11.sp)
-                    Text(it, color = OT.secondary, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    withStyle(SpanStyle(color = OT.faint)) { append("  ·  ") }
+                    append(it)
                 }
-            }
+            }, color = OT.secondary, fontSize = 12.sp, maxLines = lineas(2), overflow = TextOverflow.Ellipsis)
         }
     }
 }
@@ -222,23 +286,23 @@ fun FilmDetail(m: WatchModel, initial: ScheduleItem) {
     val now = rememberNow()
     val dayTime = listOfNotNull(item.dayStr?.let { PlanCompute.dayLabel(it) }, item.time)
         .filter { it.isNotEmpty() }.joinToString(" · ")
-    ScalingLazyColumn(Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Color.Black)) {
+    Lista {
         item { PosterLarge(item) }
         item {
             // Más margen que en las filas: en pantalla redonda el borde se come el texto.
             Column(Modifier.fillMaxWidth().padding(horizontal = 14.dp)) {
                 if (PlanCompute.isLive(item, now))
-                    Text(L.now, color = OT.green, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                    Text(L.now, color = OT.green, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                 Text(item.title, color = OT.warm, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
             }
         }
         val f = PlanCompute.progress(item, now)
         val left = PlanCompute.minutesLeft(item, now)
         if (f != null && left != null) item {
-            Column(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+            Column(Modifier.fillMaxWidth().padding(horizontal = 14.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
                 LiveBar(f, height = 6.dp, wait = PlanCompute.waitFraction(item))
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    Text(L.endsIn(left), color = OT.warm, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                    Text(L.endsIn(left), color = OT.warm, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                     PlanCompute.endTimeLabel(item)?.let { Text(it, color = OT.secondary, fontSize = 13.sp) }
                 }
                 if (PlanCompute.delay(item) > 0)
@@ -248,7 +312,7 @@ fun FilmDetail(m: WatchModel, initial: ScheduleItem) {
         // El retraso solo se marca en funciones de tu plan (la nube guarda esas).
         if (PlanCompute.canMarkDelay(item, now) && m.item(item.id) != null) item { DelayControl(m, item) }
         item {
-            Column(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+            Column(Modifier.fillMaxWidth().padding(horizontal = 14.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                 MetaRow("◷", dayTime, OT.amber)
                 item.venue?.let { MetaRow("⌖", it, OT.secondary) }
                 item.duration?.takeIf { it.isNotEmpty() }?.let { MetaRow("⏱", it, OT.secondary) }
@@ -270,9 +334,9 @@ private fun PosterLarge(item: ScheduleItem) {
 }
 
 @Composable
-private fun MetaRow(icon: String, text: String, tint: androidx.compose.ui.graphics.Color) {
+private fun MetaRow(icon: String, text: String, tint: Color) {
     Row {
-        Text(icon, color = tint, fontSize = 11.sp, modifier = Modifier.width(16.dp))
+        Text(icon, color = tint, fontSize = 12.sp, modifier = Modifier.width(20.dp))
         Text(text, color = OT.warm, fontSize = 13.sp)
     }
 }
@@ -287,23 +351,25 @@ private fun DelayControl(m: WatchModel, item: ScheduleItem) {
         haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
         m.setDelay(item, v)
     }
-    Column(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(if (mins > 0) L.delayState else L.delayAsk, color = if (mins > 0) OT.amber else OT.warm,
-            fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+            fontSize = 13.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(horizontal = 14.dp))
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween) {
             Button(onClick = { set(mins - 5) }, enabled = mins > 0,
                 colors = ButtonDefaults.secondaryButtonColors(),
-                modifier = Modifier.size(44.dp).semantics { contentDescription = L.minus5 }) {
+                modifier = Modifier.size(48.dp).semantics { contentDescription = L.minus5 }) {
                 Text("−", fontSize = 20.sp, fontWeight = FontWeight.Bold)
             }
-            Text(L.delayMins(mins), color = if (mins > 0) OT.amber else OT.warm, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
+            Text(L.delayMins(mins), color = if (mins > 0) OT.amber else OT.warm, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold,
+                textAlign = TextAlign.Center, modifier = Modifier.weight(1f))
             Button(onClick = { set(mins + 5) }, colors = ButtonDefaults.secondaryButtonColors(),
-                modifier = Modifier.size(44.dp).semantics { contentDescription = L.plus5 }) {
+                modifier = Modifier.size(48.dp).semantics { contentDescription = L.plus5 }) {
                 Text("+", fontSize = 20.sp, fontWeight = FontWeight.Bold)
             }
         }
-        Text(if (mins > 0) L.delayScheduled(item.time ?: "") else L.delayHelp, color = OT.secondary, fontSize = 11.sp)
+        Text(if (mins > 0) L.delayScheduled(item.time ?: "") else L.delayHelp, color = OT.secondary, fontSize = 12.sp,
+            modifier = Modifier.padding(horizontal = 14.dp))
     }
 }
 
@@ -337,7 +403,7 @@ private fun Title(text: String) =
 
 @Composable
 private fun Eyebrow(text: String) =
-    Text(text, color = OT.faint, fontSize = 11.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 1.2.sp)
+    Text(text, color = OT.faint, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 1.2.sp)
 
 @Composable
 fun LiveBar(fraction: Double, height: Dp = 4.dp, wait: Double = 0.0) {
@@ -352,7 +418,9 @@ fun LiveBar(fraction: Double, height: Dp = 4.dp, wait: Double = 0.0) {
 @Composable
 private fun PageDots(current: Int, count: Int, modifier: Modifier) {
     if (count < 2) return
-    Row(modifier.padding(bottom = 6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+    // Fondo negro que se desvanece: el texto de la lista no se cruza con los puntos (WO-V16).
+    Row(modifier.fillMaxWidth().background(Brush.verticalGradient(0f to Color.Transparent, 0.45f to Color.Black))
+        .padding(top = 12.dp, bottom = 6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp, Alignment.CenterHorizontally)) {
         repeat(count) { i ->
             Box(Modifier.size(5.dp).clip(CircleShape).background(if (i == current) OT.amber else OT.faint))
         }
@@ -366,8 +434,7 @@ private fun Spinner() = Box(Modifier.fillMaxSize(), contentAlignment = Alignment
 
 @Composable
 fun MessageView(title: String, detail: String?) {
-    Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally) {
+    Centrada(0.dp) {
         Text(title, color = OT.warm, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center)
         detail?.let { Text(it, color = OT.secondary, fontSize = 12.sp, textAlign = TextAlign.Center) }
     }
@@ -375,8 +442,7 @@ fun MessageView(title: String, detail: String?) {
 
 @Composable
 fun StatusScreen(text: String) {
-    Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterVertically),
-        horizontalAlignment = Alignment.CenterHorizontally) {
+    Centrada(8.dp) {
         CircularProgressIndicator(indicatorColor = OT.amber)
         Text(text, color = OT.secondary, fontSize = 13.sp, textAlign = TextAlign.Center)
     }
@@ -386,16 +452,14 @@ fun StatusScreen(text: String) {
 fun FailScreen(reason: String, retry: () -> Unit) {
     val context = androidx.compose.ui.platform.LocalContext.current
     var sent by remember { mutableStateOf(false) }
-    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 16.dp),
-        verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically),
-        horizontalAlignment = Alignment.CenterHorizontally) {
+    Centrada(6.dp) {
         Text("⚠", color = OT.amber, fontSize = 18.sp)
-        Text(reason, color = OT.secondary, fontSize = 11.sp, textAlign = TextAlign.Center)
+        Text(reason, color = OT.secondary, fontSize = 12.sp, textAlign = TextAlign.Center)
         androidx.wear.compose.material.CompactChip(onClick = retry,
             colors = androidx.wear.compose.material.ChipDefaults.primaryChipColors(backgroundColor = OT.amber),
-            label = { Text(L.retry, color = androidx.compose.ui.graphics.Color.Black, fontSize = 13.sp, maxLines = 1) })
+            label = { Text(L.retry, color = Color.Black, fontSize = 13.sp, maxLines = 1) })
         // Sin sesión el reloj no sirve solo: lleva al teléfono (la app, o su ficha en Play).
-        if (sent) Text(L.checkPhone, color = OT.warm, fontSize = 11.sp, textAlign = TextAlign.Center)
+        if (sent) Text(L.checkPhone, color = OT.warm, fontSize = 12.sp, textAlign = TextAlign.Center)
         else androidx.wear.compose.material.CompactChip(onClick = { openOnPhone(context); sent = true },
             colors = androidx.wear.compose.material.ChipDefaults.secondaryChipColors(),
             label = { Text(L.openOnPhone, color = OT.amber, fontSize = 12.sp, maxLines = 1) })

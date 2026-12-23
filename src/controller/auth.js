@@ -34,7 +34,10 @@ export function _sbInit(){
       // Sign-in fresco: la nube gana (guard=false). Si está vacía Y hay plan local,
       // subirlo (primera vez). Anti-clobber: NO subir un plan vacío → un dispositivo
       // vacío no debe plantar una fila vacía que pise datos buenos de otro (F0.5).
-      if(event==='SIGNED_IN' && !session?.user?.is_anonymous){
+      // Sin festival abierto (se entró a la cuenta desde el inicio, por el recap) no
+      // hay nada hidratado que bajar ni subir: aplicar la fila acá pisaría lo guardado
+      // en el teléfono. Al entrar al festival, loader.js baja con guard.
+      if(event==='SIGNED_IN' && !session?.user?.is_anonymous && FILMS.length){
         const _applied=await _cloudLoad();
         if(!_applied && _hasLocalPlan()) _cloudSave();
         subscribePlanCloud();      // sync EN VIVO desde ya
@@ -49,7 +52,9 @@ export function _sbInit(){
       // saltándose la bajada. Acá, con la sesión ya lista, bajamos con guard y
       // suscribimos en vivo. No-op si el festival aún no cargó (loader lo hará).
       if(event==='INITIAL_SESSION' && session?.user && !session.user.is_anonymous){
-        await _cloudLoad({guard:true});
+        // Con el festival sin cargar el state está vacío: aplicar la fila guardaría ese
+        // vacío sobre lo del teléfono. loader.js baja al entrar.
+        if(FILMS.length) await _cloudLoad({guard:true});
         subscribePlanCloud();
         subscribeDelaysCloud();   // si el festival cargó antes, cambia el sondeo sin cuenta por el canal en vivo
         _renderAfterSync();

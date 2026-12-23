@@ -351,6 +351,16 @@ function _mismaFuncion(a,b){
 // El filtro «sin boleta» vive acá (vista): tocar «N sin boleta» en la banda de
 // Mi Plan deja en la lista solo las funciones pagas sin marcar. Otro toque lo saca.
 let _soloSinBoleta=false;
+// El ajuste de hora de la función en curso arranca PLEGADO (Juan, 16 dic 2026: en
+// Mi Plan el calendario va primero). Lo abierto se recuerda por función y fuera
+// del DOM: cada toque en − / + redibuja la tarjeta y la cerraría a mitad del ajuste.
+let _ajusteAbierto='';
+export function toggleAjusteHora(btn){
+  const abre=_ajusteAbierto!==btn.dataset.key;
+  _ajusteAbierto=abre?btn.dataset.key:'';
+  btn.closest('.ctx-header').classList.toggle('abierta',abre);
+  btn.setAttribute('aria-expanded',abre);
+}
 export const soloSinBoleta=()=>_soloSinBoleta;
 export function setSoloSinBoleta(v){ _soloSinBoleta=!!v; }
 const _filmDe=s=>FILMS.find(fi=>sameEntry(fi,s));
@@ -372,7 +382,7 @@ function _filaBoleta(s){
 }
 
 export function renderMiPlanCalendar(state){
-  const {savedAgenda, FILMS, prioritized, watched, filmRatings, FESTIVAL_DATES} = state.snapshot();
+  const {savedAgenda, FILMS, prioritized, watched, filmRatings, FESTIVAL_DATES, _activeFestId} = state.snapshot();
   if(!savedAgenda||!savedAgenda.schedule.length) return'';
   const schedule=savedAgenda.schedule;
   const todayStr=simTodayStr();
@@ -886,8 +896,9 @@ export function renderContextualHeader(state, consensus){
     const src=getFilmPoster(next)||'';
     // REGLA — badge ctx-header: solo cuando aporta info específica que el eyebrow no tiene.
     //   ✅ "En X min"        — tiempo hasta inicio; eyebrow solo dice "Próxima función"
-    //   ✅ "Termina en X min"— tiempo restante en curso; eyebrow solo dice "En curso"
     //   ❌ "Ahora"           — redundante con eyebrow
+    //   En curso, "Termina en X min" (o Q&A) va en la línea del eyebrow, no en
+    //   badge: así el título se lee completo (Juan, 16 dic 2026).
     //   Todo estado nuevo debe pasar este filtro antes de añadir badge.
     const _nowMin=_festNowMin();
     const _endMin=delayedEndMin(next); // fin de bloque + retraso (dueño único)
@@ -899,21 +910,24 @@ export function renderContextualHeader(state, consensus){
     // (fin efectivo) y la cuenta sin él (fin de bloque) — dos relojes en una
     // frase. Medido en FINCA con «¿Cuán profundo es tu amor?» (19:00, película
     // hasta 20:41, función hasta 21:11): a las 20:50 y a las 21:05 decía cero.
-    // En esa ventana el badge dice Q&A, que es lo único cierto que queda.
+    // En esa ventana el aviso dice Q&A, que es lo único cierto que queda.
     const _qaAhora=isNow&&screeningQaOnly(next,_nowMin);
     const badge=_heroCanc
       ?`<span class="ctx-next-badge cancelada">${t('notice_cancelada')}</span>`
-      :isNow
-      ?(_qaAhora
-        ?`<span class="ctx-next-badge qa-only">${t('label_qa_ahora')}</span>`
-        :`<span class="ctx-next-badge ending">${t('plan_termina_en')} ${_minFmt(_leftMin)}</span>`)
+      :isNow?''
       :`<span class="ctx-next-badge">${t('plan_en_min')} ${_minFmt(minsUntil)}</span>`;
+    const _resta=!isNow||_heroCanc?''
+      :_qaAhora
+        ?`<span class="ctx-resta qa-only">${t('label_qa_ahora')}</span>`
+        :`<span class="ctx-resta">${t('plan_termina_en')} ${_minFmt(_leftMin)}</span>`;
     const _filmObj=FILMS.find(f=>f.title===next._title);
     const _isEvent=_filmObj&&_filmObj.type==='event';
     const eyebrowLabel=isNow?t('label_en_curso'):(_isEvent?t('misc_prox_evento'):t('misc_prox_funcion'));
 
     // ── Delay controls — solo cuando está en curso ──
     let delayHtml='';
+    let tardeHtml='';
+    let abierta=false;
     let warnHtml='';
     let consensusHtml='';
     if(isNow){
@@ -921,6 +935,10 @@ export function renderContextualHeader(state, consensus){
       const safeV=(next.venue||'').replace(/"/g,'&quot;');
       const _dk=_delayKey(next);
       const delayMins=filmDelays[_dk]||0;
+      abierta=_ajusteAbierto===_dk;
+      // Plegado, la pregunta (o el retraso ya marcado) vive en la línea del aviso.
+      const _tarde=delayMins?t('retraso_fila',{n:delayMins}):t('retraso_pregunta');
+      tardeHtml=`<button class="ctx-tarde${delayMins?' on':''}" data-action="toggleAjusteHora" data-key="${escXML(_dk)}" aria-expanded="${abierta}" aria-controls="ctx-ajuste" aria-label="${_tarde}"><span>${_tarde}</span>${ICONS.chevronD}</button>`;
       // RETRASO v2 (aprobado por Juan, 25 sep 2026): el retraso CORRE la función,
       // no la alarga. La barra lo muestra en el tiempo —tramo rayado = la espera—
       // y las horas van reales, con la programada tachada al lado. Un solo control
@@ -931,7 +949,7 @@ export function renderContextualHeader(state, consensus){
         const _w=delayMins/_span*100, _p=Math.max(0,Math.min(_fin,_nowMin)-_st)/_span*100;
         const _h=m=>minToStr(m);
         const _dl=`data-title="${safeT}" data-day="${next.day}" data-time="${next.time}" data-venue="${safeV}"`;
-        delayHtml=`<div class="ctx-live">
+        delayHtml=`<div class="ctx-ajuste" id="ctx-ajuste"><div class="ctx-live">
           <div class="ctx-bar"><i class="w" style="width:${_w.toFixed(1)}%"></i><i class="p" style="width:${_p.toFixed(1)}%"></i></div>
           <div class="ctx-ticks"><span>${delayMins?`<s>${next.time}</s> `:''}<b>${_h(_st)}</b></span><span>${delayMins?`<s>${_h(_fin-delayMins)}</s> `:''}<b>${_h(_fin)}</b></span></div>
         </div>
@@ -942,7 +960,7 @@ export function renderContextualHeader(state, consensus){
             <em>${delayMins} min</em>
             <button data-action="setDelay" ${_dl} data-mins="5" aria-label="${t('aria_sumar_5')}">+</button>
           </div>
-        </div>`;
+        </div></div>`;
       }
       // Consenso colaborativo (Fase B) — informativo, NO toca el plan ("solo informa").
       // Se muestra aunque uno no haya reportado: es la señal de los demás asistentes.
@@ -980,11 +998,11 @@ export function renderContextualHeader(state, consensus){
       }
     }
 
-    return`<div class="ctx-header">
+    return`<div class="ctx-header ctx-funcion${isNow?' en-curso':''}${abierta?' abierta':''}">
       <div class="ctx-aviso ${isNow?'grn':'amb'}">
-        ${ICONS.clock}
         <span>${eyebrowLabel}</span>
         ${isNow?`<span class="live-dot row-dot" role="img" aria-label="${t('aria_en_curso')}"></span>`:''}
+        ${_resta}${tardeHtml}
       </div>
       <div class="ctx-next-row js-open-pel" data-title="${escXML(next._title||'')}" style="cursor:pointer">
         ${src
@@ -1377,7 +1395,7 @@ export function renderSavedAgendaHTML(state, consensus){
 }
 
 function _renderSavedAgendaHTML(state, consensus){
-  const {savedAgenda, watched, watchlist, _activeFestId, FESTIVAL_DATES} = state.snapshot();
+  const {savedAgenda, watched, watchlist, _activeFestId, FESTIVAL_DATES, lastRemovedSlots} = state.snapshot();
   if(festivalEnded()){
     // ── Modo Recuerdo (RFC docs/RFC-modo-recuerdo.md) ──
     // El plan vivido NO desaparece: recap (si hay vistas) + calendario read-only
@@ -1471,7 +1489,7 @@ function _renderSavedAgendaHTML(state, consensus){
   // el camino que la propia pantalla le ofrece— el hueco no existe y el aviso
   // señala nada. Vivía SOLO de un setTimeout de 6s, y un temporizador no es un
   // estado: se apagaba por reloj, no porque el motivo desapareciera.
-  const _ultimoSacado=(typeof lastRemovedSlots!=='undefined'&&lastRemovedSlots)?lastRemovedSlots[0]:null;
+  const _ultimoSacado=lastRemovedSlots?lastRemovedSlots[0]:null;
   const _huecoTapado=!!(_ultimoSacado&&(savedAgenda&&savedAgenda.schedule||[]).some(s=>sameEntry(s,_ultimoSacado)));
   if(_ctaRemovedVisible&&!_huecoTapado){
     html+=`<div class="cta-ctx cta-ctx-b" data-action="navTo" data-tab="mnav-planner">

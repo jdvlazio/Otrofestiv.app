@@ -33,5 +33,75 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4GTPXK7S1CQ",
+  "campo": "directores",
+  "valor": [
+   "Jairo Tarapuez Jaramillo"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Jairo Tarapuez Jaramillo"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXK7S1CQ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXK7S1CQ",
+  "campo": "xref.letterboxd",
+  "valor": "el-chucur",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "el-chucur"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXK7S1CQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/tmdb-1486078.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de la ficha de TMDB 1486078: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-el-chucur.jpg"
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/fantasofest/corto-el-chucur.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde fantasofest-2026",
+    "fecha": "2026-12-22",
+    "quien": "Claude, verificación (encargo de Juan)"
+   }
+  ],
+  "vistas": [
+   "/assets/fantasofest/corto-el-chucur.jpg"
+  ]
  }
 ]

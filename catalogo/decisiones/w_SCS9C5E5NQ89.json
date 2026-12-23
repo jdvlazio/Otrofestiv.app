@@ -1,0 +1,40 @@
+[
+ {
+  "work_id": "w_SCS9C5E5NQ89",
+  "campo": "directores",
+  "valor": [
+   "Wendy Saldaña Conejo"
+  ],
+  "motivo": "la grafía completa que acredita el festival; TMDB la abrevia (22 dic 2026) (TMDB: Wen Saldaña)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "cortoscali-2026": "Wendy Saldaña Conejo"
+  }
+ },
+ {
+  "work_id": "w_SCS9C5E5NQ89",
+  "campo": "sinopsis.es",
+  "valor": "En Barcelona, Yoly cuida cada día de Luis, un anciano de 93 años, mientras acompaña a miles de kilómetros la enfermedad terminal de su propio padre en Perú. Entre videollamadas y rutinas compartidas, el cortometraje retrata el íntimo cruce entre el cuidado ajeno, el desarraigo migratorio y el duelo a la distancia.",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "cortoscali-2026": "En Barcelona, Yoly cuida cada día de Luis, un anciano de 93 años, mientras acompaña a miles de kilómetros la enfermedad terminal de su propio padre en Perú. Entre videollamadas y rutinas compartidas, el cortometraje retrata el íntimo cruce entre el cuidado ajeno, el desarraigo migratorio y el duelo a la distancia."
+  },
+  "vistas": [
+   "23ee86fa9c1a"
+  ]
+ },
+ {
+  "work_id": "w_SCS9C5E5NQ89",
+  "campo": "sinopsis.en",
+  "valor": "In Barcelona, Yoly looks after Luis, a 93-year-old man, every day, while from thousands of kilometres away she accompanies her own father's terminal illness in Peru. Between video calls and shared routines, the short portrays the intimate crossing of caring for others, migrant uprooting and grief at a distance.",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "cortoscali-2026": "In Barcelona, Yoly looks after Luis, a 93-year-old man, every day, while from thousands of kilometres away she accompanies her own father's terminal illness in Peru. Between video calls and shared routines, the short portrays the intimate crossing of caring for others, migrant uprooting and grief at a distance."
+  }
+ }
+]

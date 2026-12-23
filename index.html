@@ -404,6 +404,7 @@ window.sentryOnLoad = function() {
      Capas globales (auth, modales críticos, toasts): 9999
        9999 auth-sheet, conflict-modal, prio-toast, export overlay
      Splash (siempre encima de todo): 99999
+       100000 recap-anual (se abre desde el splash; su hoja de cuenta y sus avisos, 100001)
   ──────────────────────────────────────────────────────────────────────── */
   /* Overlays con backdrop-filter: fondo casi negro (no puro negro) para que el blur
      no tire hacia gris. rgba(4,4,4) en lugar de rgba(0,0,0). */
@@ -422,6 +423,7 @@ window.sentryOnLoad = function() {
 
   /* ── Tokens semánticos ── */
   --t-icon:           15px;
+  --t-hero:           clamp(36px,11.8vw,46px); /* titulares del recap del año: una pantalla = una frase */
   --black:            #000;
   --opacity-conflict: .22;
   --gray3:            #444444;
@@ -1869,13 +1871,13 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    pesos w-bold/w-display, 4 paddings, hover a veces). Ahora la anatomía vive
    AQUÍ; cada clase conserva solo su layout (width/margin/flex). Un botón
    primario nuevo se SUMA a este selector — guardián [button-canon]. */
-.auth-send-btn,.empty-state-cta,.venue-sheet-dir,.pv-btn-save,.conflict-btn-replace,.plan-confirm-cta,.av-calc-btn,.ag-save-btn,.splash-enter-btn,.conflict-modal-btn.confirm{
+.auth-send-btn,.empty-state-cta,.venue-sheet-dir,.pv-btn-save,.conflict-btn-replace,.plan-confirm-cta,.av-calc-btn,.ag-save-btn,.splash-enter-btn,.ra-cta,.conflict-modal-btn.confirm{
   background:var(--amber-cta);color:var(--black);border:none;border-radius:var(--r-pill);
   padding:var(--sp-btn);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-bold);
   cursor:pointer;transition:opacity var(--tr-base);
 }
 .auth-send-btn:hover,.empty-state-cta:hover,.venue-sheet-dir:hover,.pv-btn-save:hover,.conflict-btn-replace:hover,.plan-confirm-cta:hover,.av-calc-btn:hover,.ag-save-btn:hover,.splash-enter-btn:hover,.conflict-modal-btn.confirm:hover{opacity:.88}
-.auth-send-btn:disabled,.pv-btn-save:disabled,.av-calc-btn:disabled,.splash-enter-btn:disabled,.ag-save-btn:disabled{opacity:.35;cursor:default}
+.auth-send-btn:disabled,.pv-btn-save:disabled,.av-calc-btn:disabled,.splash-enter-btn:disabled,.ag-save-btn:disabled,.ra-cta:disabled{opacity:.35;cursor:default}
 .av-calc-btn{width:100%} /* anatomía: regla dueña */
 /* Recalcular = secundario: con resultado en pantalla el primario es «Usar este
    Plan». Superficie de CTA apagada, sin ámbar, texto atenuado (auditoría 18 ago). */
@@ -2345,11 +2347,24 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .ctx-next-title-row{display:flex;align-items:center;gap:var(--sp-2);margin-bottom:3px}
 .ctx-next-detail{font-size:var(--t-sm);color:var(--gray)}
 .ctx-next-badge{display:inline-flex;align-items:center;gap:var(--sp-1);background:var(--amber);color:var(--black);border-radius:var(--r-pill);padding:3px 10px;font-size:var(--t-sm);font-weight:var(--w-bold)}
-.ctx-next-badge.ending{background:var(--surf);color:var(--white-60);border:1px solid var(--bdr)}
-/* Ventana del Q&A: borde propio (la base no tiene border, así que border-color
-   solo no pinta nada) y va DESPUÉS de .ending para no depender del orden de
-   clases en el markup. */
-.ctx-next-badge.qa-only{background:var(--amber-10);color:var(--amber);border:1px solid var(--amber-30)}
+/* Función de Mi Plan, compacta (Juan, 16 dic 2026): el calendario va primero. El
+   estado, lo que falta y el ajuste de hora comparten UNA línea; la barra y el − / +
+   aparecen al tocarla. En curso la línea mide 44px: es el área táctil del ajuste y
+   no pisa el título. */
+.ctx-header.ctx-funcion{padding:var(--sp-2) var(--sp-4);margin-bottom:var(--sp-2)}
+.ctx-funcion .ctx-aviso{margin-bottom:0;white-space:nowrap}
+.ctx-funcion .ctx-next-row{margin-top:var(--sp-2)}
+.ctx-header.ctx-funcion.en-curso{padding-top:0}
+.ctx-funcion.en-curso .ctx-aviso{height:44px}
+.ctx-funcion.en-curso .ctx-next-row{margin-top:0}
+.ctx-resta{color:var(--white)}
+.ctx-resta.qa-only{color:var(--amber)}
+.ctx-tarde{margin-left:auto;height:44px;min-width:44px;display:flex;align-items:center;justify-content:flex-end;gap:var(--sp-1);background:none;border:0;padding:0;font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);color:var(--white-60);cursor:pointer}
+.ctx-tarde.on{color:var(--amber)}
+.abierta .ctx-tarde span{display:none}
+.abierta .ctx-tarde svg{transform:rotate(180deg)}
+.ctx-header:not(.abierta) .ctx-ajuste{display:none}
+.ctx-funcion .delay-warn{margin-top:var(--sp-2)}
 
 .ctx-suggest-card{display:flex;align-items:center;gap:var(--sp-3);background:var(--surf-2);border:1px solid var(--green-30);border-radius:var(--r);padding:var(--sp-3)}
 .ctx-suggest-badge{background:var(--green-10);border:1px solid var(--green-30);border-radius:var(--r-md);padding:var(--sp-1) var(--sp-2);font-size:var(--t-sm);font-weight:var(--w-display);color:var(--green);flex-shrink:0;text-align:center;line-height:1.3;min-width:46px}
@@ -2887,6 +2902,98 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   .splash-info-dates{margin-top:2px}
   .splash-tagline{margin-top:0}
 }
+
+/* ── Tu 2026 en festivales (recap del año) ──────────────────────────────────
+   Una frase grande por pantalla y los afiches como única imagen. Se abre encima
+   del splash; HTML en src/view/recap-anual.js. */
+.splash-recap{display:inline-flex;align-items:center;gap:var(--sp-1);min-height:44px;margin:-3px 0;padding:0 var(--sp-3);background:none;border:none;font-family:var(--font);font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white);cursor:pointer}
+.splash-recap b{font-weight:inherit;color:var(--amber)}
+.splash-recap svg{width:16px;height:16px;color:var(--gray)}
+.ra{position:fixed;inset:0;z-index:100000;display:flex;justify-content:center;overflow:hidden;outline:none;color:var(--white);
+  background:radial-gradient(circle at 86% 0,rgba(245,158,11,.17),transparent 48%),var(--bg);user-select:none;-webkit-user-select:none;touch-action:pan-y;animation:raEntra .3s ease both}
+.ra-abierto .auth-sheet,.ra-abierto .prio-toast{z-index:100001}
+.ra-barras{position:absolute;top:calc(env(safe-area-inset-top) + var(--sp-4));left:var(--sp-4);right:var(--sp-4);z-index:2;display:flex;gap:var(--sp-1);height:2px}
+.ra-barras i{flex:1;background:var(--white-20);border-radius:var(--r-pill);overflow:hidden}
+.ra-barras i::before{content:'';display:block;height:100%;background:var(--white);transform:scaleX(0);transform-origin:left}
+.ra-barras .hecha::before{transform:none}
+.ra-barras .corre::before{animation:raBarra var(--dura) linear both}
+.ra.pausa .corre::before{animation-play-state:paused}
+.ra-barras.espera .corre{animation:raEspera 1.1s ease-in-out infinite alternate} /* llena y todavía contando: late */
+.ra-x{position:absolute;top:calc(env(safe-area-inset-top) + var(--sp-5));right:var(--sp-3);z-index:3;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:none;border:none;color:var(--white);cursor:pointer}
+.ra-x svg{width:22px;height:22px}
+.ra-p{position:relative;width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;
+  padding:calc(env(safe-area-inset-top) + 100px) var(--sp-6) calc(env(safe-area-inset-bottom) + var(--sp-5))}
+.ra-h1{margin-right:calc(var(--sp-5) * -1);font-size:var(--t-hero);font-weight:var(--w-display);line-height:1.06;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word;animation:raSube .5s ease both}
+.ra-h1>span{display:block;color:var(--amber)}
+.ra-h1:focus{outline:none}
+.ra-h1.largo{font-size:var(--t-display);line-height:1.12}
+.ra-una .ra-h1>span{display:inline;color:inherit}
+.ra-h2{font-size:var(--t-display);font-weight:var(--w-display);line-height:1.1;letter-spacing:-.02em;text-align:center;animation:raSube .5s ease both}
+.ra-sub{margin-top:var(--sp-4);font-size:var(--t-icon);line-height:1.4;color:var(--gray);animation:raSube .5s .12s ease both}
+.ra-sub b{color:var(--white);font-weight:var(--w-bold)}
+.ra-portada{margin:auto 0}
+.ra-af{position:relative;display:block;aspect-ratio:2/3;overflow:hidden;background:var(--surf-2)}
+.ra-af img{display:block;width:100%;height:100%;object-fit:cover}
+.ra-af.ed{display:flex;align-items:center}
+.ra-af.ed img{height:auto;aspect-ratio:16/9}
+.ra-mosaico{display:grid;grid-template-columns:repeat(var(--cols,6),1fr);margin:var(--sp-6) calc(var(--sp-6) * -1) 0}
+.ra-sueltos{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-2);margin-top:var(--sp-6)}
+.ra[data-p="obras"] .ra-sueltos{grid-template-columns:repeat(3,1fr)}
+.ra-sueltos .ra-af,.ra-top .ra-af,.ra-notas .ra-af,.ra-grilla .ra-af{border-radius:var(--r-poster)}
+.ra-mosaico .ra-af,.ra-sueltos .ra-af{animation:raCae .45s calc(var(--i) * var(--paso,60ms)) cubic-bezier(.2,.8,.3,1) both}
+.ra-fests{position:relative;flex:none;margin-top:var(--sp-5)}
+.ra-fests .ra-af{position:absolute;border-radius:var(--r-poster);animation:raCae .45s calc(var(--i) * 90ms) cubic-bezier(.2,.8,.3,1) both}
+.ra-fests .ra-af::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)} /* un afiche negro no se pierde en el fondo */
+.ra-fests img{object-position:var(--kap,center)}
+.ra-fests~.ra-sub{margin-top:var(--sp-3);animation-delay:.6s}
+.ra-fests~.ra-pie{animation:raSube .5s .8s ease both}
+.ra-fests~.ra-pie .ra-cta{max-width:none}
+.ra-lista{margin-top:var(--sp-5)}
+.ra-fila{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);width:100%;padding:var(--sp-3) 0;background:none;border:none;border-bottom:1px solid var(--bdr);font-family:var(--font);color:var(--white);text-align:left;cursor:pointer}
+.ra-fila[hidden]{display:none}
+.ra-fila span{min-width:0}
+.ra-fila b{display:block;font-size:var(--t-lg);font-weight:var(--w-bold);line-height:1.2}
+.ra-fila small,.ra-fila time{font-size:var(--t-base);color:var(--gray)}
+.ra-fila small{display:block;margin-top:var(--sp-1)}
+.ra-fila time{flex:none;font-size:var(--t-sm);text-transform:uppercase;letter-spacing:.04em}
+.ra-fila svg{flex:none;width:18px;height:18px;color:var(--gray2)}
+.ra-top,.ra-notas{list-style:none;display:flex;flex-direction:column;gap:var(--sp-5);margin-top:var(--sp-6)}
+.ra-top li,.ra-notas li{display:flex;align-items:center;gap:var(--sp-4);animation:raSube .5s .15s ease both}
+.ra-top i{flex:none;width:22px;font-style:normal;font-size:var(--t-display);font-weight:var(--w-display);color:var(--amber)}
+.ra-top .ra-af,.ra-notas .ra-af{flex:none;width:84px}
+.ra-top li>span:last-child,.ra-notas li>span:last-child{flex:1;min-width:0}
+.ra-top b,.ra-notas b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:var(--t-md);font-weight:var(--w-bold);line-height:1.25}
+.ra-top em{display:block;margin-top:var(--sp-1);font-style:normal;font-size:var(--t-md);color:var(--amber)}
+.ra-top small{display:block;margin-top:var(--sp-1);font-size:var(--t-base);color:var(--gray)}
+.ra-estrellas{position:relative;display:block;max-width:220px;margin-left:-10px} /* la estrella, no su zona de toque, se alinea con el título */
+.ra-estrellas-fila{display:flex}
+.ra-estrellas-fila .touch-44{flex:1;width:auto;min-width:0}
+.ra-estrellas input{position:absolute;inset:0;width:100%;height:100%;opacity:.01;margin:0;cursor:pointer;touch-action:none}
+.ra-pie{display:flex;flex-direction:column;align-items:center;gap:var(--sp-1);margin-top:auto;padding-top:var(--sp-5)}
+.ra-cta{width:100%;max-width:300px;min-height:44px}
+.ra-link{min-height:44px;padding:0 var(--sp-4);background:none;border:none;font-family:var(--font);font-size:var(--t-base);color:var(--gray);cursor:pointer}
+.ra-link b{color:var(--white);font-weight:var(--w-bold)}
+.ra[data-p="compartir"] .ra-p{padding-top:calc(env(safe-area-inset-top) + 72px)}
+.ra-previa{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;margin-top:var(--sp-5)}
+.ra-previa canvas{display:block;max-width:100%;max-height:100%;border:1px solid var(--bdr-l);border-radius:var(--r-lg);animation:raEntra .4s ease both}
+.ra[data-p="compartir"] .ra-pie{margin-top:0}
+.ra-buscar{width:100%;margin-top:var(--sp-5);padding:var(--sp-3) var(--sp-4);background:var(--surf-2);border:1px solid var(--bdr);border-radius:var(--r-lg);font-family:var(--font);font-size:var(--t-md);color:var(--white);user-select:text;-webkit-user-select:text}
+.ra-grilla{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3);margin-top:var(--sp-5)}
+.ra-marca{position:relative;display:block;padding:0;background:none;border:none;cursor:pointer}
+.ra-marca .ra-af{opacity:.42;transition:opacity var(--tr-base)}
+.ra-marca.on .ra-af{opacity:1;outline:2px solid var(--amber)}
+.ra-marca i{display:none;position:absolute;top:var(--sp-2);right:var(--sp-2);width:22px;height:22px;align-items:center;justify-content:center;border-radius:50%;background:var(--amber-cta);color:var(--black)}
+.ra-marca.on i{display:flex}
+.ra-marca i svg{width:14px;height:14px}
+.ra .ra-p:has(>.ra-pie-fijo){padding-bottom:0}
+.ra-pie-fijo{position:sticky;bottom:0;z-index:2;margin:auto calc(var(--sp-6) * -1) 0;padding:var(--sp-7) var(--sp-6) calc(env(safe-area-inset-bottom) + var(--sp-5));background:linear-gradient(transparent,var(--bg) 45%);pointer-events:none}
+.ra-pie-fijo .ra-cta,.ra-pie-fijo .ra-link{pointer-events:auto}
+@keyframes raEspera{to{opacity:.35}}
+@keyframes raBarra{from{transform:scaleX(0)}to{transform:none}}
+@keyframes raEntra{from{opacity:0}to{opacity:1}}
+@keyframes raSube{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes raCae{from{opacity:0;transform:translateY(-28px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ra,.ra *,.ra *::before{animation:none!important}}
 
 /* ── Volver arriba — mobile only ─── */
 #back-top{
@@ -3957,7 +4064,7 @@ setTimeout(function(){
   <div class="auth-sheet-inner">
     <div id="auth-sheet-step1">
       <div class="auth-sheet-title" data-i18n="auth_titulo">Guardá tu Plan</div>
-      <div class="auth-sheet-sub" data-i18n="auth_desc">Ingresa tu email y te enviamos un código de 6 dígitos. Sin contraseña. Tu Plan se sincroniza entre todos tus dispositivos.</div>
+      <div class="auth-sheet-sub" data-i18n="auth_desc">Ingresa tu email y te enviamos un código de 8 dígitos. Sin contraseña. Tu Plan se sincroniza entre todos tus dispositivos.</div>
       <input class="auth-email-inp" id="auth-email-inp" type="email" placeholder="tu@email.com" data-i18n-ph="auth_email" autocomplete="email" data-enter="submitAuthEmail">
       <button class="auth-send-btn" id="auth-send-btn" data-action="submitAuthEmail" data-i18n="auth_enviar">Enviar código</button>
       <div class="auth-msg" id="auth-msg"></div>
@@ -3965,7 +4072,7 @@ setTimeout(function(){
     </div>
     <div id="auth-sheet-step2" style="display:none">
       <div class="auth-sheet-title" data-i18n="auth_revisa">Revisá tu email</div>
-      <div class="auth-sheet-sub"><span data-i18n="auth_otp_sub">Enviamos un código de 6 dígitos a</span> <span id="auth-otp-email" style="color:var(--white)"></span></div>
+      <div class="auth-sheet-sub"><span data-i18n="auth_otp_sub">Enviamos un código de 8 dígitos a</span> <span id="auth-otp-email" style="color:var(--white)"></span></div>
       <input class="pin-display auth-email-inp" id="auth-otp-inp" type="text" placeholder="12345678" inputmode="numeric" autocomplete="one-time-code" maxlength="8" data-enter="submitOTP"><!-- maxlength=8: el Email OTP de Supabase de este proyecto es de 8 dígitos (no 6). maxlength=6 impedía tipear el código a mano (solo entraba por autofill/link). one-time-code: iOS autofill; type=text no bloquea el autofill y respeta maxlength. 16px: prevents iOS auto-zoom -->
       <button class="auth-send-btn" data-i18n="av_confirmar" id="auth-otp-btn" data-action="submitOTP">Confirmar</button>
       <div class="auth-msg" id="auth-otp-msg"></div>

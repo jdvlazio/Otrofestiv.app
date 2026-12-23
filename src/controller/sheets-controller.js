@@ -20,6 +20,7 @@ import { closeAvSheet, closePVRating, closePrioLimit, openAuthSheet } from '../v
 import { showActionModal, showConflictModal, showToast, _toastArriba } from '../view/feedback.js';
 import { renderAgenda, renderAvBlocks, renderDiaryHTML } from '../view/agenda.js';
 import { runCalc } from './calc.js';
+import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
@@ -639,6 +640,7 @@ export function _refreshDiaryIfOpen(){
 
 export function _closeTopSheet(){
   // Cerrar en orden de prioridad (el más reciente primero)
+  const _ra=document.getElementById('recap-anual'); if(_ra){_ra.dispatchEvent(new Event('ra-atras'));return true;}
   if(document.getElementById('venue-sheet')?.classList.contains('open')){closeVenueSheet();return true;}
   if(document.getElementById('pv-rating-sheet')?.classList.contains('open')){closePVRating();return true;}
   if(document.getElementById('conflict-sheet')?.classList.contains('open')){closeConflictSheet();return true;}
@@ -1209,6 +1211,7 @@ function _pvMountAndOpen(){
     range._pvInit=false;
   }
   _pvRenderStars(_pvRating);
+  _tactoEstrellas(range,document.getElementById('pv-stars-row'));
 
   // Listener del range
   requestAnimationFrame(()=>{
@@ -1334,6 +1337,7 @@ function _initRatingInteraction(){
   const range=document.getElementById('rating-range');
   if(!range||range._ratingInit) return;
   range._ratingInit=true;
+  _tactoEstrellas(range,document.getElementById('rating-stars'));
   range.addEventListener('input',()=>{
     setRating(parseInt(range.value)/2);
   });

@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/tekenchu-the-rite-of-the-nahuales/"
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "directores",
+  "valor": [
+   "Carlos Matienzo Serment"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Carlos Matienzo Serment"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "sinopsis.es",
+  "valor": "Ambientada en los espesos bosques de San Luis Potosí, narra la historia de Gabriel, un forajido herido que es rescatado por dos curanderas en una aldea marcada por el miedo. Mientras un agente federal investiga una serie de asesinatos infantiles, una fuerza ancestral despierta: Tekenchu, una criatura mística —mitad hombre, mitad bestia— que no solo observa, sino que juzga y castiga.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Ambientada en los espesos bosques de San Luis Potosí, narra la historia de Gabriel, un forajido herido que es rescatado por dos curanderas en una aldea marcada por el miedo. Mientras un agente federal investiga una serie de asesinatos infantiles, una fuerza ancestral despierta: Tekenchu, una criatura mística —mitad hombre, mitad bestia— que no solo observa, sino que juzga y castiga."
+  }
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "sinopsis.en",
+  "valor": "Set in the dense forests of San Luis Potosí, it follows Gabriel, a wounded outlaw rescued by two healers in a village gripped by fear. As a federal agent investigates a string of child murders, an ancestral force awakens: Tekenchu, a mystical creature —half man, half beast— that does not merely watch, but judges and punishes.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Set in the dense forests of San Luis Potosí, it follows Gabriel, a wounded outlaw rescued by two healers in a village gripped by fear. As a federal agent investigates a string of child murders, an ancestral force awakens: Tekenchu, a mystical creature —half man, half beast— that does not merely watch, but judges and punishes."
+  }
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "xref.letterboxd",
+  "valor": "tekenchu-the-rite-of-the-nahuales",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "tekenchu-the-rite-of-the-nahuales"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWE64AHM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/el-ritual-del-nahual.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/el-ritual-del-nahual.jpg"
+  }
  }
 ]

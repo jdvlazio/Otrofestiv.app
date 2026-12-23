@@ -1,0 +1,24 @@
+[
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "directores",
+  "valor": [
+   "Pamela Andrea Martínez Barrera"
+  ],
+  "motivo": "la grafía completa que acredita el festival; TMDB la abrevia (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "aff-2026": "Pamela Andrea Martínez Barrera"
+  }
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "sinopsis.en",
+  "valor": "A Venezuelan filmmaker documents her sister's pregnancy in Panama to understand the meaning of family in the diaspora and imagine a future together.",
+  "motivo": "traducida del español de AFF, contrastada con el inglés de TMDB 1647154",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {}
+ }
+]

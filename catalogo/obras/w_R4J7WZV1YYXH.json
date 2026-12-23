@@ -1,14 +1,25 @@
 {
  "id": "w_R4J7WZV1YYXH",
  "titulo_original": "Malicia",
- "anio": null,
+ "anio": 2024,
  "paises": [
   "CO"
  ],
  "directores": [
   "Edward Gómez"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "Malicia y Chinga, dos «graviteros» que bajan lomas en bicicleta a toda velocidad, se reencuentran para homenajear a El Mono, su mejor amigo, muerto hace un año. En un barrio donde crecer es aprender a resistir, Chinga pierde su bicicleta y Malicia hará lo que sea por recuperarla.",
+  "en": "Malicia and Chinga, graviteros who race downhill on bicycles, meet to honour El Mono, their best friend, who died a year ago. In a neighbourhood where growing up means learning to survive, Chinga loses his bike and Malicia will do anything to get it back."
+ },
+ "afiche": {
+  "archivo": "/assets/ficmontanas/tmdb-1389850.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1389850,
+  "letterboxd": "malicia-2024"
+ },
  "presentaciones": [
   "ficmontanas-2026"
  ]

@@ -28,7 +28,10 @@
   "archivo": "https://image.tmdb.org/t/p/w500/2LfVaLTEgd8tPDxVCNXoBKiJ6qJ.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1247811,
+  "letterboxd": "wind-talk-to-me"
+ },
  "versiones": [
   {
    "etiqueta": "100 min",

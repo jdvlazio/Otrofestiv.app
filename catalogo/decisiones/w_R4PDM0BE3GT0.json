@@ -9,5 +9,20 @@
   "antes": {
    "tiff-2026": "lauture"
   }
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tiff-2026/tmdb-1703273.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1703273 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tiff-2026": "/assets/tiff-2026/tmdb-1703273.jpg"
+  },
+  "vistas": []
  }
 ]

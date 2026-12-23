@@ -476,6 +476,52 @@ test('T143 — el toast se aparta de la hoja, y solo cuando hay hoja', async ({ 
   expect(r.conHoja.solape, 'y el toast no pisa ni un píxel de ella').toBe(0);
 });
 
+// ── T203 — la estrella que se toca es la que se marca ────────────────────────
+// El range cubría toda la hoja y las estrellas solo el centro: tocar la 5.ª
+// marcaba entre 3 y 4 (15 dic 2026). Las DOS hojas que califican, con el puntero.
+for (const hoja of [
+  { nombre: 'post-vista', accion: 'openPostViewRating', sheet: '#pv-rating-sheet', fila: '#pv-stars-row', range: '#pv-range' },
+  { nombre: 'calificación', accion: 'openRatingSheet', sheet: '#rating-sheet', fila: '#rating-stars', range: '#rating-range' },
+]) {
+  test(`T203 — tocar una estrella marca esa estrella (${hoja.nombre})`, async ({ page }) => {
+    await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);
+    await page.evaluate((accion) => {
+      const b = document.createElement('button');
+      b.setAttribute('data-action', accion);
+      b.setAttribute('data-title', 'La Suprema');
+      document.body.appendChild(b); b.click(); b.remove();
+    }, hoja.accion);
+    await expect(page.locator(`${hoja.sheet}.open`)).toBeVisible();
+    await page.waitForTimeout(700); // termina de subir: las cajas quedan quietas
+    const nota = async () => Number(await page.locator(hoja.range).inputValue()) / 2;
+    const caja = async (i) => {
+      const b = await page.locator(`${hoja.fila} > div`).nth(i).boundingBox();
+      if (!b) throw new Error(`sin caja para la estrella ${i + 1}`);
+      return b;
+    };
+    for (let i = 0; i < 5; i++) {
+      const b = await caja(i), y = b.y + b.height / 2;
+      for (const [parte, espera] of [[0.15, i + 0.5], [0.5, i + 1], [0.9, i + 1]]) {
+        await page.mouse.click(b.x + b.width * parte, y);
+        expect(await nota(), `estrella ${i + 1}, al ${parte * 100}%`).toBe(espera);
+      }
+    }
+    // arrastrar: de la 1.ª a la 4.ª, y salir por la izquierda quita la nota
+    const a = await caja(0), d = await caja(3), y = a.y + a.height / 2;
+    await page.mouse.move(a.x + a.width / 2, y);
+    await page.mouse.down();
+    await page.mouse.move(d.x + d.width / 2, y, { steps: 6 });
+    expect(await nota(), 'arrastrar hasta la 4.ª').toBe(4);
+    await page.mouse.move(a.x - 8, y, { steps: 6 });
+    expect(await nota(), 'salir por la izquierda').toBe(0);
+    await page.mouse.up();
+    // el teclado sigue vivo
+    await page.locator(hoja.range).focus();
+    await page.keyboard.press('ArrowRight');
+    expect(await nota(), 'flecha derecha').toBe(0.5);
+  });
+}
+
 // ── T167 — quitar de Intereses tiene vuelta atrás ────────────────────────────
 // Auditoría A-2 (2 sep 2026): quitar una obra que NO está en el Plan no pregunta
 // —el modal es solo para lo que está en el Plan— y el toast era informativo, sin

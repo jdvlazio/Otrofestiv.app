@@ -1,14 +1,25 @@
 {
  "id": "w_R4J7WZZ8GGPT",
  "titulo_original": "Endémicos",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "PE"
  ],
  "directores": [
   "Gustavo Carrasco Zúñiga"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "Polico Díaz, líder asháninka de Nueva Austria, una de las últimas comunidades que resisten la minería ilegal en Puerto Inca, sube junto a su hijo Rubén con el documentalista Gustavo Carrasco a la Reserva Comunal El Sira, para registrar aves que solo viven allí y de las que casi no hay registros.",
+  "en": "Polico Díaz, Asháninka leader of Nueva Austria, one of the last communities resisting illegal mining in Puerto Inca, climbs with his son Rubén and documentary filmmaker Gustavo Carrasco into the El Sira Communal Reserve to film endemic birds found nowhere else and almost never recorded."
+ },
+ "afiche": {
+  "archivo": "/assets/ficmontanas/tmdb-1719000.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1719000,
+  "letterboxd": "endemicos"
+ },
  "presentaciones": [
   "ficmontanas-2026"
  ]

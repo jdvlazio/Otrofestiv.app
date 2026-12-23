@@ -379,6 +379,7 @@
     "anibia-2026",
     "fantasmagoria-2026",
     "festicineantioquia-2026",
+    "ficmontanas-2026",
     "popayan-2026"
    ]
   },
@@ -1521,6 +1522,7 @@
    "veredicto": "afiche",
    "usado_en": [
     "anibia-2026",
+    "ficmontanas-2026",
     "miradas-2026",
     "popayan-2026",
     "siembrafest-2026",
@@ -1684,6 +1686,20 @@
    "veredicto": "afiche",
    "usado_en": [
     "siembrafest-2026"
+   ]
+  },
+  "/assets/ficmontanas/tmdb-1753835.jpg": {
+   "sha1": "1019c3214c2dc076a1eed6cfda5f497fb853a138",
+   "veredicto": "afiche",
+   "usado_en": [
+    "siembrafest-2026"
+   ]
+  },
+  "/assets/ficmontanas/tmdb-1837628.jpg": {
+   "sha1": "15d41a2286c0285783e65e1a3433a4ec0a84d825",
+   "veredicto": "afiche",
+   "usado_en": [
+    "mambe-2026"
    ]
   },
   "/assets/ficpa-2026/alla-cartas-al-corazon.jpg": {
@@ -2057,6 +2073,13 @@
     "qaff-2026"
    ]
   },
+  "/assets/midbo-2026/invierno-flores-jardin.jpg": {
+   "sha1": "bc576464c16ad5f10d68887a6b60a3241697d512",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficci-65"
+   ]
+  },
   "/assets/midbo-2026/la-forma-y-la-raiz.jpg": {
    "sha1": "e1724a4fb769b25507334c6a18d0b9dbfb774c06",
    "veredicto": "afiche",
@@ -2118,6 +2141,13 @@
     "ficci-65",
     "qaff-2026",
     "under-2026"
+   ]
+  },
+  "/assets/miradas-2026/corazon-azul.jpg": {
+   "sha1": "0dac7398fb1439914a4e77ab4c6544ea7d9cb3a9",
+   "veredicto": "afiche",
+   "usado_en": [
+    "aff-2026"
    ]
   },
   "/assets/miradas-2026/el-tren-fluvial.jpg": {
@@ -2386,6 +2416,13 @@
     "villadelcine-2026"
    ]
   },
+  "/assets/under-2026/cosmopoetica-el-ciclo-de-vida-de-una-estrella-masiva.jpg": {
+   "sha1": "7e059bed1deb7e08d5c6049681db5706cbb57088",
+   "veredicto": "afiche",
+   "usado_en": [
+    "vartex-2026"
+   ]
+  },
   "/assets/under-2026/perros.jpg": {
    "sha1": "d61f7d27399de33ba5362951a2d09db58efb81c5",
    "veredicto": "afiche",
@@ -2405,6 +2442,13 @@
    "veredicto": "afiche",
    "usado_en": [
     "siembrafest-2026"
+   ]
+  },
+  "/assets/villadelcine-2026/le-jeune-sofiane.jpg": {
+   "sha1": "a6d780f6c23a90f517f1a35544c3b98b8dfd160e",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficmontanas-2026"
    ]
   },
   "/assets/villadeleyvaiff-2026/chaski-pacha.jpg": {

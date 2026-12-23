@@ -1,0 +1,60 @@
+[
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Carrasco Zúñiga"
+  ],
+  "motivo": "la grafía completa que acredita el festival; TMDB la abrevia (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "ficmontanas-2026": "Gustavo Carrasco Zúñiga"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "sinopsis.es",
+  "valor": "Polico Díaz, líder asháninka de Nueva Austria, una de las últimas comunidades que resisten la minería ilegal en Puerto Inca, sube junto a su hijo Rubén con el documentalista Gustavo Carrasco a la Reserva Comunal El Sira, para registrar aves que solo viven allí y de las que casi no hay registros.",
+  "motivo": "desde la ficha de TMDB 1719000, condensada por Claude; corregida la ambigüedad sobre de quién es hijo Rubén (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "ficmontanas-2026": "Polico Díaz, líder asháninka de Nueva Austria, una de las últimas comunidades que resisten la minería ilegal en Puerto Inca, acompaña al documentalista Gustavo Carrasco y a su hijo Rubén a las alturas de la Reserva Comunal El Sira, para registrar aves que solo viven allí y de las que casi no hay registros."
+  },
+  "vistas": [
+   "3b9f398afe82",
+   "89f6e950323a"
+  ],
+  "anteriores": [
+   {
+    "valor": "Polico Díaz, líder asháninka de Nueva Austria, una de las últimas comunidades que resisten la minería ilegal en Puerto Inca, acompaña al documentalista Gustavo Carrasco y a su hijo Rubén a las alturas de la Reserva Comunal El Sira, para registrar aves que solo viven allí y de las que casi no hay registros.",
+    "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+    "fecha": "2026-12-22",
+    "quien": "Claude (encargo de Juan, 22 dic 2026)",
+    "vistas": [
+     "89f6e950323a"
+    ]
+   }
+  ]
+ },
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "sinopsis.en",
+  "valor": "Polico Díaz, Asháninka leader of Nueva Austria, one of the last communities resisting illegal mining in Puerto Inca, climbs with his son Rubén and documentary filmmaker Gustavo Carrasco into the El Sira Communal Reserve to film endemic birds found nowhere else and almost never recorded.",
+  "motivo": "desde la ficha de TMDB 1719000, condensada por Claude; corregida la ambigüedad sobre de quién es hijo Rubén (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "ficmontanas-2026": "Polico Díaz, Asháninka leader of Nueva Austria, one of the last communities resisting illegal mining in Puerto Inca, joins documentary filmmaker Gustavo Carrasco and his son Rubén on a climb into the El Sira Communal Reserve to film endemic birds found nowhere else and almost never recorded."
+  },
+  "anteriores": [
+   {
+    "valor": "Polico Díaz, Asháninka leader of Nueva Austria, one of the last communities resisting illegal mining in Puerto Inca, joins documentary filmmaker Gustavo Carrasco and his son Rubén on a climb into the El Sira Communal Reserve to film endemic birds found nowhere else and almost never recorded.",
+    "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+    "fecha": "2026-12-22",
+    "quien": "Claude (encargo de Juan, 22 dic 2026)"
+   }
+  ]
+ }
+]
