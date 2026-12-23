@@ -1,29 +1,27 @@
 // Vista «Funciones»: el programa por lo que hay que hacer.
 import { el, vacio } from '../base.js';
 import { antesEra, cara } from '../obra.js';
-import { alFinal, aviso, bloque, fila, listado, parrafo, pill, sec } from '../piezas.js';
+import { aviso, bloque, fila, listado, parrafo, pill, sec } from '../piezas.js';
 import { alas, dia, fecha, hora } from '../../dominio/tiempo.js';
 import { mayus } from '../../dominio/palabras.js';
 import { abrePuerta } from '../../dominio/puerta.js';
 import { empezo, equipoDe, entrando, grupos, paso, viene, viva } from '../../dominio/jornada.js';
-import { asistentes, dicho, escaneados, GRUPOS, T } from '../../textos/coordinador.js';
-import { nombrar } from './nombres.js';
+import { dicho, escaneados, GRUPOS, T } from '../../textos/coordinador.js';
 
 function pieDe(f, j) {
   if (entrando(f, j.ahora)) return empezo(f, j.ahora) && !f.escaneos && aviso('alert', escaneados(0));
-  if (!paso(f, j.ahora) || j.falta(f) || f.motivo === 'sin escaneos') return null;
+  if (!paso(f, j.ahora) || f.motivo === 'sin escaneos') return null;
   return f.motivo ? aviso('alert', T.noCuenta(dicho(f.motivo))) : aviso('check', T.cuenta, 'grn');
 }
 
 function funcion(f0, j, obras, a) {
   const f = { ...f0, ...obras[f0.obra] }, base = { antes: cara(f, 'int-item-poster', f.titulo), cuando: hora(f.inicio), titulo: f.titulo };
   if (!viva(f)) return fila({ ...base, sello: T.selloCancelada, metas: [f.sala], clase: 'is-cancelled' });
-  const contada = f.conteo != null, movida = f.antes && antesEra(f), pie = pieDe(f, j), boton = contada ? T.cambiar : T.contar;
+  const movida = f.antes && antesEra(f), pie = pieDe(f, j);
   // Si el aviso ya dice que nadie escaneó, el dato no lo repite.
-  const cuentas = viene(f, j.ahora) ? T.abre(alas(abrePuerta(f))) : [(f.escaneos || !entrando(f, j.ahora) || !pie) && escaneados(f.escaneos), contada && asistentes(f.conteo)].filter(Boolean).join(' · ');
+  const cuentas = viene(f, j.ahora) ? T.abre(alas(abrePuerta(f))) : (f.escaneos || !entrando(f, j.ahora) || !pie) && escaneados(f.escaneos);
   const quienes = equipoDe(f, j.activos).estan.map(v => v.nombre).join(', '), equipo = !paso(f, j.ahora) && (quienes || T.sinVoluntario);
-  return fila({ ...base, alAbrir: () => a.abrir({ t: 'funcion', id: f.id }), sello: movida && T.selloMovida, vivo: entrando(f, j.ahora), metas: [f.sala, movida && T.antes(movida), [cuentas, equipo].filter(Boolean).join(' · ')], pie,
-    fin: !j.cerrada && paso(f, j.ahora) && alFinal(pill(boton, () => a.abrir({ t: 'contar', id: f.id }), { pide: j.falta(f), nombre: T.contarEn(boton, nombrar(f)) })) });
+  return fila({ ...base, alAbrir: () => a.abrir({ t: 'funcion', id: f.id }), sello: movida && T.selloMovida, vivo: entrando(f, j.ahora), metas: [f.sala, movida && T.antes(movida), [cuentas, equipo].filter(Boolean).join(' · ')], pie });
 }
 
 function porRevisar(r, j, a) {
@@ -35,8 +33,7 @@ function porRevisar(r, j, a) {
 export function funciones({ d, j, obras }, a) {
   if (!j.dias.length) return [vacio('film', T.sinFunciones, T.sinFuncionesQue)];
   const filas = lista => lista.map(f => funcion(f, j, obras, a)), g = grupos(j);
-  const partes = [['ticket', GRUPOS.entrando, g.entrando], ['alert', GRUPOS.contar, g.contar, 'amber'],
-    ['clock', GRUPOS.proximas, g.proximas], ['film', GRUPOS.terminadas, g.terminadas], ['x', GRUPOS.canceladas, g.canceladas]];
+  const partes = [['ticket', GRUPOS.entrando, g.entrando], ['clock', GRUPOS.proximas, g.proximas], ['film', GRUPOS.terminadas, g.terminadas], ['x', GRUPOS.canceladas, g.canceladas]];
   return [
     d.pendiente && sec('alert', T.cambioMucho, bloque(parrafo(T.cambioMuchoQue))),
     d.revisar.length > 0 && listado('alert', T.porRevisar, d.revisar.length, 'amber', d.revisar.map(r => porRevisar(r, j, a))),

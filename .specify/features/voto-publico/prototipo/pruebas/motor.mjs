@@ -4,7 +4,7 @@ import { after } from 'node:test';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import net from 'node:net';
 import { abrir } from '../db-local.mjs'; import { crear } from '../nucleo.mjs'; import { conexion } from '../db-postgres.mjs';
 // Las pruebas de un solo festival no lo repiten en cada llamada: quedan atadas a ese.
-export const atar = (api, f) => Object.assign(api, Object.fromEntries(['invitar', 'baja', 'coordinador', 'conteo', 'reasignar', 'deshacer', 'resolver', 'acta'].map(k => [k, api[k].bind(null, f)])));
+export const atar = (api, f) => Object.assign(api, Object.fromEntries(['invitar', 'baja', 'coordinador', 'reasignar', 'deshacer', 'resolver', 'acta'].map(k => [k, api[k].bind(null, f)])));
 export const POSTGRES = process.env.MOTOR === 'postgres';
 const leer = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
 

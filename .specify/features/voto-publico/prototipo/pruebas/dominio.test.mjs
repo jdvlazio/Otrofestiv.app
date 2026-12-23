@@ -1,4 +1,4 @@
-// Las reglas de las páginas, sin navegador: cuándo se escanea, qué falta contar, quién cubre, los puestos y las palabras.
+// Las reglas de las páginas, sin navegador: cuándo se escanea, quién cubre, los puestos y las palabras.
 import { test } from 'node:test'; import assert from 'node:assert/strict';
 import { alas, fecha, hora, rango } from '../web/dominio/tiempo.js';
 import { contar, dosDecimales, sinEmoji, varios } from '../web/dominio/palabras.js';
@@ -9,7 +9,7 @@ import { csv, puestos } from '../web/dominio/acta.js';
 import { dicho, T } from '../web/textos/coordinador.js';
 
 const MIN = 60e3, SIETE = +new Date('2027-04-14T19:00:00-05:00');
-const fun = (id, x = {}) => ({ id, titulo: id, inicio: new Date(SIETE).toISOString(), sala: 'Uno', escaneos: 0, por_revisar: 0, conteo: null, cancelada: false, ...x });
+const fun = (id, x = {}) => ({ id, titulo: id, inicio: new Date(SIETE).toISOString(), sala: 'Uno', escaneos: 0, por_revisar: 0, cancelada: false, ...x });
 const festival = (ahora, funciones, x = {}) => ({ ahora, funciones, cierre: '2027-04-20T05:00:00Z', voluntarios: [], ...x });
 const nada = { modo: 'programa', sala: '', elDia: null };
 
@@ -21,15 +21,10 @@ test('La hora es la del festival, no la del aparato', () => {
 test('La entrada se escanea de 30 minutos antes a 20 después', () => {
   assert.equal(abrePuerta(fun('a')), SIETE - 30 * MIN); assert.equal(cierraPuerta(fun('a')), SIETE + 20 * MIN);
   const en = m => { const j = jornada(festival(SIETE + m * MIN, [fun('a', { escaneos: 3 })]), nada), g = grupos(j); return Object.keys(g).filter(k => g[k].length).join(); };
-  assert.deepEqual([-31, -30, 0, 20, 21].map(en), ['proximas', 'entrando', 'entrando', 'entrando', 'contar']);
-});
-test('Se cuenta solo donde se escaneó algo, y una sola vez', () => {
-  const l = [fun('con', { escaneos: 2 }), fun('sin'), fun('contada', { escaneos: 2, conteo: 9 }), fun('cancelada', { escaneos: 2, cancelada: true })];
-  assert.deepEqual(jornada(festival(SIETE + 60 * MIN, l), nada).pendientes.map(f => f.id), ['con']);
-  assert.equal(jornada(festival(+new Date('2027-04-20T05:00:00Z'), l), nada).pendientes.length, 0, 'con el acta cerrada ya no se pide nada');
+  assert.deepEqual([-31, -30, 0, 20, 21].map(en), ['proximas', 'entrando', 'entrando', 'entrando', 'terminadas']);
 });
 test('Todas las funciones del día caen en un grupo y solo en uno', () => {
-  const l = [-300, -60, -10, 0, 10, 60, 300].flatMap((m, i) => [fun(`a${i}`, { inicio: new Date(SIETE + m * MIN).toISOString(), escaneos: i % 3, conteo: i % 2 ? 5 : null }), fun(`b${i}`, { inicio: new Date(SIETE + m * MIN).toISOString(), cancelada: true })]);
+  const l = [-300, -60, -10, 0, 10, 60, 300].flatMap((m, i) => [fun(`a${i}`, { inicio: new Date(SIETE + m * MIN).toISOString(), escaneos: i % 3 }), fun(`b${i}`, { inicio: new Date(SIETE + m * MIN).toISOString(), cancelada: true })]);
   const j = jornada(festival(SIETE, l), nada); assert.deepEqual(Object.values(grupos(j)).flat().map(f => f.id).sort(), j.delDia.map(f => f.id).sort());
 });
 test('El día de entrada es hoy, o el próximo con funciones, o el último', () => {
@@ -41,7 +36,7 @@ test('Quién cubre: por sala y día, o por función; un retirado no cubre', () =
   const solas = activo => jornada(festival(SIETE - 60 * MIN, [f], { voluntarios: [{ activo, cubre: { salas: ['Uno'], dias: [] } }] }), nada).salasSolas; assert.deepEqual(solas(true), []); assert.deepEqual(solas(false), ['Uno']);
 });
 test('Si solo cambian las cuentas, el programa queda como estaba', () => {
-  const antes = { funciones: [fun('a'), fun('b', { escaneos: 4, motivo: 'x' })] }, d = juntar(antes, { cuentas: { a: [2, 1, null, 'escaneos por revisar'] } });
+  const antes = { funciones: [fun('a'), fun('b', { escaneos: 4, motivo: 'x' })] }, d = juntar(antes, { cuentas: { a: [2, 1, 'escaneos por revisar'] } });
   assert.deepEqual(d.funciones.map(f => [f.id, f.escaneos, f.por_revisar, f.motivo]), [['a', 2, 1, 'escaneos por revisar'], ['b', 0, 0, 'sin escaneos']]);
   assert.equal(juntar(antes, { igual: true, ahora: 5 }).funciones, antes.funciones); assert.equal(juntar(antes, { error: 'clave' }).error, 'clave');
 });

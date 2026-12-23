@@ -26,9 +26,9 @@ export const coordinacion = (api, { prueba, controles, url }) => ({
   ver: async (b, f) => {
     await api.ponerAlDia(f);
     const { ahora, ...d } = await api.coordinador(f, { prueba, controles, vol: String(b.vol ?? ''), de: String(b.de ?? '') }); d.publico = `${url}/`; const h = huella(d); if (b.huella === h) return { igual: true, ahora };
-    const programa = huella(d.funciones.map(({ escaneos, por_revisar, conteo, motivo, ...x }) => x)); if (b.programa !== programa) return { ahora, ...d, huella: h, programa };
+    const programa = huella(d.funciones.map(({ escaneos, por_revisar, motivo, ...x }) => x)); if (b.programa !== programa) return { ahora, ...d, huella: h, programa };
     const { funciones, ...resto } = d;
-    return { ahora, ...resto, huella: h, programa, cuentas: Object.fromEntries(funciones.filter(x => x.escaneos || x.por_revisar || x.conteo != null).map(x => [x.id, [x.escaneos, x.por_revisar, x.conteo, x.motivo]])) };
+    return { ahora, ...resto, huella: h, programa, cuentas: Object.fromEntries(funciones.filter(x => x.escaneos || x.por_revisar).map(x => [x.id, [x.escaneos, x.por_revisar, x.motivo]])) };
   },
   afiches: (b, f) => api.afiches(f),
   renovar: async (b, f) => { const v = await api.renovar(f, b.id); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
@@ -38,7 +38,7 @@ export const coordinacion = (api, { prueba, controles, url }) => ({
   cubrir: (b, f) => api.cubrir(f, b.id, b),
   asignar: (b, f) => api.asignar(f, b.id, b.funcion, b.si),
   baja: (b, f) => api.baja(f, b.id),
-  conteo: (b, f) => api.conteo(f, b.funcion, b.conteo), reasignar: (b, f) => api.reasignar(f, b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: (b, f) => api.deshacer(f, b.id),
+  reasignar: (b, f) => api.reasignar(f, b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: (b, f) => api.deshacer(f, b.id),
   resolver: (b, f) => api.resolver(f, b.pase, b.funcion, b.acepta === true),
 });
 // Lo de Otrofestiv: sumar festivales y renovar sus claves. Quien la tiene puede entrar a cualquiera renovando su clave (deja afuera a la anterior y queda en el registro): solo la guarda Otrofestiv.

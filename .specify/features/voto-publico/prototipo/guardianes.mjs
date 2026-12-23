@@ -127,7 +127,7 @@ function programaCompleto(m, pasar = convertir) {
   }
   if (bien < 40) mal.push(`solo ${bien} festivales se pueden cargar`); return mal;
 }
-const MIGRACIONES = { 'migracion-ficha.sql': 'ficha' };
+const MIGRACIONES = { 'migracion-escaneados.sql': 'escaneados' };
 const migraciones = m => Object.entries(MIGRACIONES).filter(([f, modo]) => execFileSync(process.execPath, [path.join(RAIZ, 'migracion.mjs'), modo], { encoding: 'utf8' }) !== m.get(f)).map(([f, modo]) => `${f} está vieja: node migracion.mjs ${modo} > ${f}`);
 
 // ── ESLint, con las mismas reglas de la app ──
@@ -156,13 +156,23 @@ export const GUARDIANES = [
   ['voto-puerta-unica', 'la hora de entrada es una sola', puertaUnica, poner('web/dominio/puerta.js', 'DESPUES = 20', 'DESPUES = 25')],
   ['voto-paridad-app', 'el programa se lee como en la app', paridadApp, poner('app:loader', 'x.date===f.day', 'x.date===f.date')],
   ['voto-programa-completo', 'todos los festivales entran enteros', programaCompleto, null, () => programaCompleto(null, (d, o) => { const r = convertir(d, o); r.festival?.funciones.pop(); return r; })],
-  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-ficha.sql', '-- a mano')],
+  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-escaneados.sql', '-- a mano')],
   ['voto-eslint', 'sin nombres sueltos ni sobras', eslint, sumar('web/panel/acciones.js', 'const sobra = noExiste;')],
 ];
 
 // Lo que falta en teléfonos de antes de 2024 deja la página en «Cargando…».
 const telefonosViejos = m => [...m].filter(([f]) => /^web\/.*\.js$/.test(f)).flatMap(([f, t]) => /\b(Map|Object)\.groupBy\(|Promise\.withResolvers|\.(union|difference|intersection)\(/.test(t) ? [`${f}: usa algo que un teléfono de antes de 2024 no tiene`] : []);
 GUARDIANES.push(['voto-telefonos', 'abre en teléfonos de hace unos años', telefonosViejos, sumar('web/panel/acciones.js', 'Map.groupBy([], x => x);')]);
+// Un texto borrado de más deja un botón mudo; uno que nadie usa es una sobra. Lee la tabla de verdad, no su letra.
+const tablas = Object.fromEntries(await Promise.all(['coordinador', 'cuenta'].map(async n => [n, Object.keys((await import(`./web/textos/${n}.js`)).T ?? {})])));
+function textosExisten(m) {
+  return Object.entries(tablas).flatMap(([n, hay]) => {
+    const usan = js(m).map(([f, t]) => [f, sinComentarios(t)]).filter(([f, t]) => f === `web/textos/${n}.js` || new RegExp(`\\bT\\b[^;]*from '[^']*textos/${n}\\.js'`).test(t));
+    const usados = usan.flatMap(([f, t]) => [...t.matchAll(/\bT\.(\w+)/g)].map(x => [f, x[1]])), vistos = new Set(usados.map(x => x[1]));
+    return [...usados.filter(([, k]) => !hay.includes(k)).map(([f, k]) => `${f}: T.${k} no existe`), ...hay.filter(k => !vistos.has(k)).map(k => `web/textos/${n}.js: nadie usa «${k}»`)];
+  });
+}
+GUARDIANES.push(['voto-textos-existen', 'cada texto que se usa existe, y no sobra ninguno', textosExisten, poner('web/vista/panel/hojas.js', 'T.guardar,', 'T.guardarlo,')]);
 // Todo campo se escribe igual de bien: sin teclado que se abra solo, letra de 16 px (con menos, el iPhone amplía la pantalla) y el teclado que corresponde.
 function escribir(m) {
   const mal = [];

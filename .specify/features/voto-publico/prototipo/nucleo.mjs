@@ -266,7 +266,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const festival = await uno('select id,nombre,prueba,pendiente from voto.festival where id=$1', [fest]);
       prueba &&= festival.prueba; controles &&= festival.prueba;
       return { ahora: +ahora(), prueba, controles, festival: { id: festival.id, nombre: festival.nombre }, pendiente: !!festival.pendiente, cierre: (await uno('select voto.cierre_general($1) c', [fest])).c,
-        funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.conteo,f.escaneos,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,${DURA},q.motivo,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
+        funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.escaneos,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,${DURA},q.motivo,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
           join voto.obra o on o.id=f.obra join voto.por_que_no_suma q on q.id=f.id where f.festival=$1 and f.con is null order by f.inicio,f.sala,f.id`, [fest]),
         voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,v.cambios,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones,
           e.correo,case when e.id is not null and v.activo then case when e.entro is not null then 'entró' when voto.vigente(e,$2) then 'espera' else 'venció' end end ingreso
@@ -285,16 +285,6 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
         // Los emails son de todos los festivales: solo se ven los inventados; todos, únicamente en el computador.
         mensajes: !prueba ? [] : await q(`select id::int,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test'
           and ($1 or correo ~* '(@|\\.)(test|example|invalid|localhost)$' or correo ~* '[@.]example\\.(com|net|org)$') order by id desc limit 40`, [controles]) };
-    },
-    async conteo(fest, f, n) {
-      if (!Number.isInteger(n) || n < 0 || n > 99999) return { error: 'número' };
-      const { c } = await uno('select voto.cierre_general($1) c', [fest]); 
-      // Sin hora de cierre: o todavía no hay programa, o se canceló todo y ya no hay nada que contar.
-      if (c ? ahora() >= c : await uno('select 1 from voto.funcion where voto.festival_de(id)=$1 limit 1', [fest])) return { error: 'acta cerrada' };
-      const r = await uno('update voto.funcion set conteo=$2 where (id=voto.principal($1) or con=voto.principal($1)) and voto.festival_de(id)=$3 returning id', [f, n, fest]);
-      if (!r) return { error: 'función' };
-      await q(`insert into voto.auditoria(hora,accion,detalle) values($1,'conteo',$2::text::jsonb)`, [ahora(), JSON.stringify({ funcion: f, conteo: n })]);
-      return { ok: true };
     },
     async reasignar(fest, v, de, a, desde, hasta) {
       const t = x => Number.isFinite(x) ? new Date(x) : null;

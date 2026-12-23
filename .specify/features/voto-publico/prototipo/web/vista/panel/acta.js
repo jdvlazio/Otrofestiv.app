@@ -7,15 +7,14 @@ import { dosDecimales } from '../../dominio/palabras.js';
 import { paso, viva } from '../../dominio/jornada.js';
 import { puestos } from '../../dominio/acta.js';
 import { dicho, T } from '../../textos/coordinador.js';
-import { cuandoDonde, diaEntero } from './nombres.js';
+import { cuandoDonde } from './nombres.js';
 
 function antesDelCierre({ d, j }, a) {
-  const vivas = d.funciones.filter(viva), cuentan = vivas.filter(f => f.escaneos > 0 && !f.motivo).length, otras = vivas.filter(f => paso(f, j.ahora) && f.escaneos > 0 && f.motivo && !j.falta(f));
-  const irAlDia = x => () => a.irA('funciones', { dia: x, sala: '' }), porDia = j.dias.map(x => [x, j.pendientes.filter(f => fecha(f.inicio) === x).length]).filter(x => x[1]);
+  const vivas = d.funciones.filter(viva), cuentan = vivas.filter(f => f.escaneos > 0 && !f.motivo).length, otras = vivas.filter(f => paso(f, j.ahora) && f.escaneos > 0 && f.motivo);
+  const irAlDia = x => () => a.irA('funciones', { dia: x, sala: '' });
   return [sec('award', T.acta, bloque(parrafo(T.disponible(dia(d.cierre), alas(d.cierre))), parrafo(T.cuentan(cuentan)))),
-    j.pendientes.length + otras.length > 0 && listado('alert', T.todaviaNo, j.pendientes.length + otras.length, 'amber', [
-      ...porDia.map(([x, n]) => fila({ titulo: diaEntero(x), metas: [T.porContarN(n)], alTocar: irAlDia(x) })),
-      ...otras.map(f => fila({ titulo: f.titulo, metas: [cuandoDonde(f)], pie: aviso('alert', dicho(f.motivo)), alTocar: irAlDia(fecha(f.inicio)) }))])];
+    otras.length > 0 && listado('alert', T.todaviaNo, otras.length, 'amber',
+      otras.map(f => fila({ titulo: f.titulo, metas: [cuandoDonde(f)], pie: aviso('alert', dicho(f.motivo)), alTocar: irAlDia(fecha(f.inicio)) })))];
 }
 
 export function acta(m, a) {

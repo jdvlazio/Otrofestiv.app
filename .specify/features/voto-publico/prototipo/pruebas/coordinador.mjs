@@ -3,9 +3,9 @@
 import { chromium } from 'playwright';
 const [, , origen, carpeta] = process.argv, b = await chromium.launch(), M = 60e3, ya = Date.now(); let mal = 0;
 const T = ['Obra de prueba A', 'Una obra de prueba con un título largo de verdad', 'Obra de prueba C'];
-const f = (i, min, escaneos = 0, conteo = null, motivo = 'sin escaneos') => ({ id: `${i}`, titulo: T[i], sala: `Sala ${i + 1}`, inicio: new Date(ya + min * M).toISOString(), abre: new Date(ya + (min + 120) * M).toISOString(), cierra: new Date(ya + 1440 * M).toISOString(), escaneos, conteo, motivo, obra: `o${i}`, cancelada: motivo === 'cancelada' });
-const casos = { antes: [[f(0, 90), f(1, 200), f(2, 300)], [1, 0, 0]], dia: [[f(0, -200, 13, 20, null), f(1, -60, 8, null, 'falta el conteo de asistentes'), f(2, 200)], [1, 0, 0]], contadas: [[f(0, -200, 13, 20, null), f(1, -100, 30, 20, 'más escaneos que asistentes')], [0, 0]],
-  varias: [[f(0, -200), f(1, -100), f(2, -50, 0, null, 'cancelada')], [1, 0, 0]], cerrada: [[f(0, -200, 13, 20, null), f(1, -100)], [0, 0]] };
+const f = (i, min, escaneos = 0, motivo = 'sin escaneos') => ({ id: `${i}`, titulo: T[i], sala: `Sala ${i + 1}`, inicio: new Date(ya + min * M).toISOString(), abre: new Date(ya + (min + 120) * M).toISOString(), cierra: new Date(ya + 1440 * M).toISOString(), escaneos, motivo, obra: `o${i}`, cancelada: motivo === 'cancelada' });
+const casos = { antes: [[f(0, 90), f(1, 200), f(2, 300)], [1, 0, 0]], dia: [[f(0, -200, 13, null), f(1, -60, 8, null), f(2, 200)], [1, 0, 0]], terminadas: [[f(0, -200, 13, null), f(1, -100, 30, 'escaneos por revisar')], [0, 0]],
+  varias: [[f(0, -200), f(1, -100), f(2, -50, 0, 'cancelada')], [1, 0, 0]], cerrada: [[f(0, -200, 13, null), f(1, -100)], [0, 0]] };
 // Las cuatro vistas y las hojas, del celular más angosto al computador: márgenes, columnas, bandas a sangre y nada partido.
 for (const [w, h] of [[320, 568], [375, 667], [393, 852], [430, 932], [768, 1024], [1280, 800], [844, 390]]) for (const [caso, [funciones]] of Object.entries(casos)) {
   const movil = w < 768 || h < 480, c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: movil, hasTouch: movil, ignoreHTTPSErrors: true, locale: 'es-CO', timezoneId: 'America/Bogota' }), p = await c.newPage(), errores = []; p.on('pageerror', e => errores.push(e.message));
@@ -13,9 +13,8 @@ for (const [w, h] of [[320, 568], [375, 667], [393, 852], [430, 932], [768, 1024
     revisar: caso === 'dia' ? [{ titulo: T[0], hora: ya, nombre: 'Beto', motivo: 'fuera de horario' }] : [], mensajes: [{ creado: ya, correo: 'prueba@ejemplo.test', texto: 'Tu código es 000000' }] } }));
   await p.route('**/api/coord/acta', r => r.fulfill({ json: { listo: true, minimo: 5, m: 5, obras: T.map((obra, i) => ({ id: `o${i}`, obra, puesto: i + 1, votos: 20 - i, promedio: 4.5, ajustado: 4.11, seccion: i ? 'Sección A' : 'Sección B' })), funciones: [] } }));
   await p.goto(`${origen}/coordinador.html#simulado`); await p.locator('.int-item').first().waitFor(); await p.waitForTimeout(300);
-  for (const v of ['Funciones', 'Colaboradores', 'Público', 'Acta', 'contar', 'invitar']) {
-    if (v === 'contar') { await p.locator('.main-nav-tab').first().click(); await p.waitForTimeout(300); const n = p.getByRole('button', { name: /^(Contar|Cambiar) asistentes/ }).first(); if (!await n.count()) continue; await n.click(); }
-    else if (v === 'invitar') { await p.keyboard.press('Escape'); await p.locator('.main-nav-tab').nth(1).click(); await p.waitForTimeout(300); const n = p.getByRole('button', { name: 'Invitar colaborador', exact: true }); if (!await n.count()) continue; await n.click(); }
+  for (const v of ['Funciones', 'Colaboradores', 'Público', 'Acta', 'invitar']) {
+    if (v === 'invitar') { await p.keyboard.press('Escape'); await p.locator('.main-nav-tab').nth(1).click(); await p.waitForTimeout(300); const n = p.getByRole('button', { name: 'Invitar colaborador', exact: true }); if (!await n.count()) continue; await n.click(); }
     else await p.locator('.main-nav-tab', { hasText: v }).click();
     await p.waitForTimeout(300);
     const m = await p.evaluate(() => { const q = n => n.getBoundingClientRect(), W = document.documentElement.clientWidth, caja = q(document.querySelector('main')), m = innerWidth < 768 ? 16 : parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--content-pad')) || null, mal = [], hoja = document.querySelector('.auth-sheet-body'), visto = s => [...(hoja ?? document).querySelectorAll(s)].filter(n => n.offsetParent), cabe = (a, b) => Math.abs(a - b) <= 1;

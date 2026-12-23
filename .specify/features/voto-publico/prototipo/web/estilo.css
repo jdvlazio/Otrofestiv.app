@@ -80,8 +80,6 @@ button,input,select{font-family:var(--font)}
 .funciones>.ficha:first-child{border-top:0;padding-top:var(--sp-3)}
 /* El nombre del festival ya separa: la primera obra no repite la línea. */
 .sec-hdr+.ficha{border-top:0}
-.conteo .texto{text-align:left}
-.conteo .pv-btn-later{min-height:44px}
 .ficha .pel-sheet-meta>.pv-btn-later{flex:none;align-self:flex-start;min-height:44px;margin-top:var(--sp-1);padding:0 var(--sp-5)}
 /* Confirmación de entrada en el pase: el mismo check en círculo verde del lector. */
 .confirmado{display:flex;align-items:center;gap:var(--sp-1);font-size:var(--t-base);font-weight:var(--w-bold);color:var(--green)}
@@ -117,9 +115,6 @@ html:has(.con-barra){scroll-padding:180px 0 100px}
 .con-barra .main-nav-tab{flex:1 1 auto}
 .con-barra .main-nav-ico svg{width:20px;height:20px}
 .main-nav-tab .row-dot{position:absolute;top:var(--sp-2);left:calc(50% + var(--sp-3))}
-/* El punto dice «falta contar»: va fuera del texto, para no correr la fecha. */
-.dtab-date{position:relative;width:max-content;margin-inline:auto}
-.dtab.falta .dtab-date::after{content:'';position:absolute;top:0;left:calc(100% + var(--sp-1));width:7px;height:7px;border-radius:50%;background:var(--amber)}
 .dtab:focus-visible{outline-offset:-2px}
 .accion{padding:var(--sp-4) 0}
 .filas{margin-bottom:0}

@@ -39,10 +39,6 @@ export function acciones({ jornada, ver, redibujar }) {
     },
     anotar(campo, llave, valor) { if (llave == null) E.borrador[campo] = valor; else E.borrador[campo][llave] = valor; },
 
-    contar(f, escrito) {
-      const n = Number(escrito); if (escrito === '' || !Number.isInteger(n) || n < 0 || n > 99999) return avisar(T.faltaNumero, true);
-      return hacer('conteo', { funcion: f.id, conteo: n }, () => { delete E.borrador.conteo[f.id]; cerrar(); return T.guardado(n, f.titulo); });
-    },
     resolver: (r, acepta) => hacer('resolver', { pase: r.pase, funcion: r.funcion, acepta }, () => acepta ? T.aceptada : T.rechazada),
 
     invitarASala(x) { E.borrador.salas = { [x]: true }; abrir({ t: 'invitar' }); },

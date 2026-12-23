@@ -127,7 +127,7 @@ test('fuera de horario o en puerta ajena queda por revisar y frena la función',
   const motivo = async () => (await m.coordinador()).funciones.find(f => f.id === 'f1').motivo;
   assert.equal(await motivo(), 'escaneos por revisar');
   await m.resolver(p, 'f1', true); await m.resolver(r, 'f1', false);
-  await m.conteo('f1', 1); assert.equal(await motivo(), null);
+  assert.equal(await motivo(), null);
 });
 test('el voto abre 10 min antes del fin programado y cierra al mediodía siguiente', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T19:10');
@@ -216,8 +216,8 @@ test('hasta cuándo se vota, en palabras', () => {
   const p = (a, b) => plazo(H(a), H(b)).replace(/\s/g, ' '); assert.equal(p('11T12:00', '11T09:00'), 'hoy al mediodía'); assert.equal(p('12T12:00', '11T23:30'), 'mañana al mediodía');
   assert.equal(p('11T21:15', '11T09:00'), 'hoy a las 9:15 p. m.'); assert.equal(p('12T13:05', '11T09:00'), 'mañana a la 1:05 p. m.');
 });
-test('acta: oculta hasta el final, exige conteo, y más escaneos que gente no suma', async () => {
-  const m = await mundo(), ps = await m.pases(6);
+test('acta: oculta hasta el final, y con una entrada sin revisar la función no suma', async () => {
+  const m = await mundo(), [duda, ...ps] = await m.pases(7);
   await m.q(`update voto.funcion set cancelada=true where id in('f3','f4')`);
   m.hora('10T19:00');
   for (const p of ps) { await m.escanear(m.ana, 'f1', p, '10T19:00'); await m.escanear(m.beto, 'f2', p, '10T19:00'); }
@@ -225,22 +225,22 @@ test('acta: oculta hasta el final, exige conteo, y más escaneos que gente no su
   for (const p of ps) { await m.voto(p, 'f1', 4); await m.voto(p, 'f2', 5); }
   assert.equal((await m.acta()).listo, false);
   assert.ok(!JSON.stringify(await m.coordinador()).includes('promedio'));
-  await m.conteo('f1', 40); await m.conteo('f2', 5); // 6 escaneos para 5 personas
+  assert.equal((await m.escanear(m.ana, 'f2', duda, '10T19:00')).estado, 'revisar');
   m.hora('11T18:30'); assert.equal((await m.acta()).listo, false, 'una hora más para revisar dudosos');
   m.hora('11T19:00');
   const a = await m.acta(); assert.equal(a.listo, true);
   const [A, B] = ['Obra A', 'Obra B'].map(o => a.obras.find(x => x.obra === o));
   assert.equal(A.votos, 6); assert.equal(A.puesto, 1);
   assert.equal(B.votos, null); assert.equal(B.promedio, null);
-  assert.equal(a.funciones.find(f => f.funcion === 'f2').no_suma, 'más escaneos que asistentes');
-  assert.equal((await m.conteo('f2', 100)).error, 'acta cerrada', 'nadie arregla el conteo después de ver el acta');
+  assert.equal(a.funciones.find(f => f.funcion === 'f2').no_suma, 'escaneos por revisar');
+  assert.equal((await m.resolver(duda, 'f2', true)).error, 'acta cerrada', 'nadie cambia nada después de ver el acta');
 });
 test('acta: con menos de cinco votos no se muestra ninguna cifra', async () => {
   const m = await mundo(), ps = await m.pases(4);
   await m.q(`update voto.funcion set cancelada=true where id<>'f1'`); m.hora('10T19:00');
   for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T19:00');
   m.hora('10T22:00'); for (const p of ps) await m.voto(p, 'f1', 5);
-  await m.conteo('f1', 30); m.hora('11T19:00');
+  m.hora('11T19:00');
   const x = (await m.acta()).obras.find(o => o.obra === 'Obra A');
   assert.deepEqual([x.votos, x.promedio, x.ajustado, x.puesto], [null, null, null, null]);
 });
@@ -371,7 +371,7 @@ test('una entrada por revisar se ve en el QR, deja votar y cuenta al aceptarla; 
   assert.deepEqual(await ve(p), [['f1', 'abierta', 4, 'revisar']]);
   await m.resolver(p, 'f1', true); await m.resolver(r, 'f1', false);
   assert.deepEqual(await ve(p), [['f1', 'abierta', 4, 'ok']]); assert.deepEqual(await ve(r), [['f1', 'abierta', 4, 'no']]); assert.equal((await m.voto(r, 'f1', 5)).error, 'sin_entrada');
-  await m.conteo('f1', 1); m.hora('12T23:00'); assert.equal((await m.acta()).funciones.find(f => f.funcion === 'f1').escaneos, 1, 'solo suma la aceptada');
+  m.hora('12T23:00'); assert.equal((await m.acta()).funciones.find(f => f.funcion === 'f1').escaneos, 1, 'solo suma la aceptada');
 });
 test('un voto hecho en otra función sin entrada sí se puede mover: no se bloquea', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T22:00'); assert.equal((await m.voto(p, 'f1', 4)).pendiente, true);
@@ -379,8 +379,8 @@ test('un voto hecho en otra función sin entrada sí se puede mover: no se bloqu
   m.hora('11T15:00'); await m.escanear(m.ana, 'f4', p, '11T15:00'); m.hora('11T18:00');
   assert.equal((await m.verPase(p)).funciones.find(f => f.id === 'f4').en_otra, false); assert.deepEqual(await m.voto(p, 'f4', 2), { ok: true, pendiente: false });
 });
-test('el conteo tiene tope y los emails con códigos solo se ven en modo prueba', async () => {
-  const m = await mundo(); await m.sacar('a@x.co'); assert.equal((await m.conteo('f1', 100000)).error, 'número'); assert.ok(!(await m.conteo('f1', 99999)).error);
+test('los emails con códigos solo se ven en modo prueba', async () => {
+  const m = await mundo(); await m.sacar('a@x.co');
   assert.deepEqual((await m.coordinador()).mensajes, []); assert.ok((await m.coordinador({ prueba: true, controles: true })).mensajes.length > 0);
 });
 test('voluntario dado de baja: lo que suba queda por revisar y no suma solo', async () => {
@@ -389,11 +389,11 @@ test('voluntario dado de baja: lo que suba queda por revisar y no suma solo', as
   assert.equal((await m.escanear(m.ana, 'f2', r, '10T18:55')).estado, 'no'); assert.equal((await m.coordinador()).funciones.find(f => f.id === 'f2').por_revisar, 0, 'no frena una función que no era suya');
   m.hora('10T21:30'); assert.equal((await m.voto(p, 'f1', 4)).pendiente, false); assert.equal((await m.voto(r, 'f1', 5)).pendiente, true);
 });
-test('sin el conteo de asistentes la función no suma en el acta; con el conteo, sí', async () => {
-  for (const conteo of [null, 6]) { const m = await mundo(), ps = await m.pases(6); m.hora('10T18:55'); for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T18:55');
-    m.hora('10T21:30'); for (const p of ps) assert.ok((await m.voto(p, 'f1', 4)).ok); if (conteo) assert.ok((await m.conteo('f1', conteo)).ok);
-    m.hora('12T19:00'); const a = await m.acta(), o = a.obras.find(x => x.obra === 'Obra A'); assert.ok(a.listo); assert.equal(o.votos, conteo); assert.equal(o.puesto, conteo && 1);
-    assert.equal(a.funciones.find(x => x.funcion === 'f1').no_suma, conteo ? null : 'falta el conteo de asistentes'); }
+test('cada función con QR escaneados cuenta sola: nadie tiene que hacer nada más', async () => {
+  const m = await mundo(), ps = await m.pases(6); m.hora('10T18:55'); for (const p of ps) await m.escanear(m.ana, 'f1', p, '10T18:55');
+  m.hora('10T21:30'); for (const p of ps) assert.ok((await m.voto(p, 'f1', 4)).ok);
+  m.hora('12T19:00'); const a = await m.acta(), o = a.obras.find(x => x.obra === 'Obra A'); assert.ok(a.listo); assert.deepEqual([o.votos, o.puesto], [6, 1]);
+  const f = a.funciones.find(x => x.funcion === 'f1'); assert.deepEqual([f.escaneos, f.no_suma], [6, null]);
 });
 test('un email con caracteres raros no recibe el código de otra persona ni saca pases de más', async () => {
   const m = await mundo(); for (const c of ['ana+,malo@gmail.com', 'ana+x<malo@gmail.com', 'a<me@x.co>', '"a"<z@y.co>', 'a\0@x.co', 'an\u212A@gmail.com', 'a@x.co,b@x.co', 'a@@x.co', 'a@x..co']) assert.equal((await m.pedirCodigo(c)).error, 'correo', c);
