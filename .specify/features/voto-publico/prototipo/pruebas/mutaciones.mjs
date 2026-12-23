@@ -1,7 +1,7 @@
 // ¿Las pruebas se darían cuenta? Rompe una regla por vez, en una copia, y exige que alguna prueba falle.
 // Uso: node pruebas/mutaciones.mjs [parte del nombre]
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { spawn } from 'node:child_process';
-const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-mut-')), E = 'esquema.sql', L = 'limites.sql', N = 'nucleo.mjs', A = 'api.mjs';
+const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-mut-')), E = 'esquema.sql', L = 'limites.sql', N = 'nucleo.mjs', A = 'api.mjs', C = 'programa/convertir.mjs', R = 'programa/reglas.mjs', V = 'programa/revisar.mjs', J = 'web/dominio/jornada.js';
 const roturas = [
   ['se vota antes de tiempo', E, "if p_ahora < voto.abre(x.id) then", 'if false then'],
   ['el voto abre media hora tarde', E, 'mins=>greatest(x.duracion-10,20)) from voto.funcion', 'mins=>greatest(x.duracion+30,20)) from voto.funcion'],
@@ -32,17 +32,27 @@ const roturas = [
   ['la entrada por revisar no se ve', N, "e.estado in('ok','revisar') or", "e.estado='ok' or"],
   ['la entrada rechazada desaparece', N, " or (e.estado='no' and e.decidido)", ''],
   ['la clave general abierta', A, 'return clave && igual(b.clave, clave) &&', 'return clave &&'],
+  ['una función cancelada por el festival se sigue votando', C, "if (a?.type === 'cancelled') continue;", ''],
+  ['un aviso solo informativo cancela', R, "x?.type !== 'info' && ", ''],
+  ['una función doble pide dos entradas', C, 'if (f !== l[0]) f.con = l[0].id;', ''],
+  ['una hora que no existe entra', R, '&& +m[1] < 24', ''],
+  ['una función doble apunta a otra sala', V, '&& y.sala === x.sala', ''],
+  ['el programa que falla no deja aviso', N, 'if (mal) return await api.anotarPrograma(fest, { archivo: entrada.archivo, falla: mal }),', 'if (mal) return'],
+  ['se pide contar una función sin entradas', J, '&& f.escaneos > 0 && f.conteo', '&& f.conteo'],
+  ['la puerta de la página cierra tarde', 'web/dominio/puerta.js', 'DESPUES = 20', 'DESPUES = 25'],
+  ['un voluntario cubre cualquier día', J, '(!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)))', 'true'],
 ].filter(r => r[0].includes(process.argv[2] ?? ''));
 // Primero, sin romper nada: si algo ya falla, cualquier rotura parecería detectada.
 roturas.unshift(['sin romper nada', E, '', '']);
 const correr = async ([nombre, archivo, de, a], i) => {
   const d = path.join(T, `${i}`, 'a', 'b', 'c', 'prototipo'); fs.mkdirSync(d, { recursive: true });
+  for (const x of ['src', 'festivals', 'package.json']) fs.symlinkSync(path.join(raiz, '../../../..', x), path.join(T, `${i}`, x)); // las reglas y los datos de la app
   for (const f of fs.readdirSync(raiz)) if (!['node_modules', '.local', 'salida'].includes(f)) fs.cpSync(path.join(raiz, f), path.join(d, f), { recursive: true });
   fs.symlinkSync(path.join(raiz, 'node_modules'), path.join(d, 'node_modules'));
   const t = fs.readFileSync(path.join(d, archivo), 'utf8'); if (de && t.split(de).length !== 2) return [nombre, 'NO SE PUDO ROMPER: el texto cambió'];
   fs.writeFileSync(path.join(d, archivo), t.replace(de, () => a));
   // Alcanza con la primera que falle.
-  const quien = await new Promise(r => { const env = { ...process.env, NOCHES: '40' }; delete env.NODE_TEST_CONTEXT; const h = spawn('node', ['--test', '--test-reporter=tap', ...['reglas', 'festivales', 'azar'].map(x => `pruebas/${x}.test.mjs`).filter(x => fs.existsSync(path.join(d, x)))], { cwd: d, env, detached: true, stdio: ['ignore', 'pipe', 'ignore'] }); let s = '';
+  const quien = await new Promise(r => { const env = { ...process.env, NOCHES: '40' }; delete env.NODE_TEST_CONTEXT; const h = spawn('node', ['--test', '--test-reporter=tap', ...['dominio', 'almacen', 'reglas', 'festivales', 'azar'].map(x => `pruebas/${x}.test.mjs`).filter(x => fs.existsSync(path.join(d, x)))], { cwd: d, env, detached: true, stdio: ['ignore', 'pipe', 'ignore'] }); let s = '';
     h.stdout.on('data', x => { s += x; const m = /^\s*not ok \d+ - (.*)\n/m.exec(s); if (m) { r(m[1]); try { process.kill(-h.pid); } catch {} } }); h.on('exit', () => r(null)); });
   if (!de) return [nombre, quien && `ya falla «${quien}»`, 'nada'];
   return [nombre, quien ? null : 'NINGUNA PRUEBA LO NOTÓ', quien];

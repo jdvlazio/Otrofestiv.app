@@ -7,6 +7,8 @@ export function el(etiqueta, props = {}, ...hijos) {
   for (const [k, v] of Object.entries(props)) k.startsWith('on') || k in n ? n[k] = v : n.setAttribute(k, v);
   n.append(...hijos.flat().filter(h => h != null && h !== false)); return n;
 }
+// El QR es lo único dibujado que se lee: lleva su nombre.
+export const qrDibujado = (marca, nombre) => { const n = svg('qr', marca); n.removeAttribute('aria-hidden'); n.setAttribute('role', 'img'); n.setAttribute('aria-label', nombre); return n; };
 export const svg = (clase, marca) => { const n = el('span', { className: clase, 'aria-hidden': 'true' }); n.innerHTML = marca; return n; };
 // El doble check es de Lucide (check-check) y la app todavía no lo tiene.
 // Los dos últimos son los de la barra de la app: la película de «Programa» y el embudo de «Sección».

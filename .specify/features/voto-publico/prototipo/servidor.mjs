@@ -9,7 +9,6 @@ import { llavesNuevas, sembrar } from './nucleo.mjs'; import { abrir } from './d
 import { publicas, coordinacion, generales, atender, TOPE } from './api.mjs'; import { paginas, CSP_ROBOTS } from './paginas.mjs'; import { robots } from './robots.mjs';
 import { billetera } from './billetera.mjs'; import { pasarela } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
 
-const aca = r => new URL(r, import.meta.url);
 const LOCAL = new URL(process.env.VOTO_DATOS ? `file://${process.env.VOTO_DATOS}/` : './.local/', import.meta.url);
 const de = n => new URL(n, LOCAL), PUERTO = +(process.env.PORT || 8443);
 fs.mkdirSync(LOCAL, { recursive: true, mode: 0o700 });

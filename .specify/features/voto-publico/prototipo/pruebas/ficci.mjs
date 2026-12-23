@@ -1,7 +1,7 @@
 // FICCI 65 de punta a punta: el festival de verdad, con sus 168 funciones, desde el almacén hasta el acta. El reloj es simulado.
 // Uso: node pruebas/ficci.mjs <carpeta de fotos> [--almacen]   Con --almacen baja el programa publicado; sin eso usa la copia del repositorio.
 import { chromium } from 'playwright'; import http from 'node:http'; import fs from 'node:fs'; import crypto from 'node:crypto'; import assert from 'node:assert/strict';
-import { paginas } from '../paginas.mjs'; import { abrir } from '../db-local.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { almacen } from '../almacen.mjs'; import { publicas, coordinacion, generales, atender } from '../api.mjs';
+import { paginas } from '../paginas.mjs'; import { abrir } from '../db-local.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { almacen } from '../programa/almacen.mjs'; import { publicas, coordinacion, generales, atender } from '../api.mjs';
 const carpeta = process.argv[2], deVerdad = process.argv.includes('--almacen'), espera = process.argv.find(x => x.startsWith('--quedarse='))?.slice(11), PUERTO = +(process.env.PORT || 8597), U = `http://localhost:${PUERTO}`, MIN = 60e3, F = 'ficci65', T0 = Date.now(); fs.mkdirSync(carpeta, { recursive: true });
 const H = (d, h) => +new Date(`2026-04-${d}T${h}:00-05:00`); let t = H(13, '10:00');
 const datos = JSON.parse(fs.readFileSync(new URL('../../../../../festivals/ficci-65.json', import.meta.url))), sha = x => crypto.createHash('sha256').update(x).digest('hex'); let texto = JSON.stringify(datos);

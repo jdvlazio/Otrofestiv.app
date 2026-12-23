@@ -5,7 +5,9 @@ import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { isIP } from 'node:net';
 import { inventado } from './correo.mjs';
-import { almacen as elAlmacen, convertir } from './almacen.mjs';
+import { almacen as elAlmacen } from './programa/almacen.mjs';
+import { convertir } from './programa/convertir.mjs';
+import { revisarFestival } from './programa/revisar.mjs';
 
 const b64 = b => Buffer.from(b).toString('base64url');
 const azar = (n = 16) => b64(crypto.randomBytes(n));
@@ -46,20 +48,6 @@ export function plazo(hasta, ahora) {
   return `${cuando} ${/^12:00\sp/.test(hora) ? 'al mediodía' : `a la${/^1:/.test(hora) ? '' : 's'} ${hora}`}`;
 }
 
-// Qué le falta a la programación de un festival nuevo, en palabras; null si está bien. Las horas van con su zona: 2027-03-10T19:00:00-05:00.
-// Por ahora solo hora de Colombia: las páginas muestran esa.
-export function revisarFestival(d) {
-  const corto = x => typeof x === 'string' && /^\w{1,30}$/.test(x), texto = (x, n) => typeof x === 'string' && x.trim() && x.length <= n && !x.includes('\0'), repetido = l => new Set(l.map(x => x.id)).size !== l.length;
-  if (!d || typeof d.id !== 'string' || !/^[a-z0-9]{1,30}$/.test(d.id)) return 'id: solo minúsculas y números';
-  if (!texto(d.nombre, 80)) return 'nombre';
-  if (!Array.isArray(d.obras) || !d.obras.length || !Array.isArray(d.funciones) || !d.funciones.length) return 'obras y funciones';
-  const o = d.obras.find(x => !corto(x?.id) || !texto(x.titulo, 200) || typeof x.direccion !== 'string' || x.direccion.length > 200 || x.direccion.includes('\0')); if (o !== undefined) return `obra ${o?.id}`;
-  if (repetido(d.obras)) return 'obra repetida';
-  const de = new Set(d.obras.map(x => x.id)), f = d.funciones.find(x => !corto(x?.id) || !de.has(x.obra) || !texto(x.sala, 100) || !Number.isInteger(x.duracion) || x.duracion < 1 || x.duracion > 1440
-    || !/^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d(\.\d+)?)?(Z|-05:00)$/.test(x.inicio) || isNaN(new Date(x.inicio)) || isNaN(new Date(x.inicio.slice(0, 10))) || new Date(x.inicio.slice(0, 10)).toISOString().slice(0, 10) !== x.inicio.slice(0, 10)); if (f !== undefined) return `función ${f?.id}`;
-  return repetido(d.funciones) ? 'función repetida' : null;
-}
-
 export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null, recordar = null, pausa = 600, almacen = elAlmacen() } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
@@ -83,10 +71,6 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     const buena = hash(`votar|${pase}|${funcion}`);
     return firma?.length === buena.length && crypto.timingSafeEqual(Buffer.from(firma), Buffer.from(buena)) ? { pase, funcion } : null;
   }
-  const mandar = (correo, tipo, texto, x = {}) => q(
-    `insert into voto.mensaje(correo,pase,funcion,tipo,texto,enlace,creado) values($1,$2,$3,$4,$5,$6,$7) on conflict do nothing`,
-    [correo, x.pase ?? null, x.funcion ?? null, tipo, texto, x.enlace ?? null, ahora()]);
-
   const tope = { ...LIMITES, ...limites };
   const api = {
     db, q, uno, qrDe, leerQr, boleta, leerBoleta, ahora,
@@ -161,7 +145,8 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     // La clave que ya usaba un festival sigue abriendo solo ese, mientras no se renueve.
     async heredarClave(id, clave) { if (clave) await q('update voto.festival set clave_hash=$2 where id=$1 and clave_hash is null', [id, hash(`coord|${clave}`)]); },
     async festivales() {
-      return { festivales: await q(`select t.id,t.nombre,t.prueba,(select count(*)::int from voto.estado_funcion e where e.festival=t.id) funciones from voto.festival t order by t.nombre`) };
+      return { festivales: await q(`select t.id,t.nombre,t.prueba,(select count(*)::int from voto.estado_funcion e where e.festival=t.id) funciones,
+        (select a.detalle-'festival' from voto.auditoria a where a.accion='programa' and a.detalle->>'festival'=t.id order by a.hora desc,a.id desc limit 1) programa from voto.festival t order by t.nombre`) };
     },
     async crearFestival(d) {
       const mal = revisarFestival(d); if (mal) return { error: 'datos', detalle: mal };
@@ -176,6 +161,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const datos = await almacen.version(entrada), id = `${dias ? 'ensayo' : ''}${festival}`.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 30), nombre = `${dias ? 'Ensayo · ' : ''}${entrada.ficha?.name || datos.name || festival}`.slice(0, 80);
       const { festival: f, avisos, error } = convertir(datos, { id, nombre, dias }); if (error) return { error: 'datos', detalle: error };
       const r = await api.crearFestival({ ...f, prueba: !!dias, fuente: { festival, archivo: entrada.archivo, dias } });
+      if (!r.error) await api.anotarPrograma(id, { archivo: entrada.archivo, avisos });
       return r.error ? r : { ...r, id, nombre, obras: f.obras.length, funciones: f.funciones.length, avisos };
     },
     // Se mira solo, cada dos minutos como mucho, cuando alguien del festival tiene su página abierta. Si el almacén no responde, todo sigue como estaba.
@@ -185,10 +171,16 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       try {
         const entrada = (await almacen.indice(ya || forzar))?.[x.fuente.festival];
         if (!entrada || entrada.archivo === x.fuente.archivo || (!forzar && x.pendiente?.archivo === entrada.archivo)) return { igual: true };
-        const { festival: f, error } = convertir(await almacen.version(entrada), { id: fest, nombre: x.nombre, dias: x.fuente.dias }), mal = error ?? revisarFestival(f);
-        if (mal) { console.error(`Programa de ${fest}: ${mal}`); return { error: 'datos', detalle: mal }; }
-        return (await uno('select voto.sincronizar($1,$2::text::jsonb,$3::text::jsonb,$4,$5) r', [fest, JSON.stringify(f), JSON.stringify({ ...x.fuente, archivo: entrada.archivo }), forzar, t])).r;
-      } catch (e) { console.error(`Programa de ${fest}: ${e.message}`); return { error: 'almacén' }; }
+        const { festival: f, avisos, error } = convertir(await almacen.version(entrada), { id: fest, nombre: x.nombre, dias: x.fuente.dias }), mal = error ?? revisarFestival(f);
+        if (mal) return await api.anotarPrograma(fest, { archivo: entrada.archivo, falla: mal }), { error: 'datos', detalle: mal };
+        const r = (await uno('select voto.sincronizar($1,$2::text::jsonb,$3::text::jsonb,$4,$5) r', [fest, JSON.stringify(f), JSON.stringify({ ...x.fuente, archivo: entrada.archivo }), forzar, t])).r;
+        await api.anotarPrograma(fest, { archivo: entrada.archivo, avisos, ...(r.error && { falla: r.error }) }); return r;
+      } catch (e) { await api.anotarPrograma(fest, { falla: `almacén: ${e.message}`.slice(0, 300) }); return { error: 'almacén' }; }
+    },
+    // Cómo le fue a la última lectura del programa: lo ve Otrofestiv. Solo se anota si cambió, para no llenar el registro cada dos minutos.
+    async anotarPrograma(fest, detalle) {
+      await q(`insert into voto.auditoria(hora,accion,detalle) select $1,'programa',$2::text::jsonb
+        where (select detalle from voto.auditoria where accion='programa' and detalle->>'festival'=$3 order by hora desc,id desc limit 1) is distinct from $2::text::jsonb`, [ahora(), JSON.stringify({ festival: fest, ...detalle }), fest]);
     },
     async afiches(fest) { return { obras: Object.fromEntries((await q(`select o.id,${CARAS} cara from voto.obra o where o.festival=$1`, [fest])).map(o => [o.id, o.cara])) }; },
 

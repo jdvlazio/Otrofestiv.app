@@ -11,8 +11,11 @@ const foto = (src, alFallar, props) => el('img', { alt: '', loading: 'lazy', dec
 export function cara(f, clase, titulo = f.titulo) {
   const k = JSON.stringify([f.id, clase, titulo, f.afiche, f.piezas?.length]); if (dibujos.has(k)) return dibujos.get(k);
   let n; const caer = () => { const b = boletaDe(f, clase, f.titulo); dibujos.set(k, b); n.replaceWith(b); };
-  if (f.piezas?.length > 1) { n = el('div', { className: clase, 'aria-hidden': 'true' }); n.innerHTML = makeMesaDeLuzSVG({ accent: _sectionColor(f.seccion), semilla: f.titulo, modules: f.piezas.map(p => ({ kind: !p.src ? 'nada' : p.foto ? 'foto' : 'afiche', src: p.src, title: p.t })) }); }
-  else if (f.afiche && f.foto) { n = el('div', { className: `${clase} poster-ed`, 'aria-hidden': 'true' }); n.innerHTML = editorialFrame({ src: f.afiche }); n.style.setProperty('--ed-accent', _sectionColor(f.seccion)); for (const i of n.querySelectorAll('img')) { i.referrerPolicy = 'no-referrer'; i.onload = () => { i.style.opacity = i.className === 'ed-still' ? 1 : ''; }; i.onerror = caer; } }
+  if (f.piezas?.length > 1) { n = el('div', { className: clase, 'aria-hidden': 'true' });
+    n.innerHTML = makeMesaDeLuzSVG({ accent: _sectionColor(f.seccion), semilla: f.titulo, modules: f.piezas.map(p => ({ kind: !p.src ? 'nada' : p.foto ? 'foto' : 'afiche', src: p.src, title: p.t })) }); }
+  else if (f.afiche && f.foto) { n = el('div', { className: `${clase} poster-ed`, 'aria-hidden': 'true' });
+    n.innerHTML = editorialFrame({ src: f.afiche }); n.style.setProperty('--ed-accent', _sectionColor(f.seccion));
+    for (const i of n.querySelectorAll('img')) { i.referrerPolicy = 'no-referrer'; i.onload = () => { i.style.opacity = i.className === 'ed-still' ? 1 : ''; }; i.onerror = caer; } }
   else n = f.afiche ? foto(f.afiche, caer, { className: clase }) : boletaDe(f, clase, titulo);
   dibujos.set(k, n); return n;
 }
@@ -29,7 +32,8 @@ export const ficha = (f, grande, estado, accion) => el('article', { className: `
   // Regla de la ficha: si el título está al lado, el afiche generado no lo repite.
   cara(f, 'pel-sheet-poster', grande ? '' : f.titulo),
   el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo), f.direccion && el('div', { className: 'pel-sheet-metaline' }, f.direccion),
-    el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), f.sala), f.antes && el('p', { className: 'texto' }, `Antes: ${antesEra(f)}`)), estado && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
+    el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), f.sala),
+      f.antes && el('p', { className: 'texto' }, `Antes: ${antesEra(f)}`)), estado && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
   grande && accion && el('div', { className: 'ficha-accion' }, accion));
 // Dicho igual en el QR y en la hoja de votar. El corte va antes del verbo.
 export const SIN_CONFIRMAR = 'Tu voto cuenta cuando\nconfirmemos tu entrada.';

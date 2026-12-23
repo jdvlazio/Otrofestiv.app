@@ -1,0 +1,38 @@
+# voto.yml — los guardianes y las reglas de la votación del público.
+# Solo revisa: no publica nada. Corre cuando cambia la votación o algo de la app que ella usa.
+name: Voto del público
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.specify/features/voto-publico/prototipo/**'
+      - 'src/**'
+      - 'index.html'
+      - 'festivals/**'
+      - '.github/workflows/voto.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  voto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    name: Guardianes y reglas del voto
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: ESLint de la app
+        run: npm ci
+      - name: Dependencias del voto
+        working-directory: .specify/features/voto-publico/prototipo
+        run: npm ci
+      - name: Guardianes
+        working-directory: .specify/features/voto-publico/prototipo
+        run: node --no-warnings guardianes.mjs
+      - name: Reglas
+        working-directory: .specify/features/voto-publico/prototipo
+        run: node --test pruebas/dominio.test.mjs pruebas/almacen.test.mjs pruebas/reglas.test.mjs pruebas/festivales.test.mjs pruebas/azar.test.mjs

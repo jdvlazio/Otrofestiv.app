@@ -1,6 +1,6 @@
 // El programa que llega solo del almacén, con el FICCI 65 de verdad: 168 funciones, 14 salas, 6 días.
 import { test } from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import crypto from 'node:crypto';
-import { base } from './motor.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { convertir, almacen, afiche } from '../almacen.mjs'; import { coordinacion, generales } from '../api.mjs';
+import { base } from './motor.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { almacen } from '../programa/almacen.mjs'; import { convertir, afiche } from '../programa/convertir.mjs'; import { revisarFestival } from '../programa/revisar.mjs'; import { coordinacion, generales } from '../api.mjs';
 const FICCI = JSON.parse(fs.readFileSync(new URL('../../../../../festivals/ficci-65.json', import.meta.url))), llaves = llavesNuevas(), copia = x => structuredClone(x), MIN = 60e3, F = 'ficci65';
 // Un almacén de mentira que se puede editar: el índice y el archivo de cada versión, con su resumen.
 async function armar(datos = FICCI, ahora = '2026-04-10T12:00:00Z') {
@@ -85,4 +85,22 @@ test('Ensayo: las fechas se corren y queda marcado como prueba', async () => {
 test('Lo que viaja cada 10 segundos es poco', async () => {
   const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const a = await s.coord.ver({}, F), igual = await s.coord.ver({ huella: a.huella }, F); assert.equal(igual.igual, true); await s.api.conteo(F, a.funciones[0].id, 5);
   const b = await s.coord.ver({ huella: a.huella, programa: a.programa }, F); assert.equal(b.funciones, undefined); assert.deepEqual(b.cuentas[a.funciones[0].id], [0, 0, 5, 'sin escaneos']); assert.ok(JSON.stringify(b).length < 1500); assert.ok(JSON.stringify(a).length < 90e3, `${JSON.stringify(a).length}`);
+});
+
+test('Los avisos se leen como en la app: el primero que coincide, por ciudad o por título y fecha', () => {
+  const f = { title: 'Una', day: 'Lunes', time: '19:00', venue: 'Sala', duration: '90 min' }, datos = (avisos, x = {}) => ({ timezoneOffset: '-05:00', festivalDates: { Lunes: '2027-04-12' }, venues: { Sala: { city: 'Cartagena' } }, films: [{ ...f, ...x }], avisos }), hay = (...x) => convertir(datos(...x), { id: 'x', nombre: 'x' }).festival.funciones;
+  assert.equal(hay([{ type: 'info', title: 'Una' }]).length, 1, 'uno informativo no cancela'); assert.equal(hay([{ type: 'info', title: 'Una' }, { type: 'cancelled', title: 'Una' }]).length, 0, 'uno informativo no tapa al siguiente'); assert.equal(hay([{ type: 'cancelled', cities: ['Cartagena'] }]).length, 0); assert.equal(hay([{ type: 'cancelled', cities: ['Bogotá'], title: 'Una' }]).length, 1);
+  assert.equal(hay([{ type: 'cancelled', title: 'Una', date: 'Martes' }]).length, 1); const [m] = hay([{ type: 'rescheduled', title: 'Una', newTime: '21:00' }, { type: 'cancelled', title: 'Una' }]); assert.equal(m.inicio, '2027-04-13T02:00:00.000Z');
+  for (const time of ['25:00', '19h', '', null]) assert.equal(hay([], { time }).length, 0, `hora ${time}`); assert.equal(hay([], { time: '7:00 PM' })[0].inicio, '2027-04-13T00:00:00.000Z');
+});
+test('La programación se revisa entera antes de entrar', () => {
+  const base = () => ({ id: 'x', nombre: 'X', obras: [{ id: 'a', titulo: 'A', direccion: '' }, { id: 'b', titulo: 'B', direccion: '' }], funciones: [{ id: 'f', obra: 'a', sala: 'Uno', inicio: '2027-04-14T19:00:00-05:00', duracion: 90 }, { id: 'g', obra: 'b', sala: 'Uno', inicio: '2027-04-14T19:00:00-05:00', duracion: 90, con: 'f' }] });
+  const con = cambio => { const d = base(); cambio(d); return revisarFestival(d); }; assert.equal(con(() => {}), null);
+  for (const cambio of [d => { d.funciones[1].con = 'nada'; }, d => { d.funciones[1].con = 'g'; }, d => { d.funciones[1].sala = 'Dos'; }, d => { d.funciones[0].con = 'g'; }, d => { d.obras[0].afiche = 'javascript:alert(1)'; }, d => { d.obras[0].piezas = [{ t: 1 }]; }, d => { d.obras[0].seccion = 5; }]) assert.ok(con(cambio), String(cambio));
+});
+test('Si el programa nuevo no se puede leer, Otrofestiv lo ve y no se repite', async () => {
+  const s = await armar(), g = generales(s.api, { url: '' }), como = async () => (await g.ver()).festivales[0].programa; await s.api.crearDelAlmacen('ficci-65'); assert.ok(!(await como()).falla); assert.equal((await como()).avisos.length, 2);
+  s.publicar({ ...copia(FICCI), timezoneOffset: '-03:00' }); for (let i = 0; i < 3; i++) { s.mas(3); await s.coord.ver({}, F); } assert.equal((await como()).falla, 'zona horaria');
+  assert.equal((await s.api.uno(`select count(*)::int n from voto.auditoria where accion='programa'`)).n, 2, 'una falla igual se anota una vez'); s.romper(true); s.mas(3); await s.coord.ver({}, F); assert.match((await como()).falla, /almacén/);
+  s.romper(false); s.publicar({ ...copia(FICCI), nota: 'otra' }); s.mas(3); await s.coord.ver({}, F); assert.ok(!(await como()).falla, 'cuando se arregla, deja de avisar');
 });

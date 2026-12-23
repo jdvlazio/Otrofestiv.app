@@ -34,7 +34,8 @@ function porRevisar(r, j, a) {
 export function funciones({ d, j, obras }, a) {
   const filas = lista => lista.map(f => funcion(f, j, obras, a)), g = grupos(j), hoy = j.esteDia === j.hoy;
   const partes = j.modo === 'contar' ? j.dias.map(x => ['calendar', mayus(dia(alMedio(x))), j.delDia.filter(f => fecha(f.inicio) === x)])
-    : [['ticket', GRUPOS.entrando, g.entrando], ['alert', hoy ? GRUPOS.contarHoy : GRUPOS.contar, g.contar, 'amber'], ['clock', GRUPOS.proximas, g.proximas], ['film', GRUPOS.terminadas, g.terminadas], ['x', GRUPOS.canceladas, g.canceladas]];
+    : [['ticket', GRUPOS.entrando, g.entrando], ['alert', hoy ? GRUPOS.contarHoy : GRUPOS.contar, g.contar, 'amber'],
+      ['clock', GRUPOS.proximas, g.proximas], ['film', GRUPOS.terminadas, g.terminadas], ['x', GRUPOS.canceladas, g.canceladas]];
   return [
     d.pendiente && sec('alert', T.cambioMucho, bloque(parrafo(T.cambioMuchoQue))),
     d.revisar.length > 0 && listado('alert', T.porRevisar, d.revisar.length, 'amber', d.revisar.map(r => porRevisar(r, j, a))),
