@@ -15,6 +15,13 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 - Un voto por pase y obra, estrellas enteras de 1 a 5. Lector abierto de 30 min antes a 20 min después.
 - El voto abre 10 min antes del fin programado (Juan, 23 dic; antes, 30 min después del fin). En una obra muy corta, nunca antes de que cierre la entrada. **Publicado el 23 dic en la versión de prueba con el sí de Juan** (migración `voto_abre_antes` = `migracion-abre.sql`, páginas `89d983e`; la función no cambió). Funciones, permisos y páginas idénticos a los del computador; datos iguales antes y después. Motivo: la espera era para que el correo «Califica» no llegara en plena película, y ese correo se apagó el 16 dic. Mínimo 5 votos. Acta tras el cierre general.
 
+## Cómo está construido (23 dic, SIN PUBLICAR)
+- Como la app, por capas. Páginas: `web/dominio` (reglas puras), `web/datos` (servidor y teléfono), `web/textos`, `web/vista` (piezas) y `web/panel` (coordinador). Servidor: `programa/` lee el almacén; sus reglas (hora, duración, afiche, funciones) son las de `src/`, no copias.
+- `node guardianes.mjs`: 17 guardianes, cada uno con un error a propósito que tiene que cazar. Los corren `npm run probar` y `.github/workflows/voto.yml` (solo revisa).
+- Si el programa de un festival no se puede leer, todo sigue como estaba y queda anotado; Otrofestiv lo ve en `general/ver`.
+- Para publicar: primero `migracion-almacen.sql`, después la función empaquetada (`deno bundle`, 257 KB: ahora trae módulos de la app) y las páginas. La función empaquetada no se probó corriendo en internet.
+- Por decidir (Juan): unir funciones dobles solo si el festival lo declara; sacar el código de `.specify`. Sin separar: los textos de público y voluntario.
+
 ## Probar
 `cd prototipo && npm ci && npm run probar` (16 dic: 39/39 reglas; con Postgres real 28 pasan y 1 se salta a propósito; RECORRIDO OK e INTERNET OK). Necesita Deno para `pruebas/internet.mjs`.
 
