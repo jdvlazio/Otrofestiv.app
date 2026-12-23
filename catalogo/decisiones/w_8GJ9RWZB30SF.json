@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "directores",
+  "valor": [
+   "Ángel M. Chivite",
+   "Luis Galindo"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Ángel M. Chivite, Luis Galindo"
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "sinopsis.es",
+  "valor": "Lucia y Ana María, dos jóvenes postulantes recién llegadas a un pequeño convento, se ven envueltas en los extraños sucesos que acontecen en el lugar. Sor Águeda, madre superiora y famosa por llevar a cabo pequeños milagros, las acoge en el seno de su comunidad y se hace cargo de ellas, pero en realidad la religiosa es el epicentro de una serie de horrores que alcanzarán a las muchachas, en un intento por traer la presencia del Maligno a la Tierra. Tras sufrir horrores, rituales y violaciones, las jóvenes deberán enfrentar su destino con arrojo para lograr sobrevivir.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Lucia y Ana María, dos jóvenes postulantes recién llegadas a un pequeño convento, se ven envueltas en los extraños sucesos que acontecen en el lugar. Sor Águeda, madre superiora y famosa por llevar a cabo pequeños milagros, las acoge en el seno de su comunidad y se hace cargo de ellas, pero en realidad la religiosa es el epicentro de una serie de horrores que alcanzarán a las muchachas, en un intento por traer la presencia del Maligno a la Tierra. Tras sufrir horrores, rituales y violaciones, las jóvenes deberán enfrentar su destino con arrojo para lograr sobrevivir."
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "sinopsis.en",
+  "valor": "Lucía and Ana Ma, two young postulants recently arrived at a small convent, find themselves involved in the strange events that occur there.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Lucía and Ana Ma, two young postulants recently arrived at a small convent, find themselves involved in the strange events that occur there."
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "xref.tmdb",
+  "valor": 1361852,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "1361852"
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "xref.letterboxd",
+  "valor": "the-convent-2026",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "the-convent-2026"
+  }
+ },
+ {
+  "work_id": "w_8GJ9RWZB30SF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/guatape-2026/el-convento.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "/assets/guatape-2026/el-convento.jpg"
+  }
+ }
+]

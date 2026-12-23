@@ -45,5 +45,72 @@
    "guatape-2026": "Drama",
    "miradas-2026": "Animación"
   }
+ },
+ {
+  "work_id": "w_8GJ6SWM680BD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "2025",
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_8GJ6SWM680BD",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Brasil",
+   "miradas-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_8GJ6SWM680BD",
+  "campo": "sinopsis.es",
+  "valor": "En un mundo donde el hambre no es solo una consecuencia, sino una moneda de cambio, Ivani, una madre soltera, pierde su empleo y, junto a su hijo Lucca, de 8 años, es empujada a la miseria. Lo que comienza como una lucha diaria por trabajo y dignidad se transforma en una desesperada travesía por las calles de una ciudad que rinde culto a la escasez y a la desigualdad. Mientras Ivani enfrenta el rechazo y la degradación en el mercado laboral, Lucca descubre que el hambre es un sistema perverso, donde quienes la padecen son silenciados y quienes tienen el poder eligen ignorarla. Con el paso de los días, madre e hijo lo pierden todo: el hogar, los muebles, las comidas... hasta que solo les queda el uno al otro.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "En un mundo donde el hambre no es solo una consecuencia, sino una moneda de cambio, Ivani, una madre soltera, pierde su empleo y, junto a su hijo Lucca, de 8 años, es empujada a la miseria. Lo que comienza como una lucha diaria por trabajo y dignidad se transforma en una desesperada travesía por las calles de una ciudad que rinde culto a la escasez y a la desigualdad. Mientras Ivani enfrenta el rechazo y la degradación en el mercado laboral, Lucca descubre que el hambre es un sistema perverso, donde quienes la padecen son silenciados y quienes tienen el poder eligen ignorarla. Con el paso de los días, madre e hijo lo pierden todo: el hogar, los muebles, las comidas... hasta que solo les queda el uno al otro.",
+   "miradas-2026": "En un mundo donde el hambre no es solo una consecuencia, sino una moneda de cambio, Ivani, una madre soltera, pierde su empleo y, junto a su hijo Lucca, de 8 años, es empujada a la miseria. Lo que comienza como una lucha diaria por trabajo y dignidad se transforma en una desesperada travesía por las calles de una ciudad que rinde culto a la escasez y a la desigualdad. Mientras Ivani enfrenta el rechazo y la degradación en el mercado laboral, Lucca descubre que el hambre es un sistema perverso, donde quienes la padecen son silenciados y quienes tienen el poder eligen ignorarla. Con el paso de los días, madre e hijo lo pierden todo: el hogar, los muebles, las comidas... hasta que solo les queda el uno al otro."
+  }
+ },
+ {
+  "work_id": "w_8GJ6SWM680BD",
+  "campo": "xref.tmdb",
+  "valor": 1470780,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "1470780",
+   "miradas-2026": "1470780"
+  }
+ },
+ {
+  "work_id": "w_8GJ6SWM680BD",
+  "campo": "xref.letterboxd",
+  "valor": "planeta-fome",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "planeta-fome",
+   "miradas-2026": "planeta-fome"
+  }
  }
 ]

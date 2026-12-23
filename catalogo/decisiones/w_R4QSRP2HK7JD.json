@@ -31,5 +31,74 @@
    "guatape-2026": "Jeiver Pinto Vargas",
    "villadelcine-2026": "Jeiver Pinto"
   }
+ },
+ {
+  "work_id": "w_R4QSRP2HK7JD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Colombia",
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP2HK7JD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Drama",
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP2HK7JD",
+  "campo": "sinopsis.es",
+  "valor": "Tras la desaparición de Claudia, Alirio, un niño habitante de calle, se niega a quedar nuevamente solo. Por eso se lleva a Alicia, una anciana olvidada en un parque. Lo que comienza como un rapto transforma dos vidas invisibles: juntos construyen el afecto y el hogar que la ciudad les había negado.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Tras la desaparición de Claudia, Alirio, un niño habitante de calle, se niega a quedar nuevamente solo. Por eso se lleva a Alicia, una anciana olvidada en un parque. Lo que comienza como un rapto transforma dos vidas invisibles: juntos construyen el afecto y el hogar que la ciudad les había negado.",
+   "villadelcine-2026": "Tras la desaparición de Claudia, Alirio, un niño habitante de calle, se niega a quedar nuevamente solo. Por eso se lleva a Alicia, una anciana olvidada en un parque. Lo que comienza como un rapto transforma dos vidas invisibles: juntos construyen el afecto y el hogar que la ciudad les había negado."
+  }
+ },
+ {
+  "work_id": "w_R4QSRP2HK7JD",
+  "campo": "xref.tmdb",
+  "valor": 1791664,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "1791664",
+   "villadelcine-2026": "1791664"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP2HK7JD",
+  "campo": "xref.letterboxd",
+  "valor": "volar-1",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "volar-1",
+   "villadelcine-2026": "volar-1"
+  }
  }
 ]

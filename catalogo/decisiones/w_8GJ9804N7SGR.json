@@ -6,5 +6,113 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "directores",
+  "valor": [
+   "Aurélien Vernhes-Lermusiaux"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Aurélien Vernhes-Lermusiaux"
+  }
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "BR",
+   "FR"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Colombia, Brasil, Francia"
+  }
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "sinopsis.en",
+  "valor": "After years of absence, Ciro returns home to his mother's bedside. In the Colombian desert of Tatacoa, he meets those he fled and confronts the last guardians of a territory as fragile as it is enchanting.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "After years of absence, Ciro returns home to his mother's bedside. In the Colombian desert of Tatacoa, he meets those he fled and confronts the last guardians of a territory as fragile as it is enchanting."
+  }
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "xref.tmdb",
+  "valor": 1018962,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "1018962"
+  }
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "xref.letterboxd",
+  "valor": "the-black-snake",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "the-black-snake"
+  }
+ },
+ {
+  "work_id": "w_8GJ9804N7SGR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/guatape-2026/culebra-negra.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "/assets/guatape-2026/culebra-negra.jpg"
+  }
  }
 ]

@@ -1,7 +1,7 @@
 {
  "id": "w_8GJ9804N7SGR",
  "titulo_original": "Culebra negra",
- "anio": 2025,
+ "anio": 2026,
  "paises": [
   "CO",
   "BR",
@@ -26,7 +26,8 @@
  ],
  "afiche": {
   "archivo": "/assets/guatape-2026/culebra-negra.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1018962,
