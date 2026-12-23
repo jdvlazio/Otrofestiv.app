@@ -80,6 +80,16 @@ create index if not exists asignacion_funcion on voto.asignacion(funcion);
 create index if not exists obra_festival on voto.obra(festival);
 create index if not exists funcion_obra on voto.funcion(obra);
 create index if not exists voluntario_festival on voto.voluntario(festival);
+-- El equipo de cada festival, por email (equipo.mjs). Quien entra con su cuenta no tiene enlace propio.
+-- Una fila por persona, festival y permiso: quitarla la apaga, volver a sumarla la enciende, y lo que escaneó sigue siendo de la misma persona.
+alter table voto.voluntario alter column token_hash drop not null;
+create unique index if not exists voluntario_id_festival on voto.voluntario(id,festival);
+create table if not exists voto.equipo(id bigint generated always as identity primary key, festival text not null references voto.festival,
+  correo text not null, correo_norm text not null, rol text not null check(rol in('coordinador','voluntario')), voluntario text unique,
+  activo boolean not null default true, desde timestamptz not null, entro timestamptz,
+  foreign key(voluntario,festival) references voto.voluntario(id,festival), check((rol='voluntario')=(voluntario is not null)), unique(festival,correo_norm,rol));
+create index if not exists equipo_correo on voto.equipo(correo_norm);
+create table if not exists voto.equipo_sesion(hash text primary key, correo_norm text not null, creada timestamptz not null, vence timestamptz not null);
 create or replace function voto.festival_de(f text) returns text language sql stable as $$
   select o.festival from voto.funcion x join voto.obra o on o.id=x.obra where x.id=f $$;
 
@@ -388,6 +398,41 @@ begin
   perform voto.repartir(p_fest,p_ahora);
   if exists(select 1 from voto.asignacion where voluntario=p_id) then return true; end if;
   delete from voto.voluntario where id=p_id; return false;
+end $$;
+
+-- Una invitación que nadie usó en 14 días deja de servir: puede haber ido a un email mal escrito.
+create or replace function voto.vigente(e voto.equipo, p_ahora timestamptz) returns boolean language sql immutable as $$
+  select coalesce(e.activo and (e.entro is not null or p_ahora<e.desde+interval '336 hours'),false) $$;
+-- Con programa hay que decir qué salas cubre; sin programa todavía no hay de dónde elegir y se asignan después.
+create or replace function voto.cobertura_bien(p_fest text, p_cubre jsonb) returns boolean language sql stable as $$
+  select case when exists(select 1 from voto.estado_funcion f where f.festival=p_fest and f.con is null)
+    then exists(select 1 from voto.estado_funcion f where f.festival=p_fest and f.con is null and voto.le_toca(p_cubre,f.sala,f.inicio)) else true end $$;
+create or replace function voto.invitar_correo(p_fest text, p_id text, p_nombre text, p_correo text, p_norm text, p_cubre jsonb, p_ahora timestamptz) returns jsonb language plpgsql as $$
+declare e voto.equipo;
+begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
+  select * into e from voto.equipo where festival=p_fest and correo_norm=p_norm and rol='voluntario';
+  if voto.vigente(e,p_ahora) then return jsonb_build_object('error','ya está'); end if;
+  if not voto.cobertura_bien(p_fest,p_cubre) then return jsonb_build_object('error','función'); end if;
+  if e.id is null then
+    insert into voto.voluntario(id,nombre,festival,cubre) values(p_id,p_nombre,p_fest,p_cubre);
+    insert into voto.equipo(festival,correo,correo_norm,rol,voluntario,desde) values(p_fest,p_correo,p_norm,'voluntario',p_id,p_ahora) returning * into e;
+  else
+    update voto.voluntario set nombre=p_nombre,cubre=p_cubre,activo=true where id=e.voluntario;
+    update voto.equipo set activo=true,correo=p_correo,desde=p_ahora,entro=null where id=e.id;
+  end if;
+  perform voto.repartir(p_fest,p_ahora);
+  insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'invitar',jsonb_build_object('festival',p_fest,'equipo',e.id));
+  return jsonb_build_object('ok',true,'id',e.voluntario);
+end $$;
+create or replace function voto.cubrir(p_fest text, p_vol text, p_cubre jsonb, p_ahora timestamptz) returns jsonb language plpgsql as $$
+begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
+  if not voto.cobertura_bien(p_fest,p_cubre) then return jsonb_build_object('error','función'); end if;
+  update voto.voluntario set cubre=p_cubre where id=p_vol and festival=p_fest and activo;
+  if not found then return jsonb_build_object('error','voluntario'); end if;
+  perform voto.repartir(p_fest,p_ahora);
+  return jsonb_build_object('ok',true);
 end $$;
 
 -- Un festival nuevo entra entero o no entra. Obras y funciones llevan adelante el nombre corto del festival:

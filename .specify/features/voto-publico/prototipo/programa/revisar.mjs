@@ -13,9 +13,10 @@ const funcionBien = (x, obras) => corto(x?.id) && obras.has(x.obra) && texto(x.s
 // Una función doble apunta a la primera, que está en la misma sala y a la misma hora y no apunta a otra.
 const dobleBien = (x, por) => { if (falta(x.con)) return true; const y = por.get(x.con); return !!y && y !== x && falta(y.con) && y.sala === x.sala && +new Date(y.inicio) === +new Date(x.inicio); };
 
-export function revisarFestival(d) {
+export function revisarFestival(d, vacio = false) {
   if (!d || typeof d.id !== 'string' || !/^[a-z0-9]{1,30}$/.test(d.id)) return 'id: solo minúsculas y números';
   if (!texto(d.nombre, 80)) return 'nombre';
+  if (vacio) return null;
   if (!Array.isArray(d.obras) || !d.obras.length || !Array.isArray(d.funciones) || !d.funciones.length) return 'obras y funciones';
   const o = d.obras.findIndex(x => !obraBien(x)); if (o >= 0) return `obra ${d.obras[o]?.id}`;
   if (repetido(d.obras)) return 'obra repetida';

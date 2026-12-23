@@ -6,7 +6,8 @@ import crypto from 'node:crypto';
 import postgres from 'npm:postgres@4.3.0';
 import { crear } from '../nucleo.mjs';
 import { conexion } from '../db-postgres.mjs';
-import { publicas, coordinacion, generales, atender, igual, TOPE } from '../api.mjs';
+import { publicas, coordinacion, generales, cuentas, atender, igual, TOPE } from '../api.mjs';
+import { identidad } from '../identidad.mjs';
 import { billetera, tarjetaApple, tarjetaGoogle, IMAGENES } from '../billetera.mjs';
 import { robots, dePrueba } from '../robots.mjs';
 import { correo, recordatorio } from '../correo.mjs';
@@ -15,17 +16,20 @@ const falta = (n: string) => { throw new Error(`Falta ${n}`); };
 // En Supabase todo va en un solo secreto, VOTO_CONFIG: estos mismos nombres en JSON y base64. Así se pega una sola vez.
 const caja = JSON.parse(atob(Deno.env.get('VOTO_CONFIG') || 'e30='));
 const leerla = (n: string): string | undefined => caja[n] ?? Deno.env.get(n), secreto = (n: string) => leerla(n) || falta(n);
-const direccion = new URL(secreto('VOTO_DB_URL')), origen = new URL(secreto('VOTO_ORIGEN')).origin, ca = leerla('VOTO_DB_CA');
+const direccion = new URL(secreto('VOTO_DB_URL')), origen = new URL(secreto('VOTO_ORIGEN')).origin, APP = leerla('VOTO_APP') ?? 'https://otrofestiv.app', ca = leerla('VOTO_DB_CA');
 if (!/^voto_servidor(\.|$)/.test(direccion.username)) throw new Error('VOTO_DB_URL tiene que entrar como voto_servidor');
 const local = ['127.0.0.1', 'localhost'].includes(direccion.hostname);
 // El pooler en modo transacción no admite sentencias preparadas.
 const sql = postgres(direccion.href, { prepare: false, max: 3, idle_timeout: 20, connect_timeout: 8, ssl: local ? false : ca ? { ca } : 'require' });
 const db = conexion(sql);
+// Quien coordina y quien escanea entran con su cuenta de Otrofestiv, que vive en otra base. La clave es la pública de la app: no lee nada.
+const CUENTAS = { url: (local && leerla('VOTO_CUENTAS_URL')) || 'https://eytxrvbnwzxuedbmnnqr.supabase.co', clave: 'sb_publishable_-edEGNPRmpsRy7ThJMWtdw_bs6IVZSC' };
+const origenes = new Set([origen, APP]);
 
 const claveCorreo = leerla('VOTO_RESEND_CLAVE');
 if (!claveCorreo) console.error('Sin VOTO_RESEND_CLAVE: no sale ningún correo, el código queda en el coordinador');
 const privada = crypto.createPrivateKey(secreto('VOTO_LLAVE').replaceAll('\\n', '\n'));
-const api = await crear({ db, url: origen, llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') },
+const api = await crear({ db, url: origen, identidad: identidad(CUENTAS), llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') },
   // Opcional, en JSON: cambia los topes de códigos sin tocar el programa.
   limites: JSON.parse(leerla('VOTO_LIMITES') || '{}'),
   // Otra dirección de envío solo se admite en este computador, para probar sin Resend.
@@ -56,17 +60,17 @@ const { apple, google } = llaveros, tarjetas = billetera({ api, secreto: secreto
 const responder = atender({
   // La llama una tarea programada, con su propia clave.
   rutas: { ...publicas(api, humano), ...tarjetas.rutas, avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
-  coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }), general: generales(api, { url: origen }), festivalDe: api.festivalDe,
+  coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }), general: generales(api, { url: origen }), festivalDe: api.festivalDe, coordina: api.coordina, cuentas: cuentas(api),
   // Clave general, opcional: suma festivales y renueva sus claves; sin ella eso queda cerrado. Cada festival coordina con la suya, que está en la base (solo un resumen).
   clave: leerla('VOTO_CLAVE_GENERAL'),
 });
 
 const fijas = { 'content-type': 'application/json', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', vary: 'Origin' };
 Deno.serve({ port: +(Deno.env.get('PORT') || 8000) }, async req => {
-  const pide = req.headers.get('origin'), dar = (codigo: number, r: unknown) => new Response(JSON.stringify(r), { status: codigo, headers: pide === origen ? { ...fijas, 'access-control-allow-origin': origen } : fijas });
+  const pide = req.headers.get('origin'), dar = (codigo: number, r: unknown) => new Response(JSON.stringify(r), { status: codigo, headers: pide && origenes.has(pide) ? { ...fijas, 'access-control-allow-origin': pide } : fijas });
   // No reemplaza a las claves: solo evita que otra página use esta función desde el navegador de alguien.
-  if (pide && pide !== origen) return dar(403, { error: 'origen' });
-  if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'access-control-allow-origin': origen, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'Origin' } });
+  if (pide && !origenes.has(pide)) return dar(403, { error: 'origen' });
+  if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'access-control-allow-origin': pide ?? origen, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'Origin' } });
   // El iPhone abre la tarjeta como una dirección común, con un vale que vence en dos minutos.
   const lugar = new URL(req.url);
   if (req.method === 'GET' && lugar.pathname.endsWith('/pase.pkpass')) {

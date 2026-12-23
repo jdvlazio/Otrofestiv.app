@@ -127,7 +127,7 @@ function programaCompleto(m, pasar = convertir) {
   }
   if (bien < 40) mal.push(`solo ${bien} festivales se pueden cargar`); return mal;
 }
-const MIGRACIONES = { 'migracion-almacen.sql': 'almacen' };
+const MIGRACIONES = { 'migracion-equipo.sql': 'equipo' };
 const migraciones = m => Object.entries(MIGRACIONES).filter(([f, modo]) => execFileSync(process.execPath, [path.join(RAIZ, 'migracion.mjs'), modo], { encoding: 'utf8' }) !== m.get(f)).map(([f, modo]) => `${f} está vieja: node migracion.mjs ${modo} > ${f}`);
 
 // ── ESLint, con las mismas reglas de la app ──
@@ -156,7 +156,7 @@ export const GUARDIANES = [
   ['voto-puerta-unica', 'la hora de entrada es una sola', puertaUnica, poner('web/dominio/puerta.js', 'DESPUES = 20', 'DESPUES = 25')],
   ['voto-paridad-app', 'el programa se lee como en la app', paridadApp, poner('app:loader', 'x.date===f.day', 'x.date===f.date')],
   ['voto-programa-completo', 'todos los festivales entran enteros', programaCompleto, null, () => programaCompleto(null, (d, o) => { const r = convertir(d, o); r.festival?.funciones.pop(); return r; })],
-  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-almacen.sql', '-- a mano')],
+  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-equipo.sql', '-- a mano')],
   ['voto-eslint', 'sin nombres sueltos ni sobras', eslint, sumar('web/panel/acciones.js', 'const sobra = noExiste;')],
 ];
 

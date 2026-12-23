@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { isIP } from 'node:net';
 import { inventado } from './correo.mjs';
+import { equipo, cobertura } from './equipo.mjs';
 import { almacen as elAlmacen } from './programa/almacen.mjs';
 import { convertir } from './programa/convertir.mjs';
 import { revisarFestival } from './programa/revisar.mjs';
@@ -48,7 +49,7 @@ export function plazo(hasta, ahora) {
   return `${cuando} ${/^12:00\sp/.test(hora) ? 'al mediodía' : `a la${/^1:/.test(hora) ? '' : 's'} ${hora}`}`;
 }
 
-export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null, recordar = null, pausa = 600, almacen = elAlmacen() } = {}) {
+export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null, recordar = null, pausa = 600, almacen = elAlmacen(), identidad = null } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
   const { privada, publica, secreto } = llaves;
@@ -134,7 +135,9 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return (await uno('select voto.votar($1,$2,$3,$4) r', [b.pase, b.funcion, puntaje, ahora()])).r;
     },
 
-    async voluntario(token) { return uno('select id,nombre,activo,festival from voto.voluntario where token_hash=$1', [hash(token ?? '')]); },
+    ...equipo({ q, uno, ahora, hash, azar, identidad }),
+    // Con el enlace de siempre, o con la cuenta: { sesion, festival }.
+    async voluntario(token) { return token && typeof token === 'object' ? api.escanea(token.sesion, token.festival) : uno('select id,nombre,activo,festival from voto.voluntario where token_hash=$1', [hash(token ?? '')]); },
     // Quién coordina qué: cada festival tiene su clave, y con ella solo se llega a lo suyo.
     async festivalDe(clave) { return clave ? (await uno('select id from voto.festival where clave_hash=$1', [hash(`coord|${clave}`)]))?.id ?? null : null; },
     async nuevaClave(id) {
@@ -148,8 +151,10 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return { festivales: await q(`select t.id,t.nombre,t.prueba,(select count(*)::int from voto.estado_funcion e where e.festival=t.id) funciones,
         (select a.detalle-'festival' from voto.auditoria a where a.accion='programa' and a.detalle->>'festival'=t.id order by a.hora desc,a.id desc limit 1) programa from voto.festival t order by t.nombre`) };
     },
-    async crearFestival(d) {
-      const mal = revisarFestival(d); if (mal) return { error: 'datos', detalle: mal };
+    // Se puede crear sin programa: el equipo entra antes, y las funciones llegan solas cuando «almacen» aparezca publicado.
+    crearVacio(d) { return typeof d?.almacen === 'string' && /^[\w-]{1,60}$/.test(d.almacen) ? api.crearFestival({ id: d.id, nombre: d.nombre, obras: [], funciones: [], fuente: { festival: d.almacen, archivo: null, dias: 0 } }, true) : { error: 'datos', detalle: 'almacen' }; },
+    async crearFestival(d, vacio = false) {
+      const mal = revisarFestival(d, vacio); if (mal) return { error: 'datos', detalle: mal };
       const clave = azar(24), r = (await uno('select voto.crear_festival($1::text::jsonb,$2,$3) r', [JSON.stringify(d), hash(`coord|${clave}`), ahora()])).r;
       return r.ok ? { clave } : r;
     },
@@ -188,9 +193,8 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     async invitar(fest, nombre, que) {
       const id = azar(6), token = azar(18);
       if (que && !Array.isArray(que)) {
-        const lista = (x, n) => Array.isArray(x) && x.length <= n && x.every(y => typeof y === 'string' && y.length <= 100) ? [...new Set(x)] : null, salas = lista(que.salas, 200), dias = lista(que.dias ?? [], 60);
-        if (!salas?.length || !dias) return { error: 'función' };
-        return (await uno('select voto.invitar($1,$2,$3,$4,$5::text::jsonb,$6) r', [fest, id, nombre, hash(token), JSON.stringify({ salas, dias }), ahora()])).r ? { id, token } : { error: 'función' };
+        const cubre = cobertura(que); if (!cubre?.salas.length) return { error: 'función' };
+        return (await uno('select voto.invitar($1,$2,$3,$4,$5::text::jsonb,$6) r', [fest, id, nombre, hash(token), JSON.stringify(cubre), ahora()])).r ? { id, token } : { error: 'función' };
       }
       const suyas = Array.isArray(que) ? [...new Set(que)] : [];
       if (!suyas.length || (await q('select id from voto.estado_funcion where festival=$1 and con is null and id=any($2::text[])', [fest, suyas])).length !== suyas.length) return { error: 'función' };
@@ -201,9 +205,9 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     // Otro teléfono, o un QR perdido: el enlace anterior deja de abrir.
     async renovar(fest, id) {
       const token = azar(18);
-      return await uno('update voto.voluntario set token_hash=$3 where id=$1 and festival=$2 and activo returning id', [id, fest, hash(token)]) ? { token } : { error: 'voluntario' };
+      return await uno('update voto.voluntario set token_hash=$3 where id=$1 and festival=$2 and activo and token_hash is not null returning id', [id, fest, hash(token)]) ? { token } : { error: 'voluntario' };
     },
-    async baja(fest, id) { return await uno('update voto.voluntario set activo=false where id=$1 and festival=$2 returning id', [id, fest]) ? { ok: true } : { error: 'voluntario' }; },
+    async baja(fest, id) { return await uno('with v as (update voto.voluntario set activo=false where id=$1 and festival=$2 returning id), e as (update voto.equipo set activo=false where voluntario in(select id from v)) select id from v', [id, fest]) ? { ok: true } : { error: 'voluntario' }; },
     async verLector(token) {
       const v = await api.voluntario(token); if (!v?.activo) return { error: 'invitación' };
       await api.ponerAlDia(v.festival);
@@ -260,8 +264,9 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return { ahora: +ahora(), prueba, controles, festival: { id: festival.id, nombre: festival.nombre }, pendiente: !!festival.pendiente, cierre: (await uno('select voto.cierre_general($1) c', [fest])).c,
         funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.conteo,f.escaneos,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,q.motivo,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
           join voto.obra o on o.id=f.obra join voto.por_que_no_suma q on q.id=f.id where f.festival=$1 and f.con is null order by f.inicio,f.sala,f.id`, [fest]),
-        voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones
-          from voto.voluntario v left join voto.asignacion a on a.voluntario=v.id where v.festival=$1 group by v.id order by v.nombre`, [fest]),
+        voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones,
+          e.correo,case when e.id is not null and v.activo then case when e.entro is not null then 'entró' when voto.vigente(e,$2) then 'espera' else 'venció' end end ingreso
+          from voto.voluntario v left join voto.asignacion a on a.voluntario=v.id left join voto.equipo e on e.voluntario=v.id where v.festival=$1 group by v.id,e.id order by v.nombre`, [fest, ahora()]),
         revisar: await q(`select e.pase,e.funcion,e.hora,e.motivo,v.nombre,o.titulo from voto.escaneo e join voto.voluntario v on v.id=e.voluntario
           join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra where e.estado='revisar' and f.con is null and o.festival=$1 order by e.hora`, [fest]),
         // Función equivocada: qué escaneó cada quien. A dónde pasaría cada pase, solo de lo elegido: de todos a la vez, un festival grande tumbaba el panel.
@@ -279,7 +284,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     },
     async conteo(fest, f, n) {
       if (!Number.isInteger(n) || n < 0 || n > 99999) return { error: 'número' };
-      if (ahora() >= (await uno('select voto.cierre_general($1) c', [fest])).c) return { error: 'acta cerrada' };
+      const { c } = await uno('select voto.cierre_general($1) c', [fest]); if (c && ahora() >= c) return { error: 'acta cerrada' };
       const r = await uno('update voto.funcion set conteo=$2 where (id=voto.principal($1) or con=voto.principal($1)) and voto.festival_de(id)=$3 returning id', [f, n, fest]);
       if (!r) return { error: 'función' };
       await q(`insert into voto.auditoria(hora,accion,detalle) values($1,'conteo',$2::text::jsonb)`, [ahora(), JSON.stringify({ funcion: f, conteo: n })]);
