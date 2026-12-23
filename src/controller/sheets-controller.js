@@ -24,7 +24,7 @@ import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
-import { screeningPassed, blockDuration, premiereBadgeKey, seCalifica } from '../domain/film.js';
+import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
 // Vivía acá un driver rAF que pisaba radio+opacidad por frame. Medido en device
@@ -344,8 +344,8 @@ export function openPelSheet(title){
   if(_ps) _ps.scrollTop=0;
   _pushSheetState();
   // Metadata consolidada: director · género · año
-  const _yr=f.year?String(f.year):'';const _gnYr=f.genre?_genreEN(f.genre)+(_yr?' · '+_yr:''):_yr;
-  const _metaLine=[f.director||'',_gnYr].filter(Boolean).join(' · ');
+  const {director:_dir,year:_yr}=creditoDe(f);const _gnYr=f.genre?_genreEN(f.genre)+(_yr?' · '+_yr:''):_yr;
+  const _metaLine=[_dir,_gnYr].filter(Boolean).join(' · ');
 
   document.getElementById('pel-sheet-inner').innerHTML=`
     <div class="pel-sheet-header">
