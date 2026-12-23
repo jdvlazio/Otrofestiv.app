@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "directores",
+  "valor": [
+   "Ricardo Coral"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Ricardo Coral"
+  }
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "sinopsis.en",
+  "valor": "Two naive documentary filmmakers decide to venture out and accompany the Cabello family, to discover, on a chaotic trip, why there is no one in the family who would miss the plan next to the river.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Two naive documentary filmmakers decide to venture out and accompany the Cabello family, to discover, on a chaotic trip, why there is no one in the family who would miss the plan next to the river."
+  }
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "xref.tmdb",
+  "valor": 1222560,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "1222560"
+  }
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "xref.letterboxd",
+  "valor": "the-trip-7",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "the-trip-7"
+  }
+ },
+ {
+  "work_id": "w_R4K4GR6SAQ9K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/el-paseo-7.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/el-paseo-7.jpg"
+  }
  }
 ]

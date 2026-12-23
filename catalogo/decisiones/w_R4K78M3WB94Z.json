@@ -12,5 +12,112 @@
   "antes": {
    "itagui-2026": "Después de la muerte de su padre, Alejandro decide rescatar a su madre del manicomio rural donde él cree fue recluida injustamente por su familia cuando él era niño. Determinado con regresar a su madre esquizofrénica a casa. Invitados: Diógenes Cuevas (director) Alberto Cardeño (actor)."
   }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "directores",
+  "valor": [
+   "Diógenes Cuevas"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Diógenes Cuevas"
+  }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Argentina, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "sinopsis.en",
+  "valor": "Alejandro, the youngest of his recently deceased father's two sons, is brimming with anger, upset that his father and older brother have for so long committed his mother to a rural Colombian mental asylum. He's convinced that the place for his schizophrenic mother is at home with her loved ones, not in an institution. While on an unannounced visit, he kidnaps his mother to take her home with him once and for all – but Alejandro is soon overwhelmed by his mother's mental incapacities as they embark on a journey of love and commitment, of emotional and physical extremes.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Alejandro, the youngest of his recently deceased father's two sons, is brimming with anger, upset that his father and older brother have for so long committed his mother to a rural Colombian mental asylum. He's convinced that the place for his schizophrenic mother is at home with her loved ones, not in an institution. While on an unannounced visit, he kidnaps his mother to take her home with him once and for all – but Alejandro is soon overwhelmed by his mother's mental incapacities as they embark on a journey of love and commitment, of emotional and physical extremes."
+  }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "xref.tmdb",
+  "valor": 740536,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "740536"
+  }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "xref.letterboxd",
+  "valor": "a-mother-2022",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "a-mother-2022"
+  }
+ },
+ {
+  "work_id": "w_R4K78M3WB94Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/una-madre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/una-madre.jpg"
+  }
  }
 ]

@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "directores",
+  "valor": [
+   "Joachim Rønning",
+   "Espen Sandberg"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Joachim Rønning, Espen Sandberg"
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "anio",
+  "valor": 2012,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2012"
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "paises",
+  "valor": [
+   "NO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Noruega"
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "generos",
+  "valor": [
+   "Aventura"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Aventura"
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "sinopsis.es",
+  "valor": "El explorador noruego Thor Heyerdahl cruzó el Pacífico en una balsa de madera en 1947, para demostrar que los sudamericanos de antes de Colón podían haber cruzado el mar para instalarse en la Polinesia. Thor, junto a cinco hombres, partió en una travesía épica de 101 días a través de 8.000 kilómetros llenos de tormetas, tiburones y hambre, mientras el resto del mundo aguardaba el resultado del viaje.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "El explorador noruego Thor Heyerdahl cruzó el Pacífico en una balsa de madera en 1947, para demostrar que los sudamericanos de antes de Colón podían haber cruzado el mar para instalarse en la Polinesia. Thor, junto a cinco hombres, partió en una travesía épica de 101 días a través de 8.000 kilómetros llenos de tormetas, tiburones y hambre, mientras el resto del mundo aguardaba el resultado del viaje."
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "sinopsis.en",
+  "valor": "The true story about legendary explorer Thor Heyerdahl and his epic crossing of the Pacific on a balsa wood raft in 1947, in an effort to prove it was possible for South Americans to settle in Polynesia in pre-Columbian times.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "The true story about legendary explorer Thor Heyerdahl and his epic crossing of the Pacific on a balsa wood raft in 1947, in an effort to prove it was possible for South Americans to settle in Polynesia in pre-Columbian times."
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "xref.tmdb",
+  "valor": 70667,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "70667"
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "xref.letterboxd",
+  "valor": "kon-tiki",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "kon-tiki"
+  }
+ },
+ {
+  "work_id": "w_R4K6T4B6EQXW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/kon-tiki-un-viaje-fantastico.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/kon-tiki-un-viaje-fantastico.jpg"
+  }
+ }
+]

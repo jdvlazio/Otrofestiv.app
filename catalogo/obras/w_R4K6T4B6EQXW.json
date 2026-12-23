@@ -3,11 +3,7 @@
  "titulo_original": "Kon-Tiki: un viaje fantástico",
  "anio": 2012,
  "paises": [
-  "DK",
-  "DE",
-  "NO",
-  "SE",
-  "GB"
+  "NO"
  ],
  "directores": [
   "Joachim Rønning",
@@ -22,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/itagui-2026/kon-tiki-un-viaje-fantastico.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 70667,

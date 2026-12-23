@@ -12,5 +12,99 @@
   "antes": {
    "itagui-2026": "Un alcalde corrupto y su ayudante emprenden un viaje en busca de un muerto para inaugurar el recién construido cementerio del pueblo, antes de que finalice su mandato. En el camino son estafados, extorsionados y humillados por los vivos a quienes solo les importa el \"¿Qué gano yo?\" Así que estos dos personajes descubrirán que la corrupción parece impregnar cada casa, cada taller y cada institución en Colombia. Invitados: Alberto Cardeño (actor)."
   }
+ },
+ {
+  "work_id": "w_R4K6GQJWS1TF",
+  "campo": "directores",
+  "valor": [
+   "Jaime Escallón"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Jaime Escallón"
+  }
+ },
+ {
+  "work_id": "w_R4K6GQJWS1TF",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4K6GQJWS1TF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K6GQJWS1TF",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4K6GQJWS1TF",
+  "campo": "xref.tmdb",
+  "valor": 926093,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "926093"
+  }
+ },
+ {
+  "work_id": "w_R4K6GQJWS1TF",
+  "campo": "xref.letterboxd",
+  "valor": "el-pais-mas-feliz-del-mundo",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "el-pais-mas-feliz-del-mundo"
+  }
+ },
+ {
+  "work_id": "w_R4K6GQJWS1TF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/el-pais-mas-feliz-del-mundo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/el-pais-mas-feliz-del-mundo.jpg"
+  }
  }
 ]

@@ -93,5 +93,65 @@
    "itagui-2026": "José Alejandro González traveled the world with a camera, capturing faces, voices, and fleeting encounters with strangers. On one of those trips, while working as a cleaner in a hotel in the north, the camera turned on itself. Habitante was born from that gesture: an intimate logbook made up of personal archives, fragments of travel, and shared silences. Through a sensitive and fragmented montage, the film explores the resonances between the filmmaker's life and those he encountered along the way, revealing common echoes of migration, uprooting, and searching. More than a portrait of the other, Habitante is a question about how we inhabit the world, about the sometimes impossible desire to belong. Between tenderness and discomfort, between observation and self-exploration, the film becomes an emotional diary that, by looking outward, ends up revealing the inner landscape of the filmmaker.",
    "narrarelfuturo-2026": "José Alejandro González traveled the world with a camera, capturing faces, voices, and fleeting encounters with strangers. On one of those trips, while working as a cleaner in a hotel in the north, the camera turned on itself. Habitante was born from that gesture: an intimate logbook made up of personal archives, fragments of travel, and shared silences. Through a sensitive and fragmented montage, the film explores the resonances between the filmmaker's life and those he encountered along the way, revealing common echoes of migration, uprooting, and searching. More than a portrait of the other, Habitante is a question about how we inhabit the world, about the sometimes impossible desire to belong. Between tenderness and discomfort, between observation and self-exploration, the film becomes an emotional diary that, by looking outward, ends up revealing the inner landscape of the filmmaker."
   }
+ },
+ {
+  "work_id": "w_R4HQ9NNQ5PNF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia",
+   "itagui-2026": "Colombia",
+   "narrarelfuturo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HQ9NNQ5PNF",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental",
+   "itagui-2026": "Documental",
+   "narrarelfuturo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HQ9NNQ5PNF",
+  "campo": "xref.tmdb",
+  "valor": 1571285,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1571285",
+   "itagui-2026": "1571285",
+   "narrarelfuturo-2026": "1571285"
+  }
+ },
+ {
+  "work_id": "w_R4HQ9NNQ5PNF",
+  "campo": "xref.letterboxd",
+  "valor": "habitante",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "habitante",
+   "itagui-2026": "habitante",
+   "narrarelfuturo-2026": "habitante"
+  }
  }
 ]

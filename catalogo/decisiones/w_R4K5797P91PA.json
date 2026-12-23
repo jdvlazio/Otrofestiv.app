@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4K5797P91PA",
+  "campo": "directores",
+  "valor": [
+   "Erick Ismael Hernández"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Erick Ismael Hernández"
+  }
+ },
+ {
+  "work_id": "w_R4K5797P91PA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4K5797P91PA",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4K5797P91PA",
+  "campo": "sinopsis.es",
+  "valor": "Eddie es uno de los streamers de videojuegos más populares de internet. Ha construido su carrera bajo una sola regla: nunca aceptar patrocinios que comprometan su libertad creativa. Pero una tragedia familiar y gastos médicos imposibles de afrontar lo obligan a romper su propio código y firmar con una poderosa empresa: Empire Networks. En medio de la desesperación, prueba una aplicación de inteligencia artificial diseñada para comunicarse con entidades del más allá. Lo que comienza como un intento por obtener respuestas se convierte en un error irreversible: Eddie abre un portal a Asmodeo, uno de los demonios más antiguos y peligrosos de la mitología. Como parte de su contrato, Eddie y su equipo deben completar The Nation desde un cuartel militar abandonado: un videojuego de terror bélico. Pero al quedar atrapados en su interior, descubren la verdad: The Nation no es solo un videojuego.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Eddie es uno de los streamers de videojuegos más populares de internet. Ha construido su carrera bajo una sola regla: nunca aceptar patrocinios que comprometan su libertad creativa. Pero una tragedia familiar y gastos médicos imposibles de afrontar lo obligan a romper su propio código y firmar con una poderosa empresa: Empire Networks. En medio de la desesperación, prueba una aplicación de inteligencia artificial diseñada para comunicarse con entidades del más allá. Lo que comienza como un intento por obtener respuestas se convierte en un error irreversible: Eddie abre un portal a Asmodeo, uno de los demonios más antiguos y peligrosos de la mitología. Como parte de su contrato, Eddie y su equipo deben completar The Nation desde un cuartel militar abandonado: un videojuego de terror bélico. Pero al quedar atrapados en su interior, descubren la verdad: The Nation no es solo un videojuego."
+  }
+ },
+ {
+  "work_id": "w_R4K5797P91PA",
+  "campo": "xref.tmdb",
+  "valor": 1714254,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "1714254"
+  }
+ },
+ {
+  "work_id": "w_R4K5797P91PA",
+  "campo": "xref.letterboxd",
+  "valor": "the-nation-2026",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "the-nation-2026"
+  }
+ },
+ {
+  "work_id": "w_R4K5797P91PA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/the-nation.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/the-nation.jpg"
+  }
+ }
+]

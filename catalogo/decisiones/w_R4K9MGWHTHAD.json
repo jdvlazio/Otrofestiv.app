@@ -12,5 +12,60 @@
   "vistas": [
    "c8e2bcbfdfb4"
   ]
+ },
+ {
+  "work_id": "w_R4K9MGWHTHAD",
+  "campo": "directores",
+  "valor": [
+   "Luis Fernando Bernal Polo"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Luis Fernando Bernal Polo"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGWHTHAD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGWHTHAD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGWHTHAD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/clave-de-amor.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/clave-de-amor.jpg"
+  }
  }
 ]
