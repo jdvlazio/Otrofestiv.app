@@ -2,15 +2,25 @@
  "id": "w_R4GTPXCGTMGJ",
  "titulo_original": "El monstruo de ningún lado",
  "anio": 2025,
- "paises": [],
+ "paises": [
+  "CO"
+ ],
  "directores": [
   "Juano Gómez"
  ],
+ "sinopsis": {
+  "es": "Un explorador encuentra una criatura que pertenece a otra dimensión en una selva de América Latina.",
+  "en": "An explorer finds a creature from another dimension in a Latin American jungle."
+ },
  "afiche": {
   "archivo": "/assets/fantasofest/corto-el-monstruo.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1736992,
+  "letterboxd": "el-monstruo-de-ningun-lado"
+ },
  "presentaciones": [
   "fantasofest-2026"
  ]

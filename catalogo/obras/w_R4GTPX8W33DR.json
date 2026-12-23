@@ -2,15 +2,25 @@
  "id": "w_R4GTPX8W33DR",
  "titulo_original": "La prueba de los ancestros",
  "anio": 2022,
- "paises": [],
+ "paises": [
+  "CO"
+ ],
  "directores": [
   "Reyson Velasquez"
  ],
+ "sinopsis": {
+  "es": "Berenice, una joven de 23 años, oriunda de un pueblo perdido entre las selvas chocoanas, se ve en la necesidad de buscar una cura para salvar a sus dos hermanos quienes han ingerido accidentalmente una poción mortal, preparada con plantas y guardada bajo llave por su padre.",
+  "en": "Berenice, 23, from a remote village in the Chocó jungle, must find a cure to save her two younger siblings, who accidentally drank a deadly potion made from plants and kept under lock and key by their father."
+ },
  "afiche": {
   "archivo": "/assets/fantasofest/corto-la-prueba.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1736961,
+  "letterboxd": "la-prueba-de-los-ancestros"
+ },
  "presentaciones": [
   "fantasofest-2026"
  ]

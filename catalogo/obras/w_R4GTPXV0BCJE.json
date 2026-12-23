@@ -7,11 +7,19 @@
   "Héctor Tabares Rodríguez",
   "Carolina Martínez Tolosa"
  ],
+ "sinopsis": {
+  "es": "Esta es una historia en la que se encarna el movimiento y las multiplicidades que somos. Los susurradores no son objetos, son la integración de cuerpos, impulsos, acciones y búsquedas. Son personajes que cuestionan las lógicas del tiempo, consumo y el consumo del tiempo (rapidez, producción, institución, acumulación...).",
+  "en": "A story that embodies movement and the multiplicities we are. The whisperers are not objects: they are the integration of bodies, impulses, actions and searches. They are characters who question the logic of time, consumption and the consumption of time (speed, production, institution, accumulation…)."
+ },
  "afiche": {
   "archivo": "/assets/fantasofest/corto-mutante.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1736996,
+  "letterboxd": "mutante-2022"
+ },
  "presentaciones": [
   "fantasofest-2026"
  ]

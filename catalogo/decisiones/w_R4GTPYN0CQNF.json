@@ -1,0 +1,78 @@
+[
+ {
+  "work_id": "w_R4GTPYN0CQNF",
+  "campo": "directores",
+  "valor": [
+   "Vera Porcel",
+   "Rocío Vazquez",
+   "Belén Macua",
+   "Juana Russo",
+   "Anabella Bergoglio",
+   "Agustina Macua",
+   "Alejandro Lagos",
+   "Brayant Manrique",
+   "Emilio López"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Vera Porcel, Rocío Vazquez, Belén Macua, Juana Russo, Anabella Bergoglio, Agustina Macua, Alejandro Lagos, Brayant Manrique, Emilio López"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYN0CQNF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYN0CQNF",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYN0CQNF",
+  "campo": "xref.letterboxd",
+  "valor": "policia-depravado",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "policia-depravado"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYN0CQNF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/corto-policia-depravado.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-policia-depravado.jpg"
+  }
+ }
+]
