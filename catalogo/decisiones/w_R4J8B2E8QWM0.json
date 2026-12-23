@@ -1,6 +1,6 @@
 [
  {
-  "work_id": "w_R4NEB16PTEXR",
+  "work_id": "w_R4J8B2E8QWM0",
   "campo": "xref.tmdb",
   "valor": 1753835,
   "motivo": "la lleva su página de Letterboxd; dirección comprobada contra TMDB",
@@ -9,7 +9,7 @@
   "fuente": "https://letterboxd.com/film/el-mejor-chocolate-del-mundo/"
  },
  {
-  "work_id": "w_R4NEB16PTEXR",
+  "work_id": "w_R4J8B2E8QWM0",
   "campo": "sinopsis.es",
   "valor": "Una periodista vuelve a su pueblo, devastado por la guerra, para escribir sobre un concurso de cacao. Allí redescubre su pasado y encuentra una oportunidad de redención en el hermano de su primer amor, que fue asesinado.",
   "motivo": "de su ficha de TMDB; verificada por otro agente",
@@ -18,7 +18,7 @@
   "fuente": "https://www.themoviedb.org/movie/1753835"
  },
  {
-  "work_id": "w_R4NEB16PTEXR",
+  "work_id": "w_R4J8B2E8QWM0",
   "campo": "directores",
   "valor": [
    "John Agudelo Suárez"
@@ -26,5 +26,23 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4J8B2E8QWM0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/tmdb-1753835.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "obras juntadas: afiche oficial de TMDB 1753835, ya en el repo",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/tmdb-1753835.jpg",
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/zcCPJDt2hErBD6oZ6kHTcN46XKi.jpg"
+  },
+  "vistas": [
+   "https://image.tmdb.org/t/p/w500/zcCPJDt2hErBD6oZ6kHTcN46XKi.jpg"
+  ]
  }
 ]

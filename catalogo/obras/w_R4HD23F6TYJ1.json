@@ -1,6 +1,6 @@
 {
  "id": "w_R4HD23F6TYJ1",
- "titulo_original": "Winter Blumen Garten",
+ "titulo_original": "Invierno Flores Jardín",
  "anio": 2026,
  "paises": [
   "AT",
@@ -9,15 +9,32 @@
  "directores": [
   "Sara Piñeros Cortés"
  ],
+ "aliases": [
+  {
+   "titulo": "Winter Blumen Garten",
+   "tipo": "festival"
+  },
+  {
+   "titulo": "Winter Flowers Garden",
+   "idioma": "en",
+   "tipo": "traduccion"
+  }
+ ],
  "sinopsis": {
   "es": "Una correspondencia imaginaria con amigas de otros tiempos. La cineasta teje imágenes encontradas y filmadas entre épocas y territorios, donde los sinsabores de la migración, el trabajo material del cine y la cotidianidad crean puentes secretos entre Austria y Colombia, con preguntas sobre el desarraigo y las políticas del archivo.",
   "en": "An imaginary correspondence with friends from other times. The filmmaker weaves found and filmed images across eras and territories, where the hardships of migration, the material work of filmmaking and everyday life create secret bridges between Austria and Colombia, with questions about uprooting and the politics of the archive."
  },
+ "generos": [
+  "Documental"
+ ],
  "afiche": {
-  "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_WINTER_BLUMEN_GARTEN_POSTER_ESP_1%20-%20EXPERIMENTA.jpg?itok=dZG03ssO",
-  "veredicto": "oficial-festival"
+  "archivo": "/assets/midbo-2026/invierno-flores-jardin.jpg",
+  "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1655475,
+  "letterboxd": "winter-flowers-garden"
+ },
  "versiones": [
   {
    "etiqueta": "27 min",
@@ -25,6 +42,7 @@
   }
  ],
  "presentaciones": [
-  "ficci-65"
+  "ficci-65",
+  "midbo-2026"
  ]
 }

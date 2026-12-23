@@ -1557,7 +1557,13 @@
      "synopsis_en": "Ayla wakes up in a mountainous landscape, surrounded only by vegetation and a river. Driven by curiosity and a desire to get to know the place, she goes on a journey of discovery and diving. As she discovers where she is, she also discovers herself.",
      "genre": "Animación",
      "lbSlug": "how-a-river-is-born",
-     "tmdb_id": 1432332
+     "tmdb_id": 1432332,
+     "title_en": "How a River Is Born",
+     "_src": {
+      "heredado": {
+       "title_en": "catálogo w_FYY029D75X7Z (anibia-2026, ficci-65)"
+      }
+     }
     },
     {
      "title": "Taxi Moto",
@@ -1782,13 +1788,15 @@
      "_src": {
       "heredado": {
        "genre": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)",
-       "lbSlug": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)"
+       "lbSlug": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)",
+       "title_en": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)"
       }
      },
      "lbSlug": "the-devils-throat",
      "director": "Mateo Ramírez",
      "year": 2026,
-     "tmdb_id": 1641446
+     "tmdb_id": 1641446,
+     "title_en": "The Devil’s Throat"
     },
     {
      "title": "Las formas de la magia",
@@ -3246,15 +3254,27 @@
      "title": "Winter Blumen Garten",
      "country": "Austria, Colombia",
      "duration": "27 min",
-     "posterSource": "custom",
-     "poster": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_WINTER_BLUMEN_GARTEN_POSTER_ESP_1%20-%20EXPERIMENTA.jpg?itok=dZG03ssO",
+     "posterSource": "oficial",
+     "poster": "/assets/midbo-2026/invierno-flores-jardin.jpg",
      "work_id": "w_R4HD23F6TYJ1",
      "flags": "🇦🇹🇨🇴",
      "synopsis": "Una correspondencia imaginaria con amigas de otros tiempos. La cineasta teje imágenes encontradas y filmadas entre épocas y territorios, donde los sinsabores de la migración, el trabajo material del cine y la cotidianidad crean puentes secretos entre Austria y Colombia, con preguntas sobre el desarraigo y las políticas del archivo.",
      "synopsis_lang": "es",
      "director": "Sara Piñeros Cortés",
      "year": 2026,
-     "synopsis_en": "An imaginary correspondence with friends from other times. The filmmaker weaves found and filmed images across eras and territories, where the hardships of migration, the material work of filmmaking and everyday life create secret bridges between Austria and Colombia, with questions about uprooting and the politics of the archive."
+     "synopsis_en": "An imaginary correspondence with friends from other times. The filmmaker weaves found and filmed images across eras and territories, where the hardships of migration, the material work of filmmaking and everyday life create secret bridges between Austria and Colombia, with questions about uprooting and the politics of the archive.",
+     "genre": "Documental",
+     "_src": {
+      "heredado": {
+       "genre": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)",
+       "title_en": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)",
+       "lbSlug": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)",
+       "tmdb_id": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)"
+      }
+     },
+     "title_en": "Winter Flowers Garden",
+     "lbSlug": "winter-flowers-garden",
+     "tmdb_id": 1655475
     }
    ],
    "id": "f_75f2a70bca"
@@ -4040,15 +4060,25 @@
    "day_order": 3,
    "is_cortos": false,
    "film_list": [],
-   "synopsis": "La memoria del hogar sigue imaginando un territorio ahora inalcanzable. Con filmaciones caseras, archivos familiares e imágenes que se abren a lo espectral, la obra crea un terreno de fabulación donde los seres queridos y la casa pueden reaparecer. Un relato coral que une la memoria familiar con la historia reciente de la violencia en Colombia.",
+   "synopsis": "El hogar ha desaparecido; la casa fue paraíso y también infierno. Aunque la guerra intentó destruirlo todo, la familia intenta volver. Entre anhelos y pesadillas crean un refugio con su comunidad y regresan a la casa grande, el parque de la infancia, ahora habitado por seres fantásticos y espectros, donde buscan conjurar un abrazo.",
    "director": "Deimer Quintero Vertel",
    "year": 2026,
-   "synopsis_en": "The memory of home keeps imagining a territory now out of reach. With home movies, family archives, and images that open up to the spectral, the documentary creates a realm of fabulation where loved ones and the house can reappear. An ensemble narrative intertwining family memory with the recent history of violence in Colombia.",
+   "synopsis_en": "Home is gone; the house was paradise and also hell. Though the war tried to destroy everything, the family tries to return. Between longing and nightmare they build a refuge with their community and make it back to the big house, the playground of childhood, now inhabited by fantastical beings and spectres, where they try to conjure an embrace.",
    "synopsis_lang": "es",
    "posterSource": "tmdb",
-   "poster": "https://image.tmdb.org/t/p/w185/sek5YZDIguocEvkRAaCcPb5wKW2.jpg",
-   "work_id": "w_R4HEVSX82BPY",
-   "id": "f_e569ead850"
+   "poster": "https://image.tmdb.org/t/p/w500/sek5YZDIguocEvkRAaCcPb5wKW2.jpg",
+   "work_id": "w_R4FA9W7P4RY6",
+   "id": "f_e569ead850",
+   "genre": "Documental",
+   "_src": {
+    "heredado": {
+     "genre": "catálogo w_R4FA9W7P4RY6 (cinemancia-2026, ficci-65, ficdeh-2026, ficma-2026, mamut-2026, midbo-2026)",
+     "lbSlug": "catálogo w_R4FA9W7P4RY6 (cinemancia-2026, ficci-65, ficdeh-2026, ficma-2026, mamut-2026, midbo-2026)",
+     "tmdb_id": "catálogo w_R4FA9W7P4RY6 (cinemancia-2026, ficci-65, ficdeh-2026, ficma-2026, mamut-2026, midbo-2026)"
+    }
+   },
+   "lbSlug": "our-home-was-buried-in-a-land-we-could-never",
+   "tmdb_id": 1663181
   },
   {
    "title": "Se Eu Fosse Vivo… Vivia",
@@ -4128,7 +4158,13 @@
      "synopsis_en": "Ayla wakes up in a mountainous landscape, surrounded only by vegetation and a river. Driven by curiosity and a desire to get to know the place, she goes on a journey of discovery and diving. As she discovers where she is, she also discovers herself.",
      "genre": "Animación",
      "lbSlug": "how-a-river-is-born",
-     "tmdb_id": 1432332
+     "tmdb_id": 1432332,
+     "title_en": "How a River Is Born",
+     "_src": {
+      "heredado": {
+       "title_en": "catálogo w_FYY029D75X7Z (anibia-2026, ficci-65)"
+      }
+     }
     },
     {
      "title": "Taxi Moto",
@@ -4782,13 +4818,15 @@
      "_src": {
       "heredado": {
        "genre": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)",
-       "lbSlug": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)"
+       "lbSlug": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)",
+       "title_en": "catálogo w_R4HBN9AY1HWQ (bogoshorts-2026, cinetoro-2026, ficci-65)"
       }
      },
      "lbSlug": "the-devils-throat",
      "director": "Mateo Ramírez",
      "year": 2026,
-     "tmdb_id": 1641446
+     "tmdb_id": 1641446,
+     "title_en": "The Devil’s Throat"
     },
     {
      "title": "Las formas de la magia",
@@ -6153,15 +6191,27 @@
      "title": "Winter Blumen Garten",
      "country": "Austria, Colombia",
      "duration": "27 min",
-     "poster": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_WINTER_BLUMEN_GARTEN_POSTER_ESP_1%20-%20EXPERIMENTA.jpg?itok=dZG03ssO",
-     "posterSource": "custom",
+     "poster": "/assets/midbo-2026/invierno-flores-jardin.jpg",
+     "posterSource": "oficial",
      "work_id": "w_R4HD23F6TYJ1",
      "flags": "🇦🇹🇨🇴",
      "synopsis": "Una correspondencia imaginaria con amigas de otros tiempos. La cineasta teje imágenes encontradas y filmadas entre épocas y territorios, donde los sinsabores de la migración, el trabajo material del cine y la cotidianidad crean puentes secretos entre Austria y Colombia, con preguntas sobre el desarraigo y las políticas del archivo.",
      "synopsis_lang": "es",
      "director": "Sara Piñeros Cortés",
      "year": 2026,
-     "synopsis_en": "An imaginary correspondence with friends from other times. The filmmaker weaves found and filmed images across eras and territories, where the hardships of migration, the material work of filmmaking and everyday life create secret bridges between Austria and Colombia, with questions about uprooting and the politics of the archive."
+     "synopsis_en": "An imaginary correspondence with friends from other times. The filmmaker weaves found and filmed images across eras and territories, where the hardships of migration, the material work of filmmaking and everyday life create secret bridges between Austria and Colombia, with questions about uprooting and the politics of the archive.",
+     "genre": "Documental",
+     "_src": {
+      "heredado": {
+       "genre": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)",
+       "title_en": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)",
+       "lbSlug": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)",
+       "tmdb_id": "catálogo w_R4HD23F6TYJ1 (ficci-65, midbo-2026)"
+      }
+     },
+     "title_en": "Winter Flowers Garden",
+     "lbSlug": "winter-flowers-garden",
+     "tmdb_id": 1655475
     }
    ],
    "id": "f_00581c4c2f"
@@ -7007,15 +7057,25 @@
    "day_order": 5,
    "is_cortos": false,
    "film_list": [],
-   "synopsis": "La memoria del hogar sigue imaginando un territorio ahora inalcanzable. Con filmaciones caseras, archivos familiares e imágenes que se abren a lo espectral, la obra crea un terreno de fabulación donde los seres queridos y la casa pueden reaparecer. Un relato coral que une la memoria familiar con la historia reciente de la violencia en Colombia.",
+   "synopsis": "El hogar ha desaparecido; la casa fue paraíso y también infierno. Aunque la guerra intentó destruirlo todo, la familia intenta volver. Entre anhelos y pesadillas crean un refugio con su comunidad y regresan a la casa grande, el parque de la infancia, ahora habitado por seres fantásticos y espectros, donde buscan conjurar un abrazo.",
    "director": "Deimer Quintero Vertel",
    "year": 2026,
-   "synopsis_en": "The memory of home keeps imagining a territory now out of reach. With home movies, family archives, and images that open up to the spectral, the documentary creates a realm of fabulation where loved ones and the house can reappear. An ensemble narrative intertwining family memory with the recent history of violence in Colombia.",
+   "synopsis_en": "Home is gone; the house was paradise and also hell. Though the war tried to destroy everything, the family tries to return. Between longing and nightmare they build a refuge with their community and make it back to the big house, the playground of childhood, now inhabited by fantastical beings and spectres, where they try to conjure an embrace.",
    "synopsis_lang": "es",
-   "poster": "https://image.tmdb.org/t/p/w185/sek5YZDIguocEvkRAaCcPb5wKW2.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/sek5YZDIguocEvkRAaCcPb5wKW2.jpg",
    "posterSource": "tmdb",
-   "work_id": "w_R4HEVSX82BPY",
-   "id": "f_b58df3dd67"
+   "work_id": "w_R4FA9W7P4RY6",
+   "id": "f_b58df3dd67",
+   "genre": "Documental",
+   "_src": {
+    "heredado": {
+     "genre": "catálogo w_R4FA9W7P4RY6 (cinemancia-2026, ficci-65, ficdeh-2026, ficma-2026, mamut-2026, midbo-2026)",
+     "lbSlug": "catálogo w_R4FA9W7P4RY6 (cinemancia-2026, ficci-65, ficdeh-2026, ficma-2026, mamut-2026, midbo-2026)",
+     "tmdb_id": "catálogo w_R4FA9W7P4RY6 (cinemancia-2026, ficci-65, ficdeh-2026, ficma-2026, mamut-2026, midbo-2026)"
+    }
+   },
+   "lbSlug": "our-home-was-buried-in-a-land-we-could-never",
+   "tmdb_id": 1663181
   },
   {
    "title": "Les Voyageurs",

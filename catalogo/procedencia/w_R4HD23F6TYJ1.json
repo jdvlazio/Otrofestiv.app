@@ -1,6 +1,6 @@
 {
  "titulo_original": {
-  "fuente": "festival:ficci-65,ficci-65",
+  "fuente": "festival:midbo-2026,midbo-2026",
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
@@ -21,6 +21,10 @@
   "motivo": "catálogo oficial de FICCI 65, p. 57",
   "fecha": "2026-11-24"
  },
+ "generos": {
+  "fuente": "festival",
+  "regla": "todos los publicados, del más al menos frecuente"
+ },
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
@@ -32,5 +36,11 @@
   "regla": "decisión",
   "motivo": "catálogo oficial de FICCI 65, p. 57",
   "fecha": "2026-11-24"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "obras juntadas: el afiche que ya publicaba MIDBO (TMDB 1655475)",
+  "fecha": "2026-12-23"
  }
 }
