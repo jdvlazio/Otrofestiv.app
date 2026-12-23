@@ -1,5 +1,5 @@
 // ¿Las pruebas se darían cuenta? Rompe una regla por vez, en una copia, y exige que alguna prueba falle.
-// Uso: node pruebas/mutaciones.mjs [parte del nombre]
+// Uso: node pruebas/mutaciones.mjs [parte del nombre, o 1/3 para la primera de tres tandas]
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { spawn } from 'node:child_process';
 const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-mut-')), E = 'esquema.sql', L = 'limites.sql', N = 'nucleo.mjs', A = 'api.mjs', C = 'programa/convertir.mjs', R = 'programa/reglas.mjs', V = 'programa/revisar.mjs', J = 'web/dominio/jornada.js';
 const roturas = [
@@ -46,7 +46,7 @@ const roturas = [
   ['equipo: coordinar cualquier festival', 'equipo.mjs', "where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador'", "where $1::text is not null and e.correo_norm=$2 and e.rol='coordinador'"],
   ['equipo: un voluntario que coordina', 'equipo.mjs', "and e.correo_norm=$2 and e.rol='coordinador' and voto", "and e.correo_norm=$2 and voto"],
   ['equipo: aceptar la cuenta de demostración', 'equipo.mjs', "if (!c || c === DEMO) return { roles: [] };", "if (!c) return { roles: [] };"],
-].filter(r => r[0].includes(process.argv[2] ?? ''));
+].filter((r, i) => { const [, n, de] = /^(\d)\/(\d)$/.exec(process.argv[2] ?? '') ?? []; return n ? i % de === n - 1 : r[0].includes(process.argv[2] ?? ''); });
 // Primero, sin romper nada: si algo ya falla, cualquier rotura parecería detectada.
 roturas.unshift(['sin romper nada', E, '', '']);
 const correr = async ([nombre, archivo, de, a], i) => {

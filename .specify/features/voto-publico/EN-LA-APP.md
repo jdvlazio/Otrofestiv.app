@@ -63,3 +63,12 @@ Sin verificar: cámara, guardar el acta y uso sin conexión en teléfonos reales
 ## Textos por aprobar
 
 Asistente · Coordinador · Voluntario · Email · Invitar · «Todavía no entró» · «Van a aparecer acá cuando tengamos el programa. Ya podés invitar voluntarios.»
+
+## Dar de alta a quien coordina (Otrofestiv)
+Desde `prototipo/`: `node alta.mjs crear <id> "<nombre>"` (el id que va a tener el festival en la app), `node alta.mjs sumar <id> <email>`,
+`node alta.mjs` para ver quién entró, `node alta.mjs quitar <id> <email>`. No se envía correo: hay que avisarle. El email es el de su cuenta
+de Otrofestiv. Tiene 14 días para el primer ingreso; si se le pasan, se lo vuelve a sumar.
+
+## Orden para publicar
+1. Migración `migracion-equipo.sql`. 2. Función `voto`. 3. PR de la app. 4. Páginas de `voto.otrofestiv.app`. Volver atrás: revertir el PR y
+desplegar la función anterior; la base se deja como está.
