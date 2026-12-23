@@ -9,5 +9,20 @@
   "antes": {
    "tiff-2026": "The latest from Oscar-nominated director John Madden (Shakespeare in Love) stars Oscar nominee Laura Linney (TIFF ’08’s The Savages) and Rhys Ifans (TIFF ’23’s Mother Couch) as strangers whose lives become entwined when both are diagnosed with Parkinson disease."
   }
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tiff-2026/tmdb-1567265.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1567265 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tiff-2026": "/assets/tiff-2026/tmdb-1567265.jpg"
+  },
+  "vistas": []
  }
 ]

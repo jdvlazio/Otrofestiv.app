@@ -27,5 +27,20 @@
   },
   "fuente": "https://tribecafilm.com/films/getar-hero-2026",
   "titulo": "Getar Hero"
+ },
+ {
+  "work_id": "w_R4QPXBMVS4XY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tribeca-2026/tmdb-1702555.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1702555 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tribeca-2026": "/assets/tribeca-2026/tmdb-1702555.jpg"
+  },
+  "vistas": []
  }
 ]
