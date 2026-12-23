@@ -7123,11 +7123,11 @@
  "w_R4KDDV9T1SQQ": {
   "comprobado": "máquina: TMDB 1794426",
   "contra": "https://www.themoviedb.org/movie/1794426",
-  "fecha": "2026-11-25",
-  "huella": "40005aa24216",
-  "redacta": "festival",
+  "fecha": "2026-12-23",
+  "huella": "641ea6801f61",
+  "redacta": "Claude (sesión de datos)",
   "veredicto": "fiel",
-  "verifica": "primera lectura"
+  "verifica": "agente verificador independiente (sinopsis-corta)"
  },
  "w_R4KECG7X4Y9H": {
   "comprobado": "máquina: fuentes/jardin-2026/en-todo-y-en-nada.html",
@@ -7299,6 +7299,15 @@
   "redacta": "onboarding",
   "veredicto": "fiel",
   "verifica": "verificador + segundo lector 26 nov"
+ },
+ "w_R4MPRDCCCTKK": {
+  "comprobado": "máquina: https://narrarelfuturo.com/programa-2026/6-de-diciembre/",
+  "contra": "https://narrarelfuturo.com/programa-2026/6-de-diciembre/",
+  "fecha": "2026-12-23",
+  "huella": "1c91df56db50",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente (sinopsis-corta)"
  },
  "w_R4MQS6F8FRJP": {
   "comprobado": "máquina: TMDB 80324",
