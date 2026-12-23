@@ -58,5 +58,48 @@
    "narrarelfuturo-2026": "Documental, Experimental",
    "siembrafest-2026": "Documental"
   }
+ },
+ {
+  "work_id": "w_R4MPRDCCCTKK",
+  "campo": "sinopsis.es",
+  "valor": "Mientras busca archivos familiares en casa de su madre, Martha, para un proyecto académico, Moss descubre entre documentos, películas y fotos antiguas un secreto irreparable: su familia está ligada a la Masacre de las Bananeras en Colombia. Al chocar con su madre, cuestiona su relación y el papel del imperialismo estadounidense en diversos países.",
+  "motivo": "condensada a ≤350 desde la sinopsis del festival; revisada por un verificador independiente",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "antes": {
+   "narrarelfuturo-2026": "Mientras busca archivos familiares en casa de su madre, Martha, para un proyecto académico, Moss descubre —entre documentos, películas antiguas y fotografías— un secreto familiar irreparable: su familia está vinculada a la Masacre de las Bananeras en Colombia. Al entrar en conflicto con su madre, Moss cuestiona la relación entre ambas y el papel del imperialismo estadounidense en diversos países."
+  },
+  "vistas": [
+   "f11337366cfb"
+  ],
+  "anteriores": [
+   {
+    "valor": "Mientras busca archivos familiares en casa de su madre, Martha, para un proyecto académico, Moss descubre entre documentos, películas antiguas y fotografías un secreto irreparable: su familia está vinculada a la Masacre de las Bananeras en Colombia. Al chocar con su madre, cuestiona su relación y el papel del imperialismo estadounidense en diversos países.",
+    "motivo": "condensada a ≤350 desde la sinopsis del festival; revisada por un verificador independiente",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)",
+    "vistas": [
+     "f11337366cfb"
+    ]
+   },
+   {
+    "valor": "Mientras busca archivos familiares en casa de su madre, Martha, para un proyecto académico, Moss descubre entre documentos, películas y fotografías antiguas un secreto irreparable: su familia está ligada a la Masacre de las Bananeras en Colombia. Al chocar con su madre, cuestiona su relación y el papel del imperialismo estadounidense en diversos países.",
+    "motivo": "condensada a ≤350 desde la sinopsis del festival; revisada por un verificador independiente",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)",
+    "vistas": [
+     "f11337366cfb"
+    ]
+   }
+  ]
+ },
+ {
+  "work_id": "w_R4MPRDCCCTKK",
+  "campo": "sinopsis.en",
+  "valor": "While searching for family archives at her mother Martha's house for an academic project, Moss discovers among documents, old films and photographs an irreparable secret: her family is linked to the Banana Massacre in Colombia. Clashing with her mother, Moss questions their relationship and the role of US imperialism in several countries.",
+  "motivo": "traducción de la sinopsis en español; revisada por un verificador independiente",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "antes": {}
  }
 ]

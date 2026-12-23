@@ -55,5 +55,28 @@
    "jardin-2026": "Documental",
    "midbo-2026": "Documental"
   }
+ },
+ {
+  "work_id": "w_R4KDDV9T1SQQ",
+  "campo": "sinopsis.es",
+  "valor": "La lucha política del movimiento afrocolombiano por ser reconocido como parte del país, contada por el hijo de Carlos Rua, uno de sus líderes. El director recorre los pasos de su padre junto a compañeras y compañeros que aún viven, y recuerda la Constituyente, la titulación de tierras y el valor del apoyo mutuo: la alianza, la tonga y el ubuntú.",
+  "motivo": "condensada a ≤350 desde la sinopsis del festival; revisada por un verificador independiente",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "antes": {
+   "midbo-2026": "Es una historia de la lucha política del movimiento afro colombiano para ser reconocido como parte del país. Es un viaje realizado por el hijo de uno de los líderes del movimiento Carlos Rua. El director recorre los pasos de su padre conversando con algunos de sus compañeros y compañeras que aún están con vida. Las conversaciones recuerdan La Constituyente en Colombia, la titulación de tierras y la importancia del apoyo mutuo, la alianza, la tonga, y el ubuntú."
+  },
+  "vistas": [
+   "99aaa857c3f1"
+  ]
+ },
+ {
+  "work_id": "w_R4KDDV9T1SQQ",
+  "campo": "sinopsis.en",
+  "valor": "The political struggle of the Afro-Colombian movement to be recognized as part of the country, told by the son of Carlos Rua, one of its leaders. The director retraces his father's steps with fellow activists who are still alive, recalling the Constituent Assembly, land titling and the value of mutual support: alliance, the tonga and ubuntu.",
+  "motivo": "traducción de la sinopsis en español; revisada por un verificador independiente",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "antes": {}
  }
 ]
