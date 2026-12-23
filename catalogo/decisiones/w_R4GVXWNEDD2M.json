@@ -43,5 +43,87 @@
    "festicinerio-2026": "Carmen lives with her grandmother Clara in La Pópala and is curious about the object her grandmother secretly gazes at every night. One night she opens the box and releases a sphere of light, unaware that this will attract dark forces that once terrorized the town.",
    "ficcali-2026": "Carmen lives with her grandmother Clara in La Pópala and is curious about the object her grandmother secretly gazes at every night. One night she opens the box and releases a sphere of light, unaware that this will attract dark forces that once terrorized the town."
   }
+ },
+ {
+  "work_id": "w_R4GVXWNEDD2M",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026",
+   "ficcali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GVXWNEDD2M",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia",
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4GVXWNEDD2M",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Animación",
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4GVXWNEDD2M",
+  "campo": "sinopsis.es",
+  "valor": "Carmen vive con su abuela Clara en La Pópala y siente curiosidad por el objeto que su abuela observa en secreto cada noche. Una noche decide abrir la caja y libera una esfera de luz, sin saber que esta acción atraerá fuerzas oscuras que alguna vez aterrorizaron al pueblo.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Carmen vive con su abuela Clara en La Pópala y siente curiosidad por el objeto que su abuela observa en secreto cada noche. Una noche decide abrir la caja y libera una esfera de luz, sin saber que esta acción atraerá fuerzas oscuras que alguna vez aterrorizaron al pueblo.",
+   "ficcali-2026": "Carmen vive con su abuela Clara en La Pópala y siente curiosidad por el objeto que su abuela observa en secreto cada noche. Una noche decide abrir la caja y libera una esfera de luz, sin saber que esta acción atraerá fuerzas oscuras que alguna vez aterrorizaron al pueblo."
+  }
+ },
+ {
+  "work_id": "w_R4GVXWNEDD2M",
+  "campo": "xref.tmdb",
+  "valor": 1791681,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1791681",
+   "ficcali-2026": "1791681"
+  }
+ },
+ {
+  "work_id": "w_R4GVXWNEDD2M",
+  "campo": "xref.letterboxd",
+  "valor": "boato",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "boato",
+   "ficcali-2026": "boato"
+  }
  }
 ]

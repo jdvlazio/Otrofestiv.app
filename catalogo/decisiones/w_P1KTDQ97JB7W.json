@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "directores",
+  "valor": [
+   "Alexei Gudiño"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Alexei Gudiño"
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "sinopsis.es",
+  "valor": "Antonio, terco en sus sueños, cuenta sus sueños entre calles blancas y negras y recuerdos en color, mientras descubre por qué los soñadores prefieren dormir antes que estar despiertos.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Antonio, terco en sus sueños, cuenta sus sueños entre calles blancas y negras y recuerdos en color, mientras descubre por qué los soñadores prefieren dormir antes que estar despiertos."
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "sinopsis.en",
+  "valor": "Antonio, stubbornly clinging to his dreams, recounts his aspirations amidst black and white streets and colorful memories, while discovering why dreamers prefer to sleep rather than be awake.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Antonio, stubbornly clinging to his dreams, recounts his aspirations amidst black and white streets and colorful memories, while discovering why dreamers prefer to sleep rather than be awake."
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "xref.tmdb",
+  "valor": 1804314,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1804314"
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "xref.letterboxd",
+  "valor": "i-dreamed-i-was-playing-the-drums",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "i-dreamed-i-was-playing-the-drums"
+  }
+ },
+ {
+  "work_id": "w_P1KTDQ97JB7W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/sone-que-tocaba-la-bateria.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/sone-que-tocaba-la-bateria.jpg"
+  }
+ }
+]

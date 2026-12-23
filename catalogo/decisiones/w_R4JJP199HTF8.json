@@ -77,5 +77,64 @@
    "cinetoro-2026": "The Dance of Chaos is an experimental animated short film that translates Gabrielle Roth's Five Rhythms theory into an abstract audiovisual experience. Through movement and sound design, the animation replaces the physical body to take viewers on a sensory journey that traverses different rhythms until reaching a state of contained chaos. The short film immerses the viewer in a sensory experience that invites them to feel and let themselves be carried away by the rhythm as a guide to interpretation.",
    "festicinerio-2026": "The Dance of Chaos is an experimental animated short film that translates Gabrielle Roth's Five Rhythms theory into an abstract audiovisual experience. Through movement and sound design, the animation replaces the physical body to take viewers on a sensory journey that traverses different rhythms until reaching a state of contained chaos. The short film immerses the viewer in a sensory experience that invites them to feel and let themselves be carried away by the rhythm as a guide to interpretation."
   }
+ },
+ {
+  "work_id": "w_R4JJP199HTF8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025",
+   "festicinerio-2026": "2025",
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JJP199HTF8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Colombia",
+   "festicinerio-2026": "Colombia",
+   "filcmar-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JJP199HTF8",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Animación",
+   "festicinerio-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JJP199HTF8",
+  "campo": "xref.tmdb",
+  "valor": 1791655,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1791655",
+   "festicinerio-2026": "1791655",
+   "filcmar-2026": "1791655"
+  }
  }
 ]

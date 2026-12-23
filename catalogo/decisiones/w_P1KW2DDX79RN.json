@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_P1KW2DDX79RN",
+  "campo": "directores",
+  "valor": [
+   "Sebastián Montiel"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Sebastián Montiel"
+  }
+ },
+ {
+  "work_id": "w_P1KW2DDX79RN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_P1KW2DDX79RN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_P1KW2DDX79RN",
+  "campo": "sinopsis.es",
+  "valor": "Explora la vida y obra del artista visual abstracto colombo-canadiense Carlos Delgado, desde su herencia indígena, el ritual y el Carnaval del Diablo de Riosucio.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Explora la vida y obra del artista visual abstracto colombo-canadiense Carlos Delgado, desde su herencia indígena, el ritual y el Carnaval del Diablo de Riosucio."
+  }
+ },
+ {
+  "work_id": "w_P1KW2DDX79RN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/simplicity-of-chaos.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/simplicity-of-chaos.jpg"
+  }
+ }
+]

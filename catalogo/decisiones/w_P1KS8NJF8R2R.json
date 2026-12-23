@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_P1KS8NJF8R2R",
+  "campo": "directores",
+  "valor": [
+   "Juan David Correa"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Juan David Correa"
+  }
+ },
+ {
+  "work_id": "w_P1KS8NJF8R2R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_P1KS8NJF8R2R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/tentado-de-difunto.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/popayan-2026/tentado-de-difunto.jpg"
+  }
+ }
+]

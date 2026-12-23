@@ -45,5 +45,89 @@
    "anibia-2026": "On a starry night in the city, the calm is broken by the sudden appearance of Blub, a dark being who strips the world of its color. But hope stands in his way when Romu, the boy superhero, challenges him.",
    "festicinerio-2026": "On a starry night in the city, the calm is broken by the sudden appearance of Blub, a dark being who strips the world of its color. But hope stands in his way when Romu, the boy superhero, challenges him."
   }
+ },
+ {
+  "work_id": "w_FYY6RS1SNM4M",
+  "campo": "directores",
+  "valor": [
+   "Andrés Julián Yepes"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Andrés Julián Yepes",
+   "festicinerio-2026": "Andrés Julián Yepes"
+  }
+ },
+ {
+  "work_id": "w_FYY6RS1SNM4M",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026",
+   "festicinerio-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYY6RS1SNM4M",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia",
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6RS1SNM4M",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación",
+   "festicinerio-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYY6RS1SNM4M",
+  "campo": "xref.tmdb",
+  "valor": 1679074,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1679074",
+   "festicinerio-2026": "1679074"
+  }
+ },
+ {
+  "work_id": "w_FYY6RS1SNM4M",
+  "campo": "xref.letterboxd",
+  "valor": "romu",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "romu",
+   "festicinerio-2026": "romu"
+  }
  }
 ]

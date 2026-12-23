@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_P1KW0HK5CQ7S",
+  "campo": "directores",
+  "valor": [
+   "Daniel Rodriguez"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Daniel Rodriguez"
+  }
+ },
+ {
+  "work_id": "w_P1KW0HK5CQ7S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_P1KW0HK5CQ7S",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_P1KW0HK5CQ7S",
+  "campo": "sinopsis.es",
+  "valor": "Despojo es una experiencia sensorial que expone cómo la violencia se repite sobre los mismos territorios, transformando cuerpos en materia y memoria en silencio. Lo que emerge no es solo un hombre, sino la huella de una humanidad arrancada una y otra vez de su propia tierra.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Despojo es una experiencia sensorial que expone cómo la violencia se repite sobre los mismos territorios, transformando cuerpos en materia y memoria en silencio. Lo que emerge no es solo un hombre, sino la huella de una humanidad arrancada una y otra vez de su propia tierra."
+  }
+ }
+]

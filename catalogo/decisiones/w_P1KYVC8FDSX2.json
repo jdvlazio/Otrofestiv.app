@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_P1KYVC8FDSX2",
+  "campo": "directores",
+  "valor": [
+   "Ana Bolena Meléndez",
+   "Manuel Vélez-Arboleda"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Ana Bolena Meléndez, Manuel Vélez-Arboleda"
+  }
+ },
+ {
+  "work_id": "w_P1KYVC8FDSX2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_P1KYVC8FDSX2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_P1KYVC8FDSX2",
+  "campo": "sinopsis.es",
+  "valor": "Un documental de Revolución Roja sobre pobreza menstrual, dignidad y las mujeres que están transformando esta realidad en Colombia.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Un documental de Revolución Roja sobre pobreza menstrual, dignidad y las mujeres que están transformando esta realidad en Colombia."
+  }
+ },
+ {
+  "work_id": "w_P1KYVC8FDSX2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/sangre-invisible.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/sangre-invisible.jpg"
+  }
+ }
+]

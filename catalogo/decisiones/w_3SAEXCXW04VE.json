@@ -1,0 +1,28 @@
+[
+ {
+  "work_id": "w_3SAEXCXW04VE",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_3SAEXCXW04VE",
+  "campo": "sinopsis.es",
+  "valor": "Del dossier de cortometrajes por Palestina de Cine x Palestina, que FESTICINERIO programa un corto por día con una reflexión colectiva. Realización colectiva, Santiago de Chile, 2025. 107 segundos.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Del dossier de cortometrajes por Palestina de Cine x Palestina, que FESTICINERIO programa un corto por día con una reflexión colectiva. Realización colectiva, Santiago de Chile, 2025. 107 segundos."
+  }
+ }
+]
