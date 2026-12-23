@@ -135,5 +135,52 @@
     "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=168"
    }
   ]
+ },
+ {
+  "work_id": "w_R4HEVVDKDN9Y",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Experimental",
+   "ficci-65": "Experimental",
+   "qaff-2026": "Experimental",
+   "siembrafest-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVDKDN9Y",
+  "campo": "xref.tmdb",
+  "valor": 1668923,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1668923",
+   "ficci-65": "1668923",
+   "popayan-2026": "1668923"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVDKDN9Y",
+  "campo": "xref.letterboxd",
+  "valor": "la-tinaja",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "la-tinaja",
+   "ficci-65": "la-tinaja",
+   "popayan-2026": "la-tinaja",
+   "qaff-2026": "la-tinaja",
+   "siembrafest-2026": "la-tinaja"
+  }
  }
 ]

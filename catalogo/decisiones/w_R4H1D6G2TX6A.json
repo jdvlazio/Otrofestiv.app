@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "directores",
+  "valor": [
+   "José Varón"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "José Varón"
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "sinopsis.es",
+  "valor": "El Coloso cuenta la vida y el legado de Freddy Rincón, un gigante del fútbol colombiano que conquistó Brasil con su fuerza y su talento, llenó estadios en España y le dio a su país uno de sus goles más inolvidables, contra Alemania. De sus raíces en Buenaventura a convertirse en símbolo de orgullo nacional, Rincón trascendió la cancha para inspirar a toda una generación. Más que un futbolista, fue un faro de esperanza cuya grandeza sigue viva en la memoria de los colombianos.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "El Coloso cuenta la vida y el legado de Freddy Rincón, un gigante del fútbol colombiano que conquistó Brasil con su fuerza y su talento, llenó estadios en España y le dio a su país uno de sus goles más inolvidables, contra Alemania. De sus raíces en Buenaventura a convertirse en símbolo de orgullo nacional, Rincón trascendió la cancha para inspirar a toda una generación. Más que un futbolista, fue un faro de esperanza cuya grandeza sigue viva en la memoria de los colombianos."
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "sinopsis.en",
+  "valor": "“El Coloso” tells the story of the life and legacy of Freddy Rincón, a giant of Colombian soccer who conquered Brazil with his strength and talent, filled stadiums in Spain, and gave his country one of its most unforgettable goals against Germany. From his roots in Buenaventura to becoming a symbol of national pride, Rincón transcended the soccer field to inspire an entire generation. More than just a soccer player, he was a beacon of hope, whose greatness lives on in the memory of Colombians.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "“El Coloso” tells the story of the life and legacy of Freddy Rincón, a giant of Colombian soccer who conquered Brazil with his strength and talent, filled stadiums in Spain, and gave his country one of its most unforgettable goals against Germany. From his roots in Buenaventura to becoming a symbol of national pride, Rincón transcended the soccer field to inspire an entire generation. More than just a soccer player, he was a beacon of hope, whose greatness lives on in the memory of Colombians."
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "xref.tmdb",
+  "valor": 1566489,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1566489"
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "xref.letterboxd",
+  "valor": "el-coloso",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "el-coloso"
+  }
+ },
+ {
+  "work_id": "w_R4H1D6G2TX6A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/el-coloso.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/el-coloso.jpg"
+  }
+ }
+]

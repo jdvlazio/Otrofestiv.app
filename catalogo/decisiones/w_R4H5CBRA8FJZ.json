@@ -1,0 +1,101 @@
+[
+ {
+  "work_id": "w_R4H5CBRA8FJZ",
+  "campo": "directores",
+  "valor": [
+   "Bernardo Hernández"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Bernardo Hernández",
+   "ficica-2026": "Bernardo Hernández"
+  }
+ },
+ {
+  "work_id": "w_R4H5CBRA8FJZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "ficica-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H5CBRA8FJZ",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "España",
+   "ficica-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4H5CBRA8FJZ",
+  "campo": "sinopsis.es",
+  "valor": "Cuando Asofem está a punto de cerrar por una grave crisis económica, un grupo de usuarios y su monitor deciden embarcarse en una disparatada misión para salvar el centro al que consideran su hogar.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Cuando Asofem está a punto de cerrar por una grave crisis económica, un grupo de usuarios y su monitor deciden embarcarse en una disparatada misión para salvar el centro al que consideran su hogar.",
+   "ficica-2026": "Cuando Asofem está a punto de cerrar por una grave crisis económica, un grupo de usuarios y su monitor deciden embarcarse en una disparatada misión para salvar el centro al que consideran su hogar."
+  }
+ },
+ {
+  "work_id": "w_R4H5CBRA8FJZ",
+  "campo": "xref.tmdb",
+  "valor": 1793999,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1793999",
+   "ficica-2026": "1793999"
+  }
+ },
+ {
+  "work_id": "w_R4H5CBRA8FJZ",
+  "campo": "xref.letterboxd",
+  "valor": "el-bitcoin-de-oro",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "el-bitcoin-de-oro",
+   "ficica-2026": "el-bitcoin-de-oro"
+  }
+ },
+ {
+  "work_id": "w_R4H5CBRA8FJZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/el-bitcoin-de-oro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/el-bitcoin-de-oro.jpg",
+   "ficica-2026": "/assets/ficcali-2026/el-bitcoin-de-oro.jpg"
+  }
+ }
+]

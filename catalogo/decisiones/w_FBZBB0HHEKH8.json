@@ -45,5 +45,76 @@
    "anibia-2026": "Añejo is a story of old men and the links that gather us in a selfish world.",
    "ficcali-2026": "Añejo is a story of old men and the links that gather us in a selfish world."
   }
+ },
+ {
+  "work_id": "w_FBZBB0HHEKH8",
+  "campo": "directores",
+  "valor": [
+   "María Cristina Pérez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "María Cristina Pérez",
+   "ficcali-2026": "María Cristina Pérez"
+  }
+ },
+ {
+  "work_id": "w_FBZBB0HHEKH8",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2014",
+   "ficcali-2026": "2014"
+  }
+ },
+ {
+  "work_id": "w_FBZBB0HHEKH8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia",
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FBZBB0HHEKH8",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación",
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FBZBB0HHEKH8",
+  "campo": "xref.tmdb",
+  "valor": 535612,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "535612",
+   "ficcali-2026": "535612"
+  }
  }
 ]

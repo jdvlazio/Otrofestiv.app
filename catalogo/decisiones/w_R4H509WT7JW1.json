@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4H509WT7JW1",
+  "campo": "directores",
+  "valor": [
+   "Iván Darío Vernaza"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Iván Darío Vernaza"
+  }
+ },
+ {
+  "work_id": "w_R4H509WT7JW1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H509WT7JW1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H509WT7JW1",
+  "campo": "sinopsis.es",
+  "valor": "En el barrio Los Alcázares, de Cali, Dawer x Damper exploran la cotidianidad mediante planos surrealistas. Hablan de ladrillos como soporte, casas por terminar, vidas en construcción, esfuerzo propio y un territorio íntimo que busca ser habitado.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En el barrio Los Alcázares, de Cali, Dawer x Damper exploran la cotidianidad mediante planos surrealistas. Hablan de ladrillos como soporte, casas por terminar, vidas en construcción, esfuerzo propio y un territorio íntimo que busca ser habitado."
+  }
+ }
+]

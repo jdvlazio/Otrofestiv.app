@@ -6,8 +6,8 @@
   "CO"
  ],
  "directores": [
-  "Mariana Rey",
-  "Raquel Páez Guzmán"
+  "Raquel Páez",
+  "Mariana Rey"
  ],
  "sinopsis": {
   "es": "El fin de la sequía explora texturas visuales y sonoras, recorriendo sus materialidades y transformándolas. El camino es guiado por la voz que atraviesa la materia, consolidándose poéticamente en el trayecto mientras juega con la noción de tensión que lentamente se desborona para dar paso al fluir del agua."
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficcali-2026/el-fin-de-la-sequia.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 844182,

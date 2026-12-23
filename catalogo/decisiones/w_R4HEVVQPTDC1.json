@@ -62,5 +62,77 @@
     "quien": "Claude, recomendación (Juan: «sigue con director, año y país»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4HEVVQPTDC1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "ficci-65": "2026",
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVQPTDC1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVQPTDC1",
+  "campo": "sinopsis.en",
+  "valor": "Heroes of the silence is a short film shot by the children of the Morotrwa indigenous community in the Sierra Nevada de Gonawindua. Through their own photographs and videos, they document their lives and their territory, freely choosing what to show.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Heroes of the silence is a short film shot by the children of the Morotrwa indigenous community in the Sierra Nevada de Gonawindua. Through their own photographs and videos, they document their lives and their territory, freely choosing what to show.",
+   "ficci-65": "Heroes of the silence is a short film shot by the children of the Morotrwa indigenous community in the Sierra Nevada de Gonawindua. Through their own photographs and videos, they document their lives and their territory, freely choosing what to show.",
+   "ficdeh-2026": "Heroes of the silence is a short film shot by the children of the Morotrwa indigenous community in the Sierra Nevada de Gonawindua. Through their own photographs and videos, they document their lives and their territory, freely choosing what to show."
+  }
+ },
+ {
+  "work_id": "w_R4HEVVQPTDC1",
+  "campo": "xref.tmdb",
+  "valor": 1668935,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1668935",
+   "ficci-65": "1668935",
+   "ficdeh-2026": "1668935"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVQPTDC1",
+  "campo": "xref.letterboxd",
+  "valor": "heroes-del-silencio",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "heroes-del-silencio",
+   "ficci-65": "heroes-del-silencio",
+   "ficdeh-2026": "heroes-del-silencio"
+  }
  }
 ]

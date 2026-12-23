@@ -1,0 +1,111 @@
+[
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "directores",
+  "valor": [
+   "Estelle Lalisse",
+   "Jade Fort"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Estelle Lalisse, Jade Fort"
+  }
+ },
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "PE",
+   "EC"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia, Perú, Ecuador"
+  }
+ },
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "sinopsis.es",
+  "valor": "Jade y Estelle, dos jóvenes francesas de veintidós años, emprendieron un viaje de tres meses por la Amazonía para conocer a mujeres indígenas de Colombia, Ecuador y Perú, y profundizar en la comprensión del ecofeminismo en los territorios. Gracias a las historias de vida de tres lideresas, el documental explora un movimiento que establece una estrecha relación entre la defensa de la naturaleza y la lucha por los derechos de las mujeres.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Jade y Estelle, dos jóvenes francesas de veintidós años, emprendieron un viaje de tres meses por la Amazonía para conocer a mujeres indígenas de Colombia, Ecuador y Perú, y profundizar en la comprensión del ecofeminismo en los territorios. Gracias a las historias de vida de tres lideresas, el documental explora un movimiento que establece una estrecha relación entre la defensa de la naturaleza y la lucha por los derechos de las mujeres."
+  }
+ },
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "xref.tmdb",
+  "valor": 1793997,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1793997"
+  }
+ },
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "xref.letterboxd",
+  "valor": "ellas-gardiennes-de-lamazonie",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "ellas-gardiennes-de-lamazonie"
+  }
+ },
+ {
+  "work_id": "w_R4GV0VRHJGRW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/ellas-gardiennes-de-l-amazonie.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/ellas-gardiennes-de-l-amazonie.jpg"
+  }
+ }
+]

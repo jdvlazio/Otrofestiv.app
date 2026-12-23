@@ -6,5 +6,19 @@
   "motivo": "en Ficcali va en Animá Ve (muestra de animación); en Villa del Cine es ficción con actores, de Santiago Rincón",
   "fecha": "2026-10-12",
   "quien": "Claude, por encargo de Juan («haz la revisión vos y toma la mejor decisión»)"
+ },
+ {
+  "work_id": "w_R4H8813MMT9F",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
  }
 ]

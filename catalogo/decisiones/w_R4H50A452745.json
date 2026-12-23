@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4H50A452745",
+  "campo": "directores",
+  "valor": [
+   "Juan José Narváez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Juan José Narváez"
+  }
+ },
+ {
+  "work_id": "w_R4H50A452745",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H50A452745",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "US"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4H50A452745",
+  "campo": "sinopsis.es",
+  "valor": "En las playas de Coney Island, un alienígena busca con un detector de metales una cámara que guarda los recuerdos de la vida que dejó atrás al migrar, en un intento ingenuo por recuperar aquello que perdió.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En las playas de Coney Island, un alienígena busca con un detector de metales una cámara que guarda los recuerdos de la vida que dejó atrás al migrar, en un intento ingenuo por recuperar aquello que perdió."
+  }
+ },
+ {
+  "work_id": "w_R4H50A452745",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/reloj.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/reloj.jpg"
+  }
+ }
+]

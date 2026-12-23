@@ -33,5 +33,104 @@
    "biff-2026": "Tras pasar varios años estudiando en Europa, Elsa regresa a Costa Rica para reunirse con su familia. Se encuentra a su hermana menor viviendo sola en la casa familiar, cada vez más distante y retraída, sumergida en un mundo propio. Sus padres, por su parte, están absortos en sus propias vidas. Su padre va de una aventura amorosa a otra, mientras que su madre está enfrascada en la reedición de los poemas eróticos de su juventud, sin que ninguno de los dos comprenda del todo la urgencia de la situación. El regreso de Elsa lleva a las tres mujeres a enfrentarse a lo que, a pesar de todo, aún las une.",
    "ficcali-2026": "Después de años en Europa, Elsa regresa a Costa Rica. Su hermana vive sola en la casa familiar, cada vez más distante y recluida, como si se deslizara hacia un mundo propio. Sus padres están absortos en sus vidas: él va a la deriva en aventuras amorosas y ella está inmersa en la reedición de sus poemas eróticos de juventud. Ninguno comprende la urgencia de la situación. El regreso de Elsa arrastra a las mujeres a una confrontación con aquello que, pese a todo, aún las une. Una cámara vivaz, atenta y fluida muestra tres formas de asumir la vida y la capacidad de compartir dudas y emociones, de apoyarse y cuestionarse, de enfrentar la realidad juntas, cada una a su manera."
   }
+ },
+ {
+  "work_id": "w_R4E07NFWGKKZ",
+  "campo": "directores",
+  "valor": [
+   "Valentina Maurel"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Valentina Maurel",
+   "ficcali-2026": "Valentina Maurel"
+  }
+ },
+ {
+  "work_id": "w_R4E07NFWGKKZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "ficcali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E07NFWGKKZ",
+  "campo": "paises",
+  "valor": [
+   "BE",
+   "FR",
+   "MX"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Bélgica, Francia, México",
+   "ficcali-2026": "Bélgica, Francia, México"
+  }
+ },
+ {
+  "work_id": "w_R4E07NFWGKKZ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "ficcali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E07NFWGKKZ",
+  "campo": "sinopsis.en",
+  "valor": "After years studying in Europe, Elsa returns to Costa Rica to reunite with her family. She finds her younger sister living alone in the family home, growing increasingly distant and reclusive, as if slipping into a world of her own. Their parents, meanwhile, are absorbed in their own lives. Her father drifts through a series of affairs, while her mother is immersed in republishing the erotic poems of her youth, neither fully grasping the urgency of the situation. Elsa’s return draws the three women into a confrontation with what still binds them, despite everything.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "After years studying in Europe, Elsa returns to Costa Rica to reunite with her family. She finds her younger sister living alone in the family home, growing increasingly distant and reclusive, as if slipping into a world of her own. Their parents, meanwhile, are absorbed in their own lives. Her father drifts through a series of affairs, while her mother is immersed in republishing the erotic poems of her youth, neither fully grasping the urgency of the situation. Elsa’s return draws the three women into a confrontation with what still binds them, despite everything.",
+   "ficcali-2026": "After years studying in Europe, Elsa returns to Costa Rica to reunite with her family. She finds her younger sister living alone in the family home, growing increasingly distant and reclusive, as if slipping into a world of her own. Their parents, meanwhile, are absorbed in their own lives. Her father drifts through a series of affairs, while her mother is immersed in republishing the erotic poems of her youth, neither fully grasping the urgency of the situation. Elsa’s return draws the three women into a confrontation with what still binds them, despite everything."
+  }
+ },
+ {
+  "work_id": "w_R4E07NFWGKKZ",
+  "campo": "xref.tmdb",
+  "valor": 1661932,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1661932",
+   "ficcali-2026": "1661932"
+  }
+ },
+ {
+  "work_id": "w_R4E07NFWGKKZ",
+  "campo": "xref.letterboxd",
+  "valor": "forever-your-maternal-animal",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "forever-your-maternal-animal",
+   "ficcali-2026": "forever-your-maternal-animal"
+  }
  }
 ]

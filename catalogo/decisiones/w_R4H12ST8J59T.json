@@ -9,5 +9,97 @@
   "antes": {
    "ficcali-2026": "In this short film, the title of which translates as \"Black Knee\", a team of football players (played by members of the Barrios Unidos Cali team) encounter a pair of skinnydipping hippies out in the fields and steal their transistor radio.  This seems to trigger something in their most legendary player, Jonny Mosquera: a terrible syndrome that makes him literally fall to his knees.  Like La hamaca, Agarrando pueblo, Carne de tu Carne and other films made by Mayolo, this film blends deeply unsettling imagery and lowkey genre filmmaking into an equally unsettling and exhilarating realism."
   }
+ },
+ {
+  "work_id": "w_R4H12ST8J59T",
+  "campo": "directores",
+  "valor": [
+   "Carlos Mayolo"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Carlos Mayolo"
+  }
+ },
+ {
+  "work_id": "w_R4H12ST8J59T",
+  "campo": "anio",
+  "valor": 1975,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1975"
+  }
+ },
+ {
+  "work_id": "w_R4H12ST8J59T",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H12ST8J59T",
+  "campo": "sinopsis.es",
+  "valor": "Un equipo de fútbol, interpretado por jugadores del Barrios Unidos de Cali, se topa en el campo con una pareja de hippies que se bañan desnudos y les roba el radio de transistores. Eso parece desatar algo en su jugador más legendario, Jonny Mosquera: un síndrome terrible que lo hace caer, literalmente, de rodillas.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Un equipo de fútbol, interpretado por jugadores del Barrios Unidos de Cali, se topa en el campo con una pareja de hippies que se bañan desnudos y les roba el radio de transistores. Eso parece desatar algo en su jugador más legendario, Jonny Mosquera: un síndrome terrible que lo hace caer, literalmente, de rodillas."
+  }
+ },
+ {
+  "work_id": "w_R4H12ST8J59T",
+  "campo": "xref.tmdb",
+  "valor": 947607,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "947607"
+  }
+ },
+ {
+  "work_id": "w_R4H12ST8J59T",
+  "campo": "xref.letterboxd",
+  "valor": "rodilla-negra",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "rodilla-negra"
+  }
+ },
+ {
+  "work_id": "w_R4H12ST8J59T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/rodilla-negra.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/rodilla-negra.jpg"
+  }
  }
 ]

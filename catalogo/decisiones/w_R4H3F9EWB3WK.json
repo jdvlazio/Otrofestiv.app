@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "directores",
+  "valor": [
+   "Laura Carvajal"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Laura Carvajal"
+  }
+ },
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "sinopsis.es",
+  "valor": "Valentina y Pilar, dos adolescentes de mundos sociales distintos, viven un hecho violento que las cambia para siempre: rompe las barreras que las separaban y las hace habitar un mismo cuerpo herido.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Valentina y Pilar, dos adolescentes de mundos sociales distintos, viven un hecho violento que las cambia para siempre: rompe las barreras que las separaban y las hace habitar un mismo cuerpo herido."
+  }
+ },
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "sinopsis.en",
+  "valor": "The short film follows Valentina and Pilar, two young teenagers from different socio-cultural contexts who will experience a violent event that will change them forever, breaking the barriers that distance them and making them live in the same wounded body.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "The short film follows Valentina and Pilar, two young teenagers from different socio-cultural contexts who will experience a violent event that will change them forever, breaking the barriers that distance them and making them live in the same wounded body."
+  }
+ },
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "xref.tmdb",
+  "valor": 1392101,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1392101"
+  }
+ },
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "xref.letterboxd",
+  "valor": "hare",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "hare"
+  }
+ },
+ {
+  "work_id": "w_R4H3F9EWB3WK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/liebres.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/liebres.jpg"
+  }
+ }
+]

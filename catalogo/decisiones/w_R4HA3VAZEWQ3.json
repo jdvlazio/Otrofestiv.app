@@ -33,5 +33,102 @@
    "ficcali-2026": "En una vieja y misteriosa casona tropical cohabitan el supuesto dueño, un fraile, un piloto convaleciente, el sirviente haitiano, el guardián mercenario y la Machiche, hembra madura y dominante. Allí llega una joven modelo para desatar todo tipo de pasiones.",
    "girardota-2026": "En una vieja y misteriosa casona tropical cohabitan el supuesto dueño¸ un fraile¸ un piloto convaleciente¸ el sirviente haitiano¸ el guardián mercenario y la Machiche¸ hembra madura y dominante. Hasta allí llega una joven modelo para desatar todo tipo de pasiones."
   }
+ },
+ {
+  "work_id": "w_R4HA3VAZEWQ3",
+  "campo": "directores",
+  "valor": [
+   "Carlos Mayolo"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Carlos Mayolo",
+   "girardota-2026": "Carlos Mayolo"
+  }
+ },
+ {
+  "work_id": "w_R4HA3VAZEWQ3",
+  "campo": "anio",
+  "valor": 1986,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1986",
+   "girardota-2026": "1986"
+  }
+ },
+ {
+  "work_id": "w_R4HA3VAZEWQ3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HA3VAZEWQ3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama",
+   "girardota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HA3VAZEWQ3",
+  "campo": "sinopsis.en",
+  "valor": "In an old and mysterious tropical mansion cohabit the supposed owner, a friar, a convalescent pilot, the Haitian servant, the mercenary guardian and the Machiche, a mature and dominant female. A young model arrives there to unleash all kinds of passions.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "In an old and mysterious tropical mansion cohabit the supposed owner, a friar, a convalescent pilot, the Haitian servant, the mercenary guardian and the Machiche, a mature and dominant female. A young model arrives there to unleash all kinds of passions.",
+   "girardota-2026": "In an old and mysterious tropical mansion cohabit the supposed owner, a friar, a convalescent pilot, the Haitian servant, the mercenary guardian and the Machiche, a mature and dominant female. A young model arrives there to unleash all kinds of passions."
+  }
+ },
+ {
+  "work_id": "w_R4HA3VAZEWQ3",
+  "campo": "xref.tmdb",
+  "valor": 327176,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "327176",
+   "girardota-2026": "327176"
+  }
+ },
+ {
+  "work_id": "w_R4HA3VAZEWQ3",
+  "campo": "xref.letterboxd",
+  "valor": "the-manor-of-araucaima",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "the-manor-of-araucaima",
+   "girardota-2026": "the-manor-of-araucaima"
+  }
  }
 ]

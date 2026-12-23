@@ -1,0 +1,116 @@
+[
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "directores",
+  "valor": [
+   "Yinet Molero"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Yinet Molero",
+   "ficica-2026": "Yinet Molero"
+  }
+ },
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025",
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "ficica-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "ficica-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "sinopsis.es",
+  "valor": "La piqueria, género musical autóctono del Caribe, ha representado durante décadas las raíces culturales de diversas generaciones. En La Guajira, Alcides Manjarrez es uno de los últimos maestros de este arte. Invidente de nacimiento, desde su infancia ha cimentado esta tradición. En la actualidad, además de ser referente en el folclor, impulsa la recuperación de esta tradición entre las nuevas generaciones.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "La piqueria, género musical autóctono del Caribe, ha representado durante décadas las raíces culturales de diversas generaciones. En La Guajira, Alcides Manjarrez es uno de los últimos maestros de este arte. Invidente de nacimiento, desde su infancia ha cimentado esta tradición. En la actualidad, además de ser referente en el folclor, impulsa la recuperación de esta tradición entre las nuevas generaciones.",
+   "ficica-2026": "La piqueria, género musical autóctono del Caribe, ha representado durante décadas las raíces culturales de diversas generaciones. En La Guajira, Alcides Manjarrez es uno de los últimos maestros de este arte. Invidente de nacimiento, desde su infancia ha cimentado esta tradición. En la actualidad, además de ser referente en el folclor, impulsa la recuperación de esta tradición entre las nuevas generaciones."
+  }
+ },
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "xref.tmdb",
+  "valor": 1794001,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1794001",
+   "ficica-2026": "1794001"
+  }
+ },
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "xref.letterboxd",
+  "valor": "el-maestro-de-la-piqueria",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "el-maestro-de-la-piqueria",
+   "ficica-2026": "el-maestro-de-la-piqueria"
+  }
+ },
+ {
+  "work_id": "w_R4H5QGK8DBTH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/el-maestro-de-la-piqueria.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/el-maestro-de-la-piqueria.jpg",
+   "ficica-2026": "/assets/ficcali-2026/el-maestro-de-la-piqueria.jpg"
+  }
+ }
+]

@@ -35,5 +35,106 @@
    "ficdeh-2026": "Zumaya Mayers C., Rodrigo Cuervo J.",
    "siembrafest-2026": "Zumaya Mayers"
   }
+ },
+ {
+  "work_id": "w_R4HKHCNP0ZWZ",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2024",
+   "ficdeh-2026": "2024",
+   "siembrafest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HKHCNP0ZWZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "ficdeh-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HKHCNP0ZWZ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "ficdeh-2026": "Documental",
+   "siembrafest-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HKHCNP0ZWZ",
+  "campo": "sinopsis.es",
+  "valor": "En el corazón del Pacífico colombiano, Manuel Cruz y su esposa Angy luchan por sanar las heridas de su comunidad, devastada por el conflicto armado. Lo hacen preservando sus tradiciones ancestrales y honrando la memoria de las víctimas, mientras el río, testigo silencioso, fluye como símbolo de resistencia y esperanza.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En el corazón del Pacífico colombiano, Manuel Cruz y su esposa Angy luchan por sanar las heridas de su comunidad, devastada por el conflicto armado. Lo hacen preservando sus tradiciones ancestrales y honrando la memoria de las víctimas, mientras el río, testigo silencioso, fluye como símbolo de resistencia y esperanza.",
+   "ficdeh-2026": "En el corazón del Pacífico colombiano, Manuel Cruz y su esposa Angy luchan por sanar las heridas de su comunidad, devastada por el conflicto armado. Lo hacen preservando sus tradiciones ancestrales y honrando la memoria de las víctimas, mientras el río, testigo silencioso, fluye como símbolo de resistencia y esperanza.",
+   "siembrafest-2026": "En el corazón del Pacífico colombiano, Manuel Cruz y su esposa Angy luchan por sanar las heridas de su comunidad, devastada por el conflicto armado. Lo hacen preservando sus tradiciones ancestrales y honrando la memoria de las víctimas, mientras el río, testigo silencioso, fluye como símbolo de resistencia y esperanza."
+  }
+ },
+ {
+  "work_id": "w_R4HKHCNP0ZWZ",
+  "campo": "sinopsis.en",
+  "valor": "In the heart of the Colombian Pacific, Manuel Cruz and his wife Angy work to heal the wounds of a community devastated by the armed conflict. They do it by keeping their ancestral traditions alive and honoring the memory of the victims, while the river, a silent witness, flows on as a symbol of resistance and hope.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "In the heart of the Colombian Pacific, Manuel Cruz and his wife Angy work to heal the wounds of a community devastated by the armed conflict. They do it by keeping their ancestral traditions alive and honoring the memory of the victims, while the river, a silent witness, flows on as a symbol of resistance and hope.",
+   "ficdeh-2026": "In the heart of the Colombian Pacific, Manuel Cruz and his wife Angy work to heal the wounds of a community devastated by the armed conflict. They do it by keeping their ancestral traditions alive and honoring the memory of the victims, while the river, a silent witness, flows on as a symbol of resistance and hope.",
+   "siembrafest-2026": "In the heart of the Colombian Pacific, Manuel Cruz and his wife Angy work to heal the wounds of a community devastated by the armed conflict. They do it by keeping their ancestral traditions alive and honoring the memory of the victims, while the river, a silent witness, flows on as a symbol of resistance and hope."
+  }
+ },
+ {
+  "work_id": "w_R4HKHCNP0ZWZ",
+  "campo": "xref.tmdb",
+  "valor": 1738823,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1738823",
+   "ficdeh-2026": "1738823"
+  }
+ },
+ {
+  "work_id": "w_R4HKHCNP0ZWZ",
+  "campo": "xref.letterboxd",
+  "valor": "y-el-rio-lloro",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "y-el-rio-lloro",
+   "ficdeh-2026": "y-el-rio-lloro",
+   "siembrafest-2026": "y-el-rio-lloro"
+  }
  }
 ]

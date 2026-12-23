@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_70KJF9HQBJPM",
+  "campo": "directores",
+  "valor": [
+   "Ana María Jessie Serna"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Ana María Jessie Serna"
+  }
+ },
+ {
+  "work_id": "w_70KJF9HQBJPM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/azotea.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/azotea.jpg"
+  }
+ }
+]

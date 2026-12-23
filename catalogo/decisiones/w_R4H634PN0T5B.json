@@ -1,0 +1,129 @@
+[
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "directores",
+  "valor": [
+   "Basir Ahmed"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Basir Ahmed",
+   "ficica-2026": "Basir Ahmed"
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025",
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "paises",
+  "valor": [
+   "PK"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Pakistán",
+   "ficica-2026": "Pakistán"
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama",
+   "ficica-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "sinopsis.es",
+  "valor": "Un recolector de basura sordo, en Karachi, se topa con un descubrimiento impactante en un vertedero. Esto lo lleva a un enfrentamiento peligroso con un despiadado gánster, solo para descubrir un tesoro que cambiará su vida para siempre.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Un recolector de basura sordo, en Karachi, se topa con un descubrimiento impactante en un vertedero. Esto lo lleva a un enfrentamiento peligroso con un despiadado gánster, solo para descubrir un tesoro que cambiará su vida para siempre.",
+   "ficica-2026": "Un recolector de basura sordo, en Karachi, se topa con un descubrimiento impactante en un vertedero. Esto lo lleva a un enfrentamiento peligroso con un despiadado gánster, solo para descubrir un tesoro que cambiará su vida para siempre."
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "sinopsis.en",
+  "valor": "A Deaf waste collector in Karachi stumbles upon a shocking discovery at a landfill, leading to a dangerous clash with a ruthless gangster - only to uncover a treasure that changes his life forever.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "A Deaf waste collector in Karachi stumbles upon a shocking discovery at a landfill, leading to a dangerous clash with a ruthless gangster - only to uncover a treasure that changes his life forever.",
+   "ficica-2026": "A Deaf waste collector in Karachi stumbles upon a shocking discovery at a landfill, leading to a dangerous clash with a ruthless gangster - only to uncover a treasure that changes his life forever."
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "xref.tmdb",
+  "valor": 1431611,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1431611",
+   "ficica-2026": "1431611"
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "xref.letterboxd",
+  "valor": "treasure-2025",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "treasure-2025",
+   "ficica-2026": "treasure-2025"
+  }
+ },
+ {
+  "work_id": "w_R4H634PN0T5B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/khazana.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/khazana.jpg",
+   "ficica-2026": "/assets/ficcali-2026/khazana.jpg"
+  }
+ }
+]

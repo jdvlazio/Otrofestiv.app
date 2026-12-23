@@ -45,5 +45,102 @@
     ]
    }
   ]
+ },
+ {
+  "work_id": "w_FBZA6DCNBRHR",
+  "campo": "directores",
+  "valor": [
+   "María Cristina Pérez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "María Cristina Pérez",
+   "ficcali-2026": "María Cristina Pérez"
+  }
+ },
+ {
+  "work_id": "w_FBZA6DCNBRHR",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2020",
+   "ficcali-2026": "2020"
+  }
+ },
+ {
+  "work_id": "w_FBZA6DCNBRHR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia",
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FBZA6DCNBRHR",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación",
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FBZA6DCNBRHR",
+  "campo": "sinopsis.en",
+  "valor": "The youngest daughter of a family of sloths reconstructs their story. A metaphor about the sometimes wild nature that inhabits family environments.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "The youngest daughter of a family of sloths reconstructs their story. A metaphor about the sometimes wild nature that inhabits family environments.",
+   "ficcali-2026": "The youngest daughter of a family of sloths reconstructs their story. A metaphor about the sometimes wild nature that inhabits family environments."
+  }
+ },
+ {
+  "work_id": "w_FBZA6DCNBRHR",
+  "campo": "xref.tmdb",
+  "valor": 711868,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "711868",
+   "ficcali-2026": "711868"
+  }
+ },
+ {
+  "work_id": "w_FBZA6DCNBRHR",
+  "campo": "xref.letterboxd",
+  "valor": "its-all-the-salts-fault",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "its-all-the-salts-fault",
+   "ficcali-2026": "its-all-the-salts-fault"
+  }
  }
 ]

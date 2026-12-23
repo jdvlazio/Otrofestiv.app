@@ -1,0 +1,55 @@
+[
+ {
+  "work_id": "w_R4H50AFVJ2KE",
+  "campo": "directores",
+  "valor": [
+   "Juanita Zapata",
+   "Camila Caballero"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Juanita Zapata, Camila Caballero"
+  }
+ },
+ {
+  "work_id": "w_R4H50AFVJ2KE",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4H50AFVJ2KE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H50AFVJ2KE",
+  "campo": "sinopsis.es",
+  "valor": "Video oficial del álbum visual El principio, de Margarita Siempre Viva.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Video oficial del álbum visual El principio, de Margarita Siempre Viva."
+  }
+ }
+]

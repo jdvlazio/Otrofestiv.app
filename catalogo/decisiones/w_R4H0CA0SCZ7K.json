@@ -45,5 +45,102 @@
     ]
    }
   ]
+ },
+ {
+  "work_id": "w_R4H0CA0SCZ7K",
+  "campo": "directores",
+  "valor": [
+   "Claire Simon"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Claire Simon",
+   "midbo-2026": "Claire Simon"
+  }
+ },
+ {
+  "work_id": "w_R4H0CA0SCZ7K",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025",
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H0CA0SCZ7K",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Francia",
+   "midbo-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4H0CA0SCZ7K",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H0CA0SCZ7K",
+  "campo": "sinopsis.en",
+  "valor": "A major figure in contemporary feminism and the first Frenchwoman to win the Nobel Prize for Literature, Annie Ernaux is seen by many as a source of individual and collective emancipation, blending the intimate with the universal. Filmmaker Claire Simon has devoted an original portrait to her, giving students and teachers a voice.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "A major figure in contemporary feminism and the first Frenchwoman to win the Nobel Prize for Literature, Annie Ernaux is seen by many as a source of individual and collective emancipation, blending the intimate with the universal. Filmmaker Claire Simon has devoted an original portrait to her, giving students and teachers a voice.",
+   "midbo-2026": "A major figure in contemporary feminism and the first Frenchwoman to win the Nobel Prize for Literature, Annie Ernaux is seen by many as a source of individual and collective emancipation, blending the intimate with the universal. Filmmaker Claire Simon has devoted an original portrait to her, giving students and teachers a voice."
+  }
+ },
+ {
+  "work_id": "w_R4H0CA0SCZ7K",
+  "campo": "xref.tmdb",
+  "valor": 1518673,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1518673",
+   "midbo-2026": "1518673"
+  }
+ },
+ {
+  "work_id": "w_R4H0CA0SCZ7K",
+  "campo": "xref.letterboxd",
+  "valor": "writing-life-annie-ernaux-through-the-eyes",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "writing-life-annie-ernaux-through-the-eyes",
+   "midbo-2026": "writing-life-annie-ernaux-through-the-eyes"
+  }
  }
 ]

@@ -7,7 +7,7 @@
   "US"
  ],
  "directores": [
-  "Ana Sofía Navia López"
+  "Ana Sofía Navia"
  ],
  "aliases": [
   {
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficcali-2026/detras-de-la-puerta-esta-el-jardin.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1750222,

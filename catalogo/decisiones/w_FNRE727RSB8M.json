@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "directores",
+  "valor": [
+   "Ana Sofía Navia"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Ana Sofía Navia"
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "US"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "sinopsis.es",
+  "valor": "Narrada en forma de carta, es una historia de autoficción sobre la muerte, la reencarnación y la pérdida de la infancia. Inspirada en las secuelas emocionales tras el fallecimiento del padre de la directora, la obra funciona como un silencioso recuerdo del duelo y plasma la inocente creencia infantil de que él podría haber regresado transformado en el gato de la familia.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Narrada en forma de carta, es una historia de autoficción sobre la muerte, la reencarnación y la pérdida de la infancia. Inspirada en las secuelas emocionales tras el fallecimiento del padre de la directora, la obra funciona como un silencioso recuerdo del duelo y plasma la inocente creencia infantil de que él podría haber regresado transformado en el gato de la familia."
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "sinopsis.en",
+  "valor": "In the aftermath of her father’s death and in the middle of Colombia's political turmoil, a young girl finds solace in the belief that he has returned to her in the form of her cat.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "In the aftermath of her father’s death and in the middle of Colombia's political turmoil, a young girl finds solace in the belief that he has returned to her in the form of her cat."
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "xref.tmdb",
+  "valor": 1750222,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1750222"
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "xref.letterboxd",
+  "valor": "behind-the-door-lies-the-garden",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "behind-the-door-lies-the-garden"
+  }
+ },
+ {
+  "work_id": "w_FNRE727RSB8M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/detras-de-la-puerta-esta-el-jardin.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/detras-de-la-puerta-esta-el-jardin.jpg"
+  }
+ }
+]

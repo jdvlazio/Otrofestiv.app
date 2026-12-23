@@ -95,5 +95,49 @@
    "ficci-65": "Once again, José Luis Guerín delivers a masterclass in documentary filmmaking, as recognized by the San Sebastián Film Festival jury, which awarded him its Special Prize.",
    "olhar-2026": "En marge de Barcelone, Vallbona est une enclave entourée par une rivière, des voies ferrées et une autoroute. Antonio, fils d'ouvriers catalans, y cultive des fleurs depuis près de 90 ans. Il est rejoint par Makome, Norma, Tatiana, venus de tous horizons… Au rythme de la musique, des baignades interdites et des amours naissants, une forme poétique de résistance émerge face aux conflits urbains, sociaux et identitaires du monde."
   }
+ },
+ {
+  "work_id": "w_R4H8812VN6A2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "ficci-65": "Documental",
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H8812VN6A2",
+  "campo": "xref.tmdb",
+  "valor": 1457842,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1457842",
+   "ficci-65": "1457842",
+   "olhar-2026": "1457842"
+  }
+ },
+ {
+  "work_id": "w_R4H8812VN6A2",
+  "campo": "xref.letterboxd",
+  "valor": "good-valley-stories",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "good-valley-stories",
+   "ficci-65": "good-valley-stories",
+   "olhar-2026": "good-valley-stories"
+  }
  }
 ]

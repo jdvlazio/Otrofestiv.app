@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4H1SHYH5MVP",
+  "campo": "directores",
+  "valor": [
+   "Álvaro Varón"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Álvaro Varón"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHYH5MVP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ }
+]

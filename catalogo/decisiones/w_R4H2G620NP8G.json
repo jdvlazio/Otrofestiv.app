@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "directores",
+  "valor": [
+   "Jenny David Piedrahita"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Jenny David Piedrahita"
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "sinopsis.es",
+  "valor": "Una joven melancólica deambula por las calles solitarias del centro en busca de comida, mientras su mente está conectada con una dimensión paralela en la que sueña en voz alta cartas para su hermana. Su curiosidad y la posibilidad de volver a ver un atardecer ponen en riesgo su regreso a casa.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Una joven melancólica deambula por las calles solitarias del centro en busca de comida, mientras su mente está conectada con una dimensión paralela en la que sueña en voz alta cartas para su hermana. Su curiosidad y la posibilidad de volver a ver un atardecer ponen en riesgo su regreso a casa."
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "sinopsis.en",
+  "valor": "A melancholy young woman wanders the lonely streets of downtown in search of food. While her mind is connected to a parallel dimension where she dreams aloud letters to her sister. Her curiosity and the possibility of seeing a sunset again jeopardize her return home.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "A melancholy young woman wanders the lonely streets of downtown in search of food. While her mind is connected to a parallel dimension where she dreams aloud letters to her sister. Her curiosity and the possibility of seeing a sunset again jeopardize her return home."
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "xref.tmdb",
+  "valor": 1216479,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1216479"
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "xref.letterboxd",
+  "valor": "creatures-under-the-sun",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "creatures-under-the-sun"
+  }
+ },
+ {
+  "work_id": "w_R4H2G620NP8G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/el-ocaso-de-las-criaturas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/el-ocaso-de-las-criaturas.jpg"
+  }
+ }
+]

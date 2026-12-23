@@ -77,5 +77,65 @@
    "cinetoro-2026": "Across the Pacific drift five continents; there lie two lands that start with C: China and Colombia. In one I was born, in the other my grandmother. Her people, that run away of her lands to live without smiles; mine, once enslaved, sang to die smiling. Both of us learned to accept what belongs to neither here nor there—she, for crossing coasts for a husband who died; I, for being her grandson, bearing my grandfather’s name.",
    "ficcali-2026": "Across the Pacific drift five continents; there lie two lands that start with C: China and Colombia. In one I was born, in the other my grandmother. Her people, that run away of her lands to live without smiles; mine, once enslaved, sang to die smiling. Both of us learned to accept what belongs to neither here nor there—she, for crossing coasts for a husband who died; I, for being her grandson, bearing my grandfather’s name."
   }
+ },
+ {
+  "work_id": "w_R4GZR74RXREK",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia",
+   "cinetoro-2026": "Colombia",
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4GZR74RXREK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental",
+   "cinetoro-2026": "Documental",
+   "ficcali-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4GZR74RXREK",
+  "campo": "xref.tmdb",
+  "valor": 1592612,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1592612",
+   "cinetoro-2026": "1592612",
+   "ficcali-2026": "1592612"
+  }
+ },
+ {
+  "work_id": "w_R4GZR74RXREK",
+  "campo": "xref.letterboxd",
+  "valor": "thanks-so-so-much",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "thanks-so-so-much",
+   "cinetoro-2026": "thanks-so-so-much",
+   "ficcali-2026": "thanks-so-so-much"
+  }
  }
 ]

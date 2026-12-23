@@ -14,5 +14,79 @@
    "ficcali-2026": "Tras una ruptura amorosa, una mujer transita el duelo y reconstruye su mundo interior entre recuerdos, dolor, deseo y esperanza.",
    "villadelcine-2026": "Después de una ruptura, una mujer convierte el duelo en un ritual hecho de colores, palabras y objetos. Entre espinas que brotan del pecho, una casa rota y la silueta del amor ausente, atraviesa el dolor hasta encontrar una nueva forma de habitar aquello que permanece después de tanto amor."
   }
+ },
+ {
+  "work_id": "w_R4H50ADAKX17",
+  "campo": "directores",
+  "valor": [
+   "Mercedes Oviedo"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Mercedes Oviedo",
+   "villadelcine-2026": "Mercedes Oviedo"
+  }
+ },
+ {
+  "work_id": "w_R4H50ADAKX17",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025",
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H50ADAKX17",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H50ADAKX17",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama",
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4H50ADAKX17",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/despues-de-tanto-amor.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/despues-de-tanto-amor.jpg",
+   "villadelcine-2026": "/assets/ficcali-2026/despues-de-tanto-amor.jpg"
+  }
  }
 ]

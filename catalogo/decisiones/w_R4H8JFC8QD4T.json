@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "directores",
+  "valor": [
+   "Fabien Pisani"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Fabien Pisani"
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "paises",
+  "valor": [
+   "MX",
+   "ES",
+   "CU",
+   "US"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "México, España, Cuba, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "generos",
+  "valor": [
+   "Música"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Música"
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "sinopsis.es",
+  "valor": "Fabien Pisani, hijo adoptivo de Pablo Milanés, acompaña al músico durante sus últimos años. En las conversaciones, recorren su trayectoria como artista político. Con entrevistas a otros músicos —Serrat, Harry Belafonte y Fito Páez— y a las mujeres más importantes de su vida, muestra un retrato del cantautor y del lugar del amor en su música. La película es un panorama de su época: revisar la historia de América Latina junto a la vida de Milanés es adentrarse en las luchas por una sociedad justa. Al hacer con él su último viaje a Cuba, observamos el difícil momento de la isla y su proyecto político, mientras atestiguamos los distanciamientos entre Milanés y sus colegas en el sueño de la Revolución.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Fabien Pisani, hijo adoptivo de Pablo Milanés, acompaña al músico durante sus últimos años. En las conversaciones, recorren su trayectoria como artista político. Con entrevistas a otros músicos —Serrat, Harry Belafonte y Fito Páez— y a las mujeres más importantes de su vida, muestra un retrato del cantautor y del lugar del amor en su música. La película es un panorama de su época: revisar la historia de América Latina junto a la vida de Milanés es adentrarse en las luchas por una sociedad justa. Al hacer con él su último viaje a Cuba, observamos el difícil momento de la isla y su proyecto político, mientras atestiguamos los distanciamientos entre Milanés y sus colegas en el sueño de la Revolución."
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "sinopsis.en",
+  "valor": "Many recognize and admire the work and voice of Pablo Milanés. Few know the story of how he became an emblematic figure of Cuba and Latin America.This is a portrait of the artist, the battles he had to fight and the complex time he went through and how he enriched it with his singing.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Many recognize and admire the work and voice of Pablo Milanés. Few know the story of how he became an emblematic figure of Cuba and Latin America.This is a portrait of the artist, the battles he had to fight and the complex time he went through and how he enriched it with his singing."
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "xref.tmdb",
+  "valor": 1339284,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1339284"
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "xref.letterboxd",
+  "valor": "para-vivir-the-implacable-times-of-pablo",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "para-vivir-the-implacable-times-of-pablo"
+  }
+ },
+ {
+  "work_id": "w_R4H8JFC8QD4T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/para-vivir-el-implacable-tiempo-de-pablo-milanes.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/para-vivir-el-implacable-tiempo-de-pablo-milanes.jpg"
+  }
+ }
+]

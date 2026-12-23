@@ -93,5 +93,63 @@
    "ficica-2026": "Carlos is approaching midlife trapped in a personal crisis that has lingered too long. Rosa, his mother, suffers from disabling pain that is only mitigated by the warm waters of hydrotherapy. One night, she offers to make the ultimate sacrifice so that they can both transit to a better place. A short film about love, hope and relief we all long for.",
    "villadelcine-2026": "Carlos is approaching midlife trapped in a personal crisis that has lingered too long. Rosa, his mother, suffers from disabling pain that is only mitigated by the warm waters of hydrotherapy. One night, she offers to make the ultimate sacrifice so that they can both transit to a better place. A short film about love, hope and relief we all long for."
   }
+ },
+ {
+  "work_id": "w_R4H50AY1TEJ8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025",
+   "ficica-2026": "2025",
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H50AY1TEJ8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama",
+   "ficica-2026": "Drama",
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4H50AY1TEJ8",
+  "campo": "xref.tmdb",
+  "valor": 1469210,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1469210",
+   "ficica-2026": "1469210",
+   "villadelcine-2026": "1469210"
+  }
+ },
+ {
+  "work_id": "w_R4H50AY1TEJ8",
+  "campo": "xref.letterboxd",
+  "valor": "reliefs-2025",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "reliefs-2025",
+   "ficica-2026": "reliefs-2025",
+   "villadelcine-2026": "reliefs-2025"
+  }
  }
 ]
