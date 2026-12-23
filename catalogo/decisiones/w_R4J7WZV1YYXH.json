@@ -36,5 +36,70 @@
   "antes": {
    "ficmontanas-2026": "Malicia and Chinga, graviteros who race downhill on bicycles, meet to honour El Mono, their best friend, who died a year ago. In a neighbourhood where growing up means learning to survive, Chinga loses his bike and Malicia will do anything to get it back."
   }
+ },
+ {
+  "work_id": "w_R4J7WZV1YYXH",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZV1YYXH",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZV1YYXH",
+  "campo": "xref.tmdb",
+  "valor": 1389850,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1389850"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZV1YYXH",
+  "campo": "xref.letterboxd",
+  "valor": "malicia-2024",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "malicia-2024"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZV1YYXH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/tmdb-1389850.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/tmdb-1389850.jpg"
+  }
  }
 ]

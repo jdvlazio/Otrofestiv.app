@@ -1,0 +1,44 @@
+[
+ {
+  "work_id": "w_R4J8B1DBHXKS",
+  "campo": "directores",
+  "valor": [
+   "Marco Toledo"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Marco Toledo"
+  }
+ },
+ {
+  "work_id": "w_R4J8B1DBHXKS",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4J8B1DBHXKS",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Animación"
+  }
+ }
+]

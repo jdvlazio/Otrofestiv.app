@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4J7WZR5G356",
+  "campo": "directores",
+  "valor": [
+   "Ingryd Ríos Tamayo"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Ingryd Ríos Tamayo"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZR5G356",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ }
+]

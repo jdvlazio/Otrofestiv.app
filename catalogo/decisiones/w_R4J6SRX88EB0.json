@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "directores",
+  "valor": [
+   "Rodrigo Quintero"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Rodrigo Quintero"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "paises",
+  "valor": [
+   "PA"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Panamá"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "sinopsis.es",
+  "valor": "Biopic inspirado en el futbolista panameño Rommel Fernández: un joven apodado 'Cabezón' sueña con ser futbolista profesional pese a las dificultades de su entorno, hasta convertirse en 'El Panzer'.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Biopic inspirado en el futbolista panameño Rommel Fernández: un joven apodado 'Cabezón' sueña con ser futbolista profesional pese a las dificultades de su entorno, hasta convertirse en 'El Panzer'."
+  }
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "sinopsis.en",
+  "valor": "A biopic inspired by Panamanian footballer Rommel Fernández: a boy nicknamed 'Cabezón' dreams of turning pro despite his hard surroundings, until he becomes 'El Panzer'.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "A biopic inspired by Panamanian footballer Rommel Fernández: a boy nicknamed 'Cabezón' dreams of turning pro despite his hard surroundings, until he becomes 'El Panzer'."
+  }
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/me-dicen-el-panzer.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/me-dicen-el-panzer.jpg"
+  }
+ }
+]

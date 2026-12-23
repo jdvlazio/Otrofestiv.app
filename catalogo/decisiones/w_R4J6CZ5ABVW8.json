@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4J6CZ5ABVW8",
+  "campo": "directores",
+  "valor": [
+   "Mirtha Ibarra"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Mirtha Ibarra"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ5ABVW8",
+  "campo": "anio",
+  "valor": 2008,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2008"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ5ABVW8",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ5ABVW8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ5ABVW8",
+  "campo": "sinopsis.es",
+  "valor": "La viuda de Tomás Gutiérrez Alea, 'Titón', recorre la vida y obra del cineasta cubano —de su nacimiento en La Habana hasta Guantanamera— con entrevistas a colegas, familiares y al propio director.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "La viuda de Tomás Gutiérrez Alea, 'Titón', recorre la vida y obra del cineasta cubano —de su nacimiento en La Habana hasta Guantanamera— con entrevistas a colegas, familiares y al propio director."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ5ABVW8",
+  "campo": "sinopsis.en",
+  "valor": "Tomás Gutiérrez Alea's widow traces the life and work of the Cuban filmmaker known as 'Titón' —from his birth in Havana to Guantanamera— through interviews with colleagues, family and the director himself.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Tomás Gutiérrez Alea's widow traces the life and work of the Cuban filmmaker known as 'Titón' —from his birth in Havana to Guantanamera— through interviews with colleagues, family and the director himself."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ5ABVW8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/titon.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/titon.jpg"
+  }
+ }
+]

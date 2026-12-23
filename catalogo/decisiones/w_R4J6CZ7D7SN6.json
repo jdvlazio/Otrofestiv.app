@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "directores",
+  "valor": [
+   "Leonardo Favio"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Leonardo Favio"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "anio",
+  "valor": 1976,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1976"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "sinopsis.es",
+  "valor": "Mario 'el Rulo', artista trashumante, pasa por el pueblo de Carlos, un empleado municipal que sueña con ser artista. Nace una amistad y Carlos lo deja todo para seguirlo.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Mario 'el Rulo', artista trashumante, pasa por el pueblo de Carlos, un empleado municipal que sueña con ser artista. Nace una amistad y Carlos lo deja todo para seguirlo."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "sinopsis.en",
+  "valor": "Mario 'el Rulo' is a wandering performer who passes through the town of Carlos, a municipal clerk who dreams of being an artist; a friendship is born and Carlos leaves everything to follow him.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Mario 'el Rulo' is a wandering performer who passes through the town of Carlos, a municipal clerk who dreams of being an artist; a friendship is born and Carlos leaves everything to follow him."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/vc30zARSmbcnmS5BifqPWEMuKF9.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/vc30zARSmbcnmS5BifqPWEMuKF9.jpg"
+  }
+ }
+]

@@ -111,5 +111,58 @@
    "popayan-2026": "En los Montes de María Colombianos, habita el Emechiche (Saguinus oedipus). Una especie en peligro de extinción, observamos las complejas relaciones con sus crías y su entorno. Analizaremos su supervivencia, dejándonos ser testigos de sus sentimientos e instintos salvajes.",
    "villadeleyvaiff-2026": "En los Montes de María Colombianos, habita el Emechiche (Saguinus oedipus). Una especie en peligro de extinción, observamos las complejas relaciones con sus crías y su entorno. Analizaremos su supervivencia, dejándonos ser testigos de sus sentimientos e instintos salvajes."
   }
+ },
+ {
+  "work_id": "w_R4MXGDRFW189",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025",
+   "ficica-2026": "2025",
+   "ficmontanas-2026": "2025",
+   "miradas-2026": "2025",
+   "popayan-2026": "2025",
+   "siembrafest-2026": "2025",
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MXGDRFW189",
+  "campo": "xref.tmdb",
+  "valor": 1592964,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1592964",
+   "ficica-2026": "1592964",
+   "ficmontanas-2026": "1592964",
+   "miradas-2026": "1592964",
+   "popayan-2026": "1592964",
+   "villadeleyvaiff-2026": "1592964"
+  }
+ },
+ {
+  "work_id": "w_R4MXGDRFW189",
+  "campo": "xref.letterboxd",
+  "valor": "emechiche-the-rebirth-of-white-headed",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "emechiche-the-rebirth-of-white-headed",
+   "ficica-2026": "emechiche-the-rebirth-of-white-headed",
+   "ficmontanas-2026": "emechiche-the-rebirth-of-white-headed",
+   "miradas-2026": "emechiche-the-rebirth-of-white-headed",
+   "popayan-2026": "emechiche-the-rebirth-of-white-headed",
+   "siembrafest-2026": "emechiche-the-rebirth-of-white-headed",
+   "villadeleyvaiff-2026": "emechiche-the-rebirth-of-white-headed"
+  }
  }
 ]

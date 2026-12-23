@@ -78,5 +78,93 @@
    "midbo-2026": "High in a páramo in Colombia, the sheep that Edualdo and Ana have tended for decades graze across the land. Amid the fog and the demands of herding, their youngest son, Will, grows up between childhood play and the rhythms of rural life.",
    "popayan-2026": "High in a páramo in Colombia, the sheep that Edualdo and Ana have tended for decades graze across the land. Amid the fog and the demands of herding, their youngest son, Will, grows up between childhood play and the rhythms of rural life."
   }
+ },
+ {
+  "work_id": "w_R4FRTV2Q7YA2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026",
+   "ficci-65": "2026",
+   "ficica-2026": "2026",
+   "ficmontanas-2026": "2026",
+   "midbo-2026": "2026",
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FRTV2Q7YA2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "ficica-2026": "Colombia",
+   "ficmontanas-2026": "Colombia",
+   "midbo-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FRTV2Q7YA2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "ficica-2026": "Documental",
+   "ficmontanas-2026": "Documental",
+   "midbo-2026": "Documental",
+   "popayan-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4FRTV2Q7YA2",
+  "campo": "xref.tmdb",
+  "valor": 1668876,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1668876",
+   "ficci-65": "1668876",
+   "ficica-2026": "1668876",
+   "ficmontanas-2026": "1668876",
+   "midbo-2026": "1668876",
+   "popayan-2026": "1668876"
+  }
+ },
+ {
+  "work_id": "w_R4FRTV2Q7YA2",
+  "campo": "xref.letterboxd",
+  "valor": "into-the-fog-2026",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "into-the-fog-2026",
+   "ficci-65": "into-the-fog-2026",
+   "ficica-2026": "into-the-fog-2026",
+   "ficmontanas-2026": "into-the-fog-2026",
+   "midbo-2026": "into-the-fog-2026",
+   "popayan-2026": "into-the-fog-2026"
+  }
  }
 ]

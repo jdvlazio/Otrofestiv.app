@@ -23,5 +23,84 @@
   "antes": {
    "ficmontanas-2026": "Karla (15) juggles the weight of caring for her sick father, her neurodivergent younger brother, and keeping their home afloat. But when a chance to stop the daily bullying her brother faces presents itself, she decides it's time to act."
   }
+ },
+ {
+  "work_id": "w_R4J7WZRFPZYJ",
+  "campo": "directores",
+  "valor": [
+   "Chava Méndez"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Chava Méndez"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZRFPZYJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZRFPZYJ",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZRFPZYJ",
+  "campo": "xref.tmdb",
+  "valor": 1643250,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1643250"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZRFPZYJ",
+  "campo": "xref.letterboxd",
+  "valor": "whats-kept-inside",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "whats-kept-inside"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZRFPZYJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/tmdb-1643250.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/tmdb-1643250.jpg"
+  }
  }
 ]

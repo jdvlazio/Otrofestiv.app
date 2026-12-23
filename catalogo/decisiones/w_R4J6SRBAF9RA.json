@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4J6SRBAF9RA",
+  "campo": "directores",
+  "valor": [
+   "Edwin Daniel Díaz"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Edwin Daniel Díaz"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRBAF9RA",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRBAF9RA",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRBAF9RA",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRBAF9RA",
+  "campo": "sinopsis.es",
+  "valor": "En un pueblo olvidado en el tiempo, Magdalena —una lavandera que vive con su suegro, músico de vallenato— ve aparecer en su pared una mancha con forma de la Virgen. El lugar se vuelve sitio de peregrinación y la supuesta aparición divide al pueblo con tintes violentos.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "En un pueblo olvidado en el tiempo, Magdalena —una lavandera que vive con su suegro, músico de vallenato— ve aparecer en su pared una mancha con forma de la Virgen. El lugar se vuelve sitio de peregrinación y la supuesta aparición divide al pueblo con tintes violentos."
+  }
+ },
+ {
+  "work_id": "w_R4J6SRBAF9RA",
+  "campo": "sinopsis.en",
+  "valor": "In a town forgotten by time, Magdalena —a laundress living with her vallenato-musician father-in-law— sees a Virgin-shaped stain appear on her wall. The place becomes a pilgrimage site, and the supposed apparition divides the town along violent lines.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "In a town forgotten by time, Magdalena —a laundress living with her vallenato-musician father-in-law— sees a Virgin-shaped stain appear on her wall. The place becomes a pilgrimage site, and the supposed apparition divides the town along violent lines."
+  }
+ },
+ {
+  "work_id": "w_R4J6SRBAF9RA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/santa-maria.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/santa-maria.jpg"
+  }
+ }
+]

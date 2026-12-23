@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4J6SQCME3BX",
+  "campo": "directores",
+  "valor": [
+   "Iván Acosta"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Iván Acosta"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQCME3BX",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQCME3BX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQCME3BX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQCME3BX",
+  "campo": "sinopsis.es",
+  "valor": "Documental que exalta la música campesina y carranguera —voces, historias e instrumentos como el requinto, el tiple y la guacharaca— como raíz de la identidad del campo colombiano.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Documental que exalta la música campesina y carranguera —voces, historias e instrumentos como el requinto, el tiple y la guacharaca— como raíz de la identidad del campo colombiano."
+  }
+ },
+ {
+  "work_id": "w_R4J6SQCME3BX",
+  "campo": "sinopsis.en",
+  "valor": "A documentary celebrating peasant 'carranguera' music —voices, stories and instruments like the requinto, tiple and guacharaca— as the root of rural Colombian identity.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "A documentary celebrating peasant 'carranguera' music —voices, stories and instruments like the requinto, tiple and guacharaca— as the root of rural Colombian identity."
+  }
+ },
+ {
+  "work_id": "w_R4J6SQCME3BX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/herencia.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/herencia.jpg"
+  }
+ }
+]

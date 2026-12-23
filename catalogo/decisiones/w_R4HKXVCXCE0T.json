@@ -82,5 +82,48 @@
    "ficdeh-2026": "A documentary on five former women combatants who signed Colombia's peace accord, and what it meant to inhabit a woman's body through war and disarmament.",
    "ficmontanas-2026": "A documentary on five former women combatants who signed Colombia's peace accord, and what it meant to inhabit a woman's body through war and disarmament."
   }
+ },
+ {
+  "work_id": "w_R4HKXVCXCE0T",
+  "campo": "directores",
+  "valor": [
+   "Priscila Padilla"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Priscila Padilla",
+   "ficmontanas-2026": "Priscila Padilla"
+  }
+ },
+ {
+  "work_id": "w_R4HKXVCXCE0T",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "ficmontanas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HKXVCXCE0T",
+  "campo": "xref.letterboxd",
+  "valor": "a-new-dawn-2024",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "a-new-dawn-2024",
+   "ficmontanas-2026": "a-new-dawn-2024"
+  }
  }
 ]

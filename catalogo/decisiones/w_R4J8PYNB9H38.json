@@ -1,0 +1,32 @@
+[
+ {
+  "work_id": "w_R4J8PYNB9H38",
+  "campo": "directores",
+  "valor": [
+   "Sangría Films",
+   "Muriel Barra"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Sangría Films, Muriel Barra"
+  }
+ },
+ {
+  "work_id": "w_R4J8PYNB9H38",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "FR"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia, Francia"
+  }
+ }
+]

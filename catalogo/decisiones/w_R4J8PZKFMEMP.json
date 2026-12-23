@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4J8PZKFMEMP",
+  "campo": "directores",
+  "valor": [
+   "Mario Mantilla"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Mario Mantilla"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZKFMEMP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ }
+]

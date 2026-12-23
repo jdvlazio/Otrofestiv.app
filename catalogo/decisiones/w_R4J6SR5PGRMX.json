@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4J6SR5PGRMX",
+  "campo": "directores",
+  "valor": [
+   "Jorge Perugorría"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Jorge Perugorría"
+  }
+ },
+ {
+  "work_id": "w_R4J6SR5PGRMX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J6SR5PGRMX",
+  "campo": "paises",
+  "valor": [
+   "CU",
+   "MX"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Cuba, México"
+  }
+ },
+ {
+  "work_id": "w_R4J6SR5PGRMX",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4J6SR5PGRMX",
+  "campo": "sinopsis.es",
+  "valor": "Iluminada, acomodadora de un cine icónico de La Habana desde hace 30 años, lucha por evitar su cierre en medio de una vida personal frustrante. Una carta de amor al cine cubano.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Iluminada, acomodadora de un cine icónico de La Habana desde hace 30 años, lucha por evitar su cierre en medio de una vida personal frustrante. Una carta de amor al cine cubano."
+  }
+ },
+ {
+  "work_id": "w_R4J6SR5PGRMX",
+  "campo": "sinopsis.en",
+  "valor": "Iluminada, for 30 years an usher at an iconic Havana cinema, fights to keep it from closing amid a frustrating personal life. A love letter to Cuban cinema.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Iluminada, for 30 years an usher at an iconic Havana cinema, fights to keep it from closing amid a frustrating personal life. A love letter to Cuban cinema."
+  }
+ },
+ {
+  "work_id": "w_R4J6SR5PGRMX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/neurotica-anonima.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/neurotica-anonima.jpg"
+  }
+ }
+]
