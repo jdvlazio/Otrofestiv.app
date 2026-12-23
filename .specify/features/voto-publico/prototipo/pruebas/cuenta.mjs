@@ -80,6 +80,7 @@ try {
   await B(p, 'Colaboradores').click(); await p.waitForTimeout(700); await p.getByRole('button', { name: /^Vale/ }).click(); await foto(p, '11-voluntaria'); assert.equal(await p.getByText('Todavía no entró').count(), 0);
   await B(p, 'Elegir salas').click(); await p.waitForTimeout(500); await foto(p, '12-elegir-salas'); await B(p, 'Guardar').click(); await ve(p, 'Elegí una sala.'); const una = p.locator('.auth-sheet-body .lugar-opt').first(), sala = await una.locator('span').first().textContent(); await una.click(); await p.waitForTimeout(700);
   await B(p, 'Guardar').click(); await ve(p, 'Salas de Vale guardadas'); await ve(p, sala); await p.waitForTimeout(700);
+  await B(p, 'Elegir salas').waitFor(); await B(p, 'Cerrar').click(); await p.waitForTimeout(700);   // vuelve a la ficha de Vale
   await escribir(p);
   // Desde la función: se asigna, se quita y se invita, sin tocar las salas de nadie.
   await B(p, 'Funciones').click(); await p.waitForTimeout(900); const libre = p.locator('.int-item', { has: p.locator('.abrir'), hasText: 'Sin colaboradores' }).first(), titulo = await libre.locator('.int-item-title').textContent();
