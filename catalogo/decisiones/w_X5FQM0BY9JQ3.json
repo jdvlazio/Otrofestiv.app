@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "directores",
+  "valor": [
+   "Lucrecia Martel"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Lucrecia Martel"
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "anio",
+  "valor": 2004,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "2004"
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "IT",
+   "NL",
+   "ES"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Argentina, Italia, Países Bajos, España"
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "sinopsis.es",
+  "valor": "Amalia es una niña como las otras del coro, que se cuestionan sus creencias religiosas. Cuando el Dr. Jano llega a dar una charla al hotel donde Amalia vive con su madre, ella siente que tiene una misión: librar del pecado a ese hombre que está seduciendo a su madre.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Amalia es una niña como las otras del coro, que se cuestionan sus creencias religiosas. Cuando el Dr. Jano llega a dar una charla al hotel donde Amalia vive con su madre, ella siente que tiene una misión: librar del pecado a ese hombre que está seduciendo a su madre."
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "sinopsis.en",
+  "valor": "Amalia is an adolescent girl who is caught in the throes of her emerging sexuality and her deeply held passion for her Catholic faith. These two drives mingle when the visiting Dr. Jano takes advantage of a crowd to get inappropriately close to the girl. Repulsed by him but inspired by an inner burning, Amalia decides it is her God-given mission to save the doctor from his behavior, and she begins to stalk Dr. Jano, becoming a most unusual voyeur.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Amalia is an adolescent girl who is caught in the throes of her emerging sexuality and her deeply held passion for her Catholic faith. These two drives mingle when the visiting Dr. Jano takes advantage of a crowd to get inappropriately close to the girl. Repulsed by him but inspired by an inner burning, Amalia decides it is her God-given mission to save the doctor from his behavior, and she begins to stalk Dr. Jano, becoming a most unusual voyeur."
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "xref.tmdb",
+  "valor": 44413,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "44413"
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "xref.letterboxd",
+  "valor": "the-holy-girl",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "the-holy-girl"
+  }
+ },
+ {
+  "work_id": "w_X5FQM0BY9JQ3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/la-nina-santa.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/la-nina-santa.jpg"
+  }
+ }
+]

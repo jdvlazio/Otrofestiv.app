@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "directores",
+  "valor": [
+   "Agnès Varda"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Agnès Varda"
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "anio",
+  "valor": 1967,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1967"
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "sinopsis.es",
+  "valor": "Durante la estancia de Varda en San Francisco en octubre de 1967 para promocionar su última película, tuvo noticia a través de su amigo Tom Luddy, de que vivía por allí un familiar, un tío de ella, del que no había oído hablar antes: Jean Varda, apodado Yanco. Éste vivía en un barco en Sausalito, era pintor, había adoptado el estilo de vida hippie y amaba la vida. El encuentro fue un momento muy feliz.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Durante la estancia de Varda en San Francisco en octubre de 1967 para promocionar su última película, tuvo noticia a través de su amigo Tom Luddy, de que vivía por allí un familiar, un tío de ella, del que no había oído hablar antes: Jean Varda, apodado Yanco. Éste vivía en un barco en Sausalito, era pintor, había adoptado el estilo de vida hippie y amaba la vida. El encuentro fue un momento muy feliz."
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "sinopsis.en",
+  "valor": "While in San Francisco for the promotion of her last film in October 1967, Agnès Varda, tipped by her friend Tom Luddy, gets to know a relative she had never heard of before, Jean Varda, nicknamed \"Yanco\". This hitherto unknown uncle lives on a boat in Sausalito, is a painter, has adopted a hippie lifestyle and loves life. The meeting is a very happy one.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "While in San Francisco for the promotion of her last film in October 1967, Agnès Varda, tipped by her friend Tom Luddy, gets to know a relative she had never heard of before, Jean Varda, nicknamed \"Yanco\". This hitherto unknown uncle lives on a boat in Sausalito, is a painter, has adopted a hippie lifestyle and loves life. The meeting is a very happy one."
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "xref.tmdb",
+  "valor": 277677,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "277677"
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "xref.letterboxd",
+  "valor": "uncle-yanco",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "uncle-yanco"
+  }
+ },
+ {
+  "work_id": "w_X9PQ79J185A9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/uncle-yanco.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/uncle-yanco.jpg"
+  }
+ }
+]

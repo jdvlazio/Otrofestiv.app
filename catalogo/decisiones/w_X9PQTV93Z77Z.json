@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "directores",
+  "valor": [
+   "Agnès Varda"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Agnès Varda"
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "anio",
+  "valor": 1968,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1968"
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "sinopsis.es",
+  "valor": "Documental del año 1968 que parte del arresto de Huey Newton, uno de los fundadores de Panteras Negras, tras el supuesto asesinato de un policía. El film se centra en las protestas que congregaron a más de 5000 personas, en las que se produjeron durísimos enfrentamientos entre la policía y los manifestantes...",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Documental del año 1968 que parte del arresto de Huey Newton, uno de los fundadores de Panteras Negras, tras el supuesto asesinato de un policía. El film se centra en las protestas que congregaron a más de 5000 personas, en las que se produjeron durísimos enfrentamientos entre la policía y los manifestantes..."
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "sinopsis.en",
+  "valor": "A film shot during the summer of 1968 in Oakland, California around the meetings organised by the Black Panthers Party to free Huey Newton, one of their leaders, and to turn his trial into a political debate. They tried and succeeded in catching America’s attention.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "A film shot during the summer of 1968 in Oakland, California around the meetings organised by the Black Panthers Party to free Huey Newton, one of their leaders, and to turn his trial into a political debate. They tried and succeeded in catching America’s attention."
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "xref.tmdb",
+  "valor": 144597,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "144597"
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "xref.letterboxd",
+  "valor": "black-panthers",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "black-panthers"
+  }
+ },
+ {
+  "work_id": "w_X9PQTV93Z77Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/black-panthers.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/black-panthers.jpg"
+  }
+ }
+]

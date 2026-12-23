@@ -12,5 +12,112 @@
   "antes": {
    "mubibogota-2026": "“Salut les Cubains” anima mil quinientas de las más de cuatro mil instantáneas que Varda tomó durante sus vacaciones en Cuba. Mediante el montaje, la realizadora consigue que las personas retratadas canten y bailen, en lo que ella denomina como \"socialismo y cha cha cha\". (FILMAFFINITY)"
   }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "directores",
+  "valor": [
+   "Agnès Varda"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Agnès Varda"
+  }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "anio",
+  "valor": 1963,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1963"
+  }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "paises",
+  "valor": [
+   "CU",
+   "FR"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Cuba, Francia"
+  }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "sinopsis.en",
+  "valor": "A photo montage of Cubans filmed by Agnès Varda during her visit to Cuba in 1963, four years after Fidel Castro came to power. This black & white documentary explores their socialist culture and society while making use of 1500 pictures (out of 4000!) the filmmaker took while on the island.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "A photo montage of Cubans filmed by Agnès Varda during her visit to Cuba in 1963, four years after Fidel Castro came to power. This black & white documentary explores their socialist culture and society while making use of 1500 pictures (out of 4000!) the filmmaker took while on the island."
+  }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "xref.tmdb",
+  "valor": 144599,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "144599"
+  }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "xref.letterboxd",
+  "valor": "hello-cubans",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "hello-cubans"
+  }
+ },
+ {
+  "work_id": "w_X9PRKEQK3KY9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/salut-les-cubains.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/salut-les-cubains.jpg"
+  }
  }
 ]

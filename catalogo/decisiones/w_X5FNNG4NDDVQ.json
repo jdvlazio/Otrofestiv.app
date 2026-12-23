@@ -12,5 +12,112 @@
   "vistas": [
    "b1d148051f6a"
   ]
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "directores",
+  "valor": [
+   "Garth Jennings"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Garth Jennings"
+  }
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "US"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Reino Unido, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "sinopsis.en",
+  "valor": "A fusion of the brilliantly choreographed stage spectacle of Pulp’s biggest ever arena show — part of the global tour for More, the band’s first album in 24 years — with four decades of colorful, never-seen-before archival material.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "A fusion of the brilliantly choreographed stage spectacle of Pulp’s biggest ever arena show — part of the global tour for More, the band’s first album in 24 years — with four decades of colorful, never-seen-before archival material."
+  }
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "xref.tmdb",
+  "valor": 1715598,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1715598"
+  }
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "xref.letterboxd",
+  "valor": "pulp-what-do-you-do-for-an-encore",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "pulp-what-do-you-do-for-an-encore"
+  }
+ },
+ {
+  "work_id": "w_X5FNNG4NDDVQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/pulp-que-harias-por-una-cancion-mas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/pulp-que-harias-por-una-cancion-mas.jpg"
+  }
  }
 ]

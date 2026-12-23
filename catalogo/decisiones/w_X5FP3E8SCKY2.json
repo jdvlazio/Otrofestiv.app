@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "directores",
+  "valor": [
+   "Markus Schleinzer"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Markus Schleinzer"
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "DE"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Austria, Alemania"
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "sinopsis.es",
+  "valor": "A principios del siglo XVII, un soldado llega a una aldea protestante aislada de Alemania afirmando ser el heredero de una granja abandonada. Aunque demuestra ser un buen hombre, las sospechas de los aldeanos sobre su identidad van en aumento y le obligan a dar explicaciones.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "A principios del siglo XVII, un soldado llega a una aldea protestante aislada de Alemania afirmando ser el heredero de una granja abandonada. Aunque demuestra ser un buen hombre, las sospechas de los aldeanos sobre su identidad van en aumento y le obligan a dar explicaciones."
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "sinopsis.en",
+  "valor": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning."
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "xref.tmdb",
+  "valor": 1176962,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1176962"
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "xref.letterboxd",
+  "valor": "rose-2026",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "rose-2026"
+  }
+ },
+ {
+  "work_id": "w_X5FP3E8SCKY2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/rose.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/rose.jpg"
+  }
+ }
+]

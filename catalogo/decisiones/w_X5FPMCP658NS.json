@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "directores",
+  "valor": [
+   "Stephan Elliott"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Stephan Elliott"
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "anio",
+  "valor": 1994,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1994"
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "paises",
+  "valor": [
+   "AU",
+   "US"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Australia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "sinopsis.es",
+  "valor": "Cuando Tick acepta un trabajo de drag en Alice Springs, cruza el outback australiano con sus amigos Bernadette y Adam en el extravagante autobús llamado Priscilla. En el camino, su vínculo se pone a prueba ante la hostilidad, conexiones inesperadas y Bob, un mecánico que se suma a la travesía.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Cuando Tick acepta un trabajo de drag en Alice Springs, cruza el outback australiano con sus amigos Bernadette y Adam en el extravagante autobús llamado Priscilla. En el camino, su vínculo se pone a prueba ante la hostilidad, conexiones inesperadas y Bob, un mecánico que se suma a la travesía."
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "sinopsis.en",
+  "valor": "Two drag performers and a transgender woman travel across the desert to perform their unique style of cabaret.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Two drag performers and a transgender woman travel across the desert to perform their unique style of cabaret."
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "xref.tmdb",
+  "valor": 2759,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "2759"
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "xref.letterboxd",
+  "valor": "the-adventures-of-priscilla-queen-of-the-desert",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "the-adventures-of-priscilla-queen-of-the-desert"
+  }
+ },
+ {
+  "work_id": "w_X5FPMCP658NS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/las-aventuras-de-priscilla-reina-del-desierto.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/las-aventuras-de-priscilla-reina-del-desierto.jpg"
+  }
+ }
+]

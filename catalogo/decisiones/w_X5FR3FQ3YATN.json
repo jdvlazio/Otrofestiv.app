@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "directores",
+  "valor": [
+   "John Carpenter"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "John Carpenter"
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "anio",
+  "valor": 1982,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1982"
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "sinopsis.es",
+  "valor": "En pleno invierno, en las profundidades de la Antártida, unos científicos estadounidenses descubren restos humanos mutados en una estación de investigación noruega abandonada. Tras una autopsia, los investigadores descubren algo que los sumerge en una destructiva espiral de paranoia y locura.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "En pleno invierno, en las profundidades de la Antártida, unos científicos estadounidenses descubren restos humanos mutados en una estación de investigación noruega abandonada. Tras una autopsia, los investigadores descubren algo que los sumerge en una destructiva espiral de paranoia y locura."
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "sinopsis.en",
+  "valor": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "xref.tmdb",
+  "valor": 1091,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1091"
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "xref.letterboxd",
+  "valor": "the-thing",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "the-thing"
+  }
+ },
+ {
+  "work_id": "w_X5FR3FQ3YATN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/la-cosa.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/la-cosa.jpg"
+  }
+ }
+]
