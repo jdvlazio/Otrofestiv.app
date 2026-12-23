@@ -29,7 +29,6 @@ try {
     const boleta = p.funciones[0].boleta; assert.ok((await medir('votar', () => pedir('votar', { boleta, puntaje: puntaje(i) }, i))).ok); if (!(i % 10)) assert.ok((await pedir('votar', { boleta, puntaje: 5 }, i + 1)).ok);
     const o = nota[funcion(i)] ??= []; o.push(final(i)); });
   assert.equal((await m.uno('select count(*)::int n from voto.voto')).n, N, 'votos perdidos o de más');
-  for (const f of Object.keys(puertas)) assert.ok((await pedir('coord/conteo', { clave: claves[f.split('-')[0]], funcion: f, conteo: nota[f].length })).ok);
   await medir('ver el coordinador', () => pedir('coord/ver', { clave: claves.uno }));
   // El acta, contra las cuentas hechas acá aparte.
   t = H('12T12:00'); for (const f of ['uno', 'dos']) { const a = await medir('cerrar el acta', () => pedir('coord/acta', { clave: claves[f] })); assert.ok(a.listo);

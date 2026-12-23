@@ -42,7 +42,7 @@ await import(${JSON.stringify(new URL('funcion/index.ts', raiz).href)});`);
   const nuevo = await json('general/crear', { clave: COORD, festival: { id: 'otro', nombre: 'Otro festival', obras: [{ id: 'o1', titulo: 'Obra C', direccion: 'D' }], funciones: [{ id: 'f1', obra: 'o1', sala: 'S', inicio: new Date().toISOString(), duracion: 90 }] } });
   assert.ok(nuevo.enlace?.startsWith(`${WEB}/coordinador.html#`), JSON.stringify(nuevo) + registro); const OTRA = nuevo.enlace.split('#')[1], suyo2 = await json('coord/ver', { clave: OTRA });
   assert.deepEqual([suyo2.festival.id, suyo2.prueba, suyo2.funciones.map(x => x.id)], ['otro', false, ['otro-f1']]);
-  assert.deepEqual(await json('coord/conteo', { clave: OTRA, funcion: 'f1', conteo: 3 }), { error: 'función' });
+  assert.deepEqual(await json('coord/resolver', { clave: OTRA, pase: 'x', funcion: 'f1', acepta: true }), { error: 'no hay nada por revisar' });
   for (const r of ['reiniciar', 'relleno', 'reloj', 'constructor']) assert.deepEqual(await json(`coord/${r}`, { clave: CLAVE }), { error: 'clave' }, r);
   for (const r of ['wallet', 'google']) assert.deepEqual(await json(r), { error: 'sesion' }, r); assert.equal((await fetch(`${API}/pase.pkpass?v=x`)).status, 404);
   for (const r of ['constructor', '']) assert.deepEqual(await json(r), { error: 'ruta' }, r);

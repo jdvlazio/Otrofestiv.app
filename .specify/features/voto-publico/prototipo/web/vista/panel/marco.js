@@ -2,7 +2,7 @@
 import { dibujo, el, encabezado, icono } from '../base.js';
 import { desplegar } from '../capas.js';
 import { punto } from '../piezas.js';
-import { alMedio, dia, diaCorto, fecha, numero, rango } from '../../dominio/tiempo.js';
+import { alMedio, dia, diaCorto, numero, rango } from '../../dominio/tiempo.js';
 import { contar, mayus } from '../../dominio/palabras.js';
 import { T, VISTAS } from '../../textos/coordinador.js';
 
@@ -20,8 +20,8 @@ const activo = (t, quitar) => t && el('div', { className: 'programa-active-filte
 
 function diasDe(j, a) {
   const uno = x => {
-    const debe = j.pendientes.some(f => fecha(f.inicio) === x), si = x === j.esteDia, clase = `dtab${si ? ' on' : ''}${x < j.hoy && !debe ? ' past' : ''}${debe ? ' falta' : ''}`;
-    const nombre = `${mayus(dia(alMedio(x)))}${x === j.hoy ? T.hoy : ''}${debe ? T.faltaContar : ''}`;
+    const si = x === j.esteDia, clase = `dtab${si ? ' on' : ''}${x < j.hoy ? ' past' : ''}`;
+    const nombre = `${mayus(dia(alMedio(x)))}${x === j.hoy ? T.hoy : ''}`;
     return el('button', { className: clase, 'aria-label': nombre, 'aria-current': si ? 'date' : 'false', onclick: () => a.irA('funciones', { dia: x }) },
       el('span', { className: 'dtab-date' }, diaCorto(x)), el('span', { className: 'dtab-name' }, numero(x)));
   };

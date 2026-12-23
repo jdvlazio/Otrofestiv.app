@@ -8,7 +8,7 @@ create table if not exists voto.festival(id text primary key, nombre text not nu
 create table if not exists voto.obra(id text primary key, titulo text not null, direccion text not null);
 create table if not exists voto.funcion(id text primary key, obra text not null references voto.obra,
   sala text not null, inicio timestamptz not null, duracion int not null check(duracion>0),
-  cancelada boolean not null default false, conteo int check(conteo>=0));
+  cancelada boolean not null default false);
 create table if not exists voto.voluntario(id text primary key, nombre text not null, token_hash text unique not null,
   activo boolean not null default true);
 create table if not exists voto.asignacion(voluntario text references voto.voluntario, funcion text references voto.funcion,
@@ -312,16 +312,18 @@ create or replace function voto.cierre_general(p_fest text) returns timestamptz 
   select greatest((select max(voto.cierra(id))+interval '7 hours' from f where not cancelada),
                   (select max(e.reabre_hasta) from voto.escaneo e join f on f.id=e.funcion)) $$;
 
+-- Hasta el 23 dic alguien contaba asistentes a mano. Ya no: valen los QR escaneados, y la base ya instalada pierde esa columna.
+drop view if exists voto.por_que_no_suma, voto.estado_funcion;
+alter table voto.funcion drop column if exists conteo;
 create or replace view voto.estado_funcion as
-  select f.id, f.obra, f.sala, f.inicio, f.duracion, f.cancelada, f.conteo,
+  select f.id, f.obra, f.sala, f.inicio, f.duracion, f.cancelada,
     (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='ok')::int escaneos,
     (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='revisar')::int por_revisar,
     o.festival, f.con, f.antes
   from voto.funcion f join voto.obra o on o.id=f.obra;
 create or replace view voto.por_que_no_suma as
   select id, case when cancelada then 'cancelada' when escaneos=0 and por_revisar=0 then 'sin escaneos'
-    when por_revisar>0 then 'escaneos por revisar' when conteo is null then 'falta el conteo de asistentes'
-    when escaneos>conteo then 'más escaneos que asistentes' end motivo from voto.estado_funcion;
+    when por_revisar>0 then 'escaneos por revisar' end motivo from voto.estado_funcion;
 
 create or replace function voto.acta(p_fest text, p_ahora timestamptz) returns jsonb language plpgsql as $$
 declare r jsonb; t voto.festival; tn bigint; ts bigint;
@@ -343,7 +345,7 @@ begin
     order by puesto nulls last,titulo) into r from p;
   drop table val;
   return jsonb_build_object('listo',true,'m',t.m,'minimo',t.minimo,'obras',r,
-    'funciones',(select jsonb_agg(jsonb_build_object('funcion',e.id,'escaneos',e.escaneos,'conteo',e.conteo,'no_suma',q.motivo) order by e.inicio)
+    'funciones',(select jsonb_agg(jsonb_build_object('funcion',e.id,'escaneos',e.escaneos,'no_suma',q.motivo) order by e.inicio)
       from voto.estado_funcion e join voto.por_que_no_suma q using(id) where e.festival=p_fest and e.con is null));
 end $$;
 

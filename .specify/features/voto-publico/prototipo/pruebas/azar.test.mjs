@@ -15,7 +15,7 @@ function mediodiaSiguiente(t, tz) { const d = new Date(local(t, tz)), meta = Dat
 class Modelo {
   constructor(n) {
     Object.assign(this, structuredClone(n)); this.esc = new Map(); this.voto = new Map(); this.guardado = new Map(); this.corr = [];
-    for (const f of this.funciones) { f.cancelada = false; f.conteo = null; f.fest = this.obras[f.obra].fest; f.cierra = mediodiaSiguiente(f.inicio, this.fests[f.fest].tz); }
+    for (const f of this.funciones) { f.cancelada = false; f.fest = this.obras[f.obra].fest; f.cierra = mediodiaSiguiente(f.inicio, this.fests[f.fest].tz); }
     for (const v of this.vols) v.activo = true;
   }
   entradas(f, estado) { return [...this.esc.values()].filter(e => e.f === f && e.estado === estado); }
@@ -113,15 +113,9 @@ class Modelo {
     if (e?.estado !== 'revisar') return { error: 'no hay nada por revisar' };
     e.estado = si ? 'ok' : 'no'; e.dec = true; return { ok: true };
   }
-  contar(t, k, f, n) {
-    // Con todo cancelado no hay acta: el código responde «acta cerrada». No cambia ningún resultado.
-    if (this.cerrada(k, t) || this.acta_desde(k) === null) return { error: 'acta cerrada' };
-    if (this.funciones[f].fest !== k) return { error: 'función' };
-    this.funciones[f].conteo = n; return { ok: true };
-  }
   motivo(f) {
     const x = this.funciones[f], ok = this.entradas(f, 'ok').length, dudas = this.entradas(f, 'revisar').length;
-    return x.cancelada ? 'cancelada' : !ok && !dudas ? 'sin escaneos' : dudas ? 'escaneos por revisar' : x.conteo === null ? 'falta el conteo de asistentes' : ok > x.conteo ? 'más escaneos que asistentes' : null;
+    return x.cancelada ? 'cancelada' : !ok && !dudas ? 'sin escaneos' : dudas ? 'escaneos por revisar' : null;
   }
   // Las cuentas van en fracciones exactas: ajustado = (suma + m·media)/(votos + m).
   acta(t, k) {
@@ -134,7 +128,7 @@ class Modelo {
     // Lo que hoy la base calcula con promedios ya redondeados: justo en medio centésimo puede bajar en vez de subir, y un empate exacto puede salir al revés.
     const obras = c.map(o => o.vale ? [o.i, o.n, dos(o.s, o.n), dos(o.a, o.b), 1 + vale.filter(z => gana(z, o)).length] : [o.i, null, null, null, null]);
     return { listo: true, m, minimo, obras: obras.sort((x, y) => (x[4] ?? 99) - (y[4] ?? 99) || x[0] - y[0]),
-      funciones: this.funciones.flatMap((f, i) => f.fest === k ? [[i, this.entradas(i, 'ok').length, f.conteo, this.motivo(i)]] : []) };
+      funciones: this.funciones.flatMap((f, i) => f.fest === k ? [[i, this.entradas(i, 'ok').length, this.motivo(i)]] : []) };
   }
   foto() {
     const F = this.funciones, orden = l => l.map(x => JSON.stringify(x)).sort();
@@ -180,13 +174,12 @@ function noche(semilla) {
   }
   if (si(.2)) { const f = ent(0, nF - 1); pon(funciones[f].inicio + ent(-120, 600) * MIN, 'cancelar', { f }); }
   if (si(.25)) { const v = ent(0, vols.length - 1); pon(T0 + ent(18 * 60, 30 * 60) * MIN, 'baja', { v }); }
-  for (let f = 0; f < nF; f++) for (let i = si(.92) ? ent(1, 2) : 0; i > 0; i--) pon(modelo[f].inicio + ent(20, 900) * MIN, 'contar', { f, fest: si(.04) ? 1 - modelo[f].fest : modelo[f].fest, n: si(.2) ? ent(0, 6) : ent(7, 60) });
   for (let i = ent(0, 5); i > 0; i--) pon(T0 + ent(19 * 60, 40 * 60) * MIN, 'resolver', { n: ent(0, 5), fest: ent(0, 1), si: si(.6), ajeno: si(.1) });
   for (let i = 0; i < 4; i++) pon(T0 + ent(17 * 60, 50 * 60) * MIN, 'mirar', {});
   // Antes de cada cierre, casi siempre, la coordinación decide lo que queda.
   for (const k of [0, 1]) if (si(.85)) { const c = Math.max(...modelo.filter(f => f.fest === k).map(f => f.cierra)) + 6.5 * HORA; for (let i = 0; i < 10; i++) pon(c + i, 'resolver', { n: 0, fest: k, si: si(.7), ajeno: false }); }
   // Después del acta, todo lo que alguien intente no la cambia.
-  const tarde = Array.from({ length: 6 }, () => de([{ k: 'votar', p: P(), f: ent(0, nF - 1), n: 5 }, { k: 'contar', f: ent(0, nF - 1), fest: 0, n: 0 }, { k: 'deshacer', fest: ent(0, 1), mal: false }, { k: 'resolver', n: 0, fest: ent(0, 1), si: true, ajeno: false }, { k: 'reasignar', v: 0, de: 0, a: 1, desde: null, hasta: null }, { k: 'subir', v: ent(0, vols.length - 1), lista: [{ p: P(), f: ent(0, nF - 1), h: T0 + 19 * HORA }] }]));
+  const tarde = Array.from({ length: 6 }, () => de([{ k: 'votar', p: P(), f: ent(0, nF - 1), n: 5 }, { k: 'deshacer', fest: ent(0, 1), mal: false }, { k: 'resolver', n: 0, fest: ent(0, 1), si: true, ajeno: false }, { k: 'reasignar', v: 0, de: 0, a: 1, desde: null, hasta: null }, { k: 'subir', v: ent(0, vols.length - 1), lista: [{ p: P(), f: ent(0, nF - 1), h: T0 + 19 * HORA }] }]));
   return { fests, obras, funciones, vols, pases, acciones: acc.map((a, i) => [a, i]).sort(([a, i], [b, j]) => a.t - b.t || i - j).map(([a]) => a), tarde };
 }
 
@@ -208,7 +201,7 @@ async function correr(n) {
     const orden = (l, f) => (l ?? []).map(y => JSON.stringify(f(y))).sort();
     return { entradas: orden(x.e, ([p, f, v, ...z]) => [num(p), num(f), V(v), ...z]), votos: orden(x.v, ([p, o, f, ...z]) => [num(p), num(o), num(f), ...z]), guardados: orden(x.g, ([p, o, ...z]) => [num(p), num(o), ...z]), abre: x.a, acta: x.c };
   };
-  const acta = async k => { const a = await api.acta(K(k)); return !a.listo ? { listo: false } : { listo: true, m: a.m, minimo: a.minimo, obras: a.obras.map(o => [+o.obra.slice(5), o.votos, o.promedio, o.ajustado, o.puesto]), funciones: a.funciones.map(f => [num(f.funcion), f.escaneos, f.conteo, f.no_suma]).sort((x, y) => x[0] - y[0]) }; };
+  const acta = async k => { const a = await api.acta(K(k)); return !a.listo ? { listo: false } : { listo: true, m: a.m, minimo: a.minimo, obras: a.obras.map(o => [+o.obra.slice(5), o.votos, o.promedio, o.ajustado, o.puesto]), funciones: a.funciones.map(f => [num(f.funcion), f.escaneos, f.no_suma]).sort((x, y) => x[0] - y[0]) }; };
   const hacer = {
     subir: async a => [(await api.subir(puertas[a.v].token, a.lista.map(e => ({ qr: qrs[e.p], funcion: F(e.f), hora: e.h })))).resultados, a.lista.map(e => M.escanear(a.t, a.v, e.p, e.f, e.h))],
     votar: async a => [await api.votar(api.boleta(P(a.p), F(a.f)), a.n), M.votar(a.t, a.p, a.f, a.n)],
@@ -218,7 +211,6 @@ async function correr(n) {
     },
     deshacer: async a => { const c = a.mal ? M.corr[0] : M.ultima(a.fest); return [await api.deshacer(K(a.fest), c?.id ?? 0), M.deshacer(a.t, a.fest, c)]; },
     resolver: async a => { const l = [...M.esc.values()].filter(e => e.estado === 'revisar' && (M.funciones[e.f].fest === a.fest) !== a.ajeno).sort((x, y) => x.p - y.p || x.f - y.f), e = l[a.n % (l.length || 1)] ?? { p: 0, f: 0 }; return [await api.resolver(K(a.fest), P(e.p), F(e.f), a.si), M.resolver(a.t, a.fest, e.p, e.f, a.si)]; },
-    contar: async a => [await api.conteo(K(a.fest), F(a.f), a.n), M.contar(a.t, a.fest, a.f, a.n)],
     cancelar: async a => { await api.q('update voto.funcion set cancelada=true where id=$1', [F(a.f)]); M.funciones[a.f].cancelada = true; return [0, 0]; },
     baja: async a => { M.vols[a.v].activo = false; return [await api.baja(K(n.vols[a.v].fest), puertas[a.v].id), { ok: true }]; },
     // Lo que ven la coordinación y cada persona.
@@ -287,7 +279,6 @@ test('noches al azar: el modelo y la base coinciden en cada paso y en el acta', 
 test('empate exacto: va primero la de más votos', async () => {
   const notas = [[1, 1, 1, 1, 1], [2, 1, 1, 1, 1, 1, 1, 1], [4, 3, 3]], t = T0 + 19 * HORA, acciones = [];
   notas.forEach((l, f) => l.forEach((n, p) => acciones.push({ t, k: 'subir', v: 0, lista: [{ p, f, h: t }] }, { t: t + 3 * HORA, k: 'votar', p, f, n })));
-  for (const f of [0, 1, 2]) acciones.push({ t: t + 3 * HORA, k: 'contar', f, fest: 0, n: 50 });
   assert.equal(await correr({ fests: [{ tz: 'America/Bogota', m: 10, minimo: 5 }, { tz: 'America/Bogota', m: 10, minimo: 5 }], obras: notas.map(() => ({ fest: 0 })), funciones: notas.map((_, obra) => ({ obra, inicio: t, dur: 90 })),
     vols: [{ fest: 0, funciones: [0, 1, 2] }], pases: notas[1].map(() => ({ creado: T0 })), acciones: acciones.sort((a, b) => a.t - b.t), tarde: [] }), null);
 });

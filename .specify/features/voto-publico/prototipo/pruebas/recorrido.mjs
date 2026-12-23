@@ -83,7 +83,7 @@ try {
   await guardarVoto.click(); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
   const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
   await pulsar('Sumar 12 de prueba');
-  await k.ir('Funciones'); if (await c.locator('.dtab').count()) { await c.locator('.dtab').first().click(); await k.calma(); } await k.abrirContar(); await c.getByLabel(/^Asistentes en/).fill('20'); await pulsar('Guardar');
+  await k.ir('Funciones'); if (await c.locator('.dtab').count()) { await c.locator('.dtab').first().click(); await k.calma(); }
   await c.getByText('Cuenta para el resultado').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);
   await k.ir('Público'); await pulsar('Cerrar acta'); await k.ir('Acta'); await c.locator('.puntaje').first().waitFor();
   console.log(await c.locator('.acta').innerText()); await c.locator('.acta').screenshot({ path: `${FOTOS}/8-acta.png` });

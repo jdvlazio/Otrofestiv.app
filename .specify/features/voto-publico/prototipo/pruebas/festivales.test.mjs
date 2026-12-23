@@ -42,7 +42,7 @@ test('la clave de un festival no ve ni toca nada del otro', async () => {
   const ve = await m.pedir('coord/ver', { clave: m.uno_ }); assert.ok(!/dos|Dos|Vera|x\.co/.test(JSON.stringify(ve)), JSON.stringify(ve)); assert.deepEqual([ve.revisar, ve.corregibles, ve.voluntarios], [[], [], []]);
   const suyo = await m.pedir('coord/ver', { clave: m.dos_ }); assert.deepEqual([suyo.revisar.length, suyo.voluntarios.length, suyo.corregibles.length], [1, 1, 1]); assert.ok(!/uno-/.test(JSON.stringify(suyo)));
   const con = (r, x) => m.pedir(`coord/${r}`, { clave: m.uno_, ...x });
-  assert.deepEqual(await con('conteo', { funcion: 'dos-f1', conteo: 5 }), { error: 'función' }); assert.deepEqual(await con('resolver', { pase: s, funcion: 'dos-f1', acepta: true }), { error: 'no hay nada por revisar' }); assert.deepEqual(await con('baja', { id: vera }), { error: 'voluntario' });
+  assert.deepEqual(await con('resolver', { pase: s, funcion: 'dos-f1', acepta: true }), { error: 'no hay nada por revisar' }); assert.deepEqual(await con('baja', { id: vera }), { error: 'voluntario' });
   for (const [de, a] of [['dos-f1', 'dos-f2'], ['dos-f1', 'uno-f1'], ['uno-f1', 'dos-f1']]) assert.deepEqual(await con('reasignar', { voluntario: vera, de, a }), { error: 'función' });
   assert.deepEqual(await foto(), antes);
   assert.ok((await m.pedir('coord/reasignar', { clave: m.dos_, voluntario: vera, de: 'dos-f1', a: 'uno-f1' })).error, 'tampoco se mueve gente de un festival a otro');
@@ -56,7 +56,7 @@ test('cada acta cierra con su festival y lleva solo sus votos', async () => {
   await m.q(`update voto.funcion set cancelada=true where id like '%-f2'`);
   for (const [dia, token, f, n] of [['10', a, 'uno-f1', 5], ['20', b, 'dos-f1', 1]]) {
     m.hora(`${dia}T19:00`); for (const p of ps) await m.escanear(token, f, p, `${dia}T19:00`);
-    m.hora(`${dia}T22:00`); for (const p of ps) assert.ok((await m.votar(m.boleta(p, f), n)).ok); await m.pedir('coord/conteo', { clave: f[0] === 'u' ? m.uno_ : m.dos_, funcion: f, conteo: 10 });
+    m.hora(`${dia}T22:00`); for (const p of ps) assert.ok((await m.votar(m.boleta(p, f), n)).ok);
     if (dia === '10') { m.hora('11T19:00'); assert.equal((await m.pedir('coord/acta', { clave: m.uno_ })).listo, true); assert.equal((await m.pedir('coord/acta', { clave: m.dos_ })).listo, false); }
   }
   m.hora('21T19:00'); const [x, y] = [await m.pedir('coord/acta', { clave: m.uno_ }), await m.pedir('coord/acta', { clave: m.dos_ })];

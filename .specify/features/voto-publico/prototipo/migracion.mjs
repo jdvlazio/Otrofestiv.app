@@ -15,9 +15,9 @@ if (process.argv[2] === 'festivales') { process.stdout.write('-- Generada por mi
 if (process.argv[2] === 'abre') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n' + ['abre','escanear','deshacer'].map(f => leer('esquema.sql').match(new RegExp(`^create or replace function voto\\.${f}\\([\\s\\S]*?\\$\\$;$`, 'm'))[0]).join('\n')
   // Reemplazar una función borra su search_path fijo: se vuelve a poner, como en aislar.sql.
   + '\nalter function voto.abre(text) set search_path to pg_catalog, pg_temp;\nalter function voto.escanear(text,text,text,timestamptz,timestamptz) set search_path to pg_catalog, pg_temp;\nalter function voto.deshacer(text,bigint,timestamptz) set search_path to pg_catalog, pg_temp;\n'); process.exit(); }
-// «almacen», «equipo» y «funciones» ya se aplicaron: quedan como se aplicaron, en pruebas/publicado. Con «ficha»: banderas, duración, género y año de cada obra, para la base ya instalada, node migracion.mjs ficha > migracion-ficha.sql
-// Lleva todas las reglas y los permisos, como «festivales»: se puede repetir y entra entera o no entra. La función publicada antes sigue andando con ella.
-if (process.argv[2] === 'ficha') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n'
+// «almacen», «equipo», «funciones» y «ficha» ya se aplicaron: quedan como se aplicaron, en pruebas/publicado. Con «escaneados»: valen los QR escaneados y se va la cuenta a mano, para la base ya instalada, node migracion.mjs escaneados > migracion-escaneados.sql
+// Lleva todas las reglas y los permisos, como «festivales»: se puede repetir y entra entera o no entra. Va después de publicar el servidor: el anterior todavía lee la columna que se borra.
+if (process.argv[2] === 'escaneados') { process.stdout.write('-- Generada por migracion.mjs. No editar a mano.\n'
   + `set local lock_timeout='5s';\nlock table voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria in access exclusive mode;\n` + leer('esquema.sql') + '\n' + leer('aislar.sql')
   ); process.exit(); }
 let e = cambiar(leer('esquema.sql'), /^drop function if exists [^;]*;[ \t]*\n?/gim, '');

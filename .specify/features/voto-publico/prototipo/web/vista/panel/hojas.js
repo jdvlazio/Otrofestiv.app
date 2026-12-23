@@ -9,17 +9,9 @@ import { nombrePropio, sinRepetir } from '../../dominio/palabras.js';
 import { cubre, equipoDe, otraAEsaHora, paso, vencida, viva } from '../../dominio/jornada.js';
 import { correccion } from '../../dominio/correccion.js';
 import { entradas, T } from '../../textos/coordinador.js';
-import { cuandoDonde, diaChico, diaEntero, ingreso, loQueCubre, nombrar } from './nombres.js';
+import { cuandoDonde, diaChico, diaEntero, ingreso, loQueCubre } from './nombres.js';
 
 const rotulo = t => el('div', { className: 'av-sheet-lbl' }, t), opciones = (...n) => el('div', { className: 'opciones' }, ...n);
-
-function contar({ j, hoja, borrador: b }, a, poner) {
-  const f = j.deId(hoja.id); if (!f || j.cerrada || !viva(f)) return a.cerrar();
-  const guardar = () => a.contar(f, campo.value);
-  const campo = el('input', { className: 'sheet-input', type: 'number', min: 0, inputMode: 'numeric', enterKeyHint: 'done', value: b.conteo[f.id] ?? f.conteo ?? '', 'aria-label': T.asistentesEn(nombrar(f)),
-    oninput: e => a.anotar('conteo', f.id, e.target.value), onkeydown: e => { if (e.key === 'Enter') guardar(); } });
-  poner(T.cuantos, `${f.titulo} · ${hora(f.inicio)} · ${f.sala}`, parrafo(T.cuantosQue(f.escaneos)), campo, primario(T.guardar, guardar), discreto(T.cancelar, a.cerrar));
-}
 
 // Días y salas, iguales al invitar y al cambiarlas. Sin programa no hay nada que elegir.
 function dondeYCuando({ j, borrador: b }, a, siempre) {
@@ -98,5 +90,5 @@ function funcion({ j, hoja, obras }, a, poner) {
     el('div', { className: 'pie' }, abierta && bloque(secundario(T.invitarVoluntario, () => a.abrir({ t: 'invitar', funcion: f0.id, de: hoja }))), discreto(T.cerrar, a.cerrar)));
 }
 
-const HOJAS = { funcion, contar, invitar, avisar: avisarle, salas, qr: invitacion, voluntario, corregir };
+const HOJAS = { funcion, invitar, avisar: avisarle, salas, qr: invitacion, voluntario, corregir };
 export const ponerLaHoja = (m, a) => HOJAS[m.hoja.t](m, a, (titulo, sub, ...n) => ponerHoja({ cual: m.hoja.t + (m.hoja.id ?? ''), titulo, sub, cerrar: a.cerrar, conFicha: m.hoja.t === 'funcion' }, ...n.flat().filter(Boolean)));

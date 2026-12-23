@@ -78,12 +78,12 @@ test('Voluntarios por sala y día: lo nuevo y lo movido les llega solo', async (
   assert.equal((await n(a)).length, mie + 2); assert.equal((await n(b)).length, 25); const e = copia(d); for (const f of e.films) if (f.venue === T) f.venue = 'Teatro Mejía'; s.publicar(e); s.mas(3); await s.coord.ver({}, F); assert.equal((await n(b)).length, 25, 'la sala cambió de nombre');
   assert.ok((await s.api.invitar(F, 'Caro', { salas: ['No existe'] })).error); assert.equal((await s.api.q('select 1 from voto.voluntario')).length, 2); const v = await s.api.renovar(F, b.id); assert.ok((await s.api.verLector(b.token)).error); assert.equal((await s.api.verLector(v.token)).nombre, 'Beto'); await s.api.baja(F, b.id); assert.ok((await s.api.renovar(F, b.id)).error);
 });
-test('Función doble: una entrada, dos votos, un conteo, y una corrección mueve las dos', async () => {
+test('Función doble: una entrada, dos votos, y una corrección mueve las dos', async () => {
   const s = await armar(), [p, c] = doble; await s.api.crearDelAlmacen('ficci-65'); const con = (await s.fun(c.id)).con; assert.equal(con, `${F}-${p.id}`);
   const v = await s.api.invitar(F, 'Ana', { salas: [p.venue] }), ini = +(await s.fun(p.id)).inicio; for (let i = 0; i < 6; i++) await persona(s.api, `p${i}`, new Date(ini - 60 * MIN)); s.hora(ini);
   for (let i = 0; i < 6; i++) assert.equal((await escanear(s, v.id, i % 2 ? c.id : p.id, `p${i}`, new Date(ini))).estado, 'ok'); assert.equal((await escanear(s, v.id, c.id, 'p0', new Date(ini))).estado, 'repetido');
   let y = await s.api.verPase('p0'); assert.equal(y.funciones.length, 2); assert.equal(+y.funciones[0].abre, ini + 27 * MIN); assert.equal(+y.funciones[1].abre, ini + 78 * MIN); s.hora(ini + 90 * MIN); for (let i = 0; i < 6; i++) for (const x of (await s.api.verPase(`p${i}`)).funciones) assert.ok((await s.api.votar(x.boleta, 4)).ok);
-  await s.api.conteo(F, `${F}-${p.id}`, 20); const m = await s.api.q('select motivo from voto.por_que_no_suma where id=any($1::text[])', [[`${F}-${p.id}`, `${F}-${c.id}`]]); assert.deepEqual(m.map(x => x.motivo), [null, null]);
+  const m = await s.api.q('select motivo from voto.por_que_no_suma where id=any($1::text[])', [[`${F}-${p.id}`, `${F}-${c.id}`]]); assert.deepEqual(m.map(x => x.motivo), [null, null]);
   const otra = (await s.coord.ver({}, F)).funciones.find(f => f.sala === p.venue && +new Date(f.inicio) > ini + 60 * MIN), r = await s.api.reasignar(F, v.id, `${F}-${c.id}`, otra.id); assert.equal(r.escaneos, 6); y = await s.api.verPase('p0'); assert.deepEqual(y.funciones.map(f => f.id), [otra.id]);
   const k = (await s.coord.ver({}, F)).correccion; assert.ok((await s.api.deshacer(F, k.id)).ok); assert.equal((await s.api.verPase('p0')).funciones.length, 2); assert.deepEqual((await s.api.verPase('p0')).funciones.map(f => f.puntaje), [4, 4]);
 });
@@ -91,8 +91,8 @@ test('Ensayo: las fechas se corren y queda marcado como prueba', async () => {
   const s = await armar(FICCI, '2027-01-15T12:00:00Z'), r = await s.api.crearDelAlmacen('ficci-65', 276); assert.equal(r.id, 'ensayoficci65'); const x = await s.api.uno('select inicio from voto.funcion where id=$1', [`ensayoficci65-${uno.id}`]); assert.equal(x.inicio.toISOString(), '2027-01-16T00:00:00.000Z'); assert.equal((await s.api.uno('select prueba from voto.festival')).prueba, true);
 });
 test('Lo que viaja cada 10 segundos es poco', async () => {
-  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const a = await s.coord.ver({}, F), igual = await s.coord.ver({ huella: a.huella }, F); assert.equal(igual.igual, true); await s.api.conteo(F, a.funciones[0].id, 5);
-  const b = await s.coord.ver({ huella: a.huella, programa: a.programa }, F); assert.equal(b.funciones, undefined); assert.deepEqual(b.cuentas[a.funciones[0].id], [0, 0, 5, 'sin escaneos']); assert.ok(JSON.stringify(b).length < 1500); assert.ok(JSON.stringify(a).length < 90e3, `${JSON.stringify(a).length}`);
+  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const v = await s.api.invitar(F, 'Ana', { salas: [uno.venue] }), id = `${F}-${uno.id}`, ini = (await s.fun(uno.id)).inicio; await persona(s.api, 'p', new Date(+ini - 60 * MIN)); s.hora(ini); const a = await s.coord.ver({}, F), igual = await s.coord.ver({ huella: a.huella }, F); assert.equal(igual.igual, true); assert.equal((await escanear(s, v.id, uno.id, 'p', ini)).estado, 'ok');
+  const b = await s.coord.ver({ huella: a.huella, programa: a.programa }, F); assert.equal(b.funciones, undefined); assert.deepEqual(b.cuentas[id], [1, 0, null]); assert.ok(JSON.stringify(b).length < 1500); assert.ok(JSON.stringify(a).length < 90e3, `${JSON.stringify(a).length}`);
 });
 
 test('Los avisos se leen como en la app: el primero que coincide, por ciudad o por título y fecha', () => {
