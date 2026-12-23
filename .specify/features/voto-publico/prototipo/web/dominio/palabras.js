@@ -1,0 +1,9 @@
+// Cómo se escriben nombres, cantidades y listas. Puro.
+export const mayus = t => t[0].toUpperCase() + t.slice(1);
+export const varios = (n, uno, muchos) => `${n} ${n === 1 ? uno : muchos}`;
+export const dosDecimales = n => Number(n).toLocaleString('es-CO', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+export const sinEmoji = t => (t ?? '').replace(/^[^\p{L}\p{N}(«]+/u, '');
+export const porNombre = (x, y) => x.localeCompare(y, 'es', { numeric: true });
+export const sinRepetir = (filas, campo) => [...new Map(filas.map(x => [x[campo], x])).values()];
+// [valor, cuántas veces], de más a menos; a igual cantidad, por nombre.
+export const contar = (lista, de) => [...Map.groupBy(lista, de)].map(([v, l]) => [v, l.length]).sort((x, y) => y[1] - x[1] || porNombre(x[0], y[0]));

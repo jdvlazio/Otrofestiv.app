@@ -1,5 +1,9 @@
-import { $, pedir, el, alas, desde, dia, cajon, encabezado, vista, seccion, ficha, confirmado, porConfirmar, notaChica, vacio, cargando, alDia, SIN_CONFIRMAR } from '/comun.js';
-import { control } from '/robots.js';
+import { $, el, encabezado, vista, seccion, vacio, cargando } from './vista/base.js';
+import { pedir, alDia } from './datos/red.js';
+import { alas, desde, dia } from './dominio/tiempo.js';
+import { cajon } from './datos/cajon.js';
+import { ficha, confirmado, porConfirmar, notaChica, SIN_CONFIRMAR } from './vista/obra.js';
+import { control } from './robots.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
 const enviar = (r, b, plazo) => pedir(r, b, plazo).catch(() => ({ error: 'red' })), SIN_RED = 'Sin conexión. Intentá de nuevo.', NO_SE_PUDO = 'No se pudo. Intentá de nuevo.';

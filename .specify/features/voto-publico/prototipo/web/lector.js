@@ -1,4 +1,9 @@
-import { $, pedir, el, icono, alas, dia, cajon, encabezado, vista, seccion, vacio, ficha, cargando, alDia } from '/comun.js';
+import { abrePuerta as abre, cierraPuerta as cierra } from './dominio/puerta.js';
+import { $, el, icono, encabezado, vista, seccion, vacio, cargando } from './vista/base.js';
+import { pedir, alDia } from './datos/red.js';
+import { alas, dia } from './dominio/tiempo.js';
+import { cajon } from './datos/cajon.js';
+import { ficha } from './vista/obra.js';
 const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
@@ -33,7 +38,6 @@ async function subir() {
 const AYUDA = 'Si no lee, que suba el brillo.', LECTURA = {
   ok: ['ok', 'check', 'Registrado', 'Puede entrar.'], ya: ['ya', 'checkDoble', 'Ya registrado', 'Puede entrar.'],
   ajeno: ['raro', 'alert', 'Este QR no es para votar', 'Puede entrar, pero no vota.'], lleno: ['no', 'alert', 'No se guardó', 'Escanealo con otro teléfono.'] };
-const abre = f => +new Date(f.inicio) - 30 * 60e3, cierra = f => +new Date(f.inicio) + 20 * 60e3;
 function estado() {
   const n = $('#cuenta'), p = $('#pendientes'); if (n && funcion) n.textContent = `Entraron: ${Object.keys(g.vistos[funcion.id] || {}).length}`;
   if (p) p.textContent = g.cola.length ? `Sin subir: ${g.cola.length}. No cerrés esta página.` : '';

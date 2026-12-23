@@ -14,7 +14,7 @@ export const CSP_ROBOTS = "script-src 'self' https://challenges.cloudflare.com; 
 // Con { robots }: la clave pública del control antirobots.
 export function paginas({ api, robots } = {}) {
   const origen = { '/jsqr.js': 'node_modules/jsqr/dist/jsQR.js', '/qrcode.js': 'node_modules/qrcode-generator/dist/qrcode.mjs' };
-  for (const f of fs.readdirSync(aca('./web'))) origen[`/${f}`] = `web/${f}`;
+  for (const f of fs.readdirSync(aca('./web'), { recursive: true })) if (/\.\w+$/.test(f)) origen[`/${f}`] = `web/${f}`;
   // Fuentes, módulos y estilo salen de la app misma, en lista cerrada: nunca una copia.
   for (const p of [400, 500, 600, 700, 800]) origen[`/fonts/plus-jakarta-sans-latin-${p}-normal.woff2`] = `${raizRepo}fonts/plus-jakarta-sans-latin-${p}-normal.woff2`;
   for (const m of ['view/components', 'view/helpers', 'domain/festival', 'domain/banderas', 'domain/paises', 'config', 'fichas', 'storage/storage', 'domain/time', 'domain/film', 'i18n/i18n', 'state/state']) origen[`/src/${m}.js`] = `${raizRepo}src/${m}.js`;
@@ -27,7 +27,7 @@ export function paginas({ api, robots } = {}) {
     const ext = archivo.split('.').pop(), crudo = () => fs.readFileSync(aca(archivo));
     sitio[ruta] = { tipo: MIME[ext], leer: !api ? crudo
       : ext === 'html' ? () => cambiar(String(crudo()), '<meta name="robots" content="noindex">', `<meta http-equiv="Content-Security-Policy" content="${csp}">\n<meta name="robots" content="noindex">`)
-      : ruta === '/comun.js' ? () => cambiar(String(crudo()), "const API = '/api';", `const API = ${JSON.stringify(api.replace(/\/$/, ''))};`) : crudo };
+      : ruta === '/datos/red.js' ? () => cambiar(String(crudo()), "const API = '/api';", `const API = ${JSON.stringify(api.replace(/\/$/, ''))};`) : crudo };
   }
   if (robots) { const { leer } = sitio['/robots.js']; sitio['/robots.js'].leer = () => cambiar(String(leer()), "const CLAVE = '';", `const CLAVE = ${JSON.stringify(robots)};`); }
   const guardadas = Object.keys(sitio).filter(r => r !== '/sw.js' && !r.startsWith('/wallet/')), plantilla = sitio['/sw.js'].leer;

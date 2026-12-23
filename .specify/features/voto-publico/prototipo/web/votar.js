@@ -1,4 +1,7 @@
-import { $, pedir, el, alas, desde, dia, encabezado, icono, cara, estrella, nota, vacio, cargando, alDia, SIN_CONFIRMAR } from '/comun.js';
+import { $, el, encabezado, icono, vacio, cargando } from './vista/base.js';
+import { pedir, alDia } from './datos/red.js';
+import { alas, desde, dia } from './dominio/tiempo.js';
+import { cara, estrella, nota, SIN_CONFIRMAR } from './vista/obra.js';
 const app = $('#app'), boleta = location.hash.slice(1); let elegido = 0, ultima = null;
 const pintar = (...n) => app.replaceChildren(encabezado(), ...n.filter(Boolean));
 // La misma hoja de calificar de la app, con estrellas enteras.
