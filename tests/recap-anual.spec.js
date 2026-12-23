@@ -279,3 +279,19 @@ test('RA9 — «Entrar» abre la cuenta encima, y atrás cierra de a una capa', 
   await page.keyboard.press('Escape');
   await expect(page.locator('#recap-anual')).toHaveCount(0);
 });
+
+// El nombre del festival no comparte renglón con la fecha: se leía cortado.
+for (const id of ['jardin2026', 'festicineantioquia2026']) test(`RA13 — el día más largo: la fecha en un renglón y ${id} entero debajo`, async ({ page }) => {
+  const todas = obras(id, 40), dia = todas.map((f) => f.day).find((d, _, a) => a.filter((x) => x === d).length >= 2);
+  const o = todas.filter((f) => f.day === dia).slice(0, 4);
+  await page.setViewportSize({ width: 360, height: 640 });
+  await abrir(page, { [`${id}_watched`]: o.map((f) => f.title), [`${id}_wmeta`]: meta(o) });
+  for (let i = 0; i < 6 && await page.locator('#recap-anual').getAttribute('data-p') !== 'dia'; i++) { await page.waitForTimeout(400); await page.mouse.click(300, 300); }
+  await en(page, 'dia');
+  const m = await page.locator('.ra-sub').evaluate((e) => {
+    const r = document.createRange(); r.selectNodeContents(e.lastChild);
+    return { fecha: e.querySelector('b').getClientRects().length, abajo: r.getBoundingClientRect().top >= e.querySelector('b').getBoundingClientRect().bottom - 4, renglones: r.getClientRects().length, sobra: e.scrollWidth - e.clientWidth };
+  });
+  expect(m).toEqual({ fecha: 1, abajo: true, renglones: 1, sobra: 0 });
+  if (process.env.CAPS) { await page.setViewportSize({ width: 390, height: 844 }); await page.waitForTimeout(900); await page.screenshot({ path: `${process.env.CAPS}/dia-${id}.png` }); }
+});
