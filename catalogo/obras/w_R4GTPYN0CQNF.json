@@ -2,7 +2,9 @@
  "id": "w_R4GTPYN0CQNF",
  "titulo_original": "Policía Depravado",
  "anio": 2025,
- "paises": [],
+ "paises": [
+  "AR"
+ ],
  "directores": [
   "Vera Porcel",
   "Rocío Vazquez",
@@ -14,15 +16,19 @@
   "Brayant Manrique",
   "Emilio López"
  ],
+ "sinopsis": {
+  "es": "Unos jóvenes de vida licenciosa son acechados, asesinados y ultrajados por un vigilante depravado sediento de venganza. Filmado en Super-8, próximamente continuará la historia en un largometraje...",
+  "en": "A group of young people living a licentious life are stalked, murdered and defiled by a depraved vigilante thirsting for revenge. Shot on Super-8, the story will soon continue in a feature film..."
+ },
  "generos": [
   "Terror"
  ],
  "afiche": {
-  "archivo": "/assets/fantasofest/corto-policia-depravado.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/fantasofest/tmdb-1587212.jpg",
+  "veredicto": "oficial"
  },
  "xref": {
+  "tmdb": 1587212,
   "letterboxd": "policia-depravado"
  },
  "presentaciones": [

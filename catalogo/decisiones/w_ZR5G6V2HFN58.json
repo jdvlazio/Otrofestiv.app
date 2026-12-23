@@ -38,5 +38,30 @@
   "antes": {
    "bhff-2026": "Perú"
   }
+ },
+ {
+  "work_id": "w_ZR5G6V2HFN58",
+  "campo": "sinopsis.es",
+  "valor": "La ficción es tan solo una excusa.",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "bhff-2026": "La ficción es tan solo una excusa."
+  },
+  "vistas": [
+   "2b365efd869c"
+  ]
+ },
+ {
+  "work_id": "w_ZR5G6V2HFN58",
+  "campo": "sinopsis.en",
+  "valor": "Fiction is just an excuse.",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "bhff-2026": "Fiction is just an excuse."
+  }
  }
 ]

@@ -1,0 +1,34 @@
+[
+ {
+  "work_id": "w_R4GDMFA3VW95",
+  "campo": "directores",
+  "valor": [
+   "Sean Quinn"
+  ],
+  "motivo": "el crédito del festival; TMDB 1823363 lo acredita como Sean Daniel Quinn (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "fantasmagoria-2026": "Sean Quinn"
+  }
+ },
+ {
+  "work_id": "w_R4GDMFA3VW95",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "el año que publica Fantasmagoría (TMDB 1823363 fecha un estreno el 8 nov 2025, dentro de ±1) (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  },
+  "anteriores": [
+   {
+    "valor": 2025,
+    "motivo": "TMDB 1823363: estreno 8 nov 2025; Fantasmagoría imprimió el año de su edición (22 dic 2026)",
+    "fecha": "2026-12-22",
+    "quien": "Claude (encargo de Juan, 22 dic 2026)"
+   }
+  ]
+ }
+]

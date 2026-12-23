@@ -1,14 +1,25 @@
 {
  "id": "w_R4J7WZRFPZYJ",
  "titulo_original": "Lo que se guarda",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "MX"
  ],
  "directores": [
   "Chava Méndez"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "Karla, de 15 años, carga con el cuidado de su padre enfermo y de su hermano menor neurodivergente, y con mantener a flote su casa. Cuando aparece la oportunidad de frenar el acoso que su hermano sufre a diario, decide que es hora de actuar.",
+  "en": "Karla (15) juggles the weight of caring for her sick father, her neurodivergent younger brother, and keeping their home afloat. But when a chance to stop the daily bullying her brother faces presents itself, she decides it's time to act."
+ },
+ "afiche": {
+  "archivo": "/assets/ficmontanas/tmdb-1643250.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1643250,
+  "letterboxd": "whats-kept-inside"
+ },
  "versiones": [
   {
    "etiqueta": "18 min",

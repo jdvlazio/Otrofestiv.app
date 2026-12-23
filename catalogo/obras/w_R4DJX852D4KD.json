@@ -1,7 +1,7 @@
 {
  "id": "w_R4DJX852D4KD",
  "titulo_original": "Presente en los grandes eventos",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "PA",
   "VE"
@@ -23,10 +23,13 @@
   "Documental"
  ],
  "afiche": {
-  "archivo": "https://admin.alternativa.film/uploads/Balloon_2_Pam_Martinez_2db918b067.jpg",
-  "veredicto": "fotograma"
+  "archivo": "/assets/aff-2026/tmdb-1647154.jpg",
+  "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1647154,
+  "letterboxd": "presente-en-los-grandes-eventos"
+ },
  "versiones": [
   {
    "etiqueta": "21 min",

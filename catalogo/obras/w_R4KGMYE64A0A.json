@@ -1,14 +1,25 @@
 {
  "id": "w_R4KGMYE64A0A",
  "titulo_original": "Tiene que Ser Ella",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "CO"
  ],
  "directores": [
   "Valeria Rojas"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "Un ladrón entra a una casa y descubre que la niña que vive allí podría estar ligada a su pasado.",
+  "en": "A thief breaks into a house and realizes the girl who lives there may hold a link to his past."
+ },
+ "afiche": {
+  "archivo": "/assets/leviza/tmdb-1571836.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1571836,
+  "letterboxd": "it-has-to-be-her"
+ },
  "presentaciones": [
   "leviza-2026"
  ]

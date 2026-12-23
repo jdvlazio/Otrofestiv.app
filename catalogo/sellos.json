@@ -2549,6 +2549,15 @@
   "veredicto": "fiel",
   "verifica": "segunda lectura"
  },
+ "w_6XS2WZ41N037": {
+  "comprobado": "máquina: TMDB 1816632",
+  "contra": "https://www.themoviedb.org/movie/1816632",
+  "fecha": "2026-12-22",
+  "huella": "13a28dfe5ae3",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
  "w_6XS32SSNGKPZ": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/anibia-2026/fichas/3617.txt — línea 59, bajo el título \"APPOL-O\" (línea 57)",
   "contra": "fuentes/anibia-2026/fichas/3617.txt",
@@ -4888,6 +4897,15 @@
   "veredicto": "fiel",
   "verifica": "Claude (verificador independiente)"
  },
+ "w_R4GTPYN0CQNF": {
+  "comprobado": "máquina: TMDB 1587212",
+  "contra": "https://www.themoviedb.org/movie/1587212",
+  "fecha": "2026-12-22",
+  "huella": "ed25d0525ea6",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
  "w_R4GTPYZRA4KK": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/ficcali-2026/fichas/an-incomplete-calendar.html, ficha 'Un calendario incompleto' (Competencia largometraje internacional), sinopsis",
   "contra": "fuentes/ficcali-2026/fichas/an-incomplete-calendar.html",
@@ -6698,6 +6716,24 @@
   "veredicto": "fiel",
   "verifica": "buscar_sinopsis + máquina 26 nov"
  },
+ "w_R4J7WZAT0ZGN": {
+  "comprobado": "máquina: TMDB 1709884",
+  "contra": "https://www.themoviedb.org/movie/1709884",
+  "fecha": "2026-12-22",
+  "huella": "6b3c9a3d1ace",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4J7WZCQATSK": {
+  "comprobado": "máquina: TMDB 1802687",
+  "contra": "https://www.themoviedb.org/movie/1802687",
+  "fecha": "2026-12-22",
+  "huella": "b10c7e343698",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
  "w_R4J7WZMZG6CQ": {
   "comprobado": "máquina: http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
   "contra": "http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
@@ -6707,6 +6743,15 @@
   "veredicto": "fiel",
   "verifica": "agente segunda lectura (migración)"
  },
+ "w_R4J7WZRFPZYJ": {
+  "comprobado": "máquina: TMDB 1643250",
+  "contra": "https://www.themoviedb.org/movie/1643250",
+  "fecha": "2026-12-22",
+  "huella": "2194e3e1bbf8",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
  "w_R4J7WZRP6QM7": {
   "comprobado": "máquina: fuentes/villadelcine-2026/obras/collective-memory.html",
   "contra": "fuentes/villadelcine-2026/obras/collective-memory.html",
@@ -6715,6 +6760,24 @@
   "redacta": "festival",
   "veredicto": "fiel",
   "verifica": "primera lectura"
+ },
+ "w_R4J7WZV1YYXH": {
+  "comprobado": "máquina: TMDB 1389850",
+  "contra": "https://www.themoviedb.org/movie/1389850",
+  "fecha": "2026-12-22",
+  "huella": "d8ec42cbcec9",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4J7WZZ8GGPT": {
+  "comprobado": "máquina: TMDB 1719000",
+  "contra": "https://www.themoviedb.org/movie/1719000",
+  "fecha": "2026-12-22",
+  "huella": "7a9b6d6696cc",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_R4J8B1Y13P37": {
   "comprobado": "máquina: TMDB 1796541",
@@ -6733,6 +6796,24 @@
   "redacta": "festival",
   "veredicto": "fiel",
   "verifica": "primera lectura"
+ },
+ "w_R4J8PZ35V62R": {
+  "comprobado": "máquina: TMDB 1653630",
+  "contra": "https://www.themoviedb.org/movie/1653630",
+  "fecha": "2026-12-22",
+  "huella": "505fe15434cc",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
+ "w_R4J8PZ6VC652": {
+  "comprobado": "máquina: TMDB 1501068",
+  "contra": "https://www.themoviedb.org/movie/1501068",
+  "fecha": "2026-12-22",
+  "huella": "4e20853ec3da",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_R4J8Q0CCTKZ3": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/cinetoro-2026/vector-imaginado-competencia-oficial-nacional.html, tras 'En su sombra fértil / Andrés Dávila / Pasto 2025'",
@@ -7038,6 +7119,15 @@
   "redacta": "festival",
   "veredicto": "fiel",
   "verifica": "primera lectura"
+ },
+ "w_R4KGMYE64A0A": {
+  "comprobado": "máquina: TMDB 1571836",
+  "contra": "https://www.themoviedb.org/movie/1571836",
+  "fecha": "2026-12-22",
+  "huella": "0d6314297a5c",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_R4KN0D6XG540": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/midbo-2026/fichas/no-menguara-el-fuego-de-esta-luna.html — ficha de la obra",
@@ -7614,6 +7704,15 @@
   "veredicto": "fiel",
   "verifica": "verificador 3 26 nov"
  },
+ "w_SCS9C5E5NQ89": {
+  "comprobado": "máquina: TMDB 1837118",
+  "contra": "https://www.themoviedb.org/movie/1837118",
+  "fecha": "2026-12-22",
+  "huella": "bc1f8c35984b",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
+ },
  "w_SK216DYMW3MS": {
   "contra": "https://www.proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=3157",
   "fecha": "2026-11-25",
@@ -7978,6 +8077,15 @@
   "redacta": "onboarding",
   "veredicto": "fiel",
   "verifica": "verificador + segundo lector 26 nov"
+ },
+ "w_ZR5G6V2HFN58": {
+  "comprobado": "máquina: TMDB 1873396",
+  "contra": "https://www.themoviedb.org/movie/1873396",
+  "fecha": "2026-12-22",
+  "huella": "b9f52b989f7a",
+  "redacta": "Claude (sesión de datos)",
+  "veredicto": "fiel",
+  "verifica": "Claude (verificador independiente)"
  },
  "w_ZR5J46WM80RV": {
   "comprobado": "máquina: fuentes/anibia-2026/fichas/3627.html",

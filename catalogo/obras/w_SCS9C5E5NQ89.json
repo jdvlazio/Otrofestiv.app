@@ -1,14 +1,25 @@
 {
  "id": "w_SCS9C5E5NQ89",
  "titulo_original": "Partes de mí",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "ES"
  ],
  "directores": [
   "Wendy Saldaña Conejo"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "En Barcelona, Yoly cuida cada día de Luis, un anciano de 93 años, mientras acompaña a miles de kilómetros la enfermedad terminal de su propio padre en Perú. Entre videollamadas y rutinas compartidas, el cortometraje retrata el íntimo cruce entre el cuidado ajeno, el desarraigo migratorio y el duelo a la distancia.",
+  "en": "In Barcelona, Yoly looks after Luis, a 93-year-old man, every day, while from thousands of kilometres away she accompanies her own father's terminal illness in Peru. Between video calls and shared routines, the short portrays the intimate crossing of caring for others, migrant uprooting and grief at a distance."
+ },
+ "afiche": {
+  "archivo": "/assets/cortoscali-2026/tmdb-1837118.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1837118,
+  "letterboxd": "partes-de-mi"
+ },
  "presentaciones": [
   "cortoscali-2026"
  ]

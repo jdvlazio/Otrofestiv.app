@@ -1,6 +1,14 @@
 [
  {
   "work_id": "w_R4GTPYN0CQNF",
+  "campo": "ficha-ok",
+  "valor": 1587212,
+  "motivo": "misma obra (Policía Depravado, 2025, Argentina, filmada en Super-8 como Zombie YA!); TMDB acredita la dirección a «Emito Dip», que con language=es-ES figura como Emilio López, uno de los nueve directores del festival",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)"
+ },
+ {
+  "work_id": "w_R4GTPYN0CQNF",
   "campo": "directores",
   "valor": [
    "Vera Porcel",
@@ -63,16 +71,55 @@
   "work_id": "w_R4GTPYN0CQNF",
   "campo": "afiche",
   "valor": {
-   "archivo": "/assets/fantasofest/corto-policia-depravado.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/fantasofest/tmdb-1587212.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde fantasofest-2026",
+  "motivo": "afiche oficial de la ficha de TMDB 1587212: título exacto, dirección Emilio López (uno de los nueve del festival), 2025 = 2025, Argentina; imagen revisada a ojo y por afiche_criterio (22 dic 2026)",
   "fecha": "2026-12-22",
-  "quien": "Claude, verificación (encargo de Juan)",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
   "sembrada": true,
   "antes": {
    "fantasofest-2026": "/assets/fantasofest/corto-policia-depravado.jpg"
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/fantasofest/corto-policia-depravado.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde fantasofest-2026",
+    "fecha": "2026-12-22",
+    "quien": "Claude, verificación (encargo de Juan)"
+   }
+  ],
+  "vistas": [
+   "/assets/fantasofest/corto-policia-depravado.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4GTPYN0CQNF",
+  "campo": "sinopsis.es",
+  "valor": "Unos jóvenes de vida licenciosa son acechados, asesinados y ultrajados por un vigilante depravado sediento de venganza. Filmado en Super-8, próximamente continuará la historia en un largometraje...",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "fantasofest-2026": "Unos jóvenes de vida licenciosa son acechados, asesinados y ultrajados por un vigilante depravado sediento de venganza. Filmado en Super-8, próximamente continuará la historia en un largometraje..."
+  },
+  "vistas": [
+   "7387216f5756"
+  ]
+ },
+ {
+  "work_id": "w_R4GTPYN0CQNF",
+  "campo": "sinopsis.en",
+  "valor": "A group of young people living a licentious life are stalked, murdered and defiled by a depraved vigilante thirsting for revenge. Shot on Super-8, the story will soon continue in a feature film...",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "fantasofest-2026": "A group of young people living a licentious life are stalked, murdered and defiled by a depraved vigilante thirsting for revenge. Shot on Super-8, the story will soon continue in a feature film..."
   }
  }
 ]

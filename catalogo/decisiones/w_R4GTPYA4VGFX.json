@@ -93,16 +93,30 @@
   "work_id": "w_R4GTPYA4VGFX",
   "campo": "afiche",
   "valor": {
-   "archivo": "/assets/fantasofest/corto-zombie-ya.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/fantasofest/tmdb-1736947.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde fantasofest-2026",
+  "motivo": "afiche oficial de la ficha de TMDB 1736947 (ficha-ok declarada): imagen revisada a ojo y por afiche_criterio, afiche vertical con título (22 dic 2026)",
   "fecha": "2026-12-22",
-  "quien": "Claude, verificación (encargo de Juan)",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
   "sembrada": true,
   "antes": {
    "fantasofest-2026": "/assets/fantasofest/corto-zombie-ya.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/fantasofest/corto-zombie-ya.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde fantasofest-2026",
+    "fecha": "2026-12-22",
+    "quien": "Claude, verificación (encargo de Juan)"
+   }
+  ],
+  "vistas": [
+   "/assets/fantasofest/corto-zombie-ya.jpg"
+  ]
  }
 ]

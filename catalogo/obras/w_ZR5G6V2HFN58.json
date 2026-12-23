@@ -8,7 +8,18 @@
  "directores": [
   "Diego Mezarina"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "La ficción es tan solo una excusa.",
+  "en": "Fiction is just an excuse."
+ },
+ "afiche": {
+  "archivo": "/assets/bhff-2026/tmdb-1873396.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1873396,
+  "letterboxd": "work-in-progress-2026-1"
+ },
  "versiones": [
   {
    "etiqueta": "119 min",

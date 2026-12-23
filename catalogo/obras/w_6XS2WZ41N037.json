@@ -1,14 +1,25 @@
 {
  "id": "w_6XS2WZ41N037",
  "titulo_original": "La culpa es del cine",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "CL"
  ],
  "directores": [
   "Eduardo Rivera Aburto"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "En una sesión de terapia, un joven atormentado reconstruye su historia de vida, marcada por el abandono. Justo cuando llega a su momento más íntimo, un director de cine interrumpe para detener la escena y desdibuja los límites entre la verdad y la ficción.",
+  "en": "During a therapy session, a tormented young man reconstructs his life story, which has been marked by abandonment. Just as he reaches his most intimate moment, a film director interrupts to halt the scene, blurring the lines between truth and fiction."
+ },
+ "afiche": {
+  "archivo": "/assets/ficica-2026/tmdb-1816632.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1816632,
+  "letterboxd": "blame-it-on-the-movies"
+ },
  "presentaciones": [
   "ficica-2026"
  ]
