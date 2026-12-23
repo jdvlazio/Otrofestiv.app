@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "directores",
+  "valor": [
+   "Jhina Hernández Ospina"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Jhina Hernández Ospina"
+  }
+ },
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "sinopsis.es",
+  "valor": "Emma (7), es una niña caleña amante del fútbol, valiente ante los ojos de todos, pero que guarda un secreto importante, le teme a la oscuridad. Los espacios oscuros guardan sus temores, esos que pertenecen al mundo de la imaginación, pero que, para ella, cada vez que se apaga la luz, cobran vida. Augusto (69) es su abuelo, un hombre ciego, quien le enseñó a jugar al fútbol. Una tarde en medio de un entrenamiento, Augusto descubre el secreto de Emma, y planea la forma de impulsarla a superar sus temores.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Emma (7), es una niña caleña amante del fútbol, valiente ante los ojos de todos, pero que guarda un secreto importante, le teme a la oscuridad. Los espacios oscuros guardan sus temores, esos que pertenecen al mundo de la imaginación, pero que, para ella, cada vez que se apaga la luz, cobran vida. Augusto (69) es su abuelo, un hombre ciego, quien le enseñó a jugar al fútbol. Una tarde en medio de un entrenamiento, Augusto descubre el secreto de Emma, y planea la forma de impulsarla a superar sus temores."
+  }
+ },
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "xref.tmdb",
+  "valor": 1187808,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1187808"
+  }
+ },
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "xref.letterboxd",
+  "valor": "cascabeles",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "cascabeles"
+  }
+ },
+ {
+  "work_id": "w_R4MZVQCT42D3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/cascabeles.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/cascabeles.jpg"
+  }
+ }
+]

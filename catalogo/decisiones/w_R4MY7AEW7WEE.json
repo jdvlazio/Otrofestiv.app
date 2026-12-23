@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4MY7AEW7WEE",
+  "campo": "directores",
+  "valor": [
+   "Colectivo Artefactum Suba"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colectivo Artefactum Suba"
+  }
+ },
+ {
+  "work_id": "w_R4MY7AEW7WEE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MY7AEW7WEE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MY7AEW7WEE",
+  "campo": "sinopsis.es",
+  "valor": "Tras el ataque que sufrió, Luz trata de entender lo que le pasó: el Hijo de la Tierra llegó a destruir la humanidad robándole sus recuerdos más tristes y más felices.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Tras el ataque que sufrió, Luz trata de entender lo que le pasó: el Hijo de la Tierra llegó a destruir la humanidad robándole sus recuerdos más tristes y más felices."
+  }
+ },
+ {
+  "work_id": "w_R4MY7AEW7WEE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/hdlt.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/filcmar-2026/hdlt.jpg"
+  }
+ }
+]

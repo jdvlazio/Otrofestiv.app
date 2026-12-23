@@ -1,0 +1,46 @@
+[
+ {
+  "work_id": "w_R4MYH17FWDV0",
+  "campo": "directores",
+  "valor": [
+   "Francy Urrea Solano",
+   "Juan Diego Aguirre Gómez"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Francy Urrea Solano, Juan Diego Aguirre Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4MYH17FWDV0",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MYH17FWDV0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/un-viernes.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/un-viernes.jpg"
+  }
+ }
+]

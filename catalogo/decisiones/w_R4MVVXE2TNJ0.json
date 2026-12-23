@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4MVVXE2TNJ0",
+  "campo": "directores",
+  "valor": [
+   "Yamid Alejandro Juagibioy Muchachasoy"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Yamid Alejandro Juagibioy Muchachasoy"
+  }
+ },
+ {
+  "work_id": "w_R4MVVXE2TNJ0",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ }
+]

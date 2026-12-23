@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4MWWNN3ZTBJ",
+  "campo": "directores",
+  "valor": [
+   "María José Garcés Arias"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "María José Garcés Arias"
+  }
+ },
+ {
+  "work_id": "w_R4MWWNN3ZTBJ",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4MWWNN3ZTBJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MWWNN3ZTBJ",
+  "campo": "sinopsis.es",
+  "valor": "Al descubrirse como una ‘negra blanqueada’ María confronta a su padre, en búsqueda de sus raíces afro, emprende un viaje al territorio de sus ancestros así reconstruye las huellas de su pasado y abraza su identidad.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Al descubrirse como una ‘negra blanqueada’ María confronta a su padre, en búsqueda de sus raíces afro, emprende un viaje al territorio de sus ancestros así reconstruye las huellas de su pasado y abraza su identidad."
+  }
+ },
+ {
+  "work_id": "w_R4MWWNN3ZTBJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/hacia-la-raiz.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/hacia-la-raiz.jpg"
+  }
+ }
+]

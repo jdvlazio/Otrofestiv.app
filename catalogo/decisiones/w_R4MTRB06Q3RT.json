@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "directores",
+  "valor": [
+   "Andrés Jiménez Quintero"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Andrés Jiménez Quintero"
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "sinopsis.es",
+  "valor": "No hay nada más allá que la búsqueda material del misterio. El misterio existe hecho materia, y en este caso, hecho luz. Dos jóvenes se encuentran en medio de una montaña después de morir. Parece que de su pasado urbano queda aún el titileo de colores extraños a lo vegetal como si ello los atrajera; les hiciera prendarse y fundirse con presencias luminosas que brotan de la montaña y llaman a ella, dando aviso a un camino que se oye al ver la luz.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "No hay nada más allá que la búsqueda material del misterio. El misterio existe hecho materia, y en este caso, hecho luz. Dos jóvenes se encuentran en medio de una montaña después de morir. Parece que de su pasado urbano queda aún el titileo de colores extraños a lo vegetal como si ello los atrajera; les hiciera prendarse y fundirse con presencias luminosas que brotan de la montaña y llaman a ella, dando aviso a un camino que se oye al ver la luz."
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "sinopsis.en",
+  "valor": "There is nothing beyond the material search for mystery. Mystery exists made matter, and in this case, made light. Two young people meet in the middle of a mountain after dying. It seems that from their urban past there is still the flicker of colors strange to the vegetable as if it attracted them; it made them get caught and merge with luminous presences that emerge from the mountain and call to it, giving notice to a path that is heard when seeing the light.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "There is nothing beyond the material search for mystery. Mystery exists made matter, and in this case, made light. Two young people meet in the middle of a mountain after dying. It seems that from their urban past there is still the flicker of colors strange to the vegetable as if it attracted them; it made them get caught and merge with luminous presences that emerge from the mountain and call to it, giving notice to a path that is heard when seeing the light."
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "xref.tmdb",
+  "valor": 1456181,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1456181"
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "xref.letterboxd",
+  "valor": "a-night-in-the-mountains-i-heard-a-light",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "a-night-in-the-mountains-i-heard-a-light"
+  }
+ },
+ {
+  "work_id": "w_R4MTRB06Q3RT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/una-noche-en-la-montana-escuche-una-luz-rugir.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/una-noche-en-la-montana-escuche-una-luz-rugir.jpg"
+  }
+ }
+]

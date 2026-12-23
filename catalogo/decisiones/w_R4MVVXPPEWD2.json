@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4MVVXPPEWD2",
+  "campo": "directores",
+  "valor": [
+   "Julian Andres Hoyos Pinzón"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Julian Andres Hoyos Pinzón"
+  }
+ },
+ {
+  "work_id": "w_R4MVVXPPEWD2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MVVXPPEWD2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/sangre.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/sangre.jpg"
+  }
+ }
+]

@@ -54,5 +54,58 @@
   "antes": {
    "popayan-2026": "Waldina, la vendedora de flores del pequeño pueblo de Arcabuco, ha fallecido. Su hijo Humberto llega desde la gran ciudad y decide hacer la última entrega de flores a sus clientes sin saber que tras una de esas puertas podría encontrar su felicidad."
   }
+ },
+ {
+  "work_id": "w_R4MZH086RT3E",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MZH086RT3E",
+  "campo": "sinopsis.en",
+  "valor": "Waldina, the flowers seller of the little town of Arcabuco, has died. Her son Humberto arrives from the big city and decides to make the last delivery of flowers to her clients without knowing that in one of that doors could find his happiness.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Waldina, the flowers seller of the little town of Arcabuco, has died. Her son Humberto arrives from the big city and decides to make the last delivery of flowers to her clients without knowing that in one of that doors could find his happiness.",
+   "siembrafest-2026": "Waldina, the flowers seller of the little town of Arcabuco, has died. Her son Humberto arrives from the big city and decides to make the last delivery of flowers to her clients without knowing that in one of that doors could find his happiness."
+  }
+ },
+ {
+  "work_id": "w_R4MZH086RT3E",
+  "campo": "xref.tmdb",
+  "valor": 898817,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "898817"
+  }
+ },
+ {
+  "work_id": "w_R4MZH086RT3E",
+  "campo": "xref.letterboxd",
+  "valor": "gladiolos",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "gladiolos",
+   "siembrafest-2026": "gladiolos"
+  }
  }
 ]

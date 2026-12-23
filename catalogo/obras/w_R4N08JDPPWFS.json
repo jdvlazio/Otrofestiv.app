@@ -1,13 +1,13 @@
 {
  "id": "w_R4N08JDPPWFS",
  "titulo_original": "Color piel",
- "anio": 2024,
+ "anio": 2025,
  "paises": [
   "CO"
  ],
  "directores": [
-  "Fidel Barboza",
-  "Sebastián Castaño"
+  "Fidel Barboza Gómez",
+  "Sebastián Castaño Tobón"
  ],
  "aliases": [
   {
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/popayan-2026/color-piel.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1493530,

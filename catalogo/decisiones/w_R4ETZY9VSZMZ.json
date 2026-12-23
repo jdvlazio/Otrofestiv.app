@@ -48,5 +48,72 @@
    "cinemancia-2025": "Una bióloga forense que ha pasado su vida entre fósiles y vitrinas de museo encuentra una foto que lo cambia todo: es su madre, joven, sosteniendo la mirada de una serpiente con una intensidad casi ritual. A partir de ese momento, los reptiles comienzan a infiltrarse en su vida.",
    "popayan-2026": "Una joven taxidermista, criada entre fósiles y vitrinas de museo, encuentra una fotografía que lo cambia todo: su madre joven sostiene la mirada de una serpiente con intensidad casi ritual. Desde entonces, los reptiles irrumpen en su vida como obsesión y presencia inevitable, atravesando su trabajo, su cuerpo y su deseo. En esa atracción late algo primitivo y voraz que la impulsa a entrelazar la figura de la serpiente con la maternidad en un mismo impulso vital. Historia personal, linaje y el enigma de lo ofidio se enredan en una espiral de instintos y revelaciones que la arrastran más allá de lo humano."
   }
+ },
+ {
+  "work_id": "w_R4ETZY9VSZMZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025",
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ETZY9VSZMZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ETZY9VSZMZ",
+  "campo": "sinopsis.en",
+  "valor": "A taxidermist finds a strange old photograph of her mother with a serpent that will alter her instincts and sensibilities in unpredictable ways.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "A taxidermist finds a strange old photograph of her mother with a serpent that will alter her instincts and sensibilities in unpredictable ways.",
+   "popayan-2026": "A taxidermist finds a strange old photograph of her mother with a serpent that will alter her instincts and sensibilities in unpredictable ways."
+  }
+ },
+ {
+  "work_id": "w_R4ETZY9VSZMZ",
+  "campo": "xref.tmdb",
+  "valor": 1538892,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1538892",
+   "popayan-2026": "1538892"
+  }
+ },
+ {
+  "work_id": "w_R4ETZY9VSZMZ",
+  "campo": "xref.letterboxd",
+  "valor": "dreaming-a-serpent",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "dreaming-a-serpent",
+   "popayan-2026": "dreaming-a-serpent"
+  }
  }
 ]

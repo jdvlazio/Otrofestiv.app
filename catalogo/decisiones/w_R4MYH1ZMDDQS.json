@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4MYH1ZMDDQS",
+  "campo": "directores",
+  "valor": [
+   "Marquitos Cárdenas"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Marquitos Cárdenas"
+  }
+ },
+ {
+  "work_id": "w_R4MYH1ZMDDQS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ }
+]

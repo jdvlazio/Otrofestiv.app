@@ -1,0 +1,29 @@
+[
+ {
+  "work_id": "w_R4MZVQZ6WNEG",
+  "campo": "sinopsis.es",
+  "valor": "Tecnológico de Artes Débora Arango.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Tecnológico de Artes Débora Arango."
+  }
+ },
+ {
+  "work_id": "w_R4MZVQZ6WNEG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/muestra-de-cortos-internacionales.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/muestra-de-cortos-internacionales.jpg"
+  }
+ }
+]

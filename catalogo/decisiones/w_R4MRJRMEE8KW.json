@@ -48,5 +48,58 @@
    "popayan-2026": "Colombia, United Kingdom",
    "siembrafest-2026": "Colombia"
   }
+ },
+ {
+  "work_id": "w_R4MRJRMEE8KW",
+  "campo": "directores",
+  "valor": [
+   "Mateo Salas Puerta"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Mateo Salas Puerta",
+   "siembrafest-2026": "Mateo Salas Puerta"
+  }
+ },
+ {
+  "work_id": "w_R4MRJRMEE8KW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025",
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MRJRMEE8KW",
+  "campo": "xref.tmdb",
+  "valor": 1609572,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1609572"
+  }
+ },
+ {
+  "work_id": "w_R4MRJRMEE8KW",
+  "campo": "xref.letterboxd",
+  "valor": "la-despedida-del-rio",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "la-despedida-del-rio",
+   "siembrafest-2026": "la-despedida-del-rio"
+  }
  }
 ]

@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "directores",
+  "valor": [
+   "Álvaro Ruiz Velasco"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Álvaro Ruiz Velasco"
+  }
+ },
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "sinopsis.es",
+  "valor": "Tras ser desplazada por la violencia, Edelmira acaba trabajando como empleada doméstica para el grupo armado que la desplazó. Esta situación será la oportunidad para Edelmira de redimirse o vengarse.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Tras ser desplazada por la violencia, Edelmira acaba trabajando como empleada doméstica para el grupo armado que la desplazó. Esta situación será la oportunidad para Edelmira de redimirse o vengarse."
+  }
+ },
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "xref.tmdb",
+  "valor": 1786240,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1786240"
+  }
+ },
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "xref.letterboxd",
+  "valor": "crudo-2023",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "crudo-2023"
+  }
+ },
+ {
+  "work_id": "w_R4MRWKANTS8R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/crudo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/crudo.jpg"
+  }
+ }
+]

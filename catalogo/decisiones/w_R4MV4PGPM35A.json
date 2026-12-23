@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "directores",
+  "valor": [
+   "María José Alarcón"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "María José Alarcón"
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "sinopsis.es",
+  "valor": "Desde el terremoto de 1983, Popayán jamás volvió a ser la misma. Tres décadas después, algunas de sus edificaciones abandonadas y en ruinas lo evidencian. María José y Alejandra, al igual que la ciudad en la que nacieron, también habitan grietas que les generan preguntas sobre el pasado, el presente y el futuro.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Desde el terremoto de 1983, Popayán jamás volvió a ser la misma. Tres décadas después, algunas de sus edificaciones abandonadas y en ruinas lo evidencian. María José y Alejandra, al igual que la ciudad en la que nacieron, también habitan grietas que les generan preguntas sobre el pasado, el presente y el futuro."
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "sinopsis.en",
+  "valor": "The last earthquake that struck Popayán in 1983 not only destroyed the Colombian city itself, but left lasting scars on the lives of its men and women that have been inherited by younger generations. Friends María José and Alejandra deal with the traumas of the past and the pain in their own way – through sunsets, art, poetry and cinema itself.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "The last earthquake that struck Popayán in 1983 not only destroyed the Colombian city itself, but left lasting scars on the lives of its men and women that have been inherited by younger generations. Friends María José and Alejandra deal with the traumas of the past and the pain in their own way – through sunsets, art, poetry and cinema itself."
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "xref.tmdb",
+  "valor": 1190241,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1190241"
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "xref.letterboxd",
+  "valor": "broken-sky-2023",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "broken-sky-2023"
+  }
+ },
+ {
+  "work_id": "w_R4MV4PGPM35A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/cielo-roto.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/cielo-roto.jpg"
+  }
+ }
+]

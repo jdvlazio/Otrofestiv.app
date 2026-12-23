@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "directores",
+  "valor": [
+   "Paola Michaels"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Paola Michaels"
+  }
+ },
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "sinopsis.es",
+  "valor": "Una voz infantil y robótica enumera diferentes aventuras junto a sus particulares mascotas. Como si se tratara de un informe científico, lo real y lo fantástico se fusionan en este singular monólogo que reflexiona sobre los recuerdos y el apego. Esta película, escrita originalmente hace una década, se actualiza como si cruzara un espejo y se convierte en una metaficción, un proyecto quizás interminable.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Una voz infantil y robótica enumera diferentes aventuras junto a sus particulares mascotas. Como si se tratara de un informe científico, lo real y lo fantástico se fusionan en este singular monólogo que reflexiona sobre los recuerdos y el apego. Esta película, escrita originalmente hace una década, se actualiza como si cruzara un espejo y se convierte en una metaficción, un proyecto quizás interminable."
+  }
+ },
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "sinopsis.en",
+  "valor": "A childish and robotic voice lists different adventures together with its particular pets: snails. As if it were a scientific report, the real and the fantastic merge in this unique story.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "A childish and robotic voice lists different adventures together with its particular pets: snails. As if it were a scientific report, the real and the fantastic merge in this unique story."
+  }
+ },
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "xref.tmdb",
+  "valor": 1270308,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1270308"
+  }
+ },
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "xref.letterboxd",
+  "valor": "diamonds-snails-the-experiment",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "diamonds-snails-the-experiment"
+  }
+ },
+ {
+  "work_id": "w_R4MSFTYY7JV8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/el-experimento.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/el-experimento.jpg"
+  }
+ }
+]

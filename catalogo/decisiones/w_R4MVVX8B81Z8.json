@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "directores",
+  "valor": [
+   "Faisal Tisnés"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Faisal Tisnés"
+  }
+ },
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "sinopsis.es",
+  "valor": "Desde el Macizo Colombiano, útero de la Madre Tierra, dentro del Resguardo de Papallaqta de la Nación Indígena Yanakuna, este corto documental explora un territorio donde lagunas y manantiales sagrados dan origen a los ríos más importantes de Colombia.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Desde el Macizo Colombiano, útero de la Madre Tierra, dentro del Resguardo de Papallaqta de la Nación Indígena Yanakuna, este corto documental explora un territorio donde lagunas y manantiales sagrados dan origen a los ríos más importantes de Colombia."
+  }
+ },
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "xref.tmdb",
+  "valor": 1786236,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1786236"
+  }
+ },
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "xref.letterboxd",
+  "valor": "yakuwasi-la-casa-del-agua",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "yakuwasi-la-casa-del-agua"
+  }
+ },
+ {
+  "work_id": "w_R4MVVX8B81Z8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/yakuwasi-la-casa-del-agua.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/yakuwasi-la-casa-del-agua.jpg"
+  }
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4MY7AZHR2MG",
+  "campo": "directores",
+  "valor": [
+   "Lia Marcela Correa Teherán"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Lia Marcela Correa Teherán"
+  }
+ },
+ {
+  "work_id": "w_R4MY7AZHR2MG",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MY7AZHR2MG",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MY7AZHR2MG",
+  "campo": "sinopsis.es",
+  "valor": "Juan, un viejo minero de la comunidad de Varsovia, despierta la mañana después de una tragedia: En el silencio de su cocina y el café derramado sobre la mesa lo enfrentan a la ausencia de su nieto Pedro. Ese gesto mínimo desata una cadena de recuerdos que reconstruyen los días previos.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Juan, un viejo minero de la comunidad de Varsovia, despierta la mañana después de una tragedia: En el silencio de su cocina y el café derramado sobre la mesa lo enfrentan a la ausencia de su nieto Pedro. Ese gesto mínimo desata una cadena de recuerdos que reconstruyen los días previos."
+  }
+ },
+ {
+  "work_id": "w_R4MY7AZHR2MG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/un-abrir-y-cerrar-de-ojos.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/un-abrir-y-cerrar-de-ojos.jpg"
+  }
+ }
+]
