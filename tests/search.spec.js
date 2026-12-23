@@ -241,3 +241,23 @@ test('S11 — personas, lugares y días aparecen como grupos y llevan a algo', a
   expect(r.hdrDia, 'el día escrito aparece en Filtrar').toContain('Filtrar');
   expect(r.activeDay, 'tocar el día aplica el filtro de día').toBe(r.diaKey);
 });
+
+// S12 — Un programa doble no tiene director propio: son los de sus obras. Se
+// encuentra por ellos y el encabezado de su ficha los trae (creditoDe, film.js).
+test('S12 — un programa doble sin director propio se encuentra por los de sus obras', async ({ page }) => {
+  await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);
+  const titulo = await page.evaluate(() => {
+    const f = FILMS.find(x => x.type !== 'event' && !x.film_list?.length);
+    FILMS.filter(x => x.title === f.title).forEach(x => {
+      delete x.director; delete x.year; x.is_cortos = false;
+      x.film_list = [{ title: 'Una', director: 'Zulema Prueba', year: 2025 }, { title: 'Otra', director: 'Wenceslao Prueba', year: 2025 }];
+    });
+    searchOpen();
+    return f.title;
+  });
+  await page.locator('#search-input').fill('Zulema');
+  await expect(page.locator('#search-results')).toContainText('Zulema Prueba', { timeout: 5000 });
+  await page.evaluate(t => { searchClose(); openPelSheet(t); }, titulo);
+  await expect(page.locator('#pel-sheet-inner .pel-sheet-metaline').first()).toContainText('Zulema Prueba, Wenceslao Prueba');
+  await expect(page.locator('#pel-sheet-inner .pel-sheet-metaline').first()).toContainText('2025');
+});

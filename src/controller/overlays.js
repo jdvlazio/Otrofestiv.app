@@ -253,8 +253,8 @@ function _searchIndex(){
     const _suma=(n,k,item)=>{ (personas[n]=personas[n]||new Map()).set(k,item); };
     if(!vistas.has(f.title)){
       vistas.add(f.title);
-      _dirs(f.director).forEach(n=>_suma(n,f.title,f));
-      (f.is_cortos&&f.film_list||[]).forEach(item=>_dirs(item.director).forEach(n=>_suma(n,'c:'+item.title,
+      if(!f.film_list?.length) _dirs(f.director).forEach(n=>_suma(n,f.title,f));
+      (f.film_list||[]).forEach(item=>_dirs(item.director).forEach(n=>_suma(n,'c:'+item.title,
         {_isCortoItem:true,_prog:f,title:item.title,country:item.country,duration:item.duration,
          flags:item.flags||countryToFlags(item.country||''),section:f.section,is_cortos:false})));
     }

@@ -522,8 +522,7 @@ que la máquina comprueba ahí mismo. TMDB se consulta por título y la direcci�
 los créditos; si la obra no tiene ese número, el hallazgo lo confirma una persona.
 
 **El primer inglés de una obra** que solo publica español: `python3 pipeline/obra_unica.py
---decidir <work_id> sinopsis.en "<texto>" --motivo "…" --quien "…"` y `ficha_unica.py --aplicar
---escribir`. Nunca escribiendo `synopsis_en` en el JSON del festival a mano.
+--decidir <work_id> sinopsis.en "<texto>" --motivo "…" --quien "…" --bajar`. Nunca escribiendo `synopsis_en` en el JSON del festival a mano.
 
 **La función y su acceso** (24 nov 2026): después de `alta-festival.py` (su
 config entra en la huella) y antes de la primera publicación, (1) el inventario
@@ -536,8 +535,17 @@ funciones ya publicadas solo avisa y se sella después. Formato en `pipeline/sel
 **La obra es la fuente** (24 nov 2026): `[obra-fuente]`. Orden: publicar →
 `catalogo_construir.py --escribir` (da los ids) → `obra_fuente.py <id> --sembrar --quien X`
 → `catalogo_construir.py --escribir` → `sello_obra.py --original` y `--sellar` → push.
-Después, un dato de la obra se cambia en el almacén (`obra_unica.py --decidir`) y se
-aplica; nunca en el festival. Se echa atrás con `deshacer.py`.
+Después, un dato de la obra se cambia en el almacén y baja a todos los festivales que la
+publican con el mismo comando; nunca en el festival. Se echa atrás con `deshacer.py`.
+
+    python3 pipeline/obra_unica.py --decidir <work_id> <campo> <valor> --motivo "…" --quien "…" --bajar
+    python3 pipeline/obra_unica.py --decidir-lote <archivo.json> --bajar   # muchas: entran todas o ninguna
+    python3 pipeline/bajar.py [--escribir] [--archivados]                  # lo ya decidido que falte bajar
+
+`bajar.py` es la misma función que usa `publicar.py`, re-arma el catálogo y dice qué sellos
+quedan por rehacer. El enlace de Letterboxd (`lbSlug`) baja por aquí: `xref.letterboxd`. Quitar
+un dato en todos los festivales pide `--borrar`. Un afiche nuevo se compara antes de bajar
+(`afiches_unicos.py --revisar`).
 
 **Excepciones como dato, no como código** (20 nov 2026): una actividad sin
 duración publicada o un título que dice «instalación» sin ser exposición se

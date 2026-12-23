@@ -394,37 +394,19 @@ def publicar(fid, forzar=False, ensayo=False):
     import catalogo
     _obs = catalogo.obras()
     if _obs:
-        if os.path.exists(out_p):
-            catalogo.heredar_ids(out, json.load(open(out_p, encoding='utf-8')))   # un rearmado no pierde la identidad
-        _nuevas = catalogo.enlazar(out, fid, _obs)
-        # UNA SINOPSIS POR OBRA (Juan, 23 nov 2026): la elegida del almacén manda
-        import sinopsis_unicas
-        for _t, _a, _b in sinopsis_unicas.aplicar(out):
-            print(f'  · sinopsis del almacén: «{_t[:50]}»')
-        # …Y UN AFICHE POR OBRA
-        import afiches_unicos
-        for _t, _a, _b in afiches_unicos.aplicar(out):
-            print(f'  · afiche del almacén: «{_t[:50]}»')
-        # …Y UN DIRECTOR, UN AÑO Y UN PAÍS
+        # lo decidido en el almacén, con la misma función que `bajar.py` usa sobre lo publicado
+        import bajar
         import ficha_unica
-        for _t, _k, _a, _b in ficha_unica.aplicar(out):
-            print(f'  · {_k} del almacén: «{_t[:40]}» {_a} → {_b}')
-        # LA OBRA ES LA FUENTE (paso 7): en un festival nuevo, sus datos salen del almacén
-        import obra_fuente
-        if obra_fuente.enrolado(fid):
-            _vis = {x['work_id']: [x['valor']['archivo']] + list(x.get('vistas') or []) for x in catalogo.decisiones() if x['campo'] == 'afiche'}
-            _img = sorted({str(o.get('title')) for o in obra_fuente._obras(out) if o.get('poster') and o['work_id'] in _vis and o['poster'] not in _vis[o['work_id']]})
-            if _img:
-                print(f'  ⚠ {len(_img)} afiche(s) nuevos sin comparar con el del almacén — afiches_unicos.py --revisar: ' + ' · '.join(_img[:5]))
-                if _ENSAYO is not None:
-                    _ENSAYO.append(f'afiches nuevos sin comparar ({len(_img)})')
-            for _t, _k, _a, _b in obra_fuente.componer(out, fid=fid):
-                print(f'  · {_k} del almacén: «{str(_t)[:40]}» {str(_a)[:40]} → {str(_b)[:40]}')
-            _pf = obra_fuente.problemas(fid, out)
-            if _pf:
-                print(f'  ⚠ {len(_pf)} dato(s) de obra que no salen del almacén — obra_fuente.py {fid} --sembrar: ' + ' · '.join(f'«{t}» {k}: {q}' for t, k, q in _pf[:4]))
-                if _ENSAYO is not None:
-                    _ENSAYO.append(f'datos de obra sin dueño en el almacén ({len(_pf)})')
+        for _t, _k, _a, _b in ficha_unica.normalizar(out):
+            print(f'  · {_k} bien escrito: «{str(_t)[:40]}» {_a} → {_b}')
+        _baj = bajar.bajar(out, fid, obs=_obs, viejo=json.load(open(out_p, encoding='utf-8')) if os.path.exists(out_p) else None)
+        _nuevas = _baj['nuevas']
+        for _x in _baj['cambios']:
+            print('  · ' + bajar.linea(_x))
+        for _que, _aviso in _baj['avisos']:
+            print('  ⚠ ' + _aviso)
+            if _ENSAYO is not None:
+                _ENSAYO.append(_que)
         # [obra-unica]: lo que quedó distinto de otro festival frena el push; se dice acá
         import obra_unica
         _fs = {**obra_unica._festivales(), fid: out}
