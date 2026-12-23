@@ -6,10 +6,10 @@ import { ficha } from '../obra.js';
 import { alFinal, bloque, discreto, fila, listado, opcion, parrafo, peligro, pill, primario, qr, secundario } from '../piezas.js';
 import { fecha, hora } from '../../dominio/tiempo.js';
 import { nombrePropio, sinRepetir } from '../../dominio/palabras.js';
-import { cubre, equipoDe, otraAEsaHora, vencida, viva } from '../../dominio/jornada.js';
+import { cubre, equipoDe, otraAEsaHora, paso, vencida, viva } from '../../dominio/jornada.js';
 import { correccion } from '../../dominio/correccion.js';
 import { entradas, T } from '../../textos/coordinador.js';
-import { cuandoDonde, diaChico, diaEntero, loQueCubre, nombrar } from './nombres.js';
+import { cuandoDonde, diaChico, diaEntero, ingreso, loQueCubre, nombrar } from './nombres.js';
 
 const rotulo = t => el('div', { className: 'av-sheet-lbl' }, t), opciones = (...n) => el('div', { className: 'opciones' }, ...n);
 
@@ -37,7 +37,7 @@ const pie = (t, hacer, a) => el('div', { className: 'pie' }, primario(t, hacer),
 
 function invitar(m, a, poner) {
   const { j, borrador: b, conCuenta } = m; if (j.cerrada || (!j.porVenir.length && !conCuenta)) return a.cerrar();
-  const f = m.hoja.funcion && j.deId(m.hoja.funcion); if (f && !viva(f)) return a.cerrar();
+  const f = m.hoja.funcion && j.deId(m.hoja.funcion); if (f && (!viva(f) || paso(f, j.ahora))) return a.cerrar();
   const campo = (llave, nombre, mas) => el('input', { className: 'sheet-input', value: b[llave], 'aria-label': nombre, oninput: e => a.anotar(llave, null, e.target.value), ...mas });
   poner(T.invitarVoluntario, f && `${f.titulo}\n${cuandoDonde(f)}`, rotulo(T.nombre), campo('quien', T.nombreDe, { maxLength: 60, autocomplete: 'off', autocapitalize: 'words', autocorrect: 'off', spellcheck: false, enterKeyHint: 'next',
       onblur: e => { e.target.value = nombrePropio(e.target.value); a.anotar('quien', null, e.target.value); } }),
@@ -57,10 +57,12 @@ function voluntario({ j, hoja }, a, poner) {
   const v = j.activos.find(x => x.id === hoja.id); if (!v || j.cerrada) return a.cerrar();
   const suyas = j.porVenir.filter(f => cubre(v, f));
   // Con email no hay QR que renovar: se cambian sus salas, o se invita otra vez si la invitación venció.
-  const suyo = !v.correo ? secundario(T.nuevoQr, () => a.renovar(v)) : vencida(v) ? secundario(T.invitarDeNuevo, () => a.invitarDeNuevo(v)) : j.porVenir.length > 0 && secundario(T.elegirSalas, () => a.elegirSalas(v));
+  const suyo = !v.correo ? secundario(T.nuevoQr, () => a.renovar(v))
+    : vencida(v) && (suyas.length || !j.porVenir.length) ? secundario(T.invitarDeNuevo, () => a.invitarDeNuevo(v))
+    : j.porVenir.length > 0 && secundario(T.elegirSalas, () => a.elegirSalas(v));
   poner(v.nombre, [v.correo, (!v.correo || v.cubre?.salas.length || !suyas.length) && loQueCubre(v, j)].filter(Boolean).join('\n'), suyo && bloque(suyo),
     suyas.length > 0 && listado('film', T.susFunciones, suyas.length, null, suyas.map(f => fila({
-      cuando: `${diaChico(fecha(f.inicio))} · ${hora(f.inicio)}`, titulo: f.titulo, metas: [f.sala], alTocar: () => a.abrir({ t: 'funcion', id: f.id }) }))),
+      cuando: `${diaChico(fecha(f.inicio))} · ${hora(f.inicio)}`, titulo: f.titulo, metas: [f.sala], alTocar: () => a.abrir({ t: 'funcion', id: f.id, de: hoja }) }))),
     bloque(peligro(T.retirar, () => a.retirar(v))), el('div', { className: 'pie' }, discreto(T.cerrar, a.cerrar)));
 }
 
@@ -86,14 +88,14 @@ function corregir({ d, j, borrador: b }, a, poner) {
 // La ficha de la app, con lo que necesita quien coordina: qué función es, quién la cuida y a quién sumar.
 function funcion({ j, hoja, obras }, a, poner) {
   const f0 = j.deId(hoja.id); if (!f0) return a.cerrar();
-  const f = { ...f0, ...obras[f0.obra] }, { estan, pueden } = equipoDe(f0, j.activos), abierta = !j.cerrada && viva(f0);
+  const f = { ...f0, ...obras[f0.obra] }, { estan, pueden } = equipoDe(f0, j.activos), abierta = !j.cerrada && viva(f0) && !paso(f0, j.ahora);
   const uno = (v, si) => { const otra = !si && otraAEsaHora(v, f0, j.porVenir);
-    return fila({ titulo: v.nombre, metas: [otra && T.seCruza(hora(otra.inicio), otra.sala)],
+    return fila({ titulo: v.nombre, metas: [otra && T.seCruza(hora(otra.inicio), otra.sala), ingreso(v)],
       fin: abierta && alFinal(pill(si ? T.quitar : T.asignar, () => a.asignar(f0, v, !si), { pide: !si && !otra, nombre: si ? T.quitarA(v.nombre) : T.asignarA(v.nombre) })) }); };
   poner(f.titulo, null, ficha({ ...f, id: f0.id }, true),
     listado('user', T.voluntarios, estan.length || null, undefined, estan.length ? estan.map(v => uno(v, true)) : [parrafo(T.sinVoluntario)]),
     abierta && pueden.length > 0 && listado('plus', T.masVoluntarios, null, null, [...pueden].sort((x, y) => !!otraAEsaHora(x, f0, j.porVenir) - !!otraAEsaHora(y, f0, j.porVenir)).map(v => uno(v, false))),
-    el('div', { className: 'pie' }, abierta && bloque(secundario(T.invitarVoluntario, () => a.abrir({ t: 'invitar', funcion: f0.id }))), discreto(T.cerrar, a.cerrar)));
+    el('div', { className: 'pie' }, abierta && bloque(secundario(T.invitarVoluntario, () => a.abrir({ t: 'invitar', funcion: f0.id, de: hoja }))), discreto(T.cerrar, a.cerrar)));
 }
 
 const HOJAS = { funcion, contar, invitar, avisar: avisarle, salas, qr: invitacion, voluntario, corregir };

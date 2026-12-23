@@ -1,7 +1,7 @@
 // Lo que pasa al tocar. Valida, llama al servidor, avisa y pide dibujar de nuevo. No arma pantallas.
 import { avisar, confirmar, quitarHoja, recordarFoco } from '../vista/capas.js';
 import { el } from '../vista/base.js';
-import { eleccion, sumadas } from '../dominio/jornada.js';
+import { eleccion, sueltas } from '../dominio/jornada.js';
 import { csv, filas } from '../dominio/acta.js';
 import { PASOS } from '../dominio/correccion.js';
 import { dicho, T } from '../textos/coordinador.js';
@@ -20,14 +20,16 @@ export function acciones({ jornada, ver, redibujar }) {
       const t = bien?.(r); if (t) avisar(t); E.acta = null; await ver(true);
     } finally { E.ocupado = false; E.quieto = Date.now() + 600; }
   }
-  const cerrar = () => { E.hoja = null; Object.assign(E.borrador, { vol: '', de: '', a: '', desde: '', hasta: '' }); quitarHoja(); };
+  // Una hoja abierta desde otra vuelve a la de antes.
+  const cerrar = () => { const antes = E.hoja?.de; E.hoja = antes ?? null; Object.assign(E.borrador, { vol: '', de: '', a: '', desde: '', hasta: '' }); if (antes) redibujar(); else quitarHoja(); };
   const abrir = hoja => { if (!suelto()) return; recordarFoco(); E.hoja = hoja; avisar(''); redibujar(); };
   const filtrar = campo => (valor, quedarse) => { E[campo] = valor; redibujar(); if (!quedarse) scrollTo(0, 0); };
   // Qué le falta a lo elegido, o nada. Sin programa se invita igual: las salas se eligen después.
-  const falla = (j, e, v) => e.faltaSala && v && sumadas(v).length ? null : e.faltaSala ? T.faltaSala : e.faltaDia ? T.faltaDia : j.porVenir.length > 0 && !e.cruza && T.sinCruce;
-  const porEmail = (nombre, correo, cubre) => hacer('invitar', { nombre, correo, ...cubre }, () => { E.hoja = { t: 'avisar', id: nombre, correo }; Object.assign(E.borrador, { quien: '', correo: '', salas: {}, sinDia: {} }); });
+  const falla = (j, e, v) => e.faltaSala && v && sueltas(v, j).length ? null : e.faltaSala ? T.faltaSala : e.faltaDia ? T.faltaDia : j.porVenir.length > 0 && !e.cruza && T.sinCruce;
+  const porEmail = (nombre, correo, cubre) => hacer('invitar', { nombre, correo, ...cubre }, () => { E.hoja = { t: 'avisar', id: nombre, correo, de: E.hoja?.de };
+    Object.assign(E.borrador, { quien: '', correo: '', salas: {}, sinDia: {} }); });
   // La invitación reemplaza a la hoja abierta: el QR se ve una sola vez.
-  const mostrarQr = (nombre, enlace) => { E.hoja = { t: 'qr', id: nombre, enlace }; };
+  const mostrarQr = (nombre, enlace) => { E.hoja = { t: 'qr', id: nombre, enlace, de: E.hoja?.de }; };
 
   return {
     cerrar, abrir, redibujar, verSala: filtrar('sala'), verSeccion: filtrar('apartado'),
@@ -56,7 +58,7 @@ export function acciones({ jornada, ver, redibujar }) {
     elegirSalas(v) {
       const j = jornada(), { salas, dias } = v.cubre;
       E.borrador.salas = Object.fromEntries(salas.map(x => [x, true])); E.borrador.sinDia = dias.length ? Object.fromEntries(j.diasVivos.filter(x => !dias.includes(x)).map(x => [x, true])) : {};
-      E.hoja = { t: 'salas', id: v.id }; redibujar();
+      E.hoja = { t: 'salas', id: v.id, de: E.hoja }; redibujar();
     },
     asignar: (f, v, si) => hacer('asignar', { funcion: f.id, id: v.id, si }, () => si ? T.asignado(v.nombre) : T.quitado(v.nombre)),
     cubrir(v) {

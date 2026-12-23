@@ -44,6 +44,7 @@ const roturas = [
   ['funciones: quitar a quien ya escaneó', E, 'if not p_si and exists(select 1 from voto.escaneo', 'if false and exists(select 1 from voto.escaneo'],
   ['funciones: asignar en otro festival', E, 'where x.id=p_funcion and o.festival=p_fest and x.con', 'where x.id=p_funcion and x.con'],
   ['funciones: vuelve con lo de antes de la baja', E, 'where id=e.voluntario and activo)', 'where id=e.voluntario)'],
+  ['funciones: invitar desde una función borra las salas', E, 'case when activo and p_cubre', 'case when false and p_cubre'],
   ['funciones: la página no ve lo decidido a mano', J, 'v.cambios?.[f.id] ?? ', ''],
   ['un voluntario cubre cualquier día', J, '(!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)))', 'true'],
   ['equipo: no cortar la sesión al quitar a alguien', 'equipo.mjs', "await q('delete from voto.equipo_sesion where correo_norm=$1', [cuenta(correo)]); await suma('quitar", "await suma('quitar"],

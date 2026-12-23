@@ -398,8 +398,8 @@ create or replace function voto.le_toca(c jsonb, p_sala text, p_inicio timestamp
 -- Lo decidido para una función manda sobre las salas.
 create or replace function voto.va(p_cambios jsonb, p_funcion text, p_cubre jsonb, p_sala text, p_inicio timestamptz) returns boolean language sql immutable as $$
   select coalesce((p_cambios->>p_funcion)::boolean,voto.le_toca(p_cubre,p_sala,p_inicio),false) $$;
-create or replace function voto.solo_funciones(p_cubre jsonb, p_cambios jsonb) returns boolean language sql immutable as $$
-  select jsonb_array_length(p_cubre->'salas')=0 and exists(select 1 from jsonb_each(p_cambios) k where k.value='true') $$;
+create or replace function voto.solo_funciones(p_cubre jsonb, p_cambios jsonb) returns boolean language sql stable as $$
+  select jsonb_array_length(p_cubre->'salas')=0 and exists(select 1 from jsonb_each(p_cambios) k join voto.funcion f on f.id=k.key where k.value='true' and not f.cancelada and f.con is null) $$;
 create or replace function voto.repartir(p_fest text, p_ahora timestamptz) returns void language plpgsql as $$
 begin
   -- Se quita solo lo que todavía no abrió su votación y donde esa persona no registró a nadie.
@@ -443,7 +443,9 @@ begin
     insert into voto.voluntario(id,nombre,festival,cubre,cambios) values(p_id,p_nombre,p_fest,p_cubre-'funcion',suyas);
     insert into voto.equipo(festival,correo,correo_norm,rol,voluntario,desde) values(p_fest,p_correo,p_norm,'voluntario',p_id,p_ahora) returning * into e;
   else
-    update voto.voluntario set nombre=p_nombre,cubre=p_cubre-'funcion',cambios=suyas,activo=true where id=e.voluntario;
+    update voto.voluntario set nombre=p_nombre,cambios=suyas,activo=true,
+      -- Invitar desde una función suma esa: las salas que ya tenía siguen siendo suyas.
+      cubre=case when activo and p_cubre->>'funcion' is not null then coalesce(cubre,p_cubre-'funcion') else p_cubre-'funcion' end where id=e.voluntario;
     update voto.equipo set activo=true,correo=p_correo,desde=p_ahora,entro=null where id=e.id;
     -- Vuelve a entrar con su email: la sesión de antes de la baja no revive.
     delete from voto.equipo_sesion where correo_norm=p_norm;
@@ -557,6 +559,10 @@ begin
     where a.libre and a.sala<>x.sala and not exists(select 1 from s_fun y where y.sala=a.sala) and not exists(select 1 from s_antes w where w.sala=x.sala);
   update voto.voluntario v set cubre=jsonb_set(v.cubre,'{salas}',(v.cubre->'salas')||(select jsonb_agg(distinct s.nueva) from s_sala s where jsonb_exists(v.cubre->'salas',s.vieja)))
     where v.festival=p_fest and exists(select 1 from s_sala s where jsonb_exists(v.cubre->'salas',s.vieja));
+  -- Dos funciones que ahora son una: quien estaba sumado a la segunda queda en la primera. Lo ya decidido en la primera manda.
+  update voto.voluntario v set cambios=(select coalesce(jsonb_object_agg(coalesce(f.con,k.key),k.value order by f.con nulls last),'{}')
+      from jsonb_each(v.cambios) k left join voto.funcion f on f.id=k.key where f.con is null or k.value='true')
+    where v.festival=p_fest and exists(select 1 from voto.funcion f where f.con is not null and jsonb_exists(v.cambios,f.id));
   perform voto.repartir(p_fest,p_ahora);
   -- Quien ya había entrado a una función también entra a la obra que se le sumó.
   update voto.escaneo e set recibido=e.recibido from voto.funcion f where f.con=e.funcion and voto.festival_de(f.id)=p_fest and not exists(select 1 from voto.escaneo z where z.pase=e.pase and z.funcion=f.id);
@@ -627,3 +633,5 @@ do $$ declare x record; begin
     execute format('alter function %s set search_path to pg_catalog, pg_temp', x.f);
   end loop;
 end $$;
+
+update voto.voluntario set nombre='Colaborador' where nombre='Voluntario';

@@ -127,6 +127,16 @@ test('se invita desde una función: entra con esa y nada más, y la conserva si 
   await m.con('baja', { id }); assert.deepEqual(await m.con('invitar', b), { error: 'función' }, 'si se retiró, hay que volver a elegir'); assert.ok((await m.con('invitar', { ...b, funcion: 'uno-f1' })).ok); assert.deepEqual(await suyas(), ['uno-f1']);
   const qr = await m.invitar('uno', 'Caro', { funcion: 'uno-f1' }); assert.ok(qr.token); assert.equal((await m.invitar('uno', 'Dani', { funcion: 'dos-f1' })).error, 'función');
 });
+test('si dos funciones pasan a ser una, quien estaba en la segunda queda en la primera', async () => {
+  const m = await dos(), { id } = await m.con('invitar', { nombre: 'Beto', correo: 'beto@x.co', salas: [], funcion: 'uno-f2' }); await m.q(`update voto.festival set fuente='{}' where id='uno'`);
+  const p = programa('uno', 'Uno'); p.funciones[1] = { ...p.funciones[1], con: 'f1' }; const r = (await m.q(`select voto.sincronizar('uno',$1::text::jsonb,'{}',true,$2) r`, [JSON.stringify(p), H('09T12:00')]))[0].r; assert.ok(r.ok, JSON.stringify(r));
+  assert.deepEqual((await m.q('select funcion from voto.asignacion where voluntario=$1', [id])).map(x => x.funcion), ['uno-f1']); assert.deepEqual((await m.con('ver')).voluntarios[0].cambios, { 'uno-f1': true });
+});
+test('invitar desde una función a quien se le venció la invitación no le quita sus salas; una cancelada no cuenta como trabajo', async () => {
+  const m = await dos(), b = { nombre: 'Beto', correo: 'beto@x.co' }, { id } = await m.con('invitar', { ...b, salas: ['S1'] }); await m.q(`update voto.equipo set desde=desde-interval '30 days' where voluntario=$1`, [id]);
+  await m.con('invitar', { ...b, funcion: 'uno-f2' }); const v = (await m.con('ver')).voluntarios[0]; assert.deepEqual([v.cubre.salas, v.cambios, v.total], [['S1'], { 'uno-f2': true }, 2]);
+  await m.q(`update voto.funcion set cancelada=true where id='uno-f2'`); assert.deepEqual(await m.con('cubrir', { id, salas: [] }), { error: 'función' });
+});
 test('la invitación con datos malos no deja nada a medias', async () => {
   const m = await dos(); for (const [b, error] of [[{ correo: 'mal', salas: ['S1'] }, 'correo'], [{ correo: '', salas: ['S1'] }, 'correo'], [{ correo: 'b@x.co', salas: [] }, 'función'], [{ correo: 'b@x.co', salas: ['no'] }, 'función'], [{ correo: 'b@x.co', salas: [1] }, 'función']]) assert.deepEqual(await m.con('invitar', { nombre: 'B', ...b }), { error });
   assert.equal((await m.q('select 1 from voto.voluntario')).length, 0);
