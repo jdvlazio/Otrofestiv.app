@@ -938,7 +938,7 @@ export const _I18N = {
     "story_mis_mejores": "My top picks",
     "ra_titulo_1": "Your 2026",
     "ra_titulo_2": "at festivals.",
-    "ra_mi": "My 2026 in festivals",
+    "ra_mi": "My 2026 at festivals",
     "ra_mi_festival_fue": "My festival was",
     "ra_u_horas": "in theaters",
     "ra_aviso": "The films you watched and the festivals you went to.",
