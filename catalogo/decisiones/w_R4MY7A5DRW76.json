@@ -72,5 +72,94 @@
     "quien": "segunda lectura (sellos)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4MY7A5DRW76",
+  "campo": "directores",
+  "valor": [
+   "Juan Camilo Moreno"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Juan Camilo Moreno",
+   "popayan-2026": "Juan Camilo Moreno",
+   "qaff-2026": "Juan Camilo Moreno"
+  }
+ },
+ {
+  "work_id": "w_R4MY7A5DRW76",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025",
+   "popayan-2026": "2025",
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MY7A5DRW76",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia",
+   "popayan-2026": "Colombia",
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MY7A5DRW76",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental",
+   "popayan-2026": "Documental",
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MY7A5DRW76",
+  "campo": "xref.tmdb",
+  "valor": 1593596,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1593596",
+   "popayan-2026": "1593596"
+  }
+ },
+ {
+  "work_id": "w_R4MY7A5DRW76",
+  "campo": "xref.letterboxd",
+  "valor": "my-daily-viche",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "my-daily-viche",
+   "popayan-2026": "my-daily-viche",
+   "qaff-2026": "my-daily-viche"
+  }
  }
 ]

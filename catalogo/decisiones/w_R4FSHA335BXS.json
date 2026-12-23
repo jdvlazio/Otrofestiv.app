@@ -68,5 +68,88 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Sí, publica»)",
   "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=45"
+ },
+ {
+  "work_id": "w_R4FSHA335BXS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026",
+   "ficci-65": "2026",
+   "midbo-2026": "2026",
+   "miradas-2026": "2026",
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FSHA335BXS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "midbo-2026": "Colombia",
+   "miradas-2026": "Colombia",
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FSHA335BXS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "midbo-2026": "Documental",
+   "miradas-2026": "Documental",
+   "villadeleyvaiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4FSHA335BXS",
+  "campo": "xref.tmdb",
+  "valor": 1668889,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1668889",
+   "ficci-65": "1668889",
+   "midbo-2026": "1668889",
+   "miradas-2026": "1668889",
+   "villadeleyvaiff-2026": "1668889"
+  }
+ },
+ {
+  "work_id": "w_R4FSHA335BXS",
+  "campo": "xref.letterboxd",
+  "valor": "las-formas-de-la-magia",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "las-formas-de-la-magia",
+   "ficci-65": "las-formas-de-la-magia",
+   "midbo-2026": "las-formas-de-la-magia",
+   "miradas-2026": "las-formas-de-la-magia",
+   "villadeleyvaiff-2026": "las-formas-de-la-magia"
+  }
  }
 ]

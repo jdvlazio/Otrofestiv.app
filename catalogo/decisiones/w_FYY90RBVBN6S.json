@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "directores",
+  "valor": [
+   "Mila Useche"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Mila Useche"
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Alemania, Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "sinopsis.es",
+  "valor": "Cuando la anciana agricultora doña Marta, aún en duelo por la pérdida de su hija, descubre afuera de su casa a una pequeña criatura similar a un dragón llamada Epifanía, decide criarla como a su propia hija. Pero a medida que Epifanía crece, también lo hace su deseo de volar y abrazar su libertad, lo que obliga a doña Marta a enfrentarse a la realidad de dejar ir a quien ama.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Cuando la anciana agricultora doña Marta, aún en duelo por la pérdida de su hija, descubre afuera de su casa a una pequeña criatura similar a un dragón llamada Epifanía, decide criarla como a su propia hija. Pero a medida que Epifanía crece, también lo hace su deseo de volar y abrazar su libertad, lo que obliga a doña Marta a enfrentarse a la realidad de dejar ir a quien ama."
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "sinopsis.en",
+  "valor": "Doña Marta, an elderly farmer, is mourning her daughter. One day, she finds a magic creature on the potato field. \"Epifania” brings back happiness to her life. Joyfully she raises the dragon-like creature. But when it discovers that it can fly, Doña Marta must accept that true love means letting go.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Doña Marta, an elderly farmer, is mourning her daughter. One day, she finds a magic creature on the potato field. \"Epifania” brings back happiness to her life. Joyfully she raises the dragon-like creature. But when it discovers that it can fly, Doña Marta must accept that true love means letting go."
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "xref.tmdb",
+  "valor": 1575190,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1575190"
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "xref.letterboxd",
+  "valor": "epifania-2025-1",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "epifania-2025-1"
+  }
+ },
+ {
+  "work_id": "w_FYY90RBVBN6S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/epifania.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/epifania.jpg"
+  }
+ }
+]

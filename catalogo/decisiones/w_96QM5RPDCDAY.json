@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "directores",
+  "valor": [
+   "Tal Gadon"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Tal Gadon"
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "PT"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "España, Portugal"
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "sinopsis.es",
+  "valor": "«En lo alto de una colina brumosa y apartada, una mañana extraordinaria otorga poder al pueblo».",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "«En lo alto de una colina brumosa y apartada, una mañana extraordinaria otorga poder al pueblo»."
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "sinopsis.en",
+  "valor": "Atop a misty, secluded hill, one extraordinary morning grants power to the people.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Atop a misty, secluded hill, one extraordinary morning grants power to the people."
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "xref.tmdb",
+  "valor": 1763799,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1763799"
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "xref.letterboxd",
+  "valor": "dynamo-2026",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "dynamo-2026"
+  }
+ },
+ {
+  "work_id": "w_96QM5RPDCDAY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/dynamo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/dynamo.jpg"
+  }
+ }
+]

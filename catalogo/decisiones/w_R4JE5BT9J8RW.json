@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4JE5BT9J8RW",
+  "campo": "directores",
+  "valor": [
+   "Marcos Mejía"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Marcos Mejía"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BT9J8RW",
+  "campo": "anio",
+  "valor": 1981,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1981"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BT9J8RW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BT9J8RW",
+  "campo": "sinopsis.es",
+  "valor": "Basada en el personaje Cierraojos de Hans Christian Andersen, es el sueño, pero también la muerte quien cierra los ojos en nuestras vidas, narración con ecos de cuento infantil y dimensión surrealista.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Basada en el personaje Cierraojos de Hans Christian Andersen, es el sueño, pero también la muerte quien cierra los ojos en nuestras vidas, narración con ecos de cuento infantil y dimensión surrealista."
+  }
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "work_id": "w_R4NEB3GQD24Q",
+  "campo": "directores",
+  "valor": [
+   "Galar Egüén"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Galar Egüén"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3GQD24Q",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3GQD24Q",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3GQD24Q",
+  "campo": "sinopsis.es",
+  "valor": "Una reflexión sobre la perseverancia y la pasión deportiva a través de una historia donde la competencia se convierte en una experiencia profundamente humana.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Una reflexión sobre la perseverancia y la pasión deportiva a través de una historia donde la competencia se convierte en una experiencia profundamente humana."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3GQD24Q",
+  "campo": "sinopsis.en",
+  "valor": "A reflection on perseverance and sporting passion through a story where competition becomes a profoundly human experience.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A reflection on perseverance and sporting passion through a story where competition becomes a profoundly human experience."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3GQD24Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/grand-slam.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/grand-slam.jpg"
+  }
+ }
+]

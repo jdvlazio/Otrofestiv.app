@@ -1,0 +1,111 @@
+[
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "directores",
+  "valor": [
+   "Isabel Pastor",
+   "Benjamin Rossmann"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Isabel Pastor, Benjamin Rossmann"
+  }
+ },
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "ES",
+   "CH"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Alemania, España, Suiza"
+  }
+ },
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "sinopsis.es",
+  "valor": "Este cortometraje combina elementos del cine policíaco y experimental. Narra cómo el robo del busto de un antiguo mecenas industrial impulsó la instalación de un moderno sistema de videovigilancia. Al hacer coexistir objetos de diferentes épocas y materiales, la película explora el llamativo uso de tecnología de vanguardia para proteger reliquias del pasado. Al contrastar el peso material de un busto con la arquitectura invisible de los sistemas de vigilancia, la obra traza un sutil paralelismo entre diferentes formas de extracción y las huellas que cada una deja, a medida que los límites entre los mundos digital y material se vuelven cada vez más difusos.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Este cortometraje combina elementos del cine policíaco y experimental. Narra cómo el robo del busto de un antiguo mecenas industrial impulsó la instalación de un moderno sistema de videovigilancia. Al hacer coexistir objetos de diferentes épocas y materiales, la película explora el llamativo uso de tecnología de vanguardia para proteger reliquias del pasado. Al contrastar el peso material de un busto con la arquitectura invisible de los sistemas de vigilancia, la obra traza un sutil paralelismo entre diferentes formas de extracción y las huellas que cada una deja, a medida que los límites entre los mundos digital y material se vuelven cada vez más difusos."
+  }
+ },
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "xref.tmdb",
+  "valor": 1647006,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1647006"
+  }
+ },
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "xref.letterboxd",
+  "valor": "bronze-bust-digital-guard",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "bronze-bust-digital-guard"
+  }
+ },
+ {
+  "work_id": "w_96QMV2SY7GVC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/bronze-bust-digital-guard.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/bronze-bust-digital-guard.jpg"
+  }
+ }
+]

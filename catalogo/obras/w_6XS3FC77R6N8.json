@@ -3,7 +3,6 @@
  "titulo_original": "Dong shen shi",
  "anio": 2026,
  "paises": [
-  "GB",
   "CN"
  ],
  "directores": [
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficica-2026/dong-shen-shi.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1613967,

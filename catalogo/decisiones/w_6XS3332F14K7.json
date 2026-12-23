@@ -6,5 +6,111 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "directores",
+  "valor": [
+   "Rosana Urbes"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Rosana Urbes"
+  }
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "sinopsis.en",
+  "valor": "Inspired by fragments of poems by Sappho (Island of Lesbos, 600 BC), the first female author known to the Western World. The narrative alludes to Sappho’s poetic expressions and the multiple readings of her figure throughout history.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Inspired by fragments of poems by Sappho (Island of Lesbos, 600 BC), the first female author known to the Western World. The narrative alludes to Sappho’s poetic expressions and the multiple readings of her figure throughout history."
+  }
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "xref.tmdb",
+  "valor": 1450073,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1450073"
+  }
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "xref.letterboxd",
+  "valor": "sappho-2025",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "sappho-2025"
+  }
+ },
+ {
+  "work_id": "w_6XS3332F14K7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/safo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/safo.jpg"
+  }
  }
 ]

@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "directores",
+  "valor": [
+   "Guaracy Britto Jr.",
+   "Andrei Miralha"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Guaracy Britto Jr., Andrei Miralha"
+  }
+ },
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre cultiva una relación única con los árboles desde niño. Uno de ellos es especial: la samaúma “Umassuma”. Cuando ella se va, él es invadido por el luto y, con este, emergen memorias poéticas que revelan la profunda conexión entre su vida y el enorme árbol centenario.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un hombre cultiva una relación única con los árboles desde niño. Uno de ellos es especial: la samaúma “Umassuma”. Cuando ella se va, él es invadido por el luto y, con este, emergen memorias poéticas que revelan la profunda conexión entre su vida y el enorme árbol centenario."
+  }
+ },
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "sinopsis.en",
+  "valor": "Follows a man who has cultivated a lifelong relationship with trees, centered on a specific Kapok specimen named 'Umassuma.' Upon the tree’s demise, the protagonist experiences a profound sense of bereavement, triggering a series of poetic memories that illustrate the ontological connection between his existence and the century-old tree.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Follows a man who has cultivated a lifelong relationship with trees, centered on a specific Kapok specimen named 'Umassuma.' Upon the tree’s demise, the protagonist experiences a profound sense of bereavement, triggering a series of poetic memories that illustrate the ontological connection between his existence and the century-old tree."
+  }
+ },
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "xref.tmdb",
+  "valor": 1614246,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1614246"
+  }
+ },
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "xref.letterboxd",
+  "valor": "umassuma-lascas-de-memoria",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "umassuma-lascas-de-memoria"
+  }
+ },
+ {
+  "work_id": "w_FYY34KBRF5YN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/umassuma-lascas-de-memorias.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/umassuma-lascas-de-memorias.jpg"
+  }
+ }
+]

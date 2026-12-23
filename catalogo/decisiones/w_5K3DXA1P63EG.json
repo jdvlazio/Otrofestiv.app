@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "directores",
+  "valor": [
+   "Juan Manuel Álvarez"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Juan Manuel Álvarez"
+  }
+ },
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "sinopsis.es",
+  "valor": "Es otra noche aburrida en la ciudad de Buenos Aires. Juan y Luciana, en medio de una crisis límite de la pareja, van a la fiesta de su amigo Gastón. Entre bebidas, celos y máscaras misteriosas, su relación está a punto de dinamitarse.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Es otra noche aburrida en la ciudad de Buenos Aires. Juan y Luciana, en medio de una crisis límite de la pareja, van a la fiesta de su amigo Gastón. Entre bebidas, celos y máscaras misteriosas, su relación está a punto de dinamitarse."
+  }
+ },
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "sinopsis.en",
+  "valor": "It's just another dull night in Buenos Aires. Juan and Luciana, a couple at their breaking point, head to their friend Gastón's party. Amid drinks, jealousy and mysterious masks, their relationship is about to blow up.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "It's just another dull night in Buenos Aires. Juan and Luciana, a couple at their breaking point, head to their friend Gastón's party. Amid drinks, jealousy and mysterious masks, their relationship is about to blow up."
+  }
+ },
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "xref.tmdb",
+  "valor": 1811235,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1811235"
+  }
+ },
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "xref.letterboxd",
+  "valor": "heisters",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "heisters"
+  }
+ },
+ {
+  "work_id": "w_5K3DXA1P63EG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/los-chorros.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/los-chorros.jpg"
+  }
+ }
+]

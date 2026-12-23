@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "directores",
+  "valor": [
+   "Rogelio Escatel"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Rogelio Escatel"
+  }
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "sinopsis.en",
+  "valor": "In a Mexico marked by violence and absence, two brothers face a destiny that will test the bond that unites them. While the earth keeps its secrets, a mother refuses to remain silent.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "In a Mexico marked by violence and absence, two brothers face a destiny that will test the bond that unites them. While the earth keeps its secrets, a mother refuses to remain silent."
+  }
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "xref.tmdb",
+  "valor": 1754039,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1754039"
+  }
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "xref.letterboxd",
+  "valor": "the-silence-of-the-earth-2026",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "the-silence-of-the-earth-2026"
+  }
+ },
+ {
+  "work_id": "w_5K3D83NV57J8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/el-silencio-de-la-tierra.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/el-silencio-de-la-tierra.jpg"
+  }
  }
 ]

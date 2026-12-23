@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "directores",
+  "valor": [
+   "María Villar"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "María Villar"
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "sinopsis.es",
+  "valor": "Al empezar el día, una mujer se dispone a cumplir con su rutina, hasta que decide llevar a sus hijos al cementerio para que vean zombies. Al volver a su casa, esa interrupción en su día le dejará una extraña y mágica sensación.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Al empezar el día, una mujer se dispone a cumplir con su rutina, hasta que decide llevar a sus hijos al cementerio para que vean zombies. Al volver a su casa, esa interrupción en su día le dejará una extraña y mágica sensación."
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "sinopsis.en",
+  "valor": "As the day begins, a woman sets out to go about her routine, until she decides to take her children to the cemetery to see zombies. When she returns home, this interruption in her day will leave her with a strange and magical feeling.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "As the day begins, a woman sets out to go about her routine, until she decides to take her children to the cemetery to see zombies. When she returns home, this interruption in her day will leave her with a strange and magical feeling."
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "xref.tmdb",
+  "valor": 1450681,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1450681"
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "xref.letterboxd",
+  "valor": "a-day-cut-short",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "a-day-cut-short"
+  }
+ },
+ {
+  "work_id": "w_R4JKSBS75YZG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/el-dia-interrumpido.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/el-dia-interrumpido.jpg"
+  }
+ }
+]

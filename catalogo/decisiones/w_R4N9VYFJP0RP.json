@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "directores",
+  "valor": [
+   "Gwladys Gambie"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Gwladys Gambie"
+  }
+ },
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "paises",
+  "valor": [
+   "MQ"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Martinica"
+  }
+ },
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "sinopsis.es",
+  "valor": "Manman Chadwon\" — un himno a la feminidad fantástica, a la vida, a la libertad y a la metamorfosis, a la vez íntimo y revolucionario. Es un canto sensorial, una reflexión onírica sobre la condición femenina dentro de un mundo masculino destructor. Un viaje poético que traza la silueta roja y cubierta de espinas de un ser mitológico que, desde su nacimiento hasta su búsqueda de liberación, se transforma a través de los lugares que atraviesa. ¿Existe realmente o es un espejismo, una leyenda que murmuran quienes creen haberla visto?",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Manman Chadwon\" — un himno a la feminidad fantástica, a la vida, a la libertad y a la metamorfosis, a la vez íntimo y revolucionario. Es un canto sensorial, una reflexión onírica sobre la condición femenina dentro de un mundo masculino destructor. Un viaje poético que traza la silueta roja y cubierta de espinas de un ser mitológico que, desde su nacimiento hasta su búsqueda de liberación, se transforma a través de los lugares que atraviesa. ¿Existe realmente o es un espejismo, una leyenda que murmuran quienes creen haberla visto?"
+  }
+ },
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "xref.tmdb",
+  "valor": 1742406,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742406"
+  }
+ },
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "xref.letterboxd",
+  "valor": "manman-chadwon",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "manman-chadwon"
+  }
+ },
+ {
+  "work_id": "w_R4N9VYFJP0RP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/manman-chadwon.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/manman-chadwon.jpg"
+  }
+ }
+]

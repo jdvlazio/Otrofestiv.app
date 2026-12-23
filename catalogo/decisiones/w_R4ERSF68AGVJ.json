@@ -93,5 +93,84 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4ERSF68AGVJ",
+  "campo": "directores",
+  "valor": [
+   "Ciro Durán"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ciro Durán",
+   "filcmar-2026": "Ciro Durán",
+   "mubibogota-2026": "Ciro Durán",
+   "villadeleyvaiff-2026": "Ciro Durán"
+  }
+ },
+ {
+  "work_id": "w_R4ERSF68AGVJ",
+  "campo": "anio",
+  "valor": 1962,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1962",
+   "filcmar-2026": "1962",
+   "mubibogota-2026": "1962",
+   "villadeleyvaiff-2026": "1962"
+  }
+ },
+ {
+  "work_id": "w_R4ERSF68AGVJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama",
+   "filcmar-2026": "Drama",
+   "mubibogota-2026": "Drama",
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ERSF68AGVJ",
+  "campo": "xref.tmdb",
+  "valor": 1363770,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1363770",
+   "filcmar-2026": "1363770",
+   "mubibogota-2026": "1363770",
+   "villadeleyvaiff-2026": "1363770"
+  }
+ },
+ {
+  "work_id": "w_R4ERSF68AGVJ",
+  "campo": "xref.letterboxd",
+  "valor": "the-wage",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "the-wage",
+   "filcmar-2026": "the-wage",
+   "mubibogota-2026": "the-wage",
+   "villadeleyvaiff-2026": "the-wage"
+  }
  }
 ]

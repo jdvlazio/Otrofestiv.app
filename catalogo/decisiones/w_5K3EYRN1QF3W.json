@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "directores",
+  "valor": [
+   "Pierre Saint-Martin"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Pierre Saint-Martin"
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "sinopsis.es",
+  "valor": "Socorro es una testaruda abogada obsesionada con encontrar al soldado que mató a su hermano durante la masacre estudiantil de 1968 en Tlatelolco. Esta necesidad de justicia la ha enemistado con su hermana Esperanza y su hijo Jorge. Después de décadas de espera, recibe la pista faltante para encontrar al soldado, lo que la lleva a conjurar un absurdo plan de venganza poniendo en riesgo su patrimonio, su familia, e incluso su vida.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Socorro es una testaruda abogada obsesionada con encontrar al soldado que mató a su hermano durante la masacre estudiantil de 1968 en Tlatelolco. Esta necesidad de justicia la ha enemistado con su hermana Esperanza y su hijo Jorge. Después de décadas de espera, recibe la pista faltante para encontrar al soldado, lo que la lleva a conjurar un absurdo plan de venganza poniendo en riesgo su patrimonio, su familia, e incluso su vida."
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "sinopsis.en",
+  "valor": "Socorro is a lawyer obsessed with finding the soldier who killed her brother during the 1968 Tlatelolco massacre. When she receives a crucial clue about the soldier’s whereabouts fifty years after her brother’s death, Socorro embarks on a reckless mission for revenge.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Socorro is a lawyer obsessed with finding the soldier who killed her brother during the 1968 Tlatelolco massacre. When she receives a crucial clue about the soldier’s whereabouts fifty years after her brother’s death, Socorro embarks on a reckless mission for revenge."
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "xref.tmdb",
+  "valor": 1252505,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1252505"
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "xref.letterboxd",
+  "valor": "we-shall-not-be-moved-2024",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "we-shall-not-be-moved-2024"
+  }
+ },
+ {
+  "work_id": "w_5K3EYRN1QF3W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/no-nos-moveran.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/no-nos-moveran.jpg"
+  }
+ }
+]

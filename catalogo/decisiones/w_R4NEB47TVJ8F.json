@@ -1,0 +1,81 @@
+[
+ {
+  "work_id": "w_R4NEB47TVJ8F",
+  "campo": "directores",
+  "valor": [
+   "Rita Marujo"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Rita Marujo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB47TVJ8F",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB47TVJ8F",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4NEB47TVJ8F",
+  "campo": "sinopsis.es",
+  "valor": "Una historia sobre identidad, comunidad y pertenencia donde el fútbol funciona como punto de encuentro entre distintas generaciones.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Una historia sobre identidad, comunidad y pertenencia donde el fútbol funciona como punto de encuentro entre distintas generaciones."
+  }
+ },
+ {
+  "work_id": "w_R4NEB47TVJ8F",
+  "campo": "sinopsis.en",
+  "valor": "A story about identity, community and belonging, where football works as a meeting point between generations.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A story about identity, community and belonging, where football works as a meeting point between generations."
+  }
+ },
+ {
+  "work_id": "w_R4NEB47TVJ8F",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/patada-inicial.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/patada-inicial.jpg"
+  }
+ }
+]

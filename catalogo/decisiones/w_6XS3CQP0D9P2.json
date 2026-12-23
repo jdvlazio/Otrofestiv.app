@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS3CQP0D9P2",
+  "campo": "directores",
+  "valor": [
+   "Keren Berrio"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Keren Berrio"
+  }
+ },
+ {
+  "work_id": "w_6XS3CQP0D9P2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

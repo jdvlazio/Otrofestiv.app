@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Gamou"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Gustavo Gamou"
+  }
+ },
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "sinopsis.es",
+  "valor": "Tres miembros de la legendaria pandilla Los Panchitos, que en los años 80 aterrorizaron a la Ciudad de México, ahora enfrentan su realidad. Mientras algunos murieron o se perdieron en las calles, Ulti, Chivo Loco y Canon luchan por la redención, la libertad y la supervivencia. Sex Panchitos, la leyenda continúa.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Tres miembros de la legendaria pandilla Los Panchitos, que en los años 80 aterrorizaron a la Ciudad de México, ahora enfrentan su realidad. Mientras algunos murieron o se perdieron en las calles, Ulti, Chivo Loco y Canon luchan por la redención, la libertad y la supervivencia. Sex Panchitos, la leyenda continúa."
+  }
+ },
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "xref.tmdb",
+  "valor": 1476726,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1476726"
+  }
+ },
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "xref.letterboxd",
+  "valor": "sex-panchitos",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "sex-panchitos"
+  }
+ },
+ {
+  "work_id": "w_5K3K61J509GE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/sex-panchitos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/sex-panchitos.jpg"
+  }
+ }
+]

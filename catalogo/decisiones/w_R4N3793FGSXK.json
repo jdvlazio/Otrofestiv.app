@@ -11,5 +11,109 @@
   "antes": {
    "qaff-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "directores",
+  "valor": [
+   "Cyrille Guei"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Cyrille Guei"
+  }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "sinopsis.es",
+  "valor": "Una pastora es convencida por su amigo de la infancia, convertido en vendedor de medicamentos falsos, de que vaya a buscar los bienes que un espíritu le habría robado. De hecho, circula el rumor de que un demonio ronda las calles de Abiyán: \"El que llora\".",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Una pastora es convencida por su amigo de la infancia, convertido en vendedor de medicamentos falsos, de que vaya a buscar los bienes que un espíritu le habría robado. De hecho, circula el rumor de que un demonio ronda las calles de Abiyán: \"El que llora\"."
+  }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "sinopsis.en",
+  "valor": "A pastor allows himself to be persuaded by his childhood friend, now a trafficker of smuggled medicines, to recover goods that a spirit has stolen from him. Indeed, rumors say that a demon haunts the streets of Abidjan: the one who cries.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "A pastor allows himself to be persuaded by his childhood friend, now a trafficker of smuggled medicines, to recover goods that a spirit has stolen from him. Indeed, rumors say that a demon haunts the streets of Abidjan: the one who cries."
+  }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "xref.tmdb",
+  "valor": 1628580,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1628580"
+  }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "xref.letterboxd",
+  "valor": "celui-qui-pleure",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "celui-qui-pleure"
+  }
+ },
+ {
+  "work_id": "w_R4N3793FGSXK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/cmvFvwo7MR3xtpCdBYwJJMZSKAh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/cmvFvwo7MR3xtpCdBYwJJMZSKAh.jpg"
+  }
  }
 ]

@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4NEB3NN6BKR",
+  "campo": "directores",
+  "valor": [
+   "Augusto Pinilla"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Augusto Pinilla"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3NN6BKR",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3NN6BKR",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "CO"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3NN6BKR",
+  "campo": "sinopsis.es",
+  "valor": "Homenaje audiovisual a Antonio Cervantes \"Kid Pambelé\", una de las figuras más importantes de la historia del deporte colombiano.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Homenaje audiovisual a Antonio Cervantes \"Kid Pambelé\", una de las figuras más importantes de la historia del deporte colombiano."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3NN6BKR",
+  "campo": "sinopsis.en",
+  "valor": "An audiovisual tribute to Antonio Cervantes \"Kid Pambelé\", one of the most important figures in the history of Colombian sport.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "An audiovisual tribute to Antonio Cervantes \"Kid Pambelé\", one of the most important figures in the history of Colombian sport."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3NN6BKR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/pambele.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/pambele.jpg"
+  }
+ }
+]

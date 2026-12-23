@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "directores",
+  "valor": [
+   "Juan Carvajal"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Juan Carvajal"
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "US"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "sinopsis.es",
+  "valor": "La película es un recorrido cinematográfico por las raíces de la salsa en Nueva York, su cuna, y su transformación en Cali, Colombia, donde este género musical se vive como una pasión colectiva que define la identidad de la ciudad. Con la participación de leyendas como Rubén Blades, Henry Fiol, Alfredo Linares, Ángel Lebrón, Grupo Niche, y otros grandes exponentes, 'La Salsa Vive' muestra cómo este ritmo ha transformado vidas, convirtiéndose en refugio e inspiración para generaciones enteras.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "La película es un recorrido cinematográfico por las raíces de la salsa en Nueva York, su cuna, y su transformación en Cali, Colombia, donde este género musical se vive como una pasión colectiva que define la identidad de la ciudad. Con la participación de leyendas como Rubén Blades, Henry Fiol, Alfredo Linares, Ángel Lebrón, Grupo Niche, y otros grandes exponentes, 'La Salsa Vive' muestra cómo este ritmo ha transformado vidas, convirtiéndose en refugio e inspiración para generaciones enteras."
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "sinopsis.en",
+  "valor": "La Salsa Vive is a vibrant cinematic exploration of Afro-Cuban music's history, tracing its roots from New York's lively streets to Cali, Colombia, now the global salsa capital.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "La Salsa Vive is a vibrant cinematic exploration of Afro-Cuban music's history, tracing its roots from New York's lively streets to Cali, Colombia, now the global salsa capital."
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "xref.tmdb",
+  "valor": 1422107,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "1422107"
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "xref.letterboxd",
+  "valor": "salsa-lives",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "salsa-lives"
+  }
+ },
+ {
+  "work_id": "w_R4K2YRTDF1KJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/la-salsa-vive.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/la-salsa-vive.jpg"
+  }
+ }
+]

@@ -9,5 +9,102 @@
   "antes": {
    "anibia-2026": "A child moves from world to world, each representing a film genre,  and grows up through her discoveries."
   }
+ },
+ {
+  "work_id": "w_FYYGXD88SF8N",
+  "campo": "directores",
+  "valor": [
+   "Léana Courtois",
+   "Rachel Marazano",
+   "Adrienne Mourier",
+   "Elio Nicoletti",
+   "Paola Pitassi",
+   "Capucine Villar"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Léana Courtois, Rachel Marazano, Adrienne Mourier, Elio Nicoletti, Paola Pitassi, Capucine Villar"
+  }
+ },
+ {
+  "work_id": "w_FYYGXD88SF8N",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYGXD88SF8N",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_FYYGXD88SF8N",
+  "campo": "sinopsis.es",
+  "valor": "Una niña viaja de un mundo a otro, cada uno representativo de un género cinematográfico distinto, y va creciendo a través de sus descubrimientos.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Una niña viaja de un mundo a otro, cada uno representativo de un género cinematográfico distinto, y va creciendo a través de sus descubrimientos."
+  }
+ },
+ {
+  "work_id": "w_FYYGXD88SF8N",
+  "campo": "xref.tmdb",
+  "valor": 1762990,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1762990"
+  }
+ },
+ {
+  "work_id": "w_FYYGXD88SF8N",
+  "campo": "xref.letterboxd",
+  "valor": "la-chambre-aux-coccinelles",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "la-chambre-aux-coccinelles"
+  }
+ },
+ {
+  "work_id": "w_FYYGXD88SF8N",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/la-chambre-aux-coccinelles.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/la-chambre-aux-coccinelles.jpg"
+  }
  }
 ]

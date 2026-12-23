@@ -99,5 +99,17 @@
    "ficdeh-2026": "chaski-pacha",
    "villadeleyvaiff-2026": "chaski-pacha"
   }
+ },
+ {
+  "work_id": "w_R4HJ5XKTZM64",
+  "campo": "xref.tmdb",
+  "valor": 1738910,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1738910"
+  }
  }
 ]

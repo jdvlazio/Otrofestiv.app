@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/el-equipo-del-pueblo-un-sueno-atlante/"
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "directores",
+  "valor": [
+   "Rafael Aparicio"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Rafael Aparicio"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "sinopsis.es",
+  "valor": "La historia de uno de los clubes más queridos del fútbol mexicano y el vínculo emocional que mantiene con generaciones de aficionados.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "La historia de uno de los clubes más queridos del fútbol mexicano y el vínculo emocional que mantiene con generaciones de aficionados."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "sinopsis.en",
+  "valor": "The story of one of Mexican football's most beloved clubs and the emotional bond it keeps with generations of fans.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "The story of one of Mexican football's most beloved clubs and the emotional bond it keeps with generations of fans."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "xref.letterboxd",
+  "valor": "el-equipo-del-pueblo-un-sueno-atlante",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "el-equipo-del-pueblo-un-sueno-atlante"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4XY6NXH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/el-equipo-del-pueblo.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/el-equipo-del-pueblo.jpg"
+  }
  }
 ]

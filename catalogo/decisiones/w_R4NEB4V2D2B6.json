@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/internacional-un-equipo-diferente/"
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "directores",
+  "valor": [
+   "Jaime Cobo"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Jaime Cobo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "sinopsis.es",
+  "valor": "La historia de un equipo de fútbol creado para integrar personas de distintas nacionalidades en España. Frente a prejuicios, racismo y barreras culturales, el proyecto demuestra cómo el deporte puede construir convivencia, inclusión y sentido de pertenencia.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "La historia de un equipo de fútbol creado para integrar personas de distintas nacionalidades en España. Frente a prejuicios, racismo y barreras culturales, el proyecto demuestra cómo el deporte puede construir convivencia, inclusión y sentido de pertenencia."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "sinopsis.en",
+  "valor": "The story of a football team created to bring together people of different nationalities in Spain. In the face of prejudice, racism and cultural barriers, the project shows how sport can build coexistence, inclusion and a sense of belonging.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "The story of a football team created to bring together people of different nationalities in Spain. In the face of prejudice, racism and cultural barriers, the project shows how sport can build coexistence, inclusion and a sense of belonging."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "xref.letterboxd",
+  "valor": "internacional-un-equipo-diferente",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "internacional-un-equipo-diferente"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4V2D2B6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/internacional.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/internacional.jpg"
+  }
  }
 ]

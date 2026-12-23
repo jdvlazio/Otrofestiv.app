@@ -6,5 +6,111 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "directores",
+  "valor": [
+   "Carolina González Valencia"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Carolina González Valencia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "sinopsis.en",
+  "valor": "A mother and daughter create a shared fantasy to explore their intertwined experiences of immigration, labor, and womanhood.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "A mother and daughter create a shared fantasy to explore their intertwined experiences of immigration, labor, and womanhood."
+  }
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "xref.tmdb",
+  "valor": 1631825,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1631825"
+  }
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "xref.letterboxd",
+  "valor": "how-to-clean-a-house-in-ten-easy-steps",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "how-to-clean-a-house-in-ten-easy-steps"
+  }
+ },
+ {
+  "work_id": "w_ZJ3WTYEQDF4P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/como-limpiar-una-casa-en-10-pasos-faciles.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/como-limpiar-una-casa-en-10-pasos-faciles.jpg"
+  }
  }
 ]

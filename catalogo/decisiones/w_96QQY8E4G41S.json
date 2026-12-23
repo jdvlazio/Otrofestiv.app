@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_96QQY8E4G41S",
+  "campo": "directores",
+  "valor": [
+   "Miguel Ángel Sánchez"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Miguel Ángel Sánchez"
+  }
+ },
+ {
+  "work_id": "w_96QQY8E4G41S",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QQY8E4G41S",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_96QQY8E4G41S",
+  "campo": "sinopsis.es",
+  "valor": "«Anthropos» es un documental observacional que evoca una experiencia sensorial del impacto actual de los seres humanos en el planeta. A través de la vida en espacios urbanos y periféricos, pone de manifiesto las consecuencias ambientales y sociales de la urbanización.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "«Anthropos» es un documental observacional que evoca una experiencia sensorial del impacto actual de los seres humanos en el planeta. A través de la vida en espacios urbanos y periféricos, pone de manifiesto las consecuencias ambientales y sociales de la urbanización."
+  }
+ }
+]

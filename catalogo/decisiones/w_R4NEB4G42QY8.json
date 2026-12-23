@@ -7,5 +7,97 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/doval-o-gringo-mais-carioca-do-futebol/"
+ },
+ {
+  "work_id": "w_R4NEB4G42QY8",
+  "campo": "directores",
+  "valor": [
+   "Sérgio Rossini",
+   "Federico Bardini"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Sérgio Rossini, Federico Bardini"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4G42QY8",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4G42QY8",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4G42QY8",
+  "campo": "sinopsis.es",
+  "valor": "La vida de uno de los personajes más singulares del fútbol brasileño y el legado que dejó dentro y fuera de las canchas.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "La vida de uno de los personajes más singulares del fútbol brasileño y el legado que dejó dentro y fuera de las canchas."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4G42QY8",
+  "campo": "sinopsis.en",
+  "valor": "The life of one of Brazilian football's most singular characters and the legacy he left on and off the pitch.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "The life of one of Brazilian football's most singular characters and the legacy he left on and off the pitch."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4G42QY8",
+  "campo": "xref.letterboxd",
+  "valor": "doval-o-gringo-mais-carioca-do-futebol",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "doval-o-gringo-mais-carioca-do-futebol"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4G42QY8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/doval-el-loco.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/doval-el-loco.jpg"
+  }
  }
 ]

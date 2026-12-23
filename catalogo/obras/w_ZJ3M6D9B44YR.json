@@ -3,10 +3,11 @@
  "titulo_original": "Norheimsund",
  "anio": 2025,
  "paises": [
+  "CU",
   "US"
  ],
  "directores": [
-  "Ana Alejandra Alpizar"
+  "Ana A. Alpizar"
  ],
  "sinopsis": {
   "es": "El romance a distancia de una joven con un hombre noruego mayor promete sacarla a ella y a su madre de su austera vida en Cuba, pero sus sueños se tambalean cuando se da cuenta de que él no es tan ideal como parece.",
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/miradas-2026/norheimsund.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1515175,

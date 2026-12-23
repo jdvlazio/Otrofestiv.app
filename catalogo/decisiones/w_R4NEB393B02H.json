@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/angeles-fc/"
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "directores",
+  "valor": [
+   "Roberto Ortíz"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Roberto Ortíz"
+  }
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "sinopsis.es",
+  "valor": "La historia de un equipo que desafía barreras sociales y culturales para demostrar que el fútbol puede convertirse en una herramienta de transformación colectiva.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "La historia de un equipo que desafía barreras sociales y culturales para demostrar que el fútbol puede convertirse en una herramienta de transformación colectiva."
+  }
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "sinopsis.en",
+  "valor": "The story of a team that defies social and cultural barriers to prove that football can become a tool for collective transformation.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "The story of a team that defies social and cultural barriers to prove that football can become a tool for collective transformation."
+  }
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "xref.letterboxd",
+  "valor": "angeles-fc",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "angeles-fc"
+  }
+ },
+ {
+  "work_id": "w_R4NEB393B02H",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/angeles-fc.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/angeles-fc.jpg"
+  }
  }
 ]

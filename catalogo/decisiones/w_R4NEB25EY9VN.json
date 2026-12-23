@@ -53,5 +53,76 @@
    "siembrafest-2026": "A poetic audiovisual essay on childhood, the ball and the essence of play. A reflection on football as freedom, imagination and collective encounter.",
    "tercertiempo-2026": "A poetic audiovisual essay on childhood, the ball and the essence of play. A reflection on football as freedom, imagination and collective encounter."
   }
+ },
+ {
+  "work_id": "w_R4NEB25EY9VN",
+  "campo": "directores",
+  "valor": [
+   "Iván Sierra"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Iván Sierra",
+   "tercertiempo-2026": "Iván Sierra"
+  }
+ },
+ {
+  "work_id": "w_R4NEB25EY9VN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2025",
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB25EY9VN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia",
+   "tercertiempo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB25EY9VN",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Animación",
+   "tercertiempo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4NEB25EY9VN",
+  "campo": "xref.letterboxd",
+  "valor": "cantos-al-juego-de-bolar",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "cantos-al-juego-de-bolar",
+   "tercertiempo-2026": "cantos-al-juego-de-bolar"
+  }
  }
 ]

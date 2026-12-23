@@ -17,5 +17,82 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB4QSHPZD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QSHPZD",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QSHPZD",
+  "campo": "sinopsis.es",
+  "valor": "Después de más de treinta años como ciclista profesional, Ismael dedica su vida a entrenar nuevos corredores y dirigir un taller que se ha convertido en punto de encuentro para la comunidad ciclista de su región. Una historia sobre legado, pasión y resistencia.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Después de más de treinta años como ciclista profesional, Ismael dedica su vida a entrenar nuevos corredores y dirigir un taller que se ha convertido en punto de encuentro para la comunidad ciclista de su región. Una historia sobre legado, pasión y resistencia."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QSHPZD",
+  "campo": "sinopsis.en",
+  "valor": "After more than thirty years as a professional cyclist, Ismael devotes his life to training new riders and running a workshop that has become a gathering point for his region's cycling community. A story about legacy, passion and endurance.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "After more than thirty years as a professional cyclist, Ismael devotes his life to training new riders and running a workshop that has become a gathering point for his region's cycling community. A story about legacy, passion and endurance."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QSHPZD",
+  "campo": "xref.letterboxd",
+  "valor": "el-gran-giro",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "el-gran-giro"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QSHPZD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/el-gran-giro.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/el-gran-giro.jpg"
+  }
  }
 ]

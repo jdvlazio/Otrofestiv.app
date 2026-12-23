@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4NEB3A0KEJA",
+  "campo": "directores",
+  "valor": [
+   "Andrés García",
+   "Manu Cid"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Andrés García, Manu Cid"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3A0KEJA",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3A0KEJA",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3A0KEJA",
+  "campo": "sinopsis.es",
+  "valor": "Existe un lugar en España llamado Béjar donde los niños no soñaban con ser futbolistas, sino ciclistas. Algunos alcanzaron la gloria, como Laudelino Cubino y Roberto Heras. Otros conocieron la cara más dura del deporte. Un retrato emocionante sobre una comunidad marcada por la bicicleta y sus héroes.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Existe un lugar en España llamado Béjar donde los niños no soñaban con ser futbolistas, sino ciclistas. Algunos alcanzaron la gloria, como Laudelino Cubino y Roberto Heras. Otros conocieron la cara más dura del deporte. Un retrato emocionante sobre una comunidad marcada por la bicicleta y sus héroes."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3A0KEJA",
+  "campo": "sinopsis.en",
+  "valor": "There is a place in Spain called Béjar where children didn't dream of being footballers, but cyclists. Some reached glory, like Laudelino Cubino and Roberto Heras. Others met the harshest side of the sport. A moving portrait of a community shaped by the bicycle and its heroes.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "There is a place in Spain called Béjar where children didn't dream of being footballers, but cyclists. Some reached glory, like Laudelino Cubino and Roberto Heras. Others met the harshest side of the sport. A moving portrait of a community shaped by the bicycle and its heroes."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3A0KEJA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/bejaranos.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/bejaranos.jpg"
+  }
+ }
+]

@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_5K3HSPZVDP61",
+  "campo": "directores",
+  "valor": [
+   "Ricardo Monteiro"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Ricardo Monteiro"
+  }
+ },
+ {
+  "work_id": "w_5K3HSPZVDP61",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3HSPZVDP61",
+  "campo": "paises",
+  "valor": [
+   "BR",
+   "CU"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Brasil, Cuba"
+  }
+ },
+ {
+  "work_id": "w_5K3HSPZVDP61",
+  "campo": "sinopsis.es",
+  "valor": "Un diaporama fantasmagórico del fin de los tiempos: Ballena es un artefacto visual y sonoro que lleva al espectador por paisajes donde la naturaleza resiste y se enfrenta a las ruinas de la humanidad. Entre los vestigios de un pasado que se derrumba y la promesa de un futuro inmóvil, la película revela la tensión entre destrucción y permanencia.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Un diaporama fantasmagórico del fin de los tiempos: Ballena es un artefacto visual y sonoro que lleva al espectador por paisajes donde la naturaleza resiste y se enfrenta a las ruinas de la humanidad. Entre los vestigios de un pasado que se derrumba y la promesa de un futuro inmóvil, la película revela la tensión entre destrucción y permanencia."
+  }
+ },
+ {
+  "work_id": "w_5K3HSPZVDP61",
+  "campo": "xref.tmdb",
+  "valor": 1628167,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1628167"
+  }
+ },
+ {
+  "work_id": "w_5K3HSPZVDP61",
+  "campo": "xref.letterboxd",
+  "valor": "ballena",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "ballena"
+  }
+ },
+ {
+  "work_id": "w_5K3HSPZVDP61",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/ballena.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/ballena.jpg"
+  }
+ }
+]

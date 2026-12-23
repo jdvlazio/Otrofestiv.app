@@ -74,5 +74,59 @@
   "vistas": [
    "226d5cdcf30b"
   ]
+ },
+ {
+  "work_id": "w_R4HC1FG5Y5N5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HC1FG5Y5N5",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Argentina",
+   "miradas-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4HC1FG5Y5N5",
+  "campo": "xref.tmdb",
+  "valor": 1574074,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1574074",
+   "miradas-2026": "1574074"
+  }
+ },
+ {
+  "work_id": "w_R4HC1FG5Y5N5",
+  "campo": "xref.letterboxd",
+  "valor": "the-river-train",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-river-train",
+   "miradas-2026": "the-river-train"
+  }
  }
 ]

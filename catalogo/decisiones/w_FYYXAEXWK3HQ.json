@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYXAEXWK3HQ",
+  "campo": "directores",
+  "valor": [
+   "Juan Felipe Vargas Tejada"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Juan Felipe Vargas Tejada"
+  }
+ },
+ {
+  "work_id": "w_FYYXAEXWK3HQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYXAEXWK3HQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYXAEXWK3HQ",
+  "campo": "sinopsis.es",
+  "valor": "Gabriel, un joven solitario y sin un lugar al cual llamar hogar, busca reconectar con su pasado a través del único legado de su abuela fallecida: una caja de herramientas y una casa miniatura deteriorada. Al restaurarla, recuerdos de su infancia y conflictos con su memoria familiar salen a flote, transformando por completo su realidad.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Gabriel, un joven solitario y sin un lugar al cual llamar hogar, busca reconectar con su pasado a través del único legado de su abuela fallecida: una caja de herramientas y una casa miniatura deteriorada. Al restaurarla, recuerdos de su infancia y conflictos con su memoria familiar salen a flote, transformando por completo su realidad."
+  }
+ }
+]

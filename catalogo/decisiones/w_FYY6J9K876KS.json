@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYY6J9K876KS",
+  "campo": "directores",
+  "valor": [
+   "Sofía Baptiste González"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Sofía Baptiste González"
+  }
+ },
+ {
+  "work_id": "w_FYY6J9K876KS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6J9K876KS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6J9K876KS",
+  "campo": "sinopsis.es",
+  "valor": "Tapaito narra la historia de Aura, una joven que vive sola en una gran ciudad. Al comer un platillo de su infancia, se ve envuelta en un viaje inesperado a un mundo lleno de calidez, sonidos familiares y colores mágicos.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Tapaito narra la historia de Aura, una joven que vive sola en una gran ciudad. Al comer un platillo de su infancia, se ve envuelta en un viaje inesperado a un mundo lleno de calidez, sonidos familiares y colores mágicos."
+  }
+ }
+]

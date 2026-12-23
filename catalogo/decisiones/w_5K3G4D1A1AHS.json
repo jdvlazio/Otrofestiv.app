@@ -6,5 +6,85 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3G4D1A1AHS",
+  "campo": "directores",
+  "valor": [
+   "Gabriela Nápoles"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Gabriela Nápoles"
+  }
+ },
+ {
+  "work_id": "w_5K3G4D1A1AHS",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5K3G4D1A1AHS",
+  "campo": "sinopsis.en",
+  "valor": "Following The Witch of Texcoco as she prepares for a defining concert, the film traces her fearless challenge to gender norms while celebrating Mexican tradition. In parallel, director Gabs Nápoles undergoes a personal transformation, weaving a shared exploration of identity, body, and belonging.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Following The Witch of Texcoco as she prepares for a defining concert, the film traces her fearless challenge to gender norms while celebrating Mexican tradition. In parallel, director Gabs Nápoles undergoes a personal transformation, weaving a shared exploration of identity, body, and belonging."
+  }
+ },
+ {
+  "work_id": "w_5K3G4D1A1AHS",
+  "campo": "xref.tmdb",
+  "valor": 1668481,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1668481"
+  }
+ },
+ {
+  "work_id": "w_5K3G4D1A1AHS",
+  "campo": "xref.letterboxd",
+  "valor": "portent",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "portent"
+  }
+ },
+ {
+  "work_id": "w_5K3G4D1A1AHS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/portento.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/portento.jpg"
+  }
  }
 ]

@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_ZJ3YWV6FYP0Q",
+  "campo": "directores",
+  "valor": [
+   "Escuela de Comunicación Comunitaria"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Escuela de Comunicación Comunitaria"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YWV6FYP0Q",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YWV6FYP0Q",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

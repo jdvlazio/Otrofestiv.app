@@ -3,8 +3,6 @@
  "titulo_original": "Cómo limpiar una casa en 10 pasos fáciles",
  "anio": 2026,
  "paises": [
-  "US",
-  "MX",
   "CO"
  ],
  "directores": [
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/miradas-2026/como-limpiar-una-casa-en-10-pasos-faciles.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1631825,

@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_ZJ3YYDJF1M12",
+  "campo": "directores",
+  "valor": [
+   "Yosman Serrano Lindarte"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Yosman Serrano Lindarte"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YYDJF1M12",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YYDJF1M12",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

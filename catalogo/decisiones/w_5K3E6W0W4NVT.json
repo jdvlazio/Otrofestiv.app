@@ -6,5 +6,97 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3E6W0W4NVT",
+  "campo": "directores",
+  "valor": [
+   "Virginia Scaro"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Virginia Scaro"
+  }
+ },
+ {
+  "work_id": "w_5K3E6W0W4NVT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3E6W0W4NVT",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_5K3E6W0W4NVT",
+  "campo": "sinopsis.en",
+  "valor": "A drunk man confronts another after a betrayal and ends up collapsed. Meanwhile, his mare breaks loose, crosses the village, and climbs the mountain. Amid fences and other horses, something seems to open up the possibility of changing history.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "A drunk man confronts another after a betrayal and ends up collapsed. Meanwhile, his mare breaks loose, crosses the village, and climbs the mountain. Amid fences and other horses, something seems to open up the possibility of changing history."
+  }
+ },
+ {
+  "work_id": "w_5K3E6W0W4NVT",
+  "campo": "xref.tmdb",
+  "valor": 1661390,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1661390"
+  }
+ },
+ {
+  "work_id": "w_5K3E6W0W4NVT",
+  "campo": "xref.letterboxd",
+  "valor": "mare-2026-1",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "mare-2026-1"
+  }
+ },
+ {
+  "work_id": "w_5K3E6W0W4NVT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/yegua.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/yegua.jpg"
+  }
  }
 ]

@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4QPXD096789",
+  "campo": "directores",
+  "valor": [
+   "José Vallejo"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "José Vallejo"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD096789",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD096789",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD096789",
+  "campo": "sinopsis.es",
+  "valor": "Este manifiesto presenta a Errante, un ser que deambula por un Medellín invisible, creador de espacios y posibilidades. Allí donde pisa, los lugares se transforman, los no-lugares emergen y la ciudad se convierte en un mapa de su deseo. Entre la realidad y la imaginación, su recorrido desafía las lógicas que rigen el espacio urbano, construyendo una contraestética del habitar donde el cuerpo, la deriva y la imaginación se convierten en formas de resistencia.",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Este manifiesto presenta a Errante, un ser que deambula por un Medellín invisible, creador de espacios y posibilidades. Allí donde pisa, los lugares se transforman, los no-lugares emergen y la ciudad se convierte en un mapa de su deseo. Entre la realidad y la imaginación, su recorrido desafía las lógicas que rigen el espacio urbano, construyendo una contraestética del habitar donde el cuerpo, la deriva y la imaginación se convierten en formas de resistencia."
+  }
+ }
+]

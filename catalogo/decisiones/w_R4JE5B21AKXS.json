@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_R4JE5B21AKXS",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Mejía"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Gustavo Mejía"
+  }
+ },
+ {
+  "work_id": "w_R4JE5B21AKXS",
+  "campo": "anio",
+  "valor": 1982,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1982"
+  }
+ },
+ {
+  "work_id": "w_R4JE5B21AKXS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Colombia"
+  }
+ }
+]

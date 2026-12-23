@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "directores",
+  "valor": [
+   "Antonina Ruzhe"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Antonina Ruzhe"
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "paises",
+  "valor": [
+   "RU"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Rusia"
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "generos",
+  "valor": [
+   "Aventura"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Aventura"
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "sinopsis.es",
+  "valor": "Masha tiene que salvar a su hermano, que ha caído bajo el hechizo de los espíritus malignos del bosque y se ha convertido en una cabra. Para romper la terrible maldición, la niña tiene que unir fuerzas con los héroes de cuento de hadas que conoce desde la infancia: los tres osos.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Masha tiene que salvar a su hermano, que ha caído bajo el hechizo de los espíritus malignos del bosque y se ha convertido en una cabra. Para romper la terrible maldición, la niña tiene que unir fuerzas con los héroes de cuento de hadas que conoce desde la infancia: los tres osos."
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "sinopsis.en",
+  "valor": "Masha has to save her brother, who fell under the spell of the forest's evil spirits and turned into a goat. To break the terrible curse, the girl has to join forces with the fairy tale heroes she has known since childhood—the three bears.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Masha has to save her brother, who fell under the spell of the forest's evil spirits and turned into a goat. To break the terrible curse, the girl has to join forces with the fairy tale heroes she has known since childhood—the three bears."
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "xref.tmdb",
+  "valor": 1448028,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1448028"
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "xref.letterboxd",
+  "valor": "masha-and-the-bears",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "masha-and-the-bears"
+  }
+ },
+ {
+  "work_id": "w_877P7NAZKSFC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/masha-y-los-osos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/masha-y-los-osos.jpg"
+  }
+ }
+]

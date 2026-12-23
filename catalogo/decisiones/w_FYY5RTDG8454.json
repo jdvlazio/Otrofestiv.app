@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_FYY5RTDG8454",
+  "campo": "directores",
+  "valor": [
+   "Fátima Montserrat Castillo Gutiérrez"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Fátima Montserrat Castillo Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_FYY5RTDG8454",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYY5RTDG8454",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_FYY5RTDG8454",
+  "campo": "sinopsis.es",
+  "valor": "Cansada de la rutina diaria, Ella se queda dormida en el metro de regreso a casa, despertando en una estación desconocida, habitada por seres fantasmales que le ofrecen un respiro de su vida. Ella se ve encantada por este mundo , y con la llegada de un tren a la estación, tendrá que decidir entre volver a su realidad o permanecer en el sueño.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Cansada de la rutina diaria, Ella se queda dormida en el metro de regreso a casa, despertando en una estación desconocida, habitada por seres fantasmales que le ofrecen un respiro de su vida. Ella se ve encantada por este mundo , y con la llegada de un tren a la estación, tendrá que decidir entre volver a su realidad o permanecer en el sueño."
+  }
+ },
+ {
+  "work_id": "w_FYY5RTDG8454",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/vagon-de-medianoche.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/vagon-de-medianoche.jpg"
+  }
+ }
+]

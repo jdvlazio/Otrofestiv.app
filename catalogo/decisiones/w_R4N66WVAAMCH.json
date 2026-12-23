@@ -12,5 +12,111 @@
   "vistas": [
    "de2c6b434c51"
   ]
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "directores",
+  "valor": [
+   "Lilian Pallares",
+   "Charles Olsen"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Lilian Pallares, Charles Olsen"
+  }
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "sinopsis.en",
+  "valor": "An Angolan artist and mother, her four-year-old daughter, and a New Zealand painter create together from a poem, turning rain into a shared language.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "An Angolan artist and mother, her four-year-old daughter, and a New Zealand painter create together from a poem, turning rain into a shared language."
+  }
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "xref.tmdb",
+  "valor": 1742403,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742403"
+  }
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "xref.letterboxd",
+  "valor": "leer-en-las-gotas-de-lluvia",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "leer-en-las-gotas-de-lluvia"
+  }
+ },
+ {
+  "work_id": "w_R4N66WVAAMCH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/leer-en-las-gotas-de-lluvia.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/leer-en-las-gotas-de-lluvia.jpg"
+  }
  }
 ]

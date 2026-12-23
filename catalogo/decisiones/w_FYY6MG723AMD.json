@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_FYY6MG723AMD",
+  "campo": "directores",
+  "valor": [
+   "Emily Calderon Paloma",
+   "Mariana Jaramillo"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Emily Calderon Paloma, Mariana Jaramillo"
+  }
+ },
+ {
+  "work_id": "w_FYY6MG723AMD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6MG723AMD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6MG723AMD",
+  "campo": "sinopsis.es",
+  "valor": "Un joven enfrenta una catástrofe natural sin precedentes: Una inundación total de su ciudad. Lucha contra las filtraciones y el inclemente clima para proteger lo que más ama, su hogar y una frágil mariposa de origami. Una historia acerca de la resiliencia y una demostración que, incluso ante las peores circunstancias, el espíritu humano se repone.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un joven enfrenta una catástrofe natural sin precedentes: Una inundación total de su ciudad. Lucha contra las filtraciones y el inclemente clima para proteger lo que más ama, su hogar y una frágil mariposa de origami. Una historia acerca de la resiliencia y una demostración que, incluso ante las peores circunstancias, el espíritu humano se repone."
+  }
+ },
+ {
+  "work_id": "w_FYY6MG723AMD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/aguacero.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/aguacero.jpg"
+  }
+ }
+]

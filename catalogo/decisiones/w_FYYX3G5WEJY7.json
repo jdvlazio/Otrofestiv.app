@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYX3G5WEJY7",
+  "campo": "directores",
+  "valor": [
+   "Valentina Becerra"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Valentina Becerra"
+  }
+ },
+ {
+  "work_id": "w_FYYX3G5WEJY7",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYX3G5WEJY7",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYX3G5WEJY7",
+  "campo": "sinopsis.es",
+  "valor": "Kafei es el dueño de una cafetería y el estrés que mantiene hace que sus intentos de latte art sean un desastre así que debe aprender a respirar para encontrar la calma.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Kafei es el dueño de una cafetería y el estrés que mantiene hace que sus intentos de latte art sean un desastre así que debe aprender a respirar para encontrar la calma."
+  }
+ }
+]

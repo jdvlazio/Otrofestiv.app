@@ -1,0 +1,44 @@
+[
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "directores",
+  "valor": [
+   "Monika Maslon"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Monika Maslon"
+  }
+ },
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "AR",
+   "PL"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Alemania, Argentina, Polonia"
+  }
+ }
+]

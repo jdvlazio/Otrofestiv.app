@@ -12,5 +12,112 @@
   "antes": {
    "qaff-2026": "Surviving Biafra es un largometraje documental dirigido por Meji Alabi y Leke Alabi-Isama que explora la guerra civil nigeriana a través de los testimonios de quienes la sobrevivieron. Como nieto e hijo de Godwin Alabi-Isama, los cineastas combinan archivos poco comunes, fotografías del frente nunca antes vistas y testimonios profundamente personales para desenterrar una historia largamente enterrada y raramente enseñada a las generaciones más jóvenes. 16"
   }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "directores",
+  "valor": [
+   "Meji Alabi",
+   "Leke Alabi-Isama"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Meji Alabi, Leke Alabi-Isama"
+  }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "paises",
+  "valor": [
+   "NG"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Nigeria"
+  }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "sinopsis.en",
+  "valor": "Some of the last survivors from Nigeria’s Civil War, also known as the Biafran War, share their memories from the frontline.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Some of the last survivors from Nigeria’s Civil War, also known as the Biafran War, share their memories from the frontline."
+  }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "xref.tmdb",
+  "valor": 1713898,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1713898"
+  }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "xref.letterboxd",
+  "valor": "surviving-biafra",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "surviving-biafra"
+  }
+ },
+ {
+  "work_id": "w_R4N5JQ0WNFG6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/cEcb4J4zVAq80jVVYWYBsrgm7Yk.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/cEcb4J4zVAq80jVVYWYBsrgm7Yk.jpg"
+  }
  }
 ]

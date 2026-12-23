@@ -1,0 +1,32 @@
+[
+ {
+  "work_id": "w_ZJ3SYFY8CM24",
+  "campo": "directores",
+  "valor": [
+   "Ilgin İçözü",
+   "Bruno Tripodi",
+   "Jana Tox"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Ilgin İçözü, Bruno Tripodi, Jana Tox"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SYFY8CM24",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "España"
+  }
+ }
+]

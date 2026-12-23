@@ -17,5 +17,96 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB3W55F6R",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3W55F6R",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3W55F6R",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3W55F6R",
+  "campo": "sinopsis.es",
+  "valor": "En una comunidad marcada por la incertidumbre, el fútbol se convierte en un refugio emocional y una forma de resistencia frente a los cambios que amenazan la vida cotidiana.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "En una comunidad marcada por la incertidumbre, el fútbol se convierte en un refugio emocional y una forma de resistencia frente a los cambios que amenazan la vida cotidiana."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3W55F6R",
+  "campo": "sinopsis.en",
+  "valor": "In a community marked by uncertainty, football becomes an emotional refuge and a form of resistance against the changes threatening everyday life.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "In a community marked by uncertainty, football becomes an emotional refuge and a form of resistance against the changes threatening everyday life."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3W55F6R",
+  "campo": "xref.letterboxd",
+  "valor": "the-end-of-times",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "the-end-of-times"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3W55F6R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/el-fin-de-los-tiempos.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/el-fin-de-los-tiempos.jpg"
+  }
  }
 ]

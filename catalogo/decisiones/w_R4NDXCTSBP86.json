@@ -59,5 +59,73 @@
   "antes": {
    "tercertiempo-2026": "In Dakar, a coach brings together a football team made up of people with mental disorders. Amid poverty, exclusion and social stigma, the players find in sport a chance to build community and chase a dream that will take them all the way to Italy."
   }
+ },
+ {
+  "work_id": "w_R4NDXCTSBP86",
+  "campo": "directores",
+  "valor": [
+   "Carlo Liberatore"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Carlo Liberatore",
+   "tercertiempo-2026": "Carlo Liberatore"
+  }
+ },
+ {
+  "work_id": "w_R4NDXCTSBP86",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025",
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NDXCTSBP86",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental",
+   "tercertiempo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NDXCTSBP86",
+  "campo": "xref.tmdb",
+  "valor": 1675697,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1675697"
+  }
+ },
+ {
+  "work_id": "w_R4NDXCTSBP86",
+  "campo": "xref.letterboxd",
+  "valor": "the-madmen-coach",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "the-madmen-coach",
+   "tercertiempo-2026": "the-madmen-coach"
+  }
  }
 ]

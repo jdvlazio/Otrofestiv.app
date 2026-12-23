@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "directores",
+  "valor": [
+   "Eugênia Santana"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Eugênia Santana"
+  }
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "sinopsis.en",
+  "valor": "On the industrial outskirts of São Paulo’s ABC region, Maria Domingas, an exhausted factory worker, breaks away from her routine for the first time: instead of going straight home, she stops at a bar. There, under the weight of the silence and oppression of her time, an encounter opens a mysterious window to tenderness and humanity in her life.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "On the industrial outskirts of São Paulo’s ABC region, Maria Domingas, an exhausted factory worker, breaks away from her routine for the first time: instead of going straight home, she stops at a bar. There, under the weight of the silence and oppression of her time, an encounter opens a mysterious window to tenderness and humanity in her life."
+  }
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "xref.tmdb",
+  "valor": 1715176,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1715176"
+  }
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "xref.letterboxd",
+  "valor": "waltz-for-maria-domingas",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "waltz-for-maria-domingas"
+  }
+ },
+ {
+  "work_id": "w_5K3C6N9VGB6Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/valsa-para-maria-domingas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/valsa-para-maria-domingas.jpg"
+  }
  }
 ]

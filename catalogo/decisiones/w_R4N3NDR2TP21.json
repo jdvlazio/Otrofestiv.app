@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "directores",
+  "valor": [
+   "Reine Razzouk"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Reine Razzouk"
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "paises",
+  "valor": [
+   "LB"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Líbano"
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "sinopsis.es",
+  "valor": "Cuando Nicole le revela a su amiga de la infancia y prima, Reine, que ha sido adicta a la heroína desde los 13 años, deciden documentar el proceso de rehabilitación de Nicole. Hyphen sigue su lucha por salir al mundo como adulta y mujer hecha y derecha, a pesar de la falta de oportunidades económicas y una educación cultural tóxica que enseña a las jóvenes a suprimir sus ideas y su sexualidad, y a seguir un conjunto de reglas religiosas y culturales. Reine Razzouk es cineasta, guionista y directora asistente libanesa. Graduada en Audiovisual y con una maestría en Dirección Cinematográfica por la ALBA en Beirut, ha trabajado con directores como Ziad Doueiri, Mira Nair y Abdelrahman Sissako.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Cuando Nicole le revela a su amiga de la infancia y prima, Reine, que ha sido adicta a la heroína desde los 13 años, deciden documentar el proceso de rehabilitación de Nicole. Hyphen sigue su lucha por salir al mundo como adulta y mujer hecha y derecha, a pesar de la falta de oportunidades económicas y una educación cultural tóxica que enseña a las jóvenes a suprimir sus ideas y su sexualidad, y a seguir un conjunto de reglas religiosas y culturales. Reine Razzouk es cineasta, guionista y directora asistente libanesa. Graduada en Audiovisual y con una maestría en Dirección Cinematográfica por la ALBA en Beirut, ha trabajado con directores como Ziad Doueiri, Mira Nair y Abdelrahman Sissako."
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "sinopsis.en",
+  "valor": "When Nicole reveals to her childhood friend and cousin, Reine, that she’s been addicted to heroin since she was 13, they decide to document Nicole’s rehab journey. Hyphen follows her struggle to move out into the world as an adult and grown woman despite the lack of economic opportunities and a poisonous cultural upbringing that teaches young women to suppress their ideas and sexuality and to follow a set of religious and cultural rules.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "When Nicole reveals to her childhood friend and cousin, Reine, that she’s been addicted to heroin since she was 13, they decide to document Nicole’s rehab journey. Hyphen follows her struggle to move out into the world as an adult and grown woman despite the lack of economic opportunities and a poisonous cultural upbringing that teaches young women to suppress their ideas and sexuality and to follow a set of religious and cultural rules."
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "xref.tmdb",
+  "valor": 1102404,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1102404"
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "xref.letterboxd",
+  "valor": "hyphen-2023",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "hyphen-2023"
+  }
+ },
+ {
+  "work_id": "w_R4N3NDR2TP21",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/vgnxchnFnaXMFWOrCxCd5EuHgkD.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/vgnxchnFnaXMFWOrCxCd5EuHgkD.jpg"
+  }
+ }
+]

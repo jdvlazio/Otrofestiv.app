@@ -60,5 +60,79 @@
    "anibia-2026": "Alemania",
    "cinetoro-2026": "Colombia, Alemania"
   }
+ },
+ {
+  "work_id": "w_FYY7ZBQQR162",
+  "campo": "directores",
+  "valor": [
+   "Aline Helmcke",
+   "Sandra Reyes",
+   "Juliane Franke",
+   "Franka Sachse",
+   "Catalina Giraldo",
+   "Ana Vallejo"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Aline Helmcke, Sandra Reyes, Juliane Franke, Franka Sachse, Catalina Giraldo, Ana Vallejo",
+   "cinetoro-2026": "Aline Helmcke, Sandra Reyes, Juliane Franke, Franka Sachse, Catalina Giraldo, Ana Vallejo"
+  }
+ },
+ {
+  "work_id": "w_FYY7ZBQQR162",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación",
+   "cinetoro-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYY7ZBQQR162",
+  "campo": "sinopsis.en",
+  "valor": "Based on the historical land survey by Carl Friedrich Gauss and Christian Ludwig Gerling, ‘Maps of Wilderness’ explores the limits of measurability. Precise tools encounter weather, distance and that which cannot be fully captured. Analogue animation techniques and a text by Daniela Danz are the starting points for new perspectives by seven female artists.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Based on the historical land survey by Carl Friedrich Gauss and Christian Ludwig Gerling, ‘Maps of Wilderness’ explores the limits of measurability. Precise tools encounter weather, distance and that which cannot be fully captured. Analogue animation techniques and a text by Daniela Danz are the starting points for new perspectives by seven female artists.",
+   "cinetoro-2026": "Based on the historical land survey by Carl Friedrich Gauss and Christian Ludwig Gerling, ‘Maps of Wilderness’ explores the limits of measurability. Precise tools encounter weather, distance and that which cannot be fully captured. Analogue animation techniques and a text by Daniela Danz are the starting points for new perspectives by seven female artists."
+  }
+ },
+ {
+  "work_id": "w_FYY7ZBQQR162",
+  "campo": "xref.tmdb",
+  "valor": 1704468,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1704468",
+   "cinetoro-2026": "1704468"
+  }
+ },
+ {
+  "work_id": "w_FYY7ZBQQR162",
+  "campo": "xref.letterboxd",
+  "valor": "maps-of-wilderness",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "maps-of-wilderness",
+   "cinetoro-2026": "maps-of-wilderness"
+  }
  }
 ]

@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "directores",
+  "valor": [
+   "Piret Sigus",
+   "Silja Saarepuu"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Piret Sigus, Silja Saarepuu"
+  }
+ },
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "paises",
+  "valor": [
+   "EE"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Estonia"
+  }
+ },
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "sinopsis.es",
+  "valor": "Leo es un robot que vive en su acogedora y oxidada casa con un gato. Un buen día, Lilleliisu, la primera invitada que ha tenido en su vida, viene a visitarlo. Para este evento tan especial, él empieza a hacer los preparativos, ya que hay que poner la mesa. A medida que la invitada se acerca, la ansiedad de Leo se hace cada vez más grande.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Leo es un robot que vive en su acogedora y oxidada casa con un gato. Un buen día, Lilleliisu, la primera invitada que ha tenido en su vida, viene a visitarlo. Para este evento tan especial, él empieza a hacer los preparativos, ya que hay que poner la mesa. A medida que la invitada se acerca, la ansiedad de Leo se hace cada vez más grande."
+  }
+ },
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "sinopsis.en",
+  "valor": "Leo is a robot who lives in his cosy rusty house with a cat. On one fine day, a first guest ever, Lilleliisu, is coming to visit him. For this special event he starts to make preparations – the table needs to be set. The closer the guest gets, the greater Leo’s anxiety grows.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Leo is a robot who lives in his cosy rusty house with a cat. On one fine day, a first guest ever, Lilleliisu, is coming to visit him. For this special event he starts to make preparations – the table needs to be set. The closer the guest gets, the greater Leo’s anxiety grows."
+  }
+ },
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "xref.tmdb",
+  "valor": 1575115,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1575115"
+  }
+ },
+ {
+  "work_id": "w_FYYTDE2BHJG1",
+  "campo": "xref.letterboxd",
+  "valor": "robot-leo",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "robot-leo"
+  }
+ }
+]

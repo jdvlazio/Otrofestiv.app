@@ -3,7 +3,6 @@
  "titulo_original": "Le mur du son",
  "anio": 2025,
  "paises": [
-  "IT",
   "CH"
  ],
  "directores": [
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficica-2026/le-mur-du-son.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1524550,

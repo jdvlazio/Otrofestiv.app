@@ -7,7 +7,8 @@
   "NO"
  ],
  "directores": [
-  "Endre Lund Eriksen"
+  "Endre Lund Eriksen",
+  "Isak Gjertsen"
  ],
  "aliases": [
   {
@@ -25,7 +26,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficica-2026/el-arca-de-nora.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1620644,

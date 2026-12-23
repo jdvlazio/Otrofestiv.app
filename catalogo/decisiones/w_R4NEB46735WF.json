@@ -7,5 +7,111 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/mounir/"
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "directores",
+  "valor": [
+   "Xabier Rúa",
+   "Xosé Dopazo"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Xabier Rúa, Xosé Dopazo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "sinopsis.es",
+  "valor": "Mientras lucha por obtener un permiso de residencia, Mounir intenta construir una vida estable en España sin renunciar a sus raíces ni a los lazos familiares que lo unen a Marruecos.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Mientras lucha por obtener un permiso de residencia, Mounir intenta construir una vida estable en España sin renunciar a sus raíces ni a los lazos familiares que lo unen a Marruecos."
+  }
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "sinopsis.en",
+  "valor": "While fighting to obtain a residence permit, Mounir tries to build a stable life in Spain without giving up his roots or the family ties that bind him to Morocco.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "While fighting to obtain a residence permit, Mounir tries to build a stable life in Spain without giving up his roots or the family ties that bind him to Morocco."
+  }
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "xref.letterboxd",
+  "valor": "mounir",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "mounir"
+  }
+ },
+ {
+  "work_id": "w_R4NEB46735WF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/mounir.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/mounir.jpg"
+  }
  }
 ]

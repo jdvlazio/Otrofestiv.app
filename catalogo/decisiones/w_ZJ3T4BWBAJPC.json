@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_ZJ3T4BWBAJPC",
+  "campo": "directores",
+  "valor": [
+   "Daniel Shambo",
+   "Pierre Puentes"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Daniel Shambo, Pierre Puentes"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T4BWBAJPC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

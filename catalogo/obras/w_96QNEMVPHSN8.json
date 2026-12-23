@@ -1,9 +1,10 @@
 {
  "id": "w_96QNEMVPHSN8",
  "titulo_original": "Sensual",
- "anio": 2026,
+ "anio": 2025,
  "paises": [
-  "DE"
+  "DE",
+  "CH"
  ],
  "directores": [
   "Tanja Nuijten"
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/cinetoro-2026/sensual.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1648492,

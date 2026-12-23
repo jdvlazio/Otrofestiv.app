@@ -37,5 +37,114 @@
    "miradas-2026": "Ficción",
    "villadeleyvaiff-2026": "Drama"
   }
+ },
+ {
+  "work_id": "w_R4JG4KR5FX9V",
+  "campo": "directores",
+  "valor": [
+   "Camilo Medina Noy"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Camilo Medina Noy",
+   "filcmar-2026": "Camilo Medina Noy",
+   "miradas-2026": "Camilo Medina Noy",
+   "villadeleyvaiff-2026": "Camilo Medina Noy"
+  }
+ },
+ {
+  "work_id": "w_R4JG4KR5FX9V",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025",
+   "filcmar-2026": "2025",
+   "miradas-2026": "2025",
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JG4KR5FX9V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia",
+   "filcmar-2026": "Colombia",
+   "miradas-2026": "Colombia",
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JG4KR5FX9V",
+  "campo": "sinopsis.es",
+  "valor": "Entre la niebla y las paredes agrietadas, un maestro transcurre su último día en una escuela rural que pronto cerrará sus puertas por falta de alumnos. En silenciosa soledad, se despide de un lugar que ha sido su oficio y su refugio durante años.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Entre la niebla y las paredes agrietadas, un maestro transcurre su último día en una escuela rural que pronto cerrará sus puertas por falta de alumnos. En silenciosa soledad, se despide de un lugar que ha sido su oficio y su refugio durante años.",
+   "filcmar-2026": "Entre la niebla y las paredes agrietadas, un maestro transcurre su último día en una escuela rural que pronto cerrará sus puertas por falta de alumnos. En silenciosa soledad, se despide de un lugar que ha sido su oficio y su refugio durante años.",
+   "miradas-2026": "Entre la niebla y las paredes agrietadas, un maestro transcurre su último día en una escuela rural que pronto cerrará sus puertas por falta de alumnos. En silenciosa soledad, se despide de un lugar que ha sido su oficio y su refugio durante años.",
+   "villadeleyvaiff-2026": "Entre la niebla y las paredes agrietadas, un maestro transcurre su último día en una escuela rural que pronto cerrará sus puertas por falta de alumnos. En silenciosa soledad, se despide de un lugar que ha sido su oficio y su refugio durante años."
+  }
+ },
+ {
+  "work_id": "w_R4JG4KR5FX9V",
+  "campo": "sinopsis.en",
+  "valor": "Shrouded in fog and crumbling stone, a teacher moves through his final day at a rural school, soon to be shut down for lack of students. In quiet solitude, he parts ways with a place that has been his craft and his shelter for years.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Shrouded in fog and crumbling stone, a teacher moves through his final day at a rural school, soon to be shut down for lack of students. In quiet solitude, he parts ways with a place that has been his craft and his shelter for years.",
+   "filcmar-2026": "Shrouded in fog and crumbling stone, a teacher moves through his final day at a rural school, soon to be shut down for lack of students. In quiet solitude, he parts ways with a place that has been his craft and his shelter for years.",
+   "miradas-2026": "Shrouded in fog and crumbling stone, a teacher moves through his final day at a rural school, soon to be shut down for lack of students. In quiet solitude, he parts ways with a place that has been his craft and his shelter for years.",
+   "villadeleyvaiff-2026": "Shrouded in fog and crumbling stone, a teacher moves through his final day at a rural school, soon to be shut down for lack of students. In quiet solitude, he parts ways with a place that has been his craft and his shelter for years."
+  }
+ },
+ {
+  "work_id": "w_R4JG4KR5FX9V",
+  "campo": "xref.tmdb",
+  "valor": 1595079,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1595079",
+   "filcmar-2026": "1595079",
+   "miradas-2026": "1595079",
+   "villadeleyvaiff-2026": "1595079"
+  }
+ },
+ {
+  "work_id": "w_R4JG4KR5FX9V",
+  "campo": "xref.letterboxd",
+  "valor": "lowering-the-gaze",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "lowering-the-gaze",
+   "filcmar-2026": "lowering-the-gaze",
+   "miradas-2026": "lowering-the-gaze",
+   "villadeleyvaiff-2026": "lowering-the-gaze"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "directores",
+  "valor": [
+   "Francisco Rojas"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Francisco Rojas"
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "paises",
+  "valor": [
+   "DO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "República Dominicana"
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "sinopsis.es",
+  "valor": "Un exhausto hombre transita las oscuras y desoladas calles de una pequeña ciudad luego de una extensa jornada nocturna, el trayecto parece ser monótono pero todo cambia al encontrarse con un pequeño niño de la calle.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un exhausto hombre transita las oscuras y desoladas calles de una pequeña ciudad luego de una extensa jornada nocturna, el trayecto parece ser monótono pero todo cambia al encontrarse con un pequeño niño de la calle."
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "sinopsis.en",
+  "valor": "A man walks through the dark streets of a small town; The journey seems monotonous, but everything changes when he meets a street child.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "A man walks through the dark streets of a small town; The journey seems monotonous, but everything changes when he meets a street child."
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "xref.tmdb",
+  "valor": 1723534,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1723534"
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "xref.letterboxd",
+  "valor": "tenebras",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "tenebras"
+  }
+ },
+ {
+  "work_id": "w_FYY1181JK5WD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/tenebras.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/tenebras.jpg"
+  }
+ }
+]

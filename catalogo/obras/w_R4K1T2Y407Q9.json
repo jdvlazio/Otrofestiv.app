@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Mariangel  De La Rosa Contreras"
+  "Mariangel de la Rosa Contreras"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/girardota-2026/archivo-no-encontrado.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1754668,

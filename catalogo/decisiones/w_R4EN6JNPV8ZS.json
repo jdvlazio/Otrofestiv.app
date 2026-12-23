@@ -48,5 +48,94 @@
    "girardota-2026": "I remember very little from those years: the years of the rabbit. My favorite animal, my favorite color, the mountain in front of my house, my friends’ faces, the games with my sisters. Leaving my life in Mexico like that erased my memory. I color in these memories as an attempt to gather them. Forever.",
    "jardin-2026": "I remember very little from those years: the years of the rabbit. My favorite animal, my favorite color, the mountain in front of my house, my friends’ faces, the games with my sisters. Leaving my life in Mexico like that erased my memory. I color in these memories as an attempt to gather them. Forever."
   }
+ },
+ {
+  "work_id": "w_R4EN6JNPV8ZS",
+  "campo": "directores",
+  "valor": [
+   "Raquel Tamayo Gutiérrez"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Raquel Tamayo Gutiérrez",
+   "girardota-2026": "Raquel Tamayo Gutiérrez",
+   "jardin-2026": "Raquel Tamayo Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4EN6JNPV8ZS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025",
+   "girardota-2026": "2025",
+   "jardin-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EN6JNPV8ZS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia",
+   "girardota-2026": "Colombia",
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EN6JNPV8ZS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Documental",
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4EN6JNPV8ZS",
+  "campo": "xref.tmdb",
+  "valor": 1617929,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1617929",
+   "girardota-2026": "1617929",
+   "jardin-2026": "1617929"
+  }
+ },
+ {
+  "work_id": "w_R4EN6JNPV8ZS",
+  "campo": "xref.letterboxd",
+  "valor": "the-years-of-the-rabbit",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "the-years-of-the-rabbit",
+   "girardota-2026": "the-years-of-the-rabbit",
+   "jardin-2026": "the-years-of-the-rabbit"
+  }
  }
 ]

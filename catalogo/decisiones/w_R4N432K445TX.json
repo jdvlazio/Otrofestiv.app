@@ -25,5 +25,97 @@
   "antes": {
    "qaff-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_R4N432K445TX",
+  "campo": "directores",
+  "valor": [
+   "Sol de Carvalho"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Sol de Carvalho"
+  }
+ },
+ {
+  "work_id": "w_R4N432K445TX",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4N432K445TX",
+  "campo": "paises",
+  "valor": [
+   "MZ"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Mozambique"
+  }
+ },
+ {
+  "work_id": "w_R4N432K445TX",
+  "campo": "sinopsis.en",
+  "valor": "In Mozambique, Izidine, a young police inspector, is called to investigate the murder of Vasto Excelêncio, the director of a nursing home built within the walls of an old colonial slave fortress. He is shocked when all the elderly residents, as well as the head nurse, Marta, confess to the murder. Each one has motive, given Excelêncio’s abusive behavior. With only a week to solve the case, the detective slowly unravels truths about the murder, Mozambique's colonial past, and himself.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "In Mozambique, Izidine, a young police inspector, is called to investigate the murder of Vasto Excelêncio, the director of a nursing home built within the walls of an old colonial slave fortress. He is shocked when all the elderly residents, as well as the head nurse, Marta, confess to the murder. Each one has motive, given Excelêncio’s abusive behavior. With only a week to solve the case, the detective slowly unravels truths about the murder, Mozambique's colonial past, and himself."
+  }
+ },
+ {
+  "work_id": "w_R4N432K445TX",
+  "campo": "xref.tmdb",
+  "valor": 1369889,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1369889"
+  }
+ },
+ {
+  "work_id": "w_R4N432K445TX",
+  "campo": "xref.letterboxd",
+  "valor": "the-anchorage-of-time",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "the-anchorage-of-time"
+  }
+ },
+ {
+  "work_id": "w_R4N432K445TX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tGWncDcXXr9WQOzs6oaUnsFL85I.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/tGWncDcXXr9WQOzs6oaUnsFL85I.jpg"
+  }
  }
 ]

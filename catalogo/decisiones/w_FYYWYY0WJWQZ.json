@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYWYY0WJWQZ",
+  "campo": "directores",
+  "valor": [
+   "Wilson Borja"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Wilson Borja"
+  }
+ },
+ {
+  "work_id": "w_FYYWYY0WJWQZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYWYY0WJWQZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYWYY0WJWQZ",
+  "campo": "sinopsis.es",
+  "valor": "Afrotoscopia es una apuesta metodológica afrocentrada que plantea a través de un taller de animación, crear un proyecto grupal de videoclip usando la técnica de animación en rotoscopia. Esta metodología parte siempre de una propuesta escénica que combina música y danza.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Afrotoscopia es una apuesta metodológica afrocentrada que plantea a través de un taller de animación, crear un proyecto grupal de videoclip usando la técnica de animación en rotoscopia. Esta metodología parte siempre de una propuesta escénica que combina música y danza."
+  }
+ }
+]

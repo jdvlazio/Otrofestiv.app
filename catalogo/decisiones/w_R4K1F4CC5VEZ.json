@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4K1F4CC5VEZ",
+  "campo": "directores",
+  "valor": [
+   "Jhon Fredy Machado Tuberquia"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Jhon Fredy Machado Tuberquia"
+  }
+ },
+ {
+  "work_id": "w_R4K1F4CC5VEZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/mantener-la-democracia-maestro.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/mantener-la-democracia-maestro.jpg"
+  }
+ }
+]

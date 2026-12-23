@@ -12,5 +12,98 @@
   "vistas": [
    "449d617d660d"
   ]
+ },
+ {
+  "work_id": "w_R4JNA7VCPSRR",
+  "campo": "directores",
+  "valor": [
+   "Mila Aquilia",
+   "Bianca Oliveti"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Mila Aquilia, Bianca Oliveti"
+  }
+ },
+ {
+  "work_id": "w_R4JNA7VCPSRR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JNA7VCPSRR",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JNA7VCPSRR",
+  "campo": "sinopsis.en",
+  "valor": "Paz leaves the house she shares with her partner and takes refuge at her friend Lula’s place. To avoid the anguish, they spend a sleepless night between karaoke, movies, cocaine, fights, and laughter: an ode to female friendship and emotional collapse.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Paz leaves the house she shares with her partner and takes refuge at her friend Lula’s place. To avoid the anguish, they spend a sleepless night between karaoke, movies, cocaine, fights, and laughter: an ode to female friendship and emotional collapse."
+  }
+ },
+ {
+  "work_id": "w_R4JNA7VCPSRR",
+  "campo": "xref.tmdb",
+  "valor": 1661305,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1661305"
+  }
+ },
+ {
+  "work_id": "w_R4JNA7VCPSRR",
+  "campo": "xref.letterboxd",
+  "valor": "almost-30",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "almost-30"
+  }
+ },
+ {
+  "work_id": "w_R4JNA7VCPSRR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/casi-30.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/casi-30.jpg"
+  }
  }
 ]

@@ -1,0 +1,33 @@
+[
+ {
+  "work_id": "w_R4QPXDRY9Q55",
+  "campo": "directores",
+  "valor": [
+   "María Antonia Valencia",
+   "Tatiana Durango",
+   "Isabella Builes",
+   "Luna Quiroz"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "María Antonia Valencia, Tatiana Durango, Isabella Builes, Luna Quiroz"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDRY9Q55",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_6XS3F1ZBERSW",
+  "campo": "directores",
+  "valor": [
+   "Daniel Jimenez V"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Daniel Jimenez V"
+  }
+ },
+ {
+  "work_id": "w_6XS3F1ZBERSW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS3F1ZBERSW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_6XS3F1ZBERSW",
+  "campo": "sinopsis.es",
+  "valor": "El recuerdo de Ela no sale de la cabeza de Darío. Una inesperada llamada de su exnovia termina en una tarde de risas y polas. Entre viejas emociones y sensaciones, ambos acaban en la cama, pero nada es como antes. Tragándose el llanto, Darío se deja llevar por la noche, los excesos y el desenfreno, descubriendo por primera vez que no puede escapar de sí mismo ni de lo que siente.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "El recuerdo de Ela no sale de la cabeza de Darío. Una inesperada llamada de su exnovia termina en una tarde de risas y polas. Entre viejas emociones y sensaciones, ambos acaban en la cama, pero nada es como antes. Tragándose el llanto, Darío se deja llevar por la noche, los excesos y el desenfreno, descubriendo por primera vez que no puede escapar de sí mismo ni de lo que siente."
+  }
+ },
+ {
+  "work_id": "w_6XS3F1ZBERSW",
+  "campo": "xref.tmdb",
+  "valor": 1599027,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1599027"
+  }
+ },
+ {
+  "work_id": "w_6XS3F1ZBERSW",
+  "campo": "xref.letterboxd",
+  "valor": "plastico-2025-1",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "plastico-2025-1"
+  }
+ },
+ {
+  "work_id": "w_6XS3F1ZBERSW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/plastico.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/plastico.jpg"
+  }
+ }
+]

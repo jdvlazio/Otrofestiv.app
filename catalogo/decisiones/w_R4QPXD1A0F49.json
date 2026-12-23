@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4QPXD1A0F49",
+  "campo": "directores",
+  "valor": [
+   "María Clara Molina",
+   "Juanita Carrillo"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "María Clara Molina, Juanita Carrillo"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD1A0F49",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

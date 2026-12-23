@@ -12,5 +12,97 @@
   "vistas": [
    "0cef49adb6dc"
   ]
+ },
+ {
+  "work_id": "w_6XS2PSQBZZHV",
+  "campo": "directores",
+  "valor": [
+   "Moahammad Reza Nourmandipour"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Moahammad Reza Nourmandipour"
+  }
+ },
+ {
+  "work_id": "w_6XS2PSQBZZHV",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_6XS2PSQBZZHV",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Irán"
+  }
+ },
+ {
+  "work_id": "w_6XS2PSQBZZHV",
+  "campo": "sinopsis.en",
+  "valor": "After the death of his wife, a father confronts some problems with his only son and tries to raise him in his own way.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "After the death of his wife, a father confronts some problems with his only son and tries to raise him in his own way."
+  }
+ },
+ {
+  "work_id": "w_6XS2PSQBZZHV",
+  "campo": "xref.tmdb",
+  "valor": 1469670,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1469670"
+  }
+ },
+ {
+  "work_id": "w_6XS2PSQBZZHV",
+  "campo": "xref.letterboxd",
+  "valor": "the-mould-2024",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "the-mould-2024"
+  }
+ },
+ {
+  "work_id": "w_6XS2PSQBZZHV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/the-mould.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/the-mould.jpg"
+  }
  }
 ]

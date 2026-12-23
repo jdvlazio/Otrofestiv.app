@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYY6GSPECQJX",
+  "campo": "directores",
+  "valor": [
+   "Sebastian Peña"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Sebastian Peña"
+  }
+ },
+ {
+  "work_id": "w_FYY6GSPECQJX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6GSPECQJX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6GSPECQJX",
+  "campo": "sinopsis.es",
+  "valor": "Negro - 01 es una animación experimental que surge de la relectura de recuerdos y registros cotidianos. Mediante imágenes surrealistas en constante transformación, el gesto, la textura y la fragmentación convierten experiencias personales en formas ambiguas. Sin una narrativa cerrada, el corto propone una experiencia sensorial abierta.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Negro - 01 es una animación experimental que surge de la relectura de recuerdos y registros cotidianos. Mediante imágenes surrealistas en constante transformación, el gesto, la textura y la fragmentación convierten experiencias personales en formas ambiguas. Sin una narrativa cerrada, el corto propone una experiencia sensorial abierta."
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "directores",
+  "valor": [
+   "Camilo Ríos"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Camilo Ríos"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "sinopsis.es",
+  "valor": "Cinco hinchas, desencantados por diferentes razones, vuelven a reencontrarse con su mayor fuente de alegría: la pasión por Atlético Nacional. Mientras sus vidas cambian, también lo hace el Club, que inicia una transformación profunda y vive una temporada soñada: Campeón de Copa 2024, Campeón de Liga 2024-II y Campeón de Supercopa 2025.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Cinco hinchas, desencantados por diferentes razones, vuelven a reencontrarse con su mayor fuente de alegría: la pasión por Atlético Nacional. Mientras sus vidas cambian, también lo hace el Club, que inicia una transformación profunda y vive una temporada soñada: Campeón de Copa 2024, Campeón de Liga 2024-II y Campeón de Supercopa 2025."
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "sinopsis.en",
+  "valor": "Five fans rediscover their love for Atlético Nacional during a glorious season. Blending fiction and documentary, the film shows how football can heal, unite, and transform both people and a club that goes on to win everything.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Five fans rediscover their love for Atlético Nacional during a glorious season. Blending fiction and documentary, the film shows how football can heal, unite, and transform both people and a club that goes on to win everything."
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "xref.tmdb",
+  "valor": 1521051,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1521051"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "xref.letterboxd",
+  "valor": "uno-vuelve-siempre",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "uno-vuelve-siempre"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T5XF2Q69A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/uno-vuelve-siempre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/uno-vuelve-siempre.jpg"
+  }
+ }
+]

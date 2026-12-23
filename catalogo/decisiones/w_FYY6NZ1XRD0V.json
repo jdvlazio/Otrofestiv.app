@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYY6NZ1XRD0V",
+  "campo": "directores",
+  "valor": [
+   "Sofía León González"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Sofía León González"
+  }
+ },
+ {
+  "work_id": "w_FYY6NZ1XRD0V",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6NZ1XRD0V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6NZ1XRD0V",
+  "campo": "sinopsis.es",
+  "valor": "Paula, una estudiante de artes sobrecargada de actividades, emprende una carrera contrarreloj hacia la universidad para llegar a tiempo. Su cuerpo y mente le piden detenerse, pero ella las ignora, llegando a sus últimos límites.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Paula, una estudiante de artes sobrecargada de actividades, emprende una carrera contrarreloj hacia la universidad para llegar a tiempo. Su cuerpo y mente le piden detenerse, pero ella las ignora, llegando a sus últimos límites."
+  }
+ }
+]

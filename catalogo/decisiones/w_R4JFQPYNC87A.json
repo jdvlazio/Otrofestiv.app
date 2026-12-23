@@ -52,5 +52,78 @@
    "filcmar-2026": "Tras la muerte de su esposa, Ángel se enfrenta a un duelo solitario en su hogar rural. Una gotera se convierte en una presencia abrumadora, transformando su espacio y empujándolo a tomar decisiones irracionales mientras intenta asimilar su pérdida.",
    "siembrafest-2026": "Tras la muerte de su esposa, Ángel enfrenta un duelo solitario en su hogar rural. Una gotera crece como una presencia abrumadora, transformando su espacio y empujándolo a decisiones irracionales mientras intenta reconciliarse con su pérdida."
   }
+ },
+ {
+  "work_id": "w_R4JFQPYNC87A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2026",
+   "filcmar-2026": "2026",
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JFQPYNC87A",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia",
+   "filcmar-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JFQPYNC87A",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Drama",
+   "filcmar-2026": "Drama",
+   "siembrafest-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4JFQPYNC87A",
+  "campo": "xref.tmdb",
+  "valor": 1510204,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1510204",
+   "filcmar-2026": "1510204"
+  }
+ },
+ {
+  "work_id": "w_R4JFQPYNC87A",
+  "campo": "xref.letterboxd",
+  "valor": "desarraigo-2026",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "desarraigo-2026",
+   "filcmar-2026": "desarraigo-2026",
+   "siembrafest-2026": "desarraigo-2026"
+  }
  }
 ]

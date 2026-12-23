@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "directores",
+  "valor": [
+   "Tânia Anaya",
+   "Otto Guerra",
+   "Sávio Leite",
+   "Erica Rocha"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Tânia Anaya, Otto Guerra, Sávio Leite, Erica Rocha"
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "sinopsis.es",
+  "valor": "En Minas Gerais funciona la Casa Rosa, famoso prostíbulo administrado por la madre de Ismael, conocido por todos como El Hijo de Puta. En busca del padre que nunca conoció, parte con su perro Bacalhau. En el camino, situaciones lo enfrentan a la realidad de la que intenta escapar.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "En Minas Gerais funciona la Casa Rosa, famoso prostíbulo administrado por la madre de Ismael, conocido por todos como El Hijo de Puta. En busca del padre que nunca conoció, parte con su perro Bacalhau. En el camino, situaciones lo enfrentan a la realidad de la que intenta escapar."
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "sinopsis.en",
+  "valor": "The quiet city of Veredas is home to Casa Rosa, a famous brothel in the backlands of Minas Gerais managed by Ismael's mother, known to everyone as O Filho da Puta. Tired of his life, the young man leaves with his dog towards the coast in search of the father he never knew. Along the way, he finds himself faced with situations that, at the same time as they transform him, insist on reminding him of the fate he is fleeing.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "The quiet city of Veredas is home to Casa Rosa, a famous brothel in the backlands of Minas Gerais managed by Ismael's mother, known to everyone as O Filho da Puta. Tired of his life, the young man leaves with his dog towards the coast in search of the father he never knew. Along the way, he finds himself faced with situations that, at the same time as they transform him, insist on reminding him of the fate he is fleeing."
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "xref.tmdb",
+  "valor": 1263313,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1263313"
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "xref.letterboxd",
+  "valor": "son-of-a-bitch",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "son-of-a-bitch"
+  }
+ },
+ {
+  "work_id": "w_FYXXHXPW2Y9G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/el-hijo-de-puta-o-filho-da-puta.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/el-hijo-de-puta-o-filho-da-puta.jpg"
+  }
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYX0E9DCY7C",
+  "campo": "directores",
+  "valor": [
+   "Alexandra Wild"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Alexandra Wild"
+  }
+ },
+ {
+  "work_id": "w_FYYX0E9DCY7C",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYX0E9DCY7C",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYX0E9DCY7C",
+  "campo": "sinopsis.es",
+  "valor": "Galgo es una animación que explora la insatisfacción y la inquietud constante: el galgo corre porque no sabe detenerse, porque cada pausa confirma que nada cambia y que la carrera continúa. Es una imagen de búsqueda perpetua.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Galgo es una animación que explora la insatisfacción y la inquietud constante: el galgo corre porque no sabe detenerse, porque cada pausa confirma que nada cambia y que la carrera continúa. Es una imagen de búsqueda perpetua."
+  }
+ }
+]

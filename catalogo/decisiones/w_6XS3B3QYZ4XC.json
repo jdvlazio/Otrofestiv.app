@@ -1,0 +1,33 @@
+[
+ {
+  "work_id": "w_6XS3B3QYZ4XC",
+  "campo": "directores",
+  "valor": [
+   "Mariana Pallas",
+   "Alexander Dieppa",
+   "Luciana Martins",
+   "Socorro Lira"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Mariana Pallas, Alexander Dieppa, Luciana Martins, Socorro Lira"
+  }
+ },
+ {
+  "work_id": "w_6XS3B3QYZ4XC",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Cuba"
+  }
+ }
+]

@@ -6,8 +6,8 @@
   "AR"
  ],
  "directores": [
-  "Candela González Kelly",
-  "Agustin Fittipaldi"
+  "Candela Gonzalez",
+  "Agustín Fittipaldi"
  ],
  "aliases": [
   {
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadeleyvaiff-2026/la-muerta-que-habla.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1661484,

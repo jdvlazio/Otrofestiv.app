@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_ZJ40VEQJFZT6",
+  "campo": "directores",
+  "valor": [
+   "Taller de Cine Corporación Mi Comuna"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Taller de Cine Corporación Mi Comuna"
+  }
+ },
+ {
+  "work_id": "w_ZJ40VEQJFZT6",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_ZJ40VEQJFZT6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ40VEQJFZT6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ }
+]

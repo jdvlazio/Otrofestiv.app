@@ -12,5 +12,111 @@
   "vistas": [
    "d2b747e6adb9"
   ]
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "directores",
+  "valor": [
+   "Sebastian Wiedemann",
+   "Daniel Cortes"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Sebastian Wiedemann, Daniel Cortes"
+  }
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "sinopsis.en",
+  "valor": "Based on a critical and counter-current review of the historical figure of Javiera Londoño, an 18th-century landowner who supposedly contributed to the abolition of slavery in the region of Antioquia, Colombia.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Based on a critical and counter-current review of the historical figure of Javiera Londoño, an 18th-century landowner who supposedly contributed to the abolition of slavery in the region of Antioquia, Colombia."
+  }
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "xref.tmdb",
+  "valor": 1742320,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742320"
+  }
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "xref.letterboxd",
+  "valor": "posesas",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "posesas"
+  }
+ },
+ {
+  "work_id": "w_R4N4G0MDY7E3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/posesas-possessed.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/posesas-possessed.jpg"
+  }
  }
 ]

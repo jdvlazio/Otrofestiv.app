@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "directores",
+  "valor": [
+   "Camila Adaro Liloff"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Camila Adaro Liloff"
+  }
+ },
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "sinopsis.es",
+  "valor": "A través de materiales de archivo, un cineasta reconstruye la figura de su padre, un marinero comerciante ausente, y cuestiona cómo existe ese vínculo dentro de su propia memoria.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "A través de materiales de archivo, un cineasta reconstruye la figura de su padre, un marinero comerciante ausente, y cuestiona cómo existe ese vínculo dentro de su propia memoria."
+  }
+ },
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "sinopsis.en",
+  "valor": "Using archival material, a filmmaker reconstructs the figure of her father, an absent merchant seaman, and wonders what place that bond occupies in her memory.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Using archival material, a filmmaker reconstructs the figure of her father, an absent merchant seaman, and wonders what place that bond occupies in her memory."
+  }
+ },
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "xref.tmdb",
+  "valor": 1661515,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1661515"
+  }
+ },
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "xref.letterboxd",
+  "valor": "after-the-sea",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "after-the-sea"
+  }
+ },
+ {
+  "work_id": "w_R4JF0AFVXRQ2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/lo-que-queda-del-mar.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/lo-que-queda-del-mar.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "directores",
+  "valor": [
+   "Andrea Boggiano"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Andrea Boggiano"
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "sinopsis.es",
+  "valor": "Lidia acompaña a su madre Gina a la casa de playa donde solían vacacionar en su infancia. A pesar de la búsqueda de paz, el viaje comienza a revelar heridas sin sanar en su relación.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Lidia acompaña a su madre Gina a la casa de playa donde solían vacacionar en su infancia. A pesar de la búsqueda de paz, el viaje comienza a revelar heridas sin sanar en su relación."
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "sinopsis.en",
+  "valor": "Lidia goes with her mother, Gina, to the beach house where they used to vacation during her childhood. What should have been an opportunity to relax by the sea, begins to reveal unresolved issues in their relationship.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Lidia goes with her mother, Gina, to the beach house where they used to vacation during her childhood. What should have been an opportunity to relax by the sea, begins to reveal unresolved issues in their relationship."
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "xref.tmdb",
+  "valor": 1598500,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1598500"
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "xref.letterboxd",
+  "valor": "sun-in-lidia",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "sun-in-lidia"
+  }
+ },
+ {
+  "work_id": "w_5K3BVXZEB8TA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/sol-en-lidia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/sol-en-lidia.jpg"
+  }
+ }
+]

@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/el-juego-de-su-vida/"
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Miñarro"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Alejandro Miñarro"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "sinopsis.es",
+  "valor": "El deporte aparece como una oportunidad única para transformar el destino de quienes encuentran en el juego una razón para seguir adelante.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "El deporte aparece como una oportunidad única para transformar el destino de quienes encuentran en el juego una razón para seguir adelante."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "sinopsis.en",
+  "valor": "Sport emerges as a unique opportunity to transform the fate of those who find in the game a reason to keep going.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Sport emerges as a unique opportunity to transform the fate of those who find in the game a reason to keep going."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "xref.letterboxd",
+  "valor": "el-juego-de-su-vida",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "el-juego-de-su-vida"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3R66E9N",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/el-juego-de-su-vida.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/el-juego-de-su-vida.jpg"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "directores",
+  "valor": [
+   "Pascal Frederic Archimede",
+   "Dimitry Zandronis"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Pascal Frederic Archimede, Dimitry Zandronis"
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "paises",
+  "valor": [
+   "GP"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Guadalupe"
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "sinopsis.es",
+  "valor": "Dos mujeres. Dos continentes. Una misma lucha. Desde Guadalupe hasta Estados Unidos, Sisters in Destiny explora los caminos entrelazados de Gerty Archimède, pionera del feminismo y la lucha anticolonial, y Angela Davis, símbolo global de los derechos civiles y la resistencia. A través de sus activismos, sus voces y su encuentro histórico, la película descubre una poderosa historia de hermandad negra, resiliencia y legado — un capítulo olvidado que aún resuena hoy.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Dos mujeres. Dos continentes. Una misma lucha. Desde Guadalupe hasta Estados Unidos, Sisters in Destiny explora los caminos entrelazados de Gerty Archimède, pionera del feminismo y la lucha anticolonial, y Angela Davis, símbolo global de los derechos civiles y la resistencia. A través de sus activismos, sus voces y su encuentro histórico, la película descubre una poderosa historia de hermandad negra, resiliencia y legado — un capítulo olvidado que aún resuena hoy."
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "sinopsis.en",
+  "valor": "Two women. Two continents. One shared fight. From Guadeloupe to the United States, the parallel paths of Angela Davis and Gerty Archimède trace a common struggle for justice.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Two women. Two continents. One shared fight. From Guadeloupe to the United States, the parallel paths of Angela Davis and Gerty Archimède trace a common struggle for justice."
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "xref.tmdb",
+  "valor": 1742412,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742412"
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "xref.letterboxd",
+  "valor": "sisters-in-destiny-angela-davis-gerty-archimede",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "sisters-in-destiny-angela-davis-gerty-archimede"
+  }
+ },
+ {
+  "work_id": "w_R4N6YDZGSGQ2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/sisters-in-destiny-angela-davis-gerty-archimede.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/sisters-in-destiny-angela-davis-gerty-archimede.jpg"
+  }
+ }
+]

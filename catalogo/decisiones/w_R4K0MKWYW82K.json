@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "directores",
+  "valor": [
+   "Jaime Osorio Márquez"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Jaime Osorio Márquez"
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "anio",
+  "valor": 2012,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2012"
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "AR",
+   "ES"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia, Argentina, España"
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "sinopsis.es",
+  "valor": "Después de enviar a nueve soldados veteranos a una base militar situada en un páramo colombiano, sus jefes pierden todo contacto con ellos, por lo que temen que puedan haber sido víctimas de un ataque de la guerrilla. Cuando los soldados llegan a su destino, sólo encuentran a una joven campesina encadenada. Poco a poco, el aislamiento y la imposibilidad de comunicarse con el exterior va haciendo mella en su ánimo y alterando su cordura. En ese estado, ya no saben quién es el enemigo ni cuál es la verdadera naturaleza de la extraña mujer que han encontrado. Presos del temor, la paranoia y de un oscuro secreto que arrastran, acabarán enfrentándose entre sí para poder sobrevivir.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Después de enviar a nueve soldados veteranos a una base militar situada en un páramo colombiano, sus jefes pierden todo contacto con ellos, por lo que temen que puedan haber sido víctimas de un ataque de la guerrilla. Cuando los soldados llegan a su destino, sólo encuentran a una joven campesina encadenada. Poco a poco, el aislamiento y la imposibilidad de comunicarse con el exterior va haciendo mella en su ánimo y alterando su cordura. En ese estado, ya no saben quién es el enemigo ni cuál es la verdadera naturaleza de la extraña mujer que han encontrado. Presos del temor, la paranoia y de un oscuro secreto que arrastran, acabarán enfrentándose entre sí para poder sobrevivir."
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "sinopsis.en",
+  "valor": "A special commando unit made up of 9 soldiers is sent to a military base in a moorland region after contact was lost and it was believed to have been the target of an attack. Upon arrival, they find a single mysterious survivor: a woman in chains.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "A special commando unit made up of 9 soldiers is sent to a military base in a moorland region after contact was lost and it was believed to have been the target of an attack. Upon arrival, they find a single mysterious survivor: a woman in chains."
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "xref.tmdb",
+  "valor": 83705,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "83705"
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "xref.letterboxd",
+  "valor": "the-squad",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "the-squad"
+  }
+ },
+ {
+  "work_id": "w_R4K0MKWYW82K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/el-paramo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/el-paramo.jpg"
+  }
+ }
+]

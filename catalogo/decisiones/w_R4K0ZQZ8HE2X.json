@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "directores",
+  "valor": [
+   "Tiagx Vélez",
+   "Juliana Zuluaga",
+   "Analú Laferal"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Tiagx Vélez, Juliana Zuluaga, Analú Laferal"
+  }
+ },
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "sinopsis.es",
+  "valor": "Después de atravesar el cosmos viajando al interior de gélidas rocas de hielo, una nueva especie cambia el rumbo del planeta azul, cuando millones de estas impactan en la vastedad de la Tierra. Una película mutante y capitular, que recoge el trabajo transfuturista del colectivo Crisálida Cine durante los últimos años.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Después de atravesar el cosmos viajando al interior de gélidas rocas de hielo, una nueva especie cambia el rumbo del planeta azul, cuando millones de estas impactan en la vastedad de la Tierra. Una película mutante y capitular, que recoge el trabajo transfuturista del colectivo Crisálida Cine durante los últimos años."
+  }
+ },
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "sinopsis.en",
+  "valor": "A misty jungle opens the confines of time and space to converge the times of a colonial era, the echoes of an apocalyptic beast and the open-air prayers of a transanimal ritual. An incantation film, composed of three invocations thirsty for rage and faith in the world.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "A misty jungle opens the confines of time and space to converge the times of a colonial era, the echoes of an apocalyptic beast and the open-air prayers of a transanimal ritual. An incantation film, composed of three invocations thirsty for rage and faith in the world."
+  }
+ },
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "xref.tmdb",
+  "valor": 1275337,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "1275337"
+  }
+ },
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "xref.letterboxd",
+  "valor": "el-origen-de-las-especies",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "el-origen-de-las-especies"
+  }
+ },
+ {
+  "work_id": "w_R4K0ZQZ8HE2X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/el-origen-de-las-especies.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/el-origen-de-las-especies.jpg"
+  }
+ }
+]

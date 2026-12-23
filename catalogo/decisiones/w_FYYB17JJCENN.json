@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "directores",
+  "valor": [
+   "Carlos Gómez Salamanca"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Carlos Gómez Salamanca"
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "anio",
+  "valor": 2016,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2016"
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Francia, Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "sinopsis.es",
+  "valor": "En diciembre de 2011, un vigilante nocturno es asesinado por una jauría de más de 20 perros callejeros que merodeaban por las calles de Bosa, una zona de los suburbios de Bogotá. Alrededor de esta trágica noticia se construye un cortometraje animado sobre las nociones de cuerpo, salvajismo y territorios.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "En diciembre de 2011, un vigilante nocturno es asesinado por una jauría de más de 20 perros callejeros que merodeaban por las calles de Bosa, una zona de los suburbios de Bogotá. Alrededor de esta trágica noticia se construye un cortometraje animado sobre las nociones de cuerpo, salvajismo y territorios."
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "sinopsis.en",
+  "valor": "In December 2011, a security guard was killed by a pack of stray dogs prowling in a poor neighbourhood on the Bogota suburbs.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "In December 2011, a security guard was killed by a pack of stray dogs prowling in a poor neighbourhood on the Bogota suburbs."
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "xref.tmdb",
+  "valor": 428500,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "428500"
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "xref.letterboxd",
+  "valor": "lupus",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "lupus"
+  }
+ },
+ {
+  "work_id": "w_FYYB17JJCENN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/lupus.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/lupus.jpg"
+  }
+ }
+]

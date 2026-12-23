@@ -9,5 +9,111 @@
   "antes": {
    "anibia-2026": 2024
   }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "directores",
+  "valor": [
+   "Wesley Rodrigues"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Wesley Rodrigues"
+  }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "sinopsis.es",
+  "valor": "La lluvia, al igual que el circo, recorre un largo camino hasta su destino. Cuando se van, quedan los recuerdos.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "La lluvia, al igual que el circo, recorre un largo camino hasta su destino. Cuando se van, quedan los recuerdos."
+  }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "sinopsis.en",
+  "valor": "Rain, like the circus, travels a long way to its destination. When the two are gone, the memories remain.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Rain, like the circus, travels a long way to its destination. When the two are gone, the memories remain."
+  }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "xref.tmdb",
+  "valor": 717468,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "717468"
+  }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "xref.letterboxd",
+  "valor": "viagem-na-chuva",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "viagem-na-chuva"
+  }
+ },
+ {
+  "work_id": "w_FYXY43WMXEKX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/viaje-bajo-la-lluvia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/viaje-bajo-la-lluvia.jpg"
+  }
  }
 ]

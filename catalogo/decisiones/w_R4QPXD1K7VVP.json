@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4QPXD1K7VVP",
+  "campo": "directores",
+  "valor": [
+   "Sofía Guerra Gutiérrez"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Sofía Guerra Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD1K7VVP",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD1K7VVP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD1K7VVP",
+  "campo": "sinopsis.es",
+  "valor": "Números que también son fechas, sopas y olores crocantes. La comida como excusa para encontrarse, mirarse, soñarse, extrañarse. En este video experimental quise conversar sobre la Navidad nostálgica, la que se mira desde lejos y se espera que sea diferente. Volver a ella y agradecerla. La natilla de arequipe como excusa para recordarse, cocinar y comer juntes (que nunca va a ser lo mismo que cocinar y comer sola), cuidarse, cuidarnos, acompañarse y hablarse bajito, porque las risas siempre suenan más fuerte que los villancicos.",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Números que también son fechas, sopas y olores crocantes. La comida como excusa para encontrarse, mirarse, soñarse, extrañarse. En este video experimental quise conversar sobre la Navidad nostálgica, la que se mira desde lejos y se espera que sea diferente. Volver a ella y agradecerla. La natilla de arequipe como excusa para recordarse, cocinar y comer juntes (que nunca va a ser lo mismo que cocinar y comer sola), cuidarse, cuidarnos, acompañarse y hablarse bajito, porque las risas siempre suenan más fuerte que los villancicos."
+  }
+ }
+]

@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Juan Camilo Fonngegra"
+  "Juan Camilo Fonnegra"
  ],
  "sinopsis": {
   "es": "Vincho, un habitante de la calle y reciclador, dedica sus días a recoger y clasificar todo tipo de desechos para transformarlos en materia prima para sus creaciones. Bajo un puente, trabaja en la realización de su obra maestra: La Sixtina.",
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/miradas-2026/la-sixtina.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1024954,

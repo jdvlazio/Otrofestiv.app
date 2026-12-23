@@ -17,5 +17,99 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6TAVP8MV1J2P",
+  "campo": "directores",
+  "valor": [
+   "Antonio La Camera"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Antonio La Camera"
+  }
+ },
+ {
+  "work_id": "w_6TAVP8MV1J2P",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6TAVP8MV1J2P",
+  "campo": "paises",
+  "valor": [
+   "CH"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Suiza"
+  }
+ },
+ {
+  "work_id": "w_6TAVP8MV1J2P",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_6TAVP8MV1J2P",
+  "campo": "sinopsis.en",
+  "valor": "In a large, empty gym, the protagonists Iris and Lea play hide-and-seek: time seems to stand still, while the approach of an airplane transforms reality in a mysterious and poetic way.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "In a large, empty gym, the protagonists Iris and Lea play hide-and-seek: time seems to stand still, while the approach of an airplane transforms reality in a mysterious and poetic way."
+  }
+ },
+ {
+  "work_id": "w_6TAVP8MV1J2P",
+  "campo": "xref.tmdb",
+  "valor": 1524550,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1524550"
+  }
+ },
+ {
+  "work_id": "w_6TAVP8MV1J2P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/le-mur-du-son.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/le-mur-du-son.jpg"
+  }
  }
 ]

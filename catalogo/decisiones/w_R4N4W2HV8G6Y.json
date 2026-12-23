@@ -7,5 +7,84 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-last-dance-2025/"
+ },
+ {
+  "work_id": "w_R4N4W2HV8G6Y",
+  "campo": "directores",
+  "valor": [
+   "Hayden Mclean"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Hayden Mclean"
+  }
+ },
+ {
+  "work_id": "w_R4N4W2HV8G6Y",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N4W2HV8G6Y",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4N4W2HV8G6Y",
+  "campo": "sinopsis.es",
+  "valor": "Cuando el \"LA Bar\" de Fox recibe una orden de compra obligatoria, un pilar de la vida caribeña en el este de Londres de los años 90 se ve amenazado. Mientras la ciudad comienza a olvidar, la comunidad recuerda. En un acto de desafío y añoranza, un último baile se enciende—uno que será recordado por siempre.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Cuando el \"LA Bar\" de Fox recibe una orden de compra obligatoria, un pilar de la vida caribeña en el este de Londres de los años 90 se ve amenazado. Mientras la ciudad comienza a olvidar, la comunidad recuerda. En un acto de desafío y añoranza, un último baile se enciende—uno que será recordado por siempre."
+  }
+ },
+ {
+  "work_id": "w_R4N4W2HV8G6Y",
+  "campo": "xref.letterboxd",
+  "valor": "the-last-dance-2025",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "the-last-dance-2025"
+  }
+ },
+ {
+  "work_id": "w_R4N4W2HV8G6Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/the-last-dance.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/the-last-dance.jpg"
+  }
  }
 ]

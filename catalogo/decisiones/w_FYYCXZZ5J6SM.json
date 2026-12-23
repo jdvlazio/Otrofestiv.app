@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "directores",
+  "valor": [
+   "Hugo Covarrubias"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Hugo Covarrubias"
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "sinopsis.es",
+  "valor": "Inspirada en hechos reales, “Bestia” se interna en la vida de una agente de la policía secreta en la dictadura militar en Chile. La relación con su perro, su cuerpo, sus miedos y frustraciones, develan una macabra fractura en su mente y un país.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Inspirada en hechos reales, “Bestia” se interna en la vida de una agente de la policía secreta en la dictadura militar en Chile. La relación con su perro, su cuerpo, sus miedos y frustraciones, develan una macabra fractura en su mente y un país."
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "sinopsis.en",
+  "valor": "Inspired by real events, \"Bestia\" enters the life of a secret police agent in the military dictatorship in Chile. The relationship with her dog, her body, her fears and frustrations, reveal a macabre fracture in her mind and a country.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Inspired by real events, \"Bestia\" enters the life of a secret police agent in the military dictatorship in Chile. The relationship with her dog, her body, her fears and frustrations, reveal a macabre fracture in her mind and a country."
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "xref.tmdb",
+  "valor": 828751,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "828751"
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "xref.letterboxd",
+  "valor": "beast-2021-2",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "beast-2021-2"
+  }
+ },
+ {
+  "work_id": "w_FYYCXZZ5J6SM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/bestia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/bestia.jpg"
+  }
+ }
+]

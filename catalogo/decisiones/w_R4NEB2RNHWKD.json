@@ -39,5 +39,72 @@
   "antes": {
    "villadeleyvaiff-2026": "A short film about a phone call between two people on the verge of suicide that holds back, for an instant, the leap into the void."
   }
+ },
+ {
+  "work_id": "w_R4NEB2RNHWKD",
+  "campo": "directores",
+  "valor": [
+   "Zacarías Flores del Campo"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Zacarías Flores del Campo",
+   "villadeleyvaiff-2026": "Zacarías Flores del Campo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2RNHWKD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2025",
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2RNHWKD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia",
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2RNHWKD",
+  "campo": "xref.tmdb",
+  "valor": 1817231,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1817231"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2RNHWKD",
+  "campo": "xref.letterboxd",
+  "valor": "noche-de-vuelo",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "noche-de-vuelo"
+  }
  }
 ]

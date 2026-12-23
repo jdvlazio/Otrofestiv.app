@@ -1,0 +1,109 @@
+[
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "directores",
+  "valor": [
+   "Martin Desoto",
+   "Senin Porto"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Martin Desoto, Senin Porto"
+  }
+ },
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "sinopsis.es",
+  "valor": "En el cierre de los últimos videoclubes de la ciudad, este corto documental encuentra el punto de partida para reflexionar sobre la gentrificación urbana y el cambio de los hábitos de consumo. A través de espacios que desaparecen y de quienes los habitaron, la película conecta la pérdida de estos lugares con la transformación del audiovisual y la llegada de la inteligencia artificial, usada como metáfora de un cambio tecnológico imparable que redefine la forma de vivir, consumir y relacionarnos con la cultura, dejando abierta la pregunta de qué se pierde en el camino.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "En el cierre de los últimos videoclubes de la ciudad, este corto documental encuentra el punto de partida para reflexionar sobre la gentrificación urbana y el cambio de los hábitos de consumo. A través de espacios que desaparecen y de quienes los habitaron, la película conecta la pérdida de estos lugares con la transformación del audiovisual y la llegada de la inteligencia artificial, usada como metáfora de un cambio tecnológico imparable que redefine la forma de vivir, consumir y relacionarnos con la cultura, dejando abierta la pregunta de qué se pierde en el camino."
+  }
+ },
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "xref.tmdb",
+  "valor": 1714253,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1714253"
+  }
+ },
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "xref.letterboxd",
+  "valor": "eject-el-ultimo-rebobinado",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "eject-el-ultimo-rebobinado"
+  }
+ },
+ {
+  "work_id": "w_6XS3HQSX7MM4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/eject-el-ultimo-rebobinado.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/eject-el-ultimo-rebobinado.jpg"
+  }
+ }
+]

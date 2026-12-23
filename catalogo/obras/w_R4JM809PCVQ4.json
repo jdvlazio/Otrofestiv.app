@@ -1,7 +1,7 @@
 {
  "id": "w_R4JM809PCVQ4",
  "titulo_original": "Adiós al amigo",
- "anio": 2024,
+ "anio": 2025,
  "paises": [
   "CO"
  ],
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/filcmar-2026/adios-al-amigo.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1182189,

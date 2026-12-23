@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "directores",
+  "valor": [
+   "Diego Felipe Guzmán"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Diego Felipe Guzmán"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "paises",
+  "valor": [
+   "BR",
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Brasil, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "sinopsis.es",
+  "valor": "Peter Press ha estado viviendo con una prensa durante 20 años y ha completado su proceso de escuadrado. Pero un incidente lo obliga a quitarse la prensa y tomar una forma diferente. Esto irá en contra de sus creencias y pondrá en peligro su entrada al paraíso. Comienza un viaje donde descubre que la Otra Forma es el último rastro de su individualidad.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Peter Press ha estado viviendo con una prensa durante 20 años y ha completado su proceso de escuadrado. Pero un incidente lo obliga a quitarse la prensa y tomar una forma diferente. Esto irá en contra de sus creencias y pondrá en peligro su entrada al paraíso. Comienza un viaje donde descubre que la Otra Forma es el último rastro de su individualidad."
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "sinopsis.en",
+  "valor": "In the near future, humanity has built a paradise on the surface of the moon, but only people with square heads can enter. One man will do anything to try to fit into this geometric world.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "In the near future, humanity has built a paradise on the surface of the moon, but only people with square heads can enter. One man will do anything to try to fit into this geometric world."
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "xref.tmdb",
+  "valor": 970589,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "970589"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "xref.letterboxd",
+  "valor": "the-other-shape",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "the-other-shape"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7GAW6CP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/la-otra-forma.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/la-otra-forma.jpg"
+  }
+ }
+]
