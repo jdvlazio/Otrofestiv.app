@@ -174,7 +174,7 @@ export const storage = {
   // Lo que alguien escaneó sin señal y todavía no subió (lo guarda /equipo/lector.js,
   // una caja por festival y persona). La app lo sube si esa página no alcanzó.
   // Los festivales donde esa persona tiene algo guardado, también si ya no está en el equipo.
-  festivalesConCola(correo) { try { const a='voto.lector.', z=`.${correo}`; return Object.keys(localStorage).filter(k => k.startsWith(a) && k.endsWith(z)).map(k => k.slice(a.length, -z.length)); } catch(e) { return []; } },
+  festivalesConCola(correo) { try { const a='voto.lector.', z=`.${correo}`; return Object.keys(localStorage).filter(k => k.startsWith(a) && k.endsWith(z)).map(k => k.slice(a.length, -z.length)).filter(f => !f.includes('.')); } catch(e) { return []; } },
   getColaEquipo(festival, correo) { try { return JSON.parse(localStorage.getItem(`voto.lector.${festival}.${correo}`) || 'null')?.cola || []; } catch(e) { return []; } },
   quitarDeColaEquipo(festival, correo, subidos) { try { const k = `voto.lector.${festival}.${correo}`, g = JSON.parse(localStorage.getItem(k)), id = x => `${x.qr} ${x.funcion} ${x.hora}`, ya = new Set(subidos.map(id)); g.cola = g.cola.filter(x => !ya.has(id(x))); localStorage.setItem(k, JSON.stringify(g)); } catch(e) {} },
 };

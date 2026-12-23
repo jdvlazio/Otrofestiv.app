@@ -16,5 +16,5 @@ const [que = 'ver', id, dato] = process.argv.slice(2);
 if (que === 'ver') for (const f of (await pedir('ver')).festivales) console.log(`${f.id} · ${f.nombre} · ${f.funciones} funciones\n${(f.coordinadores ?? []).map(c => `   ${c.correo}: ${c.estado}`).join('\n') || '   sin coordinador'}`);
 else if (que === 'crear') { await pedir('crear', { vacio: { id, nombre: dato, almacen: id } }); console.log(`${dato}: creado, sin programa todavía.`); }
 else if (que === 'sumar') { await pedir('sumar', { id, correo: dato }); console.log(`${dato} ya puede entrar: Cuenta → Coordinador. Tiene 14 días para su primer ingreso. Falta avisarle.`); }
-else if (que === 'quitar') { await pedir('quitar', { id, correo: dato }); console.log(`${dato} ya no coordina.`); }
+else if (que === 'quitar') { await pedir('quitar', { id, correo: dato }); console.log(`${dato} ya no coordina. Si alguien más usaba el enlace con clave de ese festival, también dejó de abrir.`); }
 else { console.error('Uso: node alta.mjs [crear|sumar|quitar] <id> <nombre o email>'); process.exit(1); }

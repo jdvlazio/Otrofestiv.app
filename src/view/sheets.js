@@ -113,7 +113,7 @@ export function submitReviewKey(){
 
 export function closeAuthSheet(){
   const s=document.getElementById('auth-sheet');
-  if(s){s.classList.remove('open');setTimeout(()=>s.style.display='none',300);}
+  if(s){s.classList.remove('open');setTimeout(()=>{ if(!s.classList.contains('open')) s.style.display='none'; },300);}
 }
 
 // ── Sheet de CIUDAD (festivales multiciudad) ─────────────────────────────────

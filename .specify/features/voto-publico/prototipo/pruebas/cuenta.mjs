@@ -36,7 +36,7 @@ try {
   // El comando con que Otrofestiv da de alta: crea, suma, lista y quita, y nunca muestra una clave.
   const alta = async (...x) => (await promisify(execFile)('node', ['--no-warnings', 'alta.mjs', ...x], { cwd: raizAlta, env: { ...process.env, VOTO_API: `${U}/api`, VOTO_ORIGEN: U, VOTO_GENERAL: JSON.parse(fs.readFileSync(`${T}/datos/llaves.json`)).general, NODE_TLS_REJECT_UNAUTHORIZED: '0' } })).stdout;
   let dicho = await alta('crear', 'otro27', 'Otro 27') + await alta('sumar', 'otro27', 'eva@ejemplo.com'); const verlos = await alta(); assert.match(verlos, /otro27 · Otro 27 · 0 funciones\n {3}eva@ejemplo\.com: todavía no entró/); dicho += verlos + await alta('quitar', 'otro27', 'eva@ejemplo.com');
-  assert.ok(!/#|https?:|clave/.test(dicho)); assert.match(await alta(), /Otro 27 · 0 funciones\n {3}sin coordinador/); await assert.rejects(alta('sumar', 'nada', 'eva@ejemplo.com'));
+  assert.ok(!/#|https?:/.test(dicho) && !dicho.includes(JSON.parse(fs.readFileSync(`${T}/datos/llaves.json`)).general)); assert.match(await alta(), /Otro 27 · 0 funciones\n {3}sin coordinador/); await assert.rejects(alta('sumar', 'nada', 'eva@ejemplo.com'));
   // La puerta: un código malo, un email sin equipo y quien coordina.
   const p = await celular(); await p.goto(`${U}/equipo/`); await p.getByLabel('Tu email').waitFor(); await foto(p, '01-entrar');
   await p.getByLabel('Tu email').fill('nadie@ejemplo.com'); await B(p, 'Enviar código').click(); await p.getByLabel('Código').fill('00000000'); await foto(p, '02-codigo'); await B(p, 'Confirmar').click(); await ve(p, 'Código incorrecto o expirado.');

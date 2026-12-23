@@ -118,3 +118,15 @@ test('EQ10 — eliminar la cuenta borra también lo del equipo', async ({ page }
   await expect.poll(() => pedidos.at(-1)).toEqual(['equipo/olvidar', { sesion: 's1' }]);
   expect(await page.evaluate(() => localStorage.getItem('otrofestiv_equipo'))).toBeNull();
 });
+
+test('EQ11 — al confirmar el código, la Cuenta queda a la vista con los modos aunque el servidor conteste al instante', async ({ page }) => {
+  await abrir(page, () => ({ sesion: 's1', roles: ROLES }));
+  await page.evaluate(async () => {
+    const quien = globalThis._sbUser; globalThis._sbUser = null; (await import('/src/view/sheets.js')).openAuthSheet();
+    globalThis._sb.auth.verifyOtp = async () => { globalThis._sbUser = quien; return {}; };
+    document.getElementById('auth-email-inp').value = 'ana@x.co'; document.getElementById('auth-otp-inp').value = '12345678';
+    globalThis.submitOTP();
+  });
+  await expect(page.locator('.modo')).toHaveCount(3); await page.waitForTimeout(600);
+  await expect(page.locator('#auth-sheet')).toBeVisible(); await expect(page.locator('.modo').first()).toBeVisible();
+});
