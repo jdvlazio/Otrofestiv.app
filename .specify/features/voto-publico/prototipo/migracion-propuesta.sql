@@ -420,6 +420,8 @@ begin
   else
     update voto.voluntario set nombre=p_nombre,cubre=p_cubre,activo=true where id=e.voluntario;
     update voto.equipo set activo=true,correo=p_correo,desde=p_ahora,entro=null where id=e.id;
+    -- Vuelve a entrar con su email: la sesión de antes de la baja no revive.
+    delete from voto.equipo_sesion where correo_norm=p_norm;
   end if;
   perform voto.repartir(p_fest,p_ahora);
   insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'invitar',jsonb_build_object('festival',p_fest,'equipo',e.id));
