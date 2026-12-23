@@ -12,8 +12,8 @@ export function cuenta(correo) {
   const g = u.split('+')[0].replaceAll('.', ''); return g ? `${g}@gmail.com` : null;
 }
 const lista = (x, n) => Array.isArray(x) && x.length <= n && x.every(y => typeof y === 'string' && y.length <= 100) ? [...new Set(x)] : null;
-// Salas y días que cubre alguien, o null si vino mal. Sin días, todos.
-export const cobertura = que => { const salas = lista(que?.salas ?? [], 200), dias = lista(que?.dias ?? [], 60); return salas && dias ? { salas, dias } : null; };
+// Salas y días que cubre alguien, o null si vino mal. Sin días, todos. Con «funcion», la que se le da al invitarlo desde ahí.
+export const cobertura = que => { const salas = lista(que?.salas ?? [], 200), dias = lista(que?.dias ?? [], 60); return salas && dias ? { salas, dias, ...typeof que?.funcion === 'string' && { funcion: que.funcion } } : null; };
 
 export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
   const clave = s => hash(`equipo|${s}`), texto = x => typeof x === 'string' ? x : '';
@@ -39,7 +39,7 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
     async olvidarPersona(sesion) {
       const c = await deSesion(sesion); if (!c) return { error: 'sesión' };
       await q(`with s as (delete from voto.equipo_sesion where correo_norm=$1), e as (delete from voto.equipo where correo_norm=$1 returning voluntario)
-        update voto.voluntario set activo=false,nombre='Voluntario' where id in(select voluntario from e where voluntario is not null)`, [c]);
+        update voto.voluntario set activo=false,nombre='Colaborador' where id in(select voluntario from e where voluntario is not null)`, [c]);
       return { ok: true };
     },
     // El festival que coordina esa sesión, o null. Nunca se confía en el que mande la página.

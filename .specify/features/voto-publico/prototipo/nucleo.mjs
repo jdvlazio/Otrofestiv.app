@@ -194,7 +194,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     async invitar(fest, nombre, que) {
       const id = azar(6), token = azar(18);
       if (que && !Array.isArray(que)) {
-        const cubre = cobertura(que); if (!cubre?.salas.length) return { error: 'función' };
+        const cubre = cobertura(que); if (!cubre?.salas.length && !cubre?.funcion) return { error: 'función' };
         return (await uno('select voto.invitar($1,$2,$3,$4,$5::text::jsonb,$6) r', [fest, id, nombre, hash(token), JSON.stringify(cubre), ahora()])).r ? { id, token } : { error: 'función' };
       }
       const suyas = Array.isArray(que) ? [...new Set(que)] : [];
@@ -265,7 +265,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return { ahora: +ahora(), prueba, controles, festival: { id: festival.id, nombre: festival.nombre }, pendiente: !!festival.pendiente, cierre: (await uno('select voto.cierre_general($1) c', [fest])).c,
         funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.conteo,f.escaneos,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,q.motivo,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
           join voto.obra o on o.id=f.obra join voto.por_que_no_suma q on q.id=f.id where f.festival=$1 and f.con is null order by f.inicio,f.sala,f.id`, [fest]),
-        voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones,
+        voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,v.cambios,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones,
           e.correo,case when e.id is not null and v.activo then case when e.entro is not null then 'entró' when voto.vigente(e,$2) then 'espera' else 'venció' end end ingreso
           from voto.voluntario v left join voto.asignacion a on a.voluntario=v.id left join voto.equipo e on e.voluntario=v.id where v.festival=$1 group by v.id,e.id order by v.nombre`, [fest, ahora()]),
         revisar: await q(`select e.pase,e.funcion,e.hora,e.motivo,v.nombre,o.titulo from voto.escaneo e join voto.voluntario v on v.id=e.voluntario

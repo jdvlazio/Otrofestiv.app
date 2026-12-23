@@ -34,7 +34,7 @@ export const coordinacion = (api, { prueba, controles, url }) => ({
   renovar: async (b, f) => { const v = await api.renovar(f, b.id); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
   acta: (b, f) => api.acta(f),
   // Con email, entra con su cuenta; sin email, con el enlace del QR.
-  invitar: async (b, f) => { if (b.correo !== undefined) return api.invitarCorreo(f, nombrePropio(b.nombre || 'Voluntario').slice(0, 60), b.correo, b); const v = await api.invitar(f, nombrePropio(b.nombre || 'Voluntario').slice(0, 60), b.salas ? { salas: b.salas, dias: b.dias } : b.funciones); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
+  invitar: async (b, f) => { if (b.correo !== undefined) return api.invitarCorreo(f, nombrePropio(b.nombre || 'Colaborador').slice(0, 60), b.correo, b); const v = await api.invitar(f, nombrePropio(b.nombre || 'Colaborador').slice(0, 60), b.salas || b.funcion ? { salas: b.salas, dias: b.dias, funcion: b.funcion } : b.funciones); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
   cubrir: (b, f) => api.cubrir(f, b.id, b),
   asignar: (b, f) => api.asignar(f, b.id, b.funcion, b.si),
   baja: (b, f) => api.baja(f, b.id),

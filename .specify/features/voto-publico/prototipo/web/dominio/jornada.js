@@ -27,9 +27,14 @@ export const faltaContar = (f, ahora, cerrada) => viva(f) && paso(f, ahora) && f
 
 // La invitación por email que nadie usó en 14 días: el servidor ya no la deja entrar.
 export const vencida = v => v.ingreso === 'venció';
+// Lo decidido para una función manda sobre las salas, igual que en el servidor (voto.va).
 export const cubre = (v, f) => v.cubre
-  ? v.cubre.salas.includes(f.sala) && (!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)))
+  ? v.cambios?.[f.id] ?? ( v.cubre.salas.includes(f.sala) && (!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio))))
   : !!v.funciones?.includes(f.id);
+
+const cambiadas = (v, si) => Object.keys(v.cambios ?? {}).filter(id => v.cambios[id] === si);
+export const sumadas = v => cambiadas(v, true);
+export const quitadas = v => cambiadas(v, false);
 
 // Quién está en una función, quién podría, y si a esa hora ya está en otra: una persona no puede cuidar dos puertas.
 const hasta = f => +new Date(f.inicio) + (f.duracion || 90) * 60e3;
