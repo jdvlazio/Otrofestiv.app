@@ -17,9 +17,9 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 
 ## Cómo está construido (publicado el 23 dic en la versión de prueba)
 - Como la app, por capas. Páginas: `web/dominio` (reglas puras), `web/datos` (servidor y teléfono), `web/textos`, `web/vista` (piezas) y `web/panel` (coordinador). Servidor: `programa/` lee el almacén; sus reglas (hora, duración, afiche, funciones) son las de `src/`, no copias.
-- `node guardianes.mjs`: 17 guardianes, cada uno con un error a propósito que tiene que cazar. Los corren `npm run probar` y `.github/workflows/voto.yml` (solo revisa).
+- `node guardianes.mjs`: 18 guardianes, cada uno con un error a propósito que tiene que cazar. Los corren `npm run probar` y `.github/workflows/voto.yml` (solo revisa).
 - Si el programa de un festival no se puede leer, todo sigue como estaba y queda anotado; Otrofestiv lo ve en `general/ver`.
-- Publicado el 23 dic: migración `voto_almacen`, función versión 19 y páginas `1a9d651`. Para volver a publicar la función: `node empacar-funcion.mjs <salida>` (un archivo de 42 KB; se probó en Deno local y lo desplegado se comparó letra por letra). Después, `node pruebas/vivo.mjs`.
+- Publicado el 23 dic: migración `voto_almacen`, función versión 19 y páginas `1a9d651`. El mismo día, el equipo por email (ver `EN-LA-APP.md`): migración `voto_equipo` (reglas idénticas y datos intactos), función versión 20 y PR 1848 de la app. Para volver a publicar la función: `node empacar-funcion.mjs <salida>` (un archivo de 49 KB; se probó en Deno local y lo desplegado se comparó letra por letra). Después, `node pruebas/vivo.mjs`.
 - Ensayo cargado: `ensayoficci65` (FICCI 65 corrido 259 días, del 29 dic 2026 al 3 ene 2027). Su clave está en `~/.otrofestiv/voto-coordinador-ficci.txt` y la de un voluntario en `voto-lector-ficci.txt`.
 - Por decidir (Juan): unir funciones dobles solo si el festival lo declara; sacar el código de `.specify`. Sin separar: los textos de público y voluntario.
 
