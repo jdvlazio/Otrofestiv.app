@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4ED5PMS2SEW",
+  "campo": "directores",
+  "valor": [
+   "Luisa Maciel"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Luisa Maciel"
+  }
+ },
+ {
+  "work_id": "w_R4ED5PMS2SEW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ED5PMS2SEW",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4ED5PMS2SEW",
+  "campo": "sinopsis.es",
+  "valor": "En Salvador, el azul pone las imágenes en movimiento en el instante mismo del cruce.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "En Salvador, el azul pone las imágenes en movimiento en el instante mismo del cruce."
+  }
+ },
+ {
+  "work_id": "w_R4ED5PMS2SEW",
+  "campo": "xref.tmdb",
+  "valor": 1628135,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1628135"
+  }
+ },
+ {
+  "work_id": "w_R4ED5PMS2SEW",
+  "campo": "xref.letterboxd",
+  "valor": "agulha",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "agulha"
+  }
+ },
+ {
+  "work_id": "w_R4ED5PMS2SEW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/krr83Kd510VLAdLg4P0alTyIiCh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "https://image.tmdb.org/t/p/w500/krr83Kd510VLAdLg4P0alTyIiCh.jpg"
+  }
+ }
+]

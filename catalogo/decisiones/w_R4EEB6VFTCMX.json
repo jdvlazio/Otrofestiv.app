@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4EEB6VFTCMX",
+  "campo": "directores",
+  "valor": [
+   "Bruno Aroesty"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Bruno Aroesty"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6VFTCMX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6VFTCMX",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6VFTCMX",
+  "campo": "sinopsis.es",
+  "valor": "Dos mujeres viven un amor prohibido en un lugar donde no se las comprende. El acoso de un jinete convierte el idilio en persecución: un western breve sobre la violencia de género, rodado en Ihuatzio, en la zona lacustre de Michoacán.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Dos mujeres viven un amor prohibido en un lugar donde no se las comprende. El acoso de un jinete convierte el idilio en persecución: un western breve sobre la violencia de género, rodado en Ihuatzio, en la zona lacustre de Michoacán."
+  }
+ },
+ {
+  "work_id": "w_R4EEB6VFTCMX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/si-yo-fuese-fuego-if-i-were-fire.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/si-yo-fuese-fuego-if-i-were-fire.jpg"
+  }
+ }
+]

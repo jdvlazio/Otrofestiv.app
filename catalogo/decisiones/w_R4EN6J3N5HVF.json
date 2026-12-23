@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EN6J3N5HVF",
+  "campo": "directores",
+  "valor": [
+   "Felipe Peñuela",
+   "Juan Quintero"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Felipe Peñuela, Juan Quintero"
+  }
+ },
+ {
+  "work_id": "w_R4EN6J3N5HVF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EN6J3N5HVF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EN6J3N5HVF",
+  "campo": "sinopsis.es",
+  "valor": "A través de un poema performativo, me manifiesto.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "A través de un poema performativo, me manifiesto."
+  }
+ },
+ {
+  "work_id": "w_R4EN6J3N5HVF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/yo-manifiesta.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/yo-manifiesta.jpg"
+  }
+ }
+]

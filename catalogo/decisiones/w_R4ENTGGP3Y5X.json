@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4ENTGGP3Y5X",
+  "campo": "directores",
+  "valor": [
+   "Joaquin Pinero Gomez"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Joaquin Pinero Gomez"
+  }
+ },
+ {
+  "work_id": "w_R4ENTGGP3Y5X",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4ENTGGP3Y5X",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ENTGGP3Y5X",
+  "campo": "sinopsis.es",
+  "valor": "Nuestro mayor afán es realizar una pieza que constituya un viaje, una invitación a un viaje preñado de visiones que estimulen, que inspiren a nivel visual y auditivo. Construir un poema audiovisual que transite los evocadores territorios de la selva amazónica, y penetrar en una constelación de prístinas imágenes arraigadas hondamente en el inconsciente humano (y, en definitiva, en el Alma del hombre).",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Nuestro mayor afán es realizar una pieza que constituya un viaje, una invitación a un viaje preñado de visiones que estimulen, que inspiren a nivel visual y auditivo. Construir un poema audiovisual que transite los evocadores territorios de la selva amazónica, y penetrar en una constelación de prístinas imágenes arraigadas hondamente en el inconsciente humano (y, en definitiva, en el Alma del hombre)."
+  }
+ },
+ {
+  "work_id": "w_R4ENTGGP3Y5X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/ensonaciones-cosmicas-de-la-materia.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/ensonaciones-cosmicas-de-la-materia.jpg"
+  }
+ }
+]

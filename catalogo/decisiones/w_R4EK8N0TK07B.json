@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4EK8N0TK07B",
+  "campo": "directores",
+  "valor": [
+   "Fabio D'Agnano"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Fabio D'Agnano"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N0TK07B",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N0TK07B",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4EK8N0TK07B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/ocno.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/ocno.jpg"
+  }
+ }
+]

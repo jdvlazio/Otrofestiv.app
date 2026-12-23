@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "directores",
+  "valor": [
+   "Miguel Sebastian Molina Ruiz"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Miguel Sebastian Molina Ruiz"
+  }
+ },
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "sinopsis.es",
+  "valor": "Antología de los sueños de personas que tuvieron que abandonar sus hogares y que encontraron en Europa una Torre de Babel donde nadie habla el mismo idioma y nadie se entiende. Aquí, las personas caminan como perdidas, encontrándose en sueños y buscando formas de regresar a casa.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Antología de los sueños de personas que tuvieron que abandonar sus hogares y que encontraron en Europa una Torre de Babel donde nadie habla el mismo idioma y nadie se entiende. Aquí, las personas caminan como perdidas, encontrándose en sueños y buscando formas de regresar a casa."
+  }
+ },
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "sinopsis.en",
+  "valor": "Anthology of dreams of people who had to leave their homes. And who found in Europe a Tower of Babel where no one speaks the same language and no one understands each other. Here, people walk as if lost, meeting in dreams and searching for ways to return home.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Anthology of dreams of people who had to leave their homes. And who found in Europe a Tower of Babel where no one speaks the same language and no one understands each other. Here, people walk as if lost, meeting in dreams and searching for ways to return home."
+  }
+ },
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "xref.tmdb",
+  "valor": 1477366,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1477366"
+  }
+ },
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "xref.letterboxd",
+  "valor": "total-life-forever-2025",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "total-life-forever-2025"
+  }
+ },
+ {
+  "work_id": "w_R4ECSZG53CAW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/toda-la-vida-para-siempre.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/toda-la-vida-para-siempre.jpg"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "directores",
+  "valor": [
+   "Felix Lenz",
+   "Ganaël Dumreicher"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Felix Lenz, Ganaël Dumreicher"
+  }
+ },
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "paises",
+  "valor": [
+   "AT"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Austria"
+  }
+ },
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "sinopsis.es",
+  "valor": "BRUTE FORCE explora cómo nuestras prácticas de producción de conocimiento afectan al mundo. A partir de ideas de la teoría cuántica y la geología, la película saca a la luz las omisiones intrínsecas, las distorsiones y los impactos ecológicos de la extracción de datos. Desde los patrones de interferencia de los neutrones hasta los centros de datos y los lagos salados, la obra retrata cómo la complejidad de nuestro mundo colisiona con las racionalidades simplificadas de nuestra era digital.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "BRUTE FORCE explora cómo nuestras prácticas de producción de conocimiento afectan al mundo. A partir de ideas de la teoría cuántica y la geología, la película saca a la luz las omisiones intrínsecas, las distorsiones y los impactos ecológicos de la extracción de datos. Desde los patrones de interferencia de los neutrones hasta los centros de datos y los lagos salados, la obra retrata cómo la complejidad de nuestro mundo colisiona con las racionalidades simplificadas de nuestra era digital."
+  }
+ },
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "sinopsis.en",
+  "valor": "Brute Force explores how our knowledge-making practices affect the world. Drawing on quantum theory and geology, the film exposes the intrinsic omissions, distortions, and ecological impacts of image production and data extraction. From the interference patterns of neutrons to data centres and salt lakes, the film captures how our world's complexity collides with the simplified rationalities of the digital age.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Brute Force explores how our knowledge-making practices affect the world. Drawing on quantum theory and geology, the film exposes the intrinsic omissions, distortions, and ecological impacts of image production and data extraction. From the interference patterns of neutrons to data centres and salt lakes, the film captures how our world's complexity collides with the simplified rationalities of the digital age."
+  }
+ },
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "xref.tmdb",
+  "valor": 1560838,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1560838"
+  }
+ },
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "xref.letterboxd",
+  "valor": "brute-force-2025",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "brute-force-2025"
+  }
+ },
+ {
+  "work_id": "w_R4EM353W9ZGZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/brute-force.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/brute-force.jpg"
+  }
+ }
+]

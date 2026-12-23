@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "directores",
+  "valor": [
+   "Mai Calon"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Mai Calon"
+  }
+ },
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "paises",
+  "valor": [
+   "BE"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "sinopsis.es",
+  "valor": "Ce que je vois es un filme sensorial en stop-motion que invita a una mirada pausada y a una escucha atenta. La película sigue un encuentro poético con un árbol, en el que el movimiento, el ritmo y el sonido se entrelazan para dar forma al sentido. Diversos materiales en movimiento buscan un lenguaje distinto: el lenguaje de los árboles. Un universo que no puede explicarse, sino que exige ser experimentado.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Ce que je vois es un filme sensorial en stop-motion que invita a una mirada pausada y a una escucha atenta. La película sigue un encuentro poético con un árbol, en el que el movimiento, el ritmo y el sonido se entrelazan para dar forma al sentido. Diversos materiales en movimiento buscan un lenguaje distinto: el lenguaje de los árboles. Un universo que no puede explicarse, sino que exige ser experimentado."
+  }
+ },
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "sinopsis.en",
+  "valor": "What if you really look at a tree? Not superficially, like an outsider passing by. How does it feel to really take the time to penetrate the essence of the tree and become one with nature?",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "What if you really look at a tree? Not superficially, like an outsider passing by. How does it feel to really take the time to penetrate the essence of the tree and become one with nature?"
+  }
+ },
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "xref.tmdb",
+  "valor": 1591031,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1591031"
+  }
+ },
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "xref.letterboxd",
+  "valor": "that-which-i-see",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "that-which-i-see"
+  }
+ },
+ {
+  "work_id": "w_R4EGWX07HE9M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/ce-que-je-vois-that-which-i-see.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/ce-que-je-vois-that-which-i-see.jpg"
+  }
+ }
+]

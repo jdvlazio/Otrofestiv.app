@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4ECG0F15FBN",
+  "campo": "directores",
+  "valor": [
+   "Giselle Hauscarriaga"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Giselle Hauscarriaga"
+  }
+ },
+ {
+  "work_id": "w_R4ECG0F15FBN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ECG0F15FBN",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4ECG0F15FBN",
+  "campo": "sinopsis.es",
+  "valor": "Ritual de invocación en el que la danza popular funciona como médium ante la violencia infligida a nuestros territorios. Basada en la obra coreográfica NACIONEL, la película se despliega como una fábula audiovisual y como un documento de su tiempo, elevando lo artificial como una forma de crear realidades alternativas a las dominantes. Desde una perspectiva latinoamericana que expande la mirada de norte a sur, From Tragedy to Glory propone una identidad forjada en la coexistencia de la opresión y la fuerza.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Ritual de invocación en el que la danza popular funciona como médium ante la violencia infligida a nuestros territorios. Basada en la obra coreográfica NACIONEL, la película se despliega como una fábula audiovisual y como un documento de su tiempo, elevando lo artificial como una forma de crear realidades alternativas a las dominantes. Desde una perspectiva latinoamericana que expande la mirada de norte a sur, From Tragedy to Glory propone una identidad forjada en la coexistencia de la opresión y la fuerza."
+  }
+ },
+ {
+  "work_id": "w_R4ECG0F15FBN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/de-tragedia-hare-gloria.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/de-tragedia-hare-gloria.jpg"
+  }
+ }
+]

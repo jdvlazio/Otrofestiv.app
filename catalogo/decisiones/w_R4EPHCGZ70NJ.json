@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4EPHCGZ70NJ",
+  "campo": "directores",
+  "valor": [
+   "John Melo"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "John Melo"
+  }
+ },
+ {
+  "work_id": "w_R4EPHCGZ70NJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EPHCGZ70NJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EPHCGZ70NJ",
+  "campo": "sinopsis.es",
+  "valor": "Se ha enviado un extraño mensaje desde la Tierra hacia una estrella situada a más de 1.111 años luz de distancia. Este mensaje de contacto hacia la estrella lejana se convierte, al mismo tiempo, en un viaje hacia el interior más profundo del ser humano, estableciendo comunicación con un yo encarnado, material y cósmico. Este yo revela también la forma de vida en un planeta que dejó de existir hace mucho tiempo: la Tierra. P.S. for the End of the World (P.D. para el fin del mundo) es un cortometraje experimental que explora diversos medios mixtos, incluyendo animación stop-motion, grafismos en movimiento (motion graphics), código audiovisual, modelado de partículas, fallos (glitches) naturales a través del trabajo de datos, errores de herramientas tecnológicas y capturas intervenidas. Se basa en una escritura poética expandida que funciona también como guion. Es, a su vez, material audiovisual y un poema expandido que utiliza códigos QR para intervenir la pantalla, ofreciendo al espectador la posibilidad de acceder a los escritos e interactuar con ellos a través de un sitio web.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Se ha enviado un extraño mensaje desde la Tierra hacia una estrella situada a más de 1.111 años luz de distancia. Este mensaje de contacto hacia la estrella lejana se convierte, al mismo tiempo, en un viaje hacia el interior más profundo del ser humano, estableciendo comunicación con un yo encarnado, material y cósmico. Este yo revela también la forma de vida en un planeta que dejó de existir hace mucho tiempo: la Tierra. P.S. for the End of the World (P.D. para el fin del mundo) es un cortometraje experimental que explora diversos medios mixtos, incluyendo animación stop-motion, grafismos en movimiento (motion graphics), código audiovisual, modelado de partículas, fallos (glitches) naturales a través del trabajo de datos, errores de herramientas tecnológicas y capturas intervenidas. Se basa en una escritura poética expandida que funciona también como guion. Es, a su vez, material audiovisual y un poema expandido que utiliza códigos QR para intervenir la pantalla, ofreciendo al espectador la posibilidad de acceder a los escritos e interactuar con ellos a través de un sitio web."
+  }
+ },
+ {
+  "work_id": "w_R4EPHCGZ70NJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/posdata-para-el-fin-del-mundo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/posdata-para-el-fin-del-mundo.jpg"
+  }
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "directores",
+  "valor": [
+   "Mahda Purmehdi"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Mahda Purmehdi"
+  }
+ },
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "sinopsis.es",
+  "valor": "Una indagación arqueológica a través de fotografías, el tacto y la mirada hacia tiempos y lugares lejanos del aquí y el ahora, animando y conjurando un nexo entre el pasado y el presente.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Una indagación arqueológica a través de fotografías, el tacto y la mirada hacia tiempos y lugares lejanos del aquí y el ahora, animando y conjurando un nexo entre el pasado y el presente."
+  }
+ },
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "sinopsis.en",
+  "valor": "An excavational inquiry through photographs, touch, and looking at times and places far from here and now, animating and conjuring a link between past and present.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "An excavational inquiry through photographs, touch, and looking at times and places far from here and now, animating and conjuring a link between past and present."
+  }
+ },
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "xref.tmdb",
+  "valor": 1481923,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1481923"
+  }
+ },
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "xref.letterboxd",
+  "valor": "noli-me-tangere-2025",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "noli-me-tangere-2025"
+  }
+ },
+ {
+  "work_id": "w_R4EFFXYTQ0HR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/noli-me-tangere.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/noli-me-tangere.jpg"
+  }
+ }
+]

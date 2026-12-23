@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "directores",
+  "valor": [
+   "Michael Lyons"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Michael Lyons"
+  }
+ },
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "sinopsis.es",
+  "valor": "Circles & Squares es una meditación sobre el movimiento y la relación. Los círculos aparecen y se retiran, y forman armonías pasajeras, mientras la animación funciona como una partitura visual que guía los tonos de onda cuadrada de la banda sonora. Sin narración, la película invita a una atención sostenida al equilibrio, la repetición y la resonancia entre sonido y forma.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Circles & Squares es una meditación sobre el movimiento y la relación. Los círculos aparecen y se retiran, y forman armonías pasajeras, mientras la animación funciona como una partitura visual que guía los tonos de onda cuadrada de la banda sonora. Sin narración, la película invita a una atención sostenida al equilibrio, la repetición y la resonancia entre sonido y forma."
+  }
+ },
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "sinopsis.en",
+  "valor": "Circles & Squares is a meditation on motion and relation. Circles emerge and recede, forming transient harmonies, while the animation operates as a visual score guiding the square-wave tones of the soundtrack. Free of narrative, the film invites sustained attention to balance, repetition, and the resonance between sound and form.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Circles & Squares is a meditation on motion and relation. Circles emerge and recede, forming transient harmonies, while the animation operates as a visual score guiding the square-wave tones of the soundtrack. Free of narrative, the film invites sustained attention to balance, repetition, and the resonance between sound and form."
+  }
+ },
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "xref.tmdb",
+  "valor": 1692469,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1692469"
+  }
+ },
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "xref.letterboxd",
+  "valor": "circles-and-squares",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "circles-and-squares"
+  }
+ },
+ {
+  "work_id": "w_R4ERESKK67ES",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/circles-and-squares.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/circles-and-squares.jpg"
+  }
+ }
+]

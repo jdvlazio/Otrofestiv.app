@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "directores",
+  "valor": [
+   "Fabio Scacchioli",
+   "Vincenzo Core"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Fabio Scacchioli, Vincenzo Core"
+  }
+ },
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "sinopsis.es",
+  "valor": "En el modelo ptolemaico del universo, las estrellas fijas marcan el límite de la bóveda celeste. La humanidad siempre ha utilizado las estrellas para medir el tiempo. La sonda Cassini-Huygens, con las decenas de miles de imágenes que logró enviar de vuelta a la Tierra, es una extensión de la mirada humana sobre el universo. El ojo genera o percibe ilusiones, como las estrellas fijas. El tiempo es una forma de ver. El tiempo es la última y más remota de las estrellas fijas. Las imágenes de esta película proceden del archivo de la Cassini-Huygens de la NASA. La misión espacial Cassini-Huygens envió casi 400.000 fotografías desde el espacio profundo a la Tierra entre 2004 y 2017.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "En el modelo ptolemaico del universo, las estrellas fijas marcan el límite de la bóveda celeste. La humanidad siempre ha utilizado las estrellas para medir el tiempo. La sonda Cassini-Huygens, con las decenas de miles de imágenes que logró enviar de vuelta a la Tierra, es una extensión de la mirada humana sobre el universo. El ojo genera o percibe ilusiones, como las estrellas fijas. El tiempo es una forma de ver. El tiempo es la última y más remota de las estrellas fijas. Las imágenes de esta película proceden del archivo de la Cassini-Huygens de la NASA. La misión espacial Cassini-Huygens envió casi 400.000 fotografías desde el espacio profundo a la Tierra entre 2004 y 2017."
+  }
+ },
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "sinopsis.en",
+  "valor": "An exploration of the limits of vision based on images collected during the Cassini-Huygens mission: research electronics and experimental cinema in a single audio/video set.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "An exploration of the limits of vision based on images collected during the Cassini-Huygens mission: research electronics and experimental cinema in a single audio/video set."
+  }
+ },
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/la-descrizione-delle-stelle-fisse.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/la-descrizione-delle-stelle-fisse.jpg"
+  }
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "directores",
+  "valor": [
+   "Michelle Trujillo"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Michelle Trujillo"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "sinopsis.es",
+  "valor": "La ansiedad por los huracanes cobra una forma visceral mientras la imagen busca una ruta de escape. Inspirada en hechos reales. Creada en película de 16 mm y revelada con hojas de consuelda, menta, yerba mate y sauce.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "La ansiedad por los huracanes cobra una forma visceral mientras la imagen busca una ruta de escape. Inspirada en hechos reales. Creada en película de 16 mm y revelada con hojas de consuelda, menta, yerba mate y sauce."
+  }
+ },
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "sinopsis.en",
+  "valor": "Hurricane anxiety takes a visceral form as the image searches for an escape route. Inspired by true events. Created on 16mm film and developed with comfrey, mint, yerba mate and willow leaves.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Hurricane anxiety takes a visceral form as the image searches for an escape route. Inspired by true events. Created on 16mm film and developed with comfrey, mint, yerba mate and willow leaves."
+  }
+ },
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "xref.tmdb",
+  "valor": 1699451,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1699451"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "xref.letterboxd",
+  "valor": "hurricane-season-2026",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "hurricane-season-2026"
+  }
+ },
+ {
+  "work_id": "w_R4EEB6KN8XJR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/hurricane-season.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/hurricane-season.jpg"
+  }
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "directores",
+  "valor": [
+   "Janaina Wagner"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Janaina Wagner"
+  }
+ },
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "sinopsis.es",
+  "valor": "Contraponiendo el tiempo cósmico con la vida cotidiana a lo largo de la BR-230, la Carretera Transamazónica —el megaproyecto de infraestructura desarrollado durante la dictadura cívico-militar en Brasil—, When the second sun arrives / A comet in your eyes despliega un día en el que las piedras de la autopista, restos de cometas y meteoritos caídos, partirían de regreso al cielo, cerrando así la trilogía de Janaina Wagner sobre la fantasmagoría de la carretera.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Contraponiendo el tiempo cósmico con la vida cotidiana a lo largo de la BR-230, la Carretera Transamazónica —el megaproyecto de infraestructura desarrollado durante la dictadura cívico-militar en Brasil—, When the second sun arrives / A comet in your eyes despliega un día en el que las piedras de la autopista, restos de cometas y meteoritos caídos, partirían de regreso al cielo, cerrando así la trilogía de Janaina Wagner sobre la fantasmagoría de la carretera."
+  }
+ },
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "sinopsis.en",
+  "valor": "Closing Janaina Wagner’s trilogy on the BR-230 Transamazonica Road phantasmagoria, When the second sun arrives / A comet in your eyes unfolds traversing a day when the Road stones, the remains of fallen comets and meteors, would depart back to the sky, countering cosmic time with everyday life along the highway.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Closing Janaina Wagner’s trilogy on the BR-230 Transamazonica Road phantasmagoria, When the second sun arrives / A comet in your eyes unfolds traversing a day when the Road stones, the remains of fallen comets and meteors, would depart back to the sky, countering cosmic time with everyday life along the highway."
+  }
+ },
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "xref.tmdb",
+  "valor": 1694277,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1694277"
+  }
+ },
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "xref.letterboxd",
+  "valor": "when-the-second-sun-arrives-a-comet-in-your",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "when-the-second-sun-arrives-a-comet-in-your"
+  }
+ },
+ {
+  "work_id": "w_R4ECG1G1PW9S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/when-the-second-sun-arrives-a-comet-in-your-eyes.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/when-the-second-sun-arrives-a-comet-in-your-eyes.jpg"
+  }
+ }
+]

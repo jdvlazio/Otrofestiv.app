@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "directores",
+  "valor": [
+   "Nicolás Andrés Corral Sánchez"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Nicolás Andrés Corral Sánchez"
+  }
+ },
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "sinopsis.es",
+  "valor": "Una carta [carte en francés] hace referencia a un pedazo de papel que inscribe las características visibles e invisibles de lugares y personas; puede ser un mapa [cartografía] o una misiva [carta]. A través de la primera carta enviada por un cineasta a su amada, esta película nos embarca en un viaje tejido por el azar y los sueños, a través de diferentes tipos de cartas: reales, imaginarias y extintas, explorando su innegable aunque elusiva relación con el amor.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Una carta [carte en francés] hace referencia a un pedazo de papel que inscribe las características visibles e invisibles de lugares y personas; puede ser un mapa [cartografía] o una misiva [carta]. A través de la primera carta enviada por un cineasta a su amada, esta película nos embarca en un viaje tejido por el azar y los sueños, a través de diferentes tipos de cartas: reales, imaginarias y extintas, explorando su innegable aunque elusiva relación con el amor."
+  }
+ },
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "sinopsis.en",
+  "valor": "A chart refers to a document that records the visible and invisible characteristics of places and people; cartography or missive. Through the first letter sent by a filmmaker to his beloved, this film embarks on a journey guided by dreams and chance among real, imaginary and extinct charts, exploring their inescapable and elusive relationship with love.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "A chart refers to a document that records the visible and invisible characteristics of places and people; cartography or missive. Through the first letter sent by a filmmaker to his beloved, this film embarks on a journey guided by dreams and chance among real, imaginary and extinct charts, exploring their inescapable and elusive relationship with love."
+  }
+ },
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "xref.tmdb",
+  "valor": 1585286,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1585286"
+  }
+ },
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "xref.letterboxd",
+  "valor": "first-chart",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "first-chart"
+  }
+ },
+ {
+  "work_id": "w_R4EBS4MKRKAK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/primera-carta.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/primera-carta.jpg"
+  }
+ }
+]
