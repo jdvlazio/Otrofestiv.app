@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4QPXD3Y6N6K",
+  "campo": "directores",
+  "valor": [
+   "Antonio Tabares"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Antonio Tabares"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD3Y6N6K",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD3Y6N6K",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD3Y6N6K",
+  "campo": "sinopsis.es",
+  "valor": "busco casa es una propuesta estética atreves de la cual se busca reconfigurar la idea de casa a partir de recuerdos de mi infancia, explorando visualmente la materialidad de las casas físicas y del cielo para abrir espacio a una metáfora onírica del hogar.",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "busco casa es una propuesta estética atreves de la cual se busca reconfigurar la idea de casa a partir de recuerdos de mi infancia, explorando visualmente la materialidad de las casas físicas y del cielo para abrir espacio a una metáfora onírica del hogar."
+  }
+ }
+]

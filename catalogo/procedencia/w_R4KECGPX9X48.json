@@ -10,12 +10,16 @@
   "fecha": "2026-10-12"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23"
  },
  "generos": {
   "fuente": "humano",

@@ -64,5 +64,35 @@
    "jardin-2026": "Experimental",
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_R4KECGPX9X48",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2026",
+   "miradas-2026": "2026",
+   "vartex-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KECGPX9X48",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia",
+   "miradas-2026": "Colombia",
+   "vartex-2026": "Colombia"
+  }
  }
 ]

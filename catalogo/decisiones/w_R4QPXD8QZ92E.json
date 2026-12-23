@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4QPXD8QZ92E",
+  "campo": "directores",
+  "valor": [
+   "Antonio Tabares"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Antonio Tabares"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD8QZ92E",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD8QZ92E",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD8QZ92E",
+  "campo": "sinopsis.es",
+  "valor": "3xx3 es una búsqueda plástica a través de imágenes archivo, explorando el ritmo y las texturas de la imagen bajo el concepto de la vida humana, pasando por las multitudes hasta las células que nos componen.",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "3xx3 es una búsqueda plástica a través de imágenes archivo, explorando el ritmo y las texturas de la imagen bajo el concepto de la vida humana, pasando por las multitudes hasta las células que nos componen."
+  }
+ }
+]

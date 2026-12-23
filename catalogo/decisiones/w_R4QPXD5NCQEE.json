@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4QPXD5NCQEE",
+  "campo": "directores",
+  "valor": [
+   "Giovanny Rendón"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Giovanny Rendón"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD5NCQEE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD5NCQEE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD5NCQEE",
+  "campo": "sinopsis.es",
+  "valor": "El tiempo como un abismo es la mirada de una cronología de involución y duda actual: olvidamos la historia para atender solo lo ambiguo y lo anacrónico. Nos desprendemos del contexto o magnificamos los hechos, incapaces de entenderlos o debatirlos. Todo lo contrario, avanzamos hacia aquello que ya creíamos superado, como si todo fuera parte del abismo.",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "El tiempo como un abismo es la mirada de una cronología de involución y duda actual: olvidamos la historia para atender solo lo ambiguo y lo anacrónico. Nos desprendemos del contexto o magnificamos los hechos, incapaces de entenderlos o debatirlos. Todo lo contrario, avanzamos hacia aquello que ya creíamos superado, como si todo fuera parte del abismo."
+  }
+ }
+]

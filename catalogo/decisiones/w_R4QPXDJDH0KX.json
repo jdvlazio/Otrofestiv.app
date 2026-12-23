@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4QPXDJDH0KX",
+  "campo": "directores",
+  "valor": [
+   "Isabella Montoya Carvajal"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Isabella Montoya Carvajal"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDJDH0KX",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDJDH0KX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDJDH0KX",
+  "campo": "sinopsis.es",
+  "valor": "Tras una caída inesperada, una mujer exhausta se sumerge en un estado onírico donde distintos encuentros con su cuerpo y sus emociones la enfrentan a preguntas que había ignorado.",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Tras una caída inesperada, una mujer exhausta se sumerge en un estado onírico donde distintos encuentros con su cuerpo y sus emociones la enfrentan a preguntas que había ignorado."
+  }
+ }
+]

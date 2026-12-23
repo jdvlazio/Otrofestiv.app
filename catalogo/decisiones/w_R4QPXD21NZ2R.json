@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXD21NZ2R",
+  "campo": "directores",
+  "valor": [
+   "David Sierra"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "David Sierra"
+  }
+ },
+ {
+  "work_id": "w_R4QPXD21NZ2R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]
