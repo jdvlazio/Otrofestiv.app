@@ -6,5 +6,85 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS3BEFM9WSH",
+  "campo": "directores",
+  "valor": [
+   "Filipe Carvalho"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Filipe Carvalho"
+  }
+ },
+ {
+  "work_id": "w_6XS3BEFM9WSH",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_6XS3BEFM9WSH",
+  "campo": "sinopsis.en",
+  "valor": "In the future, no one could be free. A man travels back in time and returns to Capitão Lima St., in northeastern Brazil, trying to relive the party where he kissed another boy for the first time. With only some minutes to spare, he discovers he has arrived in the wrong year and that now he only has the memories from the street to rediscover his freedom. Just like the film’s director, who found his own freedom in the same place, the man realizes it is not in his memory where he will be free.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "In the future, no one could be free. A man travels back in time and returns to Capitão Lima St., in northeastern Brazil, trying to relive the party where he kissed another boy for the first time. With only some minutes to spare, he discovers he has arrived in the wrong year and that now he only has the memories from the street to rediscover his freedom. Just like the film’s director, who found his own freedom in the same place, the man realizes it is not in his memory where he will be free."
+  }
+ },
+ {
+  "work_id": "w_6XS3BEFM9WSH",
+  "campo": "xref.tmdb",
+  "valor": 1693923,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1693923"
+  }
+ },
+ {
+  "work_id": "w_6XS3BEFM9WSH",
+  "campo": "xref.letterboxd",
+  "valor": "captain-lima",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "captain-lima"
+  }
+ },
+ {
+  "work_id": "w_6XS3BEFM9WSH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/capitao-lima.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/capitao-lima.jpg"
+  }
  }
 ]

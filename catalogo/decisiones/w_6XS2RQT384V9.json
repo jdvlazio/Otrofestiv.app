@@ -12,5 +12,111 @@
   "antes": {
    "ficica-2026": "Cortometraje experimental."
   }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "directores",
+  "valor": [
+   "Malek Eghbali"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Malek Eghbali"
+  }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Irán"
+  }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "sinopsis.en",
+  "valor": "After killing an illegal hunter in self-defense, a wildlife ranger is forced to confront the blurred line between protector and predator, revealing the unsettling parallels between humans, animals, and the wilderness they inhabit.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "After killing an illegal hunter in self-defense, a wildlife ranger is forced to confront the blurred line between protector and predator, revealing the unsettling parallels between humans, animals, and the wilderness they inhabit."
+  }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "xref.tmdb",
+  "valor": 1477148,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1477148"
+  }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "xref.letterboxd",
+  "valor": "like-friend-like-deer",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "like-friend-like-deer"
+  }
+ },
+ {
+  "work_id": "w_6XS2RQT384V9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/like-friend-like-deer.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/like-friend-like-deer.jpg"
+  }
  }
 ]

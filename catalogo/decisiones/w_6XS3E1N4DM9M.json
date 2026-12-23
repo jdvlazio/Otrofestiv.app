@@ -6,5 +6,99 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS3E1N4DM9M",
+  "campo": "directores",
+  "valor": [
+   "Vicente Gonzalez Monroy"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Vicente Gonzalez Monroy"
+  }
+ },
+ {
+  "work_id": "w_6XS3E1N4DM9M",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_6XS3E1N4DM9M",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_6XS3E1N4DM9M",
+  "campo": "sinopsis.en",
+  "valor": "Violeta and Cristian love each other, but they're starting to hate each other. During the pandemic lockdown, they live together in Violeta's mother's luxurious apartment, mired in clutter and a lack of affection. A water cut-off for non-payment forces them to confront the fragility of their privilege and the emotional neglect they endure.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Violeta and Cristian love each other, but they're starting to hate each other. During the pandemic lockdown, they live together in Violeta's mother's luxurious apartment, mired in clutter and a lack of affection. A water cut-off for non-payment forces them to confront the fragility of their privilege and the emotional neglect they endure."
+  }
+ },
+ {
+  "work_id": "w_6XS3E1N4DM9M",
+  "campo": "xref.tmdb",
+  "valor": 1650585,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1650585"
+  }
+ },
+ {
+  "work_id": "w_6XS3E1N4DM9M",
+  "campo": "xref.letterboxd",
+  "valor": "leaks",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "leaks"
+  }
+ },
+ {
+  "work_id": "w_6XS3E1N4DM9M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/goteras.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/goteras.jpg"
+  }
  }
 ]

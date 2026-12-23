@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS2NG6RQX6E",
+  "campo": "directores",
+  "valor": [
+   "Heidy Helena Mejia Sánchez"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Heidy Helena Mejia Sánchez"
+  }
+ },
+ {
+  "work_id": "w_6XS2NG6RQX6E",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

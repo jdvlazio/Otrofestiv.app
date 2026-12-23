@@ -3,10 +3,13 @@
  "titulo_original": "Do rocks dream of flying?",
  "anio": 2025,
  "paises": [
+  "ES",
+  "FR",
   "AR"
  ],
  "directores": [
-  "Mathieu Ciulla"
+  "Mathieu Ciulla",
+  "Simon Zorraquin"
  ],
  "sinopsis": {
   "es": "Dos jóvenes documentalistas recorren una isla abandonada después de una erupción volcánica catastrófica. Su deambular los lleva a encontrarse con Pereda, especialista en geología acústica, que investiga la geoacústica.",
@@ -17,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficica-2026/do-rocks-dream-of-flying.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1452119,

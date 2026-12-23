@@ -17,5 +17,115 @@
    "ficica-2026": "/assets/ficica-2026/presepio-el-pesebre.jpg",
    "filcmar-2026": "/assets/filcmar-2026/el-pesebre.jpg"
   }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "directores",
+  "valor": [
+   "Felipe Bibian"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Felipe Bibian",
+   "filcmar-2026": "Felipe Bibian"
+  }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025",
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Brasil",
+   "filcmar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Drama",
+   "filcmar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "sinopsis.es",
+  "valor": "En la víspera de Navidad, Dejair, un ex luchador de la resistencia contra la dictadura militar, se reúne con su familia en el patio trasero. Un regalo de pistola de agua lleva a Dejair a denunciar lo absurdo de darle un arma a un niño.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "En la víspera de Navidad, Dejair, un ex luchador de la resistencia contra la dictadura militar, se reúne con su familia en el patio trasero. Un regalo de pistola de agua lleva a Dejair a denunciar lo absurdo de darle un arma a un niño.",
+   "filcmar-2026": "En la víspera de Navidad, Dejair, un ex luchador de la resistencia contra la dictadura militar, se reúne con su familia en el patio trasero. Un regalo de pistola de agua lleva a Dejair a denunciar lo absurdo de darle un arma a un niño."
+  }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "sinopsis.en",
+  "valor": "On Christmas Eve, Dejair, a former resistance fighter against the military dictatorship, gathers with his family in the backyard. During a Secret Santa game, the contrast between appearances and private truths emerges. A water gun gift leads Dejair to denounce the absurdity of giving a child a weapon.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "On Christmas Eve, Dejair, a former resistance fighter against the military dictatorship, gathers with his family in the backyard. During a Secret Santa game, the contrast between appearances and private truths emerges. A water gun gift leads Dejair to denounce the absurdity of giving a child a weapon.",
+   "filcmar-2026": "On Christmas Eve, Dejair, a former resistance fighter against the military dictatorship, gathers with his family in the backyard. During a Secret Santa game, the contrast between appearances and private truths emerges. A water gun gift leads Dejair to denounce the absurdity of giving a child a weapon."
+  }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "xref.tmdb",
+  "valor": 1543600,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1543600",
+   "filcmar-2026": "1543600"
+  }
+ },
+ {
+  "work_id": "w_R4JEHJ841VTC",
+  "campo": "xref.letterboxd",
+  "valor": "nativity-scene",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "nativity-scene",
+   "filcmar-2026": "nativity-scene"
+  }
  }
 ]

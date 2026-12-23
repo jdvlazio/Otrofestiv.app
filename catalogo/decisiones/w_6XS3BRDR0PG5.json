@@ -51,5 +51,74 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS3BRDR0PG5",
+  "campo": "directores",
+  "valor": [
+   "Tomás Murphy"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Tomás Murphy",
+   "miradas-2026": "Tomás Murphy"
+  }
+ },
+ {
+  "work_id": "w_6XS3BRDR0PG5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025",
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS3BRDR0PG5",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Argentina",
+   "miradas-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_6XS3BRDR0PG5",
+  "campo": "xref.tmdb",
+  "valor": 1469673,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1469673",
+   "miradas-2026": "1469673"
+  }
+ },
+ {
+  "work_id": "w_6XS3BRDR0PG5",
+  "campo": "xref.letterboxd",
+  "valor": "compraventa",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "compraventa",
+   "miradas-2026": "compraventa"
+  }
  }
 ]

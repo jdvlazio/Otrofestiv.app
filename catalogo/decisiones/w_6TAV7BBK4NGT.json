@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "directores",
+  "valor": [
+   "Anne Zinn-justin"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Anne Zinn-justin"
+  }
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "sinopsis.en",
+  "valor": "Sylvie, a car mechanic, is raising her rebellious teenage daughter, Léa, on her own. During a freezing autumn, the animals' behavior suddenly changes: nature is in revolt. In their isolated house on the edge of the forest, mother and daughter have only themselves to rely on.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Sylvie, a car mechanic, is raising her rebellious teenage daughter, Léa, on her own. During a freezing autumn, the animals' behavior suddenly changes: nature is in revolt. In their isolated house on the edge of the forest, mother and daughter have only themselves to rely on."
+  }
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "xref.tmdb",
+  "valor": 1479275,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1479275"
+  }
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "xref.letterboxd",
+  "valor": "bestiary-2025-1",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "bestiary-2025-1"
+  }
+ },
+ {
+  "work_id": "w_6TAV7BBK4NGT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/bestiaire.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/bestiaire.jpg"
+  }
  }
 ]

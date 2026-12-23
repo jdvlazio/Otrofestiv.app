@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS2H3SESVE1",
+  "campo": "directores",
+  "valor": [
+   "Antonio J. Camargo"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Antonio J. Camargo"
+  }
+ },
+ {
+  "work_id": "w_6XS2H3SESVE1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

@@ -6,5 +6,113 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "directores",
+  "valor": [
+   "Endre Lund Eriksen",
+   "Isak Gjertsen"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Endre Lund Eriksen, Isak Gjertsen"
+  }
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "paises",
+  "valor": [
+   "HR",
+   "NO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Croacia, Noruega"
+  }
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "sinopsis.en",
+  "valor": "Nora has an unusual best friend – Billy the beetle. When climate change causes a major flood and her father fills his ark with animals, Nora launches her own rescue mission: she wants to save all the insects. But her dad dislikes bothersome critters that can spread disease and death, and refuses outright. So Nora prepares her own boat, Nora’s Ark. Father and daughter are drawn into a deep conflict that threatens not only their relationship, but the entire tiny ecosystem aboard Nora’s Ark.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Nora has an unusual best friend – Billy the beetle. When climate change causes a major flood and her father fills his ark with animals, Nora launches her own rescue mission: she wants to save all the insects. But her dad dislikes bothersome critters that can spread disease and death, and refuses outright. So Nora prepares her own boat, Nora’s Ark. Father and daughter are drawn into a deep conflict that threatens not only their relationship, but the entire tiny ecosystem aboard Nora’s Ark."
+  }
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "xref.tmdb",
+  "valor": 1620644,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1620644"
+  }
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "xref.letterboxd",
+  "valor": "noras-ark",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "noras-ark"
+  }
+ },
+ {
+  "work_id": "w_6XS315VR0MDA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/el-arca-de-nora.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/el-arca-de-nora.jpg"
+  }
  }
 ]

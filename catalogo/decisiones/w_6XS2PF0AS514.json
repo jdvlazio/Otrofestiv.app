@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS2PF0AS514",
+  "campo": "directores",
+  "valor": [
+   "Amir Karami"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Amir Karami"
+  }
+ },
+ {
+  "work_id": "w_6XS2PF0AS514",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Irán"
+  }
+ }
+]

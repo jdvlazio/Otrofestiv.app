@@ -44,5 +44,73 @@
    "ficica-2026": "A nostalgic look at childhood, the neighborhoods and the experiences that build the relationship between football, identity and memory.",
    "tercertiempo-2026": "A nostalgic look at childhood, the neighborhoods and the experiences that build the relationship between football, identity and memory."
   }
+ },
+ {
+  "work_id": "w_R4NEB4F2XRAP",
+  "campo": "directores",
+  "valor": [
+   "Pedro Santi"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Pedro Santi",
+   "tercertiempo-2026": "Pedro Santi"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4F2XRAP",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025",
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4F2XRAP",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Brasil",
+   "tercertiempo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4F2XRAP",
+  "campo": "xref.tmdb",
+  "valor": 1533600,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1533600"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4F2XRAP",
+  "campo": "xref.letterboxd",
+  "valor": "memoria-de-pivete",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "memoria-de-pivete",
+   "tercertiempo-2026": "memoria-de-pivete"
+  }
  }
 ]

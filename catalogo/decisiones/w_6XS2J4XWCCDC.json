@@ -17,5 +17,102 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS2J4XWCCDC",
+  "campo": "directores",
+  "valor": [
+   "Mathieu Ciulla",
+   "Simon Zorraquin"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Mathieu Ciulla, Simon Zorraquin"
+  }
+ },
+ {
+  "work_id": "w_6XS2J4XWCCDC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS2J4XWCCDC",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "FR",
+   "AR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "España, Francia, Argentina"
+  }
+ },
+ {
+  "work_id": "w_6XS2J4XWCCDC",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_6XS2J4XWCCDC",
+  "campo": "xref.tmdb",
+  "valor": 1452119,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1452119"
+  }
+ },
+ {
+  "work_id": "w_6XS2J4XWCCDC",
+  "campo": "xref.letterboxd",
+  "valor": "do-rocks-dream-of-flying",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "do-rocks-dream-of-flying"
+  }
+ },
+ {
+  "work_id": "w_6XS2J4XWCCDC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/do-rocks-dream-of-flying.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/do-rocks-dream-of-flying.jpg"
+  }
  }
 ]
