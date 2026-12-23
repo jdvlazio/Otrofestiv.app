@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "directores",
+  "valor": [
+   "Jason Jacobs",
+   "Devon Delmar"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Jason Jacobs, Devon Delmar"
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "paises",
+  "valor": [
+   "ZA",
+   "NL",
+   "QA"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Sudáfrica, Países Bajos, Catar"
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "sinopsis.es",
+  "valor": "Una anciana pastora de cabras de las montañas de Namaqualand, en Sudáfrica, es víctima de una estafa que le promete una indemnización por los servicios de su padre durante la Segunda Guerra Mundial. Mientras espera un dinero que nunca llegará, los contratiempos de su octogésimo cumpleaños amenazan con arrebatarle lo poco que le queda de independencia. Estructurada como una serie de «variaciones» visuales recurrentes, la película transforma la repetición en revelación para trazar un retrato de la espera, la resistencia y la pérdida.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Una anciana pastora de cabras de las montañas de Namaqualand, en Sudáfrica, es víctima de una estafa que le promete una indemnización por los servicios de su padre durante la Segunda Guerra Mundial. Mientras espera un dinero que nunca llegará, los contratiempos de su octogésimo cumpleaños amenazan con arrebatarle lo poco que le queda de independencia. Estructurada como una serie de «variaciones» visuales recurrentes, la película transforma la repetición en revelación para trazar un retrato de la espera, la resistencia y la pérdida."
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "sinopsis.en",
+  "valor": "An elderly goat herder falls victim to a scam promising long-awaited reparations for her father's WWII service. Structured as a series of recurring visual 'variations', Variations on a Theme is a portrait of endurance and loss.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "An elderly goat herder falls victim to a scam promising long-awaited reparations for her father's WWII service. Structured as a series of recurring visual 'variations', Variations on a Theme is a portrait of endurance and loss."
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "xref.tmdb",
+  "valor": 1599249,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1599249"
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "xref.letterboxd",
+  "valor": "variations-on-a-theme-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "variations-on-a-theme-2026"
+  }
+ },
+ {
+  "work_id": "w_R4DY2DMZWTZ5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/variations-on-a-theme.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/variations-on-a-theme.jpg"
+  }
+ }
+]

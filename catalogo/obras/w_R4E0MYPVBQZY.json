@@ -3,7 +3,8 @@
  "titulo_original": "El Rapto",
  "anio": 2023,
  "paises": [
-  "AR"
+  "AR",
+  "US"
  ],
  "directores": [
   "Daniela Goggi"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/el-rapto.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1002459,

@@ -86,5 +86,74 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4DWH8QHMT7A",
+  "campo": "directores",
+  "valor": [
+   "Cristian Mungiu"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Cristian Mungiu",
+   "tiff-2026": "Cristian Mungiu"
+  }
+ },
+ {
+  "work_id": "w_R4DWH8QHMT7A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DWH8QHMT7A",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DWH8QHMT7A",
+  "campo": "xref.tmdb",
+  "valor": 1401459,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1401459",
+   "tiff-2026": "1401459"
+  }
+ },
+ {
+  "work_id": "w_R4DWH8QHMT7A",
+  "campo": "xref.letterboxd",
+  "valor": "fjord-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "fjord-2026",
+   "tiff-2026": "fjord-2026"
+  }
  }
 ]

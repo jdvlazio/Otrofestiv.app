@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "directores",
+  "valor": [
+   "Pieter-Jan De Pue"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Pieter-Jan De Pue"
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "paises",
+  "valor": [
+   "BE",
+   "NL",
+   "DE",
+   "SE"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Bélgica, Países Bajos, Alemania, Suecia"
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "sinopsis.es",
+  "valor": "En Ucrania oriental, la vida de unos vecinos de la infancia se ve violentamente trastornada por un frente de batalla en constante cambio. Natasha, una prometedora boxeadora, se convierte en paramédica militar. Ángela, que perdió a sus padres siendo muy joven, sobrevive transportando mercancías a ambos lados del frente. Atrapados en una tragedia griega moderna, los hermanos Mark y Ruslan luchan ahora en bandos opuestos, uno contra el otro. En la seguridad de su familia adoptiva en Estados Unidos, su hermano menor, Daniil, sigue la guerra desde la distancia.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "En Ucrania oriental, la vida de unos vecinos de la infancia se ve violentamente trastornada por un frente de batalla en constante cambio. Natasha, una prometedora boxeadora, se convierte en paramédica militar. Ángela, que perdió a sus padres siendo muy joven, sobrevive transportando mercancías a ambos lados del frente. Atrapados en una tragedia griega moderna, los hermanos Mark y Ruslan luchan ahora en bandos opuestos, uno contra el otro. En la seguridad de su familia adoptiva en Estados Unidos, su hermano menor, Daniil, sigue la guerra desde la distancia."
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "sinopsis.en",
+  "valor": "In Eastern Ukraine, childhood neighbors find their lives violently derailed by a shifting frontline. Natasha, a promising boxing talent, becomes a military paramedic. Angela, who lost her parents at a young age, survives by moving goods to both sides of the front. Caught in a modern Greek tragedy, brothers Mark and Ruslan now fight on opposite sides – against each other. In the safety of his adoptive family in the United States, their youngest brother Daniil follows the war from afar.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "In Eastern Ukraine, childhood neighbors find their lives violently derailed by a shifting frontline. Natasha, a promising boxing talent, becomes a military paramedic. Angela, who lost her parents at a young age, survives by moving goods to both sides of the front. Caught in a modern Greek tragedy, brothers Mark and Ruslan now fight on opposite sides – against each other. In the safety of his adoptive family in the United States, their youngest brother Daniil follows the war from afar."
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "xref.tmdb",
+  "valor": 1625655,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1625655"
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "xref.letterboxd",
+  "valor": "mariinka",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "mariinka"
+  }
+ },
+ {
+  "work_id": "w_R4DXNWQJ9F4P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/mariinka.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/mariinka.jpg"
+  }
+ }
+]

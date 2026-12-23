@@ -105,5 +105,49 @@
    "biff-2026": "como-todo-mortal",
    "olhar-2026": "como-todo-mortal"
   }
+ },
+ {
+  "work_id": "w_R4DN2AHQDB30",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DN2AHQDB30",
+  "campo": "paises",
+  "valor": [
+   "NL",
+   "ES"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Países Bajos, España",
+   "olhar-2026": "Países Bajos, España"
+  }
+ },
+ {
+  "work_id": "w_R4DN2AHQDB30",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Documental",
+   "olhar-2026": "Documental"
+  }
  }
 ]

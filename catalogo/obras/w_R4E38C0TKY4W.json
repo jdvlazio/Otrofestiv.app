@@ -3,9 +3,9 @@
  "titulo_original": "Dua",
  "anio": 2026,
  "paises": [
-  "FR",
   "XK",
-  "CH"
+  "CH",
+  "FR"
  ],
  "directores": [
   "Blerta Basholli"
@@ -19,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/dua.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1472825,

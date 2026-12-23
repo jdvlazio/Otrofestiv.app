@@ -6,13 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Manuela Avella",
-  "Laurel Salamanca",
-  "Andrea Cruz",
-  "Mariana Camacho",
-  "Santiago Agamez",
-  "Cristian Sánchez",
-  "Jacobo Alarcón"
+  "La Baldosa Colectivo"
  ],
  "sinopsis": {
   "es": "En los baños de la Universidad Nacional de Colombia, las paredes hablan. Los grafismos que emergen de ellas se transforman en un viaje vivo por la memoria estudiantil, la disputa política y la construcción de identidad, revelando cómo incluso un espacio íntimo y cotidiano puede convertirse en un escenario de resistencia y expresión colectiva."
@@ -22,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/espacio-para-pensar.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1786042,

@@ -46,5 +46,90 @@
    "biff-2026": "A tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife  for a family holiday that never happened. Under the glow of the sun,  past and present quietly start to overlap.",
    "tiff-2026": "A grieving mother and her late daughter’s boyfriend explore questions of guilt, grief, and forgiveness on a family holiday, in Sandra Wollner’s bold and haunting Un Certain Regard winner."
   }
+ },
+ {
+  "work_id": "w_R4DQY4JKPW0V",
+  "campo": "directores",
+  "valor": [
+   "Sandra Wollner"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Sandra Wollner",
+   "tiff-2026": "Sandra Wollner"
+  }
+ },
+ {
+  "work_id": "w_R4DQY4JKPW0V",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DQY4JKPW0V",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "AT"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Alemania, Austria",
+   "tiff-2026": "Alemania, Austria"
+  }
+ },
+ {
+  "work_id": "w_R4DQY4JKPW0V",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DQY4JKPW0V",
+  "campo": "xref.tmdb",
+  "valor": 1655419,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1655419",
+   "tiff-2026": "1655419"
+  }
+ },
+ {
+  "work_id": "w_R4DQY4JKPW0V",
+  "campo": "xref.letterboxd",
+  "valor": "everytime",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "everytime",
+   "tiff-2026": "everytime"
+  }
  }
 ]

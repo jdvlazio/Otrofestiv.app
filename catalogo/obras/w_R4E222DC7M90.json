@@ -3,12 +3,11 @@
  "titulo_original": "Slave Bird",
  "anio": 1929,
  "paises": [
-  "DE",
   "HU"
  ],
  "directores": [
-  "Lajos Lázár",
-  "Paul Sugar"
+  "Lajos Lázás",
+  "Pál Sugár"
  ],
  "aliases": [
   {
@@ -26,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/slave-bird.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 235576,

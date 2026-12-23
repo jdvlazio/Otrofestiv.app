@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "directores",
+  "valor": [
+   "Ismael García Ramírez"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ismael García Ramírez"
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "sinopsis.es",
+  "valor": "Ramona, una mujer que acaba de abandonar su hogar, se adentra en un lejano barrio de edificios de interés social y frondosas malezas. Allí se reencuentra con su hijo, y en busca de un refugio, se recoge en él y los amigos que le acompañan. La mujer pasa la noche junto al grupo de jóvenes transpirados, habitando la oscuridad en manada, invocando fuegos de gozo y protección.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ramona, una mujer que acaba de abandonar su hogar, se adentra en un lejano barrio de edificios de interés social y frondosas malezas. Allí se reencuentra con su hijo, y en busca de un refugio, se recoge en él y los amigos que le acompañan. La mujer pasa la noche junto al grupo de jóvenes transpirados, habitando la oscuridad en manada, invocando fuegos de gozo y protección."
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "sinopsis.en",
+  "valor": "Worlds Burning Amid the Shadows is a generational embrace born from the encounter between an adult woman and a group of young people. This journey through darkness, bodies and lights, proposes a playful experience, from the formal and the narrative, in which the symbolic plane becomes a battlefield and the prevailing need for freedom can be satiated from minimal acts such as dancing, smoking or makeup.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Worlds Burning Amid the Shadows is a generational embrace born from the encounter between an adult woman and a group of young people. This journey through darkness, bodies and lights, proposes a playful experience, from the formal and the narrative, in which the symbolic plane becomes a battlefield and the prevailing need for freedom can be satiated from minimal acts such as dancing, smoking or makeup."
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "xref.tmdb",
+  "valor": 1093195,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1093195"
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "xref.letterboxd",
+  "valor": "worlds-burning-amid-the-shadows",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "worlds-burning-amid-the-shadows"
+  }
+ },
+ {
+  "work_id": "w_R4DTCD84ZMHT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/entre-las-sombras-arden-mundos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/entre-las-sombras-arden-mundos.jpg"
+  }
+ }
+]

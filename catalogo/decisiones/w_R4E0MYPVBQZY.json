@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "directores",
+  "valor": [
+   "Daniela Goggi"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Daniela Goggi"
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "US"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Argentina, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "sinopsis.es",
+  "valor": "Buenos Aires, década de 1980. Julio Levy regresa del exilio político para ocupar un puesto en la gran empresa familiar cuando su hermano mayor es secuestrado. A cargo de organizar el rescate y con todo el peso de su familia sobre los hombros, Julio descubre las fuerzas que todavía operan detrás de la recién recuperada democracia argentina.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Buenos Aires, década de 1980. Julio Levy regresa del exilio político para ocupar un puesto en la gran empresa familiar cuando su hermano mayor es secuestrado. A cargo de organizar el rescate y con todo el peso de su familia sobre los hombros, Julio descubre las fuerzas que todavía operan detrás de la recién recuperada democracia argentina."
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "sinopsis.en",
+  "valor": "Julio returns with his family to Argentina after the downfall of the brutal dictatorship that overpowered long-standing democracy. Things soon take an ugly turn as his brother is kidnapped and Julio becomes the lead negotiator with the criminals.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Julio returns with his family to Argentina after the downfall of the brutal dictatorship that overpowered long-standing democracy. Things soon take an ugly turn as his brother is kidnapped and Julio becomes the lead negotiator with the criminals."
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "xref.tmdb",
+  "valor": 1002459,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1002459"
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "xref.letterboxd",
+  "valor": "the-rescue-the-weight-of-the-world",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "the-rescue-the-weight-of-the-world"
+  }
+ },
+ {
+  "work_id": "w_R4E0MYPVBQZY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/el-rapto.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/el-rapto.jpg"
+  }
+ }
+]

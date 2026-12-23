@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "directores",
+  "valor": [
+   "Kohei Kadowaki"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Kohei Kadowaki"
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "paises",
+  "valor": [
+   "JP",
+   "FR"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Japón, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "sinopsis.es",
+  "valor": "«Oye, ¿y si te dijera que soy un extraterrestre?». En un pequeño pueblo japonés, la silenciosa traición de un chico común y corriente pone en marcha algo que se pasará el resto de su vida intentando olvidar.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "«Oye, ¿y si te dijera que soy un extraterrestre?». En un pequeño pueblo japonés, la silenciosa traición de un chico común y corriente pone en marcha algo que se pasará el resto de su vida intentando olvidar."
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "sinopsis.en",
+  "valor": "One summer in the third grade, a quiet boy named Tsubasa meets Gyotaro, a boy everyone in the class looked up to, and the two become close friends. Within their small world, they share irreplaceable moments—until a small incident suddenly tears them apart.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "One summer in the third grade, a quiet boy named Tsubasa meets Gyotaro, a boy everyone in the class looked up to, and the two become close friends. Within their small world, they share irreplaceable moments—until a small incident suddenly tears them apart."
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "xref.tmdb",
+  "valor": 1496928,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1496928"
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "xref.letterboxd",
+  "valor": "we-are-aliens-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "we-are-aliens-2026"
+  }
+ },
+ {
+  "work_id": "w_R4DMQWGKSCA4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/we-are-aliens.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/we-are-aliens.jpg"
+  }
+ }
+]
