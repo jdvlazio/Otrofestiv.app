@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "directores",
+  "valor": [
+   "Roberta Palmieri",
+   "Olga Sargenti"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Roberta Palmieri, Olga Sargenti"
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "sinopsis.es",
+  "valor": "Debajo de una casa hecha de barro existe un rico y resplandeciente universo, pero cuando Ziki (un niño congoleño que vive en una aldea con su madre) lo descubre, no sabe que ese será el camino hacia su perdición.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Debajo de una casa hecha de barro existe un rico y resplandeciente universo, pero cuando Ziki (un niño congoleño que vive en una aldea con su madre) lo descubre, no sabe que ese será el camino hacia su perdición."
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "sinopsis.en",
+  "valor": "There is a rich and shining universe beneath a house made of mud but, when Ziki, a Congolese boy living in a village with his mother, discovers it, he doesn’t know that will be the road to his damnation.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "There is a rich and shining universe beneath a house made of mud but, when Ziki, a Congolese boy living in a village with his mother, discovers it, he doesn’t know that will be the road to his damnation."
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "xref.tmdb",
+  "valor": 1570024,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1570024"
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "xref.letterboxd",
+  "valor": "ziki",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "ziki"
+  }
+ },
+ {
+  "work_id": "w_R4JQ9E4S5GMC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/ziki.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/ziki.jpg"
+  }
+ }
+]

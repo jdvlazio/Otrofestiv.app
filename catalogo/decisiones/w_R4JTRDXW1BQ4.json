@@ -7,5 +7,112 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/yintah/"
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "directores",
+  "valor": [
+   "Jennifer Wickham",
+   "Brenda Michell",
+   "Michael Toledano"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Jennifer Wickham, Brenda Michell, Michael Toledano"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "sinopsis.es",
+  "valor": "Yintah (“tierra” en Wet’suwet’en, lengua indígena canadiense) sigue a Tsakë ze’ Howilhkat Freda Huson y Tsakë ze’ Sleydo’ Molly Wickham, junto con la jefa y el jefe de la Nación Indígena Wet’suwet’en defienden las tierras en la lucha que llevan desde hace más de una década por reocupar y proteger sus tierras ancestrales de las compañías que pretenden explotarlas.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Yintah (“tierra” en Wet’suwet’en, lengua indígena canadiense) sigue a Tsakë ze’ Howilhkat Freda Huson y Tsakë ze’ Sleydo’ Molly Wickham, junto con la jefa y el jefe de la Nación Indígena Wet’suwet’en defienden las tierras en la lucha que llevan desde hace más de una década por reocupar y proteger sus tierras ancestrales de las compañías que pretenden explotarlas."
+  }
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "sinopsis.en",
+  "valor": "Yintah (“land” in the Wet’suwet’en language) follows Tsakë ze’ Howilhkat Freda Huson and Tsakë ze’ Sleydo’ Molly Wickham, along with the Wet’suwet’en Hereditary Chiefs and fellow land defenders, as they reoccupy and protect their traditional land in a decade-long battle to keep out the companies that seek to exploit it.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Yintah (“land” in the Wet’suwet’en language) follows Tsakë ze’ Howilhkat Freda Huson and Tsakë ze’ Sleydo’ Molly Wickham, along with the Wet’suwet’en Hereditary Chiefs and fellow land defenders, as they reoccupy and protect their traditional land in a decade-long battle to keep out the companies that seek to exploit it."
+  }
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "xref.letterboxd",
+  "valor": "yintah",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "yintah"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDXW1BQ4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/yintah.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/yintah.jpg"
+  }
  }
 ]

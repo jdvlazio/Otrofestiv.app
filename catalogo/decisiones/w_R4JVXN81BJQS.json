@@ -12,5 +12,111 @@
   "vistas": [
    "4829c4f534f9"
   ]
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "directores",
+  "valor": [
+   "Jack Wedge",
+   "Will Freudenheim"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Jack Wedge, Will Freudenheim"
+  }
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "sinopsis.en",
+  "valor": "Acid City is a documentary about a fictional city in the middle of a great acidic ocean. The film follows a film crew over the course of one day, as they interview and document what life is like in the isolated city. Acid City is composed of real interviews conducted across NYC, ranging from regular people on the street, to water scientists and emergency responders, as well as invented characters. The film is an exploration of the city’s resilient and self-sufficient nature.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Acid City is a documentary about a fictional city in the middle of a great acidic ocean. The film follows a film crew over the course of one day, as they interview and document what life is like in the isolated city. Acid City is composed of real interviews conducted across NYC, ranging from regular people on the street, to water scientists and emergency responders, as well as invented characters. The film is an exploration of the city’s resilient and self-sufficient nature."
+  }
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "xref.tmdb",
+  "valor": 1599926,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1599926"
+  }
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "xref.letterboxd",
+  "valor": "acid-city",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "acid-city"
+  }
+ },
+ {
+  "work_id": "w_R4JVXN81BJQS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/acid-city.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/acid-city.jpg"
+  }
  }
 ]

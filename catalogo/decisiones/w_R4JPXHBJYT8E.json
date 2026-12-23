@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "directores",
+  "valor": [
+   "Wojciech Ganczarek"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Wojciech Ganczarek"
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "sinopsis.es",
+  "valor": "En la Patagonia, un docente, una pescadora y una pareja mapuche (entre otros) enfrentan la imposibilidad de acceder a un pedazo de tierra donde construir su hogar. Realizada en Junín de los Andes, El Bolsón, en “el paraíso de montaña” de El Chaltén y en la localidad de Puerto Almanza —conocida como “Fin del Mundo”— la película refleja la lucha por el acceso a la tierra en una de las regiones menos pobladas del planeta.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "En la Patagonia, un docente, una pescadora y una pareja mapuche (entre otros) enfrentan la imposibilidad de acceder a un pedazo de tierra donde construir su hogar. Realizada en Junín de los Andes, El Bolsón, en “el paraíso de montaña” de El Chaltén y en la localidad de Puerto Almanza —conocida como “Fin del Mundo”— la película refleja la lucha por el acceso a la tierra en una de las regiones menos pobladas del planeta."
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "sinopsis.en",
+  "valor": "Across Patagonia, everyday locals—from a schoolteacher and a fisherwoman to a Mapuche couple—face a harsh reality: they can’t get access to a single plot of land to build a home. Set against the backdrops of Junín de los Andres, El Bolsón, the “mountain paradise” of El Chaltén, and Puerto Almanza, a town known as “The End of the World”, the film exposes the fierce struggle for land in one of the most sparsely populated corners of the planet.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Across Patagonia, everyday locals—from a schoolteacher and a fisherwoman to a Mapuche couple—face a harsh reality: they can’t get access to a single plot of land to build a home. Set against the backdrops of Junín de los Andres, El Bolsón, the “mountain paradise” of El Chaltén, and Puerto Almanza, a town known as “The End of the World”, the film exposes the fierce struggle for land in one of the most sparsely populated corners of the planet."
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "xref.tmdb",
+  "valor": 1740128,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1740128"
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "xref.letterboxd",
+  "valor": "propiedad-privada-prohibido-pasar",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "propiedad-privada-prohibido-pasar"
+  }
+ },
+ {
+  "work_id": "w_R4JPXHBJYT8E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/propiedad-privada-prohibido-pasar.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/propiedad-privada-prohibido-pasar.jpg"
+  }
+ }
+]

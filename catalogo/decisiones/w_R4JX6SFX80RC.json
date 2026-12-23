@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "directores",
+  "valor": [
+   "Aldana Loiseau"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Aldana Loiseau"
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "sinopsis.es",
+  "valor": "Ecocidio es un cortometraje animado realizado con arcilla fresca. Trata sobre la historia del ecocidio vista desde los ojos de la Pachamama, una anciana de barro que siente calor y no puede dormir porque descubre que la temperatura global es muy elevada. Al ver la cantidad de acciones naturalizadas que dañan al medio ambiente, entristece, además de reconocer que la humanidad es incapaz de modificar su accionar.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Ecocidio es un cortometraje animado realizado con arcilla fresca. Trata sobre la historia del ecocidio vista desde los ojos de la Pachamama, una anciana de barro que siente calor y no puede dormir porque descubre que la temperatura global es muy elevada. Al ver la cantidad de acciones naturalizadas que dañan al medio ambiente, entristece, además de reconocer que la humanidad es incapaz de modificar su accionar."
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "sinopsis.en",
+  "valor": "Ecocidio is an animated short film made with fresh clay. It deals with the history of ecocide as seen through the eyes of Pachamama, an old woman made of clay who feels hot and cannot sleep upon discovering that global temperature is very high. It saddens her to see the many normalized actions that harm the environment, as well as to recognize that human beings are incapable of modifying their actions.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Ecocidio is an animated short film made with fresh clay. It deals with the history of ecocide as seen through the eyes of Pachamama, an old woman made of clay who feels hot and cannot sleep upon discovering that global temperature is very high. It saddens her to see the many normalized actions that harm the environment, as well as to recognize that human beings are incapable of modifying their actions."
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "xref.tmdb",
+  "valor": 1477851,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1477851"
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "xref.letterboxd",
+  "valor": "ecocidio",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "ecocidio"
+  }
+ },
+ {
+  "work_id": "w_R4JX6SFX80RC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/ecocidio.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/ecocidio.jpg"
+  }
+ }
+]

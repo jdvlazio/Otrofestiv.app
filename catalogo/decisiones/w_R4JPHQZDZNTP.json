@@ -26,5 +26,87 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4JPHQZDZNTP",
+  "campo": "directores",
+  "valor": [
+   "Priscilla Brasil"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Priscilla Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQZDZNTP",
+  "campo": "paises",
+  "valor": [
+   "BR",
+   "PT"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Brasil, Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQZDZNTP",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQZDZNTP",
+  "campo": "sinopsis.es",
+  "valor": "En este manifiesto fílmico, dos cineastas amazónicos deciden denunciar el proceso histórico de invención y explotación de la selva como un Jardín del Edén inagotable. Entre Múnich y Belém, sumergidos en un mar de greenwashing que los ahoga diariamente, revelan cómo el racismo y los prejuicios, en Brasil y en todo el mundo, siguen organizándose en torno a la idea de un “vacío demográfico salvaje” incapaz de hablar por sí mismo.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "En este manifiesto fílmico, dos cineastas amazónicos deciden denunciar el proceso histórico de invención y explotación de la selva como un Jardín del Edén inagotable. Entre Múnich y Belém, sumergidos en un mar de greenwashing que los ahoga diariamente, revelan cómo el racismo y los prejuicios, en Brasil y en todo el mundo, siguen organizándose en torno a la idea de un “vacío demográfico salvaje” incapaz de hablar por sí mismo."
+  }
+ },
+ {
+  "work_id": "w_R4JPHQZDZNTP",
+  "campo": "xref.letterboxd",
+  "valor": "no-more-history-without-us",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "no-more-history-without-us"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQZDZNTP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/nao-havera-mais-historia-sem-nos.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/nao-havera-mais-historia-sem-nos.jpg"
+  }
  }
 ]

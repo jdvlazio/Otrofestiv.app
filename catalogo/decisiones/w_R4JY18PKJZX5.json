@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "directores",
+  "valor": [
+   "Laura García Andreu"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Laura García Andreu"
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "sinopsis.es",
+  "valor": "Los poalets, unos “inofensivos” cubos para reciclar, han dividido al pueblo. Multitud de pancartas y pintadas de “No als poalets” inundan balcones y calles. Comienza la cuenta atrás para las elecciones. Las urnas dirán si esta delirante polarización triunfa y logra voltear el destino del pueblo.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Los poalets, unos “inofensivos” cubos para reciclar, han dividido al pueblo. Multitud de pancartas y pintadas de “No als poalets” inundan balcones y calles. Comienza la cuenta atrás para las elecciones. Las urnas dirán si esta delirante polarización triunfa y logra voltear el destino del pueblo."
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "sinopsis.en",
+  "valor": "The poalets, seemingly harmless recycling bins, have now torn a town in two. Banners and graffiti reading “No als poalets” (No to poalets) flood every balcony and every street. As the countdown to the elections begins, the ballot boxes will have the final say in whether this surreal polarization succeeds and rewrites the town’s destiny.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "The poalets, seemingly harmless recycling bins, have now torn a town in two. Banners and graffiti reading “No als poalets” (No to poalets) flood every balcony and every street. As the countdown to the elections begins, the ballot boxes will have the final say in whether this surreal polarization succeeds and rewrites the town’s destiny."
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "xref.tmdb",
+  "valor": 1631620,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1631620"
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "xref.letterboxd",
+  "valor": "no-to-mini-bins",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "no-to-mini-bins"
+  }
+ },
+ {
+  "work_id": "w_R4JY18PKJZX5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/no-als-poalets.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/no-als-poalets.jpg"
+  }
+ }
+]

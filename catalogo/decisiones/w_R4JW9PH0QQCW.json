@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "directores",
+  "valor": [
+   "Viera Čákanyová"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Viera Čákanyová"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "paises",
+  "valor": [
+   "SK",
+   "CZ"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Eslovaquia, República Checa"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "sinopsis.es",
+  "valor": "Las personas que se encuentran turisteando se recuestan sin cuidado en la arena mientras la isla se prende fuego. En su cortometraje Greetings from Rhodes, la directora Viera Čákanyová revela, con ironía y un toque de cursilería, la habilidad que tenemos para ignorar las crisis. Los comentarios realistas de quienes veranean y los despampanantes anuncios de las agencias de viajes complementan esta escena tragicómica e invitan a la audiencia a pensar: ¿hasta dónde seremos capaces de llegar para mantener la ilusión?",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Las personas que se encuentran turisteando se recuestan sin cuidado en la arena mientras la isla se prende fuego. En su cortometraje Greetings from Rhodes, la directora Viera Čákanyová revela, con ironía y un toque de cursilería, la habilidad que tenemos para ignorar las crisis. Los comentarios realistas de quienes veranean y los despampanantes anuncios de las agencias de viajes complementan esta escena tragicómica e invitan a la audiencia a pensar: ¿hasta dónde seremos capaces de llegar para mantener la ilusión?"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "sinopsis.en",
+  "valor": "Tourists lie carelessly on the beach while the island is caught in flames. In her short film Greetings from Rhodes, director Viera Čákanyová reveals our talent for ignoring crises with irony and a hint of kitsch. Realistic comments from holidaymakers and glossy advertisements from travel agencies complement this tragicomic scene and invite the audience to think - how far will we go to maintain the illusion?",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Tourists lie carelessly on the beach while the island is caught in flames. In her short film Greetings from Rhodes, director Viera Čákanyová reveals our talent for ignoring crises with irony and a hint of kitsch. Realistic comments from holidaymakers and glossy advertisements from travel agencies complement this tragicomic scene and invite the audience to think - how far will we go to maintain the illusion?"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "xref.tmdb",
+  "valor": 1603941,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1603941"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "xref.letterboxd",
+  "valor": "greetings-from-rhodes",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "greetings-from-rhodes"
+  }
+ },
+ {
+  "work_id": "w_R4JW9PH0QQCW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/pozdravy-z-rodosu.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/pozdravy-z-rodosu.jpg"
+  }
+ }
+]

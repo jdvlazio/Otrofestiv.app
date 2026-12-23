@@ -11,5 +11,108 @@
   "antes": {
    "finca-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "directores",
+  "valor": [
+   "Totino Ríos"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Totino Ríos"
+  }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "sinopsis.es",
+  "valor": "El humo tóxico de una fábrica metalúrgica convierte a una comunidad entera en tierra desolada. La mayoría huye, pero Rolando y Estela, una joven pareja, aún resiste. Mientras esperan el día de su partida, intentan aferrarse a un pueblo que ya casi no existe. Pero la espera se torna insoportable: un aborto espontáneo y una enfermedad inesperada amenazan con quebrar los sueños de un nuevo comienzo.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "El humo tóxico de una fábrica metalúrgica convierte a una comunidad entera en tierra desolada. La mayoría huye, pero Rolando y Estela, una joven pareja, aún resiste. Mientras esperan el día de su partida, intentan aferrarse a un pueblo que ya casi no existe. Pero la espera se torna insoportable: un aborto espontáneo y una enfermedad inesperada amenazan con quebrar los sueños de un nuevo comienzo."
+  }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "sinopsis.en",
+  "valor": "Toxic smoke from a metallurgical factory turns an entire community into a wasteland. Most people flee, but Rolando and Estela, a young couple, are still holding on. As they await the day of their departure, they try to hold on to a town that barely exists anymore. But the wait becomes unbearable as a miscarriage and an unexpected illness threaten to shatter their hopes for a new beginning.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Toxic smoke from a metallurgical factory turns an entire community into a wasteland. Most people flee, but Rolando and Estela, a young couple, are still holding on. As they await the day of their departure, they try to hold on to a town that barely exists anymore. But the wait becomes unbearable as a miscarriage and an unexpected illness threaten to shatter their hopes for a new beginning."
+  }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "xref.tmdb",
+  "valor": 1686266,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1686266"
+  }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "xref.letterboxd",
+  "valor": "sangre-de-plomo",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "sangre-de-plomo"
+  }
+ },
+ {
+  "work_id": "w_R4JV4PNSJMNF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/sangre-de-plomo.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/sangre-de-plomo.jpg"
+  }
  }
 ]

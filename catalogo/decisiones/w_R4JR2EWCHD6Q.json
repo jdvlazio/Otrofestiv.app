@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "directores",
+  "valor": [
+   "Luciano Militello"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Luciano Militello"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "PS"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Argentina, Palestina"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "sinopsis.es",
+  "valor": "Muhab trabaja hace ocho años de agricultor en Bil’in, un pequeño pueblo en el territorio palestino ocupado de Cisjordania. Su huerta se encuentra a solo 200 metros del muro construido por Israel y que divide ambos territorios. Día a día, debe lidiar con escasez de agua, las órdenes de demolición y el abuso de poder por parte de las autoridades israelíes. ¿Por qué alguien preferiría una vida tan dura y hostil cuando años atrás contaba con una cómoda posición trabajando como empleado?",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Muhab trabaja hace ocho años de agricultor en Bil’in, un pequeño pueblo en el territorio palestino ocupado de Cisjordania. Su huerta se encuentra a solo 200 metros del muro construido por Israel y que divide ambos territorios. Día a día, debe lidiar con escasez de agua, las órdenes de demolición y el abuso de poder por parte de las autoridades israelíes. ¿Por qué alguien preferiría una vida tan dura y hostil cuando años atrás contaba con una cómoda posición trabajando como empleado?"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "sinopsis.en",
+  "valor": "For the last eight years, Muhab has worked as a farmer in Bil´in, a small village in the occupied Palestinian territory of the West Bank. His farm is located just 200 meters from the wall built by Israel, which divides the two territories. Day after day, he must contend with water shortages, demolition orders, and abuse of power by Israeli authorities. Why would anyone choose such a harsh and hostile life when, years ago, he held a comfortable position as an employee?",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "For the last eight years, Muhab has worked as a farmer in Bil´in, a small village in the occupied Palestinian territory of the West Bank. His farm is located just 200 meters from the wall built by Israel, which divides the two territories. Day after day, he must contend with water shortages, demolition orders, and abuse of power by Israeli authorities. Why would anyone choose such a harsh and hostile life when, years ago, he held a comfortable position as an employee?"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "xref.tmdb",
+  "valor": 1740142,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1740142"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "xref.letterboxd",
+  "valor": "la-granja-de-la-libertad",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "la-granja-de-la-libertad"
+  }
+ },
+ {
+  "work_id": "w_R4JR2EWCHD6Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/la-granja-de-la-libertad.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/la-granja-de-la-libertad.jpg"
+  }
+ }
+]
