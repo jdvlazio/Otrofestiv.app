@@ -53,14 +53,14 @@ def _obras(d):
                     yield o
 
 
-def elegidos(decs):
-    """{obra: {campo publicado: valor}}, y la fuente del afiche."""
+def elegidos(decs, fid=None):
+    """{obra: {campo publicado: valor}}, y la fuente del afiche. Con `fid`, también las imágenes que son solo de ese festival."""
     import afiches_unicos
     import obra_unica
     out = obra_unica.elegidos(decs)
     # un fotograma remoto DESCARTADO («esa imagen no es afiche») no se pone nunca; uno ELEGIDO al sembrar, sí
     for d in decs:
-        if d['campo'] == 'afiche' and (d['valor']['veredicto'] != 'fotograma' or d['valor']['archivo'].startswith('/assets/') or d['valor'].get('elegido')):
+        if d['campo'] == 'afiche' and afiches_unicos.vale_en(d, fid) and (d['valor']['veredicto'] != 'fotograma' or d['valor']['archivo'].startswith('/assets/') or d['valor'].get('elegido') or d['valor'].get('solo')):
             out.setdefault(d['work_id'], {}).update(poster=d['valor']['archivo'], posterSource=afiches_unicos.fuente(d))
     return out
 
@@ -74,11 +74,11 @@ def desnudar(d):
     return d
 
 
-def componer(d, decs=None):
-    """Lo decidido de cada obra, puesto en `d` (en el lugar). → [(título, campo, antes, después)]"""
+def componer(d, decs=None, fid=None):
+    """Lo decidido de cada obra, puesto en `d`, el festival `fid` (en el lugar). → [(título, campo, antes, después)]"""
     import catalogo
     from lib import banderas
-    eleg, out = elegidos(catalogo.decisiones() if decs is None else decs), []
+    eleg, out = elegidos(catalogo.decisiones() if decs is None else decs, fid), []
     for o in _obras(d):
         for k, v in eleg.get(o['work_id'], {}).items():
             if k not in CAMPOS or o.get(k) == v:
@@ -112,7 +112,7 @@ def problemas(fid, d, decs=None):
     """→ [(título, campo, qué)] de un festival enrolado."""
     import catalogo
     decs = catalogo.decisiones() if decs is None else decs
-    eleg, out = elegidos(decs), []
+    eleg, out = elegidos(decs, fid), []
     for o in _obras(d):
         e = eleg.get(o['work_id'], {})
         for k in CAMPOS:
@@ -136,7 +136,7 @@ def problemas(fid, d, decs=None):
                 out.append((f.get('title'), 'country', 'los países del programa no son los de sus obras'))
     if not out:                                        # armado de cero, campo por campo
         armado = desnudar(d)
-        componer(armado, decs)
+        componer(armado, decs, fid)
         for a, b in zip(_obras(armado), _obras(d)):
             for k in set(a) | set(b):
                 if a.get(k) != b.get(k) and not (a.get(k) in (None, '') and b.get(k) in (None, '')):
@@ -151,7 +151,7 @@ def sembrar(fid, d, decs, quien, fecha=None, festivales=None):
     from fichas_iso import iso
     vals = obra_unica.publicado({**(festivales or {}), fid: d})[0]
     fecha, ya = fecha or datetime.date.today().isoformat(), {(x['work_id'], x['campo']): x for x in decs}
-    eleg, nuevas, mal, hechas = elegidos(decs), [], [], set()
+    eleg, nuevas, mal, hechas = elegidos(decs, fid), [], [], set()
     for o in _obras(d):
         w = o['work_id']
         conv = {'director': lambda x: [y.strip() for y in x.split(',') if y.strip()], 'year': int, 'country': iso, 'genre': lambda x: [x], 'synopsis': str, 'synopsis_en': str,
@@ -224,7 +224,7 @@ if __name__ == '__main__':
         print(n, 'decisiones')
     elif '--aplicar' in a:
         from sinopsis_unicas import _guardar
-        n = componer(d)
+        n = componer(d, fid=fid)
         _guardar(os.path.join(REPO, 'festivals', fid + '.json'), d)
         print(len(n), 'datos')
     mal = problemas(fid, fs[fid])

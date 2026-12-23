@@ -1,7 +1,7 @@
 """La obra es la fuente; el festival pone función y lugar (paso 7). Y deshacer (paso 8)."""
-import copy, json, os, sys, unittest
+import copy, json, os, sys, unittest, unittest.mock
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'pipeline'))
-import catalogo, deshacer, obra_fuente as of, obra_unica as ou
+import afiches_unicos as au, catalogo, deshacer, obra_fuente as of, obra_unica as ou
 
 O = {'type': 'film', 'title': 'X', 'work_id': 'w_1', 'director': 'Ana Díaz, Luz Paz', 'year': 2025, 'country': 'Colombia, Francia', 'flags': '🇨🇴🇫🇷', 'genre': 'Drama',
      'synopsis': 'Una.', 'synopsis_lang': 'es', 'synopsis_en': 'A.', 'poster': 'https://image.tmdb.org/t/p/w500/a.jpg', 'posterSource': 'tmdb', 'tmdb_id': 7, 'lbSlug': 'x',
@@ -49,6 +49,38 @@ class Fuente(unittest.TestCase):
         with self.assertRaises(SystemExit):
             of.sembrar('f', {'films': [copy.deepcopy(O)]}, [desc], 'x')
 
+    def test_la_imagen_de_un_festival_no_viaja(self):
+        import herencia
+        img = '/assets/f/x.jpg'
+        d, vals = {'films': [dict(O, poster=img, posterSource='custom')]}, {'w_1': {'poster': {img: ['f']}}}
+        for ver, src in (('oficial-festival', 'custom'), ('fotograma', 'editorial')):
+            dec = {'work_id': 'w_1', 'campo': 'afiche', 'valor': {'archivo': img, 'veredicto': ver, 'solo': ['f']}, 'vistas': ['/assets/g/y.jpg']}
+            suyo, otro = {'films': [{'title': 'X', 'work_id': 'w_1'}]}, {'films': [{'title': 'X', 'work_id': 'w_1', 'poster': '/assets/g/y.jpg'}]}
+            of.componer(suyo, [dec], 'f'), of.componer(otro, [dec], 'g')
+            au.aplicar(otro, [dec])
+            self.assertEqual((suyo['films'][0]['poster'], suyo['films'][0]['posterSource'], otro['films'][0]['poster']), (img, src, '/assets/g/y.jpg'))
+            self.assertNotIn('poster', ou.elegidos([dec]).get('w_1', {}))
+            self.assertIsNone(herencia._VALOR['poster']({'afiche': dec['valor']}))
+            self.assertEqual([x for x in of.problemas('f', {'films': [dict(suyo['films'][0])]}, [dec])], [])
+            self.assertTrue(of.problemas('g', {'films': [dict(suyo['films'][0])]}, [dec]))
+        decs = [{'work_id': 'w_1', 'campo': 'afiche', 'valor': {'archivo': 'https://x/' + img, 'veredicto': 'fotograma'}}]
+        with unittest.mock.patch('os.path.exists', return_value=True):
+            ou.decidir(decs, vals, 'w_1', 'afiche', img, 'm', 'yo', 'hoy', 'oficial-festival', solo=['f'])
+            with self.assertRaises(SystemExit):
+                ou.decidir(decs, vals, 'w_1', 'afiche', img, 'm', 'yo', 'hoy', 'oficial-festival', solo=['g'])
+        self.assertEqual(decs[0]['valor'], {'archivo': img, 'veredicto': 'oficial-festival', 'solo': ['f']})
+        self.assertEqual(of.sembrar('f', d, decs, 'x'), 8)
+        import bajar
+        pub = {'films': [dict(O, poster='/assets/g/y.jpg')]}
+        self.assertNotIn(img, [c[3] for c in bajar.bajar(pub, 'g', decs)['cambios']])
+        lote = [{'work_id': 'w_1', 'campo': 'afiche', 'valor': img, 'veredicto': 'oficial-festival', 'solo': ['f'], 'motivo': 'm', 'quien': 'yo'}]
+        nuevas = []
+        with unittest.mock.patch('os.path.exists', return_value=True):
+            ou.decidir_lote(nuevas, vals, lote, 'hoy')
+        self.assertEqual(nuevas[0]['valor']['solo'], ['f'])
+        suyo = {'films': [{'title': 'X', 'work_id': 'w_1'}]}
+        self.assertEqual(bajar.bajar(suyo, 'f', nuevas)['cambios'][0][3], img)
+
     def test_pais_solo_historico_no_deja_bandera_vieja(self):
         d = {'films': [dict(O)]}
         of.componer(d, [{'work_id': 'w_1', 'campo': 'paises', 'valor': ['SU']}])
@@ -84,6 +116,12 @@ class Fuente(unittest.TestCase):
 
 
 class Deshacer(unittest.TestCase):
+    # Festivales inventados: los reales van saliendo del legado y la prueba dependía de cuáles quedaran.
+    def setUp(self):
+        p = unittest.mock.patch.object(of, 'enrolado', lambda f: f not in ('viejo-1', 'viejo-2'))
+        p.start()
+        self.addCleanup(p.stop)
+
     def test_vuelve_al_valor_anterior(self):
         vals = {'w_1': {'year': {'2024': ['a']}}}
         decs = [{'work_id': 'w_1', 'campo': 'anio', 'valor': 2024, 'motivo': 'm', 'fecha': 'f', 'quien': 'q'}]
@@ -97,17 +135,17 @@ class Deshacer(unittest.TestCase):
         self.assertEqual(decs, antes)
 
     def test_la_primera_decision_devuelve_lo_de_cada_festival(self):
-        fs = {'ficci-65': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}, 'tiff-2026': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}}
-        decs = [{'work_id': 'w_1', 'campo': 'anio', 'valor': 2025, 'antes': {'ficci-65': '2023', 'tiff-2026': 2024}}]
+        fs = {'viejo-1': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}, 'viejo-2': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}}
+        decs = [{'work_id': 'w_1', 'campo': 'anio', 'valor': 2025, 'antes': {'viejo-1': '2023', 'viejo-2': 2024}}]
         deshacer.deshacer(decs, fs, 'w_1', 'anio')
-        self.assertEqual((decs, fs['ficci-65']['films'][0]['year'], fs['tiff-2026']['films'][0]['year']), ([], 2023, 2024))
+        self.assertEqual((decs, fs['viejo-1']['films'][0]['year'], fs['viejo-2']['films'][0]['year']), ([], 2023, 2024))
 
     def test_no_corre_los_reemplazos_ni_deshace_lo_que_no_puede(self):
-        a = {'work_id': 'w_1', 'campo': 'anio', 'valor': 1, 'antes': {'ficci-65': 2}}
+        a = {'work_id': 'w_1', 'campo': 'anio', 'valor': 1, 'antes': {'viejo-1': 2}}
         decs = [a, {'work_id': 'w_2', 'campo': 'anio', 'valor': 1}, {'work_id': 'w_2', 'campo': 'anio', 'valor': 2, 'reemplaza': 1}]
         deshacer.deshacer(decs, {}, 'w_1', 'anio')
         self.assertEqual(decs[1]['reemplaza'], 0)
-        for x in (dict(a, sembrada=True), dict(a, campo='afiche', valor={'archivo': 'x', 'veredicto': 'oficial'}), dict(a, antes={'ficci-65': [1, 2]}), dict(a, antes={'nuevo-2027': 1})):
+        for x in (dict(a, sembrada=True), dict(a, campo='afiche', valor={'archivo': 'x', 'veredicto': 'oficial'}), dict(a, antes={'viejo-1': [1, 2]}), dict(a, antes={'nuevo-2027': 1})):
             with self.assertRaises(SystemExit):
                 deshacer.deshacer([x], {}, 'w_1', x['campo'])
 

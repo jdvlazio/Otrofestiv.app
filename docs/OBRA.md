@@ -67,5 +67,9 @@ lee la app se publica completo, pero se arma: `pipeline/obra_fuente.py`. Guardi�
 `[obra-fuente]`. Los festivales anteriores están en `catalogo/obra-fuente-legado.json`
 (solo baja); sus obras se revisan cuando vuelvan en un festival nuevo.
 
+Una imagen que es del festival y no de la obra (su tarjeta, no un afiche) lleva `solo`
+en la decisión: se arma en ese festival y ningún otro la hereda.
+`python3 pipeline/obra_unica.py --decidir <work_id> afiche /assets/… --veredicto oficial-festival --solo <festival> --motivo … --quien …`
+
 Echar atrás una decisión: `python3 pipeline/deshacer.py <work_id> <campo> --escribir`.
 Sellar exige el original guardado (`sello_obra.py --original`).
