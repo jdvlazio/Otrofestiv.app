@@ -327,3 +327,55 @@ test('RA17 — con muchas obras la pantalla dura más', async ({ page }) => {
   expect(pocas).toBeLessThan(6000);
   expect(muchas).toBeGreaterThan(9000);
 });
+
+// ── El aviso del 5 de enero ──
+const DIC = '2026-12-23T12:00:00-05:00';
+const conPlan = (id) => { const o = obras(id, 2); return { [`${id}_saved`]: { scenarioIdx: 0, schedule: o.map((f) => ({ ...f, _title: f.title })) } }; };
+const puenteIOS = (page) => page.addInitScript(() => { window.__lotes = []; window.webkit = { messageHandlers: { notifications: { postMessage: (m) => window.__lotes.push(m) } } }; });
+const delRecap = (page) => page.evaluate(() => window.__lotes.filter((m) => m.festival === 'recap-anual').pop());
+
+test('RA18 — iPhone: con algo visto y un Plan ya avisado, queda programado; si no, la lista va vacía', async ({ page }) => {
+  await puenteIOS(page);
+  await abrir(page, conPlan('bogoshorts2026'), { sim: DIC, entrar: false });
+  const m = await delRecap(page);
+  expect(m.avisos).toHaveLength(1);
+  expect(m.avisos[0]).toMatchObject({ title: 'Tu 2026 en festivales', body: 'Las obras que viste y los festivales a los que fuiste.', abrir: 'miplan', filtro: 'recap-anual' });
+  expect(await page.evaluate((x) => { const d = new Date(x); return [d.getFullYear(), d.getMonth(), d.getDate(), d.getHours()]; }, m.avisos[0].at)).toEqual([2027, 0, 5, 10]);
+  const con = async (datos, sim = DIC) => {
+    await page.evaluate((d) => { localStorage.clear(); Object.entries(d).forEach(([k, v]) => localStorage.setItem(k, JSON.stringify(v))); }, datos);
+    await page.goto(`/?simTime=${encodeURIComponent(sim)}`);
+    await page.waitForSelector('html[data-app-ready="1"]', { state: 'attached' });
+    return (await delRecap(page)).avisos.length;
+  };
+  expect(await con({}), 'sin nada visto').toBe(0);
+  expect(await con(dosFestivales().datos), 'nunca tuvo avisos: no se le pide el permiso').toBe(0);
+  expect(await con(conPlan('bogoshorts2026'), '2027-01-05T18:00:00-05:00'), 'ya pasó').toBe(0);
+});
+
+test('RA19 — Android: solo con el permiso ya dado, y nunca lo pide', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.__cap = []; window.__permiso = 'granted';
+    const anota = (n, r) => async (x) => { window.__cap.push([n, x]); return r && r(); };
+    window.Capacitor = { isNativePlatform: () => true, Plugins: { App: { addListener: () => {} }, LocalNotifications: {
+      checkPermissions: anota('check', () => ({ display: window.__permiso })), requestPermissions: anota('request', () => ({ display: 'granted' })),
+      schedule: anota('schedule'), cancel: anota('cancel'), getPending: anota('pending', () => ({ notifications: [] })),
+      addListener: (n, f) => { window.__tocar = f; } } } };
+  });
+  await abrir(page, dosFestivales().datos, { sim: DIC, entrar: false });
+  await expect.poll(() => page.evaluate(() => window.__cap.map((c) => c[0]).join())).toBe('check,schedule');
+  expect(await page.evaluate(() => window.__cap[1][1].notifications[0].id)).toBe(900001);
+  await page.evaluate(async () => { window.__cap = []; window.__permiso = 'denied'; await (await import('/src/controller/aviso-recap.js')).programarAvisoRecap(); });
+  expect(await page.evaluate(() => window.__cap.map((c) => c[0]).join())).toBe('check');
+  await page.evaluate(() => window.__tocar({ notification: { extra: { abrir: 'miplan', filtro: 'recap-anual' } } }));
+  await en(page, 'obras');
+});
+
+test('RA20 — tocar el aviso en iPhone abre el recap, y espera a que la cuenta esté lista', async ({ page }) => {
+  await abrir(page, dosFestivales().datos, { entrar: false });
+  const toca = () => page.evaluate(() => window.__otfAbrirAviso({ abrir: 'miplan', filtro: 'recap-anual' }));
+  await page.evaluate(() => { window.__sbAntes = _sb; _sb = null; localStorage.setItem('sb-prueba-auth-token', '{}'); });
+  expect(await toca()).toBe(false);
+  await page.evaluate(() => { localStorage.removeItem('sb-prueba-auth-token'); _sb = window.__sbAntes; });
+  expect(await toca()).toBe(true);
+  await en(page, 'obras');
+});
