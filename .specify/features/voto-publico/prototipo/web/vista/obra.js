@@ -31,7 +31,8 @@ export const antesEra = f => [cambioHora(f) && `${cambioDia(f) ? `${dia(f.antes.
 // Lo que la app dice de la obra, para quien coordina y quien está en la puerta. En una función doble solo va lo que es de las dos: cuánto dura todo.
 const unir = l => l.filter(Boolean).join('\u00a0· '), dura = f => f.dura && `${f.dura}\u00a0min`;
 const lineas = f => 'propio' in f && f.propio !== f.titulo ? [['pel-sheet-flags-dur', dura(f)]]
-  : [['pel-sheet-flags-dur', unir([f.datos?.banderas, dura(f)])], ['pel-sheet-metaline', unir([f.direccion, f.datos?.genero, f.datos?.anio])], ['pel-sheet-metaline', 'propio' in f && !f.titulo.startsWith(sinEmoji(f.seccion)) && sinEmoji(f.seccion)]];
+  : [['pel-sheet-flags-dur', unir([f.datos?.banderas, dura(f)])], ['pel-sheet-metaline', unir([f.direccion, f.datos?.genero, f.datos?.anio])],
+    ['pel-sheet-metaline', 'propio' in f && !f.titulo.startsWith(sinEmoji(f.seccion)) && sinEmoji(f.seccion)]];
 export const ficha = (f, grande, estado, accion) => el('article', { className: `ficha${grande ? ' grande' : ''}` },
   // Regla de la ficha: si el título está al lado, el afiche generado no lo repite.
   cara(f, 'pel-sheet-poster', grande ? '' : f.titulo),
