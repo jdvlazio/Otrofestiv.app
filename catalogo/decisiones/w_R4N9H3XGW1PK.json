@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "directores",
+  "valor": [
+   "Emma Christopher",
+   "Sergio Leyva Seiglie"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Emma Christopher, Sergio Leyva Seiglie"
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "sinopsis.es",
+  "valor": "En la remota costa del Pacífico colombiano, los habitantes del palenque de Yurumanguí todavía luchan por la libertad, cientos de años después de que sus antepasados huyeran de la esclavitud. En las colinas a lo largo de su amado río, durante sus singulares y ancestrales celebraciones de Pascua, hombres con máscaras de madera talladas al estilo africano increpan desafiante a Jesús, una referencia al rechazo de sus ancestros al cristianismo de los esclavizadores. Emma Christopher es documentalista y profesora de la diáspora africana, directora de They Are We (seleccionada por la ONU). Sergio Leyva Seiglie es fotógrafo y documentalista que explora identidad y memoria.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "En la remota costa del Pacífico colombiano, los habitantes del palenque de Yurumanguí todavía luchan por la libertad, cientos de años después de que sus antepasados huyeran de la esclavitud. En las colinas a lo largo de su amado río, durante sus singulares y ancestrales celebraciones de Pascua, hombres con máscaras de madera talladas al estilo africano increpan desafiante a Jesús, una referencia al rechazo de sus ancestros al cristianismo de los esclavizadores. Emma Christopher es documentalista y profesora de la diáspora africana, directora de They Are We (seleccionada por la ONU). Sergio Leyva Seiglie es fotógrafo y documentalista que explora identidad y memoria."
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "sinopsis.en",
+  "valor": "On the remote Pacific coast of Colombia, the inhabitants of the Yurumanguí palenque still fight for freedom, hundreds of years after their ancestors fled slavery.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "On the remote Pacific coast of Colombia, the inhabitants of the Yurumanguí palenque still fight for freedom, hundreds of years after their ancestors fled slavery."
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "xref.tmdb",
+  "valor": 1742319,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742319"
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "xref.letterboxd",
+  "valor": "viva-yurumangui",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "viva-yurumangui"
+  }
+ },
+ {
+  "work_id": "w_R4N9H3XGW1PK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/viva-yurumangui.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/viva-yurumangui.jpg"
+  }
+ }
+]

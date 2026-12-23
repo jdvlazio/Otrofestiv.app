@@ -21,5 +21,73 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/mango-2025/"
+ },
+ {
+  "work_id": "w_R4N1K55QNZSN",
+  "campo": "directores",
+  "valor": [
+   "Joan Iyiola"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Joan Iyiola"
+  }
+ },
+ {
+  "work_id": "w_R4N1K55QNZSN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N1K55QNZSN",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "GB"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Francia, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4N1K55QNZSN",
+  "campo": "xref.letterboxd",
+  "valor": "mango-2025",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "mango-2025"
+  }
+ },
+ {
+  "work_id": "w_R4N1K55QNZSN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/mango.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/mango.jpg"
+  }
  }
 ]

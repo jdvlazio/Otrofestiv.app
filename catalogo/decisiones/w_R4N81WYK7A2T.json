@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "directores",
+  "valor": [
+   "Vitor Bitencourt Rocha"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Vitor Bitencourt Rocha"
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "sinopsis.es",
+  "valor": "Ahura es un portador de silla de ruedas que intenta escapar a toda costa, pero encuentra a Gymbia siendo atacada. Él la salva y comienza su viaje en busca de amor y libertad, lo que lo lleva a involucrarse en la Revolta dos Malês (1835), la mayor rebelión contra la esclavitud en la historia de Brasil.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Ahura es un portador de silla de ruedas que intenta escapar a toda costa, pero encuentra a Gymbia siendo atacada. Él la salva y comienza su viaje en busca de amor y libertad, lo que lo lleva a involucrarse en la Revolta dos Malês (1835), la mayor rebelión contra la esclavitud en la historia de Brasil."
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "sinopsis.en",
+  "valor": "Ahura is a wheelchair carrier who tries to escape at all costs, but finds Gymbia being a decisive presence on a stormy day.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Ahura is a wheelchair carrier who tries to escape at all costs, but finds Gymbia being a decisive presence on a stormy day."
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "xref.tmdb",
+  "valor": 1742417,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742417"
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "xref.letterboxd",
+  "valor": "dias-de-tempestade",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "dias-de-tempestade"
+  }
+ },
+ {
+  "work_id": "w_R4N81WYK7A2T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tFmN5xRoi9YekNH4BF103bwzGt1.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/tFmN5xRoi9YekNH4BF103bwzGt1.jpg"
+  }
+ }
+]

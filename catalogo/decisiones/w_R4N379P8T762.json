@@ -7,5 +7,84 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/gloria-2025-2/"
+ },
+ {
+  "work_id": "w_R4N379P8T762",
+  "campo": "directores",
+  "valor": [
+   "Marvin Yamb"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Marvin Yamb"
+  }
+ },
+ {
+  "work_id": "w_R4N379P8T762",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N379P8T762",
+  "campo": "paises",
+  "valor": [
+   "GF"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Guayana Francesa"
+  }
+ },
+ {
+  "work_id": "w_R4N379P8T762",
+  "campo": "sinopsis.es",
+  "valor": "Cuando Gloria descubre un secreto profundo que su hija Ilana le confía, lucha por reaccionar, atrapada en el silencio de la religión y las tradiciones que asfixian a su familia.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Cuando Gloria descubre un secreto profundo que su hija Ilana le confía, lucha por reaccionar, atrapada en el silencio de la religión y las tradiciones que asfixian a su familia."
+  }
+ },
+ {
+  "work_id": "w_R4N379P8T762",
+  "campo": "xref.letterboxd",
+  "valor": "gloria-2025-2",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "gloria-2025-2"
+  }
+ },
+ {
+  "work_id": "w_R4N379P8T762",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/gloria.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/gloria.jpg"
+  }
  }
 ]

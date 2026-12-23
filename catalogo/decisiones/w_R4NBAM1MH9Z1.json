@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "directores",
+  "valor": [
+   "David Antonio Díaz de la Rosa"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "David Antonio Díaz de la Rosa"
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "sinopsis.es",
+  "valor": "Relatos de la Guajirita cuenta la historia de las comunidades afrodescendientes de Becerril, Cesar, a través de sus memorias, tradiciones, música y relatos orales. El documental explora la identidad cultural, la resiliencia y el patrimonio ancestral de un territorio que preserva sus raíces a pesar de los desafíos sociales e históricos.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Relatos de la Guajirita cuenta la historia de las comunidades afrodescendientes de Becerril, Cesar, a través de sus memorias, tradiciones, música y relatos orales. El documental explora la identidad cultural, la resiliencia y el patrimonio ancestral de un territorio que preserva sus raíces a pesar de los desafíos sociales e históricos."
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "sinopsis.en",
+  "valor": "Relatos de la Guajirita tells the story of the Afro-descendant communities of Becerril, Cesar, through their memories, traditions, music, and oral narratives.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Relatos de la Guajirita tells the story of the Afro-descendant communities of Becerril, Cesar, through their memories, traditions, music, and oral narratives."
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "xref.tmdb",
+  "valor": 1742318,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742318"
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "xref.letterboxd",
+  "valor": "relatos-de-la-guajirita",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "relatos-de-la-guajirita"
+  }
+ },
+ {
+  "work_id": "w_R4NBAM1MH9Z1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/stories-from-la-guajirita.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/stories-from-la-guajirita.jpg"
+  }
+ }
+]

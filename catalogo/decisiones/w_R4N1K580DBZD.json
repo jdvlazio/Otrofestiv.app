@@ -39,5 +39,58 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4N1K580DBZD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N1K580DBZD",
+  "campo": "sinopsis.en",
+  "valor": "In the heart of Chocó, Diógenes, a young Afro-descendant university student, lives trapped between the traditions of his grandfather Anacleto, a master viche producer, and his own aspirations to go out into the world and build a different life.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "In the heart of Chocó, Diógenes, a young Afro-descendant university student, lives trapped between the traditions of his grandfather Anacleto, a master viche producer, and his own aspirations to go out into the world and build a different life."
+  }
+ },
+ {
+  "work_id": "w_R4N1K580DBZD",
+  "campo": "xref.letterboxd",
+  "valor": "viche",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "viche"
+  }
+ },
+ {
+  "work_id": "w_R4N1K580DBZD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/viche.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/viche.jpg"
+  }
  }
 ]

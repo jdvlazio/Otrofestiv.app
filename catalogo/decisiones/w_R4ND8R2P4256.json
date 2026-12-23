@@ -12,5 +12,111 @@
   "antes": {
    "qaff-2026": "Father's Day es un documental íntimo y poderoso que explora el legado de los padres ausentes en las comunidades negras de América del Norte y el Caribe. Impulsada por el viaje personal de la directora, la película entrelaza las historias de mujeres de Canadá y Guadalupe que crecieron navegando el silencio, las heridas y la resiliencia moldeadas por la ausencia paterna. 19"
   }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "directores",
+  "valor": [
+   "Ayana O'Shun"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Ayana O'Shun"
+  }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "sinopsis.en",
+  "valor": "In this film, Ayana O'Shun investigates the phenomenon of absent fathers in black communities, through her personal story and that of luminous and resilient women from Quebec and Guadeloupe.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "In this film, Ayana O'Shun investigates the phenomenon of absent fathers in black communities, through her personal story and that of luminous and resilient women from Quebec and Guadeloupe."
+  }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "xref.tmdb",
+  "valor": 1432916,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1432916"
+  }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "xref.letterboxd",
+  "valor": "fathers-day-2025",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "fathers-day-2025"
+  }
+ },
+ {
+  "work_id": "w_R4ND8R2P4256",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/bG0McA7iij9elYDGPSA15N3uApb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/bG0McA7iij9elYDGPSA15N3uApb.jpg"
+  }
  }
 ]

@@ -12,5 +12,110 @@
   "antes": {
    "qaff-2026": "Un líder comunitario afrocolombiano es amenazado y forzado al exilio. Lejos de su tierra y su familia, Carabalí resiste en el desplazamiento, aferrándose a la esperanza de regresar algún día al lugar al que pertenece. 5"
   }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "directores",
+  "valor": [
+   "Medhin Tewolde"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Medhin Tewolde"
+  }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "sinopsis.en",
+  "valor": "An Afro-Colombian community leader is threatened and forced into exile in Mexico, where she rebuilds her life while keeping her fight alive.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "An Afro-Colombian community leader is threatened and forced into exile in Mexico, where she rebuilds her life while keeping her fight alive."
+  }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "xref.tmdb",
+  "valor": 1742387,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742387"
+  }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "xref.letterboxd",
+  "valor": "carabali",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "carabali"
+  }
+ },
+ {
+  "work_id": "w_R4NDK08KCT44",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/carabali.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/carabali.jpg"
+  }
  }
 ]

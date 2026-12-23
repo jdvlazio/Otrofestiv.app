@@ -12,5 +12,113 @@
   "antes": {
    "qaff-2026": "Un grupo de bailarinas indaga en la relación entre cuerpo y territorio utilizando la danza Butoh como medio de reflexión y creación. Fitofascias articula una serie de intervenciones en espacios públicos de Buenos Aires y el caribe colombiano donde los feminicidios han dejado huellas en la memoria colectiva. 15"
   }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "directores",
+  "valor": [
+   "Petra Ventana",
+   "Lucía Benamo"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Petra Ventana, Lucía Benamo"
+  }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "CO"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Argentina, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "sinopsis.en",
+  "valor": "Fitofascias is an artistic project that combines body movement with the natural environment. The work explores the deep connection between the body and the earth through interventions in public spaces.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Fitofascias is an artistic project that combines body movement with the natural environment. The work explores the deep connection between the body and the earth through interventions in public spaces."
+  }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "xref.tmdb",
+  "valor": 1548637,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1548637"
+  }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "xref.letterboxd",
+  "valor": "fitofascias",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "fitofascias"
+  }
+ },
+ {
+  "work_id": "w_R4N2A709C9HG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/uAj0iQAgnvSFbSpSAeKG6pXEL2T.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/uAj0iQAgnvSFbSpSAeKG6pXEL2T.jpg"
+  }
  }
 ]
