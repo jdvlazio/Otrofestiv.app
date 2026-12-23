@@ -4,21 +4,33 @@
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
-  "fuente": "festival",
-  "regla": "la grafía más completa que acreditan los festivales"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "afiche oficial de la ficha de TMDB 1805626: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
   "fecha": "2026-12-22"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23"
  }
 }

@@ -1936,11 +1936,25 @@
     "ficci-65"
    ]
   },
+  "/assets/jardin-2026/criatura.jpg": {
+   "sha1": "1455dc9aecdbfb1e233ff78e439aea95470b02dd",
+   "veredicto": "afiche",
+   "usado_en": [
+    "villadeleyvaiff-2026"
+   ]
+  },
   "/assets/jardin-2026/de-saul.jpg": {
    "sha1": "e930ddc74cd36d5619cdd5d0a3571be5c06c2ff0",
    "veredicto": "afiche",
    "usado_en": [
     "miradas-2026",
+    "vartex-2026"
+   ]
+  },
+  "/assets/jardin-2026/en-todo-y-en-nada.jpg": {
+   "sha1": "002121fb11cc994c4455dc81cac392c6a7aaaa74",
+   "veredicto": "afiche",
+   "usado_en": [
     "vartex-2026"
    ]
   },

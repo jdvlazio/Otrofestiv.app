@@ -1,0 +1,74 @@
+[
+ {
+  "work_id": "w_R4KDRM7MED82",
+  "campo": "directores",
+  "valor": [
+   "Dahian Cifuentes",
+   "Raúl Cifuentes",
+   "Tatiana Rojas",
+   "Marta Saiz"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Dahian Cifuentes, Raúl Cifuentes, Tatiana Rojas, Marta Saiz"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM7MED82",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM7MED82",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM7MED82",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM7MED82",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/la-casa-del-trueno.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/la-casa-del-trueno.jpg"
+  }
+ }
+]

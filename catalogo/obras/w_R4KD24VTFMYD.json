@@ -3,7 +3,8 @@
  "titulo_original": "Romero",
  "anio": 1989,
  "paises": [
-  "US"
+  "US",
+  "MX"
  ],
  "directores": [
   "John Duigan"
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/jardin-2026/romero.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 32767,

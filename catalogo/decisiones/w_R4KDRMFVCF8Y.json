@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4KDRMFVCF8Y",
+  "campo": "directores",
+  "valor": [
+   "Yon Arley Agreda Jamioy"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Yon Arley Agreda Jamioy"
+  }
+ },
+ {
+  "work_id": "w_R4KDRMFVCF8Y",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4KDRMFVCF8Y",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KDRMFVCF8Y",
+  "campo": "sinopsis.es",
+  "valor": "En el corazón del Territorio Inga de Manoi, el Taita Sinchi Rumi, líder espiritual, presiente una amenaza inminente. Un Chaski, mensajero Inca, llega con un Kipu ancestral que confirma sus peores temores. Consciente del peligro, el Taita se sumerge en una búsqueda de fortaleza espiritual y física para enfrentar la oscuridad que se acerca.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "En el corazón del Territorio Inga de Manoi, el Taita Sinchi Rumi, líder espiritual, presiente una amenaza inminente. Un Chaski, mensajero Inca, llega con un Kipu ancestral que confirma sus peores temores. Consciente del peligro, el Taita se sumerge en una búsqueda de fortaleza espiritual y física para enfrentar la oscuridad que se acerca."
+  }
+ },
+ {
+  "work_id": "w_R4KDRMFVCF8Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/jiru-iuiai-algo-malo.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/jiru-iuiai-algo-malo.jpg"
+  }
+ }
+]

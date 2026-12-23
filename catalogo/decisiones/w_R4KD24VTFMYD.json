@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "directores",
+  "valor": [
+   "John Duigan"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "John Duigan"
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "anio",
+  "valor": 1989,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "1989"
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "MX"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Estados Unidos, México"
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "sinopsis.es",
+  "valor": "La vida de monseñor Óscar Arnulfo Romero, arzobispo de San Salvador, quien pasó de una posición inicialmente moderada a convertirse en una de las voces más firmes contra la represión, la injusticia y la violencia que azotaban El Salvador. Fue asesinado mientras celebraba misa en 1980.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "La vida de monseñor Óscar Arnulfo Romero, arzobispo de San Salvador, quien pasó de una posición inicialmente moderada a convertirse en una de las voces más firmes contra la represión, la injusticia y la violencia que azotaban El Salvador. Fue asesinado mientras celebraba misa en 1980."
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "sinopsis.en",
+  "valor": "Romero is a compelling and deeply moving look at the life of Archbishop Oscar Romero of El Salvador, who made the ultimate sacrifice in a passionate stand against social injustice and oppression in his county. This film chronicles the transformation of Romero from an apolitical, complacent priest to a committed leader of the Salvadoran people.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Romero is a compelling and deeply moving look at the life of Archbishop Oscar Romero of El Salvador, who made the ultimate sacrifice in a passionate stand against social injustice and oppression in his county. This film chronicles the transformation of Romero from an apolitical, complacent priest to a committed leader of the Salvadoran people."
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "xref.tmdb",
+  "valor": 32767,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "32767"
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "xref.letterboxd",
+  "valor": "romero",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "romero"
+  }
+ },
+ {
+  "work_id": "w_R4KD24VTFMYD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/romero.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/romero.jpg"
+  }
+ }
+]
