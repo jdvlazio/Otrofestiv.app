@@ -79,5 +79,45 @@
    "cinemancia-2025": "Experimental"
   },
   "fuente": "https://www.themoviedb.org/movie/1315409"
+ },
+ {
+  "work_id": "w_R4ES38CFST8D",
+  "campo": "directores",
+  "valor": [
+   "Courtney Stephens"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Courtney Stephens"
+  }
+ },
+ {
+  "work_id": "w_R4ES38CFST8D",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4ES38CFST8D",
+  "campo": "xref.letterboxd",
+  "valor": "invention-2024",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "invention-2024"
+  }
  }
 ]

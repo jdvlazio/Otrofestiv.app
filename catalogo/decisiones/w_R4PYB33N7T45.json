@@ -33,5 +33,70 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1746161.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB33N7T45",
+  "campo": "directores",
+  "valor": [
+   "Amanda Strong",
+   "Pamela Post"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Amanda Strong, Pamela Post"
+  }
+ },
+ {
+  "work_id": "w_R4PYB33N7T45",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB33N7T45",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB33N7T45",
+  "campo": "sinopsis.es",
+  "valor": "Amanda Strong une fuerzas con Pamela Post para contar la historia de una persona joven ts'msyen de género fluido a quien se le encomienda recuperar el alma del tótem de su bisabuelo, en esta animación fluida y evocadora sobre reclamar la historia y reparar los agravios de un pasado colonial oscuro.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Amanda Strong une fuerzas con Pamela Post para contar la historia de una persona joven ts'msyen de género fluido a quien se le encomienda recuperar el alma del tótem de su bisabuelo, en esta animación fluida y evocadora sobre reclamar la historia y reparar los agravios de un pasado colonial oscuro."
+  }
+ },
+ {
+  "work_id": "w_R4PYB33N7T45",
+  "campo": "sinopsis.en",
+  "valor": "Amanda Strong joins forces with Pamela Post to tell the story of a gender-fluid Ts’msyen youth tasked with retrieving the soul of their great-grandfather’s totem pole in this fluid, evocative animation about reclaiming history and righting the wrongs of a dark colonial past.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Amanda Strong joins forces with Pamela Post to tell the story of a gender-fluid Ts’msyen youth tasked with retrieving the soul of their great-grandfather’s totem pole in this fluid, evocative animation about reclaiming history and righting the wrongs of a dark colonial past."
+  }
  }
 ]

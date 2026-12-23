@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "directores",
+  "valor": [
+   "Diego Luna"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Diego Luna"
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "paises",
+  "valor": [
+   "MX",
+   "ES"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "México, España"
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "sinopsis.es",
+  "valor": "Diego Luna compone un retrato poderoso y profundamente humano de la experiencia migrante a través de una joven obligada a rehacer su vida en un país nuevo, en una exploración llena de matices sobre la familia, la identidad, la pertenencia y el desarraigo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Diego Luna compone un retrato poderoso y profundamente humano de la experiencia migrante a través de una joven obligada a rehacer su vida en un país nuevo, en una exploración llena de matices sobre la familia, la identidad, la pertenencia y el desarraigo."
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "sinopsis.en",
+  "valor": "Diego Luna crafts a powerful and deeply humane portrait of the immigrant experience through the eyes of a young woman forced to rebuild her life in a new country, delivering a nuanced exploration of family, identity, belonging, and displacement.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Diego Luna crafts a powerful and deeply humane portrait of the immigrant experience through the eyes of a young woman forced to rebuild her life in a new country, delivering a nuanced exploration of family, identity, belonging, and displacement."
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "xref.tmdb",
+  "valor": 1623608,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1623608"
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "xref.letterboxd",
+  "valor": "ashes-2026-3",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "ashes-2026-3"
+  }
+ },
+ {
+  "work_id": "w_R4NMZM8C9EEA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/utQMSJZL1zUfMY1iFBtuAbaepby.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/utQMSJZL1zUfMY1iFBtuAbaepby.jpg"
+  }
+ }
+]

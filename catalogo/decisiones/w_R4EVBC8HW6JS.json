@@ -7,5 +7,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/la-limace-et-lescargot/"
+ },
+ {
+  "work_id": "w_R4EVBC8HW6JS",
+  "campo": "directores",
+  "valor": [
+   "Anne Benhaïem"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Anne Benhaïem"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8HW6JS",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8HW6JS",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8HW6JS",
+  "campo": "sinopsis.es",
+  "valor": "Dos sexagenarios cojos chocan y caen. Van a un café y se vuelven inseparables. La película es sobre este arrebatador encuentro.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Dos sexagenarios cojos chocan y caen. Van a un café y se vuelven inseparables. La película es sobre este arrebatador encuentro."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8HW6JS",
+  "campo": "xref.letterboxd",
+  "valor": "la-limace-et-lescargot",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "la-limace-et-lescargot"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8HW6JS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/86has5a79xtT7LmvdpldLdPwxJ7.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/86has5a79xtT7LmvdpldLdPwxJ7.jpg"
+  }
  }
 ]

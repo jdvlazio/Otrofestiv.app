@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4ET8F35NMRE",
+  "campo": "directores",
+  "valor": [
+   "Sara Upegui"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Sara Upegui"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F35NMRE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F35NMRE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F35NMRE",
+  "campo": "sinopsis.es",
+  "valor": "Explora la delgada línea entre creación y desintegración. A través de la figura de una madre que da vida a hijos efímeros y deformes, reflexiona sobre el duelo, la memoria y la corporalidad. Una invitación a reconciliarse con la transitoriedad.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Explora la delgada línea entre creación y desintegración. A través de la figura de una madre que da vida a hijos efímeros y deformes, reflexiona sobre el duelo, la memoria y la corporalidad. Una invitación a reconciliarse con la transitoriedad."
+  }
+ }
+]

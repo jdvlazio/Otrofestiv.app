@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "directores",
+  "valor": [
+   "Tom Nicoll"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tom Nicoll"
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "sinopsis.es",
+  "valor": "Hambre de propósito y facilidad para el autoengaño en un pueblo pequeño de Escocia: el debut de Tom Nicoll es un retrato afilado y empático de jóvenes a la deriva.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hambre de propósito y facilidad para el autoengaño en un pueblo pequeño de Escocia: el debut de Tom Nicoll es un retrato afilado y empático de jóvenes a la deriva."
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "sinopsis.en",
+  "valor": "A hunger for purpose and a flair for delusion in a small Scottish town: Tom Nicoll’s debut is a sharp, empathetic portrait of young men adrift.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A hunger for purpose and a flair for delusion in a small Scottish town: Tom Nicoll’s debut is a sharp, empathetic portrait of young men adrift."
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "xref.tmdb",
+  "valor": 1736323,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736323"
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "xref.letterboxd",
+  "valor": "salvation-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "salvation-2026-1"
+  }
+ },
+ {
+  "work_id": "w_R4PXPJSN30W3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/1cu2jp2zha4ggjCPkJZzHWceEtV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/1cu2jp2zha4ggjCPkJZzHWceEtV.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "directores",
+  "valor": [
+   "Bertil Nilsson"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Bertil Nilsson"
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "sinopsis.es",
+  "valor": "Esta ópera prima del artista Bertil Nilsson, afincado en Londres, es un retrato tierno y sin concesiones sobre la representación de uno mismo, la identidad y el trabajo callado pero constante de aprender a existir como uno es en un mundo a menudo lleno de prescripciones.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Esta ópera prima del artista Bertil Nilsson, afincado en Londres, es un retrato tierno y sin concesiones sobre la representación de uno mismo, la identidad y el trabajo callado pero constante de aprender a existir como uno es en un mundo a menudo lleno de prescripciones."
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "sinopsis.en",
+  "valor": "This debut feature from London-based artist Bertil Nilsson is a tender, unflinching portrait of self-performance, identity, and the quiet but persistent work of learning to exist as oneself in an often prescriptive world.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "This debut feature from London-based artist Bertil Nilsson is a tender, unflinching portrait of self-performance, identity, and the quiet but persistent work of learning to exist as oneself in an often prescriptive world."
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "xref.tmdb",
+  "valor": 1735867,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1735867"
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "xref.letterboxd",
+  "valor": "masc-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "masc-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PJYE2EDTA9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3GWGV7f4NeYJDnTKdfuioPnAmZx.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/3GWGV7f4NeYJDnTKdfuioPnAmZx.jpg"
+  }
+ }
+]

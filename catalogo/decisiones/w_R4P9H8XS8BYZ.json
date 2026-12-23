@@ -9,5 +9,113 @@
   "antes": {
    "tiff-2026": "Director Danny Boyle’s latest thrillingly charts the meteoric rise of Rupert Murdoch’s fledgling but instantly notorious The Sun newspaper as he and editor Larry Lamb create the blueprint for UK tabloid culture. Guy Pearce (The Brutalist, TIFF ’24) and Jack O’Connell star."
   }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "directores",
+  "valor": [
+   "Danny Boyle"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Danny Boyle"
+  }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "FR",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido, Francia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "sinopsis.es",
+  "valor": "Lo último de Danny Boyle traza con pulso trepidante el ascenso meteórico del incipiente y de inmediato infame diario The Sun, de Rupert Murdoch, mientras él y el editor Larry Lamb inventan el molde de la prensa sensacionalista británica. Con Guy Pearce (The Brutalist) y Jack O'Connell.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lo último de Danny Boyle traza con pulso trepidante el ascenso meteórico del incipiente y de inmediato infame diario The Sun, de Rupert Murdoch, mientras él y el editor Larry Lamb inventan el molde de la prensa sensacionalista británica. Con Guy Pearce (The Brutalist) y Jack O'Connell."
+  }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "xref.tmdb",
+  "valor": 1532610,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1532610"
+  }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "xref.letterboxd",
+  "valor": "ink-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "ink-2026"
+  }
+ },
+ {
+  "work_id": "w_R4P9H8XS8BYZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ohBhmFl4bHw63ib6vZRurqXLuJ4.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/ohBhmFl4bHw63ib6vZRurqXLuJ4.jpg"
+  }
  }
 ]

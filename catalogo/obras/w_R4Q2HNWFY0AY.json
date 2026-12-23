@@ -3,9 +3,8 @@
  "titulo_original": "Tenzing",
  "anio": 2026,
  "paises": [
-  "AU",
-  "GB",
-  "US"
+  "US",
+  "AU"
  ],
  "directores": [
   "Jennifer Peedom"
@@ -19,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/btJ6Y8NGMEC5cTyxnIKwa3ugxaB.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1288069,

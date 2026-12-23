@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Based on the attempted assassination of South Korean President Park Chung-hee, the latest from Hur Jin-ho (TIFF ’23’s A Normal Family) is a large-canvas procedural about police and journalists determined to uncover a seemingly impenetrable conspiracy."
   }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "directores",
+  "valor": [
+   "Hur Jin-ho"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hur Jin-ho"
+  }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "paises",
+  "valor": [
+   "KR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Corea del Sur"
+  }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "sinopsis.es",
+  "valor": "Basada en el intento de asesinato del presidente surcoreano Park Chung-hee, lo último de Hur Jin-ho (A Normal Family) es un procedimental de gran formato sobre policías y periodistas empeñados en destapar una conspiración en apariencia impenetrable.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Basada en el intento de asesinato del presidente surcoreano Park Chung-hee, lo último de Hur Jin-ho (A Normal Family) es un procedimental de gran formato sobre policías y periodistas empeñados en destapar una conspiración en apariencia impenetrable."
+  }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "xref.tmdb",
+  "valor": 1418428,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1418428"
+  }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "xref.letterboxd",
+  "valor": "the-assassins-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-assassins-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q3AVY3GFCA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/vkrDoRjsBPRNIGtKpwfmBfOSbQR.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/vkrDoRjsBPRNIGtKpwfmBfOSbQR.jpg"
+  }
  }
 ]

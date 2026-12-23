@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "The latest from Avi Nesher (TIFF '16's Past Life) is a gracefully woven drama about the ways that love intensifies and second chances are possible in the face of adversity and mayhem."
   }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "directores",
+  "valor": [
+   "Avi Nesher"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Avi Nesher"
+  }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "paises",
+  "valor": [
+   "IL"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Israel"
+  }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "sinopsis.es",
+  "valor": "Lo último de Avi Nesher (Past Life) es un drama tejido con elegancia sobre cómo el amor se intensifica y cómo las segundas oportunidades son posibles frente a la adversidad y el caos.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lo último de Avi Nesher (Past Life) es un drama tejido con elegancia sobre cómo el amor se intensifica y cómo las segundas oportunidades son posibles frente a la adversidad y el caos."
+  }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "xref.tmdb",
+  "valor": 1239958,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1239958"
+  }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "xref.letterboxd",
+  "valor": "our-loves",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "our-loves"
+  }
+ },
+ {
+  "work_id": "w_R4PRD0T8J9H9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3Zd8HgVduE2XznIvwCtlo0d9KXX.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/3Zd8HgVduE2XznIvwCtlo0d9KXX.jpg"
+  }
  }
 ]

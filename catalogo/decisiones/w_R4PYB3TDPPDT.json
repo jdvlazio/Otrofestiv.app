@@ -13,5 +13,70 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1753195.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB3TDPPDT",
+  "campo": "directores",
+  "valor": [
+   "Mick Robertson",
+   "Margaret Rose"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mick Robertson, Margaret Rose"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3TDPPDT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3TDPPDT",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3TDPPDT",
+  "campo": "sinopsis.es",
+  "valor": "Incapaz de pagar las cuotas de un trastero, Carmen pide ayuda a su hermano para entrar a la fuerza, en este magistral estudio de personaje de Mick Robertson y Margaret Rose sobre lo enredado de las dinámicas familiares y lo absurdo de las reglas sociales arbitrarias.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Incapaz de pagar las cuotas de un trastero, Carmen pide ayuda a su hermano para entrar a la fuerza, en este magistral estudio de personaje de Mick Robertson y Margaret Rose sobre lo enredado de las dinámicas familiares y lo absurdo de las reglas sociales arbitrarias."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3TDPPDT",
+  "campo": "sinopsis.en",
+  "valor": "Unable to cover the fees on a storage unit, Carmen enlists the help of her brother to break into it, in Mick Robertson and Margaret Rose’s masterful character study about the messy complexities of family dynamics and the absurdity of arbitrary societal rules.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Unable to cover the fees on a storage unit, Carmen enlists the help of her brother to break into it, in Mick Robertson and Margaret Rose’s masterful character study about the messy complexities of family dynamics and the absurdity of arbitrary societal rules."
+  }
  }
 ]

@@ -3,12 +3,12 @@
  "titulo_original": "The Fortunate Isles",
  "anio": 2026,
  "paises": [
-  "GR",
-  "ES"
+  "ES",
+  "GR"
  ],
  "directores": [
   "Helena Girón",
-  "Samuel M. Delgado"
+  "Samuel Delgado"
  ],
  "sinopsis": {
   "es": "En el siglo XVI, en unas Islas Canarias recién conquistadas, los recelos coloniales se cruzan con la desesperación personal. Fátima, una mujer esclavizada y embarazada, tiene que luchar por sobrevivir tanto al territorio como a quienes lo habitan.",
@@ -19,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/g2l3aDHoDqLzLbSP8Xfe8kaXNhA.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1736324,

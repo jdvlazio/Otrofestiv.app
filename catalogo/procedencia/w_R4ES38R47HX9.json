@@ -14,5 +14,23 @@
  "paises": {
   "fuente": "festival",
   "regla": "pais-union"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23"
  }
 }

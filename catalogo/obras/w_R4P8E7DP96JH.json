@@ -4,8 +4,7 @@
  "anio": 2026,
  "paises": [
   "FR",
-  "BE",
-  "US"
+  "BE"
  ],
  "directores": [
   "Phuong Mai Nguyen"
@@ -19,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/3z3gZ6faikQ81EM19zTX4lHfpwL.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 947502,

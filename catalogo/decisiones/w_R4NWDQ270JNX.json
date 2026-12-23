@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "directores",
+  "valor": [
+   "Rafiki Fariala"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rafiki Fariala"
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "paises",
+  "valor": [
+   "CF",
+   "FR",
+   "CD",
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "República Centroafricana, Francia, República Democrática del Congo, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "generos",
+  "valor": [
+   "Música"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Música"
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "sinopsis.es",
+  "valor": "Apoyado en la propia experiencia de Rafiki Fariala como congoleño desplazado que encuentra un sentido en el arte, este estudio de personaje vibrante sigue a un joven que intenta mantener a su familia mientras se abre camino como rapero en Bangui.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Apoyado en la propia experiencia de Rafiki Fariala como congoleño desplazado que encuentra un sentido en el arte, este estudio de personaje vibrante sigue a un joven que intenta mantener a su familia mientras se abre camino como rapero en Bangui."
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "sinopsis.en",
+  "valor": "Drawing upon director Rafiki Fariala’s own experience as a displaced Congolese finding purpose in art, this rousing character study follows a young man trying to care for his family while forging his own path as a rapper in Bangui.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drawing upon director Rafiki Fariala’s own experience as a displaced Congolese finding purpose in art, this rousing character study follows a young man trying to care for his family while forging his own path as a rapper in Bangui."
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "xref.tmdb",
+  "valor": 1666683,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1666683"
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "xref.letterboxd",
+  "valor": "congo-boy",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "congo-boy"
+  }
+ },
+ {
+  "work_id": "w_R4NWDQ270JNX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/s4Sek2gAudKh9AO9f8q1zQDX2uj.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/s4Sek2gAudKh9AO9f8q1zQDX2uj.jpg"
+  }
+ }
+]

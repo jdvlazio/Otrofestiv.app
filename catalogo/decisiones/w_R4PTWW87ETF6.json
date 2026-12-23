@@ -13,5 +13,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747685.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PTWW87ETF6",
+  "campo": "directores",
+  "valor": [
+   "Prajj"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Prajj"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW87ETF6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW87ETF6",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW87ETF6",
+  "campo": "sinopsis.es",
+  "valor": "Es invierno en Toronto. Durante el ajetreo de los pedidos de la cena, repartidores del sur de Asia recorren las calles de la ciudad y recuerdan los viajes singulares que trajeron a cada uno hasta aquí: historias que revelan una búsqueda universal de pertenencia.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Es invierno en Toronto. Durante el ajetreo de los pedidos de la cena, repartidores del sur de Asia recorren las calles de la ciudad y recuerdan los viajes singulares que trajeron a cada uno hasta aquí: historias que revelan una búsqueda universal de pertenencia."
+  }
+ },
+ {
+  "work_id": "w_R4PTWW87ETF6",
+  "campo": "sinopsis.en",
+  "valor": "It’s winter in Toronto. During the evening dinner rush, South Asian delivery drivers navigate the city streets, reflecting on the unique journeys that brought each of them here — stories that reveal a universal quest for belonging.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "It’s winter in Toronto. During the evening dinner rush, South Asian delivery drivers navigate the city streets, reflecting on the unique journeys that brought each of them here — stories that reveal a universal quest for belonging."
+  }
  }
 ]

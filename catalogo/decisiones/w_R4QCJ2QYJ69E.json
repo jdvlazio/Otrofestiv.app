@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "directores",
+  "valor": [
+   "Paolo Strippoli"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Paolo Strippoli"
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "paises",
+  "valor": [
+   "IT",
+   "FR",
+   "BE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Italia, Francia, Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "sinopsis.es",
+  "valor": "El director Paolo Strippoli aprieta las tuercas a una madre desesperada (Jasmine Trinca) mientras confiesa a su hija distanciada (Romana Maggiora Vergano) una serie de pactos fáusticos, en este absorbente escalofrío moral.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El director Paolo Strippoli aprieta las tuercas a una madre desesperada (Jasmine Trinca) mientras confiesa a su hija distanciada (Romana Maggiora Vergano) una serie de pactos fáusticos, en este absorbente escalofrío moral."
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "sinopsis.en",
+  "valor": "Director Paolo Strippoli turns the screws on a desperate mother (Jasmine Trinca) as she confesses a series of Faustian bargains to her estranged daughter (Romana Maggiora Vergano) in this riveting morality chiller.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Director Paolo Strippoli turns the screws on a desperate mother (Jasmine Trinca) as she confesses a series of Faustian bargains to her estranged daughter (Romana Maggiora Vergano) in this riveting morality chiller."
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "xref.tmdb",
+  "valor": 1412795,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1412795"
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "xref.letterboxd",
+  "valor": "the-spiral-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-spiral-2026"
+  }
+ },
+ {
+  "work_id": "w_R4QCJ2QYJ69E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/6GisyPsQBvnpgMKXqtPuwJqpZzl.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/6GisyPsQBvnpgMKXqtPuwJqpZzl.jpg"
+  }
+ }
+]

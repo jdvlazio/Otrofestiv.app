@@ -43,5 +43,43 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_50XGVBRY17Z7",
+  "campo": "anio",
+  "valor": 1992,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1992"
+  }
+ },
+ {
+  "work_id": "w_50XGVBRY17Z7",
+  "campo": "paises",
+  "valor": [
+   "AM"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Armenia"
+  }
+ },
+ {
+  "work_id": "w_50XGVBRY17Z7",
+  "campo": "xref.letterboxd",
+  "valor": "end-1992",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "end-1992"
+  }
  }
 ]

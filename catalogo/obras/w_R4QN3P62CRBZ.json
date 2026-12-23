@@ -3,8 +3,8 @@
  "titulo_original": "Wild Horse Nine",
  "anio": 2026,
  "paises": [
-  "GB",
-  "US"
+  "US",
+  "CL"
  ],
  "directores": [
   "Martin McDonagh"
@@ -18,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 891621,

@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1743993.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "directores",
+  "valor": [
+   "Rodrigo Barriuso"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rodrigo Barriuso"
+  }
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "sinopsis.es",
+  "valor": "Justin Vivian Bond, icono de Broadway y del cabaret, interpreta a una activista transgénero por los derechos LGBT con un alzhéimer que avanza y que sufre el trato que recibe en su residencia, en el conmovedor segundo largometraje de Rodrigo Barriuso.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Justin Vivian Bond, icono de Broadway y del cabaret, interpreta a una activista transgénero por los derechos LGBT con un alzhéimer que avanza y que sufre el trato que recibe en su residencia, en el conmovedor segundo largometraje de Rodrigo Barriuso."
+  }
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "sinopsis.en",
+  "valor": "Broadway and cabaret icon Justin Vivian Bond stars as a transgender gay rights activist with worsening Alzheimer disease suffering from the treatment in her nursing home, in Rodrigo Barriuso’s poignant second feature.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Broadway and cabaret icon Justin Vivian Bond stars as a transgender gay rights activist with worsening Alzheimer disease suffering from the treatment in her nursing home, in Rodrigo Barriuso’s poignant second feature."
+  }
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "xref.tmdb",
+  "valor": 1743993,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1743993"
+  }
+ },
+ {
+  "work_id": "w_R4PNS7AN1S7S",
+  "campo": "xref.letterboxd",
+  "valor": "neverman",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "neverman"
+  }
  }
 ]

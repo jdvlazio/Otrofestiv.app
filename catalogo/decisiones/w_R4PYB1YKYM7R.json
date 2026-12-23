@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1660288.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB1YKYM7R",
+  "campo": "directores",
+  "valor": [
+   "Julie Charette"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Julie Charette"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1YKYM7R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1YKYM7R",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1YKYM7R",
+  "campo": "sinopsis.es",
+  "valor": "Un acto de crueldad indecible en una noche idílica de verano trastoca y cambia para siempre la manera en que un niño y su hermana entienden el mundo, en este drama animado hondamente conmovedor de Julie Charette, que evoca con enorme vividez un aire de verano teñido de desconsuelo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un acto de crueldad indecible en una noche idílica de verano trastoca y cambia para siempre la manera en que un niño y su hermana entienden el mundo, en este drama animado hondamente conmovedor de Julie Charette, que evoca con enorme vividez un aire de verano teñido de desconsuelo."
+  }
+ },
+ {
+  "work_id": "w_R4PYB1YKYM7R",
+  "campo": "sinopsis.en",
+  "valor": "An unspeakable act of cruelty on an idyllic summer night disrupts and forever changes a young boy and his sister’s understanding of the world in Julie Charette’s deeply moving animated drama that so vividly evokes a sense of summer air tinged with heartbreak.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "An unspeakable act of cruelty on an idyllic summer night disrupts and forever changes a young boy and his sister’s understanding of the world in Julie Charette’s deeply moving animated drama that so vividly evokes a sense of summer air tinged with heartbreak."
+  }
+ },
+ {
+  "work_id": "w_R4PYB1YKYM7R",
+  "campo": "xref.letterboxd",
+  "valor": "the-comet",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-comet"
+  }
  }
 ]

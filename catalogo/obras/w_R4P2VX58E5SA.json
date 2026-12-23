@@ -3,12 +3,7 @@
  "titulo_original": "Gentle Monster",
  "anio": 2026,
  "paises": [
-  "AT",
-  "DE",
-  "FR",
-  "SE",
-  "SG",
-  "FI"
+  "AT"
  ],
  "directores": [
   "Marie Kreutzer"
@@ -22,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/vER7UcKarHai0vP9ocHIu1wxJL3.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1473148,

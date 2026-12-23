@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "With noirish hues and telenovela twists, the latest from Oscar-winning maestro Pedro Almodóvar (TIFF ’24’s The Room Next Door) follows a pair of self-centred film directors exploring grief, love, and the perils of unchecked artistic license."
   }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "directores",
+  "valor": [
+   "Pedro Almodóvar"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Pedro Almodóvar"
+  }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "sinopsis.es",
+  "valor": "Con tonos de cine negro y giros de telenovela, lo último del maestro Pedro Almodóvar, ganador del Oscar por The Room Next Door, sigue a dos directores de cine ensimismados que exploran el duelo, el amor y los peligros de la licencia artística sin freno.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con tonos de cine negro y giros de telenovela, lo último del maestro Pedro Almodóvar, ganador del Oscar por The Room Next Door, sigue a dos directores de cine ensimismados que exploran el duelo, el amor y los peligros de la licencia artística sin freno."
+  }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "xref.tmdb",
+  "valor": 1088548,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1088548"
+  }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "xref.letterboxd",
+  "valor": "bitter-christmas",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "bitter-christmas"
+  }
+ },
+ {
+  "work_id": "w_R4NRH5JYTHJP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+  }
  }
 ]

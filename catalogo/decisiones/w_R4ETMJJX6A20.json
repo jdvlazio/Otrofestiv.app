@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4ETMJJX6A20",
+  "campo": "directores",
+  "valor": [
+   "Lilith Kraxner",
+   "Milena Czernovsky"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Lilith Kraxner, Milena Czernovsky"
+  }
+ },
+ {
+  "work_id": "w_R4ETMJJX6A20",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4ETMJJX6A20",
+  "campo": "paises",
+  "valor": [
+   "AT"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Austria"
+  }
+ },
+ {
+  "work_id": "w_R4ETMJJX6A20",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ETMJJX6A20",
+  "campo": "sinopsis.es",
+  "valor": "Errol y Sasha vagan por los días invernales de una ciudad sin rumbo claro. La película observa fragmentos de sus vidas cotidianas con dulzura, dejando que las historias y realidades se entrelacen con misterio y humor.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Errol y Sasha vagan por los días invernales de una ciudad sin rumbo claro. La película observa fragmentos de sus vidas cotidianas con dulzura, dejando que las historias y realidades se entrelacen con misterio y humor."
+  }
+ },
+ {
+  "work_id": "w_R4ETMJJX6A20",
+  "campo": "sinopsis.en",
+  "valor": "Errol and Sasha drift through the gray winter days of a city with no clear direction. The film watches fragments of their daily lives tenderly, letting stories and realities weave together with mystery and quiet humor.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Errol and Sasha drift through the gray winter days of a city with no clear direction. The film watches fragments of their daily lives tenderly, letting stories and realities weave together with mystery and quiet humor."
+  }
+ },
+ {
+  "work_id": "w_R4ETMJJX6A20",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/hDdoTZzC3bCpFlQKkuMuh4OpSW4.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/hDdoTZzC3bCpFlQKkuMuh4OpSW4.jpg"
+  }
+ }
+]

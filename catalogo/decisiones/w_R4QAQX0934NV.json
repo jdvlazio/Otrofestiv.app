@@ -13,5 +13,111 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1734476.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "directores",
+  "valor": [
+   "Sophie Fiennes"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sophie Fiennes"
+  }
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "paises",
+  "valor": [
+   "IE",
+   "GB",
+   "SI",
+   "NL",
+   "NO"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irlanda, Reino Unido, Eslovenia, Países Bajos, Noruega"
+  }
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "sinopsis.es",
+  "valor": "Veinte años después de The Pervert's Guide to Cinema, el célebre pensador Slavoj Žižek se reencuentra con la directora Sophie Fiennes para una nueva meditación sobre el cine y las ideas que chisporrotea de energía.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Veinte años después de The Pervert's Guide to Cinema, el célebre pensador Slavoj Žižek se reencuentra con la directora Sophie Fiennes para una nueva meditación sobre el cine y las ideas que chisporrotea de energía."
+  }
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "sinopsis.en",
+  "valor": "Twenty years after The Pervert’s Guide to Cinema, the renowned intellectual Slavoj Žižek reunites with director Sophie Fiennes for a fresh meditation on movies and ideas that crackles with energy.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Twenty years after The Pervert’s Guide to Cinema, the renowned intellectual Slavoj Žižek reunites with director Sophie Fiennes for a fresh meditation on movies and ideas that crackles with energy."
+  }
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "xref.tmdb",
+  "valor": 1734476,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1734476"
+  }
+ },
+ {
+  "work_id": "w_R4QAQX0934NV",
+  "campo": "xref.letterboxd",
+  "valor": "the-perverts-guide-to-utopias",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-perverts-guide-to-utopias"
+  }
  }
 ]

@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1737849.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "directores",
+  "valor": [
+   "Hajara Musah Chambas",
+   "Christine Boateng"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hajara Musah Chambas, Christine Boateng"
+  }
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "paises",
+  "valor": [
+   "GH"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ghana"
+  }
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "sinopsis.es",
+  "valor": "En su conmovedora ópera prima, las codirectoras Christine Boateng y Hajara Musah Chambas retratan el recorrido de tres mujeres ghanesas que se ganan la vida como kayayei, porteadoras, en las trincheras del mayor mercado de ropa de segunda mano del mundo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En su conmovedora ópera prima, las codirectoras Christine Boateng y Hajara Musah Chambas retratan el recorrido de tres mujeres ghanesas que se ganan la vida como kayayei, porteadoras, en las trincheras del mayor mercado de ropa de segunda mano del mundo."
+  }
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "sinopsis.en",
+  "valor": "In their poignant debut feature, co-directors Christine Boateng and Hajara Musah Chambas depict the journey of three Ghanaian women eking out a living as kayayei or porters in the trenches of the world’s largest secondhand clothing market.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In their poignant debut feature, co-directors Christine Boateng and Hajara Musah Chambas depict the journey of three Ghanaian women eking out a living as kayayei or porters in the trenches of the world’s largest secondhand clothing market."
+  }
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "xref.tmdb",
+  "valor": 1737849,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1737849"
+  }
+ },
+ {
+  "work_id": "w_R4QPJVCA4SZ8",
+  "campo": "xref.letterboxd",
+  "valor": "zjili-a-story-of-sisterhood-and-the-burdens",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "zjili-a-story-of-sisterhood-and-the-burdens"
+  }
  }
 ]

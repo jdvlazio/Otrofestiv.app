@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "directores",
+  "valor": [
+   "Yoon Dan-bi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yoon Dan-bi"
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "paises",
+  "valor": [
+   "KR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Corea del Sur"
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "sinopsis.es",
+  "valor": "El relato de iniciación de Yoon Dan-bi sigue a dos amigas de la infancia que se reencuentran un verano en una isla remota de Corea. Esta rebanada de vida, bellamente construida, capta la intensidad emocional de la adolescencia con una puesta en escena segura e interpretaciones magnéticas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El relato de iniciación de Yoon Dan-bi sigue a dos amigas de la infancia que se reencuentran un verano en una isla remota de Corea. Esta rebanada de vida, bellamente construida, capta la intensidad emocional de la adolescencia con una puesta en escena segura e interpretaciones magnéticas."
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "sinopsis.en",
+  "valor": "Yoon Dan-bi’s coming-of-age story follows two childhood best friends who reunite for a summer on a remote Korean island. This beautifully constructed slice of life captures the emotional intensity of adolescence through assured filmmaking and compelling performances.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yoon Dan-bi’s coming-of-age story follows two childhood best friends who reunite for a summer on a remote Korean island. This beautifully constructed slice of life captures the emotional intensity of adolescence through assured filmmaking and compelling performances."
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "xref.tmdb",
+  "valor": 1159810,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1159810"
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "xref.letterboxd",
+  "valor": "the-world-before",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-world-before"
+  }
+ },
+ {
+  "work_id": "w_R4QEPS88GG2B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/oSRvKfFoqmvFAXQL8hroetMmoUs.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/oSRvKfFoqmvFAXQL8hroetMmoUs.jpg"
+  }
+ }
+]

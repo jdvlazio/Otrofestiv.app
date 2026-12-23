@@ -33,5 +33,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1744388.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB42WQT9V",
+  "campo": "directores",
+  "valor": [
+   "Victor Boccard"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Victor Boccard"
+  }
+ },
+ {
+  "work_id": "w_R4PYB42WQT9V",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB42WQT9V",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4PYB42WQT9V",
+  "campo": "sinopsis.es",
+  "valor": "Difuminando ficción y realidad, Victor Boccard traza la obsesión de un artista a lo largo de décadas de cuadros que vuelven una y otra vez al mismo motivo: la mujer que enterró hace mucho al pie de una estatua. Una meditación etérea sobre el duelo, la memoria y los lazos que atraviesan el tiempo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Difuminando ficción y realidad, Victor Boccard traza la obsesión de un artista a lo largo de décadas de cuadros que vuelven una y otra vez al mismo motivo: la mujer que enterró hace mucho al pie de una estatua. Una meditación etérea sobre el duelo, la memoria y los lazos que atraviesan el tiempo."
+  }
+ },
+ {
+  "work_id": "w_R4PYB42WQT9V",
+  "campo": "sinopsis.en",
+  "valor": "Blurring fiction and reality, Victor Boccard maps an artist’s obsession across decades of paintings revisiting one subject: the woman he buried long ago at the foot of a statue, in this ethereal meditation on grief, memory, and bonds that transcend time.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Blurring fiction and reality, Victor Boccard maps an artist’s obsession across decades of paintings revisiting one subject: the woman he buried long ago at the foot of a statue, in this ethereal meditation on grief, memory, and bonds that transcend time."
+  }
  }
 ]

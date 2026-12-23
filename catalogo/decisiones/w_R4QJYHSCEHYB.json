@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "love-is-a-gypsy-child-a-carmen-story"
   }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "directores",
+  "valor": [
+   "Sébastien Laudenbach"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sébastien Laudenbach"
+  }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "sinopsis.es",
+  "valor": "Una relectura vibrante de la célebre ópera de Bizet a través de una pandilla de niños de la calle sevillanos, decididos a torcer el destino trágico de Carmen. Con un tratamiento íntimo de la música y pinceladas audaces que bailan, este largometraje animado canta con luz propia.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una relectura vibrante de la célebre ópera de Bizet a través de una pandilla de niños de la calle sevillanos, decididos a torcer el destino trágico de Carmen. Con un tratamiento íntimo de la música y pinceladas audaces que bailan, este largometraje animado canta con luz propia."
+  }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "sinopsis.en",
+  "valor": "A vibrant reframing of Bizet’s famous opera through the lens of a pack of Sevillian street children who are determined to subvert Carmen’s tragic fate. With an intimate approach to music and bold brushstrokes that dance, this animated feature sings brightly.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A vibrant reframing of Bizet’s famous opera through the lens of a pack of Sevillian street children who are determined to subvert Carmen’s tragic fate. With an intimate approach to music and bold brushstrokes that dance, this animated feature sings brightly."
+  }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "xref.tmdb",
+  "valor": 1061821,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1061821"
+  }
+ },
+ {
+  "work_id": "w_R4QJYHSCEHYB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/7jRPTuYdxXXRLddO4FQG22axu9e.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/7jRPTuYdxXXRLddO4FQG22axu9e.jpg"
+  }
  }
 ]

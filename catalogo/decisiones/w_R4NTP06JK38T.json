@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1744054.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "directores",
+  "valor": [
+   "Taimi Arvidson"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Taimi Arvidson"
+  }
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "sinopsis.es",
+  "valor": "Cheyenne sigue a un grupo de vaqueras sin miedo que compiten montando broncos salvajes en el circuito del rodeo, después de casi un siglo de exclusión por ser mujeres.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cheyenne sigue a un grupo de vaqueras sin miedo que compiten montando broncos salvajes en el circuito del rodeo, después de casi un siglo de exclusión por ser mujeres."
+  }
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "sinopsis.en",
+  "valor": "Cheyenne follows a group of fearless cowgirls who compete at riding wild broncos on the rodeo circuit after nearly a century of being excluded because of their gender.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cheyenne follows a group of fearless cowgirls who compete at riding wild broncos on the rodeo circuit after nearly a century of being excluded because of their gender."
+  }
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "xref.tmdb",
+  "valor": 1744054,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1744054"
+  }
+ },
+ {
+  "work_id": "w_R4NTP06JK38T",
+  "campo": "xref.letterboxd",
+  "valor": "cheyenne-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "cheyenne-2026"
+  }
  }
 ]

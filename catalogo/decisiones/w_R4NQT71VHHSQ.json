@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Featuring a breakout performance by Ruth Madeley and Oscar nominee Mark Ruffalo (TIFF ’15’s Spotlight), this inspiring historical drama from Oscar-winning filmmaker Siân Heder (CODA) celebrates the paradigm-shifting activist Judy Heumann, “Mother of the Disability Rights Movement.”"
   }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "directores",
+  "valor": [
+   "Siân Heder"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Siân Heder"
+  }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "sinopsis.es",
+  "valor": "Con una interpretación reveladora de Ruth Madeley y la presencia de Mark Ruffalo, nominado al Oscar por Spotlight, este drama histórico y estimulante de Siân Heder, ganadora del Oscar por CODA, celebra a Judy Heumann, la activista que cambió el paradigma y a quien llaman «la madre del movimiento por los derechos de las personas con discapacidad».",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con una interpretación reveladora de Ruth Madeley y la presencia de Mark Ruffalo, nominado al Oscar por Spotlight, este drama histórico y estimulante de Siân Heder, ganadora del Oscar por CODA, celebra a Judy Heumann, la activista que cambió el paradigma y a quien llaman «la madre del movimiento por los derechos de las personas con discapacidad»."
+  }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "xref.tmdb",
+  "valor": 1050981,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1050981"
+  }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "xref.letterboxd",
+  "valor": "being-heumann",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "being-heumann"
+  }
+ },
+ {
+  "work_id": "w_R4NQT71VHHSQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/8MPsdWD8W3cAFzzCbrrlx9FyY6L.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/8MPsdWD8W3cAFzzCbrrlx9FyY6L.jpg"
+  }
  }
 ]

@@ -1,0 +1,46 @@
+[
+ {
+  "work_id": "w_R4ET8FA2JYP6",
+  "campo": "directores",
+  "valor": [
+   "Jose J. Martínez"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Jose J. Martínez"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FA2JYP6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FA2JYP6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/lKXSrMde3jqu1Bolwz9OOrZ965Y.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/lKXSrMde3jqu1Bolwz9OOrZ965Y.jpg"
+  }
+ }
+]

@@ -4,8 +4,8 @@
  "anio": 2026,
  "paises": [
   "CF",
-  "CD",
   "FR",
+  "CD",
   "IT"
  ],
  "directores": [
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/s4Sek2gAudKh9AO9f8q1zQDX2uj.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1666683,

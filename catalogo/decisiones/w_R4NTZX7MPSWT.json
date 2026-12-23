@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "directores",
+  "valor": [
+   "Miwa Nishikawa"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Miwa Nishikawa"
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "generos",
+  "valor": [
+   "Bélica"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Bélica"
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "sinopsis.es",
+  "valor": "La aclamada cineasta y escritora Miwa Nishikawa adapta su próxima novela en un drama de posguerra compasivo y lúcido sobre una huérfana de doce años que se hace pasar por niño, con una interpretación sobresaliente de la debutante Ami Koyae y un papel de reparto memorable de Koji Yakusho.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La aclamada cineasta y escritora Miwa Nishikawa adapta su próxima novela en un drama de posguerra compasivo y lúcido sobre una huérfana de doce años que se hace pasar por niño, con una interpretación sobresaliente de la debutante Ami Koyae y un papel de reparto memorable de Koji Yakusho."
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "sinopsis.en",
+  "valor": "Acclaimed filmmaker and author Miwa Nishikawa adapts her forthcoming novel into a compassionate and clear-eyed postwar drama about a 12-year-old orphan who disguises herself as a boy, featuring a striking performance by newcomer Ami Koyae and a memorable supporting turn by Koji Yakusho.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acclaimed filmmaker and author Miwa Nishikawa adapts her forthcoming novel into a compassionate and clear-eyed postwar drama about a 12-year-old orphan who disguises herself as a boy, featuring a striking performance by newcomer Ami Koyae and a memorable supporting turn by Koji Yakusho."
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "xref.tmdb",
+  "valor": 1692852,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1692852"
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "xref.letterboxd",
+  "valor": "children-untold",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "children-untold"
+  }
+ },
+ {
+  "work_id": "w_R4NTZX7MPSWT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/lwRpfzxJCmXIPmnvGDUTuzKSYYd.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/lwRpfzxJCmXIPmnvGDUTuzKSYYd.jpg"
+  }
+ }
+]

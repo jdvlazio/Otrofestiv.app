@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4NR5J6A2DAP",
+  "campo": "directores",
+  "valor": [
+   "Jamie Childs"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jamie Childs"
+  }
+ },
+ {
+  "work_id": "w_R4NR5J6A2DAP",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4NR5J6A2DAP",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4NR5J6A2DAP",
+  "campo": "sinopsis.es",
+  "valor": "Algo monstruoso acecha frente a la costa en esta miniserie llena de suspenso, ambientada en Terranova y protagonizada por Josh Hartnett (Trap) y Mackenzie Davis (Station Eleven).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Algo monstruoso acecha frente a la costa en esta miniserie llena de suspenso, ambientada en Terranova y protagonizada por Josh Hartnett (Trap) y Mackenzie Davis (Station Eleven)."
+  }
+ },
+ {
+  "work_id": "w_R4NR5J6A2DAP",
+  "campo": "sinopsis.en",
+  "valor": "Something monstrous lurks off the coast in this suspenseful, Newfoundland-set limited series, starring Josh Hartnett (Trap) and Mackenzie Davis (Station Eleven).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Something monstrous lurks off the coast in this suspenseful, Newfoundland-set limited series, starring Josh Hartnett (Trap) and Mackenzie Davis (Station Eleven)."
+  }
+ },
+ {
+  "work_id": "w_R4NR5J6A2DAP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/27RuOBOr9HASJ0ljbcaxCW/3a0c6afb471580a10e52315659aa6989/Below_01.webp",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/27RuOBOr9HASJ0ljbcaxCW/3a0c6afb471580a10e52315659aa6989/Below_01.webp"
+  }
+ }
+]

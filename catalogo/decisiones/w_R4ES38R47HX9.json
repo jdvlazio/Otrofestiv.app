@@ -1,0 +1,41 @@
+[
+ {
+  "work_id": "w_R4ES38R47HX9",
+  "campo": "sinopsis.es",
+  "valor": "Proyección sorpresa de la sección ¿Qué es la ficción? Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Proyección sorpresa de la sección ¿Qué es la ficción? Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4ES38R47HX9",
+  "campo": "sinopsis.en",
+  "valor": "Surprise screening from the What is Fiction? section of Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Surprise screening from the What is Fiction? section of Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4ES38R47HX9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "assets/proyeccion-sorpresa.svg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "assets/proyeccion-sorpresa.svg"
+  }
+ }
+]

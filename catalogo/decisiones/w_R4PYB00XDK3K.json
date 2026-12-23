@@ -44,5 +44,55 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1745705.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB00XDK3K",
+  "campo": "directores",
+  "valor": [
+   "Elia Kalogianni"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Elia Kalogianni"
+  }
+ },
+ {
+  "work_id": "w_R4PYB00XDK3K",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB00XDK3K",
+  "campo": "sinopsis.es",
+  "valor": "Con precisión meticulosa, Elia Kalogianni excava la grieta que separa el cuidado del abuso en una película visualmente deslumbrante y salvajemente depravada sobre dos mujeres sádicas que montan experimentos y lecciones de crueldad abyecta en su batalla por dominarse.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con precisión meticulosa, Elia Kalogianni excava la grieta que separa el cuidado del abuso en una película visualmente deslumbrante y salvajemente depravada sobre dos mujeres sádicas que montan experimentos y lecciones de crueldad abyecta en su batalla por dominarse."
+  }
+ },
+ {
+  "work_id": "w_R4PYB00XDK3K",
+  "campo": "sinopsis.en",
+  "valor": "With meticulous precision, Elia Kalogianni excavates the fissure between care and abuse in a visually stunning and wildly depraved film about two sadistic women who stage experiments and lessons in abject cruelty in their battle for dominance.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "With meticulous precision, Elia Kalogianni excavates the fissure between care and abuse in a visually stunning and wildly depraved film about two sadistic women who stage experiments and lessons in abject cruelty in their battle for dominance."
+  }
  }
 ]

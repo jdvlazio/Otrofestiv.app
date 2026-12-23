@@ -1,0 +1,86 @@
+[
+ {
+  "work_id": "w_R4NGZ1PNA2KE",
+  "campo": "directores",
+  "valor": [
+   "Virginie Verrier",
+   "Guillaume Lonergan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Virginie Verrier, Guillaume Lonergan"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ1PNA2KE",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia, Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ1PNA2KE",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ1PNA2KE",
+  "campo": "sinopsis.es",
+  "valor": "En los albores del cine moderno, la artista pionera Alice Guy se convierte en la primera mujer que dirige una película, en esta exuberante serie histórica protagonizada por Bérénice Bejo, nominada al Oscar por The Artist.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En los albores del cine moderno, la artista pionera Alice Guy se convierte en la primera mujer que dirige una película, en esta exuberante serie histórica protagonizada por Bérénice Bejo, nominada al Oscar por The Artist."
+  }
+ },
+ {
+  "work_id": "w_R4NGZ1PNA2KE",
+  "campo": "sinopsis.en",
+  "valor": "Amidst the advent of modern cinema, trailblazing artist Alice Guy becomes the first female film director in this lush historical series starring Academy Award–nominee Bérénice Bejo (The Artist).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Amidst the advent of modern cinema, trailblazing artist Alice Guy becomes the first female film director in this lush historical series starring Academy Award–nominee Bérénice Bejo (The Artist)."
+  }
+ },
+ {
+  "work_id": "w_R4NGZ1PNA2KE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/9b0RWzItqw8FTdVR5B468/3f5d04922d73f088a8e953a7328e4ba5/ALICE_01.webp",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/9b0RWzItqw8FTdVR5B468/3f5d04922d73f088a8e953a7328e4ba5/ALICE_01.webp"
+  }
+ }
+]

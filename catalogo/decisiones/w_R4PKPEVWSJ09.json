@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "directores",
+  "valor": [
+   "Chris Rock"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Chris Rock"
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "sinopsis.es",
+  "valor": "Con una interpretación que marca carrera de Rosalind Eleazar (Slow Horses) y el acompañamiento de Daniel Kaluuya, Adam Driver y Anna Kendrick, lo último de Chris Rock como guionista y director satiriza con brillantez el prejuicio y el arribismo que laten en el corazón de Hollywood.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con una interpretación que marca carrera de Rosalind Eleazar (Slow Horses) y el acompañamiento de Daniel Kaluuya, Adam Driver y Anna Kendrick, lo último de Chris Rock como guionista y director satiriza con brillantez el prejuicio y el arribismo que laten en el corazón de Hollywood."
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "sinopsis.en",
+  "valor": "Featuring a career-making performance from Slow Horses’ Rosalind Eleazar and supporting turns from Daniel Kaluuya, Adam Driver, and Anna Kendrick, Chris Rock’s latest as writer-director brilliantly satirizes the bigotry and hustle at the heart of Hollywood.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Featuring a career-making performance from Slow Horses’ Rosalind Eleazar and supporting turns from Daniel Kaluuya, Adam Driver, and Anna Kendrick, Chris Rock’s latest as writer-director brilliantly satirizes the bigotry and hustle at the heart of Hollywood."
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "xref.tmdb",
+  "valor": 1381221,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1381221"
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "xref.letterboxd",
+  "valor": "misty-green",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "misty-green"
+  }
+ },
+ {
+  "work_id": "w_R4PKPEVWSJ09",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/qOFIOfZzteCoiOFjXDvqTgBnUTz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/qOFIOfZzteCoiOFjXDvqTgBnUTz.jpg"
+  }
+ }
+]

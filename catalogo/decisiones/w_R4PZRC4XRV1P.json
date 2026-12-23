@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "directores",
+  "valor": [
+   "Carol Nguyen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Carol Nguyen"
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "sinopsis.es",
+  "valor": "Una familia que antes fue muy unida se reencuentra para despedir a un tío que sufrió problemas de salud mental, en el debut documental en largometraje de Carol Nguyen, premiada realizadora de cortos: tierno y cargado de emoción.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una familia que antes fue muy unida se reencuentra para despedir a un tío que sufrió problemas de salud mental, en el debut documental en largometraje de Carol Nguyen, premiada realizadora de cortos: tierno y cargado de emoción."
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "sinopsis.en",
+  "valor": "A once-close family comes together to say goodbye to an uncle who struggled with mental health issues, in award-winning short filmmaker Carol Nguyen’s tender and emotional feature-length documentary debut.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A once-close family comes together to say goodbye to an uncle who struggled with mental health issues, in award-winning short filmmaker Carol Nguyen’s tender and emotional feature-length documentary debut."
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "xref.tmdb",
+  "valor": 1606687,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1606687"
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "xref.letterboxd",
+  "valor": "still-night-burning-house",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "still-night-burning-house"
+  }
+ },
+ {
+  "work_id": "w_R4PZRC4XRV1P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ezAUL12Yn5AlzD4msVk3yROulFh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/ezAUL12Yn5AlzD4msVk3yROulFh.jpg"
+  }
+ }
+]

@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Grounded in artful performances from Oscar nominee Naomi Watts (TIFF ’01’s Mulholland Drive) and Tye Sheridan (TIFF ’13’s Joe), this salient historical drama depicts the complexities of seeking justice in the long shadow of Nazism."
   }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "directores",
+  "valor": [
+   "Ben Shirinian"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ben Shirinian"
+  }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "sinopsis.es",
+  "valor": "Sostenido por las interpretaciones llenas de arte de Naomi Watts, nominada al Oscar por Mulholland Drive, y de Tye Sheridan (Joe), este drama histórico y pertinente retrata lo complejo que resulta buscar justicia bajo la larga sombra del nazismo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sostenido por las interpretaciones llenas de arte de Naomi Watts, nominada al Oscar por Mulholland Drive, y de Tye Sheridan (Joe), este drama histórico y pertinente retrata lo complejo que resulta buscar justicia bajo la larga sombra del nazismo."
+  }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "xref.tmdb",
+  "valor": 1241907,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1241907"
+  }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "xref.letterboxd",
+  "valor": "the-housewife-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-housewife-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q82CXJJ8JH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3hACc4AvEVmTetWOKsJDI/d0c631f8d2c97e815108e0e5fd622c15/The-Housewife-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/3hACc4AvEVmTetWOKsJDI/d0c631f8d2c97e815108e0e5fd622c15/The-Housewife-01.jpg"
+  }
  }
 ]

@@ -13,5 +13,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1765396.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB4E18X9A",
+  "campo": "directores",
+  "valor": [
+   "Antoine Bourges"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Antoine Bourges"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4E18X9A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4E18X9A",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4E18X9A",
+  "campo": "sinopsis.es",
+  "valor": "Entre charla cortés y reflexiones triviales, dos estudiantes universitarios —uno seguro de sí mismo, el otro lleno de dudas— caminan por un bosque frondoso para completar un trabajo de fotografía, en esta meditación inesperadamente conmovedora de Antoine Bourges sobre descubrir lo divino y lo abundante en el mundo tal como es.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Entre charla cortés y reflexiones triviales, dos estudiantes universitarios —uno seguro de sí mismo, el otro lleno de dudas— caminan por un bosque frondoso para completar un trabajo de fotografía, en esta meditación inesperadamente conmovedora de Antoine Bourges sobre descubrir lo divino y lo abundante en el mundo tal como es."
+  }
+ },
+ {
+  "work_id": "w_R4PYB4E18X9A",
+  "campo": "sinopsis.en",
+  "valor": "Between polite small talk and mundane reflections, two university students — one confident, one with self-doubt — walk through a lush forest to complete a photography assignment in Antoine Bourges’ unexpectedly moving meditation on discovering divinity and abundance in the world just as it is.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Between polite small talk and mundane reflections, two university students — one confident, one with self-doubt — walk through a lush forest to complete a photography assignment in Antoine Bourges’ unexpectedly moving meditation on discovering divinity and abundance in the world just as it is."
+  }
  }
 ]

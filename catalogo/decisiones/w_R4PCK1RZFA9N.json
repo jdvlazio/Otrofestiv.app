@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1744889.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "directores",
+  "valor": [
+   "Nick Kozakis"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Nick Kozakis"
+  }
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "paises",
+  "valor": [
+   "AU"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Australia"
+  }
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "sinopsis.es",
+  "valor": "Empeñados en alargar la noche de fiesta, cuatro jóvenes caen en un pandemónium paranoico tras cruzarse con el hijo volátil de un mafioso, en este sangriento y demoledor thriller de asedio de Nick Kozakis.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Empeñados en alargar la noche de fiesta, cuatro jóvenes caen en un pandemónium paranoico tras cruzarse con el hijo volátil de un mafioso, en este sangriento y demoledor thriller de asedio de Nick Kozakis."
+  }
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "sinopsis.en",
+  "valor": "Looking to prolong their night of partying, four youths are plunged into paranoid pandemonium after crossing a mobster’s volatile son in Nick Kozakis’ bloody ripper of a siege thriller.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Looking to prolong their night of partying, four youths are plunged into paranoid pandemonium after crossing a mobster’s volatile son in Nick Kozakis’ bloody ripper of a siege thriller."
+  }
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "xref.tmdb",
+  "valor": 1744889,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1744889"
+  }
+ },
+ {
+  "work_id": "w_R4PCK1RZFA9N",
+  "campo": "xref.letterboxd",
+  "valor": "kick-on",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "kick-on"
+  }
  }
 ]

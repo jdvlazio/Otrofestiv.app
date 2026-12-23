@@ -40,5 +40,57 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1616786.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ722W2SN",
+  "campo": "directores",
+  "valor": [
+   "Vika Kirchenbauer"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Vika Kirchenbauer"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722W2SN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722W2SN",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722W2SN",
+  "campo": "xref.letterboxd",
+  "valor": "this-suffocating-now",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "this-suffocating-now"
+  }
  }
 ]

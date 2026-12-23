@@ -13,5 +13,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747677.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PTWWHHCM21",
+  "campo": "directores",
+  "valor": [
+   "Tyra Delver"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tyra Delver"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWHHCM21",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWHHCM21",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWHHCM21",
+  "campo": "sinopsis.es",
+  "valor": "Un recorrido por la fuerza duradera del conocimiento cultural que pasa de una generación a otra a través de la práctica de hacer bannock.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un recorrido por la fuerza duradera del conocimiento cultural que pasa de una generación a otra a través de la práctica de hacer bannock."
+  }
+ },
+ {
+  "work_id": "w_R4PTWWHHCM21",
+  "campo": "sinopsis.en",
+  "valor": "Tracing the enduring power of cultural knowledge passed between generations through the practice of making bannock.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tracing the enduring power of cultural knowledge passed between generations through the practice of making bannock."
+  }
  }
 ]

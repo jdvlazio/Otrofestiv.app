@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1481651.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "directores",
+  "valor": [
+   "Amalie Næsby Fick"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Amalie Næsby Fick"
+  }
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "paises",
+  "valor": [
+   "DK"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Dinamarca"
+  }
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "sinopsis.es",
+  "valor": "De la directora danesa Amalie Næsby Fick y un reparto encabezado por Sidse Babett Knudsen llega una fábula de advertencia absorbente sobre los límites éticos y morales que un padre o una madre pueden cruzar para proteger a un hijo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "De la directora danesa Amalie Næsby Fick y un reparto encabezado por Sidse Babett Knudsen llega una fábula de advertencia absorbente sobre los límites éticos y morales que un padre o una madre pueden cruzar para proteger a un hijo."
+  }
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "sinopsis.en",
+  "valor": "From Danish director Amalie Næsby Fick and a cast led by Sidse Babett Knudsen comes a compelling cautionary tale about the ethical and moral boundaries a parent may cross in order to protect a child.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "From Danish director Amalie Næsby Fick and a cast led by Sidse Babett Knudsen comes a compelling cautionary tale about the ethical and moral boundaries a parent may cross in order to protect a child."
+  }
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "xref.tmdb",
+  "valor": 1481651,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1481651"
+  }
+ },
+ {
+  "work_id": "w_R4QMEGPQ014V",
+  "campo": "xref.letterboxd",
+  "valor": "what-lies-between-us-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "what-lies-between-us-2026"
+  }
  }
 ]

@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "A fresh take on the underdog sports film, centring on an Indigenous hockey team in Northern Alberta, from actor and director Cody Lightning (Hey, Viktor!, TIFF ’23) and starring Ed Helms, Jana Schmieding, and Paulina Alexis."
   }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "directores",
+  "valor": [
+   "Cody Lightning"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cody Lightning"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "sinopsis.es",
+  "valor": "Una vuelta de tuerca al cine deportivo de los perdedores, centrada en un equipo indígena de hockey del norte de Alberta, firmada por el actor y director Cody Lightning (Hey, Viktor!) y protagonizada por Ed Helms, Jana Schmieding y Paulina Alexis.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una vuelta de tuerca al cine deportivo de los perdedores, centrada en un equipo indígena de hockey del norte de Alberta, firmada por el actor y director Cody Lightning (Hey, Viktor!) y protagonizada por Ed Helms, Jana Schmieding y Paulina Alexis."
+  }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "xref.tmdb",
+  "valor": 1469469,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1469469"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "xref.letterboxd",
+  "valor": "smudge-the-blades",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "smudge-the-blades"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ733KFKW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/oz5jsa7l76SZx8cFLkiiiacL4cL.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/oz5jsa7l76SZx8cFLkiiiacL4cL.jpg"
+  }
  }
 ]

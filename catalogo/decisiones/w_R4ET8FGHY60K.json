@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4ET8FGHY60K",
+  "campo": "directores",
+  "valor": [
+   "Jorge Suárez-Quiñones Rivas"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Jorge Suárez-Quiñones Rivas"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FGHY60K",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FGHY60K",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "JP"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "España, Japón"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FGHY60K",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FGHY60K",
+  "campo": "sinopsis.es",
+  "valor": "Masae recorre Ubuyama-mura recolectando canciones: profanas y sagradas, de ahora y de hace mil años, desgarradoras y melancólicas. Parece buscar algo más que canciones en ese pueblo de montaña.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Masae recorre Ubuyama-mura recolectando canciones: profanas y sagradas, de ahora y de hace mil años, desgarradoras y melancólicas. Parece buscar algo más que canciones en ese pueblo de montaña."
+  }
+ },
+ {
+  "work_id": "w_R4ET8FGHY60K",
+  "campo": "sinopsis.en",
+  "valor": "Masae wanders through the mountain village of Ubuyama-mura collecting songs — sacred and profane, ancient and new, heartbreaking and tender. She seems to be looking for something beyond the music.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Masae wanders through the mountain village of Ubuyama-mura collecting songs — sacred and profane, ancient and new, heartbreaking and tender. She seems to be looking for something beyond the music."
+  }
+ },
+ {
+  "work_id": "w_R4ET8FGHY60K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/jxTOhFJMpFjcZYiEZhggz4Fj7Mu.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/jxTOhFJMpFjcZYiEZhggz4Fj7Mu.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "directores",
+  "valor": [
+   "Lars Vega"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lars Vega"
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "paises",
+  "valor": [
+   "SE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Suecia"
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "sinopsis.es",
+  "valor": "Un visitante extraterrestre trastoca la vida de dos hermanos ancianos en el norte de Suecia, en esta mezcla desarmante de fábula de ciencia ficción y comedia de pueblo firmada por Lars Vega.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un visitante extraterrestre trastoca la vida de dos hermanos ancianos en el norte de Suecia, en esta mezcla desarmante de fábula de ciencia ficción y comedia de pueblo firmada por Lars Vega."
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "sinopsis.en",
+  "valor": "An extraterrestrial visitor upends the lives of two elderly brothers in northern Sweden in Lars Vega’s disarming blend of sci-fi fable and small-town comedy.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "An extraterrestrial visitor upends the lives of two elderly brothers in northern Sweden in Lars Vega’s disarming blend of sci-fi fable and small-town comedy."
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "xref.tmdb",
+  "valor": 1472679,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1472679"
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "xref.letterboxd",
+  "valor": "arne-goes-to-space",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "arne-goes-to-space"
+  }
+ },
+ {
+  "work_id": "w_R4NM7EQGEHYK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4Haxj3HxRR6nkb8bMazMRCclDKf.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/4Haxj3HxRR6nkb8bMazMRCclDKf.jpg"
+  }
+ }
+]

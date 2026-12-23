@@ -24,5 +24,95 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1536163.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QHSKK4BGAJ",
+  "campo": "directores",
+  "valor": [
+   "Trudie Styler"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Trudie Styler"
+  }
+ },
+ {
+  "work_id": "w_R4QHSKK4BGAJ",
+  "campo": "anio",
+  "valor": 2027,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2027"
+  }
+ },
+ {
+  "work_id": "w_R4QHSKK4BGAJ",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4QHSKK4BGAJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QHSKK4BGAJ",
+  "campo": "sinopsis.es",
+  "valor": "El rencor posmatrimonial y la devoción por los hijos hacen mala pareja en esta comedia perversa de Trudie Styler, con Antonio Banderas, nominado al Oscar por Dolor y gloria, y Eva Birthistle (Imagine Me & You) como divorciados que crían juntos y reciben una propuesta indecente.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El rencor posmatrimonial y la devoción por los hijos hacen mala pareja en esta comedia perversa de Trudie Styler, con Antonio Banderas, nominado al Oscar por Dolor y gloria, y Eva Birthistle (Imagine Me & You) como divorciados que crían juntos y reciben una propuesta indecente."
+  }
+ },
+ {
+  "work_id": "w_R4QHSKK4BGAJ",
+  "campo": "xref.tmdb",
+  "valor": 1536163,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1536163"
+  }
+ },
+ {
+  "work_id": "w_R4QHSKK4BGAJ",
+  "campo": "xref.letterboxd",
+  "valor": "up-against-it-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "up-against-it-2026"
+  }
  }
 ]

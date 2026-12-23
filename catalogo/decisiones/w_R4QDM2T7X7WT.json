@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747669.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "directores",
+  "valor": [
+   "Mila Aung-Thwin"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mila Aung-Thwin"
+  }
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "sinopsis.es",
+  "valor": "Las pruebas más despiadadas de resistencia humana se vuelven una forma de huir de los demonios del pasado para el inolvidable protagonista de la espléndida nueva película de Mila Aung-Thwin.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Las pruebas más despiadadas de resistencia humana se vuelven una forma de huir de los demonios del pasado para el inolvidable protagonista de la espléndida nueva película de Mila Aung-Thwin."
+  }
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "sinopsis.en",
+  "valor": "Punishing tests of human endurance become a means of escaping past demons for the unforgettable subject of Mila Aung-Thwin’s superb new film.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Punishing tests of human endurance become a means of escaping past demons for the unforgettable subject of Mila Aung-Thwin’s superb new film."
+  }
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "xref.tmdb",
+  "valor": 1747669,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1747669"
+  }
+ },
+ {
+  "work_id": "w_R4QDM2T7X7WT",
+  "campo": "xref.letterboxd",
+  "valor": "the-ultra-runner",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-ultra-runner"
+  }
  }
 ]

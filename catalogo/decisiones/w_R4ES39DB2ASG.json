@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "directores",
+  "valor": [
+   "David Ferreira"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "David Ferreira"
+  }
+ },
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/arw3YyQrvBZMY81Gm0nW7ScdOQe.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/arw3YyQrvBZMY81Gm0nW7ScdOQe.jpg"
+  }
+ }
+]

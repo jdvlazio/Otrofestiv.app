@@ -5,8 +5,8 @@
  "paises": [
   "DE",
   "FR",
-  "AT",
-  "BG"
+  "BG",
+  "AT"
  ],
  "directores": [
   "Valeska Grisebach"
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/26MIN6Xz6QInqYzDd17c243Uxne.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1013822,

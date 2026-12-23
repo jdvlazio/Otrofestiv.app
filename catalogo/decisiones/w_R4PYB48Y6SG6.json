@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1717645.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB48Y6SG6",
+  "campo": "directores",
+  "valor": [
+   "Yza Nouiga"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yza Nouiga"
+  }
+ },
+ {
+  "work_id": "w_R4PYB48Y6SG6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB48Y6SG6",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB48Y6SG6",
+  "campo": "sinopsis.es",
+  "valor": "Yza Nouiga evoca un capítulo tenso de la historia de Marruecos a través de la historia íntima y estremecedora de una mujer analfabeta que, en los años setenta, intenta escribirle a su marido ausente en un profundo acto de resistencia contra los límites de su mundo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yza Nouiga evoca un capítulo tenso de la historia de Marruecos a través de la historia íntima y estremecedora de una mujer analfabeta que, en los años setenta, intenta escribirle a su marido ausente en un profundo acto de resistencia contra los límites de su mundo."
+  }
+ },
+ {
+  "work_id": "w_R4PYB48Y6SG6",
+  "campo": "sinopsis.en",
+  "valor": "Yza Nouiga evokes a fraught chapter in Morocco’s history through the intimate and stirring story of an illiterate woman in the 1970s attempting to write to her absent husband in a profound act of resistance against the boundaries of her world.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yza Nouiga evokes a fraught chapter in Morocco’s history through the intimate and stirring story of an illiterate woman in the 1970s attempting to write to her absent husband in a profound act of resistance against the boundaries of her world."
+  }
+ },
+ {
+  "work_id": "w_R4PYB48Y6SG6",
+  "campo": "xref.letterboxd",
+  "valor": "imichki",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "imichki"
+  }
  }
 ]

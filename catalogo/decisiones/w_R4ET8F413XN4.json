@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "directores",
+  "valor": [
+   "Jem Cohen"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Jem Cohen"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Austria, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "sinopsis.es",
+  "valor": "Karl, astrónomo austriaco de 70 años, viaja a una isla griega en busca del cielo más oscuro para observar el cosmos. Una revisión silenciosa de su trabajo y su vida bajo las estrellas.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Karl, astrónomo austriaco de 70 años, viaja a una isla griega en busca del cielo más oscuro para observar el cosmos. Una revisión silenciosa de su trabajo y su vida bajo las estrellas."
+  }
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "sinopsis.en",
+  "valor": "Karl, a 70-year-old Austrian astronomer, travels to a Greek island to find the darkest sky for stargazing. A quiet reassessment of his work and his life, conducted under the cosmos.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Karl, a 70-year-old Austrian astronomer, travels to a Greek island to find the darkest sky for stargazing. A quiet reassessment of his work and his life, conducted under the cosmos."
+  }
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/hP0elSqgbX1Ep7PXaH8k8vRvWIN.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/hP0elSqgbX1Ep7PXaH8k8vRvWIN.jpg"
+  }
+ }
+]

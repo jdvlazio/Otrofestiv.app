@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "directores",
+  "valor": [
+   "Pegah Ahangarani"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Pegah Ahangarani"
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "paises",
+  "valor": [
+   "CZ",
+   "ES"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "República Checa, España"
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "sinopsis.es",
+  "valor": "La aclamada actriz Pegah Ahangarani, ahora documentalista, recurre a un caudal de material de archivo para entretejer con destreza su relato personal con la política iraní de las últimas cuatro décadas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La aclamada actriz Pegah Ahangarani, ahora documentalista, recurre a un caudal de material de archivo para entretejer con destreza su relato personal con la política iraní de las últimas cuatro décadas."
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "sinopsis.en",
+  "valor": "Acclaimed actor-turned-documentarian Pegah Ahangarani draws on a trove of archival material to skillfully weave her personal narrative with Iranian politics over the past four decades.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acclaimed actor-turned-documentarian Pegah Ahangarani draws on a trove of archival material to skillfully weave her personal narrative with Iranian politics over the past four decades."
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "xref.tmdb",
+  "valor": 1666864,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1666864"
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "xref.letterboxd",
+  "valor": "rehearsals-for-a-revolution",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "rehearsals-for-a-revolution"
+  }
+ },
+ {
+  "work_id": "w_R4PVN42HT6VW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gwXHaUMsAa3qUakJxETGEDY3TRY.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/gwXHaUMsAa3qUakJxETGEDY3TRY.jpg"
+  }
+ }
+]

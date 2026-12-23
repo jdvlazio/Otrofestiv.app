@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "directores",
+  "valor": [
+   "Matías Szulanski"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Matías Szulanski"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "sinopsis.es",
+  "valor": "Laura es la novia de Juan. Cuando Juan se entera de que Marcos, su ex amigo, tiene una nueva novia, intentará conquistarla para vengarse de él por el pasado. Laura, celosa, recurre a su ex para intentar darle celos a Juan.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Laura es la novia de Juan. Cuando Juan se entera de que Marcos, su ex amigo, tiene una nueva novia, intentará conquistarla para vengarse de él por el pasado. Laura, celosa, recurre a su ex para intentar darle celos a Juan."
+  }
+ },
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/nSXyIH5SkQRgMnvbVX7RRbO9JQF.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/nSXyIH5SkQRgMnvbVX7RRbO9JQF.jpg"
+  }
+ }
+]

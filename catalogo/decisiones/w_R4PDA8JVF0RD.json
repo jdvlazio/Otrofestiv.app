@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1653830.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "directores",
+  "valor": [
+   "Tony Vahl"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tony Vahl"
+  }
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "PL"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alemania, Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "sinopsis.es",
+  "valor": "La ópera prima del guionista y director Tony Vahl entrega un retrato potente y descarnado del derrumbe moral, el pánico social y las consecuencias de estar en el lado equivocado de la historia.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La ópera prima del guionista y director Tony Vahl entrega un retrato potente y descarnado del derrumbe moral, el pánico social y las consecuencias de estar en el lado equivocado de la historia."
+  }
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "sinopsis.en",
+  "valor": "The feature debut of writer-director Tony Vahl delivers a powerful and stark portrait of moral collapse, societal panic, and the consequences of being on the wrong side of history.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The feature debut of writer-director Tony Vahl delivers a powerful and stark portrait of moral collapse, societal panic, and the consequences of being on the wrong side of history."
+  }
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "xref.tmdb",
+  "valor": 1653830,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1653830"
+  }
+ },
+ {
+  "work_id": "w_R4PDA8JVF0RD",
+  "campo": "xref.letterboxd",
+  "valor": "krux",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "krux"
+  }
  }
 ]

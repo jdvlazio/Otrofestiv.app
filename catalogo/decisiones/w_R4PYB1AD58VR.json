@@ -28,5 +28,71 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4PYB1AD58VR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1AD58VR",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1AD58VR",
+  "campo": "sinopsis.es",
+  "valor": "Las mujeres solteras y sin hijos que cumplen treinta y cinco deben presentarse en centros estatales para ser evaluadas y recibir clases de deseabilidad, en esta divertidísima comedia distópica de Atalanta Swire, sostenida por el impecable instinto impasible de Anjana Vasan como una mujer sometida a pruebas absurdas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Las mujeres solteras y sin hijos que cumplen treinta y cinco deben presentarse en centros estatales para ser evaluadas y recibir clases de deseabilidad, en esta divertidísima comedia distópica de Atalanta Swire, sostenida por el impecable instinto impasible de Anjana Vasan como una mujer sometida a pruebas absurdas."
+  }
+ },
+ {
+  "work_id": "w_R4PYB1AD58VR",
+  "campo": "sinopsis.en",
+  "valor": "Single, childless women turning 35 are to report to government-run centres for assessment and desirability coaching in Atalanta Swire’s wildly entertaining dystopian comedy grounded in Anjana Vasan’s impeccable deadpan instincts as a woman subjected to ludicrous trials.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Single, childless women turning 35 are to report to government-run centres for assessment and desirability coaching in Atalanta Swire’s wildly entertaining dystopian comedy grounded in Anjana Vasan’s impeccable deadpan instincts as a woman subjected to ludicrous trials."
+  }
+ },
+ {
+  "work_id": "w_R4PYB1AD58VR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1QDJBTRD9ahWKpBwOiWyUY/73ff140d457690ec3a7c40e08eb15ffa/Leftover-Women_Still_01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1QDJBTRD9ahWKpBwOiWyUY/73ff140d457690ec3a7c40e08eb15ffa/Leftover-Women_Still_01.jpg"
+  }
  }
 ]

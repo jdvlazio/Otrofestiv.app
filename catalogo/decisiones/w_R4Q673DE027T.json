@@ -24,5 +24,99 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1593299.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4Q673DE027T",
+  "campo": "directores",
+  "valor": [
+   "Rubaiyat Hossain"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rubaiyat Hossain"
+  }
+ },
+ {
+  "work_id": "w_R4Q673DE027T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q673DE027T",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "BD",
+   "DE",
+   "NO",
+   "PT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia, Bangladesh, Alemania, Noruega, Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4Q673DE027T",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q673DE027T",
+  "campo": "sinopsis.es",
+  "valor": "A partir de las extrañas visiones que asaltan a una mujer a punto de casarse, lo último de Rubaiyat Hossain (Made in Bangladesh) examina la presión que se ejerce sobre las novias en un entorno donde las bodas exigen un ideal femenino asfixiante.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A partir de las extrañas visiones que asaltan a una mujer a punto de casarse, lo último de Rubaiyat Hossain (Made in Bangladesh) examina la presión que se ejerce sobre las novias en un entorno donde las bodas exigen un ideal femenino asfixiante."
+  }
+ },
+ {
+  "work_id": "w_R4Q673DE027T",
+  "campo": "xref.tmdb",
+  "valor": 1593299,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1593299"
+  }
+ },
+ {
+  "work_id": "w_R4Q673DE027T",
+  "campo": "xref.letterboxd",
+  "valor": "the-difficult-bride",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-difficult-bride"
+  }
  }
 ]

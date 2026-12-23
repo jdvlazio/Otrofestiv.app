@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "directores",
+  "valor": [
+   "Ridley Scott"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Ridley Scott"
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "anio",
+  "valor": 1991,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1991"
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "US",
+   "FR"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Reino Unido, Estados Unidos, Francia"
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "sinopsis.es",
+  "valor": "Louise, independiente y de carácter fuerte, convence a su tímida amiga Thelma de dejar a su marido controlador y emprender un viaje por carretera. Pero cuando Louise la salva de un ataque en un bar, ambas huyen a través del país, descubriendo en la fuga una libertad y un empoderamiento inesperados.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Louise, independiente y de carácter fuerte, convence a su tímida amiga Thelma de dejar a su marido controlador y emprender un viaje por carretera. Pero cuando Louise la salva de un ataque en un bar, ambas huyen a través del país, descubriendo en la fuga una libertad y un empoderamiento inesperados."
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "sinopsis.en",
+  "valor": "Taking a break from their dreary lives, close friends Thelma and Louise embark on a short weekend trip that ends in unforeseen incriminating circumstances. As fugitives, both women rediscover the strength of their bond and their newfound resilience.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Taking a break from their dreary lives, close friends Thelma and Louise embark on a short weekend trip that ends in unforeseen incriminating circumstances. As fugitives, both women rediscover the strength of their bond and their newfound resilience."
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "xref.tmdb",
+  "valor": 1541,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1541"
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "xref.letterboxd",
+  "valor": "thelma-louise",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "thelma-louise"
+  }
+ },
+ {
+  "work_id": "w_X5FRF5TC7K4Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/thelma-louise.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/thelma-louise.jpg"
+  }
+ }
+]

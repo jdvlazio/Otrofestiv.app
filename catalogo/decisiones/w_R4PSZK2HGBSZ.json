@@ -13,5 +13,71 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1737837.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PSZK2HGBSZ",
+  "campo": "directores",
+  "valor": [
+   "Joss Crowley"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Joss Crowley"
+  }
+ },
+ {
+  "work_id": "w_R4PSZK2HGBSZ",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PSZK2HGBSZ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PSZK2HGBSZ",
+  "campo": "sinopsis.es",
+  "valor": "Dura, elegante y de una frialdad sin esfuerzo, Chrissie Hynde, fundadora de los Pretenders, es la real cosa. Apoyado en largas entrevistas con ella y en material de archivo, Pretenders recorre la evolución de uno de los iconos más singulares del rock.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Dura, elegante y de una frialdad sin esfuerzo, Chrissie Hynde, fundadora de los Pretenders, es la real cosa. Apoyado en largas entrevistas con ella y en material de archivo, Pretenders recorre la evolución de uno de los iconos más singulares del rock."
+  }
+ },
+ {
+  "work_id": "w_R4PSZK2HGBSZ",
+  "campo": "sinopsis.en",
+  "valor": "Tough, stylish, and effortlessly cool, the Pretenders founder Chrissie Hynde is the real thing. Grounded in extensive interviews with Hynde and archival materials, Pretenders chronicles the evolution of one of rock’s most singular icons.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tough, stylish, and effortlessly cool, the Pretenders founder Chrissie Hynde is the real thing. Grounded in extensive interviews with Hynde and archival materials, Pretenders chronicles the evolution of one of rock’s most singular icons."
+  }
  }
 ]

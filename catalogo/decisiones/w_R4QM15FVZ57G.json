@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "directores",
+  "valor": [
+   "Leung Chuen Yeung"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Leung Chuen Yeung"
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "paises",
+  "valor": [
+   "HK"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hong Kong"
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "sinopsis.es",
+  "valor": "Suet Ying Chung, ganadora del Caballo de Oro, y Wai Lun Yeung encabezan el sólido debut de Leung Chuen Yeung, donde una actriz en apuros y un exconvicto dueño de un restaurante convierten una disputa menor en un vínculo improbable. Ingenioso, conmovedor y accesible.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Suet Ying Chung, ganadora del Caballo de Oro, y Wai Lun Yeung encabezan el sólido debut de Leung Chuen Yeung, donde una actriz en apuros y un exconvicto dueño de un restaurante convierten una disputa menor en un vínculo improbable. Ingenioso, conmovedor y accesible."
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "sinopsis.en",
+  "valor": "Golden Horse winner Suet Ying Chung and Wai Lun Yeung lead Leung Chuen Yeung’s assured debut, in which a struggling actress and an ex-con restaurant owner turn a petty dispute into an unlikely bond. Witty, moving, and accessible.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Golden Horse winner Suet Ying Chung and Wai Lun Yeung lead Leung Chuen Yeung’s assured debut, in which a struggling actress and an ex-con restaurant owner turn a petty dispute into an unlikely bond. Witty, moving, and accessible."
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "xref.tmdb",
+  "valor": 1736318,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736318"
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "xref.letterboxd",
+  "valor": "we-are-born-good",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "we-are-born-good"
+  }
+ },
+ {
+  "work_id": "w_R4QM15FVZ57G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/r8m78up2sJnH9iQvlhiAMJCWlh3.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/r8m78up2sJnH9iQvlhiAMJCWlh3.jpg"
+  }
+ }
+]

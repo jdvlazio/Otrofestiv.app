@@ -15,5 +15,57 @@
   "vistas": [
    "https://cinemanciafestival.com/wp-content/uploads/2025/08/SIC-Fotograma-clave.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4ET8EMEJ1Q6",
+  "campo": "directores",
+  "valor": [
+   "Éric Baudelaire"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Éric Baudelaire"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EMEJ1Q6",
+  "campo": "anio",
+  "valor": 2009,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2009"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EMEJ1Q6",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EMEJ1Q6",
+  "campo": "sinopsis.es",
+  "valor": "Tras una estancia en Kioto, el cineasta francés Éric Baudelaire filma a una chica en una librería mientras practica el arte de oscurecer las imágenes (bokashi) haciendo de la película una inmersión sensorial de los límites de la mirada.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Tras una estancia en Kioto, el cineasta francés Éric Baudelaire filma a una chica en una librería mientras practica el arte de oscurecer las imágenes (bokashi) haciendo de la película una inmersión sensorial de los límites de la mirada."
+  }
  }
 ]

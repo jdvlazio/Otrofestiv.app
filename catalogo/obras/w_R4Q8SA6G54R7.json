@@ -3,9 +3,7 @@
  "titulo_original": "The Julia Set",
  "anio": 2026,
  "paises": [
-  "US",
-  "GB",
-  "CH"
+  "US"
  ],
  "directores": [
   "Niki Byrne"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/pDTx1KXXQ24Z7tGFKDokEOzA34p.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1376284,

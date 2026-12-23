@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ET8EWAS908",
+  "campo": "directores",
+  "valor": [
+   "Shinsuke Ogawa"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Shinsuke Ogawa"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EWAS908",
+  "campo": "anio",
+  "valor": 1973,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1973"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EWAS908",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EWAS908",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EWAS908",
+  "campo": "sinopsis.es",
+  "valor": "El suicidio de un joven activista dejó cicatrices en los que resistieron la construcción del aeropuerto de Narita. Los agricultores, arrestados y sin poder trabajar en cosecha, buscan juntos consuelo y perseverancia.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "El suicidio de un joven activista dejó cicatrices en los que resistieron la construcción del aeropuerto de Narita. Los agricultores, arrestados y sin poder trabajar en cosecha, buscan juntos consuelo y perseverancia."
+  }
+ },
+ {
+  "work_id": "w_R4ET8EWAS908",
+  "campo": "sinopsis.en",
+  "valor": "An activist's suicide leaves deep wounds in the Narita airport resistance. Farmers arrested during harvest season look to each other for consolation and the will to keep going.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "An activist's suicide leaves deep wounds in the Narita airport resistance. Farmers arrested during harvest season look to each other for consolation and the will to keep going."
+  }
+ },
+ {
+  "work_id": "w_R4ET8EWAS908",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/mxCTqDdAMi3vHNvL7bwf7l2HQWM.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/mxCTqDdAMi3vHNvL7bwf7l2HQWM.jpg"
+  }
+ }
+]

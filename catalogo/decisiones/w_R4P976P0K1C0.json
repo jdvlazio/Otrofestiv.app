@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "directores",
+  "valor": [
+   "Banjong Pisanthanakun"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Banjong Pisanthanakun"
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "paises",
+  "valor": [
+   "TH"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tailandia"
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "sinopsis.es",
+  "valor": "Davika Hoorne firma su papel más magnético como Woranart, una abuela poseída por un demonio, en el nuevo y escalofriante thriller psicológico de Banjong Pisanthanakun, director de Shutter.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Davika Hoorne firma su papel más magnético como Woranart, una abuela poseída por un demonio, en el nuevo y escalofriante thriller psicológico de Banjong Pisanthanakun, director de Shutter."
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "sinopsis.en",
+  "valor": "Davika Hoorne plays her most magnetic role yet as Woranart – a grandma possessed by a demon – in the latest chilling psychological thriller by Shutter director Banjong Pisanthanakun.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Davika Hoorne plays her most magnetic role yet as Woranart – a grandma possessed by a demon – in the latest chilling psychological thriller by Shutter director Banjong Pisanthanakun."
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "xref.tmdb",
+  "valor": 1480276,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1480276"
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "xref.letterboxd",
+  "valor": "inherit-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "inherit-2026"
+  }
+ },
+ {
+  "work_id": "w_R4P976P0K1C0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/te4owOtZM9sPPDVXErNQ5pPSgr0.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/te4owOtZM9sPPDVXErNQ5pPSgr0.jpg"
+  }
+ }
+]

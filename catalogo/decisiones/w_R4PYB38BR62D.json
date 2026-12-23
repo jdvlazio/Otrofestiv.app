@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1728801.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB38BR62D",
+  "campo": "directores",
+  "valor": [
+   "Omid Abdollahi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Omid Abdollahi"
+  }
+ },
+ {
+  "work_id": "w_R4PYB38BR62D",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB38BR62D",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irán"
+  }
+ },
+ {
+  "work_id": "w_R4PYB38BR62D",
+  "campo": "sinopsis.es",
+  "valor": "Sostenido por la interpretación sobresaliente de Behdokht Valian, el drama de una amenaza callada de Omid Abdollahi sigue a una joven que hace preparativos cuidadosos para una esperada visita conyugal con su marido preso, entre interiores carcelarios fríos, ásperos e indiferentes.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sostenido por la interpretación sobresaliente de Behdokht Valian, el drama de una amenaza callada de Omid Abdollahi sigue a una joven que hace preparativos cuidadosos para una esperada visita conyugal con su marido preso, entre interiores carcelarios fríos, ásperos e indiferentes."
+  }
+ },
+ {
+  "work_id": "w_R4PYB38BR62D",
+  "campo": "sinopsis.en",
+  "valor": "Grounded by Behdokht Valian’s standout lead performance, Omid Abdollahi’s quietly foreboding drama follows a young woman making thoughtful preparations in anticipation of a long-awaited conjugal visit with her imprisoned husband in cold, apathetic, and harsh prison interiors.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Grounded by Behdokht Valian’s standout lead performance, Omid Abdollahi’s quietly foreboding drama follows a young woman making thoughtful preparations in anticipation of a long-awaited conjugal visit with her imprisoned husband in cold, apathetic, and harsh prison interiors."
+  }
+ },
+ {
+  "work_id": "w_R4PYB38BR62D",
+  "campo": "xref.letterboxd",
+  "valor": "a-sweet-day",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "a-sweet-day"
+  }
  }
 ]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ESD3SKC64V",
+  "campo": "directores",
+  "valor": [
+   "Marva Nabili"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Marva Nabili"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3SKC64V",
+  "campo": "anio",
+  "valor": 1977,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1977"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3SKC64V",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Irán"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3SKC64V",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3SKC64V",
+  "campo": "sinopsis.es",
+  "valor": "Película iraní de 1977 de la cineasta Marva Nabili, redescubierta y presentada en el foco Iluminaciones de Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Película iraní de 1977 de la cineasta Marva Nabili, redescubierta y presentada en el foco Iluminaciones de Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3SKC64V",
+  "campo": "sinopsis.en",
+  "valor": "Iranian film from 1977 by filmmaker Marva Nabili, rediscovered and presented in the Illuminations focus of Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Iranian film from 1977 by filmmaker Marva Nabili, rediscovered and presented in the Illuminations focus of Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3SKC64V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9klV30BhcR5GglG2AJebJgVi2B2.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/9klV30BhcR5GglG2AJebJgVi2B2.jpg"
+  }
+ }
+]

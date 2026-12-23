@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "directores",
+  "valor": [
+   "Duncan Jones"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Duncan Jones"
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "sinopsis.es",
+  "valor": "Dirigida por Duncan Jones (Moon, Warcraft), esta estrambótica adaptación animada del influyente cómic británico sigue a un soldado clon criado para una guerra interestelar sin fin y a sus compañeros caídos, cuyas personalidades siguen vivas dentro de su fusil, su casco y su mochila.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Dirigida por Duncan Jones (Moon, Warcraft), esta estrambótica adaptación animada del influyente cómic británico sigue a un soldado clon criado para una guerra interestelar sin fin y a sus compañeros caídos, cuyas personalidades siguen vivas dentro de su fusil, su casco y su mochila."
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "sinopsis.en",
+  "valor": "Directed by Duncan Jones (Moon, Warcraft), this outlandish animated adaptation of the influential British comic book follows a clone soldier bred for an interstellar forever-war and his fallen comrades whose personalities live on within his gun, helmet, and backpack.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Directed by Duncan Jones (Moon, Warcraft), this outlandish animated adaptation of the influential British comic book follows a clone soldier bred for an interstellar forever-war and his fallen comrades whose personalities live on within his gun, helmet, and backpack."
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "xref.tmdb",
+  "valor": 536097,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "536097"
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "xref.letterboxd",
+  "valor": "rogue-trooper",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "rogue-trooper"
+  }
+ },
+ {
+  "work_id": "w_R4PWZVV109K3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/dckqO4JsRUCDEwUU5syW6v67WEc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/dckqO4JsRUCDEwUU5syW6v67WEc.jpg"
+  }
+ }
+]

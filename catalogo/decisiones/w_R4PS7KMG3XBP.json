@@ -46,5 +46,45 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4PS7KMG3XBP",
+  "campo": "anio",
+  "valor": 1966,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1966"
+  }
+ },
+ {
+  "work_id": "w_R4PS7KMG3XBP",
+  "campo": "xref.letterboxd",
+  "valor": "the-land-of-the-people",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-land-of-the-people"
+  }
+ },
+ {
+  "work_id": "w_R4PS7KMG3XBP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/HaZJ0sMpZwzjVoso8iolC/097c17fcf404651ae275ca95095e7420/Land-of-the-People-_Pelechian-Project__Still_03-_1_.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/HaZJ0sMpZwzjVoso8iolC/097c17fcf404651ae275ca95095e7420/Land-of-the-People-_Pelechian-Project__Still_03-_1_.jpg"
+  }
  }
 ]

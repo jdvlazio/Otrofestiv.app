@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1658272.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "directores",
+  "valor": [
+   "Feng-I Fiona Roan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Feng-I Fiona Roan"
+  }
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "paises",
+  "valor": [
+   "TW"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Taiwán"
+  }
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "sinopsis.es",
+  "valor": "La segunda película de Feng-I Fiona Roan, directora de American Girl, explora qué es la felicidad a través de dos hermanas, con las interpretaciones reveladoras de Xuan Chen y de Shuhua Yeh, cantante de i-dle que da el salto a la actuación.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La segunda película de Feng-I Fiona Roan, directora de American Girl, explora qué es la felicidad a través de dos hermanas, con las interpretaciones reveladoras de Xuan Chen y de Shuhua Yeh, cantante de i-dle que da el salto a la actuación."
+  }
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "sinopsis.en",
+  "valor": "American Girl director Feng-I Fiona Roan’s sophomore film explores the definition of happiness through the lens of two sisters, backed by breakout performances from Xuan Chen and singer-turned-actress Shuhua Yeh of i-dle.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "American Girl director Feng-I Fiona Roan’s sophomore film explores the definition of happiness through the lens of two sisters, backed by breakout performances from Xuan Chen and singer-turned-actress Shuhua Yeh of i-dle."
+  }
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "xref.tmdb",
+  "valor": 1658272,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1658272"
+  }
+ },
+ {
+  "work_id": "w_R4P5BYKA1M3A",
+  "campo": "xref.letterboxd",
+  "valor": "happily-ever-after-2026-2",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "happily-ever-after-2026-2"
+  }
  }
 ]

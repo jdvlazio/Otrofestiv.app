@@ -7,5 +7,97 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/when-the-ground-paused/"
+ },
+ {
+  "work_id": "w_R4PYB0F3C9X1",
+  "campo": "directores",
+  "valor": [
+   "Jess Barclay Lawton"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jess Barclay Lawton"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0F3C9X1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0F3C9X1",
+  "campo": "paises",
+  "valor": [
+   "AU"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Australia"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0F3C9X1",
+  "campo": "sinopsis.es",
+  "valor": "El documental de una crudeza dolorosa de Jess Barclay Lawton es una instantánea profundamente conmovedora de la maternidad temprana, en la que una joven repasa las heridas de su infancia para intentar ser la madre atenta y protectora que ella habría querido tener.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El documental de una crudeza dolorosa de Jess Barclay Lawton es una instantánea profundamente conmovedora de la maternidad temprana, en la que una joven repasa las heridas de su infancia para intentar ser la madre atenta y protectora que ella habría querido tener."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0F3C9X1",
+  "campo": "sinopsis.en",
+  "valor": "Jess Barclay Lawton’s achingly raw documentary is a deeply affecting snapshot of early motherhood in which a young woman reflects on childhood scars in an effort to become the nurturing, attentive mother she longed to have.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jess Barclay Lawton’s achingly raw documentary is a deeply affecting snapshot of early motherhood in which a young woman reflects on childhood scars in an effort to become the nurturing, attentive mother she longed to have."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0F3C9X1",
+  "campo": "xref.letterboxd",
+  "valor": "when-the-ground-paused",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "when-the-ground-paused"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0F3C9X1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7bgGoR2Sv1cWJoxvp7qAp8/091a7e9e267384f786e5e5ef832f83e6/When-The-Ground-Paused_Still_05.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7bgGoR2Sv1cWJoxvp7qAp8/091a7e9e267384f786e5e5ef832f83e6/When-The-Ground-Paused_Still_05.jpg"
+  }
  }
 ]

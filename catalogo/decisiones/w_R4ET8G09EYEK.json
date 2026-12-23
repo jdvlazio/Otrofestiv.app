@@ -7,5 +7,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/les-brigands-de-lhotel-bleu/"
+ },
+ {
+  "work_id": "w_R4ET8G09EYEK",
+  "campo": "directores",
+  "valor": [
+   "Olivier Godin"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Olivier Godin"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G09EYEK",
+  "campo": "anio",
+  "valor": 2015,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2015"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G09EYEK",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G09EYEK",
+  "campo": "sinopsis.es",
+  "valor": "Mike hará una llamada. Lise contestará. Esta noche, a través de una romántica oda al cine de Kōji Wakamatsu, una conversación tierna y frágil conducirá con la enorme gloria de un amor floreciente. Prepárense para un amante engañado y para el humor negro.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Mike hará una llamada. Lise contestará. Esta noche, a través de una romántica oda al cine de Kōji Wakamatsu, una conversación tierna y frágil conducirá con la enorme gloria de un amor floreciente. Prepárense para un amante engañado y para el humor negro."
+  }
+ },
+ {
+  "work_id": "w_R4ET8G09EYEK",
+  "campo": "xref.letterboxd",
+  "valor": "les-brigands-de-lhotel-bleu",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "les-brigands-de-lhotel-bleu"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G09EYEK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tVwmXEloSNupkzcAkLlp4dZPqS0.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/tVwmXEloSNupkzcAkLlp4dZPqS0.jpg"
+  }
  }
 ]

@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1551451.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "directores",
+  "valor": [
+   "Rebel Wilson"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rebel Wilson"
+  }
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "sinopsis.es",
+  "valor": "Rebel Wilson escribe, dirige y protagoniza esta historia de una estrella del pop que, tras caer en picada, encuentra un sentido nuevo al reunir a un puñado de jóvenes promesas para formar su propio grupo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rebel Wilson escribe, dirige y protagoniza esta historia de una estrella del pop que, tras caer en picada, encuentra un sentido nuevo al reunir a un puñado de jóvenes promesas para formar su propio grupo."
+  }
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "sinopsis.en",
+  "valor": "Rebel Wilson writes, directs, and stars in this story of a pop star who, following a downward spiral, finds a new sense of purpose by assembling a bunch of young up-and-comers to form a group of their own.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rebel Wilson writes, directs, and stars in this story of a pop star who, following a downward spiral, finds a new sense of purpose by assembling a bunch of young up-and-comers to form a group of their own."
+  }
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "xref.tmdb",
+  "valor": 1551451,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1551451"
+  }
+ },
+ {
+  "work_id": "w_R4P36TEPRW3S",
+  "campo": "xref.letterboxd",
+  "valor": "girl-group",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "girl-group"
+  }
  }
 ]

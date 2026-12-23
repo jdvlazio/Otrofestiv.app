@@ -3,7 +3,8 @@
  "titulo_original": "The Betrayers",
  "anio": 2026,
  "paises": [
-  "CA"
+  "CA",
+  "UA"
  ],
  "directores": [
   "David Bezmozgis"
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/2U0EQBrzmwIo9571N4CPo9Owe2V.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1723076,

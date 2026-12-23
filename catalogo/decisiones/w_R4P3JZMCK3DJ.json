@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1551179.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "directores",
+  "valor": [
+   "Benjamín Naishtat"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Benjamín Naishtat"
+  }
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "BR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Argentina, Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "sinopsis.es",
+  "valor": "Glaxo, la absorbente adaptación que Benjamín Naishtat hace de la novela de Hernán Ronsino, convierte una sola traición en un relato hipnótico sobre la culpa, la lealtad y la memoria, y entreteje la tragedia personal con la turbulenta historia argentina del siglo XX en un clima de misterio y suspenso crecientes.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Glaxo, la absorbente adaptación que Benjamín Naishtat hace de la novela de Hernán Ronsino, convierte una sola traición en un relato hipnótico sobre la culpa, la lealtad y la memoria, y entreteje la tragedia personal con la turbulenta historia argentina del siglo XX en un clima de misterio y suspenso crecientes."
+  }
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "sinopsis.en",
+  "valor": "Glaxo, Benjamín Naishtat’s riveting adaptation of Hernán Ronsino’s novel, transforms a single betrayal into an absorbing tale of guilt, loyalty, and memory, weaving personal tragedy with Argentina’s turbulent twentieth-century history through an atmosphere of mounting mystery and suspense.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Glaxo, Benjamín Naishtat’s riveting adaptation of Hernán Ronsino’s novel, transforms a single betrayal into an absorbing tale of guilt, loyalty, and memory, weaving personal tragedy with Argentina’s turbulent twentieth-century history through an atmosphere of mounting mystery and suspense."
+  }
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "xref.tmdb",
+  "valor": 1551179,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1551179"
+  }
+ },
+ {
+  "work_id": "w_R4P3JZMCK3DJ",
+  "campo": "xref.letterboxd",
+  "valor": "glaxo",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "glaxo"
+  }
  }
 ]

@@ -1,0 +1,124 @@
+[
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "directores",
+  "valor": [
+   "Neto Villalobos Brenes"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Neto Villalobos Brenes"
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "paises",
+  "valor": [
+   "CR",
+   "PE",
+   "PA",
+   "CL",
+   "MX"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Costa Rica, Perú, Panamá, Chile, México"
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "generos",
+  "valor": [
+   "Misterio"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Misterio"
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "sinopsis.es",
+  "valor": "En un thriller distópico y escalofriante, moldeado por el miedo y la desigualdad, Neto Villalobos Brenes sigue a una abuela —interpretada con enorme fuerza por Paulina García— a quien el secuestro de su nieta empuja a decisiones morales imposibles.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En un thriller distópico y escalofriante, moldeado por el miedo y la desigualdad, Neto Villalobos Brenes sigue a una abuela —interpretada con enorme fuerza por Paulina García— a quien el secuestro de su nieta empuja a decisiones morales imposibles."
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "sinopsis.en",
+  "valor": "In a chilling dystopian thriller shaped by fear and inequality, Neto Villalobos Brenes follows a grandmother, powerfully portrayed by Paulina García, whose granddaughter's kidnapping forces her into impossible moral choices.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In a chilling dystopian thriller shaped by fear and inequality, Neto Villalobos Brenes follows a grandmother, powerfully portrayed by Paulina García, whose granddaughter's kidnapping forces her into impossible moral choices."
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "xref.tmdb",
+  "valor": 1504211,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1504211"
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "xref.letterboxd",
+  "valor": "love-is-the-monster-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "love-is-the-monster-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PH135X80NG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/s3EKMbyVzqyMYFqqN6TeqGmOi1S.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/s3EKMbyVzqyMYFqqN6TeqGmOi1S.jpg"
+  }
+ }
+]

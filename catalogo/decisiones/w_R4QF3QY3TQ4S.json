@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "directores",
+  "valor": [
+   "Omar E. Ospina Giraldo"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Omar E. Ospina Giraldo"
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "sinopsis.es",
+  "valor": "Mezclando fantasía caribeña, realismo mágico y la dolorosa historia de Colombia, The bovine with the curved horns sigue a un niño que busca a su padre desaparecido por un territorio donde el mito y la violencia conviven. Una ópera prima poética y perturbadora, de una belleza y una fuerza emocional notables.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mezclando fantasía caribeña, realismo mágico y la dolorosa historia de Colombia, The bovine with the curved horns sigue a un niño que busca a su padre desaparecido por un territorio donde el mito y la violencia conviven. Una ópera prima poética y perturbadora, de una belleza y una fuerza emocional notables."
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "sinopsis.en",
+  "valor": "Blending Caribbean fantasy, magical realism, and Colombia’s painful history, The bovine with the curved horns follows a boy searching for his missing father through a landscape where myth and violence coexist. A haunting, poetic debut of remarkable beauty and emotional power.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Blending Caribbean fantasy, magical realism, and Colombia’s painful history, The bovine with the curved horns follows a boy searching for his missing father through a landscape where myth and violence coexist. A haunting, poetic debut of remarkable beauty and emotional power."
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "xref.tmdb",
+  "valor": 1743999,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1743999"
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "xref.letterboxd",
+  "valor": "the-bovine-with-the-curved-horns",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-bovine-with-the-curved-horns"
+  }
+ },
+ {
+  "work_id": "w_R4QF3QY3TQ4S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/rwyz57FzwAryAQwbfJAc6BN4nB5.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/rwyz57FzwAryAQwbfJAc6BN4nB5.jpg"
+  }
+ }
+]

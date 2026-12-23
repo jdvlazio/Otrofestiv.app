@@ -10,12 +10,16 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:200148",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "tmdb:200148",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23"
  },
  "xref.tmdb": {
   "fuente": "humano",
@@ -34,5 +38,11 @@
   "regla": "decisión",
   "motivo": "de su ficha de TMDB",
   "fecha": "2026-11-24"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23"
  }
 }

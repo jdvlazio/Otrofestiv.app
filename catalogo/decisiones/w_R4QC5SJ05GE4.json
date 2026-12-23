@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "directores",
+  "valor": [
+   "John Trengove"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "John Trengove"
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "paises",
+  "valor": [
+   "ZA",
+   "NL",
+   "CL"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sudáfrica, Países Bajos, Chile"
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "sinopsis.es",
+  "valor": "En el implacable tercer largometraje de John Trengove, un niño blanco sudafricano de once años, criado entre algodones, va tomando conciencia de los horrores del apartheid.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En el implacable tercer largometraje de John Trengove, un niño blanco sudafricano de once años, criado entre algodones, va tomando conciencia de los horrores del apartheid."
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "sinopsis.en",
+  "valor": "In John Trengove’s relentless third feature, a sheltered 11-year-old white South African boy gradually comes to realize the horrors of the apartheid system.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In John Trengove’s relentless third feature, a sheltered 11-year-old white South African boy gradually comes to realize the horrors of the apartheid system."
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "xref.tmdb",
+  "valor": 1484181,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1484181"
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "xref.letterboxd",
+  "valor": "the-smell-of-apples",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-smell-of-apples"
+  }
+ },
+ {
+  "work_id": "w_R4QC5SJ05GE4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1yQdjB48rL8odKIQEIAMzo/0aa099c9fccc0e3c8e93ca6dc1716e65/Smell-of-Apples_1.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1yQdjB48rL8odKIQEIAMzo/0aa099c9fccc0e3c8e93ca6dc1716e65/Smell-of-Apples_1.jpg"
+  }
+ }
+]

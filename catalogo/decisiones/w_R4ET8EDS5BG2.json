@@ -15,5 +15,57 @@
   "vistas": [
    "https://cinemanciafestival.com/wp-content/uploads/2025/08/stills_00009_1-1024x616.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4ET8EDS5BG2",
+  "campo": "directores",
+  "valor": [
+   "João Nicolau"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "João Nicolau"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EDS5BG2",
+  "campo": "anio",
+  "valor": 2009,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2009"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EDS5BG2",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EDS5BG2",
+  "campo": "sinopsis.es",
+  "valor": "João es el único empleado en la Duplicadora de Llaves Morais. Es hijo del dueño y no duda en salir de la tienda para gastar monedas en una Máquina del Amor. Marta de las Colinas, estudiante de Bellas Artes, trae una petición inusual. La llave que João duplica para ella abre más de una puerta.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "João es el único empleado en la Duplicadora de Llaves Morais. Es hijo del dueño y no duda en salir de la tienda para gastar monedas en una Máquina del Amor. Marta de las Colinas, estudiante de Bellas Artes, trae una petición inusual. La llave que João duplica para ella abre más de una puerta."
+  }
  }
 ]

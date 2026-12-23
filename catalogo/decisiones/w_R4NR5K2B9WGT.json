@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "directores",
+  "valor": [
+   "Marie-Clémentine Dusabejambo"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Marie-Clémentine Dusabejambo"
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "anio",
+  "valor": 2027,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2027"
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "paises",
+  "valor": [
+   "RW",
+   "GA",
+   "FR",
+   "NO"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ruanda, Gabón, Francia, Noruega"
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "sinopsis.es",
+  "valor": "En esta poderosa ópera prima feminista, ganadora de la Cámara de Oro en el Festival de Cannes de 2026, Marie-Clémentine Dusabejambo explora con brillantez la cuestión del perdón tras el genocidio de los tutsis en Ruanda.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En esta poderosa ópera prima feminista, ganadora de la Cámara de Oro en el Festival de Cannes de 2026, Marie-Clémentine Dusabejambo explora con brillantez la cuestión del perdón tras el genocidio de los tutsis en Ruanda."
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "sinopsis.en",
+  "valor": "In this powerful, feminist debut feature, which won the Caméra d’Or at the 2026 Cannes Film Festival, Marie-Clémentine Dusabejambo brilliantly explores the issue of forgiveness in the wake of the Tutsi genocide in Rwanda.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In this powerful, feminist debut feature, which won the Caméra d’Or at the 2026 Cannes Film Festival, Marie-Clémentine Dusabejambo brilliantly explores the issue of forgiveness in the wake of the Tutsi genocide in Rwanda."
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "xref.tmdb",
+  "valor": 1405200,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1405200"
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "xref.letterboxd",
+  "valor": "benimana",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "benimana"
+  }
+ },
+ {
+  "work_id": "w_R4NR5K2B9WGT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/qUBear4cXvzYMEx7WzpUIW8yLJ4.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/qUBear4cXvzYMEx7WzpUIW8yLJ4.jpg"
+  }
+ }
+]

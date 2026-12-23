@@ -3,9 +3,7 @@
  "titulo_original": "Viva Carmen",
  "anio": 2026,
  "paises": [
-  "FI",
-  "FR",
-  "ES"
+  "FR"
  ],
  "directores": [
   "Sébastien Laudenbach"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/7jRPTuYdxXXRLddO4FQG22axu9e.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1061821,

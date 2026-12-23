@@ -3,7 +3,7 @@
  "titulo_original": "The Surgeon",
  "anio": 2026,
  "paises": [
-  "US"
+  "IE"
  ],
  "directores": [
   "Roshan Sethi"
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3HFAxIwTEHVPrL3cZO4u9d/e31faaa6a6a2cb5f2f45a372ab120fd2/the_surgeon_01.webp",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1479429,

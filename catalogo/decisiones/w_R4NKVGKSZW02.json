@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1460933.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "directores",
+  "valor": [
+   "Theja Rio"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Theja Rio"
+  }
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "sinopsis.es",
+  "valor": "En una aldea desierta de Nagaland a comienzos de los años sesenta, un jefe debe elegir entre su familia y un mundo que cambia, encarnado en la llegada de un misionero estadounidense, en la absorbente adaptación en largometraje que Theja Rio hace de su propio cortometraje premiado de 2021.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En una aldea desierta de Nagaland a comienzos de los años sesenta, un jefe debe elegir entre su familia y un mundo que cambia, encarnado en la llegada de un misionero estadounidense, en la absorbente adaptación en largometraje que Theja Rio hace de su propio cortometraje premiado de 2021."
+  }
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "sinopsis.en",
+  "valor": "In a deserted Nagaland village in the early 1960s, a chief must choose between his family and a transforming world embodied by an incoming American missionary in filmmaker Theja Rio’s gripping feature-length adaptation of his award-winning 2021 short.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In a deserted Nagaland village in the early 1960s, a chief must choose between his family and a transforming world embodied by an incoming American missionary in filmmaker Theja Rio’s gripping feature-length adaptation of his award-winning 2021 short."
+  }
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "xref.tmdb",
+  "valor": 1460933,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1460933"
+  }
+ },
+ {
+  "work_id": "w_R4NKVGKSZW02",
+  "campo": "xref.letterboxd",
+  "valor": "angh-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "angh-2026"
+  }
  }
 ]

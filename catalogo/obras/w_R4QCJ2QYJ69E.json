@@ -3,9 +3,9 @@
  "titulo_original": "The Spiral",
  "anio": 2026,
  "paises": [
-  "BE",
+  "IT",
   "FR",
-  "IT"
+  "BE"
  ],
  "directores": [
   "Paolo Strippoli"
@@ -19,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/6GisyPsQBvnpgMKXqtPuwJqpZzl.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1412795,

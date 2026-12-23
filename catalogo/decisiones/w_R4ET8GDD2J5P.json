@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4ET8GDD2J5P",
+  "campo": "directores",
+  "valor": [
+   "Ewelina Rosińska"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ewelina Rosińska"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GDD2J5P",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GDD2J5P",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GDD2J5P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/kJHH4aQvOZPw8crqB3IMmAz04H9.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/kJHH4aQvOZPw8crqB3IMmAz04H9.jpg"
+  }
+ }
+]

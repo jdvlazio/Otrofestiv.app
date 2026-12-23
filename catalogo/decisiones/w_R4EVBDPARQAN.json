@@ -15,5 +15,58 @@
   "vistas": [
    "https://cinemanciafestival.com/wp-content/uploads/2025/08/RACHACHANT-5-1024x722.png"
   ]
+ },
+ {
+  "work_id": "w_R4EVBDPARQAN",
+  "campo": "directores",
+  "valor": [
+   "Jean-Marie Straub",
+   "Danièle Huillet"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Jean-Marie Straub, Danièle Huillet"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDPARQAN",
+  "campo": "anio",
+  "valor": 1983,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1983"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDPARQAN",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDPARQAN",
+  "campo": "sinopsis.es",
+  "valor": "Basado en la historia 'Ah ¡Ernesto!', de Marguerite Duras. Abre un diálogo entre cuatro personajes: el pequeño estudiante Ernesto, su madre, el padre y el maestro de escuela. Mediante frases cortas e inconexas, se establece una comunicación absurda que se rebela contra las convenciones de la enseñanza institucional.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Basado en la historia 'Ah ¡Ernesto!', de Marguerite Duras. Abre un diálogo entre cuatro personajes: el pequeño estudiante Ernesto, su madre, el padre y el maestro de escuela. Mediante frases cortas e inconexas, se establece una comunicación absurda que se rebela contra las convenciones de la enseñanza institucional."
+  }
  }
 ]

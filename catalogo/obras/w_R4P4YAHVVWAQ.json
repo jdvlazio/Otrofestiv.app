@@ -3,8 +3,7 @@
  "titulo_original": "Ha-Chan, Shake Your Booty!",
  "anio": 2026,
  "paises": [
-  "US",
-  "JP"
+  "US"
  ],
  "directores": [
   "Josef Kubota Wladyka"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/w98RWv9o05OhXYfTvauDrotRZ13.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1596249,

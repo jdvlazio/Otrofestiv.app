@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1709585.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "directores",
+  "valor": [
+   "Ferit Karahan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ferit Karahan"
+  }
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "paises",
+  "valor": [
+   "TR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Turquía"
+  }
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "sinopsis.es",
+  "valor": "Ambientada en una aldea remota de Anatolia, Djinn Wedding, de Ferit Karahan, es un imponente drama familiar que va desenredando secretos y conflictos a lo largo de tres épocas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ambientada en una aldea remota de Anatolia, Djinn Wedding, de Ferit Karahan, es un imponente drama familiar que va desenredando secretos y conflictos a lo largo de tres épocas."
+  }
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "sinopsis.en",
+  "valor": "Set in a remote Anatolian village, Ferit Karahan’s Djinn Wedding is an impressive family drama that unravels family secrets and conflicts across three periods of time.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Set in a remote Anatolian village, Ferit Karahan’s Djinn Wedding is an impressive family drama that unravels family secrets and conflicts across three periods of time."
+  }
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "xref.tmdb",
+  "valor": 1709585,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1709585"
+  }
+ },
+ {
+  "work_id": "w_R4NXYQN9GNW7",
+  "campo": "xref.letterboxd",
+  "valor": "djinn-wedding",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "djinn-wedding"
+  }
  }
 ]

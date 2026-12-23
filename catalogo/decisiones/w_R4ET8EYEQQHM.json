@@ -50,5 +50,75 @@
   "antes": {
    "cinemancia-2025": "Rafael is a poet who lives with his best friend, holds a sad job in a gray office, and has a worn-out relationship. The city is collapsing under a heat wave."
   }
+ },
+ {
+  "work_id": "w_R4ET8EYEQQHM",
+  "campo": "directores",
+  "valor": [
+   "Matías Piñeiro"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Matías Piñeiro"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EYEQQHM",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EYEQQHM",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EYEQQHM",
+  "campo": "xref.letterboxd",
+  "valor": "preface-to-the-little-dialogue",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "preface-to-the-little-dialogue"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EYEQQHM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/rqYjOjhhGuiEW70czJe6ThjoAUp.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/rqYjOjhhGuiEW70czJe6ThjoAUp.jpg"
+  }
  }
 ]

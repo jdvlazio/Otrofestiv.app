@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "directores",
+  "valor": [
+   "Karthik Subbaraj"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Karthik Subbaraj"
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "sinopsis.es",
+  "valor": "En un mundo moldeado por la casta, la violencia y la masculinidad tóxica, dos amigos de la infancia crecen inseparables en la Tamil Nadu rural. Sus vidas cambian con la llegada de Dorothy, una mujer cuya compasión desafía en silencio todo lo que la rodea.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En un mundo moldeado por la casta, la violencia y la masculinidad tóxica, dos amigos de la infancia crecen inseparables en la Tamil Nadu rural. Sus vidas cambian con la llegada de Dorothy, una mujer cuya compasión desafía en silencio todo lo que la rodea."
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "sinopsis.en",
+  "valor": "Set in a world shaped by caste, violence, and toxic masculinity, two childhood friends grow up inseparable in rural Tamil Nadu. Their lives are transformed by the arrival of Dorothy, a woman whose compassion quietly challenges the world around them.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Set in a world shaped by caste, violence, and toxic masculinity, two childhood friends grow up inseparable in rural Tamil Nadu. Their lives are transformed by the arrival of Dorothy, a woman whose compassion quietly challenges the world around them."
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "xref.tmdb",
+  "valor": 1578079,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1578079"
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "xref.letterboxd",
+  "valor": "dorothy-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "dorothy-2026"
+  }
+ },
+ {
+  "work_id": "w_R4NY83SAHTPP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3RnxzfJ66aKrb7TIxsozj1DkWtU.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/3RnxzfJ66aKrb7TIxsozj1DkWtU.jpg"
+  }
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4EVBBPZMJ40",
+  "campo": "directores",
+  "valor": [
+   "Hilke Rönnfeldt"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Hilke Rönnfeldt"
+  }
+ },
+ {
+  "work_id": "w_R4EVBBPZMJ40",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4EVBBPZMJ40",
+  "campo": "paises",
+  "valor": [
+   "DK"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Dinamarca"
+  }
+ },
+ {
+  "work_id": "w_R4EVBBPZMJ40",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/z0j4axJAZXOr889yMYLuv2Pv1cU.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/z0j4axJAZXOr889yMYLuv2Pv1cU.jpg"
+  }
+ }
+]

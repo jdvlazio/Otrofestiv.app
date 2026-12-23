@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4ES381BVRQ4",
+  "campo": "directores",
+  "valor": [
+   "Cristián Sánchez",
+   "Rodrigo González",
+   "Sergio Navarro"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Cristián Sánchez, Rodrigo González, Sergio Navarro"
+  }
+ },
+ {
+  "work_id": "w_R4ES381BVRQ4",
+  "campo": "anio",
+  "valor": 1972,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1972"
+  }
+ },
+ {
+  "work_id": "w_R4ES381BVRQ4",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4ES381BVRQ4",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ES381BVRQ4",
+  "campo": "sinopsis.es",
+  "valor": "Chile, 1972. Un grupo de intelectuales de izquierda toma un edificio para crear un Ministerio de Cultura, pero los obreros se oponen. Pactan convivir mientras esperan a Godoy, líder sindical, pero pronto las tensiones aumentan y la toma se disuelve, hasta que finalmente Godoy aparece con un discurso inesperado.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Chile, 1972. Un grupo de intelectuales de izquierda toma un edificio para crear un Ministerio de Cultura, pero los obreros se oponen. Pactan convivir mientras esperan a Godoy, líder sindical, pero pronto las tensiones aumentan y la toma se disuelve, hasta que finalmente Godoy aparece con un discurso inesperado."
+  }
+ },
+ {
+  "work_id": "w_R4ES381BVRQ4",
+  "campo": "sinopsis.en",
+  "valor": "Chile, 1972. A group of left-wing intellectuals occupies a building to create a Ministry of Culture, but the workers oppose them. They agree to coexist while waiting for Godoy, a union leader — but tensions escalate and the takeover dissolves, until Godoy finally appears with an unexpected speech.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Chile, 1972. A group of left-wing intellectuals occupies a building to create a Ministry of Culture, but the workers oppose them. They agree to coexist while waiting for Godoy, a union leader — but tensions escalate and the takeover dissolves, until Godoy finally appears with an unexpected speech."
+  }
+ },
+ {
+  "work_id": "w_R4ES381BVRQ4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/irxA1GT6CGMJhZadKXMdN3NjQI5.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/irxA1GT6CGMJhZadKXMdN3NjQI5.jpg"
+  }
+ }
+]

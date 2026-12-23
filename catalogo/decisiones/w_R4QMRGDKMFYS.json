@@ -35,5 +35,83 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1634230.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QMRGDKMFYS",
+  "campo": "directores",
+  "valor": [
+   "Mina Shum"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mina Shum"
+  }
+ },
+ {
+  "work_id": "w_R4QMRGDKMFYS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QMRGDKMFYS",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QMRGDKMFYS",
+  "campo": "generos",
+  "valor": [
+   "Romance"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Romance"
+  }
+ },
+ {
+  "work_id": "w_R4QMRGDKMFYS",
+  "campo": "sinopsis.es",
+  "valor": "La nueva comedia de la guionista y directora Mina Shum (Double Happiness, Meditation Park) cuenta la historia de una joven de Hong Kong cuyo matrimonio con un empresario adinerado empieza a parecerse a una jaula de oro.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La nueva comedia de la guionista y directora Mina Shum (Double Happiness, Meditation Park) cuenta la historia de una joven de Hong Kong cuyo matrimonio con un empresario adinerado empieza a parecerse a una jaula de oro."
+  }
+ },
+ {
+  "work_id": "w_R4QMRGDKMFYS",
+  "campo": "xref.tmdb",
+  "valor": 1634230,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1634230"
+  }
  }
 ]

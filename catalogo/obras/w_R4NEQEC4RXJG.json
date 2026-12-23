@@ -1,10 +1,9 @@
 {
  "id": "w_R4NEQEC4RXJG",
  "titulo_original": "A Girl Unknown",
- "anio": 2026,
+ "anio": 2027,
  "paises": [
-  "CN",
-  "FR"
+  "CN"
  ],
  "directores": [
   "Zou Jing"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/5A1dG9Plbr5OkSNVrZqRsDKeoc5.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1364629,

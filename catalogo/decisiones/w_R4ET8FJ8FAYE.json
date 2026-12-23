@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4ET8FJ8FAYE",
+  "campo": "directores",
+  "valor": [
+   "Pierre Creton",
+   "Vincent Barré"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Pierre Creton, Vincent Barré"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FJ8FAYE",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FJ8FAYE",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FJ8FAYE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FJ8FAYE",
+  "campo": "sinopsis.es",
+  "valor": "Proyección especial de Pierre Creton y Vincent Barré: un encuentro entre un artista y la naturaleza a través de siete caminatas filmadas en el campo normando.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Proyección especial de Pierre Creton y Vincent Barré: un encuentro entre un artista y la naturaleza a través de siete caminatas filmadas en el campo normando."
+  }
+ },
+ {
+  "work_id": "w_R4ET8FJ8FAYE",
+  "campo": "sinopsis.en",
+  "valor": "Special screening by Pierre Creton and Vincent Barré: an encounter between an artist and nature through seven walks filmed in the Norman countryside.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Special screening by Pierre Creton and Vincent Barré: an encounter between an artist and nature through seven walks filmed in the Norman countryside."
+  }
+ },
+ {
+  "work_id": "w_R4ET8FJ8FAYE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/vOYMoMJW2rOBpJGfBqiD2Q1KRTV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/vOYMoMJW2rOBpJGfBqiD2Q1KRTV.jpg"
+  }
+ }
+]

@@ -40,5 +40,59 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1745771.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ7DH3GHZ",
+  "campo": "directores",
+  "valor": [
+   "Maryam Tafakory"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Maryam Tafakory"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7DH3GHZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7DH3GHZ",
+  "campo": "paises",
+  "valor": [
+   "IR",
+   "GB",
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irán, Reino Unido, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7DH3GHZ",
+  "campo": "xref.letterboxd",
+  "valor": "ghazal-e-sorkh",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "ghazal-e-sorkh"
+  }
  }
 ]

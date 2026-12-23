@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4PYB2XFP450",
+  "campo": "directores",
+  "valor": [
+   "Alexandre Siqueira"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alexandre Siqueira"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2XFP450",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2XFP450",
+  "campo": "paises",
+  "valor": [
+   "PT",
+   "ES",
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Portugal, España, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2XFP450",
+  "campo": "sinopsis.es",
+  "valor": "De vuelta a casa tras treinta años en el mar, un hombre se entrega a un destino cruel bajo la mirada atenta y cuidadosa de su madre, en este drama animado cargado de emoción de Alexandre Siqueira, con destellos metafísicos que captan la esencia poderosa del vínculo entre madre e hijo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "De vuelta a casa tras treinta años en el mar, un hombre se entrega a un destino cruel bajo la mirada atenta y cuidadosa de su madre, en este drama animado cargado de emoción de Alexandre Siqueira, con destellos metafísicos que captan la esencia poderosa del vínculo entre madre e hijo."
+  }
+ },
+ {
+  "work_id": "w_R4PYB2XFP450",
+  "campo": "sinopsis.en",
+  "valor": "Returning home after thirty years at sea, a man surrenders to a cruel fate under his mother’s watchful, caring eye in Alexandre Siqueira’s emotionally charged, animated drama infused with metaphysical flourishes that capture the powerful essence of the mother-son bond.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Returning home after thirty years at sea, a man surrenders to a cruel fate under his mother’s watchful, caring eye in Alexandre Siqueira’s emotionally charged, animated drama infused with metaphysical flourishes that capture the powerful essence of the mother-son bond."
+  }
+ },
+ {
+  "work_id": "w_R4PYB2XFP450",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/5ITyQE1wvX6UwLXf06UQll/42e9b6f9bfbdeeb03dd1feee75c59204/Terminal_Still_04.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/5ITyQE1wvX6UwLXf06UQll/42e9b6f9bfbdeeb03dd1feee75c59204/Terminal_Still_04.jpg"
+  }
+ }
+]

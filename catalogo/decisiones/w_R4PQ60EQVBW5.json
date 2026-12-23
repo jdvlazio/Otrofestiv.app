@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "directores",
+  "valor": [
+   "Curry Barker"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Curry Barker"
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "sinopsis.es",
+  "valor": "Cuando un romántico sin remedio pide el deseo de que su amor de siempre se enamore de él, se desata un encantamiento siniestro, en la ópera prima extraña y aterradora del guionista y director Curry Barker.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cuando un romántico sin remedio pide el deseo de que su amor de siempre se enamore de él, se desata un encantamiento siniestro, en la ópera prima extraña y aterradora del guionista y director Curry Barker."
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "sinopsis.en",
+  "valor": "When a hopeless romantic makes a wish that his long-time crush falls in love with him, a sinister enchantment ensues in writer-director Curry Barker’s freaky and frightening feature debut.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "When a hopeless romantic makes a wish that his long-time crush falls in love with him, a sinister enchantment ensues in writer-director Curry Barker’s freaky and frightening feature debut."
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "xref.tmdb",
+  "valor": 1339713,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1339713"
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "xref.letterboxd",
+  "valor": "obsession-2025",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "obsession-2025"
+  }
+ },
+ {
+  "work_id": "w_R4PQ60EQVBW5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/wnyUBssII8ZRDjDRlUyXt6tX9rt.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/wnyUBssII8ZRDjDRlUyXt6tX9rt.jpg"
+  }
+ }
+]

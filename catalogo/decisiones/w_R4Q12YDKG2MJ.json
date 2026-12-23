@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "directores",
+  "valor": [
+   "Leah Nelson"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Leah Nelson"
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "anio",
+  "valor": 2027,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2027"
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "sinopsis.es",
+  "valor": "Una joven afronta el diagnóstico de alzhéimer de su madre, una mujer llena de vida, en esta animación hondamente conmovedora adaptada de unas memorias gráficas, con las voces de Abbi Jacobson, Julia Louis-Dreyfus, Bryan Cranston, Seth Rogen y Bowen Yang.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una joven afronta el diagnóstico de alzhéimer de su madre, una mujer llena de vida, en esta animación hondamente conmovedora adaptada de unas memorias gráficas, con las voces de Abbi Jacobson, Julia Louis-Dreyfus, Bryan Cranston, Seth Rogen y Bowen Yang."
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "sinopsis.en",
+  "valor": "A young woman deals with her vibrant mother’s Alzheimer diagnosis in this deeply moving animation adapted from a graphic memoir, with a voice cast including Abbi Jacobson, Julia Louis-Dreyfus, Bryan Cranston, Seth Rogen, and Bowen Yang.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A young woman deals with her vibrant mother’s Alzheimer diagnosis in this deeply moving animation adapted from a graphic memoir, with a voice cast including Abbi Jacobson, Julia Louis-Dreyfus, Bryan Cranston, Seth Rogen, and Bowen Yang."
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "xref.tmdb",
+  "valor": 1316999,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1316999"
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "xref.letterboxd",
+  "valor": "tangles",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "tangles"
+  }
+ },
+ {
+  "work_id": "w_R4Q12YDKG2MJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/uYPnma0qO28Sk6OtkU3H6f5ySex.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/uYPnma0qO28Sk6OtkU3H6f5ySex.jpg"
+  }
+ }
+]

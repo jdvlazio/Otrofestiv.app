@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "directores",
+  "valor": [
+   "May el-Toukhy"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "May el-Toukhy"
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "paises",
+  "valor": [
+   "DK"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Dinamarca"
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer con secretos que ocultar intenta desesperadamente escapar de la justicia de la turba en la Copenhague de la posguerra, en el vigoroso tercer largometraje de May el-Toukhy.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una mujer con secretos que ocultar intenta desesperadamente escapar de la justicia de la turba en la Copenhague de la posguerra, en el vigoroso tercer largometraje de May el-Toukhy."
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "sinopsis.en",
+  "valor": "A woman with secrets to hide desperately tries to avoid mob justice in postwar Copenhagen in May el-Toukhy’s bracing third feature.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A woman with secrets to hide desperately tries to avoid mob justice in postwar Copenhagen in May el-Toukhy’s bracing third feature."
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "xref.tmdb",
+  "valor": 1511780,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1511780"
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "xref.letterboxd",
+  "valor": "woman-unknown",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "woman-unknown"
+  }
+ },
+ {
+  "work_id": "w_R4QNRKN8DJTF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/q9pc5wJcmaLpPMoiTb3IRgQJ1MW.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/q9pc5wJcmaLpPMoiTb3IRgQJ1MW.jpg"
+  }
+ }
+]

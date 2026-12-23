@@ -13,5 +13,109 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747742.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "directores",
+  "valor": [
+   "Afsaneh Salari"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Afsaneh Salari"
+  }
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "IR",
+   "SE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia, Irán, Suecia"
+  }
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "sinopsis.es",
+  "valor": "En tiempos de angustia por el cuerpo, la cineasta Afsaneh Salari se instala en las consultas de los cirujanos plásticos iraníes para entrevistar a sus pacientes con humor y empatía.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En tiempos de angustia por el cuerpo, la cineasta Afsaneh Salari se instala en las consultas de los cirujanos plásticos iraníes para entrevistar a sus pacientes con humor y empatía."
+  }
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "sinopsis.en",
+  "valor": "In an age of body anxiety, filmmaker Afsaneh Salari embeds herself in the offices of Iranian plastic surgeons to interview their clients with humour and empathy.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In an age of body anxiety, filmmaker Afsaneh Salari embeds herself in the offices of Iranian plastic surgeons to interview their clients with humour and empathy."
+  }
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "xref.tmdb",
+  "valor": 1747742,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1747742"
+  }
+ },
+ {
+  "work_id": "w_R4Q1DFKWTYHP",
+  "campo": "xref.letterboxd",
+  "valor": "tehran-under-the-skin",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "tehran-under-the-skin"
+  }
  }
 ]

@@ -9,5 +9,114 @@
   "antes": {
    "tiff-2026": "Winner of this year’s Annecy Cristal award, this intimate animation about two violinists in Singapore circa WWII highlights the healing power of music while pulling heartstrings."
   }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "directores",
+  "valor": [
+   "Ervin Han",
+   "Raúl García"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ervin Han, Raúl García"
+  }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "paises",
+  "valor": [
+   "SG",
+   "ES",
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Singapur, España, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "sinopsis.es",
+  "valor": "Ganadora del Cristal de Annecy de este año, esta animación íntima sobre dos violinistas en el Singapur de la Segunda Guerra Mundial subraya el poder sanador de la música mientras aprieta el corazón.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ganadora del Cristal de Annecy de este año, esta animación íntima sobre dos violinistas en el Singapur de la Segunda Guerra Mundial subraya el poder sanador de la música mientras aprieta el corazón."
+  }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "xref.tmdb",
+  "valor": 748681,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "748681"
+  }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "xref.letterboxd",
+  "valor": "the-violinist-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-violinist-2026"
+  }
+ },
+ {
+  "work_id": "w_R4QECE6F9EFR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/uN5BghMmDD3fkhxi5wqVqEesgUf.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/uN5BghMmDD3fkhxi5wqVqEesgUf.jpg"
+  }
  }
 ]

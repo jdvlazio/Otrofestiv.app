@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "directores",
+  "valor": [
+   "Beth de Araújo"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Beth de Araújo"
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "sinopsis.es",
+  "valor": "Tras presenciar una agresión sexual, una niña queda perseguida por el trauma de aquel episodio perturbador, que le abre los ojos a la violencia que la rodea.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tras presenciar una agresión sexual, una niña queda perseguida por el trauma de aquel episodio perturbador, que le abre los ojos a la violencia que la rodea."
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "sinopsis.en",
+  "valor": "After witnessing a sexual assault, a young girl is haunted by the trauma of the disturbing incident, opening her eyes to the violence that surrounds her.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "After witnessing a sexual assault, a young girl is haunted by the trauma of the disturbing incident, opening her eyes to the violence that surrounds her."
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "xref.tmdb",
+  "valor": 1299329,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1299329"
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "xref.letterboxd",
+  "valor": "josephine-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "josephine-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PBD16YKBEC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/eqMWdviWwaRahQ7QkHLpXCpqIfu.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/eqMWdviWwaRahQ7QkHLpXCpqIfu.jpg"
+  }
+ }
+]

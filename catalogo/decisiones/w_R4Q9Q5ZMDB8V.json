@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Starring Oscar nominee Amanda Seyfried (The Testament of Ann Lee, TIFF ’25) and Scoot McNairy (Nightbitch, TIFF ’24), the latest from Tim Blake Nelson is a psychologically rich prison story about crime, punishment, and love."
   }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "directores",
+  "valor": [
+   "Tim Blake Nelson"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tim Blake Nelson"
+  }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "sinopsis.es",
+  "valor": "Con Amanda Seyfried, nominada al Oscar por The Testament of Ann Lee, y Scoot McNairy (Nightbitch), lo último de Tim Blake Nelson es una historia carcelaria de gran densidad psicológica sobre el crimen, el castigo y el amor.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con Amanda Seyfried, nominada al Oscar por The Testament of Ann Lee, y Scoot McNairy (Nightbitch), lo último de Tim Blake Nelson es una historia carcelaria de gran densidad psicológica sobre el crimen, el castigo y el amor."
+  }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "xref.tmdb",
+  "valor": 1476832,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1476832"
+  }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "xref.letterboxd",
+  "valor": "the-life-and-deaths-of-wilson-shedd",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-life-and-deaths-of-wilson-shedd"
+  }
+ },
+ {
+  "work_id": "w_R4Q9Q5ZMDB8V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7iW38kmB1aL2T39RINkin3/af2b806f012a1f2389b0c68bdd0ff7ca/Life_and_Deaths_of_Wilson_Shedd_01.webp",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7iW38kmB1aL2T39RINkin3/af2b806f012a1f2389b0c68bdd0ff7ca/Life_and_Deaths_of_Wilson_Shedd_01.webp"
+  }
  }
 ]

@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EVBD1PK1D1",
+  "campo": "directores",
+  "valor": [
+   "Francis Alÿs"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Francis Alÿs"
+  }
+ },
+ {
+  "work_id": "w_R4EVBD1PK1D1",
+  "campo": "anio",
+  "valor": 2015,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2015"
+  }
+ },
+ {
+  "work_id": "w_R4EVBD1PK1D1",
+  "campo": "paises",
+  "valor": [
+   "TR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Turquía"
+  }
+ },
+ {
+  "work_id": "w_R4EVBD1PK1D1",
+  "campo": "sinopsis.es",
+  "valor": "Ani, una ciudad situada en la frontera turcoarmenia, se encuentra en absoluto abandono tras siglos de continuas invasiones. Alÿs dio instrumentos para imitar el sonido de los pájaros a adolescentes de los pueblos de alrededor, quienes atravesaron los límites de la ciudad y llamaron a los pájaros, creando la ilusión de que la ciudad había vuelto a la vida.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ani, una ciudad situada en la frontera turcoarmenia, se encuentra en absoluto abandono tras siglos de continuas invasiones. Alÿs dio instrumentos para imitar el sonido de los pájaros a adolescentes de los pueblos de alrededor, quienes atravesaron los límites de la ciudad y llamaron a los pájaros, creando la ilusión de que la ciudad había vuelto a la vida."
+  }
+ },
+ {
+  "work_id": "w_R4EVBD1PK1D1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/ANI-2-1024x576.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/ANI-2-1024x576.jpg"
+  }
+ }
+]

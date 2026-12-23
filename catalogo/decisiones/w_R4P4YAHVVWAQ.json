@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Oscar nominee Rinko Kikuchi (TIFF ’06’s Babel) stars in this fantasy-fuelled fable from director Josef Kubota Wladyka (Catch the Fair One), which follows a Tokyo ballroom enthusiast as she dreams and dances her way through spells of bliss and sorrow."
   }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "directores",
+  "valor": [
+   "Josef Kubota Wladyka"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Josef Kubota Wladyka"
+  }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "sinopsis.es",
+  "valor": "Rinko Kikuchi, nominada al Oscar por Babel, protagoniza esta fábula de aire fantástico dirigida por Josef Kubota Wladyka (Catch the Fair One), que sigue a una entusiasta del baile de salón en Tokio mientras sueña y baila entre rachas de dicha y de pena.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rinko Kikuchi, nominada al Oscar por Babel, protagoniza esta fábula de aire fantástico dirigida por Josef Kubota Wladyka (Catch the Fair One), que sigue a una entusiasta del baile de salón en Tokio mientras sueña y baila entre rachas de dicha y de pena."
+  }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "xref.tmdb",
+  "valor": 1596249,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1596249"
+  }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "xref.letterboxd",
+  "valor": "ha-chan-shake-your-booty",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "ha-chan-shake-your-booty"
+  }
+ },
+ {
+  "work_id": "w_R4P4YAHVVWAQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/w98RWv9o05OhXYfTvauDrotRZ13.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/w98RWv9o05OhXYfTvauDrotRZ13.jpg"
+  }
  }
 ]

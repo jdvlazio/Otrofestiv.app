@@ -24,5 +24,95 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1567265.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "directores",
+  "valor": [
+   "John Madden"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "John Madden"
+  }
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "sinopsis.es",
+  "valor": "Lo último de John Madden, nominado al Oscar por Shakespeare in Love, reúne a Laura Linney, nominada al Oscar por The Savages, y a Rhys Ifans (Mother Couch) como dos desconocidos cuyas vidas se enredan cuando a ambos les diagnostican párkinson.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lo último de John Madden, nominado al Oscar por Shakespeare in Love, reúne a Laura Linney, nominada al Oscar por The Savages, y a Rhys Ifans (Mother Couch) como dos desconocidos cuyas vidas se enredan cuando a ambos les diagnostican párkinson."
+  }
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "xref.tmdb",
+  "valor": 1567265,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1567265"
+  }
+ },
+ {
+  "work_id": "w_R4PQZ5KNB6J0",
+  "campo": "xref.letterboxd",
+  "valor": "onwards-and-sideways",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "onwards-and-sideways"
+  }
  }
 ]

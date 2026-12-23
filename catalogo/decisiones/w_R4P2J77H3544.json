@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "This music documentary on an Our Lady Peace superfan follows her on the band’s 30th anniversary Canadian tour, and boasts an original score by Lesley Barber (Bonjour Tristesse, TIFF ’24), and orchestral arrangements by Eric Rosse (Tori Amos’ Little Earthquakes)."
   }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "directores",
+  "valor": [
+   "Michael Maxxis"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Michael Maxxis"
+  }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "sinopsis.es",
+  "valor": "Este documental musical sobre una superseguidora de Our Lady Peace la acompaña en la gira canadiense del trigésimo aniversario de la banda, y luce una banda sonora original de Lesley Barber (Bonjour Tristesse) y arreglos orquestales de Eric Rosse (Little Earthquakes, de Tori Amos).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Este documental musical sobre una superseguidora de Our Lady Peace la acompaña en la gira canadiense del trigésimo aniversario de la banda, y luce una banda sonora original de Lesley Barber (Bonjour Tristesse) y arreglos orquestales de Eric Rosse (Little Earthquakes, de Tori Amos)."
+  }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "xref.tmdb",
+  "valor": 1744056,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1744056"
+  }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "xref.letterboxd",
+  "valor": "gail",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "gail"
+  }
+ },
+ {
+  "work_id": "w_R4P2J77H3544",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/2OMm5eIwIRpESMGdJLwdKYgXktj.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/2OMm5eIwIRpESMGdJLwdKYgXktj.jpg"
+  }
  }
 ]

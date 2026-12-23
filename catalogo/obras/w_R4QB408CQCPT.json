@@ -3,8 +3,7 @@
  "titulo_original": "The Remotes",
  "anio": 2026,
  "paises": [
-  "PH",
-  "US"
+  "PH"
  ],
  "directores": [
   "John Torres"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/mF2KNT5Su4AqsuXhfGDpz6hXgGc.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1743597,

@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "directores",
+  "valor": [
+   "Angela Schanelec"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Angela Schanelec"
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alemania, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "sinopsis.es",
+  "valor": "Con My Wife Cries, un estudio minimalista y sobrecogedor del desencuentro amoroso, la autora alemana y favorita del festival Angela Schanelec emplea su estilo inconfundible para retratar la angustia demoledora y la confusión vertiginosa que trae una crisis matrimonial.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con My Wife Cries, un estudio minimalista y sobrecogedor del desencuentro amoroso, la autora alemana y favorita del festival Angela Schanelec emplea su estilo inconfundible para retratar la angustia demoledora y la confusión vertiginosa que trae una crisis matrimonial."
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "sinopsis.en",
+  "valor": "With My Wife Cries — a startling, minimalist study in romantic misalignment — German auteur and Festival favourite Angela Schanelec employs her singular style to portray the crushing anguish and vertiginous confusion brought forth by marital crisis.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "With My Wife Cries — a startling, minimalist study in romantic misalignment — German auteur and Festival favourite Angela Schanelec employs her singular style to portray the crushing anguish and vertiginous confusion brought forth by marital crisis."
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "xref.tmdb",
+  "valor": 1152312,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1152312"
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "xref.letterboxd",
+  "valor": "my-wife-cries",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "my-wife-cries"
+  }
+ },
+ {
+  "work_id": "w_R4PN3RV7453C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tAdDuoV8XTCuIWRa3G7cBQHVwYy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/tAdDuoV8XTCuIWRa3G7cBQHVwYy.jpg"
+  }
+ }
+]

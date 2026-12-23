@@ -13,5 +13,70 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1751448.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB2DGHD38",
+  "campo": "directores",
+  "valor": [
+   "Brittney Gavin",
+   "Amy Mielke"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Brittney Gavin, Amy Mielke"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2DGHD38",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2DGHD38",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2DGHD38",
+  "campo": "sinopsis.es",
+  "valor": "La travesura abunda en esta encantadora comedia de Brittney Gavin y Amy Mielke, ambientada en los años setenta, que presenta a un recién llegado guapo y misterioso en una comunidad negra de Halifax y descoloca a tres hermanas por varios motivos, entre ellos la sospecha de que tenga inclinaciones ocultistas, algo que exige una verificación sobrenatural en toda regla.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La travesura abunda en esta encantadora comedia de Brittney Gavin y Amy Mielke, ambientada en los años setenta, que presenta a un recién llegado guapo y misterioso en una comunidad negra de Halifax y descoloca a tres hermanas por varios motivos, entre ellos la sospecha de que tenga inclinaciones ocultistas, algo que exige una verificación sobrenatural en toda regla."
+  }
+ },
+ {
+  "work_id": "w_R4PYB2DGHD38",
+  "campo": "sinopsis.en",
+  "valor": "Mischief abounds in Brittney Gavin and Amy Mielke’s charming ’70s-set comedy that introduces a handsome, mysterious newcomer to a Halifax Black community, catching three sisters off guard for various reasons, including a suspicion of occult leanings that calls for some serious supernatural vetting.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mischief abounds in Brittney Gavin and Amy Mielke’s charming ’70s-set comedy that introduces a handsome, mysterious newcomer to a Halifax Black community, catching three sisters off guard for various reasons, including a suspicion of occult leanings that calls for some serious supernatural vetting."
+  }
  }
 ]

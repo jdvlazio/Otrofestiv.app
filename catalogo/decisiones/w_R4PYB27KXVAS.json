@@ -33,5 +33,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1746050.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB27KXVAS",
+  "campo": "directores",
+  "valor": [
+   "Logan Graham Greene"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Logan Graham Greene"
+  }
+ },
+ {
+  "work_id": "w_R4PYB27KXVAS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB27KXVAS",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB27KXVAS",
+  "campo": "sinopsis.es",
+  "valor": "Las cosas van de mal en peor a toda velocidad en la comedia bulliciosa y de guion afiladísimo de Logan Graham Greene, con un Rodrigo Fernandez-Stoll perfecto como un hombre en pleno derrumbe épico, provocado por el beso ardiente que su novia le da a otro actor en pantalla.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Las cosas van de mal en peor a toda velocidad en la comedia bulliciosa y de guion afiladísimo de Logan Graham Greene, con un Rodrigo Fernandez-Stoll perfecto como un hombre en pleno derrumbe épico, provocado por el beso ardiente que su novia le da a otro actor en pantalla."
+  }
+ },
+ {
+  "work_id": "w_R4PYB27KXVAS",
+  "campo": "sinopsis.en",
+  "valor": "Things quickly go from bad to worse in Logan Graham Greene’s boisterous, sharply scripted comedy featuring a pitch-perfect Rodrigo Fernandez-Stoll as a man in the throes of an epic meltdown prompted by his girlfriend’s steamy on-screen kiss with a fellow actor.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Things quickly go from bad to worse in Logan Graham Greene’s boisterous, sharply scripted comedy featuring a pitch-perfect Rodrigo Fernandez-Stoll as a man in the throes of an epic meltdown prompted by his girlfriend’s steamy on-screen kiss with a fellow actor."
+  }
  }
 ]

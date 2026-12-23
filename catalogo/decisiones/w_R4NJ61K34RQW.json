@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "directores",
+  "valor": [
+   "David Zellner",
+   "Nathan Zellner"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "David Zellner, Nathan Zellner"
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "sinopsis.es",
+  "valor": "Léa Seydoux, Dave Bautista, Lily-Rose Depp y Cate Blanchett protagonizan la mirada de los hermanos Zellner sobre una banda de alienígenas que llega a la Tierra a conquistarla y se encuentra con que el mundo humano tiene una plaga para la que no venían preparados.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Léa Seydoux, Dave Bautista, Lily-Rose Depp y Cate Blanchett protagonizan la mirada de los hermanos Zellner sobre una banda de alienígenas que llega a la Tierra a conquistarla y se encuentra con que el mundo humano tiene una plaga para la que no venían preparados."
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "sinopsis.en",
+  "valor": "Léa Seydoux, Dave Bautista, Lily-Rose Depp, and Cate Blanchett star in the Zellner brothers’ look at an alien gang coming to Earth to conquer, but finding the human world has a plague they weren’t ready for.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Léa Seydoux, Dave Bautista, Lily-Rose Depp, and Cate Blanchett star in the Zellner brothers’ look at an alien gang coming to Earth to conquer, but finding the human world has a plague they weren’t ready for."
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "xref.tmdb",
+  "valor": 717041,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "717041"
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "xref.letterboxd",
+  "valor": "alpha-gang",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "alpha-gang"
+  }
+ },
+ {
+  "work_id": "w_R4NJ61K34RQW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/lCMMf7RgnPX0TVOXvCZuR3r92Ek.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/lCMMf7RgnPX0TVOXvCZuR3r92Ek.jpg"
+  }
+ }
+]

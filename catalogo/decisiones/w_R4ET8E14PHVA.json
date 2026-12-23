@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "directores",
+  "valor": [
+   "Barbara Hammer"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Barbara Hammer"
+  }
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "anio",
+  "valor": 2001,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2001"
+  }
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "sinopsis.es",
+  "valor": "Retrato de las relaciones internas del colectivo Ogawa Productions, visitado por la directora tras conocer a la viuda de Shinsuke Ogawa en Yamagata. Una mirada agridulce sobre jerarquía, devoción y cine colectivo.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Retrato de las relaciones internas del colectivo Ogawa Productions, visitado por la directora tras conocer a la viuda de Shinsuke Ogawa en Yamagata. Una mirada agridulce sobre jerarquía, devoción y cine colectivo."
+  }
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "sinopsis.en",
+  "valor": "Portrait of the inner life of the Ogawa Productions collective, made after the director met founder Shinsuke Ogawa's widow in Yamagata. A bittersweet look at hierarchy, devotion, and collective filmmaking.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Portrait of the inner life of the Ogawa Productions collective, made after the director met founder Shinsuke Ogawa's widow in Yamagata. A bittersweet look at hierarchy, devotion, and collective filmmaking."
+  }
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/wQc4RkfqZMLNAhEWoVDW21LhDJJ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/wQc4RkfqZMLNAhEWoVDW21LhDJJ.jpg"
+  }
+ }
+]

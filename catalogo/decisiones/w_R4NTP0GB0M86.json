@@ -9,5 +9,75 @@
   "antes": {
    "tiff-2026": "Vanguard of character-driven horror Mike Flanagan (Life of Chuck, TIFF ’24) returns to episodic storytelling with this kinetic adaptation of Stephen King’s classic novel, about the cruelty faced by a sheltered young girl entering high school."
   }
+ },
+ {
+  "work_id": "w_R4NTP0GB0M86",
+  "campo": "directores",
+  "valor": [
+   "Mike Flanagan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mike Flanagan"
+  }
+ },
+ {
+  "work_id": "w_R4NTP0GB0M86",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NTP0GB0M86",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4NTP0GB0M86",
+  "campo": "sinopsis.es",
+  "valor": "Mike Flanagan, adalid del terror de personajes (Life of Chuck), vuelve al relato por episodios con esta adaptación enérgica de la novela clásica de Stephen King, sobre la crueldad que enfrenta una chica sobreprotegida al entrar en el instituto.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mike Flanagan, adalid del terror de personajes (Life of Chuck), vuelve al relato por episodios con esta adaptación enérgica de la novela clásica de Stephen King, sobre la crueldad que enfrenta una chica sobreprotegida al entrar en el instituto."
+  }
+ },
+ {
+  "work_id": "w_R4NTP0GB0M86",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/5XCJBVXiekDu0KpqiLhOo2/6a6f7cce40e972d5da321f6667388da4/Carrie_Poster_01.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/5XCJBVXiekDu0KpqiLhOo2/6a6f7cce40e972d5da321f6667388da4/Carrie_Poster_01.jpg"
+  }
  }
 ]

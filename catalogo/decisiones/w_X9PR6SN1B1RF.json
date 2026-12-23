@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "directores",
+  "valor": [
+   "Agnès Varda"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Agnès Varda"
+  }
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "anio",
+  "valor": 1975,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "1975"
+  }
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "sinopsis.en",
+  "valor": "What does being a woman really mean? How do women live the status society reserves for them? A group of women, beautiful or not, young or not, gifted with motherly instinct or not, answer before Agnès Varda's camera.",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "What does being a woman really mean? How do women live the status society reserves for them? A group of women, beautiful or not, young or not, gifted with motherly instinct or not, answer before Agnès Varda's camera."
+  }
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "xref.tmdb",
+  "valor": 186365,
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "186365"
+  }
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "xref.letterboxd",
+  "valor": "women-reply",
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "women-reply"
+  }
+ },
+ {
+  "work_id": "w_X9PR6SN1B1RF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mubibogota-2026/women-reply.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mubibogota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mubibogota-2026": "/assets/mubibogota-2026/women-reply.jpg"
+  }
  }
 ]

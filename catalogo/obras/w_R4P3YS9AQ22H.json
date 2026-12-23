@@ -4,8 +4,7 @@
  "anio": 2026,
  "paises": [
   "NZ",
-  "AU",
-  "US"
+  "AU"
  ],
  "directores": [
   "Alex Liu"
@@ -19,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/ka9cvltlcC2QcYj21euCvLvqZvJ.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1575904,

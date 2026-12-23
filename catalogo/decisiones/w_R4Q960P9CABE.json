@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "directores",
+  "valor": [
+   "Guy Nattiv"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Guy Nattiv"
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "anio",
+  "valor": 2027,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2027"
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "sinopsis.es",
+  "valor": "Carrie Coon está inmensa en esta historia electrizante, inspirada en la abuela del cineasta Guy Nattiv, cuya vida cotidiana y anodina se trastoca con la llegada de una joven misteriosa y fascinante (Lily James) que le promete escapar hacia algo mejor.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Carrie Coon está inmensa en esta historia electrizante, inspirada en la abuela del cineasta Guy Nattiv, cuya vida cotidiana y anodina se trastoca con la llegada de una joven misteriosa y fascinante (Lily James) que le promete escapar hacia algo mejor."
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "sinopsis.en",
+  "valor": "Carrie Coon soars in the riveting story inspired by filmmaker Guy Nattiv’s grandmother, whose humdrum day-to-day life is upended by a mysterious and entrancing young woman (Lily James) offering the promise of escape to something better.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Carrie Coon soars in the riveting story inspired by filmmaker Guy Nattiv’s grandmother, whose humdrum day-to-day life is upended by a mysterious and entrancing young woman (Lily James) offering the promise of escape to something better."
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "xref.tmdb",
+  "valor": 1287365,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1287365"
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "xref.letterboxd",
+  "valor": "the-liberation-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-liberation-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q960P9CABE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/6MdPjTg6YytyB98kvBUiHfxRQyQ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/6MdPjTg6YytyB98kvBUiHfxRQyQ.jpg"
+  }
+ }
+]

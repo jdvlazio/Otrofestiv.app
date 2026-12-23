@@ -35,5 +35,59 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4QKQ6S3XE23",
+  "campo": "directores",
+  "valor": [
+   "John Smith"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "John Smith"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ6S3XE23",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ6S3XE23",
+  "campo": "xref.letterboxd",
+  "valor": "two-pids",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "two-pids"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ6S3XE23",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1yjCZmLmS128oJSHcobzUd/956ea19343a80bf7c624b3ab85b40da6/Two-Pids_Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1yjCZmLmS128oJSHcobzUd/956ea19343a80bf7c624b3ab85b40da6/Two-Pids_Still_HERO.jpg"
+  }
  }
 ]

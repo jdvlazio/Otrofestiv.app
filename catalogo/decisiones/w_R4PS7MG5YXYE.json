@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "directores",
+  "valor": [
+   "Richie Mehta"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Richie Mehta"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "sinopsis.es",
+  "valor": "En el corazón de la India, una joven Phoolan Devi se convierte en una de las forajidas más célebres de la historia del país y en el blanco de dos mil hombres fuertemente armados enviados a matarla, durante un asedio agotador de cuarenta y ocho horas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En el corazón de la India, una joven Phoolan Devi se convierte en una de las forajidas más célebres de la historia del país y en el blanco de dos mil hombres fuertemente armados enviados a matarla, durante un asedio agotador de cuarenta y ocho horas."
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "sinopsis.en",
+  "valor": "In the heartland of India, a young Phoolan Devi becomes one of the most famous outlaws in Indian history and the target of 2,000 heavily armed men sent to kill her over a gruelling 48-hour siege.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In the heartland of India, a young Phoolan Devi becomes one of the most famous outlaws in Indian history and the target of 2,000 heavily armed men sent to kill her over a gruelling 48-hour siege."
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "xref.tmdb",
+  "valor": 1736689,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736689"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "xref.letterboxd",
+  "valor": "phoolan-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "phoolan-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MG5YXYE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/5LYhhFiLIHUmvxo1wONCVlGdb0V.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/5LYhhFiLIHUmvxo1wONCVlGdb0V.jpg"
+  }
+ }
+]

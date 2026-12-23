@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "directores",
+  "valor": [
+   "Emilio Fernández"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Emilio Fernández"
+  }
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "anio",
+  "valor": 1956,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1956"
+  }
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "México"
+  }
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "sinopsis.es",
+  "valor": "Soledad ama a Román en secreto, pero sus familias son rivales y su padre quiere casarla con otro. Una pelea en el pueblo desencadena muertes que hacen imposible lo que ya era difícil.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Soledad ama a Román en secreto, pero sus familias son rivales y su padre quiere casarla con otro. Una pelea en el pueblo desencadena muertes que hacen imposible lo que ya era difícil."
+  }
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "sinopsis.en",
+  "valor": "Soledad loves Román in secret — their families are rivals and her father has chosen another man for her. A village brawl sets off a chain of deaths that makes an already impossible love fatal.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Soledad loves Román in secret — their families are rivals and her father has chosen another man for her. A village brawl sets off a chain of deaths that makes an already impossible love fatal."
+  }
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/o06ep4PFFe77wfWiHRIVYHCIMWZ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/o06ep4PFFe77wfWiHRIVYHCIMWZ.jpg"
+  }
+ }
+]

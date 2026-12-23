@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "directores",
+  "valor": [
+   "Yonfan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yonfan"
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "paises",
+  "valor": [
+   "HK"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hong Kong"
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "sinopsis.es",
+  "valor": "Yonfan transforma fragmentos de sus quince películas en una meditación brillante e inclasificable sobre el cine, la memoria, la belleza, el deseo y su propia obra, con Maggie Cheung, Chow Yun-fat, Sylvia Chang, Shu Qi, Daniel Wu y muchos, muchos más.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yonfan transforma fragmentos de sus quince películas en una meditación brillante e inclasificable sobre el cine, la memoria, la belleza, el deseo y su propia obra, con Maggie Cheung, Chow Yun-fat, Sylvia Chang, Shu Qi, Daniel Wu y muchos, muchos más."
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "sinopsis.en",
+  "valor": "Yonfan transforms excerpts from his 15 films into a brilliant, genre-defying meditation on cinema, memory, beauty, desire, and his own singular body of work, featuring Maggie Cheung, Chow Yun-fat, Sylvia Chang, Shu Qi, Daniel Wu, and many, many more.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yonfan transforms excerpts from his 15 films into a brilliant, genre-defying meditation on cinema, memory, beauty, desire, and his own singular body of work, featuring Maggie Cheung, Chow Yun-fat, Sylvia Chang, Shu Qi, Daniel Wu, and many, many more."
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "xref.tmdb",
+  "valor": 1736508,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736508"
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "xref.letterboxd",
+  "valor": "intermission-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "intermission-2026"
+  }
+ },
+ {
+  "work_id": "w_R4P9VC0FYRSS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gB2rFRxX63GOXQRsv4ctkD5ZytM.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/gB2rFRxX63GOXQRsv4ctkD5ZytM.jpg"
+  }
+ }
+]

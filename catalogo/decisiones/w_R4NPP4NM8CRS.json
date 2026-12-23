@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1575391.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "directores",
+  "valor": [
+   "Ron Murphy"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ron Murphy"
+  }
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "sinopsis.es",
+  "valor": "Christopher Walken encabeza un reparto estupendo en la desternillante sátira de Ron Murphy sobre una funeraria familiar en quiebra a la que le cambia la suerte gracias a un sospechoso repunte de la mortalidad en el pueblo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Christopher Walken encabeza un reparto estupendo en la desternillante sátira de Ron Murphy sobre una funeraria familiar en quiebra a la que le cambia la suerte gracias a un sospechoso repunte de la mortalidad en el pueblo."
+  }
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "sinopsis.en",
+  "valor": "Christopher Walken leads a terrific cast in director Ron Murphy’s hilarious satire about a failing family funeral home that experiences a reversal of fortune thanks to their town’s suspicious spike in fatality rates.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Christopher Walken leads a terrific cast in director Ron Murphy’s hilarious satire about a failing family funeral home that experiences a reversal of fortune thanks to their town’s suspicious spike in fatality rates."
+  }
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "xref.tmdb",
+  "valor": 1575391,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1575391"
+  }
+ },
+ {
+  "work_id": "w_R4NPP4NM8CRS",
+  "campo": "xref.letterboxd",
+  "valor": "back-in-black",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "back-in-black"
+  }
  }
 ]

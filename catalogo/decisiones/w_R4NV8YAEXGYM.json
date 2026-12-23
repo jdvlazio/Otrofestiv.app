@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "directores",
+  "valor": [
+   "Arie Esiri",
+   "Chuko Esiri"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Arie Esiri, Chuko Esiri"
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "paises",
+  "valor": [
+   "NG",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Nigeria, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "generos",
+  "valor": [
+   "Romance"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Romance"
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "sinopsis.es",
+  "valor": "Con un reparto estelar encabezado por Sophie Okonedo y David Oyelowo, el segundo largometraje de los hermanos Arie y Chuko Esiri es una adaptación seductora de La señora Dalloway, de Virginia Woolf, trasladada al Lagos de hoy.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con un reparto estelar encabezado por Sophie Okonedo y David Oyelowo, el segundo largometraje de los hermanos Arie y Chuko Esiri es una adaptación seductora de La señora Dalloway, de Virginia Woolf, trasladada al Lagos de hoy."
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "sinopsis.en",
+  "valor": "Led by a stellar cast including Sophie Okonedo and David Oyelowo, filmmaking brothers Arie and Chuko Esiri’s second feature is a beguiling adaptation of Virginia Woolf’s Mrs. Dalloway set in contemporary Lagos.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Led by a stellar cast including Sophie Okonedo and David Oyelowo, filmmaking brothers Arie and Chuko Esiri’s second feature is a beguiling adaptation of Virginia Woolf’s Mrs. Dalloway set in contemporary Lagos."
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "xref.tmdb",
+  "valor": 1630464,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1630464"
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "xref.letterboxd",
+  "valor": "clarissa-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "clarissa-2026"
+  }
+ },
+ {
+  "work_id": "w_R4NV8YAEXGYM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg"
+  }
+ }
+]

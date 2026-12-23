@@ -15,5 +15,57 @@
   "vistas": [
    "https://cinemanciafestival.com/wp-content/uploads/2025/08/Jaime-1.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4EVBC797YKB",
+  "campo": "directores",
+  "valor": [
+   "António Reis"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "António Reis"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC797YKB",
+  "campo": "anio",
+  "valor": 1974,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1974"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC797YKB",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC797YKB",
+  "campo": "sinopsis.es",
+  "valor": "Primera película de la pareja de cineastas António Reis y Margarida Cordeiro. Filmada en el hospital psiquiátrico Miguel Bombarda de Lisboa, la película explora la vida y la obra pictórica del interno Jaime Fernandes desarrollada durante su encierro en el hospital hasta el día de su muerte.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Primera película de la pareja de cineastas António Reis y Margarida Cordeiro. Filmada en el hospital psiquiátrico Miguel Bombarda de Lisboa, la película explora la vida y la obra pictórica del interno Jaime Fernandes desarrollada durante su encierro en el hospital hasta el día de su muerte."
+  }
  }
 ]

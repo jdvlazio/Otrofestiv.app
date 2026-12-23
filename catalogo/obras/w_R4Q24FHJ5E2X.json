@@ -3,9 +3,7 @@
  "titulo_original": "Tender Loving Care",
  "anio": 2026,
  "paises": [
-  "GB",
-  "US",
-  "SG"
+  "GB"
  ],
  "directores": [
   "Mike Leigh"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/iPwhnonUlzcHKLvqJyqvtBNUZRF.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1370191,

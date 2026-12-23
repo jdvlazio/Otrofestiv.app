@@ -25,5 +25,74 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)",
   "fuente": "https://www.themoviedb.org/movie/502596"
+ },
+ {
+  "work_id": "w_R4QKQ7BFMGNT",
+  "campo": "directores",
+  "valor": [
+   "Yervant Gianikian",
+   "Angela Ricci Lucchi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yervant Gianikian, Angela Ricci Lucchi"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BFMGNT",
+  "campo": "anio",
+  "valor": 2001,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2001"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BFMGNT",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BFMGNT",
+  "campo": "xref.letterboxd",
+  "valor": "electric-fragments-no-1-rom-uomini",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "electric-fragments-no-1-rom-uomini"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BFMGNT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/349HVsjO4qpPet4hnpkVEh/cb5775dd674ad6e1870b11d90564cecf/Electric-Fragments-No.-1-Rom-_Men__Still_02.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/349HVsjO4qpPet4hnpkVEh/cb5775dd674ad6e1870b11d90564cecf/Electric-Fragments-No.-1-Rom-_Men__Still_02.jpg"
+  }
  }
 ]

@@ -3,11 +3,10 @@
  "titulo_original": "Ah Girl",
  "anio": 2026,
  "paises": [
-  "SG",
-  "HK"
+  "SG"
  ],
  "directores": [
-  "Ang Geck Geck"
+  "Ang Geck Geck Priscilla"
  ],
  "sinopsis": {
   "es": "Ganadora del Premio del Jurado Joven en el 55.º Festival de Rotterdam, la ópera prima de Ang Geck Geck Priscilla es la historia agridulce y a la vez reconfortante de una niña que intenta descifrar qué significa hacerse adulta.",
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/zbJtZcDdAlzvB2l5FgnxukWhmkO.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 747509,

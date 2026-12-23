@@ -3,7 +3,7 @@
  "titulo_original": "How We Stand",
  "anio": 2026,
  "paises": [
-  "US"
+  "CA"
  ],
  "directores": [
   "Marie Clements"
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3Y3TM99a0iuFVJalkGX713/03f01a06746d1ba32594d8eef0f47840/how_we_stand_01.webp",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1563760,

@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "directores",
+  "valor": [
+   "Mustafa Uzuner"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mustafa Uzuner"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/37UuVvoiEBsAuZsJyN5LsP/c6921c5dcd48f6fa78b4a98c4e5fd7b5/The-Address-Book_Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/37UuVvoiEBsAuZsJyN5LsP/c6921c5dcd48f6fa78b4a98c4e5fd7b5/The-Address-Book_Still_HERO.jpg"
+  }
+ }
+]

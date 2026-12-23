@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1727905.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "directores",
+  "valor": [
+   "Ashley Duong"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ashley Duong"
+  }
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "sinopsis.es",
+  "valor": "En un documental híbrido, la cineasta Ashley Duong toma las memorias de su padre y monta una recreación de ellas en Vietnam, junto a su familia.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En un documental híbrido, la cineasta Ashley Duong toma las memorias de su padre y monta una recreación de ellas en Vietnam, junto a su familia."
+  }
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "sinopsis.en",
+  "valor": "In a hybrid documentary retelling, documentary filmmaker Ashley Duong takes her father’s memoir and stages a recreation of it in Vietnam alongside her family.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In a hybrid documentary retelling, documentary filmmaker Ashley Duong takes her father’s memoir and stages a recreation of it in Vietnam alongside her family."
+  }
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "xref.tmdb",
+  "valor": 1727905,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1727905"
+  }
+ },
+ {
+  "work_id": "w_R4NP20ZVXEM7",
+  "campo": "xref.letterboxd",
+  "valor": "bas-book",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "bas-book"
+  }
  }
 ]

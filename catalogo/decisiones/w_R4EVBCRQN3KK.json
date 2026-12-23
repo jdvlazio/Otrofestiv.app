@@ -9,5 +9,73 @@
   "antes": {
    "cinemancia-2025": "mills-of-time-2025"
   }
+ },
+ {
+  "work_id": "w_R4EVBCRQN3KK",
+  "campo": "directores",
+  "valor": [
+   "Pauline Rigal"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Pauline Rigal"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCRQN3KK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCRQN3KK",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCRQN3KK",
+  "campo": "sinopsis.es",
+  "valor": "En las riberas de un río de las Cevenas, Philip y Tristan restauran el sistema de riego de un molino del siglo XVII. Siguiendo el curso del agua, trabajan juntos, haciendo pausas y compartiendo momentos de calma.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "En las riberas de un río de las Cevenas, Philip y Tristan restauran el sistema de riego de un molino del siglo XVII. Siguiendo el curso del agua, trabajan juntos, haciendo pausas y compartiendo momentos de calma."
+  }
+ },
+ {
+  "work_id": "w_R4EVBCRQN3KK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4acN1XtdllBFjQ1JaZSDDkGpwF0.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/4acN1XtdllBFjQ1JaZSDDkGpwF0.jpg"
+  }
  }
 ]

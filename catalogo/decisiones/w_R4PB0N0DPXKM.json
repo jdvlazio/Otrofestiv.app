@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "directores",
+  "valor": [
+   "Bai Xue"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Bai Xue"
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "sinopsis.es",
+  "valor": "Con Michelle Yeoh, ganadora del Oscar por Everything Everywhere All at Once, esta comedia inspirada sobre una mujer camino de dominar el cubo mágico es un relato de picardía competitiva y rebeldía sin edad.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con Michelle Yeoh, ganadora del Oscar por Everything Everywhere All at Once, esta comedia inspirada sobre una mujer camino de dominar el cubo mágico es un relato de picardía competitiva y rebeldía sin edad."
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "sinopsis.en",
+  "valor": "Led by Oscar winner Michelle Yeoh (Everything Everywhere All at Once), this inspired comedy about a woman on the road to magic-cube mastery is a story of galvanizing gamesmanship and ageless defiance.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Led by Oscar winner Michelle Yeoh (Everything Everywhere All at Once), this inspired comedy about a woman on the road to magic-cube mastery is a story of galvanizing gamesmanship and ageless defiance."
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "xref.tmdb",
+  "valor": 1257942,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1257942"
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "xref.letterboxd",
+  "valor": "its-my-time",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "its-my-time"
+  }
+ },
+ {
+  "work_id": "w_R4PB0N0DPXKM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/qvTiG4LSu6wFCfXjg2KTiqHeQBF.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/qvTiG4LSu6wFCfXjg2KTiqHeQBF.jpg"
+  }
+ }
+]

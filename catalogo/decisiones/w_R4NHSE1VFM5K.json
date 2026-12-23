@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "directores",
+  "valor": [
+   "Ryûsuke Hamaguchi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ryûsuke Hamaguchi"
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "JP",
+   "DE",
+   "BE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia, Japón, Alemania, Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "sinopsis.es",
+  "valor": "Ryûsuke Hamaguchi junta a Virginie Efira y Tao Okamoto en un drama conmovedor sobre la amistad, la enfermedad, el arte y las responsabilidades del cuidado, y arma una película que hace parecer el mundo más amable, más abierto y más humano.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ryûsuke Hamaguchi junta a Virginie Efira y Tao Okamoto en un drama conmovedor sobre la amistad, la enfermedad, el arte y las responsabilidades del cuidado, y arma una película que hace parecer el mundo más amable, más abierto y más humano."
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "sinopsis.en",
+  "valor": "Ryûsuke Hamaguchi brings Virginie Efira and Tao Okamoto together in a poignant drama about friendship, illness, art, and the responsibilities of care, creating a film that makes the world seem gentler, more open, and more humane.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ryûsuke Hamaguchi brings Virginie Efira and Tao Okamoto together in a poignant drama about friendship, illness, art, and the responsibilities of care, creating a film that makes the world seem gentler, more open, and more humane."
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "xref.tmdb",
+  "valor": 1476614,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1476614"
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "xref.letterboxd",
+  "valor": "all-of-a-sudden-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "all-of-a-sudden-2026"
+  }
+ },
+ {
+  "work_id": "w_R4NHSE1VFM5K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/b9crZAqRKtxY9N3iHRJ4wpCHcXt.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/b9crZAqRKtxY9N3iHRJ4wpCHcXt.jpg"
+  }
+ }
+]

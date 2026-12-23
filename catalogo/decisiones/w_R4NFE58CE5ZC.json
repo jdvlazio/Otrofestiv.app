@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1534221.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "directores",
+  "valor": [
+   "Andrew Haigh"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Andrew Haigh"
+  }
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "sinopsis.es",
+  "valor": "Tras la desaparición de su madre durante la primera ventisca de la temporada, un joven se niega a perder la esperanza mientras un largo invierno de Montana rehace su relación con el padre y su idea del hombre en que se está convirtiendo. De Andrew Haigh, aclamado director de All of Us Strangers.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tras la desaparición de su madre durante la primera ventisca de la temporada, un joven se niega a perder la esperanza mientras un largo invierno de Montana rehace su relación con el padre y su idea del hombre en que se está convirtiendo. De Andrew Haigh, aclamado director de All of Us Strangers."
+  }
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "sinopsis.en",
+  "valor": "After his mother disappears during the first blizzard of the season, a young man refuses to give up hope as one long Montana winter reshapes his relationship with his father and his understanding of the man he is becoming. From Andrew Haigh, the acclaimed director of All of Us Strangers.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "After his mother disappears during the first blizzard of the season, a young man refuses to give up hope as one long Montana winter reshapes his relationship with his father and his understanding of the man he is becoming. From Andrew Haigh, the acclaimed director of All of Us Strangers."
+  }
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "xref.tmdb",
+  "valor": 1534221,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1534221"
+  }
+ },
+ {
+  "work_id": "w_R4NFE58CE5ZC",
+  "campo": "xref.letterboxd",
+  "valor": "a-long-winter-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "a-long-winter-2026"
+  }
  }
 ]

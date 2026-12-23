@@ -3,9 +3,7 @@
  "titulo_original": "Elsinore",
  "anio": 2026,
  "paises": [
-  "IT",
-  "GB",
-  "US"
+  "GB"
  ],
  "directores": [
   "Simon Stone"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/oX1wG1oO5kHnI8T5oxybjpR3prS.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1599230,

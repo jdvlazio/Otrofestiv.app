@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1735475.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB21RBE4D",
+  "campo": "directores",
+  "valor": [
+   "Jérémi Roy"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jérémi Roy"
+  }
+ },
+ {
+  "work_id": "w_R4PYB21RBE4D",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB21RBE4D",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB21RBE4D",
+  "campo": "sinopsis.es",
+  "valor": "Jérémi Roy apunta la cámara a sus padres en esta docuficción soñadora y de textura riquísima, ambientada en las colinas nevadas del Quebec rural, que capta la rutina diaria de la pareja de ancianos, salpicada de gestos dulces y de una buena dosis de romance.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jérémi Roy apunta la cámara a sus padres en esta docuficción soñadora y de textura riquísima, ambientada en las colinas nevadas del Quebec rural, que capta la rutina diaria de la pareja de ancianos, salpicada de gestos dulces y de una buena dosis de romance."
+  }
+ },
+ {
+  "work_id": "w_R4PYB21RBE4D",
+  "campo": "sinopsis.en",
+  "valor": "Jérémi Roy turns the camera on his parents in this dreamy, richly textured docufiction set in the snowy hills of rural Quebec, capturing the elderly couple’s daily routine peppered with sweet gestures and a healthy dose of romance.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jérémi Roy turns the camera on his parents in this dreamy, richly textured docufiction set in the snowy hills of rural Quebec, capturing the elderly couple’s daily routine peppered with sweet gestures and a healthy dose of romance."
+  }
+ },
+ {
+  "work_id": "w_R4PYB21RBE4D",
+  "campo": "xref.letterboxd",
+  "valor": "under-the-same-clouds",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "under-the-same-clouds"
+  }
  }
 ]

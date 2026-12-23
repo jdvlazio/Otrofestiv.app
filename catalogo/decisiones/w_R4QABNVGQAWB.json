@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "directores",
+  "valor": [
+   "Noah Segan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Noah Segan"
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "sinopsis.es",
+  "valor": "Sostenido por la interpretación carismática de John Turturro, este drama criminal de tono bajo firmado por Noah Segan (Blood Relatives) mira hacia atrás, al cine de personajes del Nuevo Hollywood de los años setenta.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sostenido por la interpretación carismática de John Turturro, este drama criminal de tono bajo firmado por Noah Segan (Blood Relatives) mira hacia atrás, al cine de personajes del Nuevo Hollywood de los años setenta."
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "sinopsis.en",
+  "valor": "Anchored by John Turturro’s charismatic performance, this low-key crime drama from Noah Segan (Blood Relatives) harkens back to the character-driven films of 1970s New Hollywood.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Anchored by John Turturro’s charismatic performance, this low-key crime drama from Noah Segan (Blood Relatives) harkens back to the character-driven films of 1970s New Hollywood."
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "xref.tmdb",
+  "valor": 1458099,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1458099"
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "xref.letterboxd",
+  "valor": "the-only-living-pickpocket-in-new-york",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-only-living-pickpocket-in-new-york"
+  }
+ },
+ {
+  "work_id": "w_R4QABNVGQAWB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/otJsgLxFhsa43dTknU9NqxdkdP4.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/otJsgLxFhsa43dTknU9NqxdkdP4.jpg"
+  }
+ }
+]

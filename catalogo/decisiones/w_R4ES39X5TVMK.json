@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4ES39X5TVMK",
+  "campo": "directores",
+  "valor": [
+   "Chu An"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Chu An"
+  }
+ },
+ {
+  "work_id": "w_R4ES39X5TVMK",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4ES39X5TVMK",
+  "campo": "paises",
+  "valor": [
+   "TW"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Taiwán"
+  }
+ },
+ {
+  "work_id": "w_R4ES39X5TVMK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/cfDS2zAghjsAXev6rmGUWT7QSs0.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/cfDS2zAghjsAXev6rmGUWT7QSs0.jpg"
+  }
+ }
+]

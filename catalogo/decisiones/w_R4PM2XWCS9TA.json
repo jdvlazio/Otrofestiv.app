@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "directores",
+  "valor": [
+   "Shinya Tsukamoto"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Shinya Tsukamoto"
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "generos",
+  "valor": [
+   "Bélica"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Bélica"
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "sinopsis.es",
+  "valor": "El cineasta japonés de culto Shinya Tsukamoto dirige al aclamado actor de Broadway Rodney Hicks y al ganador del Oscar Geoffrey Rush en un retrato desgarrador, visceral y moralmente urgente del veterano de Vietnam Allen Nelson.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El cineasta japonés de culto Shinya Tsukamoto dirige al aclamado actor de Broadway Rodney Hicks y al ganador del Oscar Geoffrey Rush en un retrato desgarrador, visceral y moralmente urgente del veterano de Vietnam Allen Nelson."
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "sinopsis.en",
+  "valor": "Cult Japanese filmmaker Shinya Tsukamoto directs acclaimed Broadway actor Rodney Hicks and Oscar winner Geoffrey Rush in a harrowing, visceral, and morally urgent portrait of Vietnam veteran Allen Nelson.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cult Japanese filmmaker Shinya Tsukamoto directs acclaimed Broadway actor Rodney Hicks and Oscar winner Geoffrey Rush in a harrowing, visceral, and morally urgent portrait of Vietnam veteran Allen Nelson."
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "xref.tmdb",
+  "valor": 1497946,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1497946"
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "xref.letterboxd",
+  "valor": "mr-nelson-did-you-kill-people",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "mr-nelson-did-you-kill-people"
+  }
+ },
+ {
+  "work_id": "w_R4PM2XWCS9TA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9CKA9mGKUxFFuShat0aZnOS2QMd.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/9CKA9mGKUxFFuShat0aZnOS2QMd.jpg"
+  }
+ }
+]

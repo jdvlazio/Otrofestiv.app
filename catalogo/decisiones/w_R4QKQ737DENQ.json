@@ -13,5 +13,45 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1748850.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ737DENQ",
+  "campo": "directores",
+  "valor": [
+   "Zheng Lu Xinyuan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Zheng Lu Xinyuan"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ737DENQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ737DENQ",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "China"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "directores",
+  "valor": [
+   "Gabriel Martins"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Gabriel Martins"
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "sinopsis.es",
+  "valor": "Sostenido por una interpretación hondamente conmovedora de Rejane Faria, el drama de Gabriel Martins sigue a una madre en duelo que busca el perdón de las familias de un trágico accidente de autobús. Lo que se despliega es una meditación profunda sobre la culpa y sobre si el perdón es posible.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sostenido por una interpretación hondamente conmovedora de Rejane Faria, el drama de Gabriel Martins sigue a una madre en duelo que busca el perdón de las familias de un trágico accidente de autobús. Lo que se despliega es una meditación profunda sobre la culpa y sobre si el perdón es posible."
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "sinopsis.en",
+  "valor": "Anchored by a deeply affecting performance from Rejane Faria, Gabriel Martins’ moving drama follows a grieving mother seeking forgiveness from the families of a tragic bus accident. What unfolds is a profound meditation on guilt and whether forgiveness is possible.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Anchored by a deeply affecting performance from Rejane Faria, Gabriel Martins’ moving drama follows a grieving mother seeking forgiveness from the families of a tragic bus accident. What unfolds is a profound meditation on guilt and whether forgiveness is possible."
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "xref.tmdb",
+  "valor": 1307474,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1307474"
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "xref.letterboxd",
+  "valor": "on-behalf-of-my-son",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "on-behalf-of-my-son"
+  }
+ },
+ {
+  "work_id": "w_R4PQN1CDAFV6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/2Z1RE1qCLeGAT0Sz7Dar39HUOWl.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/2Z1RE1qCLeGAT0Sz7Dar39HUOWl.jpg"
+  }
+ }
+]

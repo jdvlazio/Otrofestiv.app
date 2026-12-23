@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1481609.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "directores",
+  "valor": [
+   "Cody Fern"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cody Fern"
+  }
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "paises",
+  "valor": [
+   "AU",
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Australia, Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "sinopsis.es",
+  "valor": "Naomi Watts, Sarah Paulson y Odessa A'zion entregan interpretaciones descomunales en el sensacional debut de Cody Fern, donde una estrella de cine endurecida se reencuentra con la familia deliciosamente caótica que dejó atrás décadas antes.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Naomi Watts, Sarah Paulson y Odessa A'zion entregan interpretaciones descomunales en el sensacional debut de Cody Fern, donde una estrella de cine endurecida se reencuentra con la familia deliciosamente caótica que dejó atrás décadas antes."
+  }
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "sinopsis.en",
+  "valor": "Naomi Watts, Sarah Paulson, and Odessa A’zion deliver powerhouse performances in Cody Fern’s sensational feature debut, where a hardened movie star reunites with the deliciously messy family she left behind decades earlier.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Naomi Watts, Sarah Paulson, and Odessa A’zion deliver powerhouse performances in Cody Fern’s sensational feature debut, where a hardened movie star reunites with the deliciously messy family she left behind decades earlier."
+  }
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "xref.tmdb",
+  "valor": 1481609,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1481609"
+  }
+ },
+ {
+  "work_id": "w_R4NVKKQ04VXD",
+  "campo": "xref.letterboxd",
+  "valor": "closing-night-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "closing-night-2026"
+  }
  }
 ]

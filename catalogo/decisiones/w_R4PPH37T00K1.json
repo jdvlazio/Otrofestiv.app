@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "directores",
+  "valor": [
+   "Joaquín Ruano"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Joaquín Ruano"
+  }
+ },
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "paises",
+  "valor": [
+   "GT",
+   "MX"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Guatemala, México"
+  }
+ },
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "sinopsis.es",
+  "valor": "Tras dejar a su familia indígena para trabajar en Ciudad de Guatemala, un vigilante solitario se enamora de la dueña de un negocio del centro comercial que patrulla, y descubre un refugio inesperado y un sentido nuevo de sí mismo en un mundo que aún no está listo para hacerles sitio.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tras dejar a su familia indígena para trabajar en Ciudad de Guatemala, un vigilante solitario se enamora de la dueña de un negocio del centro comercial que patrulla, y descubre un refugio inesperado y un sentido nuevo de sí mismo en un mundo que aún no está listo para hacerles sitio."
+  }
+ },
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "sinopsis.en",
+  "valor": "After leaving his Indigenous family for work in Guatemala City, a lonely security guard falls for a business owner at the mall he patrols, discovering an unexpected refuge and a new sense of self in a world not yet ready to make space for them.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "After leaving his Indigenous family for work in Guatemala City, a lonely security guard falls for a business owner at the mall he patrols, discovering an unexpected refuge and a new sense of self in a world not yet ready to make space for them."
+  }
+ },
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "xref.tmdb",
+  "valor": 1736798,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736798"
+  }
+ },
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "xref.letterboxd",
+  "valor": "nosotros-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "nosotros-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PPH37T00K1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yhpkHrSFUFsVzmvqb9Ple0vAPpo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/yhpkHrSFUFsVzmvqb9Ple0vAPpo.jpg"
+  }
+ }
+]

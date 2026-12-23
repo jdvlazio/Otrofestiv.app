@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "directores",
+  "valor": [
+   "Marcela Fernandez Violante"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Marcela Fernandez Violante"
+  }
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "anio",
+  "valor": 1976,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1976"
+  }
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "México"
+  }
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "sinopsis.es",
+  "valor": "Un general mexicano debe combatir a los creyentes alzados en la Guerra Cristera (1926–1929) mientras su familia devota lo enfrenta. La lealtad al Estado y la fe entran en contradicción irresoluble.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Un general mexicano debe combatir a los creyentes alzados en la Guerra Cristera (1926–1929) mientras su familia devota lo enfrenta. La lealtad al Estado y la fe entran en contradicción irresoluble."
+  }
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "sinopsis.en",
+  "valor": "A Mexican general is ordered to fight the Catholic rebels of the Cristero War while his devout family stands against him. Loyalty to the state and to faith pull in opposite directions.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "A Mexican general is ordered to fight the Catholic rebels of the Cristero War while his devout family stands against him. Loyalty to the state and to faith pull in opposite directions."
+  }
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/bcc9mO7fbf78NyvagxZ2CnU72nc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/bcc9mO7fbf78NyvagxZ2CnU72nc.jpg"
+  }
+ }
+]

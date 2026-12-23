@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "directores",
+  "valor": [
+   "John Torres"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "John Torres"
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "paises",
+  "valor": [
+   "PH"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Filipinas"
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "sinopsis.es",
+  "valor": "Este debut narrativo, ambicioso y seductor, del aclamado cineasta y experimentador filipino John Torres sigue a un detective en duelo que se enreda cada vez más mientras investiga un caso relacionado con una siniestra aplicación de navegación que deja escombros físicos y psicológicos.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Este debut narrativo, ambicioso y seductor, del aclamado cineasta y experimentador filipino John Torres sigue a un detective en duelo que se enreda cada vez más mientras investiga un caso relacionado con una siniestra aplicación de navegación que deja escombros físicos y psicológicos."
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "sinopsis.en",
+  "valor": "This ambitious, beguiling narrative debut from acclaimed Filipino filmmaker and experimentalist John Torres follows a grieving detective who finds himself increasingly ensnared while investigating a case involving a sinister navigation app causing physical and psychological debris.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "This ambitious, beguiling narrative debut from acclaimed Filipino filmmaker and experimentalist John Torres follows a grieving detective who finds himself increasingly ensnared while investigating a case involving a sinister navigation app causing physical and psychological debris."
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "xref.tmdb",
+  "valor": 1743597,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1743597"
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "xref.letterboxd",
+  "valor": "the-remotes",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-remotes"
+  }
+ },
+ {
+  "work_id": "w_R4QB408CQCPT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/mF2KNT5Su4AqsuXhfGDpz6hXgGc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/mF2KNT5Su4AqsuXhfGDpz6hXgGc.jpg"
+  }
+ }
+]

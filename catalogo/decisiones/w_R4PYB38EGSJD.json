@@ -33,5 +33,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1739673.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB38EGSJD",
+  "campo": "directores",
+  "valor": [
+   "Fraser Wolfe"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Fraser Wolfe"
+  }
+ },
+ {
+  "work_id": "w_R4PYB38EGSJD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB38EGSJD",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB38EGSJD",
+  "campo": "sinopsis.es",
+  "valor": "Durante un fin de semana de esquí, Aiden, de catorce años, tantea los límites de su amistad con Lucas. La conmovedora exploración del despertar queer que firma Fraser Wolfe supone un debut seguro y memorable, de mirada firme y pleno dominio del oficio.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Durante un fin de semana de esquí, Aiden, de catorce años, tantea los límites de su amistad con Lucas. La conmovedora exploración del despertar queer que firma Fraser Wolfe supone un debut seguro y memorable, de mirada firme y pleno dominio del oficio."
+  }
+ },
+ {
+  "work_id": "w_R4PYB38EGSJD",
+  "campo": "sinopsis.en",
+  "valor": "Over a ski weekend, 14-year-old Aiden navigates the boundaries of his friendship with Lucas. Fraser Wolfe’s poignant exploration of queer awakenings marks an assured, memorable directorial debut with strong vision and full command of the craft.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Over a ski weekend, 14-year-old Aiden navigates the boundaries of his friendship with Lucas. Fraser Wolfe’s poignant exploration of queer awakenings marks an assured, memorable directorial debut with strong vision and full command of the craft."
+  }
  }
 ]

@@ -4,8 +4,7 @@
  "anio": 2026,
  "paises": [
   "UA",
-  "US",
-  "GB"
+  "US"
  ],
  "directores": [
   "James Marcus Haney"
@@ -19,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/jlGbLk7479oJuxR1k48Nj1Ib2NV.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1744043,

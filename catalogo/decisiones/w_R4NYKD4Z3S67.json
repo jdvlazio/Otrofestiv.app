@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "directores",
+  "valor": [
+   "Sung Kang"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sung Kang"
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "sinopsis.es",
+  "valor": "Sung Kang, veterano de Fast & Furious, dirige y protagoniza este estudio de personaje a ratos melancólico y a ratos vibrante sobre un solitario encargado de un autódromo con un talento secreto para el derrape.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sung Kang, veterano de Fast & Furious, dirige y protagoniza este estudio de personaje a ratos melancólico y a ratos vibrante sobre un solitario encargado de un autódromo con un talento secreto para el derrape."
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "sinopsis.en",
+  "valor": "Fast & Furious alum Sung Kang directs and stars in this alternately melancholy and exhilarating character study of a lonesome racetrack custodian with a secret talent for drifting.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Fast & Furious alum Sung Kang directs and stars in this alternately melancholy and exhilarating character study of a lonesome racetrack custodian with a secret talent for drifting."
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "xref.tmdb",
+  "valor": 1517127,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1517127"
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "xref.letterboxd",
+  "valor": "drifter-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "drifter-2026-1"
+  }
+ },
+ {
+  "work_id": "w_R4NYKD4Z3S67",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/y0X3QA4iRr4FSlgwlrH1cWPGny6.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/y0X3QA4iRr4FSlgwlrH1cWPGny6.jpg"
+  }
+ }
+]

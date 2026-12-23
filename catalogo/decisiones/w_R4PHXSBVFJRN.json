@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Set in New York’s cliquish literary scene, writer-director Alexandra Pechman’s feature debut chronicles the sentimental education of an aspiring poet (Lily McInerny, TIFF ’24’s Bonjour Tristesse) who becomes tangled in a web of eros, cultural gatekeeping, and office intrigue."
   }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "directores",
+  "valor": [
+   "Alexandra Pechman"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alexandra Pechman"
+  }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "sinopsis.es",
+  "valor": "Ambientada en el cerrado ambiente literario de Nueva York, el primer largometraje de la guionista y directora Alexandra Pechman narra la educación sentimental de una aspirante a poeta (Lily McInerny, Bonjour Tristesse) que queda enredada en una maraña de eros, porteros culturales e intrigas de oficina.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ambientada en el cerrado ambiente literario de Nueva York, el primer largometraje de la guionista y directora Alexandra Pechman narra la educación sentimental de una aspirante a poeta (Lily McInerny, Bonjour Tristesse) que queda enredada en una maraña de eros, porteros culturales e intrigas de oficina."
+  }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "xref.tmdb",
+  "valor": 1736025,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736025"
+  }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "xref.letterboxd",
+  "valor": "magazine-2026-2",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "magazine-2026-2"
+  }
+ },
+ {
+  "work_id": "w_R4PHXSBVFJRN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gXyG5TzsgMJRT1tHCfGacgtY4NQ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/gXyG5TzsgMJRT1tHCfGacgtY4NQ.jpg"
+  }
  }
 ]

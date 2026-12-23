@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "directores",
+  "valor": [
+   "Lawrence Fajardo"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lawrence Fajardo"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "paises",
+  "valor": [
+   "PH"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Filipinas"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "sinopsis.es",
+  "valor": "Para algunos, callar es la única forma de sobrevivir. El desolador drama sociopolítico de Lawrence Fajardo sigue al testigo de una ejecución extrajudicial en un barrio pobre de Filipinas mientras intenta que se sepa la verdad.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Para algunos, callar es la única forma de sobrevivir. El desolador drama sociopolítico de Lawrence Fajardo sigue al testigo de una ejecución extrajudicial en un barrio pobre de Filipinas mientras intenta que se sepa la verdad."
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "sinopsis.en",
+  "valor": "For some, staying silent is the only way to survive. Lawrence Fajardo’s bleak sociopolitical drama Silenced Nights follows a witness to an extrajudicial killing in a Philippines slum as he seeks to make the truth known.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "For some, staying silent is the only way to survive. Lawrence Fajardo’s bleak sociopolitical drama Silenced Nights follows a witness to an extrajudicial killing in a Philippines slum as he seeks to make the truth known."
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "xref.tmdb",
+  "valor": 1735910,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1735910"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "xref.letterboxd",
+  "valor": "silenced-nights",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "silenced-nights"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4BRJHJE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/dOmX2iUKpAwkYBRQ2aFek11K3BV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/dOmX2iUKpAwkYBRQ2aFek11K3BV.jpg"
+  }
+ }
+]

@@ -24,5 +24,95 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1688799.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NX606QEE0Q",
+  "campo": "directores",
+  "valor": [
+   "Barry Avrich"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Barry Avrich"
+  }
+ },
+ {
+  "work_id": "w_R4NX606QEE0Q",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NX606QEE0Q",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4NX606QEE0Q",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NX606QEE0Q",
+  "campo": "sinopsis.es",
+  "valor": "Estrellas como Bruce Springsteen, Cher y Dionne Warwick cantan las alabanzas de un icono musical poco reconocido, en este retrato animoso y cálido del director canadiense Barry Avrich (Oscar Peterson: Black + White).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estrellas como Bruce Springsteen, Cher y Dionne Warwick cantan las alabanzas de un icono musical poco reconocido, en este retrato animoso y cálido del director canadiense Barry Avrich (Oscar Peterson: Black + White)."
+  }
+ },
+ {
+  "work_id": "w_R4NX606QEE0Q",
+  "campo": "xref.tmdb",
+  "valor": 1688799,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1688799"
+  }
+ },
+ {
+  "work_id": "w_R4NX606QEE0Q",
+  "campo": "xref.letterboxd",
+  "valor": "darlene-love-i-know-where-ive-been",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "darlene-love-i-know-where-ive-been"
+  }
  }
 ]

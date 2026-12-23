@@ -12,8 +12,8 @@
   "regla": "tmdb-manda"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "tmdb:1688910",
+  "regla": "tmdb-manda"
  },
  "sinopsis.es": {
   "fuente": "humano",

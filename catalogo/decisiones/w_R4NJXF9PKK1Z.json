@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "directores",
+  "valor": [
+   "David Turpin"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "David Turpin"
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "paises",
+  "valor": [
+   "IE",
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irlanda, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "sinopsis.es",
+  "valor": "Un viaje inquietante por el Londres de los años ochenta. El hipnótico debut de David Turpin convierte la búsqueda de un amigo desaparecido en una historia inolvidable sobre el amor, la pérdida y el legado gay.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un viaje inquietante por el Londres de los años ochenta. El hipnótico debut de David Turpin convierte la búsqueda de un amigo desaparecido en una historia inolvidable sobre el amor, la pérdida y el legado gay."
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "sinopsis.en",
+  "valor": "A haunting journey set in 1980s London, David Turpin’s mesmerizing debut transforms one young man’s search for a missing friend into an unforgettable story of love, loss, and gay legacy.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A haunting journey set in 1980s London, David Turpin’s mesmerizing debut transforms one young man’s search for a missing friend into an unforgettable story of love, loss, and gay legacy."
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "xref.tmdb",
+  "valor": 1577319,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1577319"
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "xref.letterboxd",
+  "valor": "ancestors-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "ancestors-2026"
+  }
+ },
+ {
+  "work_id": "w_R4NJXF9PKK1Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/hN3hHgg1CuI9LUALE8ZpfIGfYLc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/hN3hHgg1CuI9LUALE8ZpfIGfYLc.jpg"
+  }
+ }
+]

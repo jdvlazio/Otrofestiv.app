@@ -1,0 +1,100 @@
+[
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "directores",
+  "valor": [
+   "Apichatpong Weerasethakul"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Apichatpong Weerasethakul"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "FR",
+   "DE",
+   "MX",
+   "TH"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia, Francia, Alemania, México, Tailandia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer en Medellín escucha un misterioso sonido que solo ella puede oír. Weerasethakul filma Colombia con su mirada poética, construyendo una meditación sobre la memoria y el tiempo.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Una mujer en Medellín escucha un misterioso sonido que solo ella puede oír. Weerasethakul filma Colombia con su mirada poética, construyendo una meditación sobre la memoria y el tiempo."
+  }
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "sinopsis.en",
+  "valor": "A woman in Medellín hears a mysterious sound that only she can perceive. Weerasethakul films Colombia with his poetic gaze, constructing a meditation on memory and time.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "A woman in Medellín hears a mysterious sound that only she can perceive. Weerasethakul films Colombia with his poetic gaze, constructing a meditation on memory and time."
+  }
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/uZ4GABzjCIiQNlYSgjXoaf6rpK5.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/uZ4GABzjCIiQNlYSgjXoaf6rpK5.jpg"
+  }
+ }
+]

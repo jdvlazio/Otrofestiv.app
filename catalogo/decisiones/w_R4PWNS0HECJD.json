@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "directores",
+  "valor": [
+   "Joshua Giuliano"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Joshua Giuliano"
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "sinopsis.es",
+  "valor": "Joshua Giuliano firma un debut audaz con un slasher lleno de suspenso que deja a la deriva a tres hermanos resentidos por un río rural, y en la mira de un asesino enmascarado.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Joshua Giuliano firma un debut audaz con un slasher lleno de suspenso que deja a la deriva a tres hermanos resentidos por un río rural, y en la mira de un asesino enmascarado."
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "sinopsis.en",
+  "valor": "Joshua Giuliano makes an audacious debut with a suspenseful slasher that sets three embittered siblings adrift along a rural waterway, and in the sights of a masked killer.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Joshua Giuliano makes an audacious debut with a suspenseful slasher that sets three embittered siblings adrift along a rural waterway, and in the sights of a masked killer."
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "xref.tmdb",
+  "valor": 1520592,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1520592"
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "xref.letterboxd",
+  "valor": "river-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "river-2026-1"
+  }
+ },
+ {
+  "work_id": "w_R4PWNS0HECJD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/d9jqItIaBvvtSWLKvd5oopEan2y.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/d9jqItIaBvvtSWLKvd5oopEan2y.jpg"
+  }
+ }
+]

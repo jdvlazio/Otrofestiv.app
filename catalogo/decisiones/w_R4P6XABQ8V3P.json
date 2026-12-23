@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "directores",
+  "valor": [
+   "Sharon Kleinberg"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sharon Kleinberg"
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "sinopsis.es",
+  "valor": "El sueño de paternidad de un taxista transgénero se hace realidad cuando queda embarazado, lo que le obliga a enfrentarse a sus propias ideas sobre la masculinidad mientras sobrelleva consecuencias sociales, morales y emocionales inesperadas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El sueño de paternidad de un taxista transgénero se hace realidad cuando queda embarazado, lo que le obliga a enfrentarse a sus propias ideas sobre la masculinidad mientras sobrelleva consecuencias sociales, morales y emocionales inesperadas."
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "sinopsis.en",
+  "valor": "A transgender taxi driver’s dream of fatherhood becomes a reality when he gets pregnant, forcing him to confront his own notions of masculinity while navigating unexpected social, moral, and emotional consequences.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A transgender taxi driver’s dream of fatherhood becomes a reality when he gets pregnant, forcing him to confront his own notions of masculinity while navigating unexpected social, moral, and emotional consequences."
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "xref.tmdb",
+  "valor": 1651231,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1651231"
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "xref.letterboxd",
+  "valor": "i-am-mario",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "i-am-mario"
+  }
+ },
+ {
+  "work_id": "w_R4P6XABQ8V3P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gjeWXZ2O7aD9xoKilncp6K8DmkT.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/gjeWXZ2O7aD9xoKilncp6K8DmkT.jpg"
+  }
+ }
+]

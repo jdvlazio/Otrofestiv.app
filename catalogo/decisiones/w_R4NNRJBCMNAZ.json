@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Boyd Holbrook (The Bikeriders), Hiam Abbass (TIFF ’25’s Palestine 36), and Oscar winner Kenneth Branagh star in Oscar-nominated writer-director Reed Van Dyk’s searing story of trauma and forgiveness following a horrifying event during the Iraq War."
   }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "directores",
+  "valor": [
+   "Reed Van Dyk"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reed Van Dyk"
+  }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "sinopsis.es",
+  "valor": "Boyd Holbrook (The Bikeriders), Hiam Abbass (Palestine 36) y el ganador del Oscar Kenneth Branagh protagonizan esta historia abrasadora de trauma y perdón, escrita y dirigida por Reed Van Dyk, nominado al Oscar, a raíz de un hecho atroz durante la guerra de Irak.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Boyd Holbrook (The Bikeriders), Hiam Abbass (Palestine 36) y el ganador del Oscar Kenneth Branagh protagonizan esta historia abrasadora de trauma y perdón, escrita y dirigida por Reed Van Dyk, nominado al Oscar, a raíz de un hecho atroz durante la guerra de Irak."
+  }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "xref.tmdb",
+  "valor": 1484085,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1484085"
+  }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "xref.letterboxd",
+  "valor": "atonement-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "atonement-2026-1"
+  }
+ },
+ {
+  "work_id": "w_R4NNRJBCMNAZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/sJTPu1afH0jSfrSrGl8b0gt7vf0.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/sJTPu1afH0jSfrSrGl8b0gt7vf0.jpg"
+  }
  }
 ]
