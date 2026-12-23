@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4QPXDN5M7Y3",
+  "campo": "directores",
+  "valor": [
+   "Daniela Ferrucho",
+   "Goz"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Daniela Ferrucho, Goz"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDN5M7Y3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

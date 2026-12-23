@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "directores",
+  "valor": [
+   "Sofía Flores Pinto"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Sofía Flores Pinto"
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "generos",
+  "valor": [
+   "Familia"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Familia"
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "sinopsis.es",
+  "valor": "Una adolescente vive un primer amor que se enfrenta al control y la hostilidad de su madre.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una adolescente vive un primer amor que se enfrenta al control y la hostilidad de su madre."
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "sinopsis.en",
+  "valor": "In a lively neighborhood of Santiago, Chile, a lonely seventeen-year-old girl lives with her controlling mother, who knows that Isidora is secretly dating a girl but never speaks about it. During the hot summer days, although she never voices her discomfort, Isidora's mother still restrains the girls' timid attempts to see each other in private. Amid the streets of their neighborhood, Isidora decides not to oppose her mother, to seek refuge in her, and give up her first love.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "In a lively neighborhood of Santiago, Chile, a lonely seventeen-year-old girl lives with her controlling mother, who knows that Isidora is secretly dating a girl but never speaks about it. During the hot summer days, although she never voices her discomfort, Isidora's mother still restrains the girls' timid attempts to see each other in private. Amid the streets of their neighborhood, Isidora decides not to oppose her mother, to seek refuge in her, and give up her first love."
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "xref.tmdb",
+  "valor": 1491904,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1491904"
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "xref.letterboxd",
+  "valor": "juice-powder",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "juice-powder"
+  }
+ },
+ {
+  "work_id": "w_4RPR3JSZDKDA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/jugo-en-polvo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/jugo-en-polvo.jpg"
+  }
+ }
+]

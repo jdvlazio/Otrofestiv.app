@@ -75,5 +75,59 @@
    "aff-2026": "A park ranger convinces her community to expel a group of intruders from their nature reserve, only to trigger a far greater threat.",
    "jardin-2026": "While most of the inhabitants of Monte Virgen struggle to collect their coffee, the forest ranger Julia discovers that a group of illegal loggers is destroying the reserve. Determined to stop them, she looks for the support of a fearful and indifferent community that will soon turn its back on her. Alone on her quest, she will gradually lose the things she loves most except one thing: her dignity."
   }
+ },
+ {
+  "work_id": "w_R4DH1YW9PZS1",
+  "campo": "directores",
+  "valor": [
+   "Pablo Pérez Lombardini"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Pablo Pérez Lombardini",
+   "jardin-2026": "Pablo Pérez Lombardini"
+  }
+ },
+ {
+  "work_id": "w_R4DH1YW9PZS1",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025",
+   "jardin-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DH1YW9PZS1",
+  "campo": "xref.tmdb",
+  "valor": 1537613,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1537613",
+   "jardin-2026": "1537613"
+  }
+ },
+ {
+  "work_id": "w_R4DH1YW9PZS1",
+  "campo": "xref.letterboxd",
+  "valor": "the-reserve-2025",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "the-reserve-2025",
+   "jardin-2026": "the-reserve-2025"
+  }
  }
 ]

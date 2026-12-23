@@ -1,0 +1,74 @@
+[
+ {
+  "work_id": "w_R4K2J11F78M6",
+  "campo": "directores",
+  "valor": [
+   "Flora Rodríguez"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Flora Rodríguez",
+   "popayan-2026": "Flora Rodríguez"
+  }
+ },
+ {
+  "work_id": "w_R4K2J11F78M6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2026",
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4K2J11F78M6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K2J11F78M6",
+  "campo": "sinopsis.es",
+  "valor": "En Medellín, el río Aburrá fluye encajonado entre autopistas y concreto, ignorado por la ciudad que creció sobre su cuerpo. Ofelia lo busca. Camina sus orillas, intenta tocarlo, es expulsada. En ese trayecto -entre el deseo de acercarse y la imposibilidad de hacerlo- emergen los fantasmas del agua: los gallinazos que alguna vez sobrevolaron sus riberas, los cuerpos que el río ha guardado en silencio, las memorias de quienes lavaban ropa y navegaban en balsas donde hoy pasa el tráfico.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "En Medellín, el río Aburrá fluye encajonado entre autopistas y concreto, ignorado por la ciudad que creció sobre su cuerpo. Ofelia lo busca. Camina sus orillas, intenta tocarlo, es expulsada. En ese trayecto -entre el deseo de acercarse y la imposibilidad de hacerlo- emergen los fantasmas del agua: los gallinazos que alguna vez sobrevolaron sus riberas, los cuerpos que el río ha guardado en silencio, las memorias de quienes lavaban ropa y navegaban en balsas donde hoy pasa el tráfico.",
+   "popayan-2026": "En Medellín, el río Aburrá fluye encajonado entre autopistas y concreto, ignorado por la ciudad que creció sobre su cuerpo. Ofelia lo busca. Camina sus orillas, intenta tocarlo, es expulsada. En ese trayecto -entre el deseo de acercarse y la imposibilidad de hacerlo- emergen los fantasmas del agua: los gallinazos que alguna vez sobrevolaron sus riberas, los cuerpos que el río ha guardado en silencio, las memorias de quienes lavaban ropa y navegaban en balsas donde hoy pasa el tráfico."
+  }
+ },
+ {
+  "work_id": "w_R4K2J11F78M6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/la-rebelion-de-un-fantasma.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/popayan-2026/la-rebelion-de-un-fantasma.jpg",
+   "popayan-2026": "/assets/popayan-2026/la-rebelion-de-un-fantasma.jpg"
+  }
+ }
+]

@@ -7,5 +7,118 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/notes-on-an-exile/"
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Castro"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Gustavo Castro",
+   "villadeleyvaiff-2026": "Gustavo Castro"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025",
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Brasil",
+   "villadeleyvaiff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "villadeleyvaiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "sinopsis.es",
+  "valor": "Las filmaciones del encuentro con una familia brasileño-palestina en Cisjordania de 2018 son revisitadas después del 7 de octubre de 2023. Lo que iba a ser una película sobre las posibilidades de coexistencia en una tierra ocupada se transforma en una brutal reflexión sobre la colonización, el apartheid, el genocidio y la reciente proliferación de imágenes de guerra producidas por las propias víctimas de una masacre que se repite a lo largo del tiempo.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Las filmaciones del encuentro con una familia brasileño-palestina en Cisjordania de 2018 son revisitadas después del 7 de octubre de 2023. Lo que iba a ser una película sobre las posibilidades de coexistencia en una tierra ocupada se transforma en una brutal reflexión sobre la colonización, el apartheid, el genocidio y la reciente proliferación de imágenes de guerra producidas por las propias víctimas de una masacre que se repite a lo largo del tiempo.",
+   "villadeleyvaiff-2026": "Las filmaciones del encuentro con una familia brasileño-palestina en Cisjordania de 2018 son revisitadas después del 7 de octubre de 2023. Lo que iba a ser una película sobre las posibilidades de coexistencia en una tierra ocupada se transforma en una brutal reflexión sobre la colonización, el apartheid, el genocidio y la reciente proliferación de imágenes de guerra producidas por las propias víctimas de una masacre que se repite a lo largo del tiempo."
+  }
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "sinopsis.en",
+  "valor": "Footage from a 2018 encounter with a Palestinian-Brazilian family in the West Bank is revisited after October 7, 2023. What was meant to be a film about the possibilities of coexistence in an occupied land becomes a reflection on colonization, apartheid, genocide, and the recent proliferation of war imagery produced by the very victims of a massacre that repeats itself throughout history.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Footage from a 2018 encounter with a Palestinian-Brazilian family in the West Bank is revisited after October 7, 2023. What was meant to be a film about the possibilities of coexistence in an occupied land becomes a reflection on colonization, apartheid, genocide, and the recent proliferation of war imagery produced by the very victims of a massacre that repeats itself throughout history.",
+   "villadeleyvaiff-2026": "Footage from a 2018 encounter with a Palestinian-Brazilian family in the West Bank is revisited after October 7, 2023. What was meant to be a film about the possibilities of coexistence in an occupied land becomes a reflection on colonization, apartheid, genocide, and the recent proliferation of war imagery produced by the very victims of a massacre that repeats itself throughout history."
+  }
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "xref.letterboxd",
+  "valor": "notes-on-an-exile",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "notes-on-an-exile",
+   "villadeleyvaiff-2026": "notes-on-an-exile"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW3511SF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/notas-sobre-un-destierro.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/notas-sobre-un-destierro.jpg",
+   "villadeleyvaiff-2026": "/assets/ficdeh/notas-sobre-un-destierro.jpg"
+  }
  }
 ]

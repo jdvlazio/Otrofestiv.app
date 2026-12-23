@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "directores",
+  "valor": [
+   "Yuriyan Retriever"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Yuriyan Retriever"
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "sinopsis.es",
+  "valor": "Después de que el fantasma Mag Mag mata a su ser querido, la protagonista, Sanae, jura vengarse. Sin embargo, pronto descubre la verdadera identidad de la persona de la que realmente debe buscar venganza.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Después de que el fantasma Mag Mag mata a su ser querido, la protagonista, Sanae, jura vengarse. Sin embargo, pronto descubre la verdadera identidad de la persona de la que realmente debe buscar venganza."
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "sinopsis.en",
+  "valor": "The revenge story of a woman whose partner is murdered by a ghost, and who will soon discover the true identity of the one she must avenge.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "The revenge story of a woman whose partner is murdered by a ghost, and who will soon discover the true identity of the one she must avenge."
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "xref.tmdb",
+  "valor": 1536720,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1536720"
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "xref.letterboxd",
+  "valor": "mag-mag",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "mag-mag"
+  }
+ },
+ {
+  "work_id": "w_R4GQP2WDPWGB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/mag-mag.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/mag-mag.jpg"
+  }
+ }
+]

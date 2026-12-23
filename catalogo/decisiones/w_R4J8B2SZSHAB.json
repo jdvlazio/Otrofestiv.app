@@ -1,0 +1,44 @@
+[
+ {
+  "work_id": "w_R4J8B2SZSHAB",
+  "campo": "directores",
+  "valor": [
+   "Maria Jaramillo Ramírez"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Maria Jaramillo Ramírez"
+  }
+ },
+ {
+  "work_id": "w_R4J8B2SZSHAB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J8B2SZSHAB",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Animación"
+  }
+ }
+]

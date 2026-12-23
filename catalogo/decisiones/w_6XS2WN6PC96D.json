@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "directores",
+  "valor": [
+   "Igor Vasco"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Igor Vasco"
+  }
+ },
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "sinopsis.es",
+  "valor": "En su último día de trabajo como empleada doméstica, la joven Kumani presencia cosas extrañas en la casa de sus patrones. No sabe que su propio destino podría estar en peligro.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "En su último día de trabajo como empleada doméstica, la joven Kumani presencia cosas extrañas en la casa de sus patrones. No sabe que su propio destino podría estar en peligro."
+  }
+ },
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "xref.tmdb",
+  "valor": 1406890,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1406890"
+  }
+ },
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "xref.letterboxd",
+  "valor": "esta-noite-minha-alma-partira",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "esta-noite-minha-alma-partira"
+  }
+ },
+ {
+  "work_id": "w_6XS2WN6PC96D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/esta-noite-minha-alma-partira.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/esta-noite-minha-alma-partira.jpg"
+  }
+ }
+]

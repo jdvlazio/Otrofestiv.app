@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS2W1QB0T67",
+  "campo": "directores",
+  "valor": [
+   "Rodolfo Palomino Cassiani"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Rodolfo Palomino Cassiani"
+  }
+ },
+ {
+  "work_id": "w_6XS2W1QB0T67",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

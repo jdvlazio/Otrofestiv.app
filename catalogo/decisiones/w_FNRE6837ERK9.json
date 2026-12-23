@@ -1,0 +1,68 @@
+[
+ {
+  "work_id": "w_FNRE6837ERK9",
+  "campo": "directores",
+  "valor": [
+   "Cecilia Traslaviña"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Cecilia Traslaviña"
+  }
+ },
+ {
+  "work_id": "w_FNRE6837ERK9",
+  "campo": "anio",
+  "valor": 2015,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2015"
+  }
+ },
+ {
+  "work_id": "w_FNRE6837ERK9",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FNRE6837ERK9",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FNRE6837ERK9",
+  "campo": "sinopsis.es",
+  "valor": "Mediante fragmentos visuales erráticos, manchas y texturas en constante transformación, se teje una reflexión íntima sobre el desarraigo, la pérdida del espacio propio y la imposibilidad de retornar al hogar de la infancia. La obra utiliza la animación analógica sobre soportes físicos para representar la memoria fragmentada y el peso emocional de los recuerdos que se difuminan con el tiempo.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Mediante fragmentos visuales erráticos, manchas y texturas en constante transformación, se teje una reflexión íntima sobre el desarraigo, la pérdida del espacio propio y la imposibilidad de retornar al hogar de la infancia. La obra utiliza la animación analógica sobre soportes físicos para representar la memoria fragmentada y el peso emocional de los recuerdos que se difuminan con el tiempo."
+  }
+ }
+]

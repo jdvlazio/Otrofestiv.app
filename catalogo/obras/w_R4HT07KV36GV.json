@@ -3,13 +3,10 @@
  "titulo_original": "My Favourite Cake",
  "anio": 2024,
  "paises": [
-  "FR",
-  "DE",
-  "IR",
-  "SE"
+  "IR"
  ],
  "directores": [
-  "Maryam Moghaddam",
+  "Maryam Moghadam",
   "Behtash Sanaeeha"
  ],
  "sinopsis": {
@@ -21,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/my-favourite-cake.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1234591,

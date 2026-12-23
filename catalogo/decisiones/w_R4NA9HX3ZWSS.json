@@ -12,5 +12,97 @@
   "antes": {
    "qaff-2026": "En un edificio abandonado a las afueras de Durban, un grupo de hombres sin hogar construye una existencia frágil en medio de la violencia, la adicción y la constante amenaza de ser borrados. Sus vidas transcurren en ritmos de supervivencia, hermandad y memoria, hasta que la llegada de un equipo de cine promete visibilidad, pero empieza a desdibujar los límites entre la realidad y la representación. 17"
   }
+ },
+ {
+  "work_id": "w_R4NA9HX3ZWSS",
+  "campo": "directores",
+  "valor": [
+   "Michael James"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Michael James"
+  }
+ },
+ {
+  "work_id": "w_R4NA9HX3ZWSS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NA9HX3ZWSS",
+  "campo": "paises",
+  "valor": [
+   "ZA"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Sudáfrica"
+  }
+ },
+ {
+  "work_id": "w_R4NA9HX3ZWSS",
+  "campo": "sinopsis.en",
+  "valor": "In a derelict building on the outskirts of Durban, a group of homeless men carve out a fragile existence amid violence, addiction, and the constant threat of being erased.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "In a derelict building on the outskirts of Durban, a group of homeless men carve out a fragile existence amid violence, addiction, and the constant threat of being erased."
+  }
+ },
+ {
+  "work_id": "w_R4NA9HX3ZWSS",
+  "campo": "xref.tmdb",
+  "valor": 1742391,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742391"
+  }
+ },
+ {
+  "work_id": "w_R4NA9HX3ZWSS",
+  "campo": "xref.letterboxd",
+  "valor": "gods-work-2025",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "gods-work-2025"
+  }
+ },
+ {
+  "work_id": "w_R4NA9HX3ZWSS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gqLhJWfLO3AOAqs79HsDaXkDesU.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "https://image.tmdb.org/t/p/w500/gqLhJWfLO3AOAqs79HsDaXkDesU.jpg"
+  }
  }
 ]

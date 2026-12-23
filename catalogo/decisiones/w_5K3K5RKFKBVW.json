@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_5K3K5RKFKBVW",
+  "campo": "directores",
+  "valor": [
+   "Mónica Loza"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Mónica Loza"
+  }
+ },
+ {
+  "work_id": "w_5K3K5RKFKBVW",
+  "campo": "paises",
+  "valor": [
+   "MX",
+   "CU"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México, Cuba"
+  }
+ }
+]

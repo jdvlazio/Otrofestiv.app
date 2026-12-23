@@ -83,5 +83,52 @@
    "ficica-2026": "pawa",
    "leviza-2026": "⚠️ LB PENDIENTE"
   }
+ },
+ {
+  "work_id": "w_R4HCNBABG3FG",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2026",
+   "ficdeh-2026": "2026",
+   "ficica-2026": "2026",
+   "leviza-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HCNBABG3FG",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Colombia",
+   "ficdeh-2026": "Colombia",
+   "ficica-2026": "Colombia",
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HCNBABG3FG",
+  "campo": "sinopsis.en",
+  "valor": "On a quiet morning in a ranchería in La Guajira, Indira feeds the turkeys and hens. With the drought and the school year about to start, her grandmother Josefa sets out with her through the neighboring communities, hoping to sell Taata, the largest turkey, and buy school supplies and food.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "On a quiet morning in a ranchería in La Guajira, Indira feeds the turkeys and hens. With the drought and the school year about to start, her grandmother Josefa sets out with her through the neighboring communities, hoping to sell Taata, the largest turkey, and buy school supplies and food.",
+   "ficdeh-2026": "On a quiet morning in a ranchería in La Guajira, Indira feeds the turkeys and hens. With the drought and the school year about to start, her grandmother Josefa sets out with her through the neighboring communities, hoping to sell Taata, the largest turkey, and buy school supplies and food.",
+   "ficica-2026": "On a quiet morning in a ranchería in La Guajira, Indira feeds the turkeys and hens. With the drought and the school year about to start, her grandmother Josefa sets out with her through the neighboring communities, hoping to sell Taata, the largest turkey, and buy school supplies and food.",
+   "leviza-2026": "On a quiet morning in a ranchería in La Guajira, Indira feeds the turkeys and hens. With the drought and the school year about to start, her grandmother Josefa sets out with her through the neighboring communities, hoping to sell Taata, the largest turkey, and buy school supplies and food."
+  }
  }
 ]

@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Jenny David"
+  "Jenny David Piedrahita"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficcali-2026/el-ocaso-de-las-criaturas.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1216479,

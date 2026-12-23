@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "directores",
+  "valor": [
+   "Natalia Pájaro"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Natalia Pájaro"
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "sinopsis.es",
+  "valor": "Desdoblándome hace un símil entre el error y una enfermedad del trastorno del ánimo, entendiendo el concepto como algo aleatorio, inaprensible, disruptivo. En tres noches sin dormir, Henrietta experimenta una crisis psicótica en la que su yo se desliga de su cuerpo.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Desdoblándome hace un símil entre el error y una enfermedad del trastorno del ánimo, entendiendo el concepto como algo aleatorio, inaprensible, disruptivo. En tres noches sin dormir, Henrietta experimenta una crisis psicótica en la que su yo se desliga de su cuerpo."
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "sinopsis.en",
+  "valor": "In three sleepless nights, Henrietta experiences a psychotic crisis, in which her self becomes detached from her body. We do not speak of madness, but of a situation out of control. In three acts, the denial of self, the immobility of the body and the mind-body separation are addressed through visual metaphors. These sensations conclude in Henrietta's delirium: the outside and inside of her house are mixed, there are shadows that haunt her and she finally falls into a bottomless spiral.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "In three sleepless nights, Henrietta experiences a psychotic crisis, in which her self becomes detached from her body. We do not speak of madness, but of a situation out of control. In three acts, the denial of self, the immobility of the body and the mind-body separation are addressed through visual metaphors. These sensations conclude in Henrietta's delirium: the outside and inside of her house are mixed, there are shadows that haunt her and she finally falls into a bottomless spiral."
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "xref.tmdb",
+  "valor": 1480386,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1480386"
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "xref.letterboxd",
+  "valor": "unfolding-me",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "unfolding-me"
+  }
+ },
+ {
+  "work_id": "w_FYY5VQB4KG7S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/desdoblandome.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/desdoblandome.jpg"
+  }
+ }
+]

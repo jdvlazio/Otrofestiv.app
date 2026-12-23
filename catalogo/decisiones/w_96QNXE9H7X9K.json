@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_96QNXE9H7X9K",
+  "campo": "directores",
+  "valor": [
+   "Joachim Soudan",
+   "Maud Girault",
+   "Jérôme Zahno"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Joachim Soudan, Maud Girault, Jérôme Zahno"
+  }
+ },
+ {
+  "work_id": "w_96QNXE9H7X9K",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QNXE9H7X9K",
+  "campo": "paises",
+  "valor": [
+   "BE"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Bélgica"
+  }
+ },
+ {
+  "work_id": "w_96QNXE9H7X9K",
+  "campo": "sinopsis.es",
+  "valor": "En un futuro lejano, Bruselas es el último lugar habitable de la Tierra, gracias a sus lluvias constantes. La ciudad está inundada, y un cielo gris y denso forma una capa cada vez más opaca sobre ella. Transformada en una cuba y invadida por levaduras silvestres de cerveza, Bruselas comienza a fermentar. Ante esta nueva amenaza, se le pidió a una comisión de residentes seleccionados al azar que definiera una estrategia.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "En un futuro lejano, Bruselas es el último lugar habitable de la Tierra, gracias a sus lluvias constantes. La ciudad está inundada, y un cielo gris y denso forma una capa cada vez más opaca sobre ella. Transformada en una cuba y invadida por levaduras silvestres de cerveza, Bruselas comienza a fermentar. Ante esta nueva amenaza, se le pidió a una comisión de residentes seleccionados al azar que definiera una estrategia."
+  }
+ }
+]

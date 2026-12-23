@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4QPXDHWB8AB",
+  "campo": "directores",
+  "valor": [
+   "Rafaela Villa Botero",
+   "Ginger"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Rafaela Villa Botero, Ginger"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDHWB8AB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

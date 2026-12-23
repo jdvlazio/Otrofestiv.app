@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4NEB3VATFRH",
+  "campo": "directores",
+  "valor": [
+   "Juan Carlos Quindós",
+   "Liam Darg"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Juan Carlos Quindós, Liam Darg"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VATFRH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VATFRH",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VATFRH",
+  "campo": "sinopsis.es",
+  "valor": "Michael vive una ruptura amorosa como si fuera una final de tenis. Entre humor, emociones y puntos decisivos, la película convierte el amor y el desamor en un partido donde nadie quiere perder.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Michael vive una ruptura amorosa como si fuera una final de tenis. Entre humor, emociones y puntos decisivos, la película convierte el amor y el desamor en un partido donde nadie quiere perder."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VATFRH",
+  "campo": "sinopsis.en",
+  "valor": "Michael goes through a breakup as if it were a tennis final. Between humor, emotions and decisive points, the film turns love and heartbreak into a match nobody wants to lose.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Michael goes through a breakup as if it were a tennis final. Between humor, emotions and decisive points, the film turns love and heartbreak into a match nobody wants to lose."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VATFRH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/break.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/break.jpg"
+  }
+ }
+]

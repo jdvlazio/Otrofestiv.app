@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPRDNNXVKPF",
+  "campo": "directores",
+  "valor": [
+   "Jordi Castejón"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Jordi Castejón"
+  }
+ },
+ {
+  "work_id": "w_4RPRDNNXVKPF",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPRDNNXVKPF",
+  "campo": "sinopsis.es",
+  "valor": "Un viaje entre Barcelona y Madrid abre la posibilidad de un cambio personal.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un viaje entre Barcelona y Madrid abre la posibilidad de un cambio personal."
+  }
+ },
+ {
+  "work_id": "w_4RPRDNNXVKPF",
+  "campo": "sinopsis.en",
+  "valor": "The journey always has a beginning and an end. In this case, Diego will understand that the kilometers separating Barcelona from Madrid can change the trajectory of his trip.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "The journey always has a beginning and an end. In this case, Diego will understand that the kilometers separating Barcelona from Madrid can change the trajectory of his trip."
+  }
+ },
+ {
+  "work_id": "w_4RPRDNNXVKPF",
+  "campo": "xref.tmdb",
+  "valor": 1807024,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1807024"
+  }
+ },
+ {
+  "work_id": "w_4RPRDNNXVKPF",
+  "campo": "xref.letterboxd",
+  "valor": "621km",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "621km"
+  }
+ },
+ {
+  "work_id": "w_4RPRDNNXVKPF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/621km.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/621km.jpg"
+  }
+ }
+]

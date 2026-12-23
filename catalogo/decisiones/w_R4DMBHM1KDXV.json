@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "directores",
+  "valor": [
+   "Maxence Voiseux"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Maxence Voiseux"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "DE",
+   "CH"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Francia, Alemania, Suiza"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "sinopsis.es",
+  "valor": "En el norte de Francia, Gabin, el más joven de la familia JOURDEL, se ve destinado a hacerse cargo de la carnicería de su papá. Dividido entre la lealtad familiar y el deseo de liberarse, sus sueños están en otra parte: entrenar a una vaca de competencia, convertirse en criador de perros y salvar la granja de su madre de la ruina financiera. A lo largo de una década, GABIN nos sumerge en el mundo de este joven, siguiendo su evolución desde los 8 hasta los 18 años.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "En el norte de Francia, Gabin, el más joven de la familia JOURDEL, se ve destinado a hacerse cargo de la carnicería de su papá. Dividido entre la lealtad familiar y el deseo de liberarse, sus sueños están en otra parte: entrenar a una vaca de competencia, convertirse en criador de perros y salvar la granja de su madre de la ruina financiera. A lo largo de una década, GABIN nos sumerge en el mundo de este joven, siguiendo su evolución desde los 8 hasta los 18 años."
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "sinopsis.en",
+  "valor": "Gabin, the youngest child of the Jourdel family, is set to take over his father's butcher shop. Torn between family loyalty and a desire to break free, he has other dreams.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Gabin, the youngest child of the Jourdel family, is set to take over his father's butcher shop. Torn between family loyalty and a desire to break free, he has other dreams."
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "xref.tmdb",
+  "valor": 1312310,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1312310"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "xref.letterboxd",
+  "valor": "gabin",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "gabin"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHM1KDXV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/gabin.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/gabin.jpg"
+  }
+ }
+]

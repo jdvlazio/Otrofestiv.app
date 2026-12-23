@@ -7,5 +7,113 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-beauty-of-the-donkey/"
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "directores",
+  "valor": [
+   "Dea Gjinovci"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Dea Gjinovci"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "paises",
+  "valor": [
+   "CH",
+   "XK",
+   "US",
+   "FR"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Suiza, Kosovo, Estados Unidos, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "sinopsis.es",
+  "valor": "En una pequeña aldea kosovar, una cineasta ayuda a su padre exiliado a reconstruir su infancia con la ayuda de los habitantes del lugar, revelando recuerdos personales, historias familiares olvidadas y las huellas de un pasado borrado por la guerra.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "En una pequeña aldea kosovar, una cineasta ayuda a su padre exiliado a reconstruir su infancia con la ayuda de los habitantes del lugar, revelando recuerdos personales, historias familiares olvidadas y las huellas de un pasado borrado por la guerra."
+  }
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "sinopsis.en",
+  "valor": "After her father Asllan has lived in exile for sixty years, Dea returns with him to Makermal. This Kosovar village that was once his home was destroyed in the war, leaving only the stories of the survivors. Together with the remaining villagers, Swiss-Kosovar director Dea Gjinovci and her father embark on a search for traces of the past and are confronted with the collective scars of a community.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "After her father Asllan has lived in exile for sixty years, Dea returns with him to Makermal. This Kosovar village that was once his home was destroyed in the war, leaving only the stories of the survivors. Together with the remaining villagers, Swiss-Kosovar director Dea Gjinovci and her father embark on a search for traces of the past and are confronted with the collective scars of a community."
+  }
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "xref.letterboxd",
+  "valor": "the-beauty-of-the-donkey",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "the-beauty-of-the-donkey"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G686X6Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/the-beauty-of-the-donkey.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/the-beauty-of-the-donkey.jpg"
+  }
  }
 ]

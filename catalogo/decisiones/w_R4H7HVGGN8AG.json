@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4H7HVGGN8AG",
+  "campo": "directores",
+  "valor": [
+   "Juan Carlos Álvarez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Juan Carlos Álvarez"
+  }
+ },
+ {
+  "work_id": "w_R4H7HVGGN8AG",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H7HVGGN8AG",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4H7HVGGN8AG",
+  "campo": "sinopsis.es",
+  "valor": "Catherine es una periodista sorda que está perdida en el barrio madrileño de Carabanchel. No va a llegar a tiempo a entrevistar a un importante actor estadounidense. Desesperada, le pide ayuda a la Lore, una vecina del barrio que pasaba por allí. Juntas trazan un plan para poder encontrarse con este conocido personaje.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Catherine es una periodista sorda que está perdida en el barrio madrileño de Carabanchel. No va a llegar a tiempo a entrevistar a un importante actor estadounidense. Desesperada, le pide ayuda a la Lore, una vecina del barrio que pasaba por allí. Juntas trazan un plan para poder encontrarse con este conocido personaje."
+  }
+ },
+ {
+  "work_id": "w_R4H7HVGGN8AG",
+  "campo": "xref.tmdb",
+  "valor": 1794009,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1794009"
+  }
+ },
+ {
+  "work_id": "w_R4H7HVGGN8AG",
+  "campo": "xref.letterboxd",
+  "valor": "donde-esta-richard",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "donde-esta-richard"
+  }
+ },
+ {
+  "work_id": "w_R4H7HVGGN8AG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/donde-esta-richard.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/donde-esta-richard.jpg"
+  }
+ }
+]

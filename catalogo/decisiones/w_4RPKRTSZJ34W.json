@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "directores",
+  "valor": [
+   "Sergio Checa"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Sergio Checa"
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "sinopsis.es",
+  "valor": "Dos estudiantes sufren acoso homófobo por su relación y afrontan la hostilidad de su entorno escolar.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Dos estudiantes sufren acoso homófobo por su relación y afrontan la hostilidad de su entorno escolar."
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "sinopsis.en",
+  "valor": "Dafne and Clara are two classmates who endure harassment at school because of their sexual orientation. Clara tries to stand up to her classmates' homophobic remarks by treating her relationship with Dafne as something completely normal.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Dafne and Clara are two classmates who endure harassment at school because of their sexual orientation. Clara tries to stand up to her classmates' homophobic remarks by treating her relationship with Dafne as something completely normal."
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "xref.tmdb",
+  "valor": 1706164,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1706164"
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "xref.letterboxd",
+  "valor": "dafne-y-pol",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "dafne-y-pol"
+  }
+ },
+ {
+  "work_id": "w_4RPKRTSZJ34W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/dafne-y-pol.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/dafne-y-pol.jpg"
+  }
+ }
+]

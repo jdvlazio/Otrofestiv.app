@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPVWJK05CBX",
+  "campo": "directores",
+  "valor": [
+   "Cecilia Gaspà Giribets"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Cecilia Gaspà Giribets"
+  }
+ },
+ {
+  "work_id": "w_4RPVWJK05CBX",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPVWJK05CBX",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer realiza un trabajo físico e invisible mientras carga con responsabilidades de cuidado.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una mujer realiza un trabajo físico e invisible mientras carga con responsabilidades de cuidado."
+  }
+ },
+ {
+  "work_id": "w_4RPVWJK05CBX",
+  "campo": "sinopsis.en",
+  "valor": "A woman does physical, invisible work while carrying the weight of caregiving responsibilities.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A woman does physical, invisible work while carrying the weight of caregiving responsibilities."
+  }
+ },
+ {
+  "work_id": "w_4RPVWJK05CBX",
+  "campo": "xref.tmdb",
+  "valor": 1812514,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812514"
+  }
+ },
+ {
+  "work_id": "w_4RPVWJK05CBX",
+  "campo": "xref.letterboxd",
+  "valor": "de-aquellos-polvos",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "de-aquellos-polvos"
+  }
+ },
+ {
+  "work_id": "w_4RPVWJK05CBX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/de-aquellos-polvos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/de-aquellos-polvos.jpg"
+  }
+ }
+]

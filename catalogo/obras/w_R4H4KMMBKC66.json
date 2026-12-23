@@ -3,8 +3,7 @@
  "titulo_original": "En construcción",
  "anio": 2001,
  "paises": [
-  "ES",
-  "FR"
+  "ES"
  ],
  "directores": [
   "José Luis Guerín"
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficcali-2026/en-construccion.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 148353,

@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Alonso Arias"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Gustavo Alonso Arias"
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "sinopsis.es",
+  "valor": "Fanny, una líder afrocolombiana, convierte la Mojugba —un ritual yoruba de invocación a los ancestros— en un acto de resistencia. En un país que intenta borrar su historia, ella enseña que recordar es revolucionario. Un documental sobre la espiritualidad como arma de lucha.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Fanny, una líder afrocolombiana, convierte la Mojugba —un ritual yoruba de invocación a los ancestros— en un acto de resistencia. En un país que intenta borrar su historia, ella enseña que recordar es revolucionario. Un documental sobre la espiritualidad como arma de lucha."
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "sinopsis.en",
+  "valor": "Fanny, an Afro-Colombian leader, turns the Mojugba, a Yoruba ritual of ancestral invocation, into an act of resistance. In a country that tries to erase its history, she teaches that remembering is revolutionary.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Fanny, an Afro-Colombian leader, turns the Mojugba, a Yoruba ritual of ancestral invocation, into an act of resistance. In a country that tries to erase its history, she teaches that remembering is revolutionary."
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "xref.tmdb",
+  "valor": 1742321,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742321"
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "xref.letterboxd",
+  "valor": "mojugba",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "mojugba"
+  }
+ },
+ {
+  "work_id": "w_R4NB0E0SZ178",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/mojugba.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/mojugba.jpg"
+  }
+ }
+]

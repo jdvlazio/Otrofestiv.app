@@ -3,8 +3,7 @@
  "titulo_original": "Quem se move (Quien se mueve)",
  "anio": 2025,
  "paises": [
-  "BR",
-  "PT"
+  "BR"
  ],
  "directores": [
   "Stephanie Ricci"
@@ -22,7 +21,8 @@
  },
  "afiche": {
   "archivo": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1400371,

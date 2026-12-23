@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4J92TT0YDDB",
+  "campo": "directores",
+  "valor": [
+   "Hernani Rodríguez"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Hernani Rodríguez"
+  }
+ },
+ {
+  "work_id": "w_R4J92TT0YDDB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J92TT0YDDB",
+  "campo": "paises",
+  "valor": [
+   "VE"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Venezuela"
+  }
+ },
+ {
+  "work_id": "w_R4J92TT0YDDB",
+  "campo": "sinopsis.es",
+  "valor": "En el corazón de Yaracuy, la danta transita una delgada línea entre lo sagrado y lo invisible. Cautivo utiliza la docu-ficción para contrastar la visión mística de este animal con la cruda realidad de su declive. Mediante una puesta en escena que combina la interpretación actoral con el rigor del documental de naturaleza, el cortometraje indaga en las causas de su desplazamiento y la erosión de los mitos que alguna vez la protegieron. Una reflexión urgente sobre el patrimonio natural venezolano y la supervivencia en tiempos de antropoceno.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "En el corazón de Yaracuy, la danta transita una delgada línea entre lo sagrado y lo invisible. Cautivo utiliza la docu-ficción para contrastar la visión mística de este animal con la cruda realidad de su declive. Mediante una puesta en escena que combina la interpretación actoral con el rigor del documental de naturaleza, el cortometraje indaga en las causas de su desplazamiento y la erosión de los mitos que alguna vez la protegieron. Una reflexión urgente sobre el patrimonio natural venezolano y la supervivencia en tiempos de antropoceno."
+  }
+ },
+ {
+  "work_id": "w_R4J92TT0YDDB",
+  "campo": "xref.tmdb",
+  "valor": 1796543,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796543"
+  }
+ },
+ {
+  "work_id": "w_R4J92TT0YDDB",
+  "campo": "xref.letterboxd",
+  "valor": "cautivo-2025",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "cautivo-2025"
+  }
+ },
+ {
+  "work_id": "w_R4J92TT0YDDB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/cautivo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/cautivo.jpg"
+  }
+ }
+]

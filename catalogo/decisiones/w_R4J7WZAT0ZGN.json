@@ -23,5 +23,84 @@
   "antes": {
    "ficmontanas-2026": "In harmony with nature, the women artisans of the Jequitinhonha valley turn clay into ceramics that reflect the identity of the landscape where they were born. With this ancestral knowledge they shape their own destiny, turning earth into art, autonomy and dignity for future generations of women."
   }
+ },
+ {
+  "work_id": "w_R4J7WZAT0ZGN",
+  "campo": "directores",
+  "valor": [
+   "Guilherme Bacalhao"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Guilherme Bacalhao"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZAT0ZGN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZAT0ZGN",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZAT0ZGN",
+  "campo": "xref.tmdb",
+  "valor": 1709884,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1709884"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZAT0ZGN",
+  "campo": "xref.letterboxd",
+  "valor": "ceramica-ancestral",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "ceramica-ancestral"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZAT0ZGN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/tmdb-1709884.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/tmdb-1709884.jpg"
+  }
  }
 ]

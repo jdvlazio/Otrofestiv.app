@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/how-deep-is-your-love-2025/"
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "directores",
+  "valor": [
+   "Eleanor Mortimer"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Eleanor Mortimer"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "sinopsis.es",
+  "valor": "En las profundidades oscuras del océano, adonde pocos de nosotros llegaremos jamás, criaturas bellas y extrañas prosperan en un mundo oculto. Mientras crece la amenaza de la minería submarina, un grupo de biólogos marinos corre contra el tiempo para descubrir qué hay realmente debajo de las olas.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "En las profundidades oscuras del océano, adonde pocos de nosotros llegaremos jamás, criaturas bellas y extrañas prosperan en un mundo oculto. Mientras crece la amenaza de la minería submarina, un grupo de biólogos marinos corre contra el tiempo para descubrir qué hay realmente debajo de las olas."
+  }
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "sinopsis.en",
+  "valor": "In the dark depths of the ocean, where few of us will ever venture, beautiful and strange creatures thrive in a hidden world. As the threat of deep-sea mining looms, a group of marine biologists races to discover what truly lies beneath the waves.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "In the dark depths of the ocean, where few of us will ever venture, beautiful and strange creatures thrive in a hidden world. As the threat of deep-sea mining looms, a group of marine biologists races to discover what truly lies beneath the waves."
+  }
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "xref.letterboxd",
+  "valor": "how-deep-is-your-love-2025",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "how-deep-is-your-love-2025"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDFCG7KT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/how-deep-is-your-love.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/how-deep-is-your-love.jpg"
+  }
  }
 ]

@@ -11,5 +11,109 @@
   "antes": {
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "directores",
+  "valor": [
+   "Joaquín León"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Joaquín León"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "sinopsis.es",
+  "valor": "Álvaro es un chico que no encaja en su vida. Ni le interesa estudiar ni trabajar en la granja. Durante una emotiva procesión de la Virgen María en su pueblo, llora sangre, lo que lleva a la gente a ofrecerle grandes cantidades de dinero.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Álvaro es un chico que no encaja en su vida. Ni le interesa estudiar ni trabajar en la granja. Durante una emotiva procesión de la Virgen María en su pueblo, llora sangre, lo que lleva a la gente a ofrecerle grandes cantidades de dinero."
+  }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "sinopsis.en",
+  "valor": "Alvaro is a boy living with his mother in the countryside. One day, he discovers that his blood is extraordinary. This rather unusual discovery, aside from some immediate benefits, doesn’t seem to be important to Alvaro, who is more focused on understanding what life is all about. This witty and colorful comedy mocks beliefs and superstitions, acknowledging how miraculous it is to make it through adolescence.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Alvaro is a boy living with his mother in the countryside. One day, he discovers that his blood is extraordinary. This rather unusual discovery, aside from some immediate benefits, doesn’t seem to be important to Alvaro, who is more focused on understanding what life is all about. This witty and colorful comedy mocks beliefs and superstitions, acknowledging how miraculous it is to make it through adolescence."
+  }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "xref.tmdb",
+  "valor": 1364538,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1364538"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "xref.letterboxd",
+  "valor": "the-blood-2025",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "the-blood-2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QHNZ1YPP3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/la-sangre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/la-sangre.jpg"
+  }
  }
 ]

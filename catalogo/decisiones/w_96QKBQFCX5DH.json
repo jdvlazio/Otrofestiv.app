@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "directores",
+  "valor": [
+   "Koji Yamamura"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Koji Yamamura"
+  }
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "sinopsis.en",
+  "valor": "A scene inspired by the Seto Inland Sea is depicted in the style of a sumi-e painting, set to a violin version of the koto piece \"HARU NO UMI (The Spring Sea)\" by Japanese koto player and composer Miyagi Michio in 1929.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "A scene inspired by the Seto Inland Sea is depicted in the style of a sumi-e painting, set to a violin version of the koto piece \"HARU NO UMI (The Spring Sea)\" by Japanese koto player and composer Miyagi Michio in 1929."
+  }
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "xref.tmdb",
+  "valor": 1663119,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1663119"
+  }
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "xref.letterboxd",
+  "valor": "the-spring-sea",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "the-spring-sea"
+  }
+ },
+ {
+  "work_id": "w_96QKBQFCX5DH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/the-spring-sea.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/the-spring-sea.jpg"
+  }
  }
 ]

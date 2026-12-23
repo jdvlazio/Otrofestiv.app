@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_ZJ3QGSRCTY20",
+  "campo": "directores",
+  "valor": [
+   "Juan David Cardona Arboleda"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Juan David Cardona Arboleda"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QGSRCTY20",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QGSRCTY20",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3QGSRCTY20",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Experimental"
+  }
+ }
+]

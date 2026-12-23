@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "directores",
+  "valor": [
+   "Cao Hamburger"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Cao Hamburger"
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "anio",
+  "valor": 2006,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2006"
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "sinopsis.es",
+  "valor": "Brasil, 1970. El país está sometido a una dictadura militar desde 1964; mientras tanto, en México, la selección brasileña de fútbol trata de ganar su tercera Copa del Mundo. Mauro, un niño de 12 años, cuyos padres deben irse de \"vacaciones\", como tantos otros izquierdistas, queda al cuidado de un abuelo, en Sao Paulo, pero él sólo sueña con que Pelé y compañía consigan el preciado título.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Brasil, 1970. El país está sometido a una dictadura militar desde 1964; mientras tanto, en México, la selección brasileña de fútbol trata de ganar su tercera Copa del Mundo. Mauro, un niño de 12 años, cuyos padres deben irse de \"vacaciones\", como tantos otros izquierdistas, queda al cuidado de un abuelo, en Sao Paulo, pero él sólo sueña con que Pelé y compañía consigan el preciado título."
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "sinopsis.en",
+  "valor": "A boy is left alone in a Jewish neighborhood in the year of 1970, where both world cup and dictatorship happen in Brazil.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "A boy is left alone in a Jewish neighborhood in the year of 1970, where both world cup and dictatorship happen in Brazil."
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "xref.tmdb",
+  "valor": 14421,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "14421"
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "xref.letterboxd",
+  "valor": "the-year-my-parents-went-on-vacation",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "the-year-my-parents-went-on-vacation"
+  }
+ },
+ {
+  "work_id": "w_R4K3AV1K8CVN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/el-ano-en-que-mis-padres-salieron-de-vacaciones.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/el-ano-en-que-mis-padres-salieron-de-vacaciones.jpg"
+  }
+ }
+]

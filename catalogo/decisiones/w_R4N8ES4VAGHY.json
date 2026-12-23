@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "directores",
+  "valor": [
+   "Badewa Adeseye Ajibade"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Badewa Adeseye Ajibade"
+  }
+ },
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "paises",
+  "valor": [
+   "NG"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Nigeria"
+  }
+ },
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "sinopsis.es",
+  "valor": "Desafío, fortaleza, valentía, amor y pérdida: estos son el corazón de la historia de Amelia. Más que un simple relato sobre nuestra protagonista, está narrado de manera única a través de su perspectiva. Como mujer nigeriana casada que vive en una relativa pobreza en el año 2002, desesperada por tener un hijo con su esposo queer, la visión de Amelia sobre la homosexualidad, el trauma y su lucha inquebrantable por lo que ama la hacen inequívocamente singular frente a los demás en su comunidad.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Desafío, fortaleza, valentía, amor y pérdida: estos son el corazón de la historia de Amelia. Más que un simple relato sobre nuestra protagonista, está narrado de manera única a través de su perspectiva. Como mujer nigeriana casada que vive en una relativa pobreza en el año 2002, desesperada por tener un hijo con su esposo queer, la visión de Amelia sobre la homosexualidad, el trauma y su lucha inquebrantable por lo que ama la hacen inequívocamente singular frente a los demás en su comunidad."
+  }
+ },
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "sinopsis.en",
+  "valor": "Defiance, strength, bravery, love, and loss—these are the hearts of a woman who refuses to be broken.",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Defiance, strength, bravery, love, and loss—these are the hearts of a woman who refuses to be broken."
+  }
+ },
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "xref.tmdb",
+  "valor": 1742383,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "1742383"
+  }
+ },
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "xref.letterboxd",
+  "valor": "amelia-2025",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "amelia-2025"
+  }
+ },
+ {
+  "work_id": "w_R4N8ES4VAGHY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/amelia.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/amelia.jpg"
+  }
+ }
+]

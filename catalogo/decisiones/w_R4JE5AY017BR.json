@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4JE5AY017BR",
+  "campo": "directores",
+  "valor": [
+   "Juan Esteban Cabrera Estupiñan"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Juan Esteban Cabrera Estupiñan"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AY017BR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AY017BR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AY017BR",
+  "campo": "sinopsis.es",
+  "valor": "Semblanza de Laureano Inampues Cuatín, líder del Pueblo Pasto inmolado.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Semblanza de Laureano Inampues Cuatín, líder del Pueblo Pasto inmolado."
+  }
+ },
+ {
+  "work_id": "w_R4JE5AY017BR",
+  "campo": "xref.tmdb",
+  "valor": 1796539,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796539"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AY017BR",
+  "campo": "xref.letterboxd",
+  "valor": "laureano",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "laureano"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AY017BR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/laureano.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/laureano.jpg"
+  }
+ }
+]

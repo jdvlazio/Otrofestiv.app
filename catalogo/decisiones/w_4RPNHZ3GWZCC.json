@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "directores",
+  "valor": [
+   "Jose Barbado"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Jose Barbado"
+  }
+ },
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "sinopsis.es",
+  "valor": "Una persona que busca pareja confronta sus propios fantasmas tras sufrir ghosting.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una persona que busca pareja confronta sus propios fantasmas tras sufrir ghosting."
+  }
+ },
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "sinopsis.en",
+  "valor": "A person looking for a partner confronts their own ghosts after being ghosted.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A person looking for a partner confronts their own ghosts after being ghosted."
+  }
+ },
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "xref.tmdb",
+  "valor": 1812218,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812218"
+  }
+ },
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "xref.letterboxd",
+  "valor": "verdulera",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "verdulera"
+  }
+ },
+ {
+  "work_id": "w_4RPNHZ3GWZCC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/verdulera.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/verdulera.jpg"
+  }
+ }
+]

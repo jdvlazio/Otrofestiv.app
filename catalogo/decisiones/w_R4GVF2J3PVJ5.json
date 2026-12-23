@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "directores",
+  "valor": [
+   "Hayao Miyazaki"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Hayao Miyazaki"
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "anio",
+  "valor": 1988,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1988"
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "sinopsis.es",
+  "valor": "En los años cincuenta, una familia japonesa se traslada al campo. Las dos hijas, Satsuki y Mei, entablan amistad con Totoro, un espíritu del bosque. El padre es un profesor universitario que estimula la imaginación de sus hijas relatándoles fábulas e historias mágicas sobre duendes, fantasmas y espíritus protectores de los hogares, mientras la madre se encuentra enferma en el hospital.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En los años cincuenta, una familia japonesa se traslada al campo. Las dos hijas, Satsuki y Mei, entablan amistad con Totoro, un espíritu del bosque. El padre es un profesor universitario que estimula la imaginación de sus hijas relatándoles fábulas e historias mágicas sobre duendes, fantasmas y espíritus protectores de los hogares, mientras la madre se encuentra enferma en el hospital."
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "sinopsis.en",
+  "valor": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her."
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "xref.tmdb",
+  "valor": 8392,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "8392"
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "xref.letterboxd",
+  "valor": "my-neighbor-totoro",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "my-neighbor-totoro"
+  }
+ },
+ {
+  "work_id": "w_R4GVF2J3PVJ5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/mi-vecino-totoro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/mi-vecino-totoro.jpg"
+  }
+ }
+]

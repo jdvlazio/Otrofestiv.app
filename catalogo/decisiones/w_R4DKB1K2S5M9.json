@@ -103,5 +103,52 @@
    "fantasmagoria-2026": "A girl caught up in the Colombian armed conflict leaves her home, guided by a mystical being. On her journey, she discovers how resentment turns her into the very thing she hates, but through forgiveness, she manages to find inner peace for herself and her family.",
    "olhar-2026": "Carlina lost her father in the Colombian armed conflict and lives alone with her mother. The pain is still overwhelming, and they both hold on to their memories and personal objects in order to survive. Everything changes with the appearance of a mystical fish that will be Carlina's guide during her adventure."
   }
+ },
+ {
+  "work_id": "w_R4DKB1K2S5M9",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Animación",
+   "anibia-2026": "Animación",
+   "fantasmagoria-2026": "Animación",
+   "olhar-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4DKB1K2S5M9",
+  "campo": "xref.tmdb",
+  "valor": 1592956,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1592956",
+   "anibia-2026": "1592956",
+   "fantasmagoria-2026": "1592956",
+   "olhar-2026": "1592956"
+  }
+ },
+ {
+  "work_id": "w_R4DKB1K2S5M9",
+  "campo": "xref.letterboxd",
+  "valor": "ballad-of-fishes-and-birds",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "ballad-of-fishes-and-birds",
+   "anibia-2026": "ballad-of-fishes-and-birds",
+   "fantasmagoria-2026": "ballad-of-fishes-and-birds",
+   "olhar-2026": "ballad-of-fishes-and-birds"
+  }
  }
 ]

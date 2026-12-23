@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPMW2J2BCJ4",
+  "campo": "directores",
+  "valor": [
+   "José Antonio Gutiérrez Moreno"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "José Antonio Gutiérrez Moreno"
+  }
+ },
+ {
+  "work_id": "w_4RPMW2J2BCJ4",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPMW2J2BCJ4",
+  "campo": "sinopsis.es",
+  "valor": "El regreso de alguien del pasado hace emerger recuerdos y experiencias traumáticas.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "El regreso de alguien del pasado hace emerger recuerdos y experiencias traumáticas."
+  }
+ },
+ {
+  "work_id": "w_4RPMW2J2BCJ4",
+  "campo": "sinopsis.en",
+  "valor": "Inés is a retired housewife who visits her late husband’s grave every day. Between cigarettes, she confesses to him the small lies she told him while he was alive. But everything changes when Mabel appears—an old friend who has returned to her hometown after 40 years away. Mabel’s reappearance reopens a trauma that Inés had long forgotten.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Inés is a retired housewife who visits her late husband’s grave every day. Between cigarettes, she confesses to him the small lies she told him while he was alive. But everything changes when Mabel appears—an old friend who has returned to her hometown after 40 years away. Mabel’s reappearance reopens a trauma that Inés had long forgotten."
+  }
+ },
+ {
+  "work_id": "w_4RPMW2J2BCJ4",
+  "campo": "xref.tmdb",
+  "valor": 1641476,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1641476"
+  }
+ },
+ {
+  "work_id": "w_4RPMW2J2BCJ4",
+  "campo": "xref.letterboxd",
+  "valor": "ines-1",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "ines-1"
+  }
+ },
+ {
+  "work_id": "w_4RPMW2J2BCJ4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/ines.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/ines.jpg"
+  }
+ }
+]

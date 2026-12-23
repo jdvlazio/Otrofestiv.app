@@ -70,5 +70,74 @@
    "ficpa-2026": "Faced with the imminent death of his father, the town postman, Oscar returns to Mexico for the first time and finds that he is now the only man among the handful of women who inhabit this small place where telephones and internet never reached.  While trying to return to the United States, he takes charge of the mail and thus learns the stories and wishes of the inhabitants, including a child who asks about his father's letters. Oscar writes him the long-awaited letters and begins to bond with him and with Martha, his mother. When he can finally leave, he no longer wants to and will have to decide between going back or staying and rebuilding his life.",
    "guatape-2026": "Faced with the imminent death of his father, the town postman, Oscar returns to Mexico for the first time and finds that he is now the only man among the handful of women who inhabit this small place where telephones and internet never reached.  While trying to return to the United States, he takes charge of the mail and thus learns the stories and wishes of the inhabitants, including a child who asks about his father's letters. Oscar writes him the long-awaited letters and begins to bond with him and with Martha, his mother. When he can finally leave, he no longer wants to and will have to decide between going back or staying and rebuilding his life."
   }
+ },
+ {
+  "work_id": "w_R4JAHWBVRVWG",
+  "campo": "directores",
+  "valor": [
+   "Montserrat Larqué"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Montserrat Larqué",
+   "guatape-2026": "Montserrat Larqué"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWBVRVWG",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2023",
+   "guatape-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWBVRVWG",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Comedia",
+   "guatape-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWBVRVWG",
+  "campo": "xref.tmdb",
+  "valor": 1130565,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1130565",
+   "guatape-2026": "1130565"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWBVRVWG",
+  "campo": "xref.letterboxd",
+  "valor": "alla",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "alla",
+   "guatape-2026": "alla"
+  }
  }
 ]

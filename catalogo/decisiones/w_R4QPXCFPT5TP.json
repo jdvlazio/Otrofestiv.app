@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXCFPT5TP",
+  "campo": "directores",
+  "valor": [
+   "Mccalle"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Mccalle"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCFPT5TP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

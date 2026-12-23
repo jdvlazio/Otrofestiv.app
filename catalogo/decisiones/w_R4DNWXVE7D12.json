@@ -46,5 +46,90 @@
    "biff-2026": "Twelve-year-old Tomy spends the summer of the 1999 solar eclipse with his best friend Chris on an alpine pasture. When Chris learns that Tomy's father is in hospital with AIDS, their friendship falls apart – and Tomy suddenly finds himself torn between exclusion and the secrecy of his own family.",
    "tiff-2026": "As the highly anticipated 1999 solar eclipse comes and goes, everything that was shrouded in darkness suddenly comes to light in Eklipse, the feature-length debut of Austrian writer-director Manuel Wetscher, whose penchant for poetic realism brings emotional turbulence to a bucolic setting."
   }
+ },
+ {
+  "work_id": "w_R4DNWXVE7D12",
+  "campo": "directores",
+  "valor": [
+   "Manuel Wetscher"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Manuel Wetscher",
+   "tiff-2026": "Manuel Wetscher"
+  }
+ },
+ {
+  "work_id": "w_R4DNWXVE7D12",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DNWXVE7D12",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "IT"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Austria, Italia",
+   "tiff-2026": "Austria, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4DNWXVE7D12",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DNWXVE7D12",
+  "campo": "xref.tmdb",
+  "valor": 1724831,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1724831",
+   "tiff-2026": "1724831"
+  }
+ },
+ {
+  "work_id": "w_R4DNWXVE7D12",
+  "campo": "xref.letterboxd",
+  "valor": "eklipse-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "eklipse-2026",
+   "tiff-2026": "eklipse-2026"
+  }
  }
 ]

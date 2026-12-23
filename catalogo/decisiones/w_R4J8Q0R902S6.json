@@ -1,0 +1,80 @@
+[
+ {
+  "work_id": "w_R4J8Q0R902S6",
+  "campo": "directores",
+  "valor": [
+   "Camilo Alejandro Yandún Ordoñez"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Camilo Alejandro Yandún Ordoñez"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0R902S6",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0R902S6",
+  "campo": "sinopsis.es",
+  "valor": "En medio del territorio colombiano un grupo de amigos en la flor de su juventud celebran anualmente su amistad en el cerro Vellones, donde las nubes se tocan con las manos y los sueños se vuelven realidad. Este suceso marca un antes y un después en su historia con una realidad social impregnada de violencia silenciosa y esa cálida ternura de amistad, mostrando que tan frágil una ilusión puede romperse de manera inesperada.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "En medio del territorio colombiano un grupo de amigos en la flor de su juventud celebran anualmente su amistad en el cerro Vellones, donde las nubes se tocan con las manos y los sueños se vuelven realidad. Este suceso marca un antes y un después en su historia con una realidad social impregnada de violencia silenciosa y esa cálida ternura de amistad, mostrando que tan frágil una ilusión puede romperse de manera inesperada."
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0R902S6",
+  "campo": "xref.tmdb",
+  "valor": 1796527,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796527"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0R902S6",
+  "campo": "xref.letterboxd",
+  "valor": "muerta-la-ilusion",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "muerta-la-ilusion"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0R902S6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/muerta-la-ilusion.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/muerta-la-ilusion.jpg"
+  }
+ }
+]

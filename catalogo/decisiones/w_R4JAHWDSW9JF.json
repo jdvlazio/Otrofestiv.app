@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "directores",
+  "valor": [
+   "Diego Villaseñor"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Diego Villaseñor"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "sinopsis.en",
+  "valor": "Boca de Tomatlán, a small fishing village on the coast of Puerto Vallarta, has transformed from a remote haven into a tourist magnet. With its growing popularity, the question arises: Can its infrastructure keep pace with this boom without losing its essence?",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Boca de Tomatlán, a small fishing village on the coast of Puerto Vallarta, has transformed from a remote haven into a tourist magnet. With its growing popularity, the question arises: Can its infrastructure keep pace with this boom without losing its essence?"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "xref.tmdb",
+  "valor": 1381294,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1381294"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "xref.letterboxd",
+  "valor": "boca-2024",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "boca-2024"
+  }
+ },
+ {
+  "work_id": "w_R4JAHWDSW9JF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/boca.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/boca.jpg"
+  }
  }
 ]

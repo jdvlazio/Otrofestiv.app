@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_ZJ3HPZA915ZF",
+  "campo": "directores",
+  "valor": [
+   "Juan David Bolívar Araque"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Juan David Bolívar Araque"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HPZA915ZF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HPZA915ZF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HPZA915ZF",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ }
+]

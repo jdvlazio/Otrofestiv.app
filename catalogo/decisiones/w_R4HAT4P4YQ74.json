@@ -76,5 +76,59 @@
    "ficci-65": "Ficción",
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_R4HAT4P4YQ74",
+  "campo": "directores",
+  "valor": [
+   "Ian de la Rosa"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Ian de la Rosa",
+   "miradas-2026": "Ian de la Rosa"
+  }
+ },
+ {
+  "work_id": "w_R4HAT4P4YQ74",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HAT4P4YQ74",
+  "campo": "xref.tmdb",
+  "valor": 1514847,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1514847",
+   "miradas-2026": "1514847"
+  }
+ },
+ {
+  "work_id": "w_R4HAT4P4YQ74",
+  "campo": "xref.letterboxd",
+  "valor": "ivan-hadoum",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "ivan-hadoum",
+   "miradas-2026": "ivan-hadoum"
+  }
  }
 ]

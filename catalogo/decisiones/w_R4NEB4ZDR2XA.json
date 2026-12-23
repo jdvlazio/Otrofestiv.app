@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4NEB4ZDR2XA",
+  "campo": "directores",
+  "valor": [
+   "Carme Salleras"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Carme Salleras"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4ZDR2XA",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4ZDR2XA",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "CR",
+   "FR"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España, Costa Rica, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4ZDR2XA",
+  "campo": "sinopsis.es",
+  "valor": "Un viaje por comunidades y territorios donde el movimiento, el deporte y la memoria colectiva se convierten en herramientas de transformación social.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Un viaje por comunidades y territorios donde el movimiento, el deporte y la memoria colectiva se convierten en herramientas de transformación social."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4ZDR2XA",
+  "campo": "sinopsis.en",
+  "valor": "A journey through communities and territories where movement, sport and collective memory become tools for social transformation.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A journey through communities and territories where movement, sport and collective memory become tools for social transformation."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4ZDR2XA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/voces-del-territorio.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/voces-del-territorio.jpg"
+  }
+ }
+]

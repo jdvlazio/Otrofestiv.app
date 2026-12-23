@@ -3,7 +3,6 @@
  "titulo_original": "La Caça",
  "anio": 2026,
  "paises": [
-  "AD",
   "ES"
  ],
  "directores": [
@@ -17,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/la-caca.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1729204,

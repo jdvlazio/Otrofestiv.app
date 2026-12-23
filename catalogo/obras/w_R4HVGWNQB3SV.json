@@ -3,11 +3,7 @@
  "titulo_original": "Buena Vista Social Club",
  "anio": 1999,
  "paises": [
-  "DE",
-  "US",
-  "GB",
-  "FR",
-  "CU"
+  "US"
  ],
  "directores": [
   "Wim Wenders"
@@ -21,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/buena-vista-social-club.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 11779,

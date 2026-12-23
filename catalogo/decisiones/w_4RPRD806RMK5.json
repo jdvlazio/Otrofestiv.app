@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPRD806RMK5",
+  "campo": "directores",
+  "valor": [
+   "Conam Calderón"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Conam Calderón"
+  }
+ },
+ {
+  "work_id": "w_4RPRD806RMK5",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_4RPRD806RMK5",
+  "campo": "sinopsis.es",
+  "valor": "Un joven vuelve a acercarse a su madre después de años de separación.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un joven vuelve a acercarse a su madre después de años de separación."
+  }
+ },
+ {
+  "work_id": "w_4RPRD806RMK5",
+  "campo": "sinopsis.en",
+  "valor": "A young man reconnects with his mother after years of separation.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A young man reconnects with his mother after years of separation."
+  }
+ },
+ {
+  "work_id": "w_4RPRD806RMK5",
+  "campo": "xref.tmdb",
+  "valor": 1812493,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812493"
+  }
+ },
+ {
+  "work_id": "w_4RPRD806RMK5",
+  "campo": "xref.letterboxd",
+  "valor": "me-vas-a-estar-esperando",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "me-vas-a-estar-esperando"
+  }
+ },
+ {
+  "work_id": "w_4RPRD806RMK5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/me-vas-a-estar-esperando.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/me-vas-a-estar-esperando.jpg"
+  }
+ }
+]

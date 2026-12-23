@@ -28,5 +28,95 @@
   "antes": {
    "biff-2026": "Argentina, Estados Unidos, Alemania, Francia,"
   }
+ },
+ {
+  "work_id": "w_R4DZVGZE0HEZ",
+  "campo": "directores",
+  "valor": [
+   "Natalia Garagiola"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Natalia Garagiola"
+  }
+ },
+ {
+  "work_id": "w_R4DZVGZE0HEZ",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4DZVGZE0HEZ",
+  "campo": "sinopsis.es",
+  "valor": "Ernesto es un respetado guía de caza en la Patagonia, donde vive junto a su nueva familia. Tras la muerte de su última esposa, debe albergar a su hijo adolescente, Nahuel, a quien no ve hace más de una década. Confrontado al pasado que dejó atrás, Ernesto lucha por contener los arrebatos violentos de su hijo. Sin la simpatía de su nueva familia, Nahuel lleva el rechazo a su padre a un punto límite. En la crudeza de la naturaleza, la hostilidad y el rencor van dando paso a una relación posible entre estos dos hombres. El reencuentro los enfrentará a su propia capacidad de matar y perdonar.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ernesto es un respetado guía de caza en la Patagonia, donde vive junto a su nueva familia. Tras la muerte de su última esposa, debe albergar a su hijo adolescente, Nahuel, a quien no ve hace más de una década. Confrontado al pasado que dejó atrás, Ernesto lucha por contener los arrebatos violentos de su hijo. Sin la simpatía de su nueva familia, Nahuel lleva el rechazo a su padre a un punto límite. En la crudeza de la naturaleza, la hostilidad y el rencor van dando paso a una relación posible entre estos dos hombres. El reencuentro los enfrentará a su propia capacidad de matar y perdonar."
+  }
+ },
+ {
+  "work_id": "w_R4DZVGZE0HEZ",
+  "campo": "sinopsis.en",
+  "valor": "La Patagonia, southern Argentina. After his mother's death, Nahuel, a violent teenager, meets his biological father, Ernesto, a skillful hunting guide; but their reunion is harsh, since their souls are only ruled by pride and resentment.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "La Patagonia, southern Argentina. After his mother's death, Nahuel, a violent teenager, meets his biological father, Ernesto, a skillful hunting guide; but their reunion is harsh, since their souls are only ruled by pride and resentment."
+  }
+ },
+ {
+  "work_id": "w_R4DZVGZE0HEZ",
+  "campo": "xref.tmdb",
+  "valor": 449891,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "449891"
+  }
+ },
+ {
+  "work_id": "w_R4DZVGZE0HEZ",
+  "campo": "xref.letterboxd",
+  "valor": "hunting-season-2017",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "hunting-season-2017"
+  }
+ },
+ {
+  "work_id": "w_R4DZVGZE0HEZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/temporada-de-caza.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/temporada-de-caza.jpg"
+  }
  }
 ]

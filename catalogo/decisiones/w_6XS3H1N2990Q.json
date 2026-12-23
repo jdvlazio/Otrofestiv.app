@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS3H1N2990Q",
+  "campo": "directores",
+  "valor": [
+   "Cristobal R. Mendoza"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Cristobal R. Mendoza"
+  }
+ },
+ {
+  "work_id": "w_6XS3H1N2990Q",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

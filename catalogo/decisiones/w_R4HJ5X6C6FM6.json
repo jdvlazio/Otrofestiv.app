@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "directores",
+  "valor": [
+   "Lucía Muñoz Lucena"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Lucía Muñoz Lucena"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "sinopsis.es",
+  "valor": "En 2009, Aminetu Haidar inició en Lanzarote una huelga de hambre de 32 días tras ser expulsada del Sáhara Occidental. Su exigencia de volver a casa desencadenó una crisis diplomática sin precedentes entre España y Marruecos que situó su lucha en el centro de la atención internacional.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "En 2009, Aminetu Haidar inició en Lanzarote una huelga de hambre de 32 días tras ser expulsada del Sáhara Occidental. Su exigencia de volver a casa desencadenó una crisis diplomática sin precedentes entre España y Marruecos que situó su lucha en el centro de la atención internacional."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "sinopsis.en",
+  "valor": "In 2009, Aminetu Haidar began a 32-day hunger strike in Lanzarote after being expelled from Western Sahara. Her demand to return home set off an unprecedented diplomatic crisis between Spain and Morocco, placing her struggle at the center of international attention.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "In 2009, Aminetu Haidar began a 32-day hunger strike in Lanzarote after being expelled from Western Sahara. Her demand to return home set off an unprecedented diplomatic crisis between Spain and Morocco, placing her struggle at the center of international attention."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/aminetu.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/aminetu.jpg"
+  }
+ }
+]

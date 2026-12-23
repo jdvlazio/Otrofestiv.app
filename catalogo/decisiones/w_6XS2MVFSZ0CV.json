@@ -6,5 +6,112 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "directores",
+  "valor": [
+   "Zoé Nathalie Kugler"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Zoé Nathalie Kugler"
+  }
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "paises",
+  "valor": [
+   "CH",
+   "EC"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Suiza, Ecuador"
+  }
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "sinopsis.en",
+  "valor": "Oil extraction in the Amazon region is contaminating the land and water of a natural paradise. A slow process that threatens the health and traditional culture of local communities. Thirteen women raise their voices against the destruction of their land. Through protests and silent resistance, they confront an opaque global power structure.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Oil extraction in the Amazon region is contaminating the land and water of a natural paradise. A slow process that threatens the health and traditional culture of local communities. Thirteen women raise their voices against the destruction of their land. Through protests and silent resistance, they confront an opaque global power structure."
+  }
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "xref.tmdb",
+  "valor": 1566310,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1566310"
+  }
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "xref.letterboxd",
+  "valor": "buen-vivir-nutse-canseye",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "buen-vivir-nutse-canseye"
+  }
+ },
+ {
+  "work_id": "w_6XS2MVFSZ0CV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/living-well.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/living-well.jpg"
+  }
  }
 ]

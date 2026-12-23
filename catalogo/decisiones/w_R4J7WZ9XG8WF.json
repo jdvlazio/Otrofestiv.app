@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4J7WZ9XG8WF",
+  "campo": "directores",
+  "valor": [
+   "Andrés Fernando Cuervo"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Andrés Fernando Cuervo"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZ9XG8WF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ }
+]

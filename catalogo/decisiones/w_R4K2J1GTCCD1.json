@@ -82,5 +82,48 @@
    "girardota-2026": "What links a video game's immortality cheats to the mechanics of power in a country torn by conflict? This film essay sets the affective memory of childhood against structural violence in Colombia and, through archives, press and GTA: San Andreas gameplay, confronts the aestheticization of consumption with the absence of those wiped off the map.",
    "jardin-2026": "What links a video game's immortality cheats to the mechanics of power in a country torn by conflict? This film essay sets the affective memory of childhood against structural violence in Colombia and, through archives, press and GTA: San Andreas gameplay, confronts the aestheticization of consumption with the absence of those wiped off the map."
   }
+ },
+ {
+  "work_id": "w_R4K2J1GTCCD1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2026",
+   "jardin-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4K2J1GTCCD1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia",
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K2J1GTCCD1",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Experimental",
+   "jardin-2026": "Experimental"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "directores",
+  "valor": [
+   "Oscar Asán"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Oscar Asán"
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "sinopsis.es",
+  "valor": "En un mundo virtual, dos jóvenes se embarcan en una misión para encontrar a su mejor amigo desaparecido, pero pronto descubren que la tragedia mexicana se ha convertido en un videojuego oscuro y peligroso creado con pedazos digitales de una realidad que los absorbe. A medida que avanzan, la desaparición de uno acaba convirtiéndose en la búsqueda de muchos.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "En un mundo virtual, dos jóvenes se embarcan en una misión para encontrar a su mejor amigo desaparecido, pero pronto descubren que la tragedia mexicana se ha convertido en un videojuego oscuro y peligroso creado con pedazos digitales de una realidad que los absorbe. A medida que avanzan, la desaparición de uno acaba convirtiéndose en la búsqueda de muchos."
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "sinopsis.en",
+  "valor": "In Mexico, where cartel violence has become a part of daily reality and videos of brutal executions circulate online, two people set out to find their missing friend.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "In Mexico, where cartel violence has become a part of daily reality and videos of brutal executions circulate online, two people set out to find their missing friend."
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "xref.tmdb",
+  "valor": 1657895,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1657895"
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "xref.letterboxd",
+  "valor": "no_mercy_in_mexico",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "no_mercy_in_mexico"
+  }
+ },
+ {
+  "work_id": "w_96QNXPGV1SS8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/no-mercy-in-mexico.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/no-mercy-in-mexico.jpg"
+  }
+ }
+]

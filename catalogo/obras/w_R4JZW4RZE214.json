@@ -1,7 +1,7 @@
 {
  "id": "w_R4JZW4RZE214",
  "titulo_original": "Alguien Mató Algo",
- "anio": 1999,
+ "anio": 1998,
  "paises": [
   "CO"
  ],
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/girardota-2026/alguien-mato-algo.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 453336,

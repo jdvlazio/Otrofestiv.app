@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "directores",
+  "valor": [
+   "Mariana Gutiérrez Zapata"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Mariana Gutiérrez Zapata"
+  }
+ },
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "sinopsis.es",
+  "valor": "El proceso creativo de una artista drag revela el trabajo que hay detrás de una identidad escénica.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "El proceso creativo de una artista drag revela el trabajo que hay detrás de una identidad escénica."
+  }
+ },
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "sinopsis.en",
+  "valor": "The creative process of a drag artist reveals the work behind a stage identity.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "The creative process of a drag artist reveals the work behind a stage identity."
+  }
+ },
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "xref.tmdb",
+  "valor": 1812223,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812223"
+  }
+ },
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "xref.letterboxd",
+  "valor": "made-to-shine",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "made-to-shine"
+  }
+ },
+ {
+  "work_id": "w_4RPPAYH6T66V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/made-to-shine.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/made-to-shine.jpg"
+  }
+ }
+]

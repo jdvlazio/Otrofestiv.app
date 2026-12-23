@@ -60,5 +60,74 @@
    "aff-2026": "Colombia/Francia",
    "midbo-2026": "Francia, Colombia"
   }
+ },
+ {
+  "work_id": "w_R4DJ5XYQ7SV3",
+  "campo": "directores",
+  "valor": [
+   "Daniel Duque"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Daniel Duque",
+   "midbo-2026": "Daniel Duque"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XYQ7SV3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XYQ7SV3",
+  "campo": "sinopsis.en",
+  "valor": "In the waters of Colombia’s Pacific coast, life is celebrated through a particular kind of song: the Arrullos. This music honors life in a territory marked by violence and armed conflict, where enslaved people once found refuge at the end of colonial rule. In these same waters, each year, thousands of whales arrive from Antarctica to give birth. Pacífico weaves a polyphonic narrative around birth in an aquatic space where body, territory, and memory are deeply intertwined.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "In the waters of Colombia’s Pacific coast, life is celebrated through a particular kind of song: the Arrullos. This music honors life in a territory marked by violence and armed conflict, where enslaved people once found refuge at the end of colonial rule. In these same waters, each year, thousands of whales arrive from Antarctica to give birth. Pacífico weaves a polyphonic narrative around birth in an aquatic space where body, territory, and memory are deeply intertwined.",
+   "midbo-2026": "In the waters of Colombia’s Pacific coast, life is celebrated through a particular kind of song: the Arrullos. This music honors life in a territory marked by violence and armed conflict, where enslaved people once found refuge at the end of colonial rule. In these same waters, each year, thousands of whales arrive from Antarctica to give birth. Pacífico weaves a polyphonic narrative around birth in an aquatic space where body, territory, and memory are deeply intertwined."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XYQ7SV3",
+  "campo": "xref.tmdb",
+  "valor": 1640216,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1640216",
+   "midbo-2026": "1640216"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XYQ7SV3",
+  "campo": "xref.letterboxd",
+  "valor": "pacifico-2026-1",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "pacifico-2026-1",
+   "midbo-2026": "pacifico-2026-1"
+  }
  }
 ]

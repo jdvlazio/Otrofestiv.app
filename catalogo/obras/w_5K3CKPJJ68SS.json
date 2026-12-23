@@ -3,8 +3,7 @@
  "titulo_original": "Armónica",
  "anio": 2026,
  "paises": [
-  "BR",
-  "PT"
+  "BR"
  ],
  "directores": [
   "Michele Diniz"
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadeleyvaiff-2026/armonica.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1756538,

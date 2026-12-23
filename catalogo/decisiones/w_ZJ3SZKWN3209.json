@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_ZJ3SZKWN3209",
+  "campo": "directores",
+  "valor": [
+   "Julián Angarita"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Julián Angarita"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SZKWN3209",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

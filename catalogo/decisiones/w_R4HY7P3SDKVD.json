@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "directores",
+  "valor": [
+   "Gabriel Mascaro"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Gabriel Mascaro"
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "sinopsis.es",
+  "valor": "Tereza, de 77 años, ha vivido siempre en una pequeña ciudad industrial de Brasil. Un día recibe una notificación oficial del gobierno para trasladarse a una colonia remota, creada para que los jubilados pasen \"sus últimos años” y así dejar espacio a los más jóvenes para que sigan siendo plenamente productivos. Pero en lugar de aceptar este destino impuesto, Tereza se rebela y decide embarcarse en un viaje transformador por el Amazonas, para cumplir un último deseo antes de que le arrebaten su libertad. Esto marcará su vida para siempre.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Tereza, de 77 años, ha vivido siempre en una pequeña ciudad industrial de Brasil. Un día recibe una notificación oficial del gobierno para trasladarse a una colonia remota, creada para que los jubilados pasen \"sus últimos años” y así dejar espacio a los más jóvenes para que sigan siendo plenamente productivos. Pero en lugar de aceptar este destino impuesto, Tereza se rebela y decide embarcarse en un viaje transformador por el Amazonas, para cumplir un último deseo antes de que le arrebaten su libertad. Esto marcará su vida para siempre."
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "sinopsis.en",
+  "valor": "In the name of economic recovery, the Brazilian Government created a perennial system of compulsory vertical isolation for seniors over 80 to be confined in a colony. Teca is 77 and lives in the village of Muriti, in the Amazon, when she is surprised by the announcement of the age reduction, including her age group. Cornered, Teca makes an intriguing journey hidden from the officers amidst rivers, boats and the underworld to clandestinely try to fulfill her last dream, to take a plane ride.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "In the name of economic recovery, the Brazilian Government created a perennial system of compulsory vertical isolation for seniors over 80 to be confined in a colony. Teca is 77 and lives in the village of Muriti, in the Amazon, when she is surprised by the announcement of the age reduction, including her age group. Cornered, Teca makes an intriguing journey hidden from the officers amidst rivers, boats and the underworld to clandestinely try to fulfill her last dream, to take a plane ride."
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "xref.tmdb",
+  "valor": 1172265,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1172265"
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "xref.letterboxd",
+  "valor": "the-blue-trail",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "the-blue-trail"
+  }
+ },
+ {
+  "work_id": "w_R4HY7P3SDKVD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/o-último-azul.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/o-último-azul.jpg"
+  }
+ }
+]

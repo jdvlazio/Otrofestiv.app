@@ -61,5 +61,72 @@
    "fecibac-2026": "Colombia, France",
    "ficma-2026": "Colombia"
   }
+ },
+ {
+  "work_id": "w_R4HYZHZ2WVRG",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "2025",
+   "ficma-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HYZHZ2WVRG",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Documental",
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HYZHZ2WVRG",
+  "campo": "sinopsis.en",
+  "valor": "Old DC-3s are the lifeline for residents of the Colombian Amazon. The film crew joins one of the planes on a flight to remote settlements. But this connection is under threat, and without it communities will face total isolation.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Old DC-3s are the lifeline for residents of the Colombian Amazon. The film crew joins one of the planes on a flight to remote settlements. But this connection is under threat, and without it communities will face total isolation.",
+   "ficma-2026": "Old DC-3s are the lifeline for residents of the Colombian Amazon. The film crew joins one of the planes on a flight to remote settlements. But this connection is under threat, and without it communities will face total isolation."
+  }
+ },
+ {
+  "work_id": "w_R4HYZHZ2WVRG",
+  "campo": "xref.tmdb",
+  "valor": 1567732,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "1567732",
+   "ficma-2026": "1567732"
+  }
+ },
+ {
+  "work_id": "w_R4HYZHZ2WVRG",
+  "campo": "xref.letterboxd",
+  "valor": "grounded-2025",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "grounded-2025",
+   "ficma-2026": "grounded-2025"
+  }
  }
 ]

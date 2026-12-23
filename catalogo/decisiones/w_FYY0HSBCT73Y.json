@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "directores",
+  "valor": [
+   "Jennifer Skarbnik López"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Jennifer Skarbnik López"
+  }
+ },
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "sinopsis.es",
+  "valor": "Inspirada en hechos reales, la Directora utiliza la animación *stop-motion* como metáfora para traer de vuelta a su abuelo Ruwen y su tía abuela Haneczka, símbolizando el anhelo de reencuentro entre ellos, separados por un acontecimiento histórico que tocó a la humanidad. Un mensaje de resiliencia y esperanza entre generaciones.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Inspirada en hechos reales, la Directora utiliza la animación *stop-motion* como metáfora para traer de vuelta a su abuelo Ruwen y su tía abuela Haneczka, símbolizando el anhelo de reencuentro entre ellos, separados por un acontecimiento histórico que tocó a la humanidad. Un mensaje de resiliencia y esperanza entre generaciones."
+  }
+ },
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "xref.tmdb",
+  "valor": 1495618,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1495618"
+  }
+ },
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "xref.letterboxd",
+  "valor": "see-you-soon-2025-1",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "see-you-soon-2025-1"
+  }
+ },
+ {
+  "work_id": "w_FYY0HSBCT73Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/hasta-pronto.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/hasta-pronto.jpg"
+  }
+ }
+]

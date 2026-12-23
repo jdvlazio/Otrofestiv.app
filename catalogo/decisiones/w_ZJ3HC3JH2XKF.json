@@ -6,5 +6,97 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3HC3JH2XKF",
+  "campo": "directores",
+  "valor": [
+   "Sofía Poncini"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Sofía Poncini"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HC3JH2XKF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HC3JH2XKF",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HC3JH2XKF",
+  "campo": "sinopsis.en",
+  "valor": "A young girl visits the Planetarium with her father and discovers that, in millions of years, the sun could absorb the Earth and extinguish everything. Since then, she develops an obsession with this omnipresent star, which reminds her every day that everything has an end.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "A young girl visits the Planetarium with her father and discovers that, in millions of years, the sun could absorb the Earth and extinguish everything. Since then, she develops an obsession with this omnipresent star, which reminds her every day that everything has an end."
+  }
+ },
+ {
+  "work_id": "w_ZJ3HC3JH2XKF",
+  "campo": "xref.tmdb",
+  "valor": 1450762,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1450762"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HC3JH2XKF",
+  "campo": "xref.letterboxd",
+  "valor": "planetario-2025",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "planetario-2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3HC3JH2XKF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/planetario.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/planetario.jpg"
+  }
  }
 ]

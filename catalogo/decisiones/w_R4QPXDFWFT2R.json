@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXDFWFT2R",
+  "campo": "directores",
+  "valor": [
+   "Lina Rivera"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Lina Rivera"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDFWFT2R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

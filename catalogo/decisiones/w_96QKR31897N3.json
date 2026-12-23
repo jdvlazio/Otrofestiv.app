@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "directores",
+  "valor": [
+   "Tomislav Soban"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Tomislav Soban"
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "paises",
+  "valor": [
+   "HR"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Croacia"
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "sinopsis.es",
+  "valor": "Croacia cuenta con más de 70 mil viviendas completamente abandonadas. Las viviendas abandonadas y en desuso permanecen vacías, ya sea por problemas legales relacionados con la propiedad, la guerra o circunstancias familiares sin resolver. Los jardines abandonados son espacios de vida y de trabajo sin personas que siguen su ciclo de vida, cubiertos de maleza. Diversos animales, ambientes y la naturaleza dan forma a estos espacios, a la espera de que las personas regresen.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Croacia cuenta con más de 70 mil viviendas completamente abandonadas. Las viviendas abandonadas y en desuso permanecen vacías, ya sea por problemas legales relacionados con la propiedad, la guerra o circunstancias familiares sin resolver. Los jardines abandonados son espacios de vida y de trabajo sin personas que siguen su ciclo de vida, cubiertos de maleza. Diversos animales, ambientes y la naturaleza dan forma a estos espacios, a la espera de que las personas regresen."
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "sinopsis.en",
+  "valor": "Abandoned spaces overgrown with plants and inhabited by animals, under the influence of the atmosphere, go through their life cycle, awaiting the possible return of people.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Abandoned spaces overgrown with plants and inhabited by animals, under the influence of the atmosphere, go through their life cycle, awaiting the possible return of people."
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "xref.tmdb",
+  "valor": 1781673,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1781673"
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "xref.letterboxd",
+  "valor": "abandoned-gardens",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "abandoned-gardens"
+  }
+ },
+ {
+  "work_id": "w_96QKR31897N3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/abandoned-gardens.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/abandoned-gardens.jpg"
+  }
+ }
+]

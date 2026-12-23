@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "directores",
+  "valor": [
+   "Barbara Santos",
+   "Joao Pedro Pardo"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Barbara Santos, Joao Pedro Pardo"
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "generos",
+  "valor": [
+   "Música"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Música"
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "sinopsis.es",
+  "valor": "En una favela de Río de Janeiro, Demétria espera a su hija el último día de Carnaval. Pero una brutal redada policial sella el destino de las dos mujeres. Con ritmos brasileños, este musical en corto aborda el racismo y otros conflictos sociales.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "En una favela de Río de Janeiro, Demétria espera a su hija el último día de Carnaval. Pero una brutal redada policial sella el destino de las dos mujeres. Con ritmos brasileños, este musical en corto aborda el racismo y otros conflictos sociales."
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "sinopsis.en",
+  "valor": "In a favela in Rio de Janeiro, Demétria waits for her daughter on the last day of Carnival. But a brutal police raid seals the fate of the two women. Set to Brazilian rhythms, this short musical addresses racism and other social conflicts.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "In a favela in Rio de Janeiro, Demétria waits for her daughter on the last day of Carnival. But a brutal police raid seals the fate of the two women. Set to Brazilian rhythms, this short musical addresses racism and other social conflicts."
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "xref.tmdb",
+  "valor": 1072208,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1072208"
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "xref.letterboxd",
+  "valor": "ash-wednesday-2023",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "ash-wednesday-2023"
+  }
+ },
+ {
+  "work_id": "w_P1KY4A6YSAHZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/quarta-feira.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/quarta-feira.jpg"
+  }
+ }
+]

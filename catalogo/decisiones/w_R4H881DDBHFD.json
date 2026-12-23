@@ -31,5 +31,20 @@
    "ficcali-2026": "A tapir mother embroiders the memory of her tragedy: the violent attack that marked her, the loss of her home and the disappearance of her son. Exhausted after trying everything to find him, she is overwhelmed but not defeated: her hope for answers and justice lives on when she meets other mothers who turn pain into a bond of collective resistance.",
    "mambe-2026": "A tapir mother embroiders the memory of her tragedy: the violent attack that marked her, the loss of her home and the disappearance of her son. Exhausted after trying everything to find him, she is overwhelmed but not defeated: her hope for answers and justice lives on when she meets other mothers who turn pain into a bond of collective resistance."
   }
+ },
+ {
+  "work_id": "w_R4H881DDBHFD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mambe-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "mambe-2026": "Colombia"
+  }
  }
 ]

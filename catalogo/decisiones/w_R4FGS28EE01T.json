@@ -45,5 +45,86 @@
    "ficica-2026": "Colombia / Cuba"
   },
   "fuente": "https://www.ji-hlava.com/filmy/prakticka-italska-gramatika"
+ },
+ {
+  "work_id": "w_R4FGS28EE01T",
+  "campo": "directores",
+  "valor": [
+   "Daniel Cortés"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Daniel Cortés",
+   "ficica-2026": "Daniel Cortés"
+  }
+ },
+ {
+  "work_id": "w_R4FGS28EE01T",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4FGS28EE01T",
+  "campo": "sinopsis.es",
+  "valor": "Miguel y su familia se preparan para emigrar de Cuba a Italia, donde ya vive su madre. Mientras esperan, comienzan a dar el primer paso en el viaje de todo migrante: aprender el idioma del país al que quieren mudarse.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Miguel y su familia se preparan para emigrar de Cuba a Italia, donde ya vive su madre. Mientras esperan, comienzan a dar el primer paso en el viaje de todo migrante: aprender el idioma del país al que quieren mudarse.",
+   "ficica-2026": "Miguel y su familia se preparan para emigrar de Cuba a Italia, donde ya vive su madre. Mientras esperan, comienzan a dar el primer paso en el viaje de todo migrante: aprender el idioma del país al que quieren mudarse."
+  }
+ },
+ {
+  "work_id": "w_R4FGS28EE01T",
+  "campo": "sinopsis.en",
+  "valor": "Miguel and his family are preparing to emigrate from Cuba to Italy where his mother already lives. While they wait, they begin to take the first step in the life of every migrant: learning the language of the country they want to go to.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Miguel and his family are preparing to emigrate from Cuba to Italy where his mother already lives. While they wait, they begin to take the first step in the life of every migrant: learning the language of the country they want to go to.",
+   "ficica-2026": "Miguel and his family are preparing to emigrate from Cuba to Italy where his mother already lives. While they wait, they begin to take the first step in the life of every migrant: learning the language of the country they want to go to."
+  }
+ },
+ {
+  "work_id": "w_R4FGS28EE01T",
+  "campo": "xref.tmdb",
+  "valor": 1577564,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1577564",
+   "ficica-2026": "1577564"
+  }
+ },
+ {
+  "work_id": "w_R4FGS28EE01T",
+  "campo": "xref.letterboxd",
+  "valor": "practical-italian-grammar",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "practical-italian-grammar",
+   "ficica-2026": "practical-italian-grammar"
+  }
  }
 ]

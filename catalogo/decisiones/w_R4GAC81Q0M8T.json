@@ -1,0 +1,78 @@
+[
+ {
+  "work_id": "w_R4GAC81Q0M8T",
+  "campo": "directores",
+  "valor": [
+   "Jorge Flórez Arcila"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Jorge Flórez Arcila"
+  }
+ },
+ {
+  "work_id": "w_R4GAC81Q0M8T",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GAC81Q0M8T",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4GAC81Q0M8T",
+  "campo": "sinopsis.es",
+  "valor": "Un niño colombiano de 10 años es secuestrado por un grupo armado mientras juega en el bosque. Su madre lo busca desesperadamente y él, para protegerse, se refugia en un mundo de fantasía: un jardín oscuro y surreal donde a los niños los «siembran» y les hacen brotar flores de la cabeza, de las que sale un perfume conocido como el olor del miedo.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Un niño colombiano de 10 años es secuestrado por un grupo armado mientras juega en el bosque. Su madre lo busca desesperadamente y él, para protegerse, se refugia en un mundo de fantasía: un jardín oscuro y surreal donde a los niños los «siembran» y les hacen brotar flores de la cabeza, de las que sale un perfume conocido como el olor del miedo."
+  }
+ },
+ {
+  "work_id": "w_R4GAC81Q0M8T",
+  "campo": "xref.tmdb",
+  "valor": 1546267,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1546267"
+  }
+ },
+ {
+  "work_id": "w_R4GAC81Q0M8T",
+  "campo": "xref.letterboxd",
+  "valor": "the-flower-of-fear",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "the-flower-of-fear"
+  }
+ }
+]

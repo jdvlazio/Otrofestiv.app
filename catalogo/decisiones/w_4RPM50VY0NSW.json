@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "directores",
+  "valor": [
+   "Antonio José López Gómez"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Antonio José López Gómez"
+  }
+ },
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "sinopsis.es",
+  "valor": "La identidad y los vínculos familiares se ponen a prueba ante las dificultades de la aceptación.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "La identidad y los vínculos familiares se ponen a prueba ante las dificultades de la aceptación."
+  }
+ },
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "sinopsis.en",
+  "valor": "Identity and family bonds are put to the test by the difficulties of acceptance.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Identity and family bonds are put to the test by the difficulties of acceptance."
+  }
+ },
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "xref.tmdb",
+  "valor": 1812213,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812213"
+  }
+ },
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "xref.letterboxd",
+  "valor": "munecas-de-porcelana-1",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "munecas-de-porcelana-1"
+  }
+ },
+ {
+  "work_id": "w_4RPM50VY0NSW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/munecas-de-porcelana.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/munecas-de-porcelana.jpg"
+  }
+ }
+]

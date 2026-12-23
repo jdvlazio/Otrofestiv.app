@@ -3,8 +3,7 @@
  "titulo_original": "Belén",
  "anio": 2025,
  "paises": [
-  "AR",
-  "US"
+  "AR"
  ],
  "directores": [
   "Dolores Fonzi"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/4UQ8qAtYeOrUQL3I44foCBfuwUl.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1301844,

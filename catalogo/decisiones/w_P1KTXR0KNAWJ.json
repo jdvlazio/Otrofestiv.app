@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "directores",
+  "valor": [
+   "Miguel Ángel Condor"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Miguel Ángel Condor"
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "sinopsis.es",
+  "valor": "Dos jóvenes periodistas, Kevin y Sara, investigan a un empresario chino que perjudica a pescadores artesanales. A dos semanas de las elecciones presencian su reunión con Méndez, el candidato que lidera las encuestas, mientras su editor les pide cubrir los mítines.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Dos jóvenes periodistas, Kevin y Sara, investigan a un empresario chino que perjudica a pescadores artesanales. A dos semanas de las elecciones presencian su reunión con Méndez, el candidato que lidera las encuestas, mientras su editor les pide cubrir los mítines."
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "sinopsis.en",
+  "valor": "Two young journalists, Kevin and Sara, investigate a Chinese businessman who is harming artisanal fishermen. Two weeks before the elections they witness his meeting with Méndez, the candidate leading the polls, while their editor asks them to cover the rallies.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Two young journalists, Kevin and Sara, investigate a Chinese businessman who is harming artisanal fishermen. Two weeks before the elections they witness his meeting with Méndez, the candidate leading the polls, while their editor asks them to cover the rallies."
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "xref.tmdb",
+  "valor": 1817629,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1817629"
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "xref.letterboxd",
+  "valor": "perros-guardianes",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "perros-guardianes"
+  }
+ },
+ {
+  "work_id": "w_P1KTXR0KNAWJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/perros-guardianes.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/perros-guardianes.jpg"
+  }
+ }
+]

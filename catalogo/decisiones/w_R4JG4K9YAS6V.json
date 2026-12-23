@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "directores",
+  "valor": [
+   "Juan David Rodriguez"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Juan David Rodriguez"
+  }
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg"
+  }
+ }
+]

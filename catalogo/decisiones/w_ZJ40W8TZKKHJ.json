@@ -11,5 +11,110 @@
   "antes": {
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "directores",
+  "valor": [
+   "Mariana Rondón",
+   "Marité Ugás"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Mariana Rondón, Marité Ugás"
+  }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "paises",
+  "valor": [
+   "VE"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Venezuela"
+  }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "sinopsis.es",
+  "valor": "Tras la muerte de su madre, Adelaida lucha por sobrevivir al colapso de Venezuela bajo una nueva y frágil identidad, pero el dolor y la violencia política la rodean.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Tras la muerte de su madre, Adelaida lucha por sobrevivir al colapso de Venezuela bajo una nueva y frágil identidad, pero el dolor y la violencia política la rodean."
+  }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "sinopsis.en",
+  "valor": "While struggling to withstand the chaos of modern Venezuela, Adelaida sees a chance to survive—and takes it: leaving everything behind, even her own name. In a land with no future, her only way out is to become someone else.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "While struggling to withstand the chaos of modern Venezuela, Adelaida sees a chance to survive—and takes it: leaving everything behind, even her own name. In a land with no future, her only way out is to become someone else."
+  }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "xref.tmdb",
+  "valor": 1516445,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1516445"
+  }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "xref.letterboxd",
+  "valor": "it-would-be-night-in-caracas",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "it-would-be-night-in-caracas"
+  }
+ },
+ {
+  "work_id": "w_ZJ40W8TZKKHJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/aun-es-de-noche-en-caracas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/aun-es-de-noche-en-caracas.jpg"
+  }
  }
 ]

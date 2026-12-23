@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_P1KW18MRSEZW",
+  "campo": "directores",
+  "valor": [
+   "Ingryd Ríos T."
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Ingryd Ríos T."
+  }
+ },
+ {
+  "work_id": "w_P1KW18MRSEZW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia"
+  }
+ }
+]

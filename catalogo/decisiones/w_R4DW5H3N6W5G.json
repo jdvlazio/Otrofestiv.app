@@ -48,5 +48,91 @@
    "biff-2026": "Cristóbal León, Joaquín Cociña",
    "ficcali-2026": "Joaquín Cociña, Cristóbal León"
   }
+ },
+ {
+  "work_id": "w_R4DW5H3N6W5G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "ficcali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DW5H3N6W5G",
+  "campo": "paises",
+  "valor": [
+   "CL",
+   "FR",
+   "NL",
+   "UY",
+   "DE"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Chile, Francia, Países Bajos, Uruguay, Alemania",
+   "ficcali-2026": "Chile, Francia, Países Bajos, Uruguay, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4DW5H3N6W5G",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Fantasía",
+   "ficcali-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4DW5H3N6W5G",
+  "campo": "sinopsis.en",
+  "valor": "Diana is the princess of an ancient kingdom. Her father, King Arthur, forbids love. When Diana falls in love with Lalo, he banishes him. Using a magical bracelet, Diana travels to other worlds in search of her love.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Diana is the princess of an ancient kingdom. Her father, King Arthur, forbids love. When Diana falls in love with Lalo, he banishes him. Using a magical bracelet, Diana travels to other worlds in search of her love.",
+   "ficcali-2026": "Diana is the princess of an ancient kingdom. Her father, King Arthur, forbids love. When Diana falls in love with Lalo, he banishes him. Using a magical bracelet, Diana travels to other worlds in search of her love."
+  }
+ },
+ {
+  "work_id": "w_R4DW5H3N6W5G",
+  "campo": "xref.tmdb",
+  "valor": 1536431,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1536431",
+   "ficcali-2026": "1536431"
+  }
+ },
+ {
+  "work_id": "w_R4DW5H3N6W5G",
+  "campo": "xref.letterboxd",
+  "valor": "donkey-princess",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "donkey-princess",
+   "ficcali-2026": "donkey-princess"
+  }
  }
 ]

@@ -1,0 +1,64 @@
+[
+ {
+  "work_id": "w_R4J8Q09N7G83",
+  "campo": "directores",
+  "valor": [
+   "Fátima Correa"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Fátima Correa",
+   "ficmontanas-2026": "Fátima Correa",
+   "siembrafest-2026": "Fátima Correa"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q09N7G83",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2026",
+   "ficmontanas-2026": "2026",
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q09N7G83",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia",
+   "ficmontanas-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q09N7G83",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Animación",
+   "ficmontanas-2026": "Animación",
+   "siembrafest-2026": "Animación"
+  }
+ }
+]

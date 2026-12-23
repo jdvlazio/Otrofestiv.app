@@ -3,12 +3,11 @@
  "titulo_original": "Red Rocks",
  "anio": 2026,
  "paises": [
-  "BE",
+  "PT",
   "FR",
   "IT",
-  "PT",
   "ES",
-  "CH"
+  "QA"
  ],
  "directores": [
   "Bruno Dumont"
@@ -22,7 +21,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/red-rocks.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1265831,

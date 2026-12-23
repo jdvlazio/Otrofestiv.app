@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYXHTAJ47BY",
+  "campo": "directores",
+  "valor": [
+   "Wilson Borja"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Wilson Borja"
+  }
+ },
+ {
+  "work_id": "w_FYYXHTAJ47BY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYXHTAJ47BY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYXHTAJ47BY",
+  "campo": "sinopsis.es",
+  "valor": "Una herramienta, un utensilio, una prótesis, un regalo, un juguete, una extensión del cuerpo. No pasa un día sin que tengamos contacto directo con alguna cosa, la vida sería inmanejable sin estos objetos. Nosotros los creamos, ellos nos moldean a su antojo. Inbox es una suerte de cadáver exquisito que habla de estas relaciones de manipulación.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Una herramienta, un utensilio, una prótesis, un regalo, un juguete, una extensión del cuerpo. No pasa un día sin que tengamos contacto directo con alguna cosa, la vida sería inmanejable sin estos objetos. Nosotros los creamos, ellos nos moldean a su antojo. Inbox es una suerte de cadáver exquisito que habla de estas relaciones de manipulación."
+  }
+ }
+]

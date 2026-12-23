@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "directores",
+  "valor": [
+   "Simon Stone"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Simon Stone"
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "sinopsis.es",
+  "valor": "Crónica de la relación entre la terrateniente Edith Pretty y Basil Brown, el arqueólogo que impulsó la excavación de Sutton Hoo en 1938, cuando el mundo se preparaba para la guerra.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Crónica de la relación entre la terrateniente Edith Pretty y Basil Brown, el arqueólogo que impulsó la excavación de Sutton Hoo en 1938, cuando el mundo se preparaba para la guerra."
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "sinopsis.en",
+  "valor": "As WWII looms, a wealthy widow hires an amateur archaeologist to excavate the burial mounds on her estate. When they make a historic discovery, the echoes of Britain's past resonate in the face of its uncertain future‎.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "As WWII looms, a wealthy widow hires an amateur archaeologist to excavate the burial mounds on her estate. When they make a historic discovery, the echoes of Britain's past resonate in the face of its uncertain future‎."
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "xref.tmdb",
+  "valor": 532865,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "532865"
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "xref.letterboxd",
+  "valor": "the-dig-2021",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "the-dig-2021"
+  }
+ },
+ {
+  "work_id": "w_R4HXQBDRXH7W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/the-dig.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/the-dig.jpg"
+  }
+ }
+]

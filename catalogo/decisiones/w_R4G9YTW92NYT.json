@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "directores",
+  "valor": [
+   "Adrián García Bogliano"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Adrián García Bogliano"
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer con problemas mentales se enfrenta a una entidad siniestra que adopta la forma de su hijo fallecido.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Una mujer con problemas mentales se enfrenta a una entidad siniestra que adopta la forma de su hijo fallecido."
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "sinopsis.en",
+  "valor": "A grieving mother is confronted by an uncanny presence that wears the face of her lost child.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "A grieving mother is confronted by an uncanny presence that wears the face of her lost child."
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "xref.tmdb",
+  "valor": 1600099,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1600099"
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "xref.letterboxd",
+  "valor": "talking-to-a-stranger",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "talking-to-a-stranger"
+  }
+ },
+ {
+  "work_id": "w_R4G9YTW92NYT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/hablando-con-extranos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/hablando-con-extranos.jpg"
+  }
+ }
+]

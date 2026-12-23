@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "directores",
+  "valor": [
+   "Julio Bracho"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Julio Bracho"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "anio",
+  "valor": 1965,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1965"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "MX"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia, México"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "sinopsis.es",
+  "valor": "Ficción ambientada en los Andes colombianos: el hallazgo de unos cuerpos desata un relato donde la tierra y el campesino son los verdaderos protagonistas. Primera producción colombiana presente en la Berlinale (1965).",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Ficción ambientada en los Andes colombianos: el hallazgo de unos cuerpos desata un relato donde la tierra y el campesino son los verdaderos protagonistas. Primera producción colombiana presente en la Berlinale (1965)."
+  }
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "sinopsis.en",
+  "valor": "A fiction set in the Colombian Andes: the discovery of several bodies sets off a story in which the land and the peasant are the true protagonists. The first Colombian production to screen at the Berlinale (1965).",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "A fiction set in the Colombian Andes: the discovery of several bodies sets off a story in which the land and the peasant are the true protagonists. The first Colombian production to screen at the Berlinale (1965)."
+  }
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/cada-voz.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/cada-voz.jpg"
+  }
+ }
+]

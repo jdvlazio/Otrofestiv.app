@@ -6,5 +6,97 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3JDWNYXQW2",
+  "campo": "directores",
+  "valor": [
+   "Sofía Guerrini"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Sofía Guerrini"
+  }
+ },
+ {
+  "work_id": "w_5K3JDWNYXQW2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3JDWNYXQW2",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_5K3JDWNYXQW2",
+  "campo": "sinopsis.en",
+  "valor": "A physiatrist obsessed with the human body and its anomalies shares a dreamlike, intimate space with a young woman who has a strange condition and moves in surprising ways.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "A physiatrist obsessed with the human body and its anomalies shares a dreamlike, intimate space with a young woman who has a strange condition and moves in surprising ways."
+  }
+ },
+ {
+  "work_id": "w_5K3JDWNYXQW2",
+  "campo": "xref.tmdb",
+  "valor": 1661318,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1661318"
+  }
+ },
+ {
+  "work_id": "w_5K3JDWNYXQW2",
+  "campo": "xref.letterboxd",
+  "valor": "a-room-of-flowers",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "a-room-of-flowers"
+  }
+ },
+ {
+  "work_id": "w_5K3JDWNYXQW2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/cuarto-de-flores.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/cuarto-de-flores.jpg"
+  }
  }
 ]

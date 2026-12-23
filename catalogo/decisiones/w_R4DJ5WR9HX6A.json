@@ -1,0 +1,99 @@
+[
+ {
+  "work_id": "w_R4DJ5WR9HX6A",
+  "campo": "directores",
+  "valor": [
+   "Sara Khaki",
+   "Mohammadreza Eyni"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Sara Khaki, Mohammadreza Eyni"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5WR9HX6A",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5WR9HX6A",
+  "campo": "paises",
+  "valor": [
+   "IR",
+   "QA",
+   "CL"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Irán, Catar, Chile"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5WR9HX6A",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5WR9HX6A",
+  "campo": "sinopsis.es",
+  "valor": "Sara Shahverdi, primera concejala electa de su pueblo iraní, entrena adolescentes en moto para detener matrimonios infantiles. Acusaciones ponen en crisis su identidad.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Sara Shahverdi, primera concejala electa de su pueblo iraní, entrena adolescentes en moto para detener matrimonios infantiles. Acusaciones ponen en crisis su identidad."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5WR9HX6A",
+  "campo": "sinopsis.en",
+  "valor": "Sara Shahverdi, the first elected council member of her Iranian village, trains teenage girls in motorcycling to help stop child marriages. When accusations arise, her sense of identity is thrown into crisis.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Sara Shahverdi, the first elected council member of her Iranian village, trains teenage girls in motorcycling to help stop child marriages. When accusations arise, her sense of identity is thrown into crisis."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5WR9HX6A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/qefjf5TeM0uRzrFU2c4xYt6ew9z.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w185/qefjf5TeM0uRzrFU2c4xYt6ew9z.jpg"
+  }
+ }
+]

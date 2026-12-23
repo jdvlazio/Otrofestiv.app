@@ -7,5 +7,96 @@
   "fecha": "2026-12-23",
   "quien": "Claude (encargo de Juan, 23 dic 2026)",
   "antes": {}
+ },
+ {
+  "work_id": "w_R4DJ5X41VK13",
+  "campo": "directores",
+  "valor": [
+   "Elvis Caj"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Elvis Caj"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5X41VK13",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5X41VK13",
+  "campo": "paises",
+  "valor": [
+   "GT"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Guatemala"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5X41VK13",
+  "campo": "sinopsis.es",
+  "valor": "Ixquic, adolescente indígena guatemalteca que rechaza sus raíces, ve su mundo transformado cuando el río de su comunidad comienza a sangrar. Fuerzas ancestrales la guían.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Ixquic, adolescente indígena guatemalteca que rechaza sus raíces, ve su mundo transformado cuando el río de su comunidad comienza a sangrar. Fuerzas ancestrales la guían."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5X41VK13",
+  "campo": "xref.tmdb",
+  "valor": 1714900,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1714900"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5X41VK13",
+  "campo": "xref.letterboxd",
+  "valor": "ixquic",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "ixquic"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5X41VK13",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aff-2026/tmdb-1714900.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "/assets/aff-2026/tmdb-1714900.jpg"
+  }
  }
 ]

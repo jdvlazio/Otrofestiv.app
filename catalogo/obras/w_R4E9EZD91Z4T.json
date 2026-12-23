@@ -4,9 +4,9 @@
  "anio": 2026,
  "paises": [
   "TH",
-  "NL",
+  "SG",
   "FR",
-  "SG"
+  "NL"
  ],
  "directores": [
   "Phuttiphong Aroonpheng"
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/the-burning-giants.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1730542,

@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4J6CZ2BPMVG",
+  "campo": "directores",
+  "valor": [
+   "Tomás Gutiérrez Alea",
+   "Juan Carlos Tabío"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Tomás Gutiérrez Alea, Juan Carlos Tabío"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ2BPMVG",
+  "campo": "anio",
+  "valor": 1993,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1993"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ2BPMVG",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ2BPMVG",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ2BPMVG",
+  "campo": "sinopsis.es",
+  "valor": "En La Habana de 1979, Diego, un artista abiertamente gay, busca acercarse a David, un joven comunista idealista. Entre debates sobre política y libertad individual nace una amistad genuina. Primera película cubana nominada al Óscar.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "En La Habana de 1979, Diego, un artista abiertamente gay, busca acercarse a David, un joven comunista idealista. Entre debates sobre política y libertad individual nace una amistad genuina. Primera película cubana nominada al Óscar."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ2BPMVG",
+  "campo": "sinopsis.en",
+  "valor": "In 1979 Havana, an openly gay artist befriends an idealistic young communist; they develop a genuine friendship while navigating their differences. The first Cuban film nominated for an Oscar.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "In 1979 Havana, an openly gay artist befriends an idealistic young communist; they develop a genuine friendship while navigating their differences. The first Cuban film nominated for an Oscar."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZ2BPMVG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/8riS2hGneWg78MHuhP7NqvLERRy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/8riS2hGneWg78MHuhP7NqvLERRy.jpg"
+  }
+ }
+]

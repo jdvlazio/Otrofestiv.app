@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4K2J2BJHVFZ",
+  "campo": "directores",
+  "valor": [
+   "Leidy Vanegas Bolemos"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Leidy Vanegas Bolemos"
+  }
+ },
+ {
+  "work_id": "w_R4K2J2BJHVFZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/maldito-sentimiento.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/maldito-sentimiento.jpg"
+  }
+ }
+]

@@ -53,5 +53,85 @@
    "cortoscali-2026": 2025,
    "filcmar-2026": 2026
   }
+ },
+ {
+  "work_id": "w_R4DRKZWFVT9V",
+  "campo": "directores",
+  "valor": [
+   "Tania Galvis"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Tania Galvis",
+   "cinemancia-2026": "Tania Galvis",
+   "cortoscali-2026": "Tania Galvis",
+   "filcmar-2026": "Tania Galvis"
+  }
+ },
+ {
+  "work_id": "w_R4DRKZWFVT9V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Colombia",
+   "cinemancia-2026": "Colombia",
+   "cortoscali-2026": "Colombia",
+   "filcmar-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4DRKZWFVT9V",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "cortoscali-2026": "Drama",
+   "filcmar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DRKZWFVT9V",
+  "campo": "xref.tmdb",
+  "valor": 1743118,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1743118",
+   "cinemancia-2026": "1743118",
+   "cortoscali-2026": "1743118",
+   "filcmar-2026": "1743118"
+  }
+ },
+ {
+  "work_id": "w_R4DRKZWFVT9V",
+  "campo": "xref.letterboxd",
+  "valor": "para-no-volver",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "para-no-volver",
+   "cinemancia-2026": "para-no-volver",
+   "cortoscali-2026": "para-no-volver",
+   "filcmar-2026": "para-no-volver"
+  }
  }
 ]

@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/la-nostra-isola/"
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "directores",
+  "valor": [
+   "Julien Sallé"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Julien Sallé"
+  }
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "sinopsis.es",
+  "valor": "Los últimos habitantes de Ginostra, una veintena de ancianos aislados del mundo en este pequeño pueblo aferrado a las laderas del volcán Stromboli, viven al ritmo de una naturaleza tan generosa como destructiva. Toda su vida se ha forjado en una relación personalizada con esta naturaleza y con el volcán.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Los últimos habitantes de Ginostra, una veintena de ancianos aislados del mundo en este pequeño pueblo aferrado a las laderas del volcán Stromboli, viven al ritmo de una naturaleza tan generosa como destructiva. Toda su vida se ha forjado en una relación personalizada con esta naturaleza y con el volcán."
+  }
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "sinopsis.en",
+  "valor": "The last inhabitants of Ginostra, about twenty elderly people cut off from the world in this small village clinging to the slopes of the Stromboli volcano, live to the rhythm of a nature that is as generous as it is destructive. Their entire lives have been shaped by a personalized relationship with this nature and with the volcano.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "The last inhabitants of Ginostra, about twenty elderly people cut off from the world in this small village clinging to the slopes of the Stromboli volcano, live to the rhythm of a nature that is as generous as it is destructive. Their entire lives have been shaped by a personalized relationship with this nature and with the volcano."
+  }
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "xref.letterboxd",
+  "valor": "la-nostra-isola",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "la-nostra-isola"
+  }
+ },
+ {
+  "work_id": "w_R4JYD7HMFRC1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/la-nostra-isola.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/la-nostra-isola.jpg"
+  }
  }
 ]

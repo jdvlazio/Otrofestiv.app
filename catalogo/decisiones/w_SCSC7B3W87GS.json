@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "directores",
+  "valor": [
+   "Angelo Lobos"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Angelo Lobos"
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "sinopsis.es",
+  "valor": "Después de vivir toda una vida juntos en una caleta al sur de Chile, Daniel abandona a Jenny para dirigirse a la capital en busca de nuevas oportunidades. Dos años después y sumergido en la nostalgia, Daniel regresa a Caleta Tumbes para despedirse definitivamente.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Después de vivir toda una vida juntos en una caleta al sur de Chile, Daniel abandona a Jenny para dirigirse a la capital en busca de nuevas oportunidades. Dos años después y sumergido en la nostalgia, Daniel regresa a Caleta Tumbes para despedirse definitivamente."
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "sinopsis.en",
+  "valor": "After living their whole lives together in a fishing village in southern Chile, Daniel leaves Jenny to head to the capital in search of new opportunities. Two years later, overcome with nostalgia, Daniel returns to Caleta Tumbes to say goodbye for good.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "After living their whole lives together in a fishing village in southern Chile, Daniel leaves Jenny to head to the capital in search of new opportunities. Two years later, overcome with nostalgia, Daniel returns to Caleta Tumbes to say goodbye for good."
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "xref.tmdb",
+  "valor": 1454385,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1454385"
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "xref.letterboxd",
+  "valor": "lo-que-fue-nuestro-hogar",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "lo-que-fue-nuestro-hogar"
+  }
+ },
+ {
+  "work_id": "w_SCSC7B3W87GS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/lo-que-fue-en-nuestro-hogar.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/lo-que-fue-en-nuestro-hogar.jpg"
+  }
+ }
+]

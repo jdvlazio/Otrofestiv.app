@@ -3,12 +3,11 @@
  "titulo_original": "Nina y los cuentos del Erizo",
  "anio": 2023,
  "paises": [
-  "FR",
-  "LU"
+  "FR"
  ],
  "directores": [
   "Alain Gagnol",
-  "Jean-Loup Felicioli"
+  "Jean- Loup Felicioli"
  ],
  "aliases": [
   {
@@ -26,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/nina-y-los-cuentos-del-erizo.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 588524,

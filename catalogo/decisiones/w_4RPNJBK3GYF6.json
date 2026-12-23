@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "directores",
+  "valor": [
+   "Valeria Meneguzzi",
+   "Cristian Gonzalez"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Valeria Meneguzzi, Cristian Gonzalez"
+  }
+ },
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "sinopsis.es",
+  "valor": "Testimonios sobre la exclusión histórica y la lucha por la reparación de personas travesti-trans.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Testimonios sobre la exclusión histórica y la lucha por la reparación de personas travesti-trans."
+  }
+ },
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "xref.tmdb",
+  "valor": 1783014,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1783014"
+  }
+ },
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "xref.letterboxd",
+  "valor": "travas-sobrevivientes",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "travas-sobrevivientes"
+  }
+ },
+ {
+  "work_id": "w_4RPNJBK3GYF6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/travas-sobrevivientes.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/travas-sobrevivientes.jpg"
+  }
+ }
+]

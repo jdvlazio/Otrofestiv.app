@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4DHSYPT5HPZ",
+  "campo": "directores",
+  "valor": [
+   "Ketevan Vashagashvili"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Ketevan Vashagashvili"
+  }
+ },
+ {
+  "work_id": "w_R4DHSYPT5HPZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DHSYPT5HPZ",
+  "campo": "paises",
+  "valor": [
+   "GE"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Georgia"
+  }
+ },
+ {
+  "work_id": "w_R4DHSYPT5HPZ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DHSYPT5HPZ",
+  "campo": "sinopsis.es",
+  "valor": "Una madre georgiana recurre a la subrogación para conseguir un techo para su hija. Lo que comienza como una solución rápida se convierte en un sacrificio profundo.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Una madre georgiana recurre a la subrogación para conseguir un techo para su hija. Lo que comienza como una solución rápida se convierte en un sacrificio profundo."
+  }
+ },
+ {
+  "work_id": "w_R4DHSYPT5HPZ",
+  "campo": "sinopsis.en",
+  "valor": "A Georgian mother turns to surrogacy to secure a home for her daughter. What begins as a quick solution becomes a profound sacrifice.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "A Georgian mother turns to surrogacy to secure a home for her daughter. What begins as a quick solution becomes a profound sacrifice."
+  }
+ },
+ {
+  "work_id": "w_R4DHSYPT5HPZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/zVVhh2SjEKE6ZZ0xTJ9ifODhxEA.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w185/zVVhh2SjEKE6ZZ0xTJ9ifODhxEA.jpg"
+  }
+ }
+]

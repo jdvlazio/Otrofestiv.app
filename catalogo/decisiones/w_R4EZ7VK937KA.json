@@ -29,5 +29,101 @@
    "cinemancia-2026": 1971,
    "fantasmagoria-2026": 1972
   }
+ },
+ {
+  "work_id": "w_R4EZ7VK937KA",
+  "campo": "directores",
+  "valor": [
+   "Pere Portabella"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pere Portabella",
+   "fantasmagoria-2026": "Pere Portabella"
+  }
+ },
+ {
+  "work_id": "w_R4EZ7VK937KA",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "España",
+   "fantasmagoria-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4EZ7VK937KA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4EZ7VK937KA",
+  "campo": "sinopsis.es",
+  "valor": "Un ensayo atmosférico, que viene a ser una versión alternativa de «El conde Drácula», película dirigida por Jesús Franco en 1970; una narración fantasmal entre la ficción y la realidad.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Un ensayo atmosférico, que viene a ser una versión alternativa de «El conde Drácula», película dirigida por Jesús Franco en 1970; una narración fantasmal entre la ficción y la realidad.",
+   "fantasmagoria-2026": "Un ensayo atmosférico, que viene a ser una versión alternativa de «El conde Drácula», película dirigida por Jesús Franco en 1970; una narración fantasmal entre la ficción y la realidad."
+  }
+ },
+ {
+  "work_id": "w_R4EZ7VK937KA",
+  "campo": "sinopsis.en",
+  "valor": "An atmospheric essay, which is an alternative version of Count Dracula, a film directed by Jess Franco in 1970; a ghostly narration between fiction and reality.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "An atmospheric essay, which is an alternative version of Count Dracula, a film directed by Jess Franco in 1970; a ghostly narration between fiction and reality.",
+   "fantasmagoria-2026": "An atmospheric essay, which is an alternative version of Count Dracula, a film directed by Jess Franco in 1970; a ghostly narration between fiction and reality."
+  }
+ },
+ {
+  "work_id": "w_R4EZ7VK937KA",
+  "campo": "xref.tmdb",
+  "valor": 126278,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "126278",
+   "fantasmagoria-2026": "126278"
+  }
+ },
+ {
+  "work_id": "w_R4EZ7VK937KA",
+  "campo": "xref.letterboxd",
+  "valor": "vampir-cuadecuc",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "vampir-cuadecuc",
+   "fantasmagoria-2026": "vampir-cuadecuc"
+  }
  }
 ]

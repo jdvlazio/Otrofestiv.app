@@ -72,5 +72,59 @@
    "cineautopsia-2026": "A farewell woven from images gathered as traces of a life in Paris. Voices and gazes from the far corners of the world intertwine in search of belonging, among streets that promise refuge but murmur distance. A visual poem about rootedness and the lightness of being a foreigner.",
    "festicinerio-2026": "A farewell woven from images gathered as traces of a life in Paris. Voices and gazes from the far corners of the world intertwine in search of belonging, among streets that promise refuge but murmur distance. A visual poem about rootedness and the lightness of being a foreigner."
   }
+ },
+ {
+  "work_id": "w_R4EMV4XQKMVA",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025",
+   "festicinerio-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EMV4XQKMVA",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia",
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EMV4XQKMVA",
+  "campo": "xref.tmdb",
+  "valor": 1561131,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1561131",
+   "festicinerio-2026": "1561131"
+  }
+ },
+ {
+  "work_id": "w_R4EMV4XQKMVA",
+  "campo": "xref.letterboxd",
+  "valor": "paristopia",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "paristopia",
+   "festicinerio-2026": "paristopia"
+  }
  }
 ]

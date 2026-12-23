@@ -7,7 +7,7 @@
  ],
  "directores": [
   "Martín André",
-  "Josefina Montino Cabrera"
+  "Josefina Montino"
  ],
  "aliases": [
   {
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/la-pena-no-duerme-de-noche.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1515864,

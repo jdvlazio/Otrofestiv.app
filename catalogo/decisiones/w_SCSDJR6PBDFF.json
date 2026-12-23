@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Caballero"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Juan Pablo Caballero"
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "ES"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia, España"
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "sinopsis.es",
+  "valor": "Un androide investigador viaja por el espacio para elaborar informes sobre formas de vida extraterrestre. Mientras explora un planeta desconocido, sus circuitos empiezan a mostrar rarezas y fallas que ponen en riesgo la misión del viajero espacial.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Un androide investigador viaja por el espacio para elaborar informes sobre formas de vida extraterrestre. Mientras explora un planeta desconocido, sus circuitos empiezan a mostrar rarezas y fallas que ponen en riesgo la misión del viajero espacial."
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "sinopsis.en",
+  "valor": "A research android travels through space to build reports on alien life forms. As he explores an unknown planet, his circuits begin to show oddities and malfunctions, jeopardizing the space traveler’s mission.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "A research android travels through space to build reports on alien life forms. As he explores an unknown planet, his circuits begin to show oddities and malfunctions, jeopardizing the space traveler’s mission."
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "xref.tmdb",
+  "valor": 1595070,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1595070"
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "xref.letterboxd",
+  "valor": "the-place-where-everything-begins-and-ends",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "the-place-where-everything-begins-and-ends"
+  }
+ },
+ {
+  "work_id": "w_SCSDJR6PBDFF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/the-place-where-everything-begins-and-ends.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/the-place-where-everything-begins-and-ends.jpg"
+  }
+ }
+]

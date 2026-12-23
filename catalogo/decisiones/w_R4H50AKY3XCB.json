@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4H50AKY3XCB",
+  "campo": "directores",
+  "valor": [
+   "Manuelita Rosero"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Manuelita Rosero"
+  }
+ },
+ {
+  "work_id": "w_R4H50AKY3XCB",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4H50AKY3XCB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H50AKY3XCB",
+  "campo": "sinopsis.es",
+  "valor": "Con una fusión de realismo mágico con paisajes urbanos, Killah sigue a Tabi mientras atraviesa un umbral entre la vulnerabilidad y la resistencia. Los rituales, las sombras y las presencias espectrales se convierten en metáforas de una experiencia colectiva, al tiempo que las calles pasan de ser lugares de amenaza a espacios recuperados mediante el coraje, la solidaridad y la imaginación.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Con una fusión de realismo mágico con paisajes urbanos, Killah sigue a Tabi mientras atraviesa un umbral entre la vulnerabilidad y la resistencia. Los rituales, las sombras y las presencias espectrales se convierten en metáforas de una experiencia colectiva, al tiempo que las calles pasan de ser lugares de amenaza a espacios recuperados mediante el coraje, la solidaridad y la imaginación."
+  }
+ },
+ {
+  "work_id": "w_R4H50AKY3XCB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/killah.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/killah.jpg"
+  }
+ }
+]

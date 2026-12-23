@@ -60,5 +60,94 @@
    "cinetoro-2026": "A casting director reunites with a young non-professional actor with the mission of re-recording some dialogues to complete the post-production of a film. Surrounded by a forest, in the sway of flickering lights, fantasy, imagination, and play collide in an exercise of repetition and hypnosis, where ghosts wander, complicit in the fiction.",
    "jardin-2026": "A casting director reunites with a young non-professional actor with the mission of re-recording some dialogues to complete the post-production of a film. Surrounded by a forest, in the sway of flickering lights, fantasy, imagination, and play collide in an exercise of repetition and hypnosis, where ghosts wander, complicit in the fiction."
   }
+ },
+ {
+  "work_id": "w_R4FSVYGMA2BD",
+  "campo": "directores",
+  "valor": [
+   "Mauricio Maldonado"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Mauricio Maldonado",
+   "cinetoro-2026": "Mauricio Maldonado",
+   "jardin-2026": "Mauricio Maldonado"
+  }
+ },
+ {
+  "work_id": "w_R4FSVYGMA2BD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025",
+   "cinetoro-2026": "2025",
+   "jardin-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FSVYGMA2BD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia",
+   "cinetoro-2026": "Colombia",
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FSVYGMA2BD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental",
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4FSVYGMA2BD",
+  "campo": "xref.tmdb",
+  "valor": 1593571,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1593571",
+   "cinetoro-2026": "1593571",
+   "jardin-2026": "1593571"
+  }
+ },
+ {
+  "work_id": "w_R4FSVYGMA2BD",
+  "campo": "xref.letterboxd",
+  "valor": "a-ghost-detecting-device",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "a-ghost-detecting-device",
+   "cinetoro-2026": "a-ghost-detecting-device",
+   "jardin-2026": "a-ghost-detecting-device"
+  }
  }
 ]

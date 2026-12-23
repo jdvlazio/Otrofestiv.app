@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "directores",
+  "valor": [
+   "Phuttiphong Aroonpheng"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Phuttiphong Aroonpheng"
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "paises",
+  "valor": [
+   "TH",
+   "SG",
+   "FR",
+   "NL"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Tailandia, Singapur, Francia, Países Bajos"
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "sinopsis.es",
+  "valor": "Mientras un humo misterioso envuelve el oeste de Tailandia, una pareja desplazada perteneciente a la minoría étnica karen sueña con volver a casa.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Mientras un humo misterioso envuelve el oeste de Tailandia, una pareja desplazada perteneciente a la minoría étnica karen sueña con volver a casa."
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "sinopsis.en",
+  "valor": "Follows an environmental and Indigenous rights activist from the Karen group who is killed after protesting the forced eviction of his village from a protected forest.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Follows an environmental and Indigenous rights activist from the Karen group who is killed after protesting the forced eviction of his village from a protected forest."
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "xref.tmdb",
+  "valor": 1730542,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1730542"
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "xref.letterboxd",
+  "valor": "the-burning-giants",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "the-burning-giants"
+  }
+ },
+ {
+  "work_id": "w_R4E9EZD91Z4T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/the-burning-giants.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/the-burning-giants.jpg"
+  }
+ }
+]

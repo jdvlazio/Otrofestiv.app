@@ -1,0 +1,43 @@
+[
+ {
+  "work_id": "w_R4KKQ1Y67PSK",
+  "campo": "directores",
+  "valor": [
+   "Sophia De Los Rios",
+   "David Rodriguez"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Sophia De Los Rios, David Rodriguez"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1Y67PSK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1Y67PSK",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ }
+]

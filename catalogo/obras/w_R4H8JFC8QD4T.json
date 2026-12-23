@@ -5,6 +5,7 @@
  "paises": [
   "MX",
   "ES",
+  "CU",
   "US"
  ],
  "directores": [
@@ -26,7 +27,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficcali-2026/para-vivir-el-implacable-tiempo-de-pablo-milanes.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1339284,

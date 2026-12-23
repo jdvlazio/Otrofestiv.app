@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPW6MQ3M5AD",
+  "campo": "directores",
+  "valor": [
+   "Mariano Modica"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Mariano Modica"
+  }
+ },
+ {
+  "work_id": "w_4RPW6MQ3M5AD",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_4RPW6MQ3M5AD",
+  "campo": "sinopsis.es",
+  "valor": "Una familia queer recibe a alguien que altera su convivencia y sus vínculos.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una familia queer recibe a alguien que altera su convivencia y sus vínculos."
+  }
+ },
+ {
+  "work_id": "w_4RPW6MQ3M5AD",
+  "campo": "sinopsis.en",
+  "valor": "A queer family takes in someone who upends their life together and their bonds.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A queer family takes in someone who upends their life together and their bonds."
+  }
+ },
+ {
+  "work_id": "w_4RPW6MQ3M5AD",
+  "campo": "xref.tmdb",
+  "valor": 1812521,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812521"
+  }
+ },
+ {
+  "work_id": "w_4RPW6MQ3M5AD",
+  "campo": "xref.letterboxd",
+  "valor": "jamas-volveremos",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "jamas-volveremos"
+  }
+ },
+ {
+  "work_id": "w_4RPW6MQ3M5AD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/jamas-volveremos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/jamas-volveremos.jpg"
+  }
+ }
+]

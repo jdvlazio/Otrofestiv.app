@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "directores",
+  "valor": [
+   "Tatiana Conde",
+   "Ezequiel Menevichian"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Tatiana Conde, Ezequiel Menevichian"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "sinopsis.es",
+  "valor": "En el territorio del Parque Nacional Los Alerces, una comunidad mapuche-tehuelche resiste el despojo, la violencia y el avance de políticas que profundizan la criminalización de los pueblos originarios. El documental expone las tensiones entre el derecho ancestral al territorio, los intereses económicos y la acción de un Estado que profundiza el negacionismo entregando las tierras a capitales extranjeros, militarizando desalojos e instalando el terror en la población. ¿Cuál es el verdadero terrorismo?",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "En el territorio del Parque Nacional Los Alerces, una comunidad mapuche-tehuelche resiste el despojo, la violencia y el avance de políticas que profundizan la criminalización de los pueblos originarios. El documental expone las tensiones entre el derecho ancestral al territorio, los intereses económicos y la acción de un Estado que profundiza el negacionismo entregando las tierras a capitales extranjeros, militarizando desalojos e instalando el terror en la población. ¿Cuál es el verdadero terrorismo?"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "sinopsis.en",
+  "valor": "A Mapuche Tehuelche community in Los Alerces National Park resists plunder, violence, and increasingly repressive policies that deepen the criminalization of indigenous peoples. The documentary exposes the tension between the ancestral right to the land, economic interests, and a government that intensifies negationism by handing land to foreign capital, deploying the military to force evictions and instilling terror in the population. Who’s the real terrorist?",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "A Mapuche Tehuelche community in Los Alerces National Park resists plunder, violence, and increasingly repressive policies that deepen the criminalization of indigenous peoples. The documentary exposes the tension between the ancestral right to the land, economic interests, and a government that intensifies negationism by handing land to foreign capital, deploying the military to force evictions and instilling terror in the population. Who’s the real terrorist?"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "xref.tmdb",
+  "valor": 1740151,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1740151"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "xref.letterboxd",
+  "valor": "pailako-cosmovision-en-resistencia",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "pailako-cosmovision-en-resistencia"
+  }
+ },
+ {
+  "work_id": "w_R4JQP6K5EYFH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/pailako-cosmovision-en-resistencia.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/pailako-cosmovision-en-resistencia.jpg"
+  }
+ }
+]

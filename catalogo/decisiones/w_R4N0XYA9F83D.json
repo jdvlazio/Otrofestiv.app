@@ -40,5 +40,70 @@
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_R4N0XYA9F83D",
+  "campo": "directores",
+  "valor": [
+   "Edna Sierra"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Edna Sierra",
+   "cortoscali-2026": "Edna Sierra",
+   "popayan-2026": "Edna Sierra",
+   "siembrafest-2026": "Edna Sierra"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA9F83D",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026",
+   "cortoscali-2026": "2026",
+   "popayan-2026": "2026",
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA9F83D",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia",
+   "cortoscali-2026": "Colombia",
+   "popayan-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA9F83D",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama",
+   "cortoscali-2026": "Drama",
+   "siembrafest-2026": "Drama"
+  }
  }
 ]

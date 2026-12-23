@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "directores",
+  "valor": [
+   "Ariel de la Garza Davidoff",
+   "Michal Vojtech"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Ariel de la Garza Davidoff, Michal Vojtech"
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "paises",
+  "valor": [
+   "CZ",
+   "GB"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "República Checa, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "sinopsis.es",
+  "valor": "En las vacaciones de Semana Santa de comienzos de los años dos mil, Mathilde, una adolescente nihilista, recibe una maldición de su hermana: morir a manos de Morana, la mismísima diosa de la muerte.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "En las vacaciones de Semana Santa de comienzos de los años dos mil, Mathilde, una adolescente nihilista, recibe una maldición de su hermana: morir a manos de Morana, la mismísima diosa de la muerte."
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "sinopsis.en",
+  "valor": "During the Easter holidays in the early two-thousands, Mathilde, a nihilistic teen, is cursed by her sister to die at the hands of Morana, the Goddess of death herself.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "During the Easter holidays in the early two-thousands, Mathilde, a nihilistic teen, is cursed by her sister to die at the hands of Morana, the Goddess of death herself."
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "xref.tmdb",
+  "valor": 1649572,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1649572"
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "xref.letterboxd",
+  "valor": "morana-1",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "morana-1"
+  }
+ },
+ {
+  "work_id": "w_R4GNQ10JSKZ4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/morana.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/morana.jpg"
+  }
+ }
+]

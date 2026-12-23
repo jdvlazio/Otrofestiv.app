@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "directores",
+  "valor": [
+   "Guoju Wang"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Guoju Wang"
+  }
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "sinopsis.en",
+  "valor": "In Chinese, ‘golden-age’ and ‘mirage’ share the same sound. Amid the 2024 economic decoupling, a single mother struggling to keep accessories business afloat in Yiwu, China’s largest export hub, must come to terms with memories of her late father's orchid on the Winter Solstice and reclaim her opera job to fund her son's overseas study. It’s my mother’s story, one day of her life.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "In Chinese, ‘golden-age’ and ‘mirage’ share the same sound. Amid the 2024 economic decoupling, a single mother struggling to keep accessories business afloat in Yiwu, China’s largest export hub, must come to terms with memories of her late father's orchid on the Winter Solstice and reclaim her opera job to fund her son's overseas study. It’s my mother’s story, one day of her life."
+  }
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "xref.tmdb",
+  "valor": 1613967,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1613967"
+  }
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "xref.letterboxd",
+  "valor": "a-winter-mirage",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "a-winter-mirage"
+  }
+ },
+ {
+  "work_id": "w_6XS3FC77R6N8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/dong-shen-shi.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/dong-shen-shi.jpg"
+  }
  }
 ]

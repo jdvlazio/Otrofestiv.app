@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "directores",
+  "valor": [
+   "Alexis Tafour"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Alexis Tafour"
+  }
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

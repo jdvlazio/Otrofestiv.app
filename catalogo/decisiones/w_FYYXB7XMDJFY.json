@@ -1,0 +1,55 @@
+[
+ {
+  "work_id": "w_FYYXB7XMDJFY",
+  "campo": "directores",
+  "valor": [
+   "Nicolás Mesa",
+   "Laura Valencia"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Nicolás Mesa, Laura Valencia"
+  }
+ },
+ {
+  "work_id": "w_FYYXB7XMDJFY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYXB7XMDJFY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYXB7XMDJFY",
+  "campo": "sinopsis.es",
+  "valor": "Piko 3 es un viaje sensorial en el que acompañamos a Chispa y 22 por los paisajes emocionales que conforman un vínculo afectivo. Entre la melancolía, el juego, el éxtasis y la tristeza, este poema visual en técnicas mixtas explora cómo los recuerdos transforman la manera en que nos encontramos con quienes amamos.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Piko 3 es un viaje sensorial en el que acompañamos a Chispa y 22 por los paisajes emocionales que conforman un vínculo afectivo. Entre la melancolía, el juego, el éxtasis y la tristeza, este poema visual en técnicas mixtas explora cómo los recuerdos transforman la manera en que nos encontramos con quienes amamos."
+  }
+ }
+]

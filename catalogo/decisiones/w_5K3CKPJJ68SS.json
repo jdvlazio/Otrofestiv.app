@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "directores",
+  "valor": [
+   "Michele Diniz"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Michele Diniz"
+  }
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "sinopsis.en",
+  "valor": "On the eve of her 13th birthday, dreamy Letícia begins to see the world differently, as new paths lead her towards transformation.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "On the eve of her 13th birthday, dreamy Letícia begins to see the world differently, as new paths lead her towards transformation."
+  }
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "xref.tmdb",
+  "valor": 1756538,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1756538"
+  }
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "xref.letterboxd",
+  "valor": "harmonica-2026",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "harmonica-2026"
+  }
+ },
+ {
+  "work_id": "w_5K3CKPJJ68SS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/armonica.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/armonica.jpg"
+  }
  }
 ]

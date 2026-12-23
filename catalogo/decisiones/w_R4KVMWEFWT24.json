@@ -67,5 +67,74 @@
    "midbo-2026": "Strange images overlap like floating ghosts: a dead body, a singer, an audience. The film shows, paradoxically and theatrically, how death inhabits the León de Greiff Auditorium in Colombia.",
    "miradas-2026": "Strange images overlap like floating ghosts: a dead body, a singer, an audience. The film shows, paradoxically and theatrically, how death inhabits the León de Greiff Auditorium in Colombia."
   }
+ },
+ {
+  "work_id": "w_R4KVMWEFWT24",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KVMWEFWT24",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia",
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KVMWEFWT24",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental",
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KVMWEFWT24",
+  "campo": "xref.tmdb",
+  "valor": 1616865,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1616865",
+   "miradas-2026": "1616865"
+  }
+ },
+ {
+  "work_id": "w_R4KVMWEFWT24",
+  "campo": "xref.letterboxd",
+  "valor": "el-leon",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "el-leon",
+   "miradas-2026": "el-leon"
+  }
  }
 ]

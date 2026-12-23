@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "directores",
+  "valor": [
+   "Olivia Marie Valdez"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Olivia Marie Valdez"
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "sinopsis.es",
+  "valor": "Dormilón cuida con cariño el cine abandonado que convirtió en su hogar. Cada noche graba sus sueños, en los que es la estrella del teatro y no su antiguo conserje. Una noche de tormenta, la vida que ha construido con tanto cuidado se tambalea cuando sus pesadillas se acumulan y lo enfrentan. Dormilón tendrá que vencer sus miedos y aceptar sus inseguridades para ser una versión más completa de sí mismo.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Dormilón cuida con cariño el cine abandonado que convirtió en su hogar. Cada noche graba sus sueños, en los que es la estrella del teatro y no su antiguo conserje. Una noche de tormenta, la vida que ha construido con tanto cuidado se tambalea cuando sus pesadillas se acumulan y lo enfrentan. Dormilón tendrá que vencer sus miedos y aceptar sus inseguridades para ser una versión más completa de sí mismo."
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "sinopsis.en",
+  "valor": "Dormilón lovingly cares for the abandoned cinema he’s made a home. Every night he records his dreams, in which he is the star performer of the theater, rather than its former-janitor. On a stormy night, Dormi’s carefully crafted life is challenged when his nightmares accumulate and confront him. Dormilón will have to overcome his fears and embrace his insecurities to be a more complete version of himself.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Dormilón lovingly cares for the abandoned cinema he’s made a home. Every night he records his dreams, in which he is the star performer of the theater, rather than its former-janitor. On a stormy night, Dormi’s carefully crafted life is challenged when his nightmares accumulate and confront him. Dormilón will have to overcome his fears and embrace his insecurities to be a more complete version of himself."
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "xref.tmdb",
+  "valor": 1426072,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1426072"
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "xref.letterboxd",
+  "valor": "dormilon",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "dormilon"
+  }
+ },
+ {
+  "work_id": "w_R4G36DVK62T1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/dormilon.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/dormilon.jpg"
+  }
+ }
+]

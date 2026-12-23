@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_ZJ3T1SHTK83X",
+  "campo": "directores",
+  "valor": [
+   "Jorge Bandera"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Jorge Bandera"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T1SHTK83X",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

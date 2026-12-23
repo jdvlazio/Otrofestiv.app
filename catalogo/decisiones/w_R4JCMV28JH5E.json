@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "directores",
+  "valor": [
+   "Carla Valencia Dávila"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Carla Valencia Dávila"
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "paises",
+  "valor": [
+   "EC"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Ecuador"
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "sinopsis.es",
+  "valor": "El viento y todos los tiempos, es una road movie a través de la memoria. La directora recuerda un viaje que hizo años atrás, en el que filmó partes del trayecto y escribió un diario. Ese viaje fue un recorrido en bicicleta por el Uruguay, un país desconocido para ella, hasta ese momento. Vistos desde el presente, los textos e imágenes de esa travesía revelan nuevos significados. La película avanza como una cartografía que se construye con materiales de diferentes texturas y procedencias. Imágenes digitales, de super 8mm y 16mm se entrelazan en un ensayo fílmico narrado en primera persona. El espacio se vuelve tiempo y se abren grietas que dejan pasar luz sobre otras épocas: viajes, migraciones y exilios atravesados por contextos sociales y políticos que marcaron su historia familiar. Un relato que habla desde lo íntimo, de las herencias, las geografías y personas que llevamos dentro. Una película que nos recuerda que en el cine se puede viajar en el tiempo.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "El viento y todos los tiempos, es una road movie a través de la memoria. La directora recuerda un viaje que hizo años atrás, en el que filmó partes del trayecto y escribió un diario. Ese viaje fue un recorrido en bicicleta por el Uruguay, un país desconocido para ella, hasta ese momento. Vistos desde el presente, los textos e imágenes de esa travesía revelan nuevos significados. La película avanza como una cartografía que se construye con materiales de diferentes texturas y procedencias. Imágenes digitales, de super 8mm y 16mm se entrelazan en un ensayo fílmico narrado en primera persona. El espacio se vuelve tiempo y se abren grietas que dejan pasar luz sobre otras épocas: viajes, migraciones y exilios atravesados por contextos sociales y políticos que marcaron su historia familiar. Un relato que habla desde lo íntimo, de las herencias, las geografías y personas que llevamos dentro. Una película que nos recuerda que en el cine se puede viajar en el tiempo."
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "sinopsis.en",
+  "valor": "Years afterwards, director Carla Valencia Dávila rediscovers videos of a cycling trip she made through Uruguay in her youth. The shots of rolling highways, deserted hotels, and unexpected encounters set her thinking. It feels as if someone else had filmed them.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Years afterwards, director Carla Valencia Dávila rediscovers videos of a cycling trip she made through Uruguay in her youth. The shots of rolling highways, deserted hotels, and unexpected encounters set her thinking. It feels as if someone else had filmed them."
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "xref.tmdb",
+  "valor": 1568218,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1568218"
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "xref.letterboxd",
+  "valor": "the-wind-and-all-times",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "the-wind-and-all-times"
+  }
+ },
+ {
+  "work_id": "w_R4JCMV28JH5E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/el-viento-y-todos-los-tiempos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/el-viento-y-todos-los-tiempos.jpg"
+  }
+ }
+]

@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/yurlu-country/"
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "directores",
+  "valor": [
+   "Yaara Bou Melhem"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Yaara Bou Melhem"
+  }
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "paises",
+  "valor": [
+   "AU"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Australia"
+  }
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "sinopsis.es",
+  "valor": "Banjima Elder Maitland Parker llama a su yurlu (tierra natal) “país envenenado”. Las minas de Wittenoom dejaron más de tres millones de toneladas de escombro minero contaminado con fibras de asbesto mortales, convirtiendo 46.840 hectáreas del territorio de Banjima en una zona de exclusión tóxica. Yurlu | Country sigue a Maitland mientras enfrenta la inacción del gobierno y la codicia empresarial intentando curar las tierras de sus ancestros, mientras convive con mesotelioma terminal, un agresivo cáncer provocado por la exposición al asbesto.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Banjima Elder Maitland Parker llama a su yurlu (tierra natal) “país envenenado”. Las minas de Wittenoom dejaron más de tres millones de toneladas de escombro minero contaminado con fibras de asbesto mortales, convirtiendo 46.840 hectáreas del territorio de Banjima en una zona de exclusión tóxica. Yurlu | Country sigue a Maitland mientras enfrenta la inacción del gobierno y la codicia empresarial intentando curar las tierras de sus ancestros, mientras convive con mesotelioma terminal, un agresivo cáncer provocado por la exposición al asbesto."
+  }
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "sinopsis.en",
+  "valor": "Banjima Elder Maitland Parker calls his yurlu (homeland) “poison country”. The Wittenoom mines left behind more than 3 million tonnes of waste rock laced with deadly asbestos fibres, turning 46,840 hectares of Banjima Country into a toxic exclusion zone. Yurlu | Country follows Maitland as he confronts government inaction and corporate greed in the hope of healing his ancestral lands, while living with terminal mesothelioma, an aggressive cancer resulting from asbestos exposure.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Banjima Elder Maitland Parker calls his yurlu (homeland) “poison country”. The Wittenoom mines left behind more than 3 million tonnes of waste rock laced with deadly asbestos fibres, turning 46,840 hectares of Banjima Country into a toxic exclusion zone. Yurlu | Country follows Maitland as he confronts government inaction and corporate greed in the hope of healing his ancestral lands, while living with terminal mesothelioma, an aggressive cancer resulting from asbestos exposure."
+  }
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "xref.letterboxd",
+  "valor": "yurlu-country",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "yurlu-country"
+  }
+ },
+ {
+  "work_id": "w_R4JQP5BK1XVT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/yurlu.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/yurlu.jpg"
+  }
  }
 ]

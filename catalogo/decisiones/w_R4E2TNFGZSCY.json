@@ -69,5 +69,79 @@
    "ficcali-2026": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
    "tiff-2026": "After a nine-year hiatus, during which he fled his native Russia into exile, Andrey Zvyagintsev (The Return, TIFF ’03, Leviathan, TIFF ’14) returns with a reworking of Claude Chabrol's La femme infidèle, adapted to his homeland's current rhetoric of patriarchy and warmongering."
   }
+ },
+ {
+  "work_id": "w_R4E2TNFGZSCY",
+  "campo": "directores",
+  "valor": [
+   "Andrey Zvyagintsev"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Andrey Zvyagintsev",
+   "ficcali-2026": "Andrey Zvyagintsev",
+   "tiff-2026": "Andrey Zvyagintsev"
+  }
+ },
+ {
+  "work_id": "w_R4E2TNFGZSCY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "ficcali-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E2TNFGZSCY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "ficcali-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E2TNFGZSCY",
+  "campo": "xref.tmdb",
+  "valor": 848700,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "848700",
+   "ficcali-2026": "848700",
+   "tiff-2026": "848700"
+  }
+ },
+ {
+  "work_id": "w_R4E2TNFGZSCY",
+  "campo": "xref.letterboxd",
+  "valor": "minotaur-2026",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "minotaur-2026",
+   "ficcali-2026": "minotaur-2026",
+   "tiff-2026": "minotaur-2026"
+  }
  }
 ]

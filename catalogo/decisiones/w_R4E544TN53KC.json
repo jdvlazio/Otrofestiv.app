@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "directores",
+  "valor": [
+   "Meritxell Colell Aparicio"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Meritxell Colell Aparicio"
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "PE",
+   "IT"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "España, Perú, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "sinopsis.es",
+  "valor": "Adela, artista sonora mexicana, viaja de la selva a los Andes peruanos junto a Lucho, guía y traductor. Siguiendo el legado de su abuelo, republicano catalán exiliado en México, crea un mapa sonoro de lenguas en peligro de desaparecer. Abrumada por visiones y recuerdos, el viaje de Adela se convierte en un recorrido íntimo hacia la casa de su infancia. Una película sobre cómo nuestros orígenes nos definen, y lo difícil que es preservar el pasado y, a la vez, dejarlo atrás para poder avanzar.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Adela, artista sonora mexicana, viaja de la selva a los Andes peruanos junto a Lucho, guía y traductor. Siguiendo el legado de su abuelo, republicano catalán exiliado en México, crea un mapa sonoro de lenguas en peligro de desaparecer. Abrumada por visiones y recuerdos, el viaje de Adela se convierte en un recorrido íntimo hacia la casa de su infancia. Una película sobre cómo nuestros orígenes nos definen, y lo difícil que es preservar el pasado y, a la vez, dejarlo atrás para poder avanzar."
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "sinopsis.en",
+  "valor": "Adela, a Mexican sound artist, travels from the jungle to the Peruvian Andes alongside Lucho, a guide and translator. Following the legacy of her grandfather, a Republican exiled in Mexico, she weaves a sound map of endangered languages. When the fear of death breaks in, reality fractures. The journey turns into an intimate passage that confronts her with memory, grief, uprooting and identity.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Adela, a Mexican sound artist, travels from the jungle to the Peruvian Andes alongside Lucho, a guide and translator. Following the legacy of her grandfather, a Republican exiled in Mexico, she weaves a sound map of endangered languages. When the fear of death breaks in, reality fractures. The journey turns into an intimate passage that confronts her with memory, grief, uprooting and identity."
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "xref.tmdb",
+  "valor": 1025391,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1025391"
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "xref.letterboxd",
+  "valor": "far-from-the-trees-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "far-from-the-trees-2026"
+  }
+ },
+ {
+  "work_id": "w_R4E544TN53KC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/lejos-de-los-arboles.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/lejos-de-los-arboles.jpg"
+  }
+ }
+]

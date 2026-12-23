@@ -10,5 +10,61 @@
    "ficica-2026": "David, a six-year-old Black boy, is bullied at school for the color of his skin and his missing teeth. When he is asked for a school photo, he hides it from his parents to avoid more teasing. But his great-grandfather Leandro finds out and makes him false teeth out of yuca. Together, they get ready for the photo.",
    "popayan-2026": "David, a six-year-old Black boy, is bullied at school for the color of his skin and his missing teeth. When he is asked for a school photo, he hides it from his parents to avoid more teasing. But his great-grandfather Leandro finds out and makes him false teeth out of yuca. Together, they get ready for the photo."
   }
+ },
+ {
+  "work_id": "w_R4N0HGWXHYB2",
+  "campo": "directores",
+  "valor": [
+   "Yurieth Romero Velasquez"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Yurieth Romero Velasquez",
+   "popayan-2026": "Yurieth Romero Velasquez"
+  }
+ },
+ {
+  "work_id": "w_R4N0HGWXHYB2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025",
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N0HGWXHYB2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N0HGWXHYB2",
+  "campo": "sinopsis.es",
+  "valor": "David, un niño negro de seis años, sufre acoso escolar por el color de su piel y la falta de dientes. Cuando le piden que lleve una foto escolar, la esconde de sus padres para evitar más burlas. Pero su bisabuelo Leandro se entera y le fabrica una dentadura postiza de yuca. Juntos, se preparan para la foto.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "David, un niño negro de seis años, sufre acoso escolar por el color de su piel y la falta de dientes. Cuando le piden que lleve una foto escolar, la esconde de sus padres para evitar más burlas. Pero su bisabuelo Leandro se entera y le fabrica una dentadura postiza de yuca. Juntos, se preparan para la foto.",
+   "popayan-2026": "David, un niño negro de seis años, sufre acoso escolar por el color de su piel y la falta de dientes. Cuando le piden que lleve una foto escolar, la esconde de sus padres para evitar más burlas. Pero su bisabuelo Leandro se entera y le fabrica una dentadura postiza de yuca. Juntos, se preparan para la foto."
+  }
  }
 ]

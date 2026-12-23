@@ -6,7 +6,7 @@
   "MX"
  ],
  "directores": [
-  "Yovegami Ascona Mora"
+  "Yovegami Ascona"
  ],
  "sinopsis": {
   "es": "«Boca Vieja es el lugar de mi raíz materna, un pueblo de pescadores y campesinos del sur de México, quienes disfrutan de la tierra y del mar. Sin embargo, con la llegada de las lluvias, los habitantes deben retirarse para dejar que la naturaleza tome su lugar. Este ciclo es constante, mientras la comunidad resiste la amenaza latente del despojo de su territorio».",
@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "/assets/ficcali-2026/boca-vieja.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1357891,

@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "directores",
+  "valor": [
+   "Ana González"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Ana González"
+  }
+ },
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "sinopsis.es",
+  "valor": "Una escultora lucha por realizar la obra de su vida mientras su bloqueo creativo afecta su relación.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una escultora lucha por realizar la obra de su vida mientras su bloqueo creativo afecta su relación."
+  }
+ },
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "sinopsis.en",
+  "valor": "Julia and Lena are a couple. Each of them will have to deal with their own issues, whilst their relationship is put under strain.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Julia and Lena are a couple. Each of them will have to deal with their own issues, whilst their relationship is put under strain."
+  }
+ },
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "xref.tmdb",
+  "valor": 1697643,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1697643"
+  }
+ },
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "xref.letterboxd",
+  "valor": "la-mujer-sentada",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "la-mujer-sentada"
+  }
+ },
+ {
+  "work_id": "w_4RPRTZZ7CFT8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/la-mujer-sentada.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/la-mujer-sentada.jpg"
+  }
+ }
+]

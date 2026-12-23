@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "directores",
+  "valor": [
+   "Ernst Lubitsch"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ernst Lubitsch"
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "anio",
+  "valor": 1918,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1918"
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "sinopsis.es",
+  "valor": "Una adolescente, harta de que su estricto tutor le dé órdenes, se hace pasar por un hombre para poder divertirse más, pero descubre que ser del sexo opuesto no es tan fácil como esperaba. La película será musicalizada en vivo por Daniel BRODERICK, DJ, compositor y productor musical con el sello Little Human Recordings; durante una proyección imperdible de entrada libre en la Cinemateca de Bogotá.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Una adolescente, harta de que su estricto tutor le dé órdenes, se hace pasar por un hombre para poder divertirse más, pero descubre que ser del sexo opuesto no es tan fácil como esperaba. La película será musicalizada en vivo por Daniel BRODERICK, DJ, compositor y productor musical con el sello Little Human Recordings; durante una proyección imperdible de entrada libre en la Cinemateca de Bogotá."
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "sinopsis.en",
+  "valor": "A teenage tomboy, tired of being bossed around by her strict guardian, impersonates a man so she can have more fun. She quickly discovers that being the opposite sex isn’t as easy as she had hoped for. What ensues is a gender-bending comedy decades ahead of its time.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "A teenage tomboy, tired of being bossed around by her strict guardian, impersonates a man so she can have more fun. She quickly discovers that being the opposite sex isn’t as easy as she had hoped for. What ensues is a gender-bending comedy decades ahead of its time."
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "xref.tmdb",
+  "valor": 48263,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "48263"
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "xref.letterboxd",
+  "valor": "i-dont-want-to-be-a-man",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "i-dont-want-to-be-a-man"
+  }
+ },
+ {
+  "work_id": "w_R4E6HAE4H909",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/no-quiero-ser-un-hombre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/no-quiero-ser-un-hombre.jpg"
+  }
+ }
+]

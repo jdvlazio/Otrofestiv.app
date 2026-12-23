@@ -29,5 +29,102 @@
    "ficcali-2026": "Mariela will fight against the belief of the people that a mermaid is leading to young people, discovering the true monster on her journey.",
    "girardota-2026": "Mariela will fight against the belief of the people that a mermaid is leading to young people, discovering the true monster on her journey."
   }
+ },
+ {
+  "work_id": "w_R4H2427MQ120",
+  "campo": "directores",
+  "valor": [
+   "Daniela Narváez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Daniela Narváez",
+   "girardota-2026": "Daniela Narváez"
+  }
+ },
+ {
+  "work_id": "w_R4H2427MQ120",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2023",
+   "girardota-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4H2427MQ120",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H2427MQ120",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama",
+   "girardota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4H2427MQ120",
+  "campo": "sinopsis.es",
+  "valor": "Mariela se enfrenta a la creencia del pueblo de que una sirena se está llevando a los jóvenes y, en el camino, descubre al verdadero monstruo.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Mariela se enfrenta a la creencia del pueblo de que una sirena se está llevando a los jóvenes y, en el camino, descubre al verdadero monstruo.",
+   "girardota-2026": "Mariela se enfrenta a la creencia del pueblo de que una sirena se está llevando a los jóvenes y, en el camino, descubre al verdadero monstruo."
+  }
+ },
+ {
+  "work_id": "w_R4H2427MQ120",
+  "campo": "xref.tmdb",
+  "valor": 1117116,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1117116",
+   "girardota-2026": "1117116"
+  }
+ },
+ {
+  "work_id": "w_R4H2427MQ120",
+  "campo": "xref.letterboxd",
+  "valor": "mermaids-in-the-mist",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "mermaids-in-the-mist",
+   "girardota-2026": "mermaids-in-the-mist"
+  }
  }
 ]

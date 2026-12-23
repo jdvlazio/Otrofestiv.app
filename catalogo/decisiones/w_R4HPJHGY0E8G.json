@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "directores",
+  "valor": [
+   "Alê Abreu"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Alê Abreu"
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "anio",
+  "valor": 2013,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2013"
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "sinopsis.es",
+  "valor": "Un niño que sufre por la falta de un padre deja su aldea y descubre un mundo fantástico, dominado por animales-máquina y seres extraños. Película de animación extraordinaria, con muchas técnicas distintas, que aborda los problemas del mundo moderno a través de los ojos de un niño.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Un niño que sufre por la falta de un padre deja su aldea y descubre un mundo fantástico, dominado por animales-máquina y seres extraños. Película de animación extraordinaria, con muchas técnicas distintas, que aborda los problemas del mundo moderno a través de los ojos de un niño."
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "sinopsis.en",
+  "valor": "Suffering because of his father's departure to the big city, a boy leaves his village and discovers a fantastic world dominated by bug-engines and strange beings. An unusual animation with various artistic techniques that portrays the issues of the modern world through the eyes of a child.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Suffering because of his father's departure to the big city, a boy leaves his village and discovers a fantastic world dominated by bug-engines and strange beings. An unusual animation with various artistic techniques that portrays the issues of the modern world through the eyes of a child."
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "xref.tmdb",
+  "valor": 223706,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "223706"
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "xref.letterboxd",
+  "valor": "boy-the-world",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "boy-the-world"
+  }
+ },
+ {
+  "work_id": "w_R4HPJHGY0E8G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/o-menino-e-o-mundo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/o-menino-e-o-mundo.jpg"
+  }
+ }
+]

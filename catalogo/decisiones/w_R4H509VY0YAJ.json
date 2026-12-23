@@ -14,5 +14,79 @@
    "ficcali-2026": "En un universo mezclado entre Colombia y la mitología griega, Miguel es atacado por un cupido en sandalias y alas de tela que intenta flecharlo. En esta persecución, Miguel recibe un cáliz de aguapanela de manos de David y Manuel, deidades musicales. Cargado de energía celestial, emprende su venganza contra el amor. Pero justo cuando cree haber vencido, una última flecha lo alcanza… por más que uno corra, del amor no se escapa.",
    "villadelcine-2026": "En un barrio colombiano donde los dioses griegos toman aguapanela, Miguel huye de un Cupido decidido a flecharlo. Con la ayuda de dos deidades musicales y un cáliz cargado de energía celestial, emprende una divertida venganza contra el amor. Sin embargo, ni siquiera un héroe mitológico puede escapar para siempre de sus flechas."
   }
+ },
+ {
+  "work_id": "w_R4H509VY0YAJ",
+  "campo": "directores",
+  "valor": [
+   "Juan José Narváez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Juan José Narváez",
+   "villadelcine-2026": "Juan José Narváez"
+  }
+ },
+ {
+  "work_id": "w_R4H509VY0YAJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H509VY0YAJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H509VY0YAJ",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Fantasía",
+   "villadelcine-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4H509VY0YAJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/aguapanela.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/villadelcine-2026/aguapanela.jpg",
+   "villadelcine-2026": "/assets/villadelcine-2026/aguapanela.jpg"
+  }
  }
 ]

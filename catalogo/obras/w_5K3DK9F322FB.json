@@ -6,7 +6,7 @@
   "CL"
  ],
  "directores": [
-  "Nicolás Llanos Aguilar"
+  "Nicolás Llanos"
  ],
  "sinopsis": {
   "es": "Cuando la memoria de su madre comienza a desmoronarse, una hija intenta sostenerla regalándole una planta. El lazo mágico que nace entre ambas convierte el cuidado en un delicado tránsito donde la vida florece al mismo tiempo que el olvido."
@@ -16,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadeleyvaiff-2026/las-heridas.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1797162,

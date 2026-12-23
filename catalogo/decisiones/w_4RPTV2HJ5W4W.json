@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_4RPTV2HJ5W4W",
+  "campo": "directores",
+  "valor": [
+   "J.a. Valdivia",
+   "Eloy Otin"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "J.a. Valdivia, Eloy Otin"
+  }
+ },
+ {
+  "work_id": "w_4RPTV2HJ5W4W",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPTV2HJ5W4W",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPTV2HJ5W4W",
+  "campo": "sinopsis.es",
+  "valor": "Una visita entre exparejas se convierte en un día de recuerdos antes de una partida.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una visita entre exparejas se convierte en un día de recuerdos antes de una partida."
+  }
+ },
+ {
+  "work_id": "w_4RPTV2HJ5W4W",
+  "campo": "xref.tmdb",
+  "valor": 1777436,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1777436"
+  }
+ },
+ {
+  "work_id": "w_4RPTV2HJ5W4W",
+  "campo": "xref.letterboxd",
+  "valor": "lo-que-fuimos",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "lo-que-fuimos"
+  }
+ },
+ {
+  "work_id": "w_4RPTV2HJ5W4W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/lo-que-fuimos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/lo-que-fuimos.jpg"
+  }
+ }
+]

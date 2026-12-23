@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "directores",
+  "valor": [
+   "Thierry Marchand"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Thierry Marchand"
+  }
+ },
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "sinopsis.es",
+  "valor": "Snorri, el pulpo azul de seis brazos, quiere una paleta a toda costa, y ese antojo lo lanza a una persecución desenfrenada por el mundo acuático de Rulantica. Un corto en 4D para toda la familia.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Snorri, el pulpo azul de seis brazos, quiere una paleta a toda costa, y ese antojo lo lanza a una persecución desenfrenada por el mundo acuático de Rulantica. Un corto en 4D para toda la familia."
+  }
+ },
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "xref.tmdb",
+  "valor": 1660120,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1660120"
+  }
+ },
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "xref.letterboxd",
+  "valor": "snorri-4d-catch-me-if-you-candy",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "snorri-4d-catch-me-if-you-candy"
+  }
+ },
+ {
+  "work_id": "w_877QCRXQPKEK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/snorri.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/snorri.jpg"
+  }
+ }
+]

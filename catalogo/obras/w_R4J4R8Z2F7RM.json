@@ -3,8 +3,7 @@
  "titulo_original": "Exit Through the Gift Shop",
  "anio": 2010,
  "paises": [
-  "GB",
-  "US"
+  "GB"
  ],
  "directores": [
   "Banksy"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/exit-through-the-gift-shop.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 39452,

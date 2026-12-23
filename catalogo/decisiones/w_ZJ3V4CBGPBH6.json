@@ -12,5 +12,113 @@
   "antes": {
    "miradas-2026": "Con la presencia de la directora"
   }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "directores",
+  "valor": [
+   "Paula Cury Melo"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Paula Cury Melo"
+  }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "paises",
+  "valor": [
+   "DO",
+   "MX",
+   "DE"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "República Dominicana, México, Alemania"
+  }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "sinopsis.en",
+  "valor": "Through intimate narrations and evocative imagery, women across the Dominican Republic reflect on their experiences with forced motherhood and clandestine abortion. What does it mean to exist as a woman in a country where abortion remains criminalized without exception?",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Through intimate narrations and evocative imagery, women across the Dominican Republic reflect on their experiences with forced motherhood and clandestine abortion. What does it mean to exist as a woman in a country where abortion remains criminalized without exception?"
+  }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "xref.tmdb",
+  "valor": 1305858,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1305858"
+  }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "xref.letterboxd",
+  "valor": "scarlet-girls-2026",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "scarlet-girls-2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3V4CBGPBH6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/ninas-escarlata.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/ninas-escarlata.jpg"
+  }
  }
 ]

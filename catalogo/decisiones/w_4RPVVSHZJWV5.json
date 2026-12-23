@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPVVSHZJWV5",
+  "campo": "directores",
+  "valor": [
+   "Jeremy O'neill"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Jeremy O'neill"
+  }
+ },
+ {
+  "work_id": "w_4RPVVSHZJWV5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPVVSHZJWV5",
+  "campo": "sinopsis.es",
+  "valor": "Un joven expulsado de su hogar por ser homosexual debe decidir si retoma el contacto con su familia.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un joven expulsado de su hogar por ser homosexual debe decidir si retoma el contacto con su familia."
+  }
+ },
+ {
+  "work_id": "w_4RPVVSHZJWV5",
+  "campo": "sinopsis.en",
+  "valor": "A young man thrown out of his home for being gay must decide whether to reconnect with his family.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A young man thrown out of his home for being gay must decide whether to reconnect with his family."
+  }
+ },
+ {
+  "work_id": "w_4RPVVSHZJWV5",
+  "campo": "xref.tmdb",
+  "valor": 1812509,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812509"
+  }
+ },
+ {
+  "work_id": "w_4RPVVSHZJWV5",
+  "campo": "xref.letterboxd",
+  "valor": "ansio-despertar",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "ansio-despertar"
+  }
+ },
+ {
+  "work_id": "w_4RPVVSHZJWV5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/ansio-despertar.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/ansio-despertar.jpg"
+  }
+ }
+]

@@ -25,5 +25,98 @@
   "vistas": [
    "e3dc52e8fae0"
   ]
+ },
+ {
+  "work_id": "w_ZJ3JSH2WQPFD",
+  "campo": "directores",
+  "valor": [
+   "Rubén Mendoza"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Rubén Mendoza"
+  }
+ },
+ {
+  "work_id": "w_ZJ3JSH2WQPFD",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2014"
+  }
+ },
+ {
+  "work_id": "w_ZJ3JSH2WQPFD",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "FR"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia, Francia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3JSH2WQPFD",
+  "campo": "sinopsis.en",
+  "valor": "A grandfather, in the final stage of his existence, asks two of his grandchildren to kill him because he wants to die by the hand of someone who bears his own blood. However, the young children discover a truth that will make them take the opposite decision.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "A grandfather, in the final stage of his existence, asks two of his grandchildren to kill him because he wants to die by the hand of someone who bears his own blood. However, the young children discover a truth that will make them take the opposite decision."
+  }
+ },
+ {
+  "work_id": "w_ZJ3JSH2WQPFD",
+  "campo": "xref.tmdb",
+  "valor": 260680,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "260680"
+  }
+ },
+ {
+  "work_id": "w_ZJ3JSH2WQPFD",
+  "campo": "xref.letterboxd",
+  "valor": "dust-on-the-tongue",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "dust-on-the-tongue"
+  }
+ },
+ {
+  "work_id": "w_ZJ3JSH2WQPFD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/tierra-en-la-lengua.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/tierra-en-la-lengua.jpg"
+  }
  }
 ]

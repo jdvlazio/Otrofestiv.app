@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_5K3B46BM05JF",
+  "campo": "directores",
+  "valor": [
+   "Argenis Herrera"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Argenis Herrera"
+  }
+ },
+ {
+  "work_id": "w_5K3B46BM05JF",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Chile"
+  }
+ }
+]

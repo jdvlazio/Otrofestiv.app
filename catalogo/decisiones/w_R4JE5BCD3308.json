@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_R4JE5BCD3308",
+  "campo": "directores",
+  "valor": [
+   "Héctor Gallego"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Héctor Gallego"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BCD3308",
+  "campo": "anio",
+  "valor": 1983,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1983"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BCD3308",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Colombia"
+  }
+ }
+]

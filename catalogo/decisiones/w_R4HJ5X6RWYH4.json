@@ -7,5 +7,111 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/el-paraiso-de-ainara/"
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "directores",
+  "valor": [
+   "Esther Niemeier",
+   "Laura Espinel"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Esther Niemeier, Laura Espinel"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "sinopsis.es",
+  "valor": "En el colorido barrio El Paraíso de Bogotá, la curiosa Ainara, de 10 años, crece en Violetta, una biblioteca comunitaria fundada por su familia para les niñes del barrio. Un segundo hogar para aprender y jugar mientras los padres y las madres trabajan largas jornadas. A través del juego, el teatro y las manualidades, Ainara y sus amigues descubren la fuerza de la comunidad. El corto celebra la solidaridad y una buena dosis de girl power, mostrando cómo del cuidado colectivo pueden nacer pequeños paraísos.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "En el colorido barrio El Paraíso de Bogotá, la curiosa Ainara, de 10 años, crece en Violetta, una biblioteca comunitaria fundada por su familia para les niñes del barrio. Un segundo hogar para aprender y jugar mientras los padres y las madres trabajan largas jornadas. A través del juego, el teatro y las manualidades, Ainara y sus amigues descubren la fuerza de la comunidad. El corto celebra la solidaridad y una buena dosis de girl power, mostrando cómo del cuidado colectivo pueden nacer pequeños paraísos."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "sinopsis.en",
+  "valor": "In Bogotá’s colorful neighborhood El Paraíso, the curious 10-year-old Ainara grows up at Violetta, a community library founded by her family for the neighborhood’s children. It’s a second home where they can learn and play while their parents work long hours. Through play, theater, and crafts, Ainara and her friends discover the power of community. The film celebrates solidarity and a big dose of girl power, showing how small paradises can emerge from collective care.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "In Bogotá’s colorful neighborhood El Paraíso, the curious 10-year-old Ainara grows up at Violetta, a community library founded by her family for the neighborhood’s children. It’s a second home where they can learn and play while their parents work long hours. Through play, theater, and crafts, Ainara and her friends discover the power of community. The film celebrates solidarity and a big dose of girl power, showing how small paradises can emerge from collective care."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "xref.letterboxd",
+  "valor": "el-paraiso-de-ainara",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "el-paraiso-de-ainara"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5X6RWYH4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/el-paraiso-de-ainara.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/el-paraiso-de-ainara.jpg"
+  }
  }
 ]

@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "directores",
+  "valor": [
+   "Carla Scolari"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Carla Scolari"
+  }
+ },
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer trans visita a su madre, que padece Alzheimer, en un reencuentro donde la memoria personal se cruza con la colectiva.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una mujer trans visita a su madre, que padece Alzheimer, en un reencuentro donde la memoria personal se cruza con la colectiva."
+  }
+ },
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "sinopsis.en",
+  "valor": "Maya, a 40-year-old trans woman, returns to her hometown after years away to reunite with her ailing mother. While the town searches for the missing image of the Virgin, a walk between the two women opens the possibility of an intimate encounter, a connection between memory and the sacred.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Maya, a 40-year-old trans woman, returns to her hometown after years away to reunite with her ailing mother. While the town searches for the missing image of the Virgin, a walk between the two women opens the possibility of an intimate encounter, a connection between memory and the sacred."
+  }
+ },
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "xref.tmdb",
+  "valor": 1661544,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1661544"
+  }
+ },
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "xref.letterboxd",
+  "valor": "all-names-begin-with-m",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "all-names-begin-with-m"
+  }
+ },
+ {
+  "work_id": "w_4RPN7Z27GQ8Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/todos-los-nombres-empiezan-con-m.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/todos-los-nombres-empiezan-con-m.jpg"
+  }
+ }
+]

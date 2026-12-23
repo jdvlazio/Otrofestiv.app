@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "directores",
+  "valor": [
+   "Loana Pagani"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Loana Pagani"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "sinopsis.en",
+  "valor": "In a search for giving new meaning to the past and understanding her present, the director tries to establish a dialogue between her parents -which has been non-existent for years- through letters and family archive material prior to her birth.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "In a search for giving new meaning to the past and understanding her present, the director tries to establish a dialogue between her parents -which has been non-existent for years- through letters and family archive material prior to her birth."
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "xref.tmdb",
+  "valor": 1197788,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1197788"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "xref.letterboxd",
+  "valor": "from-beginning-to-end-2023",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "from-beginning-to-end-2023"
+  }
+ },
+ {
+  "work_id": "w_R4KKQ1KB83T3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/desde-el-principio-hasta-el-final.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/desde-el-principio-hasta-el-final.jpg"
+  }
  }
 ]

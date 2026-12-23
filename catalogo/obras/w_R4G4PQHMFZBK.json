@@ -3,6 +3,7 @@
  "titulo_original": "Trading Cards",
  "anio": 2026,
  "paises": [
+  "GB",
   "AU"
  ],
  "directores": [
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/trading-cards.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1616600,

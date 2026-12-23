@@ -1,0 +1,72 @@
+[
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "directores",
+  "valor": [
+   "Simon Acosta"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Simon Acosta"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "GB"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Colombia, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "sinopsis.es",
+  "valor": "En el corazón rural de Colombia, Astrid, una joven guardabosques, defiende una reserva natural pristina contra cazadores, invasores y el atractivo urbano.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "En el corazón rural de Colombia, Astrid, una joven guardabosques, defiende una reserva natural pristina contra cazadores, invasores y el atractivo urbano."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://admin.alternativa.film/uploads/3b5630f6ea_poster_Simon_Acosta_2aece7582f.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://admin.alternativa.film/uploads/3b5630f6ea_poster_Simon_Acosta_2aece7582f.jpg"
+  }
+ }
+]

@@ -16,7 +16,33 @@
   "fecha": "2026-12-22"
  },
  "paises": {
-  "fuente": "tmdb:1823363",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23"
  }
 }

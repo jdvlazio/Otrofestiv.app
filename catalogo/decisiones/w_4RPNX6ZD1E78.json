@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "directores",
+  "valor": [
+   "May Romero Quiñones"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "May Romero Quiñones"
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "sinopsis.es",
+  "valor": "Una experiencia autobiográfica aborda la identidad negra y disidente de género, la discriminación y la búsqueda de reconocimiento.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una experiencia autobiográfica aborda la identidad negra y disidente de género, la discriminación y la búsqueda de reconocimiento."
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "sinopsis.en",
+  "valor": "Autobiographical story of a black and gender dissident person that shows how his feelings have been throughout his childhood and adolescence, aimed at recognizing his conflicts as a result of discrimination, but how he was able to deal with those situations to build a more friendly identity for himself. same.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Autobiographical story of a black and gender dissident person that shows how his feelings have been throughout his childhood and adolescence, aimed at recognizing his conflicts as a result of discrimination, but how he was able to deal with those situations to build a more friendly identity for himself. same."
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "xref.tmdb",
+  "valor": 1404167,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1404167"
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "xref.letterboxd",
+  "valor": "trans-itar-lo-negro-y-marica",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "trans-itar-lo-negro-y-marica"
+  }
+ },
+ {
+  "work_id": "w_4RPNX6ZD1E78",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/transitar-lo-marica-negro.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/transitar-lo-marica-negro.jpg"
+  }
+ }
+]

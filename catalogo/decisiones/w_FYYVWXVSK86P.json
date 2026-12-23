@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "directores",
+  "valor": [
+   "Angel Ruvalcaba"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Angel Ruvalcaba"
+  }
+ },
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Estados Unidos, Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "sinopsis.es",
+  "valor": "¡La Señora Concha está decidida a cruzar el aeropuerto de Tijuana sola, pero cuando su terquedad choca con Jorge, un impetuoso asistente de silla de ruedas, se desata el caos para ambos! ¿Aprenderán a entenderse o el vuelo de Concha la dejará varada?",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "¡La Señora Concha está decidida a cruzar el aeropuerto de Tijuana sola, pero cuando su terquedad choca con Jorge, un impetuoso asistente de silla de ruedas, se desata el caos para ambos! ¿Aprenderán a entenderse o el vuelo de Concha la dejará varada?"
+  }
+ },
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "sinopsis.en",
+  "valor": "Señora Concha is determined to get through the Tijuana airport alone, but when her stubbornness clashes with an eager wheelchair attendant named Jorge, chaos ensues for both of them! Will they learn to see eye to eye, or will Concha’s flight leave her stranded?",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Señora Concha is determined to get through the Tijuana airport alone, but when her stubbornness clashes with an eager wheelchair attendant named Jorge, chaos ensues for both of them! Will they learn to see eye to eye, or will Concha’s flight leave her stranded?"
+  }
+ },
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "xref.tmdb",
+  "valor": 1706258,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1706258"
+  }
+ },
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "xref.letterboxd",
+  "valor": "necesitas-ayuda",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "necesitas-ayuda"
+  }
+ },
+ {
+  "work_id": "w_FYYVWXVSK86P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/necesitas-ayuda.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/necesitas-ayuda.jpg"
+  }
+ }
+]

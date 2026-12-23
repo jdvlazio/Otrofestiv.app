@@ -6,7 +6,7 @@
   "JP"
  ],
  "directores": [
-  "Junji Shimizu"
+  "Atsuji Shimizu"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/itagui-2026/one-piece-la-pelicula.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 19576,

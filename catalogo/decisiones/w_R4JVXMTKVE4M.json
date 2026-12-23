@@ -15,5 +15,98 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4JVXMTKVE4M",
+  "campo": "directores",
+  "valor": [
+   "Thomas Maddens"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Thomas Maddens"
+  }
+ },
+ {
+  "work_id": "w_R4JVXMTKVE4M",
+  "campo": "paises",
+  "valor": [
+   "BE"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4JVXMTKVE4M",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JVXMTKVE4M",
+  "campo": "sinopsis.es",
+  "valor": "En The Cost of Growth se relacionan las luchas locales contra el extractivismo en Serbia, Italia y Sapmi con los debates más abarcativos sobre la justicia, la democracia y la guerra. Se muestra que la gente en Europa no solo se opone a soluciones falsas, sino que construye alternativas: desde armar organizaciones de base a crear nuevas formas de cooperación y solidaridad.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "En The Cost of Growth se relacionan las luchas locales contra el extractivismo en Serbia, Italia y Sapmi con los debates más abarcativos sobre la justicia, la democracia y la guerra. Se muestra que la gente en Europa no solo se opone a soluciones falsas, sino que construye alternativas: desde armar organizaciones de base a crear nuevas formas de cooperación y solidaridad."
+  }
+ },
+ {
+  "work_id": "w_R4JVXMTKVE4M",
+  "campo": "sinopsis.en",
+  "valor": "The Cost of Growth connects local struggles against extractivism in Serbia, Italy and Sapmi with broader debates on justice, democracy, and war. It shows how people across Europe are not only resisting false solutions, but also building alternatives—from grassroots organising to new forms of cooperation and solidarity.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "The Cost of Growth connects local struggles against extractivism in Serbia, Italy and Sapmi with broader debates on justice, democracy, and war. It shows how people across Europe are not only resisting false solutions, but also building alternatives—from grassroots organising to new forms of cooperation and solidarity."
+  }
+ },
+ {
+  "work_id": "w_R4JVXMTKVE4M",
+  "campo": "xref.letterboxd",
+  "valor": "the-cost-of-growth",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "the-cost-of-growth"
+  }
+ },
+ {
+  "work_id": "w_R4JVXMTKVE4M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/the-cost-of-growth.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/the-cost-of-growth.jpg"
+  }
  }
 ]

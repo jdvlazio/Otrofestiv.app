@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "directores",
+  "valor": [
+   "Carlos Reygadas"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Carlos Reygadas"
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "anio",
+  "valor": 2012,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2012"
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "sinopsis.es",
+  "valor": "Juan y su familia urbana viven en el campo mexicano, donde ellos disfrutan y sufren un mundo aparte. Y nadie sabe si estos dos mundos son complementarios o si se esfuerzan por eliminar el uno al otro.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Juan y su familia urbana viven en el campo mexicano, donde ellos disfrutan y sufren un mundo aparte. Y nadie sabe si estos dos mundos son complementarios o si se esfuerzan por eliminar el uno al otro."
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "sinopsis.en",
+  "valor": "Juan and his urban family live in the Mexican countryside, where they enjoy and suffer a world apart. And nobody knows if these two worlds are complimentary or if they strive to eliminate one another.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Juan and his urban family live in the Mexican countryside, where they enjoy and suffer a world apart. And nobody knows if these two worlds are complimentary or if they strive to eliminate one another."
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "xref.tmdb",
+  "valor": 103689,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "103689"
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "xref.letterboxd",
+  "valor": "post-tenebras-lux",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "post-tenebras-lux"
+  }
+ },
+ {
+  "work_id": "w_877N7E5YHRBJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/post-tenebras-lux.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/post-tenebras-lux.jpg"
+  }
+ }
+]

@@ -12,5 +12,111 @@
   "antes": {
    "ficma-2026": "He was a postal clerk. She was a librarian. With their modest means, the couple managed to build one of the most important contemporary art collections in history. Meet Herb and Dorothy Vogel, whose shared passion and disciplines and defied stereotypes and redefined what it means to be an art collector."
   }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "directores",
+  "valor": [
+   "Megumi Sasaki"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Megumi Sasaki"
+  }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "anio",
+  "valor": 2008,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2008"
+  }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "sinopsis.en",
+  "valor": "He was a postal clerk. She was a librarian. With their modest means, the couple managed to build one of the most important contemporary art collections in history. Meet Herb and Dorothy Vogel, whose shared passion and disciplines and defied stereotypes and redefined what it means to be an art collector.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "He was a postal clerk. She was a librarian. With their modest means, the couple managed to build one of the most important contemporary art collections in history. Meet Herb and Dorothy Vogel, whose shared passion and disciplines and defied stereotypes and redefined what it means to be an art collector."
+  }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "xref.tmdb",
+  "valor": 37583,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "37583"
+  }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "xref.letterboxd",
+  "valor": "herb-dorothy",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "herb-dorothy"
+  }
+ },
+ {
+  "work_id": "w_R4HWQ56T8C8E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/herb---dorothy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/herb---dorothy.jpg"
+  }
  }
 ]

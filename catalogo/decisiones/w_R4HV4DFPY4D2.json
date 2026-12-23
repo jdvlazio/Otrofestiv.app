@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "directores",
+  "valor": [
+   "Diana Ojeda"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Diana Ojeda"
+  }
+ },
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "sinopsis.es",
+  "valor": "Las Bravas revela cómo un grupo de mujeres hinchas desafía el machismo y reclama su lugar en el corazón de las barras bravas del fútbol colombiano.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Las Bravas revela cómo un grupo de mujeres hinchas desafía el machismo y reclama su lugar en el corazón de las barras bravas del fútbol colombiano."
+  }
+ },
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "xref.tmdb",
+  "valor": 1733124,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1733124"
+  }
+ },
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "xref.letterboxd",
+  "valor": "las-bravas",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "las-bravas"
+  }
+ },
+ {
+  "work_id": "w_R4HV4DFPY4D2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/las-bravas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/las-bravas.jpg"
+  }
+ }
+]

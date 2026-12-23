@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "directores",
+  "valor": [
+   "Arantxa Echevarria"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Arantxa Echevarria"
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "sinopsis.es",
+  "valor": "País Vasco, España, finales de los años noventa. Una joven policía consigue infiltrarse en la despiadada banda terrorista ETA.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "País Vasco, España, finales de los años noventa. Una joven policía consigue infiltrarse en la despiadada banda terrorista ETA."
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "sinopsis.en",
+  "valor": "Basque Country, Spain, late nineties. A young policewoman manages to infiltrate the ruthless terrorist gang ETA.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Basque Country, Spain, late nineties. A young policewoman manages to infiltrate the ruthless terrorist gang ETA."
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "xref.tmdb",
+  "valor": 1215185,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1215185"
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "xref.letterboxd",
+  "valor": "undercover-2024-1",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "undercover-2024-1"
+  }
+ },
+ {
+  "work_id": "w_R4HS58X1YZ4A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/la-infiltrada.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/la-infiltrada.jpg"
+  }
+ }
+]

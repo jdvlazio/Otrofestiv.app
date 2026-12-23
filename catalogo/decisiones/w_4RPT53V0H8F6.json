@@ -46,5 +46,65 @@
    "festicinerio-2026": "todo-lo-que-pasara-manana",
    "ficidi-2026": "todo-lo-que-pasara-manana"
   }
+ },
+ {
+  "work_id": "w_4RPT53V0H8F6",
+  "campo": "directores",
+  "valor": [
+   "Santiago Calle García"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Santiago Calle García",
+   "festicinerio-2026": "Santiago Calle García",
+   "ficidi-2026": "Santiago Calle García"
+  }
+ },
+ {
+  "work_id": "w_4RPT53V0H8F6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia",
+   "festicinerio-2026": "Colombia",
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPT53V0H8F6",
+  "campo": "sinopsis.es",
+  "valor": "Un encuentro entre amigos se convierte en una experiencia que altera su realidad y transforma sus relaciones.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Un encuentro entre amigos se convierte en una experiencia que altera su realidad y transforma sus relaciones.",
+   "festicinerio-2026": "Un encuentro entre amigos se convierte en una experiencia que altera su realidad y transforma sus relaciones.",
+   "ficidi-2026": "Un encuentro entre amigos se convierte en una experiencia que altera su realidad y transforma sus relaciones."
+  }
+ },
+ {
+  "work_id": "w_4RPT53V0H8F6",
+  "campo": "xref.tmdb",
+  "valor": 1812504,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1812504",
+   "festicinerio-2026": "1812504",
+   "ficidi-2026": "1812504"
+  }
  }
 ]

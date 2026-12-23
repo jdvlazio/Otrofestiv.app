@@ -1,0 +1,32 @@
+[
+ {
+  "work_id": "w_R4QPXDM9MEAW",
+  "campo": "directores",
+  "valor": [
+   "Alegid Torres",
+   "Laura Hernández",
+   "Carlos Gutiérrez"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Alegid Torres, Laura Hernández, Carlos Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDM9MEAW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

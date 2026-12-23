@@ -17,5 +17,97 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4JXK0E9H4YH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JXK0E9H4YH",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "AT"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "España, Austria"
+  }
+ },
+ {
+  "work_id": "w_R4JXK0E9H4YH",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4JXK0E9H4YH",
+  "campo": "sinopsis.es",
+  "valor": "A través de un plano nadir continuo, abstracciones y metáforas, Above All habla de una gran variedad de temas urgentes relacionados con el espacio aéreo, como la extinción acelerada de especies voladoras y las violentas tecnologías de control a distancia, así como de la constitución intrínsecamente colaborativa del aire, o la capacidad política del pulmón en su lucha por respirar.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "A través de un plano nadir continuo, abstracciones y metáforas, Above All habla de una gran variedad de temas urgentes relacionados con el espacio aéreo, como la extinción acelerada de especies voladoras y las violentas tecnologías de control a distancia, así como de la constitución intrínsecamente colaborativa del aire, o la capacidad política del pulmón en su lucha por respirar."
+  }
+ },
+ {
+  "work_id": "w_R4JXK0E9H4YH",
+  "campo": "sinopsis.en",
+  "valor": "Using a constant nadir view, as well as abstractions and metaphors, Above All deals with a wide variety of urgent topics related to the aerial space, such as the accelerated extinction of flying species and the violent remote-control systems, as well as the intrinsically collaborative air formation, or the political capacity of the lungs struggling to breathe.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Using a constant nadir view, as well as abstractions and metaphors, Above All deals with a wide variety of urgent topics related to the aerial space, such as the accelerated extinction of flying species and the violent remote-control systems, as well as the intrinsically collaborative air formation, or the political capacity of the lungs struggling to breathe."
+  }
+ },
+ {
+  "work_id": "w_R4JXK0E9H4YH",
+  "campo": "xref.letterboxd",
+  "valor": "above-all-2025",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "above-all-2025"
+  }
+ },
+ {
+  "work_id": "w_R4JXK0E9H4YH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/above-all.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/above-all.jpg"
+  }
  }
 ]

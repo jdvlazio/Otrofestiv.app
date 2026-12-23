@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_96QPSWMB5V0A",
+  "campo": "directores",
+  "valor": [
+   "Andrea Nevi"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Andrea Nevi"
+  }
+ },
+ {
+  "work_id": "w_96QPSWMB5V0A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_96QPSWMB5V0A",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_96QPSWMB5V0A",
+  "campo": "sinopsis.es",
+  "valor": "Una comunidad desplazada por un desastre climático se establece en un nuevo hábitat, donde los recuerdos de su antigua forma de vida comienzan a resurgir poco a poco. BLU es un cortometraje experimental de ficción climática realizado íntegramente con material de archivo en Super 8 mm recuperado de un mercado de pulgas.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Una comunidad desplazada por un desastre climático se establece en un nuevo hábitat, donde los recuerdos de su antigua forma de vida comienzan a resurgir poco a poco. BLU es un cortometraje experimental de ficción climática realizado íntegramente con material de archivo en Super 8 mm recuperado de un mercado de pulgas."
+  }
+ },
+ {
+  "work_id": "w_96QPSWMB5V0A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/blue.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/blue.jpg"
+  }
+ }
+]

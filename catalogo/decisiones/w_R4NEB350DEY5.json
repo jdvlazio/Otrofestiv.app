@@ -1,0 +1,81 @@
+[
+ {
+  "work_id": "w_R4NEB350DEY5",
+  "campo": "directores",
+  "valor": [
+   "Felipe Muñoz Grez"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Felipe Muñoz Grez"
+  }
+ },
+ {
+  "work_id": "w_R4NEB350DEY5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB350DEY5",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4NEB350DEY5",
+  "campo": "sinopsis.es",
+  "valor": "Una mirada a las historias que nacen lejos de los reflectores y encuentran en el deporte una oportunidad para transformar realidades.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Una mirada a las historias que nacen lejos de los reflectores y encuentran en el deporte una oportunidad para transformar realidades."
+  }
+ },
+ {
+  "work_id": "w_R4NEB350DEY5",
+  "campo": "sinopsis.en",
+  "valor": "A look at the stories born far from the spotlight that find in sport an opportunity to transform realities.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A look at the stories born far from the spotlight that find in sport an opportunity to transform realities."
+  }
+ },
+ {
+  "work_id": "w_R4NEB350DEY5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/desde-abajo.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/desde-abajo.jpg"
+  }
+ }
+]

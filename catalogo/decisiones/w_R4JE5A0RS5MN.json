@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JE5A0RS5MN",
+  "campo": "directores",
+  "valor": [
+   "Colectivo Estrellas del Chambú"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colectivo Estrellas del Chambú"
+  }
+ },
+ {
+  "work_id": "w_R4JE5A0RS5MN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5A0RS5MN",
+  "campo": "sinopsis.es",
+  "valor": "En las calles del barrio Chambú, la cotidianidad se transforma a través de los ojos de los niños. \"El Reflejo de Doña Gloria\" es un relato de realismo mágico donde un grupo de amigos descubre un secreto maravilloso oculto los vidrios quebrados de la puerta de su vecina. Más allá de la ficción, esta obra es el resultado de un semillero audiovisual auto gestionado, demostrando que, con una cámara y trabajo colectivo, el asfalto del sur se convierte en un espacio seguro para crear.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "En las calles del barrio Chambú, la cotidianidad se transforma a través de los ojos de los niños. \"El Reflejo de Doña Gloria\" es un relato de realismo mágico donde un grupo de amigos descubre un secreto maravilloso oculto los vidrios quebrados de la puerta de su vecina. Más allá de la ficción, esta obra es el resultado de un semillero audiovisual auto gestionado, demostrando que, con una cámara y trabajo colectivo, el asfalto del sur se convierte en un espacio seguro para crear."
+  }
+ },
+ {
+  "work_id": "w_R4JE5A0RS5MN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/el-reflejo-de-dona-gloria.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/el-reflejo-de-dona-gloria.jpg"
+  }
+ }
+]

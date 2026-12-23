@@ -82,5 +82,66 @@
    "9a2466d1b5fc"
   ],
   "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=61"
+ },
+ {
+  "work_id": "w_R4HD241JZEE7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026",
+   "ficci-65": "2026",
+   "jardin-2026": "2026",
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HD241JZEE7",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Experimental",
+   "ficci-65": "Experimental",
+   "jardin-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4HD241JZEE7",
+  "campo": "xref.tmdb",
+  "valor": 1668871,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1668871",
+   "ficci-65": "1668871",
+   "jardin-2026": "1668871",
+   "popayan-2026": "1668871"
+  }
+ },
+ {
+  "work_id": "w_R4HD241JZEE7",
+  "campo": "xref.letterboxd",
+  "valor": "sirena-mecanica",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "sirena-mecanica",
+   "ficci-65": "sirena-mecanica",
+   "jardin-2026": "sirena-mecanica",
+   "popayan-2026": "sirena-mecanica"
+  }
  }
 ]

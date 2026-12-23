@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "directores",
+  "valor": [
+   "Léa Pulini"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Léa Pulini"
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "sinopsis.es",
+  "valor": "Magdelaine y su abuela viven aisladas en su posada en medio de las montañas. Una noche, en lo más fuerte de la tormenta, llega un viajero.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Magdelaine y su abuela viven aisladas en su posada en medio de las montañas. Una noche, en lo más fuerte de la tormenta, llega un viajero."
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "sinopsis.en",
+  "valor": "Magdelaine and her grandmother live a secluded life in their inn in the middle of the mountains. One cold night, as a violent storm rages outside, a traveler knocks at the door.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Magdelaine and her grandmother live a secluded life in their inn in the middle of the mountains. One cold night, as a violent storm rages outside, a traveler knocks at the door."
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "xref.tmdb",
+  "valor": 1660703,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1660703"
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "xref.letterboxd",
+  "valor": "dying-embers-2025",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "dying-embers-2025"
+  }
+ },
+ {
+  "work_id": "w_FYYKGW3GKBKN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/les-dernieres-braises.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/les-dernieres-braises.jpg"
+  }
+ }
+]

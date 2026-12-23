@@ -18,5 +18,84 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/celeste-2/"
+ },
+ {
+  "work_id": "w_R4HJ5YE49437",
+  "campo": "directores",
+  "valor": [
+   "Clemen Villamizar Acosta"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Clemen Villamizar Acosta"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5YE49437",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5YE49437",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5YE49437",
+  "campo": "sinopsis.es",
+  "valor": "Celeste desaparece una noche de la casa de trata infantil donde vive. Su hermana la busca hasta meterse en problemas. Mientras se involucra en una conspiración de otra de las chicas para acabar con su captor, se da cuenta que Celeste no volverá.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Celeste desaparece una noche de la casa de trata infantil donde vive. Su hermana la busca hasta meterse en problemas. Mientras se involucra en una conspiración de otra de las chicas para acabar con su captor, se da cuenta que Celeste no volverá."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5YE49437",
+  "campo": "sinopsis.en",
+  "valor": "Celeste disappears one night from the child trafficking house where she lives. Her sister searches for her until she gets into trouble. As she becomes involved in a conspiracy led by another girl to take down their captor, she realizes that Celeste will not return.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Celeste disappears one night from the child trafficking house where she lives. Her sister searches for her until she gets into trouble. As she becomes involved in a conspiracy led by another girl to take down their captor, she realizes that Celeste will not return."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5YE49437",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/celeste.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/celeste.jpg"
+  }
  }
 ]

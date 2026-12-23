@@ -18,5 +18,98 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/clemencia-1/"
+ },
+ {
+  "work_id": "w_R4HJFD00PWBZ",
+  "campo": "directores",
+  "valor": [
+   "Juliana Echeverry"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Juliana Echeverry"
+  }
+ },
+ {
+  "work_id": "w_R4HJFD00PWBZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HJFD00PWBZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HJFD00PWBZ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HJFD00PWBZ",
+  "campo": "sinopsis.es",
+  "valor": "En la vereda La Esmeralda, en Acacías (Meta), la vida campesina ha estado marcada por una transformación profunda desde la llegada de la industria petrolera. A través de la voz y la cotidianidad de Clemencia Díaz, este documental recorre la historia de un territorio que alguna vez fue abundante en agua, y hoy enfrenta su escasez y contaminación.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "En la vereda La Esmeralda, en Acacías (Meta), la vida campesina ha estado marcada por una transformación profunda desde la llegada de la industria petrolera. A través de la voz y la cotidianidad de Clemencia Díaz, este documental recorre la historia de un territorio que alguna vez fue abundante en agua, y hoy enfrenta su escasez y contaminación."
+  }
+ },
+ {
+  "work_id": "w_R4HJFD00PWBZ",
+  "campo": "sinopsis.en",
+  "valor": "In the hamlet of La Esmeralda, in Acacías (Meta), peasant life has been profoundly transformed since the oil industry arrived. Through the voice and the daily life of Clemencia Díaz, the documentary traces the history of a territory once rich in water that now faces scarcity and contamination.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "In the hamlet of La Esmeralda, in Acacías (Meta), peasant life has been profoundly transformed since the oil industry arrived. Through the voice and the daily life of Clemencia Díaz, the documentary traces the history of a territory once rich in water that now faces scarcity and contamination."
+  }
+ },
+ {
+  "work_id": "w_R4HJFD00PWBZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/clemencia.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/clemencia.jpg"
+  }
  }
 ]

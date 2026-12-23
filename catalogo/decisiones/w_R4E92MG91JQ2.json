@@ -61,5 +61,72 @@
   "vistas": [
    "efae84931704"
   ]
+ },
+ {
+  "work_id": "w_R4E92MG91JQ2",
+  "campo": "directores",
+  "valor": [
+   "Rodrigo Plá"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Rodrigo Plá",
+   "miradas-2026": "Rodrigo Plá"
+  }
+ },
+ {
+  "work_id": "w_R4E92MG91JQ2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E92MG91JQ2",
+  "campo": "sinopsis.en",
+  "valor": "Three tweens investigate what is poisoning their village's rivers. Mateo narrates as he, his brother Tomas, refugee Tiana, and her dog Nube embark on an adventure to uncover the source of pollution.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Three tweens investigate what is poisoning their village's rivers. Mateo narrates as he, his brother Tomas, refugee Tiana, and her dog Nube embark on an adventure to uncover the source of pollution.",
+   "miradas-2026": "Three tweens investigate what is poisoning their village's rivers. Mateo narrates as he, his brother Tomas, refugee Tiana, and her dog Nube embark on an adventure to uncover the source of pollution."
+  }
+ },
+ {
+  "work_id": "w_R4E92MG91JQ2",
+  "campo": "xref.tmdb",
+  "valor": 1735053,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1735053",
+   "miradas-2026": "1735053"
+  }
+ },
+ {
+  "work_id": "w_R4E92MG91JQ2",
+  "campo": "xref.letterboxd",
+  "valor": "the-newcomers-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "the-newcomers-2026",
+   "miradas-2026": "the-newcomers-2026"
+  }
  }
 ]

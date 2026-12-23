@@ -17,5 +17,47 @@
   "motivo": "oficial (Bogoshorts)",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_6XS3502PFKFB",
+  "campo": "directores",
+  "valor": [
+   "Dominique Jeanneret"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Dominique Jeanneret",
+   "ficica-2026": "Dominique Jeanneret"
+  }
+ },
+ {
+  "work_id": "w_6XS3502PFKFB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_6XS3502PFKFB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Colombia",
+   "ficica-2026": "Colombia"
+  }
  }
 ]

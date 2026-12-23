@@ -18,5 +18,72 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/a-cor-da-patroa/"
+ },
+ {
+  "work_id": "w_R4NBAMS03D07",
+  "campo": "directores",
+  "valor": [
+   "Milena Anjos"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Milena Anjos"
+  }
+ },
+ {
+  "work_id": "w_R4NBAMS03D07",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NBAMS03D07",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4NBAMS03D07",
+  "campo": "sinopsis.es",
+  "valor": "Con las clases suspendidas debido a la tensión policial en represalia por una protesta comunitaria, un niño acompaña a su madre en una jornada de trabajo como trabajadora doméstica y se sorprende al conocer a su empleador. Es graduada en Producción en Comunicación y Cultura y en Periodismo por la Universidad Federal de Bahía, y cursa un posgrado en Política y Gestión Cultural en la Universidad Federal del Recôncavo Baiano. Es guionista y productora de la webserie Punho Negro, galardonada con el premio a Mejor Idea Original en el Rio Webfest 2018, así como guionista de las series Casa da Vó y Eu, Minha House e Minha Quebrada, ambas producidas por Wolo TV, y de la serie documental Creator Spotlight, un original de YouTube Brasil. Sus créditos como productora incluyen el documental Cine Rio Branco (2017) y el cortometraje Cinco Fitas (2020). Como guionista y directora, ha realizado el documental Mulheres na Produção (2018) y el cortometraje Transição (2017).",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "Con las clases suspendidas debido a la tensión policial en represalia por una protesta comunitaria, un niño acompaña a su madre en una jornada de trabajo como trabajadora doméstica y se sorprende al conocer a su empleador. Es graduada en Producción en Comunicación y Cultura y en Periodismo por la Universidad Federal de Bahía, y cursa un posgrado en Política y Gestión Cultural en la Universidad Federal del Recôncavo Baiano. Es guionista y productora de la webserie Punho Negro, galardonada con el premio a Mejor Idea Original en el Rio Webfest 2018, así como guionista de las series Casa da Vó y Eu, Minha House e Minha Quebrada, ambas producidas por Wolo TV, y de la serie documental Creator Spotlight, un original de YouTube Brasil. Sus créditos como productora incluyen el documental Cine Rio Branco (2017) y el cortometraje Cinco Fitas (2020). Como guionista y directora, ha realizado el documental Mulheres na Produção (2018) y el cortometraje Transição (2017)."
+  }
+ },
+ {
+  "work_id": "w_R4NBAMS03D07",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/qaff/a-cor-da-patroa.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "qaff-2026": "/assets/qaff/a-cor-da-patroa.jpg"
+  }
  }
 ]

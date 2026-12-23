@@ -7,5 +7,97 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/v1ct0r/"
+ },
+ {
+  "work_id": "w_R4NEB4HJY222",
+  "campo": "directores",
+  "valor": [
+   "Luis Gagnolo",
+   "Facundo Martínez"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Luis Gagnolo, Facundo Martínez"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4HJY222",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4HJY222",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4HJY222",
+  "campo": "sinopsis.es",
+  "valor": "Retrato íntimo de Víctor Tujschnaider y su relación con la memoria futbolera argentina.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Retrato íntimo de Víctor Tujschnaider y su relación con la memoria futbolera argentina."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4HJY222",
+  "campo": "sinopsis.en",
+  "valor": "An intimate portrait of Víctor Tujschnaider and his relationship with Argentina's football memory.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "An intimate portrait of Víctor Tujschnaider and his relationship with Argentina's football memory."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4HJY222",
+  "campo": "xref.letterboxd",
+  "valor": "v1ct0r",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "v1ct0r"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4HJY222",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/v1ctor.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/v1ctor.jpg"
+  }
  }
 ]

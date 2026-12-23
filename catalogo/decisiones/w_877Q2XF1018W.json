@@ -6,5 +6,95 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_877Q2XF1018W",
+  "campo": "directores",
+  "valor": [
+   "Nina Bisyarina"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Nina Bisyarina"
+  }
+ },
+ {
+  "work_id": "w_877Q2XF1018W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_877Q2XF1018W",
+  "campo": "paises",
+  "valor": [
+   "RU"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Rusia"
+  }
+ },
+ {
+  "work_id": "w_877Q2XF1018W",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_877Q2XF1018W",
+  "campo": "sinopsis.en",
+  "valor": "The story of a boy's journey on a floating island, full of adventures, discoveries and dangers.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "The story of a boy's journey on a floating island, full of adventures, discoveries and dangers."
+  }
+ },
+ {
+  "work_id": "w_877Q2XF1018W",
+  "campo": "xref.tmdb",
+  "valor": 1645792,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1645792"
+  }
+ },
+ {
+  "work_id": "w_877Q2XF1018W",
+  "campo": "xref.letterboxd",
+  "valor": "film:1510119",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "film:1510119"
+  }
  }
 ]

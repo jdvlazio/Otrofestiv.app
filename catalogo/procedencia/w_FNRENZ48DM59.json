@@ -10,21 +10,51 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:644419",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "tmdb:644419",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "la de TMDB no cuenta esta obra; traducida de la española",
   "fecha": "2026-11-24"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
  }
 }

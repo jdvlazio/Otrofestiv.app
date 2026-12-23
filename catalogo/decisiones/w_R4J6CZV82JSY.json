@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "directores",
+  "valor": [
+   "Leonardo Favio"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Leonardo Favio"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "anio",
+  "valor": 1965,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1965"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "sinopsis.es",
+  "valor": "La vida de un niño en un reformatorio y su búsqueda de afecto al escaparse: el descubrimiento del mundo exterior y el comienzo de su lucha por sobrevivir. Ópera prima de Favio, Cóndor de Plata a mejor película.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "La vida de un niño en un reformatorio y su búsqueda de afecto al escaparse: el descubrimiento del mundo exterior y el comienzo de su lucha por sobrevivir. Ópera prima de Favio, Cóndor de Plata a mejor película."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "sinopsis.en",
+  "valor": "A boy's life in a reformatory and his search for affection after he escapes: the discovery of the outside world and the start of his fight to survive. Favio's debut, Silver Condor for best film.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "A boy's life in a reformatory and his search for affection after he escapes: the discovery of the outside world and the start of his fight to survive. Favio's debut, Silver Condor for best film."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/yxdgxxtFfZUbn5idvtLSh4ryol3.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/yxdgxxtFfZUbn5idvtLSh4ryol3.jpg"
+  }
+ }
+]

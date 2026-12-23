@@ -29,5 +29,95 @@
   "antes": {
    "biff-2026": "Tailandia, Singapur, Francia, Noruega, China,"
   }
+ },
+ {
+  "work_id": "w_R4E7955EWKV0",
+  "campo": "directores",
+  "valor": [
+   "Sompot Chidgasornpongse"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Sompot Chidgasornpongse"
+  }
+ },
+ {
+  "work_id": "w_R4E7955EWKV0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E7955EWKV0",
+  "campo": "sinopsis.es",
+  "valor": "Tras escuchar una profecía según la cual su anciana madre podría morir pronto, Sakol emprende una peregrinación de un día por nueve templos para remediarlo. Apenas dos semanas antes del cumpleaños de su madre, la lleva a ella, que se encuentra enferma, junto con su mujer, su hermano, su hermana y sus hijos, en un viaje en el que recorren el esplendor de la arquitectura de los templos tailandeses. De un templo a otro, los nueve miembros de la familia continúan con sus rituales, mientras la abuela de la familia se va agotando cada vez más, tanto física como mentalmente.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Tras escuchar una profecía según la cual su anciana madre podría morir pronto, Sakol emprende una peregrinación de un día por nueve templos para remediarlo. Apenas dos semanas antes del cumpleaños de su madre, la lleva a ella, que se encuentra enferma, junto con su mujer, su hermano, su hermana y sus hijos, en un viaje en el que recorren el esplendor de la arquitectura de los templos tailandeses. De un templo a otro, los nueve miembros de la familia continúan con sus rituales, mientras la abuela de la familia se va agotando cada vez más, tanto física como mentalmente."
+  }
+ },
+ {
+  "work_id": "w_R4E7955EWKV0",
+  "campo": "sinopsis.en",
+  "valor": "A man takes his sick mother and nine family members on a single-day temple pilgrimage after his boss predicts she may die soon.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "A man takes his sick mother and nine family members on a single-day temple pilgrimage after his boss predicts she may die soon."
+  }
+ },
+ {
+  "work_id": "w_R4E7955EWKV0",
+  "campo": "xref.tmdb",
+  "valor": 1046304,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1046304"
+  }
+ },
+ {
+  "work_id": "w_R4E7955EWKV0",
+  "campo": "xref.letterboxd",
+  "valor": "9-temples-to-heaven",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "9-temples-to-heaven"
+  }
+ },
+ {
+  "work_id": "w_R4E7955EWKV0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/9-temples-to-heaven.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/9-temples-to-heaven.jpg"
+  }
  }
 ]

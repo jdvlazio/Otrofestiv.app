@@ -12,5 +12,111 @@
   "vistas": [
    "9468c8bdc49d"
   ]
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "directores",
+  "valor": [
+   "Rosana Urbes"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Rosana Urbes"
+  }
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2014"
+  }
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "sinopsis.en",
+  "valor": "Guida, a sweet lady who has been working as an archivist at a Courthouse for 30 years, has her routine changed when she sees a newspaper ad about life drawing classes in a cultural center of the city.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Guida, a sweet lady who has been working as an archivist at a Courthouse for 30 years, has her routine changed when she sees a newspaper ad about life drawing classes in a cultural center of the city."
+  }
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "xref.tmdb",
+  "valor": 353266,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "353266"
+  }
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "xref.letterboxd",
+  "valor": "guida",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "guida"
+  }
+ },
+ {
+  "work_id": "w_FYXYHGHK3J4E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/guida.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/guida.jpg"
+  }
  }
 ]

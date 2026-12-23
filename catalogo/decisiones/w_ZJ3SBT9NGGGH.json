@@ -6,5 +6,113 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "directores",
+  "valor": [
+   "Colectivo Tawna",
+   "Nase Lino Sumpinanch"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colectivo Tawna, Nase Lino Sumpinanch"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "paises",
+  "valor": [
+   "EC",
+   "US"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Ecuador, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "sinopsis.en",
+  "valor": "To stem the pollution flowing into the Kapawi River, the indigenous people would need to take the progressive step of switching to solar-powered canoes. The legend of the fish that inhabits the deep waters guides Luciano in his drive to convince them that this ecological transition is necessary, and to maintain peace between the villages that line the banks.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "To stem the pollution flowing into the Kapawi River, the indigenous people would need to take the progressive step of switching to solar-powered canoes. The legend of the fish that inhabits the deep waters guides Luciano in his drive to convince them that this ecological transition is necessary, and to maintain peace between the villages that line the banks."
+  }
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "xref.tmdb",
+  "valor": 1599556,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1599556"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "xref.letterboxd",
+  "valor": "river-of-spirits",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "river-of-spirits"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SBT9NGGGH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/el-rio-de-los-espiritus.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/el-rio-de-los-espiritus.jpg"
+  }
  }
 ]

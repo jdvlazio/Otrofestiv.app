@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXC4PFQRZ",
+  "campo": "directores",
+  "valor": [
+   "Carlos Gutiérrez"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Carlos Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC4PFQRZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

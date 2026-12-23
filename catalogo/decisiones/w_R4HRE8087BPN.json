@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "directores",
+  "valor": [
+   "Robert Bresson"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Robert Bresson"
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "anio",
+  "valor": 1983,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1983"
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "sinopsis.es",
+  "valor": "Adaptación de un relato breve de Leon Tolstoi: \"El billete falso\". Yvon es un joven que es injustamente acusado de traficar con dinero falso. A partir de ese error judicial, la adversidad dominará su vida. Durante su estancia en prisión, el ambiente en el que se mueve lo va degradando y corrompiendo hasta convertirlo en una persona sin escrúpulos ni principios morales.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Adaptación de un relato breve de Leon Tolstoi: \"El billete falso\". Yvon es un joven que es injustamente acusado de traficar con dinero falso. A partir de ese error judicial, la adversidad dominará su vida. Durante su estancia en prisión, el ambiente en el que se mueve lo va degradando y corrompiendo hasta convertirlo en una persona sin escrúpulos ni principios morales."
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "sinopsis.en",
+  "valor": "A forged 500-franc note is passed from person to person and shop to shop, until it falls into the hands of a genuine innocent who doesn't see it for what it is—which will have devastating consequences on his life.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "A forged 500-franc note is passed from person to person and shop to shop, until it falls into the hands of a genuine innocent who doesn't see it for what it is—which will have devastating consequences on his life."
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "xref.tmdb",
+  "valor": 42112,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "42112"
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "xref.letterboxd",
+  "valor": "largent-1983",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "largent-1983"
+  }
+ },
+ {
+  "work_id": "w_R4HRE8087BPN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/l-argent.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/l-argent.jpg"
+  }
+ }
+]

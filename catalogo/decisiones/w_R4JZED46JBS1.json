@@ -1,0 +1,29 @@
+[
+ {
+  "work_id": "w_R4JZED46JBS1",
+  "campo": "directores",
+  "valor": [
+   "Álvaro Jiménez Garzón",
+   "Julián Montenegro"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Álvaro Jiménez Garzón, Julián Montenegro"
+  }
+ },
+ {
+  "work_id": "w_R4JZED46JBS1",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2024"
+  }
+ }
+]

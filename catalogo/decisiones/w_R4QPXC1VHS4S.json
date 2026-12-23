@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXC1VHS4S",
+  "campo": "directores",
+  "valor": [
+   "Camilo Álvarez"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Camilo Álvarez"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC1VHS4S",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "vartex-2026": "Colombia"
+  }
+ }
+]

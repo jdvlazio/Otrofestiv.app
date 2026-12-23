@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS2WB8K718R",
+  "campo": "directores",
+  "valor": [
+   "Ruben Casalins"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Ruben Casalins"
+  }
+ },
+ {
+  "work_id": "w_6XS2WB8K718R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

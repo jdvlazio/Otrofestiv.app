@@ -23,5 +23,99 @@
   "antes": {
    "itagui-2026": "Five elderly men form a music group and run away from the nursing home where they are interns with the hope of playing for an audience. They confront th city, the nursing home authorities, the police and all those who wish to destroy their dream which finally comes true when they are contracted to serve as musical background for strippers of a second class cabaret.  In case i never see you again, is a movie about life, death, melancholy and the quest for happiness."
   }
+ },
+ {
+  "work_id": "w_R4KA0068YED7",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Villaseñor"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Juan Pablo Villaseñor"
+  }
+ },
+ {
+  "work_id": "w_R4KA0068YED7",
+  "campo": "anio",
+  "valor": 1997,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "1997"
+  }
+ },
+ {
+  "work_id": "w_R4KA0068YED7",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4KA0068YED7",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4KA0068YED7",
+  "campo": "xref.tmdb",
+  "valor": 304346,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "304346"
+  }
+ },
+ {
+  "work_id": "w_R4KA0068YED7",
+  "campo": "xref.letterboxd",
+  "valor": "if-i-never-see-you-again",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "if-i-never-see-you-again"
+  }
+ },
+ {
+  "work_id": "w_R4KA0068YED7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/por-si-no-te-vuelvo-a-ver.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/por-si-no-te-vuelvo-a-ver.jpg"
+  }
  }
 ]

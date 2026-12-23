@@ -6,5 +6,112 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "directores",
+  "valor": [
+   "Candela Gonzalez",
+   "Agustín Fittipaldi"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Candela Gonzalez, Agustín Fittipaldi"
+  }
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "sinopsis.en",
+  "valor": "In a village in Buenos Aires, Espanto returns from the dead to help her friend Consuelo save her hairdressing salon in crisis. With no customers, they invent a mobile hairdressing salon. Between gossip and haircuts, the salon becomes a refuge and an act of resistance.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "In a village in Buenos Aires, Espanto returns from the dead to help her friend Consuelo save her hairdressing salon in crisis. With no customers, they invent a mobile hairdressing salon. Between gossip and haircuts, the salon becomes a refuge and an act of resistance."
+  }
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "xref.tmdb",
+  "valor": 1661484,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1661484"
+  }
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "xref.letterboxd",
+  "valor": "48-the-speaking-dead-woman",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "48-the-speaking-dead-woman"
+  }
+ },
+ {
+  "work_id": "w_5K3BFTJJB99G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/la-muerta-que-habla.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/la-muerta-que-habla.jpg"
+  }
  }
 ]

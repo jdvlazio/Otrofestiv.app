@@ -75,5 +75,65 @@
    "ficcali-2026": "ULDA (65) refuses to take charge of her macho husband's funeral because he died in another woman's bed. At home, only Bertha, a mischievous goat, remains as her companion while she returns to the woman she once was.",
    "qaff-2026": "ULDA (65) refuses to take charge of her macho husband's funeral because he died in another woman's bed. At home, only Bertha, a mischievous goat, remains as her companion while she returns to the woman she once was."
   }
+ },
+ {
+  "work_id": "w_R4DRYZAJJNS8",
+  "campo": "directores",
+  "valor": [
+   "Laura Asprilla"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Laura Asprilla",
+   "ficcali-2026": "Laura Asprilla",
+   "qaff-2026": "Laura Asprilla"
+  }
+ },
+ {
+  "work_id": "w_R4DRYZAJJNS8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Colombia",
+   "ficcali-2026": "Colombia",
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4DRYZAJJNS8",
+  "campo": "xref.tmdb",
+  "valor": 1742324,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1742324",
+   "ficcali-2026": "1742324",
+   "qaff-2026": "1742324"
+  }
+ },
+ {
+  "work_id": "w_R4DRYZAJJNS8",
+  "campo": "xref.letterboxd",
+  "valor": "bertha",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "bertha",
+   "ficcali-2026": "bertha",
+   "qaff-2026": "bertha"
+  }
  }
 ]

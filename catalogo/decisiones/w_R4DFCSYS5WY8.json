@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4DFCSYS5WY8",
+  "campo": "directores",
+  "valor": [
+   "Akio Fujimoto"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Akio Fujimoto"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSYS5WY8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSYS5WY8",
+  "campo": "paises",
+  "valor": [
+   "JP",
+   "MY",
+   "DE"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Japón, Malasia, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSYS5WY8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSYS5WY8",
+  "campo": "sinopsis.es",
+  "valor": "Shafi, de 4 años, y su hermana Somira, de 9, salen de un campamento Rohingya en Bangladesh en un peligroso viaje hacia Malasia para reunirse con su familia.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Shafi, de 4 años, y su hermana Somira, de 9, salen de un campamento Rohingya en Bangladesh en un peligroso viaje hacia Malasia para reunirse con su familia."
+  }
+ },
+ {
+  "work_id": "w_R4DFCSYS5WY8",
+  "campo": "sinopsis.en",
+  "valor": "Four-year-old Shafi and his nine-year-old sister Somira leave a Rohingya refugee camp in Bangladesh on a perilous journey to Malaysia to reunite with their family.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Four-year-old Shafi and his nine-year-old sister Somira leave a Rohingya refugee camp in Bangladesh on a perilous journey to Malaysia to reunite with their family."
+  }
+ },
+ {
+  "work_id": "w_R4DFCSYS5WY8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://admin.alternativa.film/uploads/B1poster_LOSTLAND_XU_Jing_718e89c6d4.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://admin.alternativa.film/uploads/B1poster_LOSTLAND_XU_Jing_718e89c6d4.jpg"
+  }
+ }
+]

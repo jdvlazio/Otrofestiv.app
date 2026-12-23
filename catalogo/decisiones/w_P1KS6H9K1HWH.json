@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_P1KS6H9K1HWH",
+  "campo": "directores",
+  "valor": [
+   "Hema Seth",
+   "Alok Seth"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Hema Seth, Alok Seth"
+  }
+ },
+ {
+  "work_id": "w_P1KS6H9K1HWH",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "India"
+  }
+ }
+]

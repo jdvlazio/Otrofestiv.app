@@ -57,5 +57,76 @@
    "midbo-2026": "Five Afro-Colombian characters in the middle of Bogotá, five disparate destinies in a city that is hostile to them. Rubi Quejada, a young model displaced from Chocó.",
    "qaff-2026": "Five Afro-Colombian characters in the middle of Bogotá, five disparate destinies in a city that is hostile to them. Rubi Quejada, a young model displaced from Chocó."
   }
+ },
+ {
+  "work_id": "w_R4M65FV9TXYC",
+  "campo": "directores",
+  "valor": [
+   "Lucas Silva"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Lucas Silva",
+   "qaff-2026": "Lucas Silva"
+  }
+ },
+ {
+  "work_id": "w_R4M65FV9TXYC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia",
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4M65FV9TXYC",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental",
+   "qaff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M65FV9TXYC",
+  "campo": "xref.tmdb",
+  "valor": 1742327,
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1742327",
+   "qaff-2026": "1742327"
+  }
+ },
+ {
+  "work_id": "w_R4M65FV9TXYC",
+  "campo": "xref.letterboxd",
+  "valor": "iniciacion-en-la-octava-dimension",
+  "motivo": "alta desde qaff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "iniciacion-en-la-octava-dimension",
+   "qaff-2026": "iniciacion-en-la-octava-dimension"
+  }
  }
 ]

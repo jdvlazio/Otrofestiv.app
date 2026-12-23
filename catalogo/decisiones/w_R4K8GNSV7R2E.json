@@ -1,0 +1,28 @@
+[
+ {
+  "work_id": "w_R4K8GNSV7R2E",
+  "campo": "directores",
+  "valor": [
+   "Edwin Jaramillo"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Edwin Jaramillo"
+  }
+ },
+ {
+  "work_id": "w_R4K8GNSV7R2E",
+  "campo": "sinopsis.es",
+  "valor": "Invitados: Edwin Jaramillo, director de cine itagüiseño.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Invitados: Edwin Jaramillo, director de cine itagüiseño."
+  }
+ }
+]

@@ -70,5 +70,74 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4EA7YZPGAKZ",
+  "campo": "directores",
+  "valor": [
+   "Juan Andrés Arango"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Juan Andrés Arango",
+   "tiff-2026": "Juan Andrés Arango"
+  }
+ },
+ {
+  "work_id": "w_R4EA7YZPGAKZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EA7YZPGAKZ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4EA7YZPGAKZ",
+  "campo": "xref.tmdb",
+  "valor": 865567,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "865567",
+   "tiff-2026": "865567"
+  }
+ },
+ {
+  "work_id": "w_R4EA7YZPGAKZ",
+  "campo": "xref.letterboxd",
+  "valor": "where-the-river-begins",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "where-the-river-begins",
+   "tiff-2026": "where-the-river-begins"
+  }
  }
 ]

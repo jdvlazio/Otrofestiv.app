@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4H50AAS38DS",
+  "campo": "directores",
+  "valor": [
+   "Laia Alba",
+   "Diego Martínez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Laia Alba, Diego Martínez"
+  }
+ },
+ {
+  "work_id": "w_R4H50AAS38DS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H50AAS38DS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H50AAS38DS",
+  "campo": "sinopsis.es",
+  "valor": "Una historia de amor surge en Bogotá entre una mujer-pájaro y un soñador tímido. Tras herirla sin querer en el bosque, la lleva a casa para curarla. En medio de este encuentro nace un amor surreal. Pajariscopio es una comedia romántica cantada con bossa nova e indie pop.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Una historia de amor surge en Bogotá entre una mujer-pájaro y un soñador tímido. Tras herirla sin querer en el bosque, la lleva a casa para curarla. En medio de este encuentro nace un amor surreal. Pajariscopio es una comedia romántica cantada con bossa nova e indie pop."
+  }
+ },
+ {
+  "work_id": "w_R4H50AAS38DS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/pajariscopio.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/pajariscopio.jpg"
+  }
+ }
+]

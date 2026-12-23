@@ -3,8 +3,7 @@
  "titulo_original": "Soplo de vida",
  "anio": 1999,
  "paises": [
-  "CO",
-  "FR"
+  "CO"
  ],
  "directores": [
   "Luis Ospina"
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/mamut-2026/soplo-de-vida.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 143376,

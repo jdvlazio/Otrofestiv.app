@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "directores",
+  "valor": [
+   "Elizaveta Khlomova"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Elizaveta Khlomova"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "paises",
+  "valor": [
+   "RU"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Rusia"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "sinopsis.es",
+  "valor": "Dos días en la vida de Max, un niño sordo con una imaginación desbordante en medio de una dura realidad.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Dos días en la vida de Max, un niño sordo con una imaginación desbordante en medio de una dura realidad."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "sinopsis.en",
+  "valor": "Two days in the life of deaf boy Max who has a very rich fantasy in a hard reality.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Two days in the life of deaf boy Max who has a very rich fantasy in a hard reality."
+  }
+ },
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "xref.letterboxd",
+  "valor": "film:1510138",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "film:1510138"
+  }
+ },
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/mother-love-amor-de-madre.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/mother-love-amor-de-madre.jpg"
+  }
+ }
+]

@@ -6,5 +6,111 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "directores",
+  "valor": [
+   "Isabella Bobadilla Monsalve"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Isabella Bobadilla Monsalve"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "sinopsis.en",
+  "valor": "Ficus, a leaf with an orange spot, seeks acceptance despite its difference. This short film encourages acceptance and celebration of what makes each person unique.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Ficus, a leaf with an orange spot, seeks acceptance despite its difference. This short film encourages acceptance and celebration of what makes each person unique."
+  }
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "xref.tmdb",
+  "valor": 1628113,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1628113"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "xref.letterboxd",
+  "valor": "ficus-2023",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "ficus-2023"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YZ7AAYDSD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/ficus.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/ficus.jpg"
+  }
  }
 ]

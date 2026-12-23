@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JE5B41P8RJ",
+  "campo": "directores",
+  "valor": [
+   "Silvia Mercedes Guzmán Botina"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Silvia Mercedes Guzmán Botina"
+  }
+ },
+ {
+  "work_id": "w_R4JE5B41P8RJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5B41P8RJ",
+  "campo": "sinopsis.es",
+  "valor": "Vemos un día cualquiera de una joven rural de estos tiempos. Entre santos, loza y el paisaje, la obra explora cómo nosotros y lo que nos rodea vamos cambiando con el tiempo y la memoria se transforma en todo lo que somos.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Vemos un día cualquiera de una joven rural de estos tiempos. Entre santos, loza y el paisaje, la obra explora cómo nosotros y lo que nos rodea vamos cambiando con el tiempo y la memoria se transforma en todo lo que somos."
+  }
+ },
+ {
+  "work_id": "w_R4JE5B41P8RJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/retorno.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/retorno.jpg"
+  }
+ }
+]

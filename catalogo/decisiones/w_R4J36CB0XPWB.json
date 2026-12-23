@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "directores",
+  "valor": [
+   "Buster Keaton",
+   "Clyde Bruckman"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Buster Keaton, Clyde Bruckman"
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "anio",
+  "valor": 1926,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1926"
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "sinopsis.es",
+  "valor": "A pesar de querer alistarse, durante la Guerra de Secesión Johnny Gray (Buster Keaton) es destinado a la retaguardia. Todo cambia cuando un comando enemigo le roba las dos cosas que más ama: Anabelle Lee y \"La General\", una locomotora.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "A pesar de querer alistarse, durante la Guerra de Secesión Johnny Gray (Buster Keaton) es destinado a la retaguardia. Todo cambia cuando un comando enemigo le roba las dos cosas que más ama: Anabelle Lee y \"La General\", una locomotora."
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "sinopsis.en",
+  "valor": "During America’s Civil War, Union spies steal engineer Johnny Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "During America’s Civil War, Union spies steal engineer Johnny Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle."
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "xref.tmdb",
+  "valor": 961,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "961"
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "xref.letterboxd",
+  "valor": "the-general",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "the-general"
+  }
+ },
+ {
+  "work_id": "w_R4J36CB0XPWB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/the-general.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/the-general.jpg"
+  }
+ }
+]

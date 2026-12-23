@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "directores",
+  "valor": [
+   "Claire Simon"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Claire Simon"
+  }
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "sinopsis.en",
+  "valor": "In the Makarenko public elementary school in the Paris outskirts, children want to learn and to be cheered while teachers know they do not only teach, they also educate. With care, tenacity and efforts, children are trained to become not only responsible citizens but also human beings.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "In the Makarenko public elementary school in the Paris outskirts, children want to learn and to be cheered while teachers know they do not only teach, they also educate. With care, tenacity and efforts, children are trained to become not only responsible citizens but also human beings."
+  }
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "xref.tmdb",
+  "valor": 1273044,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1273044"
+  }
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "xref.letterboxd",
+  "valor": "elementary-2024",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "elementary-2024"
+  }
+ },
+ {
+  "work_id": "w_R4J22W5XZ3NG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/apprendre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/apprendre.jpg"
+  }
  }
 ]

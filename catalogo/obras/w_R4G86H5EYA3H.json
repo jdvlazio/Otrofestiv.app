@@ -3,9 +3,7 @@
  "titulo_original": "Huo zhe yan (The Furious)",
  "anio": 2025,
  "paises": [
-  "HK",
-  "CN",
-  "US"
+  "HK"
  ],
  "directores": [
   "Kenji Tanigaki"
@@ -26,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/huo-zhe-yan-the-furious.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1280738,

@@ -1,7 +1,7 @@
 {
  "id": "w_R4K0MKWYW82K",
  "titulo_original": "El Páramo",
- "anio": 2011,
+ "anio": 2012,
  "paises": [
   "CO",
   "AR",
@@ -26,7 +26,8 @@
  ],
  "afiche": {
   "archivo": "/assets/girardota-2026/el-paramo.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 83705,

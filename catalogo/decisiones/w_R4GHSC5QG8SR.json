@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "directores",
+  "valor": [
+   "Adrián García Bogliano",
+   "Ramiro García Bogliano"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Adrián García Bogliano, Ramiro García Bogliano"
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "MX"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Argentina, México"
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "sinopsis.es",
+  "valor": "En un parque de diversiones, un grupo de niños y adolescentes quedan atrapados en una maldición que los conecta con un mundo paralelo.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "En un parque de diversiones, un grupo de niños y adolescentes quedan atrapados en una maldición que los conecta con un mundo paralelo."
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "sinopsis.en",
+  "valor": "At an amusement park, a group of children and teenagers are trapped in a curse that connects them to a parallel world.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "At an amusement park, a group of children and teenagers are trapped in a curse that connects them to a parallel world."
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "xref.tmdb",
+  "valor": 1662165,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1662165"
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "xref.letterboxd",
+  "valor": "youre-it-2026",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "youre-it-2026"
+  }
+ },
+ {
+  "work_id": "w_R4GHSC5QG8SR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/la-mancha.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/la-mancha.jpg"
+  }
+ }
+]

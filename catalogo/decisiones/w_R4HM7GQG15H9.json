@@ -7,5 +7,96 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/la-luz-que-nos-queda/"
+ },
+ {
+  "work_id": "w_R4HM7GQG15H9",
+  "campo": "directores",
+  "valor": [
+   "Gloria Isabel Gómez Ceballos"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Gloria Isabel Gómez Ceballos"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GQG15H9",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GQG15H9",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GQG15H9",
+  "campo": "sinopsis.es",
+  "valor": "Es el dos de octubre, un día histórico para Colombia. Aunque se firmaron los acuerdos con las FARC, Luz no se atreve a mostrar su rostro pues todavía existe el grupo armado ELN. A través de sus textos, ella presenta a generaciones más jóvenes su pasado mientras se comienza a escribir el futuro de la Paz.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Es el dos de octubre, un día histórico para Colombia. Aunque se firmaron los acuerdos con las FARC, Luz no se atreve a mostrar su rostro pues todavía existe el grupo armado ELN. A través de sus textos, ella presenta a generaciones más jóvenes su pasado mientras se comienza a escribir el futuro de la Paz."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GQG15H9",
+  "campo": "sinopsis.en",
+  "valor": "It’s October 2, a historic day for Colombia. Although the agreements with the FARC have been signed, Luz does not dare to show his face because the ELN still exists. Through her texts, she introduces younger generations to her past while the future of peace begins to be written.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "It’s October 2, a historic day for Colombia. Although the agreements with the FARC have been signed, Luz does not dare to show his face because the ELN still exists. Through her texts, she introduces younger generations to her past while the future of peace begins to be written."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GQG15H9",
+  "campo": "xref.letterboxd",
+  "valor": "la-luz-que-nos-queda",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "la-luz-que-nos-queda"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GQG15H9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/la-luz-que-nos-queda.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/la-luz-que-nos-queda.jpg"
+  }
  }
 ]

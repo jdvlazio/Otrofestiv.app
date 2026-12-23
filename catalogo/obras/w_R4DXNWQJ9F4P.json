@@ -4,8 +4,8 @@
  "anio": 2026,
  "paises": [
   "BE",
-  "DE",
   "NL",
+  "DE",
   "SE"
  ],
  "directores": [
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/mariinka.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1625655,

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "directores",
+  "valor": [
+   "Jairo Pinilla"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Jairo Pinilla"
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "anio",
+  "valor": 1977,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "1977"
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "sinopsis.es",
+  "valor": "Una niña campesina se enfrenta a los fatídicos misterios de la muerte.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Una niña campesina se enfrenta a los fatídicos misterios de la muerte."
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "sinopsis.en",
+  "valor": "Upon a small property in a Colombian field, a woman's ambitions against a defenceless girl result in the woman's death. As tradition, the funeral is carried out in the small house. The girl lives alone, and is accompanied only by few nearby neighbours. With great fear for the dead one, without light and without any communication, the night arrives, and at the same time the solitude. The girl suspects that the woman's bad intentions have not yet passed on...",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Upon a small property in a Colombian field, a woman's ambitions against a defenceless girl result in the woman's death. As tradition, the funeral is carried out in the small house. The girl lives alone, and is accompanied only by few nearby neighbours. With great fear for the dead one, without light and without any communication, the night arrives, and at the same time the solitude. The girl suspects that the woman's bad intentions have not yet passed on..."
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "xref.tmdb",
+  "valor": 127593,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "127593"
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "xref.letterboxd",
+  "valor": "sinister-funeral",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "sinister-funeral"
+  }
+ },
+ {
+  "work_id": "w_R4K05K01ZE2M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/funeral-siniestro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/funeral-siniestro.jpg"
+  }
+ }
+]

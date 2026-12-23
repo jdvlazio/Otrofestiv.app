@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "directores",
+  "valor": [
+   "Daniel Braga Alonso"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Daniel Braga Alonso"
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "sinopsis.es",
+  "valor": "Un archivo de experiencias queer conecta la memoria personal con la familia y el territorio.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un archivo de experiencias queer conecta la memoria personal con la familia y el territorio."
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "sinopsis.en",
+  "valor": "Aquí donde soy is an intimate portrait of three LGBTQ+ people from Asturias, whose stories are intertwined with the spaces they inhabit and the desire to go to where everything seems to happen: the big city.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Aquí donde soy is an intimate portrait of three LGBTQ+ people from Asturias, whose stories are intertwined with the spaces they inhabit and the desire to go to where everything seems to happen: the big city."
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "xref.tmdb",
+  "valor": 1574595,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1574595"
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "xref.letterboxd",
+  "valor": "aqui-donde-soy",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "aqui-donde-soy"
+  }
+ },
+ {
+  "work_id": "w_4RPM5EXXWBWX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/aqui-donde-soy.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/aqui-donde-soy.jpg"
+  }
+ }
+]

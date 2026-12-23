@@ -12,8 +12,10 @@
   "regla": "único"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde mambe-2026",
+  "fecha": "2026-12-23"
  },
  "sinopsis.es": {
   "fuente": "humano",

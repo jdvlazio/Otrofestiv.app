@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_P1KTDFT6CQC9",
+  "campo": "directores",
+  "valor": [
+   "Luiz Villasboas Maudonnet",
+   "Iuri Salles"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Luiz Villasboas Maudonnet, Iuri Salles"
+  }
+ },
+ {
+  "work_id": "w_P1KTDFT6CQC9",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Brasil"
+  }
+ }
+]

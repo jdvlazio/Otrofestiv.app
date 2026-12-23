@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_6XS3CD1C3Q14",
+  "campo": "directores",
+  "valor": [
+   "Sebastián López Murillo"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Sebastián López Murillo"
+  }
+ },
+ {
+  "work_id": "w_6XS3CD1C3Q14",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia"
+  }
+ }
+]

@@ -3,8 +3,8 @@
  "titulo_original": "No Vacancy",
  "anio": 2025,
  "paises": [
-  "US",
-  "CO"
+  "CO",
+  "US"
  ],
  "directores": [
   "Miguel Rodrick"
@@ -18,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/no-vacancy.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1461232,

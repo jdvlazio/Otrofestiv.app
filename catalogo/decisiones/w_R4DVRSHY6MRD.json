@@ -28,5 +28,95 @@
   "antes": {
    "biff-2026": "Singapur, Reino Unido, Filipinas, Francia,"
   }
+ },
+ {
+  "work_id": "w_R4DVRSHY6MRD",
+  "campo": "directores",
+  "valor": [
+   "Rafael Manuel"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Rafael Manuel"
+  }
+ },
+ {
+  "work_id": "w_R4DVRSHY6MRD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DVRSHY6MRD",
+  "campo": "sinopsis.es",
+  "valor": "Isabel, la nueva «chica-tee», se siente extrañamente atraída por el Dr. Palanca, el presidente del club de campo en el que trabaja. Pero a medida que Isabel empieza a desentrañar una realidad más violenta que se esconde tras la impecable fachada del club, acaba dándose cuenta de que lo que comenzó como un inocente enamoramiento por el Dr. Palanca tiene, en realidad, su origen en un pasado común mucho más siniestro.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Isabel, la nueva «chica-tee», se siente extrañamente atraída por el Dr. Palanca, el presidente del club de campo en el que trabaja. Pero a medida que Isabel empieza a desentrañar una realidad más violenta que se esconde tras la impecable fachada del club, acaba dándose cuenta de que lo que comenzó como un inocente enamoramiento por el Dr. Palanca tiene, en realidad, su origen en un pasado común mucho más siniestro."
+  }
+ },
+ {
+  "work_id": "w_R4DVRSHY6MRD",
+  "campo": "sinopsis.en",
+  "valor": "While working at an elite country club outside Manila, a 17-year-old Ilocana worker uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "While working at an elite country club outside Manila, a 17-year-old Ilocana worker uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president."
+  }
+ },
+ {
+  "work_id": "w_R4DVRSHY6MRD",
+  "campo": "xref.tmdb",
+  "valor": 1417935,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1417935"
+  }
+ },
+ {
+  "work_id": "w_R4DVRSHY6MRD",
+  "campo": "xref.letterboxd",
+  "valor": "filipinana-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "filipinana-2026"
+  }
+ },
+ {
+  "work_id": "w_R4DVRSHY6MRD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/filipinana.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/filipinana.jpg"
+  }
  }
 ]

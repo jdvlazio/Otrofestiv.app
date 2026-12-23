@@ -17,5 +17,95 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3ZAQVYS7XM",
+  "campo": "directores",
+  "valor": [
+   "Segundo Fuérez"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Segundo Fuérez"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZAQVYS7XM",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZAQVYS7XM",
+  "campo": "paises",
+  "valor": [
+   "EC"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Ecuador"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZAQVYS7XM",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZAQVYS7XM",
+  "campo": "sinopsis.en",
+  "valor": "An andean bear and an Afro-Ecuadorian musician named Cotobito venture on a journey, finding magical characters to help them fight against mining in Ecuador’s Intag Valley.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "An andean bear and an Afro-Ecuadorian musician named Cotobito venture on a journey, finding magical characters to help them fight against mining in Ecuador’s Intag Valley."
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZAQVYS7XM",
+  "campo": "xref.tmdb",
+  "valor": 1390333,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1390333"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZAQVYS7XM",
+  "campo": "xref.letterboxd",
+  "valor": "nangulvi",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "nangulvi"
+  }
  }
 ]

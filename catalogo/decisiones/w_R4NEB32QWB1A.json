@@ -25,5 +25,84 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB32QWB1A",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4NEB32QWB1A",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB32QWB1A",
+  "campo": "sinopsis.es",
+  "valor": "La historia de Rudolf Dassler y el nacimiento de Puma, una de las marcas deportivas más influyentes del mundo, y su impacto en la evolución del fútbol moderno.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "La historia de Rudolf Dassler y el nacimiento de Puma, una de las marcas deportivas más influyentes del mundo, y su impacto en la evolución del fútbol moderno."
+  }
+ },
+ {
+  "work_id": "w_R4NEB32QWB1A",
+  "campo": "sinopsis.en",
+  "valor": "The story of Rudolf Dassler and the birth of Puma, one of the most influential sports brands in the world, and its impact on the evolution of modern football.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "The story of Rudolf Dassler and the birth of Puma, one of the most influential sports brands in the world, and its impact on the evolution of modern football."
+  }
+ },
+ {
+  "work_id": "w_R4NEB32QWB1A",
+  "campo": "xref.letterboxd",
+  "valor": "el-rey-puma",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "el-rey-puma"
+  }
+ },
+ {
+  "work_id": "w_R4NEB32QWB1A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/el-rey-puma.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/el-rey-puma.jpg"
+  }
  }
 ]

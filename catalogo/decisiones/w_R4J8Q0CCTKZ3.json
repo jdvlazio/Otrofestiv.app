@@ -52,5 +52,91 @@
    "ficpa-2026": "Andrés Rodrigo Dávila Argoty",
    "siembrafest-2026": "Andrés Dávila"
   }
+ },
+ {
+  "work_id": "w_R4J8Q0CCTKZ3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025",
+   "ficpa-2026": "2025",
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0CCTKZ3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Colombia",
+   "ficpa-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0CCTKZ3",
+  "campo": "sinopsis.en",
+  "valor": "In the Sibundoy Valley, Mercedes Cuatindioy cultivates her chagra as an act of resistance and remembrance. Between seeds and polyculture practices, her life embodies the transmission of indigenous knowledge threatened by oblivion.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "In the Sibundoy Valley, Mercedes Cuatindioy cultivates her chagra as an act of resistance and remembrance. Between seeds and polyculture practices, her life embodies the transmission of indigenous knowledge threatened by oblivion.",
+   "ficpa-2026": "In the Sibundoy Valley, Mercedes Cuatindioy cultivates her chagra as an act of resistance and remembrance. Between seeds and polyculture practices, her life embodies the transmission of indigenous knowledge threatened by oblivion.",
+   "siembrafest-2026": "In the Sibundoy Valley, Mercedes Cuatindioy cultivates her chagra as an act of resistance and remembrance. Between seeds and polyculture practices, her life embodies the transmission of indigenous knowledge threatened by oblivion."
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0CCTKZ3",
+  "campo": "xref.tmdb",
+  "valor": 1553616,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1553616",
+   "ficpa-2026": "1553616"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0CCTKZ3",
+  "campo": "xref.letterboxd",
+  "valor": "en-su-sombra-fertil",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "en-su-sombra-fertil",
+   "ficpa-2026": "en-su-sombra-fertil",
+   "siembrafest-2026": "en-su-sombra-fertil"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0CCTKZ3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental",
+   "siembrafest-2026": "Documental"
+  }
  }
 ]

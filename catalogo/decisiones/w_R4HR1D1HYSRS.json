@@ -12,5 +12,111 @@
   "antes": {
    "ficma-2026": "November 1980. Southern Iran. We are at the beginning of the Iran-Iraq war. Abadan, the capital of the Iranian petrol industry resists the repeated assaults of the Iraqi army, but is soon under full siege. Omid, a 14-year-old boy, has stayed back in the city, with his grandfather, waiting for his elder brother to come back from the frontline. Along with Omid, we discover several other uncommon characters, each one having stayed for a personal reason. Each one resisting in his own way. But as the Iraqi siege of the city hardens, Omid has to quickly find a way to save those he loves."
   }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "directores",
+  "valor": [
+   "Sepideh Farsi"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Sepideh Farsi"
+  }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "sinopsis.en",
+  "valor": "November 1980. Southern Iran. We are at the beginning of the Iran-Iraq war. Abadan, the capital of the Iranian petrol industry resists the repeated assaults of the Iraqi army, but is soon under full siege. Omid, a 14-year-old boy, has stayed back in the city, with his grandfather, waiting for his elder brother to come back from the frontline. Along with Omid, we discover several other uncommon characters, each one having stayed for a personal reason. Each one resisting in his own way. But as the Iraqi siege of the city hardens, Omid has to quickly find a way to save those he loves.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "November 1980. Southern Iran. We are at the beginning of the Iran-Iraq war. Abadan, the capital of the Iranian petrol industry resists the repeated assaults of the Iraqi army, but is soon under full siege. Omid, a 14-year-old boy, has stayed back in the city, with his grandfather, waiting for his elder brother to come back from the frontline. Along with Omid, we discover several other uncommon characters, each one having stayed for a personal reason. Each one resisting in his own way. But as the Iraqi siege of the city hardens, Omid has to quickly find a way to save those he loves."
+  }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "xref.tmdb",
+  "valor": 588907,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "588907"
+  }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "xref.letterboxd",
+  "valor": "the-siren-2023",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "the-siren-2023"
+  }
+ },
+ {
+  "work_id": "w_R4HR1D1HYSRS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/la-sirena--the-siren.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/la-sirena--the-siren.jpg"
+  }
  }
 ]

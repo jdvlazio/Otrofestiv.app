@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4DJ5W44XYKM",
+  "campo": "directores",
+  "valor": [
+   "Zhannat Alshanova"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Zhannat Alshanova"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5W44XYKM",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5W44XYKM",
+  "campo": "paises",
+  "valor": [
+   "KZ",
+   "FR",
+   "NL"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Kazajistán, Francia, Países Bajos"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5W44XYKM",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5W44XYKM",
+  "campo": "sinopsis.es",
+  "valor": "En Kazajistán, Mila, de 17 años, escapa de su hogar caótico uniéndose a un equipo de natación en aguas abiertas. Cuando su lugar se ve amenazado, arriesga todo.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "En Kazajistán, Mila, de 17 años, escapa de su hogar caótico uniéndose a un equipo de natación en aguas abiertas. Cuando su lugar se ve amenazado, arriesga todo."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5W44XYKM",
+  "campo": "sinopsis.en",
+  "valor": "In Kazakhstan, seventeen-year-old Mila escapes her chaotic home life by joining an open-water swimming team. When her place on the team is threatened, she risks everything.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "In Kazakhstan, seventeen-year-old Mila escapes her chaotic home life by joining an open-water swimming team. When her place on the team is threatened, she risks everything."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5W44XYKM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://admin.alternativa.film/uploads/Becoming_Poster_f4a584cc01.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://admin.alternativa.film/uploads/Becoming_Poster_f4a584cc01.jpg"
+  }
+ }
+]

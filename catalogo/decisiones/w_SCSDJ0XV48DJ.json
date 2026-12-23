@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_SCSDJ0XV48DJ",
+  "campo": "directores",
+  "valor": [
+   "Juan Nasra"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Juan Nasra"
+  }
+ },
+ {
+  "work_id": "w_SCSDJ0XV48DJ",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Argentina"
+  }
+ }
+]

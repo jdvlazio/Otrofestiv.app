@@ -23,5 +23,72 @@
   "antes": {
    "ficica-2026": "During a therapy session, a tormented young man reconstructs his life story, which has been marked by abandonment. Just as he reaches his most intimate moment, a film director interrupts to halt the scene, blurring the lines between truth and fiction."
   }
+ },
+ {
+  "work_id": "w_6XS2WZ41N037",
+  "campo": "directores",
+  "valor": [
+   "Eduardo Rivera Aburto"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Eduardo Rivera Aburto"
+  }
+ },
+ {
+  "work_id": "w_6XS2WZ41N037",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_6XS2WZ41N037",
+  "campo": "xref.tmdb",
+  "valor": 1816632,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1816632"
+  }
+ },
+ {
+  "work_id": "w_6XS2WZ41N037",
+  "campo": "xref.letterboxd",
+  "valor": "blame-it-on-the-movies",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "blame-it-on-the-movies"
+  }
+ },
+ {
+  "work_id": "w_6XS2WZ41N037",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/tmdb-1816632.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/tmdb-1816632.jpg"
+  }
  }
 ]

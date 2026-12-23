@@ -17,5 +17,82 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB3V9Y801",
+  "campo": "directores",
+  "valor": [
+   "Néstor López"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Néstor López"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3V9Y801",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3V9Y801",
+  "campo": "sinopsis.es",
+  "valor": "Tras años de derrotas frente al equipo brasileño del barrio vecino, Rana y sus amigos están decididos a ganar a cualquier precio. Lo que comienza como un partido de fútbol revela tensiones, prejuicios y conflictos de convivencia dentro de una comunidad diversa.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Tras años de derrotas frente al equipo brasileño del barrio vecino, Rana y sus amigos están decididos a ganar a cualquier precio. Lo que comienza como un partido de fútbol revela tensiones, prejuicios y conflictos de convivencia dentro de una comunidad diversa."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3V9Y801",
+  "campo": "sinopsis.en",
+  "valor": "After years of defeats against the Brazilian team from the neighboring barrio, Rana and his friends are determined to win at any cost. What begins as a football match reveals tensions, prejudice and conflicts of coexistence within a diverse community.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "After years of defeats against the Brazilian team from the neighboring barrio, Rana and his friends are determined to win at any cost. What begins as a football match reveals tensions, prejudice and conflicts of coexistence within a diverse community."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3V9Y801",
+  "campo": "xref.letterboxd",
+  "valor": "poligono-x",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "poligono-x"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3V9Y801",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/poligono-x.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/poligono-x.jpg"
+  }
  }
 ]

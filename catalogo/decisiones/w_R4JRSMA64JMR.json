@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "directores",
+  "valor": [
+   "Ana Aranha"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Ana Aranha"
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "sinopsis.es",
+  "valor": "Tras sobrevivir a la masacre donde la policía mató a 10 trabajadores sin tierra, el principal testigo del crimen y su abogado luchan por justicia y por el derecho a la tierra. Al seguir sus pasos durante siete años en la Amazonía paraense, acontecimientos impactantes indican un posible intento de encubrir el crimen.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Tras sobrevivir a la masacre donde la policía mató a 10 trabajadores sin tierra, el principal testigo del crimen y su abogado luchan por justicia y por el derecho a la tierra. Al seguir sus pasos durante siete años en la Amazonía paraense, acontecimientos impactantes indican un posible intento de encubrir el crimen."
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "sinopsis.en",
+  "valor": "After surviving the massacre in which the police killed 10 landless rural workers, the main witness to the crime and his lawyer fight for justice and the right to a land. Following their journey through seven years in the Pará region of the Amazon, shocking events suggest a possible attempt to cover up the crime.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "After surviving the massacre in which the police killed 10 landless rural workers, the main witness to the crime and his lawyer fight for justice and the right to a land. Following their journey through seven years in the Pará region of the Amazon, shocking events suggest a possible attempt to cover up the crime."
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "xref.tmdb",
+  "valor": 1449004,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1449004"
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "xref.letterboxd",
+  "valor": "paid-in-blood-2025",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "paid-in-blood-2025"
+  }
+ },
+ {
+  "work_id": "w_R4JRSMA64JMR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/pau-d-arco.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/pau-d-arco.jpg"
+  }
+ }
+]

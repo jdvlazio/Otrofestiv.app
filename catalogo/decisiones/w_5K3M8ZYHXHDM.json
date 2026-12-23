@@ -6,5 +6,111 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "directores",
+  "valor": [
+   "Juan Ferro"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Juan Ferro"
+  }
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "sinopsis.en",
+  "valor": "At the edge of the Tequendama Falls, María Prieto uncovers the tragic story of her namesake — a woman who, heartbroken, ended her life at that very cliff. Two lives separated by a century, intertwined by coincidence, love, and a waterfall.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "At the edge of the Tequendama Falls, María Prieto uncovers the tragic story of her namesake — a woman who, heartbroken, ended her life at that very cliff. Two lives separated by a century, intertwined by coincidence, love, and a waterfall."
+  }
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "xref.tmdb",
+  "valor": 1591726,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1591726"
+  }
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "xref.letterboxd",
+  "valor": "a-sentimental-tragedy",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "a-sentimental-tragedy"
+  }
+ },
+ {
+  "work_id": "w_5K3M8ZYHXHDM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/tragedia-sentimental.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/tragedia-sentimental.jpg"
+  }
  }
 ]

@@ -45,5 +45,74 @@
    "cinemancia-2026": "Nieves runs a swimming pool with her son Martin. One summer, a biker falls for her. Things between them don’t seem to work out, until a filming crew arrives at the pool while scouting for locations and the director decides to put Natacha and the biker in her film.",
    "filcmar-2026": "Nieves runs a swimming pool with her son Martin. One summer, a biker falls for her. Things between them don’t seem to work out, until a filming crew arrives at the pool while scouting for locations and the director decides to put Natacha and the biker in her film."
   }
+ },
+ {
+  "work_id": "w_R4EXTTDDV3Y0",
+  "campo": "directores",
+  "valor": [
+   "Diego Soto"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Diego Soto",
+   "filcmar-2026": "Diego Soto"
+  }
+ },
+ {
+  "work_id": "w_R4EXTTDDV3Y0",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025",
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EXTTDDV3Y0",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile",
+   "filcmar-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4EXTTDDV3Y0",
+  "campo": "xref.tmdb",
+  "valor": 1466153,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1466153",
+   "filcmar-2026": "1466153"
+  }
+ },
+ {
+  "work_id": "w_R4EXTTDDV3Y0",
+  "campo": "xref.letterboxd",
+  "valor": "a-heart-as-willing",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "a-heart-as-willing",
+   "filcmar-2026": "a-heart-as-willing"
+  }
  }
 ]

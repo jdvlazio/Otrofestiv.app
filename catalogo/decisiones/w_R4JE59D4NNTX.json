@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JE59D4NNTX",
+  "campo": "directores",
+  "valor": [
+   "Julián Esteban Maya Noguera"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Julián Esteban Maya Noguera"
+  }
+ },
+ {
+  "work_id": "w_R4JE59D4NNTX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE59D4NNTX",
+  "campo": "sinopsis.es",
+  "valor": "Juliana, una joven que es secuestrada en las carreteras de Colombia, despierta en un cautiverio del que pocos logran escapar. Aislada y con el tiempo en su contra, deberá enfrentarse a sus miedos y poner a prueba su ingenio para emprender una arriesgada lucha por recuperar su libertad. En una carrera desesperada donde cada decisión puede costarle la vida.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Juliana, una joven que es secuestrada en las carreteras de Colombia, despierta en un cautiverio del que pocos logran escapar. Aislada y con el tiempo en su contra, deberá enfrentarse a sus miedos y poner a prueba su ingenio para emprender una arriesgada lucha por recuperar su libertad. En una carrera desesperada donde cada decisión puede costarle la vida."
+  }
+ },
+ {
+  "work_id": "w_R4JE59D4NNTX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/pacto-de-libertad.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/pacto-de-libertad.jpg"
+  }
+ }
+]

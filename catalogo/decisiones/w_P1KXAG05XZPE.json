@@ -12,5 +12,100 @@
   "antes": {
    "festicinerio-2026": "Cathi é uma pré-adolescente que ama elefantes, mas não gosta de carnaval. Até que algo muito especial cruza o seu caminho e transforma seu coração."
   }
+ },
+ {
+  "work_id": "w_P1KXAG05XZPE",
+  "campo": "directores",
+  "valor": [
+   "Morena Dornelas",
+   "Caio Dornelas"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Morena Dornelas, Caio Dornelas"
+  }
+ },
+ {
+  "work_id": "w_P1KXAG05XZPE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_P1KXAG05XZPE",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_P1KXAG05XZPE",
+  "campo": "generos",
+  "valor": [
+   "Familia"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Familia"
+  }
+ },
+ {
+  "work_id": "w_P1KXAG05XZPE",
+  "campo": "xref.tmdb",
+  "valor": 1777548,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1777548"
+  }
+ },
+ {
+  "work_id": "w_P1KXAG05XZPE",
+  "campo": "xref.letterboxd",
+  "valor": "cathi-e-os-elefantes",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "cathi-e-os-elefantes"
+  }
+ },
+ {
+  "work_id": "w_P1KXAG05XZPE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/cathi-e-os-elefantes.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/cathi-e-os-elefantes.jpg"
+  }
  }
 ]

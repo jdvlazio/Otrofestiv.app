@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "directores",
+  "valor": [
+   "Jacqueline Zünd"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Jacqueline Zünd"
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "paises",
+  "valor": [
+   "CH"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Suiza"
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "sinopsis.es",
+  "valor": "Bajo un calor sin precedentes, las vidas y las estructuras sociales comienzan a transformarse. Más allá de las advertencias distópicas, ¿cómo afecta el calor a los seres humanos? ¿Cómo nos cambia? Mientras los ricos se retiran y otros se ven obligados a soportar las condiciones extremas, historias entrelazadas revelan cómo el aumento de las temperaturas pone de manifiesto la desigualdad, remodela el comportamiento y lleva a la humanidad al límite.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Bajo un calor sin precedentes, las vidas y las estructuras sociales comienzan a transformarse. Más allá de las advertencias distópicas, ¿cómo afecta el calor a los seres humanos? ¿Cómo nos cambia? Mientras los ricos se retiran y otros se ven obligados a soportar las condiciones extremas, historias entrelazadas revelan cómo el aumento de las temperaturas pone de manifiesto la desigualdad, remodela el comportamiento y lleva a la humanidad al límite."
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "sinopsis.en",
+  "valor": "Climate change disrupts lives and relationships – especially in the Persian Gulf, where temperatures can exceed 50°C and society is divided between the privileged few who can protect themselves, and migrants who have no choice but to endure the heat in order to make ends meet.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Climate change disrupts lives and relationships – especially in the Persian Gulf, where temperatures can exceed 50°C and society is divided between the privileged few who can protect themselves, and migrants who have no choice but to endure the heat in order to make ends meet."
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "xref.tmdb",
+  "valor": 1658185,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1658185"
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "xref.letterboxd",
+  "valor": "heat-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "heat-2026"
+  }
+ },
+ {
+  "work_id": "w_R4DNH4RZV078",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/heat.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/heat.jpg"
+  }
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_5K3BVMCGH2XW",
+  "campo": "directores",
+  "valor": [
+   "Saaed García"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Saaed García"
+  }
+ },
+ {
+  "work_id": "w_5K3BVMCGH2XW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3BVMCGH2XW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_5K3BVMCGH2XW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/bhff-2026/los-lobo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/bhff-2026/los-lobo.jpg"
+  }
+ }
+]

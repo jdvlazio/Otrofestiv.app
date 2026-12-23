@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "directores",
+  "valor": [
+   "Pablo Romo Á."
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Pablo Romo Á."
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "sinopsis.es",
+  "valor": "Las imágenes son más de lo que muestran, solo es necesario volver a mirarlas. Ensayo que trata sobre unas imágenes que estaban hechas para no mirarse y que, detrás de su apariencia, revelan una oscura verdad.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Las imágenes son más de lo que muestran, solo es necesario volver a mirarlas. Ensayo que trata sobre unas imágenes que estaban hechas para no mirarse y que, detrás de su apariencia, revelan una oscura verdad."
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "sinopsis.en",
+  "valor": "Images are more than what they show, it is only necessary to look at them again. Essay that deals with images that were made not to be looked at and that, behind their appearance, reveal a dark truth.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Images are more than what they show, it is only necessary to look at them again. Essay that deals with images that were made not to be looked at and that, behind their appearance, reveal a dark truth."
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "xref.tmdb",
+  "valor": 1136744,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1136744"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "xref.letterboxd",
+  "valor": "estas-imagenes-fueron-hechas-para-no-mirarse",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "estas-imagenes-fueron-hechas-para-no-mirarse"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPP7WRKJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/estas-imagenes-fueron-hechas-para-no-mirarse.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/estas-imagenes-fueron-hechas-para-no-mirarse.jpg"
+  }
+ }
+]

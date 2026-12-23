@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_FYYTCMZ4TDE7",
+  "campo": "directores",
+  "valor": [
+   "Don Hertzfeldt"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Don Hertzfeldt"
+  }
+ },
+ {
+  "work_id": "w_FYYTCMZ4TDE7",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_FYYTCMZ4TDE7",
+  "campo": "sinopsis.es",
+  "valor": "Una vida, presentada en papel.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Una vida, presentada en papel."
+  }
+ }
+]

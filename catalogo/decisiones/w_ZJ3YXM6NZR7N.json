@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_ZJ3YXM6NZR7N",
+  "campo": "directores",
+  "valor": [
+   "Fabián Cataño Torres"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Fabián Cataño Torres"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YXM6NZR7N",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YXM6NZR7N",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3YXM6NZR7N",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ }
+]

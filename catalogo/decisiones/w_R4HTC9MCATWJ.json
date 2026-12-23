@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "directores",
+  "valor": [
+   "Alain Ughetto"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Alain Ughetto"
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "sinopsis.es",
+  "valor": "Alain Ughetto dirige una película de animación stop motion dirigida a adultos, que describe la difícil situación que enfrentaron los italianos en 1900. La hambruna, la falta de atención médica, la explotación laboral y las pésimas condiciones de trabajo son algunas de las condiciones casi incompatibles con la vida que experimentaron los abuelos del director.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Alain Ughetto dirige una película de animación stop motion dirigida a adultos, que describe la difícil situación que enfrentaron los italianos en 1900. La hambruna, la falta de atención médica, la explotación laboral y las pésimas condiciones de trabajo son algunas de las condiciones casi incompatibles con la vida que experimentaron los abuelos del director."
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "sinopsis.en",
+  "valor": "Early 20th century, in the Ughetto family's home village, Ughettera, Northern Italy. Life in the region had become very difficult and the Ughettos dreamed of a better life abroad. Legend has it that Luigi Ughetto crossed the Alps and started a new life in France, thus changing his beloved family's destiny forever. His grandson retraces their story.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Early 20th century, in the Ughetto family's home village, Ughettera, Northern Italy. Life in the region had become very difficult and the Ughettos dreamed of a better life abroad. Legend has it that Luigi Ughetto crossed the Alps and started a new life in France, thus changing his beloved family's destiny forever. His grandson retraces their story."
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "xref.tmdb",
+  "valor": 715385,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "715385"
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "xref.letterboxd",
+  "valor": "no-dogs-or-italians-allowed",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "no-dogs-or-italians-allowed"
+  }
+ },
+ {
+  "work_id": "w_R4HTC9MCATWJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/no-se-admiten-perros-ni-italianos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/no-se-admiten-perros-ni-italianos.jpg"
+  }
+ }
+]

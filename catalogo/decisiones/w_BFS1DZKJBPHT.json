@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_BFS1DZKJBPHT",
+  "campo": "directores",
+  "valor": [
+   "José Daniel Acosta Cordero"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "José Daniel Acosta Cordero"
+  }
+ },
+ {
+  "work_id": "w_BFS1DZKJBPHT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Colombia"
+  }
+ }
+]

@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/manizales-city.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 271716,

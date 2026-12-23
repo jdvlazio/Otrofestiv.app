@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYWTC0RSCNV",
+  "campo": "directores",
+  "valor": [
+   "David Graham"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "David Graham"
+  }
+ },
+ {
+  "work_id": "w_FYYWTC0RSCNV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYWTC0RSCNV",
+  "campo": "paises",
+  "valor": [
+   "FI"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Finlandia"
+  }
+ },
+ {
+  "work_id": "w_FYYWTC0RSCNV",
+  "campo": "sinopsis.es",
+  "valor": "Hoy en día, las redes sociales consumen siete años de nuestras vidas. Seven Years in Twitter es una animación dibujada a mano que viaja a través del desplazamiento infinito, capturando el ruido, el absurdo, el humor y la hostilidad de nuestros muros. A medida que las publicaciones pasan rápidamente, reflexiona sobre cómo la distracción digital reemplaza la presencia real y qué podríamos haber hecho con esos siete años.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Hoy en día, las redes sociales consumen siete años de nuestras vidas. Seven Years in Twitter es una animación dibujada a mano que viaja a través del desplazamiento infinito, capturando el ruido, el absurdo, el humor y la hostilidad de nuestros muros. A medida que las publicaciones pasan rápidamente, reflexiona sobre cómo la distracción digital reemplaza la presencia real y qué podríamos haber hecho con esos siete años."
+  }
+ }
+]

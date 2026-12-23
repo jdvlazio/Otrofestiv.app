@@ -1,0 +1,80 @@
+[
+ {
+  "work_id": "w_R4J8Q0Z0YE9M",
+  "campo": "directores",
+  "valor": [
+   "Johanna Martínez"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Johanna Martínez"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0Z0YE9M",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0Z0YE9M",
+  "campo": "sinopsis.es",
+  "valor": "Una historia emotiva sobre una casa en el campo, un relato íntimo. Los silencios, las ausencias y una voz que deja entrever el peso invisible de quienes ya no están.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Una historia emotiva sobre una casa en el campo, un relato íntimo. Los silencios, las ausencias y una voz que deja entrever el peso invisible de quienes ya no están."
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0Z0YE9M",
+  "campo": "xref.tmdb",
+  "valor": 1796547,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796547"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0Z0YE9M",
+  "campo": "xref.letterboxd",
+  "valor": "matas-marchitas-vivas",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "matas-marchitas-vivas"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0Z0YE9M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/matas-marchitas-vivas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/matas-marchitas-vivas.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "directores",
+  "valor": [
+   "Danny Boyle"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Danny Boyle"
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "anio",
+  "valor": 1994,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "1994"
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "sinopsis.es",
+  "valor": "Tres compañeros de piso encuentran una maleta llena de dinero en la habitación de un nuevo y misterioso inquilino, que acaba de morir por sobredosis. En vez de llamar a la policía, deciden quedarse con el dinero, una decisión que implica no sólo deshacerse del cadáver, sino también que cada uno de ellos confíe en los otros dos.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Tres compañeros de piso encuentran una maleta llena de dinero en la habitación de un nuevo y misterioso inquilino, que acaba de morir por sobredosis. En vez de llamar a la policía, deciden quedarse con el dinero, una decisión que implica no sólo deshacerse del cadáver, sino también que cada uno de ellos confíe en los otros dos."
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "sinopsis.en",
+  "valor": "When David, Juliet, and Alex find their new roommate dead with a large sum of money, they agree to hide the body and keep the cash. However, this newfound fortune gradually corrodes their friendship.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "When David, Juliet, and Alex find their new roommate dead with a large sum of money, they agree to hide the body and keep the cash. However, this newfound fortune gradually corrodes their friendship."
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "xref.tmdb",
+  "valor": 9905,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "9905"
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "xref.letterboxd",
+  "valor": "shallow-grave",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "shallow-grave"
+  }
+ },
+ {
+  "work_id": "w_R4K42EDVCEPA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/tumbas-al-ras-de-la-tierra.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/tumbas-al-ras-de-la-tierra.jpg"
+  }
+ }
+]

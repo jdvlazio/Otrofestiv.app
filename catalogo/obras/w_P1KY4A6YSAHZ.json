@@ -3,11 +3,11 @@
  "titulo_original": "Quarta-Feira",
  "anio": 2023,
  "paises": [
-  "DE"
+  "BR"
  ],
  "directores": [
-  "Bárbara Santos",
-  "João Pedro Prado"
+  "Barbara Santos",
+  "Joao Pedro Pardo"
  ],
  "aliases": [
   {
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/festicinerio-2026/quarta-feira.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1072208,

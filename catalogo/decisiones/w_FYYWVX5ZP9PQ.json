@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYWVX5ZP9PQ",
+  "campo": "directores",
+  "valor": [
+   "Daniel Corredor Rincón"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Daniel Corredor Rincón"
+  }
+ },
+ {
+  "work_id": "w_FYYWVX5ZP9PQ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYWVX5ZP9PQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYWVX5ZP9PQ",
+  "campo": "sinopsis.es",
+  "valor": "Un ilustrador atrapado en su propia mente emprende un viaje introspectivo guiado por un globo sarcástico. A través de recuerdos y escenarios distorsionados, deberá enfrentar lo que ha reprimido para recuperar su creatividad... y despertar.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un ilustrador atrapado en su propia mente emprende un viaje introspectivo guiado por un globo sarcástico. A través de recuerdos y escenarios distorsionados, deberá enfrentar lo que ha reprimido para recuperar su creatividad... y despertar."
+  }
+ }
+]

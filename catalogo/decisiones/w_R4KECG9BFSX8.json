@@ -17,5 +17,107 @@
    "jardin-2026": "/assets/jardin-2026/malas-posturas.jpg",
    "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/malas-posturas.jpg"
   }
+ },
+ {
+  "work_id": "w_R4KECG9BFSX8",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Castro"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Juan Pablo Castro",
+   "jardin-2026": "Juan Pablo Castro",
+   "villadeleyvaiff-2026": "Juan Pablo Castro"
+  }
+ },
+ {
+  "work_id": "w_R4KECG9BFSX8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025",
+   "jardin-2026": "2025",
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KECG9BFSX8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia",
+   "jardin-2026": "Colombia",
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KECG9BFSX8",
+  "campo": "sinopsis.es",
+  "valor": "Entre más insiste en cumplir su rol de padre proveedor, Henry más se aleja de la posibilidad de volver a su hogar. Desde la finca de su hermano, él busca vender un ternero para así enviar dinero a su casa. Las malas posturas arrojarán su cuerpo, cansado de insistir.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Entre más insiste en cumplir su rol de padre proveedor, Henry más se aleja de la posibilidad de volver a su hogar. Desde la finca de su hermano, él busca vender un ternero para así enviar dinero a su casa. Las malas posturas arrojarán su cuerpo, cansado de insistir.",
+   "jardin-2026": "Entre más insiste en cumplir su rol de padre proveedor, Henry más se aleja de la posibilidad de volver a su hogar. Desde la finca de su hermano, él busca vender un ternero para así enviar dinero a su casa. Las malas posturas arrojarán su cuerpo, cansado de insistir.",
+   "villadeleyvaiff-2026": "Entre más insiste en cumplir su rol de padre proveedor, Henry más se aleja de la posibilidad de volver a su hogar. Desde la finca de su hermano, él busca vender un ternero para así enviar dinero a su casa. Las malas posturas arrojarán su cuerpo, cansado de insistir."
+  }
+ },
+ {
+  "work_id": "w_R4KECG9BFSX8",
+  "campo": "sinopsis.en",
+  "valor": "The more Henry insists on fulfilling his role as a provider father, the further he drifts from the chance of returning home. From his brother’s farm, he tries to sell a calf in order to send money to his family—who no longer waits for him. Poor posture will collapse his body, worn out from insisting on a lost cause.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "The more Henry insists on fulfilling his role as a provider father, the further he drifts from the chance of returning home. From his brother’s farm, he tries to sell a calf in order to send money to his family—who no longer waits for him. Poor posture will collapse his body, worn out from insisting on a lost cause.",
+   "jardin-2026": "The more Henry insists on fulfilling his role as a provider father, the further he drifts from the chance of returning home. From his brother’s farm, he tries to sell a calf in order to send money to his family—who no longer waits for him. Poor posture will collapse his body, worn out from insisting on a lost cause.",
+   "villadeleyvaiff-2026": "The more Henry insists on fulfilling his role as a provider father, the further he drifts from the chance of returning home. From his brother’s farm, he tries to sell a calf in order to send money to his family—who no longer waits for him. Poor posture will collapse his body, worn out from insisting on a lost cause."
+  }
+ },
+ {
+  "work_id": "w_R4KECG9BFSX8",
+  "campo": "xref.tmdb",
+  "valor": 1595060,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1595060",
+   "jardin-2026": "1595060",
+   "villadeleyvaiff-2026": "1595060"
+  }
+ },
+ {
+  "work_id": "w_R4KECG9BFSX8",
+  "campo": "xref.letterboxd",
+  "valor": "bad-postures",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "bad-postures",
+   "jardin-2026": "bad-postures",
+   "villadeleyvaiff-2026": "bad-postures"
+  }
  }
 ]

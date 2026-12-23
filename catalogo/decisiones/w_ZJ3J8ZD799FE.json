@@ -11,5 +11,111 @@
   "antes": {
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "directores",
+  "valor": [
+   "Daniel Hendler"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Daniel Hendler"
+  }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "paises",
+  "valor": [
+   "UY",
+   "AR",
+   "ES"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Uruguay, Argentina, España"
+  }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "sinopsis.es",
+  "valor": "Santiago, un cabo de la policía argentina, cruza la frontera hacia Uruguay huyendo de otros agentes policiales que lo andan buscando. Valiéndose de su uniforme, va inspeccionando puestos de comida regional, probando lácteos y embutidos para sobrevivir, al tiempo que intenta pasar desapercibido entre los lugareños. Sin dinero ni hospedaje pero con empatía y astucia, comienza a tramar una nueva vida, recibiendo la ayuda de personajes locales que va cruzando en el camino e, incluso, encuentra a quien cree puede ser el amor de su vida.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Santiago, un cabo de la policía argentina, cruza la frontera hacia Uruguay huyendo de otros agentes policiales que lo andan buscando. Valiéndose de su uniforme, va inspeccionando puestos de comida regional, probando lácteos y embutidos para sobrevivir, al tiempo que intenta pasar desapercibido entre los lugareños. Sin dinero ni hospedaje pero con empatía y astucia, comienza a tramar una nueva vida, recibiendo la ayuda de personajes locales que va cruzando en el camino e, incluso, encuentra a quien cree puede ser el amor de su vida."
+  }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "sinopsis.en",
+  "valor": "Santiago, an Argentine police corporal, crosses the border into Uruguay fleeing from other police officers who are looking for him. Using his uniform, he inspects regional food stalls, sampling dairy products and cold cuts to survive, while trying to go unnoticed among the locals. Without money or lodging, but with empathy and cunning, he begins to plot a new life, receiving help from local characters he meets along the way and even finding what he believes to be the love of his life.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Santiago, an Argentine police corporal, crosses the border into Uruguay fleeing from other police officers who are looking for him. Using his uniform, he inspects regional food stalls, sampling dairy products and cold cuts to survive, while trying to go unnoticed among the locals. Without money or lodging, but with empathy and cunning, he begins to plot a new life, receiving help from local characters he meets along the way and even finding what he believes to be the love of his life."
+  }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "xref.tmdb",
+  "valor": 1339367,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1339367"
+  }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "xref.letterboxd",
+  "valor": "a-loose-end",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "a-loose-end"
+  }
+ },
+ {
+  "work_id": "w_ZJ3J8ZD799FE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/un-cabo-suelto.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/un-cabo-suelto.jpg"
+  }
  }
 ]

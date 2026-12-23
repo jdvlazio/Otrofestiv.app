@@ -1,0 +1,124 @@
+[
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "directores",
+  "valor": [
+   "Bruno Dumont"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Bruno Dumont"
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "paises",
+  "valor": [
+   "PT",
+   "FR",
+   "IT",
+   "ES",
+   "QA"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Portugal, Francia, Italia, España, Catar"
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "sinopsis.es",
+  "valor": "En la Costa Azul, dos pandillas de niños compiten en el peligroso juego de saltar desde los acantilados. Géo, de apenas cinco años, descubre a lo largo de un verano un mundo en el que la amistad se entremezcla con la rivalidad y donde surgen los primeros sentimientos del corazón con el deslumbrante paisaje mediterráneo como telón de fondo.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "En la Costa Azul, dos pandillas de niños compiten en el peligroso juego de saltar desde los acantilados. Géo, de apenas cinco años, descubre a lo largo de un verano un mundo en el que la amistad se entremezcla con la rivalidad y donde surgen los primeros sentimientos del corazón con el deslumbrante paisaje mediterráneo como telón de fondo."
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "sinopsis.en",
+  "valor": "On the French Riviera, two gangs of kids compete in the perilous game of cliff jumping. Géo, barely five years old, discovers over the course of a summer a world where friendship blends with rivalry, and where the first stirrings of the heart emerge against the dazzling Mediterranean landscape.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "On the French Riviera, two gangs of kids compete in the perilous game of cliff jumping. Géo, barely five years old, discovers over the course of a summer a world where friendship blends with rivalry, and where the first stirrings of the heart emerge against the dazzling Mediterranean landscape."
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "xref.tmdb",
+  "valor": 1265831,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1265831"
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "xref.letterboxd",
+  "valor": "red-rocks-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "red-rocks-2026"
+  }
+ },
+ {
+  "work_id": "w_R4DZ3F2NYHKV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/red-rocks.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/red-rocks.jpg"
+  }
+ }
+]

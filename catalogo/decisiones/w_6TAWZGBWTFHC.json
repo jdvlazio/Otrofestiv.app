@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "directores",
+  "valor": [
+   "Liv Joelle Barbosa Blad"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Liv Joelle Barbosa Blad"
+  }
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "paises",
+  "valor": [
+   "NO"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Noruega"
+  }
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "sinopsis.en",
+  "valor": "Nora (15) is caught shoplifting, sparking a major argument with her parents about family values. When all blame falls on her, she pressures her younger sister, Amalie (11), to confess to her part in the stealing. But on Christmas Eve, they find out they aren’t the only thieves in the family.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Nora (15) is caught shoplifting, sparking a major argument with her parents about family values. When all blame falls on her, she pressures her younger sister, Amalie (11), to confess to her part in the stealing. But on Christmas Eve, they find out they aren’t the only thieves in the family."
+  }
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "xref.tmdb",
+  "valor": 1543437,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1543437"
+  }
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "xref.letterboxd",
+  "valor": "poor-me",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "poor-me"
+  }
+ },
+ {
+  "work_id": "w_6TAWZGBWTFHC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/stakkars-meg.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/stakkars-meg.jpg"
+  }
  }
 ]

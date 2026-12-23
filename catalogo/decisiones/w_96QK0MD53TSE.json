@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "directores",
+  "valor": [
+   "Nicolás Onischuk"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Nicolás Onischuk"
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "sinopsis.es",
+  "valor": "A medida que la mirada se hunde en el paisaje, una relación se desintegra, dejando el amor como un recuerdo fugaz entre archivos y sueños. La escritura de los días queda impresa en rastros que se repiten en un constante déjà vu. El dolor se convierte en ruido y se disuelve como partículas en el aire, en un intento por reconstruir lo inevitable. Un salto al vacío entre el deseo de permanecer y el impulso de borrar una herida.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "A medida que la mirada se hunde en el paisaje, una relación se desintegra, dejando el amor como un recuerdo fugaz entre archivos y sueños. La escritura de los días queda impresa en rastros que se repiten en un constante déjà vu. El dolor se convierte en ruido y se disuelve como partículas en el aire, en un intento por reconstruir lo inevitable. Un salto al vacío entre el deseo de permanecer y el impulso de borrar una herida."
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "sinopsis.en",
+  "valor": "As the gaze sinks into the landscape, a relationship disintegrates, leaving love as a fleeting memory between archives and dreams. The writing of the days is imprinted on traces that repeat themselves in a constant déjà vu. Pain becomes noise and dissolves like particles in the air, in an attempt to reconstruct the inevitable. A leap into the void between the desire to remain and the impulse to erase a wound.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "As the gaze sinks into the landscape, a relationship disintegrates, leaving love as a fleeting memory between archives and dreams. The writing of the days is imprinted on traces that repeat themselves in a constant déjà vu. Pain becomes noise and dissolves like particles in the air, in an attempt to reconstruct the inevitable. A leap into the void between the desire to remain and the impulse to erase a wound."
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "xref.tmdb",
+  "valor": 1462028,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1462028"
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "xref.letterboxd",
+  "valor": "translating-ones-own-or-the-symptom-to-be",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "translating-ones-own-or-the-symptom-to-be"
+  }
+ },
+ {
+  "work_id": "w_96QK0MD53TSE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/traducir-lo-propio-o-el-sintoma-de-recordar.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/traducir-lo-propio-o-el-sintoma-de-recordar.jpg"
+  }
+ }
+]

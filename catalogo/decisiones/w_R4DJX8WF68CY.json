@@ -18,5 +18,97 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4DJX8WF68CY",
+  "campo": "directores",
+  "valor": [
+   "Cyril Aris"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Cyril Aris"
+  }
+ },
+ {
+  "work_id": "w_R4DJX8WF68CY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DJX8WF68CY",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4DJX8WF68CY",
+  "campo": "sinopsis.es",
+  "valor": "A lo largo de tres décadas, Nino y Yasmina están unidos por una relación magnética. Atrapados entre el amor y la supervivencia, deben decidir si construir una familia en el Líbano mientras el país atraviesa sus tragedias.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "A lo largo de tres décadas, Nino y Yasmina están unidos por una relación magnética. Atrapados entre el amor y la supervivencia, deben decidir si construir una familia en el Líbano mientras el país atraviesa sus tragedias."
+  }
+ },
+ {
+  "work_id": "w_R4DJX8WF68CY",
+  "campo": "sinopsis.en",
+  "valor": "Over three decades, Nino and Yasmina are bound by a magnetic connection. Caught between love and survival, they must decide whether to build a family in Lebanon as the country endures its tragedies.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Over three decades, Nino and Yasmina are bound by a magnetic connection. Caught between love and survival, they must decide whether to build a family in Lebanon as the country endures its tragedies."
+  }
+ },
+ {
+  "work_id": "w_R4DJX8WF68CY",
+  "campo": "xref.letterboxd",
+  "valor": "a-sad-and-beautiful-world",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "a-sad-and-beautiful-world"
+  }
+ },
+ {
+  "work_id": "w_R4DJX8WF68CY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/uWuFbUO1mIpJfHiqNnDVALEXHlw.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w185/uWuFbUO1mIpJfHiqNnDVALEXHlw.jpg"
+  }
  }
 ]

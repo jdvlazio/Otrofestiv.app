@@ -63,5 +63,81 @@
    "miradas-2026": "Passionate about flying, a tiny papaya seed in the Amazonian forest must keep moving to avoid rooting. Through perseverance, she discovers the power of her roots, triggering a revolution that transforms her world and fulfills her dreams in an unexpected way.",
    "olhar-2026": "Passionate about the idea of flying, a small papaya seed must keep moving to avoid taking root. Persevering, she discovers the power of her roots, which connect life through deep and mysterious paths, and unleashes a great revolution, transforming her environment and realizing her dream in the most unusual way."
   }
+ },
+ {
+  "work_id": "w_R4E4AYD6S32S",
+  "campo": "directores",
+  "valor": [
+   "Priscilla Kellen"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Priscilla Kellen",
+   "miradas-2026": "Priscilla Kellen",
+   "olhar-2026": "Priscilla Kellen"
+  }
+ },
+ {
+  "work_id": "w_R4E4AYD6S32S",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Brasil",
+   "miradas-2026": "Brasil",
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4E4AYD6S32S",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Animación",
+   "miradas-2026": "Animación",
+   "olhar-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4E4AYD6S32S",
+  "campo": "xref.tmdb",
+  "valor": 1534205,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1534205",
+   "miradas-2026": "1534205",
+   "olhar-2026": "1534205"
+  }
+ },
+ {
+  "work_id": "w_R4E4AYD6S32S",
+  "campo": "xref.letterboxd",
+  "valor": "papaya-2025",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "papaya-2025",
+   "miradas-2026": "papaya-2025",
+   "olhar-2026": "papaya-2025"
+  }
  }
 ]

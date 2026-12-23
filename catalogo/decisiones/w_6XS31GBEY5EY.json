@@ -6,5 +6,112 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "directores",
+  "valor": [
+   "Ester Weiner"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Ester Weiner"
+  }
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "paises",
+  "valor": [
+   "GT",
+   "UY"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Guatemala, Uruguay"
+  }
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "sinopsis.en",
+  "valor": "In a forgotten community, an artisan girl puts an old K'iche' invocation to the test and summons a curious spirit into our world.",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "In a forgotten community, an artisan girl puts an old K'iche' invocation to the test and summons a curious spirit into our world."
+  }
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "xref.tmdb",
+  "valor": 1487481,
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "1487481"
+  }
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "xref.letterboxd",
+  "valor": "saq-nikte-and-the-spirit-of-the-mask",
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "saq-nikte-and-the-spirit-of-the-mask"
+  }
+ },
+ {
+  "work_id": "w_6XS31GBEY5EY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/saq-nikte-y-el-espiritu-de-la-mascara.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficica-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/ficica-2026/saq-nikte-y-el-espiritu-de-la-mascara.jpg"
+  }
  }
 ]

@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4GKZ5HY2J0Q",
+  "campo": "directores",
+  "valor": [
+   "Jairo Pinilla"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Jairo Pinilla"
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5HY2J0Q",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Colombia"
+  }
+ }
+]

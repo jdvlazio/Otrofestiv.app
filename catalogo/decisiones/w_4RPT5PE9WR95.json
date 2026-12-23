@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "directores",
+  "valor": [
+   "Édier William"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Édier William"
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "sinopsis.es",
+  "valor": "Un adolescente sordo encuentra en el teatro y en una comunidad de artistas sordos una forma de expresar sus deseos y su dolor.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un adolescente sordo encuentra en el teatro y en una comunidad de artistas sordos una forma de expresar sus deseos y su dolor."
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "sinopsis.en",
+  "valor": "Marcelo, a deaf and LGBTQIAPN+ youth grieving the loss of his father, finds in a theater group with young deaf artists a possible path to transform his pain. Communicated entirely in Brazilian Sign Language (LIBRAS) and conceived from an aesthetic that prioritizes accessibility.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Marcelo, a deaf and LGBTQIAPN+ youth grieving the loss of his father, finds in a theater group with young deaf artists a possible path to transform his pain. Communicated entirely in Brazilian Sign Language (LIBRAS) and conceived from an aesthetic that prioritizes accessibility."
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "xref.tmdb",
+  "valor": 1733521,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1733521"
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "xref.letterboxd",
+  "valor": "ha-sinais",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "ha-sinais"
+  }
+ },
+ {
+  "work_id": "w_4RPT5PE9WR95",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/ha-sinais.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/ha-sinais.jpg"
+  }
+ }
+]

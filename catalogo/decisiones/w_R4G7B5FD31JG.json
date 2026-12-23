@@ -47,5 +47,87 @@
    "fantasmagoria-2026": "Terror",
    "girardota-2026": "Misterio"
   }
+ },
+ {
+  "work_id": "w_R4G7B5FD31JG",
+  "campo": "directores",
+  "valor": [
+   "Juan Felipe Orozco"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Juan Felipe Orozco",
+   "girardota-2026": "Juan Felipe Orozco"
+  }
+ },
+ {
+  "work_id": "w_R4G7B5FD31JG",
+  "campo": "anio",
+  "valor": 2006,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2006",
+   "girardota-2026": "2006"
+  }
+ },
+ {
+  "work_id": "w_R4G7B5FD31JG",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Colombia",
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4G7B5FD31JG",
+  "campo": "sinopsis.en",
+  "valor": "After a traumatic situation that makes Vega become an agoraphobic person, she decides to live like a hermit in an apartment because of her father's recommendation. But some strange things start happening, she sees visions, and hears noises and voices. She starts to worry about the dark past of that apartment, and the bizarre obsession of her neighbor.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "After a traumatic situation that makes Vega become an agoraphobic person, she decides to live like a hermit in an apartment because of her father's recommendation. But some strange things start happening, she sees visions, and hears noises and voices. She starts to worry about the dark past of that apartment, and the bizarre obsession of her neighbor.",
+   "girardota-2026": "After a traumatic situation that makes Vega become an agoraphobic person, she decides to live like a hermit in an apartment because of her father's recommendation. But some strange things start happening, she sees visions, and hears noises and voices. She starts to worry about the dark past of that apartment, and the bizarre obsession of her neighbor."
+  }
+ },
+ {
+  "work_id": "w_R4G7B5FD31JG",
+  "campo": "xref.tmdb",
+  "valor": 40511,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "40511",
+   "girardota-2026": "40511"
+  }
+ },
+ {
+  "work_id": "w_R4G7B5FD31JG",
+  "campo": "xref.letterboxd",
+  "valor": "at-the-end-of-the-spectra",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "at-the-end-of-the-spectra",
+   "girardota-2026": "at-the-end-of-the-spectra"
+  }
  }
 ]

@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Juan Ferro Reyes"
+  "Juan Ferro"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadeleyvaiff-2026/tragedia-sentimental.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1591726,

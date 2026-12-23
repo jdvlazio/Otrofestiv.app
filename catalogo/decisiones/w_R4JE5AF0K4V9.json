@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JE5AF0K4V9",
+  "campo": "directores",
+  "valor": [
+   "David Bry"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "David Bry"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AF0K4V9",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AF0K4V9",
+  "campo": "sinopsis.es",
+  "valor": "“Flor de un día” es un videoclip inspirado en el universo literario de Gabriel García Márquez, donde un concierto se transforma simbólicamente en Macondo y el realismo mágico invade cada escena. La abuela del artista, quien representa a Úrsula Iguarán, se convierte en la memoria viva que contempla un encuentro imposible entre los personajes más emblemáticos de las obras de Gabo. Entre la música y la fantasía aparecen figuras como José Arcadio Buendía, Remedios la Bella, Fermina Daza, Santiago Nastar, Mauricio Babilonia, Nena Daconte, Ángela Vicario, Petra Cotes, junto a decenas de personajes que convergen en un mismo espacio cargado de simbolismo latinoamericano. El escenario mezcla lo cotidiano con lo mágico, creando una atmósfera surreal y nostálgica inspirada en el imaginario garciamarquiano. A través de esta puesta en escena, “Flor de un día” rinde homenaje a la abuela como símbolo de amor eterno, memoria y raíz familiar.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "“Flor de un día” es un videoclip inspirado en el universo literario de Gabriel García Márquez, donde un concierto se transforma simbólicamente en Macondo y el realismo mágico invade cada escena. La abuela del artista, quien representa a Úrsula Iguarán, se convierte en la memoria viva que contempla un encuentro imposible entre los personajes más emblemáticos de las obras de Gabo. Entre la música y la fantasía aparecen figuras como José Arcadio Buendía, Remedios la Bella, Fermina Daza, Santiago Nastar, Mauricio Babilonia, Nena Daconte, Ángela Vicario, Petra Cotes, junto a decenas de personajes que convergen en un mismo espacio cargado de simbolismo latinoamericano. El escenario mezcla lo cotidiano con lo mágico, creando una atmósfera surreal y nostálgica inspirada en el imaginario garciamarquiano. A través de esta puesta en escena, “Flor de un día” rinde homenaje a la abuela como símbolo de amor eterno, memoria y raíz familiar."
+  }
+ },
+ {
+  "work_id": "w_R4JE5AF0K4V9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/flor-de-un-dia.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/flor-de-un-dia.jpg"
+  }
+ }
+]

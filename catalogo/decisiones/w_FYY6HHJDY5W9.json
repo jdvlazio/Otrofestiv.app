@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYY6HHJDY5W9",
+  "campo": "directores",
+  "valor": [
+   "Nicol Barrero"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Nicol Barrero"
+  }
+ },
+ {
+  "work_id": "w_FYY6HHJDY5W9",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6HHJDY5W9",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6HHJDY5W9",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre que ingiere sustancias psicoactivas emprende un viaje alucinógeno por el aeropuerto mientras intenta encontrar una salida.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un hombre que ingiere sustancias psicoactivas emprende un viaje alucinógeno por el aeropuerto mientras intenta encontrar una salida."
+  }
+ }
+]

@@ -12,5 +12,111 @@
   "vistas": [
    "e96b713f5c30"
   ]
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "directores",
+  "valor": [
+   "José Padilha"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "José Padilha"
+  }
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "anio",
+  "valor": 2007,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2007"
+  }
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "sinopsis.en",
+  "valor": "In 1997, before the visit of the pope to Rio de Janeiro, Captain Nascimento from BOPE (Special Police Operations Battalion) is assigned to eliminate the risks of the drug dealers in a dangerous slum nearby where the pope intends to be lodged.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "In 1997, before the visit of the pope to Rio de Janeiro, Captain Nascimento from BOPE (Special Police Operations Battalion) is assigned to eliminate the risks of the drug dealers in a dangerous slum nearby where the pope intends to be lodged."
+  }
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "xref.tmdb",
+  "valor": 7347,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "7347"
+  }
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "xref.letterboxd",
+  "valor": "elite-squad",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "elite-squad"
+  }
+ },
+ {
+  "work_id": "w_R4K5JECQNDMG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/tropa-de-elite.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/tropa-de-elite.jpg"
+  }
  }
 ]

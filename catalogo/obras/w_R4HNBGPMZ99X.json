@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Juan Felipe Cano"
+  "Felipe Cano"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/juanpis-gonzalez-el-presidente-de-la-gente.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1300182,

@@ -7,7 +7,8 @@
   "US"
  ],
  "directores": [
-  "Tawna Collective"
+  "Colectivo Tawna",
+  "Nase Lino Sumpinanch"
  ],
  "aliases": [
   {
@@ -25,7 +26,8 @@
  ],
  "afiche": {
   "archivo": "/assets/miradas-2026/el-rio-de-los-espiritus.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1599556,

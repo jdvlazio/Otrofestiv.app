@@ -3,7 +3,7 @@
  "titulo_original": "Orango",
  "anio": 2024,
  "paises": [
-  "DE"
+  "GW"
  ],
  "directores": [
   "Samuel Kay Forrest"
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/qP4VdEx1Ez6FJxbqZd3ul1VqNbp.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1395425,

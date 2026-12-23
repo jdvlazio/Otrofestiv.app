@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "directores",
+  "valor": [
+   "Hossein Bahari"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Hossein Bahari"
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Irán"
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "sinopsis.es",
+  "valor": "Cuando un ruido misterioso altera el orden en el salón de un profesor estricto, este expulsa a los estudiantes uno por uno para dar con el culpable.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Cuando un ruido misterioso altera el orden en el salón de un profesor estricto, este expulsa a los estudiantes uno por uno para dar con el culpable."
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "sinopsis.en",
+  "valor": "When a mysterious sound disrupts the order in a strict teacher's classroom, the teacher expels the students one by one to find the culprit.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "When a mysterious sound disrupts the order in a strict teacher's classroom, the teacher expels the students one by one to find the culprit."
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "xref.tmdb",
+  "valor": 1705797,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1705797"
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "xref.letterboxd",
+  "valor": "noise-307",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "noise-307"
+  }
+ },
+ {
+  "work_id": "w_SCS9NW6CR0E5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/noise-307.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/noise-307.jpg"
+  }
+ }
+]

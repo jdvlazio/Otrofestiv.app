@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "directores",
+  "valor": [
+   "Julia Mensch"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Julia Mensch"
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "DE",
+   "CH"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Argentina, Alemania, Suiza"
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "sinopsis.es",
+  "valor": "El amaranto, planta originaria de América, sobrevivió a la prohibición impuesta por la colonización española gracias a los pueblos originarios. Hoy es la maleza resistente a los agrotóxicos más extendida, cubre más de 25 millones de hectáreas de cultivos transgénicos. Este videoensayo explora su inteligencia y agencia política a partir de un trabajo de campo basado en la convivencia y la observación de su comportamiento vegetal.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "El amaranto, planta originaria de América, sobrevivió a la prohibición impuesta por la colonización española gracias a los pueblos originarios. Hoy es la maleza resistente a los agrotóxicos más extendida, cubre más de 25 millones de hectáreas de cultivos transgénicos. Este videoensayo explora su inteligencia y agencia política a partir de un trabajo de campo basado en la convivencia y la observación de su comportamiento vegetal."
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "sinopsis.en",
+  "valor": "Amaranth, a native plant to the Americas, has survived thanks to the indigenous peoples despite Spanish colonizers’ prohibition. Today, it is the most widespread glyphosate-resistant weed, covering over 25 million hectares of GM crop fields. The video essay explores the intelligence and political agency of Amaranth, though fieldwork based on coexistence and close observation of this vegetal’s behavior.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Amaranth, a native plant to the Americas, has survived thanks to the indigenous peoples despite Spanish colonizers’ prohibition. Today, it is the most widespread glyphosate-resistant weed, covering over 25 million hectares of GM crop fields. The video essay explores the intelligence and political agency of Amaranth, though fieldwork based on coexistence and close observation of this vegetal’s behavior."
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "xref.tmdb",
+  "valor": 1740148,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1740148"
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "xref.letterboxd",
+  "valor": "colorado-1",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "colorado-1"
+  }
+ },
+ {
+  "work_id": "w_R4JSM9NFPKT2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/colorado.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/colorado.jpg"
+  }
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYY6N7XRMSKT",
+  "campo": "directores",
+  "valor": [
+   "Johan Sebastian Casallas Orjuela"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Johan Sebastian Casallas Orjuela"
+  }
+ },
+ {
+  "work_id": "w_FYY6N7XRMSKT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6N7XRMSKT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6N7XRMSKT",
+  "campo": "sinopsis.es",
+  "valor": "En el desierto, Luisa se encuentra con una pandilla de niños sin dedos. Descubre que se los han entregado a un pez mágico, quien le ofrece cumplirle un deseo. En el desierto comienza a llover y Luisa queda sin un dedo en su mano, producto de su deseo.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "En el desierto, Luisa se encuentra con una pandilla de niños sin dedos. Descubre que se los han entregado a un pez mágico, quien le ofrece cumplirle un deseo. En el desierto comienza a llover y Luisa queda sin un dedo en su mano, producto de su deseo."
+  }
+ }
+]

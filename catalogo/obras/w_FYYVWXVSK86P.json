@@ -7,7 +7,7 @@
   "CO"
  ],
  "directores": [
-  "Angel Ruvalcaba Jr."
+  "Angel Ruvalcaba"
  ],
  "sinopsis": {
   "es": "¡La Señora Concha está decidida a cruzar el aeropuerto de Tijuana sola, pero cuando su terquedad choca con Jorge, un impetuoso asistente de silla de ruedas, se desata el caos para ambos! ¿Aprenderán a entenderse o el vuelo de Concha la dejará varada?",
@@ -15,7 +15,8 @@
  },
  "afiche": {
   "archivo": "/assets/anibia-2026/necesitas-ayuda.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1706258,

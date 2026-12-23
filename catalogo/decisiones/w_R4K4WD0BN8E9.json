@@ -25,5 +25,86 @@
    "itagui-2026": "Argentina"
   },
   "fuente": "https://www.produ.com/cine/noticias/inolvidable-heidi-pelicula-colombia-argentina-estreno-marcela-citterio/"
+ },
+ {
+  "work_id": "w_R4K4WD0BN8E9",
+  "campo": "directores",
+  "valor": [
+   "Marcela Citterio",
+   "Andrés Valencia"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Marcela Citterio, Andrés Valencia"
+  }
+ },
+ {
+  "work_id": "w_R4K4WD0BN8E9",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4K4WD0BN8E9",
+  "campo": "sinopsis.es",
+  "valor": "Heidi y Franco son polos opuestos, ella una chica de montaña, libre y risueña, frente a él, un chico de ciudad, snob y siempre viviendo bajo presión. Pero sus diferencias no consiguen evitar que se enamoren a primera vista, pero son condenados a vivir bajo un hechizo: si alguna vez se separan, uno de ellos morirá. Su relación se pone a prueba de nuevo cuando tras un accidente de Heidi, su amigo Nicanor borra la memoria de los tres para salvarle la vida. Es la oportunidad de poder volver a vivir el primer amor dos veces.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Heidi y Franco son polos opuestos, ella una chica de montaña, libre y risueña, frente a él, un chico de ciudad, snob y siempre viviendo bajo presión. Pero sus diferencias no consiguen evitar que se enamoren a primera vista, pero son condenados a vivir bajo un hechizo: si alguna vez se separan, uno de ellos morirá. Su relación se pone a prueba de nuevo cuando tras un accidente de Heidi, su amigo Nicanor borra la memoria de los tres para salvarle la vida. Es la oportunidad de poder volver a vivir el primer amor dos veces."
+  }
+ },
+ {
+  "work_id": "w_R4K4WD0BN8E9",
+  "campo": "xref.tmdb",
+  "valor": 1289382,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "1289382"
+  }
+ },
+ {
+  "work_id": "w_R4K4WD0BN8E9",
+  "campo": "xref.letterboxd",
+  "valor": "inolvidable-heidi",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "inolvidable-heidi"
+  }
+ },
+ {
+  "work_id": "w_R4K4WD0BN8E9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/inolvidable-heidi.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/inolvidable-heidi.jpg"
+  }
  }
 ]

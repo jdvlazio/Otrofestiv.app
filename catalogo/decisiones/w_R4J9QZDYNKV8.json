@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "directores",
+  "valor": [
+   "Román Nina Nina"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Román Nina Nina"
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "paises",
+  "valor": [
+   "BO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "sinopsis.es",
+  "valor": "Un eclipse inicio a este ritual. Sobre un desierto infinito dos pueblos divididos por una herida en la tierra se reúnen para celebrar un mágico evento. Tinku, en esta oscuridad del eclipse este ritual requerirá el mayor despliegue de fuerza y de valor.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Un eclipse inicio a este ritual. Sobre un desierto infinito dos pueblos divididos por una herida en la tierra se reúnen para celebrar un mágico evento. Tinku, en esta oscuridad del eclipse este ritual requerirá el mayor despliegue de fuerza y de valor."
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "sinopsis.en",
+  "valor": "An eclipse begins the ritual. In an endless desert, two ancient peoples divided by a cleft in the earth gather to celebrate a unique and magical event: Tinkú. In the darkness of the eclipse, this ritual will require the greatest display of courage and strength: self-sacrifice.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "An eclipse begins the ritual. In an endless desert, two ancient peoples divided by a cleft in the earth gather to celebrate a unique and magical event: Tinkú. In the darkness of the eclipse, this ritual will require the greatest display of courage and strength: self-sacrifice."
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "xref.tmdb",
+  "valor": 1475741,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1475741"
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "xref.letterboxd",
+  "valor": "tinku-2025",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "tinku-2025"
+  }
+ },
+ {
+  "work_id": "w_R4J9QZDYNKV8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/tinku.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/tinku.jpg"
+  }
+ }
+]

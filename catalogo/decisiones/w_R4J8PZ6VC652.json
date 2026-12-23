@@ -38,5 +38,70 @@
   "antes": {
    "ficmontanas-2026": "While her father is away, a girl hears strange noises from her sick mother’s room. As nature and humans suffer from foreign waste, she longs to see her mother—but is she ready for what’s behind the door?"
   }
+ },
+ {
+  "work_id": "w_R4J8PZ6VC652",
+  "campo": "directores",
+  "valor": [
+   "Gabriela Calvache"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Gabriela Calvache"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ6VC652",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ6VC652",
+  "campo": "xref.tmdb",
+  "valor": 1501068,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1501068"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ6VC652",
+  "campo": "xref.letterboxd",
+  "valor": "plague-season",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "plague-season"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ6VC652",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/tmdb-1501068.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/tmdb-1501068.jpg"
+  }
  }
 ]

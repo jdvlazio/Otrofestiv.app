@@ -12,5 +12,111 @@
   "antes": {
    "filcmar-2026": "Después de mil días de una guerra civil en Colombia en 1902, el soldado revolucionario Alfredo Duarte Amado recibe un telegrama con la noticia del embarazo de la esposa de su hermano. Enterándose que la guerra ya ha acabado, convence a un fotógrafo aficionado en las entrañas del cañón del Chicamocha, para que se acompañen en busca de su hermano perdido en la guerra, sabiendo que el fotógrafo también busca al hombre que mató a su papá. Trailer"
   }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "directores",
+  "valor": [
+   "Iván Gaona"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Iván Gaona"
+  }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "generos",
+  "valor": [
+   "Western"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Western"
+  }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "sinopsis.en",
+  "valor": "After a thousand days of civil war in Colombia in 1902, the revolutionary soldier Alfredo Duarte Amado receives a telegram with the news of the pregnancy of his brother Rodrigo's wife. Without knowing where to go, he convinces an amateur photographer in the bowels of the Chicamocha canyon to go with him searching for his brother lost in the war, but the photographer is also looking for someone – the man who killed his father.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "After a thousand days of civil war in Colombia in 1902, the revolutionary soldier Alfredo Duarte Amado receives a telegram with the news of the pregnancy of his brother Rodrigo's wife. Without knowing where to go, he convinces an amateur photographer in the bowels of the Chicamocha canyon to go with him searching for his brother lost in the war, but the photographer is also looking for someone – the man who killed his father."
+  }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "xref.tmdb",
+  "valor": 1182189,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1182189"
+  }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "xref.letterboxd",
+  "valor": "adios-amigo-2024-1",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "adios-amigo-2024-1"
+  }
+ },
+ {
+  "work_id": "w_R4JM809PCVQ4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/adios-al-amigo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/adios-al-amigo.jpg"
+  }
  }
 ]

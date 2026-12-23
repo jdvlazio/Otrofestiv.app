@@ -53,5 +53,49 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1461116"
+ },
+ {
+  "work_id": "w_R4DM15XCMX8J",
+  "campo": "directores",
+  "valor": [
+   "Leonardo Martinelli"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Leonardo Martinelli",
+   "ficci-65": "Leonardo Martinelli"
+  }
+ },
+ {
+  "work_id": "w_R4DM15XCMX8J",
+  "campo": "paises",
+  "valor": [
+   "BR",
+   "FR"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Brasil, Francia",
+   "ficci-65": "Brasil, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4DM15XCMX8J",
+  "campo": "xref.letterboxd",
+  "valor": "samba-infinito",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "samba-infinito",
+   "ficci-65": "samba-infinito"
+  }
  }
 ]

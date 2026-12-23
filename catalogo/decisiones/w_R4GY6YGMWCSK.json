@@ -58,5 +58,89 @@
    "ficcali-2026": "What if it were possible to travel back in time to dream of other futures? In the hinterlands of Brazil, young girls navigate the delicate transition from childhood to adolescence while grappling with social media, religion, their dreams, and the stories of the women who came before them. By inventing a time machine, they revisit the pasts of their mothers and grandmothers and imagine a future in which they can be free, fulfilled, and in control of their own choices.",
    "ficci-65": "Play is one of the central pillars of this documentary by Eliza Capai. Set in the city of Guaribas in northeastern Brazil, the film follows a group of girls invited to imagine how they see themselves in the future."
   }
+ },
+ {
+  "work_id": "w_R4GY6YGMWCSK",
+  "campo": "directores",
+  "valor": [
+   "Eliza Capai"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Eliza Capai",
+   "ficci-65": "Eliza Capai"
+  }
+ },
+ {
+  "work_id": "w_R4GY6YGMWCSK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "ficci-65": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GY6YGMWCSK",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Brasil",
+   "ficci-65": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4GY6YGMWCSK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "ficci-65": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4GY6YGMWCSK",
+  "campo": "xref.tmdb",
+  "valor": 1599779,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1599779",
+   "ficci-65": "1599779"
+  }
+ },
+ {
+  "work_id": "w_R4GY6YGMWCSK",
+  "campo": "xref.letterboxd",
+  "valor": "the-fabulous-time-machine",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "the-fabulous-time-machine",
+   "ficci-65": "the-fabulous-time-machine"
+  }
  }
 ]

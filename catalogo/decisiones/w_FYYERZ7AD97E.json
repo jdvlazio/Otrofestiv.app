@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "directores",
+  "valor": [
+   "Esteban Azuela"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Esteban Azuela"
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "sinopsis.es",
+  "valor": "En las violentas calles de la Ciudad de México, Joel lleva una doble vida: arreglando motores de autos de día y ensuciándose las manos de noche. Ahora, debe reparar la máquina más difícil de todas: su propia vida destrozada.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "En las violentas calles de la Ciudad de México, Joel lleva una doble vida: arreglando motores de autos de día y ensuciándose las manos de noche. Ahora, debe reparar la máquina más difícil de todas: su propia vida destrozada."
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "sinopsis.en",
+  "valor": "At some point years ago, Joel’s life took a wrong turn. He let himself be drawn in by the energy of unscrupulous gangsters to run criminal errands for a pittance. He has known his way around envelops and guns ever since. But now the day has come when he wants to leave the sinister night shifts behind and follow his actual destiny: repairing motors, keeping his car repair shop in Mexico City afloat and getting people moving. But the gang boss chooses the birthday of Joel’s beloved nephew of all days to direct him to a last job. Joel must debate this with himself and, above all, make a decision.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "At some point years ago, Joel’s life took a wrong turn. He let himself be drawn in by the energy of unscrupulous gangsters to run criminal errands for a pittance. He has known his way around envelops and guns ever since. But now the day has come when he wants to leave the sinister night shifts behind and follow his actual destiny: repairing motors, keeping his car repair shop in Mexico City afloat and getting people moving. But the gang boss chooses the birthday of Joel’s beloved nephew of all days to direct him to a last job. Joel must debate this with himself and, above all, make a decision."
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "xref.tmdb",
+  "valor": 1380097,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1380097"
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "xref.letterboxd",
+  "valor": "aferrado",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "aferrado"
+  }
+ },
+ {
+  "work_id": "w_FYYERZ7AD97E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/aferrado.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/aferrado.jpg"
+  }
+ }
+]

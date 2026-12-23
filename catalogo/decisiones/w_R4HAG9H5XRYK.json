@@ -95,5 +95,61 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4HAG9H5XRYK",
+  "campo": "directores",
+  "valor": [
+   "Kim Torres"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Kim Torres",
+   "filcmar-2026": "Kim Torres"
+  }
+ },
+ {
+  "work_id": "w_R4HAG9H5XRYK",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Drama",
+   "filcmar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HAG9H5XRYK",
+  "campo": "xref.tmdb",
+  "valor": 1327436,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1327436",
+   "filcmar-2026": "1327436"
+  }
+ },
+ {
+  "work_id": "w_R4HAG9H5XRYK",
+  "campo": "xref.letterboxd",
+  "valor": "if-we-dont-burn-how-do-we-light-up-the-night",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "if-we-dont-burn-how-do-we-light-up-the-night",
+   "filcmar-2026": "if-we-dont-burn-how-do-we-light-up-the-night"
+  }
  }
 ]

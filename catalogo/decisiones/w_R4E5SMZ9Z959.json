@@ -46,5 +46,90 @@
    "biff-2026": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
    "tiff-2026": "A pack of rowdy French teenagers embark on a school field trip to Pompeii, where desire, passion, angst, and class tensions in the present unfold against the ruins of the ancient past."
   }
+ },
+ {
+  "work_id": "w_R4E5SMZ9Z959",
+  "campo": "directores",
+  "valor": [
+   "Marine Atlan"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Marine Atlan",
+   "tiff-2026": "Marine Atlan"
+  }
+ },
+ {
+  "work_id": "w_R4E5SMZ9Z959",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E5SMZ9Z959",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "IT"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Francia, Italia",
+   "tiff-2026": "Francia, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4E5SMZ9Z959",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E5SMZ9Z959",
+  "campo": "xref.tmdb",
+  "valor": 1154730,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1154730",
+   "tiff-2026": "1154730"
+  }
+ },
+ {
+  "work_id": "w_R4E5SMZ9Z959",
+  "campo": "xref.letterboxd",
+  "valor": "la-gradiva",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "la-gradiva",
+   "tiff-2026": "la-gradiva"
+  }
  }
 ]

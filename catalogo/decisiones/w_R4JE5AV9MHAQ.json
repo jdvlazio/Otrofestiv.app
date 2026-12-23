@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4JE5AV9MHAQ",
+  "campo": "directores",
+  "valor": [
+   "Nicolo Meneses"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Nicolo Meneses"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AV9MHAQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AV9MHAQ",
+  "campo": "sinopsis.es",
+  "valor": "Loto es un llamado para creer en nuestros adentros, parar en el momento de nuestras vidas en que sintamos que todo está mal, observar alrededor y darnos cuenta de nuestros propios errores, reconocer el pasado para poder surgir en el futuro, ya que aun estando en el fango, podemos florecer como un loto, en medio de las aguas turbias, dar paso a lo inesperado.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Loto es un llamado para creer en nuestros adentros, parar en el momento de nuestras vidas en que sintamos que todo está mal, observar alrededor y darnos cuenta de nuestros propios errores, reconocer el pasado para poder surgir en el futuro, ya que aun estando en el fango, podemos florecer como un loto, en medio de las aguas turbias, dar paso a lo inesperado."
+  }
+ },
+ {
+  "work_id": "w_R4JE5AV9MHAQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/loto.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/loto.jpg"
+  }
+ }
+]

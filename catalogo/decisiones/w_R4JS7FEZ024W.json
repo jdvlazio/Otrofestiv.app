@@ -28,5 +28,84 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4JS7FEZ024W",
+  "campo": "directores",
+  "valor": [
+   "Anna Recalde Miranda"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Anna Recalde Miranda"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FEZ024W",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FEZ024W",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FEZ024W",
+  "campo": "sinopsis.es",
+  "valor": "La película indaga sobre las raíces de la violencia con la que se han asesinado a más de 1500 ambientalistas y personas defensoras de la tierra en Latinoamérica desde 2012 mediante un análisis de la Operación Cóndor. Un recorrido íntimo a través del limbo que separa el pasado y el presente: tanto de manera personal como coral, los personajes nos llevan a trazar una genealogía del desastre ecológico del presente gracias a una contextualización histórica y política innovadora.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "La película indaga sobre las raíces de la violencia con la que se han asesinado a más de 1500 ambientalistas y personas defensoras de la tierra en Latinoamérica desde 2012 mediante un análisis de la Operación Cóndor. Un recorrido íntimo a través del limbo que separa el pasado y el presente: tanto de manera personal como coral, los personajes nos llevan a trazar una genealogía del desastre ecológico del presente gracias a una contextualización histórica y política innovadora."
+  }
+ },
+ {
+  "work_id": "w_R4JS7FEZ024W",
+  "campo": "xref.letterboxd",
+  "valor": "green-is-the-new-red",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "green-is-the-new-red"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FEZ024W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/de-la-guerra-fria-a-la-guerra-verde.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/de-la-guerra-fria-a-la-guerra-verde.jpg"
+  }
  }
 ]

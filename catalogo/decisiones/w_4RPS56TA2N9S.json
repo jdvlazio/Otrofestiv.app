@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "directores",
+  "valor": [
+   "Susan Kalik",
+   "Daniel Arcades"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Susan Kalik, Daniel Arcades"
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "sinopsis.es",
+  "valor": "Dos amantes atraviesan el sertón tras una masacre y enfrentan decisiones que desafían las normas de su mundo.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Dos amantes atraviesan el sertón tras una masacre y enfrentan decisiones que desafían las normas de su mundo."
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "sinopsis.en",
+  "valor": "After the massacre of Lampião's band, two cangaceiro lovers journey across Brazil's backlands to return a pregnant female outlaw to her family's home, while confronting desires and choices that no longer have a place in the world around them.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "After the massacre of Lampião's band, two cangaceiro lovers journey across Brazil's backlands to return a pregnant female outlaw to her family's home, while confronting desires and choices that no longer have a place in the world around them."
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "xref.tmdb",
+  "valor": 1540239,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1540239"
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "xref.letterboxd",
+  "valor": "couraca",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "couraca"
+  }
+ },
+ {
+  "work_id": "w_4RPS56TA2N9S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/couraca.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/couraca.jpg"
+  }
+ }
+]

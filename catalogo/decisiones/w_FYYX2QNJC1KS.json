@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYX2QNJC1KS",
+  "campo": "directores",
+  "valor": [
+   "Juan Francisco Reyes Orduz"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Juan Francisco Reyes Orduz"
+  }
+ },
+ {
+  "work_id": "w_FYYX2QNJC1KS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYX2QNJC1KS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYX2QNJC1KS",
+  "campo": "sinopsis.es",
+  "valor": "Un río, es un momento y un lugar en el cual sumergirse, un espacio para recordar esa infancia exploradora, donde se hagan evidentes los elementos de la sociedad que queman todo a su paso, para emprender el vuelo de los ríos flotantes, y así, volver a ser gota de lluvia, con una mirada inocente ante el mundo, listos para lidiar con los incendios.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un río, es un momento y un lugar en el cual sumergirse, un espacio para recordar esa infancia exploradora, donde se hagan evidentes los elementos de la sociedad que queman todo a su paso, para emprender el vuelo de los ríos flotantes, y así, volver a ser gota de lluvia, con una mirada inocente ante el mundo, listos para lidiar con los incendios."
+  }
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "directores",
+  "valor": [
+   "Diego Müller"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Diego Müller"
+  }
+ },
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "sinopsis.es",
+  "valor": "En una remota zona rural de Brasil, José, un anciano solitario, descubre que ha ganado un millón de dólares en la lotería. Sin embargo, antes de decidir qué hacer con su fortuna, el destino le depara otro encuentro: Dara, una mujer transgénero que aparece casi muerta en los límites de su propiedad tras una noche de violencia. Entre ellos se forja un vínculo silencioso: uno de aceptación y reconciliación con el pasado. «La Tempestad» es un drama íntimo sobre la culpa, el afecto y el sentido de pertenencia.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "En una remota zona rural de Brasil, José, un anciano solitario, descubre que ha ganado un millón de dólares en la lotería. Sin embargo, antes de decidir qué hacer con su fortuna, el destino le depara otro encuentro: Dara, una mujer transgénero que aparece casi muerta en los límites de su propiedad tras una noche de violencia. Entre ellos se forja un vínculo silencioso: uno de aceptación y reconciliación con el pasado. «La Tempestad» es un drama íntimo sobre la culpa, el afecto y el sentido de pertenencia."
+  }
+ },
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "xref.tmdb",
+  "valor": 1694879,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1694879"
+  }
+ },
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "xref.letterboxd",
+  "valor": "a-tempestade",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "a-tempestade"
+  }
+ },
+ {
+  "work_id": "w_SCSCR3ZTQ424",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/la-tempestad.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/la-tempestad.jpg"
+  }
+ }
+]

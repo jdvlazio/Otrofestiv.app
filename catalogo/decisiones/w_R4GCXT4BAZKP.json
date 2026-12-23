@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "directores",
+  "valor": [
+   "Cristóbal Miranda Cáceres"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Cristóbal Miranda Cáceres"
+  }
+ },
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "sinopsis.es",
+  "valor": "En un campamento aislado en medio del bosque, una runa de algiz tallada en un árbol presagia lo que está por venir. Noah, de doce años, se sienta en el suelo con una libreta entre las manos. Dibuja de manera frenética, como si en esos trazos descargara lo que no puede decir. A lo lejos, el golpe de un hacha rompe el silencio: Owen, su padre de cincuenta y cinco, corta leña cerca del campamento. El sonido inquieto a Noah, que teme ser descubierto. Se levanta bruscamente, la nariz le sangra y se enfrenta a la mirada intimidante de Owen, que lo observa bebiendo en silencio. Sin decir palabra, el padre le arrebata la libreta y lo obliga a intentar partir un tronco. El hacha resulta demasiado pesada y Noah fracasa una y otra vez. La frustración del padre casi se convierte en violencia física.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "En un campamento aislado en medio del bosque, una runa de algiz tallada en un árbol presagia lo que está por venir. Noah, de doce años, se sienta en el suelo con una libreta entre las manos. Dibuja de manera frenética, como si en esos trazos descargara lo que no puede decir. A lo lejos, el golpe de un hacha rompe el silencio: Owen, su padre de cincuenta y cinco, corta leña cerca del campamento. El sonido inquieto a Noah, que teme ser descubierto. Se levanta bruscamente, la nariz le sangra y se enfrenta a la mirada intimidante de Owen, que lo observa bebiendo en silencio. Sin decir palabra, el padre le arrebata la libreta y lo obliga a intentar partir un tronco. El hacha resulta demasiado pesada y Noah fracasa una y otra vez. La frustración del padre casi se convierte en violencia física."
+  }
+ },
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "xref.tmdb",
+  "valor": 1619741,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1619741"
+  }
+ },
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "xref.letterboxd",
+  "valor": "herencia-2025-1",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "herencia-2025-1"
+  }
+ },
+ {
+  "work_id": "w_R4GCXT4BAZKP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/herencia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/herencia.jpg"
+  }
+ }
+]

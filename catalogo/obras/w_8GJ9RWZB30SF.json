@@ -3,9 +3,7 @@
  "titulo_original": "El convento",
  "anio": 2026,
  "paises": [
-  "ES",
-  "IT",
-  "UY"
+  "ES"
  ],
  "directores": [
   "Ángel M. Chivite",
@@ -27,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/guatape-2026/el-convento.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1361852,

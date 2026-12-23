@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "directores",
+  "valor": [
+   "Ugo Bienvenu"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Ugo Bienvenu"
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "US",
+   "GB"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Francia, Estados Unidos, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "sinopsis.es",
+  "valor": "En 2075, Iris, una niña de diez años, ve caer del cielo a un niño misterioso con un traje arcoíris. Es Arco. Iris lo acoge y lo ayuda a regresar a casa por cualquier medio posible.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En 2075, Iris, una niña de diez años, ve caer del cielo a un niño misterioso con un traje arcoíris. Es Arco. Iris lo acoge y lo ayuda a regresar a casa por cualquier medio posible."
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "sinopsis.en",
+  "valor": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era."
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "xref.tmdb",
+  "valor": 804370,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "804370"
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "xref.letterboxd",
+  "valor": "arco",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "arco"
+  }
+ },
+ {
+  "work_id": "w_R4GX02SCXRQE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/arco.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/arco.jpg"
+  }
+ }
+]

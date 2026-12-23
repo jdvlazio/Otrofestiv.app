@@ -1,0 +1,44 @@
+[
+ {
+  "work_id": "w_R4JD10Z2ZXF8",
+  "campo": "directores",
+  "valor": [
+   "Juliana Alexandra Insadará Arteaga"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Juliana Alexandra Insadará Arteaga"
+  }
+ },
+ {
+  "work_id": "w_R4JD10Z2ZXF8",
+  "campo": "sinopsis.es",
+  "valor": "La Abuela Científica, cuenta la historia de Máxima, una peculiar inventora que intenta despertar a una sociedad hipnotizada por las pantallas. Cuando la tierra es amenazada por el invasor Axxus que codicia sus recursos naturales, un gran apagón obliga a las personas a levantar la vista de sus dispositivos. Guiados por la abuela Máxima, niños y adultos emprenden el reto de vivir una semana aprendiendo a valorar el medio ambiente, la energía limpia y las relaciones con los demás, hasta que descubren algo asombroso.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "La Abuela Científica, cuenta la historia de Máxima, una peculiar inventora que intenta despertar a una sociedad hipnotizada por las pantallas. Cuando la tierra es amenazada por el invasor Axxus que codicia sus recursos naturales, un gran apagón obliga a las personas a levantar la vista de sus dispositivos. Guiados por la abuela Máxima, niños y adultos emprenden el reto de vivir una semana aprendiendo a valorar el medio ambiente, la energía limpia y las relaciones con los demás, hasta que descubren algo asombroso."
+  }
+ },
+ {
+  "work_id": "w_R4JD10Z2ZXF8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/la-abuela-cientifica.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/la-abuela-cientifica.jpg"
+  }
+ }
+]

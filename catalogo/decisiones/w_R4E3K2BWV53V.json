@@ -60,5 +60,77 @@
    "biff-2026": "1992, Chile. Inés parents are away on business and she is left in the care of her grandparents, who own a hotel at the foot of a ski resort. Inés befriends Hanna, a European skier who has come to train in Chile. One night, Hanna disappears. The process of her search will unveil a series of hidden situations.",
    "miradas-2026": "1992, Chile. Nine-year-old Inés' parents are away on business, leaving her in the care of her grandparents, who own a hotel at the foot of a ski resort. Inés befriends Hanna, a teenage European skier who has come to train in Chile. One night, Hanna disappears. The process of her search will unveil a series of hidden situations."
   }
+ },
+ {
+  "work_id": "w_R4E3K2BWV53V",
+  "campo": "directores",
+  "valor": [
+   "Manuela Martelli"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Manuela Martelli",
+   "miradas-2026": "Manuela Martelli"
+  }
+ },
+ {
+  "work_id": "w_R4E3K2BWV53V",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E3K2BWV53V",
+  "campo": "paises",
+  "valor": [
+   "CL",
+   "US",
+   "ES",
+   "MX"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Chile, Estados Unidos, España, México",
+   "miradas-2026": "Chile, Estados Unidos, España, México"
+  }
+ },
+ {
+  "work_id": "w_R4E3K2BWV53V",
+  "campo": "xref.tmdb",
+  "valor": 1210268,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1210268",
+   "miradas-2026": "1210268"
+  }
+ },
+ {
+  "work_id": "w_R4E3K2BWV53V",
+  "campo": "xref.letterboxd",
+  "valor": "the-meltdown",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "the-meltdown",
+   "miradas-2026": "the-meltdown"
+  }
  }
 ]

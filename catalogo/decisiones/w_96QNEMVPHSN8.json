@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "directores",
+  "valor": [
+   "Tanja Nuijten"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Tanja Nuijten"
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "CH"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Alemania, Suiza"
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "sinopsis.es",
+  "valor": "Suavemente, las babosas se deslizan por los labios húmedos. Las serpientes se deslizan con delicadeza entre los dedos, mientras un oso abraza el cuerpo de una mujer con ternura. «Sensual» ofrece una perspectiva inusual, subjetiva y profundamente íntima sobre la sensación de cercanía física y ternura. Mediante metáforas con animales, la película nos lleva a un viaje a través de las emociones íntimas de los juegos previos, que se van revelando en las caricias suaves y amorosas de nuestra pareja.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Suavemente, las babosas se deslizan por los labios húmedos. Las serpientes se deslizan con delicadeza entre los dedos, mientras un oso abraza el cuerpo de una mujer con ternura. «Sensual» ofrece una perspectiva inusual, subjetiva y profundamente íntima sobre la sensación de cercanía física y ternura. Mediante metáforas con animales, la película nos lleva a un viaje a través de las emociones íntimas de los juegos previos, que se van revelando en las caricias suaves y amorosas de nuestra pareja."
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "sinopsis.en",
+  "valor": "Softly, slugs trace their way across wet lips. Snakes glide gently through fingers, while a bear embraces a woman's body with a loving hug. “Sensual” offers an unusual, subjective, and deeply intimate perspective on the feeling of physical closeness and tenderness.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Softly, slugs trace their way across wet lips. Snakes glide gently through fingers, while a bear embraces a woman's body with a loving hug. “Sensual” offers an unusual, subjective, and deeply intimate perspective on the feeling of physical closeness and tenderness."
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "xref.tmdb",
+  "valor": 1648492,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1648492"
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "xref.letterboxd",
+  "valor": "sensual",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "sensual"
+  }
+ },
+ {
+  "work_id": "w_96QNEMVPHSN8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/sensual.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/sensual.jpg"
+  }
+ }
+]

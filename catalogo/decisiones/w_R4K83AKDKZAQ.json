@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "directores",
+  "valor": [
+   "Paulo Morelli"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Paulo Morelli"
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "anio",
+  "valor": 2007,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2007"
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "sinopsis.es",
+  "valor": "Narra la historia de Acerola (Douglas Silva) y Laranjinha (Darlan Cunha), dos amigos adolescentes que se han convertido prácticamente en hermanos en medio de un mundo marcado por la violencia y las bandas callejeras. Laranjinha irá en busca de su padre, al que no conoce, mientras Acerola trata de educar a su propio hijo. Sin embargo, la guerra de bandas pondrá a prueba su antigua amistad y amenazará con sacar a la luz secretos del pasado.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Narra la historia de Acerola (Douglas Silva) y Laranjinha (Darlan Cunha), dos amigos adolescentes que se han convertido prácticamente en hermanos en medio de un mundo marcado por la violencia y las bandas callejeras. Laranjinha irá en busca de su padre, al que no conoce, mientras Acerola trata de educar a su propio hijo. Sin embargo, la guerra de bandas pondrá a prueba su antigua amistad y amenazará con sacar a la luz secretos del pasado."
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "sinopsis.en",
+  "valor": "Best buddies Acerola and Laranjinha, about to turn 18, discover things about their missing fathers' pasts which will shatter their solid friendship, in the middle of a war between rival drug gangs from Rio's favelas.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Best buddies Acerola and Laranjinha, about to turn 18, discover things about their missing fathers' pasts which will shatter their solid friendship, in the middle of a war between rival drug gangs from Rio's favelas."
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "xref.tmdb",
+  "valor": 7343,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "7343"
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "xref.letterboxd",
+  "valor": "city-of-men",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "city-of-men"
+  }
+ },
+ {
+  "work_id": "w_R4K83AKDKZAQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/ciudad-de-los-hombres.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/ciudad-de-los-hombres.jpg"
+  }
+ }
+]

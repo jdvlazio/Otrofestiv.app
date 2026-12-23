@@ -12,5 +12,111 @@
   "vistas": [
    "0efe734112c5"
   ]
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "directores",
+  "valor": [
+   "Jefferson Cardoza"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Jefferson Cardoza"
+  }
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "sinopsis.en",
+  "valor": "Pedro is one of the vampires of underdevelopment who works amidst aisles full of garlic, fruits, herbs and crucifixes in the Paloquemao Market. However, on May 28, 2016, when the largest blood trafficking network in Bogota is dismantled, his dealer Harbey escapes and takes refuge in the market, threatening his relationship with Angie, the girl he is in love with.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Pedro is one of the vampires of underdevelopment who works amidst aisles full of garlic, fruits, herbs and crucifixes in the Paloquemao Market. However, on May 28, 2016, when the largest blood trafficking network in Bogota is dismantled, his dealer Harbey escapes and takes refuge in the market, threatening his relationship with Angie, the girl he is in love with."
+  }
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "xref.tmdb",
+  "valor": 928875,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "928875"
+  }
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "xref.letterboxd",
+  "valor": "paloquemao-the-vampire-market",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "paloquemao-the-vampire-market"
+  }
+ },
+ {
+  "work_id": "w_R4JZ1M1N92BF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/paloquemao.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/paloquemao.jpg"
+  }
  }
 ]

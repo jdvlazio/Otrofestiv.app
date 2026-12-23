@@ -3,8 +3,7 @@
  "titulo_original": "No Mercy in Mexico",
  "anio": 2025,
  "paises": [
-  "MX",
-  "ES"
+  "MX"
  ],
  "directores": [
   "Oscar Asán"
@@ -18,10 +17,12 @@
  ],
  "afiche": {
   "archivo": "/assets/cinetoro-2026/no-mercy-in-mexico.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
-  "tmdb": 1657895
+  "tmdb": 1657895,
+  "letterboxd": "no_mercy_in_mexico"
  },
  "versiones": [
   {

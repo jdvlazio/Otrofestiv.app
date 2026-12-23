@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_P1KS68JZRMFR",
+  "campo": "directores",
+  "valor": [
+   "Victor Vinicius"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Victor Vinicius"
+  }
+ },
+ {
+  "work_id": "w_P1KS68JZRMFR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_P1KS68JZRMFR",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_P1KS68JZRMFR",
+  "campo": "sinopsis.es",
+  "valor": "Íris, una camaleona sin color, deja su bosque en blanco y negro y emprende un viaje mágico en busca de sus verdaderos colores; en el camino hace amigos inesperados y aprende a valorar lo que la hace diferente.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Íris, una camaleona sin color, deja su bosque en blanco y negro y emprende un viaje mágico en busca de sus verdaderos colores; en el camino hace amigos inesperados y aprende a valorar lo que la hace diferente."
+  }
+ }
+]

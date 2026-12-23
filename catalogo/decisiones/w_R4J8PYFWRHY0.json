@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4J8PYFWRHY0",
+  "campo": "directores",
+  "valor": [
+   "Jean López"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Jean López"
+  }
+ },
+ {
+  "work_id": "w_R4J8PYFWRHY0",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ }
+]

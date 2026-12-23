@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4N19E2TVK1Y",
+  "campo": "directores",
+  "valor": [
+   "Juan José Arias Gil"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Juan José Arias Gil",
+   "guatape-2026": "Juan José Arias Gil",
+   "miradas-2026": "Juan José Arias Gil",
+   "popayan-2026": "Juan José Arias Gil"
+  }
+ },
+ {
+  "work_id": "w_R4N19E2TVK1Y",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "2025",
+   "guatape-2026": "2025",
+   "miradas-2026": "2025",
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N19E2TVK1Y",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia",
+   "guatape-2026": "Colombia",
+   "miradas-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N19E2TVK1Y",
+  "campo": "sinopsis.es",
+  "valor": "La mañana de un sábado Luis Antonio, un niño de 8 años, quiere aprender a montar en bicicleta. Pero su madre tiene que trabajar y lo deja al cuidado de Ofelia, su estricta vecina.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "La mañana de un sábado Luis Antonio, un niño de 8 años, quiere aprender a montar en bicicleta. Pero su madre tiene que trabajar y lo deja al cuidado de Ofelia, su estricta vecina.",
+   "guatape-2026": "La mañana de un sábado Luis Antonio, un niño de 8 años, quiere aprender a montar en bicicleta. Pero su madre tiene que trabajar y lo deja al cuidado de Ofelia, su estricta vecina.",
+   "miradas-2026": "La mañana de un sábado Luis Antonio, un niño de 8 años, quiere aprender a montar en bicicleta. Pero su madre tiene que trabajar y lo deja al cuidado de Ofelia, su estricta vecina.",
+   "popayan-2026": "La mañana de un sábado Luis Antonio, un niño de 8 años, quiere aprender a montar en bicicleta. Pero su madre tiene que trabajar y lo deja al cuidado de Ofelia, su estricta vecina."
+  }
+ },
+ {
+  "work_id": "w_R4N19E2TVK1Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/luis-antonio.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "/assets/miradas-2026/luis-antonio.jpg",
+   "guatape-2026": "/assets/miradas-2026/luis-antonio.jpg",
+   "miradas-2026": "/assets/miradas-2026/luis-antonio.jpg"
+  }
+ }
+]

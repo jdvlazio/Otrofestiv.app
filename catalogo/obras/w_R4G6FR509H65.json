@@ -3,8 +3,8 @@
  "titulo_original": "Black Moon",
  "anio": 1975,
  "paises": [
-  "DE",
-  "FR"
+  "FR",
+  "DE"
  ],
  "directores": [
   "Louis Malle"
@@ -18,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/black-moon.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 27361,

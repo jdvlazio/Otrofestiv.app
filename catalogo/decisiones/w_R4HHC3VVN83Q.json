@@ -19,5 +19,98 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HHC3VVN83Q",
+  "campo": "directores",
+  "valor": [
+   "Jacobo Albán",
+   "Carlos Zerpa",
+   "Beltrán Pérez"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Jacobo Albán, Carlos Zerpa, Beltrán Pérez"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3VVN83Q",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3VVN83Q",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3VVN83Q",
+  "campo": "sinopsis.es",
+  "valor": "Kevin es un niño que vive con Marta, una campesina, y de vez en cuando visita a su madre Fabiola, una guerrillera. Hasta que los paramilitares antiguerrilleros irrumpen en el pueblo, matan a Marta y le obligan a desplazarse y a buscar el verdadero significado de la familia.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Kevin es un niño que vive con Marta, una campesina, y de vez en cuando visita a su madre Fabiola, una guerrillera. Hasta que los paramilitares antiguerrilleros irrumpen en el pueblo, matan a Marta y le obligan a desplazarse y a buscar el verdadero significado de la familia."
+  }
+ },
+ {
+  "work_id": "w_R4HHC3VVN83Q",
+  "campo": "sinopsis.en",
+  "valor": "Kevin is a little boy that lives with Marta, a peasant, and occasionally visits his mother Fabiola, a guerrillera. Until anti-guerrilla paramilitaries burst into town, killing Marta and forcing him to displace and look for the true meaning of family.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Kevin is a little boy that lives with Marta, a peasant, and occasionally visits his mother Fabiola, a guerrillera. Until anti-guerrilla paramilitaries burst into town, killing Marta and forcing him to displace and look for the true meaning of family."
+  }
+ },
+ {
+  "work_id": "w_R4HHC3VVN83Q",
+  "campo": "xref.letterboxd",
+  "valor": "un-pedrazo-de-paz-cobija-de-recuerdos",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "un-pedrazo-de-paz-cobija-de-recuerdos"
+  }
+ },
+ {
+  "work_id": "w_R4HHC3VVN83Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/cobija-de-recuerdos.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/cobija-de-recuerdos.jpg"
+  }
  }
 ]

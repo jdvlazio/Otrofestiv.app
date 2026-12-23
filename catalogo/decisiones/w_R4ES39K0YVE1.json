@@ -108,5 +108,75 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4ES39K0YVE1",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025",
+   "festicinerio-2026": "2025",
+   "ficdeh-2026": "2025",
+   "ficma-2026": "2025",
+   "filcmar-2026": "2025",
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ES39K0YVE1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia",
+   "festicinerio-2026": "Colombia",
+   "ficdeh-2026": "Colombia",
+   "ficma-2026": "Colombia",
+   "filcmar-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ES39K0YVE1",
+  "campo": "xref.tmdb",
+  "valor": 1456127,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1456127",
+   "festicinerio-2026": "1456127",
+   "ficdeh-2026": "1456127",
+   "ficma-2026": "1456127",
+   "filcmar-2026": "1456127",
+   "siembrafest-2026": "1456127"
+  }
+ },
+ {
+  "work_id": "w_R4ES39K0YVE1",
+  "campo": "xref.letterboxd",
+  "valor": "nomad-spirit",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "nomad-spirit",
+   "festicinerio-2026": "nomad-spirit",
+   "ficdeh-2026": "nomad-spirit",
+   "ficma-2026": "nomad-spirit",
+   "filcmar-2026": "nomad-spirit",
+   "siembrafest-2026": "nomad-spirit"
+  }
  }
 ]

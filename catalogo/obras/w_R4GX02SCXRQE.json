@@ -4,8 +4,8 @@
  "anio": 2025,
  "paises": [
   "FR",
-  "GB",
-  "US"
+  "US",
+  "GB"
  ],
  "directores": [
   "Ugo Bienvenu"
@@ -19,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficcali-2026/arco.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 804370,

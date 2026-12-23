@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "directores",
+  "valor": [
+   "Luis Ospina"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Luis Ospina"
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "anio",
+  "valor": 2015,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2015"
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "sinopsis.es",
+  "valor": "Todo comenzó por el fin es el autorretrato del Grupo de Cali, también conocido como Caliwood, un conjunto de cinéfilos que, en medio de la rumba y del caos histórico de los años setenta y ochenta del siglo XX, logró producir un corpus cinematográfico que ya forma parte fundamental de la historia del cine colombiano. A su vez, es la historia clínica del propio realizador, quien se enfermó gravemente durante la producción del filme. Es la historia de un sobreviviente.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Todo comenzó por el fin es el autorretrato del Grupo de Cali, también conocido como Caliwood, un conjunto de cinéfilos que, en medio de la rumba y del caos histórico de los años setenta y ochenta del siglo XX, logró producir un corpus cinematográfico que ya forma parte fundamental de la historia del cine colombiano. A su vez, es la historia clínica del propio realizador, quien se enfermó gravemente durante la producción del filme. Es la historia de un sobreviviente."
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "sinopsis.en",
+  "valor": "An intimate portrait of the pioneering artistic collective Grupo de Cali, whose work is now considered a fundamental part of Colombia’s film history.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "An intimate portrait of the pioneering artistic collective Grupo de Cali, whose work is now considered a fundamental part of Colombia’s film history."
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "xref.tmdb",
+  "valor": 358918,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "358918"
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "xref.letterboxd",
+  "valor": "it-all-started-at-the-end",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "it-all-started-at-the-end"
+  }
+ },
+ {
+  "work_id": "w_R4H8Z6TGGZ0Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/todo-comenzo-por-el-fin.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/todo-comenzo-por-el-fin.jpg"
+  }
+ }
+]

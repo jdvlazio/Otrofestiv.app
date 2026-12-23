@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "directores",
+  "valor": [
+   "Jocelyn Charles"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Jocelyn Charles"
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "sinopsis.es",
+  "valor": "Durante un viaje en tren, Ariel y Paul se divierten dibujando sus mayores miedos cuando Gilda, una extraña pasajera, se suma a sus confidencias. Sin embargo, su experiencia con el miedo no parece tan inocente como los dibujos de ellos.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Durante un viaje en tren, Ariel y Paul se divierten dibujando sus mayores miedos cuando Gilda, una extraña pasajera, se suma a sus confidencias. Sin embargo, su experiencia con el miedo no parece tan inocente como los dibujos de ellos."
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "sinopsis.en",
+  "valor": "During a train ride, Ariel and Paul pass the time sketching their deepest fears. Their game takes an unexpected turn when Gilda, a mysterious passenger, intrudes on their exchange. Yet, her relationship with fear seems far less innocent than their playful drawings.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "During a train ride, Ariel and Paul pass the time sketching their deepest fears. Their game takes an unexpected turn when Gilda, a mysterious passenger, intrudes on their exchange. Yet, her relationship with fear seems far less innocent than their playful drawings."
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "xref.tmdb",
+  "valor": 1470480,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1470480"
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "xref.letterboxd",
+  "valor": "god-is-shy",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "god-is-shy"
+  }
+ },
+ {
+  "work_id": "w_FYYPTYQEHKPM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/dieu-est-timide.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/dieu-est-timide.jpg"
+  }
+ }
+]

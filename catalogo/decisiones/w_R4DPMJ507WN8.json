@@ -86,5 +86,63 @@
    "ficcali-2026": "Misael works alone with his axe, cutting down trees in the woods. An unexpected responsibility upends his life, and the logic of his days fades away in a nature where human reason holds no meaning.",
    "tiff-2026": "Less follow-up or sequel to his breakout debut than a sly and clever echo, Lisandro Alonso’s graceful and extraordinarily beautiful Double Freedom returns us to the daily life of Misael, a solitary labourer in Argentina’s rural La Pampa."
   }
+ },
+ {
+  "work_id": "w_R4DPMJ507WN8",
+  "campo": "directores",
+  "valor": [
+   "Lisandro Alonso"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Lisandro Alonso",
+   "ficcali-2026": "Lisandro Alonso",
+   "tiff-2026": "Lisandro Alonso"
+  }
+ },
+ {
+  "work_id": "w_R4DPMJ507WN8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "ficcali-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DPMJ507WN8",
+  "campo": "xref.tmdb",
+  "valor": 1387981,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1387981",
+   "ficcali-2026": "1387981",
+   "tiff-2026": "1387981"
+  }
+ },
+ {
+  "work_id": "w_R4DPMJ507WN8",
+  "campo": "xref.letterboxd",
+  "valor": "double-freedom",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "double-freedom",
+   "ficcali-2026": "double-freedom",
+   "tiff-2026": "double-freedom"
+  }
  }
 ]

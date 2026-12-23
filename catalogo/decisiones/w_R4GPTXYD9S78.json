@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "directores",
+  "valor": [
+   "Makoto Ueda"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Makoto Ueda"
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "sinopsis.es",
+  "valor": "La historia transcurre en tiempo real en un pequeño cine independiente de Shimokitazawa, Tokio. Todo comienza cuando las vidas cotidianas de Madoka, una dramaturga, y Kazuma, un músico, empiezan a transmitirse en vivo y en directo en la pantalla de la sala de cine sin explicación alguna. Mientras ellos caminan por los locales cercanos del barrio, el público del cine observa cada uno de sus movimientos en tiempo real. La situación se sale de control cuando las interacciones de los espectadores y los eventos del exterior empiezan a cruzarse, borrando por completo el límite entre la realidad y la ficción cinematográfica. Hoodsteps (cortometraje).",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "La historia transcurre en tiempo real en un pequeño cine independiente de Shimokitazawa, Tokio. Todo comienza cuando las vidas cotidianas de Madoka, una dramaturga, y Kazuma, un músico, empiezan a transmitirse en vivo y en directo en la pantalla de la sala de cine sin explicación alguna. Mientras ellos caminan por los locales cercanos del barrio, el público del cine observa cada uno de sus movimientos en tiempo real. La situación se sale de control cuando las interacciones de los espectadores y los eventos del exterior empiezan a cruzarse, borrando por completo el límite entre la realidad y la ficción cinematográfica. Hoodsteps (cortometraje)."
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "sinopsis.en",
+  "valor": "Madoka writes plays. Kazuma composes music. One day, they decide to go to the cinema. But once there, they realise they can interact through the screen itself, sending fiction into joyful freefall in an absurd and inventive adventure.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Madoka writes plays. Kazuma composes music. One day, they decide to go to the cinema. But once there, they realise they can interact through the screen itself, sending fiction into joyful freefall in an absurd and inventive adventure."
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "xref.tmdb",
+  "valor": 1631314,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1631314"
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "xref.letterboxd",
+  "valor": "you-are-the-film",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "you-are-the-film"
+  }
+ },
+ {
+  "work_id": "w_R4GPTXYD9S78",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/you-are-the-film.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/you-are-the-film.jpg"
+  }
+ }
+]

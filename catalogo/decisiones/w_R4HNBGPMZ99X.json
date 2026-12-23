@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "directores",
+  "valor": [
+   "Felipe Cano"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Felipe Cano"
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "sinopsis.es",
+  "valor": "Cuando un snob colombiano mimado se convierte en presidente gracias a su dinero y sus conexiones, descubre que mantenerse en el poder requiere más de lo que esperaba.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Cuando un snob colombiano mimado se convierte en presidente gracias a su dinero y sus conexiones, descubre que mantenerse en el poder requiere más de lo que esperaba."
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "sinopsis.en",
+  "valor": "When a spoiled Colombian snob becomes president through money and connections, he finds staying in power takes more than he expected.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "When a spoiled Colombian snob becomes president through money and connections, he finds staying in power takes more than he expected."
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "xref.tmdb",
+  "valor": 1300182,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1300182"
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "xref.letterboxd",
+  "valor": "juanpis-gonzalez-the-peoples-president",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "juanpis-gonzalez-the-peoples-president"
+  }
+ },
+ {
+  "work_id": "w_R4HNBGPMZ99X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/juanpis-gonzalez-el-presidente-de-la-gente.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/juanpis-gonzalez-el-presidente-de-la-gente.jpg"
+  }
+ }
+]

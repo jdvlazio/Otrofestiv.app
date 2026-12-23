@@ -1,10 +1,10 @@
 {
  "id": "w_R4GHDAD99Y2Y",
  "titulo_original": "Ana Rosa",
- "anio": 2023,
+ "anio": 2022,
  "paises": [
-  "CO",
-  "FR"
+  "FR",
+  "CO"
  ],
  "directores": [
   "Catalina Villar"
@@ -18,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/ana-rosa.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1084670,

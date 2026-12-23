@@ -6,8 +6,7 @@
   "MX"
  ],
  "directores": [
-  "Jorge Daniel Carmona Colín",
-  "Luis Ángel Carmona"
+  "Jorge Carmona"
  ],
  "aliases": [
   {
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/yo-es-otro.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1566646,

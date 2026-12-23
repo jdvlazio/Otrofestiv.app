@@ -26,5 +26,77 @@
    "0aca892403c9",
    "4de55f5dc150"
   ]
+ },
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "directores",
+  "valor": [
+   "Sofía Orozco Payares"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Sofía Orozco Payares",
+   "vartex-2026": "Sofía Orozco Payares"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Colombia",
+   "vartex-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "sinopsis.en",
+  "valor": "Cosmopoética is an experimental short film that explores transformation and the vulnerability of change. Drawing a parallel between the life cycle of a massive star and the inner process of an actress saying goodbye to the theatre, the film reflects on endings as the origin of the new.",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Cosmopoética is an experimental short film that explores transformation and the vulnerability of change. Drawing a parallel between the life cycle of a massive star and the inner process of an actress saying goodbye to the theatre, the film reflects on endings as the origin of the new.",
+   "vartex-2026": "Cosmopoética is an experimental short film that explores transformation and the vulnerability of change. Drawing a parallel between the life cycle of a massive star and the inner process of an actress saying goodbye to the theatre, the film reflects on endings as the origin of the new."
+  }
+ },
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "xref.letterboxd",
+  "valor": "cosmopoetica-el-ciclo-de-vida-de-una-estrella",
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "cosmopoetica-el-ciclo-de-vida-de-una-estrella",
+   "vartex-2026": "cosmopoetica-el-ciclo-de-vida-de-una-estrella"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/cosmopoetica-el-ciclo-de-vida-de-una-estrella-masiva.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde vartex-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/cosmopoetica-el-ciclo-de-vida-de-una-estrella-masiva.jpg",
+   "vartex-2026": "/assets/under-2026/cosmopoetica-el-ciclo-de-vida-de-una-estrella-masiva.jpg"
+  }
  }
 ]
