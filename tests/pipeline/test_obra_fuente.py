@@ -1,7 +1,7 @@
 """La obra es la fuente; el festival pone función y lugar (paso 7). Y deshacer (paso 8)."""
-import copy, json, os, sys, unittest
+import copy, json, os, sys, unittest, unittest.mock
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'pipeline'))
-import catalogo, deshacer, obra_fuente as of, obra_unica as ou
+import afiches_unicos as au, catalogo, deshacer, obra_fuente as of, obra_unica as ou
 
 O = {'type': 'film', 'title': 'X', 'work_id': 'w_1', 'director': 'Ana Díaz, Luz Paz', 'year': 2025, 'country': 'Colombia, Francia', 'flags': '🇨🇴🇫🇷', 'genre': 'Drama',
      'synopsis': 'Una.', 'synopsis_lang': 'es', 'synopsis_en': 'A.', 'poster': 'https://image.tmdb.org/t/p/w500/a.jpg', 'posterSource': 'tmdb', 'tmdb_id': 7, 'lbSlug': 'x',
@@ -48,6 +48,28 @@ class Fuente(unittest.TestCase):
             self.assertEqual(d['films'][0].get('poster'), o.get('poster'))
         with self.assertRaises(SystemExit):
             of.sembrar('f', {'films': [copy.deepcopy(O)]}, [desc], 'x')
+
+    def test_la_imagen_de_un_festival_no_viaja(self):
+        import herencia
+        img = '/assets/f/x.jpg'
+        d, vals = {'films': [dict(O, poster=img, posterSource='custom')]}, {'w_1': {'poster': {img: ['f']}}}
+        for ver, src in (('oficial-festival', 'custom'), ('fotograma', 'editorial')):
+            dec = {'work_id': 'w_1', 'campo': 'afiche', 'valor': {'archivo': img, 'veredicto': ver, 'solo': ['f']}, 'vistas': ['/assets/g/y.jpg']}
+            suyo, otro = {'films': [{'title': 'X', 'work_id': 'w_1'}]}, {'films': [{'title': 'X', 'work_id': 'w_1', 'poster': '/assets/g/y.jpg'}]}
+            of.componer(suyo, [dec], 'f'), of.componer(otro, [dec], 'g')
+            au.aplicar(otro, [dec])
+            self.assertEqual((suyo['films'][0]['poster'], suyo['films'][0]['posterSource'], otro['films'][0]['poster']), (img, src, '/assets/g/y.jpg'))
+            self.assertNotIn('poster', ou.elegidos([dec]).get('w_1', {}))
+            self.assertIsNone(herencia._VALOR['poster']({'afiche': dec['valor']}))
+            self.assertEqual([x for x in of.problemas('f', {'films': [dict(suyo['films'][0])]}, [dec])], [])
+            self.assertTrue(of.problemas('g', {'films': [dict(suyo['films'][0])]}, [dec]))
+        decs = [{'work_id': 'w_1', 'campo': 'afiche', 'valor': {'archivo': 'https://x/' + img, 'veredicto': 'fotograma'}}]
+        with unittest.mock.patch('os.path.exists', return_value=True):
+            ou.decidir(decs, vals, 'w_1', 'afiche', img, 'm', 'yo', 'hoy', 'oficial-festival', ['f'])
+            with self.assertRaises(SystemExit):
+                ou.decidir(decs, vals, 'w_1', 'afiche', img, 'm', 'yo', 'hoy', 'oficial-festival', ['g'])
+        self.assertEqual(decs[0]['valor'], {'archivo': img, 'veredicto': 'oficial-festival', 'solo': ['f']})
+        self.assertEqual(of.sembrar('f', d, decs, 'x'), 8)
 
     def test_pais_solo_historico_no_deja_bandera_vieja(self):
         d = {'films': [dict(O)]}

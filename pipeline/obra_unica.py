@@ -12,7 +12,8 @@ es de la copia de cada festival.
 
     python3 pipeline/obra_unica.py [<festival>]          # lo que diverge
     python3 pipeline/obra_unica.py --decidir <work_id> <campo> <valor> --motivo "…" --quien "…"
-        (afiche nuevo: además --veredicto oficial|oficial-festival|fotograma)
+        (afiche nuevo: además --veredicto oficial|oficial-festival|fotograma;
+         si la imagen es de un festival y no de la obra: --solo <festival>[,<festival>])
         campo: directores («A, B») · anio · paises («CO,FR») · generos · sinopsis.en · sinopsis.es · afiche · xref.tmdb · xref.letterboxd («-» = no tiene)
     y después: ficha_unica.py / sinopsis_unicas.py / afiches_unicos.py --aplicar --escribir,
     y catalogo_construir.py --escribir
@@ -133,7 +134,7 @@ def texto(x):
         ' | '.join(f'{str(a)[:60]} [{", ".join(f[:4])}]' for a, f in v.items())
 
 
-def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None):
+def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None, solo=None):
     """Agrega (o cambia) la decisión, guardando en `antes` qué publicaba cada festival."""
     pub = next((k for k, c in CAMPO.items() if c == campo), None)
     if not pub:
@@ -151,6 +152,10 @@ def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None):
         if veredicto and veredicto not in afiches_unicos._FUENTE:
             raise SystemExit(f'✗ veredicto desconocido: {veredicto}')
         v = dict(d['valor'], **({'veredicto': veredicto} if veredicto else {})) if d and d['valor']['archivo'] == valor else {'archivo': valor, 'veredicto': veredicto or sys.exit('✗ falta --veredicto oficial|oficial-festival|fotograma')}
+        if solo:
+            if set(solo) - set(vals.get(w, {}).get(pub, {}).get(valor, [])):
+                raise SystemExit(f'✗ --solo {",".join(solo)}: ese festival no publica {valor}')
+            v = {**v, 'solo': sorted(solo)}
     if campo == 'paises':
         from herencia import _pais_es
         if not _pais_es(v):
@@ -190,7 +195,8 @@ if __name__ == '__main__':
     if a[:1] == ['--decidir']:
         arg = lambda n: a[a.index(n) + 1] if n in a else sys.exit(f'✗ falta {n}')
         d = decidir(decs, publicado(fs)[0], a[1], a[2], a[3], arg('--motivo'), arg('--quien'), datetime.date.today().isoformat(),
-                    veredicto=a[a.index('--veredicto') + 1] if '--veredicto' in a else None)
+                    veredicto=a[a.index('--veredicto') + 1] if '--veredicto' in a else None,
+                    solo=a[a.index('--solo') + 1].split(',') if '--solo' in a else None)
         catalogo.escribir_decisiones(decs)
         print('✓', json.dumps(d, ensure_ascii=False))
     else:

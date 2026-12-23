@@ -418,7 +418,7 @@ def publicar(fid, forzar=False, ensayo=False):
                 print(f'  ⚠ {len(_img)} afiche(s) nuevos sin comparar con el del almacén — afiches_unicos.py --revisar: ' + ' · '.join(_img[:5]))
                 if _ENSAYO is not None:
                     _ENSAYO.append(f'afiches nuevos sin comparar ({len(_img)})')
-            for _t, _k, _a, _b in obra_fuente.componer(out):
+            for _t, _k, _a, _b in obra_fuente.componer(out, fid=fid):
                 print(f'  · {_k} del almacén: «{str(_t)[:40]}» {str(_a)[:40]} → {str(_b)[:40]}')
             _pf = obra_fuente.problemas(fid, out)
             if _pf:
