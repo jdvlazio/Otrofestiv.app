@@ -1,0 +1,72 @@
+[
+ {
+  "work_id": "w_R4R2NTMHC0WX",
+  "campo": "directores",
+  "valor": [
+   "Ángel Campaña",
+   "Juan D. Arias"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Ángel Campaña, Juan D. Arias"
+  }
+ },
+ {
+  "work_id": "w_R4R2NTMHC0WX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4R2NTMHC0WX",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4R2NTMHC0WX",
+  "campo": "sinopsis.es",
+  "valor": "Una directora lucha por convencer a la estrella de su serie de aceptar la muerte de su personaje, pero para lograrlo deberá enfrentarlo al miedo que se esconde detrás de su ego, y acompañarlo a atreverse a descubrir qué tipo de actor quiere ser.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Una directora lucha por convencer a la estrella de su serie de aceptar la muerte de su personaje, pero para lograrlo deberá enfrentarlo al miedo que se esconde detrás de su ego, y acompañarlo a atreverse a descubrir qué tipo de actor quiere ser."
+  }
+ },
+ {
+  "work_id": "w_R4R2NTMHC0WX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/toma-10.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/toma-10.jpg"
+  }
+ }
+]

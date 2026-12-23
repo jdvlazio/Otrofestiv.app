@@ -1,0 +1,109 @@
+[
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "directores",
+  "valor": [
+   "Camilo Duque",
+   "Santiago Rubio"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Camilo Duque, Santiago Rubio"
+  }
+ },
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "sinopsis.es",
+  "valor": "En el corazón de una maloca, una mujer atraviesa un ritual de gestación acompañado por el fuego, la danza y figuras de barro trazadas sobre su cuerpo. Mientras la naturaleza anuncia el nacimiento de una nueva vida, el parto se transforma en una celebración de la memoria ancestral, la gratitud y los ciclos que conectan el cuerpo, la tierra y las generaciones.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En el corazón de una maloca, una mujer atraviesa un ritual de gestación acompañado por el fuego, la danza y figuras de barro trazadas sobre su cuerpo. Mientras la naturaleza anuncia el nacimiento de una nueva vida, el parto se transforma en una celebración de la memoria ancestral, la gratitud y los ciclos que conectan el cuerpo, la tierra y las generaciones."
+  }
+ },
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "xref.tmdb",
+  "valor": 1791675,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1791675"
+  }
+ },
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "xref.letterboxd",
+  "valor": "benditos-los-viejos",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "benditos-los-viejos"
+  }
+ },
+ {
+  "work_id": "w_R4R18G5DYRPN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/benditos-los-viejos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/benditos-los-viejos.jpg"
+  }
+ }
+]

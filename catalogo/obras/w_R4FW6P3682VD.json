@@ -3,9 +3,7 @@
  "titulo_original": "El cielo, la tierra y la lluvia",
  "anio": 2008,
  "paises": [
-  "CL",
-  "FR",
-  "DE"
+  "CL"
  ],
  "directores": [
   "José Luis Torres Leiva"
@@ -23,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/xunivOZ0KL9vGlF4Ar3RcnREZaN.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 102339,

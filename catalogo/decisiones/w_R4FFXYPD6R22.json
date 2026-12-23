@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "sinopsis.es",
+  "valor": "No sabemos muy bien cómo pero, de manera inesperada, ha fallecido la pareja de Ana. Así de intempestivo como el momento de su muerte, Ana tiene un sueño con y sobre su pareja, finalmente, después de tanta ausencia.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "No sabemos muy bien cómo pero, de manera inesperada, ha fallecido la pareja de Ana. Así de intempestivo como el momento de su muerte, Ana tiene un sueño con y sobre su pareja, finalmente, después de tanta ausencia."
+  }
+ },
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "sinopsis.en",
+  "valor": "Stark formal choices counterbalance profound emotions and vulnerability in this poignant lover’s goodbye.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Stark formal choices counterbalance profound emotions and vulnerability in this poignant lover’s goodbye."
+  }
+ },
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "xref.tmdb",
+  "valor": 478536,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "478536"
+  }
+ },
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "xref.letterboxd",
+  "valor": "anas-dream",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "anas-dream"
+  }
+ },
+ {
+  "work_id": "w_R4FFXYPD6R22",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/el-sueno-de-ana.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/el-sueno-de-ana.jpg"
+  }
+ }
+]

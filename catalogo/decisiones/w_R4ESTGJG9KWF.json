@@ -28,5 +28,101 @@
   "antes": {
    "cinemancia-2025": "En un museo de arte clásico donde las pinturas cobran vida por la noche, una pintora negra frustrada que trabaja como conserje debe decidir si intervendrá cuando una nueva adquisición retrata la violación de una esclava."
   }
+ },
+ {
+  "work_id": "w_R4ESTGJG9KWF",
+  "campo": "directores",
+  "valor": [
+   "Valentina Qaszulxkef"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Valentina Qaszulxkef",
+   "popayan-2026": "Valentina Qaszulxkef"
+  }
+ },
+ {
+  "work_id": "w_R4ESTGJG9KWF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025",
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ESTGJG9KWF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ESTGJG9KWF",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Fantasía",
+   "popayan-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4ESTGJG9KWF",
+  "campo": "sinopsis.en",
+  "valor": "In a museum where the paintings come to life inside their frames, a cleaning lady must decide whether to intervene when a new acquisition portrays the rape of a slave.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "In a museum where the paintings come to life inside their frames, a cleaning lady must decide whether to intervene when a new acquisition portrays the rape of a slave.",
+   "popayan-2026": "In a museum where the paintings come to life inside their frames, a cleaning lady must decide whether to intervene when a new acquisition portrays the rape of a slave."
+  }
+ },
+ {
+  "work_id": "w_R4ESTGJG9KWF",
+  "campo": "xref.tmdb",
+  "valor": 1450727,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1450727"
+  }
+ },
+ {
+  "work_id": "w_R4ESTGJG9KWF",
+  "campo": "xref.letterboxd",
+  "valor": "love-in-times-of-whatever-the-present-is",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "love-in-times-of-whatever-the-present-is",
+   "popayan-2026": "love-in-times-of-whatever-the-present-is"
+  }
  }
 ]

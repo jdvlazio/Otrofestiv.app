@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "directores",
+  "valor": [
+   "Ted Fendt"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Ted Fendt"
+  }
+ },
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "sinopsis.es",
+  "valor": "Un año en Berlín: Leonie deambula por la ciudad y por los textos de Anna Maria Ortese. Conversando con amigos y con la traductora Sigrid Vagt, busca también los hilos narrativos de su propia vida. Una película de lectura, rodada en un 16 mm luminoso y sin artificio.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Un año en Berlín: Leonie deambula por la ciudad y por los textos de Anna Maria Ortese. Conversando con amigos y con la traductora Sigrid Vagt, busca también los hilos narrativos de su propia vida. Una película de lectura, rodada en un 16 mm luminoso y sin artificio."
+  }
+ },
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "sinopsis.en",
+  "valor": "A year in Berlin: Leonie wanders through the city and the texts of Anna Maria Ortese. Speaking with friends and translator Sigrid Vagt, she is also looking for the narrative threads of her own life. A film of reading shot in glowing, matter-of-fact 16mm.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A year in Berlin: Leonie wanders through the city and the texts of Anna Maria Ortese. Speaking with friends and translator Sigrid Vagt, she is also looking for the narrative threads of her own life. A film of reading shot in glowing, matter-of-fact 16mm."
+  }
+ },
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "xref.tmdb",
+  "valor": 1616882,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1616882"
+  }
+ },
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "xref.letterboxd",
+  "valor": "foreign-travel",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "foreign-travel"
+  }
+ },
+ {
+  "work_id": "w_R4FKQ7AAFZQJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/cCWN7cipEZAxLvwCPVbnH9LvZrs.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/cCWN7cipEZAxLvwCPVbnH9LvZrs.jpg"
+  }
+ }
+]

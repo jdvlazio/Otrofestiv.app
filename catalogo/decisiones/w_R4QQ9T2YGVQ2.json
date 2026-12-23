@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QQ9T2YGVQ2",
+  "campo": "directores",
+  "valor": [
+   "Julián Gómez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Julián Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9T2YGVQ2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9T2YGVQ2",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9T2YGVQ2",
+  "campo": "sinopsis.es",
+  "valor": "Tras sufrir un accidente en la ciudad, Raquelita, una paloma colombiana, encuentra refugio en la ventana de Tomás. Mientras se recupera junto al niño, emprende un viaje por calles y tejados que le revela personajes, detalles invisibles y nuevas formas de vida, hasta descubrir su propio lugar en el mundo.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tras sufrir un accidente en la ciudad, Raquelita, una paloma colombiana, encuentra refugio en la ventana de Tomás. Mientras se recupera junto al niño, emprende un viaje por calles y tejados que le revela personajes, detalles invisibles y nuevas formas de vida, hasta descubrir su propio lugar en el mundo."
+  }
+ },
+ {
+  "work_id": "w_R4QQ9T2YGVQ2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/just-another-bird.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/just-another-bird.jpg"
+  }
+ }
+]

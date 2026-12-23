@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "/assets/cinemancia/derroteros.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1744062,

@@ -1,7 +1,7 @@
 {
  "id": "w_R4MZVQCT42D3",
  "titulo_original": "Cascabeles",
- "anio": 2023,
+ "anio": 2022,
  "paises": [
   "CO"
  ],
@@ -16,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/popayan-2026/cascabeles.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1187808,

@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "/assets/cinemancia/el-sueno-de-ana.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 478536,

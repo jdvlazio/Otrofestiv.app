@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4QR14ZEMY5C",
+  "campo": "directores",
+  "valor": [
+   "Nicolás Patiño",
+   "Andrés Cely"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Nicolás Patiño, Andrés Cely"
+  }
+ },
+ {
+  "work_id": "w_R4QR14ZEMY5C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QR14ZEMY5C",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QR14ZEMY5C",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QR14ZEMY5C",
+  "campo": "sinopsis.es",
+  "valor": "Tras la muerte de su esposa, Ángel enfrenta el duelo en la soledad de su casa rural. Una gotera invade progresivamente el espacio hasta convertirse en la forma tangible de su ausencia, empujándolo a decisiones irracionales mientras intenta aprender a habitar una vida que ya no reconoce.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tras la muerte de su esposa, Ángel enfrenta el duelo en la soledad de su casa rural. Una gotera invade progresivamente el espacio hasta convertirse en la forma tangible de su ausencia, empujándolo a decisiones irracionales mientras intenta aprender a habitar una vida que ya no reconoce."
+  }
+ },
+ {
+  "work_id": "w_R4QR14ZEMY5C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/grief.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/grief.jpg"
+  }
+ }
+]

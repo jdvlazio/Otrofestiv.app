@@ -23,5 +23,85 @@
   "antes": {
    "cinemancia-2026": "I decided a long time ago not to do any more synopses of my films. I want people to arrive without knowing what they are going to watch.  There won't be a trailer either – they're liars AND they never really reflect the spirit of the film.  Thanks for understanding."
   }
+ },
+ {
+  "work_id": "w_R4FEKH6NGDM5",
+  "campo": "directores",
+  "valor": [
+   "Raúl Perrone"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Raúl Perrone"
+  }
+ },
+ {
+  "work_id": "w_R4FEKH6NGDM5",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4FEKH6NGDM5",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4FEKH6NGDM5",
+  "campo": "xref.tmdb",
+  "valor": 1388911,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1388911"
+  }
+ },
+ {
+  "work_id": "w_R4FEKH6NGDM5",
+  "campo": "xref.letterboxd",
+  "valor": "solo-qu3r3mos-un-poco-de-amor",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "solo-qu3r3mos-un-poco-de-amor"
+  }
+ },
+ {
+  "work_id": "w_R4FEKH6NGDM5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/LedAbAkK7Q6CXmKawrRK4Fcsu0.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/LedAbAkK7Q6CXmKawrRK4Fcsu0.jpg"
+  }
  }
 ]

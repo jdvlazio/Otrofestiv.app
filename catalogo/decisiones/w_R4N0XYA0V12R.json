@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "directores",
+  "valor": [
+   "Ari Lamadrid"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Ari Lamadrid"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "sinopsis.en",
+  "valor": "Between dream and reality, two close friends try to deal with sadness and a sense of emptiness by reliving the same idyllic afternoon over and over again... or perhaps the same dream.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Between dream and reality, two close friends try to deal with sadness and a sense of emptiness by reliving the same idyllic afternoon over and over again... or perhaps the same dream."
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "xref.tmdb",
+  "valor": 1564433,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1564433"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "xref.letterboxd",
+  "valor": "los-huyentes",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "los-huyentes"
+  }
+ },
+ {
+  "work_id": "w_R4N0XYA0V12R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/los-huyentes.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/los-huyentes.jpg"
+  }
  }
 ]

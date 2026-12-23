@@ -10,15 +10,21 @@
   "fecha": "2026-10-14"
  },
  "anio": {
-  "fuente": "tmdb:1794426",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23"
  }
 }

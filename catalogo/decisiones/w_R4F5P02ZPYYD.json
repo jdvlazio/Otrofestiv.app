@@ -12,5 +12,97 @@
   "vistas": [
    "e33668f8bfcd"
   ]
+ },
+ {
+  "work_id": "w_R4F5P02ZPYYD",
+  "campo": "directores",
+  "valor": [
+   "Quenton Miller"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Quenton Miller"
+  }
+ },
+ {
+  "work_id": "w_R4F5P02ZPYYD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4F5P02ZPYYD",
+  "campo": "paises",
+  "valor": [
+   "NL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Países Bajos"
+  }
+ },
+ {
+  "work_id": "w_R4F5P02ZPYYD",
+  "campo": "sinopsis.en",
+  "valor": "The autobiography of Koki, an immortal parrot. Artist Quenton Miller portrays the life of this unique animal, a loyal comrade of Marshal Tito, leader of Yugoslavia for 35 years. A rich photographic archive relives the caged memories of this cockatoo, who had the honour of meeting Hollywood stars, and bloodthirsty dictators. A funny portrait, non-aligned with the documentary orthodoxy, that deals with the false constructions of history.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The autobiography of Koki, an immortal parrot. Artist Quenton Miller portrays the life of this unique animal, a loyal comrade of Marshal Tito, leader of Yugoslavia for 35 years. A rich photographic archive relives the caged memories of this cockatoo, who had the honour of meeting Hollywood stars, and bloodthirsty dictators. A funny portrait, non-aligned with the documentary orthodoxy, that deals with the false constructions of history."
+  }
+ },
+ {
+  "work_id": "w_R4F5P02ZPYYD",
+  "campo": "xref.tmdb",
+  "valor": 1416378,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1416378"
+  }
+ },
+ {
+  "work_id": "w_R4F5P02ZPYYD",
+  "campo": "xref.letterboxd",
+  "valor": "koki-ciao",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "koki-ciao"
+  }
+ },
+ {
+  "work_id": "w_R4F5P02ZPYYD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/7ab2HCntF491JzIX6EcNASORKb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/7ab2HCntF491JzIX6EcNASORKb.jpg"
+  }
  }
 ]

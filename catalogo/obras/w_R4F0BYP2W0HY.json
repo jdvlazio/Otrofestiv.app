@@ -6,7 +6,7 @@
   "BO"
  ],
  "directores": [
-  "Luciana Decker Orozco"
+  "Luciana Decker"
  ],
  "sinopsis": {
   "es": "Contrapunto de imágenes filmadas durante el encierro y el audio de comentarios y estática de la radio local grabada en vivo.",
@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/hccZpiZ4LcdPr26CIcRfJMK4PBf.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1398659,

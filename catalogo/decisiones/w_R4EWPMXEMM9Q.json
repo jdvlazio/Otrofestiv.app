@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "directores",
+  "valor": [
+   "André Silva Santos"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "André Silva Santos"
+  }
+ },
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "sinopsis.es",
+  "valor": "Comienzos de primavera. Una sonata, un tren, una carta. Entre su trabajo como profesor de flauta y los rituales del duelo por la muerte temprana de su mujer, Samuel enfrenta un dilema tras la visita de su hermano.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Comienzos de primavera. Una sonata, un tren, una carta. Entre su trabajo como profesor de flauta y los rituales del duelo por la muerte temprana de su mujer, Samuel enfrenta un dilema tras la visita de su hermano."
+  }
+ },
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "sinopsis.en",
+  "valor": "Early Spring. A sonata, a train, a letter. Between his work as a flute teacher and the rituals of mourning the early death of his wife, Samuel faces a dilemma after a visit from his brother.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Early Spring. A sonata, a train, a letter. Between his work as a flute teacher and the rituals of mourning the early death of his wife, Samuel faces a dilemma after a visit from his brother."
+  }
+ },
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "xref.tmdb",
+  "valor": 1500856,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1500856"
+  }
+ },
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "xref.letterboxd",
+  "valor": "april-tune",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "april-tune"
+  }
+ },
+ {
+  "work_id": "w_R4EWPMXEMM9Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/dyDNNgnVIaI4MR83kPpoVNCWoVV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/dyDNNgnVIaI4MR83kPpoVNCWoVV.jpg"
+  }
+ }
+]

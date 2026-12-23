@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "directores",
+  "valor": [
+   "Rafael Federman"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Rafael Federman"
+  }
+ },
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "sinopsis.es",
+  "valor": "Tras un accidente, Lorenzo empieza a oír un zumbido persistente que altera de raíz su relación con el mundo.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Tras un accidente, Lorenzo empieza a oír un zumbido persistente que altera de raíz su relación con el mundo."
+  }
+ },
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "sinopsis.en",
+  "valor": "After an accident, Lorenzo begins to hear a persistent ringing that profoundly alters his relationship with the world.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "After an accident, Lorenzo begins to hear a persistent ringing that profoundly alters his relationship with the world."
+  }
+ },
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "xref.tmdb",
+  "valor": 1722127,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1722127"
+  }
+ },
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "xref.letterboxd",
+  "valor": "the-inner-ear",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "the-inner-ear"
+  }
+ },
+ {
+  "work_id": "w_R4F3424M0Y61",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/vhfvAky2EGTa9rmyQJ7yICWncFq.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/vhfvAky2EGTa9rmyQJ7yICWncFq.jpg"
+  }
+ }
+]

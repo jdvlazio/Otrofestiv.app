@@ -15,5 +15,57 @@
   "vistas": [
    "/assets/jardin-2026/primer-amor.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4KEVD2ME1ZC",
+  "campo": "directores",
+  "valor": [
+   "Iván Luna Dulcey"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Iván Luna Dulcey"
+  }
+ },
+ {
+  "work_id": "w_R4KEVD2ME1ZC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KEVD2ME1ZC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KEVD2ME1ZC",
+  "campo": "sinopsis.es",
+  "valor": "Manolo es un joven barra brava hincha del club de fútbol Deportivo Cali, que debe huir de la ciudad junto a Camila, su novia embarazada, luego de estar involucrado en un hecho violento por peleas entre barristas. Manolo y Camila llegan a la casa del abuelo en medio del campo, donde deben acostumbrarse a una vida diferente a medida que avanzan tanto el embarazo, como el torneo de fútbol. Cuando el Deportivo Cali logra llegar a la final, Manolo se enfrenta ante la decisión de viajar a verla en el estadio y seguir su pasión por el equipo o acompañar el nacimiento de su hijo: una difícil decisión para un hincha apasionado por el fútbol.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Manolo es un joven barra brava hincha del club de fútbol Deportivo Cali, que debe huir de la ciudad junto a Camila, su novia embarazada, luego de estar involucrado en un hecho violento por peleas entre barristas. Manolo y Camila llegan a la casa del abuelo en medio del campo, donde deben acostumbrarse a una vida diferente a medida que avanzan tanto el embarazo, como el torneo de fútbol. Cuando el Deportivo Cali logra llegar a la final, Manolo se enfrenta ante la decisión de viajar a verla en el estadio y seguir su pasión por el equipo o acompañar el nacimiento de su hijo: una difícil decisión para un hincha apasionado por el fútbol."
+  }
  }
 ]

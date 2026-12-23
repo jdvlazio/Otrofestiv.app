@@ -10,8 +10,10 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:1616856",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
   "fuente": "humano",
@@ -20,8 +22,10 @@
   "fecha": "2026-11-24"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
  },
  "afiche": {
   "fuente": "humano",
@@ -34,5 +38,23 @@
   "regla": "decisión",
   "motivo": "una sola sinopsis por obra: la sugerida de la hoja (cineautopsia-2026, ficci-65)",
   "fecha": "2026-11-23"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
  }
 }

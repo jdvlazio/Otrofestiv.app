@@ -17,5 +17,100 @@
    "aleste-2026": "/assets/aleste-2026/los-golfos.jpg",
    "cinemancia-2026": "https://image.tmdb.org/t/p/w500/j5r2H4KqokTowdqR2hF2NC6pSEO.jpg"
   }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "directores",
+  "valor": [
+   "Carlos Saura"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Carlos Saura",
+   "cinemancia-2026": "Carlos Saura"
+  }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "anio",
+  "valor": 1960,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1960",
+   "cinemancia-2026": "1960"
+  }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "España",
+   "cinemancia-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "sinopsis.es",
+  "valor": "Un grupo de amigos que sobreviven penosamente en los arrabales de Madrid cometen pequeños delitos con el propósito de financiar el debut como torero de uno de ellos.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Un grupo de amigos que sobreviven penosamente en los arrabales de Madrid cometen pequeños delitos con el propósito de financiar el debut como torero de uno de ellos.",
+   "cinemancia-2026": "Un grupo de amigos que sobreviven penosamente en los arrabales de Madrid cometen pequeños delitos con el propósito de financiar el debut como torero de uno de ellos."
+  }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "sinopsis.en",
+  "valor": "A group of friends who are struggling to survive in the slums of Madrid commit petty crime in order to finance the debut as a bullfighter of one of them.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "A group of friends who are struggling to survive in the slums of Madrid commit petty crime in order to finance the debut as a bullfighter of one of them.",
+   "cinemancia-2026": "A group of friends who are struggling to survive in the slums of Madrid commit petty crime in order to finance the debut as a bullfighter of one of them."
+  }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "xref.tmdb",
+  "valor": 198915,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "198915",
+   "cinemancia-2026": "198915"
+  }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "xref.letterboxd",
+  "valor": "the-delinquents-1960",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "the-delinquents-1960",
+   "cinemancia-2026": "the-delinquents-1960"
+  }
  }
 ]

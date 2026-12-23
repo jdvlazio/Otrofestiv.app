@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "directores",
+  "valor": [
+   "Paul Clarke"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Paul Clarke"
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "paises",
+  "valor": [
+   "AU"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Australia"
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "sinopsis.es",
+  "valor": "Más de 45 años de historia de Midnight Oil, desde sus comienzos hasta convertirse en una de las bandas más influyentes de Australia. El documental combina entrevistas inéditas, material de archivo, conciertos y la dimensión política y ambiental que convirtió al grupo en mucho más que una banda de rock.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Más de 45 años de historia de Midnight Oil, desde sus comienzos hasta convertirse en una de las bandas más influyentes de Australia. El documental combina entrevistas inéditas, material de archivo, conciertos y la dimensión política y ambiental que convirtió al grupo en mucho más que una banda de rock."
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "sinopsis.en",
+  "valor": "Across a 45-year career ‘The Oils’ helped shape modern Australia with anthems like “US Forces”, “Beds Are Burning” and “Redneck Wonderland”. Featuring unseen footage and interviews with every band member, alongside signature moments including the outback tour with Warumpi Band, their Exxon protest gig in New York and those famous “Sorry” suits at the Sydney Olympics, Midnight Oil: The Hardest Line traces the journey of Australia’s quintessential rock band.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Across a 45-year career ‘The Oils’ helped shape modern Australia with anthems like “US Forces”, “Beds Are Burning” and “Redneck Wonderland”. Featuring unseen footage and interviews with every band member, alongside signature moments including the outback tour with Warumpi Band, their Exxon protest gig in New York and those famous “Sorry” suits at the Sydney Olympics, Midnight Oil: The Hardest Line traces the journey of Australia’s quintessential rock band."
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "xref.tmdb",
+  "valor": 1279121,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "1279121"
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "xref.letterboxd",
+  "valor": "midnight-oil-the-hardest-line",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "midnight-oil-the-hardest-line"
+  }
+ },
+ {
+  "work_id": "w_R4KBWGT6T0PP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/midnight-oil-the-hardest-line.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/midnight-oil-the-hardest-line.jpg"
+  }
+ }
+]

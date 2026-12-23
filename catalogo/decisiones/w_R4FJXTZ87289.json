@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "directores",
+  "valor": [
+   "Tiago Almança"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Tiago Almança"
+  }
+ },
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "sinopsis.es",
+  "valor": "Cada invierno, en Luzón, un pequeño pueblo de Castilla-La Mancha, renace un antiguo ritual. Los vecinos, cubiertos de hollín y adornados con cuernos y campanas, se internan en la oscuridad para transformarse en diablos. Una experiencia hipnótica, un viaje en blanco y negro que se deja llevar por el pulso vibrante de un trance pagano suspendido en el tiempo.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Cada invierno, en Luzón, un pequeño pueblo de Castilla-La Mancha, renace un antiguo ritual. Los vecinos, cubiertos de hollín y adornados con cuernos y campanas, se internan en la oscuridad para transformarse en diablos. Una experiencia hipnótica, un viaje en blanco y negro que se deja llevar por el pulso vibrante de un trance pagano suspendido en el tiempo."
+  }
+ },
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "sinopsis.en",
+  "valor": "Every winter, a small town in Castilla-La Mancha called Luzón transforms into a little hell. Its inhabitants, dressed as devils, venture into the darkness and roam its streets with horns, bells, and smeared with soot. Una dança non sancta could have been just an anthropological documentary. Instead, it delves into the inferno with the town’s residents to participate in and immortalize this unholy ritual.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Every winter, a small town in Castilla-La Mancha called Luzón transforms into a little hell. Its inhabitants, dressed as devils, venture into the darkness and roam its streets with horns, bells, and smeared with soot. Una dança non sancta could have been just an anthropological documentary. Instead, it delves into the inferno with the town’s residents to participate in and immortalize this unholy ritual."
+  }
+ },
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "xref.tmdb",
+  "valor": 1595543,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1595543"
+  }
+ },
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "xref.letterboxd",
+  "valor": "an-unholy-dance",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "an-unholy-dance"
+  }
+ },
+ {
+  "work_id": "w_R4FJXTZ87289",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gNxUkRMpHjb7MyU6EPNaJCdWjUf.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/gNxUkRMpHjb7MyU6EPNaJCdWjUf.jpg"
+  }
+ }
+]

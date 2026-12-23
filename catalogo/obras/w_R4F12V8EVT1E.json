@@ -7,7 +7,7 @@
   "US"
  ],
  "directores": [
-  "Luciana Decker Orozco"
+  "Luciana Decker"
  ],
  "sinopsis": {
   "es": "Colección de flores salvajes y botines de guerra. Trofeos de caza, ojos falsos. Desperdicio de comida y fósiles.",
@@ -15,7 +15,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/2qyZWNWI14eCi6ESYO0R7oe2stz.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1123071,

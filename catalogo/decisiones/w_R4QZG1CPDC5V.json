@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "directores",
+  "valor": [
+   "Néstor J. Serpa"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Néstor J. Serpa"
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "sinopsis.es",
+  "valor": "Después del anochecer, cuatro niños deciden comprobar la leyenda de una niña vestida de blanco que ronda su escuela rural. Lo que empieza como un juego cambia cuando un ruido surge del salón oscuro y la presencia parece señalarlos. Permanecer allí podría revelarles la verdad, pero también convertirlos en parte de ella.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Después del anochecer, cuatro niños deciden comprobar la leyenda de una niña vestida de blanco que ronda su escuela rural. Lo que empieza como un juego cambia cuando un ruido surge del salón oscuro y la presencia parece señalarlos. Permanecer allí podría revelarles la verdad, pero también convertirlos en parte de ella."
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "sinopsis.en",
+  "valor": "In a forgotten town, legend comes to life after dark. Four children face the mystery of “The White Presence,” a ghost that haunts the rural school.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "In a forgotten town, legend comes to life after dark. Four children face the mystery of “The White Presence,” a ghost that haunts the rural school."
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "xref.tmdb",
+  "valor": 1753870,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1753870"
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "xref.letterboxd",
+  "valor": "la-presencia-de-blanco",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "la-presencia-de-blanco"
+  }
+ },
+ {
+  "work_id": "w_R4QZG1CPDC5V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/la-presencia-de-blanco.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/la-presencia-de-blanco.jpg"
+  }
+ }
+]

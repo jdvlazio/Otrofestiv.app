@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "directores",
+  "valor": [
+   "Francisco Antonio Arango Ceballos"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Francisco Antonio Arango Ceballos"
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "sinopsis.es",
+  "valor": "A través de una perspectiva científica, el film explora las complejas adaptaciones evolutivas de estos insectos, destacando sus extraños diseños y su enigmática forma de comunicación. Además, revela los desafíos que enfrentan, ofreciendo una visión del papel que desempeñan en el equilibrio ecológico y la importancia de conservar su hábitat.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "A través de una perspectiva científica, el film explora las complejas adaptaciones evolutivas de estos insectos, destacando sus extraños diseños y su enigmática forma de comunicación. Además, revela los desafíos que enfrentan, ofreciendo una visión del papel que desempeñan en el equilibrio ecológico y la importancia de conservar su hábitat."
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "sinopsis.en",
+  "valor": "The film analyzes the complex evolutionary adaptations of insects from a scientific perspective, highlighting their strange designs and mysterious communication, revealing the challenges they face and the importance of preserving their habitats.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "The film analyzes the complex evolutionary adaptations of insects from a scientific perspective, highlighting their strange designs and mysterious communication, revealing the challenges they face and the importance of preserving their habitats."
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "xref.tmdb",
+  "valor": 1537098,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1537098"
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "xref.letterboxd",
+  "valor": "maravillas-de-la-evolucion-los-insectos-mas",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "maravillas-de-la-evolucion-los-insectos-mas"
+  }
+ },
+ {
+  "work_id": "w_R4MR61Z188D4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/maravillas-de-la-evolucion.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/maravillas-de-la-evolucion.jpg"
+  }
+ }
+]

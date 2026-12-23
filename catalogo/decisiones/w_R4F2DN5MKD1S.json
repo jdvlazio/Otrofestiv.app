@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "directores",
+  "valor": [
+   "Lino Brocka"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Lino Brocka"
+  }
+ },
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "anio",
+  "valor": 1988,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1988"
+  }
+ },
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "paises",
+  "valor": [
+   "PH"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Filipinas"
+  }
+ },
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "sinopsis.es",
+  "valor": "Cuando su amante estadounidense se marcha, Pol se muda a Manila buscando mejores oportunidades. Termina arrastrado al mundo áspero de la prostitución masculina y la esclavitud sexual.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Cuando su amante estadounidense se marcha, Pol se muda a Manila buscando mejores oportunidades. Termina arrastrado al mundo áspero de la prostitución masculina y la esclavitud sexual."
+  }
+ },
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "sinopsis.en",
+  "valor": "Pol moves to Manila for better opportunities after his American lover leaves. However, he gets drawn into the gritty world of gay prostitution and sexual slavery.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pol moves to Manila for better opportunities after his American lover leaves. However, he gets drawn into the gritty world of gay prostitution and sexual slavery."
+  }
+ },
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "xref.tmdb",
+  "valor": 170924,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "170924"
+  }
+ },
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "xref.letterboxd",
+  "valor": "macho-dancer",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "macho-dancer"
+  }
+ },
+ {
+  "work_id": "w_R4F2DN5MKD1S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/oDKyJP9gxYPUximMLN4VP59tZ4p.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/oDKyJP9gxYPUximMLN4VP59tZ4p.jpg"
+  }
+ }
+]

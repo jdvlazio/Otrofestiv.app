@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4R32QWG87YQ",
+  "campo": "directores",
+  "valor": [
+   "William J. Gutiérrez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "William J. Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4R32QWG87YQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4R32QWG87YQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4R32QWG87YQ",
+  "campo": "sinopsis.es",
+  "valor": "Estiverson, un joven indígena korebaju, regresa a su territorio para trabajar como etnoeducador. Entre la lengua de su pueblo, el cauce del río y el aprendizaje comunitario, su recorrido revela cómo una cultura permanece viva cuando el conocimiento encuentra nuevas generaciones dispuestas a escucharlo, nombrarlo y transmitirlo.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Estiverson, un joven indígena korebaju, regresa a su territorio para trabajar como etnoeducador. Entre la lengua de su pueblo, el cauce del río y el aprendizaje comunitario, su recorrido revela cómo una cultura permanece viva cuando el conocimiento encuentra nuevas generaciones dispuestas a escucharlo, nombrarlo y transmitirlo."
+  }
+ },
+ {
+  "work_id": "w_R4R32QWG87YQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/korebaju-pai-rekocho.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/korebaju-pai-rekocho.jpg"
+  }
+ }
+]

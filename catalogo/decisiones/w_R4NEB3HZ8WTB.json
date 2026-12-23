@@ -62,5 +62,35 @@
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_R4NEB3HZ8WTB",
+  "campo": "directores",
+  "valor": [
+   "Jhonattan Sarmiento"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Jhonattan Sarmiento",
+   "villadelcine-2026": "Jhonattan Sarmiento"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3HZ8WTB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia",
+   "villadelcine-2026": "Colombia"
+  }
  }
 ]

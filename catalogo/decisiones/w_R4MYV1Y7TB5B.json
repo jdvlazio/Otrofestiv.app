@@ -13,5 +13,112 @@
    "e59fc85ed7c7"
   ],
   "fuente": "fuentes/popayan-2026/cinecorto/post-15623.json"
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "directores",
+  "valor": [
+   "Andrés Ramírez Pulido"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Andrés Ramírez Pulido"
+  }
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Francia, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "sinopsis.en",
+  "valor": "The story follows Kevin, a young man classified as problematic due to his inability to control his impulses. After an incident, Kevin must attend therapy for teenagers, but his father refuses to accompany him. Don Andrés, his stepfather, assumes the role of companion, revealing a relationship that is more fraternal than paternal.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "The story follows Kevin, a young man classified as problematic due to his inability to control his impulses. After an incident, Kevin must attend therapy for teenagers, but his father refuses to accompany him. Don Andrés, his stepfather, assumes the role of companion, revealing a relationship that is more fraternal than paternal."
+  }
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "xref.tmdb",
+  "valor": 1316517,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1316517"
+  }
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "xref.letterboxd",
+  "valor": "a-son-a-father",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "a-son-a-father"
+  }
+ },
+ {
+  "work_id": "w_R4MYV1Y7TB5B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/1-hijo-1-padre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/1-hijo-1-padre.jpg"
+  }
  }
 ]

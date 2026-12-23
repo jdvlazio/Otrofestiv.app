@@ -12,5 +12,45 @@
   "antes": {
    "popayan-2026": "Lura lucia Carabali Otero, Yineth Mera Mejia, Luz Adiana Serna Lasso, Jorge Olmedo Serna Lasso, Eddy Valeria Carabali Lasso, Eddy Valeria Carabali Lasso, Ibeth Karina Correa Fajardo, Coni Estefani Lasso Gonzalias"
   }
+ },
+ {
+  "work_id": "w_R4MWWNGW2F33",
+  "campo": "directores",
+  "valor": [
+   "Carlos Alberto Mera Jiménez"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Carlos Alberto Mera Jiménez"
+  }
+ },
+ {
+  "work_id": "w_R4MWWNGW2F33",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MWWNGW2F33",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
  }
 ]

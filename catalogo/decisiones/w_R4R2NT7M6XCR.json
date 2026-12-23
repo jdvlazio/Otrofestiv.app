@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4R2NT7M6XCR",
+  "campo": "directores",
+  "valor": [
+   "Thomás Mejía"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Thomás Mejía"
+  }
+ },
+ {
+  "work_id": "w_R4R2NT7M6XCR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4R2NT7M6XCR",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4R2NT7M6XCR",
+  "campo": "sinopsis.es",
+  "valor": "En pantallas divididas, dos antiguos amantes intentan componer mientras los recuerdos interrumpen cada palabra. Separados, pero atrapados en el mismo bloqueo, descubren que seguir adelante no siempre exige olvidar. A veces, para recuperar la voz, es necesario aceptar aquello que el otro dejó viviendo dentro de nosotros.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En pantallas divididas, dos antiguos amantes intentan componer mientras los recuerdos interrumpen cada palabra. Separados, pero atrapados en el mismo bloqueo, descubren que seguir adelante no siempre exige olvidar. A veces, para recuperar la voz, es necesario aceptar aquello que el otro dejó viviendo dentro de nosotros."
+  }
+ },
+ {
+  "work_id": "w_R4R2NT7M6XCR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/a-pesar-de-mi.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/a-pesar-de-mi.jpg"
+  }
+ }
+]

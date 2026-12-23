@@ -6,7 +6,8 @@
   "US"
  ],
  "directores": [
-  "Arthur J. Bressan, Jr."
+  "Arthur J. Bressan",
+  "Jr."
  ],
  "sinopsis": {
   "es": "David, un ingenuo estudiante de posgrado, se ha ofrecido como voluntario para trabajar como “acompañante” de personas que están muriendo de SIDA. Le asignan a Robert, un activista con fuertes convicciones políticas cuyos amigos y familiares lo han abandonado tras su diagnóstico; los dos hombres, cada uno con visiones del mundo notablemente diferentes, pronto descubren vínculos en común.",
@@ -14,7 +15,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/xk0bhsQumoeCfsFK08pufMYkIKP.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 259433,

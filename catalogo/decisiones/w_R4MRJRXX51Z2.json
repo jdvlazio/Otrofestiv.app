@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4MRJRXX51Z2",
+  "campo": "directores",
+  "valor": [
+   "Santiago Londoño Gallego",
+   "Nicolás Ortega Baquero"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Santiago Londoño Gallego, Nicolás Ortega Baquero"
+  }
+ },
+ {
+  "work_id": "w_R4MRJRXX51Z2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MRJRXX51Z2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MRJRXX51Z2",
+  "campo": "sinopsis.es",
+  "valor": "Las Tres Muertes de un Sol sigue a Yojan, un joven campesino en un viaje introspectivo a través de sus recuerdos y las entrañas de la montaña donde vive. En medio de ruinas, caminos montañosos y ríos, el exuberante paisaje se convierte en un testigo mudo de los azares del destino que han marcado su vida.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Las Tres Muertes de un Sol sigue a Yojan, un joven campesino en un viaje introspectivo a través de sus recuerdos y las entrañas de la montaña donde vive. En medio de ruinas, caminos montañosos y ríos, el exuberante paisaje se convierte en un testigo mudo de los azares del destino que han marcado su vida."
+  }
+ },
+ {
+  "work_id": "w_R4MRJRXX51Z2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/las-tres-muertes-de-un-sol.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/las-tres-muertes-de-un-sol.jpg"
+  }
+ }
+]

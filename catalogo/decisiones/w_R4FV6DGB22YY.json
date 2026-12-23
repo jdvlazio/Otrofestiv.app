@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4FV6DGB22YY",
+  "campo": "directores",
+  "valor": [
+   "Pablo Martín Weber"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pablo Martín Weber"
+  }
+ },
+ {
+  "work_id": "w_R4FV6DGB22YY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FV6DGB22YY",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4FV6DGB22YY",
+  "campo": "sinopsis.es",
+  "valor": "Pablo Martín Weber nació en 1994. Dirigió Fragmentos desde el exilio (2018) y actualmente se encuentra desarrollando Ecos de Xinjiang, el cual será su primer largometraje. Escribe regularmente para la revista La vida útil.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pablo Martín Weber nació en 1994. Dirigió Fragmentos desde el exilio (2018) y actualmente se encuentra desarrollando Ecos de Xinjiang, el cual será su primer largometraje. Escribe regularmente para la revista La vida útil."
+  }
+ },
+ {
+  "work_id": "w_R4FV6DGB22YY",
+  "campo": "xref.tmdb",
+  "valor": 1744140,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1744140"
+  }
+ },
+ {
+  "work_id": "w_R4FV6DGB22YY",
+  "campo": "xref.letterboxd",
+  "valor": "spot-fuera-de-campo-1",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "spot-fuera-de-campo-1"
+  }
+ },
+ {
+  "work_id": "w_R4FV6DGB22YY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/spot-fuera-de-campo-1.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/spot-fuera-de-campo-1.jpg"
+  }
+ }
+]

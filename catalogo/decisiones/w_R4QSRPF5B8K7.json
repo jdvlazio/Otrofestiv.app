@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QSRPF5B8K7",
+  "campo": "directores",
+  "valor": [
+   "Julián C. Sánchez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Julián C. Sánchez"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPF5B8K7",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPF5B8K7",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPF5B8K7",
+  "campo": "sinopsis.es",
+  "valor": "Tras el final de su relación y la ruptura de su banda, Camilo teme quedarse solo. La llegada de Sol parece ofrecerle refugio, pero también lo acerca a un culto religioso cuyas contradicciones pronto lo inquietan. Para recuperar la paz, deberá apartarse del grupo y enfrentar al verdadero enemigo: su propio reflejo.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tras el final de su relación y la ruptura de su banda, Camilo teme quedarse solo. La llegada de Sol parece ofrecerle refugio, pero también lo acerca a un culto religioso cuyas contradicciones pronto lo inquietan. Para recuperar la paz, deberá apartarse del grupo y enfrentar al verdadero enemigo: su propio reflejo."
+  }
+ },
+ {
+  "work_id": "w_R4QSRPF5B8K7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/enemy-in-the-mirror.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/enemy-in-the-mirror.jpg"
+  }
+ }
+]

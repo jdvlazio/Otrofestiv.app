@@ -3,8 +3,7 @@
  "titulo_original": "A Árvore do Conhecimento / El árbol del conocimiento",
  "anio": 2025,
  "paises": [
-  "PT",
-  "FR"
+  "PT"
  ],
  "directores": [
   "Eugène Green"
@@ -22,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/yjNjdYCSogOhQAMKShhk0nuGYNn.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1523438,

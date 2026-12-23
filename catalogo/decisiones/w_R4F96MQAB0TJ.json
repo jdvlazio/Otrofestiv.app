@@ -9,5 +9,97 @@
   "antes": {
    "cinemancia-2026": 1897
   }
+ },
+ {
+  "work_id": "w_R4F96MQAB0TJ",
+  "campo": "directores",
+  "valor": [
+   "Sergio Navarro"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Sergio Navarro"
+  }
+ },
+ {
+  "work_id": "w_R4F96MQAB0TJ",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4F96MQAB0TJ",
+  "campo": "sinopsis.es",
+  "valor": "El jueves 2 de abril de 1987, miles de jóvenes llegaron hasta el Estadio Nacional de Santiago de Chile para encontraron con el Papa Juan Pablo II. Después de muchos años, los jóvenes podrían reunirse libremente y hacer oír su voz. (Texto introductorio al comienzo de este documental).",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "El jueves 2 de abril de 1987, miles de jóvenes llegaron hasta el Estadio Nacional de Santiago de Chile para encontraron con el Papa Juan Pablo II. Después de muchos años, los jóvenes podrían reunirse libremente y hacer oír su voz. (Texto introductorio al comienzo de este documental)."
+  }
+ },
+ {
+  "work_id": "w_R4F96MQAB0TJ",
+  "campo": "sinopsis.en",
+  "valor": "On Thursday, April 2, 1987, thousands of young people came to the National Stadium in Santiago de Chile to meet Pope John Paul II. After many years, young people would be able to meet freely and make their voices heard. (Introductory text at the beginning of this documentary).",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "On Thursday, April 2, 1987, thousands of young people came to the National Stadium in Santiago de Chile to meet Pope John Paul II. After many years, young people would be able to meet freely and make their voices heard. (Introductory text at the beginning of this documentary)."
+  }
+ },
+ {
+  "work_id": "w_R4F96MQAB0TJ",
+  "campo": "xref.tmdb",
+  "valor": 1185345,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1185345"
+  }
+ },
+ {
+  "work_id": "w_R4F96MQAB0TJ",
+  "campo": "xref.letterboxd",
+  "valor": "la-libertad-remonta-el-estadio",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "la-libertad-remonta-el-estadio"
+  }
+ },
+ {
+  "work_id": "w_R4F96MQAB0TJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/6w7duyK9aZFN5LiidxWFZDBqEaE.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/6w7duyK9aZFN5LiidxWFZDBqEaE.jpg"
+  }
  }
 ]

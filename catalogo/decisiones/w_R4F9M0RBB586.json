@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "anio",
+  "valor": 2013,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2013"
+  }
+ },
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "sinopsis.es",
+  "valor": "Un álbum de fotografías, además de atesorar una historia personal, esconde una serie de contextos que le permite a la memoria evocar con aún más desahogo e intimidad. Ignacio Agüero comparte su colección familiar junto a la montajista de sus últimos trabajos, Sophie França. A partir de recuerdos domésticos, el cineasta reconstruye las obras más importantes de su carrera y sus motivaciones “Un documental es la lectura de un espacio central”.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Un álbum de fotografías, además de atesorar una historia personal, esconde una serie de contextos que le permite a la memoria evocar con aún más desahogo e intimidad. Ignacio Agüero comparte su colección familiar junto a la montajista de sus últimos trabajos, Sophie França. A partir de recuerdos domésticos, el cineasta reconstruye las obras más importantes de su carrera y sus motivaciones “Un documental es la lectura de un espacio central”."
+  }
+ },
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "sinopsis.en",
+  "valor": "A prominent Chilean documentary director shares his family album with the film editor of his late works. A review of one hundred photographs and a quiet conversation will rise to memories of the films of one of the most personal filmmakers.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A prominent Chilean documentary director shares his family album with the film editor of his late works. A review of one hundred photographs and a quiet conversation will rise to memories of the films of one of the most personal filmmakers."
+  }
+ },
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "xref.tmdb",
+  "valor": 512555,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "512555"
+  }
+ },
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "xref.letterboxd",
+  "valor": "what-is-this-story-and-how-does-it-end",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "what-is-this-story-and-how-does-it-end"
+  }
+ },
+ {
+  "work_id": "w_R4F9M0RBB586",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3vBg5czvNlm7h01Gra86Zmq16tT.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/3vBg5czvNlm7h01Gra86Zmq16tT.jpg"
+  }
+ }
+]

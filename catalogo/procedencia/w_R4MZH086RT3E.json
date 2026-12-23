@@ -16,8 +16,10 @@
   "fecha": "2026-11-24"
  },
  "paises": {
-  "fuente": "tmdb:898817",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
  },
  "afiche": {
   "fuente": "humano",
@@ -30,5 +32,23 @@
   "regla": "decisión",
   "motivo": "la que ya publica otro festival: una sola por obra",
   "fecha": "2026-11-24"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23"
  }
 }

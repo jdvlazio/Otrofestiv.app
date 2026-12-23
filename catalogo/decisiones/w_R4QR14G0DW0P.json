@@ -1,0 +1,125 @@
+[
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "directores",
+  "valor": [
+   "Akshita Tyagi",
+   "Leyla Belarbi",
+   "Lia Macruz"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Akshita Tyagi, Leyla Belarbi, Lia Macruz"
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "paises",
+  "valor": [
+   "BR",
+   "IN",
+   "IT",
+   "ES"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Brasil, India, Italia, España"
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "sinopsis.es",
+  "valor": "Lizzie pasa la tarde jugando con una lagartija que encuentra en su jardín, hasta que un accidente cambia el encuentro. Ante una pérdida que aún no sabe comprender, la niña prepara una despedida sencilla y conmovedora: un pequeño entierro y una flor para honrar la fragilidad de la vida.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Lizzie pasa la tarde jugando con una lagartija que encuentra en su jardín, hasta que un accidente cambia el encuentro. Ante una pérdida que aún no sabe comprender, la niña prepara una despedida sencilla y conmovedora: un pequeño entierro y una flor para honrar la fragilidad de la vida."
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "sinopsis.en",
+  "valor": "A young girl named Lizzie spends an afternoon playing with a lizard she found in her garden. An accident occurs, and the lizard is hurt. Filled with sadness, Lizzie gently buries the lizard and places a flower on its grave, highlighting her tenderness and the fleeting nature of life.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "A young girl named Lizzie spends an afternoon playing with a lizard she found in her garden. An accident occurs, and the lizard is hurt. Filled with sadness, Lizzie gently buries the lizard and places a flower on its grave, highlighting her tenderness and the fleeting nature of life."
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "xref.tmdb",
+  "valor": 1560415,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1560415"
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "xref.letterboxd",
+  "valor": "i-dont-know-what-to-do",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "i-dont-know-what-to-do"
+  }
+ },
+ {
+  "work_id": "w_R4QR14G0DW0P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/i-don-t-know-what-to-do.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/i-don-t-know-what-to-do.jpg"
+  }
+ }
+]

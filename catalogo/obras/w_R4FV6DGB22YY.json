@@ -13,7 +13,8 @@
  },
  "afiche": {
   "archivo": "/assets/cinemancia/spot-fuera-de-campo-1.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1744140,

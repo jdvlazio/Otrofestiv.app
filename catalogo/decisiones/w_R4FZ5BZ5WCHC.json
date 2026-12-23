@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "directores",
+  "valor": [
+   "Eugène Green"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Eugène Green"
+  }
+ },
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "sinopsis.es",
+  "valor": "Gaspard, un adolescente de las afueras de Lisboa, cae en manos del Ogro, un hombre que ha hecho un pacto con el Diablo. El Ogro se sirve del muchacho para atraer turistas, a los que transforma en animales y luego mata. Gaspard escapa con un burro y un perro a los que ha tomado cariño y, en una casona encantada, se encuentra con el espíritu de la reina María I.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Gaspard, un adolescente de las afueras de Lisboa, cae en manos del Ogro, un hombre que ha hecho un pacto con el Diablo. El Ogro se sirve del muchacho para atraer turistas, a los que transforma en animales y luego mata. Gaspard escapa con un burro y un perro a los que ha tomado cariño y, en una casona encantada, se encuentra con el espíritu de la reina María I."
+  }
+ },
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "sinopsis.en",
+  "valor": "Gaspard, a teenager from the suburbs of Lisbon, falls into the hands of the Ogre, a man who has made a pact with the Devil. The Ogre uses the boy to attract tourists, whom he transforms into animals and then kills. Gaspard escapes with a donkey and a dog that he has grown fond of, and in an enchanted manor, he meets the spirit of Queen D. Maria I.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Gaspard, a teenager from the suburbs of Lisbon, falls into the hands of the Ogre, a man who has made a pact with the Devil. The Ogre uses the boy to attract tourists, whom he transforms into animals and then kills. Gaspard escapes with a donkey and a dog that he has grown fond of, and in an enchanted manor, he meets the spirit of Queen D. Maria I."
+  }
+ },
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "xref.tmdb",
+  "valor": 1523438,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1523438"
+  }
+ },
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "xref.letterboxd",
+  "valor": "the-tree-of-knowledge-2025",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "the-tree-of-knowledge-2025"
+  }
+ },
+ {
+  "work_id": "w_R4FZ5BZ5WCHC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yjNjdYCSogOhQAMKShhk0nuGYNn.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/yjNjdYCSogOhQAMKShhk0nuGYNn.jpg"
+  }
+ }
+]

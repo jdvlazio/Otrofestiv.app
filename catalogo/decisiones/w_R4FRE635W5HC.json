@@ -9,5 +9,97 @@
   "antes": {
    "cinemancia-2026": "Blind and deaf people converse, question, surprise and educate each others. Fingers move about quickly, translation follows promptly, both visible and audible, hands get touched and squeezed, and out of their tactfulness, sentences, stories, reserve and emotions arise"
   }
+ },
+ {
+  "work_id": "w_R4FRE635W5HC",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4FRE635W5HC",
+  "campo": "anio",
+  "valor": 2013,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2013"
+  }
+ },
+ {
+  "work_id": "w_R4FRE635W5HC",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4FRE635W5HC",
+  "campo": "sinopsis.es",
+  "valor": "Narra tres encuentros en donde personas ciegas y sordas intercambian y comparten experiencias, recuerdos y sensaciones sobre la luz, la oscuridad, el silencio y el sonido del mundo que los rodea.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Narra tres encuentros en donde personas ciegas y sordas intercambian y comparten experiencias, recuerdos y sensaciones sobre la luz, la oscuridad, el silencio y el sonido del mundo que los rodea."
+  }
+ },
+ {
+  "work_id": "w_R4FRE635W5HC",
+  "campo": "xref.tmdb",
+  "valor": 407151,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "407151"
+  }
+ },
+ {
+  "work_id": "w_R4FRE635W5HC",
+  "campo": "xref.letterboxd",
+  "valor": "see-and-listen",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "see-and-listen"
+  }
+ },
+ {
+  "work_id": "w_R4FRE635W5HC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/ver-y-escuchar.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/ver-y-escuchar.jpg"
+  }
  }
 ]

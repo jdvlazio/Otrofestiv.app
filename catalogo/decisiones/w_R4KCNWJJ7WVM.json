@@ -15,5 +15,109 @@
   "vistas": [
    "/assets/jardin-2026/cuando-las-montanas-tiemblan.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "directores",
+  "valor": [
+   "Pamela Yates",
+   "Newton Thomas Sigel"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Pamela Yates, Newton Thomas Sigel"
+  }
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "anio",
+  "valor": 1983,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "1983"
+  }
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "paises",
+  "valor": [
+   "GT",
+   "ES"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Guatemala, España"
+  }
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "sinopsis.es",
+  "valor": "Un retrato de la guerra y la represión contra las comunidades indígenas mayas de Guatemala, construido a partir de testimonios, imágenes registradas durante el conflicto y la experiencia de Rigoberta Menchú.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Un retrato de la guerra y la represión contra las comunidades indígenas mayas de Guatemala, construido a partir de testimonios, imágenes registradas durante el conflicto y la experiencia de Rigoberta Menchú."
+  }
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "sinopsis.en",
+  "valor": "A documentary on the war between the Guatemalan military and the Mayan population, with first hand accounts by Nobel Peace Prize winner Rigoberta Menchú.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "A documentary on the war between the Guatemalan military and the Mayan population, with first hand accounts by Nobel Peace Prize winner Rigoberta Menchú."
+  }
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "xref.tmdb",
+  "valor": 259882,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "259882"
+  }
+ },
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "xref.letterboxd",
+  "valor": "when-the-mountains-tremble",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "when-the-mountains-tremble"
+  }
  }
 ]

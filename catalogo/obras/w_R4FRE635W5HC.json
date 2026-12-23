@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "/assets/cinemancia/ver-y-escuchar.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 407151,

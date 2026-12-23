@@ -3,8 +3,7 @@
  "titulo_original": "Our Homes Do Not Exist",
  "anio": 2025,
  "paises": [
-  "GR",
-  "FR"
+  "GR"
  ],
  "directores": [
   "Anna Lamour"
@@ -21,7 +20,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/A6X3xnhhq4RuCb2Fsg45AnnWpdP.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1645704,

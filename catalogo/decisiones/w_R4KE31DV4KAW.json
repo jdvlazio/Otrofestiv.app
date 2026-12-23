@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4KE31DV4KAW",
+  "campo": "directores",
+  "valor": [
+   "Carlos A. Guevara"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Carlos A. Guevara"
+  }
+ },
+ {
+  "work_id": "w_R4KE31DV4KAW",
+  "campo": "anio",
+  "valor": 2016,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2016"
+  }
+ },
+ {
+  "work_id": "w_R4KE31DV4KAW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KE31DV4KAW",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KE31DV4KAW",
+  "campo": "sinopsis.es",
+  "valor": "Matilde, una campesina desplazada por la violencia, intenta regresar a su territorio después de haber perdido a su familia. A través de su historia, la película aborda el desplazamiento, el despojo y la persecución de quienes defienden sus comunidades.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Matilde, una campesina desplazada por la violencia, intenta regresar a su territorio después de haber perdido a su familia. A través de su historia, la película aborda el desplazamiento, el despojo y la persecución de quienes defienden sus comunidades."
+  }
+ },
+ {
+  "work_id": "w_R4KE31DV4KAW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/volver.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/volver.jpg"
+  }
+ }
+]

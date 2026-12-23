@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Juan Lucas Neira"
+  "Juan L. Neira"
  ],
  "aliases": [
   {
@@ -23,7 +23,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/via-crusis.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1697484,

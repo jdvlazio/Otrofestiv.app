@@ -73,5 +73,59 @@
    "cinemancia-2026": "For as long as she remembers, Francisca lives with an inexplicable and uncontrollable aversion to belly buttons. Nothing makes her more anxious than this simple part of the body and the shapes in the world that resemble it. When therapy isn't enough to solve her cherished phobia , Francisca turns to other types of methods - without any scientific basis and not recommended for anyone who suffers from the same condition.",
    "midbo-2026": "For as long as she remembers, Francisca lives with an inexplicable and uncontrollable aversion to belly buttons. Nothing makes her more anxious than this simple part of the body and the shapes in the world that resemble it. When therapy isn't enough to solve her cherished phobia , Francisca turns to other types of methods - without any scientific basis and not recommended for anyone who suffers from the same condition."
   }
+ },
+ {
+  "work_id": "w_R4FDSXRV8M6R",
+  "campo": "directores",
+  "valor": [
+   "Francisca Alarcão"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Francisca Alarcão",
+   "midbo-2026": "Francisca Alarcão"
+  }
+ },
+ {
+  "work_id": "w_R4FDSXRV8M6R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026",
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FDSXRV8M6R",
+  "campo": "xref.tmdb",
+  "valor": 1599922,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1599922",
+   "midbo-2026": "1599922"
+  }
+ },
+ {
+  "work_id": "w_R4FDSXRV8M6R",
+  "campo": "xref.letterboxd",
+  "valor": "o-2026",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "o-2026",
+   "midbo-2026": "o-2026"
+  }
  }
 ]

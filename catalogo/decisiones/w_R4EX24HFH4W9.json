@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "directores",
+  "valor": [
+   "Ángel Santos"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Ángel Santos"
+  }
+ },
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "sinopsis.es",
+  "valor": "Un escultor establece su taller en una apartada zona rural de la costa gallega. Poco a poco irá aislándose de su entorno, cortando todo contacto con amigos y familiares. Cuando una antigua amante acuda a su encuentro provocará la reflexión del escultor sobre su deseo de aislamiento y la necesidad de una nueva huida.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Un escultor establece su taller en una apartada zona rural de la costa gallega. Poco a poco irá aislándose de su entorno, cortando todo contacto con amigos y familiares. Cuando una antigua amante acuda a su encuentro provocará la reflexión del escultor sobre su deseo de aislamiento y la necesidad de una nueva huida."
+  }
+ },
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "sinopsis.en",
+  "valor": "A sculptor sets up his studio in a remote rural area on the Galician coast. He gradually isolates himself, cutting contact with friends and family. A former lover's visit prompts him to reflect on his isolation and need to flee again.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A sculptor sets up his studio in a remote rural area on the Galician coast. He gradually isolates himself, cutting contact with friends and family. A former lover's visit prompts him to reflect on his isolation and need to flee again."
+  }
+ },
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "xref.tmdb",
+  "valor": 1574164,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1574164"
+  }
+ },
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "xref.letterboxd",
+  "valor": "and-so-the-night-fell",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "and-so-the-night-fell"
+  }
+ },
+ {
+  "work_id": "w_R4EX24HFH4W9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9899dxEkeprkzCl460ehg7h3cII.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/9899dxEkeprkzCl460ehg7h3cII.jpg"
+  }
+ }
+]

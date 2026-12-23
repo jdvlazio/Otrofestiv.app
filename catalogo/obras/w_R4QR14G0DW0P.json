@@ -3,6 +3,9 @@
  "titulo_original": "I don't know what to do",
  "anio": 2025,
  "paises": [
+  "BR",
+  "IN",
+  "IT",
   "ES"
  ],
  "directores": [
@@ -19,7 +22,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/i-don-t-know-what-to-do.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1560415,

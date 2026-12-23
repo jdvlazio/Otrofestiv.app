@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4N19DS0SWWR",
+  "campo": "directores",
+  "valor": [
+   "Julián Gómez Reyes"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Julián Gómez Reyes"
+  }
+ },
+ {
+  "work_id": "w_R4N19DS0SWWR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ }
+]

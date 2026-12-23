@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "directores",
+  "valor": [
+   "Nevena Desivojevic"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Nevena Desivojevic"
+  }
+ },
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "paises",
+  "valor": [
+   "RS"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Serbia"
+  }
+ },
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "sinopsis.es",
+  "valor": "Dos hermanas se reencuentran tras años separadas. El pasado se ha vuelto lo único que todavía las une.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Dos hermanas se reencuentran tras años separadas. El pasado se ha vuelto lo único que todavía las une."
+  }
+ },
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "sinopsis.en",
+  "valor": "Two sisters meet after a few years of being apart. The past becomes the only thing that binds them now.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Two sisters meet after a few years of being apart. The past becomes the only thing that binds them now."
+  }
+ },
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "xref.tmdb",
+  "valor": 1485440,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1485440"
+  }
+ },
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "xref.letterboxd",
+  "valor": "bright-summer-days",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "bright-summer-days"
+  }
+ },
+ {
+  "work_id": "w_R4F6CY0BD27G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/aTwLabtZ5BU2DpqvlSVEOu2tTqe.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/aTwLabtZ5BU2DpqvlSVEOu2tTqe.jpg"
+  }
+ }
+]

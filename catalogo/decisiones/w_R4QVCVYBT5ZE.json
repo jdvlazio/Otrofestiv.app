@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QVCVYBT5ZE",
+  "campo": "directores",
+  "valor": [
+   "Presly Mendoza"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Presly Mendoza"
+  }
+ },
+ {
+  "work_id": "w_R4QVCVYBT5ZE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QVCVYBT5ZE",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4QVCVYBT5ZE",
+  "campo": "sinopsis.es",
+  "valor": "En las Cataratas del Iguazú, el agua observa el paso de las personas, las culturas y las fronteras. Mientras los nombres y los valores cambian, ella continúa cayendo y guardando memoria. Un poema audiovisual que invierte nuestra mirada sobre el paisaje para recordarnos que nunca hemos estado fuera de él.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En las Cataratas del Iguazú, el agua observa el paso de las personas, las culturas y las fronteras. Mientras los nombres y los valores cambian, ella continúa cayendo y guardando memoria. Un poema audiovisual que invierte nuestra mirada sobre el paisaje para recordarnos que nunca hemos estado fuera de él."
+  }
+ },
+ {
+  "work_id": "w_R4QVCVYBT5ZE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/aguas-grandes.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/aguas-grandes.jpg"
+  }
+ }
+]

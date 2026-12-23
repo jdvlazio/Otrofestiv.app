@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "directores",
+  "valor": [
+   "Sergio Navarro"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Sergio Navarro"
+  }
+ },
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "anio",
+  "valor": 1991,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1991"
+  }
+ },
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "sinopsis.es",
+  "valor": "Un grupo de adolescentes de una población marginal relata las diferentes aristas del ser mujer y su relación con el embarazo a temprana edad. Esta obra trata de ser un fiel retrato de ser mujer y adolescente en un estrato socioeconómico marginal de nuestro país. El documental está construido, íntegramente, por los relatos de las mujeres que forman el grupo seleccionado, cuyas edades van desde los 15 a 20 años, aproximadamente. Forman parte de un grupo donde se les ayuda a acercarse a las labores que deberán realizar al convertirse en madres, permitiéndoles intercambiar experiencias en torno al proceso previo y posterior al parto.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Un grupo de adolescentes de una población marginal relata las diferentes aristas del ser mujer y su relación con el embarazo a temprana edad. Esta obra trata de ser un fiel retrato de ser mujer y adolescente en un estrato socioeconómico marginal de nuestro país. El documental está construido, íntegramente, por los relatos de las mujeres que forman el grupo seleccionado, cuyas edades van desde los 15 a 20 años, aproximadamente. Forman parte de un grupo donde se les ayuda a acercarse a las labores que deberán realizar al convertirse en madres, permitiéndoles intercambiar experiencias en torno al proceso previo y posterior al parto."
+  }
+ },
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "sinopsis.en",
+  "valor": "The reality of pregnant teenagers from popular sectors, the absence of information about how to prevent pregnancy and the lack of knowledge of how their own sexuality works. Their dreams, hopes and the strength they display to assume a radical change for which neither they nor their environment are prepared.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The reality of pregnant teenagers from popular sectors, the absence of information about how to prevent pregnancy and the lack of knowledge of how their own sexuality works. Their dreams, hopes and the strength they display to assume a radical change for which neither they nor their environment are prepared."
+  }
+ },
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "xref.tmdb",
+  "valor": 873367,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "873367"
+  }
+ },
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "xref.letterboxd",
+  "valor": "cuartito-rosa",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "cuartito-rosa"
+  }
+ },
+ {
+  "work_id": "w_R4EVN3MB8HEC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/nyY00FzUlUdP5PzRyBIdOUeA7Ht.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/nyY00FzUlUdP5PzRyBIdOUeA7Ht.jpg"
+  }
+ }
+]

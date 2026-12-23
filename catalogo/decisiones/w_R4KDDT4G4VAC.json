@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4KDDT4G4VAC",
+  "campo": "directores",
+  "valor": [
+   "Alexander Preuss",
+   "Cletus Gregor Barié"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Alexander Preuss, Cletus Gregor Barié"
+  }
+ },
+ {
+  "work_id": "w_R4KDDT4G4VAC",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2014"
+  }
+ },
+ {
+  "work_id": "w_R4KDDT4G4VAC",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "DE"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4KDDT4G4VAC",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ }
+]

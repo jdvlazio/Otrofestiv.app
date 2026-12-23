@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "directores",
+  "valor": [
+   "Felipe López Gómez"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Felipe López Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "sinopsis.es",
+  "valor": "La voz que oímos viene de muy lejos del encuadre, a miles de kilómetros de las vistas de Toronto que se despliegan ante nosotros. Son incontables mensajes de voz dejados desde Colombia por la abuela del director.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "La voz que oímos viene de muy lejos del encuadre, a miles de kilómetros de las vistas de Toronto que se despliegan ante nosotros. Son incontables mensajes de voz dejados desde Colombia por la abuela del director."
+  }
+ },
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "sinopsis.en",
+  "valor": "The voice we hear comes from far off-screen, thousands of kilometres away from the vistas of Toronto unfolding before us. These are countless voicemails from Colombia left by the director’s loving grandmother.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The voice we hear comes from far off-screen, thousands of kilometres away from the vistas of Toronto unfolding before us. These are countless voicemails from Colombia left by the director’s loving grandmother."
+  }
+ },
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "xref.tmdb",
+  "valor": 1657831,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1657831"
+  }
+ },
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "xref.letterboxd",
+  "valor": "facing-south",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "facing-south"
+  }
+ },
+ {
+  "work_id": "w_R4F60ERJQ98C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/iVHZ1lC2Ste5289HAOkk5ft6c6e.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/iVHZ1lC2Ste5289HAOkk5ft6c6e.jpg"
+  }
+ }
+]

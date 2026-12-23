@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4F9KZ720EW9",
+  "campo": "directores",
+  "valor": [
+   "Sergio Navarro"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Sergio Navarro"
+  }
+ },
+ {
+  "work_id": "w_R4F9KZ720EW9",
+  "campo": "anio",
+  "valor": 1991,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1991"
+  }
+ },
+ {
+  "work_id": "w_R4F9KZ720EW9",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4F9KZ720EW9",
+  "campo": "sinopsis.es",
+  "valor": "Cortometraje documental dirigido por Sergio Navarro que explora la vida, bohemia y cultura del puerto principal de Chile.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Cortometraje documental dirigido por Sergio Navarro que explora la vida, bohemia y cultura del puerto principal de Chile."
+  }
+ },
+ {
+  "work_id": "w_R4F9KZ720EW9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/valparaiso-eterno.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/valparaiso-eterno.jpg"
+  }
+ }
+]

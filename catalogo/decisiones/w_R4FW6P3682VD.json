@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "anio",
+  "valor": 2008,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2008"
+  }
+ },
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "sinopsis.es",
+  "valor": "En el sur de Chile, un paisaje rural frio y lluvioso parece ganar terreno hasta borrar definitivamente cualquier horizonte de escape. Ana, Verónica, Marta y Toro son cuatro personas solitarias que viven en la rutina y el silencio, aún así, se acompañan sin necesidad de decir nada. Buscan amor, sexo, afectos familiares y espacios y tiempos propios no sólo para desprenderse de la soledad sino también, para, finalmente, encontrarse ellos mismos.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "En el sur de Chile, un paisaje rural frio y lluvioso parece ganar terreno hasta borrar definitivamente cualquier horizonte de escape. Ana, Verónica, Marta y Toro son cuatro personas solitarias que viven en la rutina y el silencio, aún así, se acompañan sin necesidad de decir nada. Buscan amor, sexo, afectos familiares y espacios y tiempos propios no sólo para desprenderse de la soledad sino también, para, finalmente, encontrarse ellos mismos."
+  }
+ },
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "sinopsis.en",
+  "valor": "Ana, Verónica, Marta, and Toro are four lonely people who live an unadventurous and quiet existence in southern Chile. They are with each other without the need of using words, trying to save themselves in a stealthy and extreme way. In order not only of getting away of the loneliness that constitutes their innermost core, but also of finding themselves, they reach for each other to get brotherly and sexual love, affection, and a space and time of their own.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Ana, Verónica, Marta, and Toro are four lonely people who live an unadventurous and quiet existence in southern Chile. They are with each other without the need of using words, trying to save themselves in a stealthy and extreme way. In order not only of getting away of the loneliness that constitutes their innermost core, but also of finding themselves, they reach for each other to get brotherly and sexual love, affection, and a space and time of their own."
+  }
+ },
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "xref.tmdb",
+  "valor": 102339,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "102339"
+  }
+ },
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "xref.letterboxd",
+  "valor": "the-sky-the-earth-and-the-rain",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "the-sky-the-earth-and-the-rain"
+  }
+ },
+ {
+  "work_id": "w_R4FW6P3682VD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xunivOZ0KL9vGlF4Ar3RcnREZaN.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/xunivOZ0KL9vGlF4Ar3RcnREZaN.jpg"
+  }
+ }
+]

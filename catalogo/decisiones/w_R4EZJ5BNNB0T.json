@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "directores",
+  "valor": [
+   "Luciana Decker"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Luciana Decker"
+  }
+ },
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "paises",
+  "valor": [
+   "BO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "sinopsis.es",
+  "valor": "En ese breve instante en que no es ni día ni noche, mientras la luz se desvanece y los perros ladran, se experimenta una epifanía desde la ventana. Filmado durante la cuarentena y las protestas que exigían elecciones tras el golpe de Estado de 2019 en Bolivia.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "En ese breve instante en que no es ni día ni noche, mientras la luz se desvanece y los perros ladran, se experimenta una epifanía desde la ventana. Filmado durante la cuarentena y las protestas que exigían elecciones tras el golpe de Estado de 2019 en Bolivia."
+  }
+ },
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "sinopsis.en",
+  "valor": "From my window I see how the day ends, when the last daylight hiddens and dogs start barking.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "From my window I see how the day ends, when the last daylight hiddens and dogs start barking."
+  }
+ },
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "xref.tmdb",
+  "valor": 848611,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "848611"
+  }
+ },
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "xref.letterboxd",
+  "valor": "larama",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "larama"
+  }
+ },
+ {
+  "work_id": "w_R4EZJ5BNNB0T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/f2cr1upXqrflDx5r0zkiyD8GUCl.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/f2cr1upXqrflDx5r0zkiyD8GUCl.jpg"
+  }
+ }
+]

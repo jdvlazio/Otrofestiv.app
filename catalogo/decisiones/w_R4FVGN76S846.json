@@ -12,5 +12,85 @@
   "vistas": [
    "3c187097c49a"
   ]
+ },
+ {
+  "work_id": "w_R4FVGN76S846",
+  "campo": "directores",
+  "valor": [
+   "María Aparicio"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "María Aparicio"
+  }
+ },
+ {
+  "work_id": "w_R4FVGN76S846",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4FVGN76S846",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4FVGN76S846",
+  "campo": "xref.tmdb",
+  "valor": 1744147,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1744147"
+  }
+ },
+ {
+  "work_id": "w_R4FVGN76S846",
+  "campo": "xref.letterboxd",
+  "valor": "spot-fuera-de-campo-2",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "spot-fuera-de-campo-2"
+  }
+ },
+ {
+  "work_id": "w_R4FVGN76S846",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/spot-fuera-de-campo-2.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/spot-fuera-de-campo-2.jpg"
+  }
  }
 ]

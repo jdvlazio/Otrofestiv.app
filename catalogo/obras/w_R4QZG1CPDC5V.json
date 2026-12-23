@@ -1,12 +1,12 @@
 {
  "id": "w_R4QZG1CPDC5V",
  "titulo_original": "La presencia del blanco",
- "anio": 2026,
+ "anio": 2025,
  "paises": [
   "CO"
  ],
  "directores": [
-  "Nestor Javier Serpa"
+  "Néstor J. Serpa"
  ],
  "aliases": [
   {
@@ -23,7 +23,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/la-presencia-de-blanco.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1753870,

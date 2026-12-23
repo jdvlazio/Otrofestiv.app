@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "directores",
+  "valor": [
+   "Olivier Godin"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Olivier Godin"
+  }
+ },
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "sinopsis.es",
+  "valor": "El Bárbaro cree que le quedan pocas erecciones antes de morir. Condenado a vivir en una tienda de segunda mano y perseguido por una tragedia familiar, pone la mira en Marie, una maestra de educación especial alcohólica. Si ha de irse, calcula, mejor irse bien acompañado.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "El Bárbaro cree que le quedan pocas erecciones antes de morir. Condenado a vivir en una tienda de segunda mano y perseguido por una tragedia familiar, pone la mira en Marie, una maestra de educación especial alcohólica. Si ha de irse, calcula, mejor irse bien acompañado."
+  }
+ },
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "sinopsis.en",
+  "valor": "The Barbarian believes he has only a few erections left before death. Cursed to a life in a thrift shop and haunted by family tragedy, he sets his sights on Marie, an alcoholic special-ed teacher. If he must go, he figures, he might as well go out in good company.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The Barbarian believes he has only a few erections left before death. Cursed to a life in a thrift shop and haunted by family tragedy, he sets his sights on Marie, an alcoholic special-ed teacher. If he must go, he figures, he might as well go out in good company."
+  }
+ },
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "xref.tmdb",
+  "valor": 1596917,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1596917"
+  }
+ },
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "xref.letterboxd",
+  "valor": "dont-forget-the-oatmeal",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "dont-forget-the-oatmeal"
+  }
+ },
+ {
+  "work_id": "w_R4EWCEJK6YY3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ycGFcrpmiCXtidvyom94aDyMqB1.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/ycGFcrpmiCXtidvyom94aDyMqB1.jpg"
+  }
+ }
+]

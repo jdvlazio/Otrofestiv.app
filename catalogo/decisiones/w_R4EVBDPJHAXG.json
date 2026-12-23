@@ -52,5 +52,74 @@
   "vistas": [
    "5ccf3ca3285c"
   ]
+ },
+ {
+  "work_id": "w_R4EVBDPJHAXG",
+  "campo": "directores",
+  "valor": [
+   "Santiago Flórez Rincón"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Santiago Flórez Rincón",
+   "cinemancia-2026": "Santiago Flórez Rincón"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDPJHAXG",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026",
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDPJHAXG",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia",
+   "cinemancia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDPJHAXG",
+  "campo": "xref.tmdb",
+  "valor": 1744092,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1744092",
+   "cinemancia-2026": "1744092"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDPJHAXG",
+  "campo": "xref.letterboxd",
+  "valor": "todas-las-canciones-del-mundo",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "todas-las-canciones-del-mundo",
+   "cinemancia-2026": "todas-las-canciones-del-mundo"
+  }
  }
 ]

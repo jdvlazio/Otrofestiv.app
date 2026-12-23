@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "directores",
+  "valor": [
+   "Pedro Speroni"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pedro Speroni"
+  }
+ },
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "sinopsis.es",
+  "valor": "En una cárcel de máxima seguridad, un boxeador busca su libertad y recibe consejos del líder del pabellón, junto a un grupo de jóvenes que sueñan con ser millonarios y otro que ingresa condenado por asesinato. El director de la película convive con ellos y obtiene un retrato al borde del abismo.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "En una cárcel de máxima seguridad, un boxeador busca su libertad y recibe consejos del líder del pabellón, junto a un grupo de jóvenes que sueñan con ser millonarios y otro que ingresa condenado por asesinato. El director de la película convive con ellos y obtiene un retrato al borde del abismo."
+  }
+ },
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "sinopsis.en",
+  "valor": "At a maximum security prison, a boxer searches for his freedom and receives advice from the leader of the cell block , along with a group of young men who want to be millionaires and another one who has just been imprisoned for murder. The director of the films coexists with them and obtains a portrait from the edge.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "At a maximum security prison, a boxer searches for his freedom and receives advice from the leader of the cell block , along with a group of young men who want to be millionaires and another one who has just been imprisoned for murder. The director of the films coexists with them and obtains a portrait from the edge."
+  }
+ },
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "xref.tmdb",
+  "valor": 805169,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "805169"
+  }
+ },
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "xref.letterboxd",
+  "valor": "rancho",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "rancho"
+  }
+ },
+ {
+  "work_id": "w_R4FTG7JSFC0B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/aO20tXiacW4SnZ3Ih7S2g3jNCr7.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/aO20tXiacW4SnZ3Ih7S2g3jNCr7.jpg"
+  }
+ }
+]

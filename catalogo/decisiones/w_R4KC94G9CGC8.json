@@ -9,5 +9,111 @@
   "antes": {
    "jardin-2026": "When the waters meet"
   }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "directores",
+  "valor": [
+   "Margarita Martínez Escallón"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Margarita Martínez Escallón"
+  }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "sinopsis.es",
+  "valor": "Mujeres colombianas que han vivido diferentes formas de violencia durante el conflicto armado cuentan sus historias y muestran cómo han convertido el dolor en organización, resistencia y construcción de paz.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Mujeres colombianas que han vivido diferentes formas de violencia durante el conflicto armado cuentan sus historias y muestran cómo han convertido el dolor en organización, resistencia y construcción de paz."
+  }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "xref.tmdb",
+  "valor": 1103169,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "1103169"
+  }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "xref.letterboxd",
+  "valor": "when-the-waters-meet",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "when-the-waters-meet"
+  }
+ },
+ {
+  "work_id": "w_R4KC94G9CGC8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/cuando-las-aguas-se-juntan.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/cuando-las-aguas-se-juntan.jpg"
+  }
  }
 ]

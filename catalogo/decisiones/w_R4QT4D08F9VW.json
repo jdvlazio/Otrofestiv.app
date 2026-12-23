@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QT4D08F9VW",
+  "campo": "directores",
+  "valor": [
+   "Lorena López"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Lorena López"
+  }
+ },
+ {
+  "work_id": "w_R4QT4D08F9VW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QT4D08F9VW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QT4D08F9VW",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QT4D08F9VW",
+  "campo": "sinopsis.es",
+  "valor": "Un niño capaz de convertir cualquier momento en una aventura vive perdido entre fantasías, aunque sus notas paguen el precio. Decididos a disciplinarlo, sus padres vacían su habitación de juguetes y música. El plan funciona, pero también apaga algo esencial en él, hasta que un inesperado cachorro vuelve a encender su imaginación.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Un niño capaz de convertir cualquier momento en una aventura vive perdido entre fantasías, aunque sus notas paguen el precio. Decididos a disciplinarlo, sus padres vacían su habitación de juguetes y música. El plan funciona, pero también apaga algo esencial en él, hasta que un inesperado cachorro vuelve a encender su imaginación."
+  }
+ },
+ {
+  "work_id": "w_R4QT4D08F9VW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/pros-and-cons-of-daydreaming.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/pros-and-cons-of-daydreaming.jpg"
+  }
+ }
+]

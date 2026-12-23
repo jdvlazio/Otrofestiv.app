@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "directores",
+  "valor": [
+   "Mauricio Albornoz Iniesta"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Mauricio Albornoz Iniesta"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "DE",
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Argentina, Alemania, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "sinopsis.es",
+  "valor": "Ramiro Lezcano, maestro de música en una zona rural argentina, descubre que las fumigaciones con agroquímicos están afectando la salud de sus estudiantes. Junto a ellos transforma la preocupación en canciones y emprende una cruzada musical que termina convirtiéndose en un gran concierto por la defensa del territorio y el ambiente.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Ramiro Lezcano, maestro de música en una zona rural argentina, descubre que las fumigaciones con agroquímicos están afectando la salud de sus estudiantes. Junto a ellos transforma la preocupación en canciones y emprende una cruzada musical que termina convirtiéndose en un gran concierto por la defensa del territorio y el ambiente."
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "sinopsis.en",
+  "valor": "A rural Argentine music teacher and his students fight harmful agrochemical spraying by writing protest songs and staging a large “environmental Woodstock” despite industry resistance.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "A rural Argentine music teacher and his students fight harmful agrochemical spraying by writing protest songs and staging a large “environmental Woodstock” despite industry resistance."
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "xref.tmdb",
+  "valor": 1454069,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "1454069"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "xref.letterboxd",
+  "valor": "a-song-for-my-land-2024",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "a-song-for-my-land-2024"
+  }
+ },
+ {
+  "work_id": "w_R4KDRM6PF7SX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/una-cancion-para-mi-tierra.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/una-cancion-para-mi-tierra.jpg"
+  }
+ }
+]

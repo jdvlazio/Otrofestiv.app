@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "directores",
+  "valor": [
+   "Arthur J. Bressan",
+   "Jr."
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Arthur J. Bressan, Jr."
+  }
+ },
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "anio",
+  "valor": 1985,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1985"
+  }
+ },
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "sinopsis.es",
+  "valor": "David, un ingenuo estudiante de posgrado, se ha ofrecido como voluntario para trabajar como “acompañante” de personas que están muriendo de SIDA. Le asignan a Robert, un activista con fuertes convicciones políticas cuyos amigos y familiares lo han abandonado tras su diagnóstico; los dos hombres, cada uno con visiones del mundo notablemente diferentes, pronto descubren vínculos en común.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "David, un ingenuo estudiante de posgrado, se ha ofrecido como voluntario para trabajar como “acompañante” de personas que están muriendo de SIDA. Le asignan a Robert, un activista con fuertes convicciones políticas cuyos amigos y familiares lo han abandonado tras su diagnóstico; los dos hombres, cada uno con visiones del mundo notablemente diferentes, pronto descubren vínculos en común."
+  }
+ },
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "sinopsis.en",
+  "valor": "David, a naive graduate student, has volunteered to work as a 'buddy' for people dying of AIDS. Assigned to the intensely political Robert, a lifelong activist whose friends and family have abandoned him following his diagnosis, the two men, each with notably different world views, soon discover common bonds, as David's inner activist awakens and Robert's need for emotional release is fulfilled.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "David, a naive graduate student, has volunteered to work as a 'buddy' for people dying of AIDS. Assigned to the intensely political Robert, a lifelong activist whose friends and family have abandoned him following his diagnosis, the two men, each with notably different world views, soon discover common bonds, as David's inner activist awakens and Robert's need for emotional release is fulfilled."
+  }
+ },
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "xref.tmdb",
+  "valor": 259433,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "259433"
+  }
+ },
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "xref.letterboxd",
+  "valor": "buddies-1985",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "buddies-1985"
+  }
+ },
+ {
+  "work_id": "w_R4F4KN8T66C5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xk0bhsQumoeCfsFK08pufMYkIKP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/xk0bhsQumoeCfsFK08pufMYkIKP.jpg"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "directores",
+  "valor": [
+   "Alexandre Koberidze"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alexandre Koberidze"
+  }
+ },
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "paises",
+  "valor": [
+   "GE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Georgia"
+  }
+ },
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "sinopsis.es",
+  "valor": "Lisa, fotógrafa de profesión, ha desaparecido. Lo último que se sabe es que estaba fotografiando estadios de fútbol rurales en pueblos de Georgia. Su padre, Irakli, emprende su búsqueda, viajando de un lugar a otro. Levani, la mejor amiga de Lisa —y una persona invisible— también se une a la búsqueda.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Lisa, fotógrafa de profesión, ha desaparecido. Lo último que se sabe es que estaba fotografiando estadios de fútbol rurales en pueblos de Georgia. Su padre, Irakli, emprende su búsqueda, viajando de un lugar a otro. Levani, la mejor amiga de Lisa —y una persona invisible— también se une a la búsqueda."
+  }
+ },
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "sinopsis.en",
+  "valor": "Lisa, a photographer, has gone missing. The last known detail is that she had been photographing rural football stadiums in villages across Georgia. Her father, Irakli, sets out to search for her, traveling from place to place. Levani, Lisa's best friend – and an invisible person – also sets off to help.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Lisa, a photographer, has gone missing. The last known detail is that she had been photographing rural football stadiums in villages across Georgia. Her father, Irakli, sets out to search for her, traveling from place to place. Levani, Lisa's best friend – and an invisible person – also sets off to help."
+  }
+ },
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "xref.tmdb",
+  "valor": 1057888,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1057888"
+  }
+ },
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "xref.letterboxd",
+  "valor": "dry-leaf",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "dry-leaf"
+  }
+ },
+ {
+  "work_id": "w_R4FKAKBFDZ40",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/h23FAkOuqgxkvfaQ7kp0HB4WzJw.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/h23FAkOuqgxkvfaQ7kp0HB4WzJw.jpg"
+  }
+ }
+]

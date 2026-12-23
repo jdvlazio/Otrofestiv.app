@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Valbuena"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Alejandro Valbuena"
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Canadá, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "sinopsis.es",
+  "valor": "En La Guajira, tres guardianes Wayuu defienden sus tierras ancestrales, el agua y sus tradiciones espirituales frente a proyectos mineros y de energía renovable que prometen desarrollo pero amenazan con transformar el territorio y ocupar lugares sagrados.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "En La Guajira, tres guardianes Wayuu defienden sus tierras ancestrales, el agua y sus tradiciones espirituales frente a proyectos mineros y de energía renovable que prometen desarrollo pero amenazan con transformar el territorio y ocupar lugares sagrados."
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "sinopsis.en",
+  "valor": "In Colombia's La Guajira desert, three Wayuu guardians fight corporate powers exploiting their ancestral land, as green energy projects and a vital reservoir serve everyone but them.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "In Colombia's La Guajira desert, three Wayuu guardians fight corporate powers exploiting their ancestral land, as green energy projects and a vital reservoir serve everyone but them."
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "xref.tmdb",
+  "valor": 1686191,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "1686191"
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "xref.letterboxd",
+  "valor": "the-winds-thirst",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "the-winds-thirst"
+  }
+ },
+ {
+  "work_id": "w_R4KBH39DVC2Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/la-sed-del-viento.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/la-sed-del-viento.jpg"
+  }
+ }
+]

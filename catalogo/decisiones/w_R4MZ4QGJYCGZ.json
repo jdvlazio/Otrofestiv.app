@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "directores",
+  "valor": [
+   "Miguel Vargas Mejia"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Miguel Vargas Mejia"
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "sinopsis.es",
+  "valor": "Mairen (32) se ve obligada a dar a luz a su bebé en una camioneta de paramilitares que rondan la región, la cual es conocida porque, quien se sube a ella, no es vuelto a ver con vida.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Mairen (32) se ve obligada a dar a luz a su bebé en una camioneta de paramilitares que rondan la región, la cual es conocida porque, quien se sube a ella, no es vuelto a ver con vida."
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "sinopsis.en",
+  "valor": "In the middle of the banana-growing area of Urabá, Mairen, an Afro woman, eight months pregnant, goes into labor in an unpopulated area. Although her health is in danger, Mairen, resigned, lies down in a tree to await her fate.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "In the middle of the banana-growing area of Urabá, Mairen, an Afro woman, eight months pregnant, goes into labor in an unpopulated area. Although her health is in danger, Mairen, resigned, lies down in a tree to await her fate."
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "xref.tmdb",
+  "valor": 1463422,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1463422"
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "xref.letterboxd",
+  "valor": "way-to-heaven-2024",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "way-to-heaven-2024"
+  }
+ },
+ {
+  "work_id": "w_R4MZ4QGJYCGZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/camino-al-cielo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/camino-al-cielo.jpg"
+  }
+ }
+]

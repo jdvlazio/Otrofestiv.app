@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QSRPM4D9SR",
+  "campo": "directores",
+  "valor": [
+   "Jacobo Rendón"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Jacobo Rendón"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPM4D9SR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPM4D9SR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPM4D9SR",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPM4D9SR",
+  "campo": "sinopsis.es",
+  "valor": "En un futuro cercano, la tecnología robótica forma parte de la vida cotidiana. El ingeniero Ren invita al visitante a explorar Productrónica, una extraordinaria fábrica dedicada a crear robots capaces de ayudar, proteger y acompañar a las personas.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En un futuro cercano, la tecnología robótica forma parte de la vida cotidiana. El ingeniero Ren invita al visitante a explorar Productrónica, una extraordinaria fábrica dedicada a crear robots capaces de ayudar, proteger y acompañar a las personas."
+  }
+ },
+ {
+  "work_id": "w_R4QSRPM4D9SR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/floppy-the-robot-el-ultimo-contacto.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/floppy-the-robot-el-ultimo-contacto.jpg"
+  }
+ }
+]

@@ -3,7 +3,6 @@
  "titulo_original": "Dry Leaf",
  "anio": 2025,
  "paises": [
-  "DE",
   "GE"
  ],
  "directores": [
@@ -15,7 +14,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/h23FAkOuqgxkvfaQ7kp0HB4WzJw.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1057888,

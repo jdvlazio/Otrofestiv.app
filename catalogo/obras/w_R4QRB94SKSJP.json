@@ -6,7 +6,7 @@
   "MX"
  ],
  "directores": [
-  "Aldair Acosta Moctezuma"
+  "Aldair Acosta"
  ],
  "sinopsis": {
   "es": "Tatao crece junto a su abuela Alba, unidos por una rutina que da forma a su vida cotidiana. Cuando la memoria empieza a desvanecerse, su relación se transforma, revelando cómo el amor perdura incluso a medida que los recuerdos desaparecen lentamente."
@@ -16,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/memorias-del-alba.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1791663,

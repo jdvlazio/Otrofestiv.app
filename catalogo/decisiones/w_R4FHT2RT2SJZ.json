@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "sinopsis.es",
+  "valor": "Dos mujeres que han pasado toda su vida juntas deben lidiar con la enfermedad que afecta a una de ellas. La mujer enferma decide no recibir tratamiento y se mudan a una cabaña en el bosque para esperar el día en que la muerte llegue a sus vidas. La situación ve resurgir el amor que el tiempo había enterrado bajo la rutina. Poco a poco, su relación se fortalecerá a medida que la muerte pase su tiempo fuera de la cabaña.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Dos mujeres que han pasado toda su vida juntas deben lidiar con la enfermedad que afecta a una de ellas. La mujer enferma decide no recibir tratamiento y se mudan a una cabaña en el bosque para esperar el día en que la muerte llegue a sus vidas. La situación ve resurgir el amor que el tiempo había enterrado bajo la rutina. Poco a poco, su relación se fortalecerá a medida que la muerte pase su tiempo fuera de la cabaña."
+  }
+ },
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "sinopsis.en",
+  "valor": "Two women who have spent their whole lives together must deal with the illness affecting one of them. The sick woman decides not to have treatment and they move into a cabin in the woods to wait for the day that death will come into their lives. The situation sees the resurfacing of the love that time had buried under the routine. Gradually their relationship will strengthen as death bides its time outside the cabin.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Two women who have spent their whole lives together must deal with the illness affecting one of them. The sick woman decides not to have treatment and they move into a cabin in the woods to wait for the day that death will come into their lives. The situation sees the resurfacing of the love that time had buried under the routine. Gradually their relationship will strengthen as death bides its time outside the cabin."
+  }
+ },
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "xref.tmdb",
+  "valor": 614456,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "614456"
+  }
+ },
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "xref.letterboxd",
+  "valor": "death-will-come-and-shall-have-your-eyes",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "death-will-come-and-shall-have-your-eyes"
+  }
+ },
+ {
+  "work_id": "w_R4FHT2RT2SJZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4JGrPKDZAPK3LFCrdY8zEnTjMeX.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/4JGrPKDZAPK3LFCrdY8zEnTjMeX.jpg"
+  }
+ }
+]

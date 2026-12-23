@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "directores",
+  "valor": [
+   "Andrés Hernández"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Andrés Hernández"
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "generos",
+  "valor": [
+   "Documental híbrido"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental híbrido"
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "sinopsis.es",
+  "valor": "Kamila recorre Bogotá en bicicleta y registra con su celular aquello que la ciudad prefiere ignorar. Junto a Ruco, Alexa y Leonor encuentra refugio entre vidas atravesadas por la violencia y el abandono. Cuando Leonor desaparece, sus imágenes se convierten en archivo, memoria y una forma urgente de resistencia.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Kamila recorre Bogotá en bicicleta y registra con su celular aquello que la ciudad prefiere ignorar. Junto a Ruco, Alexa y Leonor encuentra refugio entre vidas atravesadas por la violencia y el abandono. Cuando Leonor desaparece, sus imágenes se convierten en archivo, memoria y una forma urgente de resistencia."
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "sinopsis.en",
+  "valor": "Camila, a lonely communications student, is rescued from a street robbery by Ruco and Alexa, two young anarchists and street vendors who use violence to punish thieves in the neighborhood. Through her growing friendship with Ruco and Alexa, Camila meets Leonor, with whom she forms a deep mother-daughter bond. When Leonor mysteriously disappears, Camila embarks on a quest to discover the truth.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Camila, a lonely communications student, is rescued from a street robbery by Ruco and Alexa, two young anarchists and street vendors who use violence to punish thieves in the neighborhood. Through her growing friendship with Ruco and Alexa, Camila meets Leonor, with whom she forms a deep mother-daughter bond. When Leonor mysteriously disappears, Camila embarks on a quest to discover the truth."
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "xref.tmdb",
+  "valor": 1570393,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1570393"
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "xref.letterboxd",
+  "valor": "kmkz-salvaje-libre-y-valiente",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "kmkz-salvaje-libre-y-valiente"
+  }
+ },
+ {
+  "work_id": "w_R4QX85H0WE3T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/kmkz-wild-free-and-brave.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/kmkz-wild-free-and-brave.jpg"
+  }
+ }
+]

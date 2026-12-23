@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4MS6GHHAEY6",
+  "campo": "directores",
+  "valor": [
+   "Tito Ascendra",
+   "Laura Gutiérrez"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Tito Ascendra, Laura Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4MS6GHHAEY6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ }
+]

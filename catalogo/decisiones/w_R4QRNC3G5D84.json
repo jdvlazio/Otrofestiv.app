@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QRNC3G5D84",
+  "campo": "directores",
+  "valor": [
+   "Sara Sangiorgio"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Sara Sangiorgio"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC3G5D84",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC3G5D84",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC3G5D84",
+  "campo": "sinopsis.es",
+  "valor": "Lo que nos repugna también puede fascinarnos. A través de imágenes animadas, esta obra se aproxima a la muerte desde la curiosidad y cuestiona el temor que la rodea. Un recorrido sensible por el límite entre atracción y rechazo, donde vida y muerte aparecen como partes inseparables de un mismo ciclo.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Lo que nos repugna también puede fascinarnos. A través de imágenes animadas, esta obra se aproxima a la muerte desde la curiosidad y cuestiona el temor que la rodea. Un recorrido sensible por el límite entre atracción y rechazo, donde vida y muerte aparecen como partes inseparables de un mismo ciclo."
+  }
+ },
+ {
+  "work_id": "w_R4QRNC3G5D84",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/beyond-the-end.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/beyond-the-end.jpg"
+  }
+ }
+]

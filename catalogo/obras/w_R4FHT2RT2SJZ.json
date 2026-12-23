@@ -3,8 +3,6 @@
  "titulo_original": "Vendrá la muerte y tendrá tus ojos",
  "anio": 2019,
  "paises": [
-  "DE",
-  "AR",
   "CL"
  ],
  "directores": [
@@ -23,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/4JGrPKDZAPK3LFCrdY8zEnTjMeX.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 614456,

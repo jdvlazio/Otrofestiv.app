@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "directores",
+  "valor": [
+   "Johanna Cortés"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Johanna Cortés"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "sinopsis.es",
+  "valor": "En el páramo de Mata de Mora, dos niños encarnan a Sua, el Sol, y Sie, el Agua. Hablando en muisca y español, estas fuerzas sagradas dialogan sobre el equilibrio de la vida e invitan a proteger el territorio, la memoria ancestral y las fuentes que sostienen a su comunidad.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En el páramo de Mata de Mora, dos niños encarnan a Sua, el Sol, y Sie, el Agua. Hablando en muisca y español, estas fuerzas sagradas dialogan sobre el equilibrio de la vida e invitan a proteger el territorio, la memoria ancestral y las fuentes que sostienen a su comunidad."
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "xref.tmdb",
+  "valor": 1791659,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1791659"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "xref.letterboxd",
+  "valor": "sua-y-sie-guardianes-de-la-vida",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "sua-y-sie-guardianes-de-la-vida"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TNEKPVY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/sua-y-sie-guardianes-de-la-vida.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/sua-y-sie-guardianes-de-la-vida.jpg"
+  }
+ }
+]

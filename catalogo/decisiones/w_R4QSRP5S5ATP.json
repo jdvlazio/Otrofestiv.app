@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "directores",
+  "valor": [
+   "Daniel J. Parra"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Daniel J. Parra"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "sinopsis.es",
+  "valor": "Tras 75 años de espera, Atlético Bucaramanga conquista su primera estrella. A través de hinchas de distintas generaciones, barristas y líderes comunitarios, el documental retrata cómo el fútbol transformó heridas, recuperó esperanzas y unió a toda una ciudad alrededor de una celebración largamente soñada.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tras 75 años de espera, Atlético Bucaramanga conquista su primera estrella. A través de hinchas de distintas generaciones, barristas y líderes comunitarios, el documental retrata cómo el fútbol transformó heridas, recuperó esperanzas y unió a toda una ciudad alrededor de una celebración largamente soñada."
+  }
+ },
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "sinopsis.en",
+  "valor": "Atlético Bucaramanga waited 75 years for its first Colombian league title, won on penalties in June 2024. The film follows that season through the club's supporters: a 60-year-old man who promises to have the crest tattooed on his chest, a 90-year-old grandmother, a teacher working to keep children away from crime, former barra members who left violence behind, and the city that adopted the Cumbia de los trapos as its anthem.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Atlético Bucaramanga waited 75 years for its first Colombian league title, won on penalties in June 2024. The film follows that season through the club's supporters: a 60-year-old man who promises to have the crest tattooed on his chest, a 90-year-old grandmother, a teacher working to keep children away from crime, former barra members who left violence behind, and the city that adopted the Cumbia de los trapos as its anthem."
+  }
+ },
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "xref.tmdb",
+  "valor": 1797487,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1797487"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "xref.letterboxd",
+  "valor": "el-ultimo-campeon",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "el-ultimo-campeon"
+  }
+ },
+ {
+  "work_id": "w_R4QSRP5S5ATP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/the-last-champion.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/the-last-champion.jpg"
+  }
+ }
+]

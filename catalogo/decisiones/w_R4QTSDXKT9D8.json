@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4QTSDXKT9D8",
+  "campo": "directores",
+  "valor": [
+   "Eduardo Rodríguez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Eduardo Rodríguez"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDXKT9D8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDXKT9D8",
+  "campo": "paises",
+  "valor": [
+   "VE",
+   "US"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Venezuela, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDXKT9D8",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDXKT9D8",
+  "campo": "sinopsis.es",
+  "valor": "A sus nueve años, Alex descubre LENS, un misterioso prototipo capaz de revelar realidades alternativas. Cuando despiadados agentes de operaciones especiales comienzan a perseguir a su familia, ella, su hermano Jim y su madre huyen a través de campos desolados, decididos a proteger a su nuevo amigo y descubrir su verdadero potencial.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "A sus nueve años, Alex descubre LENS, un misterioso prototipo capaz de revelar realidades alternativas. Cuando despiadados agentes de operaciones especiales comienzan a perseguir a su familia, ella, su hermano Jim y su madre huyen a través de campos desolados, decididos a proteger a su nuevo amigo y descubrir su verdadero potencial."
+  }
+ },
+ {
+  "work_id": "w_R4QTSDXKT9D8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/lens-ai-short-film.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/lens-ai-short-film.jpg"
+  }
+ }
+]

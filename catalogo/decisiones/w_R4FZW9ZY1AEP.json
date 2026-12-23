@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4FZW9ZY1AEP",
+  "campo": "directores",
+  "valor": [
+   "Pablo Llorca"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pablo Llorca"
+  }
+ },
+ {
+  "work_id": "w_R4FZW9ZY1AEP",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FZW9ZY1AEP",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4FZW9ZY1AEP",
+  "campo": "sinopsis.es",
+  "valor": "Cinco chicas y chicos publican periódicamente una revista cultural, una especie de guía del ocio de la ciudad. Cada uno se encarga de un área, desde literatura hasta cine. Y viven historias variadas, tanto entre ellos como con otras personas ajenas al grupo.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Cinco chicas y chicos publican periódicamente una revista cultural, una especie de guía del ocio de la ciudad. Cada uno se encarga de un área, desde literatura hasta cine. Y viven historias variadas, tanto entre ellos como con otras personas ajenas al grupo."
+  }
+ },
+ {
+  "work_id": "w_R4FZW9ZY1AEP",
+  "campo": "xref.tmdb",
+  "valor": 1478518,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1478518"
+  }
+ },
+ {
+  "work_id": "w_R4FZW9ZY1AEP",
+  "campo": "xref.letterboxd",
+  "valor": "iluminaciones",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "iluminaciones"
+  }
+ },
+ {
+  "work_id": "w_R4FZW9ZY1AEP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xyGe2E9cKCPhkxQ2lx5rzhxxfIb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/xyGe2E9cKCPhkxQ2lx5rzhxxfIb.jpg"
+  }
+ }
+]

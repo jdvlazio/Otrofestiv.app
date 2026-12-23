@@ -6,7 +6,7 @@
   "BO"
  ],
  "directores": [
-  "Luciana Decker Orozco"
+  "Luciana Decker"
  ],
  "aliases": [
   {
@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/cJ6mrpRJu7LiYxDoGbWuccB5Wvn.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1197126,

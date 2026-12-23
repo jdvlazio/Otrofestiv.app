@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "sinopsis.es",
+  "valor": "Alicia tiene un nuevo día frente a ella. Es escritora pero le está costando terminar incluso un solo párrafo. Quiere escribir sobre los faros, los barcos, los marineros, sobre el mar, las olas y los precipicios de piedras. Los barcos y sus navegantes usan los faros para llegar a tierra. Ella, en tierra pero aparentemente perdida, tiene que encontrar una mejor forma de enfrentar su destino. Parece que ha perdido su arraigo existencial.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alicia tiene un nuevo día frente a ella. Es escritora pero le está costando terminar incluso un solo párrafo. Quiere escribir sobre los faros, los barcos, los marineros, sobre el mar, las olas y los precipicios de piedras. Los barcos y sus navegantes usan los faros para llegar a tierra. Ella, en tierra pero aparentemente perdida, tiene que encontrar una mejor forma de enfrentar su destino. Parece que ha perdido su arraigo existencial."
+  }
+ },
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "sinopsis.en",
+  "valor": "Part of the project for the new feature film that José Luis Torres Leiva is currently preparing. The short film describes the creative process and the images that come to a writer as she reflects on the figure of lighthouses as insular guides and as a source of existential support and anchorage.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Part of the project for the new feature film that José Luis Torres Leiva is currently preparing. The short film describes the creative process and the images that come to a writer as she reflects on the figure of lighthouses as insular guides and as a source of existential support and anchorage."
+  }
+ },
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "xref.tmdb",
+  "valor": 860514,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "860514"
+  }
+ },
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "xref.letterboxd",
+  "valor": "alicia-dreams-of-a-lighthouse",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "alicia-dreams-of-a-lighthouse"
+  }
+ },
+ {
+  "work_id": "w_R4FJ606E5R4N",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/lzAnnb5MvA370hNynnw8IJmPrUI.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/lzAnnb5MvA370hNynnw8IJmPrUI.jpg"
+  }
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QTSD4592NC",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Cervantes"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Alejandro Cervantes"
+  }
+ },
+ {
+  "work_id": "w_R4QTSD4592NC",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4QTSD4592NC",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4QTSD4592NC",
+  "campo": "sinopsis.es",
+  "valor": "Una noche de violencia convierte la cantina de un pueblo aparentemente tranquilo en escenario de una pesadilla. Mientras una joven lucha por sobrevivir al ataque de una criatura ancestral, los rumores sobre un monstruo recorren la comunidad. Sin embargo, un viejo campesino insiste en negar aquello que todos comienzan a temer.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Una noche de violencia convierte la cantina de un pueblo aparentemente tranquilo en escenario de una pesadilla. Mientras una joven lucha por sobrevivir al ataque de una criatura ancestral, los rumores sobre un monstruo recorren la comunidad. Sin embargo, un viejo campesino insiste en negar aquello que todos comienzan a temer."
+  }
+ },
+ {
+  "work_id": "w_R4QTSD4592NC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/nahuales.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/nahuales.jpg"
+  }
+ }
+]

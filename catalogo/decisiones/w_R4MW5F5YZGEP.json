@@ -12,5 +12,84 @@
   "antes": {
    "popayan-2026": "Cesar Ngimba (Félix), Carlos Rodrigues (Nico La Famy), Ricasz,Scaitt Borrabeu,Julia Goieta,Rui César Silva,Suzete Rodrigues,Leonardo Mendes,Rui Ribeiro,José Sanchez,Carlos Fernandes, Janime Monteiro."
   }
+ },
+ {
+  "work_id": "w_R4MW5F5YZGEP",
+  "campo": "directores",
+  "valor": [
+   "Mauricio Valbuena Sánchez"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Mauricio Valbuena Sánchez"
+  }
+ },
+ {
+  "work_id": "w_R4MW5F5YZGEP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MW5F5YZGEP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MW5F5YZGEP",
+  "campo": "xref.tmdb",
+  "valor": 1700918,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "1700918"
+  }
+ },
+ {
+  "work_id": "w_R4MW5F5YZGEP",
+  "campo": "xref.letterboxd",
+  "valor": "nascemos-para-semente",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "nascemos-para-semente"
+  }
+ },
+ {
+  "work_id": "w_R4MW5F5YZGEP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/nascemos-para-semente.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/nascemos-para-semente.jpg"
+  }
  }
 ]

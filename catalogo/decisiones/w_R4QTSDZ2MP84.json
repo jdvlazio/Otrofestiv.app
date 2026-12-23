@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QTSDZ2MP84",
+  "campo": "directores",
+  "valor": [
+   "Tomás Etter Gómez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tomás Etter Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDZ2MP84",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDZ2MP84",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDZ2MP84",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4QTSDZ2MP84",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre utiliza inteligencia artificial para crear mundos e historias. Convencido de controlar cada imagen, descubre que una de sus creaciones ha adquirido voluntad propia y ha cruzado la frontera que las separa. Ahora, aquello que nació de sus instrucciones regresa para terminar el relato y decidir quién ocupa realmente el lugar del autor.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Un hombre utiliza inteligencia artificial para crear mundos e historias. Convencido de controlar cada imagen, descubre que una de sus creaciones ha adquirido voluntad propia y ha cruzado la frontera que las separa. Ahora, aquello que nació de sus instrucciones regresa para terminar el relato y decidir quién ocupa realmente el lugar del autor."
+  }
+ },
+ {
+  "work_id": "w_R4QTSDZ2MP84",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/prompt-zero.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/prompt-zero.jpg"
+  }
+ }
+]

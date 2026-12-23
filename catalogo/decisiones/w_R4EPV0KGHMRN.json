@@ -74,5 +74,81 @@
    "midbo-2026": "Colombia, Portugal",
    "popayan-2026": "Colombia, Portugal"
   }
+ },
+ {
+  "work_id": "w_R4EPV0KGHMRN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2026",
+   "ficci-65": "2026",
+   "midbo-2026": "2026",
+   "popayan-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EPV0KGHMRN",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "midbo-2026": "Documental",
+   "popayan-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4EPV0KGHMRN",
+  "campo": "sinopsis.en",
+  "valor": "Between light, metal and silver, a collection of solidarity pins turns into an archive of another scale: spectres of exile and international struggle against Portugal’s fascist and colonial regime.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Between light, metal and silver, a collection of solidarity pins turns into an archive of another scale: spectres of exile and international struggle against Portugal’s fascist and colonial regime.",
+   "ficci-65": "Between light, metal and silver, a collection of solidarity pins turns into an archive of another scale: spectres of exile and international struggle against Portugal’s fascist and colonial regime.",
+   "midbo-2026": "Between light, metal and silver, a collection of solidarity pins turns into an archive of another scale: spectres of exile and international struggle against Portugal’s fascist and colonial regime.",
+   "popayan-2026": "Between light, metal and silver, a collection of solidarity pins turns into an archive of another scale: spectres of exile and international struggle against Portugal’s fascist and colonial regime."
+  }
+ },
+ {
+  "work_id": "w_R4EPV0KGHMRN",
+  "campo": "xref.tmdb",
+  "valor": 1616856,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1616856",
+   "ficci-65": "1616856",
+   "midbo-2026": "1616856",
+   "popayan-2026": "1616856"
+  }
+ },
+ {
+  "work_id": "w_R4EPV0KGHMRN",
+  "campo": "xref.letterboxd",
+  "valor": "filme-pin",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "filme-pin",
+   "ficci-65": "filme-pin",
+   "midbo-2026": "filme-pin",
+   "popayan-2026": "filme-pin"
+  }
  }
 ]

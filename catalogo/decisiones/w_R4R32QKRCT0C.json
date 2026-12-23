@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4R32QKRCT0C",
+  "campo": "directores",
+  "valor": [
+   "Victor Jarmillo"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Victor Jarmillo"
+  }
+ },
+ {
+  "work_id": "w_R4R32QKRCT0C",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4R32QKRCT0C",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4R32QKRCT0C",
+  "campo": "sinopsis.es",
+  "valor": "En una expedición por el Cañón del Chicamocha, el maestro Giovanni Laguado reconstruye instrumentos precolombinos para devolverle sonido a la memoria guane. Entre paisaje, arqueología y música, una sinfonía ancestral emerge como puente hacia la identidad cultural de Santander y los saberes que aún resuenan en su territorio.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En una expedición por el Cañón del Chicamocha, el maestro Giovanni Laguado reconstruye instrumentos precolombinos para devolverle sonido a la memoria guane. Entre paisaje, arqueología y música, una sinfonía ancestral emerge como puente hacia la identidad cultural de Santander y los saberes que aún resuenan en su territorio."
+  }
+ },
+ {
+  "work_id": "w_R4R32QKRCT0C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/the-guanenta-symphony.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/the-guanenta-symphony.jpg"
+  }
+ }
+]

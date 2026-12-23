@@ -3,7 +3,7 @@
  "titulo_original": "La tempestá",
  "anio": 2003,
  "paises": [
-  "MX"
+  "ES"
  ],
  "directores": [
   "Pere Portabella"
@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/loK8dBOpWOD5WEnCPQM35ryGRhm.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 257770,

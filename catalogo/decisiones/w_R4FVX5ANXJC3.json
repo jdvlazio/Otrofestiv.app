@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "directores",
+  "valor": [
+   "Elfi Mikesch"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Elfi Mikesch"
+  }
+ },
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "anio",
+  "valor": 1978,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1978"
+  }
+ },
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "sinopsis.es",
+  "valor": "Película semidocumental sobre la vida cotidiana de una colegiala de dieciséis años que vive con su madre soltera en las afueras de Berlín Occidental. Su padre, un soldado puertorriqueño, abandonó a la familia. Con las postales y los discos hawaianos que él dejó atrás, la joven se sueña una y otra vez en un mundo idílico mientras cumple con las tareas monótonas de la casa. Mikesch da forma a esos estados de ensoñación con recursos que evocan el cine publicitario.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Película semidocumental sobre la vida cotidiana de una colegiala de dieciséis años que vive con su madre soltera en las afueras de Berlín Occidental. Su padre, un soldado puertorriqueño, abandonó a la familia. Con las postales y los discos hawaianos que él dejó atrás, la joven se sueña una y otra vez en un mundo idílico mientras cumple con las tareas monótonas de la casa. Mikesch da forma a esos estados de ensoñación con recursos que evocan el cine publicitario."
+  }
+ },
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "sinopsis.en",
+  "valor": "Semi-documentary film about the everyday life of a 16-year-old schoolgirl in Berlin who lives with her single mother on the outskirts of West Berlin. Her father, a soldier from Puerto Rico, has left the family. With the help of the Hawaiian postcards and records he left behind, the young woman repeatedly dreams herself into an idyllic fantasy world while performing her monotonous household chores. Director Elfie Mikesch visualizes these dream states using stylistic devices reminiscent of advertising films.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Semi-documentary film about the everyday life of a 16-year-old schoolgirl in Berlin who lives with her single mother on the outskirts of West Berlin. Her father, a soldier from Puerto Rico, has left the family. With the help of the Hawaiian postcards and records he left behind, the young woman repeatedly dreams herself into an idyllic fantasy world while performing her monotonous household chores. Director Elfie Mikesch visualizes these dream states using stylistic devices reminiscent of advertising films."
+  }
+ },
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "xref.tmdb",
+  "valor": 512475,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "512475"
+  }
+ },
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "xref.letterboxd",
+  "valor": "i-often-think-of-hawaii",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "i-often-think-of-hawaii"
+  }
+ },
+ {
+  "work_id": "w_R4FVX5ANXJC3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/zb4dfHHVs4FLadYV9ixD3VsnJhc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/zb4dfHHVs4FLadYV9ixD3VsnJhc.jpg"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "directores",
+  "valor": [
+   "Pere Portabella"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pere Portabella"
+  }
+ },
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "anio",
+  "valor": 1967,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1967"
+  }
+ },
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "sinopsis.es",
+  "valor": "La primera obra de Pere Portabella como director arranca con una frase: «derrotados… pero no vencidos». Puede leerse como alusión al K.O. técnico que el régimen de Franco le propinó en los sesenta a su trabajo como productor. A través de los juegos verbales, extremadamente rabiosos, del poeta catalán Joan Brossa, Portabella intenta desmontar las formas del discurso publicitario de la época.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "La primera obra de Pere Portabella como director arranca con una frase: «derrotados… pero no vencidos». Puede leerse como alusión al K.O. técnico que el régimen de Franco le propinó en los sesenta a su trabajo como productor. A través de los juegos verbales, extremadamente rabiosos, del poeta catalán Joan Brossa, Portabella intenta desmontar las formas del discurso publicitario de la época."
+  }
+ },
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "sinopsis.en",
+  "valor": "Pere Portabella’s first work as a director starts with the following phrase: “defeated…but not conquered”. This may or should be taken as an allusion to the technical K.O. taken by Portabella from Franco’s regime during the sixties as regards his work as a producer. Through the extremely raging playthings of the words of Catalan poet Joan Brossa, Portabella attempts to dismantle the forms of advertising discourse of that time.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pere Portabella’s first work as a director starts with the following phrase: “defeated…but not conquered”. This may or should be taken as an allusion to the technical K.O. taken by Portabella from Franco’s regime during the sixties as regards his work as a producer. Through the extremely raging playthings of the words of Catalan poet Joan Brossa, Portabella attempts to dismantle the forms of advertising discourse of that time."
+  }
+ },
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "xref.tmdb",
+  "valor": 137631,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "137631"
+  }
+ },
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "xref.letterboxd",
+  "valor": "dont-count-on-your-fingers",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "dont-count-on-your-fingers"
+  }
+ },
+ {
+  "work_id": "w_R4EYY2WQ6GCT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/p4nrdnrNxbgDxiQokBpFMdmlbSH.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/p4nrdnrNxbgDxiQokBpFMdmlbSH.jpg"
+  }
+ }
+]

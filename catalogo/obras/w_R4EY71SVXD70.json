@@ -3,7 +3,7 @@
  "titulo_original": "Cairo Streets / Las calles de El Cairo",
  "anio": 2025,
  "paises": [
-  "FR"
+  "EG"
  ],
  "directores": [
   "Abdellah Taïa"
@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/4QXDMHcpG3rKvJ7sLP1Fac4lmfn.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1506824,

@@ -67,5 +67,59 @@
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_R4F84MW9WTH9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026",
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4F84MW9WTH9",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia",
+   "cinemancia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4F84MW9WTH9",
+  "campo": "xref.tmdb",
+  "valor": 1743116,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1743116",
+   "cinemancia-2026": "1743116"
+  }
+ },
+ {
+  "work_id": "w_R4F84MW9WTH9",
+  "campo": "xref.letterboxd",
+  "valor": "liminal-6",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "liminal-6",
+   "cinemancia-2026": "liminal-6"
+  }
  }
 ]

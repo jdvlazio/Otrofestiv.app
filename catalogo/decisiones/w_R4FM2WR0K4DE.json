@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "directores",
+  "valor": [
+   "Tsai Ming-liang"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Tsai Ming-liang"
+  }
+ },
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "anio",
+  "valor": 1994,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1994"
+  }
+ },
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "paises",
+  "valor": [
+   "TW"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Taiwán"
+  }
+ },
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "sinopsis.es",
+  "valor": "Una joven pareja, May y Ah-jong, utiliza un apartamento para sus relaciones. Sin embargo, una tercera persona, un tímido homosexual escondido en el mismo apartamento les espía creando un triangulo bizarro de amor.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Una joven pareja, May y Ah-jong, utiliza un apartamento para sus relaciones. Sin embargo, una tercera persona, un tímido homosexual escondido en el mismo apartamento les espía creando un triangulo bizarro de amor."
+  }
+ },
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "sinopsis.en",
+  "valor": "Three lonely young denizens of Taipei unknowingly share an apartment: May, a real estate agent who uses it for her sexual affairs; Ah-jung, her current lover; and Hsiao-kang, who's stolen the key and uses the apartment as a retreat.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Three lonely young denizens of Taipei unknowingly share an apartment: May, a real estate agent who uses it for her sexual affairs; Ah-jung, her current lover; and Hsiao-kang, who's stolen the key and uses the apartment as a retreat."
+  }
+ },
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "xref.tmdb",
+  "valor": 11985,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "11985"
+  }
+ },
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "xref.letterboxd",
+  "valor": "vive-lamour",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "vive-lamour"
+  }
+ },
+ {
+  "work_id": "w_R4FM2WR0K4DE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/nGko7dIzGVAxp1OedhZltpSvBM1.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/nGko7dIzGVAxp1OedhZltpSvBM1.jpg"
+  }
+ }
+]

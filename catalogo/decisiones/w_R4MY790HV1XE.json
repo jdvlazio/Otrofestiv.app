@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4MY790HV1XE",
+  "campo": "directores",
+  "valor": [
+   "Maria Camila Acevedo Mejía"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Maria Camila Acevedo Mejía"
+  }
+ },
+ {
+  "work_id": "w_R4MY790HV1XE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MY790HV1XE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MY790HV1XE",
+  "campo": "sinopsis.es",
+  "valor": "Zoraida y Paulina son dos hermanas que pasan sus días en la Fundación Albeiro Vargas y Ángeles Custodios, hablando de los chismes de sus compañeros. Una noche su cotidianidad es interrumpida por unos murmullos, así que acuden a la religión para recuperar su tranquilidad.",
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Zoraida y Paulina son dos hermanas que pasan sus días en la Fundación Albeiro Vargas y Ángeles Custodios, hablando de los chismes de sus compañeros. Una noche su cotidianidad es interrumpida por unos murmullos, así que acuden a la religión para recuperar su tranquilidad."
+  }
+ }
+]

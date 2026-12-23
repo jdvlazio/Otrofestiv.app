@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QZS2EAF2DV",
+  "campo": "directores",
+  "valor": [
+   "Inti D. Guerra"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Inti D. Guerra"
+  }
+ },
+ {
+  "work_id": "w_R4QZS2EAF2DV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QZS2EAF2DV",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4QZS2EAF2DV",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4QZS2EAF2DV",
+  "campo": "sinopsis.es",
+  "valor": "Entre paisajes naturales, habitaciones cerradas y espacios abstractos, Tori, un joven de catorce años, convierte el movimiento en una forma de explorar sus miedos y recuerdos. Guiado por una voz poética, emprende un viaje de autodescubrimiento que lo enfrenta a la incertidumbre de arriesgarse y dar el siguiente paso.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Entre paisajes naturales, habitaciones cerradas y espacios abstractos, Tori, un joven de catorce años, convierte el movimiento en una forma de explorar sus miedos y recuerdos. Guiado por una voz poética, emprende un viaje de autodescubrimiento que lo enfrenta a la incertidumbre de arriesgarse y dar el siguiente paso."
+  }
+ },
+ {
+  "work_id": "w_R4QZS2EAF2DV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/tiro-libre.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/tiro-libre.jpg"
+  }
+ }
+]

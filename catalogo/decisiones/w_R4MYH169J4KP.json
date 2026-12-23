@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4MYH169J4KP",
+  "campo": "directores",
+  "valor": [
+   "Juan David Corredor Robles"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Juan David Corredor Robles"
+  }
+ },
+ {
+  "work_id": "w_R4MYH169J4KP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MYH169J4KP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/tentado-de-difunto.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/tentado-de-difunto.jpg"
+  }
+ }
+]

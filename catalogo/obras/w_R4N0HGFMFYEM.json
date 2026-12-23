@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Jose Miguel Huertas",
+  "Jose Miguel Huertas Landero",
   "Esteban Galindo"
  ],
  "aliases": [
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/popayan-2026/las-faldas-de-tu-prima.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1542363,

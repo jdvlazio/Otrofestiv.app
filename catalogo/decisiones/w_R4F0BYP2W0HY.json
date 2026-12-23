@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "directores",
+  "valor": [
+   "Luciana Decker"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Luciana Decker"
+  }
+ },
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "paises",
+  "valor": [
+   "BO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "sinopsis.es",
+  "valor": "Contrapunto de imágenes filmadas durante el encierro y el audio de comentarios y estática de la radio local grabada en vivo.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Contrapunto de imágenes filmadas durante el encierro y el audio de comentarios y estática de la radio local grabada en vivo."
+  }
+ },
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "sinopsis.en",
+  "valor": "Counterpoint of images filmed during the confinement and the audio of comments and static from the local radio recorded live.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Counterpoint of images filmed during the confinement and the audio of comments and static from the local radio recorded live."
+  }
+ },
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "xref.tmdb",
+  "valor": 1398659,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1398659"
+  }
+ },
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "xref.letterboxd",
+  "valor": "objetos-parlantes",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "objetos-parlantes"
+  }
+ },
+ {
+  "work_id": "w_R4F0BYP2W0HY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/hccZpiZ4LcdPr26CIcRfJMK4PBf.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/hccZpiZ4LcdPr26CIcRfJMK4PBf.jpg"
+  }
+ }
+]

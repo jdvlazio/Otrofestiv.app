@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "directores",
+  "valor": [
+   "David Herrera"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "David Herrera"
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "sinopsis.es",
+  "valor": "Morelia, primera mujer en convertirse en gobernadora de su comunidad Emberá, emprende la búsqueda de una niña de 13 años que fue obligada a casarse con un profesor y desapareció poco después. La investigación la obliga a enfrentarse tanto a estructuras patriarcales como a los fantasmas de su propia historia.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Morelia, primera mujer en convertirse en gobernadora de su comunidad Emberá, emprende la búsqueda de una niña de 13 años que fue obligada a casarse con un profesor y desapareció poco después. La investigación la obliga a enfrentarse tanto a estructuras patriarcales como a los fantasmas de su propia historia."
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "sinopsis.en",
+  "valor": "In the heart of the Darien forest, newly elected Embera indigenous governor Morelia must confront both male resistance to her leadership and the haunting echoes of her past.",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "In the heart of the Darien forest, newly elected Embera indigenous governor Morelia must confront both male resistance to her leadership and the haunting echoes of her past."
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "xref.tmdb",
+  "valor": 1193026,
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "1193026"
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "xref.letterboxd",
+  "valor": "mother-2025-6",
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "mother-2025-6"
+  }
+ },
+ {
+  "work_id": "w_R4KFM0GWA35D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/mupa-madre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde jardin-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/mupa-madre.jpg"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "anio",
+  "valor": 2011,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2011"
+  }
+ },
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "sinopsis.es",
+  "valor": "Durante un caluroso día de verano, cosas pequeñas ocurren a los visitantes y trabajadores de un antiguo balneario en el sur de Chile. Julieta, Francisco, Isa, Rodrigo, Ignacio, Mariana, Muriel, Gabriela, Eliseo, Norma, Alejandra y Claudio experimentarán las largas horas de vacaciones en la naturaleza, durmiendo al sol, aprendiendo a conducir, limpiando la casa, besándose por primera vez, nadando en la noche o simplemente caminando y hablando, mientras que el día irá desvelando pequeños fragmentos de felicidad y descubrimiento.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Durante un caluroso día de verano, cosas pequeñas ocurren a los visitantes y trabajadores de un antiguo balneario en el sur de Chile. Julieta, Francisco, Isa, Rodrigo, Ignacio, Mariana, Muriel, Gabriela, Eliseo, Norma, Alejandra y Claudio experimentarán las largas horas de vacaciones en la naturaleza, durmiendo al sol, aprendiendo a conducir, limpiando la casa, besándose por primera vez, nadando en la noche o simplemente caminando y hablando, mientras que el día irá desvelando pequeños fragmentos de felicidad y descubrimiento."
+  }
+ },
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "sinopsis.en",
+  "valor": "During one hot summer day, little things happen to the visitors and workers of an old thermal resort in southern Chile. Julieta, Francisco, Isa, Rodrigo, Ignacio, Mariana, Muriel, Gabriela, Eliseo, Norma, Alejandra and Claudio experience the long vacation hours in nature, sleeping in the sun, learning how to drive, cleaning the house, kissing for the first time, swimming at night or just walking and talking, while the day slowly unravels into small fragments of happiness and discovery.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "During one hot summer day, little things happen to the visitors and workers of an old thermal resort in southern Chile. Julieta, Francisco, Isa, Rodrigo, Ignacio, Mariana, Muriel, Gabriela, Eliseo, Norma, Alejandra and Claudio experience the long vacation hours in nature, sleeping in the sun, learning how to drive, cleaning the house, kissing for the first time, swimming at night or just walking and talking, while the day slowly unravels into small fragments of happiness and discovery."
+  }
+ },
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "xref.tmdb",
+  "valor": 111106,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "111106"
+  }
+ },
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "xref.letterboxd",
+  "valor": "verano",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "verano"
+  }
+ },
+ {
+  "work_id": "w_R4FAX6BQYQTH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/y9OuSTMn0PH1bw7BCMLW2TBXKCa.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/y9OuSTMn0PH1bw7BCMLW2TBXKCa.jpg"
+  }
+ }
+]

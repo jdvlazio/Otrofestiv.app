@@ -3,8 +3,6 @@
  "titulo_original": "Cuando las nubes esconden la sombra",
  "anio": 2024,
  "paises": [
-  "KR",
-  "AR",
   "CL"
  ],
  "directores": [
@@ -23,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/h3sq9eoMY23lLZoVkPLQ7TEM2kD.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1268743,

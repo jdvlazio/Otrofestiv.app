@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4MVFP5KCQTN",
+  "campo": "directores",
+  "valor": [
+   "Andrés Stiven Victoria Devia"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Andrés Stiven Victoria Devia"
+  }
+ },
+ {
+  "work_id": "w_R4MVFP5KCQTN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MVFP5KCQTN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/popayan-2026/yo-soy-yo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde popayan-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "popayan-2026": "/assets/popayan-2026/yo-soy-yo.jpg"
+  }
+ }
+]

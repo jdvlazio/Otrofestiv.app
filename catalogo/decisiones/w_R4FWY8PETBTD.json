@@ -12,5 +12,97 @@
   "vistas": [
    "fe42b9878470"
   ]
+ },
+ {
+  "work_id": "w_R4FWY8PETBTD",
+  "campo": "directores",
+  "valor": [
+   "Leonardo Pirondi"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Leonardo Pirondi"
+  }
+ },
+ {
+  "work_id": "w_R4FWY8PETBTD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FWY8PETBTD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FWY8PETBTD",
+  "campo": "sinopsis.en",
+  "valor": "In Stanislaw Lem's book of the same title, a paper-destroying blight obliterated much of Earth's written history—except for what's in the book. In this film, we look at a similar but unmarked future, perhaps one less distant than Lem's 3140s. Amid the rubble of an uncertain setting, the narrated soundtrack reads from the last surviving parts of some bound pages, perhaps a reporter's notebook, a dream diary, or a book manuscript.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "In Stanislaw Lem's book of the same title, a paper-destroying blight obliterated much of Earth's written history—except for what's in the book. In this film, we look at a similar but unmarked future, perhaps one less distant than Lem's 3140s. Amid the rubble of an uncertain setting, the narrated soundtrack reads from the last surviving parts of some bound pages, perhaps a reporter's notebook, a dream diary, or a book manuscript."
+  }
+ },
+ {
+  "work_id": "w_R4FWY8PETBTD",
+  "campo": "xref.tmdb",
+  "valor": 1504896,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1504896"
+  }
+ },
+ {
+  "work_id": "w_R4FWY8PETBTD",
+  "campo": "xref.letterboxd",
+  "valor": "memoirs-found-in-a-bathtub",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "memoirs-found-in-a-bathtub"
+  }
+ },
+ {
+  "work_id": "w_R4FWY8PETBTD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/52agtC0zM0ndKGGnBO4NpRjg6mF.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/52agtC0zM0ndKGGnBO4NpRjg6mF.jpg"
+  }
  }
 ]

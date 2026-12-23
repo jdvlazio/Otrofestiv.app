@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "directores",
+  "valor": [
+   "Gabriela Mureb"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Gabriela Mureb"
+  }
+ },
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "BR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alemania, Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "sinopsis.es",
+  "valor": "La película sigue una jornada de trabajo en el centro de reciclaje y desguace de BMW en Múnich, y documenta paso a paso la etapa final del desmontaje de un automóvil.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "La película sigue una jornada de trabajo en el centro de reciclaje y desguace de BMW en Múnich, y documenta paso a paso la etapa final del desmontaje de un automóvil."
+  }
+ },
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "sinopsis.en",
+  "valor": "The film follows a day's work at the BMW Recycling and Dismantling Center in Munich, documenting step-by-step the final stage of a car's dismantling process.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The film follows a day's work at the BMW Recycling and Dismantling Center in Munich, documenting step-by-step the final stage of a car's dismantling process."
+  }
+ },
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "xref.tmdb",
+  "valor": 1620642,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1620642"
+  }
+ },
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "xref.letterboxd",
+  "valor": "crash-2026-1",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "crash-2026-1"
+  }
+ },
+ {
+  "work_id": "w_R4FCAAS67P71",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xt9Dfhbzwxuo2MQvsRox9Ca2IsN.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/xt9Dfhbzwxuo2MQvsRox9Ca2IsN.jpg"
+  }
+ }
+]
