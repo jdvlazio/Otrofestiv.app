@@ -23,6 +23,21 @@ export function normTitle(t){
     .replace(/[“”«»]/g,'"');  // comillas dobles tipográficas → "
 }
 
+// Quién dirige y de qué año, para el encabezado de la ficha. Un programa no tiene
+// director ni año propios: los de sus obras. Uno o dos nombres se escriben; con más,
+// la lista de obras que va debajo ya los trae. El año, solo si todas coinciden. Los
+// que el programa todavía traiga son reserva para cuando ninguna obra tenga el dato.
+export function creditoDe(f){
+  const obras=f.film_list?.length?f.film_list:[f];
+  const unicos=k=>[...new Set(obras.map(o=>String(o[k]||'').trim()))];
+  const dirs=unicos('director'), anios=unicos('year');
+  const hay=l=>l.some(Boolean);
+  return {
+    director: !hay(dirs)?(f.director||''):dirs.length<=2&&dirs.every(Boolean)?dirs.join(', '):'',
+    year: !hay(anios)?String(f.year||''):anios.length===1?anios[0]:'',
+  };
+}
+
 // validateFilm — VALIDACIÓN DE DATOS (pura · sin side-effects · sin imports del
 // bridge). Valida un film YA exploded (flat) contra dayKeys + venues del festival,
 // recibidos como PARÁMETROS (no lee globalThis) → testeable en aislamiento.
