@@ -18,8 +18,13 @@ import { _tactoEstrellas } from './estrellas.js';
 import { report } from '../telemetry.js';
 
 // Lo que dura cada pantalla (ms). Las que piden algo no avanzan solas.
-const DURA={portada:3200, obras:5200, actividades:3600, festivales:6000, festival:6000, dia:4800, mejores:6000};
-let raiz=null, r=null, pantallas=[], ix=0, imagen=null, imagenFests=null, notas=null, obrasNota=[], items=[], festB=null, suscripcion=null, turno=0;
+const DURA={portada:2800, obras:5000, actividades:3600, festivales:6000, festival:6000, dia:4800, mejores:6000};
+// Mientras se cuenta el año se muestra el recorrido completo; al saber cuál es, se ajusta.
+const COMPLETO=['portada','obras','festivales','dia','mejores','compartir'];
+// Las obras caen una por una, y con muchas la pantalla dura más: queda tiempo para mirarlas todas.
+const _pasoObras=n=>Math.min(110,4500/n);
+const _dura=p=>p==='obras'?Math.round(_pasoObras(r.n)*r.n+DURA.obras):DURA[p];
+let raiz=null, r=null, pantallas=[], ix=0, imagen=null, imagenFests=null, notas=null, obrasNota=[], items=[], festB=null, suscripcion=null, turno=0, portadaVista=false;
 
 const _quieto=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const _afs=obs=>obs.map(o=>D.aficheDe(o.fest||(r.dia&&r.dia.id),o));
@@ -40,16 +45,25 @@ export async function abrirRecapAnual(){
 
 async function _empezar(){
   const mio=++turno, desde=Date.now();
-  pantallas=['portada']; ix=0; r=null;
-  _pintar(true);
-  try{ r=await D.cargarAnio(); }
+  pantallas=COMPLETO; ix=0; r=null; portadaVista=false;
+  _pintar();
+  let anio;
+  try{ anio=await D.cargarAnio(); }
   catch(e){ if(mio===turno&&raiz){ report(e,'recapAnual:cargar'); _cerrar(); showToast(t('toast_conexion'),'err'); } return; }
+  if(mio!==turno||!raiz) return;
+  r=anio; _rearmar();
+  if(pantallas.length&&!_quieto()){
+    // la línea de la portada ya va corriendo: sigue donde iba, y al llenarse pasa sola
+    const barras=_q('.ra-barras'); barras.classList.remove('espera');
+    while(barras.children.length>pantallas.length) barras.lastChild.remove();
+    _q('.ra-sig').hidden=false;
+    if(portadaVista) _ir(1);
+    return;
+  }
   // la portada se alcanza a leer aunque los datos lleguen enseguida
   await new Promise(s=>setTimeout(s,Math.max(0,1800-(Date.now()-desde))));
-  if(mio!==turno||!raiz) return;
-  _rearmar();
-  if(!pantallas.length){ _elegir(); return; }
-  _ir(1);
+  if(mio!==turno||!raiz||ix) return;
+  if(pantallas.length) _ir(1); else _elegir();
 }
 function _rearmar(){ pantallas=pantallasDe(r); imagen=pantallas.length?_prepararImagen():null;
   imagenFests=pantallas.some(_esFests)?_aBlob(dibujarFestivales({uno:r.festivales.length===1?r.festivales[0].nombre:'', cifra:_cifraFests(), partes:V.totalDe(r), arts:_arts()})):null; }
@@ -77,14 +91,14 @@ function _ir(n){
   }
   _pintar();
 }
-function _pintar(espera){
+function _pintar(){
   const p=pantallas[ix];
   const html={portada:V.portada, obras:()=>V.obras(r,_afs(r.obras)), actividades:()=>V.actividades(r), festivales:()=>V.festivales(r,_arts()),
     festival:()=>V.festival(r,_arts()), dia:()=>V.dia(r,_fecha(r.dia.fecha),_afs(r.dia.obras.map(o=>({...o,fest:r.dia.id}))).slice(0,12)),
     mejores:()=>V.mejores(r,_afs(r.mejores)), calificar:()=>V.calificar(obrasNota,_afs(obrasNota),notas,state), compartir:V.compartir}[p]();
   _poner(p,html);
-  const solo=!!DURA[p]&&!_quieto()&&!espera&&ix<pantallas.length-1;
-  _q('.ra-barras').innerHTML=(espera?[p]:pantallas).map((_,i)=>`<i class="${i<ix?'hecha':i===ix?(solo?'corre':espera?'':'hecha'):''}"${i===ix?` style="--dura:${DURA[p]||0}ms"`:''}></i>`).join('');
+  const solo=!!DURA[p]&&!_quieto()&&ix<pantallas.length-1;
+  _q('.ra-barras').innerHTML=pantallas.map((_,i)=>`<i class="${i<ix?'hecha':i===ix?(solo?'corre':'hecha'):''}"${i===ix?` style="--dura:${solo?_dura(p):0}ms"`:''}></i>`).join('');
   if(p==='obras') _mosaico();
   if(_esFests(p)){ _acomodar(); _alistar(imagenFests); }
   if(p==='calificar') raiz.querySelectorAll('.ra-estrellas').forEach(z=>_tactoEstrellas(z.querySelector('input'),z.querySelector('.ra-estrellas-fila')));
@@ -101,7 +115,7 @@ function _poner(nombre,html){
 }
 // Cada afiche que cae suma uno a la cifra. Quieto, la cifra ya está completa.
 function _mosaico(){
-  const m=_q('.ra-mosaico'), n=r.n, paso=Math.min(110,2200/n);
+  const m=_q('.ra-mosaico'), n=r.n, paso=_pasoObras(n);
   if(m){
     const alto=raiz.clientHeight-m.offsetTop;
     m.style.setProperty('--cols',V.columnasDe(n,raiz.clientWidth,alto));
@@ -224,7 +238,7 @@ function _escuchar(){
     if(e.clientX<raiz.clientWidth/3) _ir(ix-1); else if(DURA[pantallas[ix]]) _ir(ix+1);
   });
   raiz.addEventListener('pointercancel',()=>raiz.classList.remove('pausa'));
-  raiz.addEventListener('animationend',e=>{ if(e.animationName==='raBarra'&&recorrido()) _ir(ix+1); });
+  raiz.addEventListener('animationend',e=>{ if(e.animationName!=='raBarra') return; if(recorrido()) _ir(ix+1); else if(!r){ portadaVista=true; _q('.ra-barras').classList.add('espera'); } });
   raiz.addEventListener('keydown',e=>{
     if(e.key==='Tab'){ _foco(e); return; }
     if(!recorrido()||e.target.tagName==='INPUT') return;

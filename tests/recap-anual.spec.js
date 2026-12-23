@@ -279,3 +279,51 @@ test('RA9 — «Entrar» abre la cuenta encima, y atrás cierra de a una capa', 
   await page.keyboard.press('Escape');
   await expect(page.locator('#recap-anual')).toHaveCount(0);
 });
+
+// El nombre del festival no comparte renglón con la fecha: se leía cortado.
+for (const id of ['jardin2026', 'festicineantioquia2026']) test(`RA13 — el día más largo: la fecha en un renglón y ${id} entero debajo`, async ({ page }) => {
+  const todas = obras(id, 40), dia = todas.map((f) => f.day).find((d, _, a) => a.filter((x) => x === d).length >= 2);
+  const o = todas.filter((f) => f.day === dia).slice(0, 4);
+  await page.setViewportSize({ width: 360, height: 640 });
+  await abrir(page, { [`${id}_watched`]: o.map((f) => f.title), [`${id}_wmeta`]: meta(o) });
+  for (let i = 0; i < 6 && await page.locator('#recap-anual').getAttribute('data-p') !== 'dia'; i++) { await page.waitForTimeout(400); await page.mouse.click(300, 300); }
+  await en(page, 'dia');
+  const m = await page.locator('.ra-sub').evaluate((e) => {
+    const r = document.createRange(); r.selectNodeContents(e.lastChild);
+    return { fecha: e.querySelector('b').getClientRects().length, abajo: r.getBoundingClientRect().top >= e.querySelector('b').getBoundingClientRect().bottom - 4, renglones: r.getClientRects().length, sobra: e.scrollWidth - e.clientWidth };
+  });
+  expect(m).toEqual({ fecha: 1, abajo: true, renglones: 1, sobra: 0 });
+  if (process.env.CAPS) { await page.setViewportSize({ width: 390, height: 844 }); await page.waitForTimeout(900); await page.screenshot({ path: `${process.env.CAPS}/dia-${id}.png` }); }
+});
+
+// La primera pantalla se entiende como parte de un recorrido: la línea corre desde el
+// primer instante, aunque los catálogos tarden, y no pasa hasta tenerlos.
+test('RA16 — la portada muestra el recorrido desde el arranque y espera a los datos', async ({ page }) => {
+  let soltar; const listo = new Promise((s) => { soltar = s; });
+  await abrir(page, dosFestivales().datos, { entrar: false });
+  await page.route(/tiff-2026/, async (r) => { await listo; await r.continue(); });
+  await page.locator('#splash-recap').click();
+  await expect(page.locator('.ra-barras i')).toHaveCount(6);
+  await expect(page.locator('.ra-barras i').first()).toHaveClass('corre');
+  await expect(page.locator('.ra-barras')).toHaveClass(/espera/, { timeout: 5000 });
+  await expect(page.locator('#recap-anual')).toHaveAttribute('data-p', 'portada');
+  soltar();
+  await en(page, 'obras');
+  await expect(page.locator('.ra-barras')).not.toHaveClass(/espera/);
+});
+
+test('RA17 — con muchas obras la pantalla dura más', async ({ page }) => {
+  const dura = async (n) => {
+    const o = obras('tribeca2026', n);
+    await page.evaluate(([w, m]) => { localStorage.setItem('tribeca2026_watched', w); localStorage.setItem('tribeca2026_wmeta', m); },
+      [JSON.stringify(o.map((f) => f.title)), JSON.stringify(meta(o))]);
+    await page.reload(); await page.waitForSelector('html[data-app-ready="1"]', { state: 'attached' });
+    await page.locator('#splash-recap').click(); await en(page, 'obras');
+    if (process.env.CAPS && n > 9) { await page.mouse.move(200, 300); await page.waitForTimeout(6000); await page.screenshot({ path: `${process.env.CAPS}/muchas.png` }); }
+    return page.locator('.ra-barras .corre').evaluate((e) => parseInt(e.style.getPropertyValue('--dura'), 10));
+  };
+  await abrir(page, {}, { entrar: false });
+  const pocas = await dura(3), muchas = await dura(60);
+  expect(pocas).toBeLessThan(6000);
+  expect(muchas).toBeGreaterThan(9000);
+});

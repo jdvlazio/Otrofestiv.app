@@ -82,7 +82,7 @@ export function festival(r,arts){
   if(f.sedes) p.push(u(f.sedes,'recap_u_sede','recap_u_sedes'));
   return _festivales(_h1(t('ra_tu_festival_fue'),_nombre(f.nombre)+'.',_largo(f.nombre)),p,arts);
 }
-export const dia=(r,fecha,afs)=>_h1(t('ra_dia_1'),t('ra_dia_2'))+_sub(`<b>${fecha}</b> · ${escXML(r.dia.nombre)}`)+_sueltos(afs);
+export const dia=(r,fecha,afs)=>_h1(t('ra_dia_1'),t('ra_dia_2'))+_sub(`<b>${fecha}</b><br>${_nombre(r.dia.nombre)}`)+_sueltos(afs);
 
 export function mejores(r,afs){
   return `<div class="ra-una">${_h1(t('ra_mejores_1'),t('ra_mejores_2'))}</div><ol class="ra-top">${r.mejores.map((o,i)=>
