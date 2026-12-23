@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "directores",
+  "valor": [
+   "Kate Levy"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Kate Levy"
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "sinopsis.es",
+  "valor": "A principios del verano de 2025, cuando los funcionarios del ICE comenzaron a detener a solicitantes de asilo durante sus audiencias, una red improvisada de neoyorquinos empezó a acudir a los juzgados kafkianos para presenciar los hechos y brindar apoyo. A través de las reflexiones de los observadores judiciales y de impactantes imágenes de la ciudad, Notes on Courtwatch explora la disonancia entre la vida cotidiana y la violencia, en gran parte oculta, que se vive dentro de los tribunales de inmigración. La película aborda el poder y las limitaciones de los lazos que se forjan en espacios hostiles, y ofrece una visión de las formas en que las personas apoyan a sus vecinos en un panorama político cada vez más represivo.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "A principios del verano de 2025, cuando los funcionarios del ICE comenzaron a detener a solicitantes de asilo durante sus audiencias, una red improvisada de neoyorquinos empezó a acudir a los juzgados kafkianos para presenciar los hechos y brindar apoyo. A través de las reflexiones de los observadores judiciales y de impactantes imágenes de la ciudad, Notes on Courtwatch explora la disonancia entre la vida cotidiana y la violencia, en gran parte oculta, que se vive dentro de los tribunales de inmigración. La película aborda el poder y las limitaciones de los lazos que se forjan en espacios hostiles, y ofrece una visión de las formas en que las personas apoyan a sus vecinos en un panorama político cada vez más represivo."
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "sinopsis.en",
+  "valor": "In early summer of 2025, when Immigration and Customs Enforcement (ICE) officials began detaining migrants at their asylum hearings, an ad-hoc network of New Yorkers began showing up to the Kafkaesque court houses. They came to bear witness, share information and express solidarity with immigrants, by accompanying them into their hearings. Through the testimonies and ruminations of courtwatchers, the film asks: What does it mean to witness atrocity? Can the act alone be a form of resistance? What are the psychological impacts of one's inability to help, and the isolation one feels when they witness something most others do not? How do people support their neighbors in an increasingly repressive political landscape?",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "In early summer of 2025, when Immigration and Customs Enforcement (ICE) officials began detaining migrants at their asylum hearings, an ad-hoc network of New Yorkers began showing up to the Kafkaesque court houses. They came to bear witness, share information and express solidarity with immigrants, by accompanying them into their hearings. Through the testimonies and ruminations of courtwatchers, the film asks: What does it mean to witness atrocity? Can the act alone be a form of resistance? What are the psychological impacts of one's inability to help, and the isolation one feels when they witness something most others do not? How do people support their neighbors in an increasingly repressive political landscape?"
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "xref.tmdb",
+  "valor": 1689779,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1689779"
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "xref.letterboxd",
+  "valor": "notes-on-courtwatch",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "notes-on-courtwatch"
+  }
+ },
+ {
+  "work_id": "w_96QQ6AATPEPM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/notes-on-courtwatch.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/cinetoro-2026/notes-on-courtwatch.jpg"
+  }
+ }
+]

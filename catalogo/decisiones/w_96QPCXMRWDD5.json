@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_96QPCXMRWDD5",
+  "campo": "directores",
+  "valor": [
+   "Daniel Cortés Ramírez"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Daniel Cortés Ramírez"
+  }
+ },
+ {
+  "work_id": "w_96QPCXMRWDD5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_96QPCXMRWDD5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_96QPCXMRWDD5",
+  "campo": "sinopsis.es",
+  "valor": "Jonás, el antiprofeta, huye una vez más del dios que lo humilló. Se embarca en un barco con destino a Tarsis y, en medio del vasto mar, un eco lejano pero familiar lo llama. Su cuerpo tiembla por el trauma, pero un abrazo profundo lo envuelve y lo sostiene cerca. Esta película utiliza material filmado en Lomokino de 35 mm para imaginar un destino alternativo para la violencia de los agresores.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Jonás, el antiprofeta, huye una vez más del dios que lo humilló. Se embarca en un barco con destino a Tarsis y, en medio del vasto mar, un eco lejano pero familiar lo llama. Su cuerpo tiembla por el trauma, pero un abrazo profundo lo envuelve y lo sostiene cerca. Esta película utiliza material filmado en Lomokino de 35 mm para imaginar un destino alternativo para la violencia de los agresores."
+  }
+ }
+]

@@ -123,5 +123,20 @@
    "ficpa-2026": "en-su-sombra-fertil",
    "siembrafest-2026": "en-su-sombra-fertil"
   }
+ },
+ {
+  "work_id": "w_R4J8Q0CCTKZ3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental",
+   "siembrafest-2026": "Documental"
+  }
  }
 ]

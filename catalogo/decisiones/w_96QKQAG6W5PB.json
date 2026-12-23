@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_96QKQAG6W5PB",
+  "campo": "directores",
+  "valor": [
+   "Florian Schönerstedt"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Florian Schönerstedt"
+  }
+ },
+ {
+  "work_id": "w_96QKQAG6W5PB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_96QKQAG6W5PB",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Francia"
+  }
+ }
+]

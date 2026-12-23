@@ -3,8 +3,7 @@
  "titulo_original": "Traducir lo propio (o el síntoma de recordar)",
  "anio": 2025,
  "paises": [
-  "AR",
-  "CO"
+  "AR"
  ],
  "directores": [
   "Nicolás Onischuk"
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/cinetoro-2026/traducir-lo-propio-o-el-sintoma-de-recordar.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1462028,

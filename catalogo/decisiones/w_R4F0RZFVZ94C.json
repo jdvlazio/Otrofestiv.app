@@ -66,5 +66,88 @@
     "quien": "segunda lectura (sellos)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4F0RZFVZ94C",
+  "campo": "directores",
+  "valor": [
+   "Luciana Decker"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Luciana Decker",
+   "cinetoro-2026": "Luciana Decker"
+  }
+ },
+ {
+  "work_id": "w_R4F0RZFVZ94C",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025",
+   "cinetoro-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4F0RZFVZ94C",
+  "campo": "paises",
+  "valor": [
+   "BO"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bolivia",
+   "cinetoro-2026": "Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4F0RZFVZ94C",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4F0RZFVZ94C",
+  "campo": "xref.tmdb",
+  "valor": 1419775,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1419775",
+   "cinetoro-2026": "1419775"
+  }
+ },
+ {
+  "work_id": "w_R4F0RZFVZ94C",
+  "campo": "xref.letterboxd",
+  "valor": "language-of-the-entrails",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "language-of-the-entrails",
+   "cinetoro-2026": "language-of-the-entrails"
+  }
  }
 ]

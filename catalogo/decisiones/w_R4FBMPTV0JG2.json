@@ -76,5 +76,71 @@
    "ficci-65": 2026,
    "jardin-2026": 2026
   }
+ },
+ {
+  "work_id": "w_R4FBMPTV0JG2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia",
+   "cinemancia-2026": "Colombia",
+   "cinetoro-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FBMPTV0JG2",
+  "campo": "sinopsis.en",
+  "valor": "In a strange, dark place, a colourful group of young people project their future.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "In a strange, dark place, a colourful group of young people project their future.",
+   "cinemancia-2026": "In a strange, dark place, a colourful group of young people project their future.",
+   "cinetoro-2026": "In a strange, dark place, a colourful group of young people project their future.",
+   "ficci-65": "In a strange, dark place, a colourful group of young people project their future.",
+   "jardin-2026": "In a strange, dark place, a colourful group of young people project their future."
+  }
+ },
+ {
+  "work_id": "w_R4FBMPTV0JG2",
+  "campo": "xref.tmdb",
+  "valor": 1603950,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1603950",
+   "cinemancia-2026": "1603950",
+   "cinetoro-2026": "1603950",
+   "ficci-65": "1603950",
+   "jardin-2026": "1603950"
+  }
+ },
+ {
+  "work_id": "w_R4FBMPTV0JG2",
+  "campo": "xref.letterboxd",
+  "valor": "a-brighter-future",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "a-brighter-future",
+   "cinemancia-2026": "a-brighter-future",
+   "cinetoro-2026": "a-brighter-future",
+   "ficci-65": "a-brighter-future",
+   "jardin-2026": "a-brighter-future"
+  }
  }
 ]

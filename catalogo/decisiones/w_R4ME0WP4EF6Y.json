@@ -29,5 +29,88 @@
    "cinetoro-2026": "Colombia",
    "midbo-2026": "Francia"
   }
+ },
+ {
+  "work_id": "w_R4ME0WP4EF6Y",
+  "campo": "directores",
+  "valor": [
+   "Guillermo Quintero"
+  ],
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Guillermo Quintero",
+   "midbo-2026": "Guillermo Quintero"
+  }
+ },
+ {
+  "work_id": "w_R4ME0WP4EF6Y",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026",
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4ME0WP4EF6Y",
+  "campo": "sinopsis.en",
+  "valor": "Marseille, 2135. Following the disappearance of most terrestrial ecosystems, the Boyuna corporation offers survivors an escape into a world where they can relive dreams of the past alongside extinct animals.",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Marseille, 2135. Following the disappearance of most terrestrial ecosystems, the Boyuna corporation offers survivors an escape into a world where they can relive dreams of the past alongside extinct animals.",
+   "midbo-2026": "Marseille, 2135. Following the disappearance of most terrestrial ecosystems, the Boyuna corporation offers survivors an escape into a world where they can relive dreams of the past alongside extinct animals."
+  }
+ },
+ {
+  "work_id": "w_R4ME0WP4EF6Y",
+  "campo": "xref.tmdb",
+  "valor": 1711419,
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1711419",
+   "midbo-2026": "1711419"
+  }
+ },
+ {
+  "work_id": "w_R4ME0WP4EF6Y",
+  "campo": "xref.letterboxd",
+  "valor": "boyuna",
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "boyuna",
+   "midbo-2026": "boyuna"
+  }
+ },
+ {
+  "work_id": "w_R4ME0WP4EF6Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/boyuna.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cinetoro-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "/assets/midbo-2026/boyuna.jpg",
+   "midbo-2026": "/assets/midbo-2026/boyuna.jpg"
+  }
  }
 ]
