@@ -18,5 +18,73 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/as-muitas-mortes-de-antonio-parreiras/"
+ },
+ {
+  "work_id": "w_R4EVBC98MK78",
+  "campo": "directores",
+  "valor": [
+   "Lucas Parente"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Lucas Parente"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC98MK78",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC98MK78",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC98MK78",
+  "campo": "sinopsis.es",
+  "valor": "Inspirada en la vida y obra del pintor Antonio Parreiras (1860-1937). Su observación de la luz tropical revela una modernidad radicalmente antieuropea. Un viaje por esos bosques tupidos, devoradores.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Inspirada en la vida y obra del pintor Antonio Parreiras (1860-1937). Su observación de la luz tropical revela una modernidad radicalmente antieuropea. Un viaje por esos bosques tupidos, devoradores."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC98MK78",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xm2Djqa6Sx6RA2Lz2vimFTH4bdd.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/xm2Djqa6Sx6RA2Lz2vimFTH4bdd.jpg"
+  }
  }
 ]

@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "directores",
+  "valor": [
+   "Felipe López Gómez"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Felipe López Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/cz9TcrxtfOhh1r49RefuMSP6N0P.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/cz9TcrxtfOhh1r49RefuMSP6N0P.jpg"
+  }
+ }
+]

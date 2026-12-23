@@ -15,5 +15,57 @@
   "vistas": [
    "https://cinemanciafestival.com/wp-content/uploads/2025/08/Copia-de-OVdR-5.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4EVBCFNBZXE",
+  "campo": "directores",
+  "valor": [
+   "Manoel de Oliveira"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Manoel de Oliveira"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCFNBZXE",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2014"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCFNBZXE",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCFNBZXE",
+  "campo": "sinopsis.es",
+  "valor": "Una zambullida libre en la Historia tal como la conocemos, como un sedimento fértil en la memoria de Manoel de Oliveira. En un banco de parque del siglo XXI, Oliveira une a Don Quijote con el poeta Luís Vaz de Camões y los novelistas Teixeira de Pascoaes y Camilo Castelo Branco.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Una zambullida libre en la Historia tal como la conocemos, como un sedimento fértil en la memoria de Manoel de Oliveira. En un banco de parque del siglo XXI, Oliveira une a Don Quijote con el poeta Luís Vaz de Camões y los novelistas Teixeira de Pascoaes y Camilo Castelo Branco."
+  }
  }
 ]

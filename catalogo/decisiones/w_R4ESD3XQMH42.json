@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "directores",
+  "valor": [
+   "Ted Fendt"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ted Fendt"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "sinopsis.es",
+  "valor": "Un grupo de jóvenes intelectuales se reúne en rondas de debate académico sobre Dante, teología y lingüística. Cal guía las conversaciones, que van de la Historia a las preocupaciones más personales e inmediatas.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Un grupo de jóvenes intelectuales se reúne en rondas de debate académico sobre Dante, teología y lingüística. Cal guía las conversaciones, que van de la Historia a las preocupaciones más personales e inmediatas."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "sinopsis.en",
+  "valor": "Young intellectuals gather for rounds of academic debate on Dante, theology, and linguistics. Cal steers the conversations, which drift from history toward the more immediate and personal.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Young intellectuals gather for rounds of academic debate on Dante, theology, and linguistics. Cal steers the conversations, which drift from history toward the more immediate and personal."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yFmzDJ1cqK2gnXVq44W0ji83SXq.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/yFmzDJ1cqK2gnXVq44W0ji83SXq.jpg"
+  }
+ }
+]

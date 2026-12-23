@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4ET8EKZY9K7",
+  "campo": "directores",
+  "valor": [
+   "Matthew Rankin"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Matthew Rankin"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EKZY9K7",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EKZY9K7",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4ET8EKZY9K7",
+  "campo": "sinopsis.es",
+  "valor": "Ken tiene una idea para una banca especial.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ken tiene una idea para una banca especial."
+  }
+ },
+ {
+  "work_id": "w_R4ET8EKZY9K7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/MRM-1024x576.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/MRM-1024x576.jpg"
+  }
+ }
+]

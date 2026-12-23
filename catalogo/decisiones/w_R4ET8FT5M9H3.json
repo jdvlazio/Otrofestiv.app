@@ -1,0 +1,46 @@
+[
+ {
+  "work_id": "w_R4ET8FT5M9H3",
+  "campo": "directores",
+  "valor": [
+   "Cristian Hidalgo"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Cristian Hidalgo"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FT5M9H3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FT5M9H3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/s8IOjzrStU5IQwfPAYMsw0b2sPW.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/s8IOjzrStU5IQwfPAYMsw0b2sPW.jpg"
+  }
+ }
+]

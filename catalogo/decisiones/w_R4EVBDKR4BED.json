@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "directores",
+  "valor": [
+   "Maria Inês Gonçalves"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Maria Inês Gonçalves"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "sinopsis.es",
+  "valor": "La película reinterpreta la historia de la infanta Beatriz de Portugal, de la época medieval, a través de la fabulación y la imaginación infantil. Filmada íntegramente en el Monasterio de Sancti Spiritus de Toro, lugar que antaño habitó Beatriz y donde se encuentra su tumba.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "La película reinterpreta la historia de la infanta Beatriz de Portugal, de la época medieval, a través de la fabulación y la imaginación infantil. Filmada íntegramente en el Monasterio de Sancti Spiritus de Toro, lugar que antaño habitó Beatriz y donde se encuentra su tumba."
+  }
+ },
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/4aIz3rwmgzZrXr5mDtFUIrY4ZHo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/4aIz3rwmgzZrXr5mDtFUIrY4ZHo.jpg"
+  }
+ }
+]

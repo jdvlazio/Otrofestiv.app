@@ -18,5 +18,85 @@
   "fecha": "2026-12-23",
   "quien": "Claude (encargo de Juan, 23 dic 2026)",
   "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBDCQ8R6A",
+  "campo": "directores",
+  "valor": [
+   "Ute Aurand"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ute Aurand"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDCQ8R6A",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDCQ8R6A",
+  "campo": "sinopsis.es",
+  "valor": "Película filmada por Ute Aurand años antes de la muerte de sus padres, donde reflexiona sobre la gradual desaparición del mundo de su infancia a través de planos que, como destellos, despiden unos escenarios y personas que pasarán a formar parte del efímero soporte que es su memoria.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Película filmada por Ute Aurand años antes de la muerte de sus padres, donde reflexiona sobre la gradual desaparición del mundo de su infancia a través de planos que, como destellos, despiden unos escenarios y personas que pasarán a formar parte del efímero soporte que es su memoria."
+  }
+ },
+ {
+  "work_id": "w_R4EVBDCQ8R6A",
+  "campo": "xref.tmdb",
+  "valor": 487692,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "487692"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDCQ8R6A",
+  "campo": "xref.letterboxd",
+  "valor": "hanging-upside-down-in-the-branches",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "hanging-upside-down-in-the-branches"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDCQ8R6A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Fotograma-clave-Kopfueber-1024x693.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Fotograma-clave-Kopfueber-1024x693.jpg"
+  }
  }
 ]

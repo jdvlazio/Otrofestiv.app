@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "directores",
+  "valor": [
+   "Yennifer Uribe"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Yennifer Uribe"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "sinopsis.es",
+  "valor": "Sandra es la nueva guardia de seguridad en un centro comercial. En su primer día de trabajo se cruza con un conductor de bus, con quien vive un romance. Sandra confronta su vida íntima y emprende un camino de libertad a través de su propia experiencia de deseo.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Sandra es la nueva guardia de seguridad en un centro comercial. En su primer día de trabajo se cruza con un conductor de bus, con quien vive un romance. Sandra confronta su vida íntima y emprende un camino de libertad a través de su propia experiencia de deseo."
+  }
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "sinopsis.en",
+  "valor": "Sandra is the new security guard at a shopping mall. On her first day, she crosses paths with a bus driver, with whom she has a brief romance. Sandra confronts her intimate life and embarks on a path of freedom through her own experience of desire.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Sandra is the new security guard at a shopping mall. On her first day, she crosses paths with a bus driver, with whom she has a brief romance. Sandra confronts her intimate life and embarks on a path of freedom through her own experience of desire."
+  }
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Afiche.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Afiche.jpg"
+  }
+ }
+]

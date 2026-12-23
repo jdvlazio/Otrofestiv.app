@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "directores",
+  "valor": [
+   "Pablo García Canga"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Pablo García Canga"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "España"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "sinopsis.es",
+  "valor": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, inventadas y una vieja historia japonesa que circula de boca en boca como una corriente subterránea.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, inventadas y una vieja historia japonesa que circula de boca en boca como una corriente subterránea."
+  }
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "sinopsis.en",
+  "valor": "One night in Madrid. Five conversations between nine people — personal stories, invented stories, and an old Japanese story that passes from mouth to mouth like an underground current.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "One night in Madrid. Five conversations between nine people — personal stories, invented stories, and an old Japanese story that passes from mouth to mouth like an underground current."
+  }
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tpF01r8LN8XYR05nv4jradPTFdZ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/tpF01r8LN8XYR05nv4jradPTFdZ.jpg"
+  }
+ }
+]

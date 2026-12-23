@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4EVBC9SX1QT",
+  "campo": "directores",
+  "valor": [
+   "Tomás Alzamora Muñoz"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Tomás Alzamora Muñoz"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC9SX1QT",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC9SX1QT",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC9SX1QT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC9SX1QT",
+  "campo": "sinopsis.es",
+  "valor": "Tras la injusticia de haber sido arrebatados del premio a la mejor longaniza de Chile, un movimiento social espontáneo surge en el pequeño pueblo de San Carlos, buscando obtener la preciada denominación de origen y recuperar la dignidad de un pueblo.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Tras la injusticia de haber sido arrebatados del premio a la mejor longaniza de Chile, un movimiento social espontáneo surge en el pequeño pueblo de San Carlos, buscando obtener la preciada denominación de origen y recuperar la dignidad de un pueblo."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC9SX1QT",
+  "campo": "sinopsis.en",
+  "valor": "Following the injustice of being robbed of the prize for best longaniza sausage in Chile, a spontaneous social movement rises in the small town of San Carlos, seeking to obtain the coveted designation of origin and restore the dignity of a people.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Following the injustice of being robbed of the prize for best longaniza sausage in Chile, a spontaneous social movement rises in the small town of San Carlos, seeking to obtain the coveted designation of origin and restore the dignity of a people."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC9SX1QT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9f4wnYhxt23sdfN8Sm2r0uv5Gvq.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/9f4wnYhxt23sdfN8Sm2r0uv5Gvq.jpg"
+  }
+ }
+]

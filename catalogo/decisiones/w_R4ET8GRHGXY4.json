@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ET8GRHGXY4",
+  "campo": "directores",
+  "valor": [
+   "Oscar Ruiz Navia"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Oscar Ruiz Navia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GRHGXY4",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GRHGXY4",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GRHGXY4",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GRHGXY4",
+  "campo": "sinopsis.es",
+  "valor": "En La Barra, costa pacífica colombiana, el líder afrodescendiente Cerebro se enfrenta a un terrateniente que quiere construir un hotel en la playa. Un forastero de paso queda atrapado en la resistencia del pueblo.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "En La Barra, costa pacífica colombiana, el líder afrodescendiente Cerebro se enfrenta a un terrateniente que quiere construir un hotel en la playa. Un forastero de paso queda atrapado en la resistencia del pueblo."
+  }
+ },
+ {
+  "work_id": "w_R4ET8GRHGXY4",
+  "campo": "sinopsis.en",
+  "valor": "In La Barra on Colombia's Pacific coast, Afro-descendant leader Cerebro faces a landowner planning a beach hotel. A passing stranger gets caught in the community's fight to remain.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "In La Barra on Colombia's Pacific coast, Afro-descendant leader Cerebro faces a landowner planning a beach hotel. A passing stranger gets caught in the community's fight to remain."
+  }
+ },
+ {
+  "work_id": "w_R4ET8GRHGXY4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/iWpikcHcJ3OZA5u38BqPwR3LNoo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/iWpikcHcJ3OZA5u38BqPwR3LNoo.jpg"
+  }
+ }
+]

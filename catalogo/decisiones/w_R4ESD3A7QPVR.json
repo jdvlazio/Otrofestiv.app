@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ESD3A7QPVR",
+  "campo": "directores",
+  "valor": [
+   "Shinsuke Ogawa"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Shinsuke Ogawa"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3A7QPVR",
+  "campo": "anio",
+  "valor": 1968,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1968"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3A7QPVR",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3A7QPVR",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3A7QPVR",
+  "campo": "sinopsis.es",
+  "valor": "En el pueblo de Heta, campesinos y estudiantes combaten a la policía antidisturbios enviada a proteger los trabajos del aeropuerto. La película registra el conflicto con una estética estridente y combativa.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "En el pueblo de Heta, campesinos y estudiantes combaten a la policía antidisturbios enviada a proteger los trabajos del aeropuerto. La película registra el conflicto con una estética estridente y combativa."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3A7QPVR",
+  "campo": "sinopsis.en",
+  "valor": "In the village of Heta, farmers and students clash with riot police sent to protect airport surveyors. The film captures the conflict with a confrontational aesthetic that matches the fight it documents.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "In the village of Heta, farmers and students clash with riot police sent to protect airport surveyors. The film captures the conflict with a confrontational aesthetic that matches the fight it documents."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3A7QPVR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/woiyk7YKeN6Oqcm6e2DZDcu15H9.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/woiyk7YKeN6Oqcm6e2DZDcu15H9.jpg"
+  }
+ }
+]

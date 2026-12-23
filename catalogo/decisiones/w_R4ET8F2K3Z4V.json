@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "directores",
+  "valor": [
+   "Dominique Baumard"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Dominique Baumard"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "anio",
+  "valor": 1987,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1987"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "sinopsis.es",
+  "valor": "Dos actores preparan un espectáculo a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en cada fase del trabajo con la constancia de un río que arrastra lo que toca.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Dos actores preparan un espectáculo a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en cada fase del trabajo con la constancia de un río que arrastra lo que toca."
+  }
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "sinopsis.en",
+  "valor": "Two actors prepare a performance from texts by French playwright Antoine Vitez. The camera follows every phase of their work with the quiet persistence of a current that carries everything it touches.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Two actors prepare a performance from texts by French playwright Antoine Vitez. The camera follows every phase of their work with the quiet persistence of a current that carries everything it touches."
+  }
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Paroles_Images_Vitez.png",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Paroles_Images_Vitez.png"
+  }
+ }
+]

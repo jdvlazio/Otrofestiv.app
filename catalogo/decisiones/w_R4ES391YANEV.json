@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4ES391YANEV",
+  "campo": "directores",
+  "valor": [
+   "Luciana Decker Orozco"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Luciana Decker Orozco"
+  }
+ },
+ {
+  "work_id": "w_R4ES391YANEV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ES391YANEV",
+  "campo": "paises",
+  "valor": [
+   "BO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4ES391YANEV",
+  "campo": "sinopsis.es",
+  "valor": "Un viaje al inframundo comienza en nuestras propias entrañas, moldeadas por migajas ablandadas con saliva de madres. Esta película explora el devenir de diferentes tiempos, desde el ritmo íntimo de la digestión hasta la vastedad de las eras geológicas.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Un viaje al inframundo comienza en nuestras propias entrañas, moldeadas por migajas ablandadas con saliva de madres. Esta película explora el devenir de diferentes tiempos, desde el ritmo íntimo de la digestión hasta la vastedad de las eras geológicas."
+  }
+ },
+ {
+  "work_id": "w_R4ES391YANEV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/31611160-41b1-424b-a6ce-8721a8675e39.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/31611160-41b1-424b-a6ce-8721a8675e39.jpg"
+  }
+ }
+]

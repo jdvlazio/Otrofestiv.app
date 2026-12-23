@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4EVBCCB8K60",
+  "campo": "directores",
+  "valor": [
+   "Shinsuke Ogawa",
+   "Peng Xiaolian"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Shinsuke Ogawa, Peng Xiaolian"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCCB8K60",
+  "campo": "anio",
+  "valor": 2001,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2001"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCCB8K60",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCCB8K60",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCCB8K60",
+  "campo": "sinopsis.es",
+  "valor": "Documento sobre la producción artesanal de caquis en Japón, donde el paso del tiempo se vuelve imagen: la fruta en plena floración, los tonos rojos y anaranjados intensos, la piel pelada colgando a secar.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documento sobre la producción artesanal de caquis en Japón, donde el paso del tiempo se vuelve imagen: la fruta en plena floración, los tonos rojos y anaranjados intensos, la piel pelada colgando a secar."
+  }
+ },
+ {
+  "work_id": "w_R4EVBCCB8K60",
+  "campo": "sinopsis.en",
+  "valor": "A document of traditional persimmon production in Japan, where time itself becomes image: fruit in full bloom, deep reds and oranges, skins stripped and hung to dry in the autumn air.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "A document of traditional persimmon production in Japan, where time itself becomes image: fruit in full bloom, deep reds and oranges, skins stripped and hung to dry in the autumn air."
+  }
+ },
+ {
+  "work_id": "w_R4EVBCCB8K60",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/sRqOvBDlYzQqjISMHBxK3HHqb8s.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/sRqOvBDlYzQqjISMHBxK3HHqb8s.jpg"
+  }
+ }
+]

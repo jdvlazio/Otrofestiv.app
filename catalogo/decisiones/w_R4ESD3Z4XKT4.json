@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ESD3Z4XKT4",
+  "campo": "directores",
+  "valor": [
+   "Olivier Godin"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Olivier Godin"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3Z4XKT4",
+  "campo": "anio",
+  "valor": 2016,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2016"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3Z4XKT4",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3Z4XKT4",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3Z4XKT4",
+  "campo": "sinopsis.es",
+  "valor": "Koroviev es un policía que enseña poesía a sus colegas y busca una Biblia anotada por un célebre capitán de barco. La búsqueda lo acerca a un joven bandido y a la misteriosa Coriander.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Koroviev es un policía que enseña poesía a sus colegas y busca una Biblia anotada por un célebre capitán de barco. La búsqueda lo acerca a un joven bandido y a la misteriosa Coriander."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3Z4XKT4",
+  "campo": "sinopsis.en",
+  "valor": "Koroviev is a peculiar officer who teaches poetry to his colleagues while hunting a legendary annotated Bible. The search leads him to a young bandit — and to the mysterious Coriander.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Koroviev is a peculiar officer who teaches poetry to his colleagues while hunting a legendary annotated Bible. The search leads him to a young bandit — and to the mysterious Coriander."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3Z4XKT4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ittmYhF4cMxq93X8WFknthFqsTZ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/ittmYhF4cMxq93X8WFknthFqsTZ.jpg"
+  }
+ }
+]

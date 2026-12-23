@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EVBC7QCG1H",
+  "campo": "directores",
+  "valor": [
+   "Ewelina Rosińska"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ewelina Rosińska"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC7QCG1H",
+  "campo": "paises",
+  "valor": [
+   "PL",
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Polonia, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC7QCG1H",
+  "campo": "sinopsis.es",
+  "valor": "Conversación con la cineasta polaca Ewelina Rosińska sobre su trabajo con la imagen, el territorio y la memoria. Parte del foco monográfico de Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Conversación con la cineasta polaca Ewelina Rosińska sobre su trabajo con la imagen, el territorio y la memoria. Parte del foco monográfico de Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC7QCG1H",
+  "campo": "sinopsis.en",
+  "valor": "A conversation with Polish filmmaker Ewelina Rosińska about her work with the image, territory, and memory. Part of the monographic focus of Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "A conversation with Polish filmmaker Ewelina Rosińska about her work with the image, territory, and memory. Part of the monographic focus of Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC7QCG1H",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/07/Portada-Ewelina.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/07/Portada-Ewelina.jpg"
+  }
+ }
+]

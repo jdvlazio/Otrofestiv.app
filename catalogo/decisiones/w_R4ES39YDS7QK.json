@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ES39YDS7QK",
+  "campo": "directores",
+  "valor": [
+   "Shinsuke Ogawa"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Shinsuke Ogawa"
+  }
+ },
+ {
+  "work_id": "w_R4ES39YDS7QK",
+  "campo": "anio",
+  "valor": 1967,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1967"
+  }
+ },
+ {
+  "work_id": "w_R4ES39YDS7QK",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4ES39YDS7QK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ES39YDS7QK",
+  "campo": "sinopsis.es",
+  "valor": "Estudiantes de una universidad japonesa se atrinchera en el campus para resistir la violencia de la administración durante las protestas de finales de los 60. La película documenta un año de organización política y debate.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Estudiantes de una universidad japonesa se atrinchera en el campus para resistir la violencia de la administración durante las protestas de finales de los 60. La película documenta un año de organización política y debate."
+  }
+ },
+ {
+  "work_id": "w_R4ES39YDS7QK",
+  "campo": "sinopsis.en",
+  "valor": "Japanese university students barricade themselves on campus against administrative violence during the late 1960s protests. Shot over a year, the film documents political organizing and the fierce debates that shape it.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Japanese university students barricade themselves on campus against administrative violence during the late 1960s protests. Shot over a year, the film documents political organizing and the fierce debates that shape it."
+  }
+ },
+ {
+  "work_id": "w_R4ES39YDS7QK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/q58ChKaquuIrWZiLzUpGNc0HYLy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/q58ChKaquuIrWZiLzUpGNc0HYLy.jpg"
+  }
+ }
+]

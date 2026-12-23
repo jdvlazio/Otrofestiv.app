@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4ET8E2C382E",
+  "campo": "directores",
+  "valor": [
+   "Maria Rojas Arias",
+   "Andrés Jurado"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Maria Rojas Arias, Andrés Jurado"
+  }
+ },
+ {
+  "work_id": "w_R4ET8E2C382E",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4ET8E2C382E",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8E2C382E",
+  "campo": "sinopsis.es",
+  "valor": "Fu es el dios del sueño en la cosmogonía Muisca, a quien se le rendía culto en la isla grande de la laguna de 'Fúquene'. Este cuerpo de agua ubicado a 116 kilómetros de Bogotá tiende a la desaparición. Quienes nacieron aquí han dedicado su vida a tejer el Junco y la Enea.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Fu es el dios del sueño en la cosmogonía Muisca, a quien se le rendía culto en la isla grande de la laguna de 'Fúquene'. Este cuerpo de agua ubicado a 116 kilómetros de Bogotá tiende a la desaparición. Quienes nacieron aquí han dedicado su vida a tejer el Junco y la Enea."
+  }
+ },
+ {
+  "work_id": "w_R4ET8E2C382E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Copia-de-fu-4-1024x736.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Copia-de-fu-4-1024x736.jpg"
+  }
+ }
+]

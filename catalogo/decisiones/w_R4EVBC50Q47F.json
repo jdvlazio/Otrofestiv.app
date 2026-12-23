@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4EVBC50Q47F",
+  "campo": "directores",
+  "valor": [
+   "Ignacio Rojas Vallejo"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ignacio Rojas Vallejo"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC50Q47F",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC50Q47F",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC50Q47F",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC50Q47F",
+  "campo": "sinopsis.es",
+  "valor": "Ignacio es un joven cineasta que quiere hacer una película, sin embargo, al encontrarse sin trabajo, su extravagante madre le propone realizar distintas tareas en la boutique familiar, ubicada en el balneario Reñaca.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ignacio es un joven cineasta que quiere hacer una película, sin embargo, al encontrarse sin trabajo, su extravagante madre le propone realizar distintas tareas en la boutique familiar, ubicada en el balneario Reñaca."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC50Q47F",
+  "campo": "sinopsis.en",
+  "valor": "Ignacio is a young filmmaker who wants to make a film. Finding himself unemployed, his extravagant mother proposes that he take on various tasks at the family boutique, located in the beach resort of Reñaca.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ignacio is a young filmmaker who wants to make a film. Finding himself unemployed, his extravagant mother proposes that he take on various tasks at the family boutique, located in the beach resort of Reñaca."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC50Q47F",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/99b9yW6mTO1VIRIyNyZLq5NZsEw.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/99b9yW6mTO1VIRIyNyZLq5NZsEw.jpg"
+  }
+ }
+]

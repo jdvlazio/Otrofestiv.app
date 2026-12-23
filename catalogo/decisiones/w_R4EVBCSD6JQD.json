@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EVBCSD6JQD",
+  "campo": "directores",
+  "valor": [
+   "Cecilia Mangini"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Cecilia Mangini"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCSD6JQD",
+  "campo": "anio",
+  "valor": 1974,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1974"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCSD6JQD",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCSD6JQD",
+  "campo": "sinopsis.es",
+  "valor": "Entramos en el universo de Fabio Spada, un niño del barrio periférico romano de San Basilio: Fabio ha sido definido por la escuela como un inadaptado. Su padre, su madre, el director y la psicóloga de la escuela pública de la 'borgata romana' (y él mismo) nos hablan de él.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Entramos en el universo de Fabio Spada, un niño del barrio periférico romano de San Basilio: Fabio ha sido definido por la escuela como un inadaptado. Su padre, su madre, el director y la psicóloga de la escuela pública de la 'borgata romana' (y él mismo) nos hablan de él."
+  }
+ },
+ {
+  "work_id": "w_R4EVBCSD6JQD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/BRIGLIA-3-1024x576.png",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/BRIGLIA-3-1024x576.png"
+  }
+ }
+]

@@ -17,5 +17,71 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4ETZYGFC2J6",
+  "campo": "directores",
+  "valor": [
+   "Matías Piñeiro"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Matías Piñeiro"
+  }
+ },
+ {
+  "work_id": "w_R4ETZYGFC2J6",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4ETZYGFC2J6",
+  "campo": "sinopsis.es",
+  "valor": "Adaptación de Espuma de mar, capítulo de Diálogos con Leucó de Cesare Pavese (1947). La poeta griega Safo y la ninfa Britomartis se encuentran junto al mar y conversan sobre el amor y la muerte, intentando comprender la naturaleza agridulce del deseo.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Adaptación de Espuma de mar, capítulo de Diálogos con Leucó de Cesare Pavese (1947). La poeta griega Safo y la ninfa Britomartis se encuentran junto al mar y conversan sobre el amor y la muerte, intentando comprender la naturaleza agridulce del deseo."
+  }
+ },
+ {
+  "work_id": "w_R4ETZYGFC2J6",
+  "campo": "xref.letterboxd",
+  "valor": "you-burn-me",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "you-burn-me"
+  }
+ },
+ {
+  "work_id": "w_R4ETZYGFC2J6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/q1NKq1qGwoKfNPehiWiD3ZoNWpL.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/q1NKq1qGwoKfNPehiWiD3ZoNWpL.jpg"
+  }
  }
 ]

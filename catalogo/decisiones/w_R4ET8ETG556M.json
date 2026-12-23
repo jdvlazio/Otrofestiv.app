@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4ET8ETG556M",
+  "campo": "directores",
+  "valor": [
+   "Michael Snow"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Michael Snow"
+  }
+ },
+ {
+  "work_id": "w_R4ET8ETG556M",
+  "campo": "anio",
+  "valor": 2003,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2003"
+  }
+ },
+ {
+  "work_id": "w_R4ET8ETG556M",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4ET8ETG556M",
+  "campo": "sinopsis.es",
+  "valor": "En 1967, Michael Snow realizó Wavelength, un clásico del cine de vanguardia. Treinta y seis años después, Snow creó una nueva obra digitalizando el material original y proponiendo simultaneidades, con tres superposiciones inalteradas de sonido e imagen.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "En 1967, Michael Snow realizó Wavelength, un clásico del cine de vanguardia. Treinta y seis años después, Snow creó una nueva obra digitalizando el material original y proponiendo simultaneidades, con tres superposiciones inalteradas de sonido e imagen."
+  }
+ },
+ {
+  "work_id": "w_R4ET8ETG556M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Copia-de-WVLNT-1-1024x768.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Copia-de-WVLNT-1-1024x768.jpg"
+  }
+ }
+]

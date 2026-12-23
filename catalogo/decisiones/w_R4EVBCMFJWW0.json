@@ -15,5 +15,58 @@
   "vistas": [
    "https://cinemanciafestival.com/wp-content/uploads/2025/08/Mi-ultima-aventura-scaled-1-1024x552.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4EVBCMFJWW0",
+  "campo": "directores",
+  "valor": [
+   "Ezequiel Salinas",
+   "Ramiro Sonzini"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Ezequiel Salinas, Ramiro Sonzini"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCMFJWW0",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCMFJWW0",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCMFJWW0",
+  "campo": "sinopsis.es",
+  "valor": "Córdoba duerme o sueña que duerme tranquila. Pelu esta noche está despierto. Ya ha soñado demasiado tiempo cómo sería el momento en que todo empiece, que la suerte cambie. Gracias a su mejor amigo, el Jandro, intentará dar un golpe que cambie su destino.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Córdoba duerme o sueña que duerme tranquila. Pelu esta noche está despierto. Ya ha soñado demasiado tiempo cómo sería el momento en que todo empiece, que la suerte cambie. Gracias a su mejor amigo, el Jandro, intentará dar un golpe que cambie su destino."
+  }
  }
 ]

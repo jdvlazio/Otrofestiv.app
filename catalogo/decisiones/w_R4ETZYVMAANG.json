@@ -1,0 +1,59 @@
+[
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "directores",
+  "valor": [
+   "Miñuca Villaverde"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Miñuca Villaverde"
+  }
+ },
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "anio",
+  "valor": 1981,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1981"
+  }
+ },
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "paises",
+  "valor": [
+   "CU",
+   "US"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Cuba, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ol5YhWJw3E4f8DHwCgmHOEX1ChI.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/ol5YhWJw3E4f8DHwCgmHOEX1ChI.jpg"
+  }
+ }
+]

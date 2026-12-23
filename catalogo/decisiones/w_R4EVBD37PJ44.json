@@ -15,5 +15,57 @@
   "vistas": [
    "https://cinemanciafestival.com/wp-content/uploads/2025/08/CATHANDS-1-1024x576.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4EVBD37PJ44",
+  "campo": "directores",
+  "valor": [
+   "Robert Morgan"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Robert Morgan"
+  }
+ },
+ {
+  "work_id": "w_R4EVBD37PJ44",
+  "campo": "anio",
+  "valor": 2001,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2001"
+  }
+ },
+ {
+  "work_id": "w_R4EVBD37PJ44",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4EVBD37PJ44",
+  "campo": "sinopsis.es",
+  "valor": "La historia de un gato que, según la leyenda, desea convertirse en un humano.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "La historia de un gato que, según la leyenda, desea convertirse en un humano."
+  }
  }
 ]

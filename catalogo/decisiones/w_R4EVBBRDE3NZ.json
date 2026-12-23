@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "directores",
+  "valor": [
+   "Julian Castronovo"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Julian Castronovo"
+  }
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "sinopsis.es",
+  "valor": "Julian se muda a Nueva York y alquila un cuarto a un comerciante de arte. Pintando la habitación, descubre un libro y un dibujo ocultos en la pared que podrían pertenecer a un falsificador desaparecido hace veinte años.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Julian se muda a Nueva York y alquila un cuarto a un comerciante de arte. Pintando la habitación, descubre un libro y un dibujo ocultos en la pared que podrían pertenecer a un falsificador desaparecido hace veinte años."
+  }
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "sinopsis.en",
+  "valor": "Julian moves to New York and rents a room from an art dealer. Painting the walls, he finds a book and a pencil drawing hidden inside — possibly left by a forger who vanished two decades ago.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Julian moves to New York and rents a room from an art dealer. Painting the walls, he finds a book and a pencil drawing hidden inside — possibly left by a forger who vanished two decades ago."
+  }
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/4aQjIUzL9m8FXcW1gxWGiQ7FHCE.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/4aQjIUzL9m8FXcW1gxWGiQ7FHCE.jpg"
+  }
+ }
+]

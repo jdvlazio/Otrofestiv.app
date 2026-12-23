@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EVBDMZ3AS2",
+  "campo": "directores",
+  "valor": [
+   "Luis Lopez Carrasco"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Luis Lopez Carrasco"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDMZ3AS2",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDMZ3AS2",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "España"
+  }
+ },
+ {
+  "work_id": "w_R4EVBDMZ3AS2",
+  "campo": "sinopsis.es",
+  "valor": "Retrato de la vida de Tesa Arranz, figura clave de la Movida Madrileña. Un retrato íntimo, sincero y desprejuiciado en el que la artista narra su vida a través de su obra gráfica, sus poemas, diarios, novelas y cartas. El título refiere a los más de quinientos retratos de extraterrestres que Arranz ha pintado.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Retrato de la vida de Tesa Arranz, figura clave de la Movida Madrileña. Un retrato íntimo, sincero y desprejuiciado en el que la artista narra su vida a través de su obra gráfica, sus poemas, diarios, novelas y cartas. El título refiere a los más de quinientos retratos de extraterrestres que Arranz ha pintado."
+  }
+ },
+ {
+  "work_id": "w_R4EVBDMZ3AS2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Copia-de-aliens-6-1024x765.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Copia-de-aliens-6-1024x765.jpg"
+  }
+ }
+]

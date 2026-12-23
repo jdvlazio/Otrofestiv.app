@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ES3888G1DJ",
+  "campo": "directores",
+  "valor": [
+   "Jun'ichirô Ôshige"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Jun'ichirô Ôshige"
+  }
+ },
+ {
+  "work_id": "w_R4ES3888G1DJ",
+  "campo": "anio",
+  "valor": 1982,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1982"
+  }
+ },
+ {
+  "work_id": "w_R4ES3888G1DJ",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4ES3888G1DJ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ES3888G1DJ",
+  "campo": "sinopsis.es",
+  "valor": "La película documenta la visita del cineasta Nagisa Oshima al colectivo Producciones Ogawa durante su estancia en Furuyashikimura. Oshima se reúne con Shinsuke Ogawa para una extensa entrevista, en la que explica su método de trabajo y filosofía.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "La película documenta la visita del cineasta Nagisa Oshima al colectivo Producciones Ogawa durante su estancia en Furuyashikimura. Oshima se reúne con Shinsuke Ogawa para una extensa entrevista, en la que explica su método de trabajo y filosofía."
+  }
+ },
+ {
+  "work_id": "w_R4ES3888G1DJ",
+  "campo": "sinopsis.en",
+  "valor": "The film documents filmmaker Nagisa Oshima's visit to the Ogawa Productions collective during his stay at Furuyashikimura. Oshima meets with Shinsuke Ogawa for an extensive interview in which Ogawa explains his working method and philosophy.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "The film documents filmmaker Nagisa Oshima's visit to the Ogawa Productions collective during his stay at Furuyashikimura. Oshima meets with Shinsuke Ogawa for an extensive interview in which Ogawa explains his working method and philosophy."
+  }
+ },
+ {
+  "work_id": "w_R4ES3888G1DJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/tDenMMcUJf3691C6ulhkG7cWnD4.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w185/tDenMMcUJf3691C6ulhkG7cWnD4.jpg"
+  }
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4EVBCVG3FSS",
+  "campo": "directores",
+  "valor": [
+   "Renzo Cozza"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Renzo Cozza"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCVG3FSS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCVG3FSS",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCVG3FSS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4EVBCVG3FSS",
+  "campo": "sinopsis.es",
+  "valor": "Rafael es poeta y vive con su mejor amigo, tiene un trabajo triste en una oficina gris y un noviazgo desgastado. La ciudad está colapsando por una ola de calor que hace descomponer a los adultos, pero también les da la oportunidad de volver a sentir.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Rafael es poeta y vive con su mejor amigo, tiene un trabajo triste en una oficina gris y un noviazgo desgastado. La ciudad está colapsando por una ola de calor que hace descomponer a los adultos, pero también les da la oportunidad de volver a sentir."
+  }
+ },
+ {
+  "work_id": "w_R4EVBCVG3FSS",
+  "campo": "sinopsis.en",
+  "valor": "Rafael is a poet who lives with his best friend, holds a sad job in a gray office, and has a worn-out relationship. The city is collapsing under a heat wave that is causing adults to decompose — but also giving them the chance to feel again.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Rafael is a poet who lives with his best friend, holds a sad job in a gray office, and has a worn-out relationship. The city is collapsing under a heat wave that is causing adults to decompose — but also giving them the chance to feel again."
+  }
+ },
+ {
+  "work_id": "w_R4EVBCVG3FSS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/jWKDTOZfLorvvnRAcIuLh77SW9y.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/jWKDTOZfLorvvnRAcIuLh77SW9y.jpg"
+  }
+ }
+]

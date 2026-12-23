@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ET8GAPN2P3",
+  "campo": "directores",
+  "valor": [
+   "Oscar Ruiz Navia"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Oscar Ruiz Navia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GAPN2P3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GAPN2P3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GAPN2P3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GAPN2P3",
+  "campo": "sinopsis.es",
+  "valor": "Nueva película del cineasta colombiano Oscar Ruiz Navia presentada en la sección ¿Qué es la ficción? de Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Nueva película del cineasta colombiano Oscar Ruiz Navia presentada en la sección ¿Qué es la ficción? de Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4ET8GAPN2P3",
+  "campo": "sinopsis.en",
+  "valor": "New film by Colombian filmmaker Oscar Ruiz Navia, presented in the What is Fiction? section of Cinemancia 2025.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "New film by Colombian filmmaker Oscar Ruiz Navia, presented in the What is Fiction? section of Cinemancia 2025."
+  }
+ },
+ {
+  "work_id": "w_R4ET8GAPN2P3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yPokgO8HPktRNcawWO7gMgSrvia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/yPokgO8HPktRNcawWO7gMgSrvia.jpg"
+  }
+ }
+]

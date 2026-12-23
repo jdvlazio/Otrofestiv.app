@@ -7,5 +7,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/portals-2025/"
+ },
+ {
+  "work_id": "w_R4EVBC8PFC37",
+  "campo": "directores",
+  "valor": [
+   "Elena Duque"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Elena Duque"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8PFC37",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8PFC37",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "España"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8PFC37",
+  "campo": "sinopsis.es",
+  "valor": "La película sigue el río Guadalete en Cádiz desde la sierra hasta el mar: portales interdimensionales que fusionan acción real y animación, inventando una nueva historia y geografía para un humilde curso de agua.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "La película sigue el río Guadalete en Cádiz desde la sierra hasta el mar: portales interdimensionales que fusionan acción real y animación, inventando una nueva historia y geografía para un humilde curso de agua."
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8PFC37",
+  "campo": "xref.letterboxd",
+  "valor": "portals-2025",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "portals-2025"
+  }
+ },
+ {
+  "work_id": "w_R4EVBC8PFC37",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/cjrvF2app2YVhQwPsguxrkKtdcU.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/cjrvF2app2YVhQwPsguxrkKtdcU.jpg"
+  }
  }
 ]

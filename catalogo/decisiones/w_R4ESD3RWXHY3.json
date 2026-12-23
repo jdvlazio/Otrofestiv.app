@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4ESD3RWXHY3",
+  "campo": "directores",
+  "valor": [
+   "Olivier Godin"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Olivier Godin"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3RWXHY3",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2014"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3RWXHY3",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3RWXHY3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4ESD3RWXHY3",
+  "campo": "sinopsis.es",
+  "valor": "Una bruja encarga a su ahijado que encuentre al mítico libertador Lamirande, que se creía muerto. La búsqueda transita entre realidad y sueño, con rock, saxofón y vagabundeos poéticos cerca de la Navidad.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Una bruja encarga a su ahijado que encuentre al mítico libertador Lamirande, que se creía muerto. La búsqueda transita entre realidad y sueño, con rock, saxofón y vagabundeos poéticos cerca de la Navidad."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3RWXHY3",
+  "campo": "sinopsis.en",
+  "valor": "A witch sends her godson to find the legendary Lamirande — the fatal liberator, believed dead. The search moves between reality and dream, fueled by rock music, a sobbing saxophone, and poetic wandering.",
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "A witch sends her godson to find the legendary Lamirande — the fatal liberator, believed dead. The search moves between reality and dream, fueled by rock music, a sobbing saxophone, and poetic wandering."
+  }
+ },
+ {
+  "work_id": "w_R4ESD3RWXHY3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/evHlUTh8WM48cdpNZDO9eXXypLE.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2025",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "https://image.tmdb.org/t/p/w500/evHlUTh8WM48cdpNZDO9eXXypLE.jpg"
+  }
+ }
+]
