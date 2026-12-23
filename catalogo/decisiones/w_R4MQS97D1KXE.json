@@ -41,5 +41,74 @@
   "antes": {
    "olhar-2026": "Immunity explores the fabulation of futures through an experimental audiovisual narrative weaved by women artists. Grounded in the idea that \"to speak is to act\", it replaces apocalyptic discourse with the urgency of the situated voice — the \"throat of flesh\" carrying Latin America’s memory and corporeality. Through vocal performances and word choreographies, the video creates a vibratory territory of resistance, challenging historical silence to project other ways of existing."
   }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "directores",
+  "valor": [
+   "Milla Jung",
+   "Candida Monte"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Milla Jung, Candida Monte"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "xref.letterboxd",
+  "valor": "imunidade",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "imunidade"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/amDkYeST7HFm5NDNM03oqN0LGtP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/amDkYeST7HFm5NDNM03oqN0LGtP.jpg"
+  }
  }
 ]

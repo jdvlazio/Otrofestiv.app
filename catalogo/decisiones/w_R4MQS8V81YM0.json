@@ -21,5 +21,86 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/theo-2026/"
+ },
+ {
+  "work_id": "w_R4MQS8V81YM0",
+  "campo": "directores",
+  "valor": [
+   "Monica Palazzo",
+   "Jo Galvv"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Monica Palazzo, Jo Galvv"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8V81YM0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8V81YM0",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8V81YM0",
+  "campo": "sinopsis.en",
+  "valor": "In 1986, a seven-year-old child defies gender norms and prejudice at school, fighting to play soccer with the boys — and to discover, on the field, the strength of being who you are.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "In 1986, a seven-year-old child defies gender norms and prejudice at school, fighting to play soccer with the boys — and to discover, on the field, the strength of being who you are."
+  }
+ },
+ {
+  "work_id": "w_R4MQS8V81YM0",
+  "campo": "xref.letterboxd",
+  "valor": "theo-2026",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "theo-2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8V81YM0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/8CJ8ib0unIB9kC0FKIgHN82sW21.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/8CJ8ib0unIB9kC0FKIgHN82sW21.jpg"
+  }
  }
 ]

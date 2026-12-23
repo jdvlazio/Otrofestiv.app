@@ -45,5 +45,73 @@
   "antes": {
    "olhar-2026": "Inside a medical training facility, one of the “Da-Vinci” surgical robots gains autonomy and self-awareness. It starts wandering around the building and discovers a hybrid space where clinical progress blurs with echoes of warfare. Created by the U.S. Army in the 1980s, Da-Vinci’s initial purpose was to operate on wounded soldiers in remote battlefields. The film reflects upon the boundary between healing and killing: being a tool of care as well as a posthuman weapon of precision."
   }
+ },
+ {
+  "work_id": "w_R4MQS9MT64C2",
+  "campo": "directores",
+  "valor": [
+   "Danielle Kaganov"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Danielle Kaganov"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9MT64C2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9MT64C2",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9MT64C2",
+  "campo": "xref.letterboxd",
+  "valor": "detach-2025",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "detach-2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9MT64C2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/e9cd1e6a-e136-4dbf-aa5a-8054c6c5080e/4da695ea-eebd-4f38-bcc5-37691c0c300d/promo_photo_1776842962509_0.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/e9cd1e6a-e136-4dbf-aa5a-8054c6c5080e/4da695ea-eebd-4f38-bcc5-37691c0c300d/promo_photo_1776842962509_0.jpg"
+  }
  }
 ]

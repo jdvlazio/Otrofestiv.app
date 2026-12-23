@@ -45,5 +45,74 @@
   "antes": {
    "olhar-2026": "The Little Dutch Girl follows Luiza Godoi Acosta, a young woman with Down syndrome who dreams of becoming a filmmaker and sets out to create her first short film, Tears of a Pierrot. The documentary traces every stage of the creative process, revealing her worldview, the challenges she faces, and her journey of overcoming ableism. Produced in the interior of Paraná State, in Brazil, the film celebrates inclusion and affirms cinema as a space of possibility, belonging, and perseverance."
   }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "directores",
+  "valor": [
+   "João Gabriel Kowalski",
+   "Luiza Godoi"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "João Gabriel Kowalski, Luiza Godoi"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "xref.letterboxd",
+  "valor": "a-holandesinha",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "a-holandesinha"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/Psh8BP84bzkBavNuouLH7vAkZo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/Psh8BP84bzkBavNuouLH7vAkZo.jpg"
+  }
  }
 ]

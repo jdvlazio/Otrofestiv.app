@@ -21,5 +21,86 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/here-and-elsewhere/"
+ },
+ {
+  "work_id": "w_R4MQSA4TC7JM",
+  "campo": "directores",
+  "valor": [
+   "Jean-Luc Godard",
+   "Anne-Marie Miéville"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Jean-Luc Godard, Anne-Marie Miéville"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA4TC7JM",
+  "campo": "anio",
+  "valor": 1976,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1976"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA4TC7JM",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA4TC7JM",
+  "campo": "sinopsis.en",
+  "valor": "When the \"I,\" \"he\" and \"she\" arrive in a region near Palestine, where revolutionary fighters are educated with socialist principles in response to Zionism, the people and their struggle enter the scene, until victory. In other words, we are faced with the \"we,\" a collective principle that Jean-Luc Godard and Anne-Marie Miéville reveal on the editing island. The European \"here\" and the Palestinian \"there\" meet in an essay film made in solidarity with the Palestinian struggle, at a time when film directors from all over the world formed partnerships with the cinematic arm of the PLO, the Palestine Liberation Organization. (C.A.)",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "When the \"I,\" \"he\" and \"she\" arrive in a region near Palestine, where revolutionary fighters are educated with socialist principles in response to Zionism, the people and their struggle enter the scene, until victory. In other words, we are faced with the \"we,\" a collective principle that Jean-Luc Godard and Anne-Marie Miéville reveal on the editing island. The European \"here\" and the Palestinian \"there\" meet in an essay film made in solidarity with the Palestinian struggle, at a time when film directors from all over the world formed partnerships with the cinematic arm of the PLO, the Palestine Liberation Organization. (C.A.)"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA4TC7JM",
+  "campo": "xref.letterboxd",
+  "valor": "here-and-elsewhere",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "here-and-elsewhere"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA4TC7JM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/yxdBS1jF7HF1GryHwCZSvLPukpL.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/yxdBS1jF7HF1GryHwCZSvLPukpL.jpg"
+  }
  }
 ]

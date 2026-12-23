@@ -10,12 +10,16 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:1688886",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23"
  },
  "xref.tmdb": {
   "fuente": "humano",
@@ -27,6 +31,24 @@
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "ajuste del verificador contra el original portugués de la ficha del festival",
+  "fecha": "2026-12-23"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
   "fecha": "2026-12-23"
  }
 }

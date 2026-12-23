@@ -43,5 +43,76 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/beirut-phantom/"
+ },
+ {
+  "work_id": "w_R4MQS5FAT0Z3",
+  "campo": "directores",
+  "valor": [
+   "Ghassan Salhab"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Ghassan Salhab"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5FAT0Z3",
+  "campo": "anio",
+  "valor": 1998,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1998"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5FAT0Z3",
+  "campo": "paises",
+  "valor": [
+   "LB",
+   "FR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Líbano, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5FAT0Z3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5FAT0Z3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/t3Als0ITZfWeVRTc9tfYb5mKzF1.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/t3Als0ITZfWeVRTc9tfYb5mKzF1.jpg"
+  }
  }
 ]

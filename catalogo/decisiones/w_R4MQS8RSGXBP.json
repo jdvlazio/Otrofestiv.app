@@ -32,5 +32,73 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/aterro-zeitgeist/"
+ },
+ {
+  "work_id": "w_R4MQS8RSGXBP",
+  "campo": "directores",
+  "valor": [
+   "Kapel Furman"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Kapel Furman"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8RSGXBP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8RSGXBP",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8RSGXBP",
+  "campo": "xref.letterboxd",
+  "valor": "aterro-zeitgeist",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "aterro-zeitgeist"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8RSGXBP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/kHFAEfK7oUwacLgwo6hQHSCWL2M.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/kHFAEfK7oUwacLgwo6hQHSCWL2M.jpg"
+  }
  }
 ]

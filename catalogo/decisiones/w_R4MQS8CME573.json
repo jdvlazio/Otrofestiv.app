@@ -45,5 +45,74 @@
   "antes": {
    "olhar-2026": "Starting with an excerpt from an Albanian Feature film from the communist era of Albania, in which a boy dreams of the construction of a modern city, ’Every Epoch Dreams the Next' revolves around the historical and current transformation processes of the urban space. The film reflects on the power of images, historical and contemporary utopias, and how power structures can override the common good and the general public."
   }
+ },
+ {
+  "work_id": "w_R4MQS8CME573",
+  "campo": "directores",
+  "valor": [
+   "Johannes Gierlinger"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Johannes Gierlinger"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8CME573",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8CME573",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "AL"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Austria, Albania"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8CME573",
+  "campo": "xref.letterboxd",
+  "valor": "every-epoch-dreams-the-next",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "every-epoch-dreams-the-next"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8CME573",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/3965e27f-1c5a-45f6-8b3b-418870b45b64/df8bffff-a9e5-41a7-ac91-04f73f68e463/promo_photo_1776776688530_0.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/3965e27f-1c5a-45f6-8b3b-418870b45b64/df8bffff-a9e5-41a7-ac91-04f73f68e463/promo_photo_1776776688530_0.jpg"
+  }
  }
 ]

@@ -41,5 +41,87 @@
    "fecha": "2026-12-23",
    "huella": "1f714c904af5"
   }
+ },
+ {
+  "work_id": "w_R4MQS5XZ4QY0",
+  "campo": "directores",
+  "valor": [
+   "Jom Tob Azulay"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Jom Tob Azulay"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5XZ4QY0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5XZ4QY0",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5XZ4QY0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5XZ4QY0",
+  "campo": "sinopsis.en",
+  "valor": "Feature-length musical documentary about the story of the celebrated musician couple Flora Purim and Airto Moreira, who made their mark on the global music scene from the 1970s onward as pioneers of jazz fusion. During a nowadays recording session, the film intertwines the personal and professional lives of the two artists, in past and present.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Feature-length musical documentary about the story of the celebrated musician couple Flora Purim and Airto Moreira, who made their mark on the global music scene from the 1970s onward as pioneers of jazz fusion. During a nowadays recording session, the film intertwines the personal and professional lives of the two artists, in past and present."
+  }
+ },
+ {
+  "work_id": "w_R4MQS5XZ4QY0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/ds1Q6NO35ig2VgeWYvpBZ1NdTKh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/ds1Q6NO35ig2VgeWYvpBZ1NdTKh.jpg"
+  }
  }
 ]

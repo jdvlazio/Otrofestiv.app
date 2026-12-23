@@ -21,5 +21,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/reparacao/"
+ },
+ {
+  "work_id": "w_R4MQS7K9FW50",
+  "campo": "directores",
+  "valor": [
+   "Marcus Curvelo"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Marcus Curvelo"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7K9FW50",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7K9FW50",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7K9FW50",
+  "campo": "sinopsis.en",
+  "valor": "On his 35th birthday, Marcus and his mother search for a place on the coast to scatter his father’s ashes. When his mother falls ill, he begins to feel that the salt of the sea where his father rests slowly corrodes his life.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "On his 35th birthday, Marcus and his mother search for a place on the coast to scatter his father’s ashes. When his mother falls ill, he begins to feel that the salt of the sea where his father rests slowly corrodes his life."
+  }
+ },
+ {
+  "work_id": "w_R4MQS7K9FW50",
+  "campo": "xref.letterboxd",
+  "valor": "reparacao",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "reparacao"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7K9FW50",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/xxNV5VkZBOrU9GsiqcM8RPtvgKp.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/xxNV5VkZBOrU9GsiqcM8RPtvgKp.jpg"
+  }
  }
 ]

@@ -45,5 +45,87 @@
   "antes": {
    "olhar-2026": "We literally had found our film next to garbage bin. It was a bag with 36 rolls of photo negatives exposed from 60's till 80's by unknown photographer. We have named him as Anton, the son of Aunt Emma. Looking through his blueprints (with many imprecisions: indistinct sharpness, random elements in the shot, wipes, accidental and double exposures, etc), we try to imagine what our lives would be if these were our photos."
   }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "directores",
+  "valor": [
+   "Laila Pakalnina"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Laila Pakalnina"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "paises",
+  "valor": [
+   "LV"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Letonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "xref.letterboxd",
+  "valor": "cat-on-my-mind",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "cat-on-my-mind"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/A0tk3rqeWytTaRqLBl9veSfu9Kh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/A0tk3rqeWytTaRqLBl9veSfu9Kh.jpg"
+  }
  }
 ]

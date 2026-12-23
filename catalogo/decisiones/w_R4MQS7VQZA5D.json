@@ -7,5 +7,111 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/second-skin-2025-3/"
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "directores",
+  "valor": [
+   "Dea Ferraz"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Dea Ferraz"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "sinopsis.es",
+  "valor": "Segunda Pele es testigo de 6 artistas habitando sus cuerpos. Mujeres que atraviesan su propia piel para hablarnos de sus existencias. De forma experimental y poética, el filme hace un viaje del cuerpo marcado al cuerpo fluido, tentacular y libre.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Segunda Pele es testigo de 6 artistas habitando sus cuerpos. Mujeres que atraviesan su propia piel para hablarnos de sus existencias. De forma experimental y poética, el filme hace un viaje del cuerpo marcado al cuerpo fluido, tentacular y libre."
+  }
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "sinopsis.en",
+  "valor": "Second Skin witnesses 6 artists inhabiting their bodies. Women who go through their own skin to tell us about their existence. In an experimental and poetic way, the film takes a journey from the marked body to the flowing, tentacular and free body.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Second Skin witnesses 6 artists inhabiting their bodies. Women who go through their own skin to tell us about their existence. In an experimental and poetic way, the film takes a journey from the marked body to the flowing, tentacular and free body."
+  }
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "xref.letterboxd",
+  "valor": "second-skin-2025-3",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "second-skin-2025-3"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7VQZA5D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/968e8f8e-2e48-41b6-9918-faea68fc411f/0edd2b78-bba4-4c15-831d-0920759c268b/promo_photo_1776393218779_0.png",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/968e8f8e-2e48-41b6-9918-faea68fc411f/0edd2b78-bba4-4c15-831d-0920759c268b/promo_photo_1776393218779_0.png"
+  }
  }
 ]

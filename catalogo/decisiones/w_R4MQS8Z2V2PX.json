@@ -15,5 +15,85 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS8Z2V2PX",
+  "campo": "directores",
+  "valor": [
+   "Ben Russell"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Ben Russell"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8Z2V2PX",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8Z2V2PX",
+  "campo": "sinopsis.es",
+  "valor": "De la boca a la caverna, del fuego a la pantalla, de la guerra a la piel, este es un vertiginoso retrato en 16mm de un presente cada vez más caótico, cuyos contornos políticos son afectados por todo y por nada al mismo tiempo. En palabras de Zadie Smith: El tiempo no es lo que es / sino cómo se siente.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "De la boca a la caverna, del fuego a la pantalla, de la guerra a la piel, este es un vertiginoso retrato en 16mm de un presente cada vez más caótico, cuyos contornos políticos son afectados por todo y por nada al mismo tiempo. En palabras de Zadie Smith: El tiempo no es lo que es / sino cómo se siente."
+  }
+ },
+ {
+  "work_id": "w_R4MQS8Z2V2PX",
+  "campo": "sinopsis.en",
+  "valor": "From mouth to cave to fire to screen to war to skin, this is a dizzying 16mm portrait of an increasingly chaotic present, one whose political contours are affected by everything and nothing all at once. In the words of Zadie Smith: Time is not what it is / But how it is felt.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "From mouth to cave to fire to screen to war to skin, this is a dizzying 16mm portrait of an increasingly chaotic present, one whose political contours are affected by everything and nothing all at once. In the words of Zadie Smith: Time is not what it is / But how it is felt."
+  }
+ },
+ {
+  "work_id": "w_R4MQS8Z2V2PX",
+  "campo": "xref.letterboxd",
+  "valor": "another-earth-2026",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "another-earth-2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8Z2V2PX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/3bfCQqcpGPQthm5rN3baz0wy0aX.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/3bfCQqcpGPQthm5rN3baz0wy0aX.jpg"
+  }
  }
 ]

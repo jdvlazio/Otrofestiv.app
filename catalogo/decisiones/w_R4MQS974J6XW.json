@@ -45,5 +45,75 @@
   "antes": {
    "olhar-2026": "On the day of a decisive court hearing and an important wedding performance, a quiet wedding musician finds his private life exposed to public scrutiny. Accused of exploiting his marriage, he moves between courtroom, city streets and stage, carrying the weight of judgment, loyalty, and unspoken guilt. Forced to make a restrained but irreversible decision, the film observes a man whose inner truth remains elusive, caught between devotion, dignity and loss."
   }
+ },
+ {
+  "work_id": "w_R4MQS974J6XW",
+  "campo": "directores",
+  "valor": [
+   "Mo Harawe"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Mo Harawe"
+  }
+ },
+ {
+  "work_id": "w_R4MQS974J6XW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS974J6XW",
+  "campo": "paises",
+  "valor": [
+   "SO",
+   "AT",
+   "DE"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Somalia, Austria, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4MQS974J6XW",
+  "campo": "xref.letterboxd",
+  "valor": "whispers-of-a-burning-scent",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "whispers-of-a-burning-scent"
+  }
+ },
+ {
+  "work_id": "w_R4MQS974J6XW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/eGEAPK7yLzA4mZrKyvRUva3dpwc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/eGEAPK7yLzA4mZrKyvRUva3dpwc.jpg"
+  }
  }
 ]

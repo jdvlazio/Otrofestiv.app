@@ -45,5 +45,73 @@
   "antes": {
    "olhar-2026": "When he was a young xondaro, a warrior of the Guarani people, Libório explored farms and confronted farmers in search of the Jateí bee. Today, as an elder, Libório teaches his grandchildren to raise bees in their own village: \"In the old days, the forest was free. If you wanted, you could go in and bring Jateí, hunt and bring animals. Nowadays, no, we only have this little piece of forest where the Ava Guarani can enter.\""
   }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "directores",
+  "valor": [
+   "Coletivo Ava Guarani de Cinema"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Coletivo Ava Guarani de Cinema"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "xref.letterboxd",
+  "valor": "yvyraija-ha-jatei-rehegua-os-quatro-guerreiros",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "yvyraija-ha-jatei-rehegua-os-quatro-guerreiros"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/gLlM0S01TXZbpPT2QpKsdkEpUOP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/gLlM0S01TXZbpPT2QpKsdkEpUOP.jpg"
+  }
  }
 ]

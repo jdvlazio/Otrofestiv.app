@@ -66,5 +66,47 @@
   "antes": {
    "olhar-2026": "Is Makunaima Duwid? A question, a process, a film and a living memory of the Wapichana people. The film proposes an immersion into traditional Wapichana narratives from the Serra da Lua territory, in Roraima, Brazil. The script prompts the audience to reflect on Mário de Andrade's famous character Macunaíma, who will turn 100 years old in 2028, and his connections to his Indigenous roots, especially those of the Wapichana people."
   }
+ },
+ {
+  "work_id": "w_R4MQS8Z7ZWWD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8Z7ZWWD",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8Z7ZWWD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/vv2ywgyZu2SweFBeS1UQFpeg4sP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/vv2ywgyZu2SweFBeS1UQFpeg4sP.jpg"
+  }
  }
 ]

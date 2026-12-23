@@ -10,12 +10,16 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:1688906",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "tmdb:1688906",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23"
  },
  "sinopsis.es": {
   "fuente": "humano",
@@ -39,6 +43,12 @@
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde olhar-2026",
   "fecha": "2026-12-23"
  }
 }

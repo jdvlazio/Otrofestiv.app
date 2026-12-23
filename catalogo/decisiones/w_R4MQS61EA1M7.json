@@ -41,5 +41,90 @@
   "antes": {
    "olhar-2026": "At twenty, Maryam fled Iran hidden in a sheepskin. Decades later, now living in the U.S., she remains tethered to the home she can no longer return to. Through surveillance cameras installed in her elderly parents’ house, flickering video feeds become her only window into a world left behind. This intimate and poetic documentary explores exile, memory, and the invisible bonds that persist across distance and time."
   }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "directores",
+  "valor": [
+   "Firouzeh Khosrovani",
+   "Morteza Ahmadvand"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Firouzeh Khosrovani, Morteza Ahmadvand"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "paises",
+  "valor": [
+   "IR",
+   "NO",
+   "IT"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Irán, Noruega, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "xref.letterboxd",
+  "valor": "past-future-continuous",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "past-future-continuous"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/nWo4OUmdrbXrXcPKu6oaSEA1FH2.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/nWo4OUmdrbXrXcPKu6oaSEA1FH2.jpg"
+  }
  }
 ]

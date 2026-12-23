@@ -18,5 +18,101 @@
   "antes": {
    "olhar-2026": "One morning, Maria discovers the body of a neighbor at the entrance of the building. The death begins to haunt her and the nights grow longer."
   }
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "directores",
+  "valor": [
+   "Andrei Epure"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Andrei Epure"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "paises",
+  "valor": [
+   "RO",
+   "BG",
+   "FR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Rumania, Bulgaria, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "generos",
+  "valor": [
+   "Misterio"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Misterio"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "sinopsis.es",
+  "valor": "Cierta mañana, Maria descubre el cuerpo de una vecina en la entrada del edificio. Su muerte empieza a perseguirla y las noches se vuelven más largas.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Cierta mañana, Maria descubre el cuerpo de una vecina en la entrada del edificio. Su muerte empieza a perseguirla y las noches se vuelven más largas."
+  }
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "xref.letterboxd",
+  "valor": "dont-let-me-die",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "dont-let-me-die"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/4uxaRgGm1BoCw64Y73fmX4lbj6N.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/4uxaRgGm1BoCw64Y73fmX4lbj6N.jpg"
+  }
  }
 ]

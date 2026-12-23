@@ -53,5 +53,75 @@
   "antes": {
    "olhar-2026": "In São Paulo, the Ueinzz theater troupe — formed by actors living in psychiatric distress — creates a play about the extinction of the Earth and the human will to endure. During rehearsals, dreams, words, and ways of existence emerge as fragile species to be preserved. As they perform, the group contemplates survival, belonging, and the ongoing preservation of their own community."
   }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "directores",
+  "valor": [
+   "Mariana Lacerda"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Mariana Lacerda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/o0zMXcpz0LRVel31MQj5MwynQdQ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/o0zMXcpz0LRVel31MQj5MwynQdQ.jpg"
+  }
  }
 ]

@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/hollywood-studios/"
+ },
+ {
+  "work_id": "w_R4MQS5R76AA0",
+  "campo": "directores",
+  "valor": [
+   "Arthur Rogge"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Arthur Rogge"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5R76AA0",
+  "campo": "anio",
+  "valor": 1930,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1930"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5R76AA0",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5R76AA0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5R76AA0",
+  "campo": "sinopsis.en",
+  "valor": "Filmed during Rogge's stay in the United States between 1927 and 1928, the film explores the streets of Hollywood, Los Angeles, aiming to reveal to the Brazilian public the structures of the major film studios, famous actors and actresses, and local culture and curiosities. With a taste of contemporary cinema , this almost century-old film from Paraná state (in Brazil) demonstrates, behind its informative intertitles and peculiar portraits, the interest of businessman-turned-filmmaker Arthur Rogge in the development of a local film industry. (G.B.)",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Filmed during Rogge's stay in the United States between 1927 and 1928, the film explores the streets of Hollywood, Los Angeles, aiming to reveal to the Brazilian public the structures of the major film studios, famous actors and actresses, and local culture and curiosities. With a taste of contemporary cinema , this almost century-old film from Paraná state (in Brazil) demonstrates, behind its informative intertitles and peculiar portraits, the interest of businessman-turned-filmmaker Arthur Rogge in the development of a local film industry. (G.B.)"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5R76AA0",
+  "campo": "xref.letterboxd",
+  "valor": "hollywood-studios",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "hollywood-studios"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5R76AA0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/za52RjqTveOAOkxg8YI65vbwTxp.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/za52RjqTveOAOkxg8YI65vbwTxp.jpg"
+  }
  }
 ]

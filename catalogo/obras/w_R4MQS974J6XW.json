@@ -4,8 +4,8 @@
  "anio": 2026,
  "paises": [
   "SO",
-  "DE",
-  "AT"
+  "AT",
+  "DE"
  ],
  "directores": [
   "Mo Harawe"
@@ -16,7 +16,8 @@
  },
  "afiche": {
   "archivo": "/eGEAPK7yLzA4mZrKyvRUva3dpwc.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1601507,

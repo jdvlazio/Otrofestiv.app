@@ -40,5 +40,75 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS5ENSQ72",
+  "campo": "directores",
+  "valor": [
+   "Donna Deitch"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Donna Deitch"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5ENSQ72",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5ENSQ72",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5ENSQ72",
+  "campo": "xref.letterboxd",
+  "valor": "desert-hearts",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "desert-hearts"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5ENSQ72",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/klAHoWOZgL8sR74Tnl7K7z4Lziq.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/klAHoWOZgL8sR74Tnl7K7z4Lziq.jpg"
+  }
  }
 ]

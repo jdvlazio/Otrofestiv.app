@@ -21,5 +21,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/tornar-se-ciborgue-no-interior/"
+ },
+ {
+  "work_id": "w_R4MQSA83J07C",
+  "campo": "directores",
+  "valor": [
+   "Louisa Savignon"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Louisa Savignon"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA83J07C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA83J07C",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA83J07C",
+  "campo": "sinopsis.en",
+  "valor": "Leo and Julia, owners of a small farm, want children but are having fertility problems. Ava and Mia, a lesbian couple, have just moved to the neighboring farm. The arrival of the two women will create tension with the neighbors.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Leo and Julia, owners of a small farm, want children but are having fertility problems. Ava and Mia, a lesbian couple, have just moved to the neighboring farm. The arrival of the two women will create tension with the neighbors."
+  }
+ },
+ {
+  "work_id": "w_R4MQSA83J07C",
+  "campo": "xref.letterboxd",
+  "valor": "tornar-se-ciborgue-no-interior",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "tornar-se-ciborgue-no-interior"
+  }
+ },
+ {
+  "work_id": "w_R4MQSA83J07C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/1S5HvAgEbIYpygu5s47PwJcPO1h.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/1S5HvAgEbIYpygu5s47PwJcPO1h.jpg"
+  }
  }
 ]

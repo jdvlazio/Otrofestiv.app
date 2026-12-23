@@ -29,5 +29,73 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS92SCFMC",
+  "campo": "directores",
+  "valor": [
+   "Rafael Neri M. Ferreira"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Rafael Neri M. Ferreira"
+  }
+ },
+ {
+  "work_id": "w_R4MQS92SCFMC",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS92SCFMC",
+  "campo": "sinopsis.en",
+  "valor": "Miguel, 17 years old, from a small-town in Brazil's backlands, dreams of becoming an actor. After passing an audition in a big city, he faces the dilemma of leaving his home and best friend João. Miguel realizes it's easier to run than say goodbye.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Miguel, 17 years old, from a small-town in Brazil's backlands, dreams of becoming an actor. After passing an audition in a big city, he faces the dilemma of leaving his home and best friend João. Miguel realizes it's easier to run than say goodbye."
+  }
+ },
+ {
+  "work_id": "w_R4MQS92SCFMC",
+  "campo": "xref.letterboxd",
+  "valor": "terrestrial-stars",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "terrestrial-stars"
+  }
+ },
+ {
+  "work_id": "w_R4MQS92SCFMC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/lGvWNEWTN2dswKO52qHcMQJn0X6.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/lGvWNEWTN2dswKO52qHcMQJn0X6.jpg"
+  }
  }
 ]

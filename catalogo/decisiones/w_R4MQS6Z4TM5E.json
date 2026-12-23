@@ -21,5 +21,100 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/if-pigeons-turned-to-gold/"
+ },
+ {
+  "work_id": "w_R4MQS6Z4TM5E",
+  "campo": "directores",
+  "valor": [
+   "Pepa Lubojacki"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Pepa Lubojacki"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6Z4TM5E",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6Z4TM5E",
+  "campo": "paises",
+  "valor": [
+   "CZ",
+   "SK"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "República Checa, Eslovaquia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6Z4TM5E",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6Z4TM5E",
+  "campo": "sinopsis.en",
+  "valor": "A woman explores her family's generational struggle with alcoholism through a deeply personal lens, blending documentary footage, rhythm, text, and AI-enhanced imagery to create an honest yet compassionate portrait of addiction's impact.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "A woman explores her family's generational struggle with alcoholism through a deeply personal lens, blending documentary footage, rhythm, text, and AI-enhanced imagery to create an honest yet compassionate portrait of addiction's impact."
+  }
+ },
+ {
+  "work_id": "w_R4MQS6Z4TM5E",
+  "campo": "xref.letterboxd",
+  "valor": "if-pigeons-turned-to-gold",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "if-pigeons-turned-to-gold"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6Z4TM5E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/foNTQytbZzMwzq00NYl4LAON1vR.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/foNTQytbZzMwzq00NYl4LAON1vR.jpg"
+  }
  }
 ]

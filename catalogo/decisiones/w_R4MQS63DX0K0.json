@@ -56,5 +56,61 @@
   "antes": {
    "olhar-2026": "Marcelo's mother disappeared when he was 10 years old, leaving an endless void within him. The boy grew into a young man who wanders through cemeteries and takes refuge in invented memories to cope with reality. One day, two mysterious beings cross his path. Marcelo embarks with the pair on a journey through the borders between the world of the living and the world of the dead."
   }
+ },
+ {
+  "work_id": "w_R4MQS63DX0K0",
+  "campo": "directores",
+  "valor": [
+   "Rafhael Barbosa"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Rafhael Barbosa"
+  }
+ },
+ {
+  "work_id": "w_R4MQS63DX0K0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS63DX0K0",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS63DX0K0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/4L3tEQdLaXfMM8IcmEDX2F5Lavv.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/4L3tEQdLaXfMM8IcmEDX2F5Lavv.jpg"
+  }
  }
 ]

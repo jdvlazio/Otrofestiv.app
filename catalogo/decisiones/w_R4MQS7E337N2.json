@@ -30,5 +30,99 @@
    "fecha": "2026-12-23",
    "huella": "e7c0c7c30c8f"
   }
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "directores",
+  "valor": [
+   "Tiago Melo"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Tiago Melo"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "sinopsis.en",
+  "valor": "In the city of Picuí, Brazil, a group of fringe scientists attempt to eradicate the deadly Aedes Aegypti mosquito — the carrier of dengue fever — through an experiment using uranium. When the plan fails and chaos erupts, a determined Brazilian researcher, aided by local miners, must stop the catastrophe before it’s too late.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "In the city of Picuí, Brazil, a group of fringe scientists attempt to eradicate the deadly Aedes Aegypti mosquito — the carrier of dengue fever — through an experiment using uranium. When the plan fails and chaos erupts, a determined Brazilian researcher, aided by local miners, must stop the catastrophe before it’s too late."
+  }
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "xref.letterboxd",
+  "valor": "yellow-cake-2026",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "yellow-cake-2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/9yYzeBFtoya9Jhz9SJiNwmImG7c.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/9yYzeBFtoya9Jhz9SJiNwmImG7c.jpg"
+  }
  }
 ]

@@ -21,5 +21,87 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/cerimonia/"
+ },
+ {
+  "work_id": "w_R4MQS9GR6VCM",
+  "campo": "directores",
+  "valor": [
+   "Fabio Ramalho",
+   "André Antônio",
+   "Chico Lacerda"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Fabio Ramalho, André Antônio, Chico Lacerda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GR6VCM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GR6VCM",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GR6VCM",
+  "campo": "sinopsis.en",
+  "valor": "When I first moved in with friends, it became a habit to have people over all the time.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "When I first moved in with friends, it became a habit to have people over all the time."
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GR6VCM",
+  "campo": "xref.letterboxd",
+  "valor": "cerimonia",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "cerimonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GR6VCM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/8jYtcbZKBVkS71TsS38Llcfssva.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/8jYtcbZKBVkS71TsS38Llcfssva.jpg"
+  }
  }
 ]

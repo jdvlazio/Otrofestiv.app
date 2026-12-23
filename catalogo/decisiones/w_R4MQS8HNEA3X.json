@@ -45,5 +45,73 @@
   "antes": {
    "olhar-2026": "In a world where everyday life quietly reveals the signs of environmental collapse, a small bee moves through three interconnected stories that expose the dilemmas of our time: urban alienation, unchecked consumerism, and the scarcity of natural resources. With no dialogue, the short film Echoes of Tomorrow invites us to reflect on our habits and choices in the face of the climate crisis. Beyond a warning, it is an invitation to reflect on the present and an uncertain future."
   }
+ },
+ {
+  "work_id": "w_R4MQS8HNEA3X",
+  "campo": "directores",
+  "valor": [
+   "Antônio Eder"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Antônio Eder"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8HNEA3X",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8HNEA3X",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8HNEA3X",
+  "campo": "xref.letterboxd",
+  "valor": "ecos-do-amanha",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "ecos-do-amanha"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8HNEA3X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/obDiei8y06cl9exVn4W7Yhqm1Af.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/obDiei8y06cl9exVn4W7Yhqm1Af.jpg"
+  }
  }
 ]
