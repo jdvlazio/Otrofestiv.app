@@ -1,48 +1,65 @@
 # Coordinador y voluntario dentro de Otrofestiv — propuesta (23 dic 2026)
 
 **Estado: diseño, sin construir. Espera la aprobación de Juan.** Pantallas: `node maqueta-en-la-app/maqueta.mjs <carpeta>`.
+Reemplaza la primera versión (entrada en el inicio, con enlace): Juan pidió que viva en la cuenta y que el acceso lo dé el correo.
 
-## Recorrido
+## La idea
 
-| Momento | Qué pasa |
+Una sola cuenta. En «Cuenta», quien tiene un rol ve los modos: Asistente, Coordinador, Voluntario. Toca uno y la app cambia; vuelve por el mismo lugar.
+Quien no tiene rol ve la cuenta igual que hoy.
+
+**El rol es de la persona, no del festival que tenga abierto.** Por eso aparece desde cualquier festival y funciona aunque el suyo no esté montado.
+No hay acceso «provisional»: es el mismo acceso, con el programa todavía vacío.
+
+## Qué hacen las apps grandes
+
+- **Airbnb**: el cambio entre viajar y hospedar está en el perfil, y lo ve solo quien hospeda. Los coanfitriones se invitan por correo o teléfono, con niveles
+  de permiso; la invitación vence a los 14 días. https://www.airbnb.com/help/article/3546 · https://www.airbnb.com/help/article/1534
+- **Facebook**: se cambia de perfil desde el menú de la cuenta. https://www.meta.com/help/connected-experiences/2184734935060605/
+- **Luma**: quien recibe en la puerta tiene un rol propio, solo para escanear. https://help.luma.com/p/check-in-guests-for-in-person-events
+- **Eventbrite**: hace lo contrario, una app aparte para organizadores. Es lo que Juan no quiere.
+
+## La vida de un festival
+
+| Momento | Qué ve el coordinador |
 |---|---|
-| Toca la invitación (o escanea su QR) con la app | Se abre Otrofestiv directo en su pantalla |
-| Toca la invitación sin la app | Se abre en la web, igual que hoy. No se le exige instalar nada |
-| Vuelve a abrir la app | En el inicio aparece «Coordinar FICCI 65» o «Escanear en FICCI 65» |
-| Quiere usar la app como público | Toca «Otrofestiv», como en toda la app, y vuelve al inicio |
-| Público sin invitación | No ve nada nuevo |
-| La invitación deja de servir | La pantalla lo dice (textos que ya existen) y la entrada desaparece del inicio |
-| Tiene las dos invitaciones | El inicio muestra la última que usó; la otra se abre desde su enlace |
+| Otrofestiv acuerda con el festival y registra el correo | Inicia sesión y ya tiene la fila «Coordinador», en cualquier festival abierto |
+| Sin programa | «Todavía no hay funciones». Puede invitar voluntarios; las salas se asignan después |
+| Se publica el programa | Las funciones aparecen solas |
+| Terminó | Queda para consultar el acta |
+| Edición siguiente | Es otro festival, con permisos nuevos. El equipo no se hereda solo |
 
-Textos nuevos, por aprobar: «Coordinar FICCI 65», «Escanear en FICCI 65». En inglés: «Coordinate FICCI 65», «Scan at FICCI 65».
+## Cómo se construye (revisado por un Senior Dev)
 
-## Cómo se construye
+1. **Registro** en la base del voto: festival, correo, rol, activo. Otrofestiv da de alta coordinadores; el coordinador, voluntarios.
+2. **Confianza**: la app manda su sesión una vez; el servidor del voto le pregunta a la base de la app de quién es el correo (como ya hace el reloj en `watch-auth`)
+   y da una sesión propia. El rol se revisa en cada pedido: quitarlo corta de inmediato.
+3. **Pantallas en `otrofestiv.app/equipo/`**: mismo origen, misma sesión, y Android no las saca al navegador. Con su propio ingreso por correo para quien
+   entra desde el navegador, donde la app muestra la página de tiendas. El código no se carga en la app del público.
+4. **Cuidado con el service worker**: el de la app borra los demás cachés y recarga las páginas abiertas al publicar (`sw.js:30-43`). Hay que exceptuar
+   `/equipo/`, o una publicación cortaría un escaneo.
+5. **Cola sin conexión** por voluntario y no por sesión, para no perder escaneos al renovarla.
+6. Hoy el servidor rechaza un festival sin funciones (`programa/revisar.mjs:19`): hay que permitirlo.
 
-**Decisión: la app abre dentro de sí las páginas de `voto.otrofestiv.app`.** No se copian los módulos a `src/`: habría dos copias que mantener,
-y el público cargaría código que no usa. Así, un arreglo del coordinador llega a la web y a la app a la vez, sin pasar por las tiendas.
+| Sin versión nueva en las tiendas | Con versión nueva |
+|---|---|
+| Los modos en la cuenta, el coordinador completo y el voluntario en el navegador | La cámara dentro de la app; abrir sin señal en iPhone |
 
-1. **App web (`src/`)**: recibe la invitación (rol, id del festival, enlace), la guarda en el teléfono y pinta la entrada del inicio. El nombre sale de
-   `FESTIVAL_CONFIG`; no consulta la base del voto, así que la CSP no cambia. Solo acepta enlaces de `voto.otrofestiv.app`. Con pruebas y guardián.
-2. **Páginas del voto**: «Otrofestiv» vuelve al inicio cuando se está dentro de la app; avisar que una invitación ya no sirve; nombres de sala que no se
-   cortan después de una preposición (hoy: «Patio de / Banderas»).
-3. **Enlace que abre la app**: `apple-app-site-association` y `assetlinks.json` en `voto.otrofestiv.app/.well-known/`, **solo** para las páginas del
-   coordinador y del voluntario. La del público sigue siempre en la web. Android necesita la huella de firma de Play (la tiene Stores).
-4. **iPhone**: `associated-domains`, recibir el enlace, permiso de cámara con su texto (por aprobar).
-5. **Android**: filtro del enlace en el manifiesto, `allowNavigation` para `voto.otrofestiv.app`, permiso de cámara.
-6. **Stores** compila y sube las dos versiones.
+Orden: registro y sesión → festival vacío que recibe programa → coordinador → modos en la cuenta → voluntario → tiendas → retirar los enlaces con clave.
 
-Los pasos 4, 5 y 6 exigen versión nueva en las dos tiendas. Sin ella la invitación abre la web: por eso el coordinador **no** sale antes con una
-publicación normal, como se había dicho; entraría solo escribiendo una clave a mano. Se recomienda que los dos roles salgan juntos.
+## Riesgos y respuesta
 
-## Por probar en teléfonos antes de ofrecerlo
+- **Correo mal escrito**: «Todavía no entró» junto al nombre; vence a los 14 días sin ingreso.
+- **Usa otro correo**: vale el que muestra su Cuenta.
+- **Rol quitado con el teléfono sin señal**: lo escaneado después de la baja va a revisión.
+- **Averiguar quién es coordinador**: cada quien consulta solo su propio correo.
+- **La clave de «festival en revisión» no sirve para esto**: está en el código público (`src/view/sheets.js:55`). Frena un accidente, no a alguien decidido.
+- **Cuenta de demostración de Apple**: tiene código fijo; nunca recibe un rol real.
+- **Muchos ingresos el mismo día**: los códigos por correo tienen cupo diario. Los voluntarios entran días antes.
+- **Guardar correos de voluntarios** es dato personal: va en el texto de datos que falta revisar con abogado.
 
-- Cámara dentro de la app, en iPhone y Android.
-- Voluntario sin conexión: con la pantalla ya abierta guarda y sube después. **Abrirla en frío sin conexión dentro de la app de iPhone puede no funcionar**
-  (depende de que la app deje guardar esas páginas); si falla, se resuelve en el paso 4 o el voluntario abre antes de llegar a la sala.
-- Guardar el acta (compartir el archivo) dentro de la app.
-- Volver atrás en Android sin cerrar la app.
+Sin verificar: cámara, guardar el acta y uso sin conexión en teléfonos reales; duración de las sesiones; paso de festival vacío a festival con programa.
 
-## Medidas
+## Textos por aprobar
 
-390×844: entrada centrada, 44 px de alto, 8 px bajo la pista. En 360×640 ocupa el lugar de la pista y el afiche baja a 160 px; el conjunto termina 6 px más
-abajo que hoy. En ese tamaño «Otrofestiv» y «¿A cuál festival vas?» ya están pegados en la app publicada: no viene de este cambio.
+Asistente · Coordinador · Voluntario · Email · Invitar · «Todavía no entró» · «Van a aparecer acá cuando tengamos el programa. Ya podés invitar voluntarios.»
