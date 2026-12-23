@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4KHBESJGKHE",
+  "campo": "directores",
+  "valor": [
+   "Paola Nova",
+   "Fredy Roldán"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Paola Nova, Fredy Roldán"
+  }
+ },
+ {
+  "work_id": "w_R4KHBESJGKHE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ }
+]

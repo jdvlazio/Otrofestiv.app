@@ -10,8 +10,10 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:483787",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
   "fuente": "humano",
@@ -24,5 +26,23 @@
   "regla": "decisión",
   "motivo": "la lleva su página de Letterboxd; dirección comprobada contra TMDB",
   "fecha": "2026-11-24"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23"
  }
 }

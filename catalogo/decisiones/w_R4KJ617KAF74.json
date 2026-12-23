@@ -1,0 +1,40 @@
+[
+ {
+  "work_id": "w_R4KJ617KAF74",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KJ617KAF74",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KJ617KAF74",
+  "campo": "sinopsis.es",
+  "valor": "Selección de cortometrajes de un minuto realizados por jóvenes del Semillero YarimaFICS en Barrancabermeja.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Selección de cortometrajes de un minuto realizados por jóvenes del Semillero YarimaFICS en Barrancabermeja."
+  }
+ }
+]

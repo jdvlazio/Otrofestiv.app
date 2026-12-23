@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4KHBEP3KSRZ",
+  "campo": "directores",
+  "valor": [
+   "Lala Corredor"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Lala Corredor"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEP3KSRZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ }
+]

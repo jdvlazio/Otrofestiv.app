@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "directores",
+  "valor": [
+   "Felipe Holguín Caro"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Felipe Holguín Caro"
+  }
+ },
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "sinopsis.es",
+  "valor": "En una remota aldea sin electricidad, una adolescente convence a todo el pueblo para encontrar la forma de ver a su tío, del que está distanciada, competir en un combate del campeonato mundial de boxeo.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "En una remota aldea sin electricidad, una adolescente convence a todo el pueblo para encontrar la forma de ver a su tío, del que está distanciada, competir en un combate del campeonato mundial de boxeo."
+  }
+ },
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "sinopsis.en",
+  "valor": "In a remote village without electricity, a teenage girl rallies the entire town to find a way to watch her estranged uncle compete in a world boxing championship bout.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "In a remote village without electricity, a teenage girl rallies the entire town to find a way to watch her estranged uncle compete in a world boxing championship bout."
+  }
+ },
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "xref.tmdb",
+  "valor": 1105382,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "1105382"
+  }
+ },
+ {
+  "work_id": "w_R4KFXWS33ACS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/PTehUUjJ9afMKhuJoMeKFlA25D.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/PTehUUjJ9afMKhuJoMeKFlA25D.jpg"
+  }
+ }
+]

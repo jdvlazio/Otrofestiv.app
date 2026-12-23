@@ -3,9 +3,7 @@
  "titulo_original": "Rebelión",
  "anio": 2022,
  "paises": [
-  "AR",
-  "CO",
-  "US"
+  "CO"
  ],
  "directores": [
   "José Luis Rugeles"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/pjGO6C0AVxiSJ9EbmJ5B3n7NjAh.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1032603

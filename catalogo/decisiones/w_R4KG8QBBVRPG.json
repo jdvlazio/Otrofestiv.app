@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "directores",
+  "valor": [
+   "José Luis Rugeles"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "José Luis Rugeles"
+  }
+ },
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "sinopsis.es",
+  "valor": "La película retrata a un vulnerable y anónimo Joe Arroyo, quizás el cantante colombiano de salsa más importante de la historia, en su viaje claustrofóbico por diferentes momentos de su vida.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "La película retrata a un vulnerable y anónimo Joe Arroyo, quizás el cantante colombiano de salsa más importante de la historia, en su viaje claustrofóbico por diferentes momentos de su vida."
+  }
+ },
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "sinopsis.en",
+  "valor": "The film portrays a vulnerable and anonymous Joe Arroyo — perhaps the most important Colombian salsa singer in history — in a claustrophobic journey through different moments of his life.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "The film portrays a vulnerable and anonymous Joe Arroyo — perhaps the most important Colombian salsa singer in history — in a claustrophobic journey through different moments of his life."
+  }
+ },
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "xref.tmdb",
+  "valor": 1032603,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "1032603"
+  }
+ },
+ {
+  "work_id": "w_R4KG8QBBVRPG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/pjGO6C0AVxiSJ9EbmJ5B3n7NjAh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/pjGO6C0AVxiSJ9EbmJ5B3n7NjAh.jpg"
+  }
+ }
+]

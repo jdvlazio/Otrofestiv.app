@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4KGMXSNBMBH",
+  "campo": "directores",
+  "valor": [
+   "Deimer Vergara",
+   "Julián García"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Deimer Vergara, Julián García"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXSNBMBH",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ }
+]

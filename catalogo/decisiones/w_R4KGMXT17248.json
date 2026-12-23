@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KGMXT17248",
+  "campo": "directores",
+  "valor": [
+   "Luis Miguel Cuervo Ospina"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Luis Miguel Cuervo Ospina"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXT17248",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXT17248",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/LaMujer.png",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/LaMujer.png"
+  }
+ }
+]
