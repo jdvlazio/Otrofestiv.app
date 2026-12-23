@@ -20,7 +20,7 @@ const lista = [
 const LARGAS = ['mutaciones', 'salir', 'cuidados', 'robots.mjs', 'graves', 'reglas', 'recorrido', 'noche', 'azar'], largo = ([, , c]) => { const i = LARGAS.findIndex(x => c.join().includes(x)); return i < 0 ? 0 : LARGAS.length - i; };
 const abrir = (args, env = {}) => { const e = { ...process.env, ...env }; delete e.NODE_TEST_CONTEXT; const h = spawn('node', args, { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] }); abiertos.add(h); h.on('exit', () => abiertos.delete(h)); return h; };
 const correr = ([nombre, , args, env]) => new Promise(r => { const a = Date.now(), h = abrir(args, env); let s = ''; for (const x of [h.stdout, h.stderr]) x.on('data', d => { s += d; });
-  const plazo = setTimeout(() => { s += '\nse pasó del tiempo'; h.kill(); }, c.join().includes('mutaciones') ? 600e3 : 300e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
+  const plazo = setTimeout(() => { s += '\nse pasó del tiempo'; h.kill(); }, args.join().includes('mutaciones') ? 600e3 : 300e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
 const sitio = abrir(['servidor.mjs'], { VOTO_PRUEBA: '1', VOTO_DATOS: path.join(T, 'datos'), VOTO_IP: '127.0.0.1', PORT: `${PUERTO}` }); const r = [], inicio = Date.now();
 try {
   await new Promise((ok, no) => { sitio.stdout.once('data', ok); sitio.once('exit', () => no(Error('el servidor de prueba no arrancó'))); });
