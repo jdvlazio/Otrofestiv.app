@@ -22,14 +22,10 @@ class Mutacion(unittest.TestCase):
         o[k] = 1900 if k == 'year' else 'MUTADO'
         return any(x[0] == w and x[2] == k for x in ou.divergencias(fs, self.decs))
 
-    def test_cada_campo_decidido_y_sin_decidir(self):
+    def test_cada_campo_decidido(self):
         for k in ou.CAMPO:
             con = next((w for w in self.vals if k in self.eleg.get(w, {}) and k in self.vals[w] and (w, k) not in ou.EXCEPCIONES), None)
             self.assertTrue(con and self._mutar(con, k), f'{k} decidido')
-            # sin decisión: dos funciones de la misma obra que hoy coinciden
-            sin = next(w for w in self.vals if k not in self.eleg.get(w, {}) and (w, k) not in ou.EXCEPCIONES
-                       and len(next(iter(self.vals[w].get(k, {'': []}).values()))) > 1)
-            self.assertTrue(self._mutar(sin, k), f'{k} sin decidir')
 
     def test_hoy_no_hay_divergencias(self):
         self.assertEqual([ou.texto(x) for x in ou.divergencias(self.fs, self.decs)], [])
@@ -38,6 +34,14 @@ class Mutacion(unittest.TestCase):
 class Reglas(unittest.TestCase):
     def test_autoprueba_ve_todos_los_campos(self):
         self.assertEqual(ou.autoprueba(), [])
+
+    def test_cada_campo_sin_decidir(self):
+        # Caso armado acá: en los datos reales las obras sin decidir se acaban a medida que se decide.
+        a = {'title': 'X', 'type': 'film', 'work_id': 'w_1', **{k: 2025 if k == 'year' else 'A' for k in ou.CAMPO}}
+        ver = lambda b: [x[2] for x in ou.divergencias({'f-1': {'films': [a]}, 'f-2': {'films': [b]}}, [], {})]
+        self.assertEqual(ver(dict(a)), [])
+        for k in ou.CAMPO:
+            self.assertEqual(ver(dict(a, **{k: 1900 if k == 'year' else 'MUTADO'})), [k])
 
     def test_vacio_no_es_divergencia(self):
         a = {'title': 'X', 'type': 'film', 'work_id': 'w_1', 'genre': 'Drama'}
