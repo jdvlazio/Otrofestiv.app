@@ -29,5 +29,87 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS57PPPXC",
+  "campo": "directores",
+  "valor": [
+   "Andrzej Wajda"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Andrzej Wajda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS57PPPXC",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS57PPPXC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS57PPPXC",
+  "campo": "sinopsis.en",
+  "valor": "A violinist in a provincial Polish orchestra, whose husband is the director of the ensemble, on a visit to the U.S., ties up with the world-renowned symphony conductor. As it turns out, he was once in love with the violinist's mother. The conductor, a slightly unstable hypochondriac, returns to Poland to lead the provincial orchestra.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "A violinist in a provincial Polish orchestra, whose husband is the director of the ensemble, on a visit to the U.S., ties up with the world-renowned symphony conductor. As it turns out, he was once in love with the violinist's mother. The conductor, a slightly unstable hypochondriac, returns to Poland to lead the provincial orchestra."
+  }
+ },
+ {
+  "work_id": "w_R4MQS57PPPXC",
+  "campo": "xref.letterboxd",
+  "valor": "the-conductor",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "the-conductor"
+  }
+ },
+ {
+  "work_id": "w_R4MQS57PPPXC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/pjWuMZg54MBnbZTjKHFVvdfVemb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/pjWuMZg54MBnbZTjKHFVvdfVemb.jpg"
+  }
  }
 ]

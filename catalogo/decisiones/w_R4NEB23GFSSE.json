@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4NEB23GFSSE",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Calderón González"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Alejandro Calderón González"
+  }
+ },
+ {
+  "work_id": "w_R4NEB23GFSSE",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB23GFSSE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB23GFSSE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB23GFSSE",
+  "campo": "sinopsis.es",
+  "valor": "Acompaña a tres mujeres campesinas de Sumapaz y Chingaza que lideran acciones frente al cambio climático.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Acompaña a tres mujeres campesinas de Sumapaz y Chingaza que lideran acciones frente al cambio climático."
+  }
+ },
+ {
+  "work_id": "w_R4NEB23GFSSE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/paramunas-el-alma-de-la-montana.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/paramunas-el-alma-de-la-montana.jpg"
+  }
+ }
+]

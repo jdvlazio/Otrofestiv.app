@@ -71,5 +71,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/97762"
+ },
+ {
+  "work_id": "w_R4HC1F0NEY4D",
+  "campo": "xref.letterboxd",
+  "valor": "two-years-at-sea",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "two-years-at-sea"
+  }
+ },
+ {
+  "work_id": "w_R4HC1F0NEY4D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/Poster%20-%20TWO%20YEARS%20AT%20SEA.jpg?itok=yluyy15n",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/Poster%20-%20TWO%20YEARS%20AT%20SEA.jpg?itok=yluyy15n"
+  }
  }
 ]

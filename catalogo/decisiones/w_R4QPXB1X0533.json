@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXB1X0533",
+  "campo": "directores",
+  "valor": [
+   "Jose Lun"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jose Lun"
+  }
+ },
+ {
+  "work_id": "w_R4QPXB1X0533",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

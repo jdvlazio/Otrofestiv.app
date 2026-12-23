@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/barbara-forever/"
+ },
+ {
+  "work_id": "w_R4MQS5RVNS8N",
+  "campo": "directores",
+  "valor": [
+   "Brydie O'Connor"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brydie O'Connor"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5RVNS8N",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5RVNS8N",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5RVNS8N",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5RVNS8N",
+  "campo": "sinopsis.en",
+  "valor": "An archive-driven exploration of the life, work, and legacy of the iconic pioneering lesbian filmmaker Barbara Hammer.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "An archive-driven exploration of the life, work, and legacy of the iconic pioneering lesbian filmmaker Barbara Hammer."
+  }
+ },
+ {
+  "work_id": "w_R4MQS5RVNS8N",
+  "campo": "xref.letterboxd",
+  "valor": "barbara-forever",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "barbara-forever"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5RVNS8N",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/kYjCmL8sg17zoKtm5Pb6Cn4H0nB.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/kYjCmL8sg17zoKtm5Pb6Cn4H0nB.jpg"
+  }
  }
 ]

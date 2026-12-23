@@ -42,5 +42,60 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1698494.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7C1CNF2",
+  "campo": "directores",
+  "valor": [
+   "Tony Kaye"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Tony Kaye"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C1CNF2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C1CNF2",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reino Unido, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C1CNF2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
  }
 ]

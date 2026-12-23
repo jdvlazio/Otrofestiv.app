@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_R4QPX51XJ9PW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX51XJ9PW",
+  "campo": "sinopsis.es",
+  "valor": "La ceremonia anual que celebra las mejores películas y cineastas del Festival de Tribeca.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "La ceremonia anual que celebra las mejores películas y cineastas del Festival de Tribeca."
+  }
+ },
+ {
+  "work_id": "w_R4QPX51XJ9PW",
+  "campo": "sinopsis.en",
+  "valor": "The annual ceremony celebrating the best films and filmmakers of the Tribeca Festival.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "The annual ceremony celebrating the best films and filmmakers of the Tribeca Festival."
+  }
+ },
+ {
+  "work_id": "w_R4QPX51XJ9PW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7233/large_TF26_Web_KeyArt.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7233/large_TF26_Web_KeyArt.jpg"
+  }
+ }
+]

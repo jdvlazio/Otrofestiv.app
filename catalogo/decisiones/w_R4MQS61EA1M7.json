@@ -7,5 +7,124 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/past-future-continuous/"
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "b8856087f776"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Past Future Continuous",
+  "valor": "A los veinte años, Maryam huyó de Irán escondida en una piel de carnero. Décadas después, en los EE. UU., sigue atada a la casa a la que ya no puede volver. Las imágenes temblorosas de las cámaras de vigilancia en la casa de sus padres son su única ventana al mundo que dejó. Un documental íntimo y poético sobre el exilio y la memoria.",
+  "original": "A los veinte años, Maryam huyó de Irán escondida en una piel de carnero. Décadas después, ahora viviendo en los EE. UU., permanece atada a la casa a la que ya no puede regresar. A través de cámaras de vigilancia instaladas en la casa de sus padres ancianos, unas imágenes de video temblorosas se vuelven su única ventana a un mundo dejado atrás. Este documental íntimo y poético explora el exilio, la memoria y los lazos invisibles que persisten a través de la distancia y el tiempo.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "6ab93c44f5eb"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "sinopsis.en",
+  "valor": "At twenty, Maryam fled Iran hidden in a sheepskin. Decades later, living in the U.S., she remains tethered to the home she can no longer return to. Through surveillance cameras installed in her elderly parents' house, flickering video feeds become her only window into a world left behind. An intimate, poetic look at exile, memory and distance.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "At twenty, Maryam fled Iran hidden in a sheepskin. Decades later, now living in the U.S., she remains tethered to the home she can no longer return to. Through surveillance cameras installed in her elderly parents’ house, flickering video feeds become her only window into a world left behind. This intimate and poetic documentary explores exile, memory, and the invisible bonds that persist across distance and time."
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "directores",
+  "valor": [
+   "Firouzeh Khosrovani",
+   "Morteza Ahmadvand"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Firouzeh Khosrovani, Morteza Ahmadvand"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "paises",
+  "valor": [
+   "IR",
+   "NO",
+   "IT"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Irán, Noruega, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "xref.letterboxd",
+  "valor": "past-future-continuous",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "past-future-continuous"
+  }
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/nWo4OUmdrbXrXcPKu6oaSEA1FH2.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/nWo4OUmdrbXrXcPKu6oaSEA1FH2.jpg"
+  }
  }
 ]

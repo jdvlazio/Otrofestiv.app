@@ -40,5 +40,45 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1662183.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBYMWZYA",
+  "campo": "directores",
+  "valor": [
+   "Dana Nachman"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dana Nachman"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYMWZYA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYMWZYA",
+  "campo": "xref.letterboxd",
+  "valor": "the-second-life-of-freddie-nole",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "the-second-life-of-freddie-nole"
+  }
  }
 ]

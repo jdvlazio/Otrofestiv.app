@@ -34,5 +34,67 @@
   "vistas": [
    "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/373cf4a7-e024-4c06-a05e-91e449a3a4d7/4bf3e238-a644-4851-a3c4-a21d4553b045/promo_photo_1777311013614_4.png"
   ]
+ },
+ {
+  "work_id": "w_R4MQS9A8EPRR",
+  "campo": "directores",
+  "valor": [
+   "Feguenson Hermogène"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Feguenson Hermogène"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9A8EPRR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9A8EPRR",
+  "campo": "sinopsis.es",
+  "valor": "En un rincón remoto de Santiago de Cuba, una familia cubana de origen haitiano homenajea a la diosa Erzulie, revelando memorias ocultas de la trágica historia migratoria de los trabajadores haitianos entre los vestigios de la industria azucarera cubana.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "En un rincón remoto de Santiago de Cuba, una familia cubana de origen haitiano homenajea a la diosa Erzulie, revelando memorias ocultas de la trágica historia migratoria de los trabajadores haitianos entre los vestigios de la industria azucarera cubana."
+  }
+ },
+ {
+  "work_id": "w_R4MQS9A8EPRR",
+  "campo": "sinopsis.en",
+  "valor": "In a remote corner of Santiago de Cuba, a Cuban family of Haitian origin honors the goddess Erzulie, revealing the hidden memory and tragic migratory history of Haitian workers in the vestiges of the Cuban sugar industry.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "In a remote corner of Santiago de Cuba, a Cuban family of Haitian origin honors the goddess Erzulie, revealing the hidden memory and tragic migratory history of Haitian workers in the vestiges of the Cuban sugar industry."
+  }
+ },
+ {
+  "work_id": "w_R4MQS9A8EPRR",
+  "campo": "xref.letterboxd",
+  "valor": "far-away-2025-2",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "far-away-2025-2"
+  }
  }
 ]

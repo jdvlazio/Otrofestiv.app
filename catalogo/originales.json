@@ -3736,9 +3736,17 @@
   "texto": "Ana Rosa Jusayu (mi madre), lideresa ancestral de la comunidad Apotnojushi, ubicada en cercanías del Cerro de La Teta en la alta Guajira Colombiana, trata de recuperar el tejido y unión familiar que ocasionó el «desarrollo sostenible» invasivo. En medio de las pocas esperanzas de sobrevivir en lo desolado de su territorio ancestral, la familia comparte su añoranza de permanecer en el territorio, enfrentando las dificultades y los cambios económicos que afectan al pueblo wayuu."
  },
  "w_R4HE768025KE": {
-  "fuente": "https://www.themoviedb.org/movie/1554544",
-  "idioma": "es",
-  "texto": "Pelu, treintañero, es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe convertirse en el vigilante nocturno del cine y, con el tiempo, el lugar se transforma en su nuevo hogar.\nPoco a poco, una pequeña comunidad comienza a formarse dentro del cine tras el horario de cierre. La componen un grupo de “cuidacoches” que duermen allí y, con el tiempo, se vuelven sus amigos más cercanos, junto con Vale, una excompañera de escuela que usa el espacio para grabar videos para OnlyFans."
+  "anteriores": [
+   {
+    "fuente": "https://www.themoviedb.org/movie/1554544",
+    "idioma": "es",
+    "motivo": "el original citado no está en TMDB 1554544; el de primera fuente es el portugués de la ficha del festival",
+    "texto": "Pelu, treintañero, es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe convertirse en el vigilante nocturno del cine y, con el tiempo, el lugar se transforma en su nuevo hogar.\nPoco a poco, una pequeña comunidad comienza a formarse dentro del cine tras el horario de cierre. La componen un grupo de “cuidacoches” que duermen allí y, con el tiempo, se vuelven sus amigos más cercanos, junto con Vale, una excompañera de escuela que usa el espacio para grabar videos para OnlyFans."
+   }
+  ],
+  "fuente": "fuentes/olhar-2026/fichas/82a32b0a-89f4-428e-9e60-25438b234485.txt",
+  "idioma": "pt",
+  "texto": "Pelu, na casa dos trinta, é o humilde projecionista de um cineclube municipal. Diante da crise, ele precisa se tornar o vigia noturno do cinema e, com o tempo, o local se transforma em seu novo lar. Pouco a pouco, uma pequena comunidade começa a se formar dentro do cinema após o horário de fechamento. Ela é composta por um grupo de \"laranjinhas\" (flanelinhas) que dormem ali e, eventualmente, se tornam seus amigos mais próximos, junto com Vale, uma ex-colega de escola que usa o espaço para gravar vídeos para o OnlyFans."
  },
  "w_R4HE76B833SH": {
   "fuente": "https://www.themoviedb.org/movie/1280701",
@@ -4611,20 +4619,170 @@
   "idioma": "es",
   "texto": "Mientras busca archivos familiares en casa de su madre, Martha, para un proyecto académico, Moss descubre —entre documentos, películas antiguas y fotografías— un secreto familiar irreparable: su familia está vinculada a la Masacre de las Bananeras en Colombia. Al entrar en conflicto con su madre, Moss cuestiona la relación entre ambas y el papel del imperialismo estadounidense en diversos países."
  },
+ "w_R4MQS40W8BMV": {
+  "fuente": "fuentes/olhar-2026/fichas/52d195b5-18ac-4e92-9034-fb9de11f1bec.txt",
+  "idioma": "pt",
+  "texto": "A Holandesinha acompanha Luiza Godoi Acosta, uma jovem com Síndrome de Down que sonha em ser cineasta e realiza seu primeiro curta-metragem, Lágrimas de um Pierrot. O documentário percorre todas as etapas do processo criativo, revelando sua visão de mundo, os desafios enfrentados e as superações diante do capacitismo. Produzido no interior do Paraná, o filme celebra a inclusão e afirma o cinema como espaço de possibilidades, pertencimento e perseverança."
+ },
+ "w_R4MQS4EH5016": {
+  "fuente": "fuentes/olhar-2026/fichas/295baec0-3908-4834-a4c8-c1f2a271a502.txt",
+  "idioma": "pt",
+  "texto": "O que podem dizer 20 rostos de atores que estão à espera de um teste de elenco?"
+ },
+ "w_R4MQS5AZVCH8": {
+  "fuente": "fuentes/olhar-2026/fichas/7bd3f0a9-804b-40d5-9fdc-3f073d558311.txt",
+  "idioma": "pt",
+  "texto": "Nós literalmente encontramos nosso filme junto a uma lixeira. Era uma sacola com 36 rolos de negativos fotográficos expostos dos anos 1960 aos 1980 por um fotógrafo desconhecido. Nós o nomeamos Anton, o filho da Tia Emma. Ao examinar seus projetos (com muitas imprecisões: nitidez indistinta, elementos aleatórios nas tomadas, transições em wipe, exposições acidentais e duplas, etc.), tentamos imaginar como seriam nossas vidas se essas fossem nossas fotos."
+ },
+ "w_R4MQS5XZ4QY0": {
+  "fuente": "fuentes/olhar-2026/fichas/fd3179a4-d7be-4c90-b0e3-de0052649640.txt",
+  "idioma": "pt",
+  "texto": "Documentário musical de longa-metragem sobre a história do célebre casal de músicos Flora Purim e Airto Moreira, que marcaram o panorama da música mundial a partir dos anos 1970 como pioneiros da jazz-fusion. Durante uma gravação fonográfica nos dias de hoje, o filme entrelaça as vidas pessoais e profissionais dos dois artistas no passado e no presente."
+ },
+ "w_R4MQS60DJBKG": {
+  "fuente": "fuentes/olhar-2026/fichas/74a439d1-1dde-4734-84f7-abef559b5734.txt",
+  "idioma": "pt",
+  "texto": "Davi Kopenawa, xamã yanomami e uma das principais vozes indígenas do Brasil, enfrenta a ameaça da chegada de grandes mineradoras em seu território na Amazônia. O acompanhamos em travessia até Brumadinho, Minas Gerais, onde se depara com as marcas do rompimento de uma barragem de mineração em 2019. Entre a terra e o plano espiritual, sua jornada SE CRUZA com a dos maxita watimapë — os “comedores de terra” — e reencontra seu velho amigo de luta, Ailton Krenak."
+ },
+ "w_R4MQS61EA1M7": {
+  "fuente": "fuentes/olhar-2026/fichas/255a30e3-7381-498d-976f-dd1a77ebaa96.txt",
+  "idioma": "pt",
+  "texto": "Aos vinte anos, Maryam fugiu do Irã escondida em uma pele de carneiro. Décadas depois, agora vivendo nos EUA, ela permanece atada à casa para a qual não pode mais retornar. Através de câmeras de vigilância instaladas na casa de seus pais idosos, imagens de vídeo tremeluzentes se tornam sua única janela para um mundo deixado para trás. Este documentário íntimo e poético explora o exílio, a memória e os laços invisíveis que persistem através da distância e do tempo."
+ },
+ "w_R4MQS63DX0K0": {
+  "fuente": "fuentes/olhar-2026/fichas/04dcab73-aa0c-4a55-a939-373e547b6d5f.txt",
+  "idioma": "pt",
+  "texto": "A mãe de Marcelo desapareceu quando ele tinha 10 anos de idade, deixando nele um vazio sem fim. O menino se tornou um jovem que vaga por cemitérios e se refugia em memórias inventadas para suportar a realidade. Um dia, dois seres misteriosos atravessam seu caminho. Marcelo embarca com uma dupla numa viagem pelas fronteiras entre o mundo dos vivos e o mundo dos mortos."
+ },
+ "w_R4MQS67SRE8G": {
+  "fuente": "fuentes/olhar-2026/fichas/7f14dd2e-3a03-4350-8374-c875ba05a5b7.txt",
+  "idioma": "pt",
+  "texto": "Em Curitiba, um professor universitário inicia uma pesquisa sobre a gripe espanhola. À medida que reúne fotografias, relatos e fragmentos de memória, a investigação começa a escapar do controle. Entre vozes de imigrantes, imagens de arquivo e ecos de uma cidade assombrada, o passado retorna como um enigma que insiste em permanecer vivo."
+ },
  "w_R4MQS6F8FRJP": {
   "fuente": "https://www.themoviedb.org/movie/80324",
   "idioma": "en",
   "texto": "A young doctor is tired of being sought by women. One night he meets a young girl who all but forces herself into his room where they talk of morals and love."
+ },
+ "w_R4MQS6GTJMK5": {
+  "fuente": "fuentes/olhar-2026/fichas/370592e7-0f1c-4e39-b584-fa01a936638b.txt",
+  "idioma": "pt",
+  "texto": "Joy Boy é uma constelação de expressões fílmicas, coreográficas e sônicas inspiradas na vida e obra do músico e ativista revolucionário Julius Eastman. Desenrolando-se através de quatro capítulos dedicados a quatro peças musicais, o filme é costurado com uma montagem em camadas da voz de Eastman – interlúdios que conectam cada parte e ecoam sua presença visionária. Cru, radical, cristalino. Uma performance coletiva, multipartidária, chamativa e transnacional de seis artistas. Uma homenagem."
+ },
+ "w_R4MQS6M4CYGJ": {
+  "fuente": "fuentes/olhar-2026/fichas/15c813bc-e231-4eda-b064-17adbefac547.txt",
+  "idioma": "pt",
+  "texto": "Certa manhã, Maria descobre o corpo de uma vizinha na entrada do prédio. A morte dela passa a assombrá-la e as noites se tornam mais longas."
+ },
+ "w_R4MQS6ZARB01": {
+  "fuente": "fuentes/olhar-2026/fichas/c66fb9be-865d-4f28-95ec-74b47b35c494.txt",
+  "idioma": "pt",
+  "texto": "Numa aldeia remota no alto das montanhas turcas, o regresso de um clã exilado reacende uma antiga disputa de terras. Ressentimentos adormecidos ressurgem e Mesut, irmão do líder local, é acometido por visões perturbadoras que acredita serem avisos divinos. À medida que as convicções religiosas, as lutas pelo poder e as tensões aumentam na comunidade, eles seguirão para a tragédia ou para a salvação?"
+ },
+ "w_R4MQS70MRT5M": {
+  "fuente": "fuentes/olhar-2026/fichas/64347491-0e15-4a53-b082-e81a0afe1704.txt",
+  "idioma": "pt",
+  "texto": "Partindo da ideia de que a memória é uma ilha de edição, a veterana cineasta lésbica Rita Moreira revisita sua trajetória através de seus filmes. Entre imagens da Nova York dos anos 1970 — onde se autoexilou durante a ditadura militar brasileira — e obras mais recentes, do final dos anos 2010, o filme costura tempo e experiência para refletir sobre as transformações políticas, sociais e afetivas que atravessam tanto a história do Brasil quanto a vida da diretora."
+ },
+ "w_R4MQS72T9QKY": {
+  "fuente": "fuentes/olhar-2026/fichas/15ccd06f-a591-4d66-a34b-c7838d6ea67b.txt",
+  "idioma": "pt",
+  "texto": "Em São Paulo, a companhia teatral Ueinzz — formada por atores que vivem em sofrimento psíquico — cria uma peça sobre a extinção da Terra e a vontade humana de perdurar. Durante os ensaios, sonhos, palavras e modos de existência emergem como espécies frágeis a serem preservadas. Enquanto atuam, o grupo contempla a sobrevivência, o pertencimento e a preservação contínua de sua própria comunidade."
+ },
+ "w_R4MQS7E337N2": {
+  "fuente": "fuentes/olhar-2026/fichas/534dba4f-cc4d-43c1-aea5-4a127255bc95.txt",
+  "idioma": "pt",
+  "texto": "Na cidade de Picuí, no Brasil, um grupo de cientistas tenta erradicar o mortal mosquito Aedes aegypti — transmissor da dengue — por meio de um experimento utilizando urânio. Quando o plano fracassa e o caos se instala, uma cientista brasileira determinada, com a ajuda de mineradores locais, precisa deter a catástrofe antes que seja tarde demais."
  },
  "w_R4MQS7HNCYH6": {
   "fuente": "fuentes/aleste-2026/programa/la-tierra-prometida.html",
   "idioma": "es",
   "texto": "En Łódź, a fines del siglo XIX, tres socios se juegan todo para levantar su propia fábrica textil en una ciudad de capitalismo salvaje: un polaco, un alemán y un judío. Fue nominada al Óscar a mejor película extranjera."
  },
+ "w_R4MQS7VQZA5D": {
+  "fuente": "fuentes/olhar-2026/fichas/0edd2b78-bba4-4c15-831d-0920759c268b.txt",
+  "idioma": "pt",
+  "texto": "Segunda Pele testemunha 6 artistas habitando seus corpos. Mulheres que atravessam a própria pele para nos falar de suas existências. De uma forma experimental e poética, o filme faz uma jornada do corpo marcado ao corpo fluido, tentacular e livre."
+ },
+ "w_R4MQS813Z70K": {
+  "fuente": "fuentes/olhar-2026/fichas/166a0bc6-15ca-4eb1-9a7e-76cbe2a2af82.txt",
+  "idioma": "pt",
+  "texto": "Durante uma viagem à montanha, um grupo de crianças passa a tarde brincando de guerra. Quando uma criança local pede para se juntar a elas, recebe o papel de \"inimigo\". Essa escolha aparentemente inocente levará a consequências inesperadas."
+ },
+ "w_R4MQS8CME573": {
+  "fuente": "fuentes/olhar-2026/fichas/df8bffff-a9e5-41a7-ac91-04f73f68e463.txt",
+  "idioma": "pt",
+  "texto": "Começando com um excerto de um longa-metragem da era comunista da Albânia, no qual um menino sonha com a construção de uma cidade moderna, 'Cada época sonha com a próxima' gira em torno dos processos de transformação histórica e atual do espaço urbano. O filme reflete sobre o poder das imagens, utopias históricas e contemporâneas, e como as estruturas de poder podem se sobrepor ao bem comum e ao público em geral."
+ },
+ "w_R4MQS8HNEA3X": {
+  "fuente": "fuentes/olhar-2026/fichas/bfaebf2f-0485-4ba4-9f73-24adbe8e1413.txt",
+  "idioma": "pt",
+  "texto": "Em um mundo onde o cotidiano revela silenciosamente os sinais do colapso ambiental, uma pequena abelha percorre três histórias interligadas que expõem os dilemas da nossa era: a alienação urbana, o consumismo desenfreado e a escassez de recursos naturais. Sem diálogos, o curta-metragem Ecos do Amanhã nos convida a refletir sobre nossos hábitos e escolhas diante da crise climática. Além do alerta, é um convite à reflexão do presente e do futuro incerto."
+ },
+ "w_R4MQS8JP13NG": {
+  "fuente": "fuentes/olhar-2026/fichas/33f498f8-1bff-4ceb-8f50-f0ad7ed43b65.txt",
+  "idioma": "pt",
+  "texto": "Num pequeno povoado dominado pelo caju, no interior do Rio Grande do Norte, uma menina nascida e criada ali confessa que detesta o fruto. Filme realizado a partir de uma oficina de cinema do Projeto Animação (IMA)."
+ },
+ "w_R4MQS8Z2V2PX": {
+  "fuente": "fuentes/olhar-2026/fichas/5aae9911-790b-4a86-8fc9-bdbe4753e949.txt",
+  "idioma": "pt",
+  "texto": "Da boca à caverna, do fogo à tela, da guerra à pele, este é um vertiginoso retrato em 16mm de um presente cada vez mais caótico, cujos contornos políticos são afetados por tudo e por nada ao mesmo tempo. Nas palavras de Zadie Smith: O tempo não é o que é / Mas como é sentido"
+ },
+ "w_R4MQS8Z7ZWWD": {
+  "fuente": "fuentes/olhar-2026/fichas/a5eefb7a-b599-4cec-97c4-66e78741ed40.txt",
+  "idioma": "pt",
+  "texto": "Makunaima é Duwid? Uma pergunta, um processo, um filme e memória viva do povo Wapichana. O filme propõe um mergulho nas narrativas tradicionais Wapichana a partir do território da Serra da lua, em Roraima. O roteiro instiga o público a uma reflexão sobre o famoso personagem Macunaíma de Mário de Andrade, que completará 100 anos em 2028 e suas relações com as suas raízes indígenas, em especial do Povo Wapichana."
+ },
+ "w_R4MQS974J6XW": {
+  "fuente": "fuentes/olhar-2026/fichas/3deba1d8-2724-4007-b200-a4b73243c89a.txt",
+  "idioma": "pt",
+  "texto": "No dia de uma audiência decisiva no tribunal e uma importante apresentação em um casamento, um discreto músico de casamentos vê sua vida privada exposta ao escrutínio público. Acusado de explorar seu casamento, ele se move entre o tribunal, as ruas da cidade e o palco, carregando o peso do julgamento, da lealdade e de uma culpa não dita. Forçado a tomar uma decisão contida mas irreversível, o filme observa um homem cuja verdade interior permanece elusiva, preso entre devoção, dignidade e perda."
+ },
+ "w_R4MQS97D1KXE": {
+  "fuente": "fuentes/olhar-2026/fichas/079d63fe-091a-4860-add3-a8f9e85c7bdf.txt",
+  "idioma": "pt",
+  "texto": "Imunidade explora a fabulação de futuros através de uma narrativa audiovisual experimental tecida por mulheres-artistas. Partindo da ideia de que “dizer é agir”, substitui o discurso do apocalipse pela urgência da voz situada — a “garganta de carne” que carrega a memória e a corporeidade da América Latina. Por meio de performances vocais e coreografias de palavras, o vídeo cria um território vibrátil de resistência, desafiando o silenciamento histórico para projetar outros modos de existir."
+ },
+ "w_R4MQS9A8EPRR": {
+  "fuente": "fuentes/olhar-2026/fichas/4bf3e238-a644-4851-a3c4-a21d4553b045.txt",
+  "idioma": "pt",
+  "texto": "Em um canto remoto de Santiago de Cuba, uma família cubana de origem haitiana homenageia a deusa Erzulie, revelando memórias ocultas da trágica história migratória de trabalhadores haitianos nos vestígios da indústria açucareira cubana."
+ },
+ "w_R4MQS9FB722B": {
+  "fuente": "fuentes/olhar-2026/fichas/ddd95b73-a6ed-4437-a0e5-1e0de55dfb02.txt",
+  "idioma": "pt",
+  "texto": "Dragón Rojo e Puma Punku, dois adolescentes abandonados e perdidos em uma cidade boliviana, tornam-se viciados em um videogame retrô chamado Dragon para escapar de sua realidade monótona — trabalhando no mercado com suas tias e lutando contra o tédio. No jogo, eles jogam ao lado de Elfo, um gamer sino-boliviano, e Hada, um velho bêbado preso aos anos 1990. Mas um dia, Puma Punku rouba o bem mais precioso de Hada — sua espada. Em busca de vingança, Hada parte para capturar o ladrão e queimá-lo vivo."
+ },
+ "w_R4MQS9GWYVCG": {
+  "fuente": "fuentes/olhar-2026/fichas/34ed2efd-fe65-4d32-95df-e1f4f7fda7c9.txt",
+  "idioma": "pt",
+  "texto": "O pensamento de Marimbã percorre diversos sonhos através das águas, tecendo relações de afeto para corpos dissidentes, em um vislumbre de futuro possível. Trans parentalidade, rede de apoio, infância, envelhecimento, espiritualidade… como nós, pessoas trans, imaginamos estar daqui 20, 40, 60 anos?"
+ },
+ "w_R4MQS9MT64C2": {
+  "fuente": "fuentes/olhar-2026/fichas/4da695ea-eebd-4f38-bcc5-37691c0c300d.txt",
+  "idioma": "pt",
+  "texto": "Dentro de uma instalação de treinamento médico, um dos robôs cirúrgicos \"Da-Vinci\" ganha autonomia e autoconsciência. Ele começa a vagar pelo prédio e descobre um espaço híbrido onde o progresso clínico se mistura com ecos de guerra. Criado pelo Exército dos EUA na década de 1980, o propósito inicial do Da-Vinci era operar soldados feridos em campos de batalha remotos. O filme reflete sobre a fronteira entre curar e matar: ser uma ferramenta de cuidado, bem como uma arma pós-humana de precisão."
+ },
+ "w_R4MQS9NQ1GJW": {
+  "fuente": "fuentes/olhar-2026/fichas/247794e3-270e-447d-9740-1311cd9d76c4.txt",
+  "idioma": "pt",
+  "texto": "Lucília busca por paz sob a luz do luar, mas é acometida por manifestações intensas de seu subconsciente, que a obrigam a buscar, em sua individualidade, uma forma de enxergar um mundo melhor dentro de sua vida caótica. Ao longo de uma noite atravessada por emoções da personagem, que ganham forma e presença, a narrativa parte de um caráter surrealista e subjetivo que propõe uma imersão no íntimo invadido de Lucília, desencadeando uma jornada que representa um processo de escuta interior."
+ },
+ "w_R4MQSACB6M4D": {
+  "fuente": "fuentes/olhar-2026/fichas/7f970486-e7b6-4e37-8d5c-5b63fd15ac3a.txt",
+  "idioma": "pt",
+  "texto": "Quando era um jovem xondaro, guerreiro do povo Guarani, Libório desbravava fazendas e enfrentava fazendeiros em busca da abelha Jateí. Hoje, já ancião, Libório ensina seus netos a criar as abelhas na própria aldeia: \"Antigamente o mato era livre. Se quisesse podia entrar e trazer Jateí, caçar e trazer os bichos. Hoje em dia não, a gente só tem esse pedacinho de mato onde os Ava Guarani podem entrar.\""
+ },
  "w_R4MQSAF570GZ": {
   "fuente": "fuentes/popayan-2026/cinecorto/post-15596.json",
   "idioma": "es",
   "texto": "Liliana, joven indígena Pasto, recorre su territorio despertando memorias. En un encuentro con sus Mayores y con los lugares sagrados en medio de los Andes, evoca y reconstruye la sentencia de Juan Chiles, quien 200 años atrás invitaba a ser como el agua, la piedra y la espuma.\nSu voz, viaja a través del río, a un encuentro con la palabra del pueblo Awá. En el interior de la selva, la memoria como el agua brota, revelando que el pensamiento de origen habita y resiste en todo pueblo originario."
+ },
+ "w_R4MQSAM02DV6": {
+  "fuente": "fuentes/olhar-2026/fichas/6788bc19-b505-4aa7-a88c-4b507e475835.txt",
+  "idioma": "pt",
+  "texto": "Como um dos três integrantes que fundaram a Unidade de Cinema Palestino (UCP), Mustafa Abu-Ali propõe aqui uma montagem crítica que cruza imagens de campos de refugiados palestinos com ataques israelenses a esses territórios, usando ao fundo uma trilha sonora que conta ela mesma uma história. O curta, que usa ironicamente a famosa frase da então primeira-ministra israelense Golda Meir de que os “palestinos não existem”, é um dos poucos filmes da UCP que sobreviveram ao saqueamento que Israel fez dos arquivos da Organização pela Libertação da Palestina, em 1982, em Beirute, no Líbano. (C.A.)"
  },
  "w_R4MRJRMEE8KW": {
   "fuente": "https://www.themoviedb.org/movie/1609572",

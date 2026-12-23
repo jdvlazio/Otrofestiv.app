@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1675271.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "directores",
+  "valor": [
+   "Matthew Testa"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Matthew Testa"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "sinopsis.es",
+  "valor": "Alguien roba los secretos más valiosos de los magos y los vende en línea. Un equipo de ilusionistas emprende una aventura internacional para atrapar a los culpables.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alguien roba los secretos más valiosos de los magos y los vende en línea. Un equipo de ilusionistas emprende una aventura internacional para atrapar a los culpables."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "sinopsis.en",
+  "valor": "Someone is stealing magicians' greatest secrets and selling them online. A team of illusionists launches an international caper to track down the culprits.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Someone is stealing magicians' greatest secrets and selling them online. A team of illusionists launches an international caper to track down the culprits."
+  }
  }
 ]

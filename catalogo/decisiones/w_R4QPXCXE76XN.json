@@ -13,5 +13,59 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1703761.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXCXE76XN",
+  "campo": "directores",
+  "valor": [
+   "David Clancy"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "David Clancy"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCXE76XN",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "SN",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Francia, Senegal, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCXE76XN",
+  "campo": "sinopsis.es",
+  "valor": "Una película sobre la pertenencia colectiva, la identidad y lo que tenemos en común.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una película sobre la pertenencia colectiva, la identidad y lo que tenemos en común."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCXE76XN",
+  "campo": "sinopsis.en",
+  "valor": "A film about collective belonging, identity, and what we hold in common.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A film about collective belonging, identity, and what we hold in common."
+  }
  }
 ]

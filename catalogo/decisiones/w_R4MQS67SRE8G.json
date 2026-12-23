@@ -7,5 +7,96 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/o-mez-da-grippe/"
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "sinopsis.en",
+  "valor": "In Curitiba, a university professor begins researching the Spanish flu. As he gathers photographs, testimonies and fragments of memory, the investigation starts to slip out of control. Amid immigrant voices, archival images and echoes of a haunted city, the past returns as an enigma that insists on remaining alive.",
+  "motivo": "ajuste del verificador contra el original portugués de la ficha del festival",
+  "fecha": "2026-12-23",
+  "quien": "Claude (traducción revisada contra el original portugués de Olhar)",
+  "antes": {
+   "olhar-2026": "In Curitiba, a university professor starts a research about the Spanish flu. As he gathers photographs, testimonies and fragments of memory, the investigation starts to slip out of control. Amidst immigrant voices, archival images and echoes of a haunted city, the past returns as an enigma that insists on remaining alive."
+  }
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "directores",
+  "valor": [
+   "William Biagioli"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "William Biagioli"
+  }
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "sinopsis.es",
+  "valor": "En Curitiba, un profesor universitario inicia una investigación sobre la gripe española. A medida que reúne fotografías, relatos y fragmentos de memoria, la investigación comienza a escapar de su control. Entre voces de inmigrantes, imágenes de archivo y ecos de una ciudad embrujada, el pasado regresa como un enigma que insiste en permanecer vivo.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "En Curitiba, un profesor universitario inicia una investigación sobre la gripe española. A medida que reúne fotografías, relatos y fragmentos de memoria, la investigación comienza a escapar de su control. Entre voces de inmigrantes, imágenes de archivo y ecos de una ciudad embrujada, el pasado regresa como un enigma que insiste en permanecer vivo."
+  }
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "xref.letterboxd",
+  "valor": "o-mez-da-grippe",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "o-mez-da-grippe"
+  }
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/ajW1sjFHjrg9PZVT5ZpNywsdWMQ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/ajW1sjFHjrg9PZVT5ZpNywsdWMQ.jpg"
+  }
  }
 ]

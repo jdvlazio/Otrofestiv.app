@@ -42,5 +42,34 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1702555.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBMVS4XY",
+  "campo": "directores",
+  "valor": [
+   "Teddy Stern"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Teddy Stern"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBMVS4XY",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "IN"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, India"
+  }
  }
 ]

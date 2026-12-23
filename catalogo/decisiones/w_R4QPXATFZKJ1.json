@@ -13,5 +13,57 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1687009.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXATFZKJ1",
+  "campo": "directores",
+  "valor": [
+   "Isabel Lamers"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Isabel Lamers"
+  }
+ },
+ {
+  "work_id": "w_R4QPXATFZKJ1",
+  "campo": "paises",
+  "valor": [
+   "PH"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Filipinas"
+  }
+ },
+ {
+  "work_id": "w_R4QPXATFZKJ1",
+  "campo": "sinopsis.es",
+  "valor": "Una extraña en su propia cultura, la mitad-filipina Nia entrena en secreto con Malic, un marginado queer, para entrar en un prestigioso equipo de Artes Marciales Filipinas y demostrar que es «suficientemente filipina».",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una extraña en su propia cultura, la mitad-filipina Nia entrena en secreto con Malic, un marginado queer, para entrar en un prestigioso equipo de Artes Marciales Filipinas y demostrar que es «suficientemente filipina»."
+  }
+ },
+ {
+  "work_id": "w_R4QPXATFZKJ1",
+  "campo": "sinopsis.en",
+  "valor": "An outsider in her own culture, half-Filipina Nia secretly trains with queer outcast Malic to join a prestigious Filipino Martial Arts team and prove herself 'Filipino enough.'",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "An outsider in her own culture, half-Filipina Nia secretly trains with queer outcast Malic to join a prestigious Filipino Martial Arts team and prove herself 'Filipino enough.'"
+  }
  }
 ]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "directores",
+  "valor": [
+   "Ben Sottak"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ben Sottak"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "sinopsis.es",
+  "valor": "En un páramo posapocalíptico, una joven sobreviviente lidia con la soledad extrema manteniendo vivo Halloween cada día. Cuando un grupo de merodeadores llega a su puerta, su esperanza se convierte en terror.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En un páramo posapocalíptico, una joven sobreviviente lidia con la soledad extrema manteniendo vivo Halloween cada día. Cuando un grupo de merodeadores llega a su puerta, su esperanza se convierte en terror."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "sinopsis.en",
+  "valor": "In a post-apocalyptic wasteland, a young survivor copes with extreme loneliness by keeping Halloween alive every day. When a group of scavengers arrives at her doorstep, her hope of finding a new family quickly turns to dread.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In a post-apocalyptic wasteland, a young survivor copes with extreme loneliness by keeping Halloween alive every day. When a group of scavengers arrives at her doorstep, her hope of finding a new family quickly turns to dread."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/eaVuQsTofgodi76nXkYoWtN9afH.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/eaVuQsTofgodi76nXkYoWtN9afH.jpg"
+  }
+ }
+]

@@ -2,26 +2,131 @@
  {
   "work_id": "w_R4MQS6GTJMK5",
   "campo": "sinopsis.es",
-  "valor": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y la obra del músico y activista revolucionario Julius Eastman. Se desarrolla en cuatro capítulos dedicados a cuatro piezas musicales, hilados por un montaje en capas de la voz de Eastman: interludios que conectan cada parte y hacen resonar su presencia visionaria.",
+  "valor": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y la obra del músico y activista revolucionario Julius Eastman. Cuatro capítulos, dedicados a cuatro piezas musicales, se hilan con un montaje en capas de su voz.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
-   "bd7002e200a8"
+   "bd7002e200a8",
+   "f8b7c56cd269"
   ],
   "antes": {
    "olhar-2026": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y obra del músico y activista revolucionario Julius Eastman. Desarrollándose a través de cuatro capítulos dedicados a cuatro piezas musicales, el filme está cosido con un montaje en capas de la voz de Eastman: interludios que conectan cada parte y resuenan con su presencia visionaria.\n\nCrudo, radical, cristalino. Una performance colectiva, multipartita, llamativa y transnacional de seis artistas. Un homenaje."
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Joy Boy: a tribute to Julius Eastman",
+  "original": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y la obra del músico y activista revolucionario Julius Eastman. Se desarrolla en cuatro capítulos dedicados a cuatro piezas musicales, hilados por un montaje en capas de la voz de Eastman: interludios que conectan cada parte y hacen resonar su presencia visionaria.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "9f3ec62a6c75"
   }
  },
  {
   "work_id": "w_R4MQS6GTJMK5",
   "campo": "sinopsis.en",
-  "valor": "Joy Boy is a constellation of filmic, choreographic, and sonic expressions inspired by revolutionary musician and activist Julius Eastman’s life and work. Unfolding through four chapters dedicated to four musical pieces, the film is threaded with a layered montage of Eastman’s voice – interludes that connect each part and echo his visionary presence. Raw, radical, crystal clear. A multipart, flashy, transnational-collective performance by six artists. An homage.",
-  "motivo": "se quita lo que no es sinopsis; nada se escribe",
-  "fecha": "2026-11-24",
-  "quien": "Juan (hoja del paso 6)",
+  "valor": "A constellation of filmic, choreographic and sonic expressions inspired by the life and work of revolutionary musician and activist Julius Eastman. Across four chapters dedicated to four musical pieces, a layered montage of Eastman's voice threads the parts together. Raw, radical, crystal clear: a homage performed by six artists.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
   "antes": {
    "olhar-2026": "Joy Boy is a constellation of filmic, choreographic, and sonic expressions inspired by revolutionary musician and activist Julius Eastman’s life and work. Unfolding through four chapters dedicated to four musical pieces, the film is threaded with a layered montage of Eastman’s voice – interludes that connect each part and echo his visionary presence.\n\nRaw, radical, crystal clear. A multipart, flashy, transnational-collective performance by six artists. An homage."
+  },
+  "anteriores": [
+   {
+    "valor": "Joy Boy is a constellation of filmic, choreographic, and sonic expressions inspired by revolutionary musician and activist Julius Eastman’s life and work. Unfolding through four chapters dedicated to four musical pieces, the film is threaded with a layered montage of Eastman’s voice – interludes that connect each part and echo his visionary presence. Raw, radical, crystal clear. A multipart, flashy, transnational-collective performance by six artists. An homage.",
+    "motivo": "se quita lo que no es sinopsis; nada se escribe",
+    "fecha": "2026-11-24",
+    "quien": "Juan (hoja del paso 6)"
+   }
+  ]
+ },
+ {
+  "work_id": "w_R4MQS6GTJMK5",
+  "campo": "directores",
+  "valor": [
+   "Walking Backwards Collective"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Walking Backwards Collective"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6GTJMK5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6GTJMK5",
+  "campo": "paises",
+  "valor": [
+   "BE",
+   "CD",
+   "FR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Bélgica, República Democrática del Congo, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6GTJMK5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6GTJMK5",
+  "campo": "xref.letterboxd",
+  "valor": "joy-boy-a-tribute-to-julius-eastman",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "joy-boy-a-tribute-to-julius-eastman"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6GTJMK5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/8D14sWthN7aP4vqC0JA0VZht1nj.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/8D14sWthN7aP4vqC0JA0VZht1nj.jpg"
   }
  }
 ]

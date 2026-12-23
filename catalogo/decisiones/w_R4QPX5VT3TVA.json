@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX5VT3TVA",
+  "campo": "directores",
+  "valor": [
+   "Brett Sullivan"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Brett Sullivan"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5VT3TVA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5VT3TVA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5VT3TVA",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5VT3TVA",
+  "campo": "sinopsis.es",
+  "valor": "Seis años después de su debut en Broadway, el elenco original de Hadestown se reúne para una función filmada. La reinvención del mito de Orfeo de Anaïs Mitchell, ya un fenómeno mundial, vuelve al escenario.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Seis años después de su debut en Broadway, el elenco original de Hadestown se reúne para una función filmada. La reinvención del mito de Orfeo de Anaïs Mitchell, ya un fenómeno mundial, vuelve al escenario."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5VT3TVA",
+  "campo": "sinopsis.en",
+  "valor": "Six years after its Tony Award–winning Broadway debut, the original cast of Hadestown reunites for a filmed performance. Anaïs Mitchell's reinvention of the Orpheus myth — now a global phenomenon — takes the stage again.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Six years after its Tony Award–winning Broadway debut, the original cast of Hadestown reunites for a filmed performance. Anaïs Mitchell's reinvention of the Orpheus myth — now a global phenomenon — takes the stage again."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5VT3TVA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/egOIeTWjdQNcnbBSuGoJn2G3MsN.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/egOIeTWjdQNcnbBSuGoJn2G3MsN.jpg"
+  }
+ }
+]

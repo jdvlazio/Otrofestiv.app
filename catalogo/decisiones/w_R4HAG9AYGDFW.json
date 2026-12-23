@@ -60,5 +60,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1668907"
+ },
+ {
+  "work_id": "w_R4HAG9AYGDFW",
+  "campo": "xref.letterboxd",
+  "valor": "sonali",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "sonali"
+  }
+ },
+ {
+  "work_id": "w_R4HAG9AYGDFW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/254919-1920x1054%20-%20Yan%20Dec.jpg?itok=EeAwmLhP",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/254919-1920x1054%20-%20Yan%20Dec.jpg?itok=EeAwmLhP"
+  }
  }
 ]

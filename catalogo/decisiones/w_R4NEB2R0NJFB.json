@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4NEB2R0NJFB",
+  "campo": "directores",
+  "valor": [
+   "Viviana Reinoso"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Viviana Reinoso"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2R0NJFB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2R0NJFB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2R0NJFB",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2R0NJFB",
+  "campo": "sinopsis.es",
+  "valor": "Concepción Matabanchoy recorre el páramo que rodea la laguna de La Cocha y relata más de cuatro décadas de defensa comunitaria de la tierra y el agua.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Concepción Matabanchoy recorre el páramo que rodea la laguna de La Cocha y relata más de cuatro décadas de defensa comunitaria de la tierra y el agua."
+  }
+ },
+ {
+  "work_id": "w_R4NEB2R0NJFB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/la-grandiosa.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/la-grandiosa.jpg"
+  }
+ }
+]

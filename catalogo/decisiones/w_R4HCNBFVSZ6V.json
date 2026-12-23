@@ -109,5 +109,18 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1616881"
+ },
+ {
+  "work_id": "w_R4HCNBFVSZ6V",
+  "campo": "xref.letterboxd",
+  "valor": "crocodile-2026",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "crocodile-2026",
+   "tribeca-2026": "crocodile-2026"
+  }
  }
 ]

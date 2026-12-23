@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1587964.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX6WHEK92",
+  "campo": "directores",
+  "valor": [
+   "Sheldon Candis"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sheldon Candis"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6WHEK92",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6WHEK92",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6WHEK92",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6WHEK92",
+  "campo": "sinopsis.es",
+  "valor": "Un expresidiario busca reintegrarse a la sociedad entrenando boxeo juvenil junto a un mentor experimentado. Una historia de redención y el lento y difícil trabajo de recuperar lo perdido.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un expresidiario busca reintegrarse a la sociedad entrenando boxeo juvenil junto a un mentor experimentado. Una historia de redención y el lento y difícil trabajo de recuperar lo perdido."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6WHEK92",
+  "campo": "sinopsis.en",
+  "valor": "An ex-con returns to society and finds purpose coaching youth boxing alongside a more experienced mentor. A story of redemption and the slow, difficult work of earning back what was lost.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "An ex-con returns to society and finds purpose coaching youth boxing alongside a more experienced mentor. A story of redemption and the slow, difficult work of earning back what was lost."
+  }
  }
 ]

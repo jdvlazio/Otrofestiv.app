@@ -59,5 +59,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/477755"
+ },
+ {
+  "work_id": "w_R4HEVT9HBV05",
+  "campo": "xref.letterboxd",
+  "valor": "petrolita",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "petrolita"
+  }
+ },
+ {
+  "work_id": "w_R4HEVT9HBV05",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/Captura%20de%20pantalla%202026-03-02%20a%20la%28s%29%2011.35.28%20-%20Adria%CC%81n%20Iturralde.png?itok=_QYZJ_UL",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/Captura%20de%20pantalla%202026-03-02%20a%20la%28s%29%2011.35.28%20-%20Adria%CC%81n%20Iturralde.png?itok=_QYZJ_UL"
+  }
  }
 ]

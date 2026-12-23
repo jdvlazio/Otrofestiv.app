@@ -32,5 +32,73 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/pinguim-de-doce-de-leite/"
+ },
+ {
+  "work_id": "w_R4MQS9SR7HEB",
+  "campo": "directores",
+  "valor": [
+   "Ana Vitória Miotto Tahan"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Ana Vitória Miotto Tahan"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9SR7HEB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9SR7HEB",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9SR7HEB",
+  "campo": "xref.letterboxd",
+  "valor": "pinguim-de-doce-de-leite",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "pinguim-de-doce-de-leite"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9SR7HEB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/3vYdZClZ6XtlczC2RGkLBEb3lxe.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/3vYdZClZ6XtlczC2RGkLBEb3lxe.jpg"
+  }
  }
 ]

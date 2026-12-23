@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "directores",
+  "valor": [
+   "Henry Chaisson"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Henry Chaisson"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "sinopsis.es",
+  "valor": "Una ingeniera de sonido regresa a la mansión familiar de Nueva Inglaterra para cuidar a su padre herido y no puede sacudirse el misterio no resuelto de la desaparición de su madre. Lo que descubre es peor de lo que imaginaba.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una ingeniera de sonido regresa a la mansión familiar de Nueva Inglaterra para cuidar a su padre herido y no puede sacudirse el misterio no resuelto de la desaparición de su madre. Lo que descubre es peor de lo que imaginaba."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "sinopsis.en",
+  "valor": "An audio engineer returns to her family's New England mansion to tend to her injured father — and finds she cannot shake the unsolved mystery of her mother's disappearance. What she uncovers is worse than she imagined.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "An audio engineer returns to her family's New England mansion to tend to her injured father — and finds she cannot shake the unsolved mystery of her mother's disappearance. What she uncovers is worse than she imagined."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7008/medium_Recluse-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7008/medium_Recluse-Clean-16x9-01.jpg"
+  }
+ }
+]

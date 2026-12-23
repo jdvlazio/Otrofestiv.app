@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX700Y9CZ",
+  "campo": "directores",
+  "valor": [
+   "Betsy Hershey",
+   "Emma Wall"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Betsy Hershey, Emma Wall"
+  }
+ },
+ {
+  "work_id": "w_R4QPX700Y9CZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX700Y9CZ",
+  "campo": "paises",
+  "valor": [
+   "DK",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dinamarca, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX700Y9CZ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX700Y9CZ",
+  "campo": "sinopsis.es",
+  "valor": "Jóvenes activistas climáticos planifican interrupciones radicales para poner el tema en la agenda pública. Un documental sobre su humor, su desesperación y si romper la comodidad es el camino más efectivo.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jóvenes activistas climáticos planifican interrupciones radicales para poner el tema en la agenda pública. Un documental sobre su humor, su desesperación y si romper la comodidad es el camino más efectivo."
+  }
+ },
+ {
+  "work_id": "w_R4QPX700Y9CZ",
+  "campo": "sinopsis.en",
+  "valor": "Young climate activists plan radical disruptions to force the issue onto the public agenda. A documentary about their humor, desperation, and the question of whether breaking comfort is the most effective path.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Young climate activists plan radical disruptions to force the issue onto the public agenda. A documentary about their humor, desperation, and the question of whether breaking comfort is the most effective path."
+  }
+ },
+ {
+  "work_id": "w_R4QPX700Y9CZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/m1jQ9M6ZnwuT0qekLTgRqGNiNRy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/m1jQ9M6ZnwuT0qekLTgRqGNiNRy.jpg"
+  }
+ }
+]

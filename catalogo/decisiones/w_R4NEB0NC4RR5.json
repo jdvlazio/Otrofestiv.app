@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4NEB0NC4RR5",
+  "campo": "directores",
+  "valor": [
+   "Dayana González Fajardo"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Dayana González Fajardo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0NC4RR5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0NC4RR5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0NC4RR5",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0NC4RR5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/amor.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/amor.jpg"
+  }
+ }
+]

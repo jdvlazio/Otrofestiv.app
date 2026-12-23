@@ -27,5 +27,49 @@
   },
   "fuente": "https://tribecafilm.com/films/disc-2026",
   "titulo": "DISC"
+ },
+ {
+  "work_id": "w_R4QPXAAASRN9",
+  "campo": "directores",
+  "valor": [
+   "Blake Winston Rice"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Blake Winston Rice"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAAASRN9",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAAASRN9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/s4yA8AE3K72487O85y7SroM9ANt.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/s4yA8AE3K72487O85y7SroM9ANt.jpg"
+  }
  }
 ]

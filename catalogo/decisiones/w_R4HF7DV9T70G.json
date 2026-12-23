@@ -71,5 +71,33 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/169428"
+ },
+ {
+  "work_id": "w_R4HF7DV9T70G",
+  "campo": "xref.letterboxd",
+  "valor": "the-outsiders-1967",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-outsiders-1967"
+  }
+ },
+ {
+  "work_id": "w_R4HF7DV9T70G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/5bqviDmyeRntL5kAMNFjEN7Fkyw.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w185/5bqviDmyeRntL5kAMNFjEN7Fkyw.jpg"
+  }
  }
 ]

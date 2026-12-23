@@ -42,5 +42,34 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1703234.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXCKJA2YC",
+  "campo": "directores",
+  "valor": [
+   "Meriem Sakrouhi"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Meriem Sakrouhi"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCKJA2YC",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "MA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, Marruecos"
+  }
  }
 ]

@@ -10,8 +10,8 @@
   "fecha": "2026-12-23"
  },
  "anio": {
-  "fuente": "tmdb:1811235",
-  "regla": "tmdb-manda"
+  "fuente": "festival",
+  "regla": "único"
  },
  "paises": {
   "fuente": "humano",

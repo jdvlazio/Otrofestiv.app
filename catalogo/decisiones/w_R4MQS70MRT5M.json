@@ -7,5 +7,121 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/rita-moreira-cronicas-memorias-e-videotape/"
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "22e0ef0ff60e"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Rita Moreira: crônicas, memórias e videotape",
+  "valor": "Partiendo de la idea de que la memoria es una isla de edición, la cineasta lésbica Rita Moreira revisita su trayectoria en su cine. Entre la Nueva York de los años 1970, donde se autoexilió durante la dictadura, y obras recientes, el filme cose tiempo y experiencia para pensar los cambios políticos, sociales y afectivos de Brasil y de su vida.",
+  "original": "Partiendo de la idea de que la memoria es una isla de edición, la veterana cineasta lésbica Rita Moreira revisita su trayectoria a través de sus películas. Entre imágenes de la Nueva York de los años 1970 —donde se autoexilió durante la dictadura militar brasileña— y obras más recientes, de finales de los años 2010, el filme cose tiempo y experiencia para reflexionar sobre las transformaciones políticas, sociales y afectivas que atraviesan tanto la historia de Brasil como la vida de la directora.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "82b3c0adfb07"
+  }
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "sinopsis.en",
+  "valor": "Starting from the idea that memory is an island of editing, lesbian filmmaker Rita Moreira revisits her trajectory through her films. Between images of 1970s New York, where she self-exiled during the Brazilian military dictatorship, and works from the late 2010s, she reflects on the transformations of Brazilian history and her own life.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "Starting from the idea that memory is an island of editing, veteran lesbian filmmaker Rita Moreira revisits her trajectory through her films. Between images of 1970s New York — where she self-exiled during the Brazilian military dictatorship — and more recent works from the late 2010s, the film weaves together time and experience to reflect on the political, social, and emotional transformations that permeate both Brazilian history and the director's life."
+  }
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "directores",
+  "valor": [
+   "Sérgio Santos Barroso"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Sérgio Santos Barroso"
+  }
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "xref.letterboxd",
+  "valor": "rita-moreira-cronicas-memorias-e-videotape",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "rita-moreira-cronicas-memorias-e-videotape"
+  }
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/cmT56Upm3STjfkEfaiEjlJ13OAI.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/cmT56Upm3STjfkEfaiEjlJ13OAI.jpg"
+  }
  }
 ]

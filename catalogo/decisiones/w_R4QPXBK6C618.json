@@ -1,0 +1,46 @@
+[
+ {
+  "work_id": "w_R4QPXBK6C618",
+  "campo": "directores",
+  "valor": [
+   "Stacey Sargeant"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Stacey Sargeant"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBK6C618",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBK6C618",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7018/large_Stand_Clear_the_Closing_Doors-Clean-16x9-021.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7018/large_Stand_Clear_the_Closing_Doors-Clean-16x9-021.jpg"
+  }
+ }
+]

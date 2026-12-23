@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674068.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX8T56XZ1",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Hendricks"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alejandro Hendricks"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8T56XZ1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8T56XZ1",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8T56XZ1",
+  "campo": "generos",
+  "valor": [
+   "Música"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Música"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8T56XZ1",
+  "campo": "sinopsis.es",
+  "valor": "Un debut audaz ambientado en la capital mundial de la música en vivo, rastreando la adultez, la intimidad y la pérdida mientras hombres y mujeres negros navegan una era de aislamiento cultural y geográfico.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un debut audaz ambientado en la capital mundial de la música en vivo, rastreando la adultez, la intimidad y la pérdida mientras hombres y mujeres negros navegan una era de aislamiento cultural y geográfico."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8T56XZ1",
+  "campo": "sinopsis.en",
+  "valor": "A bold debut set in the live music capital of the world, tracing adulthood, intimacy, and loss as Black men and women navigate an era of cultural and geographical isolation. Jazz score included.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A bold debut set in the live music capital of the world, tracing adulthood, intimacy, and loss as Black men and women navigate an era of cultural and geographical isolation. Jazz score included."
+  }
  }
 ]

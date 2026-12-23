@@ -13,5 +13,70 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1573783.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX8JVEA1R",
+  "campo": "directores",
+  "valor": [
+   "Gidi Dar"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Gidi Dar"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8JVEA1R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8JVEA1R",
+  "campo": "paises",
+  "valor": [
+   "IL",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Israel, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8JVEA1R",
+  "campo": "sinopsis.es",
+  "valor": "Un comediante jasídico caído en desgracia necesita un último trabajo para pagar la boda de su hija. Convence a un viejo amigo de co-anfitrionear junto a un rival más joven y vistoso. La ceremonia se descontrola de manera fascinante.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un comediante jasídico caído en desgracia necesita un último trabajo para pagar la boda de su hija. Convence a un viejo amigo de co-anfitrionear junto a un rival más joven y vistoso. La ceremonia se descontrola de manera fascinante."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8JVEA1R",
+  "campo": "sinopsis.en",
+  "valor": "A disgraced Hasidic comedian needs one last gig to pay for his daughter's wedding. He convinces an old friend to let him co-host — alongside a younger, flashier rival. The ceremony spirals beautifully out of control.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A disgraced Hasidic comedian needs one last gig to pay for his daughter's wedding. He convinces an old friend to let him co-host — alongside a younger, flashier rival. The ceremony spirals beautifully out of control."
+  }
  }
 ]

@@ -90,5 +90,31 @@
   "vistas": [
    "https://my.idfa.nl/image-transforms/9cdef2bf-1a29-4eaa-b52a-e65803b3c76c/2500.jpeg"
   ]
+ },
+ {
+  "work_id": "w_R4HCNCH5175J",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4HCNCH5175J",
+  "campo": "xref.letterboxd",
+  "valor": "mares-nest-2025",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "mares-nest-2025"
+  }
  }
 ]

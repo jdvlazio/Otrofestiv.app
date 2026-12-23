@@ -10,16 +10,22 @@
   "fecha": "2026-10-12"
  },
  "anio": {
-  "fuente": "tmdb:1554544",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "tmdb:1554544",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23"
  },
  "xref.tmdb": {
   "fuente": "humano",
@@ -42,7 +48,13 @@
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "una sinopsis en inglés por obra: la que cuenta la historia, completa y corta; no el comentario del festival",
-  "fecha": "2026-11-24"
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23"
  }
 }

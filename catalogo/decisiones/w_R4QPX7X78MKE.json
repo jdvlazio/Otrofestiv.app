@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX7X78MKE",
+  "campo": "directores",
+  "valor": [
+   "Alphan Eseli"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alphan Eseli"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7X78MKE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7X78MKE",
+  "campo": "paises",
+  "valor": [
+   "TR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Turquía"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7X78MKE",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7X78MKE",
+  "campo": "sinopsis.es",
+  "valor": "Gül da a luz en una carretera desierta de Turquía, pero el bebé no es del todo humano. Su pareja se va; ella se queda. En una comunidad hostil con las madres solteras, cuidar a su recién nacido monstruoso es un acto de resistencia.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Gül da a luz en una carretera desierta de Turquía, pero el bebé no es del todo humano. Su pareja se va; ella se queda. En una comunidad hostil con las madres solteras, cuidar a su recién nacido monstruoso es un acto de resistencia."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7X78MKE",
+  "campo": "sinopsis.en",
+  "valor": "Gül gives birth on a deserted road in Turkey — but the baby isn't quite human. Her partner leaves; she stays. In a community hostile to single mothers, the decision to care for her monstrous newborn is its own act of defiance.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Gül gives birth on a deserted road in Turkey — but the baby isn't quite human. Her partner leaves; she stays. In a community hostile to single mothers, the decision to care for her monstrous newborn is its own act of defiance."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7X78MKE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/crGynSiPjF5Tn5XG8B11QrlNZ3X.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/crGynSiPjF5Tn5XG8B11QrlNZ3X.jpg"
+  }
+ }
+]

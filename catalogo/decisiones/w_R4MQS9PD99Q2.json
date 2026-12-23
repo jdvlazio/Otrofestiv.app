@@ -21,5 +21,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/reza-para-baobabs-um-ebo-de-palavras-para/"
+ },
+ {
+  "work_id": "w_R4MQS9PD99Q2",
+  "campo": "directores",
+  "valor": [
+   "Bea Gerolin"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Bea Gerolin"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9PD99Q2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9PD99Q2",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9PD99Q2",
+  "campo": "sinopsis.en",
+  "valor": "Newborn Ibejis Ayomi and Zola receive their first ebó of words — an offering of protection, faith, and ancestral connection.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Newborn Ibejis Ayomi and Zola receive their first ebó of words — an offering of protection, faith, and ancestral connection."
+  }
+ },
+ {
+  "work_id": "w_R4MQS9PD99Q2",
+  "campo": "xref.letterboxd",
+  "valor": "reza-para-baobabs-um-ebo-de-palavras-para",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "reza-para-baobabs-um-ebo-de-palavras-para"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9PD99Q2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/1hfhNzHmZAj5ST1B3UwMgIfZVro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/1hfhNzHmZAj5ST1B3UwMgIfZVro.jpg"
+  }
  }
 ]

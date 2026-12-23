@@ -13,5 +13,69 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1676176.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX91TERWV",
+  "campo": "directores",
+  "valor": [
+   "Allison Berg"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Allison Berg"
+  }
+ },
+ {
+  "work_id": "w_R4QPX91TERWV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX91TERWV",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX91TERWV",
+  "campo": "sinopsis.es",
+  "valor": "Una compañía de teatro diversa monta su primera producción, un revival de Rocky Horror, mientras artistas queer navegan ensayos, tiendas de segunda mano y las presiones específicas de actuar la identidad en una América dividida.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una compañía de teatro diversa monta su primera producción, un revival de Rocky Horror, mientras artistas queer navegan ensayos, tiendas de segunda mano y las presiones específicas de actuar la identidad en una América dividida."
+  }
+ },
+ {
+  "work_id": "w_R4QPX91TERWV",
+  "campo": "sinopsis.en",
+  "valor": "A diverse theatre company mounts their first production — a Rocky Horror revival — as queer artists navigate rehearsals, thrift stores, and the specific pressures of performing identity in a divided America.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A diverse theatre company mounts their first production — a Rocky Horror revival — as queer artists navigate rehearsals, thrift stores, and the specific pressures of performing identity in a divided America."
+  }
  }
 ]

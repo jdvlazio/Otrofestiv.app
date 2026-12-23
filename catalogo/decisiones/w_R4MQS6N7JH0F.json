@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/hunting-flies/"
+ },
+ {
+  "work_id": "w_R4MQS6N7JH0F",
+  "campo": "directores",
+  "valor": [
+   "Andrzej Wajda"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Andrzej Wajda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6N7JH0F",
+  "campo": "anio",
+  "valor": 1969,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1969"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6N7JH0F",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6N7JH0F",
+  "campo": "generos",
+  "valor": [
+   "Romance"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Romance"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6N7JH0F",
+  "campo": "sinopsis.en",
+  "valor": "Włodek is a shy man who's afraid of his mother as well as his wife. However, upon meeting Irena, his life takes a new turn.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Włodek is a shy man who's afraid of his mother as well as his wife. However, upon meeting Irena, his life takes a new turn."
+  }
+ },
+ {
+  "work_id": "w_R4MQS6N7JH0F",
+  "campo": "xref.letterboxd",
+  "valor": "hunting-flies",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "hunting-flies"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6N7JH0F",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/3PHJj56FnuMvhTg0L1dAMUFqwCC.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/3PHJj56FnuMvhTg0L1dAMUFqwCC.jpg"
+  }
  }
 ]

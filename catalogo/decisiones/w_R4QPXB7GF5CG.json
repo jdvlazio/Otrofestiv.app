@@ -13,5 +13,57 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1491344.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXB7GF5CG",
+  "campo": "directores",
+  "valor": [
+   "Fatma Al-Ghanim"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Fatma Al-Ghanim"
+  }
+ },
+ {
+  "work_id": "w_R4QPXB7GF5CG",
+  "campo": "paises",
+  "valor": [
+   "QA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Catar"
+  }
+ },
+ {
+  "work_id": "w_R4QPXB7GF5CG",
+  "campo": "sinopsis.es",
+  "valor": "Ambientada durante Qatar 2022, Theatre of Dreams sigue a la capitana del primer equipo femenino de fútbol de Qatar mientras reflexiona sobre el coraje, la rebeldía y el costo personal duradero de romper tabúes culturales.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ambientada durante Qatar 2022, Theatre of Dreams sigue a la capitana del primer equipo femenino de fútbol de Qatar mientras reflexiona sobre el coraje, la rebeldía y el costo personal duradero de romper tabúes culturales."
+  }
+ },
+ {
+  "work_id": "w_R4QPXB7GF5CG",
+  "campo": "sinopsis.en",
+  "valor": "Set during Qatar 2022, Theatre of Dreams follows the captain of Qatar's first women's football team as she reflects on courage, defiance, and the lasting personal cost of breaking cultural taboos.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Set during Qatar 2022, Theatre of Dreams follows the captain of Qatar's first women's football team as she reflects on courage, defiance, and the lasting personal cost of breaking cultural taboos."
+  }
  }
 ]

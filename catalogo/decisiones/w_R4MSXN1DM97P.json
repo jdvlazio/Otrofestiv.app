@@ -104,5 +104,19 @@
    "popayan-2026": "the-europe",
    "siembrafest-2026": "the-europe"
   }
+ },
+ {
+  "work_id": "w_R4MSXN1DM97P",
+  "campo": "generos",
+  "valor": [
+   "Música"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Música"
+  }
  }
 ]

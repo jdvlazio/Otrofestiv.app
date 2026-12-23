@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1676466.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7YHWYZ4",
+  "campo": "directores",
+  "valor": [
+   "Justice A. Whitaker",
+   "Rolake Bamgbose"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Justice A. Whitaker, Rolake Bamgbose"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YHWYZ4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YHWYZ4",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YHWYZ4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YHWYZ4",
+  "campo": "sinopsis.es",
+  "valor": "En 2022, el montañista Phil Henderson organizó el primer equipo completamente negro en intentar el Everest, desafiando tanto los peligros físicos de la montaña como la pregunta de quién pertenece al aire libre.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En 2022, el montañista Phil Henderson organizó el primer equipo completamente negro en intentar el Everest, desafiando tanto los peligros físicos de la montaña como la pregunta de quién pertenece al aire libre."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YHWYZ4",
+  "campo": "sinopsis.en",
+  "valor": "In 2022, mountaineer Phil Henderson organized the first all-Black team to attempt Everest — taking on both the physical dangers of the mountain and the deeper question of who belongs in the outdoors.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In 2022, mountaineer Phil Henderson organized the first all-Black team to attempt Everest — taking on both the physical dangers of the mountain and the deeper question of who belongs in the outdoors."
+  }
  }
 ]

@@ -50,5 +50,20 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Sí, publica»)",
   "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=267"
+ },
+ {
+  "work_id": "w_R4HAG84RFFH7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/comunicado1-992x744%20-%20Carolina%20Cappa.jpg?itok=4ILAHwdM",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/comunicado1-992x744%20-%20Carolina%20Cappa.jpg?itok=4ILAHwdM"
+  }
  }
 ]

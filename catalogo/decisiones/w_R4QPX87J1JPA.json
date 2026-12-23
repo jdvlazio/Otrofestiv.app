@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1563970.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "directores",
+  "valor": [
+   "Lindsay Calleran"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Lindsay Calleran"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "sinopsis.es",
+  "valor": "Una historia de coming-of-age oscura ambientada en una casa encantada al norte del estado, anclada en una actuación cautivadora y la sensación de ver a alguien intentar escapar de una oscuridad que vive dentro de su propio hogar.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una historia de coming-of-age oscura ambientada en una casa encantada al norte del estado, anclada en una actuación cautivadora y la sensación de ver a alguien intentar escapar de una oscuridad que vive dentro de su propio hogar."
+  }
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "sinopsis.en",
+  "valor": "A moody coming-of-age story set in an upstate Gothic haunted house, anchored by a riveting performance and the feeling of watching someone try to outrun a darkness that lives inside their own home.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A moody coming-of-age story set in an upstate Gothic haunted house, anchored by a riveting performance and the feeling of watching someone try to outrun a darkness that lives inside their own home."
+  }
  }
 ]

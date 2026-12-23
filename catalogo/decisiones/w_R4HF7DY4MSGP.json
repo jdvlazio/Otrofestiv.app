@@ -71,5 +71,47 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/36785"
+ },
+ {
+  "work_id": "w_R4HF7DY4MSGP",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HF7DY4MSGP",
+  "campo": "xref.letterboxd",
+  "valor": "the-dependent",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-dependent"
+  }
+ },
+ {
+  "work_id": "w_R4HF7DY4MSGP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/8lnuHlF8Neer4qv7AHH9E4KY6RP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/8lnuHlF8Neer4qv7AHH9E4KY6RP.jpg"
+  }
  }
 ]

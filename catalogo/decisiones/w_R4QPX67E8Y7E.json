@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "directores",
+  "valor": [
+   "Liz Sargent"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Liz Sargent"
+  }
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "anio",
+  "valor": 2016,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2016"
+  }
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "sinopsis.es",
+  "valor": "Anna, adoptada coreana de 38 años con discapacidad cognitiva, sostiene a su familia envejecida en un equilibrio frágil. Cuando una ola de calor en Florida lo desestabiliza todo, debe encontrar su propio camino hacia la independencia.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Anna, adoptada coreana de 38 años con discapacidad cognitiva, sostiene a su familia envejecida en un equilibrio frágil. Cuando una ola de calor en Florida lo desestabiliza todo, debe encontrar su propio camino hacia la independencia."
+  }
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "sinopsis.en",
+  "valor": "Anna, a 38-year-old Korean adoptee with a cognitive disability, holds her aging family together in a fragile balance. When a Florida heat wave disrupts everything, she must find her own path toward independence.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Anna, a 38-year-old Korean adoptee with a cognitive disability, holds her aging family together in a fragile balance. When a Florida heat wave disrupts everything, she must find her own path toward independence."
+  }
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6922/medium_Take_Me_Home-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6922/medium_Take_Me_Home-Clean-16x9-01.jpg"
+  }
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QPXAY8MCG7",
+  "campo": "directores",
+  "valor": [
+   "Dian Weys"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dian Weys"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAY8MCG7",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "ZA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Francia, Sudáfrica"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAY8MCG7",
+  "campo": "sinopsis.es",
+  "valor": "En los volátiles instantes tras un choque de autos, antes de que lleguen las autoridades, un conductor de grúa impulsivo y desesperado protege con fiereza su remolque. Pero la situación se le sale de las manos rápidamente.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En los volátiles instantes tras un choque de autos, antes de que lleguen las autoridades, un conductor de grúa impulsivo y desesperado protege con fiereza su remolque. Pero la situación se le sale de las manos rápidamente."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAY8MCG7",
+  "campo": "sinopsis.en",
+  "valor": "In the volatile moments after a car crash, before the authorities arrive, a hot-headed yet desperate tow truck driver fiercely protects his tow. But the situation quickly spirals out of his control.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In the volatile moments after a car crash, before the authorities arrive, a hot-headed yet desperate tow truck driver fiercely protects his tow. But the situation quickly spirals out of his control."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAY8MCG7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7003/large_Vultures-Bug-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7003/large_Vultures-Bug-16x9-01.jpg"
+  }
+ }
+]

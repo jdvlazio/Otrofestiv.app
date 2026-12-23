@@ -18,5 +18,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/telurica-a-intima-utopia/"
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "d766b87170a3",
+   "fdce91615c2e"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Telúrica, a Íntima Utopia",
+  "valor": "En São Paulo, la compañía teatral Ueinzz, formada por actores que viven en sufrimiento psíquico, crea una obra sobre la extinción de la Tierra y la voluntad humana de perdurar. En los ensayos, sueños, palabras y modos de existencia emergen como especies frágiles que hay que preservar.",
+  "original": "En São Paulo, la compañía teatral Ueinzz —formada por actores que viven en sufrimiento psíquico— crea una obra sobre la extinción de la Tierra y la voluntad humana de perdurar. Durante los ensayos, sueños, palabras y modos de existencia emergen como especies frágiles a ser preservadas. Mientras actúan, el grupo contempla la supervivencia, la pertenencia y la preservación continua de su propia comunidad.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente, dos rondas contra el original portugués (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "7ffedf3c73b8"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "sinopsis.en",
+  "valor": "In São Paulo, the Ueinzz theater troupe, formed by actors living in psychiatric distress, creates a play about the extinction of the Earth and the human will to endure. During rehearsals, dreams, words and ways of existence emerge as fragile species to be preserved, while the group contemplates survival, belonging and its own community.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "In São Paulo, the Ueinzz theater troupe — formed by actors living in psychiatric distress — creates a play about the extinction of the Earth and the human will to endure. During rehearsals, dreams, words, and ways of existence emerge as fragile species to be preserved. As they perform, the group contemplates survival, belonging, and the ongoing preservation of their own community."
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "directores",
+  "valor": [
+   "Mariana Lacerda"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Mariana Lacerda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/o0zMXcpz0LRVel31MQj5MwynQdQ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/o0zMXcpz0LRVel31MQj5MwynQdQ.jpg"
+  }
  }
 ]

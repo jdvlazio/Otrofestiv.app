@@ -13,5 +13,57 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1681647.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX98BF1WP",
+  "campo": "directores",
+  "valor": [
+   "Nicole Higgins"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Nicole Higgins"
+  }
+ },
+ {
+  "work_id": "w_R4QPX98BF1WP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX98BF1WP",
+  "campo": "sinopsis.es",
+  "valor": "Marni lo intenta con todas sus fuerzas: está sobria, es luchadora y haría cualquier cosa por su hija. Cuando una factura inesperada de guardería la deja sin opciones, encuentra la solución en el aviso más insólito de Craigslist que haya visto.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Marni lo intenta con todas sus fuerzas: está sobria, es luchadora y haría cualquier cosa por su hija. Cuando una factura inesperada de guardería la deja sin opciones, encuentra la solución en el aviso más insólito de Craigslist que haya visto."
+  }
+ },
+ {
+  "work_id": "w_R4QPX98BF1WP",
+  "campo": "sinopsis.en",
+  "valor": "Marni is doing her best: she's sober, she's scrappy, and she would do anything for her baby daughter Mila. So when a surprise daycare bill hits and every door slams shut, she finds her solution in the most unexpected Craigslist ad she's ever seen.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Marni is doing her best: she's sober, she's scrappy, and she would do anything for her baby daughter Mila. So when a surprise daycare bill hits and every door slams shut, she finds her solution in the most unexpected Craigslist ad she's ever seen."
+  }
  }
 ]

@@ -97,5 +97,23 @@
   "antes": {
    "siembrafest-2026": "Documental"
   }
+ },
+ {
+  "work_id": "w_R4NEB2HBPEKG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/victorias-y-glorias-relatos-de-campeonas.jpg",
+   "veredicto": "oficial-festival",
+   "solo": [
+    "siembrafest-2026"
+   ]
+  },
+  "motivo": "tarjeta de sección de SiembraFest (OCR): como Juan decidió el 25 nov para Animero, solo ella la usa",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/victorias-y-glorias-relatos-de-campeonas.jpg"
+  },
+  "vistas": []
  }
 ]

@@ -91,7 +91,7 @@
    "year": 2026,
    "synopsis_en": "Twelve-year-old Gugu grows up in a small community on the banks of the Araújo-Lima reservoir, whose waters are slowly receding to reveal the ruins of a submerged town. He lives with his grandmother Dilma, surrounded by tenderness, mischief, and afternoons of football.",
    "synopsis_lang": "es",
-   "posterSource": "tmdb",
+   "posterSource": "oficial",
    "poster": "https://image.tmdb.org/t/p/w185/7aR0r9KVSfbzmCOGXGfulpmKOBj.jpg",
    "work_id": "w_R4HAG78W53PV",
    "genre": "Drama",
@@ -215,7 +215,7 @@
    "title": "Costas — Prog. 4",
    "title_en": "Comunicado de Argentina · Nicaragua, semilla de soles · Palestina, otro Vietnam",
    "flags": "🇦🇷🇺🇸🇲🇽🇳🇮🇮🇹🇵🇸",
-   "country": "Argentina, Estados Unidos, México, Nicaragua, Italia, Palestina",
+   "country": "Estados Unidos, México, Argentina, Italia, Líbano, Palestina",
    "duration": "119 min",
    "day": "Miércoles",
    "date": 15,
@@ -369,7 +369,8 @@
      "year": 2016,
      "synopsis_en": "Battered by incessant winds, a community welcomes Antonia with a ritual of stripping bare the stories she embodies. Resistant to established orders and endowed with a beauty that defies widespread poverty, she is the protagonist of a visionary tale for today's Colombia.",
      "tmdb_id": 436856,
-     "lbSlug": "el-cuento-de-antonia"
+     "lbSlug": "el-cuento-de-antonia",
+     "flags": "🇨🇭"
     },
     {
      "title": "Flores del otro patio",
@@ -400,7 +401,8 @@
      "year": 2016,
      "synopsis_en": "Three places where men meet and fill the emptiness of daily life in Tbilisi: the baths, the barber’s, and an empty house inhabited by three swallows. Speech flows in enclosed spaces, and the director observes its intimacy, the gestures, and the unexpected. A metaphor for freedom, the dream of contemporary Georgia.",
      "tmdb_id": 757890,
-     "lbSlug": "the-three-swallows"
+     "lbSlug": "the-three-swallows",
+     "flags": "🇨🇭"
     },
     {
      "title": "Mapalé",
@@ -415,7 +417,8 @@
      "year": 2014,
      "synopsis_en": "Mapalé is an Afro-Colombian rhythm, a stroll along the river, an encounter, a political speech. Different elements that evoke my intimacy and my relationship to sexuality.",
      "tmdb_id": 1668910,
-     "lbSlug": "mapale"
+     "lbSlug": "mapale",
+     "flags": "🇨🇭"
     },
     {
      "title": "Soeurs Jarariju",
@@ -430,7 +433,8 @@
      "year": 2018,
      "synopsis_en": "In the middle of an austere landscape polluted by a coal mine in northern Colombia, Viviana and Yandris, two teenage Wayuu sisters, discover their traditions through ancestral rituals. When their father dies, the Jarariju sisters leave their territory in an act of courage.",
      "tmdb_id": 583356,
-     "lbSlug": "the-jarariju-sisters"
+     "lbSlug": "the-jarariju-sisters",
+     "flags": "🇨🇭"
     },
     {
      "title": "Sonali",
@@ -445,7 +449,8 @@
      "year": 2017,
      "synopsis_en": "Sonali, a hijra, leaves the neighborhood of Versova, in Mumbai, and heads to the club where every night she performs her show under the gaze of the audience.",
      "tmdb_id": 1668907,
-     "lbSlug": "sonali"
+     "lbSlug": "sonali",
+     "flags": "🇨🇭"
     }
    ],
    "id": "f_1c396bcdf9"
@@ -582,7 +587,7 @@
    "title": "Cine Indígena — Prog. 2",
    "title_en": "Tu mañana será mi canto · Runa Simi",
    "flags": "🇨🇱🇵🇪",
-   "country": "Chile, Perú",
+   "country": "Chile, Estados Unidos, Perú",
    "duration": "99 min",
    "day": "Miércoles",
    "date": 15,
@@ -634,7 +639,8 @@
      "synopsis_en": "A Peruvian voice actor sets out to convince Disney to dub The Lion King into Quechua. The journey becomes a personal odyssey of fatherhood and activism.",
      "director": "Augusto Zegarra",
      "tmdb_id": 1465974,
-     "title_en": "Runa Simi"
+     "title_en": "Runa Simi",
+     "flags": "🇵🇪"
     }
    ],
    "id": "f_836746a481"
@@ -704,7 +710,7 @@
    "title": "ojoboca — Prog. 1 · 16mm",
    "title_en": "A Running Woman · Instant Life · Wolkenschatten",
    "flags": "🇩🇪🇨🇴",
-   "country": "Alemania, Colombia",
+   "country": "Alemania, Estados Unidos",
    "duration": "56 min",
    "day": "Miércoles",
    "date": 15,
@@ -725,7 +731,8 @@
      "synopsis_lang": "es",
      "director": "Anja Dornieden, Juan David González Monroy",
      "year": 2023,
-     "synopsis_en": "Hollis Frampton said that one of his early films was titled A Running Man: “a landscape film held together like a picaresque by an unidentified man running through the shots,” at full speed. Inspired by this concept, we decided to create our own version."
+     "synopsis_en": "Hollis Frampton said that one of his early films was titled A Running Man: “a landscape film held together like a picaresque by an unidentified man running through the shots,” at full speed. Inspired by this concept, we decided to create our own version.",
+     "flags": "🇩🇪"
     },
     {
      "title": "Instant Life",
@@ -756,7 +763,8 @@
      "year": 2014,
      "synopsis_en": "In 1984, a giant cloud plunges the town of Hüllen-Hüllen into darkness. A month later, it is abandoned. In a cave on the outskirts, investigators find a machine projecting images onto every surface and a handwritten sheet titled Wolkenschatten: “Cloud Treasures.”",
      "tmdb_id": 639730,
-     "lbSlug": "cloud-shadows"
+     "lbSlug": "cloud-shadows",
+     "flags": "🇩🇪"
     }
    ],
    "id": "f_2b0f2e9332"
@@ -812,7 +820,8 @@
      "synopsis_lang": "es",
      "director": "Ran Shao",
      "year": 2025,
-     "synopsis_en": "The routine drama of a man, seen up close: the languor that envelops the ordinary and the sober cheerfulness that adorns it. A rarefied air seems to emanate from the sleeping bodies, prolonging effort, gestures, and silence; behind that opaque atmosphere, the possibility of contact emerges. A hybrid short."
+     "synopsis_en": "The routine drama of a man, seen up close: the languor that envelops the ordinary and the sober cheerfulness that adorns it. A rarefied air seems to emanate from the sleeping bodies, prolonging effort, gestures, and silence; behind that opaque atmosphere, the possibility of contact emerges. A hybrid short.",
+     "flags": "🇪🇸"
     },
     {
      "title": "Pequeno Jogo",
@@ -827,7 +836,8 @@
      "year": 2026,
      "synopsis_en": "At night, on a paved court lit by streetlights, a woman plays in silence with a ball. An austere digital image records her. Between tedium and trance, observing this other's game extends it toward the depths of the lush world.",
      "tmdb_id": 1625325,
-     "lbSlug": "pequeno-jogo"
+     "lbSlug": "pequeno-jogo",
+     "flags": "🇧🇷"
     },
     {
      "title": "Trưa Lịm",
@@ -1094,7 +1104,7 @@
    "synopsis_en": "Twelve-year-old Gugu grows up in a small community on the banks of the Araújo-Lima reservoir, whose waters are slowly receding to reveal the ruins of a submerged town. He lives with his grandmother Dilma, surrounded by tenderness, mischief, and afternoons of football.",
    "synopsis_lang": "es",
    "poster": "https://image.tmdb.org/t/p/w185/7aR0r9KVSfbzmCOGXGfulpmKOBj.jpg",
-   "posterSource": "tmdb",
+   "posterSource": "oficial",
    "work_id": "w_R4HAG78W53PV",
    "genre": "Drama",
    "_src": {
@@ -1134,7 +1144,8 @@
      "year": 2025,
      "synopsis_en": "In Bratislava, public fountains shift from immobile structures of the urban landscape to living presences capable of speaking. In this poetic exploration of sound, water guides gaze and listening through the day, between sculpture, soundscape, and speculative fiction, and what the city has ceased to hear begins to emerge.",
      "tmdb_id": 1537269,
-     "lbSlug": "how-to-listen-to-fountains"
+     "lbSlug": "how-to-listen-to-fountains",
+     "flags": "🇸🇰"
     },
     {
      "title": "Evacuations",
@@ -1149,7 +1160,8 @@
      "year": 2025,
      "synopsis_en": "Frenetic crowds of paint contrast with the black and white of the paper and fill the empty spaces with color. Bodies made of brushstrokes are absorbed by sound and hastily evacuate public places; living objects fill the frame and highlight the human void. An experimental short.",
      "tmdb_id": 1552115,
-     "lbSlug": "evacuations"
+     "lbSlug": "evacuations",
+     "flags": "🇺🇸"
     },
     {
      "title": "La baraja de Myriam",
@@ -1164,7 +1176,8 @@
      "year": 2026,
      "synopsis_en": "The eyes of a sleeping woman move rapidly. Between blinks, images flash by that reveal the story of her grandmother, a witch who had to migrate from Palestine to Chile. Animation is the language through which the dead whisper, between the new land and the old, the past and the present.",
      "tmdb_id": 1668914,
-     "lbSlug": "myriams-deck"
+     "lbSlug": "myriams-deck",
+     "flags": "🇨🇱"
     },
     {
      "title": "Luna Rossa",
@@ -1195,7 +1208,8 @@
      "year": 2026,
      "synopsis_en": "Empty spaces of Venice, observed by a director looking at a city that does not belong to him. Against the immediacy of tourism, the attention of a draftsman who sits for hours sketching what he sees. A short that is witness to and refuge for a time that resists the tourist's fleeting “experience.”",
      "tmdb_id": 1593482,
-     "lbSlug": "venezia-diorama"
+     "lbSlug": "venezia-diorama",
+     "flags": "🇧🇪"
     }
    ],
    "id": "f_c1b2f4e42f"
@@ -1204,7 +1218,7 @@
    "title": "Costas — Prog. 5",
    "title_en": "Riochiquito",
    "flags": "🇫🇷",
-   "country": "Francia",
+   "country": "Colombia",
    "duration": "19 min",
    "day": "Miércoles",
    "date": 15,
@@ -1431,7 +1445,8 @@
      "year": 2026,
      "synopsis_en": "In the slow time of a small town, the paths of play and incident seem to trade places without warning. Something important is always almost happening: a car burning in the road, a death that ends up being a game, altercations with engines and animals. Toughness and vulnerability, with the touch of tragedy found in all fun.",
      "tmdb_id": 1614684,
-     "lbSlug": "an-accident-2026"
+     "lbSlug": "an-accident-2026",
+     "flags": "🇦🇹"
     },
     {
      "title": "Force Times Displacement",
@@ -1446,7 +1461,8 @@
      "year": 2025,
      "synopsis_en": "A worker crafts a wooden totem, eager to consume it until it wears away. The frenzy of work, total devotion to production and consumption, and the deterioration of the body are aggressively hurled onto the screen. An experimental short ruled by excess, leaping between photography, drawing, animation and collage.",
      "tmdb_id": 1488733,
-     "lbSlug": "force-times-displacement"
+     "lbSlug": "force-times-displacement",
+     "flags": "🇹🇼"
     },
     {
      "title": "Intersecting Memory",
@@ -1602,7 +1618,8 @@
       "heredado": {
        "title_en": "catálogo w_FYY029D75X7Z (anibia-2026, ficci-65)"
       }
-     }
+     },
+     "flags": "🇧🇷"
     },
     {
      "title": "Taxi Moto",
@@ -1631,7 +1648,8 @@
      "synopsis_lang": "es",
      "director": "Yhuri Cruz",
      "year": 2025,
-     "synopsis_en": "In a Rio de Janeiro studio in 1975, during Brazil's military dictatorship, a group of friends gathers to read a letter. With elements of theater and performance, this experimental work looks at the Black experience of that period, its demands silenced by both the repressive state and progressive activists."
+     "synopsis_en": "In a Rio de Janeiro studio in 1975, during Brazil's military dictatorship, a group of friends gathers to read a letter. With elements of theater and performance, this experimental work looks at the Black experience of that period, its demands silenced by both the repressive state and progressive activists.",
+     "flags": "🇧🇷"
     }
    ],
    "id": "f_c4e0a8d0e9"
@@ -1779,7 +1797,7 @@
    "title": "Cortos Colombia — Prog. 1",
    "title_en": "Decaer · La garganta del diablo · Las formas de la magia · Madres de nacimiento · Todas las manos que solté · Ya se ven los tigres en la lluvia",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Francia, Canadá",
    "duration": "~90 min",
    "day": "Jueves",
    "date": 16,
@@ -1816,7 +1834,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "I am grateful to the Chinese for the invention of gunpowder — it feels as if they made it for me. Its discovery happened by accident, originally conceived as a way to ward off evil spirits. This film begins in China, then moves to an event in Cartagena, and ends centuries later in Bogotá.",
      "director": "Juan Camilo González",
-     "tmdb_id": 1668881
+     "tmdb_id": 1668881,
+     "flags": "🇨🇴"
     },
     {
      "title": "La garganta del diablo",
@@ -1840,7 +1859,8 @@
      "director": "Mateo Ramírez",
      "year": 2026,
      "tmdb_id": 1641446,
-     "title_en": "The Devil’s Throat"
+     "title_en": "The Devil’s Throat",
+     "flags": "🇨🇴"
     },
     {
      "title": "Las formas de la magia",
@@ -1866,7 +1886,8 @@
      "director": "María Paula Lorgia Garnica",
      "genre": "Documental",
      "tmdb_id": 1668889,
-     "synopsis_en": "From the Betamax archive kept by the famous magician Gustavo Lorgia, his daughter gathers footage of his television shows and of family life, when she was a baby. Between the dazzling magician and the loving father, the director seeks to reconcile the two to give shape to her grief, with minimal intervention and brief written notes."
+     "synopsis_en": "From the Betamax archive kept by the famous magician Gustavo Lorgia, his daughter gathers footage of his television shows and of family life, when she was a baby. Between the dazzling magician and the loving father, the director seeks to reconcile the two to give shape to her grief, with minimal intervention and brief written notes.",
+     "flags": "🇨🇴"
     },
     {
      "title": "Madres de nacimiento",
@@ -2030,10 +2051,10 @@
    "day_order": 2,
    "is_cortos": false,
    "film_list": [],
-   "synopsis": "En un barrio periférico donde se encuentran el mundo rural y el urbano, las casas de los primeros migrantes de la posguerra conviven con los nuevos bloques de una ciudad dormitorio donde se concentra la última oleada migratoria. Este rincón humilde se ha convertido en una auténtica aldea global, un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios del mundo actual.",
+   "synopsis": "En un barrio periférico donde se encuentran lo rural y lo urbano, las casas de los primeros migrantes de la posguerra conviven con los bloques de la última oleada migratoria. Este rincón humilde se ha vuelto una aldea global: un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios de hoy.",
    "director": "José Luis Guerín",
    "year": 2025,
-   "synopsis_en": "In a peripheral neighbourhood, where the rural and urban worlds meet, the houses of the first migrants who arrived after the post-war period coexist with the new blocks of the dormitory city, where the latest wave of migration is concentrated. This humble corner is now an authentic global village. Good Valley Stories is a sum of constructs, of social, generational and identity, urban and ecological conflicts, but it is also a calm and humanistic look at today’s world.",
+   "synopsis_en": "In a peripheral neighbourhood where the rural and urban worlds meet, the houses of the first post-war migrants coexist with the new blocks of a dormitory city, home to the latest wave of migration. This humble corner is now an authentic global village, seen through its conflicts and with a calm, humanistic look.",
    "genre": "Documental",
    "synopsis_lang": "es",
    "posterSource": "oficial",
@@ -2102,7 +2123,8 @@
      "year": 2014,
      "synopsis_en": "An abridged history of motion pictures, from 1888, when George Eastman registered the made-up word “Kodak,” to 2012, when Eastman Kodak filed for bankruptcy. In between: the workers the Lumières filmed leaving their factory, the electrocuted elephant Edison filmed, and dwarfs dancing at an amusement park in China.",
      "tmdb_id": 716029,
-     "lbSlug": "come-and-dance-with-me"
+     "lbSlug": "come-and-dance-with-me",
+     "flags": "🇩🇪"
     },
     {
      "title": "Gente perra",
@@ -2133,7 +2155,8 @@
      "year": 2015,
      "synopsis_en": "Indonesia’s masked arts, or wayang topeng, are thousands of years old. In the lowest rungs of Javanese society there is a unique manifestation of these traditions. Its practitioners do not aim simply to amuse: their ambition is to be respected and honored, on a path they know will lead to an honorable and noble position.",
      "tmdb_id": 420180,
-     "lbSlug": "the-masked-monkeys"
+     "lbSlug": "the-masked-monkeys",
+     "flags": "🇩🇪"
     }
    ],
    "id": "f_38f017d1a5"
@@ -2209,7 +2232,7 @@
    "title": "Cortos Colombia — Prog. 2",
    "title_en": "La forma y la raíz · Montaña luminosa · Pawa · Sombras en la niebla",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Cuba",
    "duration": "~90 min",
    "day": "Jueves",
    "date": 16,
@@ -2268,7 +2291,8 @@
      "synopsis_lang": "es",
      "director": "Lony Welter",
      "tmdb_id": 1668886,
-     "synopsis_en": "In La Jagua, a riverside town in Huila, the men who come to open the earth for a dam disturb the territory's pulse. Nidia, a peasant woman and fique artisan, sadly awaits the departure of her only son. With anxiety and insomnia, an unsettling presence she cannot name grows inside her, and she wavers between expelling it and embracing it."
+     "synopsis_en": "In La Jagua, a riverside town in Huila, the men who come to open the earth for a dam disturb the territory's pulse. Nidia, a peasant woman and fique artisan, sadly awaits the departure of her only son. With anxiety and insomnia, an unsettling presence she cannot name grows inside her, and she wavers between expelling it and embracing it.",
+     "flags": "🇨🇴"
     },
     {
      "title": "Pawa",
@@ -2294,7 +2318,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "On a quiet morning in a ranchería in La Guajira, Indira feeds the turkeys and hens. With the drought and the school year about to start, her grandmother Josefa sets out with her through the neighboring communities, hoping to sell Taata, the largest turkey, and buy school supplies and food.",
      "director": "Marbel Ina Vanegas Jusayu",
-     "tmdb_id": 1668893
+     "tmdb_id": 1668893,
+     "flags": "🇨🇴"
     },
     {
      "title": "Sombras en la niebla",
@@ -2323,7 +2348,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "In the páramo of Chiscas, don Vicente Molina and his family tend a huge flock of sheep. Daily life unfolds between fog-covered mountains and the kitchen, where the wood fire gathers them around food and games. Will, the family's boy, is torn between playing and joining the elders in herding.",
      "director": "Pedro Pablo Vega Reyes",
-     "tmdb_id": 1668876
+     "tmdb_id": 1668876,
+     "flags": "🇨🇴"
     }
    ],
    "id": "f_4cbb26c590"
@@ -2517,7 +2543,7 @@
    "title": "Cine Indígena — Prog. 2",
    "title_en": "Tu mañana será mi canto · Runa Simi",
    "flags": "🇨🇱🇵🇪",
-   "country": "Chile, Perú",
+   "country": "Chile, Estados Unidos, Perú",
    "duration": "99 min",
    "day": "Jueves",
    "date": 16,
@@ -2569,7 +2595,8 @@
      "synopsis_en": "A Peruvian voice actor sets out to convince Disney to dub The Lion King into Quechua. The journey becomes a personal odyssey of fatherhood and activism.",
      "director": "Augusto Zegarra",
      "tmdb_id": 1465974,
-     "title_en": "Runa Simi"
+     "title_en": "Runa Simi",
+     "flags": "🇵🇪"
     }
    ],
    "id": "f_7165561656"
@@ -2627,7 +2654,8 @@
      "year": 1965,
      "synopsis_en": "From the mining town of Huanuni, the film gradually enters the darkness of the mines and the precarious life of the pirquiñeros, independent workers who break through rock with only a chisel and hammer. In the most dangerous and abandoned areas, one of them begins to sense the sound and movement of the earth.",
      "tmdb_id": 521520,
-     "lbSlug": "aysa"
+     "lbSlug": "aysa",
+     "flags": "🇧🇴"
     },
     {
      "title": "No les pedimos un viaje a la luna",
@@ -2640,7 +2668,8 @@
      "synopsis_lang": "es",
      "director": "Maricarmen de Lara",
      "year": 1986,
-     "synopsis_en": "On September 19, 1985, an 8.1-magnitude earthquake strikes Mexico City. Sewing workshops, some of them clandestine, collapse with the workers inside, and the catastrophe lays bare their exploitative conditions. Those who make it out alive find themselves without jobs or protection."
+     "synopsis_en": "On September 19, 1985, an 8.1-magnitude earthquake strikes Mexico City. Sewing workshops, some of them clandestine, collapse with the workers inside, and the catastrophe lays bare their exploitative conditions. Those who make it out alive find themselves without jobs or protection.",
+     "flags": "🇲🇽"
     }
    ],
    "id": "f_eda9c05047"
@@ -2828,7 +2857,8 @@
      "year": 2019,
      "synopsis_en": "“Ghost strata” are the elements missing from the rock that offer hints of what was once there. Filmed in various places over the globe and divided into the months of its shooting, the film explores humanity's impact on the Earth. Found sound and text create a meditation on time, memory, leftovers, and extinction.",
      "tmdb_id": 600173,
-     "lbSlug": "ghost-strata"
+     "lbSlug": "ghost-strata",
+     "flags": "🇬🇧"
     },
     {
      "title": "The Shape of Things",
@@ -2843,7 +2873,8 @@
      "year": 2016,
      "synopsis_en": "A text by William Bronk accompanies this two-minute experimental short: the difficulty of not having a world and imagining one, of going to the farthest edge, of walling off and building some kind of cage just to feel the bars around us. Shaping a world, which is never the world.",
      "tmdb_id": 771140,
-     "lbSlug": "the-shape-of-things-2016"
+     "lbSlug": "the-shape-of-things-2016",
+     "flags": "🇬🇧"
     },
     {
      "title": "Things",
@@ -2856,7 +2887,8 @@
      "synopsis_lang": "es",
      "director": "Ben Rivers",
      "year": 2014,
-     "synopsis_en": "A challenge: to film in one's own home over the course of a year, following each season's mood. Winter is introspective, looking at details and collected things; in spring there are people, hands, an eye reading; summer mixes joy and unease; autumn turns uncertain: are the walls crumbling around me?"
+     "synopsis_en": "A challenge: to film in one's own home over the course of a year, following each season's mood. Winter is introspective, looking at details and collected things; in spring there are people, hands, an eye reading; summer mixes joy and unease; autumn turns uncertain: are the walls crumbling around me?",
+     "flags": "🇬🇧"
     }
    ],
    "id": "f_120e0b5399"
@@ -2888,7 +2920,8 @@
      "year": 2025,
      "synopsis_en": "In Bratislava, public fountains shift from immobile structures of the urban landscape to living presences capable of speaking. In this poetic exploration of sound, water guides gaze and listening through the day, between sculpture, soundscape, and speculative fiction, and what the city has ceased to hear begins to emerge.",
      "tmdb_id": 1537269,
-     "lbSlug": "how-to-listen-to-fountains"
+     "lbSlug": "how-to-listen-to-fountains",
+     "flags": "🇸🇰"
     },
     {
      "title": "Evacuations",
@@ -2903,7 +2936,8 @@
      "year": 2025,
      "synopsis_en": "Frenetic crowds of paint contrast with the black and white of the paper and fill the empty spaces with color. Bodies made of brushstrokes are absorbed by sound and hastily evacuate public places; living objects fill the frame and highlight the human void. An experimental short.",
      "tmdb_id": 1552115,
-     "lbSlug": "evacuations"
+     "lbSlug": "evacuations",
+     "flags": "🇺🇸"
     },
     {
      "title": "La baraja de Myriam",
@@ -2918,7 +2952,8 @@
      "year": 2026,
      "synopsis_en": "The eyes of a sleeping woman move rapidly. Between blinks, images flash by that reveal the story of her grandmother, a witch who had to migrate from Palestine to Chile. Animation is the language through which the dead whisper, between the new land and the old, the past and the present.",
      "tmdb_id": 1668914,
-     "lbSlug": "myriams-deck"
+     "lbSlug": "myriams-deck",
+     "flags": "🇨🇱"
     },
     {
      "title": "Luna Rossa",
@@ -2949,7 +2984,8 @@
      "year": 2026,
      "synopsis_en": "Empty spaces of Venice, observed by a director looking at a city that does not belong to him. Against the immediacy of tourism, the attention of a draftsman who sits for hours sketching what he sees. A short that is witness to and refuge for a time that resists the tourist's fleeting “experience.”",
      "tmdb_id": 1593482,
-     "lbSlug": "venezia-diorama"
+     "lbSlug": "venezia-diorama",
+     "flags": "🇧🇪"
     }
    ],
    "id": "f_35d4051e4d"
@@ -3034,7 +3070,8 @@
      "year": 2016,
      "synopsis_en": "Battered by incessant winds, a community welcomes Antonia with a ritual of stripping bare the stories she embodies. Resistant to established orders and endowed with a beauty that defies widespread poverty, she is the protagonist of a visionary tale for today's Colombia.",
      "tmdb_id": 436856,
-     "lbSlug": "el-cuento-de-antonia"
+     "lbSlug": "el-cuento-de-antonia",
+     "flags": "🇨🇭"
     },
     {
      "title": "Flores del otro patio",
@@ -3065,7 +3102,8 @@
      "year": 2016,
      "synopsis_en": "Three places where men meet and fill the emptiness of daily life in Tbilisi: the baths, the barber’s, and an empty house inhabited by three swallows. Speech flows in enclosed spaces, and the director observes its intimacy, the gestures, and the unexpected. A metaphor for freedom, the dream of contemporary Georgia.",
      "tmdb_id": 757890,
-     "lbSlug": "the-three-swallows"
+     "lbSlug": "the-three-swallows",
+     "flags": "🇨🇭"
     },
     {
      "title": "Mapalé",
@@ -3080,7 +3118,8 @@
      "year": 2014,
      "synopsis_en": "Mapalé is an Afro-Colombian rhythm, a stroll along the river, an encounter, a political speech. Different elements that evoke my intimacy and my relationship to sexuality.",
      "tmdb_id": 1668910,
-     "lbSlug": "mapale"
+     "lbSlug": "mapale",
+     "flags": "🇨🇭"
     },
     {
      "title": "Soeurs Jarariju",
@@ -3095,7 +3134,8 @@
      "year": 2018,
      "synopsis_en": "In the middle of an austere landscape polluted by a coal mine in northern Colombia, Viviana and Yandris, two teenage Wayuu sisters, discover their traditions through ancestral rituals. When their father dies, the Jarariju sisters leave their territory in an act of courage.",
      "tmdb_id": 583356,
-     "lbSlug": "the-jarariju-sisters"
+     "lbSlug": "the-jarariju-sisters",
+     "flags": "🇨🇭"
     },
     {
      "title": "Sonali",
@@ -3110,7 +3150,8 @@
      "year": 2017,
      "synopsis_en": "Sonali, a hijra, leaves the neighborhood of Versova, in Mumbai, and heads to the club where every night she performs her show under the gaze of the audience.",
      "tmdb_id": 1668907,
-     "lbSlug": "sonali"
+     "lbSlug": "sonali",
+     "flags": "🇨🇭"
     }
    ],
    "id": "f_acd2cb17c8"
@@ -3208,7 +3249,7 @@
    "title": "Cortos Colombia — Prog. 3",
    "title_en": "El cazador · Filme Pin · Futuros luminosos · Lejanía · Winter Blumen Garten",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Portugal, Chile, Austria",
    "duration": "~90 min",
    "day": "Viernes",
    "date": 17,
@@ -3245,7 +3286,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "In a rolling landscape, the earth is written and rewritten by The Hunter. His bond with the land reveals the essence of a geography. His obsession with gold leads him on an unrelenting quest for treasures. The power lies in the meaning he assigns to what he finds. In the depths of the earth, and of himself, he discovers the truth that allows him to perpetuate his search.",
      "director": "Luciana Riso Soto, Manuel Villa",
-     "tmdb_id": 1668874
+     "tmdb_id": 1668874,
+     "flags": "🇨🇴"
     },
     {
      "title": "Filme Pin",
@@ -3301,7 +3343,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "In a strange, dark place, a colourful group of young people project their future.",
      "director": "Ismael García Ramírez",
-     "tmdb_id": 1603950
+     "tmdb_id": 1603950,
+     "flags": "🇨🇴"
     },
     {
      "title": "Lejanía",
@@ -3543,7 +3586,8 @@
      "year": 2014,
      "synopsis_en": "An abridged history of motion pictures, from 1888, when George Eastman registered the made-up word “Kodak,” to 2012, when Eastman Kodak filed for bankruptcy. In between: the workers the Lumières filmed leaving their factory, the electrocuted elephant Edison filmed, and dwarfs dancing at an amusement park in China.",
      "tmdb_id": 716029,
-     "lbSlug": "come-and-dance-with-me"
+     "lbSlug": "come-and-dance-with-me",
+     "flags": "🇩🇪"
     },
     {
      "title": "Gente perra",
@@ -3574,7 +3618,8 @@
      "year": 2015,
      "synopsis_en": "Indonesia’s masked arts, or wayang topeng, are thousands of years old. In the lowest rungs of Javanese society there is a unique manifestation of these traditions. Its practitioners do not aim simply to amuse: their ambition is to be respected and honored, on a path they know will lead to an honorable and noble position.",
      "tmdb_id": 420180,
-     "lbSlug": "the-masked-monkeys"
+     "lbSlug": "the-masked-monkeys",
+     "flags": "🇩🇪"
     }
    ],
    "id": "f_a59a8884c5"
@@ -3636,7 +3681,7 @@
    "title": "Cortos Colombia — Prog. 4",
    "title_en": "Belleza letal · Consagración · Mi amigo, el arquitecto · Sirena mecánica · Suite intercontinental",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Alemania, España, Francia",
    "duration": "~90 min",
    "day": "Viernes",
    "date": 17,
@@ -3650,7 +3695,7 @@
      "title": "Belleza letal",
      "country": "Colombia",
      "duration": "27 min",
-     "posterSource": "custom",
+     "posterSource": "oficial",
      "poster": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_afiche%20belleza%20letal%20-%20Samuel%20Moreno.jpg?itok=ZrOw0nvZ",
      "work_id": "w_R4HD24FCSZJ0",
      "year": 2026,
@@ -3663,7 +3708,8 @@
      "director": "Juan Abello, Juan Olmos, Fiama Castro, Cindy Caffroni, Valeria Rua, Andrés Felipe Benavides, Felipe Moreno, Ron Márquez, Dante Hernández, Santiago Rodríguez",
      "synopsis": "Diez realizadores piensan Barranquilla con una cámara Super 8mm: punk, dulzura, movimiento y estrépito. Cada uno aporta tres minutos montados en caliente, guiados por los cortes de la mirada y por la forma en que cada cuerpo percibe la ciudad. El arquetipo se desfigura, entre la extrañeza y el desmoronamiento de lo preconcebido.",
      "synopsis_lang": "es",
-     "synopsis_en": "Ten filmmakers look at Barranquilla through a Super 8mm camera: punk, tenderness, movement and clamour. Each contributes three minutes of raw footage, guided by the cuts of the gaze and by how each body perceives the city. The archetype is distorted, amid strangeness and the crumbling of preconceptions."
+     "synopsis_en": "Ten filmmakers look at Barranquilla through a Super 8mm camera: punk, tenderness, movement and clamour. Each contributes three minutes of raw footage, guided by the cuts of the gaze and by how each body perceives the city. The archetype is distorted, amid strangeness and the crumbling of preconceptions.",
+     "flags": "🇨🇴"
     },
     {
      "title": "Consagración",
@@ -3706,7 +3752,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "A woman invents a story to evoke a lost friendship. Along with her friends, they imagine a fable: the story of two birds that one day became human — an Ornithologist and his friend, The Architect.",
      "director": "Óscar Garzón",
-     "tmdb_id": 1655621
+     "tmdb_id": 1655621,
+     "flags": "🇨🇴"
     },
     {
      "title": "Sirena mecánica",
@@ -3805,7 +3852,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Ana Rosa Jusayu (my mother), an ancestral leader of the Apotnojushi community in Colombia's upper Guajira, tries to restore the family fabric and unity broken by invasive \"sustainable development\". With little hope of surviving in their desolate territory, the family shares its longing to stay, facing the economic changes hitting the Wayuu people.",
      "director": "Marbel Ina Vanegas Jusayu",
-     "tmdb_id": 1668905
+     "tmdb_id": 1668905,
+     "flags": "🇨🇴"
     },
     {
      "title": "La Raya",
@@ -3833,7 +3881,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "The arrival of a refrigerator changes life in La Raya, an abandoned village in the southern mountains of Oaxaca. Sotera and her friend Erick try to sell it and make a business. However, the fridge soon begins to reveal mysterious things to the people who approach it.",
      "director": "Yolanda Cruz",
-     "tmdb_id": 1280701
+     "tmdb_id": 1280701,
+     "flags": "🇲🇽"
     }
    ],
    "id": "f_b18036d059"
@@ -3879,10 +3928,10 @@
    "day_order": 3,
    "is_cortos": false,
    "film_list": [],
-   "synopsis": "En un barrio periférico donde se encuentran el mundo rural y el urbano, las casas de los primeros migrantes de la posguerra conviven con los nuevos bloques de una ciudad dormitorio donde se concentra la última oleada migratoria. Este rincón humilde se ha convertido en una auténtica aldea global, un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios del mundo actual.",
+   "synopsis": "En un barrio periférico donde se encuentran lo rural y lo urbano, las casas de los primeros migrantes de la posguerra conviven con los bloques de la última oleada migratoria. Este rincón humilde se ha vuelto una aldea global: un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios de hoy.",
    "director": "José Luis Guerín",
    "year": 2025,
-   "synopsis_en": "In a peripheral neighbourhood, where the rural and urban worlds meet, the houses of the first migrants who arrived after the post-war period coexist with the new blocks of the dormitory city, where the latest wave of migration is concentrated. This humble corner is now an authentic global village. Good Valley Stories is a sum of constructs, of social, generational and identity, urban and ecological conflicts, but it is also a calm and humanistic look at today’s world.",
+   "synopsis_en": "In a peripheral neighbourhood where the rural and urban worlds meet, the houses of the first post-war migrants coexist with the new blocks of a dormitory city, home to the latest wave of migration. This humble corner is now an authentic global village, seen through its conflicts and with a calm, humanistic look.",
    "genre": "Documental",
    "synopsis_lang": "es",
    "poster": "/assets/ficcali-2026/historias-del-buen-valle.jpg",
@@ -3912,13 +3961,13 @@
    "day_order": 3,
    "is_cortos": false,
    "film_list": [],
-   "synopsis": "Pelu, de treinta y tantos, es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe convertirse en el vigilante nocturno del cine y, con el tiempo, el lugar se transforma en su nuevo hogar. Poco a poco, una pequeña comunidad empieza a formarse allí después del cierre: un grupo de cuidacarros que duermen en el cine y se vuelven sus amigos más cercanos, junto con Vale, una excompañera de colegio que usa el espacio para grabar videos para OnlyFans.",
+   "synopsis": "Pelu es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe volverse el vigilante nocturno del cine, que con el tiempo se transforma en su hogar. Después del cierre, una pequeña comunidad empieza a formarse allí: unos cuidacarros que duermen en el cine y Vale, una excompañera de colegio.",
    "director": "Ramiro Sonzini, Ezequiel Salinas",
    "year": 2025,
-   "synopsis_en": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he must become the cinema’s night watchman and over time, it turns into his new home. Little by little, a small community begins to take shape inside the cinema after closing hours. It consists of a group of “naranjitas” (informal parking attendants) who sleep there and, eventually, become his closest friends, along with Vale, a former classmate who uses the space to record OnlyFans videos.",
+   "synopsis_en": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he becomes its night watchman, and the cinema turns into his home. After hours, a community forms inside: informal parking attendants who sleep there and become his closest friends, and Vale, a former classmate who records OnlyFans videos there.",
    "genre": "Drama",
    "synopsis_lang": "es",
-   "posterSource": "tmdb",
+   "posterSource": "oficial",
    "poster": "https://image.tmdb.org/t/p/w500/39jzHk0VK2kdt9lRAb8CqNuGcGc.jpg",
    "work_id": "w_R4HE768025KE",
    "lbSlug": "the-night-is-fading-away",
@@ -3960,7 +4009,7 @@
    "title": "Cortos Iberoamérica — Prog. 1",
    "title_en": "Abortion Party · A donde nos lleva la fe de José Gerónimo · Agua fría · Fim de Rodovia · Quem se Move · Samba Infinito · En otra Palestina · Fuente alemana · Los peces no se ahogan",
    "flags": "🇪🇸🇩🇴🇨🇱🇧🇷🇺🇸🇵🇹🇫🇷🇩🇪🇵🇪🇨🇺🇮🇹",
-   "country": "España, República Dominicana, Chile, Brasil, Estados Unidos, Portugal, Francia, Alemania, Perú, Cuba, Italia",
+   "country": "España, República Dominicana, Chile, Brasil, Estados Unidos, Portugal, Francia, Perú, Cuba, Italia",
    "duration": "~90 min",
    "day": "Viernes",
    "date": 17,
@@ -3995,7 +4044,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "After scraping together money to pay for an abortion when her Polish exchange student boyfriend gets her pregnant, the director decides to celebrate with a party. In attendance are her geriatric ska musician neighbor, semi-retired gang affiliates, her dirty gay roommate, and ever present bedbugs.",
      "director": "Julia Mellen",
-     "tmdb_id": 1512855
+     "tmdb_id": 1512855,
+     "flags": "🇪🇸"
     },
     {
      "title": "A donde nos lleva la fe de José Gerónimo",
@@ -4038,7 +4088,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Ángel and Kimberly, two children affected by migration, turn a parked van into an imaginary vessel to go look for their friend Sofía, who returned to her homeland, Colombia. In this space between reality and fantasy, they build their sense of identity, belonging, and friendship amid uprooting.",
      "director": "Meme Cabello, Antonia Martínez Valls",
-     "tmdb_id": 1562451
+     "tmdb_id": 1562451,
+     "flags": "🇨🇱"
     },
     {
      "title": "Fim de Rodovia",
@@ -4121,7 +4172,8 @@
      "year": 2025,
      "synopsis_en": "The German colony gave Chile a fountain commemorating the centennial of its independence. In Santiago, a city of summers with scorching asphalt, children and families bathe in it although it is forbidden. This experimental short traces their bodies, which contrast with the static steel heroes and goddesses.",
      "tmdb_id": 1489480,
-     "lbSlug": "fuente-alemana"
+     "lbSlug": "fuente-alemana",
+     "flags": "🇨🇱"
     },
     {
      "title": "Los peces no se ahogan",
@@ -4161,7 +4213,7 @@
    "year": 2026,
    "synopsis_en": "Home is gone; the house was paradise and also hell. Though the war tried to destroy everything, the family tries to return. Between longing and nightmare they build a refuge with their community and make it back to the big house, the playground of childhood, now inhabited by fantastical beings and spectres, where they try to conjure an embrace.",
    "synopsis_lang": "es",
-   "posterSource": "tmdb",
+   "posterSource": "oficial",
    "poster": "https://image.tmdb.org/t/p/w500/sek5YZDIguocEvkRAaCcPb5wKW2.jpg",
    "work_id": "w_R4FA9W7P4RY6",
    "id": "f_e569ead850",
@@ -4262,7 +4314,8 @@
       "heredado": {
        "title_en": "catálogo w_FYY029D75X7Z (anibia-2026, ficci-65)"
       }
-     }
+     },
+     "flags": "🇧🇷"
     },
     {
      "title": "Taxi Moto",
@@ -4291,7 +4344,8 @@
      "synopsis_lang": "es",
      "director": "Yhuri Cruz",
      "year": 2025,
-     "synopsis_en": "In a Rio de Janeiro studio in 1975, during Brazil's military dictatorship, a group of friends gathers to read a letter. With elements of theater and performance, this experimental work looks at the Black experience of that period, its demands silenced by both the repressive state and progressive activists."
+     "synopsis_en": "In a Rio de Janeiro studio in 1975, during Brazil's military dictatorship, a group of friends gathers to read a letter. With elements of theater and performance, this experimental work looks at the Black experience of that period, its demands silenced by both the repressive state and progressive activists.",
+     "flags": "🇧🇷"
     }
    ],
    "id": "f_31d784872b"
@@ -4391,7 +4445,8 @@
      "year": 2026,
      "synopsis_en": "In the slow time of a small town, the paths of play and incident seem to trade places without warning. Something important is always almost happening: a car burning in the road, a death that ends up being a game, altercations with engines and animals. Toughness and vulnerability, with the touch of tragedy found in all fun.",
      "tmdb_id": 1614684,
-     "lbSlug": "an-accident-2026"
+     "lbSlug": "an-accident-2026",
+     "flags": "🇦🇹"
     },
     {
      "title": "Force Times Displacement",
@@ -4406,7 +4461,8 @@
      "year": 2025,
      "synopsis_en": "A worker crafts a wooden totem, eager to consume it until it wears away. The frenzy of work, total devotion to production and consumption, and the deterioration of the body are aggressively hurled onto the screen. An experimental short ruled by excess, leaping between photography, drawing, animation and collage.",
      "tmdb_id": 1488733,
-     "lbSlug": "force-times-displacement"
+     "lbSlug": "force-times-displacement",
+     "flags": "🇹🇼"
     },
     {
      "title": "Intersecting Memory",
@@ -4559,7 +4615,7 @@
    "title": "Cortos Colombia — Prog. 2",
    "title_en": "La forma y la raíz · Montaña luminosa · Pawa · Sombras en la niebla",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Cuba",
    "duration": "~90 min",
    "day": "Sábado",
    "date": 18,
@@ -4618,7 +4674,8 @@
      "synopsis_lang": "es",
      "director": "Lony Welter",
      "tmdb_id": 1668886,
-     "synopsis_en": "In La Jagua, a riverside town in Huila, the men who come to open the earth for a dam disturb the territory's pulse. Nidia, a peasant woman and fique artisan, sadly awaits the departure of her only son. With anxiety and insomnia, an unsettling presence she cannot name grows inside her, and she wavers between expelling it and embracing it."
+     "synopsis_en": "In La Jagua, a riverside town in Huila, the men who come to open the earth for a dam disturb the territory's pulse. Nidia, a peasant woman and fique artisan, sadly awaits the departure of her only son. With anxiety and insomnia, an unsettling presence she cannot name grows inside her, and she wavers between expelling it and embracing it.",
+     "flags": "🇨🇴"
     },
     {
      "title": "Pawa",
@@ -4644,7 +4701,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "On a quiet morning in a ranchería in La Guajira, Indira feeds the turkeys and hens. With the drought and the school year about to start, her grandmother Josefa sets out with her through the neighboring communities, hoping to sell Taata, the largest turkey, and buy school supplies and food.",
      "director": "Marbel Ina Vanegas Jusayu",
-     "tmdb_id": 1668893
+     "tmdb_id": 1668893,
+     "flags": "🇨🇴"
     },
     {
      "title": "Sombras en la niebla",
@@ -4673,7 +4731,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "In the páramo of Chiscas, don Vicente Molina and his family tend a huge flock of sheep. Daily life unfolds between fog-covered mountains and the kitchen, where the wood fire gathers them around food and games. Will, the family's boy, is torn between playing and joining the elders in herding.",
      "director": "Pedro Pablo Vega Reyes",
-     "tmdb_id": 1668876
+     "tmdb_id": 1668876,
+     "flags": "🇨🇴"
     }
    ],
    "id": "f_4adbe34007"
@@ -4767,7 +4826,8 @@
      "synopsis_lang": "es",
      "director": "Sebastián Zanzoterra",
      "year": 2022,
-     "synopsis_en": "An image keeps coming back: on July 2, 2021, an underwater gas pipeline explodes in the Gulf of Mexico and the water seems to burn. Between hallucination and sleeplessness, this experimental short follows the trace of the filmmaker's father in the gestures of the Gas del Estado workers and explores a material history of the hydrocarbon."
+     "synopsis_en": "An image keeps coming back: on July 2, 2021, an underwater gas pipeline explodes in the Gulf of Mexico and the water seems to burn. Between hallucination and sleeplessness, this experimental short follows the trace of the filmmaker's father in the gestures of the Gas del Estado workers and explores a material history of the hydrocarbon.",
+     "flags": "🇦🇷"
     },
     {
      "title": "Petrolita",
@@ -4782,7 +4842,8 @@
      "year": 1958,
      "synopsis_en": "Direct drawings on celluloid and sound effects that punctuate a sequence of still images tell a free, rigorous and anarchic story about oil and industrialization. An irreverent, playful and artisanal experimental short.",
      "tmdb_id": 477755,
-     "lbSlug": "petrolita"
+     "lbSlug": "petrolita",
+     "flags": "🇦🇷"
     }
    ],
    "id": "f_928f0d9240"
@@ -4877,7 +4938,7 @@
    "title": "Cortos Colombia — Prog. 1",
    "title_en": "Decaer · La garganta del diablo · Las formas de la magia · Madres de nacimiento · Todas las manos que solté · Ya se ven los tigres en la lluvia",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Francia, Canadá",
    "duration": "~90 min",
    "day": "Sábado",
    "date": 18,
@@ -4914,7 +4975,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "I am grateful to the Chinese for the invention of gunpowder — it feels as if they made it for me. Its discovery happened by accident, originally conceived as a way to ward off evil spirits. This film begins in China, then moves to an event in Cartagena, and ends centuries later in Bogotá.",
      "director": "Juan Camilo González",
-     "tmdb_id": 1668881
+     "tmdb_id": 1668881,
+     "flags": "🇨🇴"
     },
     {
      "title": "La garganta del diablo",
@@ -4938,7 +5000,8 @@
      "director": "Mateo Ramírez",
      "year": 2026,
      "tmdb_id": 1641446,
-     "title_en": "The Devil’s Throat"
+     "title_en": "The Devil’s Throat",
+     "flags": "🇨🇴"
     },
     {
      "title": "Las formas de la magia",
@@ -4964,7 +5027,8 @@
      "director": "María Paula Lorgia Garnica",
      "genre": "Documental",
      "tmdb_id": 1668889,
-     "synopsis_en": "From the Betamax archive kept by the famous magician Gustavo Lorgia, his daughter gathers footage of his television shows and of family life, when she was a baby. Between the dazzling magician and the loving father, the director seeks to reconcile the two to give shape to her grief, with minimal intervention and brief written notes."
+     "synopsis_en": "From the Betamax archive kept by the famous magician Gustavo Lorgia, his daughter gathers footage of his television shows and of family life, when she was a baby. Between the dazzling magician and the loving father, the director seeks to reconcile the two to give shape to her grief, with minimal intervention and brief written notes.",
+     "flags": "🇨🇴"
     },
     {
      "title": "Madres de nacimiento",
@@ -5078,7 +5142,8 @@
      "year": 2025,
      "synopsis_en": "An elegy on the return of Sebastião, the director's great-grandfather, to Porto de Pedras, the fishing village where he lived with his lover Edna. Faced with the bewilderment of her death, he embarks on a journey of escape to bury a heart. Blurry, agitated images with Super 8 gestures, between the earthly and the dreamlike side of nostalgia.",
      "tmdb_id": 1530155,
-     "lbSlug": "the-map-my-feet-are-on"
+     "lbSlug": "the-map-my-feet-are-on",
+     "flags": "🇧🇷"
     },
     {
      "title": "Pajuyuk",
@@ -5093,7 +5158,8 @@
      "year": 2025,
      "synopsis_en": "Amid prayers, plants, and spirits, a group of Naporuna midwives from the Ecuadorian Amazon prepares to accompany a birth. With a camera close to their work, amid voices, skin, pigments, bodies, and fabrics, this documentary explores childbirth as an act of purification, both for them and for the world.",
      "tmdb_id": 1628159,
-     "lbSlug": "ancestral-knowledge"
+     "lbSlug": "ancestral-knowledge",
+     "flags": "🇪🇨"
     },
     {
      "title": "Trizas",
@@ -5119,7 +5185,9 @@
      "synopsis_en": "Fragments of pottery. Gold, silver, jewelry. Contemporary art. Luciana Decker Orozco visits museums and collections in London, tracing a homegrown past present on another continent. Each piece is a window that opens and closes, briefly revealing what it hides.",
      "director": "Luciana Decker Orozco",
      "tmdb_id": 1604094,
-     "flags": "🇧🇴🇬🇧"
+     "flags": "🇧🇴🇬🇧",
+     "poster": "/assets/midbo-2026/trizas-afiche.jpg",
+     "posterSource": "oficial"
     }
    ],
    "id": "f_da75b4e2f2"
@@ -5155,7 +5223,7 @@
    "title": "De Indias — Ángeles Somos",
    "title_en": "Ángeles somos · El reportaje · Héroes del silencio · Kuagro · La tinaja · Piratas de La Boquilla",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Argentina",
    "duration": "~51 min",
    "day": "Sábado",
    "date": 18,
@@ -5178,7 +5246,8 @@
      "year": 2026,
      "synopsis_en": "Through puppetry, the film celebrates Ángeles somos, a children’s tradition of collecting food for a communal sancocho every November 1st. Choco, a girl who walks through her neighborhood, discovers that the tradition will only survive through her own efforts and those of her community.",
      "tmdb_id": 1668920,
-     "lbSlug": "angeles-somos"
+     "lbSlug": "angeles-somos",
+     "flags": "🇨🇴"
     },
     {
      "title": "El reportaje",
@@ -5193,7 +5262,8 @@
      "year": 2026,
      "synopsis_en": "Teenagers from the La María neighborhood, in Cartagena, set out to make a report on those who perform bicycle tricks in their neighborhood. They listen to the athletes' perspectives, their concerns about stigmatization, and their call for openness to their ways of thinking and living the city.",
      "tmdb_id": 1668931,
-     "lbSlug": "el-reportaje"
+     "lbSlug": "el-reportaje",
+     "flags": "🇨🇴"
     },
     {
      "title": "Héroes del silencio",
@@ -5218,7 +5288,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Heroes of the silence is a short film shot by the children of the Morotrwa indigenous community in the Sierra Nevada de Gonawindua. Through their own photographs and videos, they document their lives and their territory, freely choosing what to show.",
      "director": "Atikeinis Durán Izquierdo",
-     "tmdb_id": 1668935
+     "tmdb_id": 1668935,
+     "flags": "🇨🇴"
     },
     {
      "title": "Kuagro",
@@ -5243,7 +5314,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Makakito tries to escape his mother’s punishment so he can play with his friends in a magical place in Palenque. His grandfather, a storyteller, captivates him with a traditional folk tale, which is interrupted by the adventures that ensnare Makakito.",
      "director": "Diego Casseres",
-     "tmdb_id": 1668919
+     "tmdb_id": 1668919,
+     "flags": "🇨🇴"
     },
     {
      "title": "La tinaja",
@@ -5287,7 +5359,8 @@
      "year": 2026,
      "synopsis_en": "Students from a film workshop in La Boquilla, Cartagena, become pirates: they search for a map, face their adversaries, and follow the treasure clues. In three shorts they play with the rhythms and possibilities of the cinema they are beginning to discover, between friendship and creation.",
      "tmdb_id": 1668939,
-     "lbSlug": "piratas-de-la-boquilla"
+     "lbSlug": "piratas-de-la-boquilla",
+     "flags": "🇨🇴"
     }
    ],
    "titulos_anteriores": [
@@ -5442,14 +5515,14 @@
    "day_order": 4,
    "is_cortos": false,
    "film_list": [],
-   "synopsis": "Pelu, de treinta y tantos, es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe convertirse en el vigilante nocturno del cine y, con el tiempo, el lugar se transforma en su nuevo hogar. Poco a poco, una pequeña comunidad empieza a formarse allí después del cierre: un grupo de cuidacarros que duermen en el cine y se vuelven sus amigos más cercanos, junto con Vale, una excompañera de colegio que usa el espacio para grabar videos para OnlyFans.",
+   "synopsis": "Pelu es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe volverse el vigilante nocturno del cine, que con el tiempo se transforma en su hogar. Después del cierre, una pequeña comunidad empieza a formarse allí: unos cuidacarros que duermen en el cine y Vale, una excompañera de colegio.",
    "director": "Ramiro Sonzini, Ezequiel Salinas",
    "year": 2025,
-   "synopsis_en": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he must become the cinema’s night watchman and over time, it turns into his new home. Little by little, a small community begins to take shape inside the cinema after closing hours. It consists of a group of “naranjitas” (informal parking attendants) who sleep there and, eventually, become his closest friends, along with Vale, a former classmate who uses the space to record OnlyFans videos.",
+   "synopsis_en": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he becomes its night watchman, and the cinema turns into his home. After hours, a community forms inside: informal parking attendants who sleep there and become his closest friends, and Vale, a former classmate who records OnlyFans videos there.",
    "genre": "Drama",
    "synopsis_lang": "es",
    "poster": "https://image.tmdb.org/t/p/w500/39jzHk0VK2kdt9lRAb8CqNuGcGc.jpg",
-   "posterSource": "tmdb",
+   "posterSource": "oficial",
    "work_id": "w_R4HE768025KE",
    "lbSlug": "the-night-is-fading-away",
    "_src": {
@@ -5557,7 +5630,7 @@
    "title": "Cortos Iberoamérica — Prog. 1",
    "title_en": "Abortion Party · A donde nos lleva la fe de José Gerónimo · Agua fría · Fim de Rodovia · Quem se Move · Samba Infinito · En otra Palestina · Fuente alemana · Los peces no se ahogan",
    "flags": "🇪🇸🇩🇴🇨🇱🇧🇷🇺🇸🇵🇹🇫🇷🇩🇪🇵🇪🇨🇺🇮🇹",
-   "country": "España, República Dominicana, Chile, Brasil, Estados Unidos, Portugal, Francia, Alemania, Perú, Cuba, Italia",
+   "country": "España, República Dominicana, Chile, Brasil, Estados Unidos, Portugal, Francia, Perú, Cuba, Italia",
    "duration": "~90 min",
    "day": "Sábado",
    "date": 18,
@@ -5592,7 +5665,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "After scraping together money to pay for an abortion when her Polish exchange student boyfriend gets her pregnant, the director decides to celebrate with a party. In attendance are her geriatric ska musician neighbor, semi-retired gang affiliates, her dirty gay roommate, and ever present bedbugs.",
      "director": "Julia Mellen",
-     "tmdb_id": 1512855
+     "tmdb_id": 1512855,
+     "flags": "🇪🇸"
     },
     {
      "title": "A donde nos lleva la fe de José Gerónimo",
@@ -5635,7 +5709,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Ángel and Kimberly, two children affected by migration, turn a parked van into an imaginary vessel to go look for their friend Sofía, who returned to her homeland, Colombia. In this space between reality and fantasy, they build their sense of identity, belonging, and friendship amid uprooting.",
      "director": "Meme Cabello, Antonia Martínez Valls",
-     "tmdb_id": 1562451
+     "tmdb_id": 1562451,
+     "flags": "🇨🇱"
     },
     {
      "title": "Fim de Rodovia",
@@ -5718,7 +5793,8 @@
      "year": 2025,
      "synopsis_en": "The German colony gave Chile a fountain commemorating the centennial of its independence. In Santiago, a city of summers with scorching asphalt, children and families bathe in it although it is forbidden. This experimental short traces their bodies, which contrast with the static steel heroes and goddesses.",
      "tmdb_id": 1489480,
-     "lbSlug": "fuente-alemana"
+     "lbSlug": "fuente-alemana",
+     "flags": "🇨🇱"
     },
     {
      "title": "Los peces no se ahogan",
@@ -5816,7 +5892,8 @@
      "year": 2013,
      "synopsis_en": "In 2009, a theme park called The Kingdom of the Dwarves opens in China. People from all over the country are recruited to live there and entertain visitors, with two requirements: being between 18 and 40 years old and under 130 centimeters tall. Twice a day they sing and dance before a crowd that pays to see them.",
      "tmdb_id": 648312,
-     "lbSlug": "a-fleas-skin-would-be-too-big-for-you"
+     "lbSlug": "a-fleas-skin-would-be-too-big-for-you",
+     "flags": "🇩🇪"
     },
     {
      "title": "Eigenheim",
@@ -5831,7 +5908,8 @@
      "year": 2012,
      "synopsis_en": "In the German Democratic Republic, children played with dollhouses that mirrored the life they would have when they grew up. Today many are for sale on eBay or in collectors' hands, idealized images of a time that no longer exists. Through the words of their past and new owners, a documentary on the remnants of a lost world.",
      "tmdb_id": 647508,
-     "lbSlug": "eigenheim"
+     "lbSlug": "eigenheim",
+     "flags": "🇩🇪"
     }
    ],
    "id": "f_dc2fa1ddb1"
@@ -5975,7 +6053,8 @@
      "synopsis_lang": "es",
      "director": "Ran Shao",
      "year": 2025,
-     "synopsis_en": "The routine drama of a man, seen up close: the languor that envelops the ordinary and the sober cheerfulness that adorns it. A rarefied air seems to emanate from the sleeping bodies, prolonging effort, gestures, and silence; behind that opaque atmosphere, the possibility of contact emerges. A hybrid short."
+     "synopsis_en": "The routine drama of a man, seen up close: the languor that envelops the ordinary and the sober cheerfulness that adorns it. A rarefied air seems to emanate from the sleeping bodies, prolonging effort, gestures, and silence; behind that opaque atmosphere, the possibility of contact emerges. A hybrid short.",
+     "flags": "🇪🇸"
     },
     {
      "title": "Pequeno Jogo",
@@ -5990,7 +6069,8 @@
      "year": 2026,
      "synopsis_en": "At night, on a paved court lit by streetlights, a woman plays in silence with a ball. An austere digital image records her. Between tedium and trance, observing this other's game extends it toward the depths of the lush world.",
      "tmdb_id": 1625325,
-     "lbSlug": "pequeno-jogo"
+     "lbSlug": "pequeno-jogo",
+     "flags": "🇧🇷"
     },
     {
      "title": "Trưa Lịm",
@@ -6207,7 +6287,7 @@
    "title": "Cortos Colombia — Prog. 3",
    "title_en": "El cazador · Filme Pin · Futuros luminosos · Lejanía · Winter Blumen Garten",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Portugal, Chile, Austria",
    "duration": "~90 min",
    "day": "Domingo",
    "date": 19,
@@ -6244,7 +6324,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "In a rolling landscape, the earth is written and rewritten by The Hunter. His bond with the land reveals the essence of a geography. His obsession with gold leads him on an unrelenting quest for treasures. The power lies in the meaning he assigns to what he finds. In the depths of the earth, and of himself, he discovers the truth that allows him to perpetuate his search.",
      "director": "Luciana Riso Soto, Manuel Villa",
-     "tmdb_id": 1668874
+     "tmdb_id": 1668874,
+     "flags": "🇨🇴"
     },
     {
      "title": "Filme Pin",
@@ -6300,7 +6381,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "In a strange, dark place, a colourful group of young people project their future.",
      "director": "Ismael García Ramírez",
-     "tmdb_id": 1603950
+     "tmdb_id": 1603950,
+     "flags": "🇨🇴"
     },
     {
      "title": "Lejanía",
@@ -6399,7 +6481,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Ana Rosa Jusayu (my mother), an ancestral leader of the Apotnojushi community in Colombia's upper Guajira, tries to restore the family fabric and unity broken by invasive \"sustainable development\". With little hope of surviving in their desolate territory, the family shares its longing to stay, facing the economic changes hitting the Wayuu people.",
      "director": "Marbel Ina Vanegas Jusayu",
-     "tmdb_id": 1668905
+     "tmdb_id": 1668905,
+     "flags": "🇨🇴"
     },
     {
      "title": "La Raya",
@@ -6427,7 +6510,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "The arrival of a refrigerator changes life in La Raya, an abandoned village in the southern mountains of Oaxaca. Sotera and her friend Erick try to sell it and make a business. However, the fridge soon begins to reveal mysterious things to the people who approach it.",
      "director": "Yolanda Cruz",
-     "tmdb_id": 1280701
+     "tmdb_id": 1280701,
+     "flags": "🇲🇽"
     }
    ],
    "id": "f_43999b3fc9"
@@ -6485,7 +6569,8 @@
      "year": 1976,
      "synopsis_en": "A list, far too long, of Algerian immigrants murdered in France in 1975 opens this avant-garde essay on the invisible workers who keep Paris running and the structures that exploit them. Images repeated to the rhythm of manual labor, precarious homes set against their employers' residences, the crowded subway at dawn.",
      "tmdb_id": 752481,
-     "lbSlug": "ali-in-wonderland-1975"
+     "lbSlug": "ali-in-wonderland-1975",
+     "flags": "🇫🇷"
     },
     {
      "title": "Viaje a la explotación",
@@ -6500,7 +6585,8 @@
      "year": 1974,
      "synopsis_en": "In 1970s Barcelona, Moroccan migrants arrive at train stations. With images of their faces and suitcases, of the marginal neighborhoods where they settle, and audio testimonies, this militant documentary, filmed clandestinely in the final years of the Franco regime, denounces the discrimination and precarity they face.",
      "tmdb_id": 1628880,
-     "lbSlug": "viaje-a-la-explotacion"
+     "lbSlug": "viaje-a-la-explotacion",
+     "flags": "🇪🇸"
     }
    ],
    "id": "f_fa2d537c6f"
@@ -6536,7 +6622,7 @@
    "title": "De Indias — Ángeles Somos",
    "title_en": "Ángeles somos · El reportaje · Héroes del silencio · Kuagro · La tinaja · Piratas de La Boquilla",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Argentina",
    "duration": "~51 min",
    "day": "Domingo",
    "date": 19,
@@ -6559,7 +6645,8 @@
      "year": 2026,
      "synopsis_en": "Through puppetry, the film celebrates Ángeles somos, a children’s tradition of collecting food for a communal sancocho every November 1st. Choco, a girl who walks through her neighborhood, discovers that the tradition will only survive through her own efforts and those of her community.",
      "tmdb_id": 1668920,
-     "lbSlug": "angeles-somos"
+     "lbSlug": "angeles-somos",
+     "flags": "🇨🇴"
     },
     {
      "title": "El reportaje",
@@ -6574,7 +6661,8 @@
      "year": 2026,
      "synopsis_en": "Teenagers from the La María neighborhood, in Cartagena, set out to make a report on those who perform bicycle tricks in their neighborhood. They listen to the athletes' perspectives, their concerns about stigmatization, and their call for openness to their ways of thinking and living the city.",
      "tmdb_id": 1668931,
-     "lbSlug": "el-reportaje"
+     "lbSlug": "el-reportaje",
+     "flags": "🇨🇴"
     },
     {
      "title": "Héroes del silencio",
@@ -6599,7 +6687,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Heroes of the silence is a short film shot by the children of the Morotrwa indigenous community in the Sierra Nevada de Gonawindua. Through their own photographs and videos, they document their lives and their territory, freely choosing what to show.",
      "director": "Atikeinis Durán Izquierdo",
-     "tmdb_id": 1668935
+     "tmdb_id": 1668935,
+     "flags": "🇨🇴"
     },
     {
      "title": "Kuagro",
@@ -6624,7 +6713,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Makakito tries to escape his mother’s punishment so he can play with his friends in a magical place in Palenque. His grandfather, a storyteller, captivates him with a traditional folk tale, which is interrupted by the adventures that ensnare Makakito.",
      "director": "Diego Casseres",
-     "tmdb_id": 1668919
+     "tmdb_id": 1668919,
+     "flags": "🇨🇴"
     },
     {
      "title": "La tinaja",
@@ -6668,7 +6758,8 @@
      "year": 2026,
      "synopsis_en": "Students from a film workshop in La Boquilla, Cartagena, become pirates: they search for a map, face their adversaries, and follow the treasure clues. In three shorts they play with the rhythms and possibilities of the cinema they are beginning to discover, between friendship and creation.",
      "tmdb_id": 1668939,
-     "lbSlug": "piratas-de-la-boquilla"
+     "lbSlug": "piratas-de-la-boquilla",
+     "flags": "🇨🇴"
     }
    ],
    "titulos_anteriores": [
@@ -6819,7 +6910,8 @@
      "year": 2006,
      "synopsis_en": "A portrait of Jake Williams, who lives alone within miles of forest in Aberdeenshire, Scotland. He always has many jobs on, finds a use for everything, plays the mandolin, has made compost for years, and sustains himself from what he grows. His sense of time is different. For him it isn't nostalgia for a pre-electric past, but a very real future.",
      "tmdb_id": 260389,
-     "lbSlug": "this-is-my-land"
+     "lbSlug": "this-is-my-land",
+     "flags": "🇬🇧"
     },
     {
      "title": "Ah, Liberty!",
@@ -6834,7 +6926,8 @@
      "year": 2008,
      "synopsis_en": "A family’s home in the wilderness: living, working, and playing on a farm through the seasons. Free-roaming animals and children, everyday objects, and a sublime landscape, in hand-processed Scope. No particular story, no beginning, middle, or end: just fragments of lives being lived.",
      "tmdb_id": 162445,
-     "lbSlug": "ah-liberty"
+     "lbSlug": "ah-liberty",
+     "flags": "🇬🇧"
     },
     {
      "title": "Origin of the Species",
@@ -6849,7 +6942,8 @@
      "year": 2008,
      "synopsis_en": "A portrait of S, a 75-year-old man obsessed with Darwin who lives in a remote part of Inverness-shire. The images explore the mysterious geography of his world: his garden, the contraptions he has made, the isolated land where he built his house. He is heard discussing life on Earth and the place of humans upon it.",
      "tmdb_id": 162464,
-     "lbSlug": "origin-of-the-species-2008"
+     "lbSlug": "origin-of-the-species-2008",
+     "flags": "🇬🇧"
     },
     {
      "title": "A World Rattled of Habit",
@@ -6864,7 +6958,8 @@
      "year": 2008,
      "synopsis_en": "A day trip to Suffolk, to see my friend Ben and his dad Oleg…",
      "tmdb_id": 260388,
-     "lbSlug": "a-world-rattled-of-habit"
+     "lbSlug": "a-world-rattled-of-habit",
+     "flags": "🇬🇧"
     }
    ],
    "id": "f_5b5d2f3c22"
@@ -6873,7 +6968,7 @@
    "title": "Cortos Colombia — Prog. 4",
    "title_en": "Belleza letal · Consagración · Mi amigo, el arquitecto · Sirena mecánica · Suite intercontinental",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Alemania, España, Francia",
    "duration": "~90 min",
    "day": "Domingo",
    "date": 19,
@@ -6888,7 +6983,7 @@
      "country": "Colombia",
      "duration": "27 min",
      "poster": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_afiche%20belleza%20letal%20-%20Samuel%20Moreno.jpg?itok=ZrOw0nvZ",
-     "posterSource": "custom",
+     "posterSource": "oficial",
      "work_id": "w_R4HD24FCSZJ0",
      "year": 2026,
      "_src": {
@@ -6900,7 +6995,8 @@
      "director": "Juan Abello, Juan Olmos, Fiama Castro, Cindy Caffroni, Valeria Rua, Andrés Felipe Benavides, Felipe Moreno, Ron Márquez, Dante Hernández, Santiago Rodríguez",
      "synopsis": "Diez realizadores piensan Barranquilla con una cámara Super 8mm: punk, dulzura, movimiento y estrépito. Cada uno aporta tres minutos montados en caliente, guiados por los cortes de la mirada y por la forma en que cada cuerpo percibe la ciudad. El arquetipo se desfigura, entre la extrañeza y el desmoronamiento de lo preconcebido.",
      "synopsis_lang": "es",
-     "synopsis_en": "Ten filmmakers look at Barranquilla through a Super 8mm camera: punk, tenderness, movement and clamour. Each contributes three minutes of raw footage, guided by the cuts of the gaze and by how each body perceives the city. The archetype is distorted, amid strangeness and the crumbling of preconceptions."
+     "synopsis_en": "Ten filmmakers look at Barranquilla through a Super 8mm camera: punk, tenderness, movement and clamour. Each contributes three minutes of raw footage, guided by the cuts of the gaze and by how each body perceives the city. The archetype is distorted, amid strangeness and the crumbling of preconceptions.",
+     "flags": "🇨🇴"
     },
     {
      "title": "Consagración",
@@ -6943,7 +7039,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "A woman invents a story to evoke a lost friendship. Along with her friends, they imagine a fable: the story of two birds that one day became human — an Ornithologist and his friend, The Architect.",
      "director": "Óscar Garzón",
-     "tmdb_id": 1655621
+     "tmdb_id": 1655621,
+     "flags": "🇨🇴"
     },
     {
      "title": "Sirena mecánica",
@@ -7054,7 +7151,8 @@
      "year": 2025,
      "synopsis_en": "An elegy on the return of Sebastião, the director's great-grandfather, to Porto de Pedras, the fishing village where he lived with his lover Edna. Faced with the bewilderment of her death, he embarks on a journey of escape to bury a heart. Blurry, agitated images with Super 8 gestures, between the earthly and the dreamlike side of nostalgia.",
      "tmdb_id": 1530155,
-     "lbSlug": "the-map-my-feet-are-on"
+     "lbSlug": "the-map-my-feet-are-on",
+     "flags": "🇧🇷"
     },
     {
      "title": "Pajuyuk",
@@ -7069,7 +7167,8 @@
      "year": 2025,
      "synopsis_en": "Amid prayers, plants, and spirits, a group of Naporuna midwives from the Ecuadorian Amazon prepares to accompany a birth. With a camera close to their work, amid voices, skin, pigments, bodies, and fabrics, this documentary explores childbirth as an act of purification, both for them and for the world.",
      "tmdb_id": 1628159,
-     "lbSlug": "ancestral-knowledge"
+     "lbSlug": "ancestral-knowledge",
+     "flags": "🇪🇨"
     },
     {
      "title": "Trizas",
@@ -7095,7 +7194,9 @@
      "synopsis_en": "Fragments of pottery. Gold, silver, jewelry. Contemporary art. Luciana Decker Orozco visits museums and collections in London, tracing a homegrown past present on another continent. Each piece is a window that opens and closes, briefly revealing what it hides.",
      "director": "Luciana Decker Orozco",
      "tmdb_id": 1604094,
-     "flags": "🇧🇴🇬🇧"
+     "flags": "🇧🇴🇬🇧",
+     "poster": "/assets/midbo-2026/trizas-afiche.jpg",
+     "posterSource": "oficial"
     }
    ],
    "id": "f_dc5384c337"
@@ -7225,7 +7326,7 @@
    "synopsis_en": "Home is gone; the house was paradise and also hell. Though the war tried to destroy everything, the family tries to return. Between longing and nightmare they build a refuge with their community and make it back to the big house, the playground of childhood, now inhabited by fantastical beings and spectres, where they try to conjure an embrace.",
    "synopsis_lang": "es",
    "poster": "https://image.tmdb.org/t/p/w500/sek5YZDIguocEvkRAaCcPb5wKW2.jpg",
-   "posterSource": "tmdb",
+   "posterSource": "oficial",
    "work_id": "w_R4FA9W7P4RY6",
    "id": "f_b58df3dd67",
    "genre": "Documental",
@@ -7291,7 +7392,8 @@
      "synopsis_lang": "es",
      "director": "Ben Rivers",
      "year": 2010,
-     "synopsis_en": "Post-apocalyptic science fiction between documentary, ethnographic study and fiction. It applies insular biogeography, the study of how species and ecosystems evolve in isolation, to a future Earth where the sea rises to absurd levels and creates hyperbolic utopias, possible minisocieties of the future."
+     "synopsis_en": "Post-apocalyptic science fiction between documentary, ethnographic study and fiction. It applies insular biogeography, the study of how species and ecosystems evolve in isolation, to a future Earth where the sea rises to absurd levels and creates hyperbolic utopias, possible minisocieties of the future.",
+     "flags": "🇬🇧"
     },
     {
      "title": "Look Then Below",
@@ -7306,7 +7408,8 @@
      "year": 2019,
      "synopsis_en": "Futuristic beings emerge from an eerie, smoke-filled landscape and the depths of the earth. Shot in the vast, dark passages of Wookey Hole Caves, which once held remnants of lost civilizations, it foretells a subterranean world occupied by a species evolved from our own world, threatened by environmental problems.",
      "tmdb_id": 662049,
-     "lbSlug": "look-then-below"
+     "lbSlug": "look-then-below",
+     "flags": "🇬🇧"
     },
     {
      "title": "Urth",
@@ -7321,7 +7424,8 @@
      "year": 2016,
      "synopsis_en": "The last woman on Earth. Shot inside Biosphere 2 in Arizona, with a text that reads like the final diary entries of a woman confined within an unforgiving environment, the film reflects on ambitious experiments, artificial environments, and humanity's relationship with the natural world.",
      "tmdb_id": 478785,
-     "lbSlug": "urth"
+     "lbSlug": "urth",
+     "flags": "🇬🇧"
     }
    ],
    "id": "f_08dd3ef544"
@@ -7346,7 +7450,7 @@
    "synopsis_en": "Twelve-year-old Gugu grows up in a small community on the banks of the Araújo-Lima reservoir, whose waters are slowly receding to reveal the ruins of a submerged town. He lives with his grandmother Dilma, surrounded by tenderness, mischief, and afternoons of football.",
    "synopsis_lang": "es",
    "poster": "https://image.tmdb.org/t/p/w185/7aR0r9KVSfbzmCOGXGfulpmKOBj.jpg",
-   "posterSource": "tmdb",
+   "posterSource": "oficial",
    "work_id": "w_R4HAG78W53PV",
    "genre": "Drama",
    "_src": {
@@ -7496,7 +7600,7 @@
    "title": "De Indias — Ángeles Somos",
    "title_en": "Ángeles somos · El reportaje · Héroes del silencio · Kuagro · La tinaja · Piratas de La Boquilla",
    "flags": "🇨🇴",
-   "country": "Colombia",
+   "country": "Colombia, Argentina",
    "duration": "~51 min",
    "day": "Domingo",
    "date": 19,
@@ -7519,7 +7623,8 @@
      "year": 2026,
      "synopsis_en": "Through puppetry, the film celebrates Ángeles somos, a children’s tradition of collecting food for a communal sancocho every November 1st. Choco, a girl who walks through her neighborhood, discovers that the tradition will only survive through her own efforts and those of her community.",
      "tmdb_id": 1668920,
-     "lbSlug": "angeles-somos"
+     "lbSlug": "angeles-somos",
+     "flags": "🇨🇴"
     },
     {
      "title": "El reportaje",
@@ -7534,7 +7639,8 @@
      "year": 2026,
      "synopsis_en": "Teenagers from the La María neighborhood, in Cartagena, set out to make a report on those who perform bicycle tricks in their neighborhood. They listen to the athletes' perspectives, their concerns about stigmatization, and their call for openness to their ways of thinking and living the city.",
      "tmdb_id": 1668931,
-     "lbSlug": "el-reportaje"
+     "lbSlug": "el-reportaje",
+     "flags": "🇨🇴"
     },
     {
      "title": "Héroes del silencio",
@@ -7559,7 +7665,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Heroes of the silence is a short film shot by the children of the Morotrwa indigenous community in the Sierra Nevada de Gonawindua. Through their own photographs and videos, they document their lives and their territory, freely choosing what to show.",
      "director": "Atikeinis Durán Izquierdo",
-     "tmdb_id": 1668935
+     "tmdb_id": 1668935,
+     "flags": "🇨🇴"
     },
     {
      "title": "Kuagro",
@@ -7584,7 +7691,8 @@
      "synopsis_lang": "es",
      "synopsis_en": "Makakito tries to escape his mother’s punishment so he can play with his friends in a magical place in Palenque. His grandfather, a storyteller, captivates him with a traditional folk tale, which is interrupted by the adventures that ensnare Makakito.",
      "director": "Diego Casseres",
-     "tmdb_id": 1668919
+     "tmdb_id": 1668919,
+     "flags": "🇨🇴"
     },
     {
      "title": "La tinaja",
@@ -7628,7 +7736,8 @@
      "year": 2026,
      "synopsis_en": "Students from a film workshop in La Boquilla, Cartagena, become pirates: they search for a map, face their adversaries, and follow the treasure clues. In three shorts they play with the rhythms and possibilities of the cinema they are beginning to discover, between friendship and creation.",
      "tmdb_id": 1668939,
-     "lbSlug": "piratas-de-la-boquilla"
+     "lbSlug": "piratas-de-la-boquilla",
+     "flags": "🇨🇴"
     }
    ],
    "titulos_anteriores": [

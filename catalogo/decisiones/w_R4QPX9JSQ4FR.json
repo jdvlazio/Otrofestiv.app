@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX9JSQ4FR",
+  "campo": "directores",
+  "valor": [
+   "Miiku Sakanishi"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Miiku Sakanishi"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9JSQ4FR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9JSQ4FR",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9JSQ4FR",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9JSQ4FR",
+  "campo": "sinopsis.es",
+  "valor": "Después de que su suegro Makoto se fractura una pierna, el joven profesional Yuta viaja desde su casa en Tokio a un pueblo rural de Kyushu para cuidar del anciano y ayudar en su anticuado estudio fotográfico.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Después de que su suegro Makoto se fractura una pierna, el joven profesional Yuta viaja desde su casa en Tokio a un pueblo rural de Kyushu para cuidar del anciano y ayudar en su anticuado estudio fotográfico."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9JSQ4FR",
+  "campo": "sinopsis.en",
+  "valor": "After his father-in-law Makoto fractures his leg, young professional Yuta travels from his home in Tokyo to a rural town in Kyushu to take care of the older man and help out in his old-fashioned photo studio.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "After his father-in-law Makoto fractures his leg, young professional Yuta travels from his home in Tokyo to a rural town in Kyushu to take care of the older man and help out in his old-fashioned photo studio."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9JSQ4FR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9hShb0eM5G8MLRtl97VaxY9VoUC.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/9hShb0eM5G8MLRtl97VaxY9VoUC.jpg"
+  }
+ }
+]

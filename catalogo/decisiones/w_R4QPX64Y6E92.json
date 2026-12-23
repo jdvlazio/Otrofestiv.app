@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX64Y6E92",
+  "campo": "directores",
+  "valor": [
+   "Eif Rivera"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Eif Rivera"
+  }
+ },
+ {
+  "work_id": "w_R4QPX64Y6E92",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX64Y6E92",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX64Y6E92",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX64Y6E92",
+  "campo": "sinopsis.es",
+  "valor": "En el Nueva York de 1960, la CIA, el FBI y la mafia se ciernen sobre Fidel Castro durante su visita a la ONU. Cuando Castro se traslada a Harlem, un joven traductor queda atrapado en la red.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En el Nueva York de 1960, la CIA, el FBI y la mafia se ciernen sobre Fidel Castro durante su visita a la ONU. Cuando Castro se traslada a Harlem, un joven traductor queda atrapado en la red."
+  }
+ },
+ {
+  "work_id": "w_R4QPX64Y6E92",
+  "campo": "sinopsis.en",
+  "valor": "In 1960 New York, the CIA, FBI, and the Mob close in on Fidel Castro during his visit to the UN. When Castro relocates to Harlem at Malcolm X's invitation, a young translator finds himself caught in the tightening web.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In 1960 New York, the CIA, FBI, and the Mob close in on Fidel Castro during his visit to the UN. When Castro relocates to Harlem at Malcolm X's invitation, a young translator finds himself caught in the tightening web."
+  }
+ },
+ {
+  "work_id": "w_R4QPX64Y6E92",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9GxigbIRIDpQoIdyfD50cDKoApx.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/9GxigbIRIDpQoIdyfD50cDKoApx.jpg"
+  }
+ }
+]

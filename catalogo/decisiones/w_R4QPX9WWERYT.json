@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX9WWERYT",
+  "campo": "directores",
+  "valor": [
+   "Martin Scorsese"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Martin Scorsese"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WWERYT",
+  "campo": "anio",
+  "valor": 1976,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "1976"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WWERYT",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WWERYT",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WWERYT",
+  "campo": "sinopsis.es",
+  "valor": "Un veterano de Vietnam mentalmente inestable conduce taxi de noche por las calles de Nueva York. La decadencia que percibe en la ciudad alimenta una obsesión violenta que lo empuja hacia una acción catastrófica.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un veterano de Vietnam mentalmente inestable conduce taxi de noche por las calles de Nueva York. La decadencia que percibe en la ciudad alimenta una obsesión violenta que lo empuja hacia una acción catastrófica."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WWERYT",
+  "campo": "sinopsis.en",
+  "valor": "A mentally unstable Vietnam veteran works the nighttime streets of New York City as a taxi driver. The city's perceived decadence fuels a violent obsession that pushes him toward catastrophic action.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A mentally unstable Vietnam veteran works the nighttime streets of New York City as a taxi driver. The city's perceived decadence fuels a violent obsession that pushes him toward catastrophic action."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WWERYT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/ekstpH614fwDX8DUln1a2Opz0N8.jpg"
+  }
+ }
+]

@@ -27,5 +27,69 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB23V12FW",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB23V12FW",
+  "campo": "sinopsis.es",
+  "valor": "En una reunión de payasos, quien sonríe es el verdadero infeliz.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "En una reunión de payasos, quien sonríe es el verdadero infeliz."
+  }
+ },
+ {
+  "work_id": "w_R4NEB23V12FW",
+  "campo": "sinopsis.en",
+  "valor": "Nicolás, a DJ overwhelmed by his past, meets a disturbing neighbor who introduces him to a cult made up of eccentric clowns. Between laughter and tension, the young man discovers a strange escape from his problems that puts his sanity to the test.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Nicolás, a DJ overwhelmed by his past, meets a disturbing neighbor who introduces him to a cult made up of eccentric clowns. Between laughter and tension, the young man discovers a strange escape from his problems that puts his sanity to the test."
+  }
+ },
+ {
+  "work_id": "w_R4NEB23V12FW",
+  "campo": "xref.letterboxd",
+  "valor": "clownin-around",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "clownin-around"
+  }
+ },
+ {
+  "work_id": "w_R4NEB23V12FW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9gKGoKM2Ua2eTCGlTBvZojOGq0p.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/9gKGoKM2Ua2eTCGlTBvZojOGq0p.jpg"
+  }
  }
 ]

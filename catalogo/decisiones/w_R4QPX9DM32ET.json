@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1289485.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "directores",
+  "valor": [
+   "Aly Muritiba"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Aly Muritiba"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "sinopsis.es",
+  "valor": "En las favelas de Río de Janeiro, el funk reina. Y para Sabrina, convertirse en la reina del «funk kinky» no es un sueño. Es una certeza.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En las favelas de Río de Janeiro, el funk reina. Y para Sabrina, convertirse en la reina del «funk kinky» no es un sueño. Es una certeza."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "sinopsis.en",
+  "valor": "In the favelas of Rio de Janeiro, funk music reigns supreme. And for Sabrina, becoming the queen of 'kinky funk' isn't a dream. It's an inevitability.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In the favelas of Rio de Janeiro, funk music reigns supreme. And for Sabrina, becoming the queen of 'kinky funk' isn't a dream. It's an inevitability."
+  }
  }
 ]

@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4NEB1EW6FQY",
+  "campo": "directores",
+  "valor": [
+   "María Camila Mariño"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "María Camila Mariño"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EW6FQY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EW6FQY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EW6FQY",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EW6FQY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/gachala-entre-el-miedo-y-la-memoria.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/gachala-entre-el-miedo-y-la-memoria.jpg"
+  }
+ }
+]

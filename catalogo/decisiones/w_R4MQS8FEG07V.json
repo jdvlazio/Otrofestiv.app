@@ -32,5 +32,74 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/o-jardim-magico/"
+ },
+ {
+  "work_id": "w_R4MQS8FEG07V",
+  "campo": "directores",
+  "valor": [
+   "Carlon Hardt",
+   "Naira Carneiro"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Carlon Hardt, Naira Carneiro"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8FEG07V",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8FEG07V",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8FEG07V",
+  "campo": "sinopsis.en",
+  "valor": "Two friends discover a hidden treasure, but both refuse to accept it. Together, they find a solution that will bring about a beautiful future for the entire village. The Magic Garden is a story about generosity and the transformative power of true treasures.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Two friends discover a hidden treasure, but both refuse to accept it. Together, they find a solution that will bring about a beautiful future for the entire village. The Magic Garden is a story about generosity and the transformative power of true treasures."
+  }
+ },
+ {
+  "work_id": "w_R4MQS8FEG07V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/jr9LVGnioJPmwnjclixZ6yqqr9Z.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/jr9LVGnioJPmwnjclixZ6yqqr9Z.jpg"
+  }
  }
 ]

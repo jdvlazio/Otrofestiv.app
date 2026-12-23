@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQS40W8BMV",
   "campo": "sinopsis.es",
-  "valor": "A Holandesinha acompaña a Luiza Godoi Acosta, una joven con síndrome de Down que sueña con ser cineasta y realiza su primer cortometraje, Lágrimas de um Pierrot. El documental recorre todas las etapas del proceso creativo y revela su visión del mundo, los desafíos que enfrenta y los que supera ante el capacitismo. Producida en el interior de Paraná, la película celebra la inclusión y afirma el cine como espacio de posibilidades, pertenencia y perseverancia.",
+  "valor": "A Holandesinha acompaña a Luiza Godoi Acosta, una joven con síndrome de Down que sueña con ser cineasta y realiza su primer cortometraje. El documental recorre todo el proceso creativo y revela su visión del mundo, los desafíos que enfrenta y los que supera ante el capacitismo.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
+   "8348ee3b3125",
    "a2c5ee72cc76"
   ],
   "antes": {
    "olhar-2026": "A Holandesinha acompaña a Luiza Godoi Acosta, una joven con Síndrome de Down que sueña con ser cineasta y realiza su primer cortometraje, Lágrimas de um Pierrot. El documental recorre todas las etapas del proceso creativo, revelando su visión del mundo, los desafíos que enfrenta y las superaciones frente al capacitismo. Producido en el interior de Paraná, el filme celebra la inclusión y afirma el cine como espacio de posibilidades, pertenencia y perseverancia."
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "A Holandesinha",
+  "original": "A Holandesinha acompaña a Luiza Godoi Acosta, una joven con síndrome de Down que sueña con ser cineasta y realiza su primer cortometraje, Lágrimas de um Pierrot. El documental recorre todas las etapas del proceso creativo y revela su visión del mundo, los desafíos que enfrenta y los que supera ante el capacitismo. Producida en el interior de Paraná, la película celebra la inclusión y afirma el cine como espacio de posibilidades, pertenencia y perseverancia.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "7e0df9eddee7"
   }
  },
  {
@@ -21,5 +34,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/a-holandesinha/"
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "sinopsis.en",
+  "valor": "Luiza Godoi Acosta, a young woman with Down syndrome, dreams of becoming a filmmaker and sets out to make her first short film, Tears of a Pierrot. The documentary traces every stage of the creative process, revealing her worldview, the challenges she faces and her journey of overcoming ableism.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "The Little Dutch Girl follows Luiza Godoi Acosta, a young woman with Down syndrome who dreams of becoming a filmmaker and sets out to create her first short film, Tears of a Pierrot. The documentary traces every stage of the creative process, revealing her worldview, the challenges she faces, and her journey of overcoming ableism. Produced in the interior of Paraná State, in Brazil, the film celebrates inclusion and affirms cinema as a space of possibility, belonging, and perseverance."
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "directores",
+  "valor": [
+   "João Gabriel Kowalski",
+   "Luiza Godoi"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "João Gabriel Kowalski, Luiza Godoi"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "xref.letterboxd",
+  "valor": "a-holandesinha",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "a-holandesinha"
+  }
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/Psh8BP84bzkBavNuouLH7vAkZo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/Psh8BP84bzkBavNuouLH7vAkZo.jpg"
+  }
  }
 ]

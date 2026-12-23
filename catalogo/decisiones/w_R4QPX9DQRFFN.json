@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_R4QPX9DQRFFN",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DQRFFN",
+  "campo": "sinopsis.es",
+  "valor": "Adrián Solano, un venezolano de 22 años que nunca ha visto nieve, entra accidentalmente a los Campeonatos Mundiales de Esquí Nórdico de 2017. Coronado 'el peor esquiador del mundo', demuestra que la grandeza se mide en coraje.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Adrián Solano, un venezolano de 22 años que nunca ha visto nieve, entra accidentalmente a los Campeonatos Mundiales de Esquí Nórdico de 2017. Coronado 'el peor esquiador del mundo', demuestra que la grandeza se mide en coraje."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DQRFFN",
+  "campo": "sinopsis.en",
+  "valor": "Adrián Solano, a 22-year-old Venezuelan who has never seen snow, accidentally enters the 2017 Nordic World Ski Championships. Crowned 'The World's Worst Skier' by the internet, he proves that greatness is measured in courage, not medals.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Adrián Solano, a 22-year-old Venezuelan who has never seen snow, accidentally enters the 2017 Nordic World Ski Championships. Crowned 'The World's Worst Skier' by the internet, he proves that greatness is measured in courage, not medals."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9DQRFFN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7168/large_ESPN_x_Tribeca_website_image__1_.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7168/large_ESPN_x_Tribeca_website_image__1_.jpg"
+  }
+ }
+]

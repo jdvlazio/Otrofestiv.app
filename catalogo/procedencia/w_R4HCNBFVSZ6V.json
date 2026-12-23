@@ -50,5 +50,11 @@
   "regla": "decisión",
   "motivo": "misma dirección que el catálogo de FICCI 65, año y duración compatibles",
   "fecha": "2026-11-24"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23"
  }
 }

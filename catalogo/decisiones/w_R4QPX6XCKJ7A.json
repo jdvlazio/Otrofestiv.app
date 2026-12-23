@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1558796.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX6XCKJ7A",
+  "campo": "directores",
+  "valor": [
+   "Marty Schousboe"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Marty Schousboe"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6XCKJ7A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6XCKJ7A",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6XCKJ7A",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6XCKJ7A",
+  "campo": "sinopsis.es",
+  "valor": "Un vacío burocrático obliga a una generación de graduados a volver al instituto a los treinta y tantos años. Viejos amores, secretos enterrados y la humillación de ser adulto en un ambiente adolescente.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un vacío burocrático obliga a una generación de graduados a volver al instituto a los treinta y tantos años. Viejos amores, secretos enterrados y la humillación de ser adulto en un ambiente adolescente."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6XCKJ7A",
+  "campo": "sinopsis.en",
+  "valor": "A bureaucratic loophole forces a graduating class to return to high school in their mid-30s. Old flames, buried secrets, and the humiliation of being a full-grown adult in a teenage institution collide in this absurdist ensemble comedy.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A bureaucratic loophole forces a graduating class to return to high school in their mid-30s. Old flames, buried secrets, and the humiliation of being a full-grown adult in a teenage institution collide in this absurdist ensemble comedy."
+  }
  }
 ]

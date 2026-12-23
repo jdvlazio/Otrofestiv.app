@@ -24,5 +24,87 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB1G3WGN5",
+  "campo": "directores",
+  "valor": [
+   "Iván Sierra"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Iván Sierra"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1G3WGN5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1G3WGN5",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1G3WGN5",
+  "campo": "sinopsis.en",
+  "valor": "While coming to collect an old lady's soul, Death finds its role upended by the antics of her mischievous three-year-old grandson.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "While coming to collect an old lady's soul, Death finds its role upended by the antics of her mischievous three-year-old grandson."
+  }
+ },
+ {
+  "work_id": "w_R4NEB1G3WGN5",
+  "campo": "xref.letterboxd",
+  "valor": "valentino-y-la-calavera",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "valentino-y-la-calavera"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1G3WGN5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3W7tNanPoH5K5Pqv33LhH7EFUro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/3W7tNanPoH5K5Pqv33LhH7EFUro.jpg"
+  }
  }
 ]

@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4QPX8YK5V08",
+  "campo": "directores",
+  "valor": [
+   "Joshua Z Weinstein"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Joshua Z Weinstein"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8YK5V08",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8YK5V08",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8YK5V08",
+  "campo": "sinopsis.es",
+  "valor": "A lo largo de una noche en Nueva York, migrantes, trabajadores sexuales, soñadores y sobrevivientes navegan el submundo digital de la ciudad en busca de conexión. Anclado por una banda sonora underground original.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A lo largo de una noche en Nueva York, migrantes, trabajadores sexuales, soñadores y sobrevivientes navegan el submundo digital de la ciudad en busca de conexión. Anclado por una banda sonora underground original."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8YK5V08",
+  "campo": "sinopsis.en",
+  "valor": "Over one night in New York City, migrants, sex workers, dreamers, and survivors move through the digital underbelly, all searching for connection at the city's margins. Anchored by an original underground soundtrack.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Over one night in New York City, migrants, sex workers, dreamers, and survivors move through the digital underbelly, all searching for connection at the city's margins. Anchored by an original underground soundtrack."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8YK5V08",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7033/large_Here_I_m_Alive-Clean-16x9-01-v2.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7033/large_Here_I_m_Alive-Clean-16x9-01-v2.jpg"
+  }
+ }
+]

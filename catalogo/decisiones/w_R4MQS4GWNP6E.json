@@ -32,5 +32,85 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS4GWNP6E",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4GWNP6E",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4GWNP6E",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4GWNP6E",
+  "campo": "sinopsis.en",
+  "valor": "A hookup becomes a threesome; the threesome becomes an orgy. In this magical realist gay bedroom odyssey, Matias reminisces about his past encounters and considers his future, while speaking to a fictional figure from Brazilian literature.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "A hookup becomes a threesome; the threesome becomes an orgy. In this magical realist gay bedroom odyssey, Matias reminisces about his past encounters and considers his future, while speaking to a fictional figure from Brazilian literature."
+  }
+ },
+ {
+  "work_id": "w_R4MQS4GWNP6E",
+  "campo": "xref.letterboxd",
+  "valor": "the-passion-according-to-ghb",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "the-passion-according-to-ghb"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4GWNP6E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/aontEGw55eW6UuErFR0HRzZEUE1.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/aontEGw55eW6UuErFR0HRzZEUE1.jpg"
+  }
  }
 ]

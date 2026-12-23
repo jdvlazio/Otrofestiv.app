@@ -63,5 +63,21 @@
   "antes": {
    "ficci-65": "Alexandre Koberidze films in Georgia and Germany a love story built from observation and slow time, in which two people meet and lose each other in the everyday texture of their days."
   }
+ },
+ {
+  "work_id": "w_R4HB85WKYHVK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/8yoTbPfrcqxNWkIIo7bayF2N8hl.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w185/8yoTbPfrcqxNWkIIo7bayF2N8hl.jpg"
+  }
  }
 ]

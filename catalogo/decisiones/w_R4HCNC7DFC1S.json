@@ -90,5 +90,17 @@
   "antes": {
    "ficci-65": "https://image.tmdb.org/t/p/w185/ff7fyDdtXM2wu9jsm9gOMYtpvOl.jpg"
   }
+ },
+ {
+  "work_id": "w_R4HCNC7DFC1S",
+  "campo": "xref.letterboxd",
+  "valor": "dracula-2025-1",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "dracula-2025-1"
+  }
  }
 ]

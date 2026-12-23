@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX54SME1J",
+  "campo": "directores",
+  "valor": [
+   "Amanda Kramer"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Amanda Kramer"
+  }
+ },
+ {
+  "work_id": "w_R4QPX54SME1J",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX54SME1J",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX54SME1J",
+  "campo": "generos",
+  "valor": [
+   "Música"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Música"
+  }
+ },
+ {
+  "work_id": "w_R4QPX54SME1J",
+  "campo": "sinopsis.es",
+  "valor": "Acompañamiento visual al álbum conceptual 'Imaginal Disk', siguiendo a True en una búsqueda hipnótica por redescubrir la esencia de lo humano.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Acompañamiento visual al álbum conceptual 'Imaginal Disk', siguiendo a True en una búsqueda hipnótica por redescubrir la esencia de lo humano."
+  }
+ },
+ {
+  "work_id": "w_R4QPX54SME1J",
+  "campo": "sinopsis.en",
+  "valor": "A visual companion to the concept album 'Imaginal Disk,' following True on a hypnotic quest to rediscover the essence of being human.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A visual companion to the concept album 'Imaginal Disk,' following True on a hypnotic quest to rediscover the essence of being human."
+  }
+ },
+ {
+  "work_id": "w_R4QPX54SME1J",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3O7Cwak2ADgQ3JQWhX5rSPMYBWZ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/3O7Cwak2ADgQ3JQWhX5rSPMYBWZ.jpg"
+  }
+ }
+]

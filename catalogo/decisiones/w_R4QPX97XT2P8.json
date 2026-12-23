@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX97XT2P8",
+  "campo": "directores",
+  "valor": [
+   "Lana Wachowski",
+   "Lilly Wachowski"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Lana Wachowski, Lilly Wachowski"
+  }
+ },
+ {
+  "work_id": "w_R4QPX97XT2P8",
+  "campo": "anio",
+  "valor": 1996,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "1996"
+  }
+ },
+ {
+  "work_id": "w_R4QPX97XT2P8",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX97XT2P8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX97XT2P8",
+  "campo": "sinopsis.es",
+  "valor": "Violet quiere escapar de su novio mafioso y comienza una aventura clandestina con Corky, una ex convicta. Juntas planean robar 2 millones de dólares de la mafia. El debut de las Wachowski de 1996, presentado en su 30 aniversario.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Violet quiere escapar de su novio mafioso y comienza una aventura clandestina con Corky, una ex convicta. Juntas planean robar 2 millones de dólares de la mafia. El debut de las Wachowski de 1996, presentado en su 30 aniversario."
+  }
+ },
+ {
+  "work_id": "w_R4QPX97XT2P8",
+  "campo": "sinopsis.en",
+  "valor": "Gun moll Violet longs to escape her mobster boyfriend and enters a secret affair with ex-con Corky. Together they plan to steal $2 million of Mafia money. The 1996 debut feature of the Wachowskis, presented in a 30th anniversary screening.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Gun moll Violet longs to escape her mobster boyfriend and enters a secret affair with ex-con Corky. Together they plan to steal $2 million of Mafia money. The 1996 debut feature of the Wachowskis, presented in a 30th anniversary screening."
+  }
+ },
+ {
+  "work_id": "w_R4QPX97XT2P8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7054/large_BOUND-clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7054/large_BOUND-clean-16x9-01.jpg"
+  }
+ }
+]

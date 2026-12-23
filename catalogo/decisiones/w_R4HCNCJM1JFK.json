@@ -72,5 +72,47 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/270364"
+ },
+ {
+  "work_id": "w_R4HCNCJM1JFK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HCNCJM1JFK",
+  "campo": "xref.letterboxd",
+  "valor": "plains-testimony-of-an-ethnocide",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "plains-testimony-of-an-ethnocide"
+  }
+ },
+ {
+  "work_id": "w_R4HCNCJM1JFK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/h6fSykoiMy9YWShIpvDKQRw0qrP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/h6fSykoiMy9YWShIpvDKQRw0qrP.jpg"
+  }
  }
 ]

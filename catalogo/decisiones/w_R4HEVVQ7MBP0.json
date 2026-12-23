@@ -89,5 +89,31 @@
   "antes": {
    "ficci-65": "https://image.tmdb.org/t/p/w500/6o01E09j48S9maCtltGIz1M4J0l.jpg"
   }
+ },
+ {
+  "work_id": "w_R4HEVVQ7MBP0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVQ7MBP0",
+  "campo": "xref.letterboxd",
+  "valor": "wax-gold-2026",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "wax-gold-2026"
+  }
  }
 ]

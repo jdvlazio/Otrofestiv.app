@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674012.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "directores",
+  "valor": [
+   "Alden Nusser",
+   "Ben Fries"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alden Nusser, Ben Fries"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "sinopsis.es",
+  "valor": "Jocelyne, la llamada 'Catwoman' de Nueva York, construyó un seguimiento de culto mediante pura fuerza de personalidad. Un retrato afectuoso de una verdadera original, más valioso aún tras su fallecimiento a fines de 2024.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jocelyne, la llamada 'Catwoman' de Nueva York, construyó un seguimiento de culto mediante pura fuerza de personalidad. Un retrato afectuoso de una verdadera original, más valioso aún tras su fallecimiento a fines de 2024."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "sinopsis.en",
+  "valor": "Jocelyne, New York's so-called 'Catwoman,' built a cult following through sheer force of personality. An affectionate portrait of a true original, made more precious by her passing at the end of 2024.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jocelyne, New York's so-called 'Catwoman,' built a cult following through sheer force of personality. An affectionate portrait of a true original, made more precious by her passing at the end of 2024."
+  }
  }
 ]

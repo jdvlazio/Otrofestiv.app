@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "directores",
+  "valor": [
+   "Vincho Nchogu"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Vincho Nchogu"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "paises",
+  "valor": [
+   "KE",
+   "NG"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Kenia, Nigeria"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "sinopsis.es",
+  "valor": "Star es una mujer de 38 años sin vínculos familiares en una comunidad rural keniana. Cuando se distribuyen títulos de propiedad, debe probar un vínculo familiar o reunir fondos. Una foto de infancia en un libro maasai lo cambia todo.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Star es una mujer de 38 años sin vínculos familiares en una comunidad rural keniana. Cuando se distribuyen títulos de propiedad, debe probar un vínculo familiar o reunir fondos. Una foto de infancia en un libro maasai lo cambia todo."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "sinopsis.en",
+  "valor": "Star is a 38-year-old woman with no kinship ties in a rural Kenyan community — an outsider. When land deeds are distributed, she must either prove a family connection or raise enough funds. A childhood photo in a Maasai book changes everything.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Star is a 38-year-old woman with no kinship ties in a rural Kenyan community — an outsider. When land deeds are distributed, she must either prove a family connection or raise enough funds. A childhood photo in a Maasai book changes everything."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tnu15dwkehe1PumafBITO2b1lEy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/tnu15dwkehe1PumafBITO2b1lEy.jpg"
+  }
+ }
+]

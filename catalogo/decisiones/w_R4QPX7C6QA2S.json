@@ -42,5 +42,59 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674132.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7C6QA2S",
+  "campo": "directores",
+  "valor": [
+   "Sam Pollard"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sam Pollard"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C6QA2S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C6QA2S",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C6QA2S",
+  "campo": "generos",
+  "valor": [
+   "Bélica"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Bélica"
+  }
  }
 ]

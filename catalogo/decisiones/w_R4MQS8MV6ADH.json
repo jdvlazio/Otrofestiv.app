@@ -21,5 +21,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/pirexia/"
+ },
+ {
+  "work_id": "w_R4MQS8MV6ADH",
+  "campo": "directores",
+  "valor": [
+   "Nico da Costa"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Nico da Costa"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8MV6ADH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8MV6ADH",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8MV6ADH",
+  "campo": "sinopsis.en",
+  "valor": "Baby, a rising rockstar, is plagued by a fever that prevents him from creating new music. Upon receiving a call from Pepeu, his former musical partner and ex-lover, they decide to compose one last song together: a melody of healing and resurrection to be played on a blood moon night.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Baby, a rising rockstar, is plagued by a fever that prevents him from creating new music. Upon receiving a call from Pepeu, his former musical partner and ex-lover, they decide to compose one last song together: a melody of healing and resurrection to be played on a blood moon night."
+  }
+ },
+ {
+  "work_id": "w_R4MQS8MV6ADH",
+  "campo": "xref.letterboxd",
+  "valor": "pirexia",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "pirexia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS8MV6ADH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/bza8OJljz8gHIlqDKxlQrsykHcb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/bza8OJljz8gHIlqDKxlQrsykHcb.jpg"
+  }
  }
 ]

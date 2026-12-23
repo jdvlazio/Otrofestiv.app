@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPXCWEJPF7",
+  "campo": "directores",
+  "valor": [
+   "Frédéric Tcheng"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Frédéric Tcheng"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWEJPF7",
+  "campo": "anio",
+  "valor": 2015,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2015"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWEJPF7",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWEJPF7",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWEJPF7",
+  "campo": "sinopsis.es",
+  "valor": "Un documental entre bastidores que revela lo que ocurre dentro de la maison Christian Dior: colorida, privilegiada y ocasionalmente estresante.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un documental entre bastidores que revela lo que ocurre dentro de la maison Christian Dior: colorida, privilegiada y ocasionalmente estresante."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWEJPF7",
+  "campo": "sinopsis.en",
+  "valor": "A behind-the-scenes documentary revealing what goes on inside the Christian Dior fashion house — colorful, privileged, and occasionally stressful.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A behind-the-scenes documentary revealing what goes on inside the Christian Dior fashion house — colorful, privileged, and occasionally stressful."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWEJPF7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/w1qBPXztk6C7eZxShmYcGWuiDUS.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/w1qBPXztk6C7eZxShmYcGWuiDUS.jpg"
+  }
+ }
+]

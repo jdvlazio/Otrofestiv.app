@@ -65,5 +65,33 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1665551"
+ },
+ {
+  "work_id": "w_R4HAT4J9F3W5",
+  "campo": "xref.letterboxd",
+  "valor": "una-escritura-en-apariencias",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "una-escritura-en-apariencias"
+  }
+ },
+ {
+  "work_id": "w_R4HAT4J9F3W5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/i9FHGbUVO9qvtsDVerFPwHPTmc9.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/i9FHGbUVO9qvtsDVerFPwHPTmc9.jpg"
+  }
  }
 ]

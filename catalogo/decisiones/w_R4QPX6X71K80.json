@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1452110.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX6X71K80",
+  "campo": "directores",
+  "valor": [
+   "Jake Allyn"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jake Allyn"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6X71K80",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6X71K80",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6X71K80",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6X71K80",
+  "campo": "sinopsis.es",
+  "valor": "Un oficial de policía dividido entre su código estricto y su amor por su hija debe enfrentar el costo humano de la crisis de drogas. Basado en hechos reales.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un oficial de policía dividido entre su código estricto y su amor por su hija debe enfrentar el costo humano de la crisis de drogas. Basado en hechos reales."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6X71K80",
+  "campo": "sinopsis.en",
+  "valor": "A police officer torn between his strict code and his love for his daughter must confront the human cost of the drug crisis. Based on a true story.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A police officer torn between his strict code and his love for his daughter must confront the human cost of the drug crisis. Based on a true story."
+  }
  }
 ]

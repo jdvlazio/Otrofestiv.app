@@ -32,5 +32,87 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/anistia-79/"
+ },
+ {
+  "work_id": "w_R4MQS4E3GV9K",
+  "campo": "directores",
+  "valor": [
+   "Anita Leandro"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Anita Leandro"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4E3GV9K",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4E3GV9K",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4E3GV9K",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4E3GV9K",
+  "campo": "sinopsis.en",
+  "valor": "Rome, June 1979. Brazilian exiles film the International Conference for Amnesty in Brazil, the largest gathering of the Brazilian left held outside the country. Nearly half a century later, these images reignite the debate over the persistence of the dictatorship’s repressive apparatus and the impunity of its torturers.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Rome, June 1979. Brazilian exiles film the International Conference for Amnesty in Brazil, the largest gathering of the Brazilian left held outside the country. Nearly half a century later, these images reignite the debate over the persistence of the dictatorship’s repressive apparatus and the impunity of its torturers."
+  }
+ },
+ {
+  "work_id": "w_R4MQS4E3GV9K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/jjhr2WPlbzTt4cx1BiOwmw0z6V7.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/jjhr2WPlbzTt4cx1BiOwmw0z6V7.jpg"
+  }
  }
 ]

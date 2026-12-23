@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-adventures-of-prince-achmed/"
+ },
+ {
+  "work_id": "w_R4MQS5C44ETM",
+  "campo": "directores",
+  "valor": [
+   "Lotte Reiniger"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Lotte Reiniger"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5C44ETM",
+  "campo": "anio",
+  "valor": 1926,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1926"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5C44ETM",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5C44ETM",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5C44ETM",
+  "campo": "sinopsis.en",
+  "valor": "Mobilizing thousands of stop-motion animated silhouettes with inventive technical mastery, the story follows an Arab prince and his flying horse, amidst sorceries inspired by One Thousand and One Nights. In this centennial animation milestone and first feature film of its kind directed by a woman, the impersonality of the cutout figures gives way to the human character of their gestures. A work that echoes the hallmark of expressionism and avant-garde movements, complexly evoking the idea of alterity by incorporating the racial and gender tensions of the European interwar period. (C.I.)",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Mobilizing thousands of stop-motion animated silhouettes with inventive technical mastery, the story follows an Arab prince and his flying horse, amidst sorceries inspired by One Thousand and One Nights. In this centennial animation milestone and first feature film of its kind directed by a woman, the impersonality of the cutout figures gives way to the human character of their gestures. A work that echoes the hallmark of expressionism and avant-garde movements, complexly evoking the idea of alterity by incorporating the racial and gender tensions of the European interwar period. (C.I.)"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5C44ETM",
+  "campo": "xref.letterboxd",
+  "valor": "the-adventures-of-prince-achmed",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "the-adventures-of-prince-achmed"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5C44ETM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/c3OKMlt9QxpPeSfpyViqYkYFvUz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/c3OKMlt9QxpPeSfpyViqYkYFvUz.jpg"
+  }
  }
 ]

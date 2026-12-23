@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4QPX9PVF6JF",
+  "campo": "directores",
+  "valor": [
+   "Rex Glensy"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rex Glensy"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9PVF6JF",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9PVF6JF",
+  "campo": "sinopsis.es",
+  "valor": "Kevin es un romántico sin remedio cuyo optimismo supera por mucho su conciencia de sí mismo. De día trabaja como Online Safety Salamander en un colegio. De noche se somete a una interminable serie de citas desastrosas, convencido de que la persistencia lo llevará al amor.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Kevin es un romántico sin remedio cuyo optimismo supera por mucho su conciencia de sí mismo. De día trabaja como Online Safety Salamander en un colegio. De noche se somete a una interminable serie de citas desastrosas, convencido de que la persistencia lo llevará al amor."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9PVF6JF",
+  "campo": "sinopsis.en",
+  "valor": "Kevin is a hopelessly earnest romantic whose optimism far outweighs his self-awareness. By day, he works as a school's Online Safety Salamander. By night, he subjects himself to a relentless series of disastrous dates, convinced that persistence alone will eventually lead to love.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Kevin is a hopelessly earnest romantic whose optimism far outweighs his self-awareness. By day, he works as a school's Online Safety Salamander. By night, he subjects himself to a relentless series of disastrous dates, convinced that persistence alone will eventually lead to love."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9PVF6JF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7077/large_Kevins-Series-of-unfortunate-events-clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7077/large_Kevins-Series-of-unfortunate-events-clean-16x9-01.jpg"
+  }
+ }
+]

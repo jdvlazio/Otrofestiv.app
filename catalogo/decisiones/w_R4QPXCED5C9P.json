@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPXCED5C9P",
+  "campo": "directores",
+  "valor": [
+   "Orlando von Einsiedel"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Orlando von Einsiedel"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCED5C9P",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2014"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCED5C9P",
+  "campo": "paises",
+  "valor": [
+   "CD",
+   "GB"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "República Democrática del Congo, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCED5C9P",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCED5C9P",
+  "campo": "sinopsis.es",
+  "valor": "El último hábitat natural del gorila de montaña en peligro crítico está amenazado por insurgencias armadas e intereses corruptos. Un puñado de guardabosques y periodistas se interpone en el camino.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "El último hábitat natural del gorila de montaña en peligro crítico está amenazado por insurgencias armadas e intereses corruptos. Un puñado de guardabosques y periodistas se interpone en el camino."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCED5C9P",
+  "campo": "sinopsis.en",
+  "valor": "The last natural habitat for the critically endangered mountain gorilla is threatened by armed insurgencies, corrupt interests, and a British oil company. A handful of park rangers and journalists stand in the way.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "The last natural habitat for the critically endangered mountain gorilla is threatened by armed insurgencies, corrupt interests, and a British oil company. A handful of park rangers and journalists stand in the way."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCED5C9P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/b59YdJZyRUu04hnWdmmz4kPjbTF.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/b59YdJZyRUu04hnWdmmz4kPjbTF.jpg"
+  }
+ }
+]

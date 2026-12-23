@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX7NMNBN5",
+  "campo": "directores",
+  "valor": [
+   "Adam Paul Verity"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Adam Paul Verity"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NMNBN5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NMNBN5",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NMNBN5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NMNBN5",
+  "campo": "sinopsis.es",
+  "valor": "George Carroll Whipple III ha conducido el periodismo de entretenimiento de Nueva York en NY1 durante tres décadas. Detrás de las alfombras rojas, también es abogado, preservacionista, granjero y padre tardío.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "George Carroll Whipple III ha conducido el periodismo de entretenimiento de Nueva York en NY1 durante tres décadas. Detrás de las alfombras rojas, también es abogado, preservacionista, granjero y padre tardío."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NMNBN5",
+  "campo": "sinopsis.en",
+  "valor": "George Carroll Whipple III has hosted New York entertainment journalism on NY1 for three decades. Behind the red carpets, he is also an Ivy League attorney, historic preservationist, farmer, and devoted late-in-life father.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "George Carroll Whipple III has hosted New York entertainment journalism on NY1 for three decades. Behind the red carpets, he is also an Ivy League attorney, historic preservationist, farmer, and devoted late-in-life father."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NMNBN5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6967/medium_Whipple_s_World-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6967/medium_Whipple_s_World-Clean-16x9-01.jpg"
+  }
+ }
+]

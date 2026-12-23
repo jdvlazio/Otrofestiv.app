@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX8F0PTA8",
+  "campo": "directores",
+  "valor": [
+   "Tomohiko Ito"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Tomohiko Ito"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8F0PTA8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8F0PTA8",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8F0PTA8",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8F0PTA8",
+  "campo": "sinopsis.es",
+  "valor": "Reito emprende un viaje de descubrimiento interno y externo en este largometraje de anime adaptado de una novela bestseller, dibujado con estilo y emoción por el estudio detrás de Sword Art Online y Solo Leveling.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reito emprende un viaje de descubrimiento interno y externo en este largometraje de anime adaptado de una novela bestseller, dibujado con estilo y emoción por el estudio detrás de Sword Art Online y Solo Leveling."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8F0PTA8",
+  "campo": "sinopsis.en",
+  "valor": "Reito embarks on a journey of internal and external discovery in this anime feature adapted from a bestselling novel, drawn with style and heart by the studio behind Sword Art Online and Solo Leveling.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reito embarks on a journey of internal and external discovery in this anime feature adapted from a bestselling novel, drawn with style and heart by the studio behind Sword Art Online and Solo Leveling."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8F0PTA8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/1Z054bQ6RxRvFGe2drQbVuIkmKb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/1Z054bQ6RxRvFGe2drQbVuIkmKb.jpg"
+  }
+ }
+]

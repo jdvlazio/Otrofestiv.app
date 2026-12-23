@@ -29,5 +29,87 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS7PGXKW9",
+  "campo": "directores",
+  "valor": [
+   "Andrzej Wajda"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Andrzej Wajda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7PGXKW9",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7PGXKW9",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7PGXKW9",
+  "campo": "sinopsis.en",
+  "valor": "The disappearance of the leading actor from the film's set worries its director, Andrzej. He embarks on a journey to look for the actor with another young actor and the missing actor's wife and mistress.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "The disappearance of the leading actor from the film's set worries its director, Andrzej. He embarks on a journey to look for the actor with another young actor and the missing actor's wife and mistress."
+  }
+ },
+ {
+  "work_id": "w_R4MQS7PGXKW9",
+  "campo": "xref.letterboxd",
+  "valor": "everything-for-sale",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "everything-for-sale"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7PGXKW9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/oPTIKRNJ2rexJS93AjIdBbr2lcA.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/oPTIKRNJ2rexJS93AjIdBbr2lcA.jpg"
+  }
  }
 ]

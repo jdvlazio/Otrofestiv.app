@@ -21,5 +21,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-sacred-secret/"
+ },
+ {
+  "work_id": "w_R4MQS9137T5Y",
+  "campo": "directores",
+  "valor": [
+   "Everlane Moraes"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Everlane Moraes"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9137T5Y",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9137T5Y",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9137T5Y",
+  "campo": "sinopsis.en",
+  "valor": "Two enemy tribes have waited centuries for the great revelation of the sacred secret. But the one chosen by the Supreme God to receive the secret was Princess Sikán. When she was wronged by the men of both tribes, day turned into eternal night.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Two enemy tribes have waited centuries for the great revelation of the sacred secret. But the one chosen by the Supreme God to receive the secret was Princess Sikán. When she was wronged by the men of both tribes, day turned into eternal night."
+  }
+ },
+ {
+  "work_id": "w_R4MQS9137T5Y",
+  "campo": "xref.letterboxd",
+  "valor": "the-sacred-secret",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "the-sacred-secret"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9137T5Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/xZygRPyn8HmcPntyo3SgklyrGzJ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/xZygRPyn8HmcPntyo3SgklyrGzJ.jpg"
+  }
  }
 ]

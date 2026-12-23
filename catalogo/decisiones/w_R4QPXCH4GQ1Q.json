@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QPXCH4GQ1Q",
+  "campo": "directores",
+  "valor": [
+   "Andrea Szelesová"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Andrea Szelesová"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCH4GQ1Q",
+  "campo": "paises",
+  "valor": [
+   "CZ",
+   "SK"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "República Checa, Eslovaquia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCH4GQ1Q",
+  "campo": "sinopsis.es",
+  "valor": "Yios, un solitario niño mítico de las nubes, no logra hacer amigos porque su cabeza brilla como el sol, hasta que cae a la Tierra, donde todo cambia.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Yios, un solitario niño mítico de las nubes, no logra hacer amigos porque su cabeza brilla como el sol, hasta que cae a la Tierra, donde todo cambia."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCH4GQ1Q",
+  "campo": "sinopsis.en",
+  "valor": "Yios, a lonely mythical boy from the clouds, has trouble finding friends because his head shines like the sun – until he falls down to Earth, where everything changes.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Yios, a lonely mythical boy from the clouds, has trouble finding friends because his head shines like the sun – until he falls down to Earth, where everything changes."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCH4GQ1Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/u50y1b60dLVEsBkuaZNBtVBsOa7.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/u50y1b60dLVEsBkuaZNBtVBsOa7.jpg"
+  }
+ }
+]

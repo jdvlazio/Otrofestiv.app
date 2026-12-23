@@ -72,5 +72,33 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1021848"
+ },
+ {
+  "work_id": "w_R4HB84VZBJEG",
+  "campo": "xref.letterboxd",
+  "valor": "queen-at-sea",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "queen-at-sea"
+  }
+ },
+ {
+  "work_id": "w_R4HB84VZBJEG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/iGfTwhMYMLd1z81AO3d1MHVTCbP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w185/iGfTwhMYMLd1z81AO3d1MHVTCbP.jpg"
+  }
  }
 ]

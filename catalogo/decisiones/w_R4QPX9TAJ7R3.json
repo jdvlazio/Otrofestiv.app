@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4QPX9TAJ7R3",
+  "campo": "directores",
+  "valor": [
+   "Sharon Maguire"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sharon Maguire"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TAJ7R3",
+  "campo": "anio",
+  "valor": 2001,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2001"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TAJ7R3",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TAJ7R3",
+  "campo": "sinopsis.es",
+  "valor": "Una proyección de la querida comedia romántica de 2001 seguida de una conversación con la protagonista Renée Zellweger y la directora Sharon Maguire.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una proyección de la querida comedia romántica de 2001 seguida de una conversación con la protagonista Renée Zellweger y la directora Sharon Maguire."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TAJ7R3",
+  "campo": "sinopsis.en",
+  "valor": "A screening of the beloved 2001 romantic comedy followed by a conversation with star Renée Zellweger and director Sharon Maguire.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A screening of the beloved 2001 romantic comedy followed by a conversation with star Renée Zellweger and director Sharon Maguire."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TAJ7R3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7119/medium_BridgetJones-clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7119/medium_BridgetJones-clean-16x9-01.jpg"
+  }
+ }
+]

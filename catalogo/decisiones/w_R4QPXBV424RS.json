@@ -7,5 +7,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/lost-touch/"
+ },
+ {
+  "work_id": "w_R4QPXBV424RS",
+  "campo": "directores",
+  "valor": [
+   "Justine Klaiber"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Justine Klaiber"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBV424RS",
+  "campo": "paises",
+  "valor": [
+   "CH"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Suiza"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBV424RS",
+  "campo": "sinopsis.es",
+  "valor": "La única superviviente de una nave espacial dañada, atrapada en la gravedad de un planeta, lucha contra el duelo y el aislamiento. Cuando aparece una presencia misteriosa, debe elegir entre el pasado y el futuro.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "La única superviviente de una nave espacial dañada, atrapada en la gravedad de un planeta, lucha contra el duelo y el aislamiento. Cuando aparece una presencia misteriosa, debe elegir entre el pasado y el futuro."
+  }
+ },
+ {
+  "work_id": "w_R4QPXBV424RS",
+  "campo": "sinopsis.en",
+  "valor": "The sole survivor of a damaged spaceship, caught in a planet's gravitational pull, battles grief and isolation. When a mysterious presence appears, she must choose between the past and the future.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "The sole survivor of a damaged spaceship, caught in a planet's gravitational pull, battles grief and isolation. When a mysterious presence appears, she must choose between the past and the future."
+  }
+ },
+ {
+  "work_id": "w_R4QPXBV424RS",
+  "campo": "xref.letterboxd",
+  "valor": "lost-touch",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "lost-touch"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBV424RS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/wbC3GmPQ2yYZilufUJDBWF109E2.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/wbC3GmPQ2yYZilufUJDBWF109E2.jpg"
+  }
  }
 ]

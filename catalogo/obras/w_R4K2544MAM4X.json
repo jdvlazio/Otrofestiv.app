@@ -13,7 +13,10 @@
  },
  "afiche": {
   "archivo": "/assets/siembrafest/carola.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial-festival",
+  "solo": [
+   "siembrafest-2026"
+  ]
  },
  "xref": {
   "tmdb": 1497688

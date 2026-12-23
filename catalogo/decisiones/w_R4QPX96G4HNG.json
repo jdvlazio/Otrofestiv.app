@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1534550.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX96G4HNG",
+  "campo": "directores",
+  "valor": [
+   "Alisa Kolosova"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alisa Kolosova"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96G4HNG",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96G4HNG",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96G4HNG",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96G4HNG",
+  "campo": "sinopsis.es",
+  "valor": "Tras perder a su mejor amiga de la infancia, Yalda y Lou deben vaciar el apartamento de Solveigh. En esta agridulce carta de amor a la solidaridad femenina de Alisa Kolosova, las dos mujeres deben enfrentar, mientras hurgan entre los recuerdos, la pregunta más importante que queda pendiente: ¿quién debería quedarse con la custodia de la hija de cinco años de Solveigh?",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Tras perder a su mejor amiga de la infancia, Yalda y Lou deben vaciar el apartamento de Solveigh. En esta agridulce carta de amor a la solidaridad femenina de Alisa Kolosova, las dos mujeres deben enfrentar, mientras hurgan entre los recuerdos, la pregunta más importante que queda pendiente: ¿quién debería quedarse con la custodia de la hija de cinco años de Solveigh?"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96G4HNG",
+  "campo": "sinopsis.en",
+  "valor": "After losing their childhood best friend, Yalda and Lou are left to clear out Solveigh's apartment. In Alisa Kolosova's bittersweet love letter to female solidarity, the two women must confront the most important lingering question while they sift through memories: Who should take custody of Solveigh's five-year-old daughter?",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "After losing their childhood best friend, Yalda and Lou are left to clear out Solveigh's apartment. In Alisa Kolosova's bittersweet love letter to female solidarity, the two women must confront the most important lingering question while they sift through memories: Who should take custody of Solveigh's five-year-old daughter?"
+  }
  }
 ]

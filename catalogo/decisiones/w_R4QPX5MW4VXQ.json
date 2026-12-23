@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX5MW4VXQ",
+  "campo": "directores",
+  "valor": [
+   "Sam Jones"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sam Jones"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MW4VXQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MW4VXQ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MW4VXQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MW4VXQ",
+  "campo": "sinopsis.es",
+  "valor": "Mumford & Sons se embarcan en una gira en tren, tocando sus éxitos y acompañando a artistas invitados en sesiones espontáneas. Noah Kahan, Darius Rucker y Maggie Rogers se suben al vagón.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mumford & Sons se embarcan en una gira en tren, tocando sus éxitos y acompañando a artistas invitados en sesiones espontáneas. Noah Kahan, Darius Rucker y Maggie Rogers se suben al vagón."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MW4VXQ",
+  "campo": "sinopsis.en",
+  "valor": "Mumford & Sons embark on a train tour, playing hits and backing guest artists in spontaneous communal sessions. Noah Kahan, Darius Rucker, and Maggie Rogers are among those who board for the ride.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mumford & Sons embark on a train tour, playing hits and backing guest artists in spontaneous communal sessions. Noah Kahan, Darius Rucker, and Maggie Rogers are among those who board for the ride."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MW4VXQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7044/medium_MUMFORD_SONS-CLEAN-16x9-02.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7044/medium_MUMFORD_SONS-CLEAN-16x9-02.jpg"
+  }
+ }
+]
