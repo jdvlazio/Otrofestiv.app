@@ -7,5 +7,110 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/gaua-the-night/"
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "directores",
+  "valor": [
+   "Paul Urkijo Alijo"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Paul Urkijo Alijo"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "sinopsis.es",
+  "valor": "Montañas vascas, siglo XVII. En plena caza de brujas, Kattalin huye de su marido, abandonando el caserío en mitad de la noche. Perdida en la negrura del bosque, siente una presencia que la persigue. En su camino, se topa con tres mujeres que, mientras lavan la ropa junto al río, comparten cuentos de miedo y habladurías del pueblo. Para su asombro, Kattalin acabará convirtiéndose en parte de esas mismas historias.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Montañas vascas, siglo XVII. En plena caza de brujas, Kattalin huye de su marido, abandonando el caserío en mitad de la noche. Perdida en la negrura del bosque, siente una presencia que la persigue. En su camino, se topa con tres mujeres que, mientras lavan la ropa junto al río, comparten cuentos de miedo y habladurías del pueblo. Para su asombro, Kattalin acabará convirtiéndose en parte de esas mismas historias."
+  }
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "sinopsis.en",
+  "valor": "Basque mountains, 17th century. At the height of the witch hunts, Kattalin flees her husband, abandoning the farmhouse in the dead of night. Lost in the blackness of the forest, she senses a presence stalking her. Along the way she comes upon three women who, washing clothes by the river, trade ghost stories and village gossip. To her astonishment, Kattalin will end up becoming part of those very tales.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Basque mountains, 17th century. At the height of the witch hunts, Kattalin flees her husband, abandoning the farmhouse in the dead of night. Lost in the blackness of the forest, she senses a presence stalking her. Along the way she comes upon three women who, washing clothes by the river, trade ghost stories and village gossip. To her astonishment, Kattalin will end up becoming part of those very tales."
+  }
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "xref.letterboxd",
+  "valor": "gaua-the-night",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "gaua-the-night"
+  }
+ },
+ {
+  "work_id": "w_R4GTPWNMMNK1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/gaua.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/gaua.jpg"
+  }
  }
 ]

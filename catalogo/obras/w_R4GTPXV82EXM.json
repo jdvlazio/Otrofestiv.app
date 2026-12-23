@@ -2,11 +2,24 @@
  "id": "w_R4GTPXV82EXM",
  "titulo_original": "Peephole",
  "anio": 2020,
- "paises": [],
+ "paises": [
+  "CO"
+ ],
  "directores": [
   "Sebastián Sarmiento Bazzani"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "En un callejón, Simon, un oficinista, encuentra a Miguel, un hombre calvo en estado catatónico con un pequeño agujero en la cabeza por el que Simon ve su pasado y su futuro. Mira hasta que Miguel desaparece y el agujero pasa a su cabeza. Veinte años después, su esposa Carla descubre el secreto y le pide asomarse una sola vez.",
+  "en": "In an alley, Simon, an office worker, finds Miguel, a bald man in a catatonic state with a small hole in his head through which Simon sees his own past and future. He keeps peeking until Miguel vanishes and the peephole moves to his own head. Twenty years later, his wife Carla discovers the secret and asks to peek just once."
+ },
+ "afiche": {
+  "archivo": "/assets/fantasofest/corto-peephole.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1736957,
+  "letterboxd": "peephole-2020"
+ },
  "presentaciones": [
   "fantasofest-2026"
  ]

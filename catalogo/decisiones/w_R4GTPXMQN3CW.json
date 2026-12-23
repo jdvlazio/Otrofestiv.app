@@ -32,5 +32,61 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4GTPXMQN3CW",
+  "campo": "directores",
+  "valor": [
+   "Francisco Pavanetto"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Francisco Pavanetto"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXMQN3CW",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXMQN3CW",
+  "campo": "xref.letterboxd",
+  "valor": "el-gato-cosmico-al-final",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "el-gato-cosmico-al-final"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXMQN3CW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/corto-el-gato-cosmico.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-el-gato-cosmico.jpg"
+  }
  }
 ]

@@ -25,5 +25,73 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)",
   "fuente": "https://www.themoviedb.org/movie/1433905"
+ },
+ {
+  "work_id": "w_R4GTPXVHQZRP",
+  "campo": "directores",
+  "valor": [
+   "Andrea Segarra Bueno"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Andrea Segarra Bueno"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXVHQZRP",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXVHQZRP",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXVHQZRP",
+  "campo": "xref.letterboxd",
+  "valor": "only-snuff",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "only-snuff"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXVHQZRP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/corto-only-snuff.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-only-snuff.jpg"
+  }
  }
 ]

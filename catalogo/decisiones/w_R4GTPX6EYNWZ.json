@@ -7,5 +7,112 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-virgin-of-the-quarry-lake/"
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "directores",
+  "valor": [
+   "Laura Casabé"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Laura Casabé"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "MX",
+   "ES"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Argentina, México, España"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "sinopsis.es",
+  "valor": "Natalia, Mariela y Josefina son tres inseparables amigas que viven en las afueras de Buenos Aires y están locamente enamoradas de Diego, su amigo de la infancia. En un verano caluroso de 2001, tras el estallido de violencia que terminó en una profunda crisis económica y social, aparece Silvia, más mayor y más mundana, que cautiva a Diego.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Natalia, Mariela y Josefina son tres inseparables amigas que viven en las afueras de Buenos Aires y están locamente enamoradas de Diego, su amigo de la infancia. En un verano caluroso de 2001, tras el estallido de violencia que terminó en una profunda crisis económica y social, aparece Silvia, más mayor y más mundana, que cautiva a Diego."
+  }
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "sinopsis.en",
+  "valor": "Natalia, Mariela and Josefina are three inseparable friends who live on the outskirts of Buenos Aires and are madly in love with Diego, their childhood friend. In the sweltering summer of 2001, after the eruption of violence that spiraled into a deep economic and social crisis, Silvia appears —older and more worldly— and captivates Diego.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Natalia, Mariela and Josefina are three inseparable friends who live on the outskirts of Buenos Aires and are madly in love with Diego, their childhood friend. In the sweltering summer of 2001, after the eruption of violence that spiraled into a deep economic and social crisis, Silvia appears —older and more worldly— and captivates Diego."
+  }
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "xref.letterboxd",
+  "valor": "the-virgin-of-the-quarry-lake",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "the-virgin-of-the-quarry-lake"
+  }
+ },
+ {
+  "work_id": "w_R4GTPX6EYNWZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/la-virgen-de-la-tosquera.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/la-virgen-de-la-tosquera.jpg"
+  }
  }
 ]

@@ -2,7 +2,9 @@
  "id": "w_R4GTPYA4VGFX",
  "titulo_original": "Zombie YA!",
  "anio": 2024,
- "paises": [],
+ "paises": [
+  "AR"
+ ],
  "directores": [
   "Luciano Alvarez Curti",
   "Joaquín Fernandez",
@@ -14,11 +16,19 @@
   "Julia Gouvert",
   "Emilio López"
  ],
+ "sinopsis": {
+  "es": "Un grupo de zombies hace deliverys. Filmado en Super-8.",
+  "en": "Tired of waiting for your orders only to have the food arrive cold? Download Zombie YA! now and try our excellent delivery service. Our Zombies are trained and controlled by the Voodoo sorcerer—a master manipulator of soulless bodies. Don't waste time with other apps; join the Zombie YA! community!"
+ },
  "afiche": {
   "archivo": "/assets/fantasofest/corto-zombie-ya.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1736947,
+  "letterboxd": "zombie-ya"
+ },
  "presentaciones": [
   "fantasofest-2026"
  ]

@@ -1,0 +1,92 @@
+[
+ {
+  "work_id": "w_R4GTPXCGTMGJ",
+  "campo": "directores",
+  "valor": [
+   "Juano Gómez"
+  ],
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Juano Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXCGTMGJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXCGTMGJ",
+  "campo": "sinopsis.es",
+  "valor": "Un explorador encuentra una criatura que pertenece a otra dimensión en una selva de América Latina.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "Un explorador encuentra una criatura que pertenece a otra dimensión en una selva de América Latina."
+  }
+ },
+ {
+  "work_id": "w_R4GTPXCGTMGJ",
+  "campo": "sinopsis.en",
+  "valor": "An explorer finds a creature from another dimension in a Latin American jungle.",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "An explorer finds a creature from another dimension in a Latin American jungle."
+  }
+ },
+ {
+  "work_id": "w_R4GTPXCGTMGJ",
+  "campo": "xref.tmdb",
+  "valor": 1736992,
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "1736992"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXCGTMGJ",
+  "campo": "xref.letterboxd",
+  "valor": "el-monstruo-de-ningun-lado",
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "el-monstruo-de-ningun-lado"
+  }
+ },
+ {
+  "work_id": "w_R4GTPXCGTMGJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasofest/corto-el-monstruo.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde fantasofest-2026",
+  "fecha": "2026-12-22",
+  "quien": "Claude, verificación (encargo de Juan)",
+  "sembrada": true,
+  "antes": {
+   "fantasofest-2026": "/assets/fantasofest/corto-el-monstruo.jpg"
+  }
+ }
+]
