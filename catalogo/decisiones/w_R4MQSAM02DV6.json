@@ -2,13 +2,14 @@
  {
   "work_id": "w_R4MQSAM02DV6",
   "campo": "sinopsis.es",
-  "valor": "Mustafa Abu Ali, uno de los fundadores de la Unidad de Cine Palestino, propone un montaje crítico que cruza imágenes de campos de refugiados palestinos con los ataques israelíes a esos territorios. El título ironiza con la célebre frase de Golda Meir de que los palestinos no existen.",
+  "valor": "Mustafa Abu Ali, uno de los fundadores de la Unidad de Cine Palestino, propone un montaje crítico que cruza imágenes de campos de refugiados palestinos con los ataques israelíes a esos territorios. El corto usa con ironía la célebre frase de Golda Meir de que los palestinos no existen.",
   "motivo": "corrección de «en portugués, crédito de otra base»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
    "0e2b566304fc",
-   "3e82bea1c451"
+   "3e82bea1c451",
+   "e9d0ff9e0ddd"
   ],
   "antes": {
    "olhar-2026": "Como uno de los tres integrantes que fundaron la Unidad de Cine Palestino (UCP), Mustafa Abu-Ali propone aquí un montaje crítico que cruza imágenes de campos de refugiados palestinos con ataques israelíes a esos territorios, usando de fondo una banda sonora que cuenta ella misma una historia. El corto, que usa irónicamente la famosa frase de la entonces primera ministra israelí Golda Meir de que los «palestinos no existen», es uno de los pocos filmes de la UCP que sobrevivieron al saqueo que Israel hizo de los archivos de la Organización para la Liberación de Palestina, en 1982, en Beirut, Líbano. (C.A.)"
@@ -20,10 +21,10 @@
   "original": "Mustafa Abu Ali, uno de los tres integrantes que fundaron la Unidad de Cine Palestino, propone un montaje crítico que cruza imágenes de campos de refugiados palestinos con los ataques israelíes a esos territorios, con una banda sonora que cuenta su propia historia. El título ironiza con la célebre frase de Golda Meir de que los palestinos no existen.",
   "sintesis": {
    "redacta": "agente redactor (Claude, sinopsis-corta)",
-   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente, dos rondas contra el original portugués (Claude, sinopsis-corta)",
    "veredicto": "fiel",
    "fecha": "2026-12-23",
-   "huella": "0c3718565085"
+   "huella": "1abe7a97a8d9"
   }
  },
  {
@@ -34,5 +35,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/they-do-not-exist/"
+ },
+ {
+  "work_id": "w_R4MQSAM02DV6",
+  "campo": "sinopsis.en",
+  "valor": "A critical montage by Mustafa Abu-Ali, one of the founders of the Palestine Film Unit, that interweaves images of Palestinian refugee camps with Israeli attacks on these territories, over a soundtrack that tells a story in itself. Its title ironically uses Golda Meir's famous phrase that \"Palestinians do not exist\".",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "As one of the three founders of the Palestine Film Unit (PFU), Mustafa Abu-Ali proposes here a critical montage that interweaves images of Palestinian refugee camps with Israeli attacks on these territories, using a background soundtrack that tells a story in itself. The short film, which ironically uses the famous phrase by then-Israeli Prime Minister Golda Meir, that \"Palestinians do not exist,\" is one of the few PFU films that survived Israel's looting of the Palestine Liberation Organization's archives in 1982, in Beirut, Lebanon. (C.A.)"
+  }
  }
 ]

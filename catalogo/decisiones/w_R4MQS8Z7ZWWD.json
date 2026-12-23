@@ -55,5 +55,16 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS8Z7ZWWD",
+  "campo": "sinopsis.en",
+  "valor": "Is Makunaima Duwid? A question, a process, a film and a living memory of the Wapichana people. An immersion into traditional Wapichana narratives from the Serra da Lua territory, in Roraima, Brazil, that prompts the audience to reflect on Mário de Andrade's famous character Macunaíma and his connections to his Indigenous roots.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "Is Makunaima Duwid? A question, a process, a film and a living memory of the Wapichana people. The film proposes an immersion into traditional Wapichana narratives from the Serra da Lua territory, in Roraima, Brazil. The script prompts the audience to reflect on Mário de Andrade's famous character Macunaíma, who will turn 100 years old in 2028, and his connections to his Indigenous roots, especially those of the Wapichana people."
+  }
  }
 ]

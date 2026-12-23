@@ -34,5 +34,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/a-holandesinha/"
+ },
+ {
+  "work_id": "w_R4MQS40W8BMV",
+  "campo": "sinopsis.en",
+  "valor": "Luiza Godoi Acosta, a young woman with Down syndrome, dreams of becoming a filmmaker and sets out to make her first short film, Tears of a Pierrot. The documentary traces every stage of the creative process, revealing her worldview, the challenges she faces and her journey of overcoming ableism.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "The Little Dutch Girl follows Luiza Godoi Acosta, a young woman with Down syndrome who dreams of becoming a filmmaker and sets out to create her first short film, Tears of a Pierrot. The documentary traces every stage of the creative process, revealing her worldview, the challenges she faces, and her journey of overcoming ableism. Produced in the interior of Paraná State, in Brazil, the film celebrates inclusion and affirms cinema as a space of possibility, belonging, and perseverance."
+  }
  }
 ]

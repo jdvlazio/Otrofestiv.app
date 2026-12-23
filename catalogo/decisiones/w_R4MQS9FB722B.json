@@ -2,11 +2,12 @@
  {
   "work_id": "w_R4MQS9FB722B",
   "campo": "sinopsis.es",
-  "valor": "Dragón Rojo y Puma Punku, dos adolescentes abandonados y perdidos en una ciudad boliviana, se vuelven adictos a un videojuego retro llamado Dragon para escapar de su monótona realidad. Un día, Puma Punku le roba a Hada, un viejo borracho, su bien más preciado: su espada. Y Hada sale a capturar al ladrón para quemarlo vivo.",
+  "valor": "Dragón Rojo y Puma Punku, dos adolescentes abandonados y perdidos en una ciudad boliviana, se vuelven adictos a un videojuego retro llamado Dragon para escapar de su monótona realidad. Un día, Puma Punku le roba a Hada, un viejo borracho con quien juegan, su bien más preciado: su espada. Y Hada sale a capturar al ladrón para quemarlo vivo.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
+   "3ab335315717",
    "81f7f02ae7f9",
    "f6dc1c0ba8a2"
   ],
@@ -20,10 +21,10 @@
   "original": "Dragón Rojo y Puma Punku, dos adolescentes abandonados y perdidos en una ciudad boliviana, se vuelven adictos a un videojuego retro llamado Dragon para escapar de su monótona realidad: trabajar en el mercado con sus tías y luchar contra el aburrimiento. Juegan junto a Elfo, un gamer chino-boliviano, y Hada, un viejo borracho atrapado en los años noventa. Un día, Puma Punku le roba a Hada su bien más preciado, su espada, y Hada sale a capturar al ladrón para quemarlo vivo.",
   "sintesis": {
    "redacta": "agente redactor (Claude, sinopsis-corta)",
-   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente, dos rondas contra el original portugués (Claude, sinopsis-corta)",
    "veredicto": "fiel",
    "fecha": "2026-12-23",
-   "huella": "d98840ba0e5a"
+   "huella": "7ec987af44cc"
   }
  },
  {
@@ -34,5 +35,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/dragon-2025-1/"
+ },
+ {
+  "work_id": "w_R4MQS9FB722B",
+  "campo": "sinopsis.en",
+  "valor": "Dragón Rojo and Puma Punku, two lost teenagers in a Bolivian town, escape their monotonous market work with a retro video game called Dragon, played alongside Elfo, a Chinese-Bolivian gamer, and Hada, a drunken old man trapped in the '90s. When Puma Punku steals Hada's sword, Hada sets out to capture him and burn him alive.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "Dragón Rojo and Puma Punku, two abandoned and lost teenagers in a Bolivian town, have become addicted to a retro video game called Dragon to escape their monotonous reality — working at the market with their aunts and battling boredom. In the game, they play alongside Elfo, a Chinese-Bolivian gamer, and Hada, a drunken old man trapped in the '90s. But one day, Puma Punku steals Hada's most prized possession — his sword. Seeking revenge, Hada sets out to capture the thief and burn him alive."
+  }
  }
 ]

@@ -78,15 +78,23 @@
  {
   "work_id": "w_R4HE768025KE",
   "campo": "sinopsis.en",
-  "valor": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he must become the cinema’s night watchman and over time, it turns into his new home. Little by little, a small community begins to take shape inside the cinema after closing hours. It consists of a group of “naranjitas” (informal parking attendants) who sleep there and, eventually, become his closest friends, along with Vale, a former classmate who uses the space to record OnlyFans videos.",
-  "motivo": "una sinopsis en inglés por obra: la que cuenta la historia, completa y corta; no el comentario del festival",
-  "fecha": "2026-11-24",
-  "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)",
+  "valor": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he becomes its night watchman, and the cinema turns into his home. After hours, a community forms inside: informal parking attendants who sleep there and become his closest friends, and Vale, a former classmate who records OnlyFans videos there.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
   "titulo": "La noche está marchándose ya",
   "antes": {
    "ficci-65": "This is a cinephile comedy shot through with crisis — simultaneously solitary and solidary.",
    "olhar-2026": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he must become the cinema’s night watchman and over time, it turns into his new home.\nLittle by little, a small community begins to take shape inside the cinema after closing hours. It consists of a group of “naranjitas” (informal parking attendants) who sleep there and, eventually, become his closest friends, along with Vale, a former classmate who uses the space to record OnlyFans videos."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he must become the cinema’s night watchman and over time, it turns into his new home. Little by little, a small community begins to take shape inside the cinema after closing hours. It consists of a group of “naranjitas” (informal parking attendants) who sleep there and, eventually, become his closest friends, along with Vale, a former classmate who uses the space to record OnlyFans videos.",
+    "motivo": "una sinopsis en inglés por obra: la que cuenta la historia, completa y corta; no el comentario del festival",
+    "fecha": "2026-11-24",
+    "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
+   }
+  ]
  },
  {
   "work_id": "w_R4HE768025KE",

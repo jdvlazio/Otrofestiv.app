@@ -34,5 +34,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/ecos-do-amanha/"
+ },
+ {
+  "work_id": "w_R4MQS8HNEA3X",
+  "campo": "sinopsis.en",
+  "valor": "In a world where everyday life quietly reveals the signs of environmental collapse, a small bee moves through three interconnected stories that expose the dilemmas of our time: urban alienation, unchecked consumerism and the scarcity of natural resources. Without dialogue, it invites us to reflect on our habits in the face of the climate crisis.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "In a world where everyday life quietly reveals the signs of environmental collapse, a small bee moves through three interconnected stories that expose the dilemmas of our time: urban alienation, unchecked consumerism, and the scarcity of natural resources. With no dialogue, the short film Echoes of Tomorrow invites us to reflect on our habits and choices in the face of the climate crisis. Beyond a warning, it is an invitation to reflect on the present and an uncertain future."
+  }
  }
 ]

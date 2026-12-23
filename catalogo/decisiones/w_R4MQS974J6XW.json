@@ -34,5 +34,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/whispers-of-a-burning-scent/"
+ },
+ {
+  "work_id": "w_R4MQS974J6XW",
+  "campo": "sinopsis.en",
+  "valor": "On the day of a decisive court hearing and an important wedding performance, a quiet wedding musician finds his private life exposed to public scrutiny. Accused of exploiting his marriage, he moves between courtroom, city streets and stage, carrying the weight of judgment, loyalty and unspoken guilt, until he must make an irreversible decision.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "On the day of a decisive court hearing and an important wedding performance, a quiet wedding musician finds his private life exposed to public scrutiny. Accused of exploiting his marriage, he moves between courtroom, city streets and stage, carrying the weight of judgment, loyalty, and unspoken guilt. Forced to make a restrained but irreversible decision, the film observes a man whose inner truth remains elusive, caught between devotion, dignity and loss."
+  }
  }
 ]

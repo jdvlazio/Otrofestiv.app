@@ -34,5 +34,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/every-epoch-dreams-the-next/"
+ },
+ {
+  "work_id": "w_R4MQS8CME573",
+  "campo": "sinopsis.en",
+  "valor": "Starting with an excerpt from an Albanian feature from the communist era, in which a boy dreams of the construction of a modern city, the film revolves around the historical and current transformation of urban space. It reflects on the power of images, past and present utopias, and how power structures can override the common good.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "Starting with an excerpt from an Albanian Feature film from the communist era of Albania, in which a boy dreams of the construction of a modern city, ’Every Epoch Dreams the Next' revolves around the historical and current transformation processes of the urban space. The film reflects on the power of images, historical and contemporary utopias, and how power structures can override the common good and the general public."
+  }
  }
 ]

@@ -26,20 +26,32 @@
   "fecha": "2026-12-23",
   "quien": "Juan",
   "vistas": [
+   "d766b87170a3",
    "fdce91615c2e"
   ],
   "original_de": [
    "olhar-2026"
   ],
   "titulo": "Telúrica, a Íntima Utopia",
-  "valor": "En São Paulo, la compañía teatral Ueinzz, formada por actores que viven en sufrimiento psíquico, crea una obra sobre la extinción de la Tierra y la voluntad humana de perdurar. En los ensayos, sueños, palabras y modos de existencia emergen como especies frágiles a ser preservadas.",
+  "valor": "En São Paulo, la compañía teatral Ueinzz, formada por actores que viven en sufrimiento psíquico, crea una obra sobre la extinción de la Tierra y la voluntad humana de perdurar. En los ensayos, sueños, palabras y modos de existencia emergen como especies frágiles que hay que preservar.",
   "original": "En São Paulo, la compañía teatral Ueinzz —formada por actores que viven en sufrimiento psíquico— crea una obra sobre la extinción de la Tierra y la voluntad humana de perdurar. Durante los ensayos, sueños, palabras y modos de existencia emergen como especies frágiles a ser preservadas. Mientras actúan, el grupo contempla la supervivencia, la pertenencia y la preservación continua de su propia comunidad.",
   "sintesis": {
    "redacta": "agente redactor (Claude, sinopsis-corta)",
-   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente, dos rondas contra el original portugués (Claude, sinopsis-corta)",
    "veredicto": "fiel",
    "fecha": "2026-12-23",
-   "huella": "d6de58346127"
+   "huella": "7ffedf3c73b8"
+  }
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "sinopsis.en",
+  "valor": "In São Paulo, the Ueinzz theater troupe, formed by actors living in psychiatric distress, creates a play about the extinction of the Earth and the human will to endure. During rehearsals, dreams, words and ways of existence emerge as fragile species to be preserved, while the group contemplates survival, belonging and its own community.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "In São Paulo, the Ueinzz theater troupe — formed by actors living in psychiatric distress — creates a play about the extinction of the Earth and the human will to endure. During rehearsals, dreams, words, and ways of existence emerge as fragile species to be preserved. As they perform, the group contemplates survival, belonging, and the ongoing preservation of their own community."
   }
  }
 ]

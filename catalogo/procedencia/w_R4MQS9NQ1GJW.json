@@ -26,5 +26,11 @@
   "regla": "decisión",
   "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
   "fecha": "2026-12-23"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23"
  }
 }

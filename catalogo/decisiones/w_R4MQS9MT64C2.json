@@ -34,5 +34,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/detach-2025/"
+ },
+ {
+  "work_id": "w_R4MQS9MT64C2",
+  "campo": "sinopsis.en",
+  "valor": "Inside a medical training facility, one of the \"Da-Vinci\" surgical robots gains autonomy and self-awareness. It wanders around the building and discovers a hybrid space where clinical progress blurs with echoes of warfare. The film reflects upon the boundary between healing and killing: a tool of care as well as a posthuman weapon of precision.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "Inside a medical training facility, one of the “Da-Vinci” surgical robots gains autonomy and self-awareness. It starts wandering around the building and discovers a hybrid space where clinical progress blurs with echoes of warfare. Created by the U.S. Army in the 1980s, Da-Vinci’s initial purpose was to operate on wounded soldiers in remote battlefields. The film reflects upon the boundary between healing and killing: being a tool of care as well as a posthuman weapon of precision."
+  }
  }
 ]
