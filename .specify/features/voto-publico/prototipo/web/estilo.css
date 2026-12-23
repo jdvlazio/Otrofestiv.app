@@ -187,3 +187,6 @@ input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-b
 .auth-sheet-inner{outline:none;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain}
 .auth-sheet-body .sheet-subtitle{white-space:pre-line;overflow-wrap:anywhere}
 .auth-sheet .auth-cancel{min-height:44px}
+.int-item .abrir{all:unset;flex:1;min-width:0;display:flex;align-items:inherit;gap:inherit;cursor:pointer}
+.int-item .abrir:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:var(--r-md)}
+.sheet-handle-bar+.ficha{border-top:0;padding-top:var(--sp-2)}

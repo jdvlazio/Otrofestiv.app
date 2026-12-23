@@ -36,6 +36,7 @@ export const coordinacion = (api, { prueba, controles, url }) => ({
   // Con email, entra con su cuenta; sin email, con el enlace del QR.
   invitar: async (b, f) => { if (b.correo !== undefined) return api.invitarCorreo(f, nombrePropio(b.nombre || 'Voluntario').slice(0, 60), b.correo, b); const v = await api.invitar(f, nombrePropio(b.nombre || 'Voluntario').slice(0, 60), b.salas ? { salas: b.salas, dias: b.dias } : b.funciones); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
   cubrir: (b, f) => api.cubrir(f, b.id, b),
+  asignar: (b, f) => api.asignar(f, b.id, b.funcion, b.si),
   baja: (b, f) => api.baja(f, b.id),
   conteo: (b, f) => api.conteo(f, b.funcion, b.conteo), reasignar: (b, f) => api.reasignar(f, b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: (b, f) => api.deshacer(f, b.id),
   resolver: (b, f) => api.resolver(f, b.pase, b.funcion, b.acepta === true),

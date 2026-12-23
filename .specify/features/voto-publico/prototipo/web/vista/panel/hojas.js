@@ -2,10 +2,11 @@
 import { dibujo, el } from '../base.js';
 import { ponerHoja } from '../capas.js';
 import { EMAIL } from '../ingreso.js';
-import { bloque, discreto, fila, opcion, parrafo, peligro, primario, qr, secundario } from '../piezas.js';
+import { ficha } from '../obra.js';
+import { alFinal, bloque, discreto, fila, listado, opcion, parrafo, peligro, pill, primario, qr, secundario } from '../piezas.js';
 import { fecha, hora } from '../../dominio/tiempo.js';
 import { nombrePropio, sinRepetir } from '../../dominio/palabras.js';
-import { vencida, viva } from '../../dominio/jornada.js';
+import { equipoDe, otraAEsaHora, vencida, viva } from '../../dominio/jornada.js';
 import { correccion } from '../../dominio/correccion.js';
 import { entradas, T } from '../../textos/coordinador.js';
 import { diaChico, diaEntero, loQueCubre, nombrar } from './nombres.js';
@@ -77,5 +78,18 @@ function corregir({ d, j, borrador: b }, a, poner) {
     primario(T.corregir, () => a.corregir({ voluntario: v.id, de: de.id, a: hacia.id, desde: c.t0, hasta: c.hasta }, hacia)), discreto(T.cancelar, a.cerrar));
 }
 
-const HOJAS = { contar, invitar, avisar: avisarle, salas, qr: invitacion, voluntario, corregir };
-export const ponerLaHoja = (m, a) => HOJAS[m.hoja.t](m, a, (titulo, sub, ...n) => ponerHoja({ cual: m.hoja.t + (m.hoja.id ?? ''), titulo, sub, cerrar: a.cerrar }, ...n.flat().filter(Boolean)));
+// La ficha de la app, con lo que necesita quien coordina: qué función es, quién la cuida y a quién sumar.
+function funcion({ j, hoja, obras, conCuenta }, a, poner) {
+  const f0 = j.deId(hoja.id); if (!f0) return a.cerrar();
+  const f = { ...f0, ...obras[f0.obra] }, { estan, pueden } = equipoDe(f0, j.activos), abierta = !j.cerrada && viva(f0);
+  const uno = (v, si) => { const otra = !si && otraAEsaHora(v, f0, j.porVenir);
+    return fila({ titulo: v.nombre, metas: [otra && T.seCruza(hora(otra.inicio), otra.sala)],
+      fin: abierta && alFinal(pill(si ? T.quitar : T.asignar, () => a.asignar(f0, v, !si), { pide: !si && !otra, nombre: si ? T.quitarA(v.nombre) : T.asignarA(v.nombre) })) }); };
+  poner(f.titulo, null, ficha({ ...f, id: f0.id }, true),
+    listado('user', T.voluntarios, estan.length, estan.length ? undefined : 'amber', estan.length ? estan.map(v => uno(v, true)) : [parrafo(T.sinVoluntario)]),
+    abierta && pueden.length > 0 && listado('plus', T.masVoluntarios, null, null, [...pueden].sort((x, y) => !!otraAEsaHora(x, f0, j.porVenir) - !!otraAEsaHora(y, f0, j.porVenir)).map(v => uno(v, false))),
+    el('div', { className: 'pie' }, abierta && conCuenta && secundario(T.invitarVoluntario, () => a.abrir({ t: 'invitar' })), discreto(T.cerrar, a.cerrar)));
+}
+
+const HOJAS = { funcion, contar, invitar, avisar: avisarle, salas, qr: invitacion, voluntario, corregir };
+export const ponerLaHoja = (m, a) => HOJAS[m.hoja.t](m, a, (titulo, sub, ...n) => ponerHoja({ cual: m.hoja.t + (m.hoja.id ?? ''), titulo, sub, cerrar: a.cerrar, conFicha: m.hoja.t === 'funcion' }, ...n.flat().filter(Boolean)));

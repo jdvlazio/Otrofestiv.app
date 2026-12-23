@@ -55,6 +55,7 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
       const c = cuenta(correo), cubre = cobertura(que); if (!c || c === DEMO) return { error: 'correo' }; if (!cubre) return { error: 'función' };
       return (await uno('select voto.invitar_correo($1,$2,$3,$4,$5,$6::text::jsonb,$7) r', [fest, azar(6), nombre, String(correo).trim(), c, JSON.stringify(cubre), ahora()])).r;
     },
+    async asignar(fest, id, funcion, si) { return (await uno('select voto.asignar($1,$2,$3,$4,$5) r', [fest, texto(id), texto(funcion), si === true, ahora()])).r; },
     async cubrir(fest, id, que) {
       const cubre = cobertura(que); if (!cubre) return { error: 'función' };
       return (await uno('select voto.cubrir($1,$2,$3::text::jsonb,$4) r', [fest, texto(id), JSON.stringify(cubre), ahora()])).r;

@@ -31,6 +31,11 @@ export const cubre = (v, f) => v.cubre
   ? v.cubre.salas.includes(f.sala) && (!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)))
   : !!v.funciones?.includes(f.id);
 
+// Quién está en una función, quién podría, y si a esa hora ya está en otra: una persona no puede cuidar dos puertas.
+const hasta = f => +new Date(f.inicio) + (f.duracion || 90) * 60e3;
+export const otraAEsaHora = (v, f, funciones) => funciones.find(x => x.id !== f.id && viva(x) && cubre(v, x) && +new Date(x.inicio) < hasta(f) && +new Date(f.inicio) < hasta(x));
+export const equipoDe = (f, activos) => ({ estan: activos.filter(v => cubre(v, f)), pueden: activos.filter(v => !cubre(v, f)) });
+
 // Lo que se elige al invitar o al cambiar salas. Sin programa no hay nada que elegir; con una sola sala, es esa.
 // Lo que ya cubría y no está en la lista, porque ya pasó, se conserva. Todos los días se guarda como «todos»: si suman uno, también le toca.
 export function eleccion(j, b, antes) {

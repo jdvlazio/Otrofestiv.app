@@ -57,6 +57,7 @@ export function acciones({ jornada, ver, redibujar }) {
       E.borrador.salas = Object.fromEntries(salas.map(x => [x, true])); E.borrador.sinDia = dias.length ? Object.fromEntries(j.diasVivos.filter(x => !dias.includes(x)).map(x => [x, true])) : {};
       E.hoja = { t: 'salas', id: v.id }; redibujar();
     },
+    asignar: (f, v, si) => hacer('asignar', { funcion: f.id, id: v.id, si }, () => si ? T.asignado(v.nombre) : T.quitado(v.nombre)),
     cubrir(v) {
       const j = jornada(), e = eleccion(j, E.borrador, v.cubre), mal = falla(j, e); if (mal) return avisar(mal, true);
       return hacer('cubrir', { id: v.id, salas: e.salas, dias: e.dias }, () => { Object.assign(E.borrador, { salas: {}, sinDia: {} }); cerrar(); return T.salasGuardadas(v.nombre); });

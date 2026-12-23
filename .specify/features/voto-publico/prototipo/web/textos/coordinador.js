@@ -28,6 +28,8 @@ export const T = {
   asistentesEn: donde => `Asistentes en ${donde}`, guardar: 'Guardar', guardado: (n, t) => `Guardado: ${n} en ${t}`, faltaNumero: 'Ingresá un número.',
   // Voluntarios
   invitarVoluntario: 'Invitar voluntario', invitar: 'Invitar', invitarA: sala => `Invitar a ${sala}`,
+  sinVoluntario: 'Sin voluntario', asignar: 'Asignar', asignado: n => `${n} quedó en esta función`, quitado: n => `${n} ya no está en esta función`,
+  seCruza: (h, sala) => `Se cruza: ${h} · ${sala}`, masVoluntarios: 'Más voluntarios', quitar: 'Quitar', quitarA: n => `Quitar a ${n}`, asignarA: n => `Asignar a ${n}`,
   salasSin: 'Salas sin voluntario', voluntarios: 'Voluntarios', sinVoluntarios: 'Todavía no hay voluntarios', retirado: 'Retirado', todosLosDias: 'Todos los días',
   nombre: 'Nombre', nombreDe: 'Nombre del voluntario', queDias: '¿Qué días?', queSalas: '¿En qué salas?', crearInvitacion: 'Crear invitación',
   faltaNombre: 'Escribí el nombre.', nombreRepetido: 'Ese nombre ya está. Usá otro.', faltaSala: 'Elegí una sala.', faltaDia: 'Elegí un día.', sinCruce: 'Esas salas no tienen funciones esos días.',

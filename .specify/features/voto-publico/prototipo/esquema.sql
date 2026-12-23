@@ -434,6 +434,19 @@ begin
   insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'invitar',jsonb_build_object('festival',p_fest,'equipo',e.id));
   return jsonb_build_object('ok',true,'id',e.voluntario);
 end $$;
+-- Una persona, una función. Queda atada a la función: si el festival le cambia la hora o la sala, la asignación va con ella.
+create or replace function voto.asignar(p_fest text, p_vol text, p_funcion text, p_si boolean, p_ahora timestamptz) returns jsonb language plpgsql as $$
+begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
+  if not exists(select 1 from voto.estado_funcion f where f.id=p_funcion and f.festival=p_fest and f.con is null) then return jsonb_build_object('error','función'); end if;
+  update voto.voluntario set cubre=null where id=p_vol and festival=p_fest and activo;
+  if not found then return jsonb_build_object('error','voluntario'); end if;
+  if p_si then insert into voto.asignacion values(p_vol,p_funcion) on conflict do nothing; return jsonb_build_object('ok',true); end if;
+  -- Quien ya registró entradas ahí sigue figurando: si no, lo suyo quedaría sin dueño.
+  if exists(select 1 from voto.escaneo where voluntario=p_vol and funcion=p_funcion) then return jsonb_build_object('error','ya escaneó'); end if;
+  delete from voto.asignacion where voluntario=p_vol and funcion=p_funcion;
+  return jsonb_build_object('ok',true);
+end $$;
 create or replace function voto.cubrir(p_fest text, p_vol text, p_cubre jsonb, p_ahora timestamptz) returns jsonb language plpgsql as $$
 begin
   perform pg_advisory_xact_lock(hashtext('voto'));
