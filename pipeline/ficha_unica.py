@@ -51,11 +51,24 @@ def elegidos(decs):
     return eleg
 
 
-def aplicar(d, decs=None):
-    """Lo elegido, en el JSON del festival `d` (en el lugar). La usan publicar.py y
-    --aplicar. → [(título, campo, antes, después)]"""
-    import catalogo
+def normalizar(d):
+    """Lo publicado, bien escrito, con decisión o sin ella (normaliza.py). → [(título, campo, antes, después)]"""
     import normaliza
+    out = []
+    for f in d.get('films', []):
+        for o in (f.get('film_list') or [f]):
+            if o.get('type') != 'event':
+                out += [(o.get('title'), k, a, b) for k, a, b in normaliza.normalizar(o)]
+        if f.get('film_list') and f.get('type') != 'event':      # el programa: la app usa su país si la obra no lo trae
+            out += [(f.get('title'), k, a, b) for k, a, b in normaliza.normalizar(f)]
+    return out
+
+
+def aplicar(d, decs=None, solo_decidido=False):
+    """Lo elegido, en el JSON del festival `d` (en el lugar), y lo demás bien escrito;
+    con `solo_decidido` no toca lo que nadie decidió. La usan bajar.py y --aplicar.
+    → [(título, campo, antes, después)]"""
+    import catalogo
     from lib import banderas
     if decs is None:
         decs = catalogo.decisiones()
@@ -82,11 +95,7 @@ def aplicar(d, decs=None):
                 o[k] = str(v) if isinstance(o[k], str) else v
                 if k == 'country' and banderas(v):
                     o['flags'] = banderas(v)
-            # y lo demás, bien escrito: sin decisión también (normaliza.py)
-            out += [(o.get('title'), k, a, b) for k, a, b in normaliza.normalizar(o)]
-        if f.get('film_list') and f.get('type') != 'event':      # el programa: la app usa su país si la obra no lo trae
-            out += [(f.get('title'), k, a, b) for k, a, b in normaliza.normalizar(f)]
-    return out
+    return out if solo_decidido else out + normalizar(d)
 
 
 if __name__ == '__main__':
