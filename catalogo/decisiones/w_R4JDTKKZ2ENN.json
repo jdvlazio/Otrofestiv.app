@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4JDTKKZ2ENN",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Naranjo"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Alejandro Naranjo"
+  }
+ },
+ {
+  "work_id": "w_R4JDTKKZ2ENN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JDTKKZ2ENN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JDTKKZ2ENN",
+  "campo": "sinopsis.es",
+  "valor": "La Madre Monte ya no habita el mito: respira en la selva colombiana como una presencia que resiste al deseo humano de dominar el territorio. A través del pensamiento de Brigitte Baptiste, la memoria oral del sabedor puinave Delio Agapito “Apache” y una intervención de danza contemporánea, Después del Espanto construye un ensayo cinematográfico donde palabra, cuerpo y paisaje revelan que la naturaleza también guarda memoria, observa y responde.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "La Madre Monte ya no habita el mito: respira en la selva colombiana como una presencia que resiste al deseo humano de dominar el territorio. A través del pensamiento de Brigitte Baptiste, la memoria oral del sabedor puinave Delio Agapito “Apache” y una intervención de danza contemporánea, Después del Espanto construye un ensayo cinematográfico donde palabra, cuerpo y paisaje revelan que la naturaleza también guarda memoria, observa y responde."
+  }
+ },
+ {
+  "work_id": "w_R4JDTKKZ2ENN",
+  "campo": "xref.tmdb",
+  "valor": 1796538,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796538"
+  }
+ },
+ {
+  "work_id": "w_R4JDTKKZ2ENN",
+  "campo": "xref.letterboxd",
+  "valor": "despues-del-espanto",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "despues-del-espanto"
+  }
+ },
+ {
+  "work_id": "w_R4JDTKKZ2ENN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/despues-del-espanto.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/despues-del-espanto.jpg"
+  }
+ }
+]

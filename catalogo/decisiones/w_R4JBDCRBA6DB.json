@@ -58,5 +58,89 @@
    "cinetoro-2026": "In a city - evoking, without specificity, a city of the Roman Empire - the poem depicts a state of waiting: the arrival of the ‘Barbarians’ has been announced. The city holds its breath in anticipation… But who, exactly, are these “Barbarians”? And what if they do not come?",
    "ficpa-2026": "In a city - evoking, without specificity, a city of the Roman Empire - the poem depicts a state of waiting: the arrival of the ‘Barbarians’ has been announced. The city holds its breath in anticipation… But who, exactly, are these “Barbarians”? And what if they do not come?"
   }
+ },
+ {
+  "work_id": "w_R4JBDCRBA6DB",
+  "campo": "directores",
+  "valor": [
+   "Georges Sifianos"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Georges Sifianos",
+   "ficpa-2026": "Georges Sifianos"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCRBA6DB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "2026",
+   "ficpa-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCRBA6DB",
+  "campo": "paises",
+  "valor": [
+   "GR"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Grecia",
+   "ficpa-2026": "Grecia"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCRBA6DB",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "Animación",
+   "ficpa-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCRBA6DB",
+  "campo": "xref.tmdb",
+  "valor": 1712139,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "1712139",
+   "ficpa-2026": "1712139"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCRBA6DB",
+  "campo": "xref.letterboxd",
+  "valor": "waiting-for-the-barbarians-2026",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinetoro-2026": "waiting-for-the-barbarians-2026",
+   "ficpa-2026": "waiting-for-the-barbarians-2026"
+  }
  }
 ]

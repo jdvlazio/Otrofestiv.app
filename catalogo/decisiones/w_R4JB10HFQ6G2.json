@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4JB10HFQ6G2",
+  "campo": "directores",
+  "valor": [
+   "Jorge Enrique Rojas"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Jorge Enrique Rojas"
+  }
+ },
+ {
+  "work_id": "w_R4JB10HFQ6G2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JB10HFQ6G2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JB10HFQ6G2",
+  "campo": "sinopsis.es",
+  "valor": "Grabado durante dos años con un teléfono, El Cielo al Revés cuenta la historia familiar de Johana Tenorio: una mamá que lucha por mantener a salvo a sus hijos mientras reconstruye su vida en el olvidado barrio Sucre del Centro de Cali. Rodado en el corazón geográfico de la ciudad reconocida como ‘sucursal del cielo’, este documental es el relato de una porción de su cielo menos visible, oculto casi siempre detrás del miedo.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Grabado durante dos años con un teléfono, El Cielo al Revés cuenta la historia familiar de Johana Tenorio: una mamá que lucha por mantener a salvo a sus hijos mientras reconstruye su vida en el olvidado barrio Sucre del Centro de Cali. Rodado en el corazón geográfico de la ciudad reconocida como ‘sucursal del cielo’, este documental es el relato de una porción de su cielo menos visible, oculto casi siempre detrás del miedo."
+  }
+ },
+ {
+  "work_id": "w_R4JB10HFQ6G2",
+  "campo": "xref.tmdb",
+  "valor": 1796545,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796545"
+  }
+ },
+ {
+  "work_id": "w_R4JB10HFQ6G2",
+  "campo": "xref.letterboxd",
+  "valor": "el-cielo-al-reves",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "el-cielo-al-reves"
+  }
+ },
+ {
+  "work_id": "w_R4JB10HFQ6G2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/el-cielo-al-reves.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/el-cielo-al-reves.jpg"
+  }
+ }
+]

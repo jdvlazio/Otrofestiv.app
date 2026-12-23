@@ -1,0 +1,80 @@
+[
+ {
+  "work_id": "w_R4J8Q0ZKDSH3",
+  "campo": "directores",
+  "valor": [
+   "Victoria Valentina López Paz"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Victoria Valentina López Paz"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0ZKDSH3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0ZKDSH3",
+  "campo": "sinopsis.es",
+  "valor": "CHARLOTTE lleva años grabando videos para CRISTIAN, su mejor amigo de infancia. Comparte con él sus miedos, pérdidas, amores, crisis y sueños, mientras él permanece detenido en el tiempo con apenas nueve años. Un coming of age de ciencia ficción sobre crecer, recordar y aprender a vivir con aquello que nunca pudimos dejar atrás.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "CHARLOTTE lleva años grabando videos para CRISTIAN, su mejor amigo de infancia. Comparte con él sus miedos, pérdidas, amores, crisis y sueños, mientras él permanece detenido en el tiempo con apenas nueve años. Un coming of age de ciencia ficción sobre crecer, recordar y aprender a vivir con aquello que nunca pudimos dejar atrás."
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0ZKDSH3",
+  "campo": "xref.tmdb",
+  "valor": 1796544,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796544"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0ZKDSH3",
+  "campo": "xref.letterboxd",
+  "valor": "recuerdos-2025",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "recuerdos-2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0ZKDSH3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/recuerdos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/recuerdos.jpg"
+  }
+ }
+]

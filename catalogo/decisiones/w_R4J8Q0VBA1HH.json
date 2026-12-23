@@ -1,0 +1,80 @@
+[
+ {
+  "work_id": "w_R4J8Q0VBA1HH",
+  "campo": "directores",
+  "valor": [
+   "Euler Solarte"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Euler Solarte"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0VBA1HH",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0VBA1HH",
+  "campo": "sinopsis.es",
+  "valor": "José Mesías Ortega ha convertido la música en una voz de fortaleza y esperanza. Este documental recorre su historia, los desafíos que ha enfrentado debido a su discapacidad visual y el legado humano que ha construido a través de sus canciones. Un relato de resiliencia, dignidad y amor por la vida que invita a reflexionar sobre la verdadera capacidad de superar las adversidades.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "José Mesías Ortega ha convertido la música en una voz de fortaleza y esperanza. Este documental recorre su historia, los desafíos que ha enfrentado debido a su discapacidad visual y el legado humano que ha construido a través de sus canciones. Un relato de resiliencia, dignidad y amor por la vida que invita a reflexionar sobre la verdadera capacidad de superar las adversidades."
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0VBA1HH",
+  "campo": "xref.tmdb",
+  "valor": 1796546,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796546"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0VBA1HH",
+  "campo": "xref.letterboxd",
+  "valor": "cantar-de-noche-larga",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "cantar-de-noche-larga"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q0VBA1HH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/cantar-de-noche-larga.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/cantar-de-noche-larga.jpg"
+  }
+ }
+]

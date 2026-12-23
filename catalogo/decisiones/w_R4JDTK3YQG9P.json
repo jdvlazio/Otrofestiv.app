@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4JDTK3YQG9P",
+  "campo": "directores",
+  "valor": [
+   "Dana Sofía Florez Muñoz"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Dana Sofía Florez Muñoz"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK3YQG9P",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK3YQG9P",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK3YQG9P",
+  "campo": "sinopsis.es",
+  "valor": "Tras mudarse a la capital, Laila intenta buscar una mejor vida y prosperar. Atrapada en el desarraigo y la obsesión por no olvidar sus raíces, su cuerpo se convierte en un lugar donde el pasado insiste. A través del tejido, transforma el dolor en un acto de resistencia y reconciliación con su identidad.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Tras mudarse a la capital, Laila intenta buscar una mejor vida y prosperar. Atrapada en el desarraigo y la obsesión por no olvidar sus raíces, su cuerpo se convierte en un lugar donde el pasado insiste. A través del tejido, transforma el dolor en un acto de resistencia y reconciliación con su identidad."
+  }
+ },
+ {
+  "work_id": "w_R4JDTK3YQG9P",
+  "campo": "xref.tmdb",
+  "valor": 1796537,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796537"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK3YQG9P",
+  "campo": "xref.letterboxd",
+  "valor": "achikanain",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "achikanain"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK3YQG9P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/achikanain.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/achikanain.jpg"
+  }
+ }
+]

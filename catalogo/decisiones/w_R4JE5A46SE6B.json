@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JE5A46SE6B",
+  "campo": "directores",
+  "valor": [
+   "Amparo Cuaspud"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Amparo Cuaspud"
+  }
+ },
+ {
+  "work_id": "w_R4JE5A46SE6B",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5A46SE6B",
+  "campo": "sinopsis.es",
+  "valor": "Joaquín, indígena de Colimba, impulsa un proyecto turístico que promete desarrollo para su comunidad. Al intervenir el páramo sagrado, su cuerpo y su espíritu comienzan a quebrarse. Guiado por el saber ancestral, emprende un camino de retorno para comprender que la montaña no es un recurso: es madre, memoria y vida que se protege.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Joaquín, indígena de Colimba, impulsa un proyecto turístico que promete desarrollo para su comunidad. Al intervenir el páramo sagrado, su cuerpo y su espíritu comienzan a quebrarse. Guiado por el saber ancestral, emprende un camino de retorno para comprender que la montaña no es un recurso: es madre, memoria y vida que se protege."
+  }
+ },
+ {
+  "work_id": "w_R4JE5A46SE6B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/coyima-lugar-sagrado.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/coyima-lugar-sagrado.jpg"
+  }
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4JDTK25JNC1",
+  "campo": "directores",
+  "valor": [
+   "Karol Tamayo Bayona"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Karol Tamayo Bayona"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK25JNC1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK25JNC1",
+  "campo": "sinopsis.es",
+  "valor": "Carlitos es un campesino Catatumbero de 68 años. Se levanta día a día para trabajar la tierra, producir los alimentos y defender su territorio. Tejiendo solidaridades y caminando la región que sufrió la violencia paramilitar, hoy construye una apuesta para la vida digna en el campo.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Carlitos es un campesino Catatumbero de 68 años. Se levanta día a día para trabajar la tierra, producir los alimentos y defender su territorio. Tejiendo solidaridades y caminando la región que sufrió la violencia paramilitar, hoy construye una apuesta para la vida digna en el campo."
+  }
+ },
+ {
+  "work_id": "w_R4JDTK25JNC1",
+  "campo": "xref.tmdb",
+  "valor": 1193058,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1193058"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK25JNC1",
+  "campo": "xref.letterboxd",
+  "valor": "carlitos-1",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "carlitos-1"
+  }
+ },
+ {
+  "work_id": "w_R4JDTK25JNC1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/carlitos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/carlitos.jpg"
+  }
+ }
+]

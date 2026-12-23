@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JE5AYXTZ4M",
+  "campo": "directores",
+  "valor": [
+   "Carlos Iván Ceballos Mueses"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Carlos Iván Ceballos Mueses"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AYXTZ4M",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AYXTZ4M",
+  "campo": "sinopsis.es",
+  "valor": "Esta canción tradicional del Resguardo Indígena de Pastas Aldana rinde homenaje a doña Teresa, artesana y tejedora en guanga, narrando a través de su letra el proceso ancestral del tejido, desde la preparación de los hilos hasta la creación de las prendas. La obra rescata la memoria, los saberes y el legado cultural de las mujeres tejedoras, exaltando el tejido en guanga como una expresión de identidad, historia y resistencia del pueblo de los Pastos.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Esta canción tradicional del Resguardo Indígena de Pastas Aldana rinde homenaje a doña Teresa, artesana y tejedora en guanga, narrando a través de su letra el proceso ancestral del tejido, desde la preparación de los hilos hasta la creación de las prendas. La obra rescata la memoria, los saberes y el legado cultural de las mujeres tejedoras, exaltando el tejido en guanga como una expresión de identidad, historia y resistencia del pueblo de los Pastos."
+  }
+ },
+ {
+  "work_id": "w_R4JE5AYXTZ4M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/la-ruana-de-mi-compadre.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/la-ruana-de-mi-compadre.jpg"
+  }
+ }
+]

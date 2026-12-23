@@ -12,5 +12,112 @@
   "vistas": [
    "563d37786a47"
   ]
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "directores",
+  "valor": [
+   "Samuel Vela Pérez"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Samuel Vela Pérez"
+  }
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "ET"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "España, Etiopía"
+  }
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "sinopsis.en",
+  "valor": "In the Tigray region of Ethiopia, the documentary The Strength of Silence follows the life of Letebirhan, a 17-year-old girl whose life was fractured by war. Kidnapped, a victim of sexual violence, and left to raise a child born from trauma, she faces rejection from her community and family. Her survival relies not only on the bread she bakes to sustain herself but also on an ancestral ritual: the coffee ceremony, where women like her transform silence into a powerful act of resistance and sisterhood.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "In the Tigray region of Ethiopia, the documentary The Strength of Silence follows the life of Letebirhan, a 17-year-old girl whose life was fractured by war. Kidnapped, a victim of sexual violence, and left to raise a child born from trauma, she faces rejection from her community and family. Her survival relies not only on the bread she bakes to sustain herself but also on an ancestral ritual: the coffee ceremony, where women like her transform silence into a powerful act of resistance and sisterhood."
+  }
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "xref.tmdb",
+  "valor": 1556885,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1556885"
+  }
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "xref.letterboxd",
+  "valor": "la-fuerza-del-silencio",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "la-fuerza-del-silencio"
+  }
+ },
+ {
+  "work_id": "w_R4J92T4Y5M17",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/la-fuerza-del-silencio.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/la-fuerza-del-silencio.jpg"
+  }
  }
 ]

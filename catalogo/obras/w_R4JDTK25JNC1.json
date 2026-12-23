@@ -6,14 +6,15 @@
   "CO"
  ],
  "directores": [
-  "Karol Tamayo"
+  "Karol Tamayo Bayona"
  ],
  "sinopsis": {
   "es": "Carlitos es un campesino Catatumbero de 68 años. Se levanta día a día para trabajar la tierra, producir los alimentos y defender su territorio. Tejiendo solidaridades y caminando la región que sufrió la violencia paramilitar, hoy construye una apuesta para la vida digna en el campo."
  },
  "afiche": {
   "archivo": "/assets/ficpa-2026/carlitos.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1193058,

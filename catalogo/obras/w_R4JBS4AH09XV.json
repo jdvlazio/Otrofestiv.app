@@ -3,13 +3,10 @@
  "titulo_original": "Donde el Sol Brilla con Fuerza",
  "anio": 2026,
  "paises": [
-  "CN",
-  "MY",
-  "CA",
-  "CH"
+  "CN"
  ],
  "directores": [
-  "Lam Can-zhao"
+  "Can-zhao Lam"
  ],
  "aliases": [
   {
@@ -27,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficpa-2026/donde-el-sol-brilla-con-fuerza.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1668458,

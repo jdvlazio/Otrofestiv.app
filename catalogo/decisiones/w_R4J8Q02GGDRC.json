@@ -1,0 +1,80 @@
+[
+ {
+  "work_id": "w_R4J8Q02GGDRC",
+  "campo": "directores",
+  "valor": [
+   "Cristhian Izquierdo"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Cristhian Izquierdo"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q02GGDRC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q02GGDRC",
+  "campo": "sinopsis.es",
+  "valor": "Basado en la estética del cine en los años 50s y 60s con inspiración en Alfred Hitchcock, este cortometraje cuenta la historia de una mujer que sufre de misofobia, cuando su realidad se desmorona y descubre que la verdadera contaminación no está en su casa, sino en su mente.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Basado en la estética del cine en los años 50s y 60s con inspiración en Alfred Hitchcock, este cortometraje cuenta la historia de una mujer que sufre de misofobia, cuando su realidad se desmorona y descubre que la verdadera contaminación no está en su casa, sino en su mente."
+  }
+ },
+ {
+  "work_id": "w_R4J8Q02GGDRC",
+  "campo": "xref.tmdb",
+  "valor": 1796529,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796529"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q02GGDRC",
+  "campo": "xref.letterboxd",
+  "valor": "contaminado",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "contaminado"
+  }
+ },
+ {
+  "work_id": "w_R4J8Q02GGDRC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/contaminado.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/contaminado.jpg"
+  }
+ }
+]

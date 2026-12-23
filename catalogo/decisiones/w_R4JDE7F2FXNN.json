@@ -1,0 +1,60 @@
+[
+ {
+  "work_id": "w_R4JDE7F2FXNN",
+  "campo": "directores",
+  "valor": [
+   "Claudio Lara"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Claudio Lara"
+  }
+ },
+ {
+  "work_id": "w_R4JDE7F2FXNN",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "CL",
+   "MX",
+   "PS"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "España, Chile, México, Palestina"
+  }
+ },
+ {
+  "work_id": "w_R4JDE7F2FXNN",
+  "campo": "sinopsis.es",
+  "valor": "Tierra Palestina. Cambio Global es un documental que retrata, con rigor y sensibilidad, la realidad del pueblo palestino bajo la ocupación israelí. A través de historia, archivo y testimonios directos, expone la violencia, el bloqueo y la censura, al tiempo que celebra la identidad, la cultura y la resistencia cotidiana. El relato culmina en la Flotilla Global Sumud (2025), símbolo de un despertar de la conciencia internacional y un llamado urgente a la responsabilidad colectiva.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Tierra Palestina. Cambio Global es un documental que retrata, con rigor y sensibilidad, la realidad del pueblo palestino bajo la ocupación israelí. A través de historia, archivo y testimonios directos, expone la violencia, el bloqueo y la censura, al tiempo que celebra la identidad, la cultura y la resistencia cotidiana. El relato culmina en la Flotilla Global Sumud (2025), símbolo de un despertar de la conciencia internacional y un llamado urgente a la responsabilidad colectiva."
+  }
+ },
+ {
+  "work_id": "w_R4JDE7F2FXNN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/tierra-palestina.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/tierra-palestina.jpg"
+  }
+ }
+]
