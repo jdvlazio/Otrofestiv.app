@@ -88,7 +88,8 @@ export function recapAnual(lista){
     eventos:suma('eventos'),
     horas:(bases&&suma('conDur')/bases>=0.8)?Math.round(suma('minutos')/60):null,
     paises:paises.size||null,
-    festivales:fests.map(f=>({id:f.id, nombre:f.nombre, n:f.rec.peliculas, eventos:f.rec.eventos, dias:f.rec.dias, sedes:f.rec.sedes, ciudades:f.rec.ciudades})),
+    // de más a menos obras: el primero es el afiche grande
+    festivales:fests.map(f=>({id:f.id, nombre:f.nombre, n:f.rec.peliculas, dias:f.rec.dias, sedes:f.rec.sedes})).sort((a,b)=>b.n-a.n),
     dia:_diaMasLargo(fests),
     mejores:mejores.slice(0,3),
     obras,

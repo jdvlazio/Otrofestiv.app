@@ -4,6 +4,7 @@
 import { _fuentes, _fondo, _tracked, _rr, _lineas, _afiche, _cargarConRespaldo, _pieMarca } from './story.js';
 import { parseProgramTitle } from '../view/components.js';
 import { starsText } from '../view/helpers.js';
+import { cajasDe } from '../view/recap-anual.js';
 import { t } from '../i18n/i18n.js';
 
 const W=1080, H=1920, M=92, Y_MOS=760, ALTO=345;
@@ -20,22 +21,31 @@ export function franjaDe(n){
   return {cols, filas:Math.ceil(n/cols), cw:W/cols, ch:W/cols*1.5};
 }
 
-export async function dibujarRecap({verbo, cifra, partes, obras, mejores}){
-  await _fuentes();
+function _lienzo(){
   const c=document.createElement('canvas'); c.width=W; c.height=H;
   const x=c.getContext('2d');
   _fondo(x,W,H);
   x.textBaseline='alphabetic'; x.textAlign='left';
+  return {c,x};
+}
+// «24 obras · 46 h en sala · 23 países»: la cifra en claro, la unidad en gris.
+function _partes(x,partes,y,tam){
+  let cx=M;
+  partes.forEach((p,i)=>{
+    x.font=`700 ${tam}px ${F}`; x.fillStyle=HUESO; x.fillText(String(p.n),cx,y); cx+=x.measureText(String(p.n)).width;
+    const u=' '+p.unidad+(i<partes.length-1?' · ':'');
+    x.font=`500 ${tam}px ${F}`; x.fillStyle=GRIS; x.fillText(u,cx,y); cx+=x.measureText(u).width;
+  });
+}
+
+export async function dibujarRecap({verbo, cifra, partes, obras, mejores}){
+  await _fuentes();
+  const {c,x}=_lienzo();
   _tracked(x,t('ra_mi').toUpperCase(),M,294,`700 26px ${F}`,GRIS,0.2*26);
   x.font=`800 128px ${F}`; x.fillStyle=HUESO; x.fillText(verbo,M,456);
   let tam=128; while(x.measureText(cifra).width>W-M*2&&tam>80){ tam-=4; x.font=`800 ${tam}px ${F}`; }
   x.fillStyle=AMBAR; x.fillText(cifra,M,592);
-  let cx=M;
-  partes.forEach((p,i)=>{
-    x.font=`700 42px ${F}`; x.fillStyle=HUESO; x.fillText(String(p.n),cx,682); cx+=x.measureText(String(p.n)).width;
-    const u=' '+p.unidad+(i<partes.length-1?' · ':'');
-    x.font=`500 42px ${F}`; x.fillStyle=GRIS; x.fillText(u,cx,682); cx+=x.measureText(u).width;
-  });
+  _partes(x,partes,682,42);
   let y=Y_MOS;
   if(obras.length){
     const ims=await _cargarConRespaldo(obras), g=franjaDe(obras.length);
@@ -65,5 +75,40 @@ export async function dibujarRecap({verbo, cifra, partes, obras, mejores}){
     y=top+114;
   }
   _pieMarca(x,y+116);
+  return c;
+}
+
+// dibujarFestivales — los afiches de los festivales, separados y redondeados. Con uno
+// solo va su nombre. El bloque se centra: menos afiches, más aire arriba y abajo.
+export async function dibujarFestivales({uno, cifra, partes, arts}){
+  await _fuentes();
+  const {c,x}=_lienzo();
+  let tam=uno?112:128, renglones=[cifra];
+  const fuente=()=>{ x.font=`800 ${tam}px ${F}`; };
+  if(uno){
+    renglones=[uno+'.']; fuente();
+    while(x.measureText(renglones[0]).width>W-M*2&&tam>80){ tam-=4; fuente(); }
+    // un nombre que ni así entra va en dos renglones, sin cortar tras una preposición
+    if(x.measureText(renglones[0]).width>W-M*2){
+      const ps=uno.replace(/ (de|del|la|el|en|para|y) /g,' $1\u00a0').split(' ');
+      let k=ps.length-1; while(k>1&&x.measureText(ps.slice(0,k).join(' ')).width>W-M*2) k--;
+      renglones=[ps.slice(0,k).join(' '),ps.slice(k).join(' ')+'.'];
+      while(renglones.some(l=>x.measureText(l).width>W-M*2)&&tam>48){ tam-=4; fuente(); }
+    }
+  }
+  const ims=await _cargarConRespaldo(arts), extra=(renglones.length-1)*tam*1.06;
+  const g=cajasDe(arts.length,W-M*2,650,24,true), d=Math.max(0,540-g.alto-extra)/2, top=650+d+extra;
+  _tracked(x,t('ra_mi').toUpperCase(),M,277+d,`700 28px ${F}`,GRIS,0.16*28);
+  x.font=`800 ${uno?112:128}px ${F}`; x.fillStyle=HUESO; x.fillText(t(uno?'ra_mi_festival_fue':'story_fui_a'),M,429+d);
+  fuente(); x.fillStyle=AMBAR; renglones.forEach((l,i)=>x.fillText(l,M,(uno?550:565)+d+i*tam*1.06));
+  g.cajas.forEach((b,i)=>{
+    const px=M+b.x, py=top+b.y, h=b.w*1.5, rad=Math.min(.13*b.w,39);
+    x.save(); _rr(x,px,py,b.w,h,rad); x.clip(); _afiche(x,arts[i],ims[i],px,py,b.w,h);
+    // línea interior: un afiche negro no se pierde en el fondo
+    _rr(x,px,py,b.w,h,rad); x.strokeStyle='rgba(255,255,255,.12)'; x.lineWidth=6; x.stroke(); x.restore();
+  });
+  const y=top+g.alto;
+  _partes(x,partes,y+67,36);
+  _pieMarca(x,y+198);
   return c;
 }

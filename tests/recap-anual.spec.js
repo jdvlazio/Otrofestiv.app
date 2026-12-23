@@ -64,7 +64,8 @@ test('RA2 — dos festivales: recorrido entero, cifras correctas y nada guardado
   await expect(page.locator('.ra-mosaico .ra-af')).toHaveCount(7);
   await sigue(page); await en(page, 'festivales');
   await expect(page.locator('.ra-h1')).toContainText('2 festivales.');
-  await expect(page.locator('.ra-fila small')).toHaveText(['4 obras', '3 obras']);
+  await expect(page.locator('.ra-fests img')).toHaveCount(2);
+  await expect(page.locator('.ra-sub')).toHaveText(/^7 obras/);
   await sigue(page);
   if (await page.locator('#recap-anual[data-p="dia"]').count()) await sigue(page);
   await en(page, 'mejores');
@@ -122,16 +123,42 @@ test('RA5 — un programa que no baja: se avisa y se cierra, sin cifras a medias
   await expect(page.locator('#recap-anual')).toHaveCount(0);
 });
 
-test('RA6 — tocar un festival abre su recuerdo en Mi Plan, con la misma cifra', async ({ page }) => {
-  const { datos } = dosFestivales();
-  await abrir(page, datos);
-  await en(page, 'obras'); await sigue(page); await en(page, 'festivales');
-  await page.locator('.ra-fila', { hasText: 'Jardín' }).click();
-  await expect(page.locator('.recap-recorrido')).toBeVisible({ timeout: 15000 });
-  await expect(page.locator('#recap-anual')).toHaveCount(0);
-  expect(await page.evaluate(() => _activeFestId)).toBe('jardin2026');
-  await expect(page.locator('body')).toContainText('3 obras');
-});
+// De 1 a 12 festivales, en un teléfono común y en uno bajo: nada se pisa ni se sale.
+const MUCHOS = ['tiff2026', 'jardin2026', 'miradas2026', 'cinemancia2026', 'villadeleyvaiff2026', 'ficdeh2026', 'ficma2026', 'biff2026', 'midbo2026', 'filcmar2026', 'finca2026', 'qaff2026'];
+for (const n of [1, 2, 3, 4, 5, 6, 7, 9, 12]) {
+  test(`RA6 — ${n} festival(es): los afiches entran entre el título y «Compartir», y su imagen sale`, async ({ page }) => {
+    const datos = {};
+    MUCHOS.slice(0, n).forEach((id, i) => {
+      const o = obras(id, i ? 1 : 3);
+      Object.assign(datos, { [`${id}_watched`]: o.map((f) => f.title), [`${id}_wmeta`]: meta(o) });
+    });
+    if (n % 2) await page.setViewportSize({ width: 390, height: 844 }); else await page.setViewportSize({ width: 360, height: 640 });
+    await page.addInitScript(() => {
+      navigator.canShare = () => true;
+      navigator.share = (d) => { /** @type {any} */(window).__compartido = d.files[0].name + '|' + d.files[0].size; return Promise.resolve(); };
+    });
+    await abrir(page, datos);
+    await en(page, 'obras'); await sigue(page); await en(page, n === 1 ? 'festival' : 'festivales');
+    await expect(page.locator('.ra-h1')).toContainText(n === 1 ? 'Tu festival fue' : `${n} festivales.`);
+    await expect(page.locator('.ra-cta')).toBeEnabled();
+    await page.locator('.ra-cta').click();
+    await expect.poll(() => page.evaluate(() => /** @type {any} */(window).__compartido)).toMatch(/^otrofestiv-mis-festivales\.png\|\d{5,}/);
+    const m = await page.evaluate(() => {
+      const c = (q) => document.querySelector('#recap-anual ' + q).getBoundingClientRect(), p = document.querySelector('#recap-anual .ra-p');
+      const af = [...document.querySelectorAll('.ra-fests .ra-af')].map((e) => ({ x: e.offsetLeft, y: e.offsetTop, w: e.offsetWidth, h: e.offsetHeight }));
+      const caja = document.querySelector('.ra-fests');
+      return { af, ancho: caja.clientWidth, alto: caja.clientHeight, sub: c('.ra-sub').top - caja.getBoundingClientRect().bottom, desborda: p.scrollHeight - p.clientHeight,
+        entre: c('.ra-cta').top - c('.ra-sub').bottom, fin: innerHeight - c('.ra-cta').bottom };
+    });
+    expect(m.af.length).toBe(n);
+    m.af.forEach((a, i) => {
+      expect(a.w, 'se alcanza a ver').toBeGreaterThan(35);
+      expect(a.x + a.w).toBeLessThanOrEqual(m.ancho + 1); expect(a.y + a.h).toBeLessThanOrEqual(m.alto + 1);
+      m.af.slice(i + 1).forEach((b) => expect(a.x + a.w + 6 <= b.x || a.y + a.h + 6 <= b.y || b.x + b.w + 6 <= a.x || b.y + b.h + 6 <= a.y, 'separados').toBe(true));
+    });
+    expect(m.sub).toBeGreaterThan(4); expect(m.entre).toBeGreaterThan(10); expect(m.fin).toBeGreaterThan(0); expect(m.desborda).toBeLessThanOrEqual(1);
+  });
+}
 
 test('RA7 — con «menos movimiento» nada avanza solo', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });

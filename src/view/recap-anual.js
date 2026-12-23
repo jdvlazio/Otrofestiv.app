@@ -20,7 +20,7 @@ const _titulo=s=>escXML(parseProgramTitle(s).displayTitle);
 // datosDe(r) → «46 h en sala · 23 países»; lo que no se sabe no sale.
 export function datosDe(r){
   const p=[];
-  if(r.horas) p.push({n:r.horas,unidad:t('recap_u_horas')});
+  if(r.horas) p.push({n:`${r.horas} h`,unidad:t('ra_u_horas')});
   if(r.paises) p.push(u(r.paises,'recap_u_pais','recap_u_paises'));
   return p;
 }
@@ -45,17 +45,42 @@ export function obras(r,afs){
 }
 export const actividades=r=>_h1(t('recap_fuiste_a'),_cifra(uActividades(r.eventos)));
 
-export function festivales(r){
-  return _h1(t('recap_fuiste_a'),_cifra(uFestivales(r.festivales.length)))+`<div class="ra-lista">${r.festivales.map(f=>{
-    const p=f.n?uObras(f.n):uActividades(f.eventos);
-    return `<button class="ra-fila" data-ra="recuerdo" data-id="${f.id}"><span><b>${escXML(f.nombre)}</b><small>${p.n} ${p.unidad}</small></span>${ICONS.chevronR}</button>`;
-  }).join('')}</div>`;
+// cajasDe(n, ancho, alto, gap, imagen) → {cajas:[{x,y,w}], alto}: dónde va el afiche
+// 2:3 de cada festival. El primero es el de más obras. Si no entra en el alto, la
+// composición entera se achica; la separación no.
+export function cajasDe(n,ancho,alto,gap,imagen){
+  const reja=(c,A)=>{ const w=(A-gap*(c-1))/c; return Array.from({length:n},(_,i)=>({x:(w+gap)*(i%c),y:(w*1.5+gap)*Math.floor(i/c),w})); };
+  const filas=(cs,A)=>{ let y=0; return cs.flatMap(c=>{ const w=(A-gap*(c-1))/c, f=Array.from({length:c},(_,i)=>({x:(w+gap)*i,y,w})); y+=w*1.5+gap; return f; }); };
+  // uno grande y, a su derecha, k filas de c que suman la misma altura
+  const grande=(k,c,A)=>{ const s=(A-gap*c-gap*(k-1)/1.5)/(k+c), W=k*s+gap*(k-1)/1.5;
+    return [{x:0,y:0,w:W},...Array.from({length:k*c},(_,i)=>({x:W+gap+(s+gap)*(i%c),y:(s*1.5+gap)*Math.floor(i/c),w:s}))]; };
+  const arma=A=>{
+    if(n===5) return grande(2,2,A);
+    if(imagen){
+      if(n<3) return Array.from({length:n},(_,i)=>({x:(A*.4+gap)*i,y:0,w:A*.4}));
+      return reja(n<5?n:n===6?3:n<9?4:n<11?5:n<19?6:8,A);
+    }
+    if(n===1) return [{x:0,y:0,w:A*.714}];
+    if(n===3) return grande(2,1,A);
+    if(n===4) return grande(3,1,A);
+    if(n===7) return filas([3,4],A);
+    return reja(n===2?2:n===6||n===9?3:n<13?4:n<21?5:6,A);
+  };
+  const altoDe=cs=>Math.max(...cs.map(b=>b.y+b.w*1.5));
+  let A=ancho, cajas=arma(A);
+  while(altoDe(cajas)>alto&&A>ancho*.3){ A-=ancho/200; cajas=arma(A); }
+  return {cajas, alto:altoDe(cajas)};
 }
-export function festival(r,afs){
-  const f=r.festivales[0], p=[];
+const _festivales=(titulo,partes,arts)=>titulo+`<div class="ra-fests">${arts.map((a,i)=>
+  `<span class="ra-af" style="--i:${i}"><img src="${escXML(a.src)}" alt="${escXML(a.nombre)}" data-err="recap" draggable="false"${a.pos?` style="--kap:${escXML(a.pos)}"`:''}></span>`).join('')}</div>`
+  +_sub(_partes(partes))+`<div class="ra-pie"><button class="ra-cta" data-ra="compartir" disabled>${t('plan_compartir')}</button></div>`;
+export const totalDe=r=>[uObras(r.n),...datosDe(r)];
+export const festivales=(r,arts)=>_festivales(_h1(t('recap_fuiste_a'),_cifra(uFestivales(r.festivales.length))),totalDe(r),arts);
+export function festival(r,arts){
+  const f=r.festivales[0], p=[uObras(f.n)];
   if(f.dias) p.push(u(f.dias,'recap_u_dia','recap_u_dias'));
-  if(f.ciudades>1) p.push(u(f.ciudades,'recap_u_ciudad','recap_u_ciudades')); else if(f.sedes) p.push(u(f.sedes,'recap_u_sede','recap_u_sedes'));
-  return _h1(t('ra_tu_festival_fue'),_nombre(f.nombre)+'.',_largo(f.nombre))+_sub(_partes(p))+_sueltos(afs);
+  if(f.sedes) p.push(u(f.sedes,'recap_u_sede','recap_u_sedes'));
+  return _festivales(_h1(t('ra_tu_festival_fue'),_nombre(f.nombre)+'.',_largo(f.nombre)),p,arts);
 }
 export const dia=(r,fecha,afs)=>_h1(t('ra_dia_1'),t('ra_dia_2'))+_sub(`<b>${fecha}</b> · ${escXML(r.dia.nombre)}`)+_sueltos(afs);
 

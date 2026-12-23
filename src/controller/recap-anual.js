@@ -12,20 +12,18 @@ import { pantallasDe } from '../domain/recap-anual.js';
 import { seCalifica } from '../domain/film.js';
 import * as V from '../view/recap-anual.js';
 import * as D from './recap-anual-datos.js';
-import { dibujarRecap } from './recap-anual-imagen.js';
+import { dibujarRecap, dibujarFestivales } from './recap-anual-imagen.js';
 import { _entregar } from './story.js';
 import { _tactoEstrellas } from './estrellas.js';
-import { selectSplashFest } from './festival.js';
-import { dismissSplash } from './loader.js';
-import { abrirAviso } from './handlers.js';
 import { report } from '../telemetry.js';
 
 // Lo que dura cada pantalla (ms). Las que piden algo no avanzan solas.
-const DURA={portada:3200, obras:5200, actividades:3600, festivales:5200, festival:4200, dia:4800, mejores:6000};
-let raiz=null, r=null, pantallas=[], ix=0, imagen=null, notas=null, obrasNota=[], items=[], festB=null, suscripcion=null, turno=0;
+const DURA={portada:3200, obras:5200, actividades:3600, festivales:6000, festival:6000, dia:4800, mejores:6000};
+let raiz=null, r=null, pantallas=[], ix=0, imagen=null, imagenFests=null, notas=null, obrasNota=[], items=[], festB=null, suscripcion=null, turno=0;
 
 const _quieto=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const _afs=obs=>obs.map(o=>D.aficheDe(o.fest||(r.dia&&r.dia.id),o));
+const _arts=()=>r.festivales.map(f=>{ const c=FESTIVAL_CONFIG[f.id]; return {src:c.keyArt, pos:c.keyArtPos, nombre:f.nombre}; });
 const _q=s=>raiz.querySelector(s);
 
 export async function abrirRecapAnual(){
@@ -53,14 +51,17 @@ async function _empezar(){
   if(!pantallas.length){ _elegir(); return; }
   _ir(1);
 }
-function _rearmar(){ pantallas=pantallasDe(r); imagen=pantallas.length?_prepararImagen():null; }
+function _rearmar(){ pantallas=pantallasDe(r); imagen=pantallas.length?_prepararImagen():null;
+  imagenFests=pantallas.some(_esFests)?_aBlob(dibujarFestivales({uno:r.festivales.length===1?r.festivales[0].nombre:'', cifra:_cifraFests(), partes:V.totalDe(r), arts:_arts()})):null; }
+const _esFests=p=>p==='festivales'||p==='festival';
+const _cifraFests=()=>{ const p=V.uFestivales(r.festivales.length); return `${p.n} ${p.unidad}.`; };
 
 function _cerrar(){
   if(!raiz) return;
   turno++;
   if(suscripcion){ suscripcion.unsubscribe(); suscripcion=null; }
   D.subirCambios().finally(()=>{ if(!raiz) D.olvidar(); });
-  raiz.remove(); raiz=null; imagen=null; festB=null;
+  raiz.remove(); raiz=null; imagen=imagenFests=null; festB=null;
   document.body.classList.remove('ra-abierto');
   document.getElementById('splash-recap')?.focus();
 }
@@ -78,13 +79,14 @@ function _ir(n){
 }
 function _pintar(espera){
   const p=pantallas[ix];
-  const html={portada:V.portada, obras:()=>V.obras(r,_afs(r.obras)), actividades:()=>V.actividades(r), festivales:()=>V.festivales(r),
-    festival:()=>V.festival(r,_afs(r.obras).slice(0,12)), dia:()=>V.dia(r,_fecha(r.dia.fecha),_afs(r.dia.obras.map(o=>({...o,fest:r.dia.id}))).slice(0,12)),
+  const html={portada:V.portada, obras:()=>V.obras(r,_afs(r.obras)), actividades:()=>V.actividades(r), festivales:()=>V.festivales(r,_arts()),
+    festival:()=>V.festival(r,_arts()), dia:()=>V.dia(r,_fecha(r.dia.fecha),_afs(r.dia.obras.map(o=>({...o,fest:r.dia.id}))).slice(0,12)),
     mejores:()=>V.mejores(r,_afs(r.mejores)), calificar:()=>V.calificar(obrasNota,_afs(obrasNota),notas,state), compartir:V.compartir}[p]();
   _poner(p,html);
   const solo=!!DURA[p]&&!_quieto()&&!espera&&ix<pantallas.length-1;
   _q('.ra-barras').innerHTML=(espera?[p]:pantallas).map((_,i)=>`<i class="${i<ix?'hecha':i===ix?(solo?'corre':espera?'':'hecha'):''}"${i===ix?` style="--dura:${DURA[p]||0}ms"`:''}></i>`).join('');
   if(p==='obras') _mosaico();
+  if(_esFests(p)){ _acomodar(); _alistar(imagenFests); }
   if(p==='calificar') raiz.querySelectorAll('.ra-estrellas').forEach(z=>_tactoEstrellas(z.querySelector('input'),z.querySelector('.ra-estrellas-fila')));
   if(p==='compartir') _mostrarImagen();
 }
@@ -115,6 +117,13 @@ function _mosaico(){
   };
   cuenta();
 }
+// Los afiches de los festivales ocupan el alto que dejan el título, la línea y el botón.
+function _acomodar(){
+  const c=_q('.ra-fests'), sub=_q('.ra-sub'), pie=_q('.ra-pie');
+  const {cajas,alto}=V.cajasDe(c.children.length,c.clientWidth,pie.offsetTop-sub.offsetTop-sub.offsetHeight,8);
+  c.style.height=alto+'px';
+  cajas.forEach((b,i)=>Object.assign(c.children[i].style,{left:b.x+'px',top:b.y+'px',width:b.w+'px'}));
+}
 function _fecha(iso){
   const d=new Date(iso+'T12:00:00Z'), f=o=>new Intl.DateTimeFormat(_lang==='en'?'en-US':_lang,{timeZone:'UTC',...o}).format(d);
   const s=_lang==='en'?f({weekday:'long',month:'long',day:'numeric'}):`${f({weekday:'long'})} ${f({day:'numeric',month:'long'})}`;
@@ -126,17 +135,25 @@ function _prepararImagen(){
   const {n}=r, p=n?V.uObras(n):V.uActividades(r.eventos);
   const datos={verbo:t(n?'story_vi':'story_fui_a'), cifra:`${p.n} ${p.unidad}.`, partes:[V.uFestivales(r.festivales.length),...V.datosDe(r)],
     obras:_afs(r.obras), mejores:r.mejores.map(o=>({title:o.title,rating:o.rating,afiche:D.aficheDe(o.fest,o)}))};
-  return dibujarRecap(datos).then(async c=>({c, blob:await new Promise(s=>c.toBlob(s,'image/png'))}))
+  return _aBlob(dibujarRecap(datos));
+}
+function _aBlob(dibujo){
+  return dibujo.then(async c=>({c, blob:await new Promise(s=>c.toBlob(s,'image/png'))}))
     .catch(e=>{ report(e,'recapAnual:imagen'); return null; });
 }
+// _alistar — el botón «Compartir» de esta pantalla espera su imagen.
+async function _alistar(esta){
+  const b=_q('[data-ra="compartir"]'), im=await esta;
+  if(!raiz||!b.isConnected) return null;
+  if(!im){ showToast(t('toast_compartir_err'),'err'); return null; }
+  b.disabled=false; b._im=im;
+  return im;
+}
 async function _mostrarImagen(){
-  const esta=imagen, im=await esta;
-  if(!raiz||esta!==imagen||pantallas[ix]!=='compartir'||festB) return;
-  const caja=_q('#ra-previa'); if(!caja) return;
-  if(!im){ showToast(t('toast_compartir_err'),'err'); return; }
+  const im=await _alistar(imagen); if(!im) return;
+  const caja=_q('#ra-previa');
   im.c.setAttribute('aria-hidden','true');
   caja.replaceChildren(im.c); caja.classList.add('lista');
-  const b=_q('[data-ra="compartir"]'); b.disabled=false; b._im=im;
 }
 
 // ── Corregir (A y B) ──
@@ -178,26 +195,18 @@ function _cuenta(){
   openAuthSheet();
   document.querySelector('#auth-sheet input')?.focus();
 }
-// Tocar un festival abre su recuerdo: se entra como siempre y se va a Mi Plan.
-function _recuerdo(id){
-  _cerrar();
-  selectSplashFest(null,null,id); dismissSplash();
-  const hasta=Date.now()+20000;
-  const ver=()=>{ if(_activeFestId===id&&FILMS.length&&!document.getElementById('otrofestiv-splash')) abrirAviso({abrir:'miplan'}); else if(Date.now()<hasta) setTimeout(ver,120); };
-  ver();
-}
-
 // ── Toques ──
 const ACCION={
   cerrar:_cerrar, sigue:()=>_ir(ix+1), cuenta:_cuenta, ver:_verMi2026,
-  recuerdo:el=>_recuerdo(el.dataset.id), marcar:el=>_marcar(el.dataset.id),
+  marcar:el=>_marcar(el.dataset.id),
   corregir:()=>r.festivales.length===1?_marcar(r.festivales[0].id):_elegir(),
   alternar:el=>{ const si=D.alternarVista(festB,items[el.dataset.i].title); el.classList.toggle('on',si); el.setAttribute('aria-pressed',si); },
   calificar:()=>{ obrasNota.forEach((o,i)=>{ if(notas[i]) D.calificar(o.fest,o.title,notas[i]); }); D.subirCambios(); const aca=ix; r=D.resumen(); _rearmar(); _ir(aca); },
   compartir:async el=>{
     el.disabled=true; // un segundo toque con el menú abierto lo tomaría por fallo y bajaría la imagen
-    try{ if(await _entregar(el._im.c,'otrofestiv-mi-2026.png',t('ra_mi'),el._im.blob)) showToast(t('toast_compartido'),'info'); }
-    finally{ el.disabled=false; }
+    raiz.classList.add('pausa'); // y el recorrido espera a que vuelva
+    try{ if(await _entregar(el._im.c,_esFests(pantallas[ix])?'otrofestiv-mis-festivales.png':'otrofestiv-mi-2026.png',t('ra_mi'),el._im.blob)) showToast(t('toast_compartido'),'info'); }
+    finally{ el.disabled=false; if(raiz) raiz.classList.remove('pausa'); }
   },
 };
 function _escuchar(){

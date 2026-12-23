@@ -2940,6 +2940,13 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .ra[data-p="obras"] .ra-sueltos{grid-template-columns:repeat(3,1fr)}
 .ra-sueltos .ra-af,.ra-top .ra-af,.ra-notas .ra-af,.ra-grilla .ra-af{border-radius:var(--r-poster)}
 .ra-mosaico .ra-af,.ra-sueltos .ra-af{animation:raCae .45s calc(var(--i) * var(--paso,60ms)) cubic-bezier(.2,.8,.3,1) both}
+.ra-fests{position:relative;flex:none;margin-top:var(--sp-5)}
+.ra-fests .ra-af{position:absolute;border-radius:var(--r-poster);animation:raCae .45s calc(var(--i) * 90ms) cubic-bezier(.2,.8,.3,1) both}
+.ra-fests .ra-af::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)} /* un afiche negro no se pierde en el fondo */
+.ra-fests img{object-position:var(--kap,center)}
+.ra-fests~.ra-sub{margin-top:var(--sp-3);animation-delay:.6s}
+.ra-fests~.ra-pie{animation:raSube .5s .8s ease both}
+.ra-fests~.ra-pie .ra-cta{max-width:none}
 .ra-lista{margin-top:var(--sp-5)}
 .ra-fila{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);width:100%;padding:var(--sp-3) 0;background:none;border:none;border-bottom:1px solid var(--bdr);font-family:var(--font);color:var(--white);text-align:left;cursor:pointer}
 .ra-fila[hidden]{display:none}
