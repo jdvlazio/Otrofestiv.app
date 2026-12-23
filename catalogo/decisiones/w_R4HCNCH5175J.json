@@ -73,5 +73,22 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1510310"
+ },
+ {
+  "work_id": "w_R4HCNCH5175J",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficci-65/tmdb-1510310.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de la ficha de TMDB 1510310: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "ficci-65": "https://my.idfa.nl/image-transforms/9cdef2bf-1a29-4eaa-b52a-e65803b3c76c/2500.jpeg"
+  },
+  "vistas": [
+   "https://my.idfa.nl/image-transforms/9cdef2bf-1a29-4eaa-b52a-e65803b3c76c/2500.jpeg"
+  ]
  }
 ]

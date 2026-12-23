@@ -1,0 +1,19 @@
+[
+ {
+  "work_id": "w_R4KCNWJJ7WVM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/jardin-2026/tmdb-259882.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de la ficha de TMDB 259882: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "jardin-2026": "/assets/jardin-2026/cuando-las-montanas-tiemblan.jpg"
+  },
+  "vistas": [
+   "/assets/jardin-2026/cuando-las-montanas-tiemblan.jpg"
+  ]
+ }
+]
