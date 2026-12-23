@@ -63,5 +63,44 @@
   "antes": {
    "bhff-2026": "Fiction is just an excuse."
   }
+ },
+ {
+  "work_id": "w_ZR5G6V2HFN58",
+  "campo": "xref.tmdb",
+  "valor": 1873396,
+  "motivo": "alta desde bhff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "bhff-2026": "1873396"
+  }
+ },
+ {
+  "work_id": "w_ZR5G6V2HFN58",
+  "campo": "xref.letterboxd",
+  "valor": "work-in-progress-2026-1",
+  "motivo": "alta desde bhff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "bhff-2026": "work-in-progress-2026-1"
+  }
+ },
+ {
+  "work_id": "w_ZR5G6V2HFN58",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/bhff-2026/tmdb-1873396.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde bhff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "bhff-2026": "/assets/bhff-2026/tmdb-1873396.jpg"
+  }
  }
 ]
