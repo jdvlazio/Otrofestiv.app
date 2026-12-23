@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_R4MPB65M1ZYV",
+  "campo": "directores",
+  "valor": [
+   "Juan José Jaramillo"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Juan José Jaramillo"
+  }
+ },
+ {
+  "work_id": "w_R4MPB65M1ZYV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MPB65M1ZYV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MPB65M1ZYV",
+  "campo": "sinopsis.es",
+  "valor": "En medio del Paro Nacional de 2021 en Colombia, Karo y Jonathan, dos jóvenes de barrios obreros, se enamoran mientras registran las protestas desde su celular. Su voz se vuelve un símbolo de resistencia en Suba, pero también una amenaza para el poder. Arrestados y acusados de terrorismo, enfrentan un proceso judicial absurdo que los obliga a esconderse, huir y reencontrarse con la esperanza. Entre el amor, el miedo y la injusticia, la cámara se convierte en su única defensa frente a un sistema dispuesto a silenciar la verdad.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "En medio del Paro Nacional de 2021 en Colombia, Karo y Jonathan, dos jóvenes de barrios obreros, se enamoran mientras registran las protestas desde su celular. Su voz se vuelve un símbolo de resistencia en Suba, pero también una amenaza para el poder. Arrestados y acusados de terrorismo, enfrentan un proceso judicial absurdo que los obliga a esconderse, huir y reencontrarse con la esperanza. Entre el amor, el miedo y la injusticia, la cámara se convierte en su única defensa frente a un sistema dispuesto a silenciar la verdad."
+  }
+ },
+ {
+  "work_id": "w_R4MPB65M1ZYV",
+  "campo": "xref.tmdb",
+  "valor": 1712971,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "1712971"
+  }
+ },
+ {
+  "work_id": "w_R4MPB65M1ZYV",
+  "campo": "xref.letterboxd",
+  "valor": "quien-quemo-el-bus",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "quien-quemo-el-bus"
+  }
+ },
+ {
+  "work_id": "w_R4MPB65M1ZYV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/quien-quemo-el-bus.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/quien-quemo-el-bus.jpg"
+  }
+ }
+]

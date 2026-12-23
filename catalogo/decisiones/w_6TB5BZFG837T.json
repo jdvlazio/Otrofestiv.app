@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_6TB5BZFG837T",
+  "campo": "directores",
+  "valor": [
+   "Stephanie Tripp"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Stephanie Tripp"
+  }
+ },
+ {
+  "work_id": "w_6TB5BZFG837T",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_6TB5BZFG837T",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_6TB5BZFG837T",
+  "campo": "sinopsis.es",
+  "valor": "Es un experimento de ensayo inmersivo que concibe un espacio personalmente sagrado para el artista como parte de una red mediada de antiguos portales al inframundo.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Es un experimento de ensayo inmersivo que concibe un espacio personalmente sagrado para el artista como parte de una red mediada de antiguos portales al inframundo."
+  }
+ },
+ {
+  "work_id": "w_6TB5BZFG837T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/the-sacred-clearing.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/the-sacred-clearing.jpg"
+  }
+ }
+]

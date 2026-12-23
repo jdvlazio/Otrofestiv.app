@@ -1,0 +1,75 @@
+[
+ {
+  "work_id": "w_R4MQS3XM31MC",
+  "campo": "directores",
+  "valor": [
+   "Mike Bennion"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Mike Bennion"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XM31MC",
+  "campo": "paises",
+  "valor": [
+   "HK",
+   "GB",
+   "US",
+   "VN"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Hong Kong, Reino Unido, Estados Unidos, Vietnam"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XM31MC",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XM31MC",
+  "campo": "sinopsis.es",
+  "valor": "Trata de no perder la cabeza mientras los demás la pierden. Una disertación sobre la insanidad de la guerra en el mundo.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Trata de no perder la cabeza mientras los demás la pierden. Una disertación sobre la insanidad de la guerra en el mundo."
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XM31MC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/malignant-catatonic.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/malignant-catatonic.jpg"
+  }
+ }
+]

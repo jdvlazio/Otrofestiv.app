@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4MPRDCZPVCC",
+  "campo": "directores",
+  "valor": [
+   "Felipe Valério"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Felipe Valério"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDCZPVCC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDCZPVCC",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDCZPVCC",
+  "campo": "sinopsis.es",
+  "valor": "En un bosque denso devorado por la oscuridad, la tensión aumenta con cada fotograma. Un hombre deambula entre los árboles, rodeado por el sonido de los insectos y el pulso de la noche que se cierne sobre él. Algo ha ocurrido aquí, o está a punto de suceder. A medida que crece la inquietud, empezamos a cuestionar qué es real. FAIL es un descenso visual hacia el miedo, el control y los frágiles límites de la percepción.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "En un bosque denso devorado por la oscuridad, la tensión aumenta con cada fotograma. Un hombre deambula entre los árboles, rodeado por el sonido de los insectos y el pulso de la noche que se cierne sobre él. Algo ha ocurrido aquí, o está a punto de suceder. A medida que crece la inquietud, empezamos a cuestionar qué es real. FAIL es un descenso visual hacia el miedo, el control y los frágiles límites de la percepción."
+  }
+ },
+ {
+  "work_id": "w_R4MPRDCZPVCC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/fail.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/fail.jpg"
+  }
+ }
+]

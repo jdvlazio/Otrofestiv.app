@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "directores",
+  "valor": [
+   "Alexander Trecco"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Alexander Trecco"
+  }
+ },
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "sinopsis.es",
+  "valor": "En los confines del cosmos, donde el tiempo se detiene y la memoria insiste en repetirse, se encuentra A-byssos: un lugar sumergido en las profundidades del océano, donde los recuerdos surgen como imágenes y ecos persistentes.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "En los confines del cosmos, donde el tiempo se detiene y la memoria insiste en repetirse, se encuentra A-byssos: un lugar sumergido en las profundidades del océano, donde los recuerdos surgen como imágenes y ecos persistentes."
+  }
+ },
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "xref.tmdb",
+  "valor": 1735843,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "1735843"
+  }
+ },
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "xref.letterboxd",
+  "valor": "lattice-1",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "lattice-1"
+  }
+ },
+ {
+  "work_id": "w_R4MP104AX6QF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/lattice.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/lattice.jpg"
+  }
+ }
+]

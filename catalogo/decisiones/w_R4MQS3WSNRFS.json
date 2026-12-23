@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4MQS3WSNRFS",
+  "campo": "directores",
+  "valor": [
+   "Felipe Valério"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Felipe Valério"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3WSNRFS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3WSNRFS",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3WSNRFS",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3WSNRFS",
+  "campo": "sinopsis.es",
+  "valor": "HYBRID es una exploración visual de un hombre suspendido entre lo orgánico y lo mecánico, que habita un paisaje desierto pero conectado por cables. Su cuerpo, entrecruzado con cables y prótesis, se convierte en una metáfora de la condición híbrida de la vida moderna. La película nos invita a cuestionar hasta qué punto seguimos siendo humanos en medio de las rutinas laborales, qué cables nos retienen realmente y cómo la tecnología nos ata y nos libera a la vez. En lugar de seguir una narrativa lineal, el filme crea una atmósfera que refleja la paradójica sensación de libertad que define nuestra existencia actual.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "HYBRID es una exploración visual de un hombre suspendido entre lo orgánico y lo mecánico, que habita un paisaje desierto pero conectado por cables. Su cuerpo, entrecruzado con cables y prótesis, se convierte en una metáfora de la condición híbrida de la vida moderna. La película nos invita a cuestionar hasta qué punto seguimos siendo humanos en medio de las rutinas laborales, qué cables nos retienen realmente y cómo la tecnología nos ata y nos libera a la vez. En lugar de seguir una narrativa lineal, el filme crea una atmósfera que refleja la paradójica sensación de libertad que define nuestra existencia actual."
+  }
+ },
+ {
+  "work_id": "w_R4MQS3WSNRFS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/hybrid.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/hybrid.jpg"
+  }
+ }
+]

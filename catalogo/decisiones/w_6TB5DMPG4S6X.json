@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_6TB5DMPG4S6X",
+  "campo": "directores",
+  "valor": [
+   "Maria Korporal"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Maria Korporal"
+  }
+ },
+ {
+  "work_id": "w_6TB5DMPG4S6X",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6TB5DMPG4S6X",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_6TB5DMPG4S6X",
+  "campo": "sinopsis.es",
+  "valor": "Explora los desafíos del mundo digital en tiempos de crisis combinando técnicas analógicas y digitales —desde dibujos al carboncillo y *flipbooks* hasta realidad virtual, realidad aumentada e inteligencia artificial—, fomentando la reflexión a lo largo del proceso. Tras obras centradas en la ciencia, el cambio climático y la inteligencia artificial, este trabajo, *Qalvinist Qosmos*, se centra en la religión.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Explora los desafíos del mundo digital en tiempos de crisis combinando técnicas analógicas y digitales —desde dibujos al carboncillo y *flipbooks* hasta realidad virtual, realidad aumentada e inteligencia artificial—, fomentando la reflexión a lo largo del proceso. Tras obras centradas en la ciencia, el cambio climático y la inteligencia artificial, este trabajo, *Qalvinist Qosmos*, se centra en la religión."
+  }
+ },
+ {
+  "work_id": "w_6TB5DMPG4S6X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/qalvinist-qosmos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/qalvinist-qosmos.jpg"
+  }
+ }
+]

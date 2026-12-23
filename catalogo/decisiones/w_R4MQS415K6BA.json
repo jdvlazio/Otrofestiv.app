@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4MQS415K6BA",
+  "campo": "directores",
+  "valor": [
+   "Nathalie Erika Langner"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Nathalie Erika Langner"
+  }
+ },
+ {
+  "work_id": "w_R4MQS415K6BA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS415K6BA",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4MQS415K6BA",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4MQS415K6BA",
+  "campo": "sinopsis.es",
+  "valor": "A lo largo de la vida es inevitable tropezar, caerse, golpearse las rodillas, desgarrarse la piel y llorar. Sin embargo, de manera intrínseca, siempre nacerá el deseo de levantarse, buscar ayuda y encontrar consuelo. Aunque a veces nos encontremos en absoluta soledad y tengamos que luchar y levantarnos por nuestra propia cuenta, la obra nos recuerda que siempre hallaremos el camino gracias a nuestra inagotable fuerza interior y a la experiencia compartida de otros que ya han caminado antes que nosotros.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "A lo largo de la vida es inevitable tropezar, caerse, golpearse las rodillas, desgarrarse la piel y llorar. Sin embargo, de manera intrínseca, siempre nacerá el deseo de levantarse, buscar ayuda y encontrar consuelo. Aunque a veces nos encontremos en absoluta soledad y tengamos que luchar y levantarnos por nuestra propia cuenta, la obra nos recuerda que siempre hallaremos el camino gracias a nuestra inagotable fuerza interior y a la experiencia compartida de otros que ya han caminado antes que nosotros."
+  }
+ },
+ {
+  "work_id": "w_R4MQS415K6BA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/despierta.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/despierta.jpg"
+  }
+ }
+]

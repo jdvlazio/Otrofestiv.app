@@ -101,5 +101,20 @@
   "fecha": "2026-12-23",
   "quien": "Claude (sesión de datos)",
   "antes": {}
+ },
+ {
+  "work_id": "w_R4MPRDCCCTKK",
+  "campo": "directores",
+  "valor": [
+   "Nelson Rodríguez Tequia"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Nelson Rodríguez Tequia",
+   "siembrafest-2026": "Nelson Rodríguez Tequia"
+  }
  }
 ]

@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4MPRDAKGB57",
+  "campo": "directores",
+  "valor": [
+   "Andrés Fernández Sánchez"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Andrés Fernández Sánchez"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDAKGB57",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDAKGB57",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDAKGB57",
+  "campo": "sinopsis.es",
+  "valor": "Aquel día de junio las vidas de muchos venezolanos cambiaron para siempre. Un doble terremoto desencadenó una de las mayores tragedias de la historia reciente del país. En esta situación, familiares de las víctimas, voluntarios y equipos de rescate emprendieron una carrera contrarreloj para hallar supervivientes. Mientras la búsqueda avanzaba, la gente compartía lo poco que le quedaba, en una muestra de esa férrea solidaridad que acompañará a la nación en su arduo camino hacia la reconstrucción.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Aquel día de junio las vidas de muchos venezolanos cambiaron para siempre. Un doble terremoto desencadenó una de las mayores tragedias de la historia reciente del país. En esta situación, familiares de las víctimas, voluntarios y equipos de rescate emprendieron una carrera contrarreloj para hallar supervivientes. Mientras la búsqueda avanzaba, la gente compartía lo poco que le quedaba, en una muestra de esa férrea solidaridad que acompañará a la nación en su arduo camino hacia la reconstrucción."
+  }
+ },
+ {
+  "work_id": "w_R4MPRDAKGB57",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/venezuela-latidos-entre-escombros.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/venezuela-latidos-entre-escombros.jpg"
+  }
+ }
+]
