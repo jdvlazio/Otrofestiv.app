@@ -295,3 +295,35 @@ for (const id of ['jardin2026', 'festicineantioquia2026']) test(`RA13 — el dí
   expect(m).toEqual({ fecha: 1, abajo: true, renglones: 1, sobra: 0 });
   if (process.env.CAPS) { await page.setViewportSize({ width: 390, height: 844 }); await page.waitForTimeout(900); await page.screenshot({ path: `${process.env.CAPS}/dia-${id}.png` }); }
 });
+
+// La primera pantalla se entiende como parte de un recorrido: la línea corre desde el
+// primer instante, aunque los catálogos tarden, y no pasa hasta tenerlos.
+test('RA16 — la portada muestra el recorrido desde el arranque y espera a los datos', async ({ page }) => {
+  let soltar; const listo = new Promise((s) => { soltar = s; });
+  await abrir(page, dosFestivales().datos, { entrar: false });
+  await page.route(/tiff-2026/, async (r) => { await listo; await r.continue(); });
+  await page.locator('#splash-recap').click();
+  await expect(page.locator('.ra-barras i')).toHaveCount(6);
+  await expect(page.locator('.ra-barras i').first()).toHaveClass('corre');
+  await expect(page.locator('.ra-barras')).toHaveClass(/espera/, { timeout: 5000 });
+  await expect(page.locator('#recap-anual')).toHaveAttribute('data-p', 'portada');
+  soltar();
+  await en(page, 'obras');
+  await expect(page.locator('.ra-barras')).not.toHaveClass(/espera/);
+});
+
+test('RA17 — con muchas obras la pantalla dura más', async ({ page }) => {
+  const dura = async (n) => {
+    const o = obras('tribeca2026', n);
+    await page.evaluate(([w, m]) => { localStorage.setItem('tribeca2026_watched', w); localStorage.setItem('tribeca2026_wmeta', m); },
+      [JSON.stringify(o.map((f) => f.title)), JSON.stringify(meta(o))]);
+    await page.reload(); await page.waitForSelector('html[data-app-ready="1"]', { state: 'attached' });
+    await page.locator('#splash-recap').click(); await en(page, 'obras');
+    if (process.env.CAPS && n > 9) { await page.mouse.move(200, 300); await page.waitForTimeout(6000); await page.screenshot({ path: `${process.env.CAPS}/muchas.png` }); }
+    return page.locator('.ra-barras .corre').evaluate((e) => parseInt(e.style.getPropertyValue('--dura'), 10));
+  };
+  await abrir(page, {}, { entrar: false });
+  const pocas = await dura(3), muchas = await dura(60);
+  expect(pocas).toBeLessThan(6000);
+  expect(muchas).toBeGreaterThan(9000);
+});
