@@ -1,4 +1,4 @@
-import { $, pedir, el, icono, alas, cajon, encabezado, vista, seccion, vacio, ficha, cargando, alDia } from '/comun.js';
+import { $, pedir, el, icono, alas, dia, cajon, encabezado, vista, seccion, vacio, ficha, cargando, alDia } from '/comun.js';
 const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
@@ -43,9 +43,11 @@ function elegir(d) {
   const t = ahora(), antes = f => t < abre(f), tarde = f => t > cierra(f), abiertas = d.funciones.filter(f => !antes(f) && !tarde(f)), proximas = d.funciones.filter(antes);
   const grandes = abiertas.length ? abiertas : proximas.slice(0, 1), resto = [...proximas, ...d.funciones.filter(tarde)].filter(f => !grandes.includes(f));
   const texto = f => (antes(f) || tarde(f)) && el('p', { className: 'texto' }, antes(f) ? `Abre ${alas(abre(f))}` : 'Entrada cerrada');
+  // Con muchas funciones, el resto va por día: primero hoy, después lo que sigue. Lo de días anteriores ya no se muestra.
+  const porDia = [...Map.groupBy(resto, f => dia(f.inicio))].filter(([, l]) => l.some(f => !tarde(f)) || l.some(f => dia(f.inicio) === dia(t))), unDia = new Set(d.funciones.map(f => dia(f.inicio))).size < 2;
   const accion = f => abiertas.includes(f) && el('button', { className: 'auth-send-btn', onclick: () => escanear(f) }, 'Escanear');
   app.replaceChildren(encabezado(), vista(...[seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, abiertas.length ? 'Elegí tu función.' : proximas.length ? 'Todavía no podés escanear.' : 'Ya no quedan funciones por escanear.'), g.cola.length > 0 && el('p', { id: 'pendientes', className: 'texto' }),
-    grandes.map(f => ficha(f, true, texto(f), accion(f))), resto.map(f => ficha(f, false, texto(f)))].flat().filter(Boolean))); estado();
+    grandes.map(f => ficha(f, true, texto(f), accion(f))), unDia ? resto.map(f => ficha(f, false, texto(f))) : porDia.map(([n, l]) => [seccion('calendar', dia(t) === n ? 'Hoy' : n[0].toUpperCase() + n.slice(1)), l.map(f => ficha(f, false, texto(f)))])].flat(3).filter(Boolean))); estado();
 }
 async function escanear(f) {
   funcion = f; g.vistos[f.id] ??= {};
@@ -67,7 +69,7 @@ async function escanear(f) {
   // Un solo plazo: si la pantalla ya volvió a «Apuntá al QR», la próxima lectura es nueva. Con dos plazos, un QR mostrado otra vez repetía «Registrado».
   const PULSO = 1500; let actual = ''; const ultima = new Map(), dicho = new Map();
   const mostrar = (t, r, cuando) => { const [cl, dibujo, titulo, sub] = LECTURA[r]; actual = t; dicho.set(t, [r, cuando]);
-    marco.className = `camara ${cl}`; sello.replaceChildren(icono(dibujo)); aviso.textContent = titulo; pista.textContent = cuando ? `Registrado ${alas(cuando)} ${sub}` : sub; };
+    marco.className = `camara ${cl}`; sello.replaceChildren(icono(dibujo)); aviso.textContent = titulo; pista.textContent = cuando ? `Registrado ${alas(cuando)}. ${sub}` : sub; };
   while (viva) {
     await new Promise(r => setTimeout(r, 120));
     if (ahora() > cierra(f)) { salir(); break; }

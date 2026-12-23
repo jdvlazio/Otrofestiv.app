@@ -67,3 +67,18 @@ test('la migración de varios festivales entra sobre lo ya publicado', async () 
   assert.deepEqual((await db.query(`select proname from pg_proc where pronamespace='voto'::regnamespace group by 1 having count(*)>1`)).rows, [], 'no queda una versión vieja de ninguna regla');
   await db.exec('set role anon'); await no(db, 'select * from voto.festival');
 });
+
+// Lo que está hoy en internet (varios festivales y la hora de abrir) recibe el programa que llega solo, sin perder nada y dos veces seguidas.
+test('la migración del almacén entra sobre lo ya publicado', async () => {
+  const viejo = (f, r) => execFileSync('git', ['show', `${r}:./${f}`], { cwd: new URL('..', import.meta.url), encoding: 'utf8' }), nueva = fs.readFileSync(new URL('../migracion-almacen.sql', import.meta.url), 'utf8');
+  assert.equal(nueva, execFileSync('node', [new URL('../migracion.mjs', import.meta.url).pathname, 'almacen'], { encoding: 'utf8' }));
+  const db = new PGlite(); await db.exec('create role anon; create role authenticated; create role service_role');
+  for (const f of ['migracion-propuesta.sql', 'migracion-limites.sql']) await db.transaction(tx => tx.exec(viejo(f, 'e27259743')));
+  for (const f of ['migracion-festivales.sql', 'migracion-abre.sql']) await db.transaction(tx => tx.exec(viejo(f, '24b31b2dc')));
+  await db.exec(`insert into voto.festival(id,nombre,tz,m,minimo) values('prueba','P','America/Bogota',10,5); insert into voto.obra(id,titulo,direccion,festival) values('o','O','D','prueba'); insert into voto.funcion(id,obra,sala,inicio,duracion) values('f','o','S',now(),90);
+    insert into voto.voluntario(id,nombre,token_hash,festival) values('v','V','h','prueba'); insert into voto.pase(id,correo,correo_norm,creado) values('p','a','a',now()-interval '1 day'); insert into voto.escaneo(pase,funcion,voluntario,hora,recibido,estado) values('p','f','v',now(),now(),'ok'); insert into voto.voto values('p','o','f',4,now())`);
+  for (const _ of [1, 2]) await db.transaction(tx => tx.exec(nueva));
+  const cuantos = async t => +(await db.query(`select count(*) n from voto.${t}`)).rows[0].n; for (const t of ['festival', 'obra', 'funcion', 'voluntario', 'pase', 'escaneo', 'voto']) assert.equal(await cuantos(t), 1, t);
+  assert.deepEqual((await db.query(`select p.oid::regprocedure::text f from pg_proc p where pronamespace='voto'::regnamespace and (proconfig is null or has_function_privilege('anon',p.oid,'execute') or not has_function_privilege('voto_servidor',p.oid,'execute'))`)).rows, []);
+  assert.deepEqual((await db.query(`select proname from pg_proc where pronamespace='voto'::regnamespace group by 1 having count(*)>1`)).rows, []);
+});

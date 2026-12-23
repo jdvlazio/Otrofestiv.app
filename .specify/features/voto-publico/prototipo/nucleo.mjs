@@ -217,7 +217,9 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       await api.ponerAlDia(v.festival);
       return { nombre: v.nombre, publica: publica.export({ format: 'der', type: 'spki' }).toString('base64'),
         hora: +ahora(), funciones: await q(`select f.id,${JUNTAS} titulo,f.sala,f.inicio,f.antes,${CARA} from voto.asignacion a join voto.funcion f on f.id=a.funcion
-          join voto.obra o on o.id=f.obra where a.voluntario=$1 and not f.cancelada order by f.inicio`, [v.id]) };
+          join voto.obra o on o.id=f.obra where a.voluntario=$1 and not f.cancelada order by f.inicio`, [v.id])
+          // El teléfono guarda esta lista para cuando no hay señal: un afiche pegado adentro del dato le ocuparía el lugar de los escaneos.
+          .then(l => l.map(f => f.afiche?.startsWith('data:') ? { ...f, afiche: null } : f)) };
     },
     async subir(token, lista) {
       const v = await api.voluntario(token); if (!v) return { error: 'invitación' };

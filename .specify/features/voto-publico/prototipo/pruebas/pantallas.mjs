@@ -1,6 +1,6 @@
 // Fotos de todo lo que ven el voluntario y quien coordina, para revisarlas en un celular. Datos simulados: no toca la base.
 // Uso: node pruebas/pantallas.mjs <carpeta>
-import { chromium } from 'playwright'; import http from 'node:http'; import fs from 'node:fs'; import assert from 'node:assert/strict'; import { paginas } from '../paginas.mjs';
+import { coordina } from './ayuda.mjs'; import { chromium } from 'playwright'; import http from 'node:http'; import fs from 'node:fs'; import assert from 'node:assert/strict'; import { paginas } from '../paginas.mjs';
 const carpeta = process.argv[2]; fs.mkdirSync(carpeta, { recursive: true });
 const sitio = paginas(), s = http.createServer((q, r) => { const x = sitio[q.url.split('?')[0]]; x ? r.writeHead(200, { 'content-type': x.tipo }).end(x.leer()) : r.writeHead(404).end(); }).listen(8595, '127.0.0.1'), U = 'http://127.0.0.1:8595';
 const b = await chromium.launch(), M = 60e3, YA = +new Date('2026-12-23T19:00:00-05:00'), iso = min => new Date(YA + min * M).toISOString(), QR = 'OV2|k1|prueba0001|' + 'A'.repeat(86), errores = [];
@@ -33,23 +33,26 @@ const HOY = [F(0, -10), F(1, 120), F(2, -200)], V = {
 // Coordinación, como la vería un festival: sin lo que solo existe en la prueba.
 const coord = async (x = {}, acta) => { const p = await abrir(), d = { ahora: YA, festival: { id: 'x', nombre: 'Tu festival' }, prueba: false, controles: false, funciones: HOY, cierre: iso(1080), voluntarios: [{ id: 'v', nombre: 'Beto' }], corregibles: [], correccion: null, revisar: [], mensajes: [], ...x }; let red = true;
   p.cortar = () => { red = false; }; await p.route('**/api/coord/*', r => { const q = r.request().url().split('/').pop(); return !red ? r.abort() : r.fulfill({ json: x.error ? { error: x.error } : q === 'ver' ? d : q === 'acta' ? acta : q === 'invitar' ? { enlace: `${U}/lector.html#invitacion-de-ejemplo` } : { ok: true } }); });
-  await p.goto(`${U}/coordinador.html#simulado`); if (!x.error) await p.locator('.ficha').first().waitFor(); return p; };
-const arriba = (p, t) => p.evaluate(t => { const n = [...document.querySelectorAll('section')].find(x => x.textContent.includes(t)); scrollTo(0, n.getBoundingClientRect().top + scrollY - 16); }, t);
+  await p.goto(`${U}/coordinador.html#simulado`); if (!x.error) await p.locator('.int-item').first().waitFor(); return p; };
 const fuera = [{ voluntario: 'v', de: 'f0', a: 'f1', total: 12, dudoso: false, horas: Array.from({ length: 12 }, (_, i) => iso(-20 + i)) }];
 const DIA = [F(0, -200, { escaneos: 13, conteo: 20, motivo: null }), F(1, -130, { escaneos: 8, motivo: 'falta el conteo de asistentes' }), F(2, 60)];
 const FIN = { cierre: iso(-5), funciones: [F(0, -1400, { escaneos: 41, conteo: 60, motivo: null }), F(1, -1300, { escaneos: 28, conteo: 35, motivo: null }), F(2, -1200, { escaneos: 9 , motivo: 'falta el conteo de asistentes' })] };
 const C = {
   '01-antes': async () => coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)] }),
-  '02-invitar': async () => { const p = await coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)], voluntarios: [] }); await p.getByLabel('Nombre del voluntario').fill('Beto'); await p.getByRole('button', { name: 'Crear invitación' }).click(); await p.getByText('Que la escanee').waitFor(); await arriba(p, 'Invitar voluntario'); return p; },
+  '01b-salas': async () => { const p = await coord({ funciones: DIA }); await p.getByRole('button', { name: 'Sala', exact: true }).click(); await p.locator('.filter-drop').waitFor(); return p; },
+  '02-invitar': async () => { const p = await coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)], voluntarios: [] }), k = coordina(p); await k.ir('Voluntarios'); await k.llenar('Beto'); return p; },
+  '02b-invitacion': async () => { const p = await coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)], voluntarios: [] }); await coordina(p).invitar('Beto'); return p; },
   '03-contar': async () => coord({ funciones: DIA }),
+  '03b-cuantos': async () => { const p = await coord({ funciones: DIA }); await coordina(p).abrirContar(O[1]); return p; },
   '04-por-revisar': async () => coord({ funciones: DIA, revisar: [{ pase: 'p', funcion: 'f1', titulo: O[1], hora: YA - 100 * M, nombre: 'Beto', motivo: 'fuera de horario' }] }),
   '05-no-cuenta': async () => coord({ funciones: [F(0, -200, { escaneos: 30, conteo: 20, motivo: 'más escaneos que asistentes' }), F(1, -100, { cancelada: true, motivo: 'cancelada' }), F(2, 60)] }),
-  '06-funcion-equivocada': async () => { const p = await coord({ funciones: DIA, corregibles: fuera }); for (const [t, v] of [['¿Quién escaneó?', 'v'], ['¿Qué función tenía abierta?', 'f0'], ['¿A qué función entró la gente?', 'f1']]) await p.getByLabel(t).selectOption(v); await p.getByRole('button', { name: 'Corregir' }).waitFor(); await arriba(p, 'Función equivocada'); return p; },
-  '07-confirmar': async () => { const p = await C['06-funcion-equivocada'](); await p.waitForTimeout(700); await p.getByRole('button', { name: 'Corregir' }).click(); await p.getByRole('alertdialog').waitFor(); return p; },
-  '08-deshacer': async () => { const p = await coord({ funciones: DIA, correccion: { id: 'c', pases: 12, nombre: 'Beto', a: 'f1' } }); await arriba(p, 'Función equivocada'); return p; },
-  '09-acta-espera': async () => { const p = await coord({ funciones: DIA }, { listo: false, desde: iso(1080) }); await p.getByRole('button', { name: 'Ver acta' }).click(); await p.getByText(/Disponible el/).waitFor(); await arriba(p, 'Ver acta'); return p; },
-  '10-acta': async () => { const p = await coord(FIN, { listo: true, minimo: 5, obras: [{ puesto: 1, obra: O[0], votos: 34, promedio: 4.53, ajustado: 4.41 }, { puesto: 2, obra: O[1], votos: 22, promedio: 4.18, ajustado: 4.12 }, { obra: O[2], votos: null, promedio: null, ajustado: null }], funciones: [{ funcion: 'f2', no_suma: 'falta el conteo de asistentes' }] });
-    await p.getByRole('button', { name: 'Ver acta' }).click(); await p.locator('table').waitFor(); await arriba(p, 'Ver acta'); return p; },
+  '06-funcion-equivocada': async () => { const p = await coord({ funciones: DIA, corregibles: fuera }); await coordina(p).ir('Voluntarios'); await p.getByRole('button', { name: /^Corregir una función/ }).click(); await p.locator('.sheet-title').waitFor(); return p; },
+  '07-corregir': async () => { const p = await coord({ funciones: DIA, corregibles: fuera }); await coordina(p).corregir('Beto', O[0], O[1]); await p.getByRole('button', { name: 'Corregir', exact: true }).waitFor(); return p; },
+  '08-deshacer': async () => { const p = await coord({ funciones: DIA, correccion: { id: 'c', pases: 12, nombre: 'Beto', a: 'f1' } }); await coordina(p).ir('Voluntarios'); return p; },
+  '08b-publico': async () => { const p = await coord({ funciones: DIA }); await coordina(p).ir('Público'); return p; },
+  '09-acta-espera': async () => { const p = await coord({ funciones: DIA }, { listo: false, desde: iso(1080) }); await coordina(p).ir('Acta'); await p.getByText(/Disponible el/).waitFor(); return p; },
+  '10-acta': async () => { const p = await coord(FIN, { listo: true, minimo: 5, m: 5, obras: [{ id: 'o0', puesto: 1, obra: O[0], votos: 34, promedio: 4.53, ajustado: 4.41 }, { id: 'o1', puesto: 2, obra: O[1], votos: 22, promedio: 4.18, ajustado: 4.12 }, { id: 'o2', obra: O[2], votos: null, promedio: null, ajustado: null }], funciones: [{ funcion: 'f2', no_suma: 'falta el conteo de asistentes' }] });
+    await coordina(p).ir('Acta'); await p.locator('.puntaje').first().waitFor(); return p; },
   '11-sin-conexion': async () => { const p = await coord({ funciones: DIA }); p.cortar(); await p.evaluate(() => document.dispatchEvent(new Event('visibilitychange'))); await p.getByText('Sin conexión').waitFor(); return p; },
   '12-enlace-malo': async () => { const p = await coord({ error: 'clave' }); await p.getByText('El enlace no funciona').waitFor(); return p; } };
 try { await Promise.all([['voluntario', V], ['coordinacion', C]].map(async ([g, casos]) => { for (const [n, f] of Object.entries(casos)) { await foto(await f(), `${g}-${n}`); console.log(g, n, 'ok'); } })); assert.deepEqual(errores, []); console.log('PANTALLAS OK'); }

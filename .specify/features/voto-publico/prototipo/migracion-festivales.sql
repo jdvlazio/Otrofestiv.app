@@ -61,6 +61,24 @@ update voto.obra set festival=(select id from voto.festival) where festival is n
 update voto.voluntario set festival=(select id from voto.festival) where festival is null;
 alter table voto.obra alter column festival set not null;
 alter table voto.voluntario alter column festival set not null;
+-- El programa llega del almacén de Otrofestiv (almacen.mjs): de qué festival, qué versión y cuándo se miró por última vez.
+alter table voto.festival add column if not exists fuente jsonb;
+alter table voto.festival add column if not exists revisado timestamptz;
+-- Una versión con demasiados cambios no entra sola: queda acá hasta que Otrofestiv la acepte.
+alter table voto.festival add column if not exists pendiente jsonb;
+-- Un afiche, o las obras de un programa de cortos con los suyos.
+alter table voto.obra add column if not exists afiche text;
+alter table voto.obra add column if not exists foto boolean not null default false;
+alter table voto.obra add column if not exists piezas jsonb;
+alter table voto.obra add column if not exists seccion text;
+-- Dos obras en una misma función: la segunda va «con» la primera. Se entra una vez y se vota cada una.
+alter table voto.funcion add column if not exists con text references voto.funcion;
+-- Sala y hora que tenía antes de que el festival la moviera.
+alter table voto.funcion add column if not exists antes jsonb;
+-- Qué salas y qué días cubre un voluntario; sin días, todos. Las funciones salen de ahí, también las que se suman o se mueven después.
+alter table voto.voluntario add column if not exists cubre jsonb;
+create index if not exists funcion_con on voto.funcion(con);
+create index if not exists asignacion_funcion on voto.asignacion(funcion);
 create index if not exists obra_festival on voto.obra(festival);
 create index if not exists funcion_obra on voto.funcion(obra);
 create index if not exists voluntario_festival on voto.voluntario(festival);
@@ -78,6 +96,19 @@ create or replace function voto.cierra(f text) returns timestamptz language sql 
 create or replace function voto.cierra_para(p text, f text) returns timestamptz language sql stable as $$
   select greatest(voto.cierra(f), (select reabre_hasta from voto.escaneo where pase=p and funcion=f)) $$;
 
+-- Función doble: todo se registra en la principal, y la entrada se copia sola en la que va con ella.
+create or replace function voto.principal(f text) returns text language sql stable as $$ select coalesce((select con from voto.funcion where id=f),f) $$;
+create or replace function voto.espejo() returns trigger language plpgsql as $$
+begin
+  if tg_op='DELETE' then delete from voto.escaneo e using voto.funcion f where f.con=old.funcion and e.funcion=f.id and e.pase=old.pase; return old; end if;
+  insert into voto.escaneo(pase,funcion,voluntario,hora,recibido,estado,motivo,reabre_hasta,decidido,tapado)
+    select new.pase,f.id,new.voluntario,new.hora,new.recibido,new.estado,new.motivo,new.reabre_hasta,new.decidido,new.tapado from voto.funcion f where f.con=new.funcion
+    on conflict(pase,funcion) do update set voluntario=excluded.voluntario,hora=excluded.hora,recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo,
+      reabre_hasta=excluded.reabre_hasta,decidido=excluded.decidido,tapado=excluded.tapado;
+  return new;
+end $$;
+create or replace trigger espejo after insert or update or delete on voto.escaneo for each row execute function voto.espejo();
+
 create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text, p_hora timestamptz, p_ahora timestamptz)
 returns jsonb language plpgsql as $$
 declare x voto.funcion; pa voto.pase; v voto.voluntario; est text:='ok'; mot text; ya voto.escaneo;
@@ -85,6 +116,7 @@ begin
   -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
   perform pg_advisory_xact_lock_shared(hashtext('voto'));
   perform 1 from voto.pase where id=p_pase for update;
+  p_funcion := voto.principal(p_funcion);
   select * into v from voto.voluntario where id=p_vol;
   select * into x from voto.funcion where id=p_funcion;
   select * into pa from voto.pase where id=p_pase;
@@ -167,6 +199,7 @@ returns jsonb language plpgsql as $$
 declare a voto.funcion; b voto.funcion; n int; anulados int:=0; recuperados int:=0; hasta timestamptz; puerta boolean; nro bigint;
 begin
   perform pg_advisory_xact_lock(hashtext('voto'));
+  p_de := voto.principal(p_de); p_a := voto.principal(p_a);
   select * into a from voto.funcion where id=p_de; select * into b from voto.funcion where id=p_a;
   if a.id is null or b.id is null or a.id=b.id or p_fest is null or voto.festival_de(a.id)<>p_fest or voto.festival_de(b.id)<>p_fest then return jsonb_build_object('error','función'); end if;
   if b.cancelada then return jsonb_build_object('error','cancelada'); end if;
@@ -272,7 +305,7 @@ create or replace view voto.estado_funcion as
   select f.id, f.obra, f.sala, f.inicio, f.duracion, f.cancelada, f.conteo,
     (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='ok')::int escaneos,
     (select count(*) from voto.escaneo e where e.funcion=f.id and e.estado='revisar')::int por_revisar,
-    o.festival
+    o.festival, f.con, f.antes
   from voto.funcion f join voto.obra o on o.id=f.obra;
 create or replace view voto.por_que_no_suma as
   select id, case when cancelada then 'cancelada' when escaneos=0 and por_revisar=0 then 'sin escaneos'
@@ -290,17 +323,17 @@ begin
     join voto.por_que_no_suma q on q.id=v.funcion and q.motivo is null;
   select count(*),sum(puntaje) into tn,ts from val;
   -- Todo con sumas enteras y una sola división: así un empate exacto es empate y el redondeo no se corre.
-  with o as (select ob.id,ob.titulo,ob.direccion,count(val.puntaje)::int votos,sum(val.puntaje) suma
+  with o as (select ob.id,ob.titulo,ob.direccion,ob.seccion,count(val.puntaje)::int votos,sum(val.puntaje) suma
       from voto.obra ob left join val on val.obra=ob.id where ob.festival=p_fest group by ob.id),
     a as (select *, case when votos>=t.minimo then round((suma*tn+t.m*ts)::numeric(60,30)/(tn*(votos+t.m)),30) end aj from o),
     p as (select *, case when aj is not null then rank() over(order by aj desc nulls last, votos desc) end puesto from a)
-  select jsonb_agg(jsonb_build_object('obra',titulo,'direccion',direccion,'votos',case when aj is not null then votos end,
+  select jsonb_agg(jsonb_build_object('id',id,'obra',titulo,'direccion',direccion,'seccion',seccion,'votos',case when aj is not null then votos end,
     'promedio',case when aj is not null then round(suma::numeric/votos,2) end,'ajustado',round(aj,2),'puesto',puesto)
     order by puesto nulls last,titulo) into r from p;
   drop table val;
   return jsonb_build_object('listo',true,'m',t.m,'minimo',t.minimo,'obras',r,
     'funciones',(select jsonb_agg(jsonb_build_object('funcion',e.id,'escaneos',e.escaneos,'conteo',e.conteo,'no_suma',q.motivo) order by e.inicio)
-      from voto.estado_funcion e join voto.por_que_no_suma q using(id) where e.festival=p_fest));
+      from voto.estado_funcion e join voto.por_que_no_suma q using(id) where e.festival=p_fest and e.con is null));
 end $$;
 
 drop function if exists voto.avisos(timestamptz);
@@ -337,6 +370,7 @@ begin
   -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
   perform pg_advisory_xact_lock_shared(hashtext('voto'));
   perform 1 from voto.pase where id=p_pase for update;
+  p_funcion := voto.principal(p_funcion);
   if p_fest is null or voto.festival_de(p_funcion) is distinct from p_fest then return jsonb_build_object('error','no hay nada por revisar'); end if;
   if p_ahora >= voto.cierre_general(p_fest) then return jsonb_build_object('error','acta cerrada'); end if;
   update voto.escaneo set estado=case when p_acepta then 'ok' else 'no' end, decidido=true where pase=p_pase and funcion=p_funcion and estado='revisar';
@@ -346,19 +380,107 @@ begin
   return jsonb_build_object('ok',true);
 end $$;
 
+-- Qué le toca a cada voluntario según las salas y los días que cubre.
+create or replace function voto.le_toca(c jsonb, p_sala text, p_inicio timestamptz) returns boolean language sql immutable as $$
+  select jsonb_exists(c->'salas',p_sala) and (coalesce(jsonb_array_length(c->'dias'),0)=0 or jsonb_exists(c->'dias',to_char(p_inicio at time zone 'America/Bogota','YYYY-MM-DD'))) $$;
+create or replace function voto.repartir(p_fest text, p_ahora timestamptz) returns void language plpgsql as $$
+begin
+  -- Se quita solo lo que todavía no abrió su votación y donde esa persona no registró a nadie.
+  delete from voto.asignacion a using voto.voluntario v, voto.funcion f where v.id=a.voluntario and f.id=a.funcion and v.festival=p_fest and v.cubre is not null
+    and (f.con is not null or not voto.le_toca(v.cubre,f.sala,f.inicio)) and p_ahora<voto.abre(f.id) and not exists(select 1 from voto.escaneo e where e.voluntario=v.id and e.funcion=f.id);
+  insert into voto.asignacion select v.id,f.id from voto.voluntario v join voto.obra o on o.festival=v.festival join voto.funcion f on f.obra=o.id
+    where v.festival=p_fest and v.activo and f.con is null and voto.le_toca(v.cubre,f.sala,f.inicio) on conflict do nothing;
+end $$;
+create or replace function voto.invitar(p_fest text, p_id text, p_nombre text, p_hash text, p_cubre jsonb, p_ahora timestamptz) returns boolean language plpgsql as $$
+begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
+  insert into voto.voluntario(id,nombre,token_hash,festival,cubre) values(p_id,p_nombre,p_hash,p_fest,p_cubre);
+  perform voto.repartir(p_fest,p_ahora);
+  if exists(select 1 from voto.asignacion where voluntario=p_id) then return true; end if;
+  delete from voto.voluntario where id=p_id; return false;
+end $$;
+
 -- Un festival nuevo entra entero o no entra. Obras y funciones llevan adelante el nombre corto del festival:
 -- dos festivales pueden tener cada uno su «f1».
 create or replace function voto.crear_festival(p jsonb, p_clave_hash text, p_ahora timestamptz) returns jsonb language plpgsql as $$
 declare f text:=p->>'id';
 begin
-  insert into voto.festival(id,nombre,tz,m,minimo,clave_hash) values(f,p->>'nombre','America/Bogota',10,5,p_clave_hash);
-  insert into voto.obra(id,titulo,direccion,festival) select f||'-'||x.id,x.titulo,x.direccion,f
-    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text);
-  insert into voto.funcion(id,obra,sala,inicio,duracion) select f||'-'||x.id,f||'-'||x.obra,x.sala,x.inicio,x.duracion
-    from jsonb_to_recordset(p->'funciones') x(id text,obra text,sala text,inicio timestamptz,duracion int);
-  insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'crear festival',jsonb_build_object('festival',f));
+  insert into voto.festival(id,nombre,tz,m,minimo,clave_hash,prueba,fuente,revisado)
+    values(f,p->>'nombre','America/Bogota',10,5,p_clave_hash,coalesce((p->>'prueba')::boolean,false),nullif(p->'fuente','null'),case when p ? 'fuente' then p_ahora end);
+  insert into voto.obra(id,titulo,direccion,festival,afiche,foto,piezas,seccion) select f||'-'||x.id,x.titulo,x.direccion,f,x.afiche,coalesce(x.foto,false),nullif(x.piezas,'null'),x.seccion
+    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text,afiche text,foto boolean,piezas jsonb,seccion text);
+  insert into voto.funcion(id,obra,sala,inicio,duracion,con) select f||'-'||x.id,f||'-'||x.obra,x.sala,x.inicio,x.duracion,f||'-'||x.con
+    from jsonb_to_recordset(p->'funciones') x(id text,obra text,sala text,inicio timestamptz,duracion int,con text);
+  insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'crear festival',jsonb_build_object('festival',f,'fuente',p->'fuente'));
   return jsonb_build_object('ok',true);
 exception when unique_violation then return jsonb_build_object('error','ya existe');
+end $$;
+
+-- Pone al día un festival con una versión nueva de su programa. Reglas:
+-- · Lo que ya abrió su votación no se toca: la gente entró y votó con esos datos.
+-- · Una función que ya no está queda cancelada, nunca borrada; si vuelve, se reactiva con sus entradas.
+-- · Si de golpe faltan o se mueven demasiadas, no se cambia nada: es más probable un error que una noticia.
+create or replace function voto.sincronizar(p_fest text, p jsonb, p_fuente jsonb, p_forzar boolean, p_ahora timestamptz) returns jsonb language plpgsql as $$
+declare t voto.festival; vivas int; faltan int; movidas int; n_nuevas int; n_cambios int; n_canceladas int;
+begin
+  perform pg_advisory_xact_lock(hashtext('voto'));
+  select * into t from voto.festival where id=p_fest for update;
+  if t.fuente is null then return jsonb_build_object('error','festival'); end if;
+  if p_ahora >= voto.cierre_general(p_fest) then return jsonb_build_object('error','acta cerrada'); end if;
+  drop table if exists pg_temp.s_obra; drop table if exists pg_temp.s_fun; drop table if exists pg_temp.s_antes; drop table if exists pg_temp.s_mapa; drop table if exists pg_temp.s_sala;
+  create temp table s_obra on commit drop as select p_fest||'-'||x.id id,x.titulo,x.direccion,x.afiche,coalesce(x.foto,false) foto,nullif(x.piezas,'null') piezas,x.seccion
+    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text,afiche text,foto boolean,piezas jsonb,seccion text);
+  create temp table s_fun on commit drop as select p_fest||'-'||x.id id,p_fest||'-'||x.obra obra,x.sala,x.inicio,x.duracion,p_fest||'-'||x.con con
+    from jsonb_to_recordset(p->'funciones') x(id text,obra text,sala text,inicio timestamptz,duracion int,con text);
+  create temp table s_antes on commit drop as select f.*,p_ahora<voto.abre(f.id) libre,exists(select 1 from voto.escaneo e where e.funcion=f.id and e.estado<>'no') usada
+    from voto.funcion f join voto.obra o on o.id=f.obra where o.festival=p_fest;
+  select count(*) filter(where a.libre and not a.cancelada),count(*) filter(where a.libre and not a.cancelada and x.id is null),
+    count(*) filter(where a.libre and not a.cancelada and (x.inicio at time zone t.tz)::date<>(a.inicio at time zone t.tz)::date)
+    into vivas,faltan,movidas from s_antes a left join s_fun x on x.id=a.id;
+  if not p_forzar and (faltan>greatest(5,vivas*0.25) or movidas>greatest(5,vivas*0.25)) then
+    update voto.festival set pendiente=jsonb_build_object('archivo',p_fuente->>'archivo','habia',vivas,'faltan',faltan,'movidas',movidas) where id=p_fest;
+    return jsonb_build_object('error','cambio muy grande','habia',vivas,'faltan',faltan,'movidas',movidas); end if;
+  -- La misma obra puede llegar con otra identificación: si el título es el mismo y ocupa su lugar, sigue siendo ella, con sus votos.
+  create temp table s_mapa on commit drop as select n.id nueva,min(a.obra) vieja from s_obra n join s_fun x on x.obra=n.id join s_antes a on a.id=x.id join voto.obra o on o.id=a.obra
+    where lower(o.titulo)=lower(n.titulo) and o.id<>n.id and not exists(select 1 from voto.obra y where y.id=n.id) and not exists(select 1 from s_obra m where m.id=o.id)
+    group by n.id having count(distinct a.obra)=1;
+  delete from s_mapa where vieja in(select vieja from s_mapa group by vieja having count(*)>1);
+  update s_fun x set obra=m.vieja from s_mapa m where x.obra=m.nueva;
+  update s_obra x set id=m.vieja from s_mapa m where x.id=m.nueva;
+  insert into voto.obra as o(id,titulo,direccion,festival,afiche,foto,piezas,seccion) select id,titulo,direccion,p_fest,afiche,foto,piezas,seccion from s_obra
+    on conflict(id) do update set titulo=excluded.titulo,direccion=excluded.direccion,afiche=excluded.afiche,foto=excluded.foto,piezas=excluded.piezas,seccion=excluded.seccion
+    where (o.titulo,o.direccion,o.afiche,o.foto,o.piezas,o.seccion) is distinct from (excluded.titulo,excluded.direccion,excluded.afiche,excluded.foto,excluded.piezas,excluded.seccion);
+  update voto.funcion f set sala=x.sala,inicio=x.inicio,duracion=x.duracion,cancelada=false,
+      obra=case when exists(select 1 from voto.voto v where v.funcion=f.id) then f.obra else x.obra end,
+      -- Lo que se anunció primero; si vuelve a como estaba, no hay nada que contar.
+      antes=case when (x.sala,x.inicio) is distinct from (f.sala,f.inicio) then
+        nullif(coalesce(f.antes,jsonb_build_object('sala',f.sala,'inicio',f.inicio)),jsonb_build_object('sala',x.sala,'inicio',x.inicio)) else f.antes end
+    from s_fun x join s_antes a on a.id=x.id where f.id=x.id and a.libre
+      -- Con gente adentro se acepta un atraso, no que la función pase a otro momento.
+      and (not a.usada or abs(extract(epoch from x.inicio-a.inicio))<=3*3600)
+      and (f.obra,f.sala,f.inicio,f.duracion,f.cancelada) is distinct from (x.obra,x.sala,x.inicio,x.duracion,false);
+  get diagnostics n_cambios = row_count;
+  update voto.funcion f set cancelada=true from s_antes a where f.id=a.id and a.libre and not a.cancelada and not exists(select 1 from s_fun x where x.id=a.id);
+  get diagnostics n_canceladas = row_count;
+  -- Una función que aparece cuando ya terminó no sirve: nadie pudo entrar con su QR.
+  insert into voto.funcion(id,obra,sala,inicio,duracion) select id,obra,sala,inicio,duracion from s_fun x
+    where not exists(select 1 from s_antes a where a.id=x.id) and p_ahora<x.inicio+make_interval(mins=>greatest(x.duracion-10,20));
+  get diagnostics n_nuevas = row_count;
+  update voto.funcion f set con=x.con from s_fun x where f.id=x.id and f.con is distinct from x.con and p_ahora<voto.abre(f.id) and (x.con is null or exists(select 1 from voto.funcion y where y.id=x.con));
+  delete from voto.obra o where o.festival=p_fest and not exists(select 1 from voto.funcion f where f.obra=o.id)
+    and not exists(select 1 from voto.voto v where v.obra=o.id) and not exists(select 1 from voto.voto_anulado v where v.obra=o.id);
+  -- Una sala que cambió de nombre sigue siendo de quien la cubría.
+  create temp table s_sala on commit drop as select distinct a.sala vieja,x.sala nueva from s_antes a join s_fun x on x.id=a.id
+    where a.libre and a.sala<>x.sala and not exists(select 1 from s_fun y where y.sala=a.sala) and not exists(select 1 from s_antes w where w.sala=x.sala);
+  update voto.voluntario v set cubre=jsonb_set(v.cubre,'{salas}',(v.cubre->'salas')||(select jsonb_agg(distinct s.nueva) from s_sala s where jsonb_exists(v.cubre->'salas',s.vieja)))
+    where v.festival=p_fest and exists(select 1 from s_sala s where jsonb_exists(v.cubre->'salas',s.vieja));
+  perform voto.repartir(p_fest,p_ahora);
+  -- Quien ya había entrado a una función también entra a la obra que se le sumó.
+  update voto.escaneo e set recibido=e.recibido from voto.funcion f where f.con=e.funcion and voto.festival_de(f.id)=p_fest and not exists(select 1 from voto.escaneo z where z.pase=e.pase and z.funcion=f.id);
+  update voto.festival set fuente=p_fuente,pendiente=null where id=p_fest;
+  if n_cambios+n_canceladas+n_nuevas>0 then insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'programa',
+    jsonb_build_object('festival',p_fest,'archivo',p_fuente->>'archivo','nuevas',n_nuevas,'cambiadas',n_cambios,'canceladas',n_canceladas)); end if;
+  return jsonb_build_object('ok',true,'nuevas',n_nuevas,'cambiadas',n_cambios,'canceladas',n_canceladas);
 end $$;
 
 -- Dos festivales con el mismo nombre se verían como uno solo.

@@ -1,25 +1,20 @@
 /* Solo lo que la app no tiene. Todo lo demás llega de /app.css, que sale en vivo de index.html. */
 :root{color-scheme:dark}
 main{max-width:430px;margin:0 auto}
-body.ancho main{max-width:900px}
+.con-barra main{max-width:none}
 button,input,select{font-family:var(--font)}
 .hdr-fest-bar,.hdr-fest-selector{cursor:default}
 .icono{display:inline-flex;vertical-align:middle;flex-shrink:0}
-.sec-hdr>.icono{color:var(--amber)}
 .bloque{display:grid;gap:var(--sp-3);margin-bottom:var(--sp-5);min-width:0}
 .bloque>*{min-width:0;margin-top:0;margin-bottom:0}
-.texto{font-size:var(--t-sm);color:var(--gray);line-height:1.6;overflow-wrap:anywhere}
+.texto{font-size:var(--t-sm);color:var(--gray);line-height:1.4;overflow-wrap:anywhere}
 .texto b{color:var(--white);font-weight:var(--w-semi)}
 .texto a{color:var(--amber)}
 .botones{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-2)}
 .botones>:last-child:nth-child(odd){grid-column:1/-1}
-.marca{display:flex;align-items:center;gap:var(--sp-2);min-height:44px;font-size:var(--t-base);color:var(--white)}
-.marca input{accent-color:var(--amber);width:20px;height:20px;flex:none}
-.campo{display:grid;gap:var(--sp-1);font-size:var(--t-sm);color:var(--gray)}
-.campo .sheet-input{margin:0}
 .bloque>.pv-btn-later,.botones>.pv-btn-later{min-height:44px}
 .auth-delete-btn{min-height:44px}.auth-delete-btn.armado{font-weight:var(--w-bold)}
-.prio-toast{bottom:calc(max(env(safe-area-inset-bottom),20px))}.prio-toast[hidden]{display:none}
+:not(.con-barra)>.prio-toast{bottom:calc(max(env(safe-area-inset-bottom),20px))}.prio-toast[hidden]{display:none}
 .pv-stars-area{touch-action:none;cursor:pointer}.pv-stars-area .pv-range{pointer-events:none}
 .cargando{text-align:center;padding:var(--sp-7) var(--sp-5);animation:aparece .2s 1s both}@keyframes aparece{from{opacity:0}}
 .pv-stars-area:has(.pv-range:focus-visible){outline:2px solid var(--amber);outline-offset:-2px}
@@ -35,7 +30,7 @@ button,input,select{font-family:var(--font)}
 .camara{position:relative}
 .camara.ok{border-color:var(--green)}.camara.ya{border-color:var(--white)}.camara.raro{border-color:var(--amber)}.camara.no{border-color:var(--red)}
 /* El resultado se lee de lejos y en una fila: círculo grande sobre la cámara, que sigue leyendo debajo. */
-.sello{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.6)}
+.sello{position:absolute;inset:0;display:grid;place-items:center;background:var(--overlay-60)}
 .sello:empty{display:none}
 .sello .icono{width:128px;height:128px;border-radius:50%;align-items:center;justify-content:center;background:var(--green);color:var(--black)}
 .sello .icono svg{width:72px;height:72px}
@@ -50,10 +45,6 @@ button,input,select{font-family:var(--font)}
 .sec-hdr+.texto{margin:0 0 var(--sp-3)}
 .bloque>.ficha{border-top:0;padding:var(--sp-3) 0 0}
 #cuenta{color:var(--white);font-weight:var(--w-semi)}
-table{width:100%;border-collapse:collapse;font-size:var(--t-sm);color:var(--white);background:var(--bg)}
-th{color:var(--white-60);font-weight:var(--w-semi)}
-td,th{text-align:left;padding:var(--sp-3) var(--sp-1);border-top:1px solid var(--bdr-l)}
-td+td,th+th{text-align:right}
 /* La nota ya dada es más chica que la de la hoja: se lee, no se toca. */
 /* La vacía se tiene que ver: si no, el ojo centra solo las llenas y la fila parece corrida. */
 .nota .pv-star svg[opacity]{opacity:.5}
@@ -107,3 +98,82 @@ td+td,th+th{text-align:right}
 /* Cerrar sesión: al final del pase, separado de lo que se usa en la sala. */
 .salida{padding-top:var(--sp-5);border-top:1px solid var(--bdr-l)}
 .salida .auth-signout-btn{min-height:44px;margin-top:0}
+/* Afiches del almacén: el programa de cortos y el fotograma ocupan la misma caja que un afiche. */
+div.pel-sheet-poster,div.pv-poster-img{overflow:hidden}
+.pel-sheet-poster>svg,.pv-poster-img>svg{display:block;width:100%;height:100%}
+/* ── Quien coordina ── Las barras, filas, bandas, filtros y hojas son las de la app; acá va solo lo que cambia al usarlas en esta página. */
+html:has(.con-barra){scroll-padding:180px 0 100px}
+.con-barra .ag-view{padding-bottom:calc(80px + max(env(safe-area-inset-bottom),20px))}
+.con-barra .nav-row,.con-barra .programa-mode-bar,.con-barra .programa-active-filter{position:static}
+.con-barra .programa-mode-bar{background:none}
+.pmode-tab{gap:var(--sp-1);position:relative}.pmode-tab::after{content:'';position:absolute;inset:-4px 0 -6px}
+.paf-pill{font-family:var(--font);text-align:left;position:relative}
+:is(.paf-pill,.suggestion-add,.av-day-chip,.auth-sheet-body .auth-cancel)::after{content:'';position:absolute;inset:-12px -4px}
+.paf-pill::after{inset:-13px -4px}.av-day-chip::after{inset:-11px -2px}
+.lugar-btn svg{width:11px;height:11px}
+.suggestion-add,.av-day-chip,.auth-sheet-body .auth-cancel{position:relative}
+.suggestion-add.pide{color:var(--amber);border-color:var(--amber-30)}
+/* Cada pestaña mide lo que mide su nombre y el aire se reparte igual: la misma distancia entre las cuatro. */
+.con-barra .main-nav-tab{flex:1 1 auto}
+.con-barra .main-nav-ico svg{width:20px;height:20px}
+.main-nav-tab .row-dot{position:absolute;top:var(--sp-2);left:calc(50% + var(--sp-3))}
+/* El punto dice «falta contar»: va fuera del texto, para no correr la fecha. */
+.dtab-date{position:relative;width:max-content;margin-inline:auto}
+.dtab.falta .dtab-date::after{content:'';position:absolute;top:0;left:calc(100% + var(--sp-1));width:7px;height:7px;border-radius:50%;background:var(--amber)}
+.dtab:focus-visible{outline-offset:-2px}
+.accion{padding:var(--sp-4) 0}
+.filas{margin-bottom:0}
+.con-barra .sec-hdr{min-height:34px} /* lo que mide la banda de la app con su número; sin número, igual */
+.con-barra .sec-hdr+.bloque{padding-top:var(--sp-2)}
+.int-item{cursor:default}
+button.int-item{cursor:pointer;width:100%;background:none;border:0;border-bottom:1px solid var(--bdr-l);text-align:left;font-family:var(--font);min-height:44px}
+button.int-item:last-child{border-bottom:0}
+.int-item svg.int-item-actions{width:16px;height:16px;color:var(--gray)}
+.int-item:not(:has(.int-item-poster)) .int-item-info{align-self:center}
+.int-item-info>:last-child{margin-bottom:0}
+/* La app corta estos datos con puntos; acá la sala y el motivo se leen enteros. */
+.int-item .int-item-meta{white-space:normal;overflow-wrap:anywhere;line-height:1.4;text-wrap:pretty}
+.int-item .ctx-aviso{margin-top:var(--sp-1)}
+.int-item .notice-badge{margin-right:0}
+.is-cancelled :is(img,svg){filter:grayscale(1)}.is-cancelled .int-item-meta{text-decoration:line-through}
+.acciones{display:flex;gap:var(--sp-3);padding:var(--sp-2) 0}
+.acta .mplan-prog-num{align-self:center;min-width:20px}
+.puntaje{align-self:center;flex:none;font-size:var(--t-md);font-weight:var(--w-bold);color:var(--amber);font-variant-numeric:tabular-nums}
+.centro{justify-items:center;text-align:center}.centro .texto{max-width:300px;white-space:pre-line}
+/* Las opciones de la app son div; acá son botones, para que se usen también con teclado y lector de pantalla. */
+button.lugar-opt{width:100%;background-color:transparent;border:0;border-bottom:1px solid var(--bdr-l);text-align:left;font-family:var(--font)}
+button.lugar-opt:is(:active,:hover){background-color:var(--surf-2)}
+.lugar-opt svg{flex:none;width:13px;height:13px}
+.lugar-opt:focus-visible,button.int-item:focus-visible{outline-offset:-2px}
+.lugar-opt b,.lugar-opt small{display:block;overflow:hidden;text-overflow:ellipsis}
+.lugar-opt b{color:var(--white);font-weight:var(--w-semi)}.lugar-opt small{font-size:var(--t-sm);margin-top:2px;white-space:normal}
+.auth-sheet-body{max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;outline:none}
+/* La hoja de la app tiene 24 px arriba, 20 a los lados y 40 abajo. */
+.auth-sheet-body .opciones{margin:0 -20px var(--sp-4)}
+.auth-sheet-body .lugar-opt{padding-left:20px;padding-right:20px}
+.sheet-title+.av-sheet-lbl{margin-top:var(--sp-4)}
+input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-button{appearance:none}
+.auth-sheet-body .av-day-chips{margin-bottom:var(--sp-4)}
+.auth-sheet-body .pie{position:sticky;bottom:-40px;margin:0 -20px -40px;padding:var(--sp-3) 20px 40px;background:var(--surf-2)}
+.auth-sheet-body .texto{margin:0 0 var(--sp-3);white-space:pre-line}
+.auth-sheet-body .auth-send-btn{width:100%;margin:0}
+.auth-sheet-body .bloque{margin-bottom:var(--sp-3)}
+.conflict-modal-body>div{text-wrap:pretty}
+.auth-sheet-body .qr{max-width:280px;margin-bottom:var(--sp-5)}
+.auth-sheet-body .auth-delete-btn{width:100%}
+.con-barra .prio-toast{z-index:10000}
+/* Barra, filtro elegido y días arrancan en la misma línea que las filas: 16 px en el celular, el margen de la app en pantalla grande. */
+@media(max-width:767px){.programa-mode-bar{padding:0 var(--sp-4) 0 var(--sp-1)}.con-barra .nav-tabs{padding-left:var(--sp-1)}.con-barra .programa-active-filter{padding-inline:var(--sp-4)}}
+@media(max-height:480px){.con-barra .topbar{position:static}}
+@media(min-width:768px){
+.con-barra .programa-mode-bar{padding-left:calc(var(--content-pad) - var(--sp-3))}
+.con-barra .pmode-tab{min-height:44px}
+.con-barra .main-nav{position:static}
+.con-barra .hdr-fest-selector{padding:0}
+.con-barra .ag-view{padding:0 var(--content-pad) var(--sp-6)}
+.con-barra .sec-hdr{margin-left:calc(-1*var(--content-pad));margin-right:calc(-1*var(--content-pad));padding-left:var(--content-pad);padding-right:var(--content-pad)}
+.con-barra .accion{max-width:360px}
+.con-barra .main-nav-tab .row-dot{position:static}
+.con-barra .main-nav-tab{flex:none}
+.con-barra .main-nav-ico svg{width:14px;height:14px}
+}

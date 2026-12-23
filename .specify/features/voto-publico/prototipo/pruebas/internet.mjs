@@ -1,6 +1,6 @@
 // Como quedaría en internet, pero en este computador: páginas compiladas en una dirección, la función (Deno) en otra y un Postgres real.
 // No cubre lo que solo existe en Supabase: el pooler, el certificado de la base y la puerta de entrada de las funciones.
-import { chromium } from 'playwright'; import http from 'node:http'; import { spawn, execFileSync } from 'node:child_process';
+import { coordina } from './ayuda.mjs'; import { chromium } from 'playwright'; import http from 'node:http'; import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import crypto from 'node:crypto'; import assert from 'node:assert/strict';
 import { crear, llavesNuevas, sembrar } from '../nucleo.mjs'; import { conexion } from '../db-postgres.mjs'; import { prender } from './motor.mjs';
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), raiz = new URL('..', import.meta.url), WEB = 'http://127.0.0.1:8561', API = 'http://127.0.0.1:8562/voto', COORD = crypto.randomBytes(12).toString('hex'), AVISOS = crypto.randomBytes(12).toString('hex');
@@ -62,9 +62,9 @@ await import(${JSON.stringify(new URL('funcion/index.ts', raiz).href)});`);
   const alDia = p => p.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); });
   const a = await movil(), c = await movil(), l = await movil(); await c.goto(`${WEB}/coordinador.html#${CLAVE}`); await a.goto(`${WEB}/`);
   await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click(); await a.getByLabel('Código').waitFor();
-  const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 15000 })).match(/\b\d{6}\b/)[0]; await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Entrar' }).click(); await a.locator('.qr svg').waitFor();
+  const k = coordina(c); await k.ir('Público'); const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 15000 })).match(/\b\d{6}\b/)[0]; await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Entrar' }).click(); await a.locator('.qr svg').waitFor();
   for (const t of ['Abrir votación', 'Sumar 12 de prueba', 'Borrar y empezar de nuevo']) assert.equal(await c.getByRole('button', { name: t }).count(), 0, t);
-  await c.getByLabel('Nombre del voluntario').fill('Ana'); await c.getByRole('button', { name: 'Crear invitación' }).click(); await c.getByText('Que la escanee').waitFor();
+  await k.invitar('Ana');
   const { enlace } = await json('coord/invitar', { clave: CLAVE, nombre: 'Beto', funciones: ['f1', 'f2', 'f3'] }); assert.ok(enlace.startsWith(`${WEB}/lector.html#`));
   await l.goto(enlace); await l.getByRole('button', { name: 'Escanear' }).first().click(); await l.locator('.camara').waitFor();
   // La cámara ya se prueba en recorrido.mjs; acá el escaneo llega por la misma puerta que usa el lector.

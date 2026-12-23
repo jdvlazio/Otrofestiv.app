@@ -320,17 +320,17 @@ begin
     join voto.por_que_no_suma q on q.id=v.funcion and q.motivo is null;
   select count(*),sum(puntaje) into tn,ts from val;
   -- Todo con sumas enteras y una sola división: así un empate exacto es empate y el redondeo no se corre.
-  with o as (select ob.id,ob.titulo,ob.direccion,count(val.puntaje)::int votos,sum(val.puntaje) suma
+  with o as (select ob.id,ob.titulo,ob.direccion,ob.seccion,count(val.puntaje)::int votos,sum(val.puntaje) suma
       from voto.obra ob left join val on val.obra=ob.id where ob.festival=p_fest group by ob.id),
     a as (select *, case when votos>=t.minimo then round((suma*tn+t.m*ts)::numeric(60,30)/(tn*(votos+t.m)),30) end aj from o),
     p as (select *, case when aj is not null then rank() over(order by aj desc nulls last, votos desc) end puesto from a)
-  select jsonb_agg(jsonb_build_object('obra',titulo,'direccion',direccion,'votos',case when aj is not null then votos end,
+  select jsonb_agg(jsonb_build_object('id',id,'obra',titulo,'direccion',direccion,'seccion',seccion,'votos',case when aj is not null then votos end,
     'promedio',case when aj is not null then round(suma::numeric/votos,2) end,'ajustado',round(aj,2),'puesto',puesto)
     order by puesto nulls last,titulo) into r from p;
   drop table val;
   return jsonb_build_object('listo',true,'m',t.m,'minimo',t.minimo,'obras',r,
     'funciones',(select jsonb_agg(jsonb_build_object('funcion',e.id,'escaneos',e.escaneos,'conteo',e.conteo,'no_suma',q.motivo) order by e.inicio)
-      from voto.estado_funcion e join voto.por_que_no_suma q using(id) where e.festival=p_fest));
+      from voto.estado_funcion e join voto.por_que_no_suma q using(id) where e.festival=p_fest and e.con is null));
 end $$;
 
 drop function if exists voto.avisos(timestamptz);

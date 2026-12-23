@@ -17,11 +17,11 @@ export function paginas({ api, robots } = {}) {
   for (const f of fs.readdirSync(aca('./web'))) origen[`/${f}`] = `web/${f}`;
   // Fuentes, módulos y estilo salen de la app misma, en lista cerrada: nunca una copia.
   for (const p of [400, 500, 600, 700, 800]) origen[`/fonts/plus-jakarta-sans-latin-${p}-normal.woff2`] = `${raizRepo}fonts/plus-jakarta-sans-latin-${p}-normal.woff2`;
-  for (const m of ['view/components', 'config', 'fichas', 'storage/storage', 'domain/time', 'domain/film', 'i18n/i18n', 'state/state']) origen[`/src/${m}.js`] = `${raizRepo}src/${m}.js`;
+  for (const m of ['view/components', 'view/helpers', 'domain/festival', 'domain/banderas', 'domain/paises', 'config', 'fichas', 'storage/storage', 'domain/time', 'domain/film', 'i18n/i18n', 'state/state']) origen[`/src/${m}.js`] = `${raizRepo}src/${m}.js`;
   // Las imágenes de la tarjeta de Apple: las lee la función de internet. No se guardan en el celular.
   for (const n of IMAGENES) origen[`/wallet/${n}`] = `wallet/${n}`;
   origen['/'] = 'web/index.html';
-  const csp = api && `default-src 'self'; ${robots ? CSP_ROBOTS : ''}connect-src 'self' ${new URL(api).origin}; img-src 'self' data:; media-src 'self' blob:; object-src 'none'; form-action 'self'; base-uri 'none'`;
+  const csp = api && `default-src 'self'; ${robots ? CSP_ROBOTS : ''}connect-src 'self' ${new URL(api).origin}; img-src 'self' data: https:; media-src 'self' blob:; object-src 'none'; form-action 'self'; base-uri 'none'`;
   const sitio = { '/app.css': { tipo: MIME.css, leer: () => [...fs.readFileSync(aca(`${raizRepo}index.html`), 'utf8').matchAll(/^<style[^>]*>([\s\S]*?)<\/style>/gm)].slice(0, 2).map(m => m[1]).join('\n') } };
   for (const [ruta, archivo] of Object.entries(origen)) {
     const ext = archivo.split('.').pop(), crudo = () => fs.readFileSync(aca(archivo));

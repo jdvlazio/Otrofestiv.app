@@ -83,7 +83,7 @@ const responder = atender({ rutas, coord, general: generales(api, { url: URL_BAS
 
 https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readFileSync(de(`cert-${ip}.pem`)) }, async (req, res) => {
   const dar = (c, t, cuerpo) => res.writeHead(c, { 'content-type': t, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer', 'x-content-type-options': 'nosniff',
-    'content-security-policy': `default-src 'self'; ${robotsSitio ? CSP_ROBOTS : ''}img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'` }).end(cuerpo);
+    'content-security-policy': `default-src 'self'; ${robotsSitio ? CSP_ROBOTS : ''}img-src 'self' data: https:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'` }).end(cuerpo);
   try {
     const ruta = req.url.split('?')[0];
     if (req.method === 'GET') {

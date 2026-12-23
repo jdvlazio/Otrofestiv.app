@@ -1,5 +1,5 @@
 // Recorrido completo en navegador: correo → pase → cámara (simulada, QR real) → sin señal → voto desde el pase → acta.
-import { chromium } from 'playwright';
+import { coordina } from './ayuda.mjs'; import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -24,13 +24,12 @@ try {
   await a.goto(asis); await foto(a, '1-inscripcion'); await ancho(a);
   await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click();
   await a.getByRole('heading', { name: 'Ingresá el código' }).waitFor();
-  const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 })).match(/\b\d{6}\b/)[0];
+  const k = coordina(c); await k.ir('Público'); const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 })).match(/\b\d{6}\b/)[0];
   await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Entrar' }).click();
   await a.locator('.qr svg').waitFor(); await foto(a, '2-pase'); await ancho(a);
   const qr = JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr;
 
-  await c.getByLabel('Nombre del voluntario').fill('Ana'); await c.getByRole('button', { name: 'Crear invitación' }).click();
-  await c.getByText('Que la escanee').waitFor();
+  await k.invitar('Ana'); await k.calma(); await k.B('Listo').click();
   const inv = await c.evaluate(async k => (await (await fetch('/api/coord/invitar', { method: 'POST', body: JSON.stringify({ clave: k, nombre: 'Beto', funciones: ['f1', 'f2', 'f3'] }) })).json()).enlace, coor.split('#')[1]);
 
   // Video Y4M en blanco y negro con el QR centrado.
@@ -49,7 +48,7 @@ try {
   assert.equal(await l.locator('#cuenta').textContent(), 'Entraron: 1'); assert.match(await l.locator('#pendientes').textContent(), /^Sin subir: 1\./);
   await l.waitForTimeout(2500); assert.equal(await l.locator('.camara.ok').count(), 1, 'el mismo pase quieto sigue en Registrado');
   await l.getByText('Apuntá al QR').waitFor({ timeout: 8000 });
-  await l.locator('.camara.ya').waitFor({ timeout: 8000 }); assert.match(await l.locator('.lectura .texto').textContent(), /^Registrado a las? \d+:\d\d\s[ap]\.\sm\. Puede entrar\.$/, 'el repetido dice la hora de la primera lectura');
+  await l.locator('.camara.ya').waitFor({ timeout: 8000 }); assert.match(await l.locator('.lectura .texto').textContent(), /^Registrado a las? \d\d:\d\d\. Puede entrar\.$/, 'el repetido dice la hora de la primera lectura');
   assert.equal(await l.locator('.sello svg path').count(), 2, 'el repetido lleva doble check'); await foto(l, '4b-ya-movil');
   await l.setViewportSize({ width: 744, height: 1133 }); await l.waitForTimeout(150);
   // En el iPad mini: círculo, dibujo y textos sobre el mismo eje que la cámara (tinta, no contenedor).
@@ -73,7 +72,7 @@ try {
     console.log('ENTRADA', w, JSON.stringify(g)); const { renglones, ...ejes } = g; assert.equal(renglones, 1); assert.ok(Object.values(ejes).every(v => Math.abs(v) <= 1), 'confirmación fuera de eje'); await ancho(a); }
   await a.setViewportSize({ width: 390, height: 844 }); await a.locator('.confirmado').scrollIntoViewIfNeeded(); await foto(a, '4d-entrada-registrada');
   const pulsar = async t => { const r = c.waitForResponse(x => x.url().endsWith('/coord/ver') && x.ok()); await c.getByRole('button', { name: t, exact: true }).first().click(); await r; await c.waitForTimeout(800); };
-  await pulsar('Abrir votación');
+  await k.ir('Público'); await pulsar('Abrir votación');
   // Nadie escribe para avisar: el botón aparece en el pase.
   assert.equal(await c.locator('a[href*="votar.html"]').count(), 0, 'el único correo es el código');
   await a.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); const calificar = a.getByRole('button', { name: 'Votar', exact: true });
@@ -84,10 +83,10 @@ try {
   await guardarVoto.click(); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
   const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
   await pulsar('Sumar 12 de prueba');
-  await c.getByLabel(/^Asistentes en/).first().fill('20'); await pulsar('Guardar');
+  await k.ir('Funciones'); if (await c.locator('.dtab').count()) { await c.locator('.dtab').first().click(); await k.calma(); } await k.abrirContar(); await c.getByLabel(/^Asistentes en/).fill('20'); await pulsar('Guardar');
   await c.getByText('Cuenta para el resultado').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);
-  await pulsar('Cerrar acta'); await c.getByRole('button', { name: 'Ver acta' }).click(); await c.locator('table').waitFor();
-  console.log(await c.locator('table').innerText()); await c.locator('table').screenshot({ path: `${FOTOS}/8-acta.png` });
+  await k.ir('Público'); await pulsar('Cerrar acta'); await k.ir('Acta'); await c.locator('.puntaje').first().waitFor();
+  console.log(await c.locator('.acta').innerText()); await c.locator('.acta').screenshot({ path: `${FOTOS}/8-acta.png` });
   for (const p of [a, c, l]) assert.deepEqual(p.errores, []);
   console.log('RECORRIDO OK');
 } finally { for (const b of abiertos) await b.close(); s.kill(); fs.rmSync(T, { recursive: true, force: true }); }

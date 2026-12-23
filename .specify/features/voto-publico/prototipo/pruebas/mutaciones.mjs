@@ -4,8 +4,8 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-mut-')), E = 'esquema.sql', L = 'limites.sql', N = 'nucleo.mjs', A = 'api.mjs';
 const roturas = [
   ['se vota antes de tiempo', E, "if p_ahora < voto.abre(x.id) then", 'if false then'],
-  ['el voto abre media hora tarde', E, 'greatest(x.duracion-10,20)', 'greatest(x.duracion+30,20)'],
-  ['en una obra corta se vota con la entrada abierta', E, 'greatest(x.duracion-10,20)', '(x.duracion-10)'],
+  ['el voto abre media hora tarde', E, 'mins=>greatest(x.duracion-10,20)) from voto.funcion', 'mins=>greatest(x.duracion+30,20)) from voto.funcion'],
+  ['en una obra corta se vota con la entrada abierta', E, 'mins=>greatest(x.duracion-10,20)) from voto.funcion', 'mins=>(x.duracion-10)) from voto.funcion'],
   ['se vota después del cierre', E, 'if (p_ahora < voto.cierra_para(p_pase,x.id)) is not true then', 'if false then'],
   ['dos votos por la misma obra', E, "then return jsonb_build_object('error','ya_voto_obra'); end if;", 'then null; end if;'],
   ['votar en una función cancelada', E, "if x.cancelada then return jsonb_build_object('error','cancelada'); end if;", ''],

@@ -1,6 +1,6 @@
 // Cerrar sesión en el pase, a 390, 320 y 430: dos toques, sin red no cierra, y con el mismo email vuelve el mismo pase.
 // Uso: node pruebas/salir.mjs [carpeta de fotos]. Levanta su propio servidor con datos de prueba.
-import { chromium } from 'playwright'; import { spawn } from 'node:child_process'; import assert from 'node:assert/strict';
+import { coordina } from './ayuda.mjs'; import { chromium } from 'playwright'; import { spawn } from 'node:child_process'; import assert from 'node:assert/strict';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), F = process.argv[2] || T; fs.mkdirSync(F, { recursive: true });
 const s = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_PRUEBA: '1', VOTO_DATOS: T, VOTO_IP: '127.0.0.1', PORT: '8556' }, stdio: ['ignore', 'pipe', 'inherit'] });
@@ -13,7 +13,7 @@ try {
   const salir = a.locator('.auth-signout-btn'), id = async () => JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr.split('|')[2];
   const entrar = async () => {
     await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click(); await a.getByRole('heading', { name: 'Ingresá el código' }).waitFor();
-    await c.reload(); const t = await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 });
+    await c.reload(); await coordina(c).ir('Público'); const t = await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 });
     await a.getByLabel('Código').fill(t.match(/\b\d{6}\b/)[0]); await a.getByRole('button', { name: 'Entrar' }).click(); await a.locator('.qr svg').waitFor(); };
   await entrar(); const antes = await id();
   const medir = async w => { const m = await a.evaluate(() => { const q = x => document.querySelector(x).getBoundingClientRect(), r = document.createRange(), b = q('.auth-signout-btn'), l = q('.salida'), v = q('.vista,.ag-view'); r.selectNodeContents(document.querySelector('.auth-signout-btn')); const t = r.getBoundingClientRect();

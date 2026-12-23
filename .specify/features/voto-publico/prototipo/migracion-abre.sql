@@ -8,6 +8,7 @@ begin
   -- Uno a la vez por pase; las correcciones en bloque esperan a que no haya ninguno en curso.
   perform pg_advisory_xact_lock_shared(hashtext('voto'));
   perform 1 from voto.pase where id=p_pase for update;
+  p_funcion := voto.principal(p_funcion);
   select * into v from voto.voluntario where id=p_vol;
   select * into x from voto.funcion where id=p_funcion;
   select * into pa from voto.pase where id=p_pase;
