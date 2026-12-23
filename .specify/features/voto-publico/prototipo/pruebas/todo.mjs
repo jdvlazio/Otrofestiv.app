@@ -5,7 +5,7 @@ const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.jo
 // Cada una: qué comprueba, cuánto computador ocupa, y el comando.
 const u = (...x) => ['--test', '--test-reporter=tap', ...x.map(f => `pruebas/${f}.test.mjs`)], pg = { MOTOR: 'postgres' };
 const lista = [
-  ['Reglas', 1, u('reglas')], ['Reglas, en la base real', 1, u('reglas'), pg], ['Festivales que no se mezclan', 1, u('festivales')], ['Festivales, en la base real', 1, u('festivales'), pg],
+  ['Reglas', 1, u('reglas')], ['Reglas, en la base real', 1, u('reglas'), pg], ['Festivales que no se mezclan', 1, u('festivales')], ['Festivales, en la base real', 1, u('festivales'), pg], ['El programa llega solo', 1, u('almacen')], ['El programa llega solo, en la base real', 1, u('almacen'), pg],
   ['Noches al azar', 1, u('azar')], ['Muchos a la vez', 2, u('a-la-vez')], ['Permisos, correo y antirobots', 1, u('aislamiento', 'correo', 'robots', 'abre')],
   ['Tres mil personas en una noche', 2, ['pruebas/carga.mjs']], ['Recorrido completo con cámara', 2, ['pruebas/recorrido.mjs']], ['Copia de internet en este computador', 2, ['pruebas/internet.mjs']],
   ['Una noche con tropiezos', 1, ['pruebas/noche.mjs']], ['El momento de votar', 1, ['pruebas/apertura.mjs']], ['Control antirobots de verdad', 1, ['pruebas/robots.mjs']], ['Cerrar sesión', 1, ['pruebas/salir.mjs']], ['Sin internet', 1, ['pruebas/sin-internet.mjs']],
