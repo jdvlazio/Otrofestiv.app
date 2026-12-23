@@ -6,7 +6,7 @@
   "VE"
  ],
  "directores": [
-  "Santiago Martín Colina"
+  "Santiago Martín"
  ],
  "aliases": [
   {
@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "/assets/miradas-2026/ultima-vez-hace-mucho-tiempo.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1604092,

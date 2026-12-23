@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "directores",
+  "valor": [
+   "Raúl Soto Rodríguez"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Raúl Soto Rodríguez"
+  }
+ },
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "sinopsis.es",
+  "valor": "El chamán y líder comunitario Alejandrino murió cuatro años atrás pero recientemente le pidió en sueños a su esposa que quería ser enterrado nuevamente en su pueblo. Cumpliendo este deseo póstumo, Alejandrino es desenterrado para comprobarse, ante el estupor y el temor de la comunidad, que su cuerpo se conserva momificado intacto. La delgada línea que separa la vida y la muerte y el equilibrio entre las dos dimensiones puede verse afectado por este singular suceso, más aun teniendo en cuenta que en la tradición emberá los chamanes son quienes guían la vida espiritual.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "El chamán y líder comunitario Alejandrino murió cuatro años atrás pero recientemente le pidió en sueños a su esposa que quería ser enterrado nuevamente en su pueblo. Cumpliendo este deseo póstumo, Alejandrino es desenterrado para comprobarse, ante el estupor y el temor de la comunidad, que su cuerpo se conserva momificado intacto. La delgada línea que separa la vida y la muerte y el equilibrio entre las dos dimensiones puede verse afectado por este singular suceso, más aun teniendo en cuenta que en la tradición emberá los chamanes son quienes guían la vida espiritual."
+  }
+ },
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "xref.tmdb",
+  "valor": 760722,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "760722"
+  }
+ },
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "xref.letterboxd",
+  "valor": "el-segundo-entierro-de-alejandrino",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "el-segundo-entierro-de-alejandrino"
+  }
+ },
+ {
+  "work_id": "w_ZJ3RYREZ4M3Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/el-segundo-entierro-de-alejandrino.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/el-segundo-entierro-de-alejandrino.jpg"
+  }
+ }
+]

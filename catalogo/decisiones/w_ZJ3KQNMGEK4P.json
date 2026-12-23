@@ -11,5 +11,109 @@
   "antes": {
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "directores",
+  "valor": [
+   "Fernando Eimbcke"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Fernando Eimbcke"
+  }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "anio",
+  "valor": 2004,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2004"
+  }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "sinopsis.es",
+  "valor": "Flama y Moko, dos amigos adolescentes, tratan de aprovechar la ausencia de los adultos para pasar un día a base de comida basura, refrescos y videojuegos en un apartamento de Tlatelolco. Pero dos personajes inesperados irrumpen en la escena: Ulises, un frustrado repartidor de pizzas, y Rita, una vecina que llama a la puerta buscando dónde hornear un pastel.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Flama y Moko, dos amigos adolescentes, tratan de aprovechar la ausencia de los adultos para pasar un día a base de comida basura, refrescos y videojuegos en un apartamento de Tlatelolco. Pero dos personajes inesperados irrumpen en la escena: Ulises, un frustrado repartidor de pizzas, y Rita, una vecina que llama a la puerta buscando dónde hornear un pastel."
+  }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "sinopsis.en",
+  "valor": "Flama and Moko are fourteen years old; they have been best friends since they were kids. They have everything they need to survive yet another boring Sunday: an apartment without parents, videogames, porn magazines, soft drinks and pizza delivery.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Flama and Moko are fourteen years old; they have been best friends since they were kids. They have everything they need to survive yet another boring Sunday: an apartment without parents, videogames, porn magazines, soft drinks and pizza delivery."
+  }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "xref.tmdb",
+  "valor": 34207,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "34207"
+  }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "xref.letterboxd",
+  "valor": "duck-season",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "duck-season"
+  }
+ },
+ {
+  "work_id": "w_ZJ3KQNMGEK4P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/temporada-de-patos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/temporada-de-patos.jpg"
+  }
  }
 ]

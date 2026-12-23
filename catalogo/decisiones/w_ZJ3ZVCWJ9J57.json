@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_ZJ3ZVCWJ9J57",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Sánchez"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Juan Pablo Sánchez"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZVCWJ9J57",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZVCWJ9J57",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_ZJ3T0NZSH00X",
+  "campo": "directores",
+  "valor": [
+   "Jhon Melo"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Jhon Melo"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T0NZSH00X",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

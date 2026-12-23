@@ -13,5 +13,74 @@
    "e327f736b495"
   ],
   "fuente": "https://diariolalibertad.com/2026/09/28/helio-neto-y-marlon-lengua-se-reencontraron-diez-anos-despues-del-rescate-que-los-unio/"
+ },
+ {
+  "work_id": "w_ZJ3T53M2YPWV",
+  "campo": "directores",
+  "valor": [
+   "Edison Vanegas Álvarez"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Edison Vanegas Álvarez"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T53M2YPWV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T53M2YPWV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T53M2YPWV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_ZJ3T53M2YPWV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/chapeco-el-ultimo-sobreviviente-nace-una-hermandad.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/chapeco-el-ultimo-sobreviviente-nace-una-hermandad.jpg"
+  }
  }
 ]

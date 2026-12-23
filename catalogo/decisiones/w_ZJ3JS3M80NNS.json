@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_ZJ3JS3M80NNS",
+  "campo": "directores",
+  "valor": [
+   "Semillero Colectivo Cinestrato"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Semillero Colectivo Cinestrato"
+  }
+ },
+ {
+  "work_id": "w_ZJ3JS3M80NNS",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_ZJ3JS3M80NNS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ }
+]

@@ -6,5 +6,97 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3GW3Z05TE1",
+  "campo": "directores",
+  "valor": [
+   "Santiago Martín"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Santiago Martín"
+  }
+ },
+ {
+  "work_id": "w_ZJ3GW3Z05TE1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3GW3Z05TE1",
+  "campo": "paises",
+  "valor": [
+   "VE"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Venezuela"
+  }
+ },
+ {
+  "work_id": "w_ZJ3GW3Z05TE1",
+  "campo": "sinopsis.en",
+  "valor": "Santiago, a young filmmaker, wanders around Caracas lost in a romantic reverie, longing for his girlfriend Carmela, who has left Venezuela. In this autobiographical portrait, Santiago Martín constructs a charming hybrid narrative between film shoots, friends and memories, an atmosphere of words and spaces evoking moments lived.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Santiago, a young filmmaker, wanders around Caracas lost in a romantic reverie, longing for his girlfriend Carmela, who has left Venezuela. In this autobiographical portrait, Santiago Martín constructs a charming hybrid narrative between film shoots, friends and memories, an atmosphere of words and spaces evoking moments lived."
+  }
+ },
+ {
+  "work_id": "w_ZJ3GW3Z05TE1",
+  "campo": "xref.tmdb",
+  "valor": 1604092,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1604092"
+  }
+ },
+ {
+  "work_id": "w_ZJ3GW3Z05TE1",
+  "campo": "xref.letterboxd",
+  "valor": "last-seen-long-time-ago",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "last-seen-long-time-ago"
+  }
+ },
+ {
+  "work_id": "w_ZJ3GW3Z05TE1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/ultima-vez-hace-mucho-tiempo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/ultima-vez-hace-mucho-tiempo.jpg"
+  }
  }
 ]

@@ -19,5 +19,97 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3ZW5XYJZWW",
+  "campo": "directores",
+  "valor": [
+   "Daniela Soria"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Daniela Soria"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZW5XYJZWW",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZW5XYJZWW",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZW5XYJZWW",
+  "campo": "sinopsis.en",
+  "valor": "At a religious retreat, Lidia befriends Arantxa with a fabricated tale. But after discovering a dead fairy, Lidia questions her lies and the true essence of friendship.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "At a religious retreat, Lidia befriends Arantxa with a fabricated tale. But after discovering a dead fairy, Lidia questions her lies and the true essence of friendship."
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZW5XYJZWW",
+  "campo": "xref.tmdb",
+  "valor": 1132582,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1132582"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZW5XYJZWW",
+  "campo": "xref.letterboxd",
+  "valor": "fairytales",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "fairytales"
+  }
+ },
+ {
+  "work_id": "w_ZJ3ZW5XYJZWW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/cuentos-de-hadas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/cuentos-de-hadas.jpg"
+  }
  }
 ]

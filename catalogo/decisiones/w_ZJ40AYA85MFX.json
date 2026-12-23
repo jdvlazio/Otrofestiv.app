@@ -6,5 +6,111 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "directores",
+  "valor": [
+   "Juan Camilo Fonnegra"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Juan Camilo Fonnegra"
+  }
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "sinopsis.en",
+  "valor": "Vincho, a street dweller, collects and sorts all kinds of waste to use in his creations. Now it is the turn to make his masterpiece: The Sistine.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Vincho, a street dweller, collects and sorts all kinds of waste to use in his creations. Now it is the turn to make his masterpiece: The Sistine."
+  }
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "xref.tmdb",
+  "valor": 1024954,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1024954"
+  }
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "xref.letterboxd",
+  "valor": "la-sixtina",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "la-sixtina"
+  }
+ },
+ {
+  "work_id": "w_ZJ40AYA85MFX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/la-sixtina.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/la-sixtina.jpg"
+  }
  }
 ]

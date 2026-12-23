@@ -11,5 +11,115 @@
   "antes": {
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "directores",
+  "valor": [
+   "Marcelo Martinessi"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Marcelo Martinessi"
+  }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "paises",
+  "valor": [
+   "PY",
+   "BR",
+   "PT",
+   "DE",
+   "ES",
+   "FR",
+   "UY"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Paraguay, Brasil, Portugal, Alemania, España, Francia, Uruguay"
+  }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "sinopsis.es",
+  "valor": "Asunción, 1959. Él era un Adonis: Joven, guapo, atrevido. Un niño salvaje en una ciudad controlada por un régimen militar. Era deseado tanto por hombres como por mujeres, pero su gran amor era el rock & roll. Una madrugada, su cuerpo apareció atado a su cama, completamente quemado.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Asunción, 1959. Él era un Adonis: Joven, guapo, atrevido. Un niño salvaje en una ciudad controlada por un régimen militar. Era deseado tanto por hombres como por mujeres, pero su gran amor era el rock & roll. Una madrugada, su cuerpo apareció atado a su cama, completamente quemado."
+  }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "sinopsis.en",
+  "valor": "Paraguay, 1958. The charismatic Narciso returns from Buenos Aires with rock ’n’ roll in his veins. Under the suffocating military regime, his radio show becomes a music sensation and a symbol of freedom.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Paraguay, 1958. The charismatic Narciso returns from Buenos Aires with rock ’n’ roll in his veins. Under the suffocating military regime, his radio show becomes a music sensation and a symbol of freedom."
+  }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "xref.tmdb",
+  "valor": 1056494,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1056494"
+  }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "xref.letterboxd",
+  "valor": "narciso-2026",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "narciso-2026"
+  }
+ },
+ {
+  "work_id": "w_ZJ3K7NJV43E6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/narciso.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/narciso.jpg"
+  }
  }
 ]

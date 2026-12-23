@@ -3,8 +3,9 @@
  "titulo_original": "Un cabo suelto",
  "anio": 2025,
  "paises": [
+  "UY",
   "AR",
-  "UY"
+  "ES"
  ],
  "directores": [
   "Daniel Hendler"
@@ -25,7 +26,8 @@
  ],
  "afiche": {
   "archivo": "/assets/miradas-2026/un-cabo-suelto.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1339367,

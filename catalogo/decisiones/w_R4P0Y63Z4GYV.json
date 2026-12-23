@@ -82,5 +82,63 @@
    "mubibogota-2026": "Olga lives a strictly regulated life without attachments in a vast apartment block. When out of financial necessity she rents a room in her apartment to a man who also sneaks-in his nine-year-old son, an unlikely bond forms. Her carefully controlled world begins to shift, and their lives become intertwined against her will.",
    "tiff-2026": "When a lonely woman rents a room to a father with a hospitalized relative, she forms an unexpected bond with his young son, in Fernando Eimbcke’s tender story about care, connection, and quiet transformation."
   }
+ },
+ {
+  "work_id": "w_R4P0Y63Z4GYV",
+  "campo": "directores",
+  "valor": [
+   "Fernando Eimbcke"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Fernando Eimbcke",
+   "mubibogota-2026": "Fernando Eimbcke",
+   "tiff-2026": "Fernando Eimbcke"
+  }
+ },
+ {
+  "work_id": "w_R4P0Y63Z4GYV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2026",
+   "mubibogota-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P0Y63Z4GYV",
+  "campo": "xref.tmdb",
+  "valor": 1437703,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1437703",
+   "mubibogota-2026": "1437703",
+   "tiff-2026": "1437703"
+  }
+ },
+ {
+  "work_id": "w_R4P0Y63Z4GYV",
+  "campo": "xref.letterboxd",
+  "valor": "flies-2026",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "flies-2026",
+   "mubibogota-2026": "flies-2026",
+   "tiff-2026": "flies-2026"
+  }
  }
 ]

@@ -4,11 +4,11 @@
  "anio": 2026,
  "paises": [
   "PY",
-  "DE",
   "BR",
+  "PT",
+  "DE",
   "ES",
   "FR",
-  "PT",
   "UY"
  ],
  "directores": [
@@ -23,7 +23,8 @@
  ],
  "afiche": {
   "archivo": "/assets/miradas-2026/narciso.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1056494,

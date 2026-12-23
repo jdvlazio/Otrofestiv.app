@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_ZJ3SX8PBPJWB",
+  "campo": "directores",
+  "valor": [
+   "Cristóbal Parra",
+   "Almendra Díaz"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Cristóbal Parra, Almendra Díaz"
+  }
+ },
+ {
+  "work_id": "w_ZJ3SX8PBPJWB",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Chile"
+  }
+ }
+]

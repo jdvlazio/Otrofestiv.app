@@ -6,5 +6,97 @@
   "motivo": "sinopsis oficial del festival o de Bogoshorts",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_ZJ3P58WHWETX",
+  "campo": "directores",
+  "valor": [
+   "Stephanie Ricci"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Stephanie Ricci"
+  }
+ },
+ {
+  "work_id": "w_ZJ3P58WHWETX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_ZJ3P58WHWETX",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_ZJ3P58WHWETX",
+  "campo": "sinopsis.en",
+  "valor": "A Lisbon night is traversed by the intensity of René, a precarious young Brazilian who has anchored in town, immersed in personal and existential conflicts. Queer parties, love, rejection and loneliness move through her body, out of place between the two continents. Stephanie Ricci captures the experiences of a free soul on the run, of one who doesn’t know where, how and when, with vivid sequences and conversations that impregnate a magnificent city portrait.",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "A Lisbon night is traversed by the intensity of René, a precarious young Brazilian who has anchored in town, immersed in personal and existential conflicts. Queer parties, love, rejection and loneliness move through her body, out of place between the two continents. Stephanie Ricci captures the experiences of a free soul on the run, of one who doesn’t know where, how and when, with vivid sequences and conversations that impregnate a magnificent city portrait."
+  }
+ },
+ {
+  "work_id": "w_ZJ3P58WHWETX",
+  "campo": "xref.tmdb",
+  "valor": 1400371,
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "1400371"
+  }
+ },
+ {
+  "work_id": "w_ZJ3P58WHWETX",
+  "campo": "xref.letterboxd",
+  "valor": "those-who-move",
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "those-who-move"
+  }
+ },
+ {
+  "work_id": "w_ZJ3P58WHWETX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde miradas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "miradas-2026": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg"
+  }
  }
 ]
