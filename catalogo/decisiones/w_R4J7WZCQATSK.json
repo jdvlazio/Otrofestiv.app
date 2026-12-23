@@ -1,0 +1,41 @@
+[
+ {
+  "work_id": "w_R4J7WZCQATSK",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "ML"
+  ],
+  "motivo": "los países que acredita FICMontañas; TMDB solo España (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "ficmontanas-2026": "España, Mali"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZCQATSK",
+  "campo": "sinopsis.es",
+  "valor": "Adi nació en Mali con albinismo, y en su país sufrió rechazo y persecución. Siendo niña huyó como refugiada a Lugo, Galicia, donde a los 13 años la adoptó Lina. Allí encontró en el atletismo su pasión y su camino, hasta ganar oro y plata en los Juegos Paralímpicos de Tokio 2020.",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "ficmontanas-2026": "Adi nació en Mali con albinismo, y en su país sufrió rechazo y persecución. Siendo niña huyó como refugiada a Lugo, Galicia, donde a los 13 años la adoptó Lina. Allí encontró en el atletismo su pasión y su camino, hasta ganar oro y plata en los Juegos Paralímpicos de Tokio 2020."
+  },
+  "vistas": [
+   "655e59016589"
+  ]
+ },
+ {
+  "work_id": "w_R4J7WZCQATSK",
+  "campo": "sinopsis.en",
+  "valor": "Adi was born in Mali with albinism and suffered rejection and persecution there. As a child she fled as a refugee to Lugo, Galicia, where at 13 she was adopted by Lina. There she found her passion and her path in athletics, going on to win gold and silver at the Tokyo 2020 Paralympic Games.",
+  "motivo": "desde la ficha de TMDB (es-ES o en-US), traducida o condensada a 350 caracteres por Claude (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "ficmontanas-2026": "Adi was born in Mali with albinism and suffered rejection and persecution there. As a child she fled as a refugee to Lugo, Galicia, where at 13 she was adopted by Lina. There she found her passion and her path in athletics, going on to win gold and silver at the Tokyo 2020 Paralympic Games."
+  }
+ }
+]

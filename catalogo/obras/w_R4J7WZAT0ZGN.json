@@ -1,14 +1,25 @@
 {
  "id": "w_R4J7WZAT0ZGN",
  "titulo_original": "Cerámica Ancestral",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "BR"
  ],
  "directores": [
   "Guilherme Bacalhao"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "En armonía con la naturaleza, las artesanas del valle de Jequitinhonha transforman la arcilla en cerámica que refleja la identidad del paisaje donde nacieron. Con este conocimiento ancestral, forjan su propio destino y convierten la tierra en arte, autonomía y dignidad para las futuras generaciones de mujeres.",
+  "en": "In harmony with nature, the women artisans of the Jequitinhonha valley turn clay into ceramics that reflect the identity of the landscape where they were born. With this ancestral knowledge they shape their own destiny, turning earth into art, autonomy and dignity for future generations of women."
+ },
+ "afiche": {
+  "archivo": "/assets/ficmontanas/tmdb-1709884.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1709884,
+  "letterboxd": "ceramica-ancestral"
+ },
  "presentaciones": [
   "ficmontanas-2026"
  ]
