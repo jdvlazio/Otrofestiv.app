@@ -54,13 +54,13 @@ export function minToStr(m){
   return`${String(h).padStart(2,'0')}:${String(mn).padStart(2,'0')}`;
 }
 
-export function _festDate(dateStr,time){
+export function _festDate(dateStr,time,tz=TZ_OFFSET){
   // Normaliza AM/PM→24h: Tribeca trae "8:00 PM" y la concatenación directa daría
   // Invalid Date (rompía screeningPassed/dayFullyPassed silenciosamente). Punto
   // único — cubre todos los callers; 24h y los que ya pre-convierten (share/
   // persistence) pasan sin cambio (el regex no matchea "20:00").
   const t24=/[AP]M/i.test(time)?minToStr(toMin(time)):time;
-  return new Date(dateStr+'T'+t24+':00'+TZ_OFFSET);
+  return new Date(dateStr+'T'+t24+':00'+tz);
 }
 
 export function simNow(){return _simTime?new Date(_simTime):new Date();}

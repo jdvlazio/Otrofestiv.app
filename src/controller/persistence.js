@@ -286,7 +286,7 @@ export function _applyCloudRow(data, opts){
   // ya existe (en boot temprano no hay catálogo todavía; el loader la corre después).
   if(_u.savedAgenda&&_u.savedAgenda.schedule&&FILMS&&FILMS.length) sincronizarPlan(FILMS);
   // Persistir en local (identidad de arrays/Sets vía globals bridgeados).
-  storage.setWatchlist(watchlist);storage.setWatched(watched);storage.setWatchedMeta(watchedMeta);storage.setTicketed(ticketed);
+  storage.setWatchlist(watchlist);storage.setWatched(watched);storage.setNotWatched(notWatched);storage.setWatchedMeta(watchedMeta);storage.setTicketed(ticketed);
   storage.setPrioritized(prioritized);storage.setSavedAgenda(savedAgenda);
   storage.setAvailability(availability);storage.setFilmRatings(filmRatings);
   storage.setCloudSyncedAt(data.updated_at||new Date().toISOString());

@@ -216,4 +216,4 @@ async function soloWeb(page) {
   await page.route('https://eytxrvbnwzxuedbmnnqr.supabase.co/storage/v1/object/public/datos/**', r => r.abort());
 }
 
-module.exports = { soloWeb, LEVIZA_SIMTIME, abrirHojaCiudad, esperarCalculo, festivalTestIds, selectFestival, enterFestival, reentrar, freezeSimTime, addToWatchlist, goToPlanear };
+module.exports = { CONSENSO_URL, soloWeb, LEVIZA_SIMTIME, abrirHojaCiudad, esperarCalculo, festivalTestIds, selectFestival, enterFestival, reentrar, freezeSimTime, addToWatchlist, goToPlanear };

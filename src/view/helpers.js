@@ -40,6 +40,14 @@ export function setDayShortEn(m){ DAY_SHORT_EN = m; }
 export function setPosters(p){ _POSTERS_N = Object.fromEntries(Object.entries(p||{}).map(([k,v])=>[normKey(k),v])); }
 export function setCustomPosters(c){ _CUSTOM_N = Object.fromEntries(Object.entries(c||{}).map(([k,v])=>[normKey(k),v])); }
 
+// conPosters — corre fn (síncrona) con los afiches de OTRO festival puestos y
+// devuelve los del activo: el recap del año pinta obras de varios a la vez.
+export function conPosters(posters, custom, fn){
+  const antes=[_POSTERS_N,_CUSTOM_N];
+  setPosters(posters); setCustomPosters(custom);
+  try{ return fn(); } finally{ [_POSTERS_N,_CUSTOM_N]=antes; }
+}
+
 // ── 27 helpers hoja (orden original de main.js) ───────────────────────────────
 export function _posterStyle(f){
   const pos=f&&f.posterPosition;

@@ -615,3 +615,16 @@ test('PS14 — tras subir saved_agenda a la nube, el teléfono avisa al reloj {t
   expect(r.trasPlan[0].upserted, 'DESPUÉS del upsert, no antes').toBe(1);
   expect(r.trasWL, 'subir la watchlist no despierta al reloj').toBe(0);
 });
+
+// PS20 — «no la vi» llega de la nube y se queda en el teléfono (22 dic 2026).
+// _applyCloudRow la aplicaba en memoria y persistía todo lo demás: al reabrir,
+// la obra negada en otro aparato volvía a contar como vista.
+test('PS20 — lo negado en otro aparato queda guardado al llegar de la nube', async ({ page }) => {
+  await enterFestival(page, 'finca2026', '2026-08-13T10:00');
+  const r = await page.evaluate(() => {
+    _applyCloudRow({ notwatched: ['Ziki'], updated_at: '2026-08-13T15:00:00Z' }, { wholesale: true });
+    return { memoria: [...state.get('notWatched')], telefono: JSON.parse(localStorage.getItem('finca2026_notWatched') || '[]') };
+  });
+  expect(r.memoria).toEqual(['Ziki']);
+  expect(r.telefono, 'sin esto se pierde al reabrir').toEqual(['Ziki']);
+});

@@ -210,7 +210,8 @@ function configConst(name, fallback) {
 // nadie los pide por nombre, pero sin ellos la fn que los llama tira
 // ReferenceError. Agregar `_durMatch` a DEFAULT_FNS no alcanzaba — 60 tests
 // pasan su propia lista de `functions` y DEFAULT_FNS no les aplica (4 sep 2026).
-const DEPS_INTERNAS = { parseDur: ['_durMatch'], durEstimada: ['_durMatch'] };
+const DEPS_INTERNAS = { parseDur: ['_durMatch'], durEstimada: ['_durMatch'],
+  effectiveWatched: ['vistasDe'], festivalRecap: ['recuentoDe'] };
 
 function loadDomain(opts = {}) {
   const globals = { FESTIVAL_QA_MIN: configConst('FESTIVAL_QA_MIN', 30), ...(opts.globals || {}) };

@@ -70,6 +70,17 @@ export function _posterErr(img){
     .catch(()=>{});
 }
 
+// Afiches del recap del año: son de festivales que NO están abiertos, así que
+// FILMS no los conoce. Quien los pinta deja acá el respaldo generativo de cada uno.
+const _respaldos=new Map();
+export function guardarRespaldo(src,fn){ if(src&&fn) _respaldos.set(src,fn); }
+export function _recapPosterErr(img){
+  const fn=_respaldos.get(img.getAttribute('src'));
+  if(!fn){ img.remove(); return; }
+  img.parentNode?.classList.remove('ed');
+  img.src=fn();
+}
+
 export function _cortoSheetPosterErr(img){
   img.onerror=null;
   const ph=document.createElement('div');
