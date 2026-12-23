@@ -60,5 +60,33 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1567972"
+ },
+ {
+  "work_id": "w_R4HB85GSEN2Y",
+  "campo": "xref.letterboxd",
+  "valor": "intersecting-memory",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "intersecting-memory"
+  }
+ },
+ {
+  "work_id": "w_R4HB85GSEN2Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/1920px_x_480px/public/img-catalogo/result_Intersecting%20memory%20photo%204%20-%20Association%20Grec.jpg?itok=1WX0MrRb",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/1920px_x_480px/public/img-catalogo/result_Intersecting%20memory%20photo%204%20-%20Association%20Grec.jpg?itok=1WX0MrRb"
+  }
  }
 ]

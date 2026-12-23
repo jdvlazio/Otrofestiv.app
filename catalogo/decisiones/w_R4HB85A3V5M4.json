@@ -73,5 +73,33 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1533420"
+ },
+ {
+  "work_id": "w_R4HB85A3V5M4",
+  "campo": "xref.letterboxd",
+  "valor": "joan-of-arc-2025",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "joan-of-arc-2025"
+  }
+ },
+ {
+  "work_id": "w_R4HB85A3V5M4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/qeRse32B5CwpUQ525Xc4wTsx9m.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w185/qeRse32B5CwpUQ525Xc4wTsx9m.jpg"
+  }
  }
 ]

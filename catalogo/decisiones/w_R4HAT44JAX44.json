@@ -60,5 +60,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1551101"
+ },
+ {
+  "work_id": "w_R4HAT44JAX44",
+  "campo": "xref.letterboxd",
+  "valor": "your-tomorrow-will-be-my-song",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "your-tomorrow-will-be-my-song"
+  }
+ },
+ {
+  "work_id": "w_R4HAT44JAX44",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_TuMan%CC%83anaSera%CC%81MiCanto_Poster%20-%20Fernando%20Saldivia%20Y%C3%A1%C3%B1ez.jpg?itok=O0EAsSCB",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_TuMan%CC%83anaSera%CC%81MiCanto_Poster%20-%20Fernando%20Saldivia%20Y%C3%A1%C3%B1ez.jpg?itok=O0EAsSCB"
+  }
  }
 ]

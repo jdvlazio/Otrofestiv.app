@@ -26,8 +26,11 @@
   "Drama"
  ],
  "afiche": {
-  "archivo": "https://otrofestiv.app/assets/siembrafest/animero-son-de-la-muerte.jpg",
-  "veredicto": "fotograma"
+  "archivo": "/assets/siembrafest/animero-son-de-la-muerte.jpg",
+  "veredicto": "oficial-festival",
+  "solo": [
+   "siembrafest-2026"
+  ]
  },
  "xref": {},
  "versiones": [

@@ -59,5 +59,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/757890"
+ },
+ {
+  "work_id": "w_R4HAG88ZJKGZ",
+  "campo": "xref.letterboxd",
+  "valor": "the-three-swallows",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-three-swallows"
+  }
+ },
+ {
+  "work_id": "w_R4HAG88ZJKGZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/Les_trois_hirondelles2%20-%20Yan%20Dec.jpg?itok=HNjh4Nx6",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/Les_trois_hirondelles2%20-%20Yan%20Dec.jpg?itok=HNjh4Nx6"
+  }
  }
 ]

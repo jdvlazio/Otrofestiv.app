@@ -78,5 +78,17 @@
   "antes": {
    "ficci-65": "https://image.tmdb.org/t/p/w92/lpcPZ6dfJFLjpeDAuvsMi11amOR.jpg"
   }
+ },
+ {
+  "work_id": "w_R4HB85K6FH39",
+  "campo": "xref.letterboxd",
+  "valor": "cul-de-sac-2026",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "cul-de-sac-2026"
+  }
  }
 ]

@@ -59,5 +59,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/260388"
+ },
+ {
+  "work_id": "w_R4HF7D2EBRJX",
+  "campo": "xref.letterboxd",
+  "valor": "a-world-rattled-of-habit",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "a-world-rattled-of-habit"
+  }
+ },
+ {
+  "work_id": "w_R4HF7D2EBRJX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/a%2Bworld%2Brattled%2B1.jpeg?itok=-_KI4p80",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/a%2Bworld%2Brattled%2B1.jpeg?itok=-_KI4p80"
+  }
  }
 ]

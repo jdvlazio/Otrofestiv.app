@@ -59,5 +59,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1628159"
+ },
+ {
+  "work_id": "w_R4HEVTYSXYCK",
+  "campo": "xref.letterboxd",
+  "valor": "ancestral-knowledge",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "ancestral-knowledge"
+  }
+ },
+ {
+  "work_id": "w_R4HEVTYSXYCK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_POSTER_PAJUYUK-LAURELES%20-%20A%20POSTERIORI%20ENTERTAINMENT.jpg?itok=PWKdk9HE",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_POSTER_PAJUYUK-LAURELES%20-%20A%20POSTERIORI%20ENTERTAINMENT.jpg?itok=PWKdk9HE"
+  }
  }
 ]

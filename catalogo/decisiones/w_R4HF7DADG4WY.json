@@ -59,5 +59,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/162464"
+ },
+ {
+  "work_id": "w_R4HF7DADG4WY",
+  "campo": "xref.letterboxd",
+  "valor": "origin-of-the-species-2008",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "origin-of-the-species-2008"
+  }
+ },
+ {
+  "work_id": "w_R4HF7DADG4WY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/origin%20s%20thru%20trees.jpeg?itok=oEJXHvsj",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/origin%20s%20thru%20trees.jpeg?itok=oEJXHvsj"
+  }
  }
 ]

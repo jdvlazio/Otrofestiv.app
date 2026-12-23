@@ -63,5 +63,21 @@
   "antes": {
    "ficci-65": "Sepideh Farsi documents everyday life in Gaza through images filmed by its own inhabitants, building a collective testimony of resistance and humanity."
   }
+ },
+ {
+  "work_id": "w_R4HCNCESY9A6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/q7p2t4k4RclT9piJk7HSzE2tIvJ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w185/q7p2t4k4RclT9piJk7HSzE2tIvJ.jpg"
+  }
  }
 ]

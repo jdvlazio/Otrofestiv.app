@@ -73,5 +73,47 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1449733"
+ },
+ {
+  "work_id": "w_R4HD23TKMGMT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HD23TKMGMT",
+  "campo": "xref.letterboxd",
+  "valor": "obscure-night-aint-i-a-child",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "obscure-night-aint-i-a-child"
+  }
+ },
+ {
+  "work_id": "w_R4HD23TKMGMT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ar0oL7FoFbQ6yjZaQx5pKjT3xO6.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/ar0oL7FoFbQ6yjZaQx5pKjT3xO6.jpg"
+  }
  }
 ]
