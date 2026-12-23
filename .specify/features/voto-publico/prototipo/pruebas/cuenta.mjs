@@ -30,6 +30,28 @@ const foto = async (p, n) => { await p.waitForTimeout(500);
   await p.evaluate(() => { const g = document.createElement('div'); g.id = 'guias'; g.style.cssText = 'position:fixed;inset:0;z-index:999999;pointer-events:none;background:linear-gradient(90deg,transparent 15.5px,#0ff8 15.5px,#0ff8 16.5px,transparent 16.5px,transparent calc(50% - .5px),#f0f8 calc(50% - .5px),#f0f8 calc(50% + .5px),transparent calc(50% + .5px),transparent calc(100% - 16.5px),#0ff8 calc(100% - 16.5px),#0ff8 calc(100% - 15.5px),transparent calc(100% - 15.5px)),repeating-linear-gradient(#fff2 0 1px,transparent 1px 8px)'; document.documentElement.append(g); });
   await p.screenshot({ path: `${FOTOS}/${n}-guias.png` }); await p.evaluate(() => document.getElementById('guias').remove()); };
 const ingresar = async (p, correo) => { await p.goto(`${U}/equipo/`); await p.getByLabel('Tu email').fill(correo); await B(p, 'Enviar código').click(); await p.getByLabel('Código').fill('12345678'); await B(p, 'Confirmar').click(); };
+// Escribir, campo por campo, con el teclado del celular ocupando media pantalla (acá se simula lo que el teléfono avisa).
+const escribir = async p => {
+  await B(p, 'Voluntarios').click(); await p.waitForTimeout(700); await p.evaluate(() => scrollTo(0, 120)); const antes = await p.evaluate(() => scrollY);
+  await p.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent === 'Invitar voluntario').click()); await p.locator('.av-sheet-overlay.open').waitFor();
+  assert.equal(await p.evaluate(() => document.activeElement.tagName === 'INPUT'), false, 'el teclado no se abre solo');
+  assert.equal(await p.evaluate(() => getComputedStyle(document.body).position), 'fixed', 'la página de atrás queda quieta');
+  for (const n of ['Nombre del voluntario', 'Email del voluntario']) await p.getByLabel(n).fill('');
+  const teclado = alto => p.evaluate(alto => { const v = visualViewport; if (alto) Object.defineProperty(v, 'height', { value: innerHeight - alto, configurable: true }); else delete v.height; v.dispatchEvent(new Event('resize')); }, alto);
+  const donde = () => p.evaluate(() => { const c = document.activeElement, q = c.getBoundingClientRect(), v = visualViewport, h = c.closest('.auth-sheet-body').getBoundingClientRect(), pie = document.querySelector('.auth-sheet-body .pie')?.getBoundingClientRect();
+    return { quien: c.getAttribute('aria-label'), dentro: q.top >= Math.max(0, h.top) && q.bottom <= Math.min(v.height, pie?.top ?? 1e9) + .5, encima: document.elementFromPoint(q.left + 20, q.top + q.height / 2) === c, letra: parseFloat(getComputedStyle(c).fontSize) }; });
+  for (const nombre of ['Nombre del voluntario', 'Email del voluntario']) {
+    const c = p.getByLabel(nombre); await c.click(); await teclado(400); await p.waitForTimeout(200);
+    await p.keyboard.type(nombre.startsWith('N') ? 'JUAN  de LA cruz' : 'Prueba@ejemplo.com'); const x = await donde();
+    assert.deepEqual(x, { quien: nombre, dentro: true, encima: true, letra: 16 }, 'se escribe dentro de la caja, a la vista y sin que la pantalla se amplíe');
+    if (FOTOS) await p.screenshot({ path: `${FOTOS}/12-teclado-${nombre[0]}.png`, clip: { x: 0, y: 0, width: 390, height: 444 } });
+  }
+  // Elegir una sala no suelta lo que se estaba escribiendo.
+  await p.evaluate(() => { globalThis.campoVivo = document.activeElement; document.querySelector('.auth-sheet-body .lugar-opt').click(); }); assert.equal(await p.evaluate(() => campoVivo.isConnected && document.activeElement === campoVivo), true, 'el campo es el mismo');
+  assert.equal(await p.getByLabel('Nombre del voluntario').inputValue(), 'Juan de la Cruz'); assert.equal(await p.getByLabel('Email del voluntario').inputValue(), 'Prueba@ejemplo.com');
+  await p.evaluate(() => { document.querySelector('.auth-sheet-body .lugar-opt').click(); document.activeElement.blur(); }); await teclado(0); for (const n of ['Nombre del voluntario', 'Email del voluntario']) await p.getByLabel(n).fill('');
+  await B(p, 'Cancelar').click(); await p.waitForTimeout(300); assert.equal(await p.evaluate(() => scrollY), antes, 'la página vuelve a donde estaba');
+};
 const invitar = async (p, nombre, correo) => { await B(p, 'Voluntarios').click(); await p.waitForTimeout(700); await B(p, 'Invitar voluntario').click(); await p.getByLabel('Nombre del voluntario').fill(nombre); await p.getByLabel('Email del voluntario').fill(correo); };
 try {
   assert.ok((await general('crear', { vacio: { id: 'ficci66', nombre: 'FICCI 66', almacen: 'ficci66' } })).enlace); assert.deepEqual(await general('sumar', { id: 'ficci66', correo: 'coordinacion@ejemplo.com' }), { ok: true });
@@ -58,6 +80,7 @@ try {
   await B(p, 'Voluntarios').click(); await p.waitForTimeout(700); await p.getByRole('button', { name: /^Vale/ }).click(); await foto(p, '11-voluntaria'); assert.equal(await p.getByText('Todavía no entró').count(), 0);
   await B(p, 'Elegir salas').click(); await p.waitForTimeout(500); await foto(p, '12-elegir-salas'); await B(p, 'Guardar').click(); await ve(p, 'Elegí una sala.'); const una = p.locator('.auth-sheet-body .lugar-opt').first(), sala = await una.locator('span').first().textContent(); await una.click(); await p.waitForTimeout(700);
   await B(p, 'Guardar').click(); await ve(p, 'Salas de Vale guardadas'); await ve(p, sala); await p.waitForTimeout(700);
+  await escribir(p);
   await invitar(p, 'Coordi', 'coordinacion@ejemplo.com'); await p.locator('.auth-sheet-body .lugar-opt').first().click(); await foto(p, '13-invitar'); await B(p, 'Invitar').click(); await ve(p, 'Coordi ya puede entrar'); await B(p, 'Listo').click();
   // La Cuenta: ahora con dos modos. Va y vuelve por el mismo lugar.
   await p.reload(); await p.locator('.dtab').first().waitFor(); await p.waitForTimeout(800); await B(p, 'Cuenta').click(); await foto(p, '14-cuenta'); assert.equal(await p.locator('.modo').count(), 3);

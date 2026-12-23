@@ -3,7 +3,7 @@ import { pedir, alDia } from './datos/red.js';
 import { alas, desde, dia } from './dominio/tiempo.js';
 import { cajon } from './datos/cajon.js';
 import { ficha, confirmado, porConfirmar, notaChica, SIN_CONFIRMAR } from './vista/obra.js';
-import { hojaDeIngreso as hoja } from './vista/ingreso.js';
+import { EMAIL, hojaDeIngreso as hoja } from './vista/ingreso.js';
 import { control } from './robots.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
@@ -13,7 +13,7 @@ const pintar = (...n) => app.replaceChildren(...n);
 
 function inscripcion(error) {
   const humano = control(si => { const b = $('.auth-send-btn'); if (b) b.disabled = si; });
-  const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
+  const campo = el('input', { className: 'auth-email-inp', ...EMAIL, autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });
   pintar(encabezado(), hoja('Tu voto cuenta.', 'Un solo QR para todos los festivales.', async () => { correo = campo.value; const robots = await humano.prueba();
     const r = robots === null ? { error: navigator.onLine ? 'robot' : 'red' } : await enviar('codigo', { correo, robots }); humano.quitar();
     r.ok ? codigo() : r.error === 'espera' ? codigo(`Ya te enviamos un código. Podés pedir otro en ${r.segundos} s.`) : r.error === 'limite' ? r.vigente ? codigo(`Usá el último código enviado. Podés pedir otro en ${falta(r.minutos)}.`) : inscripcion(`No podemos enviarte un código ahora. Probá en ${falta(r.minutos)}.`) : inscripcion(r.error === 'red' ? SIN_RED : ['robot', 'envio'].includes(r.error) ? NO_SE_PUDO : 'Revisá tu email.'); }, [campo, humano.caja], error, 'Enviar código'));

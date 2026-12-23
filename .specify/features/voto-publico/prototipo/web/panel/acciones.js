@@ -5,7 +5,7 @@ import { eleccion } from '../dominio/jornada.js';
 import { csv, filas } from '../dominio/acta.js';
 import { PASOS } from '../dominio/correccion.js';
 import { dicho, T } from '../textos/coordinador.js';
-import { mayus } from '../dominio/palabras.js';
+import { mayus, nombrePropio } from '../dominio/palabras.js';
 import { E, limpio } from './estado.js';
 import { llamar } from './traer.js';
 
@@ -45,7 +45,7 @@ export function acciones({ jornada, ver, redibujar }) {
 
     invitarASala(x) { E.borrador.salas = { [x]: true }; abrir({ t: 'invitar' }); },
     invitar() {
-      const j = jornada(), b = E.borrador, nombre = b.quien.trim(), correo = b.correo.trim(), e = eleccion(j, b);
+      const j = jornada(), b = E.borrador, nombre = nombrePropio(b.quien), correo = b.correo.trim(), e = eleccion(j, b);
       const mal = !nombre ? T.faltaNombre : j.activos.some(v => v.nombre.toLowerCase() === nombre.toLowerCase()) ? T.nombreRepetido : E.conCuenta && !/^\S+@\S+\.\S+$/.test(correo) ? T.faltaEmail : falla(j, e);
       if (mal) return avisar(mal, true);
       const cubre = { salas: e.salas, dias: e.dias }; if (E.conCuenta) return porEmail(nombre, correo, cubre);

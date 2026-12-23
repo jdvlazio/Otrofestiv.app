@@ -6,7 +6,7 @@ process.on('exit', () => { for (const h of abiertos) h.kill(); }); // también s
 // Cada una: qué comprueba, cuánto computador ocupa, y el comando.
 const u = (...x) => ['--test', '--test-reporter=tap', ...x.map(f => `pruebas/${f}.test.mjs`)], pg = { MOTOR: 'postgres' };
 const lista = [
-  ['Guardianes', 1, ['--no-warnings', 'guardianes.mjs']], ['Reglas de las páginas', 1, u('dominio')],
+  ['Guardianes', 1, ['--no-warnings', 'guardianes.mjs']], ['Reglas de las páginas', 1, u('dominio', 'nombres')],
   ['Reglas', 1, u('reglas')], ['Reglas, en la base real', 1, u('reglas'), pg], ['Festivales que no se mezclan', 1, u('festivales')], ['Festivales, en la base real', 1, u('festivales'), pg], ['El programa llega solo', 1, u('almacen')], ['El programa llega solo, en la base real', 1, u('almacen'), pg],
   ['El equipo por email', 1, u('equipo')], ['El equipo por email, en la base real', 1, u('equipo'), pg],
   ['Noches al azar', 1, u('azar')], ['Muchos a la vez', 2, u('a-la-vez')], ['Permisos, correo y antirobots', 1, u('aislamiento', 'correo', 'robots', 'abre', 'conexion')],

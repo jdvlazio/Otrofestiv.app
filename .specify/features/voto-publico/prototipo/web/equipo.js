@@ -1,6 +1,6 @@
 // La puerta del equipo: con sesión, derecho a su modo; sin sesión, email y código, como en la app.
 import { $, cargando, el, encabezado, vacio, vista } from './vista/base.js';
-import { hojaDeIngreso } from './vista/ingreso.js';
+import { EMAIL, hojaDeIngreso } from './vista/ingreso.js';
 import { entrar, mandarCodigo, rolesDeAhora } from './datos/acceso.js';
 import { abrirCuenta, direccion } from './cuenta.js';
 import { C, falla } from './textos/cuenta.js';
@@ -10,7 +10,7 @@ let correo = '';
 const cancelar = () => el('button', { type: 'button', className: 'auth-cancel', onclick: () => { location.href = '/'; } }, C.cancelar);
 
 function pedirEmail(error) {
-  const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: C.email, required: true, value: correo, 'aria-label': C.tuEmail });
+  const campo = el('input', { className: 'auth-email-inp', ...EMAIL, autocomplete: 'email', placeholder: C.email, required: true, value: correo, 'aria-label': C.tuEmail });
   pintar(hojaDeIngreso(C.entrar, C.entrarQue, async () => { correo = campo.value.trim().toLowerCase(); const r = await mandarCodigo(correo); r.error ? pedirEmail(falla(r.error)) : pedirCodigo(); }, campo, error, C.enviar, cancelar()));
 }
 function pedirCodigo(error) {

@@ -1,9 +1,10 @@
 // Las hojas de quien coordina. Cada una hace una sola tarea; si lo que mostraba ya no existe, se cierra.
 import { dibujo, el } from '../base.js';
 import { ponerHoja } from '../capas.js';
+import { EMAIL } from '../ingreso.js';
 import { bloque, discreto, fila, opcion, parrafo, peligro, primario, qr, secundario } from '../piezas.js';
 import { fecha, hora } from '../../dominio/tiempo.js';
-import { sinRepetir } from '../../dominio/palabras.js';
+import { nombrePropio, sinRepetir } from '../../dominio/palabras.js';
 import { vencida, viva } from '../../dominio/jornada.js';
 import { correccion } from '../../dominio/correccion.js';
 import { entradas, T } from '../../textos/coordinador.js';
@@ -23,7 +24,11 @@ function contar({ j, hoja, borrador: b }, a, poner) {
 function dondeYCuando({ j, borrador: b }, a, siempre) {
   const prende = (n, si) => { n.classList.toggle('on', si); n.setAttribute('aria-pressed', String(si)); };
   const unDia = x => { const n = el('button', { className: 'av-day-chip', 'aria-label': diaEntero(x), onclick: () => { a.anotar('sinDia', x, !b.sinDia[x]); prende(n, !b.sinDia[x]); } }, diaChico(x)); prende(n, !b.sinDia[x]); return n; };
-  const unaSala = x => opcion(x, j.porVenir.filter(f => f.sala === x).length, b.salas[x], () => { a.anotar('salas', x, !b.salas[x]); a.redibujar(); });
+  // Se cambia solo la fila tocada: volver a dibujar la hoja soltaría el campo que se está escribiendo.
+  const unaSala = x => {
+    const tocar = () => { a.anotar('salas', x, !b.salas[x]); const otra = unaSala(x); n.replaceWith(otra); if (document.activeElement?.tagName !== 'INPUT') otra.focus({ preventScroll: true }); };
+    const n = opcion(x, j.porVenir.filter(f => f.sala === x).length, b.salas[x], tocar); return n;
+  };
   return [j.diasVivos.length > 1 && [rotulo(T.queDias), el('div', { className: 'av-day-chips' }, j.diasVivos.map(unDia))],
     j.salasVivas.length > (siempre ? 0 : 1) && [rotulo(T.queSalas), opciones(j.salasVivas.map(unaSala))]].flat().filter(Boolean);
 }
@@ -32,8 +37,9 @@ const pie = (t, hacer, a) => el('div', { className: 'pie' }, primario(t, hacer),
 function invitar(m, a, poner) {
   const { j, borrador: b, conCuenta } = m; if (j.cerrada || (!j.porVenir.length && !conCuenta)) return a.cerrar();
   const campo = (llave, nombre, mas) => el('input', { className: 'sheet-input', value: b[llave], 'aria-label': nombre, oninput: e => a.anotar(llave, null, e.target.value), ...mas });
-  poner(T.invitarVoluntario, null, rotulo(T.nombre), campo('quien', T.nombreDe, { maxLength: 60 }),
-    conCuenta && [rotulo(T.email), campo('correo', T.emailDe, { type: 'email', autocomplete: 'off', autocapitalize: 'none', maxLength: 200 })],
+  poner(T.invitarVoluntario, null, rotulo(T.nombre), campo('quien', T.nombreDe, { maxLength: 60, autocomplete: 'off', autocapitalize: 'words', autocorrect: 'off', spellcheck: false, enterKeyHint: 'next',
+      onblur: e => { e.target.value = nombrePropio(e.target.value); a.anotar('quien', null, e.target.value); } }),
+    conCuenta && [rotulo(T.email), campo('correo', T.emailDe, { ...EMAIL, autocomplete: 'off', maxLength: 200 })],
     dondeYCuando(m, a), pie(conCuenta ? T.invitar : T.crearInvitacion, a.invitar, a));
 }
 // Quien coordina avisa por su cuenta: Otrofestiv no le escribe a nadie.
