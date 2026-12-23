@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "directores",
+  "valor": [
+   "Mykyta Lyskov"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Mykyta Lyskov"
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "paises",
+  "valor": [
+   "EE",
+   "UA"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Estonia, Ucrania"
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "sinopsis.es",
+  "valor": "Los acontecimientos de la película se desarrollan en la Ucrania moderna. Un niño nace en el seno de una familia humilde y sus padres hacen todo lo posible por sobrevivir; pero, justo cuando la crisis llega a su punto culminante, surge un nuevo peligro.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Los acontecimientos de la película se desarrollan en la Ucrania moderna. Un niño nace en el seno de una familia humilde y sus padres hacen todo lo posible por sobrevivir; pero, justo cuando la crisis llega a su punto culminante, surge un nuevo peligro."
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "sinopsis.en",
+  "valor": "Kyiv, before 24 February 2022. A family is trying to make ends meet— though the fridge is permanently empty and the electric meter has sharp teeth. Then bombs hit the building across the street.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Kyiv, before 24 February 2022. A family is trying to make ends meet— though the fridge is permanently empty and the electric meter has sharp teeth. Then bombs hit the building across the street."
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "xref.tmdb",
+  "valor": 1526786,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1526786"
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "xref.letterboxd",
+  "valor": "kyiv-cake-2025",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "kyiv-cake-2025"
+  }
+ },
+ {
+  "work_id": "w_FYYWD61AK78P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/kiievi-tort-kyiv-cake.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/kiievi-tort-kyiv-cake.jpg"
+  }
+ }
+]

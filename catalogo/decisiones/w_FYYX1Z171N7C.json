@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYX1Z171N7C",
+  "campo": "directores",
+  "valor": [
+   "Valeria Zapata Uribe"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Valeria Zapata Uribe"
+  }
+ },
+ {
+  "work_id": "w_FYYX1Z171N7C",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYX1Z171N7C",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYX1Z171N7C",
+  "campo": "sinopsis.es",
+  "valor": "Un minuto y cuatro segundos de un títere de carne que vomita una sirena para luego transformarse en una hiena mientras se rompe los pies.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un minuto y cuatro segundos de un títere de carne que vomita una sirena para luego transformarse en una hiena mientras se rompe los pies."
+  }
+ }
+]

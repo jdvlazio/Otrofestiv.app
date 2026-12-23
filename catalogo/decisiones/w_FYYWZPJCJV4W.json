@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYWZPJCJV4W",
+  "campo": "directores",
+  "valor": [
+   "Valentina Molano Muñoz"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Valentina Molano Muñoz"
+  }
+ },
+ {
+  "work_id": "w_FYYWZPJCJV4W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYWZPJCJV4W",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYWZPJCJV4W",
+  "campo": "sinopsis.es",
+  "valor": "Un personaje entra en una habitación donde el duelo romántico toma forma. A medida que avanza, las emociones se transforman en fenómenos naturales como hielo, niebla, lava, tierra y lluvia, convirtiendo el espacio en un paisaje emocional que revela las distintas etapas de una pérdida amorosa.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un personaje entra en una habitación donde el duelo romántico toma forma. A medida que avanza, las emociones se transforman en fenómenos naturales como hielo, niebla, lava, tierra y lluvia, convirtiendo el espacio en un paisaje emocional que revela las distintas etapas de una pérdida amorosa."
+  }
+ }
+]

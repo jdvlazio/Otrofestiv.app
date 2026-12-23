@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_FYYX16XC0RHF",
+  "campo": "directores",
+  "valor": [
+   "Daniel Gonzalez",
+   "Maria Jose Cabratt",
+   "Ana Bernal"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Daniel Gonzalez, Maria Jose Cabratt, Ana Bernal"
+  }
+ },
+ {
+  "work_id": "w_FYYX16XC0RHF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYX16XC0RHF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYX16XC0RHF",
+  "campo": "sinopsis.es",
+  "valor": "En una Colombia futurista, Aristóbulo y Cecilia viven tranquilamente en su finca en una zona rural, hasta que reciben un holograma amenazante: ´´El diablo´´ expropiara sus tierras en 24 horas. Decididos a luchar por lo suyo y recuperar sus tierras, se arman de valor y suben al monte con machetes para enfrentar al Diablo.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "En una Colombia futurista, Aristóbulo y Cecilia viven tranquilamente en su finca en una zona rural, hasta que reciben un holograma amenazante: ´´El diablo´´ expropiara sus tierras en 24 horas. Decididos a luchar por lo suyo y recuperar sus tierras, se arman de valor y suben al monte con machetes para enfrentar al Diablo."
+  }
+ }
+]

@@ -12,5 +12,45 @@
   "vistas": [
    "bb3b0f1f253d"
   ]
+ },
+ {
+  "work_id": "w_FYY6G2P0VWPV",
+  "campo": "directores",
+  "valor": [
+   "Laura Moncada"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Laura Moncada"
+  }
+ },
+ {
+  "work_id": "w_FYY6G2P0VWPV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYY6G2P0VWPV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
  }
 ]

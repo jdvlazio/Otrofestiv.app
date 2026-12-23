@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "directores",
+  "valor": [
+   "Rodrigo John"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Rodrigo John"
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "anio",
+  "valor": 2011,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2011"
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "sinopsis.es",
+  "valor": "Un perro con el corazón roto percibe su realidad de una manera muy peculiar, invitándonos a echar un vistazo a su rutina tragicómica.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un perro con el corazón roto percibe su realidad de una manera muy peculiar, invitándonos a echar un vistazo a su rutina tragicómica."
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "sinopsis.en",
+  "valor": "A dog with a broken heart perceives his reality in a very peculiar way, inviting to a glance at his tragicomic routine.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "A dog with a broken heart perceives his reality in a very peculiar way, inviting to a glance at his tragicomic routine."
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "xref.tmdb",
+  "valor": 548279,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "548279"
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "xref.letterboxd",
+  "valor": "ceu-inferno-e-outras-partes-do-corpo",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "ceu-inferno-e-outras-partes-do-corpo"
+  }
+ },
+ {
+  "work_id": "w_FYXZHHCSB30Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/cielo-infierno-y-otras-partes-del-cuerpo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/cielo-infierno-y-otras-partes-del-cuerpo.jpg"
+  }
+ }
+]

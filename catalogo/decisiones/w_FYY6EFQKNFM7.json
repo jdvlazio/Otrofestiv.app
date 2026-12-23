@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_FYY6EFQKNFM7",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Ramos",
+   "Juan Acuña",
+   "Andrés Agredo"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Gustavo Ramos, Juan Acuña, Andrés Agredo"
+  }
+ },
+ {
+  "work_id": "w_FYY6EFQKNFM7",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6EFQKNFM7",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6EFQKNFM7",
+  "campo": "sinopsis.es",
+  "valor": "Entre orillas es una animación 3D de investigación-creación participativa con comunidades del Pacífico colombiano afectadas por el conflicto armado. Mediante Unreal Engine, MetaHuman y Blender, articula memoria, identidad y reconciliación, integrando arte, tecnología y testimonios comunitarios como medios de reparación simbólica.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Entre orillas es una animación 3D de investigación-creación participativa con comunidades del Pacífico colombiano afectadas por el conflicto armado. Mediante Unreal Engine, MetaHuman y Blender, articula memoria, identidad y reconciliación, integrando arte, tecnología y testimonios comunitarios como medios de reparación simbólica."
+  }
+ }
+]

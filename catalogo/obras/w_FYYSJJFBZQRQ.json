@@ -3,7 +3,8 @@
  "titulo_original": "Eclosión",
  "anio": 2026,
  "paises": [
-  "DO"
+  "DO",
+  "ES"
  ],
  "directores": [
   "Luis Morillo"
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/anibia-2026/eclosion.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1718546,

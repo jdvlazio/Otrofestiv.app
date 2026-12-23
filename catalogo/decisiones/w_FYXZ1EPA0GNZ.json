@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "directores",
+  "valor": [
+   "Nara Normande"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Nara Normande"
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "anio",
+  "valor": 2018,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2018"
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "sinopsis.es",
+  "valor": "Tayra y yo nos criamos cerca de Guaxuma, una playa del estado de Alagoas, en la región noreste de Brasil. Éramos inseparables. Muchos años más tarde, la brisa del mar me devuelve recuerdos felices.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Tayra y yo nos criamos cerca de Guaxuma, una playa del estado de Alagoas, en la región noreste de Brasil. Éramos inseparables. Muchos años más tarde, la brisa del mar me devuelve recuerdos felices."
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "sinopsis.en",
+  "valor": "Tayra and I grew up on a beach in the north east of Brazil. We were inseparable. The sea breeze brings me back happy memories.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Tayra and I grew up on a beach in the north east of Brazil. We were inseparable. The sea breeze brings me back happy memories."
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "xref.tmdb",
+  "valor": 530392,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "530392"
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "xref.letterboxd",
+  "valor": "guaxuma",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "guaxuma"
+  }
+ },
+ {
+  "work_id": "w_FYXZ1EPA0GNZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/guaxuma.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/guaxuma.jpg"
+  }
+ }
+]

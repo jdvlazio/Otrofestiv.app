@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_FYYWY4CTK530",
+  "campo": "directores",
+  "valor": [
+   "Jesús Alejandro Guzmán Ramírez"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Jesús Alejandro Guzmán Ramírez"
+  }
+ },
+ {
+  "work_id": "w_FYYWY4CTK530",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYWY4CTK530",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYWY4CTK530",
+  "campo": "sinopsis.es",
+  "valor": "En una ciudad futurista levantada sobre las ruinas de una antigua civilización, tres guardianes vinculados a la tecnología, la naturaleza y el fuego enfrentan una amenaza que despierta bajo tierra. Sus poderes deberán unirse para contenerla y proteger el frágil equilibrio de Tikal.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "En una ciudad futurista levantada sobre las ruinas de una antigua civilización, tres guardianes vinculados a la tecnología, la naturaleza y el fuego enfrentan una amenaza que despierta bajo tierra. Sus poderes deberán unirse para contenerla y proteger el frágil equilibrio de Tikal."
+  }
+ }
+]

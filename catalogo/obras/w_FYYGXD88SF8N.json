@@ -10,7 +10,7 @@
   "Rachel Marazano",
   "Adrienne Mourier",
   "Elio Nicoletti",
-  "Paola Pitossi",
+  "Paola Pitassi",
   "Capucine Villar"
  ],
  "sinopsis": {
@@ -19,7 +19,8 @@
  },
  "afiche": {
   "archivo": "/assets/anibia-2026/la-chambre-aux-coccinelles.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1762990,

@@ -6,10 +6,10 @@
   "BR"
  ],
  "directores": [
+  "Tânia Anaya",
+  "Otto Guerra",
   "Sávio Leite",
-  "Erica Maradona",
-  "Tania Anaya",
-  "Otto Guerra"
+  "Erica Rocha"
  ],
  "aliases": [
   {
@@ -27,7 +27,8 @@
  ],
  "afiche": {
   "archivo": "/assets/anibia-2026/el-hijo-de-puta-o-filho-da-puta.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1263313,

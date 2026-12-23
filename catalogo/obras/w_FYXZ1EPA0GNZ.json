@@ -3,8 +3,7 @@
  "titulo_original": "Guaxuma",
  "anio": 2018,
  "paises": [
-  "BR",
-  "FR"
+  "BR"
  ],
  "directores": [
   "Nara Normande"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/anibia-2026/guaxuma.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 530392,

@@ -45,5 +45,88 @@
    "anibia-2026": 2025,
    "qaff-2026": 2026
   }
+ },
+ {
+  "work_id": "w_R4N1K526BMQ6",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Fontele Dourado"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Gustavo Fontele Dourado",
+   "qaff-2026": "Gustavo Fontele Dourado"
+  }
+ },
+ {
+  "work_id": "w_R4N1K526BMQ6",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Brasil",
+   "qaff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4N1K526BMQ6",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación",
+   "qaff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4N1K526BMQ6",
+  "campo": "sinopsis.en",
+  "valor": "An elderly hacker with a personal crisis needs to use her skills and memories to escape a metaverse in order to have a second chance.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "An elderly hacker with a personal crisis needs to use her skills and memories to escape a metaverse in order to have a second chance.",
+   "qaff-2026": "An elderly hacker with a personal crisis needs to use her skills and memories to escape a metaverse in order to have a second chance."
+  }
+ },
+ {
+  "work_id": "w_R4N1K526BMQ6",
+  "campo": "xref.tmdb",
+  "valor": 1539677,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1539677"
+  }
+ },
+ {
+  "work_id": "w_R4N1K526BMQ6",
+  "campo": "xref.letterboxd",
+  "valor": "hacker-leonilia",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "hacker-leonilia",
+   "qaff-2026": "hacker-leonilia"
+  }
  }
 ]

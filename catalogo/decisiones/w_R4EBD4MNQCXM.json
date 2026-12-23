@@ -33,5 +33,102 @@
    "anibia-2026": "Enraizados en humedales, páramos y bosques centenarios a punto de desaparecer, recuerdos y un futuro especulado convergen. 500 años de explotación, exilio y resiliencia se nutren de un dolor colectivo y un deseo de agrietarlo todo.",
    "cineautopsia-2026": "Arraigada en humedales, páramos y bosques centenarios al borde de la desaparición, la película hace chocar la memoria con un futuro especulado. Quinientos años de explotación, exilio y resistencia se alimentan de un dolor colectivo y de las ganas de resquebrajarlo todo."
   }
+ },
+ {
+  "work_id": "w_R4EBD4MNQCXM",
+  "campo": "directores",
+  "valor": [
+   "Carlos Velandia",
+   "Angélica Restrepo"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Carlos Velandia, Angélica Restrepo",
+   "cineautopsia-2026": "Carlos Velandia, Angélica Restrepo"
+  }
+ },
+ {
+  "work_id": "w_R4EBD4MNQCXM",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025",
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EBD4MNQCXM",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia",
+   "cineautopsia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EBD4MNQCXM",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4EBD4MNQCXM",
+  "campo": "sinopsis.en",
+  "valor": "Rooted in wetlands, páramos and centennial forests at the verge of disappearing, memories and a speculated future collide. 500 years of exploitation, exile and resilience are nourished by a collective pain and a desire to crack through it all.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Rooted in wetlands, páramos and centennial forests at the verge of disappearing, memories and a speculated future collide. 500 years of exploitation, exile and resilience are nourished by a collective pain and a desire to crack through it all.",
+   "cineautopsia-2026": "Rooted in wetlands, páramos and centennial forests at the verge of disappearing, memories and a speculated future collide. 500 years of exploitation, exile and resilience are nourished by a collective pain and a desire to crack through it all."
+  }
+ },
+ {
+  "work_id": "w_R4EBD4MNQCXM",
+  "campo": "xref.tmdb",
+  "valor": 1417902,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1417902",
+   "cineautopsia-2026": "1417902"
+  }
+ },
+ {
+  "work_id": "w_R4EBD4MNQCXM",
+  "campo": "xref.letterboxd",
+  "valor": "this-is-not-your-garden",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "this-is-not-your-garden",
+   "cineautopsia-2026": "this-is-not-your-garden"
+  }
  }
 ]

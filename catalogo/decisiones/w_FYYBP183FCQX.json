@@ -9,5 +9,111 @@
   "antes": {
    "anibia-2026": "Olivia, a young woman living abroad, returns to her hometown in Mexico in the hope of reconnecting with her past. But the violence she witnessed as a  child has not abated, and the journey rekindles memories that are impossible to reconcile with."
   }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "directores",
+  "valor": [
+   "Leon Natalia"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Leon Natalia"
+  }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "sinopsis.es",
+  "valor": "Olivia, una joven que vive en el extranjero, regresa a su pueblo natal en México con la esperanza de reencontrarse con su pasado.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Olivia, una joven que vive en el extranjero, regresa a su pueblo natal en México con la esperanza de reencontrarse con su pasado."
+  }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "xref.tmdb",
+  "valor": 1403428,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1403428"
+  }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "xref.letterboxd",
+  "valor": "as-if-swallowed-by-earth",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "as-if-swallowed-by-earth"
+  }
+ },
+ {
+  "work_id": "w_FYYBP183FCQX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/como-si-la-tierra-se-las-hubiera-tragado.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/como-si-la-tierra-se-las-hubiera-tragado.jpg"
+  }
  }
 ]

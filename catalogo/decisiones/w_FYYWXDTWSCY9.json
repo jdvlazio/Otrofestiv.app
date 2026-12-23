@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_FYYWXDTWSCY9",
+  "campo": "directores",
+  "valor": [
+   "Sharon García",
+   "Luisa Pinzón",
+   "Joel Vásquez"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Sharon García, Luisa Pinzón, Joel Vásquez"
+  }
+ },
+ {
+  "work_id": "w_FYYWXDTWSCY9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYWXDTWSCY9",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYYWXDTWSCY9",
+  "campo": "sinopsis.es",
+  "valor": "Animamos la \"Masacre de la leche\", dónde el ejército y el DAS asesinan 11 jóvenes del M-19 el 30 de septiembre de 1985 por detener un camión de leche en el suroriente de Bogotá para compartirla con su comunidad que no tenía acceso este alimento debido a los altos costos por la devaluación del peso.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animamos la \"Masacre de la leche\", dónde el ejército y el DAS asesinan 11 jóvenes del M-19 el 30 de septiembre de 1985 por detener un camión de leche en el suroriente de Bogotá para compartirla con su comunidad que no tenía acceso este alimento debido a los altos costos por la devaluación del peso."
+  }
+ }
+]

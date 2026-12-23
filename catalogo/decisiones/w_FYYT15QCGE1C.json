@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "directores",
+  "valor": [
+   "Laurence Thérien"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Laurence Thérien"
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "CA"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Reino Unido, Canadá"
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "sinopsis.es",
+  "valor": "La vida nos lanza a veces bolas curvas, y es nuestra forma de reaccionar lo que decide si salimos adelante. La película sigue a una estudiante de primaria aterrorizada por el deporte, que sobrevive a un partido caótico haciendo rebotar la pelota en su cara. De ello sale transformada.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "La vida nos lanza a veces bolas curvas, y es nuestra forma de reaccionar lo que decide si salimos adelante. La película sigue a una estudiante de primaria aterrorizada por el deporte, que sobrevive a un partido caótico haciendo rebotar la pelota en su cara. De ello sale transformada."
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "sinopsis.en",
+  "valor": "Life throws curveballs, how you react decides if you make it through. We follow an elementary schoolgirl terrified of sports who survives a chaotic ball game by bouncing a ball off her face. By the end of the game, she’s completely transformed.",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Life throws curveballs, how you react decides if you make it through. We follow an elementary schoolgirl terrified of sports who survives a chaotic ball game by bouncing a ball off her face. By the end of the game, she’s completely transformed."
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "xref.tmdb",
+  "valor": 1660701,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1660701"
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "xref.letterboxd",
+  "valor": "ball-face",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "ball-face"
+  }
+ },
+ {
+  "work_id": "w_FYYT15QCGE1C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/ball-face.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/ball-face.jpg"
+  }
+ }
+]

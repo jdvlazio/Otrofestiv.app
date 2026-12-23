@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "directores",
+  "valor": [
+   "Étienne Bonnet"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Étienne Bonnet"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "sinopsis.es",
+  "valor": "Cuando mi cuerpo se cubrió de repente de brotes de granos, lo primero que pensé, lógicamente, fue en un problema cutáneo. ¿Y si la causa de mis picores estuviera, más bien, en el estómago?",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Cuando mi cuerpo se cubrió de repente de brotes de granos, lo primero que pensé, lógicamente, fue en un problema cutáneo. ¿Y si la causa de mis picores estuviera, más bien, en el estómago?"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "sinopsis.en",
+  "valor": "When my body suddenly started breaking out in a rash, I naturally assumed at first that it was a skin problem. But what if the cause of my itching was actually something to do with my stomach?",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "When my body suddenly started breaking out in a rash, I naturally assumed at first that it was a skin problem. But what if the cause of my itching was actually something to do with my stomach?"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "xref.tmdb",
+  "valor": 1660515,
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1660515"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "xref.letterboxd",
+  "valor": "my-bellyaching-skin",
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "my-bellyaching-skin"
+  }
+ },
+ {
+  "work_id": "w_FYYJJNJDVYRM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/anibia-2026/pelures-d-estomac.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde anibia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "/assets/anibia-2026/pelures-d-estomac.jpg"
+  }
+ }
+]
