@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "directores",
+  "valor": [
+   "Carlos Moreno"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Carlos Moreno"
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "anio",
+  "valor": 2008,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "2008"
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "sinopsis.es",
+  "valor": "Sin que lo sepan, Víctor Peñaranda y Eusebio Benítez están condenados a muerte. Son dos ex-policías, ahora sicarios al servicio de una soterrada oficina de cobranzas de Cali. Ambos han sido citados para llevar a cabo un operativo del cual tienen pocos detalles. Se conocen compartiendo la habitación de un céntrico hotel, desde donde deben permanecer atentos y a la espera de instrucciones telefónicas. Ambos han llegado acatando una orden, pero ocultando sus culpas: Peñaranda guarda desde hace dos días una gruesa suma de dólares que escondió durante un turbio operativo de allanamiento. Benítez arrastra el lastre de un asesinato y calladamente sufre lo que parece ser un maleficio pues lo acosan horribles pesadillas y visiones con su víctima que lo van descomponiendo física y mentalmente.",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Sin que lo sepan, Víctor Peñaranda y Eusebio Benítez están condenados a muerte. Son dos ex-policías, ahora sicarios al servicio de una soterrada oficina de cobranzas de Cali. Ambos han sido citados para llevar a cabo un operativo del cual tienen pocos detalles. Se conocen compartiendo la habitación de un céntrico hotel, desde donde deben permanecer atentos y a la espera de instrucciones telefónicas. Ambos han llegado acatando una orden, pero ocultando sus culpas: Peñaranda guarda desde hace dos días una gruesa suma de dólares que escondió durante un turbio operativo de allanamiento. Benítez arrastra el lastre de un asesinato y calladamente sufre lo que parece ser un maleficio pues lo acosan horribles pesadillas y visiones con su víctima que lo van descomponiendo física y mentalmente."
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "sinopsis.en",
+  "valor": "In the crime world of Colombia, there is an unwritten code. When Víctor and Eusebio, two hoods who bungle a shake-down job, break that code, they unwittingly sign their own death sentence.",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "In the crime world of Colombia, there is an unwritten code. When Víctor and Eusebio, two hoods who bungle a shake-down job, break that code, they unwittingly sign their own death sentence."
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "xref.tmdb",
+  "valor": 33558,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "33558"
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "xref.letterboxd",
+  "valor": "dog-eat-dog-2008",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "dog-eat-dog-2008"
+  }
+ },
+ {
+  "work_id": "w_FMSQ3J6GN5RV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/semanacine-2026/perro-come-perro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "/assets/semanacine-2026/perro-come-perro.jpg"
+  }
+ }
+]

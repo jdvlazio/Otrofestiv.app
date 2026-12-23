@@ -12,5 +12,111 @@
   "vistas": [
    "02727535fc10"
   ]
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "directores",
+  "valor": [
+   "Jhonny Hendrix"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Jhonny Hendrix"
+  }
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "anio",
+  "valor": 2012,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "2012"
+  }
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "sinopsis.en",
+  "valor": "A young woman raising alone her children while her husband gets drunk but when she breaks free nothing will be the same.",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "A young woman raising alone her children while her husband gets drunk but when she breaks free nothing will be the same."
+  }
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "xref.tmdb",
+  "valor": 327167,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "327167"
+  }
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "xref.letterboxd",
+  "valor": "choco",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "choco"
+  }
+ },
+ {
+  "work_id": "w_FMSRCQKPBZRZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/semanacine-2026/choco.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "/assets/semanacine-2026/choco.jpg"
+  }
  }
 ]

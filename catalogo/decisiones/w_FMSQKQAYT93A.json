@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "directores",
+  "valor": [
+   "Alexander Giraldo"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Alexander Giraldo"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "sinopsis.es",
+  "valor": "Elkin Ramírez, el exponente más importante del rock colombiano, lideró Kraken durante 32 años. El último disco de la banda fue grabado mientras Elkin combatía un tumor cerebral. ¡Se vive una vez para ser eternamente libre!",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Elkin Ramírez, el exponente más importante del rock colombiano, lideró Kraken durante 32 años. El último disco de la banda fue grabado mientras Elkin combatía un tumor cerebral. ¡Se vive una vez para ser eternamente libre!"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "sinopsis.en",
+  "valor": "Elkin Ramírez, the most important figure in Colombian rock, led Kraken for 32 years. The band's final album was recorded while Elkin was fighting a brain tumor. You live once to be eternally free!",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Elkin Ramírez, the most important figure in Colombian rock, led Kraken for 32 years. The band's final album was recorded while Elkin was fighting a brain tumor. You live once to be eternally free!"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "xref.tmdb",
+  "valor": 1270331,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "1270331"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "xref.letterboxd",
+  "valor": "el-titan",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "el-titan"
+  }
+ },
+ {
+  "work_id": "w_FMSQKQAYT93A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/semanacine-2026/el-titan.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "/assets/semanacine-2026/el-titan.jpg"
+  }
+ }
+]
