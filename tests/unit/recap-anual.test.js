@@ -87,3 +87,12 @@ test('teléfono y cuenta: se suman la primera vez, manda lo más nuevo después,
   const vacia = M.combinarEstado(local, e([], { updated_at: '2026-09-02' }), { sincronizado: '2026-09-01' });
   assert.deepStrictEqual([...vacia.watched], ['A'], 'una fila vacía no borra lo del teléfono');
 });
+test('los festivales van en el orden en que fuiste, no por cantidad de obras', () => {
+  const F2 = (t) => F(t, { day: 'd2' });
+  const orden = (...l) => M.recapAnual(l).festivales.map(f => f.id);
+  assert.deepStrictEqual(orden(fest('muchas', [F('A'), F('B')], ['A', 'B'], { inicio: '2026-09-01' }), fest('una', [F('C')], ['C'])), ['una', 'muchas']);
+  // empiezan el mismo día: decide la primera función a la que fuiste
+  assert.deepStrictEqual(orden(fest('despues', [F2('A'), F2('B')], ['A', 'B']), fest('antes', [F('C')], ['C'])), ['antes', 'despues']);
+  // sin función conocida, el inicio del festival
+  assert.deepStrictEqual(orden(fest('b', [F('A')], ['A'], { inicio: '2026-05-01' }), fest('a', [F('C')], ['C'], { meta: {} })), ['a', 'b']);
+});
