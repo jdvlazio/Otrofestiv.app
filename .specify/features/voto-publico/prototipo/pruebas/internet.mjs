@@ -18,7 +18,11 @@ try {
   execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', `${T}/k.pem`, '-out', `${T}/c.pem`, '-days', '2', '-subj', '/CN=Prueba/O=Otrofestiv'], { stdio: 'ignore' }); const lee = n => fs.readFileSync(`${T}/${n}.pem`, 'utf8');
   const VOTO_WALLET = btoa(JSON.stringify({ apple: { cert: lee('c'), llave: lee('k'), intermedio: lee('c') }, google: { iss: 'prueba@ejemplo.test', llave: lee('k'), emisor: '33880000' } }));
   const env = { VOTO_WALLET, VOTO_API: API, VOTO_RESEND_CLAVE: 're_inventada', VOTO_RESEND_URL: 'http://127.0.0.1:8563', PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: DESIEMPRE, VOTO_CLAVE_GENERAL: COORD, VOTO_CONFIG: btoa(JSON.stringify({ VOTO_CLAVE_COORD: 'vieja' })), VOTO_PRUEBA: '1', VOTO_ROBOTS_SECRETA: '1x0000000000000000000000000000000AA', VOTO_LIMITES: '{"red":2}' };
-  const deno = e => spawn('deno', ['run', '--no-check', '--allow-env', '--allow-net', '--allow-read', '--allow-sys', 'funcion/index.ts'], { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] });
+  // En Supabase Buffer no existe si el programa no lo importa (los paquetes sí lo tienen): acá igual, para que un olvido se note antes de publicar.
+  const ARRANQUE = `${T}/arranque.mjs`; fs.writeFileSync(ARRANQUE, `const B = globalThis.Buffer, NUESTRO = ${JSON.stringify(raiz.href)};
+Object.defineProperty(globalThis, 'Buffer', { configurable: true, get() { if ((new Error().stack.split('\\n')[2] ?? '').includes(NUESTRO)) throw new ReferenceError('Buffer is not defined'); return B; } });
+await import(${JSON.stringify(new URL('funcion/index.ts', raiz).href)});`);
+  const deno = e => spawn('deno', ['run', '--no-check', '--allow-env', '--allow-net', '--allow-read', '--allow-sys', ARRANQUE], { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] });
   // Con cualquier otro usuario de la base, no arranca.
   const mala = deno({ ...env, VOTO_DB_URL: env.VOTO_DB_URL.replace('voto_servidor', 'postgres') }); let dijo = ''; mala.stderr.on('data', d => { dijo += d; }); assert.notEqual(await new Promise(r => mala.on('exit', r)), 0); assert.match(dijo, /tiene que entrar como voto_servidor/);
   // Con una clave antirobots de prueba y una base que no es de este computador, tampoco.

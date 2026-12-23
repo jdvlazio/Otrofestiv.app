@@ -1,5 +1,5 @@
 // Las tarjetas de Apple y Google, sin archivos ni programas externos: anda igual en el computador y en la función de internet.
-import crypto from 'node:crypto'; import zlib from 'node:zlib';
+import { Buffer } from 'node:buffer'; import crypto from 'node:crypto'; import zlib from 'node:zlib';
 
 export const IMAGENES = ['icon', 'logo', 'strip'].flatMap(n => ['', '@2x', '@3x'].map(e => `${n}${e}.png`));
 // Formato «tarjeta de tienda», el de Starbucks y Dunkin': cabecera, banda, un dato y el QR. El tamaño del QR y del pase los fija el iPhone.
