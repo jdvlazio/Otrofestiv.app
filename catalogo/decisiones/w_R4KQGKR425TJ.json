@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_R4KQGKR425TJ",
+  "campo": "directores",
+  "valor": [
+   "Daniel Cortés"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Daniel Cortés"
+  }
+ },
+ {
+  "work_id": "w_R4KQGKR425TJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KQGKR425TJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ }
+]

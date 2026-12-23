@@ -51,5 +51,95 @@
    "ficci-65": "Between 1950 and 1960, members of Opus Dei arrived in Colombia to expand their influence in Latin America, sheltered by the shadow of Franco's dictatorship.",
    "mamut-2026": "Between 1950 and 1960, members of Opus Dei arrived in Colombia to expand their influence in Latin America. In 2021, the complaint against this organization by 43 women for trafficking and exploitation reopened the historical wound. In an exercise of imaginative memory, a group of actresses enters an abandoned school to create a play inspired by those silenced lives."
   }
+ },
+ {
+  "work_id": "w_R4GR2FGPV8X4",
+  "campo": "directores",
+  "valor": [
+   "Juliana Zuluaga"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Juliana Zuluaga",
+   "ficci-65": "Juliana Zuluaga",
+   "mamut-2026": "Juliana Zuluaga"
+  }
+ },
+ {
+  "work_id": "w_R4GR2FGPV8X4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026",
+   "ficci-65": "2026",
+   "mamut-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GR2FGPV8X4",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "mamut-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4GR2FGPV8X4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Documental",
+   "ficci-65": "Documental",
+   "mamut-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4GR2FGPV8X4",
+  "campo": "xref.tmdb",
+  "valor": 1665528,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1665528",
+   "ficci-65": "1665528",
+   "mamut-2026": "1665528"
+  }
+ },
+ {
+  "work_id": "w_R4GR2FGPV8X4",
+  "campo": "xref.letterboxd",
+  "valor": "manual-para-invocar-fantasmas",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "manual-para-invocar-fantasmas",
+   "ficci-65": "manual-para-invocar-fantasmas",
+   "mamut-2026": "manual-para-invocar-fantasmas"
+  }
  }
 ]

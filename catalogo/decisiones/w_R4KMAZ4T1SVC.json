@@ -6,5 +6,98 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4KMAZ4T1SVC",
+  "campo": "directores",
+  "valor": [
+   "Clara Baj"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Clara Baj"
+  }
+ },
+ {
+  "work_id": "w_R4KMAZ4T1SVC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KMAZ4T1SVC",
+  "campo": "paises",
+  "valor": [
+   "IT",
+   "FR"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Italia, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4KMAZ4T1SVC",
+  "campo": "sinopsis.en",
+  "valor": "In a coastal town in Calabria, southern Italy, a woman who prefers to remain anonymous breaks the silence surrounding the issue of abortion in the region.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "In a coastal town in Calabria, southern Italy, a woman who prefers to remain anonymous breaks the silence surrounding the issue of abortion in the region."
+  }
+ },
+ {
+  "work_id": "w_R4KMAZ4T1SVC",
+  "campo": "xref.tmdb",
+  "valor": 1595296,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1595296"
+  }
+ },
+ {
+  "work_id": "w_R4KMAZ4T1SVC",
+  "campo": "xref.letterboxd",
+  "valor": "the-silence-of-pomegranates",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "the-silence-of-pomegranates"
+  }
+ },
+ {
+  "work_id": "w_R4KMAZ4T1SVC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/el-silencio-de-las-granadas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/el-silencio-de-las-granadas.jpg"
+  }
  }
 ]

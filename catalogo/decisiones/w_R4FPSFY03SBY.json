@@ -66,5 +66,69 @@
    "mamut-2026": "Lolita en Honda is an intimate journey into family memory, in which Daniel Torres explores his grandmother's childhood to unravel the marks of abandonment and internalized violence that shaped her character.",
    "midbo-2026": "Lolita en Honda is an intimate journey into family memory, in which Daniel Torres explores his grandmother's childhood to unravel the marks of abandonment and internalized violence that shaped her character."
   }
+ },
+ {
+  "work_id": "w_R4FPSFY03SBY",
+  "campo": "directores",
+  "valor": [
+   "Daniel Torres"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Daniel Torres",
+   "ficci-65": "Daniel Torres",
+   "mamut-2026": "Daniel Torres",
+   "midbo-2026": "Daniel Torres"
+  }
+ },
+ {
+  "work_id": "w_R4FPSFY03SBY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "mamut-2026": "Colombia",
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FPSFY03SBY",
+  "campo": "xref.tmdb",
+  "valor": 1665546,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1665546",
+   "ficci-65": "1665546",
+   "mamut-2026": "1665546",
+   "midbo-2026": "1665546"
+  }
+ },
+ {
+  "work_id": "w_R4FPSFY03SBY",
+  "campo": "xref.letterboxd",
+  "valor": "lolita-en-honda",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "lolita-en-honda",
+   "ficci-65": "lolita-en-honda",
+   "mamut-2026": "lolita-en-honda",
+   "midbo-2026": "lolita-en-honda"
+  }
  }
 ]

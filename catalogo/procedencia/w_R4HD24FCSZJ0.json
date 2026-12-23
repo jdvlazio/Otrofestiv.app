@@ -10,8 +10,10 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
   "fuente": "humano",
@@ -30,5 +32,11 @@
   "regla": "decisión",
   "motivo": "catálogo oficial de FICCI 65, p. 58",
   "fecha": "2026-11-24"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23"
  }
 }

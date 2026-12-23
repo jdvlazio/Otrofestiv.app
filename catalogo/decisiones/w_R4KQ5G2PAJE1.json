@@ -12,5 +12,111 @@
   "vistas": [
    "c8d815ad40d0"
   ]
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "directores",
+  "valor": [
+   "Jacquelyn Mills"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Jacquelyn Mills"
+  }
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "sinopsis.en",
+  "valor": "An immersion into the rich landscapes of Sable Island and the life of Zoe Lucas, a naturalist and environmentalist who has lived over 40 years on this remote strip of sand.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "An immersion into the rich landscapes of Sable Island and the life of Zoe Lucas, a naturalist and environmentalist who has lived over 40 years on this remote strip of sand."
+  }
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "xref.tmdb",
+  "valor": 927998,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "927998"
+  }
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "xref.letterboxd",
+  "valor": "geographies-of-solitude",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "geographies-of-solitude"
+  }
+ },
+ {
+  "work_id": "w_R4KQ5G2PAJE1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/geographies-of-solitude.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/geographies-of-solitude.jpg"
+  }
  }
 ]

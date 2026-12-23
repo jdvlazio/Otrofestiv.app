@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_R4KM0FR623TK",
+  "campo": "directores",
+  "valor": [
+   "Melissa Jurado"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Melissa Jurado"
+  }
+ },
+ {
+  "work_id": "w_R4KM0FR623TK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KM0FR623TK",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ }
+]
