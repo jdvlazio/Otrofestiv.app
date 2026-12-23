@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_BFS1GWZDMYDY",
+  "campo": "directores",
+  "valor": [
+   "Andy Núñez"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Andy Núñez"
+  }
+ },
+ {
+  "work_id": "w_BFS1GWZDMYDY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Colombia"
+  }
+ }
+]

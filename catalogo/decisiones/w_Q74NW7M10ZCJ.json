@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_Q74NW7M10ZCJ",
+  "campo": "directores",
+  "valor": [
+   "Lucas Silva"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Lucas Silva"
+  }
+ },
+ {
+  "work_id": "w_Q74NW7M10ZCJ",
+  "campo": "anio",
+  "valor": 2000,
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "2000"
+  }
+ },
+ {
+  "work_id": "w_Q74NW7M10ZCJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Colombia"
+  }
+ }
+]

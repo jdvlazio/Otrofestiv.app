@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_BFS1CGEV41Q1",
+  "campo": "directores",
+  "valor": [
+   "Luisa Fernanda Nieto Díaz"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Luisa Fernanda Nieto Díaz"
+  }
+ },
+ {
+  "work_id": "w_BFS1CGEV41Q1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Colombia"
+  }
+ }
+]

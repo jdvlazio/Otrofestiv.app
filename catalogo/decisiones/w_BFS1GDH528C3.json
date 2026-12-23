@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_BFS1GDH528C3",
+  "campo": "directores",
+  "valor": [
+   "Taller de Formación Audiovisual Cine en el Aula"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Taller de Formación Audiovisual Cine en el Aula"
+  }
+ },
+ {
+  "work_id": "w_BFS1GDH528C3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Colombia"
+  }
+ }
+]

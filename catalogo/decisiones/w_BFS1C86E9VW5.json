@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_BFS1C86E9VW5",
+  "campo": "directores",
+  "valor": [
+   "Fabián Correa Múnera"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Fabián Correa Múnera"
+  }
+ },
+ {
+  "work_id": "w_BFS1C86E9VW5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Colombia"
+  }
+ }
+]
