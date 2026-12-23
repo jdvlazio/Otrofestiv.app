@@ -2,6 +2,7 @@
 // Uso: node pruebas/todo.mjs [--internet]   Con --internet revisa además lo publicado, solo mirando.
 import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-todo-')), PUERTO = 8571, ORIGEN = `https://127.0.0.1:${PUERTO}`, abiertos = new Set();
+process.on('exit', () => { for (const h of abiertos) h.kill(); }); // también si se cae a mitad: un servidor abierto ocuparía el puerto de la próxima
 // Cada una: qué comprueba, cuánto computador ocupa, y el comando.
 const u = (...x) => ['--test', '--test-reporter=tap', ...x.map(f => `pruebas/${f}.test.mjs`)], pg = { MOTOR: 'postgres' };
 const lista = [
