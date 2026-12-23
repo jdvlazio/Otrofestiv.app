@@ -44,6 +44,8 @@ class Modelo {
       if (estado === 'ok' && ya.estado === 'ok' && !ya.dec) ya.tapado ??= { ...nuevo, reabre: null };
       return { estado: 'repetido' };
     }
+    // Una entrada bien escaneada es propia: deshacer correcciones no la borra.
+    if (estado === 'ok') nuevo.tapado = { ...nuevo, reabre: null };
     this.esc.set(k, nuevo); return { estado, motivo };
   }
   votar(t, p, f, n) {
@@ -96,8 +98,8 @@ class Modelo {
       if (v?.f === c.a && (c.misma ? !suyo || voto : !suyo)) { if (c.misma) v.f = c.de; else { this.voto.delete(`${p}|${oa}`); this.guardado.set(`${p}|${oa}`, { p, n: v.n, t: v.t }); } }
       if (voto && !c.misma) { if (!this.voto.has(`${p}|${od}`)) this.voto.set(`${p}|${od}`, { ...voto }); this.guardado.delete(`${p}|${od}`); }
       // Quien ya estaba en el destino se queda ahí como estaba, salvo lo que la coordinación decidió después.
-      if (!alla) { if (ahi?.tapado) this.esc.set(ka, ahi.tapado); else this.esc.delete(ka); }
-      else if (ahi && (alla.dec || !ahi.dec)) { if (ahi.tapado && alla.estado !== 'ok') this.esc.set(ka, { ...ahi.tapado, reabre: alla.reabre }); else Object.assign(ahi, { estado: alla.estado, motivo: alla.motivo, reabre: alla.reabre }); }
+      if (!alla) { if (ahi?.tapado) this.esc.set(ka, { ...ahi.tapado, tapado: ahi.tapado }); else this.esc.delete(ka); }
+      else if (ahi && (alla.dec || !ahi.dec)) { if (ahi.tapado && alla.estado !== 'ok') this.esc.set(ka, { ...ahi.tapado, tapado: ahi.tapado, reabre: alla.reabre }); else Object.assign(ahi, { estado: alla.estado, motivo: alla.motivo, reabre: alla.reabre }); }
       const hasta = Math.max(cierra, antes.reabre ?? 0), reabre = !c.misma && c.t < hasta ? hasta + t - c.t : antes.reabre, otra = this.esc.get(kd);
       if (!otra) this.esc.set(kd, { ...antes, reabre });
       else if (otra.estado === 'revisar' && !otra.dec) Object.assign(otra, { estado: antes.estado, motivo: antes.motivo, reabre, dec: antes.dec });
@@ -149,7 +151,7 @@ function noche(semilla) {
   for (const k of [0, 1]) {
     const o0 = obras.length, f0 = funciones.length, no = ent(k ? 1 : 2, 3), nf = k ? ent(1, 3) : ent(3, 5);
     for (let i = 0; i < no; i++) obras.push({ fest: k });
-    for (let i = 0; i < nf; i++) funciones.push({ obra: ent(o0, obras.length - 1), inicio: T0 + de([15, 19, 19, 19, 19.25, 19.75, 21.5, 23.5, 24.25, 39, 43]) * HORA, dur: ent(4, 12) * 10 });
+    for (let i = 0; i < nf; i++) funciones.push({ obra: ent(o0, obras.length - 1), inicio: T0 + de([15, 19, 19, 19, 19.25, 19.75, 21.5, 23.5, 24.25, 39, 43]) * HORA, dur: ent(1, 12) * 10 });
     for (let i = 0; i < (k ? 1 : ent(2, 3)); i++) { const s = funciones.map((_, j) => j).slice(f0).filter(() => si(.7)); vols.push({ fest: k, funciones: s.length ? s : [f0] }); }
   }
   const nF = funciones.length, borde = () => de([0, 0, 0, -1, 1]), modelo = new Modelo({ fests, obras, funciones, vols, pases: [] }).funciones;

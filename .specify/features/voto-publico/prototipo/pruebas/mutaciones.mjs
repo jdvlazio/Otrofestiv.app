@@ -20,6 +20,7 @@ const roturas = [
   ['el acta suma con escaneos de más', E, "when escaneos>conteo then 'más escaneos que asistentes'", ''],
   ['el acta mezcla festivales', E, 'join voto.obra b on b.id=v.obra and b.festival=p_fest', 'join voto.obra b on b.id=v.obra'],
   ['el empate sin mirar votos', E, 'nulls last, votos desc)', 'nulls last)'],
+  ['deshacer borra la entrada escaneada después', E, "case when est='ok' then jsonb_build_object", "case when false then jsonb_build_object"],
   ['deshacer borra la entrada propia', E, 'and e.tapado is not null;\n  if misma', 'and false;\n  if misma'],
   ['un QR con firma falsa', N, 'return ok ? (await uno(', 'return true ? (await uno('],
   ['un enlace de voto con firma falsa', N, 'crypto.timingSafeEqual(Buffer.from(firma), Buffer.from(buena)) ?', 'true ?'],

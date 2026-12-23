@@ -307,6 +307,16 @@ test('deshacer deja todo como estaba y no toca lo que el voluntario ya tenía bi
   m.hora('11T12:31'); assert.equal((await m.voto(r, 'f1', 5)).error, 'cerrado');
   await m.reasignar(m.ana.id, 'f1', 'f2'); assert.equal((await m.q(`select puntaje from voto.voto where pase=$1 and funcion='f2'`, [p]))[0].puntaje, 1, 'lo votado en la otra obra quedó guardado');
 });
+test('deshacer no borra una entrada bien escaneada después de la corrección', async () => {
+  // Escaneada fuera de hora en f1, movida por error a f2, y en f2 la escanean bien: al deshacer, sigue en f2 y puede votar.
+  const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T17:00'); await m.escanear(m.ana, 'f1', p, '10T17:00');
+  assert.equal((await escaneo(m, p, 'f1')).estado, 'revisar'); m.hora('10T17:30');
+  assert.ok((await m.reasignar(m.ana.id, 'f1', 'f2')).ok); assert.equal((await escaneo(m, p, 'f2')).estado, 'revisar');
+  m.hora('10T19:05'); assert.equal((await m.escanear(m.beto, 'f2', p, '10T19:05')).estado, 'ok');
+  m.hora('10T20:20'); assert.ok((await m.voto(p, 'f2', 5)).ok);
+  assert.ok((await m.deshacer((await m.coordinador()).correccion.id)).ok);
+  assert.equal((await escaneo(m, p, 'f2')).estado, 'ok'); assert.deepEqual(await m.q('select funcion,puntaje from voto.voto'), [{ funcion: 'f2', puntaje: 5 }]);
+});
 test('deshacer en la misma obra conserva la nota más nueva', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'); await m.q(`insert into voto.funcion values('f5','A','T',$1,90)`, [H('10T19:00')]); m.hora('10T19:00');
   await m.escanear(m.ana, 'f1', p, '10T19:00'); m.hora('10T22:00'); await m.voto(p, 'f1', 5); await m.reasignar(m.ana.id, 'f1', 'f5'); await m.voto(p, 'f5', 2);

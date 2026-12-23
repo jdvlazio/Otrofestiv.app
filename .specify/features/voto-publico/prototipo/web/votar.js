@@ -1,4 +1,4 @@
-import { $, pedir, el, alas, desde, dia, encabezado, icono, boletaPoster, estrella, nota, vacio, cargando, SIN_CONFIRMAR } from '/comun.js';
+import { $, pedir, el, alas, desde, dia, encabezado, icono, boletaPoster, estrella, nota, vacio, cargando, alDia, SIN_CONFIRMAR } from '/comun.js';
 const app = $('#app'), boleta = location.hash.slice(1); let elegido = 0, ultima = null;
 const pintar = (...n) => app.replaceChildren(encabezado(), ...n.filter(Boolean));
 // La misma hoja de calificar de la app, con estrellas enteras.
@@ -47,3 +47,5 @@ async function votar(n) {
   ver(r.error === 'sin_entrada' ? 'No registramos tu entrada.' : cambio || r.error === 'cerrado_aun' ? undefined : 'No se guardó. Intentá de nuevo.', false);
 }
 ver(null, true);
+// Quien espera con la página abierta puede votar al llegar la hora, sin recargar.
+alDia(() => { if (ultima?.estado === 'espera') ver(null, true); });

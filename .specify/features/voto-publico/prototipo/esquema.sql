@@ -102,9 +102,11 @@ begin
     if est='ok' and ya.estado='ok' and ya.motivo='reasignado' and not ya.decidido then
       update voto.escaneo set tapado=coalesce(tapado,jsonb_build_object('voluntario',p_vol,'hora',p_hora,'recibido',p_ahora)) where pase=p_pase and funcion=p_funcion; end if;
     return jsonb_build_object('estado','repetido'); end if;
-  insert into voto.escaneo values(p_pase,p_funcion,p_vol,p_hora,p_ahora,est,mot,null)
+  -- Todo escaneo bueno queda anotado en «tapado»: es una entrada propia, y deshacer correcciones no la borra.
+  insert into voto.escaneo(pase,funcion,voluntario,hora,recibido,estado,motivo,tapado) values(p_pase,p_funcion,p_vol,p_hora,p_ahora,est,mot,
+    case when est='ok' then jsonb_build_object('voluntario',p_vol,'hora',p_hora,'recibido',p_ahora) end)
   on conflict(pase,funcion) do update set voluntario=excluded.voluntario,hora=excluded.hora,
-    recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo,tapado=null
+    recibido=excluded.recibido,estado=excluded.estado,motivo=excluded.motivo,tapado=excluded.tapado
     where not escaneo.decidido and escaneo.estado<>'ok';
   if not found then return jsonb_build_object('estado','repetido'); end if;
   return jsonb_build_object('estado',est,'motivo',mot);
@@ -241,7 +243,7 @@ begin
   update voto.escaneo e set estado=x.estado,motivo=x.motivo,reabre_hasta=x.reabre_hasta from antes x
     where x.funcion=c.a and e.funcion=c.a and e.pase=x.pase and (x.decidido or not e.decidido) and (e.tapado is null or x.estado='ok');
   update voto.escaneo e set voluntario=e.tapado->>'voluntario',hora=(e.tapado->>'hora')::timestamptz,recibido=(e.tapado->>'recibido')::timestamptz,
-      estado='ok',motivo=null,decidido=false,tapado=null,reabre_hasta=(select x.reabre_hasta from antes x where x.funcion=c.a and x.pase=e.pase)
+      estado='ok',motivo=null,decidido=false,reabre_hasta=(select x.reabre_hasta from antes x where x.funcion=c.a and x.pase=e.pase)
     where e.funcion=c.a and e.tapado is not null and e.pase in(select pase from antes) and not exists(select 1 from antes x where x.funcion=c.a and x.pase=e.pase and x.estado='ok');
   -- Si el voto seguía abierto, se devuelve el tiempo que duró el error.
   insert into voto.escaneo as d select pase,funcion,voluntario,hora,recibido,estado,motivo,

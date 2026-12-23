@@ -8,7 +8,7 @@ const lista = [
   ['Reglas', 1, u('reglas')], ['Reglas, en la base real', 1, u('reglas'), pg], ['Festivales que no se mezclan', 1, u('festivales')], ['Festivales, en la base real', 1, u('festivales'), pg],
   ['Noches al azar', 1, u('azar')], ['Muchos a la vez', 2, u('a-la-vez')], ['Permisos, correo y antirobots', 1, u('aislamiento', 'correo', 'robots', 'abre')],
   ['Tres mil personas en una noche', 2, ['pruebas/carga.mjs']], ['Recorrido completo con cámara', 2, ['pruebas/recorrido.mjs']], ['Copia de internet en este computador', 2, ['pruebas/internet.mjs']],
-  ['Una noche con tropiezos', 1, ['pruebas/noche.mjs']], ['Control antirobots de verdad', 1, ['pruebas/robots.mjs']], ['Cerrar sesión', 1, ['pruebas/salir.mjs']], ['Sin internet', 1, ['pruebas/sin-internet.mjs']],
+  ['Una noche con tropiezos', 1, ['pruebas/noche.mjs']], ['El momento de votar', 1, ['pruebas/apertura.mjs']], ['Control antirobots de verdad', 1, ['pruebas/robots.mjs']], ['Cerrar sesión', 1, ['pruebas/salir.mjs']], ['Sin internet', 1, ['pruebas/sin-internet.mjs']],
   ['Fallas graves que no pueden volver', 1, ['pruebas/graves.mjs', ORIGEN]], ['Cuidados de quien coordina', 1, ['pruebas/cuidados.mjs', ORIGEN]],
   ['Pantallas del público', 1, ['pruebas/ficha.mjs', ORIGEN, T]], ['Pantallas del voluntario', 1, ['pruebas/voluntario.mjs', ORIGEN, T]], ['Pantallas de quien coordina', 1, ['pruebas/coordinador.mjs', ORIGEN, T]],
   ['Las pruebas notan los errores', 6, ['pruebas/mutaciones.mjs']], ...(process.argv.includes('--internet') ? [['Lo publicado en internet', 1, ['pruebas/vivo.mjs']]] : []),

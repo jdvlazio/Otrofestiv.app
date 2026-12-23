@@ -13,10 +13,13 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 
 ## Reglas construidas
 - Un voto por pase y obra, estrellas enteras de 1 a 5. Lector abierto de 30 min antes a 20 min después.
-- El voto abre 10 min antes del fin programado (Juan, 23 dic; antes, 30 min después del fin). En una obra muy corta, nunca antes de que cierre la entrada. **Hecho en el computador; en internet sigue la regla vieja** hasta aplicar `migracion-abre.sql`. Motivo: la espera era para que el correo «Califica» no llegara en plena película, y ese correo se apagó el 16 dic. Mínimo 5 votos. Acta tras el cierre general.
+- El voto abre 10 min antes del fin programado (Juan, 23 dic; antes, 30 min después del fin). En una obra muy corta, nunca antes de que cierre la entrada. **Hecho en el computador; en internet sigue la regla vieja** hasta aplicar `migracion-abre.sql` (y compilar la página de votar). Motivo: la espera era para que el correo «Califica» no llegara en plena película, y ese correo se apagó el 16 dic. Mínimo 5 votos. Acta tras el cierre general.
 
 ## Probar
 `cd prototipo && npm ci && npm run probar` (16 dic: 39/39 reglas; con Postgres real 28 pasan y 1 se salta a propósito; RECORRIDO OK e INTERNET OK). Necesita Deno para `pruebas/internet.mjs`.
+
+- Corregido el 23 dic, sin publicar (error de antes, hallado con noches al azar): si alguien se movía por error a otra función, ahí lo escaneaban bien y después se deshacía la corrección, perdía su entrada y su voto. Ahora toda entrada bien escaneada es propia y deshacer no la borra (`escanear`, `deshacer`).
+- La página de votar abierta desde antes se abre sola al llegar la hora (hasta 1 minuto). `pruebas/apertura.mjs` prueba ese momento en pantalla: 9 casos.
 
 ## Falta
 1. Probar en iPhone real: cámara, Safari y deslizar las estrellas. Juan tiene dos iPhone y no tiene Android.
