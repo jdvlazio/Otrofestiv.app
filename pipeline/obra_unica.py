@@ -13,12 +13,14 @@ es de la copia de cada festival.
     python3 pipeline/obra_unica.py [<festival>]          # lo que diverge
     python3 pipeline/obra_unica.py --decidir <work_id> <campo> <valor> --motivo "…" --quien "…"
         (afiche nuevo: además --veredicto oficial|oficial-festival|fotograma)
-        campo: directores («A, B») · anio · paises («CO,FR») · generos · sinopsis.en · sinopsis.es · afiche · xref.tmdb · xref.letterboxd («-» = no tiene)
-    y después: ficha_unica.py / sinopsis_unicas.py / afiches_unicos.py --aplicar --escribir,
-    y catalogo_construir.py --escribir
+        campo: directores («A, B») · anio · paises («CO,FR») · generos · sinopsis.en · sinopsis.es · afiche · xref.tmdb · xref.letterboxd («-» = no tiene, solo con --borrar)
+        --bajar: además lo lleva a todos los festivales que publican la obra (bajar.py)
+    python3 pipeline/obra_unica.py --decidir-lote <archivo.json> [--bajar]
+        [{"work_id", "campo", "valor", "motivo", "quien", "veredicto"?, "borrar"?}] — entran todas o ninguna
+Lo decidido sin --bajar se baja después: bajar.py --escribir [--obra <work_id>].
 La decisión guarda en `antes` qué publicaba cada festival.
 El primer inglés de una obra que solo publica español se decide igual (sinopsis.en):
-ficha_unica.py --aplicar --escribir lo lleva a cada festival.
+--bajar lo lleva a cada festival. Igual el primer enlace de TMDB o de Letterboxd.
 """
 import os
 import sys
@@ -120,11 +122,11 @@ def que_hacer(xs):
     """Cómo se sale, según haya decisión o no."""
     out = []
     if any(x[3] is not None for x in xs):
-        out.append('decidido y publicado distinto → ficha_unica.py, sinopsis_unicas.py y afiches_unicos.py, cada uno con --aplicar --escribir; '
+        out.append('decidido y publicado distinto → python3 pipeline/bajar.py --escribir --obra <work_id>; '
                    'un afiche NUEVO se compara antes (afiches_unicos.py --revisar) y, si se queda el de siempre, --decidir con el mismo valor')
     if any(x[3] is None for x in xs):
-        out.append('sin decidir → python3 pipeline/obra_unica.py --decidir <work_id> <campo> <valor> --motivo "…" --quien "…", y después lo anterior')
-    return (out + ['al final, catalogo_construir.py --escribir']) if out else []
+        out.append('sin decidir → python3 pipeline/obra_unica.py --decidir <work_id> <campo> <valor> --motivo "…" --quien "…" --bajar')
+    return out
 
 
 def texto(x):
@@ -133,13 +135,23 @@ def texto(x):
         ' | '.join(f'{str(a)[:60]} [{", ".join(f[:4])}]' for a, f in v.items())
 
 
-def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None):
-    """Agrega (o cambia) la decisión, guardando en `antes` qué publicaba cada festival."""
+def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None, borrar=False):
+    """Agrega (o cambia) la decisión, guardando en `antes` qué publicaba cada festival.
+    Una que dice «no tiene» QUITA el dato en todos: solo con `borrar`."""
     pub = next((k for k, c in CAMPO.items() if c == campo), None)
     if not pub:
         raise SystemExit(f'✗ campo desconocido: {campo}')
-    if not valor.strip():
-        raise SystemExit('✗ valor vacío')
+    vacio = not valor.strip() or (campo.startswith('xref.') and valor == '-')
+    if vacio and not borrar:
+        raise SystemExit(f'✗ {w} {campo}: sin valor, se borraría en todos los festivales. Si es lo que se quiere, --borrar')
+    if vacio and not (campo.startswith('xref.') or campo == 'sinopsis.es'):
+        raise SystemExit(f'✗ {campo} no se puede borrar: se decide otro valor')
+    if borrar and not vacio:
+        raise SystemExit(f'✗ {w} {campo}: --borrar va sin valor')
+    if campo.startswith('xref.') and vacio:
+        valor = '-'
+    if not str(motivo).strip() or not str(quien).strip():
+        raise SystemExit(f'✗ {w} {campo}: falta el motivo o quién decide')
     v = {'directores': lambda s: [x.strip() for x in s.split(',') if x.strip()], 'paises': lambda s: [x.strip().upper() for x in s.split(',') if x.strip()],
          'anio': int, 'xref.tmdb': lambda s: None if s == '-' else int(s), 'xref.letterboxd': lambda s: None if s == '-' else s, 'generos': lambda s: [s]}.get(campo, lambda s: s)(valor)
     # la VIGENTE: con `reemplaza`, la última manda
@@ -159,7 +171,8 @@ def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None):
     # El PRIMER inglés: una obra que solo publica español no tiene `antes` en inglés. Negarlo
     # obligó (26 nov 2026) a escribir el inglés en los festivales con un script suelto y
     # registrarlo después. La decisión entra y ficha_unica --aplicar lo completa en cada festival.
-    primero = campo == 'sinopsis.en' and not antes and bool(vals.get(w, {}).get('synopsis'))
+    # Igual el primer enlace (23 dic 2026): negarlo llevó a cargar 179 de Letterboxd en los festivales a mano.
+    primero = not antes and not vacio and (campo == 'sinopsis.en' and bool(vals.get(w, {}).get('synopsis')) or campo.startswith('xref.') and w in vals)
     if not antes and not primero:
         raise SystemExit(f'✗ {w} no publica {pub} en ningún festival' + (' (ni sinopsis en español de la que salga el inglés)' if campo == 'sinopsis.en' else ''))
     if d is None:
@@ -181,18 +194,63 @@ def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None):
     return d
 
 
+def decidir_lote(decs, vals, lote, fecha):
+    """Cada entrada pasa por `decidir`. Si una falla no entra ninguna. → [work_id]"""
+    import copy
+    if not isinstance(lote, list) or not lote:
+        raise SystemExit('✗ el lote es una lista de decisiones')
+    nuevas, mal, vistas = copy.deepcopy(decs), [], set()
+    for i, e in enumerate(lote, 1):
+        try:
+            if not isinstance(e, dict):
+                raise SystemExit('✗ no es una decisión')
+            falta = [k for k in ('work_id', 'campo', 'motivo', 'quien') if not str(e.get(k) or '').strip()]
+            de_mas = sorted(set(e) - {'work_id', 'campo', 'valor', 'motivo', 'quien', 'veredicto', 'borrar'})
+            if falta or de_mas:
+                raise SystemExit('✗ ' + ' · '.join([f'falta {k}' for k in falta] + [f'sobra {k}' for k in de_mas]))
+            if (e['work_id'], e['campo']) in vistas:
+                raise SystemExit('✗ repetida en el lote')
+            vistas.add((e['work_id'], e['campo']))
+            v = e.get('valor')
+            v = '' if v is None else ', '.join(map(str, v)) if isinstance(v, list) else str(v)
+            decidir(nuevas, vals, e['work_id'], e['campo'], v, e['motivo'], e['quien'], fecha, veredicto=e.get('veredicto'), borrar=e.get('borrar') is True)
+        except (SystemExit, ValueError) as x:
+            mal.append(f'{i}. {e.get("work_id") if isinstance(e, dict) else e} {e.get("campo") if isinstance(e, dict) else ""}: {x}')
+    if mal:
+        raise SystemExit(f'✗ {len(mal)} de {len(lote)} no se pueden decidir; no entró ninguna:\n  ' + '\n  '.join(mal))
+    decs[:] = nuevas
+    return sorted({e['work_id'] for e in lote})
+
+
 if __name__ == '__main__':
     import json
     import datetime
     import catalogo
     a = sys.argv[1:]
     fs, decs = _festivales(), catalogo.decisiones()
-    if a[:1] == ['--decidir']:
-        arg = lambda n: a[a.index(n) + 1] if n in a else sys.exit(f'✗ falta {n}')
-        d = decidir(decs, publicado(fs)[0], a[1], a[2], a[3], arg('--motivo'), arg('--quien'), datetime.date.today().isoformat(),
-                    veredicto=a[a.index('--veredicto') + 1] if '--veredicto' in a else None)
-        catalogo.escribir_decisiones(decs)
-        print('✓', json.dumps(d, ensure_ascii=False))
+    if a[:1] in (['--decidir'], ['--decidir-lote']):
+        import bajar
+        arg = lambda n: a[a.index(n) + 1] if n in a and a.index(n) + 1 < len(a) else sys.exit(f'✗ falta {n}')
+        hoy, borrar = datetime.date.today().isoformat(), '--borrar' in a
+        if a[0] == '--decidir':
+            if len(a) < 3 or (len(a) < 4 or a[3].startswith('--')) and not borrar:
+                sys.exit(__doc__)
+            v = '' if len(a) < 4 or a[3].startswith('--') else a[3]
+            d = decidir(decs, publicado(fs)[0], a[1], a[2], v, arg('--motivo'), arg('--quien'), hoy,
+                        veredicto=arg('--veredicto') if '--veredicto' in a else None, borrar=borrar)
+            ws = [a[1]]
+            print(json.dumps(d, ensure_ascii=False))
+        else:
+            with open(arg('--decidir-lote'), encoding='utf-8') as fh:
+                ws = decidir_lote(decs, publicado(fs)[0], lote := json.load(fh), hoy)
+            borrar = any(e.get('borrar') is True for e in lote)
+            print(f'{len(lote)} decisiones, {len(ws)} obras')
+        guardar = lambda: catalogo.escribir_decisiones(decs)
+        if '--bajar' in a:                                    # entran juntas, o ninguna
+            bajar.correr(decs, obra=ws, borrar=borrar, escribir=True, guardar_decs=guardar)
+        else:
+            guardar()
+            print('✓ decidido. Para llevarlo a los festivales: python3 pipeline/bajar.py --escribir' + (f' --obra {ws[0]}' if len(ws) == 1 else ' --archivados'))
     else:
         xs = [x for x in divergencias(fs, decs) if not a or any(a[0] in f for f in x[4].values())]
         print('\n'.join([texto(x) for x in xs] + [''] + que_hacer(xs)) if xs else '✓ lo publicado es lo decidido')

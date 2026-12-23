@@ -203,7 +203,10 @@ silencio (es la regla de «sin ficha no se publica», llevada a la obra).
   (`-correcciones.fichas`, `-sinopsis`, `-afiches`). Se quedan los que son del
   festival (`sin_afiche` por programa, alias de sedes, títulos anteriores).
 - **Los festivales archivados no se reescriben** (excepciones congeladas). Entran
-  al catálogo como fuente de datos, no como destino.
+  al catálogo como fuente de datos, no como destino. Excepción (24 nov 2026,
+  `[obra-unica]`): lo **decidido** de una obra tiene que ser igual en todos los
+  festivales que la publican, también los terminados. Lo lleva
+  `obra_unica.py --decidir … --bajar`; `bajar.py` solo los toca con `--archivados`.
 
 ## 6. Plan de acción
 
