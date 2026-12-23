@@ -36,7 +36,7 @@ const roturas = [
   ['intentos de código sin límite', N, ' and intentos<5 returning hash', ' returning hash'],
   ['el código no vence', N, 'and vence>$2 and', 'and $2::timestamptz is not null and'],
   ['sin tope por día', L, '>=p_max_dia then', '>=p_max_dia*1000 then'],
-  ['recordatorio a quien ya votó', E, 'and not exists(select 1 from voto.voto v where v.pase=e.pase and v.obra=f.obra)\n        and not exists(select 1 from voto.mensaje', 'and not exists(select 1 from voto.mensaje'],
+  ['recordatorio a quien ya votó', E, 'where v.pase=e.pase and f.id in(x.id,x.programa)', 'where false and v.pase=e.pase and f.id in(x.id,x.programa)'],
   ['recordatorios sin tope', E, 'n:=least(60, p_dia-', 'n:=least(60, 1000+p_dia-'],
   ['la entrada por revisar no se ve', N, "e.estado in('ok','revisar') or", "e.estado='ok' or"],
   ['la entrada rechazada desaparece', N, " or (e.estado='no' and e.decidido)", ''],
