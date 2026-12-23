@@ -129,14 +129,18 @@ test('fuera de horario o en puerta ajena queda por revisar y frena la función',
   await m.resolver(p, 'f1', true); await m.resolver(r, 'f1', false);
   await m.conteo('f1', 1); assert.equal(await motivo(), null);
 });
-test('el voto abre 30 min después del fin y cierra al mediodía siguiente', async () => {
+test('el voto abre 10 min antes del fin programado y cierra al mediodía siguiente', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T19:10');
-  await m.escanear(m.ana, 'f1', p, '10T19:10'); // fin estimado 20:40, abre 21:10
-  m.hora('10T21:09'); assert.equal((await m.voto(p, 'f1', 4)).error, 'cerrado_aun');
-  m.hora('10T21:10'); assert.deepEqual(await m.voto(p, 'f1', 4), { ok: true, pendiente: false });
+  await m.escanear(m.ana, 'f1', p, '10T19:10'); // fin programado 20:30, abre 20:20 aunque haya entrado tarde
+  m.hora('10T20:19'); assert.equal((await m.voto(p, 'f1', 4)).error, 'cerrado_aun');
+  m.hora('10T20:20'); assert.deepEqual(await m.voto(p, 'f1', 4), { ok: true, pendiente: false });
   m.hora('11T11:59'); assert.ok((await m.voto(p, 'f1', 2)).ok);
   m.hora('11T12:00'); assert.equal((await m.voto(p, 'f1', 5)).error, 'cerrado');
   assert.deepEqual((await m.q('select puntaje from voto.voto')), [{ puntaje: 2 }]);
+});
+test('obra muy corta: el voto no abre antes de que cierre la entrada', async () => {
+  const m = await mundo(); for (const [f, d] of [['c12', 12], ['c30', 30], ['c31', 31]]) await m.q(`insert into voto.funcion(id,obra,sala,inicio,duracion) values($1,'A','S',$2,$3)`, [f, H('10T19:00'), d]);
+  for (const [f, h] of [['c12', '10T19:20'], ['c30', '10T19:20'], ['c31', '10T19:21']]) assert.equal(+(await m.uno('select voto.abre($1) a', [f])).a, +H(h));
 });
 test('función que cruza la medianoche cierra al mediodía del día siguiente a su inicio', async () => {
   const m = await mundo();

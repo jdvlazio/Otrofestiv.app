@@ -64,11 +64,10 @@ create index if not exists voluntario_festival on voto.voluntario(festival);
 create or replace function voto.festival_de(f text) returns text language sql stable as $$
   select o.festival from voto.funcion x join voto.obra o on o.id=x.obra where x.id=f $$;
 
--- Horas de una función. Abre 30 min después del fin real estimado, nunca antes del programado.
+-- Horas de una función. Abre 10 min antes del fin programado, para quien sale en los créditos (Juan, 23 dic).
+-- En una obra muy corta, nunca antes de que cierre la entrada (20 min después del inicio).
 create or replace function voto.abre(f text) returns timestamptz language sql stable as $$
-  select greatest(x.inicio, coalesce((select max(e.hora) from voto.escaneo e
-    where e.funcion=f and e.estado='ok' and e.hora<=x.inicio+interval '20 min'), x.inicio))
-    + make_interval(mins=>x.duracion+30) from voto.funcion x where x.id=f $$;
+  select x.inicio + make_interval(mins=>greatest(x.duracion-10,20)) from voto.funcion x where x.id=f $$;
 -- Mediodía del día siguiente a la fecha de INICIO, en hora del festival.
 create or replace function voto.cierra(f text) returns timestamptz language sql stable as $$
   select ((x.inicio at time zone t.tz)::date + 1 + time '12:00') at time zone t.tz

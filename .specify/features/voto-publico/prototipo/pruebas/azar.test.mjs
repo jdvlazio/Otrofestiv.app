@@ -19,8 +19,8 @@ class Modelo {
     for (const v of this.vols) v.activo = true;
   }
   entradas(f, estado) { return [...this.esc.values()].filter(e => e.f === f && e.estado === estado); }
-  // Fin real estimado: la última entrada buena que llegó en su horario, o el inicio programado.
-  abre(f) { const x = this.funciones[f]; return Math.max(x.inicio, ...this.entradas(f, 'ok').map(e => e.hora).filter(h => h <= x.inicio + 20 * MIN)) + (x.dur + 30) * MIN; }
+  // 10 minutos antes del fin programado, y nunca antes de que cierre la entrada.
+  abre(f) { const x = this.funciones[f]; return x.inicio + Math.max(x.dur - 10, 20) * MIN; }
   cierraPara(p, f) { return Math.max(this.funciones[f].cierra, this.esc.get(`${p}|${f}`)?.reabre ?? 0); }
   acta_desde(k) {
     const suyas = this.funciones.filter(f => f.fest === k), h = suyas.filter(f => !f.cancelada).map(f => f.cierra + 7 * HORA);

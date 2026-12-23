@@ -13,7 +13,7 @@ Prototipo privado en `prototipo/`, rama local `feat/voto-publico-prototipo`. No 
 
 ## Reglas construidas
 - Un voto por pase y obra, estrellas enteras de 1 a 5. Lector abierto de 30 min antes a 20 min después.
-- El voto abre 30 min después del fin. Mínimo 5 votos. Acta tras el cierre general.
+- El voto abre 10 min antes del fin programado (Juan, 23 dic; antes, 30 min después del fin). En una obra muy corta, nunca antes de que cierre la entrada. **Hecho en el computador; en internet sigue la regla vieja** hasta aplicar `migracion-abre.sql`. Motivo: la espera era para que el correo «Califica» no llegara en plena película, y ese correo se apagó el 16 dic. Mínimo 5 votos. Acta tras el cierre general.
 
 ## Probar
 `cd prototipo && npm ci && npm run probar` (16 dic: 39/39 reglas; con Postgres real 28 pasan y 1 se salta a propósito; RECORRIDO OK e INTERNET OK). Necesita Deno para `pruebas/internet.mjs`.
