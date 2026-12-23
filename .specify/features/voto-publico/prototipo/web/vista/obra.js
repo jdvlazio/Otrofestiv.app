@@ -2,7 +2,7 @@ import { editorialFrame } from '/src/view/helpers.js';
 import { _posterForma, _sectionColor, makeMesaDeLuzSVG } from '/src/view/components.js';
 import { el, icono, svg } from './base.js';
 import { dia, hora } from '../dominio/tiempo.js';
-import { mayus, pegar } from '../dominio/palabras.js';
+import { mayus, pegar, sinEmoji } from '../dominio/palabras.js';
 import { cambioDia, cambioHora, cambioSala } from '../dominio/jornada.js';
 // La obra se dibuja como en la app: su afiche; un programa de cortos, con los afiches de sus obras; un fotograma, enmarcado; y sin nada de eso, la boleta con el título.
 // Los dibujos se guardan: al refrescar la pantalla los afiches no parpadean.
@@ -28,10 +28,16 @@ export const notaChica = n => leida('dw-stars', n, CINCO.map(i => icono('starFil
 // La obra con el orden de la ficha de la app (pel-sheet): qué vi, de quién, cuándo, dónde y en qué va; debajo, a todo el ancho, solo la acción.
 // Dónde y cuándo era una función movida: solo lo que cambió.
 export const antesEra = f => [cambioHora(f) && `${cambioDia(f) ? `${dia(f.antes.inicio)}, ` : ''}${hora(f.antes.inicio)}`, cambioSala(f) && f.antes.sala].filter(Boolean).join(' · ');
+// Lo que la app dice de la obra, para quien coordina y quien está en la puerta. En una función doble solo va lo que es de las dos: cuánto dura todo.
+const unir = l => l.filter(Boolean).join('\u00a0· '), dura = f => f.dura && `${f.dura}\u00a0min`;
+const lineas = f => 'propio' in f && f.propio !== f.titulo ? [['pel-sheet-flags-dur', dura(f)]]
+  : [['pel-sheet-flags-dur', unir([f.datos?.banderas, dura(f)])], ['pel-sheet-metaline', unir([f.direccion, f.datos?.genero, f.datos?.anio])],
+    ['pel-sheet-metaline', 'propio' in f && !f.titulo.startsWith(sinEmoji(f.seccion)) && sinEmoji(f.seccion)]];
 export const ficha = (f, grande, estado, accion) => el('article', { className: `ficha${grande ? ' grande' : ''}` },
   // Regla de la ficha: si el título está al lado, el afiche generado no lo repite.
   cara(f, 'pel-sheet-poster', grande ? '' : f.titulo),
-  el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo), f.direccion && el('div', { className: 'pel-sheet-metaline' }, f.direccion),
+  el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo),
+    lineas(f).map(([className, t]) => t && el('div', { className }, t)),
     el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), pegar(f.sala)),
       f.antes && el('p', { className: 'texto' }, `Antes: ${antesEra(f)}`)), estado && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
   grande && accion && el('div', { className: 'ficha-accion' }, accion));

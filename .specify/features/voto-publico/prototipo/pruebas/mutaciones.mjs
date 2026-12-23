@@ -3,6 +3,8 @@
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { spawn } from 'node:child_process';
 const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-mut-')), E = 'esquema.sql', L = 'limites.sql', N = 'nucleo.mjs', A = 'api.mjs', C = 'programa/convertir.mjs', R = 'programa/reglas.mjs', V = 'programa/revisar.mjs', J = 'web/dominio/jornada.js';
 const roturas = [
+  ['la puerta dice la duración de una sola de las dos', N, "sum((y.datos->>'duracion')::int) end", '0 end'],
+  ['la obra llega sin país ni año', E, "x.seccion,nullif(x.datos,'null')\n", 'x.seccion,null::jsonb\n'],
   ['se vota antes de tiempo', E, "if p_ahora < voto.abre(x.id) then", 'if false then'],
   ['el voto abre media hora tarde', E, 'mins=>greatest(x.duracion-10,20)) from voto.funcion', 'mins=>greatest(x.duracion+30,20)) from voto.funcion'],
   ['en una obra corta se vota con la entrada abierta', E, 'mins=>greatest(x.duracion-10,20)) from voto.funcion', 'mins=>(x.duracion-10)) from voto.funcion'],

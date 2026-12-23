@@ -15,8 +15,11 @@ const azar = (n = 16) => b64(crypto.randomBytes(n));
 // Ya calificó esta obra en otra función a la que sí entró: ahí queda su voto (la misma regla que voto.votar).
 const EN_OTRA = `coalesce(v.funcion<>f.id and exists(select 1 from voto.escaneo z where z.pase=v.pase and z.funcion=v.funcion and z.estado='ok'),false) en_otra`;
 // El dibujo de cada obra: su afiche, un fotograma, o las obras de un programa de cortos.
-const CARA = `o.afiche,o.foto,o.piezas,o.seccion`, CARAS = `json_build_object('afiche',o.afiche,'foto',o.foto,'piezas',o.piezas,'seccion',o.seccion)`;
+const CARA = `o.afiche,o.foto,o.piezas,o.seccion`, CARAS = `json_build_object('afiche',o.afiche,'foto',o.foto,'piezas',o.piezas,'seccion',o.seccion,'datos',o.datos,'propio',o.titulo)`;
 // Una función con dos obras se nombra con las dos.
+// Lo que dura todo, para quien está en la puerta: las dos obras de una función doble sumadas; si de una no se sabe, no se dice.
+const DURA = `(o.datos->>'duracion')::int+(select case when count(*)=0 then 0 when count(y.datos->>'duracion')=count(*) then sum((y.datos->>'duracion')::int) end
+  from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and not x.cancelada)::int dura`;
 const JUNTAS = `o.titulo||coalesce((select string_agg(' + '||y.titulo,'' order by x.duracion) from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and not x.cancelada),'')`;
 const REVISION = 120, ANIO = 366 * 864e5, POR_LOTE = 100;
 
@@ -213,7 +216,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const v = await api.voluntario(token); if (!v?.activo) return { error: 'invitación' };
       await api.ponerAlDia(v.festival);
       return { nombre: v.nombre, publica: publica.export({ format: 'der', type: 'spki' }).toString('base64'),
-        hora: +ahora(), funciones: await q(`select f.id,${JUNTAS} titulo,f.sala,f.inicio,f.antes,${CARA} from voto.asignacion a join voto.funcion f on f.id=a.funcion
+        hora: +ahora(), funciones: await q(`select f.id,${JUNTAS} titulo,f.sala,f.inicio,f.antes,${CARA},o.direccion,o.datos,o.titulo propio,${DURA} from voto.asignacion a join voto.funcion f on f.id=a.funcion
           join voto.obra o on o.id=f.obra where a.voluntario=$1 and not f.cancelada order by f.inicio`, [v.id])
           // El teléfono guarda esta lista para cuando no hay señal: un afiche pegado adentro del dato le ocuparía el lugar de los escaneos.
           .then(l => l.map(f => f.afiche?.startsWith('data:') ? { ...f, afiche: null } : f)) };
@@ -263,7 +266,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const festival = await uno('select id,nombre,prueba,pendiente from voto.festival where id=$1', [fest]);
       prueba &&= festival.prueba; controles &&= festival.prueba;
       return { ahora: +ahora(), prueba, controles, festival: { id: festival.id, nombre: festival.nombre }, pendiente: !!festival.pendiente, cierre: (await uno('select voto.cierre_general($1) c', [fest])).c,
-        funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.conteo,f.escaneos,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,q.motivo,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
+        funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.conteo,f.escaneos,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,${DURA},q.motivo,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
           join voto.obra o on o.id=f.obra join voto.por_que_no_suma q on q.id=f.id where f.festival=$1 and f.con is null order by f.inicio,f.sala,f.id`, [fest]),
         voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,v.cambios,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones,
           e.correo,case when e.id is not null and v.activo then case when e.entro is not null then 'entró' when voto.vigente(e,$2) then 'espera' else 'venció' end end ingreso

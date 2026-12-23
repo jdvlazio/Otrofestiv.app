@@ -2,7 +2,7 @@
 import { el, vacio } from '../base.js';
 import { antesEra, cara } from '../obra.js';
 import { alFinal, aviso, bloque, fila, listado, parrafo, pill, sec } from '../piezas.js';
-import { alas, alMedio, dia, fecha, hora } from '../../dominio/tiempo.js';
+import { alas, dia, fecha, hora } from '../../dominio/tiempo.js';
 import { mayus } from '../../dominio/palabras.js';
 import { abrePuerta } from '../../dominio/puerta.js';
 import { empezo, equipoDe, entrando, grupos, paso, viene, viva } from '../../dominio/jornada.js';
@@ -34,13 +34,12 @@ function porRevisar(r, j, a) {
 
 export function funciones({ d, j, obras }, a) {
   if (!j.dias.length) return [vacio('film', T.sinFunciones, T.sinFuncionesQue)];
-  const filas = lista => lista.map(f => funcion(f, j, obras, a)), g = grupos(j), hoy = j.esteDia === j.hoy;
-  const partes = j.modo === 'contar' ? j.dias.map(x => ['calendar', mayus(dia(alMedio(x))), j.delDia.filter(f => fecha(f.inicio) === x)])
-    : [['ticket', GRUPOS.entrando, g.entrando], ['alert', hoy ? GRUPOS.contarHoy : GRUPOS.contar, g.contar, 'amber'],
-      ['clock', GRUPOS.proximas, g.proximas], ['film', GRUPOS.terminadas, g.terminadas], ['x', GRUPOS.canceladas, g.canceladas]];
+  const filas = lista => lista.map(f => funcion(f, j, obras, a)), g = grupos(j);
+  const partes = [['ticket', GRUPOS.entrando, g.entrando], ['alert', GRUPOS.contar, g.contar, 'amber'],
+    ['clock', GRUPOS.proximas, g.proximas], ['film', GRUPOS.terminadas, g.terminadas], ['x', GRUPOS.canceladas, g.canceladas]];
   return [
     d.pendiente && sec('alert', T.cambioMucho, bloque(parrafo(T.cambioMuchoQue))),
     d.revisar.length > 0 && listado('alert', T.porRevisar, d.revisar.length, 'amber', d.revisar.map(r => porRevisar(r, j, a))),
     ...partes.filter(([, , l]) => l.length).map(([ic, t, l, tono]) => listado(ic, t, l.length, tono, filas(l))),
-    !j.delDia.length && (j.modo === 'contar' ? vacio('check', T.nadaPorContar, j.sala) : vacio('film', T.sinFuncionesEseDia, j.sala))];
+    !j.delDia.length && vacio('film', T.sinFuncionesEseDia, j.sala)];
 }

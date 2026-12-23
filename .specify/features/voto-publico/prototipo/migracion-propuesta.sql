@@ -69,6 +69,8 @@ alter table voto.obra add column if not exists afiche text;
 alter table voto.obra add column if not exists foto boolean not null default false;
 alter table voto.obra add column if not exists piezas jsonb;
 alter table voto.obra add column if not exists seccion text;
+-- Banderas, duración, género y año, para la ficha de quien coordina.
+alter table voto.obra add column if not exists datos jsonb;
 -- Dos obras en una misma función: la segunda va «con» la primera. Se entra una vez y se vota cada una.
 alter table voto.funcion add column if not exists con text references voto.funcion;
 -- Sala y hora que tenía antes de que el festival la moviera.
@@ -482,8 +484,8 @@ declare f text:=p->>'id';
 begin
   insert into voto.festival(id,nombre,tz,m,minimo,clave_hash,prueba,fuente,revisado)
     values(f,p->>'nombre','America/Bogota',10,5,p_clave_hash,coalesce((p->>'prueba')::boolean,false),nullif(p->'fuente','null'),case when p ? 'fuente' then p_ahora end);
-  insert into voto.obra(id,titulo,direccion,festival,afiche,foto,piezas,seccion) select f||'-'||x.id,x.titulo,x.direccion,f,x.afiche,coalesce(x.foto,false),nullif(x.piezas,'null'),x.seccion
-    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text,afiche text,foto boolean,piezas jsonb,seccion text);
+  insert into voto.obra(id,titulo,direccion,festival,afiche,foto,piezas,seccion,datos) select f||'-'||x.id,x.titulo,x.direccion,f,x.afiche,coalesce(x.foto,false),nullif(x.piezas,'null'),x.seccion,nullif(x.datos,'null')
+    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text,afiche text,foto boolean,piezas jsonb,seccion text,datos jsonb);
   insert into voto.funcion(id,obra,sala,inicio,duracion,con) select f||'-'||x.id,f||'-'||x.obra,x.sala,x.inicio,x.duracion,f||'-'||x.con
     from jsonb_to_recordset(p->'funciones') x(id text,obra text,sala text,inicio timestamptz,duracion int,con text);
   insert into voto.auditoria(hora,accion,detalle) values(p_ahora,'crear festival',jsonb_build_object('festival',f,'fuente',p->'fuente'));
@@ -503,8 +505,8 @@ begin
   if t.fuente is null then return jsonb_build_object('error','festival'); end if;
   if p_ahora >= voto.cierre_general(p_fest) then return jsonb_build_object('error','acta cerrada'); end if;
   drop table if exists pg_temp.s_obra; drop table if exists pg_temp.s_fun; drop table if exists pg_temp.s_antes; drop table if exists pg_temp.s_mapa; drop table if exists pg_temp.s_sala;
-  create temp table s_obra on commit drop as select p_fest||'-'||x.id id,x.titulo,x.direccion,x.afiche,coalesce(x.foto,false) foto,nullif(x.piezas,'null') piezas,x.seccion
-    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text,afiche text,foto boolean,piezas jsonb,seccion text);
+  create temp table s_obra on commit drop as select p_fest||'-'||x.id id,x.titulo,x.direccion,x.afiche,coalesce(x.foto,false) foto,nullif(x.piezas,'null') piezas,x.seccion,nullif(x.datos,'null') datos
+    from jsonb_to_recordset(p->'obras') x(id text,titulo text,direccion text,afiche text,foto boolean,piezas jsonb,seccion text,datos jsonb);
   create temp table s_fun on commit drop as select p_fest||'-'||x.id id,p_fest||'-'||x.obra obra,x.sala,x.inicio,x.duracion,p_fest||'-'||x.con con
     from jsonb_to_recordset(p->'funciones') x(id text,obra text,sala text,inicio timestamptz,duracion int,con text);
   create temp table s_antes on commit drop as select f.*,p_ahora<voto.abre(f.id) libre,exists(select 1 from voto.escaneo e where e.funcion=f.id and e.estado<>'no') usada
@@ -522,9 +524,9 @@ begin
   delete from s_mapa where vieja in(select vieja from s_mapa group by vieja having count(*)>1);
   update s_fun x set obra=m.vieja from s_mapa m where x.obra=m.nueva;
   update s_obra x set id=m.vieja from s_mapa m where x.id=m.nueva;
-  insert into voto.obra as o(id,titulo,direccion,festival,afiche,foto,piezas,seccion) select id,titulo,direccion,p_fest,afiche,foto,piezas,seccion from s_obra
-    on conflict(id) do update set titulo=excluded.titulo,direccion=excluded.direccion,afiche=excluded.afiche,foto=excluded.foto,piezas=excluded.piezas,seccion=excluded.seccion
-    where (o.titulo,o.direccion,o.afiche,o.foto,o.piezas,o.seccion) is distinct from (excluded.titulo,excluded.direccion,excluded.afiche,excluded.foto,excluded.piezas,excluded.seccion);
+  insert into voto.obra as o(id,titulo,direccion,festival,afiche,foto,piezas,seccion,datos) select id,titulo,direccion,p_fest,afiche,foto,piezas,seccion,datos from s_obra
+    on conflict(id) do update set titulo=excluded.titulo,direccion=excluded.direccion,afiche=excluded.afiche,foto=excluded.foto,piezas=excluded.piezas,seccion=excluded.seccion,datos=excluded.datos
+    where (o.titulo,o.direccion,o.afiche,o.foto,o.piezas,o.seccion,o.datos) is distinct from (excluded.titulo,excluded.direccion,excluded.afiche,excluded.foto,excluded.piezas,excluded.seccion,excluded.datos);
   update voto.funcion f set sala=x.sala,inicio=x.inicio,duracion=x.duracion,cancelada=false,
       obra=case when exists(select 1 from voto.voto v where v.funcion=f.id) then f.obra else x.obra end,
       -- Lo que se anunció primero; si vuelve a como estaba, no hay nada que contar.

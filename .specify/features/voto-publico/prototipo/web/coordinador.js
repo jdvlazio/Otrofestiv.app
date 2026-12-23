@@ -25,7 +25,7 @@ let huella = '';
 function pintar(d) {
   // Con cuenta, el festival puede estar antes que su programa: se ve entero y ya se puede invitar.
   if (!d.funciones.length && !E.conCuenta) return app.replaceChildren(encabezado(d.festival?.nombre), vista(vacio('film', T.sinFunciones)));
-  const j = jornada(d, E); E.modo = j.modo; E.sala = j.sala; if (E.acta && !j.cerrada) E.acta = null;
+  const j = jornada(d, E); E.sala = j.sala; if (E.acta && !j.cerrada) E.acta = null;
   const partes = E.donde === 'acta' && E.acta ? contar(E.acta.obras.filter(o => sinEmoji(o.seccion)), o => sinEmoji(o.seccion)) : [];
   if (E.acta && !partes.some(x => x[0] === E.apartado)) E.apartado = '';
   if (E.donde === 'acta' && j.cerrada && !E.acta) traerActa(() => E.donde === 'acta' && redibujar());

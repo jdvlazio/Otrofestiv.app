@@ -21,11 +21,17 @@ const pieza = x => { const src = afiche(x.poster, 185); return { t: limpio(x.tit
 
 // Una obra es la misma en todas sus funciones. Un programa de cortos se vota entero, como una sola obra.
 const idDe = (f, titulo) => sirve(f.work_id) ? f.work_id : f.work_id ? corto(String(f.work_id), 'w') : corto(titulo.toLowerCase(), 'p');
-function obraDe(f, id, titulo, partes, datos) {
+// Lo que la ficha de la app dice de la obra además de su dirección. Un programa lleva las banderas de todas sus obras. Lo que no se sabe no va.
+function datosDe(f, partes, duracion) {
+  const banderas = limpio(f.flags) || [...new Set(partes.flatMap(x => limpio(x.flags).match(/\p{RI}{2}/gu) ?? []))].join(''), anio = +f.year || null, genero = limpio(f.genre).slice(0, 80);
+  const x = { ...(banderas && { banderas: banderas.slice(0, 200) }), ...(duracion && { duracion }), ...(genero && { genero }), ...(anio > 1800 && anio < 2200 && { anio }) };
+  return Object.keys(x).length ? x : null;
+}
+function obraDe(f, id, titulo, partes, datos, duracion) {
   const de = [...new Set(partes.map(x => limpio(x.director)))], cara = caraDe(f, datos) ?? (partes.length === 1 && partes[0].poster ? { src: partes[0].poster, foto: fotoDe(partes[0]) } : null);
   const direccion = limpio(f.director) || (de.length === 1 && de[0]) || (partes.length > 1 ? `${partes.length} obras` : '');
   return { id, titulo, direccion: direccion.slice(0, 200), seccion: limpio(f.section).slice(0, 100) || null, afiche: afiche(cara?.src), foto: !!cara?.foto,
-    piezas: !cara && partes.length > 1 ? partes.slice(0, 16).map(pieza) : null };
+    piezas: !cara && partes.length > 1 ? partes.slice(0, 16).map(pieza) : null, datos: datosDe(f, partes, duracion) };
 }
 
 // Dos obras en la misma sala y a la misma hora: si van juntas, una entrada vale para las dos, y cada una se vota cuando termina.
@@ -48,8 +54,8 @@ export function convertir(datos, { id, nombre, dias = 0 }) {
     if (f.unscheduled || f.online || !hora || !sede || !fecha) { avisar('sin hora, fecha o sala'); continue; }
     const t = new Date(`${fecha}T${hora}:00-05:00`); t.setUTCDate(t.getUTCDate() + dias); if (isNaN(t)) { avisar('fecha'); continue; }
     const partes = Array.isArray(f.film_list) ? f.film_list.filter(x => limpio(x?.title)) : [], obra = idDe(f, titulo);
-    if (!obras.has(obra)) obras.set(obra, obraDe(f, obra, titulo, partes, datos));
-    let duracion = minutos(f.duration) || partes.reduce((n, x) => n + minutos(x.duration), 0); if (!duracion || duracion > 1440) { avisar('sin duración, se tomó 90 min'); duracion = 90; }
+    let duracion = minutos(f.duration) || partes.reduce((n, x) => n + minutos(x.duration), 0); if (!obras.has(obra)) obras.set(obra, obraDe(f, obra, titulo, partes, datos, duracion <= 1440 && duracion));
+    if (!duracion || duracion > 1440) { avisar('sin duración, se tomó 90 min'); duracion = 90; }
     funciones.push({ id: sirve(f.id) ? f.id : corto(`${titulo}|${fecha}|${hora}|${sede}`, 'f'), obra, sala: [sede, limpio(f.sala)].filter(Boolean).join(' ‒ ').slice(0, 100), inicio: t.toISOString(), duracion, titulo });
   }
   unirDobles(funciones, obras, datos.sharedSlotIsOneScreening === true, avisos);
