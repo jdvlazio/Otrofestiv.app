@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "directores",
+  "valor": [
+   "Roshan Sethi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Roshan Sethi"
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "paises",
+  "valor": [
+   "IE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irlanda"
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "sinopsis.es",
+  "valor": "Michelle Yeoh, ganadora del Oscar por Everything Everywhere All at Once, vuelve a la acción como una cirujana secuestrada y obligada a realizar una última operación, en este thriller divertido y de pulso acelerado.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Michelle Yeoh, ganadora del Oscar por Everything Everywhere All at Once, vuelve a la acción como una cirujana secuestrada y obligada a realizar una última operación, en este thriller divertido y de pulso acelerado."
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "sinopsis.en",
+  "valor": "Oscar winner Michelle Yeoh (Everything Everywhere All at Once) is back in action as a kidnapped surgeon forced to perform one last operation in this fun, pulse-pounding thriller.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Oscar winner Michelle Yeoh (Everything Everywhere All at Once) is back in action as a kidnapped surgeon forced to perform one last operation in this fun, pulse-pounding thriller."
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "xref.tmdb",
+  "valor": 1479429,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1479429"
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "xref.letterboxd",
+  "valor": "the-surgeon-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-surgeon-2026"
+  }
+ },
+ {
+  "work_id": "w_R4QD9GJY5W6D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3HFAxIwTEHVPrL3cZO4u9d/e31faaa6a6a2cb5f2f45a372ab120fd2/the_surgeon_01.webp",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/3HFAxIwTEHVPrL3cZO4u9d/e31faaa6a6a2cb5f2f45a372ab120fd2/the_surgeon_01.webp"
+  }
+ }
+]

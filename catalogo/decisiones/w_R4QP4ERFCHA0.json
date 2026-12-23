@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4QP4ERFCHA0",
+  "campo": "directores",
+  "valor": [
+   "Rachel Talalay",
+   "David Frazee"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rachel Talalay, David Frazee"
+  }
+ },
+ {
+  "work_id": "w_R4QP4ERFCHA0",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QP4ERFCHA0",
+  "campo": "generos",
+  "valor": [
+   "Misterio"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Misterio"
+  }
+ },
+ {
+  "work_id": "w_R4QP4ERFCHA0",
+  "campo": "sinopsis.es",
+  "valor": "Protagonizada por los canadienses Hudson Williams, Noah Reid y Carrie-Anne Moss, esta adaptación de la premiada obra teatral de Kat Sandler va desvelando la verdad detrás de una desaparición misteriosa en un pequeño pueblo costero.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Protagonizada por los canadienses Hudson Williams, Noah Reid y Carrie-Anne Moss, esta adaptación de la premiada obra teatral de Kat Sandler va desvelando la verdad detrás de una desaparición misteriosa en un pequeño pueblo costero."
+  }
+ },
+ {
+  "work_id": "w_R4QP4ERFCHA0",
+  "campo": "sinopsis.en",
+  "valor": "Starring Canadians Hudson Williams, Noah Reid, and Carrie-Anne Moss, this adaptation of Kat Sandler’s award-winning play unfurls the truth behind a mysterious disappearance in a small coastal town.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Starring Canadians Hudson Williams, Noah Reid, and Carrie-Anne Moss, this adaptation of Kat Sandler’s award-winning play unfurls the truth behind a mysterious disappearance in a small coastal town."
+  }
+ },
+ {
+  "work_id": "w_R4QP4ERFCHA0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1cbzgIDlBj0XroPsx19z5O/84c0ed0d20f3a0b402e62bf120636616/YAGA_POSTER_01.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1cbzgIDlBj0XroPsx19z5O/84c0ed0d20f3a0b402e62bf120636616/YAGA_POSTER_01.jpg"
+  }
+ }
+]

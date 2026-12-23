@@ -5,8 +5,7 @@
  "paises": [
   "ZA",
   "NL",
-  "CL",
-  "FR"
+  "CL"
  ],
  "directores": [
   "John Trengove"
@@ -20,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1yQdjB48rL8odKIQEIAMzo/0aa099c9fccc0e3c8e93ca6dc1716e65/Smell-of-Apples_1.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1484181,

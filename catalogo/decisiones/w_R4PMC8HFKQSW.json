@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "directores",
+  "valor": [
+   "Alex Gibney"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alex Gibney"
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "sinopsis.es",
+  "valor": "El documentalista Alex Gibney, ganador del Oscar, entrega su obra más ambiciosa y monumental al explorar la historia del hombre más rico del mundo, Elon Musk.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El documentalista Alex Gibney, ganador del Oscar, entrega su obra más ambiciosa y monumental al explorar la historia del hombre más rico del mundo, Elon Musk."
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "sinopsis.en",
+  "valor": "The Oscar-winning documentarian Alex Gibney delivers his most ambitious and epic work in exploring the history of the world’s richest man, Elon Musk.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The Oscar-winning documentarian Alex Gibney delivers his most ambitious and epic work in exploring the history of the world’s richest man, Elon Musk."
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "xref.tmdb",
+  "valor": 1096228,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1096228"
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "xref.letterboxd",
+  "valor": "musk-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "musk-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PMC8HFKQSW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/fAyZqyN78VYb0usFgsmYjxZIFcN.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/fAyZqyN78VYb0usFgsmYjxZIFcN.jpg"
+  }
+ }
+]

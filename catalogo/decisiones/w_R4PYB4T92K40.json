@@ -35,5 +35,67 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1743858.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB4T92K40",
+  "campo": "directores",
+  "valor": [
+   "Rahul Roye"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rahul Roye"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4T92K40",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4T92K40",
+  "campo": "sinopsis.es",
+  "valor": "El vínculo desgarrador entre dos hermanos trans forma el corazón emocional de la profunda exploración de Rahul Roye sobre la identidad, el cuerpo y el significado de ser hombre, cuando el camino de un hombre trans da un giro inesperado en la víspera de su cirugía de afirmación de género.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El vínculo desgarrador entre dos hermanos trans forma el corazón emocional de la profunda exploración de Rahul Roye sobre la identidad, el cuerpo y el significado de ser hombre, cuando el camino de un hombre trans da un giro inesperado en la víspera de su cirugía de afirmación de género."
+  }
+ },
+ {
+  "work_id": "w_R4PYB4T92K40",
+  "campo": "sinopsis.en",
+  "valor": "A heart-piercing bond between two trans siblings forms the emotional core of Rahul Roye’s profound exploration of identity, body, and the meaning of manhood, as a trans man’s journey takes an unexpected turn on the eve of his gender-affirming surgery.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A heart-piercing bond between two trans siblings forms the emotional core of Rahul Roye’s profound exploration of identity, body, and the meaning of manhood, as a trans man’s journey takes an unexpected turn on the eve of his gender-affirming surgery."
+  }
+ },
+ {
+  "work_id": "w_R4PYB4T92K40",
+  "campo": "xref.letterboxd",
+  "valor": "aman-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "aman-2026"
+  }
  }
 ]

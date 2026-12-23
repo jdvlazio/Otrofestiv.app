@@ -22,5 +22,82 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1745983.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB0N65KEF",
+  "campo": "directores",
+  "valor": [
+   "Camille Summers-Valli"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Camille Summers-Valli"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0N65KEF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0N65KEF",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0N65KEF",
+  "campo": "sinopsis.es",
+  "valor": "Una magnífica Julianne Nicholson interpreta a una mujer de mediana edad que anhela ser vista, en el elegante y meticuloso estudio de personaje de Camille Summers-Valli, ambientado en una clase de arte con un profesor carismático (Charles Melton) y un grupo delicioso de excéntricos con ganas de mirar.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una magnífica Julianne Nicholson interpreta a una mujer de mediana edad que anhela ser vista, en el elegante y meticuloso estudio de personaje de Camille Summers-Valli, ambientado en una clase de arte con un profesor carismático (Charles Melton) y un grupo delicioso de excéntricos con ganas de mirar."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0N65KEF",
+  "campo": "sinopsis.en",
+  "valor": "A magnificent Julianne Nicholson plays a middle-aged woman longing to be seen in Camille Summers-Valli’s elegant, meticulously composed character study set at an art class with a charismatic teacher (Charles Melton) and a delightful group of eccentrics eager to gaze.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A magnificent Julianne Nicholson plays a middle-aged woman longing to be seen in Camille Summers-Valli’s elegant, meticulously composed character study set at an art class with a charismatic teacher (Charles Melton) and a delightful group of eccentrics eager to gaze."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0N65KEF",
+  "campo": "xref.letterboxd",
+  "valor": "untitled-woman",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "untitled-woman"
+  }
  }
 ]

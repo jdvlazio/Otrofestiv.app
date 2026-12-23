@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1514333.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "directores",
+  "valor": [
+   "Jan Holoubek"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jan Holoubek"
+  }
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "sinopsis.es",
+  "valor": "Ambientada en la Polonia ocupada, en plena Segunda Guerra Mundial, el tour de force de Jan Holoubek es en parte western de suspenso y en parte cine negro bélico y descarnado.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ambientada en la Polonia ocupada, en plena Segunda Guerra Mundial, el tour de force de Jan Holoubek es en parte western de suspenso y en parte cine negro bélico y descarnado."
+  }
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "sinopsis.en",
+  "valor": "Set in occupied Poland in the middle of the Second World War, Jan Holoubek’s tour-de-force is part suspenseful western, part gritty wartime noir.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Set in occupied Poland in the middle of the Second World War, Jan Holoubek’s tour-de-force is part suspenseful western, part gritty wartime noir."
+  }
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "xref.tmdb",
+  "valor": 1514333,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1514333"
+  }
+ },
+ {
+  "work_id": "w_R4QNF0PRDEAY",
+  "campo": "xref.letterboxd",
+  "valor": "wild-wild-east",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "wild-wild-east"
+  }
  }
 ]

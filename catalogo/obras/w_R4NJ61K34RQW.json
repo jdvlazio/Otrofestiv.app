@@ -3,7 +3,6 @@
  "titulo_original": "Alpha Gang",
  "anio": 2026,
  "paises": [
-  "GB",
   "US"
  ],
  "directores": [
@@ -19,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/lCMMf7RgnPX0TVOXvCZuR3r92Ek.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 717041,

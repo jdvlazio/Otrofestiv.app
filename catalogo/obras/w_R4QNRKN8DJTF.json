@@ -3,9 +3,7 @@
  "titulo_original": "Woman Unknown",
  "anio": 2026,
  "paises": [
-  "DK",
-  "SE",
-  "LV"
+  "DK"
  ],
  "directores": [
   "May el-Toukhy"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/q9pc5wJcmaLpPMoiTb3IRgQJ1MW.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1511780,

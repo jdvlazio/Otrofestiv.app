@@ -25,5 +25,73 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)",
   "fuente": "https://www.themoviedb.org/movie/1324877"
+ },
+ {
+  "work_id": "w_R4QKQ7QP1R28",
+  "campo": "directores",
+  "valor": [
+   "Takehisa Kosugi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Takehisa Kosugi"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7QP1R28",
+  "campo": "anio",
+  "valor": 1974,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1974"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7QP1R28",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7QP1R28",
+  "campo": "xref.letterboxd",
+  "valor": "tm-1974",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "tm-1974"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7QP1R28",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1DgG9wZMmcP3Bi0CxYbvWC/d903571b167f0499afc8f034e9f05b4b/TM_Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1DgG9wZMmcP3Bi0CxYbvWC/d903571b167f0499afc8f034e9f05b4b/TM_Still_HERO.jpg"
+  }
  }
 ]

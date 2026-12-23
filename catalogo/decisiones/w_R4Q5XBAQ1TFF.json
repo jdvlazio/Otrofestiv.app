@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "directores",
+  "valor": [
+   "Radu Jude"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Radu Jude"
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "RO"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia, Rumania"
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "sinopsis.es",
+  "valor": "En su obra más provocadora hasta ahora, lo último del provocador rumano Radu Jude es una sátira socioeconómica sorprendentemente tierna.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En su obra más provocadora hasta ahora, lo último del provocador rumano Radu Jude es una sátira socioeconómica sorprendentemente tierna."
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "sinopsis.en",
+  "valor": "Offering his most provocative work yet, the latest from Romanian provocateur Radu Jude is a surprisingly tender socioeconomic satire.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Offering his most provocative work yet, the latest from Romanian provocateur Radu Jude is a surprisingly tender socioeconomic satire."
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "xref.tmdb",
+  "valor": 1472813,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1472813"
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "xref.letterboxd",
+  "valor": "the-diary-of-a-chambermaid-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-diary-of-a-chambermaid-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q5XBAQ1TFF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/7Q9PLVXTDA1yKLs43OfeukY6W2f.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/7Q9PLVXTDA1yKLs43OfeukY6W2f.jpg"
+  }
+ }
+]

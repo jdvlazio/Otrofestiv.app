@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "directores",
+  "valor": [
+   "Edmund Yeo"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Edmund Yeo"
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "paises",
+  "valor": [
+   "TW",
+   "MY"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Taiwán, Malasia"
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "sinopsis.es",
+  "valor": "Vivian Sung interpreta a la deslumbrante Du Li An en una adaptación cinematográfica sobrecogedora de The Age of Goodbyes, de Li Zi Shu: una historia sobre la memoria, la pérdida, el amor, los dobles y las verdades ocultas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Vivian Sung interpreta a la deslumbrante Du Li An en una adaptación cinematográfica sobrecogedora de The Age of Goodbyes, de Li Zi Shu: una historia sobre la memoria, la pérdida, el amor, los dobles y las verdades ocultas."
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "sinopsis.en",
+  "valor": "Vivian Sung stars as the ravishing Du Li An in a breathtaking cinematic adaptation of Li Zi Shu’s The Age of Goodbyes, a story about memory, loss, love, doppelgängers, and hidden truths.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Vivian Sung stars as the ravishing Du Li An in a breathtaking cinematic adaptation of Li Zi Shu’s The Age of Goodbyes, a story about memory, loss, love, doppelgängers, and hidden truths."
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "xref.tmdb",
+  "valor": 1613284,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1613284"
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "xref.letterboxd",
+  "valor": "the-age-of-goodbyes",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-age-of-goodbyes"
+  }
+ },
+ {
+  "work_id": "w_R4Q2XWMRPBPJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7t6DYqIBHPdwQEy6GaM4Ry/6f51e67b94559080a21c9c9bed9f617d/The-Age-of-Goodbyes_Teaser-Poster-_1_.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7t6DYqIBHPdwQEy6GaM4Ry/6f51e67b94559080a21c9c9bed9f617d/The-Age-of-Goodbyes_Teaser-Poster-_1_.jpg"
+  }
+ }
+]

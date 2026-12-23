@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1733336.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "directores",
+  "valor": [
+   "Maiken Baird"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Maiken Baird"
+  }
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "sinopsis.es",
+  "valor": "El intelectual palestino Edward Said queda retratado con sus propias palabras, a partir de décadas de archivo, para explorar el legado de obras que abrieron camino como Orientalismo y La cuestión palestina.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El intelectual palestino Edward Said queda retratado con sus propias palabras, a partir de décadas de archivo, para explorar el legado de obras que abrieron camino como Orientalismo y La cuestión palestina."
+  }
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "sinopsis.en",
+  "valor": "Palestinian scholar Edward Said is profiled in his own words, drawing upon decades of archives, to explore the legacy of his groundbreaking works including Orientalism and The Question of Palestine.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Palestinian scholar Edward Said is profiled in his own words, drawing upon decades of archives, to explore the legacy of his groundbreaking works including Orientalism and The Question of Palestine."
+  }
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "xref.tmdb",
+  "valor": 1733336,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1733336"
+  }
+ },
+ {
+  "work_id": "w_R4NYZHSB918G",
+  "campo": "xref.letterboxd",
+  "valor": "edward-said-between-worlds",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "edward-said-between-worlds"
+  }
  }
 ]

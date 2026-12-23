@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "directores",
+  "valor": [
+   "Jesse Eisenberg"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jesse Eisenberg"
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "sinopsis.es",
+  "valor": "Jesse Eisenberg dirige a la ganadora del Oscar Julianne Moore y a Paul Giamatti en una comedia negra sobre un ama de casa aburrida de las afueras que encuentra un propósito actuando en el teatro comunitario.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jesse Eisenberg dirige a la ganadora del Oscar Julianne Moore y a Paul Giamatti en una comedia negra sobre un ama de casa aburrida de las afueras que encuentra un propósito actuando en el teatro comunitario."
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "sinopsis.en",
+  "valor": "Jesse Eisenberg directs Academy Award winner Julianne Moore and Paul Giamatti in a dark comedy about a bored suburban housewife who finds purpose acting in community theatre.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jesse Eisenberg directs Academy Award winner Julianne Moore and Paul Giamatti in a dark comedy about a bored suburban housewife who finds purpose acting in community theatre."
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "xref.tmdb",
+  "valor": 1391239,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1391239"
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "xref.letterboxd",
+  "valor": "the-debut-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-debut-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q5MEEZ8QWP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/5CZdxLiBpYMBXwo0rur6YzZTVP4.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/5CZdxLiBpYMBXwo0rur6YzZTVP4.jpg"
+  }
+ }
+]

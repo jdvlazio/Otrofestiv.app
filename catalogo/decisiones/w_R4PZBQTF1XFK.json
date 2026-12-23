@@ -23,5 +23,99 @@
   "antes": {
    "tiff-2026": "World Premiere of 4K restoration!\r\n\r\nCrowned the greatest Chinese film ever made by the Hong Kong Film Critics Society, director Fei Mu’s poetic, romantic 1948 masterpiece observes a bored wife enlivened by a surprise visit from an old flame, whose presence threatens to upend the matrimonial home."
   }
+ },
+ {
+  "work_id": "w_R4PZBQTF1XFK",
+  "campo": "directores",
+  "valor": [
+   "Fei Mu"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Fei Mu"
+  }
+ },
+ {
+  "work_id": "w_R4PZBQTF1XFK",
+  "campo": "anio",
+  "valor": 1948,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1948"
+  }
+ },
+ {
+  "work_id": "w_R4PZBQTF1XFK",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_R4PZBQTF1XFK",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PZBQTF1XFK",
+  "campo": "xref.tmdb",
+  "valor": 21058,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "21058"
+  }
+ },
+ {
+  "work_id": "w_R4PZBQTF1XFK",
+  "campo": "xref.letterboxd",
+  "valor": "spring-in-a-small-town",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "spring-in-a-small-town"
+  }
+ },
+ {
+  "work_id": "w_R4PZBQTF1XFK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/eCtv3xw44b3eUE2LGTgmfmQopKf.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/eCtv3xw44b3eUE2LGTgmfmQopKf.jpg"
+  }
  }
 ]

@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1570650.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "directores",
+  "valor": [
+   "Rémi St-Michel"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rémi St-Michel"
+  }
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "sinopsis.es",
+  "valor": "Una broma que sale mal lanza a un adolescente quebequés a una vida delictiva, en el enérgico e imprevisible segundo largometraje de Rémi St-Michel.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una broma que sale mal lanza a un adolescente quebequés a una vida delictiva, en el enérgico e imprevisible segundo largometraje de Rémi St-Michel."
+  }
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "sinopsis.en",
+  "valor": "A prank gone wrong launches a Quebec teen into a life of crime in Rémi St-Michel’s energetic and unpredictable second feature.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A prank gone wrong launches a Quebec teen into a life of crime in Rémi St-Michel’s energetic and unpredictable second feature."
+  }
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "xref.tmdb",
+  "valor": 1570650,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1570650"
+  }
+ },
+ {
+  "work_id": "w_R4QFW3HPWCH2",
+  "campo": "xref.letterboxd",
+  "valor": "toy-gun-bandit",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "toy-gun-bandit"
+  }
  }
 ]

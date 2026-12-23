@@ -9,5 +9,76 @@
   "antes": {
    "tiff-2026": "The sixth season of this smash hit series finds the motley crew of disgraced MI5 agents in Slough House, working under the cantankerous Jackson Lamb (Gary Oldman, TIFF ’17’s Darkest Hour), thrown once again into the fray."
   }
+ },
+ {
+  "work_id": "w_R4PYQ71TRDC9",
+  "campo": "directores",
+  "valor": [
+   "Adam Randall"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Adam Randall"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ71TRDC9",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ71TRDC9",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4PYQ71TRDC9",
+  "campo": "sinopsis.es",
+  "valor": "La sexta temporada de esta serie de enorme éxito encuentra al variopinto grupo de agentes caídos en desgracia del MI5 en Slough House, a las órdenes del cascarrabias Jackson Lamb (Gary Oldman), metidos otra vez de lleno en la refriega.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La sexta temporada de esta serie de enorme éxito encuentra al variopinto grupo de agentes caídos en desgracia del MI5 en Slough House, a las órdenes del cascarrabias Jackson Lamb (Gary Oldman), metidos otra vez de lleno en la refriega."
+  }
+ },
+ {
+  "work_id": "w_R4PYQ71TRDC9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/19SCqv8ANJNVtJdidwiaUl/ffed8e67467f71b421e7bdcdea141662/Slow_Horses_Still_Hero.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/19SCqv8ANJNVtJdidwiaUl/ffed8e67467f71b421e7bdcdea141662/Slow_Horses_Still_Hero.jpg"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "directores",
+  "valor": [
+   "Hirokazu Kore-eda"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hirokazu Kore-eda"
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "sinopsis.es",
+  "valor": "El autor visionario Hirokazu Kore-eda dirige esta adaptación tierna y de fuego lento del aclamado relato del mangaka Tatsuki Fujimoto, que sigue a dos jóvenes artistas cuya amistad y cuyo vínculo se vuelven el motor de su obra.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El autor visionario Hirokazu Kore-eda dirige esta adaptación tierna y de fuego lento del aclamado relato del mangaka Tatsuki Fujimoto, que sigue a dos jóvenes artistas cuya amistad y cuyo vínculo se vuelven el motor de su obra."
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "sinopsis.en",
+  "valor": "Visionary auteur Hirokazu Kore-eda helms this tender and slow-burning adaptation of manga creator Tatsuki Fujimoto’s acclaimed story, following two young artists whose friendship and bond become the engine of their art.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Visionary auteur Hirokazu Kore-eda helms this tender and slow-burning adaptation of manga creator Tatsuki Fujimoto’s acclaimed story, following two young artists whose friendship and bond become the engine of their art."
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "xref.tmdb",
+  "valor": 1591675,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1591675"
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "xref.letterboxd",
+  "valor": "look-back-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "look-back-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PGP66E6BND",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg"
+  }
+ }
+]

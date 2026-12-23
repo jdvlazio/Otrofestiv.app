@@ -20,5 +20,99 @@
   "antes": {
    "tiff-2026": "The latest directorial feature from Gael García Bernal (TIFF ’19’s Chicuarotes) is a psychologically astute comedy of manners for the modern age, following an ensemble of eclectic characters seeking to become something more than who they are."
   }
+ },
+ {
+  "work_id": "w_R4P64W3Y8B5R",
+  "campo": "directores",
+  "valor": [
+   "Gael García Bernal"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Gael García Bernal"
+  }
+ },
+ {
+  "work_id": "w_R4P64W3Y8B5R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P64W3Y8B5R",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4P64W3Y8B5R",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P64W3Y8B5R",
+  "campo": "sinopsis.es",
+  "valor": "Lo nuevo de Gael García Bernal como director (Chicuarotes) es una comedia de costumbres psicológicamente afilada y muy de hoy, que sigue a un grupo ecléctico de personajes empeñados en llegar a ser algo más de lo que son.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lo nuevo de Gael García Bernal como director (Chicuarotes) es una comedia de costumbres psicológicamente afilada y muy de hoy, que sigue a un grupo ecléctico de personajes empeñados en llegar a ser algo más de lo que son."
+  }
+ },
+ {
+  "work_id": "w_R4P64W3Y8B5R",
+  "campo": "xref.tmdb",
+  "valor": 1632166,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1632166"
+  }
+ },
+ {
+  "work_id": "w_R4P64W3Y8B5R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/w2cCu7Ymwrvj8MWBs5vcFfYUO24.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/w2cCu7Ymwrvj8MWBs5vcFfYUO24.jpg"
+  }
  }
 ]

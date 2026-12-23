@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1750329.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "directores",
+  "valor": [
+   "Lacey Schwartz Delgado"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lacey Schwartz Delgado"
+  }
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "sinopsis.es",
+  "valor": "Lacey Schwartz Delgado (Little White Lie) explora los vínculos y las tensiones entre las comunidades negra y judía de Estados Unidos a través de una serie de diálogos con figuras destacadas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lacey Schwartz Delgado (Little White Lie) explora los vínculos y las tensiones entre las comunidades negra y judía de Estados Unidos a través de una serie de diálogos con figuras destacadas."
+  }
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "sinopsis.en",
+  "valor": "Lacey Schwartz Delgado (Little White Lie) explores the bonds and tensions between American Black and Jewish communities in a series of dialogues with prominent figures.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lacey Schwartz Delgado (Little White Lie) explores the bonds and tensions between American Black and Jewish communities in a series of dialogues with prominent figures."
+  }
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "xref.tmdb",
+  "valor": 1750329,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1750329"
+  }
+ },
+ {
+  "work_id": "w_R4PV83Q3VHRA",
+  "campo": "xref.letterboxd",
+  "valor": "re-pair",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "re-pair"
+  }
  }
 ]

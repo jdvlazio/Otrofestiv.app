@@ -1,0 +1,59 @@
+[
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "directores",
+  "valor": [
+   "Ben Russell"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ben Russell"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/5cKsz05q8ajg3ZriwMdZ8P/28b74b7c6d3745625436734bbc640492/La-Prospettiva-_1653__Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/5cKsz05q8ajg3ZriwMdZ8P/28b74b7c6d3745625436734bbc640492/La-Prospettiva-_1653__Still_HERO.jpg"
+  }
+ }
+]

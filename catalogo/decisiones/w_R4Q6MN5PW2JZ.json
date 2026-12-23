@@ -25,5 +25,102 @@
    "e8390d83fb27"
   ],
   "fuente": "https://www.festival-cannes.com/en/f/das-getraumte-abenteuer/"
+ },
+ {
+  "work_id": "w_R4Q6MN5PW2JZ",
+  "campo": "directores",
+  "valor": [
+   "Valeska Grisebach"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Valeska Grisebach"
+  }
+ },
+ {
+  "work_id": "w_R4Q6MN5PW2JZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q6MN5PW2JZ",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "FR",
+   "BG",
+   "AT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alemania, Francia, Bulgaria, Austria"
+  }
+ },
+ {
+  "work_id": "w_R4Q6MN5PW2JZ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q6MN5PW2JZ",
+  "campo": "xref.tmdb",
+  "valor": 1013822,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1013822"
+  }
+ },
+ {
+  "work_id": "w_R4Q6MN5PW2JZ",
+  "campo": "xref.letterboxd",
+  "valor": "the-dreamed-adventure",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-dreamed-adventure"
+  }
+ },
+ {
+  "work_id": "w_R4Q6MN5PW2JZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/26MIN6Xz6QInqYzDd17c243Uxne.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/26MIN6Xz6QInqYzDd17c243Uxne.jpg"
+  }
  }
 ]

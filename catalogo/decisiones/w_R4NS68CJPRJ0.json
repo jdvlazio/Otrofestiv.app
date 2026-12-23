@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1744046.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "directores",
+  "valor": [
+   "Andrew Morgan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Andrew Morgan"
+  }
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "sinopsis.es",
+  "valor": "Esta historia de amor real sigue a los carismáticos músicos Zella Day y Jesse Woods mientras se unen para crear la banda de alt-country Chaparelle junto al colaborador Beau Bedford, en un documental con tanto drama como una temporada de Nashville.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Esta historia de amor real sigue a los carismáticos músicos Zella Day y Jesse Woods mientras se unen para crear la banda de alt-country Chaparelle junto al colaborador Beau Bedford, en un documental con tanto drama como una temporada de Nashville."
+  }
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "sinopsis.en",
+  "valor": "This real-life love story follows the charismatic musicians Zella Day and Jesse Woods as they team to create the alt-country band Chaparelle with collaborator Beau Bedford, in a documentary with as much drama as a season of Nashville.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "This real-life love story follows the charismatic musicians Zella Day and Jesse Woods as they team to create the alt-country band Chaparelle with collaborator Beau Bedford, in a documentary with as much drama as a season of Nashville."
+  }
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "xref.tmdb",
+  "valor": 1744046,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1744046"
+  }
+ },
+ {
+  "work_id": "w_R4NS68CJPRJ0",
+  "campo": "xref.letterboxd",
+  "valor": "bleeding-hearts-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "bleeding-hearts-2026"
+  }
  }
 ]

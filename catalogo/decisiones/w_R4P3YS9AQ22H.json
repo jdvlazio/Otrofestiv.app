@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "directores",
+  "valor": [
+   "Alex Liu"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alex Liu"
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "paises",
+  "valor": [
+   "NZ",
+   "AU"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Nueva Zelanda, Australia"
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "sinopsis.es",
+  "valor": "Un vendedor carismático promete riqueza, éxito y empezar de cero, pero ¿a qué precio? El divertidísimo debut de Alex Liu mezcla comedia negra, sátira social y thriller trepidante en una exploración afilada de la ambición y la identidad.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un vendedor carismático promete riqueza, éxito y empezar de cero, pero ¿a qué precio? El divertidísimo debut de Alex Liu mezcla comedia negra, sátira social y thriller trepidante en una exploración afilada de la ambición y la identidad."
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "sinopsis.en",
+  "valor": "A charismatic salesman promises wealth, success, and a fresh start — but at what cost? Alex Liu's wildly entertaining debut blends dark comedy, social satire, and a propulsive thriller into a sharp exploration of ambition and identity.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A charismatic salesman promises wealth, success, and a fresh start — but at what cost? Alex Liu's wildly entertaining debut blends dark comedy, social satire, and a propulsive thriller into a sharp exploration of ambition and identity."
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "xref.tmdb",
+  "valor": 1575904,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1575904"
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "xref.letterboxd",
+  "valor": "god-bless-you-mr-kopu",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "god-bless-you-mr-kopu"
+  }
+ },
+ {
+  "work_id": "w_R4P3YS9AQ22H",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ka9cvltlcC2QcYj21euCvLvqZvJ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/ka9cvltlcC2QcYj21euCvLvqZvJ.jpg"
+  }
+ }
+]

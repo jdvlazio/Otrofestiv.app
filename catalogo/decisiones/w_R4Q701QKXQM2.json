@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1051646.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "directores",
+  "valor": [
+   "Anna Biller"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Anna Biller"
+  }
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "sinopsis.es",
+  "valor": "Anna Biller, directora de The Love Witch, adapta de forma deslumbrante la célebre historia de fantasmas japonesa Yotsuya Kaidan a la Inglaterra del siglo XIV, en un tributo sangriento a los clásicos del terror en Technicolor.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Anna Biller, directora de The Love Witch, adapta de forma deslumbrante la célebre historia de fantasmas japonesa Yotsuya Kaidan a la Inglaterra del siglo XIV, en un tributo sangriento a los clásicos del terror en Technicolor."
+  }
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "sinopsis.en",
+  "valor": "The Love Witch’s Anna Biller stunningly adapts the famous Japanese ghost story Yotsuya Kaidan for 14th-century England in this gory tribute to classic Technicolor shockers.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The Love Witch’s Anna Biller stunningly adapts the famous Japanese ghost story Yotsuya Kaidan for 14th-century England in this gory tribute to classic Technicolor shockers."
+  }
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "xref.tmdb",
+  "valor": 1051646,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1051646"
+  }
+ },
+ {
+  "work_id": "w_R4Q701QKXQM2",
+  "campo": "xref.letterboxd",
+  "valor": "the-face-of-horror",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-face-of-horror"
+  }
  }
 ]

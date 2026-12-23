@@ -3,8 +3,7 @@
  "titulo_original": "Bedford Park",
  "anio": 2026,
  "paises": [
-  "US",
-  "KR"
+  "US"
  ],
  "directores": [
   "Stephanie Ahn"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/afH14yQ0xwyalCy3AyZrhQpRZyB.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1470198,

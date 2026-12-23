@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1745682.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB0V28FZQ",
+  "campo": "directores",
+  "valor": [
+   "Daniel «Tètèl» Chérubin"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Daniel «Tètèl» Chérubin"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0V28FZQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0V28FZQ",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0V28FZQ",
+  "campo": "sinopsis.es",
+  "valor": "Cuando la medicina occidental no logra explicar los abortos espontáneos de una pareja, un marido busca respuestas en su ascendencia haitiana, en este terror contenido y atmosférico de Daniel «Tètèl» Chérubin que se apoya en la importancia de las tradiciones espirituales heredadas.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cuando la medicina occidental no logra explicar los abortos espontáneos de una pareja, un marido busca respuestas en su ascendencia haitiana, en este terror contenido y atmosférico de Daniel «Tètèl» Chérubin que se apoya en la importancia de las tradiciones espirituales heredadas."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0V28FZQ",
+  "campo": "sinopsis.en",
+  "valor": "When Western medicine fails to explain a couple’s multiple miscarriages, a husband turns to his Haitian ancestry for solutions in Daniel «Tètèl» Chérubin’s restrained and mood-driven horror that leans on the importance of inherited spiritual traditions.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "When Western medicine fails to explain a couple’s multiple miscarriages, a husband turns to his Haitian ancestry for solutions in Daniel «Tètèl» Chérubin’s restrained and mood-driven horror that leans on the importance of inherited spiritual traditions."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0V28FZQ",
+  "campo": "xref.letterboxd",
+  "valor": "kodenn",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "kodenn"
+  }
  }
 ]

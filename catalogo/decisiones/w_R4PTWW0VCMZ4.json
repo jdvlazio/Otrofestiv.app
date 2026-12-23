@@ -13,5 +13,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747682.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PTWW0VCMZ4",
+  "campo": "directores",
+  "valor": [
+   "Sylvia Mok"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sylvia Mok"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW0VCMZ4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW0VCMZ4",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW0VCMZ4",
+  "campo": "sinopsis.es",
+  "valor": "En Halifax, una comunidad muy unida de restauradores chinos recuerda los sacrificios, la resiliencia y el sentido de pertenencia que formaron a una generación criada en restaurantes familiares.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En Halifax, una comunidad muy unida de restauradores chinos recuerda los sacrificios, la resiliencia y el sentido de pertenencia que formaron a una generación criada en restaurantes familiares."
+  }
+ },
+ {
+  "work_id": "w_R4PTWW0VCMZ4",
+  "campo": "sinopsis.en",
+  "valor": "In Halifax, a close-knit community of Chinese restaurateurs reflects on the sacrifices, resilience, and sense of belonging that shaped a generation raised in family-run restaurants.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In Halifax, a close-knit community of Chinese restaurateurs reflects on the sacrifices, resilience, and sense of belonging that shaped a generation raised in family-run restaurants."
+  }
  }
 ]

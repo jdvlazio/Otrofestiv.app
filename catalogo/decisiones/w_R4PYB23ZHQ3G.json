@@ -13,5 +13,70 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1765397.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB23ZHQ3G",
+  "campo": "directores",
+  "valor": [
+   "Sabrine Khoury"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sabrine Khoury"
+  }
+ },
+ {
+  "work_id": "w_R4PYB23ZHQ3G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB23ZHQ3G",
+  "campo": "paises",
+  "valor": [
+   "NL",
+   "PS"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Países Bajos, Palestina"
+  }
+ },
+ {
+  "work_id": "w_R4PYB23ZHQ3G",
+  "campo": "sinopsis.es",
+  "valor": "Sabrine Khoury teje una miríada de hilos emocionales y culturales en su delicado drama sobre el posparto, protagonizado por una joven madre palestina que sobrelleva desafíos cotidianos en apariencia menores, amplificados por la visita de sus padres a su nueva casa en Ámsterdam.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sabrine Khoury teje una miríada de hilos emocionales y culturales en su delicado drama sobre el posparto, protagonizado por una joven madre palestina que sobrelleva desafíos cotidianos en apariencia menores, amplificados por la visita de sus padres a su nueva casa en Ámsterdam."
+  }
+ },
+ {
+  "work_id": "w_R4PYB23ZHQ3G",
+  "campo": "sinopsis.en",
+  "valor": "Sabrine Khoury weaves a myriad of emotional and cultural threads in her delicate postpartum drama about a young Palestinian mother navigating seemingly small daily challenges, amplified by a visit from her parents at her new Amsterdam home.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sabrine Khoury weaves a myriad of emotional and cultural threads in her delicate postpartum drama about a young Palestinian mother navigating seemingly small daily challenges, amplified by a visit from her parents at her new Amsterdam home."
+  }
  }
 ]

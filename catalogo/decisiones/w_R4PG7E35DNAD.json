@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "directores",
+  "valor": [
+   "Kyu Bock Youm"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Kyu Bock Youm"
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "paises",
+  "valor": [
+   "KR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Corea del Sur"
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "sinopsis.es",
+  "valor": "Este debut hondamente conmovedor de Kyu Bock Youm es una animación de un detalle radiante que sigue la vida errante de un rinoceronte y un pingüino a través de una naturaleza vasta y siempre cambiante, rebosante de belleza y de peligros creados por los humanos.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Este debut hondamente conmovedor de Kyu Bock Youm es una animación de un detalle radiante que sigue la vida errante de un rinoceronte y un pingüino a través de una naturaleza vasta y siempre cambiante, rebosante de belleza y de peligros creados por los humanos."
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "sinopsis.en",
+  "valor": "This deeply moving debut from Kyu Bock Youm is a radiantly detailed animation chronicling the peripatetic lives of a rhino and a penguin as they traverse a vast, ever-changing wilderness brimming with natural beauty and human-generated danger.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "This deeply moving debut from Kyu Bock Youm is a radiantly detailed animation chronicling the peripatetic lives of a rhino and a penguin as they traverse a vast, ever-changing wilderness brimming with natural beauty and human-generated danger."
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "xref.tmdb",
+  "valor": 1619996,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1619996"
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "xref.letterboxd",
+  "valor": "long-long-night",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "long-long-night"
+  }
+ },
+ {
+  "work_id": "w_R4PG7E35DNAD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9UT3G7Dxfvd08UVJJ9QkHD7Grv8.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/9UT3G7Dxfvd08UVJJ9QkHD7Grv8.jpg"
+  }
+ }
+]

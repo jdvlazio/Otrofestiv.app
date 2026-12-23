@@ -13,5 +13,74 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1753410.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4Q8EYWYG8EV",
+  "campo": "directores",
+  "valor": [
+   "Èlia Gasull Balada",
+   "Matteo Norzi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Èlia Gasull Balada, Matteo Norzi"
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYWYG8EV",
+  "campo": "paises",
+  "valor": [
+   "PE",
+   "US",
+   "QA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Perú, Estados Unidos, Catar"
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYWYG8EV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYWYG8EV",
+  "campo": "sinopsis.es",
+  "valor": "La pintora indígena Sara Flores es descubierta por el mundo del arte internacional pasados los setenta años, lo que la lanza a una aventura que la lleva desde su casa en la Amazonía peruana hasta ser agasajada en galerías de Nueva York y París.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La pintora indígena Sara Flores es descubierta por el mundo del arte internacional pasados los setenta años, lo que la lanza a una aventura que la lleva desde su casa en la Amazonía peruana hasta ser agasajada en galerías de Nueva York y París."
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYWYG8EV",
+  "campo": "sinopsis.en",
+  "valor": "The Indigenous painter Sara Flores gets discovered by the international art world in her 70s, setting her off on an adventure as she travels from her home in the Peruvian Amazon to be fȇted in galleries from New York to Paris.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The Indigenous painter Sara Flores gets discovered by the international art world in her 70s, setting her off on an adventure as she travels from her home in the Peruvian Amazon to be fȇted in galleries from New York to Paris."
+  }
  }
 ]

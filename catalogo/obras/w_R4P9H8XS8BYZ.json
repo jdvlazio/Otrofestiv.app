@@ -4,8 +4,8 @@
  "anio": 2026,
  "paises": [
   "GB",
-  "US",
-  "FR"
+  "FR",
+  "US"
  ],
  "directores": [
   "Danny Boyle"
@@ -19,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/ohBhmFl4bHw63ib6vZRurqXLuJ4.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1532610,

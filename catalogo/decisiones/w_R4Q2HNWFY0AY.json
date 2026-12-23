@@ -9,5 +9,112 @@
   "antes": {
    "tiff-2026": "Starring Tom Hiddleston (TIFF ’24’s The Life of Chuck), Oscar nominee Willem Dafoe, and Genden Phuntsok (TIFF ’18’s Jinpa), this wondrous biopic recounts the story of Nepalese-Indian Sherpa mountaineer Tenzing Norgay who, alongside Edmund Hillary, became first to top Everest in 1953."
   }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "directores",
+  "valor": [
+   "Jennifer Peedom"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jennifer Peedom"
+  }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "AU"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos, Australia"
+  }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "sinopsis.es",
+  "valor": "Con Tom Hiddleston (The Life of Chuck), el nominado al Oscar Willem Dafoe y Genden Phuntsok (Jinpa), este biopic prodigioso cuenta la historia del sherpa nepalí-indio Tenzing Norgay, que junto a Edmund Hillary fue el primero en coronar el Everest en 1953.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con Tom Hiddleston (The Life of Chuck), el nominado al Oscar Willem Dafoe y Genden Phuntsok (Jinpa), este biopic prodigioso cuenta la historia del sherpa nepalí-indio Tenzing Norgay, que junto a Edmund Hillary fue el primero en coronar el Everest en 1953."
+  }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "xref.tmdb",
+  "valor": 1288069,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1288069"
+  }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "xref.letterboxd",
+  "valor": "tenzing",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "tenzing"
+  }
+ },
+ {
+  "work_id": "w_R4Q2HNWFY0AY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/btJ6Y8NGMEC5cTyxnIKwa3ugxaB.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/btJ6Y8NGMEC5cTyxnIKwa3ugxaB.jpg"
+  }
  }
 ]

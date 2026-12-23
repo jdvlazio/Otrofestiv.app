@@ -4,7 +4,6 @@
  "anio": 2026,
  "paises": [
   "US",
-  "GB",
   "JP"
  ],
  "directores": [
@@ -19,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/kE4xwNN2aKLe8thnTH4EJbzc1JO.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1473439,

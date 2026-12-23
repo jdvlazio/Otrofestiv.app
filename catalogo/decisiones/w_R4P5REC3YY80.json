@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "directores",
+  "valor": [
+   "Ghasideh Golmakani"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ghasideh Golmakani"
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "paises",
+  "valor": [
+   "IR",
+   "DE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irán, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "sinopsis.es",
+  "valor": "La ópera prima absurda y de sátira afilada de la cineasta iraní Ghasideh Golmakani explora qué ocurre cuando una directora obliga a los actores a llevar falda y pañuelo en la cabeza.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La ópera prima absurda y de sátira afilada de la cineasta iraní Ghasideh Golmakani explora qué ocurre cuando una directora obliga a los actores a llevar falda y pañuelo en la cabeza."
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "sinopsis.en",
+  "valor": "Iranian filmmaker Ghasideh Golmakani’s absurd and sharply satirical debut feature explores what happens when a female director forces male actors to wear skirts and headscarves.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Iranian filmmaker Ghasideh Golmakani’s absurd and sharply satirical debut feature explores what happens when a female director forces male actors to wear skirts and headscarves."
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "xref.tmdb",
+  "valor": 1737839,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1737839"
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "xref.letterboxd",
+  "valor": "head-to-head-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "head-to-head-2026-1"
+  }
+ },
+ {
+  "work_id": "w_R4P5REC3YY80",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/82mcvWlazItK2gBijkcq0Ux9YhA.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/82mcvWlazItK2gBijkcq0Ux9YhA.jpg"
+  }
+ }
+]

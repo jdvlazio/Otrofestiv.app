@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1341804.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "directores",
+  "valor": [
+   "Irene Dionisio"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irene Dionisio"
+  }
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "sinopsis.es",
+  "valor": "Cuando dos amigas de la infancia se reencuentran años después para cumplir la promesa incumplida de subir al Etna, Adele y Sofía descubren que, como la montaña, las viejas heridas se ciernen sobre todo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cuando dos amigas de la infancia se reencuentran años después para cumplir la promesa incumplida de subir al Etna, Adele y Sofía descubren que, como la montaña, las viejas heridas se ciernen sobre todo."
+  }
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "sinopsis.en",
+  "valor": "When two childhood friends meet after years to fulfill the broken promise of climbing Mount Etna, Adele and Sofia realize that like the mountain, old wounds loom over everything.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "When two childhood friends meet after years to fulfill the broken promise of climbing Mount Etna, Adele and Sofia realize that like the mountain, old wounds loom over everything."
+  }
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "xref.tmdb",
+  "valor": 1341804,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1341804"
+  }
+ },
+ {
+  "work_id": "w_R4P7P1BNAA3T",
+  "campo": "xref.letterboxd",
+  "valor": "idda-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "idda-2026"
+  }
  }
 ]

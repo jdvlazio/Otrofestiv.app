@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "directores",
+  "valor": [
+   "Rebeca Huntt"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rebeca Huntt"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "sinopsis.es",
+  "valor": "La estrella del fútbol Megan Rapinoe indaga en qué significa ganar y perder, en este retrato íntimo de Rebeca Huntt (Beba).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La estrella del fútbol Megan Rapinoe indaga en qué significa ganar y perder, en este retrato íntimo de Rebeca Huntt (Beba)."
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "sinopsis.en",
+  "valor": "Soccer star Megan Rapinoe explores what it means to win and lose in this intimate portrait by Rebeca Huntt (Beba).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Soccer star Megan Rapinoe explores what it means to win and lose in this intimate portrait by Rebeca Huntt (Beba)."
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "xref.tmdb",
+  "valor": 1743677,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1743677"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "xref.letterboxd",
+  "valor": "rapinoe",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "rapinoe"
+  }
+ },
+ {
+  "work_id": "w_R4PTWW8GFFGQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/55vuZmxQ0sPWH0HCmTeZ5j/61c8651c83e3eee4a5c71135499aa0a0/Rapinoe_Still_Hero.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/55vuZmxQ0sPWH0HCmTeZ5j/61c8651c83e3eee4a5c71135499aa0a0/Rapinoe_Still_Hero.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "directores",
+  "valor": [
+   "Jordan Firstman"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jordan Firstman"
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "sinopsis.es",
+  "valor": "En su exuberante ópera prima, el guionista y director Jordan Firstman se interpreta a sí mismo como un promotor de discotecas neoyorquino de vida disipada, a quien le trastoca la existencia la responsabilidad inesperada de criar a un hijo de diez años cuya existencia desconocía.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En su exuberante ópera prima, el guionista y director Jordan Firstman se interpreta a sí mismo como un promotor de discotecas neoyorquino de vida disipada, a quien le trastoca la existencia la responsabilidad inesperada de criar a un hijo de diez años cuya existencia desconocía."
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "sinopsis.en",
+  "valor": "In his exuberant debut feature, writer-director Jordan Firstman stars as a carousing New York City club promoter whose lifestyle is upended by the unexpected responsibility of raising a 10-year-old son he never knew he had.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In his exuberant debut feature, writer-director Jordan Firstman stars as a carousing New York City club promoter whose lifestyle is upended by the unexpected responsibility of raising a 10-year-old son he never knew he had."
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "xref.tmdb",
+  "valor": 1585239,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1585239"
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "xref.letterboxd",
+  "valor": "club-kid",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "club-kid"
+  }
+ },
+ {
+  "work_id": "w_R4NW1DAGE9Q2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/6vAp5qyxvgh1g937AqXi30Rt9UE.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/6vAp5qyxvgh1g937AqXi30Rt9UE.jpg"
+  }
+ }
+]

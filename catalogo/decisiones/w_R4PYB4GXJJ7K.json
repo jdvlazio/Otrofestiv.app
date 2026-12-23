@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1744317.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB4GXJJ7K",
+  "campo": "directores",
+  "valor": [
+   "Kaelo Iyizoba"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Kaelo Iyizoba"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4GXJJ7K",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4GXJJ7K",
+  "campo": "paises",
+  "valor": [
+   "NG"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Nigeria"
+  }
+ },
+ {
+  "work_id": "w_R4PYB4GXJJ7K",
+  "campo": "sinopsis.es",
+  "valor": "El día de la boda de su hija, una madre se ve lanzada a una búsqueda de fiebre y delirio para rescatarla, en el relato maravillosamente imaginativo de Kaelo Iyizoba: una desternillante carta de amor al Nollywood de los años dos mil, cargada de estética audaz, giros caóticos y un melodrama deliciosamente desatado.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El día de la boda de su hija, una madre se ve lanzada a una búsqueda de fiebre y delirio para rescatarla, en el relato maravillosamente imaginativo de Kaelo Iyizoba: una desternillante carta de amor al Nollywood de los años dos mil, cargada de estética audaz, giros caóticos y un melodrama deliciosamente desatado."
+  }
+ },
+ {
+  "work_id": "w_R4PYB4GXJJ7K",
+  "campo": "sinopsis.en",
+  "valor": "On her daughter’s wedding day, a mother finds herself catapulted into a fever-dream quest to rescue her daughter in Kaelo Iyizoba’s wonderfully imaginative narrative and uproarious love letter to 2000s Nollywood, packed with bold aesthetics, chaotic twists, and delightfully over-the-top melodrama.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "On her daughter’s wedding day, a mother finds herself catapulted into a fever-dream quest to rescue her daughter in Kaelo Iyizoba’s wonderfully imaginative narrative and uproarious love letter to 2000s Nollywood, packed with bold aesthetics, chaotic twists, and delightfully over-the-top melodrama."
+  }
+ },
+ {
+  "work_id": "w_R4PYB4GXJJ7K",
+  "campo": "xref.letterboxd",
+  "valor": "the-spectacular-death-of-prisca",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-spectacular-death-of-prisca"
+  }
  }
 ]

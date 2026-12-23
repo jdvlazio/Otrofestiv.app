@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "directores",
+  "valor": [
+   "Katharina Rabl"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Katharina Rabl"
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "AT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alemania, Austria"
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "sinopsis.es",
+  "valor": "El deslumbrante debut de Katharina Rabl oscila entre la lealtad y las ganas de independencia, con una doctoranda que debe elegir entre continuar el legado familiar o abrirse su propio camino.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El deslumbrante debut de Katharina Rabl oscila entre la lealtad y las ganas de independencia, con una doctoranda que debe elegir entre continuar el legado familiar o abrirse su propio camino."
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "sinopsis.en",
+  "valor": "Katharina Rabl’s stunning debut feature toggles between loyalty and longing for independence, centring a doctoral student who must choose between carrying on her family’s legacy or forging her own path.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Katharina Rabl’s stunning debut feature toggles between loyalty and longing for independence, centring a doctoral student who must choose between carrying on her family’s legacy or forging her own path."
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "xref.tmdb",
+  "valor": 1693083,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1693083"
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "xref.letterboxd",
+  "valor": "memories-of-a-forest",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "memories-of-a-forest"
+  }
+ },
+ {
+  "work_id": "w_R4PK9GSJM5KJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gsnNfBAXkPfj08jfH6csXZk48xi.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/gsnNfBAXkPfj08jfH6csXZk48xi.jpg"
+  }
+ }
+]

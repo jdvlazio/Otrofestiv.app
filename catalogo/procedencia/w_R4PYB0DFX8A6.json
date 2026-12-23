@@ -10,8 +10,10 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:1678762",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
   "fuente": "humano",
@@ -29,6 +31,24 @@
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "afiche oficial de TMDB 1678762 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde tiff-2026",
   "fecha": "2026-12-23"
  }
 }

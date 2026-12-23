@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "directores",
+  "valor": [
+   "Arthur Harari"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Arthur Harari"
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "generos",
+  "valor": [
+   "Misterio"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Misterio"
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "sinopsis.es",
+  "valor": "Uno de los platos fuertes de la Competencia de Cannes de este año. El tercer largometraje del aclamado cineasta, actor y guionista francés Arthur Harari, coguionista de Anatomía de una caída, es un rompecabezas existencial y de atmósfera densa sobre cuerpos intercambiados, con una Léa Seydoux extraordinaria y un Niels Schneider casi irreconocible.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Uno de los platos fuertes de la Competencia de Cannes de este año. El tercer largometraje del aclamado cineasta, actor y guionista francés Arthur Harari, coguionista de Anatomía de una caída, es un rompecabezas existencial y de atmósfera densa sobre cuerpos intercambiados, con una Léa Seydoux extraordinaria y un Niels Schneider casi irreconocible."
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "sinopsis.en",
+  "valor": "A highlight of this year’s Cannes Competition, the third feature by acclaimed French filmmaker, actor, and screenwriter Arthur Harari (co-writer of Anatomy of a Fall) is a moody, existential body-swap puzzler starring an extraordinary Léa Seydoux and a near-unrecognizable Niels Schneider.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A highlight of this year’s Cannes Competition, the third feature by acclaimed French filmmaker, actor, and screenwriter Arthur Harari (co-writer of Anatomy of a Fall) is a moody, existential body-swap puzzler starring an extraordinary Léa Seydoux and a near-unrecognizable Niels Schneider."
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "xref.tmdb",
+  "valor": 1182935,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1182935"
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "xref.letterboxd",
+  "valor": "the-unknown-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-unknown-2026"
+  }
+ },
+ {
+  "work_id": "w_R4QDY1VAJ4DD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/qgdjIXMerOn9pQHqBTVucobj2Zu.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/qgdjIXMerOn9pQHqBTVucobj2Zu.jpg"
+  }
+ }
+]

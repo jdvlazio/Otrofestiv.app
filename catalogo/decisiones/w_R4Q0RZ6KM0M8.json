@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1743994.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "directores",
+  "valor": [
+   "Serville Poblete"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Serville Poblete"
+  }
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "sinopsis.es",
+  "valor": "A lo largo de un día caluroso de verano en Toronto, un grupo de jóvenes intenta sobrevivir a la ola de calor y a un apagón haciendo chistes, recorriendo la ciudad y tejiendo vínculos tangibles que parecen poder desaparecer en cualquier momento.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A lo largo de un día caluroso de verano en Toronto, un grupo de jóvenes intenta sobrevivir a la ola de calor y a un apagón haciendo chistes, recorriendo la ciudad y tejiendo vínculos tangibles que parecen poder desaparecer en cualquier momento."
+  }
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "sinopsis.en",
+  "valor": "Over one hot summer day in Toronto, a group of young people try to survive the heatwave and a blackout by making jokes, roaming the city, and forming tangible connections that feel like they can disappear at any moment.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Over one hot summer day in Toronto, a group of young people try to survive the heatwave and a blackout by making jokes, roaming the city, and forming tangible connections that feel like they can disappear at any moment."
+  }
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "xref.tmdb",
+  "valor": 1743994,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1743994"
+  }
+ },
+ {
+  "work_id": "w_R4Q0RZ6KM0M8",
+  "campo": "xref.letterboxd",
+  "valor": "sunburn-2026-3",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "sunburn-2026-3"
+  }
  }
 ]

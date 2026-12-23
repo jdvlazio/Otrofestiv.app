@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1667690.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB05FCFCP",
+  "campo": "directores",
+  "valor": [
+   "Filip Anthonissen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Filip Anthonissen"
+  }
+ },
+ {
+  "work_id": "w_R4PYB05FCFCP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB05FCFCP",
+  "campo": "paises",
+  "valor": [
+   "BE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4PYB05FCFCP",
+  "campo": "sinopsis.es",
+  "valor": "Los problemas con mamá abundan en esta animación 3D de una rareza inquietante, una odisea edípica surrealista y de humor afilado en la que un hombre-niño de mediana edad atraviesa prados de cabras, raves atronadoras y una secta pagana en su empeño por aplacar a su madre dominante.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Los problemas con mamá abundan en esta animación 3D de una rareza inquietante, una odisea edípica surrealista y de humor afilado en la que un hombre-niño de mediana edad atraviesa prados de cabras, raves atronadoras y una secta pagana en su empeño por aplacar a su madre dominante."
+  }
+ },
+ {
+  "work_id": "w_R4PYB05FCFCP",
+  "campo": "sinopsis.en",
+  "valor": "Mommy issues abound in Filip Anthonissen’s uniquely unsettling 3D animation, a surreal and sharply comedic Oedipal odyssey in which a middle-aged manchild traverses bucolic goat fields, pounding raves, and a pagan cult in his quest to mollify his overbearing mother.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mommy issues abound in Filip Anthonissen’s uniquely unsettling 3D animation, a surreal and sharply comedic Oedipal odyssey in which a middle-aged manchild traverses bucolic goat fields, pounding raves, and a pagan cult in his quest to mollify his overbearing mother."
+  }
+ },
+ {
+  "work_id": "w_R4PYB05FCFCP",
+  "campo": "xref.letterboxd",
+  "valor": "milk-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "milk-2026"
+  }
  }
 ]

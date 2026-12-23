@@ -29,5 +29,71 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4PYB2RRESVJ",
+  "campo": "directores",
+  "valor": [
+   "Maria Belen Poncio"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Maria Belen Poncio"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2RRESVJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB2RRESVJ",
+  "campo": "sinopsis.es",
+  "valor": "El caos y la tensión en una gasolinera abarrotada funcionan como microcosmos de un país en crisis, en esta comedia afilada y peculiar de Maria Belén Poncio, centrada en tres generaciones de mujeres que hacen fila la noche anterior a un salto brutal del precio del combustible.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El caos y la tensión en una gasolinera abarrotada funcionan como microcosmos de un país en crisis, en esta comedia afilada y peculiar de Maria Belén Poncio, centrada en tres generaciones de mujeres que hacen fila la noche anterior a un salto brutal del precio del combustible."
+  }
+ },
+ {
+  "work_id": "w_R4PYB2RRESVJ",
+  "campo": "sinopsis.en",
+  "valor": "Chaos and heightened tensions at a jam-packed gas station serve as a microcosm of a nation in crisis in Maria Belen Poncio’s sharp, offbeat comedy centred on three generations of women waiting in line the night before fuel prices are set to skyrocket.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Chaos and heightened tensions at a jam-packed gas station serve as a microcosm of a nation in crisis in Maria Belen Poncio’s sharp, offbeat comedy centred on three generations of women waiting in line the night before fuel prices are set to skyrocket."
+  }
+ },
+ {
+  "work_id": "w_R4PYB2RRESVJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/6Zr4eZMLyw4LEvOEmOQ8BL/06b51a274673877d9e12385664fccdb8/El-Aumento_Still_03.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/6Zr4eZMLyw4LEvOEmOQ8BL/06b51a274673877d9e12385664fccdb8/El-Aumento_Still_03.jpg"
+  }
  }
 ]

@@ -3,9 +3,7 @@
  "titulo_original": "Everest: The Other Side",
  "anio": 2026,
  "paises": [
-  "US",
-  "CN",
-  "NP"
+  "US"
  ],
  "directores": [
   "Jimmy Chin",
@@ -20,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/fcj1ZZhQBPGbZwOqY0fkUzAzxbu.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1603262,

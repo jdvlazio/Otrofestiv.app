@@ -46,5 +46,45 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4PS7M9B8QND",
+  "campo": "anio",
+  "valor": 1975,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1975"
+  }
+ },
+ {
+  "work_id": "w_R4PS7M9B8QND",
+  "campo": "xref.letterboxd",
+  "valor": "the-seasons-1975",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-seasons-1975"
+  }
+ },
+ {
+  "work_id": "w_R4PS7M9B8QND",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3b1tKd1UGENYMm7YHiRbGv/2a927beca5d3af12f788450994e032c1/Pelechian-Project_01.webp",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/3b1tKd1UGENYMm7YHiRbGv/2a927beca5d3af12f788450994e032c1/Pelechian-Project_01.webp"
+  }
  }
 ]

@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1648489.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "directores",
+  "valor": [
+   "Jenna Cato Bass"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jenna Cato Bass"
+  }
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "paises",
+  "valor": [
+   "ZA",
+   "AU"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sudáfrica, Australia"
+  }
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "sinopsis.es",
+  "valor": "Con Future Tense, Jenna Cato Bass aborda el cambio climático, la culpa humana y la identidad de Sudáfrica en un relato audaz, construido a saltos en el tiempo y situado en un futuro cercano.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con Future Tense, Jenna Cato Bass aborda el cambio climático, la culpa humana y la identidad de Sudáfrica en un relato audaz, construido a saltos en el tiempo y situado en un futuro cercano."
+  }
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "sinopsis.en",
+  "valor": "With Future Tense, Jenna Cato Bass deals with climate change, human guilt, and South Africa’s identity in this bold time-lapse story based in the near future.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "With Future Tense, Jenna Cato Bass deals with climate change, human guilt, and South Africa’s identity in this bold time-lapse story based in the near future."
+  }
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "xref.tmdb",
+  "valor": 1648489,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1648489"
+  }
+ },
+ {
+  "work_id": "w_R4P267JWEQ8X",
+  "campo": "xref.letterboxd",
+  "valor": "future-tense-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "future-tense-2026"
+  }
  }
 ]

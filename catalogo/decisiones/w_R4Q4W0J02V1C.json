@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "The City of the Living is Edoardo Gabbriellini’s (Holiday, TIFF ’23) gripping yet respectful anti-true crime film based on Nicola Lagioia’s bestselling literary chronicle about the senseless 2016 murder of a young man that rocked Rome."
   }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "directores",
+  "valor": [
+   "Edoardo Gabbriellini"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Edoardo Gabbriellini"
+  }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "sinopsis.es",
+  "valor": "The City of the Living es la película anti-true crime de Edoardo Gabbriellini (Holiday): absorbente y a la vez respetuosa, basada en la exitosa crónica literaria de Nicola Lagioia sobre el asesinato sin sentido de un joven que sacudió Roma en 2016.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The City of the Living es la película anti-true crime de Edoardo Gabbriellini (Holiday): absorbente y a la vez respetuosa, basada en la exitosa crónica literaria de Nicola Lagioia sobre el asesinato sin sentido de un joven que sacudió Roma en 2016."
+  }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "xref.tmdb",
+  "valor": 1632103,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1632103"
+  }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "xref.letterboxd",
+  "valor": "the-city-of-the-living",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-city-of-the-living"
+  }
+ },
+ {
+  "work_id": "w_R4Q4W0J02V1C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/kKu3wGJCAvRZKNEnJEEB5DctYnh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/kKu3wGJCAvRZKNEnJEEB5DctYnh.jpg"
+  }
  }
 ]

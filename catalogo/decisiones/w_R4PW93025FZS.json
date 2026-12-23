@@ -24,5 +24,99 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1743514.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PW93025FZS",
+  "campo": "directores",
+  "valor": [
+   "Sine Plambech"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sine Plambech"
+  }
+ },
+ {
+  "work_id": "w_R4PW93025FZS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PW93025FZS",
+  "campo": "paises",
+  "valor": [
+   "DK",
+   "IT",
+   "DE",
+   "SE",
+   "IS"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Dinamarca, Italia, Alemania, Suecia, Islandia"
+  }
+ },
+ {
+  "work_id": "w_R4PW93025FZS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PW93025FZS",
+  "campo": "sinopsis.es",
+  "valor": "Sine Plambech (Heartbound) documenta el secuestro de una madre y su largo empeño por reunirse con su marido, y alumbra así una crisis masiva que viven las personas migrantes en el Mediterráneo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sine Plambech (Heartbound) documenta el secuestro de una madre y su largo empeño por reunirse con su marido, y alumbra así una crisis masiva que viven las personas migrantes en el Mediterráneo."
+  }
+ },
+ {
+  "work_id": "w_R4PW93025FZS",
+  "campo": "xref.tmdb",
+  "valor": 1743514,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1743514"
+  }
+ },
+ {
+  "work_id": "w_R4PW93025FZS",
+  "campo": "xref.letterboxd",
+  "valor": "rescue-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "rescue-2026-1"
+  }
  }
 ]

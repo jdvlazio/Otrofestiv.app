@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4PRTRST0CYB",
+  "campo": "directores",
+  "valor": [
+   "Marcelo Gomes",
+   "Carol Minêm"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Marcelo Gomes, Carol Minêm"
+  }
+ },
+ {
+  "work_id": "w_R4PRTRST0CYB",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4PRTRST0CYB",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4PRTRST0CYB",
+  "campo": "sinopsis.es",
+  "valor": "La primera serie del reconocido cineasta brasileño Marcelo Gomes cuenta la historia real de un grupo de jóvenes auxiliares de vuelo que introducían de contrabando medicamentos desde Estados Unidos para hacerlos llegar a pacientes con sida en el Brasil de los años ochenta.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La primera serie del reconocido cineasta brasileño Marcelo Gomes cuenta la historia real de un grupo de jóvenes auxiliares de vuelo que introducían de contrabando medicamentos desde Estados Unidos para hacerlos llegar a pacientes con sida en el Brasil de los años ochenta."
+  }
+ },
+ {
+  "work_id": "w_R4PRTRST0CYB",
+  "campo": "sinopsis.en",
+  "valor": "The first-ever series from renowned Brazilian filmmaker Marcelo Gomes tells the true story of a group of young flight attendants who smuggle treatment drugs from America into the hands of patients with AIDS in 1980s Brazil.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The first-ever series from renowned Brazilian filmmaker Marcelo Gomes tells the true story of a group of young flight attendants who smuggle treatment drugs from America into the hands of patients with AIDS in 1980s Brazil."
+  }
+ },
+ {
+  "work_id": "w_R4PRTRST0CYB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/2nQiweNzCjWrJDrD8gFawo/578b93337d0a6336492df838d03aa42a/Oxygen_Masks_Poster_01.webp",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/2nQiweNzCjWrJDrD8gFawo/578b93337d0a6336492df838d03aa42a/Oxygen_Masks_Poster_01.webp"
+  }
+ }
+]

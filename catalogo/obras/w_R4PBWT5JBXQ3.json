@@ -3,10 +3,10 @@
  "titulo_original": "Julián",
  "anio": 2026,
  "paises": [
-  "CA",
-  "DK",
+  "LU",
   "IE",
-  "LU"
+  "CA",
+  "DK"
  ],
  "directores": [
   "Louise Bagnall"
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/j36gobU51TFw7LCxl92AOIRBdwd.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1061799,

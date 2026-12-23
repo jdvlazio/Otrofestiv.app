@@ -13,5 +13,70 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1754516.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB0BNP6ES",
+  "campo": "directores",
+  "valor": [
+   "Varun Raman",
+   "Tom Hancock"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Varun Raman, Tom Hancock"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0BNP6ES",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0BNP6ES",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0BNP6ES",
+  "campo": "sinopsis.es",
+  "valor": "Una crisis de identidad virtual se cruza con la comedia británica más turbia en esta mirada satírica de Varun Raman y Tom Hancock sobre las presiones de la clase y la masculinidad, y sobre el valor de la amistad entre hombres.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Una crisis de identidad virtual se cruza con la comedia británica más turbia en esta mirada satírica de Varun Raman y Tom Hancock sobre las presiones de la clase y la masculinidad, y sobre el valor de la amistad entre hombres."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0BNP6ES",
+  "campo": "sinopsis.en",
+  "valor": "A virtual identity crisis meets dank British comedy in Varun Raman and Tom Hancock’s satirical take on the pressures of class and masculinity, and the value of homosocial friendship.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A virtual identity crisis meets dank British comedy in Varun Raman and Tom Hancock’s satirical take on the pressures of class and masculinity, and the value of homosocial friendship."
+  }
  }
 ]

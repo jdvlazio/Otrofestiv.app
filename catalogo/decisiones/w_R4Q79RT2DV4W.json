@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "directores",
+  "valor": [
+   "Sophie Deraspe"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sophie Deraspe"
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "sinopsis.es",
+  "valor": "La quebequesa Sophie Deraspe vuelve al festival con una mirada filosófica e íntima sobre las muchas cuestiones profundas que rodean la muerte y la eutanasia, en un documental extraordinario.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La quebequesa Sophie Deraspe vuelve al festival con una mirada filosófica e íntima sobre las muchas cuestiones profundas que rodean la muerte y la eutanasia, en un documental extraordinario."
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "sinopsis.en",
+  "valor": "Quebec’s Sophie Deraspe returns to the Festival with a philosophical and intimate look at the many profound issues surrounding both death and medically assisted dying in an extraordinary documentary.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Quebec’s Sophie Deraspe returns to the Festival with a philosophical and intimate look at the many profound issues surrounding both death and medically assisted dying in an extraordinary documentary."
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "xref.tmdb",
+  "valor": 1324042,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1324042"
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "xref.letterboxd",
+  "valor": "the-final-act",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-final-act"
+  }
+ },
+ {
+  "work_id": "w_R4Q79RT2DV4W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7mCL08An35GFwDSchNSiB9/3bc3281594189a7b0f4ce295aa9391d5/The-Final-Act_Still_01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7mCL08An35GFwDSchNSiB9/3bc3281594189a7b0f4ce295aa9391d5/The-Final-Act_Still_01.jpg"
+  }
+ }
+]

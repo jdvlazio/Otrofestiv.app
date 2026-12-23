@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1671257.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "directores",
+  "valor": [
+   "Deanté Gray"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Deanté Gray"
+  }
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "generos",
+  "valor": [
+   "Musical"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Musical"
+  }
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "sinopsis.es",
+  "valor": "Un botones con estrellas en los ojos (Francis Edemobi) recluta a sus amigos para aprovechar una oportunidad turbia que podría darles fama y fortuna, en este thriller de cámara musical, con alma y suspenso, ambientado en los años sesenta y firmado por Deantè Gray.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un botones con estrellas en los ojos (Francis Edemobi) recluta a sus amigos para aprovechar una oportunidad turbia que podría darles fama y fortuna, en este thriller de cámara musical, con alma y suspenso, ambientado en los años sesenta y firmado por Deantè Gray."
+  }
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "sinopsis.en",
+  "valor": "A starry-eyed bellhop (Francis Edemobi) enlists his friends to help him exploit an unsavoury opportunity that could secure them fame and fortune in Deantè Gray’s soulful, suspenseful 1960s-set musical chamber thriller.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A starry-eyed bellhop (Francis Edemobi) enlists his friends to help him exploit an unsavoury opportunity that could secure them fame and fortune in Deantè Gray’s soulful, suspenseful 1960s-set musical chamber thriller."
+  }
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "xref.tmdb",
+  "valor": 1671257,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1671257"
+  }
+ },
+ {
+  "work_id": "w_R4QKATM7KBGE",
+  "campo": "xref.letterboxd",
+  "valor": "voices-2026-2",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "voices-2026-2"
+  }
  }
 ]

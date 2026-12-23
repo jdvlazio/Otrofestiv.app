@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "directores",
+  "valor": [
+   "Yuula Benivolski"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yuula Benivolski"
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "sinopsis.es",
+  "valor": "La ópera prima de la artista y cineasta torontina Yuula Benivolski, The Black Box is Orange, es un ensayo autobiográfico y multiforme que recurre a la memoria personal y a archivos incompletos para pensar una infancia en un pueblo fronterizo militarizado.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La ópera prima de la artista y cineasta torontina Yuula Benivolski, The Black Box is Orange, es un ensayo autobiográfico y multiforme que recurre a la memoria personal y a archivos incompletos para pensar una infancia en un pueblo fronterizo militarizado."
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "sinopsis.en",
+  "valor": "The debut feature by Toronto artist and filmmaker Yuula Benivolski, The Black Box is Orange is a multimodal, autobiographical essay film that deploys both personal memory and incomplete archives to reflect on a childhood in a militarized border town.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The debut feature by Toronto artist and filmmaker Yuula Benivolski, The Black Box is Orange is a multimodal, autobiographical essay film that deploys both personal memory and incomplete archives to reflect on a childhood in a militarized border town."
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "xref.tmdb",
+  "valor": 1744013,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1744013"
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "xref.letterboxd",
+  "valor": "the-black-box-is-orange",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-black-box-is-orange"
+  }
+ },
+ {
+  "work_id": "w_R4Q4FTDGRXB1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4tOYmza0YfKiTXIto88PkECub0r.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/4tOYmza0YfKiTXIto88PkECub0r.jpg"
+  }
+ }
+]

@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1608727.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "directores",
+  "valor": [
+   "Eugene Kotlyarenko"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Eugene Kotlyarenko"
+  }
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos, Japón"
+  }
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "sinopsis.es",
+  "valor": "En esta aventura multiformato de Eugene Kotlyarenko, un streamer (Cole Sprouse) descubre un alijo de denim vintage y acaba enfrentado a la yakuza cuando uno de sus suscriptores (Kiko Mizuhara) lo atrae a Japón para vender los vaqueros.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En esta aventura multiformato de Eugene Kotlyarenko, un streamer (Cole Sprouse) descubre un alijo de denim vintage y acaba enfrentado a la yakuza cuando uno de sus suscriptores (Kiko Mizuhara) lo atrae a Japón para vender los vaqueros."
+  }
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "sinopsis.en",
+  "valor": "In Eugene Kotlyarenko’s mixed-media caper, a livestreamer (Cole Sprouse) discovers a cache of vintage denim only to run afoul of the Yakuza when he is lured to Japan to sell the jeans by one of his subscribers (Kiko Mizuhara).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In Eugene Kotlyarenko’s mixed-media caper, a livestreamer (Cole Sprouse) discovers a cache of vintage denim only to run afoul of the Yakuza when he is lured to Japan to sell the jeans by one of his subscribers (Kiko Mizuhara)."
+  }
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "xref.tmdb",
+  "valor": 1608727,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1608727"
+  }
+ },
+ {
+  "work_id": "w_R4QJG4ZQ8C9P",
+  "campo": "xref.letterboxd",
+  "valor": "vintage-violence",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "vintage-violence"
+  }
  }
 ]

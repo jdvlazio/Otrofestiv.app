@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "directores",
+  "valor": [
+   "Theo Rhys"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Theo Rhys"
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "generos",
+  "valor": [
+   "Musical"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Musical"
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "sinopsis.es",
+  "valor": "El amor, la muerte y la taxidermia chocan en este musical gloriosamente retorcido, uno de los romances más divertidos, más originales e inesperadamente sentidos del año.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El amor, la muerte y la taxidermia chocan en este musical gloriosamente retorcido, uno de los romances más divertidos, más originales e inesperadamente sentidos del año."
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "sinopsis.en",
+  "valor": "Love, death, and taxidermy collide in this gloriously twisted musical, one of the year’s funniest, most original, and unexpectedly heartfelt romances.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Love, death, and taxidermy collide in this gloriously twisted musical, one of the year’s funniest, most original, and unexpectedly heartfelt romances."
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "xref.tmdb",
+  "valor": 1541330,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1541330"
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "xref.letterboxd",
+  "valor": "stuffed-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "stuffed-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q0EZ6YE4XZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/wpFv27ylWY6R1LvIQ7UcwvcBXVz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/wpFv27ylWY6R1LvIQ7UcwvcBXVz.jpg"
+  }
+ }
+]

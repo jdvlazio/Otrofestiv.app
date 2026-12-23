@@ -3,8 +3,7 @@
  "titulo_original": "Possible Love",
  "anio": 2026,
  "paises": [
-  "KR",
-  "US"
+  "KR"
  ],
  "directores": [
   "Lee Chang-dong"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/fCjmdRjpaJdjmUkTFYWe62omR8j.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1483525,

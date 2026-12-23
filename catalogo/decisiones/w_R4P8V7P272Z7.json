@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1535659.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "directores",
+  "valor": [
+   "Nyla Innuksuk"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Nyla Innuksuk"
+  }
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "sinopsis.es",
+  "valor": "In the Heart of the South es lo que sería Single White Female si ocurriera en Toronto, con una protagonista inuk y una pizca de elementos sobrenaturales, con Anna Lambe, de North of North.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In the Heart of the South es lo que sería Single White Female si ocurriera en Toronto, con una protagonista inuk y una pizca de elementos sobrenaturales, con Anna Lambe, de North of North."
+  }
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "sinopsis.en",
+  "valor": "In the Heart of the South is what Single White Female would be if it were set in Toronto, with an Inuk protagonist and a dash of supernatural elements, starring North of North’s Anna Lambe.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In the Heart of the South is what Single White Female would be if it were set in Toronto, with an Inuk protagonist and a dash of supernatural elements, starring North of North’s Anna Lambe."
+  }
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "xref.tmdb",
+  "valor": 1535659,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1535659"
+  }
+ },
+ {
+  "work_id": "w_R4P8V7P272Z7",
+  "campo": "xref.letterboxd",
+  "valor": "in-the-heart-of-the-south",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "in-the-heart-of-the-south"
+  }
  }
 ]

@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "ho-linh-trang-si-bi-an-mo-vua-inh"
   }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "directores",
+  "valor": [
+   "Nguyễn Phan Quang Binh"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Nguyễn Phan Quang Binh"
+  }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "paises",
+  "valor": [
+   "VN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Vietnam"
+  }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "sinopsis.es",
+  "valor": "La producción más grande de la historia del cine vietnamita. Esta epopeya de Nguyễn Phan Quang Bình (The Floating Lives) nos lleva a la dinastía Đinh, cuando un grupo de guerreros sin miedo emprende una misión secreta para proteger un misterio sagrado.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La producción más grande de la historia del cine vietnamita. Esta epopeya de Nguyễn Phan Quang Bình (The Floating Lives) nos lleva a la dinastía Đinh, cuando un grupo de guerreros sin miedo emprende una misión secreta para proteger un misterio sagrado."
+  }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "sinopsis.en",
+  "valor": "The largest production in Vietnamese history, this sweeping epic from Nguyễn Phan Quang Binh (The Floating Lives) transports us to the Đinh dynasty, when a band of fearless warriors set out on a secret mission to safeguard a sacred mystery.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The largest production in Vietnamese history, this sweeping epic from Nguyễn Phan Quang Binh (The Floating Lives) transports us to the Đinh dynasty, when a band of fearless warriors set out on a secret mission to safeguard a sacred mystery."
+  }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "xref.tmdb",
+  "valor": 1554807,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1554807"
+  }
+ },
+ {
+  "work_id": "w_R4PZ00NH1827",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/uaXDal48MG0sTGs2XU6L1wuVaUO.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/uaXDal48MG0sTGs2XU6L1wuVaUO.jpg"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "directores",
+  "valor": [
+   "Mike Leigh"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mike Leigh"
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "sinopsis.es",
+  "valor": "Mike Leigh, siete veces nominado al Oscar, vuelve con una historia luminosa sobre la familia y sobre cómo sobrellevar el duelo, con interpretaciones de una emoción notable de Kate O'Flynn y Alice Bailey Johnson.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mike Leigh, siete veces nominado al Oscar, vuelve con una historia luminosa sobre la familia y sobre cómo sobrellevar el duelo, con interpretaciones de una emoción notable de Kate O'Flynn y Alice Bailey Johnson."
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "sinopsis.en",
+  "valor": "Seven-time Academy Award nominee Mike Leigh returns with an uplifting story of family and how to deal with grief, featuring remarkably emotional performances from Kate O’Flynn and Alice Bailey Johnson.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Seven-time Academy Award nominee Mike Leigh returns with an uplifting story of family and how to deal with grief, featuring remarkably emotional performances from Kate O’Flynn and Alice Bailey Johnson."
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "xref.tmdb",
+  "valor": 1370191,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1370191"
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "xref.letterboxd",
+  "valor": "tender-loving-care-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "tender-loving-care-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q24FHJ5E2X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/iPwhnonUlzcHKLvqJyqvtBNUZRF.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/iPwhnonUlzcHKLvqJyqvtBNUZRF.jpg"
+  }
+ }
+]

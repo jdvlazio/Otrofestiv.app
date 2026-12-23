@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Starring Oscar winner Javier Bardem and Victoria Luengo (TIFF ’24’s The Room Next Door), the latest from Rodrigo Sorogoyen (TIFF ’18’s The Realm) chronicles an unnerving collaboration between a charismatic, manipulative director and the actor daughter he hasn’t seen in 13 years."
   }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "directores",
+  "valor": [
+   "Rodrigo Sorogoyen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rodrigo Sorogoyen"
+  }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "sinopsis.es",
+  "valor": "Con el ganador del Oscar Javier Bardem y Victoria Luengo (The Room Next Door), lo último de Rodrigo Sorogoyen (El reino) sigue la colaboración inquietante entre un director carismático y manipulador y la hija actriz a la que no ve desde hace trece años.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con el ganador del Oscar Javier Bardem y Victoria Luengo (The Room Next Door), lo último de Rodrigo Sorogoyen (El reino) sigue la colaboración inquietante entre un director carismático y manipulador y la hija actriz a la que no ve desde hace trece años."
+  }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "xref.tmdb",
+  "valor": 1074074,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1074074"
+  }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "xref.letterboxd",
+  "valor": "the-beloved-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-beloved-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q3Q2WZNR0A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/bFYCaNsYmj4bOoHGIoqEthRxfRv.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/bFYCaNsYmj4bOoHGIoqEthRxfRv.jpg"
+  }
  }
 ]

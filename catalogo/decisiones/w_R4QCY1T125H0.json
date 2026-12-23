@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1562777.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "directores",
+  "valor": [
+   "Michael Dowse"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Michael Dowse"
+  }
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "sinopsis.es",
+  "valor": "Jay Baruchel y el director Michael Dowse vuelven a juntarse en una comedia estruendosa y a la vez sentida sobre un especialista de cine canadiense que se atrevió a soñar en grande y a volar (muy) alto.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jay Baruchel y el director Michael Dowse vuelven a juntarse en una comedia estruendosa y a la vez sentida sobre un especialista de cine canadiense que se atrevió a soñar en grande y a volar (muy) alto."
+  }
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "sinopsis.en",
+  "valor": "Jay Baruchel and director Michael Dowse re-team for a raucous yet heartfelt comedy about a Canadian stuntman who dared to dream big and fly (very) high.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Jay Baruchel and director Michael Dowse re-team for a raucous yet heartfelt comedy about a Canadian stuntman who dared to dream big and fly (very) high."
+  }
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "xref.tmdb",
+  "valor": 1562777,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1562777"
+  }
+ },
+ {
+  "work_id": "w_R4QCY1T125H0",
+  "campo": "xref.letterboxd",
+  "valor": "the-stunt-driver",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-stunt-driver"
+  }
  }
 ]

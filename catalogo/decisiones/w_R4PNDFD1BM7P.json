@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "directores",
+  "valor": [
+   "Sam Dunn",
+   "Scot McFadyen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Sam Dunn, Scot McFadyen"
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "sinopsis.es",
+  "valor": "Geddy Lee y Alex Lifeson se unen a cuatro bateristas reverenciados —Stewart Copeland, Danny Carey, Chad Smith y Gavin Harrison— en un tributo estimulante y conmovedor a Neil Peart, la leyenda de Rush.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Geddy Lee y Alex Lifeson se unen a cuatro bateristas reverenciados —Stewart Copeland, Danny Carey, Chad Smith y Gavin Harrison— en un tributo estimulante y conmovedor a Neil Peart, la leyenda de Rush."
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "sinopsis.en",
+  "valor": "Geddy Lee and Alex Lifeson team up with four revered drummers — Stewart Copeland, Danny Carey, Chad Smith, and Gavin Harrison — for an exhilarating and poignant tribute to late Rush legend Neil Peart.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Geddy Lee and Alex Lifeson team up with four revered drummers — Stewart Copeland, Danny Carey, Chad Smith, and Gavin Harrison — for an exhilarating and poignant tribute to late Rush legend Neil Peart."
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "xref.tmdb",
+  "valor": 1747920,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1747920"
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "xref.letterboxd",
+  "valor": "neil-peart-no-ones-disciple",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "neil-peart-no-ones-disciple"
+  }
+ },
+ {
+  "work_id": "w_R4PNDFD1BM7P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/aN9GFinhoteFthrHGR5QPOg0GvP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/aN9GFinhoteFthrHGR5QPOg0GvP.jpg"
+  }
+ }
+]

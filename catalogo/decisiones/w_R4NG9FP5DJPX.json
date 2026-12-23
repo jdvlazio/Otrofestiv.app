@@ -13,5 +13,109 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1743976.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "directores",
+  "valor": [
+   "Shawn Garry"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Shawn Garry"
+  }
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "paises",
+  "valor": [
+   "CL",
+   "CO",
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Chile, Colombia, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "sinopsis.es",
+  "valor": "Cuando muere la matriarca de la familia, cuatro parientes se ven obligados a enfrentar décadas de silencio, rencor y afecto enterrado. Encabezado por Alfredo Castro, este reparto afilado equilibra humor y melancolía en un retrato emotivo del duelo y la reconciliación.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cuando muere la matriarca de la familia, cuatro parientes se ven obligados a enfrentar décadas de silencio, rencor y afecto enterrado. Encabezado por Alfredo Castro, este reparto afilado equilibra humor y melancolía en un retrato emotivo del duelo y la reconciliación."
+  }
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "sinopsis.en",
+  "valor": "When a family's matriarch dies, four relatives are forced to confront decades of silence, resentment, and buried affection. Led by Alfredo Castro, this sharp ensemble balances humour and melancholy in a moving portrait of grief and reconciliation.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "When a family's matriarch dies, four relatives are forced to confront decades of silence, resentment, and buried affection. Led by Alfredo Castro, this sharp ensemble balances humour and melancholy in a moving portrait of grief and reconciliation."
+  }
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "xref.tmdb",
+  "valor": 1743976,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1743976"
+  }
+ },
+ {
+  "work_id": "w_R4NG9FP5DJPX",
+  "campo": "xref.letterboxd",
+  "valor": "after-elena",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "after-elena"
+  }
  }
 ]

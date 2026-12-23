@@ -3,8 +3,7 @@
  "titulo_original": "Your Mother Your Mother Your Mother",
  "anio": 2026,
  "paises": [
-  "US",
-  "GB"
+  "US"
  ],
  "directores": [
   "Bassam Tariq"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/4KaPZSKnInnArErTTgy9Oy14leR.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1437396,

@@ -3,10 +3,7 @@
  "titulo_original": "Diary of a Mad Old Man",
  "anio": 2026,
  "paises": [
-  "JP",
-  "CH",
-  "US",
-  "MY"
+  "US"
  ],
  "directores": [
   "Wayne Wang"
@@ -20,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/y6QCCvr3xCJuWv8Yf4N6RJxldcB.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1444454,

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "directores",
+  "valor": [
+   "Stephanie Ahn"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Stephanie Ahn"
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "sinopsis.es",
+  "valor": "La ópera prima de la guionista y directora Stephanie Ahn explora lo complejo de la experiencia de la diáspora a partir del encuentro casual entre dos coreano-estadounidenses de segunda generación, treintañeros, y sigue su relación desde lo circunstancial hasta la amistad y el romance.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La ópera prima de la guionista y directora Stephanie Ahn explora lo complejo de la experiencia de la diáspora a partir del encuentro casual entre dos coreano-estadounidenses de segunda generación, treintañeros, y sigue su relación desde lo circunstancial hasta la amistad y el romance."
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "sinopsis.en",
+  "valor": "Writer-director Stephanie Ahn’s feature debut explores the complexities of diasporic experience through a chance encounter between two thirtysomething, second-generation Korean Americans, tracking their relationship as it moves from circumstantial to friendly to romantic.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Writer-director Stephanie Ahn’s feature debut explores the complexities of diasporic experience through a chance encounter between two thirtysomething, second-generation Korean Americans, tracking their relationship as it moves from circumstantial to friendly to romantic."
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "xref.tmdb",
+  "valor": 1470198,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1470198"
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "xref.letterboxd",
+  "valor": "bedford-park",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "bedford-park"
+  }
+ },
+ {
+  "work_id": "w_R4NQDX90DSDP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/afH14yQ0xwyalCy3AyZrhQpRZyB.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/afH14yQ0xwyalCy3AyZrhQpRZyB.jpg"
+  }
+ }
+]

@@ -3,10 +3,7 @@
  "titulo_original": "Conversation With The Sea",
  "anio": 2026,
  "paises": [
-  "PS",
-  "QA",
-  "NL",
-  "SA"
+  "PS"
  ],
  "directores": [
   "Muayad Alayan"
@@ -20,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/2Jxjeq1fAOYMTJc5YsxSKnvfyFu.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1736495,

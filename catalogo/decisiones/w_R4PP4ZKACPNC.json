@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "directores",
+  "valor": [
+   "Denis Côté"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Denis Côté"
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "sinopsis.es",
+  "valor": "Larissa Corriveau entrega una interpretación imponente como una enigmática repartidora de muerte, en este largometraje audaz, tonificante y buñuelesco de Denis Côté.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Larissa Corriveau entrega una interpretación imponente como una enigmática repartidora de muerte, en este largometraje audaz, tonificante y buñuelesco de Denis Côté."
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "sinopsis.en",
+  "valor": "Larissa Corriveau delivers a striking performance as an enigmatic death-dealer in this bold, bracing, and Buñuelian feature by Denis Côté.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Larissa Corriveau delivers a striking performance as an enigmatic death-dealer in this bold, bracing, and Buñuelian feature by Denis Côté."
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "xref.tmdb",
+  "valor": 1552242,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1552242"
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "xref.letterboxd",
+  "valor": "nobodys-violence",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "nobodys-violence"
+  }
+ },
+ {
+  "work_id": "w_R4PP4ZKACPNC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/r9DgBCm5nJaPVXhpYLeryv5ivWp.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/r9DgBCm5nJaPVXhpYLeryv5ivWp.jpg"
+  }
+ }
+]

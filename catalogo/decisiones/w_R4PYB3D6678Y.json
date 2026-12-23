@@ -22,5 +22,81 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1745551.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB3D6678Y",
+  "campo": "directores",
+  "valor": [
+   "Christian Smith"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Christian Smith"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3D6678Y",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3D6678Y",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3D6678Y",
+  "campo": "sinopsis.es",
+  "valor": "La comedia negra y satírica de Christian Smith lleva el body horror a cotas desternillantes en esta historia desquiciada de una mujer que cae en una paranoia extrema a partir de una inseguridad corporal, sostenida por la escritura y la interpretación singulares de Maddy Foley.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La comedia negra y satírica de Christian Smith lleva el body horror a cotas desternillantes en esta historia desquiciada de una mujer que cae en una paranoia extrema a partir de una inseguridad corporal, sostenida por la escritura y la interpretación singulares de Maddy Foley."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3D6678Y",
+  "campo": "sinopsis.en",
+  "valor": "Christian Smith’s satirical, dark comedy brings body horror to side-splitting heights in this unhinged story of a woman who spirals into extreme paranoia on the basis of a body insecurity, anchored by Maddy Foley’s singular writing and performance.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Christian Smith’s satirical, dark comedy brings body horror to side-splitting heights in this unhinged story of a woman who spirals into extreme paranoia on the basis of a body insecurity, anchored by Maddy Foley’s singular writing and performance."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3D6678Y",
+  "campo": "xref.letterboxd",
+  "valor": "fivehead",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "fivehead"
+  }
  }
 ]

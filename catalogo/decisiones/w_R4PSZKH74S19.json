@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "directores",
+  "valor": [
+   "Susanna White"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Susanna White"
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "paises",
+  "valor": [
+   "AU",
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Australia, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "sinopsis.es",
+  "valor": "Cynthia Erivo, nominada al Oscar por Wicked, protagoniza esta adaptación de la aclamada obra de Suzie Miller, que examina qué ocurre cuando una abogada ambiciosa, dedicada sobre todo a defender a acusados de delitos sexuales, se convierte de pronto en la denunciante de una agresión sexual.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Cynthia Erivo, nominada al Oscar por Wicked, protagoniza esta adaptación de la aclamada obra de Suzie Miller, que examina qué ocurre cuando una abogada ambiciosa, dedicada sobre todo a defender a acusados de delitos sexuales, se convierte de pronto en la denunciante de una agresión sexual."
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "sinopsis.en",
+  "valor": "Oscar nominee Cynthia Erivo (Wicked) stars in this adaptation of Suzie Miller’s globally acclaimed play that examines what happens when an ambitious barrister who primarily defends those accused of sex crimes unexpectedly becomes the accuser in a sexual assault case.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Oscar nominee Cynthia Erivo (Wicked) stars in this adaptation of Suzie Miller’s globally acclaimed play that examines what happens when an ambitious barrister who primarily defends those accused of sex crimes unexpectedly becomes the accuser in a sexual assault case."
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "xref.tmdb",
+  "valor": 1127282,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1127282"
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "xref.letterboxd",
+  "valor": "prima-facie-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "prima-facie-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PSZKH74S19",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yUEYSFKwbguMH6OmkJtbtpkWYch.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/yUEYSFKwbguMH6OmkJtbtpkWYch.jpg"
+  }
+ }
+]

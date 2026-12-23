@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "directores",
+  "valor": [
+   "Muayad Alayan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Muayad Alayan"
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "paises",
+  "valor": [
+   "PS"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Palestina"
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "sinopsis.es",
+  "valor": "Condenado a pagar las cotizaciones a la seguridad social que debía su hijo, un padre (Kamel El Basha) intenta desesperadamente demostrar su muerte, en el conmovedor drama Conversation With The Sea.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Condenado a pagar las cotizaciones a la seguridad social que debía su hijo, un padre (Kamel El Basha) intenta desesperadamente demostrar su muerte, en el conmovedor drama Conversation With The Sea."
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "sinopsis.en",
+  "valor": "Condemned to pay the social security contributions owed by his son, a father (Kamel El Basha) desperately tries to prove his death in the moving drama Conversation With The Sea.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Condemned to pay the social security contributions owed by his son, a father (Kamel El Basha) desperately tries to prove his death in the moving drama Conversation With The Sea."
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "xref.tmdb",
+  "valor": 1736495,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736495"
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "xref.letterboxd",
+  "valor": "conversation-with-the-sea",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "conversation-with-the-sea"
+  }
+ },
+ {
+  "work_id": "w_R4NWS2ECBM8Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/2Jxjeq1fAOYMTJc5YsxSKnvfyFu.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/2Jxjeq1fAOYMTJc5YsxSKnvfyFu.jpg"
+  }
+ }
+]

@@ -5,8 +5,7 @@
  "paises": [
   "SG",
   "ES",
-  "IT",
-  "CO"
+  "IT"
  ],
  "directores": [
   "Ervin Han",
@@ -21,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/uN5BghMmDD3fkhxi5wqVqEesgUf.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 748681,

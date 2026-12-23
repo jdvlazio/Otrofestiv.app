@@ -13,5 +13,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747675.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PTWWM5XNQW",
+  "campo": "directores",
+  "valor": [
+   "Maxime Kornachuk"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Maxime Kornachuk"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWM5XNQW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWM5XNQW",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWM5XNQW",
+  "campo": "sinopsis.es",
+  "valor": "Personas métis de todas las edades comparten su camino de reconexión cultural en un documental animado de gran belleza visual, donde las historias personales se vuelven la semilla de un resurgir colectivo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Personas métis de todas las edades comparten su camino de reconexión cultural en un documental animado de gran belleza visual, donde las historias personales se vuelven la semilla de un resurgir colectivo."
+  }
+ },
+ {
+  "work_id": "w_R4PTWWM5XNQW",
+  "campo": "sinopsis.en",
+  "valor": "Métis people of all ages share their journeys of cultural reconnection in a visually striking animated documentary where personal stories become the seeds of a collective resurgence.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Métis people of all ages share their journeys of cultural reconnection in a visually striking animated documentary where personal stories become the seeds of a collective resurgence."
+  }
  }
 ]

@@ -22,5 +22,83 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1743616.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ722AM1N",
+  "campo": "directores",
+  "valor": [
+   "Kamal Aljafari"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Kamal Aljafari"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722AM1N",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722AM1N",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "FR",
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alemania, Francia, Japón"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722AM1N",
+  "campo": "sinopsis.es",
+  "valor": "En Masao Adachi Takes a Passport Photo, el cineasta y artista palestino Kamal Aljafari documenta a uno de los grandes inconformistas del arte japonés —hoy de ochenta y cinco años— mientras hace un último intento por conseguir un pasaporte, décadas después de que le confiscaran el suyo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "En Masao Adachi Takes a Passport Photo, el cineasta y artista palestino Kamal Aljafari documenta a uno de los grandes inconformistas del arte japonés —hoy de ochenta y cinco años— mientras hace un último intento por conseguir un pasaporte, décadas después de que le confiscaran el suyo."
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722AM1N",
+  "campo": "sinopsis.en",
+  "valor": "In Masao Adachi Takes a Passport Photo , Palestinian filmmaker and artist Kamal Aljafari documents one of Japan’s great maverick artists — now 85 — as he makes one last attempt to attain a passport decades after his was confiscated.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "In Masao Adachi Takes a Passport Photo , Palestinian filmmaker and artist Kamal Aljafari documents one of Japan’s great maverick artists — now 85 — as he makes one last attempt to attain a passport decades after his was confiscated."
+  }
+ },
+ {
+  "work_id": "w_R4QKQ722AM1N",
+  "campo": "xref.letterboxd",
+  "valor": "masao-adachi-takes-a-passport-photo",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "masao-adachi-takes-a-passport-photo"
+  }
  }
 ]

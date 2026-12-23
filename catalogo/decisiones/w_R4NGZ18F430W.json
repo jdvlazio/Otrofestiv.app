@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Paris Follies writer-director Marc Fitoussi re-teams with the inimitable, Oscar-nominated Isabelle Huppert (TIFF ’16’s Elle) for this delectable comedy about a veteran background actor who spies a belated chance to break into the fickle family of le cinéma français."
   }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "directores",
+  "valor": [
+   "Marc Fitoussi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Marc Fitoussi"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "sinopsis.es",
+  "valor": "Marc Fitoussi, guionista y director de Paris Follies, vuelve a trabajar con la inimitable Isabelle Huppert, nominada al Oscar, en esta comedia deliciosa sobre una veterana actriz de reparto que huele una oportunidad tardía de colarse en la caprichosa familia del cine francés.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Marc Fitoussi, guionista y director de Paris Follies, vuelve a trabajar con la inimitable Isabelle Huppert, nominada al Oscar, en esta comedia deliciosa sobre una veterana actriz de reparto que huele una oportunidad tardía de colarse en la caprichosa familia del cine francés."
+  }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "xref.tmdb",
+  "valor": 1429592,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1429592"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "xref.letterboxd",
+  "valor": "all-about-corinne",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "all-about-corinne"
+  }
+ },
+ {
+  "work_id": "w_R4NGZ18F430W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/zIA7PHpiIfLaZpgdvxLzUINUQgk.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/zIA7PHpiIfLaZpgdvxLzUINUQgk.jpg"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "directores",
+  "valor": [
+   "Lee Chang-dong"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lee Chang-dong"
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "paises",
+  "valor": [
+   "KR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Corea del Sur"
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "sinopsis.es",
+  "valor": "La esperadísima nueva película de Lee Chang-dong reúne historias de relaciones y de brechas generacionales y de clase en este relato absorbente sobre dos parejas que juegan consigo mismas y entre sí.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La esperadísima nueva película de Lee Chang-dong reúne historias de relaciones y de brechas generacionales y de clase en este relato absorbente sobre dos parejas que juegan consigo mismas y entre sí."
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "sinopsis.en",
+  "valor": "Lee Chang-dong’s eagerly anticipated new film brings stories of relationships, generational and class divides, in this gripping tale of two couples playing games with themselves and one another.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lee Chang-dong’s eagerly anticipated new film brings stories of relationships, generational and class divides, in this gripping tale of two couples playing games with themselves and one another."
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "xref.tmdb",
+  "valor": 1483525,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1483525"
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "xref.letterboxd",
+  "valor": "possible-love",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "possible-love"
+  }
+ },
+ {
+  "work_id": "w_R4PSKJA751VY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/fCjmdRjpaJdjmUkTFYWe62omR8j.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/fCjmdRjpaJdjmUkTFYWe62omR8j.jpg"
+  }
+ }
+]

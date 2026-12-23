@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1749111.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "directores",
+  "valor": [
+   "Alexandra Lazarowich"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alexandra Lazarowich"
+  }
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "sinopsis.es",
+  "valor": "El camino accidentado hacia el éxito de tres aspirantes a artistas indígenas de hip-hop es el centro del debut documental en largometraje de Alexandra Lazarowich (Fast Horse), rodado en estilo verité.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El camino accidentado hacia el éxito de tres aspirantes a artistas indígenas de hip-hop es el centro del debut documental en largometraje de Alexandra Lazarowich (Fast Horse), rodado en estilo verité."
+  }
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "sinopsis.en",
+  "valor": "The bumpy road to success experienced by three aspiring Indigenous hip-hop artists is the focus of Alexandra Lazarowich’s (Fast Horse) verité-style feature documentary debut.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The bumpy road to success experienced by three aspiring Indigenous hip-hop artists is the focus of Alexandra Lazarowich’s (Fast Horse) verité-style feature documentary debut."
+  }
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "xref.tmdb",
+  "valor": 1749111,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1749111"
+  }
+ },
+ {
+  "work_id": "w_R4QGYSDY96E8",
+  "campo": "xref.letterboxd",
+  "valor": "turtle-island-rap",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "turtle-island-rap"
+  }
  }
 ]

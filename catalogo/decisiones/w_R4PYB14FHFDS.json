@@ -33,5 +33,67 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1700421.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB14FHFDS",
+  "campo": "directores",
+  "valor": [
+   "Elham Ehsas"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Elham Ehsas"
+  }
+ },
+ {
+  "work_id": "w_R4PYB14FHFDS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB14FHFDS",
+  "campo": "sinopsis.es",
+  "valor": "Elham Ehsas recurre a imágenes poco vistas del primer astronauta afgano en el espacio y a un exuberante rodaje en 16 mm para pensar su propio sentido de pertenencia, en esta obra de no ficción singular y opulenta, rebosante de añoranza cultural.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Elham Ehsas recurre a imágenes poco vistas del primer astronauta afgano en el espacio y a un exuberante rodaje en 16 mm para pensar su propio sentido de pertenencia, en esta obra de no ficción singular y opulenta, rebosante de añoranza cultural."
+  }
+ },
+ {
+  "work_id": "w_R4PYB14FHFDS",
+  "campo": "sinopsis.en",
+  "valor": "Elham Ehsas draws on rare footage of the first Afghan astronaut in space and lush 16mm film to reflect on his own sense of belonging in this singular, opulent non-fiction work brimming with cultural longing.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Elham Ehsas draws on rare footage of the first Afghan astronaut in space and lush 16mm film to reflect on his own sense of belonging in this singular, opulent non-fiction work brimming with cultural longing."
+  }
+ },
+ {
+  "work_id": "w_R4PYB14FHFDS",
+  "campo": "xref.letterboxd",
+  "valor": "forgotten-spaceman",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "forgotten-spaceman"
+  }
  }
 ]

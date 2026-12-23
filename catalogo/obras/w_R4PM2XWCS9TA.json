@@ -3,9 +3,7 @@
  "titulo_original": "Mr. Nelson, Did You Kill People?",
  "anio": 2026,
  "paises": [
-  "JP",
-  "US",
-  "VN"
+  "JP"
  ],
  "directores": [
   "Shinya Tsukamoto"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/9CKA9mGKUxFFuShat0aZnOS2QMd.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1497946,

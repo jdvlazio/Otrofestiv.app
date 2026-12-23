@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "directores",
+  "valor": [
+   "James Marcus Haney"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "James Marcus Haney"
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "paises",
+  "valor": [
+   "UA",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ucrania, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "sinopsis.es",
+  "valor": "Black Sunflowers es un mosaico de la juventud ucraniana que va y viene entre el frente y la vida civil, captado por el talentoso cineasta estadounidense James Marcus Haney (No Cameras Allowed) en colaboración con un prestigioso equipo ucraniano.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Black Sunflowers es un mosaico de la juventud ucraniana que va y viene entre el frente y la vida civil, captado por el talentoso cineasta estadounidense James Marcus Haney (No Cameras Allowed) en colaboración con un prestigioso equipo ucraniano."
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "sinopsis.en",
+  "valor": "Black Sunflowers is a mosaic of Ukrainian youth, shuttling between the frontlines and civilian life, captured by the gifted American filmmaker James Marcus Haney (No Cameras Allowed) collaborating with an esteemed Ukrainian crew.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Black Sunflowers is a mosaic of Ukrainian youth, shuttling between the frontlines and civilian life, captured by the gifted American filmmaker James Marcus Haney (No Cameras Allowed) collaborating with an esteemed Ukrainian crew."
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "xref.tmdb",
+  "valor": 1744043,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1744043"
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "xref.letterboxd",
+  "valor": "black-sunflowers",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "black-sunflowers"
+  }
+ },
+ {
+  "work_id": "w_R4NRXEAT0QE0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/jlGbLk7479oJuxR1k48Nj1Ib2NV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/jlGbLk7479oJuxR1k48Nj1Ib2NV.jpg"
+  }
+ }
+]

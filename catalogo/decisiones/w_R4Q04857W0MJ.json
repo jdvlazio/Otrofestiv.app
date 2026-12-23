@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "directores",
+  "valor": [
+   "Ian Bawa"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ian Bawa"
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "sinopsis.es",
+  "valor": "Un culturista lucha por mantenerse entero mientras cuida de su padre anciano, en este drama perceptivo y hondamente sentido del winnipeguense Ian Bawa.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un culturista lucha por mantenerse entero mientras cuida de su padre anciano, en este drama perceptivo y hondamente sentido del winnipeguense Ian Bawa."
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "sinopsis.en",
+  "valor": "A bodybuilder struggles to keep it together as he cares for his elderly father in this perceptive and deeply felt drama by Winnipeg’s Ian Bawa.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A bodybuilder struggles to keep it together as he cares for his elderly father in this perceptive and deeply felt drama by Winnipeg’s Ian Bawa."
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "xref.tmdb",
+  "valor": 1737831,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1737831"
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "xref.letterboxd",
+  "valor": "strong-son-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "strong-son-2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q04857W0MJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/16CgIXJGr77gxWTKVqi6OF/82c6d8fb4a0629ba57f9562295ee4a1b/Strong-Son_Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/16CgIXJGr77gxWTKVqi6OF/82c6d8fb4a0629ba57f9562295ee4a1b/Strong-Son_Still_HERO.jpg"
+  }
+ }
+]

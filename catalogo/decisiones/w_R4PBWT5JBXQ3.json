@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "directores",
+  "valor": [
+   "Louise Bagnall"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Louise Bagnall"
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "paises",
+  "valor": [
+   "LU",
+   "IE",
+   "CA",
+   "DK"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Luxemburgo, Irlanda, Canadá, Dinamarca"
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "sinopsis.es",
+  "valor": "Del aclamado estudio que hizo Wolfwalkers y La canción del mar llega una adaptación jubilosa del querido libro infantil de Jessica Love, sobre un niño cuyo sueño de convertirse en sirena transforma su verano y también su relación con la abuela.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Del aclamado estudio que hizo Wolfwalkers y La canción del mar llega una adaptación jubilosa del querido libro infantil de Jessica Love, sobre un niño cuyo sueño de convertirse en sirena transforma su verano y también su relación con la abuela."
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "sinopsis.en",
+  "valor": "From the acclaimed studio behind Wolfwalkers and Song of the Sea comes a joyful adaptation of Jessica Love’s beloved children’s book about a young boy whose dream of becoming a mermaid transforms both his summer and his relationship with his grandmother.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "From the acclaimed studio behind Wolfwalkers and Song of the Sea comes a joyful adaptation of Jessica Love’s beloved children’s book about a young boy whose dream of becoming a mermaid transforms both his summer and his relationship with his grandmother."
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "xref.tmdb",
+  "valor": 1061799,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1061799"
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "xref.letterboxd",
+  "valor": "julian-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "julian-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PBWT5JBXQ3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/j36gobU51TFw7LCxl92AOIRBdwd.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/j36gobU51TFw7LCxl92AOIRBdwd.jpg"
+  }
+ }
+]

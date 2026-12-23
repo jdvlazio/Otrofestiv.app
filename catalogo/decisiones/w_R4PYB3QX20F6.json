@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "directores",
+  "valor": [
+   "Tenzin Sedon"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tenzin Sedon"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "CA",
+   "CN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos, Canadá, China"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "sinopsis.es",
+  "valor": "Los sonidos de los rezos y de la venta de frijoles resuenan en una ciudad donde el pasado y el presente chocan, en el estudio etnográfico de textura cinematográfica de Tenzin Sedon sobre la manera implacable en que la modernización y el desarrollo urbano han transformado una tradición tibetana sagrada y largamente venerada.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Los sonidos de los rezos y de la venta de frijoles resuenan en una ciudad donde el pasado y el presente chocan, en el estudio etnográfico de textura cinematográfica de Tenzin Sedon sobre la manera implacable en que la modernización y el desarrollo urbano han transformado una tradición tibetana sagrada y largamente venerada."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "sinopsis.en",
+  "valor": "The sounds of prayers and of selling beans echo through a city where past and present collide in Tenzin Sedon’s textured and cinematic ethnographic study on the relentless way modernization and urban development have reshaped a sacred, historically revered Tibetan tradition.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The sounds of prayers and of selling beans echo through a city where past and present collide in Tenzin Sedon’s textured and cinematic ethnographic study on the relentless way modernization and urban development have reshaped a sacred, historically revered Tibetan tradition."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7epRDhww3jEcX2beiOxGYL/9c134e1db4efa4669fdf57540f4a73d9/Beans-And-Belief_Still_02.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7epRDhww3jEcX2beiOxGYL/9c134e1db4efa4669fdf57540f4a73d9/Beans-And-Belief_Still_02.jpg"
+  }
+ }
+]

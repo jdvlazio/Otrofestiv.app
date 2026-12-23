@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1625126.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "directores",
+  "valor": [
+   "Paul Andrew Williams"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Paul Andrew Williams"
+  }
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "sinopsis.es",
+  "valor": "La chispa del romance le ofrece a una madre soltera y trabajadora (Erin Doherty, The Crown) la posibilidad de imaginar otro futuro. Pero cuando llega la tragedia, descubre que el hombre del que quizá se está enamorando (James McAvoy) esconde una verdad que jamás habría imaginado.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La chispa del romance le ofrece a una madre soltera y trabajadora (Erin Doherty, The Crown) la posibilidad de imaginar otro futuro. Pero cuando llega la tragedia, descubre que el hombre del que quizá se está enamorando (James McAvoy) esconde una verdad que jamás habría imaginado."
+  }
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "sinopsis.en",
+  "valor": "The spark of romance offers a hard-working single mother (Erin Doherty, The Crown) the chance to imagine a different future. But after tragedy strikes, she discovers that the man she may be falling for (James McAvoy) is hiding a truth she couldn’t have imagined.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The spark of romance offers a hard-working single mother (Erin Doherty, The Crown) the chance to imagine a different future. But after tragedy strikes, she discovers that the man she may be falling for (James McAvoy) is hiding a truth she couldn’t have imagined."
+  }
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "xref.tmdb",
+  "valor": 1625126,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1625126"
+  }
+ },
+ {
+  "work_id": "w_R4P0MS87D39T",
+  "campo": "xref.letterboxd",
+  "valor": "faith-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "faith-2026-1"
+  }
  }
 ]

@@ -3,11 +3,10 @@
  "titulo_original": "The Road Not Taken",
  "anio": 2026,
  "paises": [
-  "CN",
-  "HK"
+  "CN"
  ],
  "directores": [
-  "Peter Chan"
+  "Peter Ho-Sun Chan"
  ],
  "sinopsis": {
   "es": "Peter Ho-Sun Chan dirige a Zhou Xun, Wen Qi, Tian Zhuangzhuang y Wang Xiao en un drama sobre el alzhéimer de aparición temprana. Con un pulso narrativo experto y vocación popular, The Road Not Taken reflexiona sobre qué queda cuando nuestra comprensión del mundo empieza a desaparecer.",
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/p3SfKD2KCQFSevpxLlQk5uY0AEP.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1690780,

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "directores",
+  "valor": [
+   "Matthew Rankin"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Matthew Rankin"
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "sinopsis.es",
+  "valor": "Este caleidoscópico sabotaje cultural del visionario Matthew Rankin (The Twentieth Century, Universal Language) recorre el ascenso del decimoctavo primer ministro de Canadá mediante un collage satírico de material de archivo, nostalgia televisiva y construcción del mito nacional.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Este caleidoscópico sabotaje cultural del visionario Matthew Rankin (The Twentieth Century, Universal Language) recorre el ascenso del decimoctavo primer ministro de Canadá mediante un collage satírico de material de archivo, nostalgia televisiva y construcción del mito nacional."
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "sinopsis.en",
+  "valor": "This kaleidoscopic culture jam from visionary filmmaker Matthew Rankin (The Twentieth Century, Universal Language) details the rise of Canada’s 18th prime minister through a satirical collage of archival footage, television nostalgia, and national mythmaking.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "This kaleidoscopic culture jam from visionary filmmaker Matthew Rankin (The Twentieth Century, Universal Language) details the rise of Canada’s 18th prime minister through a satirical collage of archival footage, television nostalgia, and national mythmaking."
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "xref.tmdb",
+  "valor": 1727146,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1727146"
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "xref.letterboxd",
+  "valor": "ladies-and-gentlemen-brian-mulroney",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "ladies-and-gentlemen-brian-mulroney"
+  }
+ },
+ {
+  "work_id": "w_R4PDYQ9W658R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/5IkMVwpee1sVkME4iEVmF58boPN.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/5IkMVwpee1sVkME4iEVmF58boPN.jpg"
+  }
+ }
+]

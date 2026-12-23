@@ -46,5 +46,45 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4PS7MRBT4FT",
+  "campo": "anio",
+  "valor": 1969,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1969"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MRBT4FT",
+  "campo": "xref.letterboxd",
+  "valor": "we-1969",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "we-1969"
+  }
+ },
+ {
+  "work_id": "w_R4PS7MRBT4FT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/4aXFBcUZHhdR7x5UMLALUO/cb2574ee2eb6f57f21d8c05a463cbc02/WE_01.webp",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/4aXFBcUZHhdR7x5UMLALUO/cb2574ee2eb6f57f21d8c05a463cbc02/WE_01.webp"
+  }
  }
 ]

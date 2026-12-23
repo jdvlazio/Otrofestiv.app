@@ -3,7 +3,8 @@
  "titulo_original": "All That She Wants",
  "anio": 2026,
  "paises": [
-  "US"
+  "US",
+  "CA"
  ],
  "directores": [
   "Scarlett Bermingham",
@@ -18,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/eLSXkq9KBMd8xoBlWSo3wcgS3PK.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1544905,

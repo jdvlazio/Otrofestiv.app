@@ -4,16 +4,12 @@
  "anio": 2026,
  "paises": [
   "ID",
-  "SG",
-  "PH",
+  "FR",
   "NL",
   "NO",
-  "DE",
+  "PL",
   "SA",
-  "CZ",
-  "TH",
-  "FR",
-  "PL"
+  "SG"
  ],
  "directores": [
   "Kamila Andini"
@@ -27,7 +23,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/EKqQVkWE8EvA1PtHYNkA26H9a5.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1280076,

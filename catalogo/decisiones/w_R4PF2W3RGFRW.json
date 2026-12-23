@@ -20,5 +20,99 @@
   "antes": {
    "tiff-2026": "With the erudition and insight of a literary scholar and the gumption of an amateur detective, Argentinian auteur (and raconteur) Mariano Llinás (La Flor, TIFF ’18) explores the life and fiction of the legendary writer Jorge Luis Borges through objects and places."
   }
+ },
+ {
+  "work_id": "w_R4PF2W3RGFRW",
+  "campo": "directores",
+  "valor": [
+   "Mariano Llinás"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mariano Llinás"
+  }
+ },
+ {
+  "work_id": "w_R4PF2W3RGFRW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PF2W3RGFRW",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4PF2W3RGFRW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PF2W3RGFRW",
+  "campo": "sinopsis.es",
+  "valor": "Con la erudición y la agudeza de un estudioso de la literatura y el descaro de un detective aficionado, el autor y narrador argentino Mariano Llinás (La Flor) explora la vida y la ficción del legendario Jorge Luis Borges a través de objetos y lugares.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con la erudición y la agudeza de un estudioso de la literatura y el descaro de un detective aficionado, el autor y narrador argentino Mariano Llinás (La Flor) explora la vida y la ficción del legendario Jorge Luis Borges a través de objetos y lugares."
+  }
+ },
+ {
+  "work_id": "w_R4PF2W3RGFRW",
+  "campo": "xref.tmdb",
+  "valor": 1736494,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1736494"
+  }
+ },
+ {
+  "work_id": "w_R4PF2W3RGFRW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/iKCuDrDTeZL0EzkZsIoSaHiuMxN.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/iKCuDrDTeZL0EzkZsIoSaHiuMxN.jpg"
+  }
  }
 ]

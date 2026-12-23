@@ -25,5 +25,74 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)",
   "fuente": "https://www.themoviedb.org/movie/1616842"
+ },
+ {
+  "work_id": "w_R4QKQ7BK7AS6",
+  "campo": "directores",
+  "valor": [
+   "Johann Lurf"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Johann Lurf"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BK7AS6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BK7AS6",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Austria, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BK7AS6",
+  "campo": "xref.letterboxd",
+  "valor": "foreverforever",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "foreverforever"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ7BK7AS6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/59qCJTqTagGk7abBp6rpXZ/af8b4ac10966ac158ae5c57f310bd0f8/Forever-Forever_Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/59qCJTqTagGk7abBp6rpXZ/af8b4ac10966ac158ae5c57f310bd0f8/Forever-Forever_Still_HERO.jpg"
+  }
  }
 ]

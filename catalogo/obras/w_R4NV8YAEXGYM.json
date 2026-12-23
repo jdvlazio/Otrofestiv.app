@@ -3,6 +3,7 @@
  "titulo_original": "Clarissa",
  "anio": 2026,
  "paises": [
+  "NG",
   "US"
  ],
  "directores": [
@@ -18,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1630464,

@@ -23,5 +23,99 @@
   "antes": {
    "tiff-2026": "World Premiere of 4K restoration!\r\n\r\nInitially a controversial outlier, Lynne Stopkewich’s singular debut Kissed (TIFF ’96) is a subversive, tender drama about sexual awakening that shares the same ethereal atmosphere as erotic Canadian classics David Cronenberg’s Crash (1996) and Atom Egoyan’s Exotica (1994)."
   }
+ },
+ {
+  "work_id": "w_R4PCY91Y8X8R",
+  "campo": "directores",
+  "valor": [
+   "Lynne Stopkewich"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lynne Stopkewich"
+  }
+ },
+ {
+  "work_id": "w_R4PCY91Y8X8R",
+  "campo": "anio",
+  "valor": 1996,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1996"
+  }
+ },
+ {
+  "work_id": "w_R4PCY91Y8X8R",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PCY91Y8X8R",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PCY91Y8X8R",
+  "campo": "xref.tmdb",
+  "valor": 21626,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "21626"
+  }
+ },
+ {
+  "work_id": "w_R4PCY91Y8X8R",
+  "campo": "xref.letterboxd",
+  "valor": "kissed",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "kissed"
+  }
+ },
+ {
+  "work_id": "w_R4PCY91Y8X8R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/sLHamI4Qrtg1YyUVsMbh1diCAyg.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/sLHamI4Qrtg1YyUVsMbh1diCAyg.jpg"
+  }
  }
 ]

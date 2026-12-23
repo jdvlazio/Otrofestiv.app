@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1735917.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "directores",
+  "valor": [
+   "Adrian Buitenhuis"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Adrian Buitenhuis"
+  }
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "sinopsis.es",
+  "valor": "Este retrato galvanizante celebra a Rick Hansen, gran atleta y activista canadiense, y recorre los 26 meses de su Man In Motion World Tour: 40.000 kilómetros en silla de ruedas que recaudaron millones para eliminar barreras de accesibilidad y transformar la mirada pública sobre las personas con discapacidad.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Este retrato galvanizante celebra a Rick Hansen, gran atleta y activista canadiense, y recorre los 26 meses de su Man In Motion World Tour: 40.000 kilómetros en silla de ruedas que recaudaron millones para eliminar barreras de accesibilidad y transformar la mirada pública sobre las personas con discapacidad."
+  }
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "sinopsis.en",
+  "valor": "This galvanizing portrait celebrates Rick Hansen, the great Canadian athlete and activist. It chronicles his 26-month Man In Motion World Tour: a 40,000-kilometre wheelchair journey that raised millions to eliminate accessibility barriers and transform public perception of people with disabilities.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "This galvanizing portrait celebrates Rick Hansen, the great Canadian athlete and activist. It chronicles his 26-month Man In Motion World Tour: a 40,000-kilometre wheelchair journey that raised millions to eliminate accessibility barriers and transform public perception of people with disabilities."
+  }
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "xref.tmdb",
+  "valor": 1735917,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1735917"
+  }
+ },
+ {
+  "work_id": "w_R4PJ6TVHEKPS",
+  "campo": "xref.letterboxd",
+  "valor": "man-in-motion-the-rick-hansen-story",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "man-in-motion-the-rick-hansen-story"
+  }
  }
 ]

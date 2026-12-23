@@ -13,5 +13,45 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1748842.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ6WDTEVD",
+  "campo": "directores",
+  "valor": [
+   "Danaya Chulphuthiphong"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Danaya Chulphuthiphong"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ6WDTEVD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ6WDTEVD",
+  "campo": "paises",
+  "valor": [
+   "TH"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Tailandia"
+  }
  }
 ]

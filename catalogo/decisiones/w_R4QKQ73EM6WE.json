@@ -25,5 +25,73 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)",
   "fuente": "https://www.themoviedb.org/movie/1711424"
+ },
+ {
+  "work_id": "w_R4QKQ73EM6WE",
+  "campo": "directores",
+  "valor": [
+   "Natalia Marín"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Natalia Marín"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ73EM6WE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ73EM6WE",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ73EM6WE",
+  "campo": "xref.letterboxd",
+  "valor": "chronicle-of-tiredness",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "chronicle-of-tiredness"
+  }
+ },
+ {
+  "work_id": "w_R4QKQ73EM6WE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1kavpsCGqzoMqD8qdATz74/605a85352e71df81983381c4ec79fe69/Chronicle-of-Tiredness_Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1kavpsCGqzoMqD8qdATz74/605a85352e71df81983381c4ec79fe69/Chronicle-of-Tiredness_Still_HERO.jpg"
+  }
  }
 ]

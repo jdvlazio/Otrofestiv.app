@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747867.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "directores",
+  "valor": [
+   "Bahman Ghobadi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Bahman Ghobadi"
+  }
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "paises",
+  "valor": [
+   "TR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Turquía"
+  }
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "generos",
+  "valor": [
+   "Misterio"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Misterio"
+  }
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "sinopsis.es",
+  "valor": "El autor kurdo iraní Bahman Ghobadi mezcla el terror psicológico y la alegoría ecológica al retratar el inquietante acoso que sufre una escritora (Eva Green) mientras ajusta cuentas con su pasado bajo la mirada ominosa de dos árboles y de una silla de madera maligna.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El autor kurdo iraní Bahman Ghobadi mezcla el terror psicológico y la alegoría ecológica al retratar el inquietante acoso que sufre una escritora (Eva Green) mientras ajusta cuentas con su pasado bajo la mirada ominosa de dos árboles y de una silla de madera maligna."
+  }
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "sinopsis.en",
+  "valor": "Iranian Kurdish auteur Bahman Ghobadi blends psychological horror and ecological allegory as he depicts the eerie haunting of a writer (Eva Green) reckoning with past misdeeds under the ominous gaze of a pair of trees and a malignant wooden chair.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Iranian Kurdish auteur Bahman Ghobadi blends psychological horror and ecological allegory as he depicts the eerie haunting of a writer (Eva Green) reckoning with past misdeeds under the ominous gaze of a pair of trees and a malignant wooden chair."
+  }
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "xref.tmdb",
+  "valor": 1747867,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1747867"
+  }
+ },
+ {
+  "work_id": "w_R4QGNRQ38634",
+  "campo": "xref.letterboxd",
+  "valor": "trees-are-watching",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "trees-are-watching"
+  }
  }
 ]

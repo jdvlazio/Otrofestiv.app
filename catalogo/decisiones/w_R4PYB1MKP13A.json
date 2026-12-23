@@ -13,5 +13,70 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1752949.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB1MKP13A",
+  "campo": "directores",
+  "valor": [
+   "Ophelia Harutyunyan"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ophelia Harutyunyan"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MKP13A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MKP13A",
+  "campo": "paises",
+  "valor": [
+   "AM",
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Armenia, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MKP13A",
+  "campo": "sinopsis.es",
+  "valor": "Un hermano y una hermana enfrentados por las tareas de la casa reciben una lección de perspectiva cuando una visita a su padre en la cárcel les abre los ojos a la nube negra que se cierne sobre el futuro familiar, en este drama de hermanos de textura riquísima firmado por Ophelia Harutyunyan.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un hermano y una hermana enfrentados por las tareas de la casa reciben una lección de perspectiva cuando una visita a su padre en la cárcel les abre los ojos a la nube negra que se cierne sobre el futuro familiar, en este drama de hermanos de textura riquísima firmado por Ophelia Harutyunyan."
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MKP13A",
+  "campo": "sinopsis.en",
+  "valor": "A brother and sister at odds over household responsibilities are in for a dose of the bigger picture when a visit to their father in prison opens their eyes to the dark cloud hanging over their family’s future, in Ophelia Harutyunyan’s richly textured sibling drama.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A brother and sister at odds over household responsibilities are in for a dose of the bigger picture when a visit to their father in prison opens their eyes to the dark cloud hanging over their family’s future, in Ophelia Harutyunyan’s richly textured sibling drama."
+  }
  }
 ]

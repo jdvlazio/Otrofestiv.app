@@ -34,5 +34,87 @@
   "antes": {
    "tiff-2026": "North American Premiere of 4K restoration!\r\n\r\nIn the stylish, satirical, and ahead-of-its-time Ten Dark Women (Kuroi jûnin no onna, 1961), by legendary Japanese director Kon Ichikawa, 10 women discover they are sharing the same pathologically unfaithful man, and temporarily abandon jealousy to meticulously orchestrate a collective revenge."
   }
+ },
+ {
+  "work_id": "w_R4Q1SVK4K0DA",
+  "campo": "directores",
+  "valor": [
+   "Kon Ichikawa"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Kon Ichikawa"
+  }
+ },
+ {
+  "work_id": "w_R4Q1SVK4K0DA",
+  "campo": "anio",
+  "valor": 1961,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1961"
+  }
+ },
+ {
+  "work_id": "w_R4Q1SVK4K0DA",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_R4Q1SVK4K0DA",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4Q1SVK4K0DA",
+  "campo": "xref.tmdb",
+  "valor": 125368,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "125368"
+  }
+ },
+ {
+  "work_id": "w_R4Q1SVK4K0DA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/wVL6Npsba79glLXVXAh6WCsrfuM.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/wVL6Npsba79glLXVXAh6WCsrfuM.jpg"
+  }
  }
 ]

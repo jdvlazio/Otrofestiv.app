@@ -24,5 +24,95 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1703273.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "directores",
+  "valor": [
+   "Alexandre Franchi"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Alexandre Franchi"
+  }
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "sinopsis.es",
+  "valor": "Delirios desbocados y peligros muy reales acechan a un paciente que se recupera de una cirugía de cáncer, en este thriller visceral y de humor negro del quebequés Alexandre Franchi.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Delirios desbocados y peligros muy reales acechan a un paciente que se recupera de una cirugía de cáncer, en este thriller visceral y de humor negro del quebequés Alexandre Franchi."
+  }
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "sinopsis.en",
+  "valor": "Wild delusions and genuine dangers threaten a patient recovering from cancer surgery in this visceral and darkly comedic thriller by Quebec’s Alexandre Franchi.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Wild delusions and genuine dangers threaten a patient recovering from cancer surgery in this visceral and darkly comedic thriller by Quebec’s Alexandre Franchi."
+  }
+ },
+ {
+  "work_id": "w_R4PDM0BE3GT0",
+  "campo": "xref.tmdb",
+  "valor": 1703273,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1703273"
+  }
  }
 ]

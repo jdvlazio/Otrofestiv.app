@@ -13,5 +13,111 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1432701.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "directores",
+  "valor": [
+   "Amanda Kernell"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Amanda Kernell"
+  }
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "paises",
+  "valor": [
+   "SE",
+   "NO",
+   "DK",
+   "IS",
+   "BG"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Suecia, Noruega, Dinamarca, Islandia, Bulgaria"
+  }
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "sinopsis.es",
+  "valor": "El luminoso tercer drama de Amanda Kernell es un retrato de observación riquísima sobre el amor, la resiliencia y la fuerza perdurable de las mujeres sami en el extremo norte de Europa.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El luminoso tercer drama de Amanda Kernell es un retrato de observación riquísima sobre el amor, la resiliencia y la fuerza perdurable de las mujeres sami en el extremo norte de Europa."
+  }
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "sinopsis.en",
+  "valor": "Amanda Kernell’s luminous third drama is a richly observed portrait of love, resilience, and the enduring strength of Sámi women in northernmost Europe.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Amanda Kernell’s luminous third drama is a richly observed portrait of love, resilience, and the enduring strength of Sámi women in northernmost Europe."
+  }
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "xref.tmdb",
+  "valor": 1432701,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1432701"
+  }
+ },
+ {
+  "work_id": "w_R4NSJ1Q9N0JS",
+  "campo": "xref.letterboxd",
+  "valor": "brace-your-heart",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "brace-your-heart"
+  }
  }
 ]

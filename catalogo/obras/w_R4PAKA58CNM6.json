@@ -4,8 +4,8 @@
  "anio": 2026,
  "paises": [
   "IT",
-  "ES",
-  "FR"
+  "FR",
+  "ES"
  ],
  "directores": [
   "Nanni Moretti"
@@ -19,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1499546,

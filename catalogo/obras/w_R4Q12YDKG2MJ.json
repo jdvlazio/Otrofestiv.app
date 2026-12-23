@@ -1,10 +1,10 @@
 {
  "id": "w_R4Q12YDKG2MJ",
  "titulo_original": "Tangles",
- "anio": 2026,
+ "anio": 2027,
  "paises": [
-  "US",
-  "CA"
+  "CA",
+  "US"
  ],
  "directores": [
   "Leah Nelson"
@@ -18,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/uYPnma0qO28Sk6OtkU3H6f5ySex.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1316999,

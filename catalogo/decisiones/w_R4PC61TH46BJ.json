@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "directores",
+  "valor": [
+   "Ken Russell"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ken Russell"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "anio",
+  "valor": 1971,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1971"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "sinopsis.es",
+  "valor": "¡Estreno norteamericano de la restauración en 4K!",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "¡Estreno norteamericano de la restauración en 4K!"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "sinopsis.en",
+  "valor": "North American Premiere of 4K restoration!",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "North American Premiere of 4K restoration!"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "xref.tmdb",
+  "valor": 31767,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "31767"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "xref.letterboxd",
+  "valor": "the-devils",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "the-devils"
+  }
+ },
+ {
+  "work_id": "w_R4PC61TH46BJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/pJIx17hCWq3CEhc8UzioBngrMJc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/pJIx17hCWq3CEhc8UzioBngrMJc.jpg"
+  }
+ }
+]

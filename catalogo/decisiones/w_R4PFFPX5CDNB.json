@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "directores",
+  "valor": [
+   "Melissa Saavedra Gil"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Melissa Saavedra Gil"
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "AR",
+   "UY"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Colombia, Argentina, Uruguay"
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "sinopsis.es",
+  "valor": "Mezclando material de archivo, testimonio personal y una búsqueda de respuestas de décadas, Melissa Saavedra Gil transforma una tragedia de infancia en una exploración poderosa sobre la memoria, la verdad y la sanación. Un debut íntimo y de honda resonancia que ilumina a la vez una historia personal y una generación marcada por la violencia.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mezclando material de archivo, testimonio personal y una búsqueda de respuestas de décadas, Melissa Saavedra Gil transforma una tragedia de infancia en una exploración poderosa sobre la memoria, la verdad y la sanación. Un debut íntimo y de honda resonancia que ilumina a la vez una historia personal y una generación marcada por la violencia."
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "sinopsis.en",
+  "valor": "Blending archival footage, personal testimony, and a decades-long search for answers, Melissa Saavedra Gil transforms a childhood tragedy into a powerful exploration of memory, truth, and healing. An intimate and deeply resonant debut that illuminates both a personal story and a generation shaped by violence.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Blending archival footage, personal testimony, and a decades-long search for answers, Melissa Saavedra Gil transforms a childhood tragedy into a powerful exploration of memory, truth, and healing. An intimate and deeply resonant debut that illuminates both a personal story and a generation shaped by violence."
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "xref.tmdb",
+  "valor": 1744708,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1744708"
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "xref.letterboxd",
+  "valor": "like-magic",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "like-magic"
+  }
+ },
+ {
+  "work_id": "w_R4PFFPX5CDNB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7rzhLj6g9t0MWT6MPz16Zj/009c82ca4982db49680ca878809eeac8/Like-Magic_Poster_ENG.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7rzhLj6g9t0MWT6MPz16Zj/009c82ca4982db49680ca878809eeac8/Like-Magic_Poster_ENG.jpg"
+  }
+ }
+]

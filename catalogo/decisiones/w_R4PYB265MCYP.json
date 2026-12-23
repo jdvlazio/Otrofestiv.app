@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "directores",
+  "valor": [
+   "Michael Del Monte"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Michael Del Monte"
+  }
+ },
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "sinopsis.es",
+  "valor": "Apoyándose en sus raíces documentales y en la tradición naturalista, Michael Del Monte compone un retrato agudo y de muchas capas emocionales sobre un padre que descarga el peso de sus esperanzas y sus sueños en los hombros del hijo al que empuja a un combate de boxeo decisivo.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Apoyándose en sus raíces documentales y en la tradición naturalista, Michael Del Monte compone un retrato agudo y de muchas capas emocionales sobre un padre que descarga el peso de sus esperanzas y sus sueños en los hombros del hijo al que empuja a un combate de boxeo decisivo."
+  }
+ },
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "sinopsis.en",
+  "valor": "Drawing on his non-fiction roots and naturalistic traditions, Michael Del Monte crafts an astute, emotionally layered portrait of a father resting the weight of his hopes and dreams on the shoulders of the son he’s rushing into a high-stakes boxing match.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drawing on his non-fiction roots and naturalistic traditions, Michael Del Monte crafts an astute, emotionally layered portrait of a father resting the weight of his hopes and dreams on the shoulders of the son he’s rushing into a high-stakes boxing match."
+  }
+ },
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7jylEZknvLoDKq7H9HDvme/8aef400eb45cef87a6591e586b91bfdf/Fight-Kid_Still_01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7jylEZknvLoDKq7H9HDvme/8aef400eb45cef87a6591e586b91bfdf/Fight-Kid_Still_01.jpg"
+  }
+ }
+]

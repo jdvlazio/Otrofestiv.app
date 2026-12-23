@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "directores",
+  "valor": [
+   "Justin Ducharme"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Justin Ducharme"
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "sinopsis.es",
+  "valor": "Las vidas de tres jóvenes indígenas queer se cruzan y se superponen a lo largo de diecisiete horas en el centro de Vancouver.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Las vidas de tres jóvenes indígenas queer se cruzan y se superponen a lo largo de diecisiete horas en el centro de Vancouver."
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "sinopsis.en",
+  "valor": "Three young queer Indigenous people’s lives intersect and overlap over the course of 17 hours in downtown Vancouver.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Three young queer Indigenous people’s lives intersect and overlap over the course of 17 hours in downtown Vancouver."
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "xref.tmdb",
+  "valor": 1490068,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1490068"
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "xref.letterboxd",
+  "valor": "seventeen-2026-1",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "seventeen-2026-1"
+  }
+ },
+ {
+  "work_id": "w_R4PXZQPXGYJ3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3BCtUyGXSGgsp25Br2crZf/76d15c0fad6b6b24f9e502bc58e080a1/Seventeen_Still_HERO.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/3BCtUyGXSGgsp25Br2crZf/76d15c0fad6b6b24f9e502bc58e080a1/Seventeen_Still_HERO.jpg"
+  }
+ }
+]

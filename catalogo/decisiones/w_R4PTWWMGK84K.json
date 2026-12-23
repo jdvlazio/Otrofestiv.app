@@ -13,5 +13,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747687.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PTWWMGK84K",
+  "campo": "directores",
+  "valor": [
+   "Gabrielle Côté"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Gabrielle Côté"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWMGK84K",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWMGK84K",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PTWWMGK84K",
+  "campo": "sinopsis.es",
+  "valor": "A través de transformaciones surrealistas de imágenes del mundo real, dos visiones de la vida urbana preguntan cómo las ciudades que construimos moldean nuestras vidas y el futuro que estamos creando.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A través de transformaciones surrealistas de imágenes del mundo real, dos visiones de la vida urbana preguntan cómo las ciudades que construimos moldean nuestras vidas y el futuro que estamos creando."
+  }
+ },
+ {
+  "work_id": "w_R4PTWWMGK84K",
+  "campo": "sinopsis.en",
+  "valor": "Through surreal transformations of real-world imagery, two visions of urban life question how the cities we build shape our lives and the future we are creating.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Through surreal transformations of real-world imagery, two visions of urban life question how the cities we build shape our lives and the future we are creating."
+  }
  }
 ]

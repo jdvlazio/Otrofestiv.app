@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1641750.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "directores",
+  "valor": [
+   "Lindsay Lanzillotta"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lindsay Lanzillotta"
+  }
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "sinopsis.es",
+  "valor": "Esta dramedia de iniciación, ambientada en los años ochenta, sigue a Beatrice mientras intenta reconciliar a sus padres recién separados, con J.K. Simmons, Abby Elliott, John Reynolds y Jack Innanen.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Esta dramedia de iniciación, ambientada en los años ochenta, sigue a Beatrice mientras intenta reconciliar a sus padres recién separados, con J.K. Simmons, Abby Elliott, John Reynolds y Jack Innanen."
+  }
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "sinopsis.en",
+  "valor": "This coming-of-age dramedy, set in the 1980s, follows Beatrice as she tries to reunite her recently separated parents, and stars J.K. Simmons, Abby Elliott, John Reynolds, and Jack Innanen.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "This coming-of-age dramedy, set in the 1980s, follows Beatrice as she tries to reunite her recently separated parents, and stars J.K. Simmons, Abby Elliott, John Reynolds, and Jack Innanen."
+  }
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "xref.tmdb",
+  "valor": 1641750,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1641750"
+  }
+ },
+ {
+  "work_id": "w_R4PTE2QAVAKE",
+  "campo": "xref.letterboxd",
+  "valor": "purgatory-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "purgatory-2026"
+  }
  }
 ]

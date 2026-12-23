@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "directores",
+  "valor": [
+   "Werner Herzog"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Werner Herzog"
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "sinopsis.es",
+  "valor": "El director Werner Herzog y las hermanas Kate y Rooney Mara, hermanas también en la vida real, dan vida a la historia de dos gemelas que hablan como una sola, se enamoran de la misma persona y acaban entrando en barrena.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "El director Werner Herzog y las hermanas Kate y Rooney Mara, hermanas también en la vida real, dan vida a la historia de dos gemelas que hablan como una sola, se enamoran de la misma persona y acaban entrando en barrena."
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "sinopsis.en",
+  "valor": "Director Werner Herzog and real-life sisters Kate and Rooney Mara enliven the story of twins who speak as one, fall in love with the same person, and eventually spiral.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Director Werner Herzog and real-life sisters Kate and Rooney Mara enliven the story of twins who speak as one, fall in love with the same person, and eventually spiral."
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "xref.tmdb",
+  "valor": 1429713,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1429713"
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "xref.letterboxd",
+  "valor": "bucking-fastard",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "bucking-fastard"
+  }
+ },
+ {
+  "work_id": "w_R4NSVR8CRBN6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/zzgObbId7W2Q7pwLL6J86q57fHJ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/zzgObbId7W2Q7pwLL6J86q57fHJ.jpg"
+  }
+ }
+]

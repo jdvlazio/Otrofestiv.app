@@ -18,5 +18,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/bloodline-4/"
+ },
+ {
+  "work_id": "w_R4PYB3RJKWRJ",
+  "campo": "directores",
+  "valor": [
+   "Fala Chen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Fala Chen"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RJKWRJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RJKWRJ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RJKWRJ",
+  "campo": "sinopsis.es",
+  "valor": "Arraigada en la historia del borrado sistemático y la opresión de las comunidades chino-estadounidenses, la elegante y escalofriante incursión de Fala Chen tras la cámara, producida por Colin Farrell, sigue a dos hermanos en el Utah de 1952 en busca del tesoro familiar.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Arraigada en la historia del borrado sistemático y la opresión de las comunidades chino-estadounidenses, la elegante y escalofriante incursión de Fala Chen tras la cámara, producida por Colin Farrell, sigue a dos hermanos en el Utah de 1952 en busca del tesoro familiar."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RJKWRJ",
+  "campo": "sinopsis.en",
+  "valor": "Rooted in the history of systemic erasure and oppression of Chinese-American communities, Fala Chen’s elegant and spine-chilling turn behind the camera, produced by Colin Farrell, follows two siblings in 1952 Utah on a mission to find their family treasure.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rooted in the history of systemic erasure and oppression of Chinese-American communities, Fala Chen’s elegant and spine-chilling turn behind the camera, produced by Colin Farrell, follows two siblings in 1952 Utah on a mission to find their family treasure."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RJKWRJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3W0urzZEdGaJLpnzNlHOl6/1d4025dc642cadfb6e1b7391dda24dcc/Bloodline_Still_01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/3W0urzZEdGaJLpnzNlHOl6/1d4025dc642cadfb6e1b7391dda24dcc/Bloodline_Still_01.jpg"
+  }
  }
 ]

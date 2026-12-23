@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "directores",
+  "valor": [
+   "Kim Bartley"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Kim Bartley"
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "paises",
+  "valor": [
+   "IE",
+   "GB"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Irlanda, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "sinopsis.es",
+  "valor": "Lewis Brophy entrega una interpretación reveladora en el compasivo debut de Kim Bartley: el drama de un adolescente irlandés que, obligado a dejar el sistema de acogida el día que cumple dieciocho años, debe abrirse paso en un mundo que de pronto espera de él que sea un hombre.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lewis Brophy entrega una interpretación reveladora en el compasivo debut de Kim Bartley: el drama de un adolescente irlandés que, obligado a dejar el sistema de acogida el día que cumple dieciocho años, debe abrirse paso en un mundo que de pronto espera de él que sea un hombre."
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "sinopsis.en",
+  "valor": "Lewis Brophy delivers a breakout performance in Kim Bartley’s compassionate debut drama about Irish teen, forced to leave foster care on his 18th birthday, who must find his way in a world that suddenly expects him to be a man.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lewis Brophy delivers a breakout performance in Kim Bartley’s compassionate debut drama about Irish teen, forced to leave foster care on his 18th birthday, who must find his way in a world that suddenly expects him to be a man."
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "xref.tmdb",
+  "valor": 1632659,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1632659"
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "xref.letterboxd",
+  "valor": "lemonade-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "lemonade-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PEPQ2Q1PRT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9xT1GthOiAjNawTREg7OiD4BvwV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/9xT1GthOiAjNawTREg7OiD4BvwV.jpg"
+  }
+ }
+]

@@ -33,5 +33,69 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1673947.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PYB0E55WC4",
+  "campo": "directores",
+  "valor": [
+   "Romain F. Dubois"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Romain F. Dubois"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0E55WC4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0E55WC4",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB0E55WC4",
+  "campo": "sinopsis.es",
+  "valor": "Los asuntos de un carterista llegan a un punto crítico cuando le encargan cuidar de su prima pequeña y revoltosa mientras corre a saldar una deuda con su casi exnovia. Una película con chispa de Romain F. Dubois, ganadora del Premio Sony Discovery en la Semana de la Crítica de Cannes 2026.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Los asuntos de un carterista llegan a un punto crítico cuando le encargan cuidar de su prima pequeña y revoltosa mientras corre a saldar una deuda con su casi exnovia. Una película con chispa de Romain F. Dubois, ganadora del Premio Sony Discovery en la Semana de la Crítica de Cannes 2026."
+  }
+ },
+ {
+  "work_id": "w_R4PYB0E55WC4",
+  "campo": "xref.letterboxd",
+  "valor": "skinny-boots",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "skinny-boots"
+  }
  }
 ]

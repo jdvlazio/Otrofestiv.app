@@ -13,5 +13,107 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1729732.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "directores",
+  "valor": [
+   "Hans Petter Moland"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hans Petter Moland"
+  }
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "paises",
+  "valor": [
+   "NO"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Noruega"
+  }
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "sinopsis.es",
+  "valor": "La novela del Nobel Knut Hamsun sobre las penurias de un granjero en la Noruega de comienzos del siglo XX recibe una adaptación poderosa y de textura riquísima a manos del director Hans Petter Moland y su espléndido reparto.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "La novela del Nobel Knut Hamsun sobre las penurias de un granjero en la Noruega de comienzos del siglo XX recibe una adaptación poderosa y de textura riquísima a manos del director Hans Petter Moland y su espléndido reparto."
+  }
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "sinopsis.en",
+  "valor": "Nobel Prize-winner Knut Hamsun’s novel about a farmer’s struggles in early 20th-century Norway gets a powerful and richly textured adaptation by director Hans Petter Moland and his superb cast.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Nobel Prize-winner Knut Hamsun’s novel about a farmer’s struggles in early 20th-century Norway gets a powerful and richly textured adaptation by director Hans Petter Moland and his superb cast."
+  }
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "xref.tmdb",
+  "valor": 1729732,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1729732"
+  }
+ },
+ {
+  "work_id": "w_R4P4AJZG2M31",
+  "campo": "xref.letterboxd",
+  "valor": "growth-of-the-soil-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "growth-of-the-soil-2026"
+  }
  }
 ]

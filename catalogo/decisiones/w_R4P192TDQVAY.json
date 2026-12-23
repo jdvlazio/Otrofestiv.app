@@ -25,5 +25,105 @@
    "756cf08828ac"
   ],
   "fuente": "https://sgiff.com/film/four-seasons-in-java/"
+ },
+ {
+  "work_id": "w_R4P192TDQVAY",
+  "campo": "directores",
+  "valor": [
+   "Kamila Andini"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Kamila Andini"
+  }
+ },
+ {
+  "work_id": "w_R4P192TDQVAY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P192TDQVAY",
+  "campo": "paises",
+  "valor": [
+   "ID",
+   "FR",
+   "NL",
+   "NO",
+   "PL",
+   "SA",
+   "SG"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Indonesia, Francia, Países Bajos, Noruega, Polonia, Arabia Saudita, Singapur"
+  }
+ },
+ {
+  "work_id": "w_R4P192TDQVAY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4P192TDQVAY",
+  "campo": "xref.tmdb",
+  "valor": 1280076,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1280076"
+  }
+ },
+ {
+  "work_id": "w_R4P192TDQVAY",
+  "campo": "xref.letterboxd",
+  "valor": "four-seasons-in-java",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "four-seasons-in-java"
+  }
+ },
+ {
+  "work_id": "w_R4P192TDQVAY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/EKqQVkWE8EvA1PtHYNkA26H9a5.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/EKqQVkWE8EvA1PtHYNkA26H9a5.jpg"
+  }
  }
 ]

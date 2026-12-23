@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "directores",
+  "valor": [
+   "Beatrice Gibson"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Beatrice Gibson"
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "FR"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Reino Unido, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "sinopsis.es",
+  "valor": "Hipnótico y melancólico, el esperadísimo primer largometraje de la cineasta y artista británica Beatrice Gibson es una obra de autoficción coral que pasa del relato al documental y al sueño a lo largo de una sola noche en París, y reflexiona sobre la condición de ser mujer, el privilegio y la solidaridad.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Hipnótico y melancólico, el esperadísimo primer largometraje de la cineasta y artista británica Beatrice Gibson es una obra de autoficción coral que pasa del relato al documental y al sueño a lo largo de una sola noche en París, y reflexiona sobre la condición de ser mujer, el privilegio y la solidaridad."
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "sinopsis.en",
+  "valor": "Mesmerizing and melancholic, the much-anticipated debut feature by British filmmaker and artist Beatrice Gibson is a work of choral autofiction that shifts from narrative to documentary to dream over a single night in Paris, reflecting on the nature of womanhood, privilege, and solidarity.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Mesmerizing and melancholic, the much-anticipated debut feature by British filmmaker and artist Beatrice Gibson is a work of choral autofiction that shifts from narrative to documentary to dream over a single night in Paris, reflecting on the nature of womanhood, privilege, and solidarity."
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "xref.tmdb",
+  "valor": 1228911,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1228911"
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "xref.letterboxd",
+  "valor": "at-night-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "at-night-2026"
+  }
+ },
+ {
+  "work_id": "w_R4NNCHR7G2FB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/i0skd2t9mmixFCFrS2AN9iSVhn2.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/i0skd2t9mmixFCFrS2AN9iSVhn2.jpg"
+  }
+ }
+]

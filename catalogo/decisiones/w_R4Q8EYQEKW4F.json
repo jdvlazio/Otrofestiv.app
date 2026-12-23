@@ -24,5 +24,97 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1478243.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4Q8EYQEKW4F",
+  "campo": "directores",
+  "valor": [
+   "Michał Englert",
+   "Małgorzata Szumowska"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Michał Englert, Małgorzata Szumowska"
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYQEKW4F",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYQEKW4F",
+  "campo": "paises",
+  "valor": [
+   "PL",
+   "DE"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Polonia, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYQEKW4F",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYQEKW4F",
+  "campo": "sinopsis.es",
+  "valor": "Aimee Lou Wood y Johnny Flynn dan vida a la historia de Anna y Fiódor Dostoievski, y muestran al atormentado autor y a la mujer que lo empujó a escribir una de sus obras mayores.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Aimee Lou Wood y Johnny Flynn dan vida a la historia de Anna y Fiódor Dostoievski, y muestran al atormentado autor y a la mujer que lo empujó a escribir una de sus obras mayores."
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYQEKW4F",
+  "campo": "sinopsis.en",
+  "valor": "Aimee Lou Wood and Johnny Flynn bring to life the story of Anna and Fyodor Dostoevsky, showcasing the troubled author and the woman who pushed him to write one of his greatest works.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Aimee Lou Wood and Johnny Flynn bring to life the story of Anna and Fyodor Dostoevsky, showcasing the troubled author and the woman who pushed him to write one of his greatest works."
+  }
+ },
+ {
+  "work_id": "w_R4Q8EYQEKW4F",
+  "campo": "xref.tmdb",
+  "valor": 1478243,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1478243"
+  }
  }
 ]

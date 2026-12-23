@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4PYB3RZV7KY",
+  "campo": "directores",
+  "valor": [
+   "A.C. Birch"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A.C. Birch"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RZV7KY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RZV7KY",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RZV7KY",
+  "campo": "sinopsis.es",
+  "valor": "Las aguas tranquilas y la brisa suave de las islas de Toronto ofrecen un respiro seguro a dos mejores amigos después de que uno de ellos viva un encuentro sexual brusco y disfórico, en esta mirada hondamente conmovedora de A.C. Birch sobre la vida trans, el cuerpo y la intimidad.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Las aguas tranquilas y la brisa suave de las islas de Toronto ofrecen un respiro seguro a dos mejores amigos después de que uno de ellos viva un encuentro sexual brusco y disfórico, en esta mirada hondamente conmovedora de A.C. Birch sobre la vida trans, el cuerpo y la intimidad."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RZV7KY",
+  "campo": "sinopsis.en",
+  "valor": "The calm waters and soothing breeze of the Toronto Islands provide a safe reprieve for two best friends after one of them experiences a jarring, dysphoric hookup, in this deeply affecting take on trans life, embodiment, and intimacy by A.C. Birch.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "The calm waters and soothing breeze of the Toronto Islands provide a safe reprieve for two best friends after one of them experiences a jarring, dysphoric hookup, in this deeply affecting take on trans life, embodiment, and intimacy by A.C. Birch."
+  }
+ },
+ {
+  "work_id": "w_R4PYB3RZV7KY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/2XsGs9wVsuL2WjOn5on2Sc/494086ad5019e4489a2dbc651e86a40c/Driftwood_Still_04.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/2XsGs9wVsuL2WjOn5on2Sc/494086ad5019e4489a2dbc651e86a40c/Driftwood_Still_04.jpg"
+  }
+ }
+]

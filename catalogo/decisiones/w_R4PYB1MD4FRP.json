@@ -7,5 +7,97 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/termite-2026/"
+ },
+ {
+  "work_id": "w_R4PYB1MD4FRP",
+  "campo": "directores",
+  "valor": [
+   "Shaunak Sen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Shaunak Sen"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MD4FRP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MD4FRP",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MD4FRP",
+  "campo": "sinopsis.es",
+  "valor": "Lo que Shaunak Sen firma tras el documental All That Breathes, nominado al Oscar, es un drama evocador ambientado en los barrios vibrantes de la Vieja Delhi, donde la vida rutinaria de dos fumigadores de termitas de mediana edad está a punto de cambiar por completo cuando uno de ellos recibe una inesperada propuesta de matrimonio.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lo que Shaunak Sen firma tras el documental All That Breathes, nominado al Oscar, es un drama evocador ambientado en los barrios vibrantes de la Vieja Delhi, donde la vida rutinaria de dos fumigadores de termitas de mediana edad está a punto de cambiar por completo cuando uno de ellos recibe una inesperada propuesta de matrimonio."
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MD4FRP",
+  "campo": "sinopsis.en",
+  "valor": "Shaunak Sen’s follow-up to the Academy Award–nominated documentary All That Breathes is an evocative drama set in the vibrant neighbourhoods of Old Delhi, where the routined lives of two middle-aged termite exterminators are about to drastically change when one of them receives an unexpected marriage proposal.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Shaunak Sen’s follow-up to the Academy Award–nominated documentary All That Breathes is an evocative drama set in the vibrant neighbourhoods of Old Delhi, where the routined lives of two middle-aged termite exterminators are about to drastically change when one of them receives an unexpected marriage proposal."
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MD4FRP",
+  "campo": "xref.letterboxd",
+  "valor": "termite-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "termite-2026"
+  }
+ },
+ {
+  "work_id": "w_R4PYB1MD4FRP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://images.ctfassets.net/22n7d68fswlw/6G6E7ZrOYoMv9w9nxZfbvj/253491cf9d8d039b2b476d235732cfba/Termite_Still_04.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/6G6E7ZrOYoMv9w9nxZfbvj/253491cf9d8d039b2b476d235732cfba/Termite_Still_04.jpg"
+  }
  }
 ]

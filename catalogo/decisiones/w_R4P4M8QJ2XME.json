@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "directores",
+  "valor": [
+   "Samjad"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Samjad"
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "sinopsis.es",
+  "valor": "Dos vampiros mestizos gemelos (Ranjith Sajeev y Aiswarya Raj) libran una guerra contra los asaltantes de una carretera del desierto, en un sanguinario curry western de artes marciales del guionista y director Samjad, con coreografía de Very Tri Yulisman (The Raid 2, The Night Comes for Us).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Dos vampiros mestizos gemelos (Ranjith Sajeev y Aiswarya Raj) libran una guerra contra los asaltantes de una carretera del desierto, en un sanguinario curry western de artes marciales del guionista y director Samjad, con coreografía de Very Tri Yulisman (The Raid 2, The Night Comes for Us)."
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "sinopsis.en",
+  "valor": "Twin half-blooded vampires (Ranjith Sajeev and Aiswarya Raj) wage war with desert highway hijackers in a gory martial arts curry western from writer-director Samjad and choreographer Very Tri Yulisman (The Raid 2, The Night Comes for Us).",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Twin half-blooded vampires (Ranjith Sajeev and Aiswarya Raj) wage war with desert highway hijackers in a gory martial arts curry western from writer-director Samjad and choreographer Very Tri Yulisman (The Raid 2, The Night Comes for Us)."
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "xref.tmdb",
+  "valor": 1411598,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1411598"
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "xref.letterboxd",
+  "valor": "half-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "half-2026"
+  }
+ },
+ {
+  "work_id": "w_R4P4M8QJ2XME",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/sOj8YLjkbmdTlZZglCMweJUyrgS.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/sOj8YLjkbmdTlZZglCMweJUyrgS.jpg"
+  }
+ }
+]

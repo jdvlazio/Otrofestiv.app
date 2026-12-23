@@ -13,5 +13,108 @@
    "tiff-2026": "/assets/tiff-2026/tmdb-1747726.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "directores",
+  "valor": [
+   "Emanuele Gerosa"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Emanuele Gerosa"
+  }
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "paises",
+  "valor": [
+   "DK",
+   "IT"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Dinamarca, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "sinopsis.es",
+  "valor": "Ambientado en los paisajes sobrecogedores del Piamonte, en el norte de Italia, Low Lies the Land nos sumerge en la vida de tres familias vitivinícolas que afrontan un futuro incierto.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Ambientado en los paisajes sobrecogedores del Piamonte, en el norte de Italia, Low Lies the Land nos sumerge en la vida de tres familias vitivinícolas que afrontan un futuro incierto."
+  }
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "sinopsis.en",
+  "valor": "Set in the breathtaking landscapes of Piemonte in Northern Italy, Low Lies the Land immerses us in the lives of three winemaking families facing an uncertain future.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Set in the breathtaking landscapes of Piemonte in Northern Italy, Low Lies the Land immerses us in the lives of three winemaking families facing an uncertain future."
+  }
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "xref.tmdb",
+  "valor": 1747726,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1747726"
+  }
+ },
+ {
+  "work_id": "w_R4PHM5ZWM1ES",
+  "campo": "xref.letterboxd",
+  "valor": "low-lies-the-land",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "low-lies-the-land"
+  }
  }
 ]

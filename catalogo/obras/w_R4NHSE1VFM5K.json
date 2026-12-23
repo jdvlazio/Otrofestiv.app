@@ -3,10 +3,10 @@
  "titulo_original": "All of a Sudden",
  "anio": 2026,
  "paises": [
-  "JP",
   "FR",
-  "BE",
-  "DE"
+  "JP",
+  "DE",
+  "BE"
  ],
  "directores": [
   "Ryûsuke Hamaguchi"
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/b9crZAqRKtxY9N3iHRJ4wpCHcXt.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1476614,

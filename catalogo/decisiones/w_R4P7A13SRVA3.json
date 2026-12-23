@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Featuring a career-making performance from Anthony Ippolito, the latest from Oscar winner Peter Farrelly (TIFF ’18 People’s Choice Award winner Green Book) vividly recreates the story of how an unknown named Sylvester Stallone got Rocky produced — and became a superstar."
   }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "directores",
+  "valor": [
+   "Peter Farrelly"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Peter Farrelly"
+  }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "sinopsis.es",
+  "valor": "Con una interpretación que marca carrera de Anthony Ippolito, lo último del ganador del Oscar Peter Farrelly (Green Book) recrea con viveza cómo un desconocido llamado Sylvester Stallone consiguió que Rocky se rodara, y se convirtió en estrella.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con una interpretación que marca carrera de Anthony Ippolito, lo último del ganador del Oscar Peter Farrelly (Green Book) recrea con viveza cómo un desconocido llamado Sylvester Stallone consiguió que Rocky se rodara, y se convirtió en estrella."
+  }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "xref.tmdb",
+  "valor": 1286656,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1286656"
+  }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "xref.letterboxd",
+  "valor": "i-play-rocky",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "i-play-rocky"
+  }
+ },
+ {
+  "work_id": "w_R4P7A13SRVA3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gYnp0VAzcScVfTn4wLGa8nlrgeb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/gYnp0VAzcScVfTn4wLGa8nlrgeb.jpg"
+  }
  }
 ]

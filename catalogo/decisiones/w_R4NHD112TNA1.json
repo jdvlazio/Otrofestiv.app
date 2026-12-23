@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "directores",
+  "valor": [
+   "Scarlett Bermingham",
+   "Andrew Rhymer"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Scarlett Bermingham, Andrew Rhymer"
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos, Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "sinopsis.es",
+  "valor": "Annie Murphy (Schitt's Creek) protagoniza esta comedia romántica efervescente, de corazón tierno y refrescantemente moderna, que sigue el encuentro casual entre un millennial y alguien de la generación Z, y las consecuencias que les cambian la vida.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Annie Murphy (Schitt's Creek) protagoniza esta comedia romántica efervescente, de corazón tierno y refrescantemente moderna, que sigue el encuentro casual entre un millennial y alguien de la generación Z, y las consecuencias que les cambian la vida."
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "sinopsis.en",
+  "valor": "Annie Murphy (Schitt’s Creek) stars in this effervescent, tender-hearted, refreshingly modern rom-com that chronicles a casual encounter between a millennial and a Gen Zer — and the life-altering consequences that result.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Annie Murphy (Schitt’s Creek) stars in this effervescent, tender-hearted, refreshingly modern rom-com that chronicles a casual encounter between a millennial and a Gen Zer — and the life-altering consequences that result."
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "xref.tmdb",
+  "valor": 1544905,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1544905"
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "xref.letterboxd",
+  "valor": "all-that-she-wants-2026",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "all-that-she-wants-2026"
+  }
+ },
+ {
+  "work_id": "w_R4NHD112TNA1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/eLSXkq9KBMd8xoBlWSo3wcgS3PK.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/eLSXkq9KBMd8xoBlWSo3wcgS3PK.jpg"
+  }
+ }
+]

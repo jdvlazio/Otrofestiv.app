@@ -9,5 +9,111 @@
   "antes": {
    "tiff-2026": "Featuring a beautifully understated performance from Margaret Qualley (TIFF ’24’s The Substance), this sweeping romantic character study from director Rachel Morrison (TIFF ’24’s The Fire Inside) is an exhilarating testament to loving fully, making amends, and moving on."
   }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "directores",
+  "valor": [
+   "Rachel Morrison"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Rachel Morrison"
+  }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "sinopsis.es",
+  "valor": "Con una interpretación bellamente contenida de Margaret Qualley (The Substance), este arrollador estudio de personaje romántico de la directora Rachel Morrison (The Fire Inside) es un testimonio estimulante sobre amar del todo, reparar el daño y seguir adelante.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Con una interpretación bellamente contenida de Margaret Qualley (The Substance), este arrollador estudio de personaje romántico de la directora Rachel Morrison (The Fire Inside) es un testimonio estimulante sobre amar del todo, reparar el daño y seguir adelante."
+  }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "xref.tmdb",
+  "valor": 1381078,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1381078"
+  }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "xref.letterboxd",
+  "valor": "love-of-your-life",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "love-of-your-life"
+  }
+ },
+ {
+  "work_id": "w_R4PH9MBT2F7F",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/rcVgv8l2QNRfFgpLcRTxREjXms8.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/rcVgv8l2QNRfFgpLcRTxREjXms8.jpg"
+  }
  }
 ]

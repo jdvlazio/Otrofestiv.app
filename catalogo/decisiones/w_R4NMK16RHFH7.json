@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "directores",
+  "valor": [
+   "SABU"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "SABU"
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "paises",
+  "valor": [
+   "TW",
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Taiwán, Japón"
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "sinopsis.es",
+  "valor": "Un detective veterano (Ethan Juan) al que acaban de diagnosticar demencia es perseguido sin tregua por policías y por delincuentes después de llevarse sin querer un rescate millonario, en una nueva comedia criminal absurda del autor de culto SABU.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un detective veterano (Ethan Juan) al que acaban de diagnosticar demencia es perseguido sin tregua por policías y por delincuentes después de llevarse sin querer un rescate millonario, en una nueva comedia criminal absurda del autor de culto SABU."
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "sinopsis.en",
+  "valor": "A seasoned detective (Ethan Juan) recently diagnosed with dementia is doggedly pursued by both cops and crooks after he unwittingly wanders off with a multimillion-dollar ransom in a new absurdist crime caper from cult auteur SABU.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "A seasoned detective (Ethan Juan) recently diagnosed with dementia is doggedly pursued by both cops and crooks after he unwittingly wanders off with a multimillion-dollar ransom in a new absurdist crime caper from cult auteur SABU."
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "xref.tmdb",
+  "valor": 1577970,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1577970"
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "xref.letterboxd",
+  "valor": "arrested-memory",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "arrested-memory"
+  }
+ },
+ {
+  "work_id": "w_R4NMK16RHFH7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/pzQscOy3gZWeqPV9dOfDsztNwXo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/pzQscOy3gZWeqPV9dOfDsztNwXo.jpg"
+  }
+ }
+]

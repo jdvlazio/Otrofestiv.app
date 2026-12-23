@@ -9,5 +9,112 @@
   "antes": {
    "tiff-2026": "The latest from prolific maestro Takashi Miike, like Abel Ferrara’s Bad Lieutenant (TIFF ’92) and Werner Herzog’s Bad Lieutenant: Port of Call — New Orleans (TIFF ’09), is a sensational ride through the darkest crevasses of the criminal underworld."
   }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "directores",
+  "valor": [
+   "Takashi Miike"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Takashi Miike"
+  }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "JP"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Estados Unidos, Japón"
+  }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "sinopsis.es",
+  "valor": "Lo último del prolífico maestro Takashi Miike es, como el Bad Lieutenant de Abel Ferrara y el Bad Lieutenant: Port of Call — New Orleans de Werner Herzog, un viaje sensacional por las grietas más oscuras del hampa.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Lo último del prolífico maestro Takashi Miike es, como el Bad Lieutenant de Abel Ferrara y el Bad Lieutenant: Port of Call — New Orleans de Werner Herzog, un viaje sensacional por las grietas más oscuras del hampa."
+  }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "xref.tmdb",
+  "valor": 1473439,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1473439"
+  }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "xref.letterboxd",
+  "valor": "bad-lieutenant-tokyo",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "bad-lieutenant-tokyo"
+  }
+ },
+ {
+  "work_id": "w_R4NQ22P8GYK4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/kE4xwNN2aKLe8thnTH4EJbzc1JO.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/kE4xwNN2aKLe8thnTH4EJbzc1JO.jpg"
+  }
  }
 ]

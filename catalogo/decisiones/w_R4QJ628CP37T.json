@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "directores",
+  "valor": [
+   "Yan Lanouette Turgeon"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Yan Lanouette Turgeon"
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "sinopsis.es",
+  "valor": "Un recorrido por la carrera vertiginosa de Gilles Villeneuve, uno de los grandes deportistas de Canadá. Este biopic dirigido por Yan Lanouette Turgeon tiene a Rémi Goulet como el chico de Quebec que cambió la Fórmula 1.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Un recorrido por la carrera vertiginosa de Gilles Villeneuve, uno de los grandes deportistas de Canadá. Este biopic dirigido por Yan Lanouette Turgeon tiene a Rémi Goulet como el chico de Quebec que cambió la Fórmula 1."
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "sinopsis.en",
+  "valor": "Chronicling the exhilarating career of Gilles Villeneuve, one of Canada’s foremost athletes, this biopic from director Yan Lanouette Turgeon stars Rémi Goulet as the kid from Quebec who changed Formula One.",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Chronicling the exhilarating career of Gilles Villeneuve, one of Canada’s foremost athletes, this biopic from director Yan Lanouette Turgeon stars Rémi Goulet as the kid from Quebec who changed Formula One."
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "xref.tmdb",
+  "valor": 1247662,
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "1247662"
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "xref.letterboxd",
+  "valor": "villeneuve-the-rise-of-a-legend",
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "villeneuve-the-rise-of-a-legend"
+  }
+ },
+ {
+  "work_id": "w_R4QJ628CP37T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/j9jspA0YzOfeVPSzL4Sv17ptL7c.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "https://image.tmdb.org/t/p/w500/j9jspA0YzOfeVPSzL4Sv17ptL7c.jpg"
+  }
+ }
+]
