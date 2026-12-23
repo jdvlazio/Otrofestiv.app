@@ -8,8 +8,8 @@ import { effectiveDuration } from './film.js';
 import { durEstimada, toMin } from './time.js';
 
 export const RECAP_ANIO=2026;
-// La entrada del inicio vive hasta el 31 de enero, en la hora de Colombia.
-const _DESDE='2027-01-05T00:00:00-05:00', _HASTA='2027-02-01T00:00:00-05:00';
+// La entrada del inicio vive del 22 de diciembre al 31 de enero, en la hora de Colombia.
+const _DESDE='2026-12-22T00:00:00-05:00', _HASTA='2027-02-01T00:00:00-05:00';
 export function recapVigente(ahora){
   return ahora>=new Date(_DESDE) && ahora<new Date(_HASTA);
 }

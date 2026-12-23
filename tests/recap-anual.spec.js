@@ -42,7 +42,7 @@ function dosFestivales() {
     jardin2026_watched: b.map((f) => f.title), jardin2026_wmeta: meta(b), jardin2026_ratings: { [b[0].title]: 4.5 } } };
 }
 
-test('RA1 — la entrada sale en enero en el lugar de la frase, y fuera de enero no', async ({ page }) => {
+test('RA1 — la entrada sale en su ventana en el lugar de la frase, y después no', async ({ page }) => {
   await abrir(page, {}, { entrar: false });
   await expect(page.locator('.splash-tagline')).toHaveText('Tu 2026 en festivales.');
   const alto = await page.locator('.splash-tagline').evaluate((e) => e.getBoundingClientRect().height);

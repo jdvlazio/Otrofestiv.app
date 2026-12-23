@@ -71,7 +71,7 @@ test('festivales del año y vigencia de la entrada', () => {
   const c = (s, x = {}) => ({ name: 'n', storageKey: 'k', festivalStartStr: s, ...x });
   assert.deepStrictEqual(M.festivalesDelAnio({ a: c('2026-03-01'), b: c('2026-09-01'), c: c('2025-09-01'), d: c('2026-05-01', { group: 'test' }), e: c('2026-05-01', { review: true }) }), ['b', 'a']);
   const v = s => M.recapVigente(new Date(s));
-  assert.deepStrictEqual([v('2027-01-04T23:59:00-05:00'), v('2027-01-05T00:00:00-05:00'), v('2027-01-31T23:59:00-05:00'), v('2027-02-01T00:00:00-05:00')], [false, true, true, false]);
+  assert.deepStrictEqual([v('2026-12-21T23:59:00-05:00'), v('2026-12-22T00:00:00-05:00'), v('2027-01-31T23:59:00-05:00'), v('2027-02-01T00:00:00-05:00')], [false, true, true, false]);
 });
 test('teléfono y cuenta: se suman la primera vez, manda lo más nuevo después, y lo no subido gana', () => {
   const e = (w, x = {}) => ({ watched: new Set(w), notWatched: new Set(), watchedMeta: {}, ratings: {}, savedAgenda: null, ...x });
