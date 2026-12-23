@@ -40,7 +40,10 @@ const humano = robots({ clave: claveRobots, sitio: new URL(origen).hostname });
 let avisoRed = false;
 const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
 // La clave de siempre sigue abriendo solo el festival de prueba.
-await api.heredarClave('prueba', Deno.env.get('VOTO_CLAVE_COORD') || leerla('VOTO_CLAVE_COORD'));
+// Si la base no contesta justo al arrancar, el resto atiende igual y se vuelve a intentar con el próximo pedido.
+let heredada = false;
+const heredar = async () => { if (heredada) return; heredada = true; try { await api.heredarClave('prueba', Deno.env.get('VOTO_CLAVE_COORD') || leerla('VOTO_CLAVE_COORD')); } catch (e) { heredada = false; console.error('Clave de prueba:', (e as Error).message); } };
+await heredar();
 // Las tarjetas de Apple y Google. Opcional: un secreto aparte, VOTO_WALLET, que arma empacar-wallet.mjs. Sin él, o si está mal, no salen los botones y lo demás sigue igual.
 let llaveros: { apple?: Record<string, string>; google?: Record<string, string> } = {};
 try { llaveros = JSON.parse(atob(Deno.env.get('VOTO_WALLET') || 'e30=')); } catch { console.error('VOTO_WALLET no se puede leer: sin tarjetas'); }
@@ -73,6 +76,7 @@ Deno.serve({ port: +(Deno.env.get('PORT') || 8000) }, async req => {
     } catch (e) { console.error((e as Error).message); return new Response('No se pudo. Volvé a tu QR.', { status: 500, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } }); }
   }
   if (req.method !== 'POST') return dar(405, { error: 'ruta' });
+  await heredar();
   try {
     let txt = ''; const leer = new TextDecoder();
     for await (const t of req.body ?? []) { txt += leer.decode(t, { stream: true }); if (txt.length > TOPE) return dar(413, { error: 'tamaño' }); }
