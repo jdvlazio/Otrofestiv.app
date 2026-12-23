@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "directores",
+  "valor": [
+   "Joaquín Del Paso"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Joaquín Del Paso"
+  }
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "sinopsis.en",
+  "valor": "In a land not their own, amid a dwindling forest, a family carves out a fragile bubble of tenderness – a fleeting garden of hope where love can still take root.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "In a land not their own, amid a dwindling forest, a family carves out a fragile bubble of tenderness – a fleeting garden of hope where love can still take root."
+  }
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "xref.tmdb",
+  "valor": 1616188,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1616188"
+  }
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "xref.letterboxd",
+  "valor": "the-garden-we-dreamed",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "the-garden-we-dreamed"
+  }
+ },
+ {
+  "work_id": "w_5K3F9JBD50Y8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/el-jardin-que-sonamos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/el-jardin-que-sonamos.jpg"
+  }
  }
 ]

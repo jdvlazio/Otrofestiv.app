@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "directores",
+  "valor": [
+   "Carlos Reygadas"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Carlos Reygadas"
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "anio",
+  "valor": 2007,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2007"
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "sinopsis.es",
+  "valor": "México. Estado de Chihuahua. Comunidad de los Menonitas. Johan, casado con Esther, con la que tiene siete hijos, vive desde hace dos años una historia de pasión con Marianne. Entre sus dos vidas, sus dos mujeres, la elección es imposible. Confiesa su situación a su amigo Zacarías y a su padre, que es predicador y considera que la vida de su hijo se halla bajo la influencia del diablo. Sin embargo, los dos lo apoyan, lo compadecen. Y lo envidian...",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "México. Estado de Chihuahua. Comunidad de los Menonitas. Johan, casado con Esther, con la que tiene siete hijos, vive desde hace dos años una historia de pasión con Marianne. Entre sus dos vidas, sus dos mujeres, la elección es imposible. Confiesa su situación a su amigo Zacarías y a su padre, que es predicador y considera que la vida de su hijo se halla bajo la influencia del diablo. Sin embargo, los dos lo apoyan, lo compadecen. Y lo envidian..."
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "sinopsis.en",
+  "valor": "Johan and his family are Mennonites from the north of Mexico. Against the law of God and Man, Johan falls in love with another woman.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Johan and his family are Mennonites from the north of Mexico. Against the law of God and Man, Johan falls in love with another woman."
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "xref.tmdb",
+  "valor": 2012,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2012"
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "xref.letterboxd",
+  "valor": "silent-light",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "silent-light"
+  }
+ },
+ {
+  "work_id": "w_877MT4VXNH2Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/luz-silenciosa.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/luz-silenciosa.jpg"
+  }
+ }
+]

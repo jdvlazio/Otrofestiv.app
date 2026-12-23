@@ -10,12 +10,16 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "tmdb:1585991",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "tmdb:1585991",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23"
  },
  "generos": {
   "fuente": "humano",
@@ -34,5 +38,17 @@
   "regla": "decisión",
   "motivo": "una sola sinopsis por obra: la sugerida de la hoja (siembrafest-2026, villadeleyvaiff-2026)",
   "fecha": "2026-11-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23"
  }
 }

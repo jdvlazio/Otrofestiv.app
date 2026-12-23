@@ -1,0 +1,35 @@
+[
+ {
+  "work_id": "w_877Q25YAKWWT",
+  "campo": "directores",
+  "valor": [
+   "Mali Delepière",
+   "Flora Jacon",
+   "Alicia Salvi",
+   "Hongyi Liu",
+   "Saïd Saïd",
+   "Tristan Truphemus"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Mali Delepière, Flora Jacon, Alicia Salvi, Hongyi Liu, Saïd Saïd, Tristan Truphemus"
+  }
+ },
+ {
+  "work_id": "w_877Q25YAKWWT",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Francia"
+  }
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "directores",
+  "valor": [
+   "Nicolás Llanos"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Nicolás Llanos"
+  }
+ },
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "sinopsis.es",
+  "valor": "Cuando la memoria de su madre comienza a desmoronarse, una hija intenta sostenerla regalándole una planta. El lazo mágico que nace entre ambas convierte el cuidado en un delicado tránsito donde la vida florece al mismo tiempo que el olvido.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Cuando la memoria de su madre comienza a desmoronarse, una hija intenta sostenerla regalándole una planta. El lazo mágico que nace entre ambas convierte el cuidado en un delicado tránsito donde la vida florece al mismo tiempo que el olvido."
+  }
+ },
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "xref.tmdb",
+  "valor": 1797162,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1797162"
+  }
+ },
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "xref.letterboxd",
+  "valor": "las-heridas-2026",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "las-heridas-2026"
+  }
+ },
+ {
+  "work_id": "w_5K3DK9F322FB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/las-heridas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/las-heridas.jpg"
+  }
+ }
+]

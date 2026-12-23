@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "directores",
+  "valor": [
+   "Nicolas Bianco"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Nicolas Bianco"
+  }
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "sinopsis.en",
+  "valor": "On a beautiful rainy day, a frog wanders along its water lily pad. Along the water, it encounters a heron. The wading bird has decided it will make short work of the amphibian. Thus begins a duel in the heart of the marsh.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "On a beautiful rainy day, a frog wanders along its water lily pad. Along the water, it encounters a heron. The wading bird has decided it will make short work of the amphibian. Thus begins a duel in the heart of the marsh."
+  }
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "xref.tmdb",
+  "valor": 1681667,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1681667"
+  }
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "xref.letterboxd",
+  "valor": "in-the-shadow-of-the-heron",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "in-the-shadow-of-the-heron"
+  }
+ },
+ {
+  "work_id": "w_5K3HFWKDN028",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/en-la-sombra-de-la-garza.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/en-la-sombra-de-la-garza.jpg"
+  }
  }
 ]

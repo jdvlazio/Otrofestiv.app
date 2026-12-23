@@ -73,5 +73,74 @@
    "tiff-2026": "Winner of the Special Jury Prize at Cannes last spring, Pixar animator Louis Clichy’s gorgeous hand-painted animation tells the story of a boy in need of a back brace who seeks the courage to stand alone.",
    "villadeleyvaiff-2026": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief."
   }
+ },
+ {
+  "work_id": "w_R4PA4FJ1YYX6",
+  "campo": "directores",
+  "valor": [
+   "Louis Clichy"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Louis Clichy",
+   "villadeleyvaiff-2026": "Louis Clichy"
+  }
+ },
+ {
+  "work_id": "w_R4PA4FJ1YYX6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "2026",
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PA4FJ1YYX6",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "Animación",
+   "villadeleyvaiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4PA4FJ1YYX6",
+  "campo": "xref.tmdb",
+  "valor": 947493,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "947493",
+   "villadeleyvaiff-2026": "947493"
+  }
+ },
+ {
+  "work_id": "w_R4PA4FJ1YYX6",
+  "campo": "xref.letterboxd",
+  "valor": "iron-boy",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tiff-2026": "iron-boy",
+   "villadeleyvaiff-2026": "iron-boy"
+  }
  }
 ]

@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_5K3KHRZK1C9T",
+  "campo": "directores",
+  "valor": [
+   "Iñaki Dubourg"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Iñaki Dubourg"
+  }
+ },
+ {
+  "work_id": "w_5K3KHRZK1C9T",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_5K3KHRZK1C9T",
+  "campo": "sinopsis.es",
+  "valor": "Una hermana se despierta en mitad de la noche y despierta a la otra. Dice que vio a su mamá. No sabe si soñó o si la madre estuvo ahí. Hablan en la oscuridad, entre respiraciones y recuerdos que aparecen sin aviso. La noche se llena de imágenes, de fragmentos que vuelven a vivir mientras intentan entender qué vieron, qué sienten. Quizás lo que pasó sea apenas una excusa para encender algo que todavía late en el fondo del pecho.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Una hermana se despierta en mitad de la noche y despierta a la otra. Dice que vio a su mamá. No sabe si soñó o si la madre estuvo ahí. Hablan en la oscuridad, entre respiraciones y recuerdos que aparecen sin aviso. La noche se llena de imágenes, de fragmentos que vuelven a vivir mientras intentan entender qué vieron, qué sienten. Quizás lo que pasó sea apenas una excusa para encender algo que todavía late en el fondo del pecho."
+  }
+ },
+ {
+  "work_id": "w_5K3KHRZK1C9T",
+  "campo": "sinopsis.en",
+  "valor": "A sister wakes up in the middle of the night and wakes the other. She says she saw their mother. She does not know whether she dreamed it or whether their mother was there. They talk in the dark, between breaths and memories that surface without warning.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "A sister wakes up in the middle of the night and wakes the other. She says she saw their mother. She does not know whether she dreamed it or whether their mother was there. They talk in the dark, between breaths and memories that surface without warning."
+  }
+ },
+ {
+  "work_id": "w_5K3KHRZK1C9T",
+  "campo": "xref.tmdb",
+  "valor": 1817229,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1817229"
+  }
+ },
+ {
+  "work_id": "w_5K3KHRZK1C9T",
+  "campo": "xref.letterboxd",
+  "valor": "lo-que-no-se-puede-borrar",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "lo-que-no-se-puede-borrar"
+  }
+ },
+ {
+  "work_id": "w_5K3KHRZK1C9T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/lo-que-no-se-puede-borrar.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/lo-que-no-se-puede-borrar.jpg"
+  }
+ }
+]

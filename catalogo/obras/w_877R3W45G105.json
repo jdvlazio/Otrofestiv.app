@@ -3,7 +3,8 @@
  "titulo_original": "Moon, mi amigo el panda",
  "anio": 2025,
  "paises": [
-  "FR"
+  "FR",
+  "BE"
  ],
  "directores": [
   "Gilles de Maistre"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadeleyvaiff-2026/moon-mi-amigo-el-panda.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1178532,

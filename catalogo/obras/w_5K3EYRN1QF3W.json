@@ -6,7 +6,6 @@
   "MX"
  ],
  "directores": [
-  "Pierre Saint Martin Castellanos",
   "Pierre Saint-Martin"
  ],
  "aliases": [
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadeleyvaiff-2026/no-nos-moveran.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1252505,

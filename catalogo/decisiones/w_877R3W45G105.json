@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "directores",
+  "valor": [
+   "Gilles de Maistre"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Gilles de Maistre"
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "BE"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Francia, Bélgica"
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "generos",
+  "valor": [
+   "Familia"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Familia"
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "sinopsis.es",
+  "valor": "A sus doce años, Tian es enviado a vivir con su abuela en las montañas chinas por sus malas notas. Allí descubre a un panda al que llama Moon y, en secreto, entabla una amistad que desencadenará una aventura capaz de transformar su vida y la de toda su familia.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "A sus doce años, Tian es enviado a vivir con su abuela en las montañas chinas por sus malas notas. Allí descubre a un panda al que llama Moon y, en secreto, entabla una amistad que desencadenará una aventura capaz de transformar su vida y la de toda su familia."
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "sinopsis.en",
+  "valor": "Due to his poor academic performance, twelve-year-old Tian is sent to live with his grandmother in the remote mountains of Sichuan. Far from the hustle and bustle of the city, he finds himself immersed in nature and secretly befriends a panda cub he names Moon. Together, Tian and Moon embark on a journey of discovery and overcoming challenges. The boy is forced to confront his fears and, in the process, learns valuable lessons about courage, respect, and the profound bond between humankind and nature. This experience profoundly transforms Tian's life and fosters an unexpected family reconciliation.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Due to his poor academic performance, twelve-year-old Tian is sent to live with his grandmother in the remote mountains of Sichuan. Far from the hustle and bustle of the city, he finds himself immersed in nature and secretly befriends a panda cub he names Moon. Together, Tian and Moon embark on a journey of discovery and overcoming challenges. The boy is forced to confront his fears and, in the process, learns valuable lessons about courage, respect, and the profound bond between humankind and nature. This experience profoundly transforms Tian's life and fosters an unexpected family reconciliation."
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "xref.tmdb",
+  "valor": 1178532,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1178532"
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "xref.letterboxd",
+  "valor": "moon-the-panda",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "moon-the-panda"
+  }
+ },
+ {
+  "work_id": "w_877R3W45G105",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/moon-mi-amigo-el-panda.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/moon-mi-amigo-el-panda.jpg"
+  }
+ }
+]

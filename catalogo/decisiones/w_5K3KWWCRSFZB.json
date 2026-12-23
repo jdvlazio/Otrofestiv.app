@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "directores",
+  "valor": [
+   "Britney Federline"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Britney Federline"
+  }
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "sinopsis.en",
+  "valor": "\"After a period in intensive care, Britney sets out on a road trip where time becomes entangled. Along the journey, she seeks to understand her relationship with people, with affection, and with her own body.\"",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "\"After a period in intensive care, Britney sets out on a road trip where time becomes entangled. Along the journey, she seeks to understand her relationship with people, with affection, and with her own body.\""
+  }
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "xref.tmdb",
+  "valor": 1526572,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1526572"
+  }
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "xref.letterboxd",
+  "valor": "logos-2025-1",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "logos-2025-1"
+  }
+ },
+ {
+  "work_id": "w_5K3KWWCRSFZB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/logos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/logos.jpg"
+  }
  }
 ]

@@ -6,5 +6,98 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3EMEG3P1DD",
+  "campo": "directores",
+  "valor": [
+   "Ignacio Masllorens",
+   "David Lamelas"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Ignacio Masllorens, David Lamelas"
+  }
+ },
+ {
+  "work_id": "w_5K3EMEG3P1DD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3EMEG3P1DD",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_5K3EMEG3P1DD",
+  "campo": "sinopsis.en",
+  "valor": "Two female producers are commissioned to create a short documentary for an exhibition dedicated to Rubén Santantonín, an elusive figure of the Argentine avant-garde who died very young, in the late 1960s. However, the client imposes one unexpected condition: the video must be made together with David Lamelas, Santantonín’s former collaborator and today an internationally recognized figure of conceptual art. At first, the plan seems clear and limited in scope: Lamelas, accompanied by a young film crew, gathers archival materials, documents the few surviving works, and interviews curators and major artists – such as Luis Felipe Noé and Marta Minujín – who, along with Santantonín and Lamelas, peopled the legendary scene at the Instituto Torcuato Di Tella. Lamelas gradually realizes that reconstructing the story of his friend also means confronting a series of gaps and contradictions.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Two female producers are commissioned to create a short documentary for an exhibition dedicated to Rubén Santantonín, an elusive figure of the Argentine avant-garde who died very young, in the late 1960s. However, the client imposes one unexpected condition: the video must be made together with David Lamelas, Santantonín’s former collaborator and today an internationally recognized figure of conceptual art. At first, the plan seems clear and limited in scope: Lamelas, accompanied by a young film crew, gathers archival materials, documents the few surviving works, and interviews curators and major artists – such as Luis Felipe Noé and Marta Minujín – who, along with Santantonín and Lamelas, peopled the legendary scene at the Instituto Torcuato Di Tella. Lamelas gradually realizes that reconstructing the story of his friend also means confronting a series of gaps and contradictions."
+  }
+ },
+ {
+  "work_id": "w_5K3EMEG3P1DD",
+  "campo": "xref.tmdb",
+  "valor": 1735961,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1735961"
+  }
+ },
+ {
+  "work_id": "w_5K3EMEG3P1DD",
+  "campo": "xref.letterboxd",
+  "valor": "the-phantom-2026-1",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "the-phantom-2026-1"
+  }
+ },
+ {
+  "work_id": "w_5K3EMEG3P1DD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadeleyvaiff-2026/el-fantasma.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/el-fantasma.jpg"
+  }
  }
 ]

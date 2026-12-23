@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_877PMZC9V2DR",
+  "campo": "directores",
+  "valor": [
+   "Marina Kerber",
+   "Cristiane Oliveira"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Marina Kerber, Cristiane Oliveira"
+  }
+ },
+ {
+  "work_id": "w_877PMZC9V2DR",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Brasil"
+  }
+ }
+]

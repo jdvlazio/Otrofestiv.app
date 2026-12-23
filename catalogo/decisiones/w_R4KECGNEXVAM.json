@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KECGNEXVAM",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Ríos"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Juan Pablo Ríos",
+   "villadeleyvaiff-2026": "Juan Pablo Ríos"
+  }
+ },
+ {
+  "work_id": "w_R4KECGNEXVAM",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "2025",
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KECGNEXVAM",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "jardin-2026": "Colombia",
+   "villadeleyvaiff-2026": "Colombia"
+  }
+ }
+]

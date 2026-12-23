@@ -6,7 +6,7 @@
   "FR"
  ],
  "directores": [
-  "Nicolas Bianco-Levrin"
+  "Nicolas Bianco"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadeleyvaiff-2026/en-la-sombra-de-la-garza.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1681667,

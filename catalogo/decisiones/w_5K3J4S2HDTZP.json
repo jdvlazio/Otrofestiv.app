@@ -6,5 +6,81 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_5K3J4S2HDTZP",
+  "campo": "directores",
+  "valor": [
+   "Bruna Pessoa"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Bruna Pessoa"
+  }
+ },
+ {
+  "work_id": "w_5K3J4S2HDTZP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_5K3J4S2HDTZP",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_5K3J4S2HDTZP",
+  "campo": "sinopsis.en",
+  "valor": "The film uses the events of April 2024 - when a meeting between teachers and their union descended into chaos and physical violence - as a starting point to reflect on the disagreements that have led to a breakdown in the relationship between educators and the bodies that represent them.",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "The film uses the events of April 2024 - when a meeting between teachers and their union descended into chaos and physical violence - as a starting point to reflect on the disagreements that have led to a breakdown in the relationship between educators and the bodies that represent them."
+  }
+ },
+ {
+  "work_id": "w_5K3J4S2HDTZP",
+  "campo": "xref.tmdb",
+  "valor": 1811929,
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "1811929"
+  }
+ },
+ {
+  "work_id": "w_5K3J4S2HDTZP",
+  "campo": "xref.letterboxd",
+  "valor": "convocacao-geral-da-categoria",
+  "motivo": "alta desde villadeleyvaiff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadeleyvaiff-2026": "convocacao-geral-da-categoria"
+  }
  }
 ]
