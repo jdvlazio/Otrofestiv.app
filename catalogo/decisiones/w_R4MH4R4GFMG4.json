@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "directores",
+  "valor": [
+   "Christian Peyrano"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Christian Peyrano"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "MX"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Argentina, México"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "sinopsis.es",
+  "valor": "A partir de imágenes de archivo extranjeras, un poema se conforma como el oleaje de un mar para dialogar con los muertos y con los vivos. Un conjuro fílmico se desata para adentrarse en el exilio. Extranjería. Añoranza. ¿Qué significa ser nieto y abuelo? ¿Amar desde la lejanía?",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "A partir de imágenes de archivo extranjeras, un poema se conforma como el oleaje de un mar para dialogar con los muertos y con los vivos. Un conjuro fílmico se desata para adentrarse en el exilio. Extranjería. Añoranza. ¿Qué significa ser nieto y abuelo? ¿Amar desde la lejanía?"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "sinopsis.en",
+  "valor": "Using re-appropriated foreign archival footage, a poem takes shape like the waves of a sea, engaging in dialogue with the dead and the living. A cinematic spell is unleashed, delving into exile. Foreignness. Longing. What does it mean to be a grandson and a grandfather? To love from afar?",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Using re-appropriated foreign archival footage, a poem takes shape like the waves of a sea, engaging in dialogue with the dead and the living. A cinematic spell is unleashed, delving into exile. Foreignness. Longing. What does it mean to be a grandson and a grandfather? To love from afar?"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "xref.tmdb",
+  "valor": 1544625,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1544625"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "xref.letterboxd",
+  "valor": "to-all-the-shadows-of-our-tide-2025",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "to-all-the-shadows-of-our-tide-2025"
+  }
+ },
+ {
+  "work_id": "w_R4MH4R4GFMG4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/a-todas-las-sombras-de-nuestra-marea.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/a-todas-las-sombras-de-nuestra-marea.jpg"
+  }
+ }
+]

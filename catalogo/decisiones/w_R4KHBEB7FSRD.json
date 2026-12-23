@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "directores",
+  "valor": [
+   "Víctor Gaviria"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Víctor Gaviria"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "anio",
+  "valor": 1998,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "1998"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "sinopsis.es",
+  "valor": "Mónica, de 13 años, lleva una vida en la calle, ganándose la vida vendiendo rosas.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Mónica, de 13 años, lleva una vida en la calle, ganándose la vida vendiendo rosas."
+  }
+ },
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "sinopsis.en",
+  "valor": "Mónica, 13 years old, lives on the streets, earning a living selling roses.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Mónica, 13 years old, lives on the streets, earning a living selling roses."
+  }
+ },
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "xref.tmdb",
+  "valor": 97038,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "97038"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEB7FSRD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/oZgWtVMiq0IuuvmArTtLzWKIra3.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/oZgWtVMiq0IuuvmArTtLzWKIra3.jpg"
+  }
+ }
+]

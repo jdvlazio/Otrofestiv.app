@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "directores",
+  "valor": [
+   "Violeta Mora"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Violeta Mora"
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "paises",
+  "valor": [
+   "HN",
+   "PT",
+   "HU",
+   "BE"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Honduras, Portugal, Hungría, Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "sinopsis.es",
+  "valor": "La puesta de sol trae la oscuridad y transforma el campo en un terreno sombrío. La falta de luz anuncia el sonido de pasos que se sumergen en el campo, dispuestos a caminar sin pausa hacia un lugar desconocido. «Oscurana» evoca a aquellos migrantes centroamericanos que decidieron abandonar sus lugares caminando a través del paisaje a pesar del peligro.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "La puesta de sol trae la oscuridad y transforma el campo en un terreno sombrío. La falta de luz anuncia el sonido de pasos que se sumergen en el campo, dispuestos a caminar sin pausa hacia un lugar desconocido. «Oscurana» evoca a aquellos migrantes centroamericanos que decidieron abandonar sus lugares caminando a través del paisaje a pesar del peligro."
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "sinopsis.en",
+  "valor": "When darkness falls, the walking begins in this vital, visceral evocation of the experience of migrants undertaking a hazardous journey on foot across the US border.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "When darkness falls, the walking begins in this vital, visceral evocation of the experience of migrants undertaking a hazardous journey on foot across the US border."
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "xref.tmdb",
+  "valor": 1489383,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1489383"
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "xref.letterboxd",
+  "valor": "oscurana",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "oscurana"
+  }
+ },
+ {
+  "work_id": "w_R4KTG7WZM893",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/oscurana.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/oscurana.jpg"
+  }
+ }
+]

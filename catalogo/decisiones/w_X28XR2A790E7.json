@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "directores",
+  "valor": [
+   "Hannu Nieminen"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Hannu Nieminen"
+  }
+ },
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "paises",
+  "valor": [
+   "FI"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Finlandia"
+  }
+ },
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "sinopsis.es",
+  "valor": "Un estudio experimental sobre la memoria, las imágenes y el acto de filmar, y sobre cómo los recuerdos pueden transformarse, oxidarse y desintegrarse.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Un estudio experimental sobre la memoria, las imágenes y el acto de filmar, y sobre cómo los recuerdos pueden transformarse, oxidarse y desintegrarse."
+  }
+ },
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "sinopsis.en",
+  "valor": "An experimental study of memory, images and filming and how memories can transform, rust and disintegrate.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "An experimental study of memory, images and filming and how memories can transform, rust and disintegrate."
+  }
+ },
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "xref.tmdb",
+  "valor": 1829503,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1829503"
+  }
+ },
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "xref.letterboxd",
+  "valor": "fata-morgana-1",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "fata-morgana-1"
+  }
+ },
+ {
+  "work_id": "w_X28XR2A790E7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/fata-morgana.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/fata-morgana.jpg"
+  }
+ }
+]

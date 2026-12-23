@@ -24,5 +24,112 @@
   "antes": {
    "aleste-2026": "Durante una estancia en Grecia, su país natal, la realizadora se entera de que una amiga está enferma. Sus médicos y familiares se lo ocultan y ella también debe guardar el secreto. Este hecho despierta recuerdos de su infancia en un entorno médico y de cómo esta práctica afectó a personas cercanas. Decide entonces conversar con su padre, médico, e iniciar una investigación íntima para comprender las razones detrás de las mentiras médicas."
   }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "directores",
+  "valor": [
+   "Olia Verriopoulou"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Olia Verriopoulou"
+  }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "paises",
+  "valor": [
+   "GR",
+   "FR"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Grecia, Francia"
+  }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "sinopsis.en",
+  "valor": "During a stay in her native Greece, Olia hears that her friend Sofia has cancer. Her doctors and family are keeping the illness hidden from her, and Olia isn’t allowed to give anything away either. She decides to investigate the rationale behind this practice.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "During a stay in her native Greece, Olia hears that her friend Sofia has cancer. Her doctors and family are keeping the illness hidden from her, and Olia isn’t allowed to give anything away either. She decides to investigate the rationale behind this practice."
+  }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "xref.tmdb",
+  "valor": 1568190,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1568190"
+  }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "xref.letterboxd",
+  "valor": "stories-of-a-lie",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "stories-of-a-lie"
+  }
+ },
+ {
+  "work_id": "w_JET5WY578FZD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/historias-de-una-mentira.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/historias-de-una-mentira.jpg"
+  }
  }
 ]

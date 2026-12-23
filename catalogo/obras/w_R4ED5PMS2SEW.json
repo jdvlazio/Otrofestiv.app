@@ -1,7 +1,7 @@
 {
  "id": "w_R4ED5PMS2SEW",
  "titulo_original": "AGULHA",
- "anio": 2026,
+ "anio": 2025,
  "paises": [
   "BR"
  ],
@@ -13,7 +13,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/krr83Kd510VLAdLg4P0alTyIiCh.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1628135,

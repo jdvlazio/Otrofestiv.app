@@ -3,8 +3,8 @@
  "titulo_original": "L'Evangile de la Révolution",
  "anio": 2024,
  "paises": [
-  "BE",
-  "FR"
+  "FR",
+  "BE"
  ],
  "directores": [
   "François-Xavier Drouet"
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/l-evangile-de-la-revolution.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1303398,

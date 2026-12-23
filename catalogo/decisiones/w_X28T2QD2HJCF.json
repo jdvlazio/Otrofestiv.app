@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_X28T2QD2HJCF",
+  "campo": "directores",
+  "valor": [
+   "David Mathews"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "David Mathews"
+  }
+ },
+ {
+  "work_id": "w_X28T2QD2HJCF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28T2QD2HJCF",
+  "campo": "paises",
+  "valor": [
+   "AT"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Austria"
+  }
+ },
+ {
+  "work_id": "w_X28T2QD2HJCF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/teatime.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/teatime.jpg"
+  }
+ }
+]

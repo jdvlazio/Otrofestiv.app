@@ -1,0 +1,81 @@
+[
+ {
+  "work_id": "w_R4EG4M78FFJX",
+  "campo": "directores",
+  "valor": [
+   "Ryan Steel"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Ryan Steel"
+  }
+ },
+ {
+  "work_id": "w_R4EG4M78FFJX",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EG4M78FFJX",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4EG4M78FFJX",
+  "campo": "sinopsis.es",
+  "valor": "Dos mujeres se cuelan de noche en una piscina pública fantasmal: saltan la reja, nadan, ríen, esquivan al celador. Con una textura analógica brumosa, la película indaga qué nos dice la intuición sobre el cuerpo, los actos y los sentidos, y cómo la amistad se manifiesta sin palabras.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Dos mujeres se cuelan de noche en una piscina pública fantasmal: saltan la reja, nadan, ríen, esquivan al celador. Con una textura analógica brumosa, la película indaga qué nos dice la intuición sobre el cuerpo, los actos y los sentidos, y cómo la amistad se manifiesta sin palabras."
+  }
+ },
+ {
+  "work_id": "w_R4EG4M78FFJX",
+  "campo": "sinopsis.en",
+  "valor": "Two women's nocturnal sojourn to a ghostly public pool — scaling a chain link fence, swimming, laughing, dodging its custodian. A hazy experimental style explores what probing our intuition tells us about our bodies, actions and senses, and how friendship wordlessly presents itself.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Two women's nocturnal sojourn to a ghostly public pool — scaling a chain link fence, swimming, laughing, dodging its custodian. A hazy experimental style explores what probing our intuition tells us about our bodies, actions and senses, and how friendship wordlessly presents itself."
+  }
+ },
+ {
+  "work_id": "w_R4EG4M78FFJX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/fort-garry-lions-pool.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/fort-garry-lions-pool.jpg"
+  }
+ }
+]

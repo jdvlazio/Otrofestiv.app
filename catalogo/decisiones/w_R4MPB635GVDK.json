@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4MPB635GVDK",
+  "campo": "directores",
+  "valor": [
+   "Alessandro Amaducci"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Alessandro Amaducci"
+  }
+ },
+ {
+  "work_id": "w_R4MPB635GVDK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MPB635GVDK",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4MPB635GVDK",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4MPB635GVDK",
+  "campo": "sinopsis.es",
+  "valor": "La inteligencia artificial cocina una mezcla primordial de metales y movimiento, dando vida a criaturas artificiales que bailan dentro de un museo donde se exhiben estatuas de cuerpos masculinos y femeninos. Animado. Inanimado. Más allá del género, más allá de la danza. Acrobacias imposibles que desafían la ley de la gravedad. Puro dinamismo entre estatuas inmóviles y silenciosas, que se convierten en parte integral de una coreografía artificial. Metal vivo.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "La inteligencia artificial cocina una mezcla primordial de metales y movimiento, dando vida a criaturas artificiales que bailan dentro de un museo donde se exhiben estatuas de cuerpos masculinos y femeninos. Animado. Inanimado. Más allá del género, más allá de la danza. Acrobacias imposibles que desafían la ley de la gravedad. Puro dinamismo entre estatuas inmóviles y silenciosas, que se convierten en parte integral de una coreografía artificial. Metal vivo."
+  }
+ },
+ {
+  "work_id": "w_R4MPB635GVDK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/living-metals.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/living-metals.jpg"
+  }
+ }
+]

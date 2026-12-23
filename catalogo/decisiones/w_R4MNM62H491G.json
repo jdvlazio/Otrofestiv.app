@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "directores",
+  "valor": [
+   "Oliveira Júnior",
+   "Milena Rocha",
+   "Weslley Oliveira"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Oliveira Júnior, Milena Rocha, Weslley Oliveira"
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "sinopsis.es",
+  "valor": "En un pequeño pueblo a orillas del embalse de Caldeirão, un equipo de rodaje se detiene en el entretejido del tiempo. Imágenes de archivo de los años 70 y registros de 2017 a 2024. El territorio configura un cuerpo-paisaje, un archivo vivo del interior de Brasil que alberga mitos, recuerdos y anhelos.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "En un pequeño pueblo a orillas del embalse de Caldeirão, un equipo de rodaje se detiene en el entretejido del tiempo. Imágenes de archivo de los años 70 y registros de 2017 a 2024. El territorio configura un cuerpo-paisaje, un archivo vivo del interior de Brasil que alberga mitos, recuerdos y anhelos."
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "sinopsis.en",
+  "valor": "In a small village on the banks of the Caldeirão Reservoir, a film crew lingers in the tangle of time. An archive from the 1970s meets records from 2017 to 2024. The territory marks a body-landscape, a living archive of the Brazilian interior, which holds myths, memories, and longing.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "In a small village on the banks of the Caldeirão Reservoir, a film crew lingers in the tangle of time. An archive from the 1970s meets records from 2017 to 2024. The territory marks a body-landscape, a living archive of the Brazilian interior, which holds myths, memories, and longing."
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "xref.tmdb",
+  "valor": 1624198,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "1624198"
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "xref.letterboxd",
+  "valor": "caldeirao",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "caldeirao"
+  }
+ },
+ {
+  "work_id": "w_R4MNM62H491G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/caldeirao.webp",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/caldeirao.webp"
+  }
+ }
+]

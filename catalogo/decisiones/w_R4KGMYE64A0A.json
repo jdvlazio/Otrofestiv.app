@@ -23,5 +23,72 @@
   "antes": {
    "leviza-2026": "A thief breaks into a house and realizes the girl who lives there may hold a link to his past."
   }
+ },
+ {
+  "work_id": "w_R4KGMYE64A0A",
+  "campo": "directores",
+  "valor": [
+   "Valeria Rojas"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Valeria Rojas"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYE64A0A",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYE64A0A",
+  "campo": "xref.tmdb",
+  "valor": 1571836,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "1571836"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYE64A0A",
+  "campo": "xref.letterboxd",
+  "valor": "it-has-to-be-her",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "it-has-to-be-her"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYE64A0A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/tmdb-1571836.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/tmdb-1571836.jpg"
+  }
  }
 ]

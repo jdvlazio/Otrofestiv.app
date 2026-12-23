@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "directores",
+  "valor": [
+   "Theo Panagopoulos"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Theo Panagopoulos"
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "sinopsis.es",
+  "valor": "Cuando un cineasta palestino radicado en Escocia descubre un archivo cinematográfico escocés poco conocido sobre las flores silvestres de Palestina, decide reapropiarse de esas imágenes. Este delicado ensayo cinematográfico cuestiona el papel de la producción de imágenes como herramienta tanto de testimonio como de violencia cuando está vinculada a las complejas relaciones entre las personas y la tierra.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuando un cineasta palestino radicado en Escocia descubre un archivo cinematográfico escocés poco conocido sobre las flores silvestres de Palestina, decide reapropiarse de esas imágenes. Este delicado ensayo cinematográfico cuestiona el papel de la producción de imágenes como herramienta tanto de testimonio como de violencia cuando está vinculada a las complejas relaciones entre las personas y la tierra."
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "sinopsis.en",
+  "valor": "When a Palestinian filmmaker based in Scotland unearths a rarely-seen Scottish film archive of Palestinian wild flowers, he decides to reclaim the footage. This tender film essay questions the role of image-making as a tool of both testimony and violence when connected to entanglements between people and the land.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "When a Palestinian filmmaker based in Scotland unearths a rarely-seen Scottish film archive of Palestinian wild flowers, he decides to reclaim the footage. This tender film essay questions the role of image-making as a tool of both testimony and violence when connected to entanglements between people and the land."
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "xref.tmdb",
+  "valor": 1335789,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1335789"
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "xref.letterboxd",
+  "valor": "the-flowers-stand-silently-witnessing",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-flowers-stand-silently-witnessing"
+  }
+ },
+ {
+  "work_id": "w_R4M5467HA3Y3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/the-flowers-stand-silently-witnessing.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/the-flowers-stand-silently-witnessing.jpg"
+  }
+ }
+]

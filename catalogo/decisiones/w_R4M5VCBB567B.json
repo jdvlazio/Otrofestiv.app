@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "directores",
+  "valor": [
+   "Candela Sotos"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Candela Sotos"
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "sinopsis.es",
+  "valor": "La Yrupé es un nenúfar amazónico nativo de los ríos Paraná y Paraguay. De sus raíces rizomáticas crecen tallos espinosos que se abren en grandes hojas carnosas y flotantes de hasta dos metros de largo. Su hermosa flor, con más de cien pétalos, florece durante dos noches, una vez al año. La Flor de Yrupé es el título de una película perdida que Guillermo Fernández-Zúñiga —fotógrafo, cineasta científico y biólogo, nacido en 1909 en España— realizó sobre la planta, durante su exilio en Buenos Aires tras la Guerra Civil Española. Setenta años después, la búsqueda del film perdido y el proceso de cuidado de la Yrupé nos lleva a reflexionar sobre las intersecciones entre humanos y no humanos, entre colonialismo y exilio, entre historia natural e identidad nacional para contar nuevas historias y acceder a nuevas posibilidades de relación con nuestros entornos.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "La Yrupé es un nenúfar amazónico nativo de los ríos Paraná y Paraguay. De sus raíces rizomáticas crecen tallos espinosos que se abren en grandes hojas carnosas y flotantes de hasta dos metros de largo. Su hermosa flor, con más de cien pétalos, florece durante dos noches, una vez al año. La Flor de Yrupé es el título de una película perdida que Guillermo Fernández-Zúñiga —fotógrafo, cineasta científico y biólogo, nacido en 1909 en España— realizó sobre la planta, durante su exilio en Buenos Aires tras la Guerra Civil Española. Setenta años después, la búsqueda del film perdido y el proceso de cuidado de la Yrupé nos lleva a reflexionar sobre las intersecciones entre humanos y no humanos, entre colonialismo y exilio, entre historia natural e identidad nacional para contar nuevas historias y acceder a nuevas posibilidades de relación con nuestros entornos."
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "sinopsis.en",
+  "valor": "The search for La Flor de Irupé, a lost film by Guillermo Zúñiga, a Spanish pioneer of scientific filmmaking who was exiled in Argentina after the Spanish Civil War, triggers a journey into family histories and national archives.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "The search for La Flor de Irupé, a lost film by Guillermo Zúñiga, a Spanish pioneer of scientific filmmaking who was exiled in Argentina after the Spanish Civil War, triggers a journey into family histories and national archives."
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "xref.tmdb",
+  "valor": 1450275,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1450275"
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "xref.letterboxd",
+  "valor": "yrupe",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "yrupe"
+  }
+ },
+ {
+  "work_id": "w_R4M5VCBB567B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/yrupe.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/yrupe.jpg"
+  }
+ }
+]

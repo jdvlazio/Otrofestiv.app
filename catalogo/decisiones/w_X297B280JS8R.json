@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "directores",
+  "valor": [
+   "Gabriel Piñeiro"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Gabriel Piñeiro"
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "sinopsis.es",
+  "valor": "A orillas del lago del Embalse, en la provincia argentina de Córdoba, están las ruinas de tres grandes hoteles de la obra social de la Armada. Se empezaron a construir en 1940, en tierras y con fondos donados por el gobierno nacional, y en 1949 quedaron abandonados sin terminar.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "A orillas del lago del Embalse, en la provincia argentina de Córdoba, están las ruinas de tres grandes hoteles de la obra social de la Armada. Se empezaron a construir en 1940, en tierras y con fondos donados por el gobierno nacional, y en 1949 quedaron abandonados sin terminar."
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "sinopsis.en",
+  "valor": "On the shores of Embalse Lake, in the Argentine province of Córdoba, lie the ruins of three large hotels belonging to the Navy’s social welfare program. Construction began in 1940 on land and with funds donated by the national government, and was abandoned unfinished in 1949.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "On the shores of Embalse Lake, in the Argentine province of Córdoba, lie the ruins of three large hotels belonging to the Navy’s social welfare program. Construction began in 1940 on land and with funds donated by the national government, and was abandoned unfinished in 1949."
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "xref.tmdb",
+  "valor": 1584751,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1584751"
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "xref.letterboxd",
+  "valor": "those-ruins",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "those-ruins"
+  }
+ },
+ {
+  "work_id": "w_X297B280JS8R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/esas-ruinas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/esas-ruinas.jpg"
+  }
+ }
+]

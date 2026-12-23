@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "directores",
+  "valor": [
+   "Lydia Yakonowsky"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Lydia Yakonowsky"
+  }
+ },
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "sinopsis.es",
+  "valor": "La película traslada el método de los momentos, una técnica estadística, al terreno artístico. El lenguaje visual de la estadística se desvía para crear representaciones que ya no describen datos numéricos, sino los ciclos de la vida, el paso del tiempo y la resonancia de la nostalgia. A través de esas gráficas reinventadas se ilustra una experiencia humana universal.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "La película traslada el método de los momentos, una técnica estadística, al terreno artístico. El lenguaje visual de la estadística se desvía para crear representaciones que ya no describen datos numéricos, sino los ciclos de la vida, el paso del tiempo y la resonancia de la nostalgia. A través de esas gráficas reinventadas se ilustra una experiencia humana universal."
+  }
+ },
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "sinopsis.en",
+  "valor": "This film transposes the method of moments, a statistical technique, into the artistic realm. The visual language of statistics is diverted to create representations that no longer describe numerical data, but rather the cycles of life, the passage of time, and the resonance of nostalgia. Through these reinvented graphs, the artist illustrates a universal human experience.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "This film transposes the method of moments, a statistical technique, into the artistic realm. The visual language of statistics is diverted to create representations that no longer describe numerical data, but rather the cycles of life, the passage of time, and the resonance of nostalgia. Through these reinvented graphs, the artist illustrates a universal human experience."
+  }
+ },
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "xref.tmdb",
+  "valor": 1628397,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1628397"
+  }
+ },
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "xref.letterboxd",
+  "valor": "la-methode-des-moments",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "la-methode-des-moments"
+  }
+ },
+ {
+  "work_id": "w_R4EAK79G2BEK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/la-methode-des-moments.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/la-methode-des-moments.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "directores",
+  "valor": [
+   "Santiago Álvarez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Santiago Álvarez"
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "anio",
+  "valor": 1965,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1965"
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "sinopsis.es",
+  "valor": "Tal vez el documental más aclamado de Santiago Álvarez. Apenas seis minutos le bastan al artista para, tomando como fondo la canción interpretada por Lena Horne, conformar este contundente alegato a favor de los derechos civiles de los negros en los Estados Unidos. Para algunos, el antecedente de lo que hoy conocemos como «video clip».",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Tal vez el documental más aclamado de Santiago Álvarez. Apenas seis minutos le bastan al artista para, tomando como fondo la canción interpretada por Lena Horne, conformar este contundente alegato a favor de los derechos civiles de los negros en los Estados Unidos. Para algunos, el antecedente de lo que hoy conocemos como «video clip»."
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "sinopsis.en",
+  "valor": "Using morgue photos, newsreel footage, and a recording by Lena Horne, Cuban filmmaker Santiago Alvarez fired off 'Now!', one of the most powerful bursts of propaganda rendered in the 1960s.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Using morgue photos, newsreel footage, and a recording by Lena Horne, Cuban filmmaker Santiago Alvarez fired off 'Now!', one of the most powerful bursts of propaganda rendered in the 1960s."
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "xref.tmdb",
+  "valor": 145762,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "145762"
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "xref.letterboxd",
+  "valor": "now",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "now"
+  }
+ },
+ {
+  "work_id": "w_R4MDAJ3ENMGH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/now.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/now.jpg"
+  }
+ }
+]

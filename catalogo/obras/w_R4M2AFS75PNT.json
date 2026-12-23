@@ -1,7 +1,7 @@
 {
  "id": "w_R4M2AFS75PNT",
  "titulo_original": "Ciclón",
- "anio": 1964,
+ "anio": 1963,
  "paises": [
   "CU"
  ],
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/ciclon.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 299231,

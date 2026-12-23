@@ -6,5 +6,97 @@
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_X28JN2JHRDP4",
+  "campo": "directores",
+  "valor": [
+   "Guillermo Gallo"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Guillermo Gallo"
+  }
+ },
+ {
+  "work_id": "w_X28JN2JHRDP4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28JN2JHRDP4",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_X28JN2JHRDP4",
+  "campo": "sinopsis.es",
+  "valor": "Pierre va a encontrarse con Renaud para una jornada de manifestaciones en Marsella y se queda sin noticias de su amigo. Obligado a vagar solo por una ciudad paralizada por los bloqueos, poco a poco se deja arrastrar por el torbellino de los enfrentamientos.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Pierre va a encontrarse con Renaud para una jornada de manifestaciones en Marsella y se queda sin noticias de su amigo. Obligado a vagar solo por una ciudad paralizada por los bloqueos, poco a poco se deja arrastrar por el torbellino de los enfrentamientos."
+  }
+ },
+ {
+  "work_id": "w_X28JN2JHRDP4",
+  "campo": "xref.tmdb",
+  "valor": 1788221,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1788221"
+  }
+ },
+ {
+  "work_id": "w_X28JN2JHRDP4",
+  "campo": "xref.letterboxd",
+  "valor": "bisou-acab",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "bisou-acab"
+  }
+ },
+ {
+  "work_id": "w_X28JN2JHRDP4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/bisou-acab.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/bisou-acab.jpg"
+  }
  }
 ]

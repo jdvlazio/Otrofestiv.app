@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "directores",
+  "valor": [
+   "José Jiménez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "José Jiménez"
+  }
+ },
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "sinopsis.es",
+  "valor": "En 1980, Ricardo Rifo, un campesino de una zona remota del sur de Chile, fue instruido como adiestrador de perros policiales por Ingrid Olderöck, la mujer más poderosa de la policía secreta de la dictadura cívico-militar chilena (1973-1990). La exagente —quien murió en 2001 en total impunidad— es recordada por los violentos métodos de tortura sexual que llevó a cabo en centros de detención, donde utilizaba a su perro sobre los cuerpos de los presos políticos. Cuatro décadas después, el campesino, acompañado por una jauría de perros en medio de un paisaje intemporal, tan inhóspito como devastado, deambula entre la dificultad de las palabras y la imposibilidad de expresar el horror. «Lengua muerta» reflexiona sobre la matriz de la memoria en tiempos de sospecha, amenaza y muerte, frente a las secuelas del régimen en un país cuyo lenguaje ha sido mutilado.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "En 1980, Ricardo Rifo, un campesino de una zona remota del sur de Chile, fue instruido como adiestrador de perros policiales por Ingrid Olderöck, la mujer más poderosa de la policía secreta de la dictadura cívico-militar chilena (1973-1990). La exagente —quien murió en 2001 en total impunidad— es recordada por los violentos métodos de tortura sexual que llevó a cabo en centros de detención, donde utilizaba a su perro sobre los cuerpos de los presos políticos. Cuatro décadas después, el campesino, acompañado por una jauría de perros en medio de un paisaje intemporal, tan inhóspito como devastado, deambula entre la dificultad de las palabras y la imposibilidad de expresar el horror. «Lengua muerta» reflexiona sobre la matriz de la memoria en tiempos de sospecha, amenaza y muerte, frente a las secuelas del régimen en un país cuyo lenguaje ha sido mutilado."
+  }
+ },
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "sinopsis.en",
+  "valor": "On a beach in southern Chile, a man lives in isolation, surrounded by a pack of dogs as his only companions. Half-heartedly, he tries to formulate an unspeakable secret.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "On a beach in southern Chile, a man lives in isolation, surrounded by a pack of dogs as his only companions. Half-heartedly, he tries to formulate an unspeakable secret."
+  }
+ },
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "xref.tmdb",
+  "valor": 1493312,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1493312"
+  }
+ },
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "xref.letterboxd",
+  "valor": "dead-tongue",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "dead-tongue"
+  }
+ },
+ {
+  "work_id": "w_R4MBX32Z0JS6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/lengua-muerta.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/lengua-muerta.jpg"
+  }
+ }
+]

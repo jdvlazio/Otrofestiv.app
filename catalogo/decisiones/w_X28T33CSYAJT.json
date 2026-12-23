@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_X28T33CSYAJT",
+  "campo": "directores",
+  "valor": [
+   "Nguyen Thao Nguyen"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Nguyen Thao Nguyen"
+  }
+ },
+ {
+  "work_id": "w_X28T33CSYAJT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28T33CSYAJT",
+  "campo": "paises",
+  "valor": [
+   "VN"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Vietnam"
+  }
+ },
+ {
+  "work_id": "w_X28T33CSYAJT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/rattling.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/rattling.jpg"
+  }
+ }
+]

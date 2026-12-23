@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "directores",
+  "valor": [
+   "Caroline Guimbal"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Caroline Guimbal"
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "paises",
+  "valor": [
+   "BE"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "sinopsis.es",
+  "valor": "Mi madre, Nathalie, morirá dentro de dos años. Mi hijo nacerá en nueve meses. Del pasado queda una espiral de violencia y precariedad que aún debemos descifrar. Pero también la fortaleza de mi madre y la poesía de su manera de estar en el mundo. Al filmarla, aprendo a ver a través de sus ojos. A medida que se acerca la muerte, ella sana su vida.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Mi madre, Nathalie, morirá dentro de dos años. Mi hijo nacerá en nueve meses. Del pasado queda una espiral de violencia y precariedad que aún debemos descifrar. Pero también la fortaleza de mi madre y la poesía de su manera de estar en el mundo. Al filmarla, aprendo a ver a través de sus ojos. A medida que se acerca la muerte, ella sana su vida."
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "sinopsis.en",
+  "valor": "Caroline's mother has cancer, she herself has just become pregnant. In the short time that remains she tries to understand the past in tender images.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Caroline's mother has cancer, she herself has just become pregnant. In the short time that remains she tries to understand the past in tender images."
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "xref.tmdb",
+  "valor": 1559700,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1559700"
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "xref.letterboxd",
+  "valor": "leclipse-de-la-lune-rouge",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "leclipse-de-la-lune-rouge"
+  }
+ },
+ {
+  "work_id": "w_R4M04RRGAFHD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/the-red-moon-eclipse.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/the-red-moon-eclipse.jpg"
+  }
+ }
+]

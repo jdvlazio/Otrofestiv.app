@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4EAK66YQK5H",
+  "campo": "directores",
+  "valor": [
+   "Lala Severi"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Lala Severi"
+  }
+ },
+ {
+  "work_id": "w_R4EAK66YQK5H",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EAK66YQK5H",
+  "campo": "paises",
+  "valor": [
+   "UY"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Uruguay"
+  }
+ },
+ {
+  "work_id": "w_R4EAK66YQK5H",
+  "campo": "sinopsis.es",
+  "valor": "Una obra inmersiva sobre el drama de la hiperconexión digital y el aislamiento físico: el encierro, las barreras, la violencia y la soledad, a partir de piezas digitales creadas a diario.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Una obra inmersiva sobre el drama de la hiperconexión digital y el aislamiento físico: el encierro, las barreras, la violencia y la soledad, a partir de piezas digitales creadas a diario."
+  }
+ },
+ {
+  "work_id": "w_R4EAK66YQK5H",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/perdidos-en-la-nube.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/perdidos-en-la-nube.jpg"
+  }
+ }
+]

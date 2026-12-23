@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4KJ60BP46E6",
+  "campo": "directores",
+  "valor": [
+   "Raúl Gutiérrez"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Raúl Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4KJ60BP46E6",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4KJ60BP46E6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KJ60BP46E6",
+  "campo": "sinopsis.es",
+  "valor": "Tres historias entrelazadas a través de décadas de historia colombiana: un militar desaparecido en la Guerra de Corea, un sacerdote que busca a un colega desaparecido por paramilitares, y una periodista en busca de la familia de un hombre enterrado como N.N.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Tres historias entrelazadas a través de décadas de historia colombiana: un militar desaparecido en la Guerra de Corea, un sacerdote que busca a un colega desaparecido por paramilitares, y una periodista en busca de la familia de un hombre enterrado como N.N."
+  }
+ },
+ {
+  "work_id": "w_R4KJ60BP46E6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/SinLaLuz.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/SinLaLuz.jpg"
+  }
+ }
+]

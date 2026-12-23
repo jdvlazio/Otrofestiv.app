@@ -1,12 +1,12 @@
 {
  "id": "w_X297B280JS8R",
  "titulo_original": "Esas ruinas",
- "anio": 2025,
+ "anio": 2023,
  "paises": [
   "AR"
  ],
  "directores": [
-  "Gabriel Alberto Piñeiro"
+  "Gabriel Piñeiro"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/under-2026/esas-ruinas.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1584751,

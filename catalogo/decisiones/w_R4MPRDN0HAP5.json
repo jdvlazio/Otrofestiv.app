@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4MPRDN0HAP5",
+  "campo": "directores",
+  "valor": [
+   "María Isabel Cevallos"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "María Isabel Cevallos"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDN0HAP5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDN0HAP5",
+  "campo": "paises",
+  "valor": [
+   "EC"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Ecuador"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDN0HAP5",
+  "campo": "sinopsis.es",
+  "valor": "En Guatemala hay unas mujeres queridas y admiradas por sus vecinos hasta el punto de considerarlas miembros de sus familias. De hecho, los niños las llaman abuelas y en la calle salen a su paso para abrazarlas. Se trata de las comadronas tradicionales. El agradecimiento que reciben no es para menos, ya que miles de bebés han venido al mundo gracias a su saber hacer y dedicación en cuerpo y alma con recursos limitados, pero con excelsos conocimientos.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "En Guatemala hay unas mujeres queridas y admiradas por sus vecinos hasta el punto de considerarlas miembros de sus familias. De hecho, los niños las llaman abuelas y en la calle salen a su paso para abrazarlas. Se trata de las comadronas tradicionales. El agradecimiento que reciben no es para menos, ya que miles de bebés han venido al mundo gracias a su saber hacer y dedicación en cuerpo y alma con recursos limitados, pero con excelsos conocimientos."
+  }
+ },
+ {
+  "work_id": "w_R4MPRDN0HAP5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/manos-que-reciben-vida.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/manos-que-reciben-vida.jpg"
+  }
+ }
+]

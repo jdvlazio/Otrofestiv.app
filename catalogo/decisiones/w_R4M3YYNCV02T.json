@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "directores",
+  "valor": [
+   "Sara Gómez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Sara Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "anio",
+  "valor": 1968,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1968"
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "sinopsis.es",
+  "valor": "Segunda de la trilogía, este cortometraje documental retrata a Miguel, uno de los tantos niños cubanos que fueron a parar en la Isla de los Pinos luego de la Revolución. Los debates y anécdotas de los maestros, las pilatunas de los niños rebeldes y el contexto sociocultural de Miguel, nos muestran de cerca este proyecto «utópico y reeducativo» que bajo las banderas de la disciplina y la productividad buscaba enderezar la vida de estos pequeños y educar al nuevo hombre cubano.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Segunda de la trilogía, este cortometraje documental retrata a Miguel, uno de los tantos niños cubanos que fueron a parar en la Isla de los Pinos luego de la Revolución. Los debates y anécdotas de los maestros, las pilatunas de los niños rebeldes y el contexto sociocultural de Miguel, nos muestran de cerca este proyecto «utópico y reeducativo» que bajo las banderas de la disciplina y la productividad buscaba enderezar la vida de estos pequeños y educar al nuevo hombre cubano."
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "sinopsis.en",
+  "valor": "In this film, Sara Gómez documents the everyday life of the Isla de Pinos, the discussions about the problems of construction, the school and the leisure activities of the youth in 1968 and contextualizes these images with Frantz Fanon's thoughts about the construction of a nation through decolonization.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "In this film, Sara Gómez documents the everyday life of the Isla de Pinos, the discussions about the problems of construction, the school and the leisure activities of the youth in 1968 and contextualizes these images with Frantz Fanon's thoughts about the construction of a nation through decolonization."
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "xref.tmdb",
+  "valor": 264637,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "264637"
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "xref.letterboxd",
+  "valor": "an-island-for-miguel",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "an-island-for-miguel"
+  }
+ },
+ {
+  "work_id": "w_R4M3YYNCV02T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/una-isla-para-miguel.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/una-isla-para-miguel.jpg"
+  }
+ }
+]

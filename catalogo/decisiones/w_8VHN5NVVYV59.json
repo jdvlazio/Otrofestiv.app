@@ -33,5 +33,99 @@
     "quien": "Juan (hoja del paso 6)"
    }
   ]
+ },
+ {
+  "work_id": "w_8VHN5NVVYV59",
+  "campo": "directores",
+  "valor": [
+   "Andrzej Wajda"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Andrzej Wajda"
+  }
+ },
+ {
+  "work_id": "w_8VHN5NVVYV59",
+  "campo": "anio",
+  "valor": 1958,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1958"
+  }
+ },
+ {
+  "work_id": "w_8VHN5NVVYV59",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_8VHN5NVVYV59",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_8VHN5NVVYV59",
+  "campo": "xref.tmdb",
+  "valor": 5055,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "5055"
+  }
+ },
+ {
+  "work_id": "w_8VHN5NVVYV59",
+  "campo": "xref.letterboxd",
+  "valor": "ashes-and-diamonds",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "ashes-and-diamonds"
+  }
+ },
+ {
+  "work_id": "w_8VHN5NVVYV59",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/cenizas-y-diamantes.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/cenizas-y-diamantes.jpg"
+  }
  }
 ]

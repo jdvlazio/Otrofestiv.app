@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KHBEGW6124",
+  "campo": "directores",
+  "valor": [
+   "Doney Cardona"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Doney Cardona"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEGW6124",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KHBEGW6124",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/TengaleFE.png",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/TengaleFE.png"
+  }
+ }
+]

@@ -112,5 +112,19 @@
    "aleste-2026": "the-delinquents-1960",
    "cinemancia-2026": "the-delinquents-1960"
   }
+ },
+ {
+  "work_id": "w_R4FBYJM4E9CV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
  }
 ]

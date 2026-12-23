@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "/assets/cineautopsia/the-everlasting-pea.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1266364,

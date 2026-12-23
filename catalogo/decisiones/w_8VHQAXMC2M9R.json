@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "directores",
+  "valor": [
+   "Margherita Spampinato"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Margherita Spampinato"
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "sinopsis.es",
+  "valor": "Un verano que empieza a regañadientes se vuelve una aventura encantada cuando un niño descubre que la misteriosa casa siciliana de su tía guarda secretos y, quizá, espíritus antiguos escondidos entre sus muros.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Un verano que empieza a regañadientes se vuelve una aventura encantada cuando un niño descubre que la misteriosa casa siciliana de su tía guarda secretos y, quizá, espíritus antiguos escondidos entre sus muros."
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "sinopsis.en",
+  "valor": "A reluctant summer together transforms into an enchanting adventure when a young boy discovers his aunt's mysterious Sicilian house holds secrets and, perhaps, ancient spirits lurking within its walls.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "A reluctant summer together transforms into an enchanting adventure when a young boy discovers his aunt's mysterious Sicilian house holds secrets and, perhaps, ancient spirits lurking within its walls."
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "xref.tmdb",
+  "valor": 1510325,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1510325"
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "xref.letterboxd",
+  "valor": "sweetheart-2025-3",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "sweetheart-2025-3"
+  }
+ },
+ {
+  "work_id": "w_8VHQAXMC2M9R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/gioia-mia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/gioia-mia.jpg"
+  }
+ }
+]

@@ -3,6 +3,7 @@
  "titulo_original": "Fordlândia Panacea",
  "anio": 2025,
  "paises": [
+  "PT",
   "BR"
  ],
  "directores": [
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/fordlandia-panacea.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1559606,

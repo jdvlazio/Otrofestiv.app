@@ -123,5 +123,20 @@
    "ficci-65": "tigers-can-be-seen-in-the-rain",
    "midbo-2026": "tigers-can-be-seen-in-the-rain"
   }
+ },
+ {
+  "work_id": "w_R4FT5JJDASKV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "midbo-2026": "Documental"
+  }
  }
 ]

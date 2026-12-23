@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "directores",
+  "valor": [
+   "Carlos Matsuo"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Carlos Matsuo"
+  }
+ },
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "MX"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia, México"
+  }
+ },
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "sinopsis.es",
+  "valor": "Una aproximación analítica al trabajo del artista Rosemberg Sandoval, cuya producción abarca desde 1980 hasta la actualidad y se caracteriza por el uso del cuerpo propio y ajeno, especialmente de habitantes de calle, como material artístico.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Una aproximación analítica al trabajo del artista Rosemberg Sandoval, cuya producción abarca desde 1980 hasta la actualidad y se caracteriza por el uso del cuerpo propio y ajeno, especialmente de habitantes de calle, como material artístico."
+  }
+ },
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "sinopsis.en",
+  "valor": "In the early 1990s, Colombian artist Rosemberg Sandoval created a mural that, like many of his other works, was transgressive, and ultimately destroyed. Today, the only evidence of its existence lies in the photographic record made by an anonymous person from Tijuana who was traveling through Colombia at the time. The documentary traces these images through the photographer's footsteps, in a journey across time of one of Latin America's most incisive artists.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "In the early 1990s, Colombian artist Rosemberg Sandoval created a mural that, like many of his other works, was transgressive, and ultimately destroyed. Today, the only evidence of its existence lies in the photographic record made by an anonymous person from Tijuana who was traveling through Colombia at the time. The documentary traces these images through the photographer's footsteps, in a journey across time of one of Latin America's most incisive artists."
+  }
+ },
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "xref.tmdb",
+  "valor": 1828585,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1828585"
+  }
+ },
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "xref.letterboxd",
+  "valor": "labriego",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "labriego"
+  }
+ },
+ {
+  "work_id": "w_JET7R8SZN1D0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/labriego.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/labriego.jpg"
+  }
+ }
+]

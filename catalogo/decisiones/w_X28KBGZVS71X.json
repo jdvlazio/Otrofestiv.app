@@ -24,5 +24,97 @@
   "antes": {
    "under-2026": "En una casa del barrio Observatorio, en Córdoba, detrás de la fachada de una herrería y de la vida cotidiana de una familia, se escondía un secreto: a ocho metros bajo tierra funcionaba una imprenta clandestina del PRT-ERP (Ejército Revolucionario del Pueblo). Allí se imprimían El Combatiente y Estrella Roja, publicaciones que circulaban por una red organizada para burlar la persecución de la dictadura."
   }
+ },
+ {
+  "work_id": "w_X28KBGZVS71X",
+  "campo": "directores",
+  "valor": [
+   "Pablo Fernández Alberti"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Pablo Fernández Alberti"
+  }
+ },
+ {
+  "work_id": "w_X28KBGZVS71X",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28KBGZVS71X",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X28KBGZVS71X",
+  "campo": "sinopsis.en",
+  "valor": "In a house in the Observatorio neighborhood of Córdoba, beneath the facade of a blacksmith shop and the everyday life of a family, a secret was hidden: eight meters underground, a clandestine printing press operated for the PRT-ERP (People's Revolutionary Army). There, they produced El Combatiente and Estrella Roja, publications distributed through an organized network to evade the dictatorship's persecution.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "In a house in the Observatorio neighborhood of Córdoba, beneath the facade of a blacksmith shop and the everyday life of a family, a secret was hidden: eight meters underground, a clandestine printing press operated for the PRT-ERP (People's Revolutionary Army). There, they produced El Combatiente and Estrella Roja, publications distributed through an organized network to evade the dictatorship's persecution."
+  }
+ },
+ {
+  "work_id": "w_X28KBGZVS71X",
+  "campo": "xref.tmdb",
+  "valor": 1688830,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1688830"
+  }
+ },
+ {
+  "work_id": "w_X28KBGZVS71X",
+  "campo": "xref.letterboxd",
+  "valor": "8-metros",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "8-metros"
+  }
+ },
+ {
+  "work_id": "w_X28KBGZVS71X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/8-metros-la-palabra-subterranea.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/8-metros-la-palabra-subterranea.jpg"
+  }
  }
 ]

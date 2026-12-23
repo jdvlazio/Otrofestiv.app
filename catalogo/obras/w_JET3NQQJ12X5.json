@@ -3,10 +3,11 @@
  "titulo_original": "Ino Moxo: El sueño del brujo",
  "anio": 2024,
  "paises": [
-  "PE"
+  "PE",
+  "CO"
  ],
  "directores": [
-  "Rodolfo Abdias Arrascue"
+  "Rodolfo Arrascue"
  ],
  "sinopsis": {
   "es": "Un viaje inmersivo y de misterios a las profundidades del bosque Amazónico en busca del gran brujo Ino Moxo (Pantera Negra), retratando los saberes y conocimientos de los más grandes y últimos curanderos del bosque Amazónico. Javier va en busca de su destino mientras una pantera negra lo guía y acecha.",
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/aleste-2026/ino-moxo-el-sueno-del-brujo.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1374972,

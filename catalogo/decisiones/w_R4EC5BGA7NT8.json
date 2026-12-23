@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "directores",
+  "valor": [
+   "Malen Otaño"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Malen Otaño"
+  }
+ },
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "sinopsis.es",
+  "valor": "Miren Felder muere en la cima de una montaña nevada tras un accidente aéreo en 1977. La directora descubre mensajes secretos de su abuela en fotografías tomadas por su abuelo militar y se ofrece como médium en un ritual para comunicarse con ella.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Miren Felder muere en la cima de una montaña nevada tras un accidente aéreo en 1977. La directora descubre mensajes secretos de su abuela en fotografías tomadas por su abuelo militar y se ofrece como médium en un ritual para comunicarse con ella."
+  }
+ },
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "sinopsis.en",
+  "valor": "Miren Felder died on top of a snowy mountain after a plane crash in 1977. The director discovers secret messages from her grandmother in photographs taken by her military grandfather and offers herself as a medium in a ritual to communicate with her.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Miren Felder died on top of a snowy mountain after a plane crash in 1977. The director discovers secret messages from her grandmother in photographs taken by her military grandfather and offers herself as a medium in a ritual to communicate with her."
+  }
+ },
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "xref.tmdb",
+  "valor": 1380245,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1380245"
+  }
+ },
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "xref.letterboxd",
+  "valor": "miren-felder",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "miren-felder"
+  }
+ },
+ {
+  "work_id": "w_R4EC5BGA7NT8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/miren-felder.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/miren-felder.jpg"
+  }
+ }
+]

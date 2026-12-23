@@ -1,7 +1,7 @@
 {
  "id": "w_R4M2PRK59SMA",
  "titulo_original": "Nacer de nuevo",
- "anio": 1987,
+ "anio": 1986,
  "paises": [
   "CO"
  ],
@@ -16,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/nacer-de-nuevo.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1476255,

@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4MQS4X3G1HR",
+  "campo": "directores",
+  "valor": [
+   "Diego Martins"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Diego Martins"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4X3G1HR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4X3G1HR",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4X3G1HR",
+  "campo": "sinopsis.es",
+  "valor": "Surgida de la pregunta sobre qué existe tras la muerte y del impacto del diagnóstico de cáncer de pulmón de mi padre, SOPRO imagina un territorio de ultratumba: un espacio sensorial y no lineal donde corales y raíces dan forma a lo invisible. En este limbo entre la presencia y la ausencia, el aliento y la memoria se convierten en una mitología del tránsito. El aire deja de ser mera sustancia: se transforma en pulmón, en travesía, en presencia.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Surgida de la pregunta sobre qué existe tras la muerte y del impacto del diagnóstico de cáncer de pulmón de mi padre, SOPRO imagina un territorio de ultratumba: un espacio sensorial y no lineal donde corales y raíces dan forma a lo invisible. En este limbo entre la presencia y la ausencia, el aliento y la memoria se convierten en una mitología del tránsito. El aire deja de ser mera sustancia: se transforma en pulmón, en travesía, en presencia."
+  }
+ },
+ {
+  "work_id": "w_R4MQS4X3G1HR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/sopro.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/sopro.jpg"
+  }
+ }
+]

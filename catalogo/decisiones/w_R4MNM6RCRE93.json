@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4MNM6RCRE93",
+  "campo": "directores",
+  "valor": [
+   "Camila Lozano Delgado"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Camila Lozano Delgado"
+  }
+ },
+ {
+  "work_id": "w_R4MNM6RCRE93",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4MNM6RCRE93",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MNM6RCRE93",
+  "campo": "sinopsis.es",
+  "valor": "¿Qué queda para los colombianos del enorme negocio que genera la explotación y exportación de esmeraldas? Migajas. Es lo que se queda para los pequeños comerciantes locales y los ciudadanos del mayor productor mundial de estas piedras preciosas. En realidad, las grandes compañías son las que se lucran con estas gemas, mientras el ciudadano común lucha por llegar a fin de mes y los habitantes de las zonas mineras vuelcan sus esperanzas rebuscando entre los desechos de las empresas.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "¿Qué queda para los colombianos del enorme negocio que genera la explotación y exportación de esmeraldas? Migajas. Es lo que se queda para los pequeños comerciantes locales y los ciudadanos del mayor productor mundial de estas piedras preciosas. En realidad, las grandes compañías son las que se lucran con estas gemas, mientras el ciudadano común lucha por llegar a fin de mes y los habitantes de las zonas mineras vuelcan sus esperanzas rebuscando entre los desechos de las empresas."
+  }
+ },
+ {
+  "work_id": "w_R4MNM6RCRE93",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/colombia-embrujo-verde-esmeralda.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/colombia-embrujo-verde-esmeralda.jpg"
+  }
+ }
+]

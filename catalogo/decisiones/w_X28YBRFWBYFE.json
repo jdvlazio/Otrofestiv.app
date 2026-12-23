@@ -24,5 +24,97 @@
   "antes": {
    "under-2026": "¡Del espíritu de la pesadez! Volverse fantasma al mediodía y abrir una deriva espectral sin término —fuga, deserción, exilio, nomadismo—: desde ese punto ya nadie puede quedar fijado en una identidad exacta e inmóvil, ni en el tiempo ni en unas coordenadas. Bajo la sombra de la máquina del Estado en funcionamiento perpetuo, la hauntología surge como método de supervivencia frente a una decadencia espiritual que todo lo invade, aunque al final todo esté destinado a fracasar."
   }
+ },
+ {
+  "work_id": "w_X28YBRFWBYFE",
+  "campo": "directores",
+  "valor": [
+   "Ting-Kin Chan"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Ting-Kin Chan"
+  }
+ },
+ {
+  "work_id": "w_X28YBRFWBYFE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28YBRFWBYFE",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_X28YBRFWBYFE",
+  "campo": "sinopsis.en",
+  "valor": "Vom Geist der Schwere! Become a ghost at noon, open a spectral drift with no terminus—escape, defection, exile, nomadism—from this point on one cannot be pinned down by any exact and unshifting identification in time or in coordinates. Under the shadow of the state machine’s perpetual operation, hauntology emerges as a methodology of survival against a pervasive spiritual decline—even as it all is ultimately destined to fail.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Vom Geist der Schwere! Become a ghost at noon, open a spectral drift with no terminus—escape, defection, exile, nomadism—from this point on one cannot be pinned down by any exact and unshifting identification in time or in coordinates. Under the shadow of the state machine’s perpetual operation, hauntology emerges as a methodology of survival against a pervasive spiritual decline—even as it all is ultimately destined to fail."
+  }
+ },
+ {
+  "work_id": "w_X28YBRFWBYFE",
+  "campo": "xref.tmdb",
+  "valor": 1781720,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1781720"
+  }
+ },
+ {
+  "work_id": "w_X28YBRFWBYFE",
+  "campo": "xref.letterboxd",
+  "valor": "ghost-noon",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "ghost-noon"
+  }
+ },
+ {
+  "work_id": "w_X28YBRFWBYFE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/ghost-noon.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/ghost-noon.jpg"
+  }
  }
 ]

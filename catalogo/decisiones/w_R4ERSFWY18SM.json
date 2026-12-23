@@ -1,0 +1,29 @@
+[
+ {
+  "work_id": "w_R4ERSFWY18SM",
+  "campo": "sinopsis.es",
+  "valor": "Ceremonia oficial de premiación técnica y artística de las diferentes categorías competitivas, acompañada por una sesión de preguntas y respuestas (Q&A) con el comité curatorial tras la proyección de la obra cortometraje destacada colombiana que resulte ganadora.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Ceremonia oficial de premiación técnica y artística de las diferentes categorías competitivas, acompañada por una sesión de preguntas y respuestas (Q&A) con el comité curatorial tras la proyección de la obra cortometraje destacada colombiana que resulte ganadora."
+  }
+ },
+ {
+  "work_id": "w_R4ERSFWY18SM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/programa-premiacion-clausura.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/programa-premiacion-clausura.jpg"
+  }
+ }
+]

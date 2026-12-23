@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "directores",
+  "valor": [
+   "Kiyoshi Kurosawa"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Kiyoshi Kurosawa"
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "anio",
+  "valor": 1998,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1998"
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "sinopsis.es",
+  "valor": "Tras diez años en coma, un joven despierta y debe enfrentarse a una vida que continuó sin él. Mientras intenta reconstruir sus vínculos familiares y encontrar su lugar en un mundo que ha cambiado, emprende un difícil proceso de adaptación.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Tras diez años en coma, un joven despierta y debe enfrentarse a una vida que continuó sin él. Mientras intenta reconstruir sus vínculos familiares y encontrar su lugar en un mundo que ha cambiado, emprende un difícil proceso de adaptación."
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "sinopsis.en",
+  "valor": "Having fallen into a coma following a car accident at 14, Yutaka wakes ten years later and realizes that his family is no longer intact: father, mother and sister live at different places, so he decides to reopen the farm that his family once ran.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Having fallen into a coma following a car accident at 14, Yutaka wakes ten years later and realizes that his family is no longer intact: father, mother and sister live at different places, so he decides to reopen the farm that his family once ran."
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "xref.tmdb",
+  "valor": 48341,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "48341"
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "xref.letterboxd",
+  "valor": "license-to-live",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "license-to-live"
+  }
+ },
+ {
+  "work_id": "w_JETH4AN7CW78",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/license-to-live.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/license-to-live.jpg"
+  }
+ }
+]

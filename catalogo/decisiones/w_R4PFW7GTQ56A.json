@@ -46,5 +46,89 @@
    "aleste-2026": "Bobby drives back and forth between Vienna and Salzburg, giving lifts to strangers on the way, sharing conversations that drift from the mundane to the deeply personal. In this tender portrait of today’s Europe, anonymity and warmth still go hand in hand.",
    "tiff-2026": "An experimental yet tender road movie about an enigmatic man’s shared commutes across Austria’s scenic West Autobahn — shot in-studio with vintage rear-projection techniques — Sebastian Brameshuber’s award-winning London is a rare work of technical prowess that never belies its emotional core."
   }
+ },
+ {
+  "work_id": "w_R4PFW7GTQ56A",
+  "campo": "directores",
+  "valor": [
+   "Sebastian Brameshuber"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Sebastian Brameshuber",
+   "tiff-2026": "Sebastian Brameshuber"
+  }
+ },
+ {
+  "work_id": "w_R4PFW7GTQ56A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4PFW7GTQ56A",
+  "campo": "paises",
+  "valor": [
+   "AT"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Austria",
+   "tiff-2026": "Austria"
+  }
+ },
+ {
+  "work_id": "w_R4PFW7GTQ56A",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4PFW7GTQ56A",
+  "campo": "xref.tmdb",
+  "valor": 1599764,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1599764",
+   "tiff-2026": "1599764"
+  }
+ },
+ {
+  "work_id": "w_R4PFW7GTQ56A",
+  "campo": "xref.letterboxd",
+  "valor": "london-2026",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "london-2026",
+   "tiff-2026": "london-2026"
+  }
  }
 ]

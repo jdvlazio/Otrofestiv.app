@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4EBD49CZZMB",
+  "campo": "directores",
+  "valor": [
+   "Zhipeng Wang"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Zhipeng Wang"
+  }
+ },
+ {
+  "work_id": "w_R4EBD49CZZMB",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4EBD49CZZMB",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_R4EBD49CZZMB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/event-horizon.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/event-horizon.jpg"
+  }
+ }
+]

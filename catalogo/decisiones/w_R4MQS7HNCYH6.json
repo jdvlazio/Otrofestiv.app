@@ -46,5 +46,88 @@
    "aleste-2026": "At the turn of the century, Lodz, Poland, was a quick-paced manufacturing center for textiles, replete with cutthroat industrialists and unsafe working conditions. Three young friends, a Pole, a Jew, and a German, pool their money together to build a factory.",
    "olhar-2026": "Three friends hope to build a factory, but their plans are quickly jeopardized by local politics and by the dangerous love affair of one of the partners."
   }
+ },
+ {
+  "work_id": "w_R4MQS7HNCYH6",
+  "campo": "directores",
+  "valor": [
+   "Andrzej Wajda"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Andrzej Wajda",
+   "olhar-2026": "Andrzej Wajda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7HNCYH6",
+  "campo": "anio",
+  "valor": 1974,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1974",
+   "olhar-2026": "1974"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7HNCYH6",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Polonia",
+   "olhar-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7HNCYH6",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama",
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7HNCYH6",
+  "campo": "xref.tmdb",
+  "valor": 511,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "511"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7HNCYH6",
+  "campo": "xref.letterboxd",
+  "valor": "the-promised-land-1975",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "the-promised-land-1975",
+   "olhar-2026": "the-promised-land-1975"
+  }
  }
 ]

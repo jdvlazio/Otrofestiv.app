@@ -82,5 +82,74 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4KXEGMRDQD9",
+  "campo": "directores",
+  "valor": [
+   "Khoroldorj Choijoovanchig"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Khoroldorj Choijoovanchig",
+   "tribeca-2026": "Khoroldorj Choijoovanchig"
+  }
+ },
+ {
+  "work_id": "w_R4KXEGMRDQD9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026",
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KXEGMRDQD9",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental",
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KXEGMRDQD9",
+  "campo": "xref.tmdb",
+  "valor": 874510,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "874510",
+   "tribeca-2026": "874510"
+  }
+ },
+ {
+  "work_id": "w_R4KXEGMRDQD9",
+  "campo": "xref.letterboxd",
+  "valor": "colors-of-white-rock",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "colors-of-white-rock",
+   "tribeca-2026": "colors-of-white-rock"
+  }
  }
 ]

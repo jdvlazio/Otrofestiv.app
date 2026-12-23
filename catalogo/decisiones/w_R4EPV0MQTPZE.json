@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4EPV0MQTPZE",
+  "campo": "directores",
+  "valor": [
+   "Vanessa Stefani Morales"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Vanessa Stefani Morales"
+  }
+ },
+ {
+  "work_id": "w_R4EPV0MQTPZE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EPV0MQTPZE",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4EPV0MQTPZE",
+  "campo": "sinopsis.es",
+  "valor": "En medio del flujo anónimo de un aeropuerto, Gabi descubre una mancha en su zapato blanco. Ese pequeño accidente, casi invisible para cualquier otra persona, comienza a agitar algo en su interior: una inquietud que nubla el día y abre ventanas a recuerdos que creía dormidos desde hace tiempo. Desbordes es un viaje sensorial a través de las grietas de la memoria y los fragmentos que nos mantienen unidos. Un tránsito entre luces frías, silencios y símbolos que insisten en reaparecer. Lo que le ocurre a Gabi no se puede explicar del todo: se siente, se intuye, se respira. La verdadera transformación comienza cuando la mancha deja de ser solo una mancha.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "En medio del flujo anónimo de un aeropuerto, Gabi descubre una mancha en su zapato blanco. Ese pequeño accidente, casi invisible para cualquier otra persona, comienza a agitar algo en su interior: una inquietud que nubla el día y abre ventanas a recuerdos que creía dormidos desde hace tiempo. Desbordes es un viaje sensorial a través de las grietas de la memoria y los fragmentos que nos mantienen unidos. Un tránsito entre luces frías, silencios y símbolos que insisten en reaparecer. Lo que le ocurre a Gabi no se puede explicar del todo: se siente, se intuye, se respira. La verdadera transformación comienza cuando la mancha deja de ser solo una mancha."
+  }
+ },
+ {
+  "work_id": "w_R4EPV0MQTPZE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/desbordes.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/desbordes.jpg"
+  }
+ }
+]

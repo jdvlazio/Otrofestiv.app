@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "directores",
+  "valor": [
+   "Jacob Swafford"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Jacob Swafford"
+  }
+ },
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "sinopsis.es",
+  "valor": "Hecha enteramente de fotografías fijas, una película sobre el aislamiento y el deterioro mental de una persona.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Hecha enteramente de fotografías fijas, una película sobre el aislamiento y el deterioro mental de una persona."
+  }
+ },
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "sinopsis.en",
+  "valor": "Comprised of all still photographs, a film exploring a persons isolation and mental deterioration.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Comprised of all still photographs, a film exploring a persons isolation and mental deterioration."
+  }
+ },
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "xref.tmdb",
+  "valor": 1377607,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1377607"
+  }
+ },
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "xref.letterboxd",
+  "valor": "squander",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "squander"
+  }
+ },
+ {
+  "work_id": "w_R4EHTCS0XKV9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/squander.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/squander.jpg"
+  }
+ }
+]

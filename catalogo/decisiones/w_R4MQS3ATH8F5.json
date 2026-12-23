@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4MQS3ATH8F5",
+  "campo": "directores",
+  "valor": [
+   "Gabriel Manso"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Gabriel Manso"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3ATH8F5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3ATH8F5",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3ATH8F5",
+  "campo": "sinopsis.es",
+  "valor": "El cielo es a la vez testigo y abismo para una máquina forjada bajo la promesa de paz mientras asciende en vuelo solitario. Desde las alturas, contempla el mundo que juró proteger, pero al acercarse a tierra, se rompe la frontera entre metáfora y materia. En un poema visual sobre la paradoja de la civilización moderna, la película convierte la mirada del arma en un espejo de la humanidad: revela el instante en que el progreso se vuelve indistinguible de la ruina, y el cielo devuelve a la tierra la pregunta que nadie quiere escuchar: ¿cuántas veces debemos morir para aprender, por fin, a vivir?",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "El cielo es a la vez testigo y abismo para una máquina forjada bajo la promesa de paz mientras asciende en vuelo solitario. Desde las alturas, contempla el mundo que juró proteger, pero al acercarse a tierra, se rompe la frontera entre metáfora y materia. En un poema visual sobre la paradoja de la civilización moderna, la película convierte la mirada del arma en un espejo de la humanidad: revela el instante en que el progreso se vuelve indistinguible de la ruina, y el cielo devuelve a la tierra la pregunta que nadie quiere escuchar: ¿cuántas veces debemos morir para aprender, por fin, a vivir?"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3ATH8F5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/outline-against-the-sun.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/outline-against-the-sun.jpg"
+  }
+ }
+]

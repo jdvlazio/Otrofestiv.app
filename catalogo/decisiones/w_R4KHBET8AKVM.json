@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KHBET8AKVM",
+  "campo": "directores",
+  "valor": [
+   "Luigui Acuña"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Luigui Acuña"
+  }
+ },
+ {
+  "work_id": "w_R4KHBET8AKVM",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KHBET8AKVM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/Luz-Blanca.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/Luz-Blanca.jpg"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "directores",
+  "valor": [
+   "Juan Camilo Moreno"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Juan Camilo Moreno"
+  }
+ },
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "sinopsis.es",
+  "valor": "En diciembre de 1986, el cineasta y poeta ruso Andréi Tarkovski muere a los 54 años a causa de un cáncer, luego de haberse exiliado de la URSS. Una tarde de verano del siglo 21, acompañado de una cámara súper8mm, viajo a visitar su tumba. Esta película es la bitácora de este viaje.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "En diciembre de 1986, el cineasta y poeta ruso Andréi Tarkovski muere a los 54 años a causa de un cáncer, luego de haberse exiliado de la URSS. Una tarde de verano del siglo 21, acompañado de una cámara súper8mm, viajo a visitar su tumba. Esta película es la bitácora de este viaje."
+  }
+ },
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "sinopsis.en",
+  "valor": "Log of a trip to the cemetery where the grave of the Russian filmmaker and poet Andrei Tarkovsky lies.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Log of a trip to the cemetery where the grave of the Russian filmmaker and poet Andrei Tarkovsky lies."
+  }
+ },
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "xref.tmdb",
+  "valor": 1193850,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1193850"
+  }
+ },
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "xref.letterboxd",
+  "valor": "junio-25-andrei-tarkovski-visita-a-su-tumba",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "junio-25-andrei-tarkovski-visita-a-su-tumba"
+  }
+ },
+ {
+  "work_id": "w_JET7S5Q0VAEA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/junio-25-andrei-tarkovski-visita-a-su-tumba.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/junio-25-andrei-tarkovski-visita-a-su-tumba.jpg"
+  }
+ }
+]

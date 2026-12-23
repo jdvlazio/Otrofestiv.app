@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_X297XW12KWK5",
+  "campo": "directores",
+  "valor": [
+   "Elena Bursztein"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Elena Bursztein"
+  }
+ },
+ {
+  "work_id": "w_X297XW12KWK5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X297XW12KWK5",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X297XW12KWK5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/lo-que-aun-queda-de-mi.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/lo-que-aun-queda-de-mi.jpg"
+  }
+ }
+]

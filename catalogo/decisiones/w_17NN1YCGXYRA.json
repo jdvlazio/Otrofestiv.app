@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "directores",
+  "valor": [
+   "Susana de Sousa Dias"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Susana de Sousa Dias"
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "paises",
+  "valor": [
+   "PT",
+   "BR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Portugal, Brasil"
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "sinopsis.es",
+  "valor": "Fordlândia suele presentarse en internet como un «pueblo fantasma» y como un proyecto utópico de Henry Ford. Sin embargo, la ciudad empresarial amazónica, fundada en 1928, nunca fue una utopía. Tampoco es un pueblo fantasma; por el contrario, está llena de vida. Aquí, los fantasmas son fuerzas históricas activas: Ford, capitalismo, extractivismo. «Fordlândia Panacea» aborda los puntos ciegos de esta historia y revela el entrelazamiento entre pasado y presente, así como la tensión entre lo espectral y la vida.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Fordlândia suele presentarse en internet como un «pueblo fantasma» y como un proyecto utópico de Henry Ford. Sin embargo, la ciudad empresarial amazónica, fundada en 1928, nunca fue una utopía. Tampoco es un pueblo fantasma; por el contrario, está llena de vida. Aquí, los fantasmas son fuerzas históricas activas: Ford, capitalismo, extractivismo. «Fordlândia Panacea» aborda los puntos ciegos de esta historia y revela el entrelazamiento entre pasado y presente, así como la tensión entre lo espectral y la vida."
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "sinopsis.en",
+  "valor": "In 1928, industrialist Henry Ford built a company town in the Brazilian jungle and established a rubber plantation. Within a few years his industrial utopia collapsed, coming to an end in 1945. Fordlândia was largely abandoned and became known as a ghost town.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "In 1928, industrialist Henry Ford built a company town in the Brazilian jungle and established a rubber plantation. Within a few years his industrial utopia collapsed, coming to an end in 1945. Fordlândia was largely abandoned and became known as a ghost town."
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "xref.tmdb",
+  "valor": 1559606,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1559606"
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "xref.letterboxd",
+  "valor": "fordlandia-panacea",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "fordlandia-panacea"
+  }
+ },
+ {
+  "work_id": "w_17NN1YCGXYRA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/fordlandia-panacea.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/fordlandia-panacea.jpg"
+  }
+ }
+]

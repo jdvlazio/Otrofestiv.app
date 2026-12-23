@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KGMYDBTTAC",
+  "campo": "directores",
+  "valor": [
+   "Edison González"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Edison González"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYDBTTAC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYDBTTAC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/Tandem.webp",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/Tandem.webp"
+  }
+ }
+]

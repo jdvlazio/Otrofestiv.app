@@ -3,9 +3,9 @@
  "titulo_original": "Hair, Paper, Water…",
  "anio": 2025,
  "paises": [
-  "VN",
   "BE",
-  "FR"
+  "FR",
+  "VN"
  ],
  "directores": [
   "Nicolas Graux",
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/hair-paper-water.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1510333,

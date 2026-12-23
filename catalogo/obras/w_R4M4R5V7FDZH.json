@@ -3,7 +3,8 @@
  "titulo_original": "Hombres perdidos",
  "anio": 2026,
  "paises": [
-  "CR"
+  "CR",
+  "GT"
  ],
  "directores": [
   "Andrés Madrigal Alvarado"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/hombres-perdidos.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1405578,

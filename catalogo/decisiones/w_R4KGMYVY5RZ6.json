@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KGMYVY5RZ6",
+  "campo": "directores",
+  "valor": [
+   "Lisett Contreras"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Lisett Contreras"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYVY5RZ6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYVY5RZ6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/Saltus.jpeg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/Saltus.jpeg"
+  }
+ }
+]

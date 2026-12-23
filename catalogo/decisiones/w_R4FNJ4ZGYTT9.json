@@ -111,5 +111,19 @@
    "aleste-2026": "the-souffleur",
    "cinemancia-2026": "the-souffleur"
   }
+ },
+ {
+  "work_id": "w_R4FNJ4ZGYTT9",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
  }
 ]

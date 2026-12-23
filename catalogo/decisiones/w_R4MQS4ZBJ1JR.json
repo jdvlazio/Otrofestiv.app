@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4MQS4ZBJ1JR",
+  "campo": "directores",
+  "valor": [
+   "María Isabel Cevallos"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "María Isabel Cevallos"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4ZBJ1JR",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4ZBJ1JR",
+  "campo": "paises",
+  "valor": [
+   "EC"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Ecuador"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4ZBJ1JR",
+  "campo": "sinopsis.es",
+  "valor": "Los bombardeos indiscriminados de Ucrania contra Donbass en los últimos diez años han causado lesiones espeluznantes a cientos de niños, que se han convertido en ejemplo de superación. Estos \"pequeños grandes valientes\" afrontan su dura rehabilitación con tal ánimo y tenacidad que sorprenden tanto al personal que los atiende en hospitales de Moscú como a sus familiares, a quienes inspiran día a día con sus contagiosas sonrisas.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Los bombardeos indiscriminados de Ucrania contra Donbass en los últimos diez años han causado lesiones espeluznantes a cientos de niños, que se han convertido en ejemplo de superación. Estos \"pequeños grandes valientes\" afrontan su dura rehabilitación con tal ánimo y tenacidad que sorprenden tanto al personal que los atiende en hospitales de Moscú como a sus familiares, a quienes inspiran día a día con sus contagiosas sonrisas."
+  }
+ },
+ {
+  "work_id": "w_R4MQS4ZBJ1JR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/ninos-de-donbass-historias-de-superacion.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/ninos-de-donbass-historias-de-superacion.jpg"
+  }
+ }
+]

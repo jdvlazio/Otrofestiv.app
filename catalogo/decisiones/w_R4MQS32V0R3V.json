@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4MQS32V0R3V",
+  "campo": "directores",
+  "valor": [
+   "Juan Murillo"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Juan Murillo"
+  }
+ },
+ {
+  "work_id": "w_R4MQS32V0R3V",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS32V0R3V",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4MQS32V0R3V",
+  "campo": "sinopsis.es",
+  "valor": "Él siempre vuelve a Buenos Aires. Ella también.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Él siempre vuelve a Buenos Aires. Ella también."
+  }
+ },
+ {
+  "work_id": "w_R4MQS32V0R3V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/marta-trend.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/marta-trend.jpg"
+  }
+ }
+]

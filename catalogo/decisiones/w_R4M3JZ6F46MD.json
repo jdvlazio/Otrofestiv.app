@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "directores",
+  "valor": [
+   "Sara Gómez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Sara Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "anio",
+  "valor": 1968,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1968"
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "sinopsis.es",
+  "valor": "Generando un espacio de confianza, dialéctica y complicidad con sus personajes y los espectadores, Sara Gómez hace un retrato coral de la juventud cubana marginalizada y con «problemas de conducta» que llegó a la granja de La Isla de los Pinos (hoy, Isla de la Juventud) a participar de un proyecto de reeducación recién inaugurado por la naciente Revolución. Por medio de conversaciones íntimas y divertidas performances, la directora logra poner en cámara las tensiones y las problemáticas de estos chicos y chicas en un documental que abre horizontes y deja hablar a los silencios.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Generando un espacio de confianza, dialéctica y complicidad con sus personajes y los espectadores, Sara Gómez hace un retrato coral de la juventud cubana marginalizada y con «problemas de conducta» que llegó a la granja de La Isla de los Pinos (hoy, Isla de la Juventud) a participar de un proyecto de reeducación recién inaugurado por la naciente Revolución. Por medio de conversaciones íntimas y divertidas performances, la directora logra poner en cámara las tensiones y las problemáticas de estos chicos y chicas en un documental que abre horizontes y deja hablar a los silencios."
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "sinopsis.en",
+  "valor": "Loose collection of individual portraits of the inhabitants of the Isle of Pinos (now Isla de la Juventud), who tell their stories, share ideas and discuss topics such as racism and crime.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Loose collection of individual portraits of the inhabitants of the Isle of Pinos (now Isla de la Juventud), who tell their stories, share ideas and discuss topics such as racism and crime."
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "xref.tmdb",
+  "valor": 422031,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "422031"
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "xref.letterboxd",
+  "valor": "on-the-other-island",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "on-the-other-island"
+  }
+ },
+ {
+  "work_id": "w_R4M3JZ6F46MD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/en-la-otra-isla.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/en-la-otra-isla.jpg"
+  }
+ }
+]

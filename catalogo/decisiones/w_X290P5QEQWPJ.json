@@ -32,5 +32,85 @@
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_X290P5QEQWPJ",
+  "campo": "directores",
+  "valor": [
+   "Silbando Bembas"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Silbando Bembas"
+  }
+ },
+ {
+  "work_id": "w_X290P5QEQWPJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_X290P5QEQWPJ",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X290P5QEQWPJ",
+  "campo": "xref.tmdb",
+  "valor": 1700468,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1700468"
+  }
+ },
+ {
+  "work_id": "w_X290P5QEQWPJ",
+  "campo": "xref.letterboxd",
+  "valor": "jubiladxs-le-ensenan",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "jubiladxs-le-ensenan"
+  }
+ },
+ {
+  "work_id": "w_X290P5QEQWPJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/jubiladxs-le-ensenan.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/jubiladxs-le-ensenan.jpg"
+  }
  }
 ]

@@ -12,5 +12,46 @@
   "vistas": [
    "b904b1f2a7e9"
   ]
+ },
+ {
+  "work_id": "w_6TB4Q5KE33Y5",
+  "campo": "directores",
+  "valor": [
+   "Roy Kimhi"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Roy Kimhi"
+  }
+ },
+ {
+  "work_id": "w_6TB4Q5KE33Y5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6TB4Q5KE33Y5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/echoes-of-the-jordan.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/echoes-of-the-jordan.jpg"
+  }
  }
 ]

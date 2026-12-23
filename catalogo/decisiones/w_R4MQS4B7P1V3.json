@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4MQS4B7P1V3",
+  "campo": "directores",
+  "valor": [
+   "Abdillah Yoga Miftakhurrizqi"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Abdillah Yoga Miftakhurrizqi"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4B7P1V3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4B7P1V3",
+  "campo": "paises",
+  "valor": [
+   "ID"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Indonesia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4B7P1V3",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4B7P1V3",
+  "campo": "sinopsis.es",
+  "valor": "Cinco amigos de la infancia deciden reunirse tras años de distanciamiento para desenterrar una cápsula del tiempo que habían enterrado juntos. Al abrirla, el reencuentro se convierte en un viaje emocional que desentierra viejas memorias, confronta la distancia que el tiempo ha dejado entre ellos y explora los lazos profundos que moldearon sus vidas.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Cinco amigos de la infancia deciden reunirse tras años de distanciamiento para desenterrar una cápsula del tiempo que habían enterrado juntos. Al abrirla, el reencuentro se convierte en un viaje emocional que desentierra viejas memorias, confronta la distancia que el tiempo ha dejado entre ellos y explora los lazos profundos que moldearon sus vidas."
+  }
+ },
+ {
+  "work_id": "w_R4MQS4B7P1V3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/time-capsule.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/time-capsule.jpg"
+  }
+ }
+]

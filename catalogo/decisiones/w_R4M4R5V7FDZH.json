@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "directores",
+  "valor": [
+   "Andrés Madrigal Alvarado"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Andrés Madrigal Alvarado"
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "paises",
+  "valor": [
+   "CR",
+   "GT"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Costa Rica, Guatemala"
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "sinopsis.es",
+  "valor": "Mi abuelo, Neftalí Madrigal Cartín, casado durante 57 años en Costa Rica, murió en un incendio en 2019. Mi papá me reveló que, al igual que yo, mi abuelo era gay. Tras esta revelación, juntos revisitamos la vida de mi abuelo mientras buscamos darle un último acto de liberación, descubriéndonos a nosotros mismos en el proceso.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Mi abuelo, Neftalí Madrigal Cartín, casado durante 57 años en Costa Rica, murió en un incendio en 2019. Mi papá me reveló que, al igual que yo, mi abuelo era gay. Tras esta revelación, juntos revisitamos la vida de mi abuelo mientras buscamos darle un último acto de liberación, descubriéndonos a nosotros mismos en el proceso."
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "sinopsis.en",
+  "valor": "My grandfather, married for 57 years in Costa Rica, died in a fire in 2019. My father revealed to me that, like myself, my grandfather was gay. After this revelation, together we revisit my grandfather's life, seeking to give him one last act of liberation while discovering ourselves in the process.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "My grandfather, married for 57 years in Costa Rica, died in a fire in 2019. My father revealed to me that, like myself, my grandfather was gay. After this revelation, together we revisit my grandfather's life, seeking to give him one last act of liberation while discovering ourselves in the process."
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "xref.tmdb",
+  "valor": 1405578,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1405578"
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "xref.letterboxd",
+  "valor": "lost-men",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "lost-men"
+  }
+ },
+ {
+  "work_id": "w_R4M4R5V7FDZH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/hombres-perdidos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/hombres-perdidos.jpg"
+  }
+ }
+]

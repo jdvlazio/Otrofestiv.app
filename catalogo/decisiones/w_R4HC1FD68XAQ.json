@@ -84,5 +84,46 @@
    "475431507870"
   ],
   "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=49"
+ },
+ {
+  "work_id": "w_R4HC1FD68XAQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HC1FD68XAQ",
+  "campo": "xref.tmdb",
+  "valor": 1660700,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1660700",
+   "midbo-2026": "1660700"
+  }
+ },
+ {
+  "work_id": "w_R4HC1FD68XAQ",
+  "campo": "xref.letterboxd",
+  "valor": "la-forma-y-la-raiz",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "la-forma-y-la-raiz",
+   "midbo-2026": "la-forma-y-la-raiz"
+  }
  }
 ]

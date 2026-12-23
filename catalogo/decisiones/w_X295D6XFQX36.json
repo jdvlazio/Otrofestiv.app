@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_X295D6XFQX36",
+  "campo": "directores",
+  "valor": [
+   "Frida Balca"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Frida Balca"
+  }
+ },
+ {
+  "work_id": "w_X295D6XFQX36",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X295D6XFQX36",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_X295D6XFQX36",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/mall.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/mall.jpg"
+  }
+ }
+]

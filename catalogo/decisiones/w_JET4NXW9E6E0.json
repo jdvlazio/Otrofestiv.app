@@ -23,5 +23,99 @@
   "antes": {
    "aleste-2026": "A bitter sweet comedy that follows a highly appointed Chancellor who set to step down from his position after years of service to his country. With just two last days left to enjoy his palatial villa before he is finally evicted, his situation gradually goes from bad to worse."
   }
+ },
+ {
+  "work_id": "w_JET4NXW9E6E0",
+  "campo": "directores",
+  "valor": [
+   "Václav Havel"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Václav Havel"
+  }
+ },
+ {
+  "work_id": "w_JET4NXW9E6E0",
+  "campo": "anio",
+  "valor": 2011,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2011"
+  }
+ },
+ {
+  "work_id": "w_JET4NXW9E6E0",
+  "campo": "paises",
+  "valor": [
+   "CZ"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "República Checa"
+  }
+ },
+ {
+  "work_id": "w_JET4NXW9E6E0",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_JET4NXW9E6E0",
+  "campo": "xref.tmdb",
+  "valor": 76598,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "76598"
+  }
+ },
+ {
+  "work_id": "w_JET4NXW9E6E0",
+  "campo": "xref.letterboxd",
+  "valor": "leaving-2011",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "leaving-2011"
+  }
+ },
+ {
+  "work_id": "w_JET4NXW9E6E0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/la-retirada.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/la-retirada.jpg"
+  }
  }
 ]

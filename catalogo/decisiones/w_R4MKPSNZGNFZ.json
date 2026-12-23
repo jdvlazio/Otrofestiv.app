@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "directores",
+  "valor": [
+   "Randa Maroufi"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Randa Maroufi"
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "MA",
+   "IT",
+   "QA"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Francia, Marruecos, Italia, Catar"
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "sinopsis.es",
+  "valor": "Jerada es una ciudad minera de Marruecos donde la extracción de carbón, aunque fue oficialmente suspendida en 2001, continúa de manera informal hasta el día de hoy. «L’Mina» recrea el trabajo actual en las minas informales mediante una escenografía creada en colaboración con los habitantes de la ciudad, quienes interpretan sus propios papeles.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Jerada es una ciudad minera de Marruecos donde la extracción de carbón, aunque fue oficialmente suspendida en 2001, continúa de manera informal hasta el día de hoy. «L’Mina» recrea el trabajo actual en las minas informales mediante una escenografía creada en colaboración con los habitantes de la ciudad, quienes interpretan sus propios papeles."
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "sinopsis.en",
+  "valor": "Jerada is a mining town in Morocco, where coal extraction - officially halted in 2001 - has continued informally to this day. L’mina reconstructs current activity in the pits through a set designed in collaboration with the local residents, who perform their own roles on screen.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Jerada is a mining town in Morocco, where coal extraction - officially halted in 2001 - has continued informally to this day. L’mina reconstructs current activity in the pits through a set designed in collaboration with the local residents, who perform their own roles on screen."
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "xref.tmdb",
+  "valor": 1470482,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1470482"
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "xref.letterboxd",
+  "valor": "the-mine-2025",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-mine-2025"
+  }
+ },
+ {
+  "work_id": "w_R4MKPSNZGNFZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/l-mina.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/l-mina.jpg"
+  }
+ }
+]

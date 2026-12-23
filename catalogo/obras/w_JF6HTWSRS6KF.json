@@ -3,11 +3,11 @@
  "titulo_original": "Shame and Money",
  "anio": 2026,
  "paises": [
-  "XK",
   "DE",
+  "XK",
   "SI",
-  "MK",
   "AL",
+  "MK",
   "BE"
  ],
  "directores": [
@@ -22,7 +22,8 @@
  ],
  "afiche": {
   "archivo": "/assets/aleste-2026/shame-and-money.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1553591,
