@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4NEB2FC0XB5",
+  "campo": "directores",
+  "valor": [
+   "William Ospina Ramírez"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "William Ospina Ramírez"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2FC0XB5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2FC0XB5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2FC0XB5",
+  "campo": "sinopsis.es",
+  "valor": "Reúne las historias de mujeres de diferentes regiones del país y muestra cómo la innovación y la tecnología pueden contribuir a reducir la carga de cuidado y trabajo doméstico no remunerado que enfrentan especialmente las mujeres campesinas.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Reúne las historias de mujeres de diferentes regiones del país y muestra cómo la innovación y la tecnología pueden contribuir a reducir la carga de cuidado y trabajo doméstico no remunerado que enfrentan especialmente las mujeres campesinas."
+  }
+ }
+]

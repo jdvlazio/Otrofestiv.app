@@ -16,5 +16,85 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)",
   "fuente": "https://www.themoviedb.org/movie/1746336"
+ },
+ {
+  "work_id": "w_R4NEB1BDR2GM",
+  "campo": "directores",
+  "valor": [
+   "Ramón Contreras"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Ramón Contreras"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1BDR2GM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1BDR2GM",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1BDR2GM",
+  "campo": "sinopsis.en",
+  "valor": "Deisy is a teenager who believes she has found in Felipe—a truck driver older than she is—a chance to run away from home. But her decision will have consequences that will shape her forever.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Deisy is a teenager who believes she has found in Felipe—a truck driver older than she is—a chance to run away from home. But her decision will have consequences that will shape her forever."
+  }
+ },
+ {
+  "work_id": "w_R4NEB1BDR2GM",
+  "campo": "xref.letterboxd",
+  "valor": "la-calle-del-amor",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "la-calle-del-amor"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1BDR2GM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/6sjnMZAvX6ZvV80OKDeqJjWUEDS.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/6sjnMZAvX6ZvV80OKDeqJjWUEDS.jpg"
+  }
  }
 ]

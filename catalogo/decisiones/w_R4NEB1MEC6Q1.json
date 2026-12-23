@@ -1,0 +1,72 @@
+[
+ {
+  "work_id": "w_R4NEB1MEC6Q1",
+  "campo": "directores",
+  "valor": [
+   "Nelsy Niño R.",
+   "Juan Esteban Quintero"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Nelsy Niño R., Juan Esteban Quintero"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1MEC6Q1",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1MEC6Q1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1MEC6Q1",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1MEC6Q1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/mingoya-tierra-de-ornitologos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/mingoya-tierra-de-ornitologos.jpg"
+  }
+ }
+]

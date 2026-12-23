@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4NEB2F8G3XM",
+  "campo": "directores",
+  "valor": [
+   "James Camargo de Alba"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "James Camargo de Alba"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2F8G3XM",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2F8G3XM",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2F8G3XM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/villa-feliz.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/villa-feliz.jpg"
+  }
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4NEB1HC38V8",
+  "campo": "directores",
+  "valor": [
+   "Julio Luzardo"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Julio Luzardo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1HC38V8",
+  "campo": "anio",
+  "valor": 1963,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "1963"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1HC38V8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1HC38V8",
+  "campo": "xref.letterboxd",
+  "valor": "tres-cuentos-colombianos",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "tres-cuentos-colombianos"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1HC38V8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/lsEKD5rs8jDKhaytcFUTGkPurae.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/lsEKD5rs8jDKhaytcFUTGkPurae.jpg"
+  }
+ }
+]
