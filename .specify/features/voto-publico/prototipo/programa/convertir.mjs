@@ -1,0 +1,57 @@
+// Del archivo del festival, el mismo que lee la app, a obras y funciones para votar. Lo que no se puede votar queda en «avisos».
+import crypto from 'node:crypto';
+import { avisoDe, caraDe, explodeScreenings, fotoDe, minutos, reloj } from './reglas.mjs';
+
+const SITIO = 'https://otrofestiv.app', JUNTAS_MAX = 150;
+const corto = (t, letra) => `${letra}_${crypto.createHash('sha256').update(t).digest('hex').slice(0, 12)}`;
+const sirve = x => typeof x === 'string' && /^\w{1,30}$/.test(x), limpio = x => String(x ?? '').replaceAll('\0', '').trim();
+
+// La dirección completa del afiche. Los de TMDB se piden al tamaño que hace falta; uno pegado en el archivo se acepta si es una foto y es liviano.
+export function afiche(p, ancho = 342) {
+  p = limpio(p); if (/^data:image\/(jpeg|png|webp);base64,[\w+/=]+$/.test(p)) return p.length < 60e3 ? p : null;
+  if (p.startsWith('/assets/')) return new URL(p, SITIO).href;
+  if (/^\/[\w-]+\.(jpg|png|webp)$/i.test(p)) return `https://image.tmdb.org/t/p/w${ancho}${p}`;
+  try {
+    const u = new URL(p); if (u.protocol === 'http:') u.protocol = 'https:';
+    return u.protocol !== 'https:' || u.href.length > 600 ? null : u.href.replace(/^(https:\/\/image\.tmdb\.org\/t\/p\/)w\d+\//, `$1w${ancho}/`);
+  } catch { return null; }
+}
+
+const pieza = x => { const src = afiche(x.poster, 185); return { t: limpio(x.title).slice(0, 80), ...(src && !src.startsWith('data:') && { src }), ...(fotoDe(x) && { foto: true }) }; };
+
+// Una obra es la misma en todas sus funciones. Un programa de cortos se vota entero, como una sola obra.
+const idDe = (f, titulo) => sirve(f.work_id) ? f.work_id : f.work_id ? corto(String(f.work_id), 'w') : corto(titulo.toLowerCase(), 'p');
+function obraDe(f, id, titulo, partes, datos) {
+  const de = [...new Set(partes.map(x => limpio(x.director)))], cara = caraDe(f, datos) ?? (partes.length === 1 && partes[0].poster ? { src: partes[0].poster, foto: fotoDe(partes[0]) } : null);
+  const direccion = limpio(f.director) || (de.length === 1 && de[0]) || (partes.length > 1 ? `${partes.length} obras` : '');
+  return { id, titulo, direccion: direccion.slice(0, 200), seccion: limpio(f.section).slice(0, 100) || null, afiche: afiche(cara?.src), foto: !!cara?.foto,
+    piezas: !cara && partes.length > 1 ? partes.slice(0, 16).map(pieza) : null };
+}
+
+// Dos obras en la misma sala y a la misma hora: si van juntas, una entrada vale para las dos, y cada una se vota cuando termina.
+function unirDobles(funciones, obras, declaradas, avisos) {
+  for (const l of Map.groupBy(funciones, f => `${f.inicio}|${f.sala}`).values()) if (l.length > 1) {
+    const total = l.reduce((n, f) => n + f.duracion, 0), juntas = declaradas || (total <= JUNTAS_MAX && new Set(l.map(f => obras.get(f.obra).seccion)).size === 1);
+    if (!juntas || new Set(l.map(f => f.obra)).size !== l.length) { avisos.push(`misma sala y hora: ${l.map(f => f.titulo).join(' y ')}`); continue; }
+    let va = 0; for (const f of l) { va += f.duracion; f.duracion = Math.min(va, 1440); if (f !== l[0]) f.con = l[0].id; }
+  }
+}
+
+// dias: corre todas las fechas. Con eso un festival que ya pasó sirve de ensayo.
+export function convertir(datos, { id, nombre, dias = 0 }) {
+  if (datos.timezoneOffset !== '-05:00') return { error: 'zona horaria' };
+  const avisos = [], obras = new Map(), funciones = [], fechaDe = d => datos.festivalDates?.[d] ?? (/^\d{4}-\d\d-\d\d$/.test(d) ? d : null);
+  for (const f of explodeScreenings(Array.isArray(datos.films) ? datos.films.filter(Boolean) : [])) {
+    const titulo = limpio(f.title).slice(0, 200), avisar = que => avisos.push(`${que}: ${titulo}`); if (!titulo || f.type === 'event' || f.info) continue; // charlas y talleres no se votan
+    const a = avisoDe(f, datos); if (a?.type === 'cancelled') continue;
+    const c = a?.type === 'rescheduled' ? a : {}, hora = reloj(c.newTime || f.time), sede = c.newVenue || f.venue, fecha = fechaDe(c.newDay || f.day);
+    if (f.unscheduled || f.online || !hora || !sede || !fecha) { avisar('sin hora, fecha o sala'); continue; }
+    const t = new Date(`${fecha}T${hora}:00-05:00`); t.setUTCDate(t.getUTCDate() + dias); if (isNaN(t)) { avisar('fecha'); continue; }
+    const partes = Array.isArray(f.film_list) ? f.film_list.filter(x => limpio(x?.title)) : [], obra = idDe(f, titulo);
+    if (!obras.has(obra)) obras.set(obra, obraDe(f, obra, titulo, partes, datos));
+    let duracion = minutos(f.duration) || partes.reduce((n, x) => n + minutos(x.duration), 0); if (!duracion || duracion > 1440) { avisar('sin duración, se tomó 90 min'); duracion = 90; }
+    funciones.push({ id: sirve(f.id) ? f.id : corto(`${titulo}|${fecha}|${hora}|${sede}`, 'f'), obra, sala: [sede, limpio(f.sala)].filter(Boolean).join(' ‒ ').slice(0, 100), inicio: t.toISOString(), duracion, titulo });
+  }
+  unirDobles(funciones, obras, datos.sharedSlotIsOneScreening === true, avisos);
+  return { festival: { id, nombre, obras: [...obras.values()], funciones: funciones.map(({ titulo, ...f }) => f) }, avisos };
+}

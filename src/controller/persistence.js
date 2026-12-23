@@ -17,6 +17,7 @@ import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
 import { blockDuration, delayMinOf } from '../domain/film.js';
+import { equipoAlEntrar, olvidarEquipo } from './equipo.js';
 import { programarAvisoRecap } from './aviso-recap.js';
 import { posterModel, faltaBoleta, claveBoleta } from '../view/helpers.js';
 
@@ -383,6 +384,7 @@ const _esDemo=email=>String(email||'').trim().toLowerCase()===DEMO_REVIEW_EMAIL;
 
 async function _sbSignIn(email){
   if(!_sb) return {error:'no client'};
+  storage.olvidarCierreEquipo(); // quiere entrar: un cierre que quedó a medias ya no corre
   if(_esDemo(email)) return {error:null}; // no se manda ningún email: el código es fijo
   const{error}=await _sb.auth.signInWithOtp({
     email,
@@ -391,9 +393,12 @@ async function _sbSignIn(email){
   return{error};
 }
 
-async function _sbSignOut(){
+export async function _sbSignOut(){
   if(!_sb) return;
-  await _sb.auth.signOut();
+  olvidarEquipo();
+  const r=await _sb.auth.signOut();
+  // Sin red la sesión sigue guardada: la marca queda y se cierra al volver a abrir.
+  if(!r?.error) storage.olvidarCierreEquipo();
   _sbUser=null;
   _sbUpdateUI();
 }
@@ -472,6 +477,7 @@ export async function submitOTP(){
       document.getElementById('auth-sheet-step1').style.display='block';
       document.getElementById('auth-sheet-step2').style.display='none';
       document.getElementById('auth-otp-inp').value='';
+      equipoAlEntrar();
     }
   }catch(e){
     msg.textContent=t('toast_algo_mal');
@@ -503,6 +509,7 @@ export async function deleteAccount(){
   try{
     const{error}=await _sb.rpc('delete_user');
     if(error) throw error;
+    olvidarEquipo(true);
     await _sbSignOut();
     closeAuthSheet();
     showToast(t('toast_cuenta_eliminada'),'info');

@@ -1,0 +1,19 @@
+{
+  "name": "voto-publico-prototipo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "iniciar": "VOTO_PRUEBA=1 node servidor.mjs",
+    "probar": "node pruebas/todo.mjs",
+    "probar:internet": "node pruebas/todo.mjs --internet"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "embedded-postgres": "17.12.0-beta.19",
+    "postgres": "4.3.0"
+  }
+}

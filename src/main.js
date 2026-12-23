@@ -146,6 +146,7 @@ import {
 import {
   _sbInit,
 } from './controller/auth.js';
+import { abrirModo, initEquipo } from './controller/equipo.js';
 
 // ── Step 7e: controller/share.js ────────────────────────────────────────────
 import {
@@ -328,6 +329,7 @@ const ACTION_REGISTRY = {
   submitOTP:        ()    => submitOTP(),
   deleteAccount:    ()    => deleteAccount(),
   signOutAndClose:  ()    => signOutAndClose(),
+  abrirModo:        (el)  => abrirModo(el.dataset.rol, el.dataset.fest),
   abrirRecapAnual:  ()    => _abrirRecapAnual(),
 
   // ── G: Composite helpers (Patrones A-J multi-statement) (11) ──
@@ -1526,6 +1528,7 @@ document.addEventListener('click', function(e){
 // y escribe _sb/_sbUser como globales bridgeados (bare assignment en módulo strict).
 // El defineProperty(globalThis,'_sb') del bridge debe existir antes, o el assignment
 // lanza ReferenceError (silenciado por el try/catch interno) y _sb queda null.
+initEquipo();
 _sbInit();
 // F1.0 Apple Watch: listener del handoff de identidad (no-op fuera de la app iOS
 // con el plugin WatchBridge). Después de _sbInit — usa _sb/_sbUser bridgeados.

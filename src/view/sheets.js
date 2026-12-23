@@ -12,7 +12,7 @@
 import { t } from "../i18n/i18n.js";
 import { storage } from '../storage/storage.js';
 import { FESTIVAL_CONFIG } from "../config.js";
-import { ICONS, festivalShortName } from "./components.js";
+import { ICONS, escXML, festivalShortName } from "./components.js";
 import { festivalCities } from "./helpers.js";
 import { festivalEnded } from "../domain/time.js";
 
@@ -113,7 +113,7 @@ export function submitReviewKey(){
 
 export function closeAuthSheet(){
   const s=document.getElementById('auth-sheet');
-  if(s){s.classList.remove('open');setTimeout(()=>s.style.display='none',300);}
+  if(s){s.classList.remove('open');setTimeout(()=>{ if(!s.classList.contains('open')) s.style.display='none'; },300);}
 }
 
 // ── Sheet de CIUDAD (festivales multiciudad) ─────────────────────────────────
@@ -230,4 +230,21 @@ export function _showSignedInSheet(){
   document.getElementById('auth-sheet-step3').style.display='block';
   document.getElementById('auth-signed-email').textContent=_sbUser?.email||'';
   if(s){s.style.display='flex';setTimeout(()=>s.classList.add('open'),10);}
+  _alAbrirCuenta();
+}
+
+// Los modos de quien trabaja en un festival (controller/equipo.js los trae). Sin
+// ninguno, la Cuenta queda como siempre. El nombre del festival llega de afuera.
+let _alAbrirCuenta=()=>{};
+export function alAbrirCuenta(fn){ _alAbrirCuenta=fn; }
+const _ICONO_MODO={ asistente:'user', coordinador:'list', voluntario:'scanLine' };
+export function pintarModos(roles){
+  const caja=document.getElementById('auth-modos');
+  if(!caja) return;
+  const lista=(roles||[]).filter(r=>_ICONO_MODO[r.rol]);
+  caja.hidden=!lista.length;
+  caja.innerHTML=!lista.length?'':[{rol:'asistente'},...lista].map(r=>{
+    const aca=r.rol==='asistente';
+    return `<button type="button" class="modo${aca?' on':''}" aria-current="${aca}" data-action="abrirModo" data-rol="${r.rol}" data-fest="${escXML(r.festival||'')}">${ICONS[_ICONO_MODO[r.rol]]}<span class="modo-rol">${t('modo_'+r.rol)}</span>${r.nombre?`<span class="modo-festival">${escXML(r.nombre)}</span>`:''}${aca?`<span class="modo-si">${ICONS.check}</span>`:''}</button>`;
+  }).join('');
 }

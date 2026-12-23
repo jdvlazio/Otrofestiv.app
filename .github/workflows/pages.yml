@@ -75,6 +75,16 @@ jobs:
           node -e "const f='version.json',v=require('./'+f);v.commit=process.env.GITHUB_SHA;require('fs').writeFileSync(f,JSON.stringify(v,null,2)+'\\n')"
           echo "build: $(node -p "require('./version.json').android") · commit: $GITHUB_SHA"
           grep -q "$(node -p "require('./version.json').android")" sw.js
+      # Las páginas de quien coordina y quien escanea (otrofestiv.app/equipo/). Se
+      # arman en la copia que se sube. Si algo falla, no se publica nada y queda en
+      # línea la versión anterior: la app nunca sale con un enlace a una página que
+      # no existe.
+      - name: Armar las páginas del equipo
+        run: |
+          VOTO=.specify/features/voto-publico/prototipo
+          node $VOTO/compilar.mjs --equipo https://isyvfjjnlgyewkpufcjs.supabase.co/functions/v1/voto .
+          rm -rf .specify/features/voto-publico   # solo en la copia: el código del servidor no se publica
+          test -s equipo/index.html && test -s equipo/sw.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
