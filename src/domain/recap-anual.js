@@ -63,10 +63,17 @@ function _diaMasLargo(fests){
   return {...dia, obras:f.rec.obras.filter(o=>titulos.has((o.film._prog||o.film).title))};
 }
 
+// _llegada — cuándo fuiste por primera vez a ese festival: tu primera función (fecha
+// y hora) y, si no se sabe ninguna, el inicio del festival.
+function _llegada(f){
+  const ts=f.rec.funciones.map(x=>{ const d=(f.dates||{})[x.day]; return d&&`${d}T${x.time||'23:59'}`; }).filter(Boolean).sort();
+  return ts[0]||String(f.inicio||'');
+}
+
 // recapAnual(fests) — fests: [{id, nombre, inicio, dates, rec}] con rec=recuentoDe(…).
 export function recapAnual(lista){
   const fests=lista.filter(f=>f.rec.actividades)
-    .sort((a,b)=>String(a.inicio).localeCompare(String(b.inicio)));
+    .map(f=>({...f,llegada:_llegada(f)})).sort((a,b)=>a.llegada.localeCompare(b.llegada));
   // Se unen solo obras de festivales DISTINTOS: dentro de uno cuenta «Tu festival».
   const obras=[];
   fests.forEach(f=>{
@@ -88,8 +95,8 @@ export function recapAnual(lista){
     eventos:suma('eventos'),
     horas:(bases&&suma('conDur')/bases>=0.8)?Math.round(suma('minutos')/60):null,
     paises:paises.size||null,
-    // de más a menos obras: el primero es el afiche grande
-    festivales:fests.map(f=>({id:f.id, nombre:f.nombre, n:f.rec.peliculas, dias:f.rec.dias, sedes:f.rec.sedes})).sort((a,b)=>b.n-a.n),
+    // en el orden en que fuiste (Juan, 22 dic 2026): el primero del año es el afiche grande
+    festivales:fests.map(f=>({id:f.id, nombre:f.nombre, n:f.rec.peliculas, dias:f.rec.dias, sedes:f.rec.sedes})),
     dia:_diaMasLargo(fests),
     mejores:mejores.slice(0,3),
     obras,

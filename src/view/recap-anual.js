@@ -46,7 +46,7 @@ export function obras(r,afs){
 export const actividades=r=>_h1(t('recap_fuiste_a'),_cifra(uActividades(r.eventos)));
 
 // cajasDe(n, ancho, alto, gap, imagen) → {cajas:[{x,y,w}], alto}: dónde va el afiche
-// 2:3 de cada festival. El primero es el de más obras. Si no entra en el alto, la
+// 2:3 de cada festival. El primero es al que fuiste antes. Si no entra en el alto, la
 // composición entera se achica; la separación no.
 export function cajasDe(n,ancho,alto,gap,imagen){
   const reja=(c,A)=>{ const w=(A-gap*(c-1))/c; return Array.from({length:n},(_,i)=>({x:(w+gap)*(i%c),y:(w*1.5+gap)*Math.floor(i/c),w})); };
