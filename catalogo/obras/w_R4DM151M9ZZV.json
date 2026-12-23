@@ -3,9 +3,7 @@
  "titulo_original": "Homebound",
  "anio": 2025,
  "paises": [
-  "IN",
-  "US",
-  "FR"
+  "IN"
  ],
  "directores": [
   "Neeraj Ghaywan"
@@ -19,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1227739,

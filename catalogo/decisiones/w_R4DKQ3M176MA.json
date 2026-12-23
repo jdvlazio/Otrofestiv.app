@@ -66,5 +66,61 @@
    "popayan-2026": "Colombia",
    "villadeleyvaiff-2026": "Colombia"
   }
+ },
+ {
+  "work_id": "w_R4DKQ3M176MA",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025",
+   "popayan-2026": "2025",
+   "villadeleyvaiff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DKQ3M176MA",
+  "campo": "sinopsis.en",
+  "valor": "Sofía, a curious and imaginative young girl, faces challenges at school as she begins to navigate the complexities of her mixed-race identity. As her art springs to life through vibrant and whimsical animations, the story delves into Sofia’s journey of self-discovery, capturing her confusion, resilience, and profound lessons about belonging. Sofia learns to embrace the shades that define her, blending love, culture, and individuality into a unique narrative.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Sofía, a curious and imaginative young girl, faces challenges at school as she begins to navigate the complexities of her mixed-race identity. As her art springs to life through vibrant and whimsical animations, the story delves into Sofia’s journey of self-discovery, capturing her confusion, resilience, and profound lessons about belonging. Sofia learns to embrace the shades that define her, blending love, culture, and individuality into a unique narrative.",
+   "popayan-2026": "Sofía, a curious and imaginative young girl, faces challenges at school as she begins to navigate the complexities of her mixed-race identity. As her art springs to life through vibrant and whimsical animations, the story delves into Sofia’s journey of self-discovery, capturing her confusion, resilience, and profound lessons about belonging. Sofia learns to embrace the shades that define her, blending love, culture, and individuality into a unique narrative.",
+   "villadeleyvaiff-2026": "Sofía, a curious and imaginative young girl, faces challenges at school as she begins to navigate the complexities of her mixed-race identity. As her art springs to life through vibrant and whimsical animations, the story delves into Sofia’s journey of self-discovery, capturing her confusion, resilience, and profound lessons about belonging. Sofia learns to embrace the shades that define her, blending love, culture, and individuality into a unique narrative."
+  }
+ },
+ {
+  "work_id": "w_R4DKQ3M176MA",
+  "campo": "xref.tmdb",
+  "valor": 1490328,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1490328",
+   "popayan-2026": "1490328",
+   "villadeleyvaiff-2026": "1490328"
+  }
+ },
+ {
+  "work_id": "w_R4DKQ3M176MA",
+  "campo": "xref.letterboxd",
+  "valor": "gris-2025",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "gris-2025",
+   "popayan-2026": "gris-2025",
+   "villadeleyvaiff-2026": "gris-2025"
+  }
  }
 ]

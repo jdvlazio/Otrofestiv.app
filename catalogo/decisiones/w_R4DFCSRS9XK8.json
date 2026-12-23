@@ -83,5 +83,81 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4DFCSRS9XK8",
+  "campo": "directores",
+  "valor": [
+   "Santiago Posada"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Santiago Posada",
+   "fecibac-2026": "Santiago Posada",
+   "ficma-2026": "Santiago Posada"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSRS9XK8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Colombia",
+   "fecibac-2026": "Colombia",
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSRS9XK8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Documental",
+   "fecibac-2026": "Documental",
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSRS9XK8",
+  "campo": "xref.tmdb",
+  "valor": 1498786,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1498786",
+   "fecibac-2026": "1498786",
+   "ficma-2026": "1498786"
+  }
+ },
+ {
+  "work_id": "w_R4DFCSRS9XK8",
+  "campo": "xref.letterboxd",
+  "valor": "brigittes-planet-b",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "brigittes-planet-b",
+   "fecibac-2026": "brigittes-planet-b",
+   "ficma-2026": "brigittes-planet-b"
+  }
  }
 ]

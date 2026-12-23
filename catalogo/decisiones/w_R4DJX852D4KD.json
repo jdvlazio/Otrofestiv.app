@@ -20,5 +20,97 @@
   "fecha": "2026-12-23",
   "quien": "Claude (encargo de Juan, 23 dic 2026)",
   "antes": {}
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "paises",
+  "valor": [
+   "PA",
+   "VE"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Panamá, Venezuela"
+  }
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "sinopsis.es",
+  "valor": "Cineasta venezolana documenta el embarazo de su hermana en Panamá para entender el significado de la familia en la diáspora e imaginar un futuro de unidad.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Cineasta venezolana documenta el embarazo de su hermana en Panamá para entender el significado de la familia en la diáspora e imaginar un futuro de unidad."
+  }
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "xref.tmdb",
+  "valor": 1647154,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1647154"
+  }
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "xref.letterboxd",
+  "valor": "presente-en-los-grandes-eventos",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "presente-en-los-grandes-eventos"
+  }
+ },
+ {
+  "work_id": "w_R4DJX852D4KD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aff-2026/tmdb-1647154.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "/assets/aff-2026/tmdb-1647154.jpg"
+  }
  }
 ]

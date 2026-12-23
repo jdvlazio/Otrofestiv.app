@@ -1,0 +1,73 @@
+[
+ {
+  "work_id": "w_R4DJ5XSA060E",
+  "campo": "directores",
+  "valor": [
+   "Felipe Rosa"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Felipe Rosa"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XSA060E",
+  "campo": "paises",
+  "valor": [
+   "CL",
+   "BR",
+   "BO"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Chile, Brasil, Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XSA060E",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XSA060E",
+  "campo": "sinopsis.es",
+  "valor": "En el altiplano boliviano, Ariel Flores y su comunidad luchan por preservar su tradición milenaria de esquilar vicuñas frente a la explotación del litio.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "En el altiplano boliviano, Ariel Flores y su comunidad luchan por preservar su tradición milenaria de esquilar vicuñas frente a la explotación del litio."
+  }
+ },
+ {
+  "work_id": "w_R4DJ5XSA060E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://admin.alternativa.film/uploads/ENTRE_LA_SAL_Y_EL_CIELO_POSTER_02_ENG_felipefotocine_b2edc14a97.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://admin.alternativa.film/uploads/ENTRE_LA_SAL_Y_EL_CIELO_POSTER_02_ENG_felipefotocine_b2edc14a97.jpg"
+  }
+ }
+]

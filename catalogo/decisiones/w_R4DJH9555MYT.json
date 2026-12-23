@@ -56,5 +56,74 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/not-dead-2025/"
+ },
+ {
+  "work_id": "w_R4DJH9555MYT",
+  "campo": "directores",
+  "valor": [
+   "Alex Reis"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Alex Reis",
+   "ficdeh-2026": "Alex Reis"
+  }
+ },
+ {
+  "work_id": "w_R4DJH9555MYT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025",
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DJH9555MYT",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Brasil",
+   "ficdeh-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4DJH9555MYT",
+  "campo": "sinopsis.en",
+  "valor": "The birth of a young black couple's first child brings happiness, but also agony. The father experiences and expresses his dilemmas regarding the arrival, coexistence and departure of his beloved firstborn.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "The birth of a young black couple's first child brings happiness, but also agony. The father experiences and expresses his dilemmas regarding the arrival, coexistence and departure of his beloved firstborn.",
+   "ficdeh-2026": "The birth of a young black couple's first child brings happiness, but also agony. The father experiences and expresses his dilemmas regarding the arrival, coexistence and departure of his beloved firstborn."
+  }
+ },
+ {
+  "work_id": "w_R4DJH9555MYT",
+  "campo": "xref.letterboxd",
+  "valor": "not-dead-2025",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "not-dead-2025",
+   "ficdeh-2026": "not-dead-2025"
+  }
  }
 ]

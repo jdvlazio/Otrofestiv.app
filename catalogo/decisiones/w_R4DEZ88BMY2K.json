@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "directores",
+  "valor": [
+   "Dolores Fonzi"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Dolores Fonzi"
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "sinopsis.es",
+  "valor": "Una joven falsamente acusada de infanticidio y la abogada que la defiende detonan un movimiento por la justicia y los derechos de las mujeres.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Una joven falsamente acusada de infanticidio y la abogada que la defiende detonan un movimiento por la justicia y los derechos de las mujeres."
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "sinopsis.en",
+  "valor": "In the conservative northwestern region of Argentina, Julieta finds herself accused of infanticide after a medical emergency. With support from her attorney and women's rights advocates, she fights for justice in a landmark case that could change lives.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "In the conservative northwestern region of Argentina, Julieta finds herself accused of infanticide after a medical emergency. With support from her attorney and women's rights advocates, she fights for justice in a landmark case that could change lives."
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "xref.tmdb",
+  "valor": 1301844,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1301844"
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "xref.letterboxd",
+  "valor": "belen-2025",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "belen-2025"
+  }
+ },
+ {
+  "work_id": "w_R4DEZ88BMY2K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4UQ8qAtYeOrUQL3I44foCBfuwUl.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w500/4UQ8qAtYeOrUQL3I44foCBfuwUl.jpg"
+  }
+ }
+]

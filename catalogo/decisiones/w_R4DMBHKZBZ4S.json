@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4DMBHKZBZ4S",
+  "campo": "directores",
+  "valor": [
+   "Ratchapoom Boonbunchachoke"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Ratchapoom Boonbunchachoke"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHKZBZ4S",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHKZBZ4S",
+  "campo": "paises",
+  "valor": [
+   "TH"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Tailandia"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHKZBZ4S",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4DMBHKZBZ4S",
+  "campo": "sinopsis.es",
+  "valor": "En esta sátira sobre el amor, la política y la memoria, un fantasma regresa para habitar una aspiradora y demostrarle su amor a su marido vivo.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "En esta sátira sobre el amor, la política y la memoria, un fantasma regresa para habitar una aspiradora y demostrarle su amor a su marido vivo."
+  }
+ },
+ {
+  "work_id": "w_R4DMBHKZBZ4S",
+  "campo": "sinopsis.en",
+  "valor": "In this satire about love, politics, and memory, a ghost returns to inhabit a vacuum cleaner and prove his love to his living husband.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "In this satire about love, politics, and memory, a ghost returns to inhabit a vacuum cleaner and prove his love to his living husband."
+  }
+ },
+ {
+  "work_id": "w_R4DMBHKZBZ4S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/7bUn53aMQGlj1GGlIuxptyNtI3G.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w185/7bUn53aMQGlj1GGlIuxptyNtI3G.jpg"
+  }
+ }
+]

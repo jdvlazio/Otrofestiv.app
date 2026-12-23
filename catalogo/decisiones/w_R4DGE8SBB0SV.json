@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "directores",
+  "valor": [
+   "Rohan Parashuram Kanawade"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Rohan Parashuram Kanawade"
+  }
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "paises",
+  "valor": [
+   "IN",
+   "GB",
+   "CA"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "India, Reino Unido, Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "sinopsis.es",
+  "valor": "Anand, obligado a pasar un periodo de duelo en el campo de India, entabla una tierna relación con un agricultor local que lucha por mantenerse soltero.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Anand, obligado a pasar un periodo de duelo en el campo de India, entabla una tierna relación con un agricultor local que lucha por mantenerse soltero."
+  }
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "sinopsis.en",
+  "valor": "Anand, compelled to spend a mourning period in the Indian countryside, strikes up a tender relationship with a local farmer determined to remain single.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Anand, compelled to spend a mourning period in the Indian countryside, strikes up a tender relationship with a local farmer determined to remain single."
+  }
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/rhNbwnUPW1h6umdYETaOiE8PPIk.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w185/rhNbwnUPW1h6umdYETaOiE8PPIk.jpg"
+  }
+ }
+]
