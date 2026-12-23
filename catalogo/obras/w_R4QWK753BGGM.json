@@ -3,7 +3,6 @@
  "titulo_original": "Autokar",
  "anio": 2025,
  "paises": [
-  "BE",
   "FR"
  ],
  "directores": [
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/autokar.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1405315,

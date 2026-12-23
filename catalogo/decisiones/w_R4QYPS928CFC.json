@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "directores",
+  "valor": [
+   "Mateus Compart"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Mateus Compart"
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer es absorbida por su televisor y cae bajo el control de un extravagante presentador estadounidense. Arrastrada entre talk shows, programas infantiles, anuncios y series, atraviesa un espectáculo cada vez más absurdo mientras su identidad comienza a diluirse dentro de la maquinaria televisiva que pretende convertirla en parte de su programación.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Una mujer es absorbida por su televisor y cae bajo el control de un extravagante presentador estadounidense. Arrastrada entre talk shows, programas infantiles, anuncios y series, atraviesa un espectáculo cada vez más absurdo mientras su identidad comienza a diluirse dentro de la maquinaria televisiva que pretende convertirla en parte de su programación."
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "sinopsis.en",
+  "valor": "A woman is abducted into her TV, where she is tormented by a caricatured American presenter. Moving through various television genres, the character is gradually assimilated into the system.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "A woman is abducted into her TV, where she is tormented by a caricatured American presenter. Moving through various television genres, the character is gradually assimilated into the system."
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "xref.tmdb",
+  "valor": 1661195,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1661195"
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "xref.letterboxd",
+  "valor": "tv-entreaberta",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "tv-entreaberta"
+  }
+ },
+ {
+  "work_id": "w_R4QYPS928CFC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/tv-entreaberta.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/tv-entreaberta.jpg"
+  }
+ }
+]

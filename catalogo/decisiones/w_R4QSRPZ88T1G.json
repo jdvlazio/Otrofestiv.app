@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QSRPZ88T1G",
+  "campo": "directores",
+  "valor": [
+   "Frank Benítez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Frank Benítez"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPZ88T1G",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPZ88T1G",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPZ88T1G",
+  "campo": "sinopsis.es",
+  "valor": "En una comunidad selvática amenazada por un proyecto minero, Jenawen, una joven indígena alejada de sus raíces, atraviesa un portal hacia un futuro convertido en desierto. Allí deberá salvar a los últimos sobrevivientes de una catástrofe ambiental y reencontrarse con el territorio que dejó atrás.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En una comunidad selvática amenazada por un proyecto minero, Jenawen, una joven indígena alejada de sus raíces, atraviesa un portal hacia un futuro convertido en desierto. Allí deberá salvar a los últimos sobrevivientes de una catástrofe ambiental y reencontrarse con el territorio que dejó atrás."
+  }
+ },
+ {
+  "work_id": "w_R4QSRPZ88T1G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/extinction.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/extinction.jpg"
+  }
+ }
+]

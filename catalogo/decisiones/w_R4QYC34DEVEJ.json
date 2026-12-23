@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QYC34DEVEJ",
+  "campo": "directores",
+  "valor": [
+   "Carlos A. Paniagua"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Carlos A. Paniagua"
+  }
+ },
+ {
+  "work_id": "w_R4QYC34DEVEJ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QYC34DEVEJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QYC34DEVEJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QYC34DEVEJ",
+  "campo": "sinopsis.es",
+  "valor": "Un estudiante nuevo llega a una escuela dividida por gustos musicales y termina atrapado entre dos grupos rivales. Mientras intenta encontrar su lugar, descubre que las etiquetas suenan más fuerte que las diferencias y que, a veces, basta escuchar al otro para cambiar el ritmo de toda una comunidad.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Un estudiante nuevo llega a una escuela dividida por gustos musicales y termina atrapado entre dos grupos rivales. Mientras intenta encontrar su lugar, descubre que las etiquetas suenan más fuerte que las diferencias y que, a veces, basta escuchar al otro para cambiar el ritmo de toda una comunidad."
+  }
+ },
+ {
+  "work_id": "w_R4QYC34DEVEJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/in-between.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/in-between.jpg"
+  }
+ }
+]

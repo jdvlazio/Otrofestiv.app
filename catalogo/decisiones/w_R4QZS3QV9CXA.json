@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "directores",
+  "valor": [
+   "Agustina Lecaros"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Agustina Lecaros"
+  }
+ },
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "sinopsis.es",
+  "valor": "Cansado de una rutina que parece no conducirlo a ningún lugar, un joven decide ascender solo a Monserrate. El esfuerzo físico, la música y el paisaje transforman el recorrido en una prueba interior, donde cada paso despierta emociones distintas y le revela que romper la monotonía también depende de atreverse a comenzar.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Cansado de una rutina que parece no conducirlo a ningún lugar, un joven decide ascender solo a Monserrate. El esfuerzo físico, la música y el paisaje transforman el recorrido en una prueba interior, donde cada paso despierta emociones distintas y le revela que romper la monotonía también depende de atreverse a comenzar."
+  }
+ },
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "xref.tmdb",
+  "valor": 1791673,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1791673"
+  }
+ },
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "xref.letterboxd",
+  "valor": "solo-2026-2",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "solo-2026-2"
+  }
+ },
+ {
+  "work_id": "w_R4QZS3QV9CXA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/solo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/solo.jpg"
+  }
+ }
+]

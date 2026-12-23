@@ -1,0 +1,72 @@
+[
+ {
+  "work_id": "w_R4QZG0VAB9Z1",
+  "campo": "directores",
+  "valor": [
+   "Babi Astolfi",
+   "Lisa Soares"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Babi Astolfi, Lisa Soares"
+  }
+ },
+ {
+  "work_id": "w_R4QZG0VAB9Z1",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4QZG0VAB9Z1",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QZG0VAB9Z1",
+  "campo": "sinopsis.es",
+  "valor": "Tras presenciar la muerte de una célebre actriz, Mateus, un practicante de periodismo, obtiene la oportunidad de investigar junto a Miriam Matos, la reportera que más admira. Tres sospechosos y tres versiones los conducirán por un misterio animado donde descubrir al culpable exige mirar más allá de cada actuación.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tras presenciar la muerte de una célebre actriz, Mateus, un practicante de periodismo, obtiene la oportunidad de investigar junto a Miriam Matos, la reportera que más admira. Tres sospechosos y tres versiones los conducirán por un misterio animado donde descubrir al culpable exige mirar más allá de cada actuación."
+  }
+ },
+ {
+  "work_id": "w_R4QZG0VAB9Z1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/final-act.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/final-act.jpg"
+  }
+ }
+]

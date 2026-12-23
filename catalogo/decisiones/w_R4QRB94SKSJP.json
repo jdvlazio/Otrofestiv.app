@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QRB94SKSJP",
+  "campo": "directores",
+  "valor": [
+   "Aldair Acosta"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Aldair Acosta"
+  }
+ },
+ {
+  "work_id": "w_R4QRB94SKSJP",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4QRB94SKSJP",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QRB94SKSJP",
+  "campo": "sinopsis.es",
+  "valor": "Tatao crece junto a su abuela Alba, unidos por una rutina que da forma a su vida cotidiana. Cuando la memoria empieza a desvanecerse, su relación se transforma, revelando cómo el amor perdura incluso a medida que los recuerdos desaparecen lentamente.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tatao crece junto a su abuela Alba, unidos por una rutina que da forma a su vida cotidiana. Cuando la memoria empieza a desvanecerse, su relación se transforma, revelando cómo el amor perdura incluso a medida que los recuerdos desaparecen lentamente."
+  }
+ },
+ {
+  "work_id": "w_R4QRB94SKSJP",
+  "campo": "xref.tmdb",
+  "valor": 1791663,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1791663"
+  }
+ },
+ {
+  "work_id": "w_R4QRB94SKSJP",
+  "campo": "xref.letterboxd",
+  "valor": "memorias-del-alba",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "memorias-del-alba"
+  }
+ },
+ {
+  "work_id": "w_R4QRB94SKSJP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/memorias-del-alba.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/memorias-del-alba.jpg"
+  }
+ }
+]

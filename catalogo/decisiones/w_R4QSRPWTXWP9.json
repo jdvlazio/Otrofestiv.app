@@ -71,5 +71,20 @@
   "antes": {
    "villadelcine-2026": "Documental"
   }
+ },
+ {
+  "work_id": "w_R4QSRPWTXWP9",
+  "campo": "directores",
+  "valor": [
+   "Christopher Boulton"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Christopher Boulton",
+   "villadelcine-2026": "Christopher Boulton"
+  }
  }
 ]

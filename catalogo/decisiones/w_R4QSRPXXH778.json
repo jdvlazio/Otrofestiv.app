@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QSRPXXH778",
+  "campo": "directores",
+  "valor": [
+   "Débora Bergamini"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Débora Bergamini"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPXXH778",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPXXH778",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPXXH778",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPXXH778",
+  "campo": "sinopsis.es",
+  "valor": "A bordo de una experiencia inmersiva, el participante sigue el viaje de las sondas Voyager I y II y explora el contenido de su Disco de Oro. Entre sonidos, imágenes y memorias de la Tierra, el espacio se convierte en un espejo de aquello que nos hace humanos.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "A bordo de una experiencia inmersiva, el participante sigue el viaje de las sondas Voyager I y II y explora el contenido de su Disco de Oro. Entre sonidos, imágenes y memorias de la Tierra, el espacio se convierte en un espejo de aquello que nos hace humanos."
+  }
+ },
+ {
+  "work_id": "w_R4QSRPXXH778",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/human.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/human.jpg"
+  }
+ }
+]

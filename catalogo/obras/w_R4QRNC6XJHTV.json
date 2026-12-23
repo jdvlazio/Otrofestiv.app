@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Miguel Ángel Ordoñez"
+  "Miguel A. Ordóñez"
  ],
  "sinopsis": {
   "es": "Desde 2023, la compañía independiente de títeres Con la Mano Arriba busca abrirse un lugar en el Carnaval de Barranquilla. Durante un desfile, una falla de sonido pone a prueba al colectivo. Entre caos, humor y precariedad, sus integrantes deciden sostener la función y defender con creatividad su derecho a formar parte de la fiesta.",
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/con-la-mano-arriba.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1745797,

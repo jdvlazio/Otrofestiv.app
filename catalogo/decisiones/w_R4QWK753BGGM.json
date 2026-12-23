@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "directores",
+  "valor": [
+   "Sylwia Szkiłądź"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Sylwia Szkiłądź"
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "sinopsis.es",
+  "valor": "En la década de 1990, Agata, de ocho años, deja Polonia para trasladarse a Bélgica. Su perspectiva transforma la realidad migratoria en una experiencia iniciática.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En la década de 1990, Agata, de ocho años, deja Polonia para trasladarse a Bélgica. Su perspectiva transforma la realidad migratoria en una experiencia iniciática."
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "sinopsis.en",
+  "valor": "In the 1990s, eight-year-old Agata leaves her Polish homeland to take a bus to Belgium by herself. Anxious about the journey, she begins to write a letter to her father who has stayed behind in Poland. When she drops her pencil and it rolls away, Agata is forced to overcome her shyness. Searching for it, she weaves her way between the rows of seats and plunges into a fantastical world inhabited by strange half-human, half-animal passengers. Agata’s perceptions transform the reality of migration into an imaginative experience of initiation.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "In the 1990s, eight-year-old Agata leaves her Polish homeland to take a bus to Belgium by herself. Anxious about the journey, she begins to write a letter to her father who has stayed behind in Poland. When she drops her pencil and it rolls away, Agata is forced to overcome her shyness. Searching for it, she weaves her way between the rows of seats and plunges into a fantastical world inhabited by strange half-human, half-animal passengers. Agata’s perceptions transform the reality of migration into an imaginative experience of initiation."
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "xref.tmdb",
+  "valor": 1405315,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1405315"
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "xref.letterboxd",
+  "valor": "autokar",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "autokar"
+  }
+ },
+ {
+  "work_id": "w_R4QWK753BGGM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/autokar.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/autokar.jpg"
+  }
+ }
+]

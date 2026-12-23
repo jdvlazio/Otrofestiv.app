@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4R32QXYY6GC",
+  "campo": "directores",
+  "valor": [
+   "Fabián E. Moreno"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Fabián E. Moreno"
+  }
+ },
+ {
+  "work_id": "w_R4R32QXYY6GC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4R32QXYY6GC",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4R32QXYY6GC",
+  "campo": "sinopsis.es",
+  "valor": "Desde 1735, los Juegos de Cuadrillas transforman a San Martín, Meta, en escenario de una tradición ecuestre donde convergen memorias indígenas, españolas y africanas. A través de las familias que heredan sus colores y destrezas, el documental descubre el orgullo de quienes convierten cada encuentro en una promesa de continuidad.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Desde 1735, los Juegos de Cuadrillas transforman a San Martín, Meta, en escenario de una tradición ecuestre donde convergen memorias indígenas, españolas y africanas. A través de las familias que heredan sus colores y destrezas, el documental descubre el orgullo de quienes convierten cada encuentro en una promesa de continuidad."
+  }
+ },
+ {
+  "work_id": "w_R4R32QXYY6GC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/cuadrileros-orgullo-y-legado.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/cuadrileros-orgullo-y-legado.jpg"
+  }
+ }
+]

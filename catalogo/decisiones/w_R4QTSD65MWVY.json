@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QTSD65MWVY",
+  "campo": "directores",
+  "valor": [
+   "Rogerio Troiani"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Rogerio Troiani"
+  }
+ },
+ {
+  "work_id": "w_R4QTSD65MWVY",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4QTSD65MWVY",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4QTSD65MWVY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QTSD65MWVY",
+  "campo": "sinopsis.es",
+  "valor": "Cuatro amigos son arrastrados hacia un destino misterioso y explosivo que cambia por completo el curso de sus vidas. Mientras intentan comprender qué los condujo hasta allí, el tiempo avanza y la tensión aumenta. En apenas cuatro minutos, deberán enfrentar juntos una situación para la que ninguno estaba preparado.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Cuatro amigos son arrastrados hacia un destino misterioso y explosivo que cambia por completo el curso de sus vidas. Mientras intentan comprender qué los condujo hasta allí, el tiempo avanza y la tensión aumenta. En apenas cuatro minutos, deberán enfrentar juntos una situación para la que ninguno estaba preparado."
+  }
+ },
+ {
+  "work_id": "w_R4QTSD65MWVY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/4-minutes.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/4-minutes.jpg"
+  }
+ }
+]

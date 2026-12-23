@@ -12,5 +12,63 @@
   "vistas": [
    "d7f4c6bc22b8"
   ]
+ },
+ {
+  "work_id": "w_R4QSRPSXCQ7B",
+  "campo": "directores",
+  "valor": [
+   "Felipe Moreno"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Felipe Moreno"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPSXCQ7B",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPSXCQ7B",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPSXCQ7B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/cuba-2001-imagenes-del-futuro-i.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/cuba-2001-imagenes-del-futuro-i.jpg"
+  }
  }
 ]

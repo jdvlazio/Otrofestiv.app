@@ -1,0 +1,109 @@
+[
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "directores",
+  "valor": [
+   "Clara García",
+   "Mariano Reinaldos"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Clara García, Mariano Reinaldos"
+  }
+ },
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "sinopsis.es",
+  "valor": "En un instituto, dos jóvenes sufren discriminación de formas distintas: uno por desplazarse en silla de ruedas y otro por no encajar en las expectativas de quienes lo rodean. Un encuentro inesperado les permite ponerse en el lugar del otro y descubrir que la empatía puede transformar la forma de mirar y actuar.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En un instituto, dos jóvenes sufren discriminación de formas distintas: uno por desplazarse en silla de ruedas y otro por no encajar en las expectativas de quienes lo rodean. Un encuentro inesperado les permite ponerse en el lugar del otro y descubrir que la empatía puede transformar la forma de mirar y actuar."
+  }
+ },
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "xref.tmdb",
+  "valor": 1791669,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1791669"
+  }
+ },
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "xref.letterboxd",
+  "valor": "la-silla-2024",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "la-silla-2024"
+  }
+ },
+ {
+  "work_id": "w_R4QY2XH9X7FG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/la-silla.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/la-silla.jpg"
+  }
+ }
+]

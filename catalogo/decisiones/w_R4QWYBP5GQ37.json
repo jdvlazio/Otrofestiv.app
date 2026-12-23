@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "directores",
+  "valor": [
+   "Mario Benito"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Mario Benito"
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "sinopsis.es",
+  "valor": "En su cumpleaños, el joven policía Francisco Revenga es enviado a cubrir una guardia en la estepa patagónica. Durante el trayecto, se detiene en un parador donde unas imágenes comprometedoras quedan grabadas en su celular. Al descubrir que revelan una red de trata, deberá decidir hasta dónde llega su deber.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En su cumpleaños, el joven policía Francisco Revenga es enviado a cubrir una guardia en la estepa patagónica. Durante el trayecto, se detiene en un parador donde unas imágenes comprometedoras quedan grabadas en su celular. Al descubrir que revelan una red de trata, deberá decidir hasta dónde llega su deber."
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "sinopsis.en",
+  "valor": "On his birthday, young police officer Francisco Revenga is sent on duty in the middle of the Patagonian steppe. During the journey, he stops for supplies at the Mustang, a combination general store and brothel. There, compromising images related to human trafficking are recorded on his cell phone. Over the next few hours, Francisco will discover the video, which will force him to make a life-altering decision.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "On his birthday, young police officer Francisco Revenga is sent on duty in the middle of the Patagonian steppe. During the journey, he stops for supplies at the Mustang, a combination general store and brothel. There, compromising images related to human trafficking are recorded on his cell phone. Over the next few hours, Francisco will discover the video, which will force him to make a life-altering decision."
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "xref.tmdb",
+  "valor": 1249468,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1249468"
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "xref.letterboxd",
+  "valor": "estepa",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "estepa"
+  }
+ },
+ {
+  "work_id": "w_R4QWYBP5GQ37",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/steppe.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/steppe.jpg"
+  }
+ }
+]

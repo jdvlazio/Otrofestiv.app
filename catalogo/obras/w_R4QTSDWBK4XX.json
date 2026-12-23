@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Andrés Felipe Velasco"
+  "Andrés F. Velasco"
  ],
  "sinopsis": {
   "es": "En las montañas del Putumayo, las abuelas guardan el conocimiento medicinal de las plantas y lo transmiten de generación en generación. Sus tejidos convierten la relación con el agua, la chagra y el monte en símbolos vivos. Un acercamiento sensible a una naturaleza que conserva una memoria más antigua y extensa que la nuestra."
@@ -16,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/monte-curandero.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1791666,

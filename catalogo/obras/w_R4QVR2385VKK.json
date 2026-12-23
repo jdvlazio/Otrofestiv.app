@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Camilo Alfredo Barón Riveros"
+  "Camilo Barón"
  ],
  "sinopsis": {
   "es": "Carmen, una campesina de sesenta años, rescata de la laguna de Tota a un desconocido que flota junto a un requinto. Él se niega a revelar su identidad, pero el canto de la mítica Diablo Ballena rompe el silencio y conduce a ambos hacia un pasado que aún busca redención."
@@ -16,7 +16,8 @@
  ],
  "afiche": {
   "archivo": "/assets/villadelcine-2026/diablo-ballena.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1791668,

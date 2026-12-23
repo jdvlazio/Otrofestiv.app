@@ -1,0 +1,72 @@
+[
+ {
+  "work_id": "w_R4QQ9SAF3PFQ",
+  "campo": "directores",
+  "valor": [
+   "John Bolívar"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "John Bolívar"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9SAF3PFQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9SAF3PFQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9SAF3PFQ",
+  "campo": "sinopsis.es",
+  "valor": "Desde sus orígenes campesinos hasta convertirse en uno de los grandes escultores monumentales de Colombia, Rodrigo Arenas Betancourt hizo de la materia una forma de resistencia. A través de sus obras, sus exilios y los episodios que marcaron su vida, Arenas reconstruye al hombre que inscribió la historia del país en plazas y monumentos.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Desde sus orígenes campesinos hasta convertirse en uno de los grandes escultores monumentales de Colombia, Rodrigo Arenas Betancourt hizo de la materia una forma de resistencia. A través de sus obras, sus exilios y los episodios que marcaron su vida, Arenas reconstruye al hombre que inscribió la historia del país en plazas y monumentos."
+  }
+ },
+ {
+  "work_id": "w_R4QQ9SAF3PFQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/arenas.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/arenas.jpg"
+  }
+ }
+]

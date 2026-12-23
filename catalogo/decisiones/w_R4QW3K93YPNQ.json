@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QW3K93YPNQ",
+  "campo": "directores",
+  "valor": [
+   "Franco Zornosa"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Franco Zornosa"
+  }
+ },
+ {
+  "work_id": "w_R4QW3K93YPNQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QW3K93YPNQ",
+  "campo": "generos",
+  "valor": [
+   "Romance"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Romance"
+  }
+ },
+ {
+  "work_id": "w_R4QW3K93YPNQ",
+  "campo": "sinopsis.es",
+  "valor": "En la casa del poeta Jota Mario Arbeláez, una pareja se refugia del mundo mientras Tatiana Jáuregui y el artista peruano Husil reinterpretan Sabor a mí. Entre vino, miradas y silencios, el piano y la voz convierten un instante cotidiano en una experiencia íntima donde la música y el afecto suspenden el tiempo.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En la casa del poeta Jota Mario Arbeláez, una pareja se refugia del mundo mientras Tatiana Jáuregui y el artista peruano Husil reinterpretan Sabor a mí. Entre vino, miradas y silencios, el piano y la voz convierten un instante cotidiano en una experiencia íntima donde la música y el afecto suspenden el tiempo."
+  }
+ },
+ {
+  "work_id": "w_R4QW3K93YPNQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/sabor-a-mi-acustico-bolero-jazz.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/sabor-a-mi-acustico-bolero-jazz.jpg"
+  }
+ }
+]

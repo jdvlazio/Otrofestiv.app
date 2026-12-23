@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QQMNWTPR2W",
+  "campo": "directores",
+  "valor": [
+   "We Are Central Asia Collective"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "We Are Central Asia Collective"
+  }
+ },
+ {
+  "work_id": "w_R4QQMNWTPR2W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QQMNWTPR2W",
+  "campo": "paises",
+  "valor": [
+   "UZ"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Uzbekistán"
+  }
+ },
+ {
+  "work_id": "w_R4QQMNWTPR2W",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QQMNWTPR2W",
+  "campo": "sinopsis.es",
+  "valor": "En los bosques metálicos del valle de Ferganá, la materia se fragmenta y recompone. Sin diálogos, esta animación táctil observa las huellas de la intervención humana y la oscuridad que la civilización levanta a su alrededor.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En los bosques metálicos del valle de Ferganá, la materia se fragmenta y recompone. Sin diálogos, esta animación táctil observa las huellas de la intervención humana y la oscuridad que la civilización levanta a su alrededor."
+  }
+ },
+ {
+  "work_id": "w_R4QQMNWTPR2W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/far.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/far.jpg"
+  }
+ }
+]

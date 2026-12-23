@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4R32PPK4PZK",
+  "campo": "directores",
+  "valor": [
+   "Wang Zhi-zhong"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Wang Zhi-zhong"
+  }
+ },
+ {
+  "work_id": "w_R4R32PPK4PZK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4R32PPK4PZK",
+  "campo": "paises",
+  "valor": [
+   "TW"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Taiwán"
+  }
+ },
+ {
+  "work_id": "w_R4R32PPK4PZK",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4R32PPK4PZK",
+  "campo": "sinopsis.es",
+  "valor": "Al borde de un acantilado, un cultivador contempla un objeto que despierta recuerdos de quienes marcaron su vida. Cuando una piedra cae sobre un antiguo tablero de Go, memoria y presente se fracturan, obligándolo a aceptar que algunas decisiones no admiten regreso.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Al borde de un acantilado, un cultivador contempla un objeto que despierta recuerdos de quienes marcaron su vida. Cuando una piedra cae sobre un antiguo tablero de Go, memoria y presente se fracturan, obligándolo a aceptar que algunas decisiones no admiten regreso."
+  }
+ },
+ {
+  "work_id": "w_R4R32PPK4PZK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/life-is-a-chessboard-every-move-is-final.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/life-is-a-chessboard-every-move-is-final.jpg"
+  }
+ }
+]

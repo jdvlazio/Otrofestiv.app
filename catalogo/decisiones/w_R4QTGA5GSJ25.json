@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "directores",
+  "valor": [
+   "Leonardo Valenti"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Leonardo Valenti"
+  }
+ },
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "sinopsis.es",
+  "valor": "Leo despierta atrapado en una habitación de hotel a punto de perder su tren. Cuando una voz asegura estar dentro del baño, busca ayuda de su esposa, pero un extraño malentendido convierte el miedo en celos y abre la puerta a una pesadilla.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Leo despierta atrapado en una habitación de hotel a punto de perder su tren. Cuando una voz asegura estar dentro del baño, busca ayuda de su esposa, pero un extraño malentendido convierte el miedo en celos y abre la puerta a una pesadilla."
+  }
+ },
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "xref.tmdb",
+  "valor": 1696442,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1696442"
+  }
+ },
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "xref.letterboxd",
+  "valor": "derriere-la-porte-2026",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "derriere-la-porte-2026"
+  }
+ },
+ {
+  "work_id": "w_R4QTGA5GSJ25",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/behind-the-door.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/behind-the-door.jpg"
+  }
+ }
+]

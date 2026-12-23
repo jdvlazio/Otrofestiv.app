@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4QT4DYAAREC",
+  "campo": "directores",
+  "valor": [
+   "Timm Osterhold"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Timm Osterhold"
+  }
+ },
+ {
+  "work_id": "w_R4QT4DYAAREC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QT4DYAAREC",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4QT4DYAAREC",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QT4DYAAREC",
+  "campo": "sinopsis.es",
+  "valor": "En una granja, Philly sospecha que los camiones que prometen “vacaciones” al ganado esconden un destino mucho más oscuro. Rufus cree que se trata de otra de sus teorías absurdas, pero, mientras el vehículo se aleja, la duda resulta cada vez más difícil de ignorar.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "En una granja, Philly sospecha que los camiones que prometen “vacaciones” al ganado esconden un destino mucho más oscuro. Rufus cree que se trata de otra de sus teorías absurdas, pero, mientras el vehículo se aleja, la duda resulta cada vez más difícil de ignorar."
+  }
+ },
+ {
+  "work_id": "w_R4QT4DYAAREC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/they-call-it-sausage.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/they-call-it-sausage.jpg"
+  }
+ }
+]

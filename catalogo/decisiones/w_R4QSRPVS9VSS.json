@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QSRPVS9VSS",
+  "campo": "directores",
+  "valor": [
+   "Krishna Kumar Shukla"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Krishna Kumar Shukla"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVS9VSS",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVS9VSS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVS9VSS",
+  "campo": "sinopsis.es",
+  "valor": "El día en que pierde su empleo, Umesh queda atrapado en el ruido de Mumbai y en una sucesión de llamadas sobre deudas, relaciones rotas y un futuro incierto. Mientras la ciudad avanza sin detenerse, él intenta conservar la dignidad antes de llegar al límite.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "El día en que pierde su empleo, Umesh queda atrapado en el ruido de Mumbai y en una sucesión de llamadas sobre deudas, relaciones rotas y un futuro incierto. Mientras la ciudad avanza sin detenerse, él intenta conservar la dignidad antes de llegar al límite."
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVS9VSS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/on-hold.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/on-hold.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "directores",
+  "valor": [
+   "Miguel A. Ordóñez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Miguel A. Ordóñez"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "sinopsis.es",
+  "valor": "Desde 2023, la compañía independiente de títeres Con la Mano Arriba busca abrirse un lugar en el Carnaval de Barranquilla. Durante un desfile, una falla de sonido pone a prueba al colectivo. Entre caos, humor y precariedad, sus integrantes deciden sostener la función y defender con creatividad su derecho a formar parte de la fiesta.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Desde 2023, la compañía independiente de títeres Con la Mano Arriba busca abrirse un lugar en el Carnaval de Barranquilla. Durante un desfile, una falla de sonido pone a prueba al colectivo. Entre caos, humor y precariedad, sus integrantes deciden sostener la función y defender con creatividad su derecho a formar parte de la fiesta."
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "sinopsis.en",
+  "valor": "An independent theater group continues to build up its puppet troupe as part of the Barranquilla Carnival, despite financial and structural constraints.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "An independent theater group continues to build up its puppet troupe as part of the Barranquilla Carnival, despite financial and structural constraints."
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "xref.tmdb",
+  "valor": 1745797,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "1745797"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "xref.letterboxd",
+  "valor": "con-la-mano-arriba",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "con-la-mano-arriba"
+  }
+ },
+ {
+  "work_id": "w_R4QRNC6XJHTV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/con-la-mano-arriba.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/con-la-mano-arriba.jpg"
+  }
+ }
+]

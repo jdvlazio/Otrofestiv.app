@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4R2NTYTWVZ5",
+  "campo": "directores",
+  "valor": [
+   "Daniel Baena"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Daniel Baena"
+  }
+ },
+ {
+  "work_id": "w_R4R2NTYTWVZ5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4R2NTYTWVZ5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4R2NTYTWVZ5",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4R2NTYTWVZ5",
+  "campo": "sinopsis.es",
+  "valor": "De regreso a casa, Samir, de 17 años, vive un episodio de acoso callejero que transforma su relación con el cuerpo y la vergüenza. Mientras intenta retomar su rutina, una simple pantaloneta se convierte en el recuerdo persistente de aquello que no logra nombrar ni dejar atrás.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "De regreso a casa, Samir, de 17 años, vive un episodio de acoso callejero que transforma su relación con el cuerpo y la vergüenza. Mientras intenta retomar su rutina, una simple pantaloneta se convierte en el recuerdo persistente de aquello que no logra nombrar ni dejar atrás."
+  }
+ },
+ {
+  "work_id": "w_R4R2NTYTWVZ5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/shorts.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/shorts.jpg"
+  }
+ }
+]

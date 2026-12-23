@@ -1,0 +1,72 @@
+[
+ {
+  "work_id": "w_R4QSRPNNR39R",
+  "campo": "directores",
+  "valor": [
+   "Diana Kuéllar",
+   "Manuel Silva"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Diana Kuéllar, Manuel Silva"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPNNR39R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPNNR39R",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPNNR39R",
+  "campo": "sinopsis.es",
+  "valor": "Tres películas que estuvieron a punto de desaparecer conducen a Diana Kuéllar y Manuel Silva por Barcelona, Milán, Santiago de Chile y Cali. Entre archivos, videocartas y protagonistas de su recuperación, el viaje indaga qué pierde una sociedad cuando una película desaparece y cómo el cine transforma la memoria al volver a la luz.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tres películas que estuvieron a punto de desaparecer conducen a Diana Kuéllar y Manuel Silva por Barcelona, Milán, Santiago de Chile y Cali. Entre archivos, videocartas y protagonistas de su recuperación, el viaje indaga qué pierde una sociedad cuando una película desaparece y cómo el cine transforma la memoria al volver a la luz."
+  }
+ },
+ {
+  "work_id": "w_R4QSRPNNR39R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/el-cine-dentro-del-cine-dentro-del-cine.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/el-cine-dentro-del-cine-dentro-del-cine.jpg"
+  }
+ }
+]

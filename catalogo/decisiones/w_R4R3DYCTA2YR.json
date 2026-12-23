@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4R3DYCTA2YR",
+  "campo": "directores",
+  "valor": [
+   "Shimataver Igbawua"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Shimataver Igbawua"
+  }
+ },
+ {
+  "work_id": "w_R4R3DYCTA2YR",
+  "campo": "paises",
+  "valor": [
+   "NG"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Nigeria"
+  }
+ },
+ {
+  "work_id": "w_R4R3DYCTA2YR",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4R3DYCTA2YR",
+  "campo": "sinopsis.es",
+  "valor": "Tras casarse con Ardo, Shatu vislumbra la posibilidad de abandonar las llanuras y conocer la ciudad que siempre ha imaginado. Mientras conducen el ganado, una vaca se detiene y el silencio entre ambos se rompe, obligándolos a enfrentar sus deseos, sus tradiciones y el rumbo que elegirán.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Tras casarse con Ardo, Shatu vislumbra la posibilidad de abandonar las llanuras y conocer la ciudad que siempre ha imaginado. Mientras conducen el ganado, una vaca se detiene y el silencio entre ambos se rompe, obligándolos a enfrentar sus deseos, sus tradiciones y el rumbo que elegirán."
+  }
+ },
+ {
+  "work_id": "w_R4R3DYCTA2YR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/language-of-the-wind.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/language-of-the-wind.jpg"
+  }
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "work_id": "w_R4QSRPVTKC80",
+  "campo": "directores",
+  "valor": [
+   "Dayana González",
+   "Brian Congolez"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Dayana González, Brian Congolez"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVTKC80",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVTKC80",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVTKC80",
+  "campo": "sinopsis.es",
+  "valor": "Obligada a ingresar a un hogar geriátrico, Gloria, una prestigiosa dermatóloga de 76 años, conoce a María Lucía, quien vive con alzhéimer y busca sentirse útil. Allí también descubre que Raquel dirige un inesperado “cartel” de ancianos dedicado al intercambio clandestino de dulces, medicamentos y pequeños tesoros.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Obligada a ingresar a un hogar geriátrico, Gloria, una prestigiosa dermatóloga de 76 años, conoce a María Lucía, quien vive con alzhéimer y busca sentirse útil. Allí también descubre que Raquel dirige un inesperado “cartel” de ancianos dedicado al intercambio clandestino de dulces, medicamentos y pequeños tesoros."
+  }
+ },
+ {
+  "work_id": "w_R4QSRPVTKC80",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/mi-tesoro.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/mi-tesoro.jpg"
+  }
+ }
+]

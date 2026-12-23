@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QQ9TSER55V",
+  "campo": "directores",
+  "valor": [
+   "María José Chaparro"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "María José Chaparro"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TSER55V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TSER55V",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TSER55V",
+  "campo": "sinopsis.es",
+  "valor": "Francis, un niño optimista del campo, sueña con devolver la alegría a su hogar. Cuando aparece un inesperado milagro dulce, cree haber encontrado la respuesta a los problemas de su familia. Sin embargo, pronto descubrirá que incluso los deseos más hermosos pueden traer sorpresas difíciles de imaginar.",
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "Francis, un niño optimista del campo, sueña con devolver la alegría a su hogar. Cuando aparece un inesperado milagro dulce, cree haber encontrado la respuesta a los problemas de su familia. Sin embargo, pronto descubrirá que incluso los deseos más hermosos pueden traer sorpresas difíciles de imaginar."
+  }
+ },
+ {
+  "work_id": "w_R4QQ9TSER55V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/a-sweet-miracle.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde villadelcine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "villadelcine-2026": "/assets/villadelcine-2026/a-sweet-miracle.jpg"
+  }
+ }
+]
