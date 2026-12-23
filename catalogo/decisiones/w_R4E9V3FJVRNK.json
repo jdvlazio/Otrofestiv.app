@@ -9,5 +9,112 @@
   "antes": {
    "biff-2026": "While dealing with her mother’s impending death, Lali joins a gang of thieves dedicated to stealing religious artefacts. ​"
   }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "directores",
+  "valor": [
+   "Mikel Gurrea"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Mikel Gurrea"
+  }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "IT"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "España, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "sinopsis.es",
+  "valor": "Lali ha regresado a Barcelona y, dividida entre cuidar de su madre y unirse a una banda de ladrones que se ganan la vida robando iglesias, descubrirá su verdad por el camino.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Lali ha regresado a Barcelona y, dividida entre cuidar de su madre y unirse a una banda de ladrones que se ganan la vida robando iglesias, descubrirá su verdad por el camino."
+  }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "xref.tmdb",
+  "valor": 1736709,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1736709"
+  }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "xref.letterboxd",
+  "valor": "sants",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "sants"
+  }
+ },
+ {
+  "work_id": "w_R4E9V3FJVRNK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/sants.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/sants.jpg"
+  }
  }
 ]

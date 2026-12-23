@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "directores",
+  "valor": [
+   "João Nicolau"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "João Nicolau"
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "sinopsis.es",
+  "valor": "En un pasado lejano, Léon y Elvira Berthelini recorren las carreteras de pueblo en pueblo, viviendo de canciones, de espectáculos y alimentándose de ilusiones. Expulsados de una pequeña localidad por un policía autoritario, acogen bajo su protección a un estudiante inglés perdido y encuentran refugio en casa de un pintor y su mujer, que atraviesan una crisis matrimonial: ¿será el amor por el arte el remedio para salvar el arte del amor?",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "En un pasado lejano, Léon y Elvira Berthelini recorren las carreteras de pueblo en pueblo, viviendo de canciones, de espectáculos y alimentándose de ilusiones. Expulsados de una pequeña localidad por un policía autoritario, acogen bajo su protección a un estudiante inglés perdido y encuentran refugio en casa de un pintor y su mujer, que atraviesan una crisis matrimonial: ¿será el amor por el arte el remedio para salvar el arte del amor?"
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "sinopsis.en",
+  "valor": "In a distant past, Léon and Elvira Berthelini, itinerant artists, make their living hopping from town to town. In Covarronca, harassed by the Police Commissioner, they are forced to spend the night out in the open. That’s when they meet Stubbs, a young Cambridge student, with whom they find shelter in the home of a painter at odds with his wife. In return for the hospitality, they remind their hosts that the love of art resolves the art of love. Meanwhile, an unusual curse sends them on absurd journeys into the 21st century, where the future of social security and of a rock band are at stake.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "In a distant past, Léon and Elvira Berthelini, itinerant artists, make their living hopping from town to town. In Covarronca, harassed by the Police Commissioner, they are forced to spend the night out in the open. That’s when they meet Stubbs, a young Cambridge student, with whom they find shelter in the home of a painter at odds with his wife. In return for the hospitality, they remind their hosts that the love of art resolves the art of love. Meanwhile, an unusual curse sends them on absurd journeys into the 21st century, where the future of social security and of a rock band are at stake."
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "xref.tmdb",
+  "valor": 1440397,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1440397"
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "xref.letterboxd",
+  "valor": "providence-and-the-guitar",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "providence-and-the-guitar"
+  }
+ },
+ {
+  "work_id": "w_R4E8PY29KX4B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/a-providencia-e-a-guitarra.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/a-providencia-e-a-guitarra.jpg"
+  }
+ }
+]

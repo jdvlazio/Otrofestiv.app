@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "directores",
+  "valor": [
+   "Natalie Ramón Ramírez"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Natalie Ramón Ramírez"
+  }
+ },
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "sinopsis.es",
+  "valor": "Un trabajador sexual explora la relación entre su identidad y el personaje femenino que interpreta.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un trabajador sexual explora la relación entre su identidad y el personaje femenino que interpreta."
+  }
+ },
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "sinopsis.en",
+  "valor": "A sex worker explores the relationship between his identity and the female character he plays.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A sex worker explores the relationship between his identity and the female character he plays."
+  }
+ },
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "xref.tmdb",
+  "valor": 1812219,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812219"
+  }
+ },
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "xref.letterboxd",
+  "valor": "solo-natalie",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "solo-natalie"
+  }
+ },
+ {
+  "work_id": "w_4RPP9NDFK61D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/solo-natalie.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/solo-natalie.jpg"
+  }
+ }
+]

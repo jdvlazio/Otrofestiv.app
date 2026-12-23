@@ -3,11 +3,11 @@
  "titulo_original": "Historia del Miedo",
  "anio": 2014,
  "paises": [
-  "DE",
   "AR",
-  "QA",
   "FR",
-  "UY"
+  "DE",
+  "UY",
+  "QA"
  ],
  "directores": [
   "Benjamín Naishtat"
@@ -28,7 +28,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/historia-del-miedo.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 254719,

@@ -73,5 +73,80 @@
    "anibia-2026": "In a desperate attempt to escape isolation, a faceless character jumps from a ledge hoping to meet his end, unaware that at the bottom of the fall, the laws of gravity do not apply: he bounces back. Frustrated by this fact, he keeps trying in different scenarios, in a constant cycle. All this takes place in a desolate, polluted landscape devoid of resources.",
    "ficcali-2026": "In a desperate attempt to escape isolation, a faceless character jumps from a ledge hoping to meet his end, unaware that at the bottom of the fall, the laws of gravity do not apply: he bounces back. Frustrated by this fact, he keeps trying in different scenarios, in a constant cycle. All this takes place in a desolate, polluted landscape devoid of resources."
   }
+ },
+ {
+  "work_id": "w_R4H881HQEE34",
+  "campo": "directores",
+  "valor": [
+   "Wilson Borja"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Wilson Borja",
+   "ficcali-2026": "Wilson Borja",
+   "qaff-2026": "Wilson Borja"
+  }
+ },
+ {
+  "work_id": "w_R4H881HQEE34",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia",
+   "ficcali-2026": "Colombia",
+   "qaff-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H881HQEE34",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Animación",
+   "ficcali-2026": "Animación",
+   "qaff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4H881HQEE34",
+  "campo": "xref.tmdb",
+  "valor": 1487969,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "1487969",
+   "ficcali-2026": "1487969"
+  }
+ },
+ {
+  "work_id": "w_R4H881HQEE34",
+  "campo": "xref.letterboxd",
+  "valor": "caida-libre",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "caida-libre",
+   "ficcali-2026": "caida-libre",
+   "qaff-2026": "caida-libre"
+  }
  }
 ]

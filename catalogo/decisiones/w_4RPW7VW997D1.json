@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPW7VW997D1",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Gelvez Bustamante"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Juan Pablo Gelvez Bustamante"
+  }
+ },
+ {
+  "work_id": "w_4RPW7VW997D1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPW7VW997D1",
+  "campo": "sinopsis.es",
+  "valor": "Una prueba de amor relacionada con el VIH revela consecuencias irreversibles.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una prueba de amor relacionada con el VIH revela consecuencias irreversibles."
+  }
+ },
+ {
+  "work_id": "w_4RPW7VW997D1",
+  "campo": "sinopsis.en",
+  "valor": "A test of love involving HIV reveals irreversible consequences.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A test of love involving HIV reveals irreversible consequences."
+  }
+ },
+ {
+  "work_id": "w_4RPW7VW997D1",
+  "campo": "xref.tmdb",
+  "valor": 1812525,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812525"
+  }
+ },
+ {
+  "work_id": "w_4RPW7VW997D1",
+  "campo": "xref.letterboxd",
+  "valor": "aguijon-rojo",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "aguijon-rojo"
+  }
+ },
+ {
+  "work_id": "w_4RPW7VW997D1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/aguijon-rojo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/aguijon-rojo.jpg"
+  }
+ }
+]

@@ -3,8 +3,8 @@
  "titulo_original": "System K",
  "anio": 2019,
  "paises": [
-  "CD",
-  "FR"
+  "FR",
+  "CD"
  ],
  "directores": [
   "Renaud Barret"
@@ -18,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/system-k.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 577100,

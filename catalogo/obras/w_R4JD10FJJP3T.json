@@ -6,7 +6,11 @@
   "CO"
  ],
  "directores": [
-  "Lady Vásquez"
+  "Lady Vásquez",
+  "Ana Puertas",
+  "Alba Cuaspud",
+  "Amparo Cuaspud",
+  "Piedad Cuaspiud"
  ],
  "aliases": [
   {
@@ -23,7 +27,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficpa-2026/tambien-nosotras.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1746367,

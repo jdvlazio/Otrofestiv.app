@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "directores",
+  "valor": [
+   "Guzmán García"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Guzmán García"
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "paises",
+  "valor": [
+   "UY"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Uruguay"
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "sinopsis.es",
+  "valor": "El amor duerme en la calle es una película sobre personas que, a pesar de no tener un hogar, no renuncian a la búsqueda del amor. A lo largo de un año acompañamos las historias de cuatro parejas en situación de calle. Conocimos las dificultades con las que se enfrentan al intentar sostener una pareja en sus duras circunstancias y retratamos sus momentos de ternura.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "El amor duerme en la calle es una película sobre personas que, a pesar de no tener un hogar, no renuncian a la búsqueda del amor. A lo largo de un año acompañamos las historias de cuatro parejas en situación de calle. Conocimos las dificultades con las que se enfrentan al intentar sostener una pareja en sus duras circunstancias y retratamos sus momentos de ternura."
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "sinopsis.en",
+  "valor": "El amor duerme en la calle is a film about people who refuse to give up on love despite having no place to call home. Over the course of a year, we follow the stories of four couples living on the streets, witnessing and capturing not only the hardships their relationships face under such harsh circumstances, but also their moments of tenderness.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "El amor duerme en la calle is a film about people who refuse to give up on love despite having no place to call home. Over the course of a year, we follow the stories of four couples living on the streets, witnessing and capturing not only the hardships their relationships face under such harsh circumstances, but also their moments of tenderness."
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "xref.tmdb",
+  "valor": 1461637,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1461637"
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "xref.letterboxd",
+  "valor": "el-amor-duerme-en-la-calle",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "el-amor-duerme-en-la-calle"
+  }
+ },
+ {
+  "work_id": "w_R4JVFPGD7CJB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/el-amor-duerme-en-la-calle.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/el-amor-duerme-en-la-calle.jpg"
+  }
+ }
+]

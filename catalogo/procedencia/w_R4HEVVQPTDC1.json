@@ -10,12 +10,16 @@
   "fecha": "2026-11-25"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
  },
  "afiche": {
   "fuente": "humano",
@@ -28,5 +32,23 @@
   "regla": "decisión",
   "motivo": "una sola sinopsis por obra: la sugerida de la hoja (ficci-65, ficdeh-2026)",
   "fecha": "2026-11-23"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23"
  }
 }

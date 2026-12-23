@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_SCSEQ416GQCY",
+  "campo": "directores",
+  "valor": [
+   "Sigifredo Garcia Fuentes"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Sigifredo Garcia Fuentes"
+  }
+ },
+ {
+  "work_id": "w_SCSEQ416GQCY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia"
+  }
+ }
+]

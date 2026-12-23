@@ -6,5 +6,114 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "directores",
+  "valor": [
+   "Marianela Maldonado"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Marianela Maldonado"
+  }
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "BR",
+   "US",
+   "VE"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Austria, Brasil, Estados Unidos, Venezuela"
+  }
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "sinopsis.en",
+  "valor": "In Venezuela, amidst a backdrop of poverty, murder, and corruption, the El Sistema youth orchestra offers children hope and the opportunity to pursue a life of art in spite of the harshness of the society around them. Yet the country’s spiraling collapse and political repression threatens the musicians’ dreams of a better life.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "In Venezuela, amidst a backdrop of poverty, murder, and corruption, the El Sistema youth orchestra offers children hope and the opportunity to pursue a life of art in spite of the harshness of the society around them. Yet the country’s spiraling collapse and political repression threatens the musicians’ dreams of a better life."
+  }
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "xref.tmdb",
+  "valor": 995319,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "995319"
+  }
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "xref.letterboxd",
+  "valor": "children-of-las-brisas",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "children-of-las-brisas"
+  }
+ },
+ {
+  "work_id": "w_8GJ86ZF5QGHA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/guatape-2026/ninos-de-las-brisas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "/assets/guatape-2026/ninos-de-las-brisas.jpg"
+  }
  }
 ]

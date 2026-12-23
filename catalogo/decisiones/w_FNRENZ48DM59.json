@@ -24,5 +24,97 @@
    "ficcali-2026": "Carla Melo"
   },
   "fuente": "https://www.themoviedb.org/movie/644419"
+ },
+ {
+  "work_id": "w_FNRENZ48DM59",
+  "campo": "anio",
+  "valor": 2018,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2018"
+  }
+ },
+ {
+  "work_id": "w_FNRENZ48DM59",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FNRENZ48DM59",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FNRENZ48DM59",
+  "campo": "sinopsis.es",
+  "valor": "Representados por garzas, una hija viaja a un pequeño y lejano pueblo de Colombia para visitar a su padre. Durante este viaje a la montaña, ambos deberán enfrentarse cara a cara con la naturaleza. Por momentos se sentirán fuertes, pero en otros se llenarán de temor. A causa del miedo y de la falta de voz, uno de los dos terminará transformándose en un monstruo condenado a vivir en la más profunda soledad.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Representados por garzas, una hija viaja a un pequeño y lejano pueblo de Colombia para visitar a su padre. Durante este viaje a la montaña, ambos deberán enfrentarse cara a cara con la naturaleza. Por momentos se sentirán fuertes, pero en otros se llenarán de temor. A causa del miedo y de la falta de voz, uno de los dos terminará transformándose en un monstruo condenado a vivir en la más profunda soledad."
+  }
+ },
+ {
+  "work_id": "w_FNRENZ48DM59",
+  "campo": "xref.tmdb",
+  "valor": 644419,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "644419"
+  }
+ },
+ {
+  "work_id": "w_FNRENZ48DM59",
+  "campo": "xref.letterboxd",
+  "valor": "sometimes-two-herons",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "sometimes-two-herons"
+  }
+ },
+ {
+  "work_id": "w_FNRENZ48DM59",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/por-ahora-un-cuento.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/por-ahora-un-cuento.jpg"
+  }
  }
 ]

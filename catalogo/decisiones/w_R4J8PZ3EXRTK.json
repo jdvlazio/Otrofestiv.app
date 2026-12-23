@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4J8PZ3EXRTK",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Carrasco Zúñiga"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Gustavo Carrasco Zúñiga"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ3EXRTK",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Perú"
+  }
+ }
+]

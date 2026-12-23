@@ -18,5 +18,97 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HM7G271QYX",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G271QYX",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "US"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G271QYX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G271QYX",
+  "campo": "sinopsis.es",
+  "valor": "Hace veinte años, el pueblo palenquero de La Bonga recibió una amenaza firmada por paramilitares y esa misma noche 120 familias salieron para nunca volver. Hoy la selva se lo tragó y una generación entera solo lo conoce por relatos. María fue la única que regresó a vivir allí; muchos creen que está loca. Dos décadas después lidera el primer retorno colectivo: más de 300 personas caminando de vuelta para celebrar una fiesta de despedida.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Hace veinte años, el pueblo palenquero de La Bonga recibió una amenaza firmada por paramilitares y esa misma noche 120 familias salieron para nunca volver. Hoy la selva se lo tragó y una generación entera solo lo conoce por relatos. María fue la única que regresó a vivir allí; muchos creen que está loca. Dos décadas después lidera el primer retorno colectivo: más de 300 personas caminando de vuelta para celebrar una fiesta de despedida."
+  }
+ },
+ {
+  "work_id": "w_R4HM7G271QYX",
+  "campo": "sinopsis.en",
+  "valor": "Decades after they were forced to flee their village in the Colombian jungle, a community makes a poetically rendered return home.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Decades after they were forced to flee their village in the Colombian jungle, a community makes a poetically rendered return home."
+  }
+ },
+ {
+  "work_id": "w_R4HM7G271QYX",
+  "campo": "xref.letterboxd",
+  "valor": "la-bonga",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "la-bonga"
+  }
+ },
+ {
+  "work_id": "w_R4HM7G271QYX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/la-bonga.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/la-bonga.jpg"
+  }
  }
 ]

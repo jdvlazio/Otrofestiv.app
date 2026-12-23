@@ -12,5 +12,111 @@
   "vistas": [
    "dce57cb83883"
   ]
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "directores",
+  "valor": [
+   "Andreas Møl Dalsgaard"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Andreas Møl Dalsgaard"
+  }
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "anio",
+  "valor": 2012,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2012"
+  }
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "paises",
+  "valor": [
+   "DK"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Dinamarca"
+  }
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "sinopsis.en",
+  "valor": "50 % of the world’s population lives in urban areas. By 2050 this will increase to 80%. Life in a mega city is both enchanting and problematic. Today we face peak oil, climate change, loneliness and severe health issues due to our way of life. But why? The Danish architect and professor Jan Gehl has studied human behavior in cities through 40 years. He has documented how modern cities repel human interaction, and argues that we can build cities in a way, which takes human needs for inclusion and intimacy into account.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "50 % of the world’s population lives in urban areas. By 2050 this will increase to 80%. Life in a mega city is both enchanting and problematic. Today we face peak oil, climate change, loneliness and severe health issues due to our way of life. But why? The Danish architect and professor Jan Gehl has studied human behavior in cities through 40 years. He has documented how modern cities repel human interaction, and argues that we can build cities in a way, which takes human needs for inclusion and intimacy into account."
+  }
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "xref.tmdb",
+  "valor": 176182,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "176182"
+  }
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "xref.letterboxd",
+  "valor": "the-human-scale",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "the-human-scale"
+  }
+ },
+ {
+  "work_id": "w_R4J0TTJX9ME1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/the-human-scale.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/the-human-scale.jpg"
+  }
  }
 ]

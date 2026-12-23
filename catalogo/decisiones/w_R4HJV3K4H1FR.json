@@ -7,5 +7,112 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/rebel-love-2021/"
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Bernal"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Alejandro Bernal"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "CA",
+   "BR"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia, Canadá, Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "sinopsis.es",
+  "valor": "Dos excombatientes de las FARC luchan por mantener viva su relación y construir una familia durante su tránsito a la vida civil. A lo largo de cinco años, el documental acompaña su proceso de reintegración mientras enfrentan los desafíos personales y sociales que deja el conflicto armado colombiano.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Dos excombatientes de las FARC luchan por mantener viva su relación y construir una familia durante su tránsito a la vida civil. A lo largo de cinco años, el documental acompaña su proceso de reintegración mientras enfrentan los desafíos personales y sociales que deja el conflicto armado colombiano."
+  }
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "sinopsis.en",
+  "valor": "Two young former FARC guerrillas struggle to keep their love alive and start a family during the transition from war to peace. We follow them over five years as they reintegrate into civilian life, build a home, and welcome their first child. Having lived through the conflict, they are determined never to return to war, but Colombia's peace process is deeply polarized, and their future remains uncertain.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Two young former FARC guerrillas struggle to keep their love alive and start a family during the transition from war to peace. We follow them over five years as they reintegrate into civilian life, build a home, and welcome their first child. Having lived through the conflict, they are determined never to return to war, but Colombia's peace process is deeply polarized, and their future remains uncertain."
+  }
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "xref.letterboxd",
+  "valor": "rebel-love-2021",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "rebel-love-2021"
+  }
+ },
+ {
+  "work_id": "w_R4HJV3K4H1FR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/amor-rebelde.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/amor-rebelde.jpg"
+  }
  }
 ]

@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4JC5FDMS8ZX",
+  "campo": "directores",
+  "valor": [
+   "Harold DeVasten"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Harold DeVasten"
+  }
+ },
+ {
+  "work_id": "w_R4JC5FDMS8ZX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JC5FDMS8ZX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JC5FDMS8ZX",
+  "campo": "sinopsis.es",
+  "valor": "Manuel no se resigna a quedarse en la vereda con Silvio y Etelvina, sus padres septuagenarios. Todos sus hermanos han salido de la región, como la mayoría de los jóvenes, seducidos por las luces del mundo. Sin embargo, al conocer a Ezequiel, un viejo buscador de tesoros, que, al parecer, ha encontrado algo grande, le hacen confrontar su ambición, el amor, sus valores y los anhelos profundos de la vida.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Manuel no se resigna a quedarse en la vereda con Silvio y Etelvina, sus padres septuagenarios. Todos sus hermanos han salido de la región, como la mayoría de los jóvenes, seducidos por las luces del mundo. Sin embargo, al conocer a Ezequiel, un viejo buscador de tesoros, que, al parecer, ha encontrado algo grande, le hacen confrontar su ambición, el amor, sus valores y los anhelos profundos de la vida."
+  }
+ },
+ {
+  "work_id": "w_R4JC5FDMS8ZX",
+  "campo": "xref.tmdb",
+  "valor": 1796534,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796534"
+  }
+ },
+ {
+  "work_id": "w_R4JC5FDMS8ZX",
+  "campo": "xref.letterboxd",
+  "valor": "el-huaquero",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "el-huaquero"
+  }
+ },
+ {
+  "work_id": "w_R4JC5FDMS8ZX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/el-huaquero.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/el-huaquero.jpg"
+  }
+ }
+]

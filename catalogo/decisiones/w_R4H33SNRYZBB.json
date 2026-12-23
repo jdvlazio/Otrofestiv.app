@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "directores",
+  "valor": [
+   "Rossana Montoya"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Rossana Montoya"
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "sinopsis.es",
+  "valor": "En un extraordinario plano secuencia de 17 minutos acompañamos a una pareja joven y disfuncional que está a punto de tener su primer hijo. Camino al hospital, los dolores de parto se mezclan con los reproches mutuos, y las llamadas de los familiares suman comentarios imprudentes a una situación más que desesperada.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En un extraordinario plano secuencia de 17 minutos acompañamos a una pareja joven y disfuncional que está a punto de tener su primer hijo. Camino al hospital, los dolores de parto se mezclan con los reproches mutuos, y las llamadas de los familiares suman comentarios imprudentes a una situación más que desesperada."
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "sinopsis.en",
+  "valor": "Through an extraordinary 17-minute sequence shot, we accompany a young and dysfunctional couple who are about to have their first child. On the way to the hospital, labor pains mix with mutual complaints, and calls from relatives add reckless comments to a more than desperate situation.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Through an extraordinary 17-minute sequence shot, we accompany a young and dysfunctional couple who are about to have their first child. On the way to the hospital, labor pains mix with mutual complaints, and calls from relatives add reckless comments to a more than desperate situation."
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "xref.tmdb",
+  "valor": 1463453,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1463453"
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "xref.letterboxd",
+  "valor": "my-demon-2024",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "my-demon-2024"
+  }
+ },
+ {
+  "work_id": "w_R4H33SNRYZBB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/mi-demonio.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/mi-demonio.jpg"
+  }
+ }
+]

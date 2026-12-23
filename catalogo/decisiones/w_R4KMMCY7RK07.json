@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "directores",
+  "valor": [
+   "Ximena Gonzalez"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Ximena Gonzalez"
+  }
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "sinopsis.en",
+  "valor": "I. I examine damaged film material. II. I recover stories by breaking down the medium that contains them. III. I observe the intervention of biological processes in the production of images. IV. The life of signs makes its way.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "I. I examine damaged film material. II. I recover stories by breaking down the medium that contains them. III. I observe the intervention of biological processes in the production of images. IV. The life of signs makes its way."
+  }
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "xref.tmdb",
+  "valor": 1584750,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1584750"
+  }
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "xref.letterboxd",
+  "valor": "the-non-humans",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "the-non-humans"
+  }
+ },
+ {
+  "work_id": "w_R4KMMCY7RK07",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/los-no-humanos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/los-no-humanos.jpg"
+  }
  }
 ]

@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_4RPQQSAV2B2S",
+  "campo": "directores",
+  "valor": [
+   "Daniel Zacariotti"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Daniel Zacariotti"
+  }
+ },
+ {
+  "work_id": "w_4RPQQSAV2B2S",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_4RPQQSAV2B2S",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPQQSAV2B2S",
+  "campo": "sinopsis.es",
+  "valor": "Una pareja enfrenta las diferencias entre sus proyectos de vida y su relación con la ciudad.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una pareja enfrenta las diferencias entre sus proyectos de vida y su relación con la ciudad."
+  }
+ },
+ {
+  "work_id": "w_4RPQQSAV2B2S",
+  "campo": "xref.tmdb",
+  "valor": 1721867,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1721867"
+  }
+ },
+ {
+  "work_id": "w_4RPQQSAV2B2S",
+  "campo": "xref.letterboxd",
+  "valor": "verano-2",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "verano-2"
+  }
+ },
+ {
+  "work_id": "w_4RPQQSAV2B2S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/verano.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/verano.jpg"
+  }
+ }
+]

@@ -9,5 +9,84 @@
   "antes": {
    "ficidi-2026": "This heartwarming observational documentary follows Christo “Sin de Fella”  mistress of a caravan community and the driving, creative force behind YardArts."
   }
+ },
+ {
+  "work_id": "w_4RPSRSMJG6GC",
+  "campo": "directores",
+  "valor": [
+   "Sheryn Yidi"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Sheryn Yidi"
+  }
+ },
+ {
+  "work_id": "w_4RPSRSMJG6GC",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_4RPSRSMJG6GC",
+  "campo": "sinopsis.es",
+  "valor": "Un artista construye un hogar para una comunidad itinerante y sostiene un espacio de arte, libertad y cuidado.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un artista construye un hogar para una comunidad itinerante y sostiene un espacio de arte, libertad y cuidado."
+  }
+ },
+ {
+  "work_id": "w_4RPSRSMJG6GC",
+  "campo": "xref.tmdb",
+  "valor": 1500524,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1500524"
+  }
+ },
+ {
+  "work_id": "w_4RPSRSMJG6GC",
+  "campo": "xref.letterboxd",
+  "valor": "a-sin-de-fella-story",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "a-sin-de-fella-story"
+  }
+ },
+ {
+  "work_id": "w_4RPSRSMJG6GC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/a-sin-de-fella-story.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/a-sin-de-fella-story.jpg"
+  }
  }
 ]

@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "directores",
+  "valor": [
+   "Ann Oren"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ann Oren"
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "LU",
+   "GR"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Alemania, Luxemburgo, Grecia"
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "sinopsis.es",
+  "valor": "Ingeborg y Adam son cirujanos de la mano, visionarios unidos por el amor, el control y obsesiones irresistibles. Ella siente una compulsión por robar objetos; él anhela convertirse en uno. Cuando un accidente lleva a la enigmática Gaia a sus vidas, deseos inesperados comienzan a tomar forma, alterando el delicado equilibrio que durante tanto tiempo ha definido su relación.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ingeborg y Adam son cirujanos de la mano, visionarios unidos por el amor, el control y obsesiones irresistibles. Ella siente una compulsión por robar objetos; él anhela convertirse en uno. Cuando un accidente lleva a la enigmática Gaia a sus vidas, deseos inesperados comienzan a tomar forma, alterando el delicado equilibrio que durante tanto tiempo ha definido su relación."
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "sinopsis.en",
+  "valor": "Ingeborg and Adam are visionary hand surgeons bound by love, control, and irresistible fixations. She is compelled to steal objects; he longs to become one. When an accident brings the enigmatic Gaia into their lives, unexpected desires begin to take shape, unsettling the careful balance that has long defined their relationship.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ingeborg and Adam are visionary hand surgeons bound by love, control, and irresistible fixations. She is compelled to steal objects; he longs to become one. When an accident brings the enigmatic Gaia into their lives, unexpected desires begin to take shape, unsettling the careful balance that has long defined their relationship."
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "xref.tmdb",
+  "valor": 1228841,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1228841"
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "xref.letterboxd",
+  "valor": "objet-a",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "objet-a"
+  }
+ },
+ {
+  "work_id": "w_R4DVCT527V0Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/objet-a.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/objet-a.jpg"
+  }
+ }
+]

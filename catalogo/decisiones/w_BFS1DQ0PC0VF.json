@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_BFS1DQ0PC0VF",
+  "campo": "directores",
+  "valor": [
+   "Mauricio Silva"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Mauricio Silva"
+  }
+ },
+ {
+  "work_id": "w_BFS1DQ0PC0VF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fecibac-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fecibac-2026": "Colombia"
+  }
+ }
+]

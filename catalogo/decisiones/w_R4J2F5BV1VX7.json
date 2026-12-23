@@ -12,5 +12,111 @@
   "antes": {
    "ficma-2026": "Gretel, a real estate broker, guides us through places laden with sentimental value and the memories behind each object, each space. The property owners share a deep desire for change and the uncertainty of an island in transition. While property transactions are common in Latin America, in Cuba, they are a recent reality, offering an opportunity to reflect on the value of a house – as a home and as a metaphor for the system, for a nation."
   }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "directores",
+  "valor": [
+   "Emanuel Giraldo Betancur"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Emanuel Giraldo Betancur"
+  }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "sinopsis.en",
+  "valor": "Gretel, a real estate broker, guides us through places laden with sentimental value and the memories behind each object, each space. The property owners share a deep desire for change and the uncertainty of an island in transition. While property transactions are common in Latin America, in Cuba, they are a recent reality, offering an opportunity to reflect on the value of a house – as a home and as a metaphor for the system, for a nation.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Gretel, a real estate broker, guides us through places laden with sentimental value and the memories behind each object, each space. The property owners share a deep desire for change and the uncertainty of an island in transition. While property transactions are common in Latin America, in Cuba, they are a recent reality, offering an opportunity to reflect on the value of a house – as a home and as a metaphor for the system, for a nation."
+  }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "xref.tmdb",
+  "valor": 1382549,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1382549"
+  }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "xref.letterboxd",
+  "valor": "real-property",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "real-property"
+  }
+ },
+ {
+  "work_id": "w_R4J2F5BV1VX7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/bien-inmueble.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/bien-inmueble.jpg"
+  }
  }
 ]

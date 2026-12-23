@@ -1,0 +1,68 @@
+[
+ {
+  "work_id": "w_FNRE6NECB9GR",
+  "campo": "directores",
+  "valor": [
+   "Antonia Bello"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Antonia Bello"
+  }
+ },
+ {
+  "work_id": "w_FNRE6NECB9GR",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_FNRE6NECB9GR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FNRE6NECB9GR",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_FNRE6NECB9GR",
+  "campo": "sinopsis.es",
+  "valor": "El silencio de una habitación vacía es interrumpido por una invasión de formas, líneas, círculos incompletos, garabatos y rayas danzantes. Un baile de formas retorcidas y un concierto de ruidos. Es el fruto de una mirada diferente. Coordinación ojo-mano: ojo torcido, mano torcida, bailan juntos sobre el papel. Era necesaria una corrección, un enderezamiento de la mirada.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "El silencio de una habitación vacía es interrumpido por una invasión de formas, líneas, círculos incompletos, garabatos y rayas danzantes. Un baile de formas retorcidas y un concierto de ruidos. Es el fruto de una mirada diferente. Coordinación ojo-mano: ojo torcido, mano torcida, bailan juntos sobre el papel. Era necesaria una corrección, un enderezamiento de la mirada."
+  }
+ }
+]

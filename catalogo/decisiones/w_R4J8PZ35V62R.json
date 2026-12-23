@@ -23,5 +23,85 @@
   "antes": {
    "ficmontanas-2026": "Raised in the favelas of Rio de Janeiro, Damião joins a local drug gang to help pay for college. During a night shift, he spots hooded figures sneaking through the forest toward a church, uncovering an NGO tied to powerful politicians hiding rituals devoted to the King in Yellow."
   }
+ },
+ {
+  "work_id": "w_R4J8PZ35V62R",
+  "campo": "directores",
+  "valor": [
+   "Thiago Tuchu",
+   "Nicolas Lobato"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Thiago Tuchu, Nicolas Lobato"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ35V62R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ35V62R",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ35V62R",
+  "campo": "xref.tmdb",
+  "valor": 1653630,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1653630"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ35V62R",
+  "campo": "xref.letterboxd",
+  "valor": "yellow-slum",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "yellow-slum"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZ35V62R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/tmdb-1653630.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/tmdb-1653630.jpg"
+  }
  }
 ]

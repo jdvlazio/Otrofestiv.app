@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "directores",
+  "valor": [
+   "Luis Ospina"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Luis Ospina"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "anio",
+  "valor": 1999,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1999"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "sinopsis.es",
+  "valor": "Emerson Roque Fierro, antiguo policía y remedo de investigador privado, indaga sobre el asesinato de “Golondrina”, una joven y bella mujer, ocurrido en un sórdido hotel del centro de Bogotá. Sin saber de quien se trata, empieza a conocer sus relaciones con una galería variopinta de hombres: un político corrupto, vinculado con narcotráfico y grupos paramilitares; un torero ladino y bueno para nada; un boxeador venido a menos con una fuerza tan bruta como escasa su inteligencia y un lotero ciego y perspicaz. Y en medio de ello, los hilos oscuros del poder que enredan a todos por igual, y de manera especial el pobre Fierro.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Emerson Roque Fierro, antiguo policía y remedo de investigador privado, indaga sobre el asesinato de “Golondrina”, una joven y bella mujer, ocurrido en un sórdido hotel del centro de Bogotá. Sin saber de quien se trata, empieza a conocer sus relaciones con una galería variopinta de hombres: un político corrupto, vinculado con narcotráfico y grupos paramilitares; un torero ladino y bueno para nada; un boxeador venido a menos con una fuerza tan bruta como escasa su inteligencia y un lotero ciego y perspicaz. Y en medio de ello, los hilos oscuros del poder que enredan a todos por igual, y de manera especial el pobre Fierro."
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "sinopsis.en",
+  "valor": "It begins with the tragedy of Armero, during the course investigates the murder of a beautiful woman and on his way some people die in the end a killing and a cemetery. Emerson Roque Fierro, former policeman and private investigator shadowing, investigates the murder of \"Golondrina\", a beautiful young woman, occurred in a seedy hotel in downtown Bogota. Without knowing who it is, begins to understand their relationships with a motley gallery of men: a corrupt politician, connected to drug trafficking and paramilitary groups, a bullfighter cunning and good for nothing, a boxer fallen on hard times with a force so stupid as rare Lotero intellect and an insightful blind. And in the midst of this, the dark threads entangling power to everyone, and especially the poor Fierro.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "It begins with the tragedy of Armero, during the course investigates the murder of a beautiful woman and on his way some people die in the end a killing and a cemetery. Emerson Roque Fierro, former policeman and private investigator shadowing, investigates the murder of \"Golondrina\", a beautiful young woman, occurred in a seedy hotel in downtown Bogota. Without knowing who it is, begins to understand their relationships with a motley gallery of men: a corrupt politician, connected to drug trafficking and paramilitary groups, a bullfighter cunning and good for nothing, a boxer fallen on hard times with a force so stupid as rare Lotero intellect and an insightful blind. And in the midst of this, the dark threads entangling power to everyone, and especially the poor Fierro."
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "xref.tmdb",
+  "valor": 143376,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "143376"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "xref.letterboxd",
+  "valor": "breath-of-life",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "breath-of-life"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61CJJA3P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/soplo-de-vida.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/soplo-de-vida.jpg"
+  }
+ }
+]

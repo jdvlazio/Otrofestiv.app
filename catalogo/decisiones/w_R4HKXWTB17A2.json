@@ -78,5 +78,76 @@
     "quien": "regla de Juan: la sinopsis es de la obra"
    }
   ]
+ },
+ {
+  "work_id": "w_R4HKXWTB17A2",
+  "campo": "directores",
+  "valor": [
+   "María Jimena Duzán"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "María Jimena Duzán",
+   "narrarelfuturo-2026": "María Jimena Duzán"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWTB17A2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia",
+   "narrarelfuturo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWTB17A2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "narrarelfuturo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWTB17A2",
+  "campo": "xref.tmdb",
+  "valor": 1369339,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "1369339",
+   "narrarelfuturo-2026": "1369339"
+  }
+ },
+ {
+  "work_id": "w_R4HKXWTB17A2",
+  "campo": "xref.letterboxd",
+  "valor": "despues-del-frio",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "despues-del-frio",
+   "narrarelfuturo-2026": "despues-del-frio"
+  }
  }
 ]

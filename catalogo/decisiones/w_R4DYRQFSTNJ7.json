@@ -76,5 +76,74 @@
    "biff-2026": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
    "mubibogota-2026": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar."
   }
+ },
+ {
+  "work_id": "w_R4DYRQFSTNJ7",
+  "campo": "directores",
+  "valor": [
+   "Paweł Pawlikowski"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Paweł Pawlikowski",
+   "mubibogota-2026": "Paweł Pawlikowski"
+  }
+ },
+ {
+  "work_id": "w_R4DYRQFSTNJ7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "mubibogota-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DYRQFSTNJ7",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "mubibogota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DYRQFSTNJ7",
+  "campo": "xref.tmdb",
+  "valor": 1437696,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1437696",
+   "mubibogota-2026": "1437696"
+  }
+ },
+ {
+  "work_id": "w_R4DYRQFSTNJ7",
+  "campo": "xref.letterboxd",
+  "valor": "fatherland-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "fatherland-2026",
+   "mubibogota-2026": "fatherland-2026"
+  }
  }
 ]

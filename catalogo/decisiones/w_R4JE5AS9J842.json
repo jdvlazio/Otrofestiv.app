@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4JE5AS9J842",
+  "campo": "directores",
+  "valor": [
+   "Diego A. Portilla Montenegro"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Diego A. Portilla Montenegro"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AS9J842",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JE5AS9J842",
+  "campo": "sinopsis.es",
+  "valor": "Diego D'Alba llega a una casa pintoresca perdida en un bosque y al entrar se encuentra con que es un taller de mujeres tejedoras, al verlas se enfrenta con la añoranza y los recuerdos de su abuela transportándolo a su niñez, recorriendo los pasillos de esta casa recuerda poco a poco el oficio de su abuela y la técnica que alguna vez le enseño en el telar de guanga.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Diego D'Alba llega a una casa pintoresca perdida en un bosque y al entrar se encuentra con que es un taller de mujeres tejedoras, al verlas se enfrenta con la añoranza y los recuerdos de su abuela transportándolo a su niñez, recorriendo los pasillos de esta casa recuerda poco a poco el oficio de su abuela y la técnica que alguna vez le enseño en el telar de guanga."
+  }
+ },
+ {
+  "work_id": "w_R4JE5AS9J842",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/la-tejedora.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/la-tejedora.jpg"
+  }
+ }
+]

@@ -12,5 +12,112 @@
   "antes": {
    "fantasmagoria-2026": "Gretchen viaja a los Alpes alemanes con su padre y su madrastra. En el pueblo en el que se alojan, se topa con oscuros secretos. Escucha ruidos extraños y tiene visiones aterradoras de una mujer que la persigue. Gretchen se ve arrastrada a una conspiración que implica extraños experimentos del propietario del balneario que se remontan a generaciones. Q&A."
   }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "directores",
+  "valor": [
+   "Tilman Singer"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Tilman Singer"
+  }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "DE"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Estados Unidos, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "sinopsis.en",
+  "valor": "After reluctantly moving to the German Alps with her father and his new family, Gretchen discovers that their new town hides sinister secrets, as she's plagued by strange noises and frightening visions of a woman pursuing her.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "After reluctantly moving to the German Alps with her father and his new family, Gretchen discovers that their new town hides sinister secrets, as she's plagued by strange noises and frightening visions of a woman pursuing her."
+  }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "xref.tmdb",
+  "valor": 869291,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "869291"
+  }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "xref.letterboxd",
+  "valor": "cuckoo-2024",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "cuckoo-2024"
+  }
+ },
+ {
+  "work_id": "w_R4GJ5SZQAJ9S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/cuckoo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/cuckoo.jpg"
+  }
  }
 ]

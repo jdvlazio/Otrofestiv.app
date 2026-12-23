@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "directores",
+  "valor": [
+   "Honorato Ruiz",
+   "Paula Llorens"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Honorato Ruiz, Paula Llorens"
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "sinopsis.es",
+  "valor": "Paula y Ramón esperan un bebé. Entre nervios y emoción, comparten ideas y conjeturas sobre el futuro de la criatura. Sin embargo, lo que comienza como una emocionante fantasía se va convirtiendo poco a poco en algo más oscuro: la posibilidad de que su bebé acabe convirtiéndose en un asesino genocida.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Paula y Ramón esperan un bebé. Entre nervios y emoción, comparten ideas y conjeturas sobre el futuro de la criatura. Sin embargo, lo que comienza como una emocionante fantasía se va convirtiendo poco a poco en algo más oscuro: la posibilidad de que su bebé acabe convirtiéndose en un asesino genocida."
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "sinopsis.en",
+  "valor": "Paula and Ramón are expecting a baby. Between nerves and excitement, they share ideas and conjectures about the child's future. However, what begins as an exciting fantasy gradually turns into something darker: the possibility that their baby will end up becoming a genocidal killer.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Paula and Ramón are expecting a baby. Between nerves and excitement, they share ideas and conjectures about the child's future. However, what begins as an exciting fantasy gradually turns into something darker: the possibility that their baby will end up becoming a genocidal killer."
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "xref.tmdb",
+  "valor": 1469729,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1469729"
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "xref.letterboxd",
+  "valor": "que-sera-sera-2025",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "que-sera-sera-2025"
+  }
+ },
+ {
+  "work_id": "w_SCSASHJZ7DZX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/que-sera-sera.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/que-sera-sera.jpg"
+  }
+ }
+]

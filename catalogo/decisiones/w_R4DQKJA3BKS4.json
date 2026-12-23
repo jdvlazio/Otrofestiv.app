@@ -85,5 +85,61 @@
    "biff-2026": "In late 1980s New York, a theater artist living with AIDS takes on one possibly last great role.",
    "tiff-2026": "Ira Sachs’ vision of New York artists living under the spectre of AIDS in the ’80s focuses on the joy and salvation of creativity."
   }
+ },
+ {
+  "work_id": "w_R4DQKJA3BKS4",
+  "campo": "directores",
+  "valor": [
+   "Ira Sachs"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Ira Sachs",
+   "tiff-2026": "Ira Sachs"
+  }
+ },
+ {
+  "work_id": "w_R4DQKJA3BKS4",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DQKJA3BKS4",
+  "campo": "xref.tmdb",
+  "valor": 1458914,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1458914",
+   "tiff-2026": "1458914"
+  }
+ },
+ {
+  "work_id": "w_R4DQKJA3BKS4",
+  "campo": "xref.letterboxd",
+  "valor": "the-man-i-love-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "the-man-i-love-2026",
+   "tiff-2026": "the-man-i-love-2026"
+  }
  }
 ]

@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "directores",
+  "valor": [
+   "Félix De Givry"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Félix De Givry"
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "BE"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Francia, Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "sinopsis.es",
+  "valor": "Otto, un chico de 14 años, desaparece después de enviar una carta de despedida a cada uno de sus compañeros de clase. Aunque todos creen que está muerto, Lena, una chica de su escuela secundaria, lo reconoce una noche deambulando por las calles de la ciudad.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Otto, un chico de 14 años, desaparece después de enviar una carta de despedida a cada uno de sus compañeros de clase. Aunque todos creen que está muerto, Lena, una chica de su escuela secundaria, lo reconoce una noche deambulando por las calles de la ciudad."
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "sinopsis.en",
+  "valor": "Fourteen-year-old Otto writes a suicide letter to his family and classmates, but his attempt fails. Too ashamed to go back home, he hides. As night falls, he roams the city streets like a ghost—until a girl from his high school, Léna, recognizes him.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Fourteen-year-old Otto writes a suicide letter to his family and classmates, but his attempt fails. Too ashamed to go back home, he hides. As night falls, he roams the city streets like a ghost—until a girl from his high school, Léna, recognizes him."
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "xref.tmdb",
+  "valor": 1352304,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1352304"
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "xref.letterboxd",
+  "valor": "goodbye-cruel-world-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "goodbye-cruel-world-2026"
+  }
+ },
+ {
+  "work_id": "w_R4DX9G8C1RCB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/goodbye-cruel-world.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/goodbye-cruel-world.jpg"
+  }
+ }
+]

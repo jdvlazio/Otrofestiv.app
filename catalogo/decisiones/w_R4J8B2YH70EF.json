@@ -1,0 +1,44 @@
+[
+ {
+  "work_id": "w_R4J8B2YH70EF",
+  "campo": "directores",
+  "valor": [
+   "Gaby Nivia Moncayo"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Gaby Nivia Moncayo"
+  }
+ },
+ {
+  "work_id": "w_R4J8B2YH70EF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J8B2YH70EF",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Animación"
+  }
+ }
+]

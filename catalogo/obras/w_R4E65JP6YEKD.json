@@ -3,8 +3,8 @@
  "titulo_original": "Aquí",
  "anio": 2026,
  "paises": [
-  "FR",
-  "PT"
+  "PT",
+  "ES"
  ],
  "directores": [
   "Tiago Guedes"
@@ -18,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/aqui.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1548931,

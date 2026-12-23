@@ -23,5 +23,99 @@
   "antes": {
    "mamut-2026": "El Flaco returns to Medellin after hiding for some months in London because he was threaten.  Things did not change much."
   }
+ },
+ {
+  "work_id": "w_R4KNRR3BKKT2",
+  "campo": "directores",
+  "valor": [
+   "Javier Mejía Osorio"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Javier Mejía Osorio"
+  }
+ },
+ {
+  "work_id": "w_R4KNRR3BKKT2",
+  "campo": "anio",
+  "valor": 2007,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2007"
+  }
+ },
+ {
+  "work_id": "w_R4KNRR3BKKT2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KNRR3BKKT2",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KNRR3BKKT2",
+  "campo": "xref.tmdb",
+  "valor": 91764,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "91764"
+  }
+ },
+ {
+  "work_id": "w_R4KNRR3BKKT2",
+  "campo": "xref.letterboxd",
+  "valor": "apocalipsur",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "apocalipsur"
+  }
+ },
+ {
+  "work_id": "w_R4KNRR3BKKT2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/apocalipsur.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/apocalipsur.jpg"
+  }
  }
 ]

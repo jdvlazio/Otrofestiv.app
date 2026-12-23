@@ -1,0 +1,55 @@
+[
+ {
+  "work_id": "w_R4H50A0TN7G9",
+  "campo": "directores",
+  "valor": [
+   "Valeria Martí",
+   "El Kalvo"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Valeria Martí, El Kalvo"
+  }
+ },
+ {
+  "work_id": "w_R4H50A0TN7G9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H50A0TN7G9",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H50A0TN7G9",
+  "campo": "sinopsis.es",
+  "valor": "En un barrio cualquiera, en una esquina cualquiera, hay una tienda. Nancy descubre una infidelidad justo cuando dos ladrones irrumpen. Carmenza resolverá cuentas pendientes. El Kalvo, como buen chismoso, les cuenta la historia de Nancy a todos los vecinos del sector. Los mariachis lo acompañan mientras va narrando esta cruda historia que nos revela la venganza de una mujer detrás de la vitrina.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En un barrio cualquiera, en una esquina cualquiera, hay una tienda. Nancy descubre una infidelidad justo cuando dos ladrones irrumpen. Carmenza resolverá cuentas pendientes. El Kalvo, como buen chismoso, les cuenta la historia de Nancy a todos los vecinos del sector. Los mariachis lo acompañan mientras va narrando esta cruda historia que nos revela la venganza de una mujer detrás de la vitrina."
+  }
+ }
+]

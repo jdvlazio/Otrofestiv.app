@@ -12,5 +12,111 @@
   "vistas": [
    "a341ad1bd5cd"
   ]
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "directores",
+  "valor": [
+   "Brian De Palma"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Brian De Palma"
+  }
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "anio",
+  "valor": 1976,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1976"
+  }
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "sinopsis.en",
+  "valor": "Withdrawn and sensitive teenager Carrie White faces bullying from her classmates and abuse from her fanatically pious mother. When she begins to suspect that she has supernatural powers, things take a dark and violent turn.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Withdrawn and sensitive teenager Carrie White faces bullying from her classmates and abuse from her fanatically pious mother. When she begins to suspect that she has supernatural powers, things take a dark and violent turn."
+  }
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "xref.tmdb",
+  "valor": 7340,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "7340"
+  }
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "xref.letterboxd",
+  "valor": "carrie-1976",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "carrie-1976"
+  }
+ },
+ {
+  "work_id": "w_R4GPE0SSQR2B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/carrie.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/carrie.jpg"
+  }
  }
 ]

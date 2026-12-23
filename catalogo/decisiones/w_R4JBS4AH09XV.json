@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "directores",
+  "valor": [
+   "Can-zhao Lam"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Can-zhao Lam"
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "sinopsis.es",
+  "valor": "Un joven de 18 años que se asoma a la vida adulta ve su propia historia reflejada en cuatro niños de la misma aldea: trayectorias paralelas de una infancia marcada por el abandono, pero también por la resiliencia y una luz frágil.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Un joven de 18 años que se asoma a la vida adulta ve su propia historia reflejada en cuatro niños de la misma aldea: trayectorias paralelas de una infancia marcada por el abandono, pero también por la resiliencia y una luz frágil."
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "sinopsis.en",
+  "valor": "In \"Where the Sun Shines Bright\", an 18-year-old boy facing the uncertainty of adulthood finds his own story reflected in the lives of four children in the same village – parallel journeys of left-behind childhood shaped by resilience and the fragile brightness of growing up.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "In \"Where the Sun Shines Bright\", an 18-year-old boy facing the uncertainty of adulthood finds his own story reflected in the lives of four children in the same village – parallel journeys of left-behind childhood shaped by resilience and the fragile brightness of growing up."
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "xref.tmdb",
+  "valor": 1668458,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1668458"
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "xref.letterboxd",
+  "valor": "where-the-sun-shines-bright",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "where-the-sun-shines-bright"
+  }
+ },
+ {
+  "work_id": "w_R4JBS4AH09XV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/donde-el-sol-brilla-con-fuerza.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/donde-el-sol-brilla-con-fuerza.jpg"
+  }
+ }
+]

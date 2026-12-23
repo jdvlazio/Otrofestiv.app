@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPT4PVPVBM1",
+  "campo": "directores",
+  "valor": [
+   "Aranzazu Larrinaga"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Aranzazu Larrinaga"
+  }
+ },
+ {
+  "work_id": "w_4RPT4PVPVBM1",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_4RPT4PVPVBM1",
+  "campo": "sinopsis.es",
+  "valor": "Un actor colombiano y una influencer argentina intentan reconstruir sus carreras entre audiciones, promesas y vínculos frágiles.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un actor colombiano y una influencer argentina intentan reconstruir sus carreras entre audiciones, promesas y vínculos frágiles."
+  }
+ },
+ {
+  "work_id": "w_4RPT4PVPVBM1",
+  "campo": "sinopsis.en",
+  "valor": "A Colombian actor and an Argentine influencer try to rebuild their careers amid auditions, promises and fragile bonds.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A Colombian actor and an Argentine influencer try to rebuild their careers amid auditions, promises and fragile bonds."
+  }
+ },
+ {
+  "work_id": "w_4RPT4PVPVBM1",
+  "campo": "xref.tmdb",
+  "valor": 1812495,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812495"
+  }
+ },
+ {
+  "work_id": "w_4RPT4PVPVBM1",
+  "campo": "xref.letterboxd",
+  "valor": "cast-me-1",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "cast-me-1"
+  }
+ },
+ {
+  "work_id": "w_4RPT4PVPVBM1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/cast-me.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/cast-me.jpg"
+  }
+ }
+]

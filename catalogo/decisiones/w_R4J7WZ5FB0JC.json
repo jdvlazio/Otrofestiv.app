@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4J7WZ5FB0JC",
+  "campo": "directores",
+  "valor": [
+   "Juan Manuel Díaz García"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Juan Manuel Díaz García"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZ5FB0JC",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "México"
+  }
+ }
+]

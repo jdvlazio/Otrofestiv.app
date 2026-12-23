@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4H50AYPMNEX",
+  "campo": "directores",
+  "valor": [
+   "Ana María González"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Ana María González"
+  }
+ },
+ {
+  "work_id": "w_R4H50AYPMNEX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H50AYPMNEX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H50AYPMNEX",
+  "campo": "sinopsis.es",
+  "valor": "Sentenciados es un videoclip filmado en cine Super-8 para Rito. Es un grito por la no militarización y el uso de seres humanos y animales como carne cañón.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Sentenciados es un videoclip filmado en cine Super-8 para Rito. Es un grito por la no militarización y el uso de seres humanos y animales como carne cañón."
+  }
+ }
+]

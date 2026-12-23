@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "directores",
+  "valor": [
+   "Marcelo Gomes"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Marcelo Gomes"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "anio",
+  "valor": 2005,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2005"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "sinopsis.en",
+  "valor": "1942, in the middle of Northeastern Brazil, two very different men meet along the road: Johan, an aspirin salesman avoiding the German draft, and Ranulpho, a rural Brazilian seeking escape from the drought.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "1942, in the middle of Northeastern Brazil, two very different men meet along the road: Johan, an aspirin salesman avoiding the German draft, and Ranulpho, a rural Brazilian seeking escape from the drought."
+  }
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "xref.tmdb",
+  "valor": 43420,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "43420"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "xref.letterboxd",
+  "valor": "cinema-aspirins-and-vultures",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "cinema-aspirins-and-vultures"
+  }
+ },
+ {
+  "work_id": "w_R4K9MGK6F676",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/cine-aspirinas-y-buitres.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/cine-aspirinas-y-buitres.jpg"
+  }
  }
 ]

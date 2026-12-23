@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4JYD77FMA7K",
+  "campo": "directores",
+  "valor": [
+   "Carolina Feity"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Carolina Feity"
+  }
+ },
+ {
+  "work_id": "w_R4JYD77FMA7K",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JYD77FMA7K",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JYD77FMA7K",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JYD77FMA7K",
+  "campo": "sinopsis.es",
+  "valor": "La serie Cuidemos el planeta invita a niñas y niños a convertirse en creadores de mensajes ambientales. Mediante talleres y procesos de creación narrativa, imaginan, ilustran y narran historias sobre sostenibilidad, biodiversidad y convivencia con la naturaleza. A través de cortos animados, sus dibujos y voces hacen llegar su mensaje a audiencias masivas.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "La serie Cuidemos el planeta invita a niñas y niños a convertirse en creadores de mensajes ambientales. Mediante talleres y procesos de creación narrativa, imaginan, ilustran y narran historias sobre sostenibilidad, biodiversidad y convivencia con la naturaleza. A través de cortos animados, sus dibujos y voces hacen llegar su mensaje a audiencias masivas."
+  }
+ },
+ {
+  "work_id": "w_R4JYD77FMA7K",
+  "campo": "sinopsis.en",
+  "valor": "The series Cuidemos el planeta invites children to become the creators of environmental messages. Through workshops and storytelling activities, they imagine, illustrate, and tell stories about sustainability, biodiversity, and living in harmony with nature. Through animated shorts, their drawings and voices convey their message to a wide audience.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "The series Cuidemos el planeta invites children to become the creators of environmental messages. Through workshops and storytelling activities, they imagine, illustrate, and tell stories about sustainability, biodiversity, and living in harmony with nature. Through animated shorts, their drawings and voices convey their message to a wide audience."
+  }
+ },
+ {
+  "work_id": "w_R4JYD77FMA7K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/cuidemos-el-planeta.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/cuidemos-el-planeta.jpg"
+  }
+ }
+]

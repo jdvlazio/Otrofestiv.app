@@ -9,5 +9,111 @@
   "antes": {
    "mamut-2026": "el-peru-es-un-lugar-para-morir"
   }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "directores",
+  "valor": [
+   "Víctor Augusto Mendívil"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Víctor Augusto Mendívil"
+  }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "sinopsis.es",
+  "valor": "A partir de imágenes filmadas en Perú en 1950 por un extranjero, Víctor escribe una carta a su hijo para interrogar el país que hereda: entre latidos y ruinas, busca una esperanza que aún resiste en medio del desengaño.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "A partir de imágenes filmadas en Perú en 1950 por un extranjero, Víctor escribe una carta a su hijo para interrogar el país que hereda: entre latidos y ruinas, busca una esperanza que aún resiste en medio del desengaño."
+  }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "sinopsis.en",
+  "valor": "Using footage filmed in Peru in 1950 by a foreigner, Víctor writes a letter to his son to question the country he will inherit: among heartbeats and ruins, he searches for a hope that still endures amid disillusionment.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Using footage filmed in Peru in 1950 by a foreigner, Víctor writes a letter to his son to question the country he will inherit: among heartbeats and ruins, he searches for a hope that still endures amid disillusionment."
+  }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "xref.tmdb",
+  "valor": 1608544,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1608544"
+  }
+ },
+ {
+  "work_id": "w_R4KKAN62T2GT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/el-peru-es-un-lugar-para-morir.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/el-peru-es-un-lugar-para-morir.jpg"
+  }
  }
 ]

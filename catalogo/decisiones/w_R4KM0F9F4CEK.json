@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "directores",
+  "valor": [
+   "Javier Olivera"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Javier Olivera"
+  }
+ },
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "sinopsis.es",
+  "valor": "A través de los fotogramas granulados y efímeros de la película de Super 8, el director revisita un viaje de infancia a Asia, donde el socio de su padre—una figura constante en sus vidas—capturó la narrativa de una familia a través de su lente. Perseguido por una sospecha persistente sobre una noche en un hotel de Bangkok, el director emprende un viaje de recuerdos, lidiando con memorias fragmentadas, energías traumáticas y el poder del olvido.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "A través de los fotogramas granulados y efímeros de la película de Super 8, el director revisita un viaje de infancia a Asia, donde el socio de su padre—una figura constante en sus vidas—capturó la narrativa de una familia a través de su lente. Perseguido por una sospecha persistente sobre una noche en un hotel de Bangkok, el director emprende un viaje de recuerdos, lidiando con memorias fragmentadas, energías traumáticas y el poder del olvido."
+  }
+ },
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "sinopsis.en",
+  "valor": "Using Super 8 footage, the director revisits a childhood trip to Asia, where his father’s business partner documented his family. Haunted by memories of a night in a Bangkok hotel, he grapples with fragmented memories, trauma, and the power of forgetting.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Using Super 8 footage, the director revisits a childhood trip to Asia, where his father’s business partner documented his family. Haunted by memories of a night in a Bangkok hotel, he grapples with fragmented memories, trauma, and the power of forgetting."
+  }
+ },
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "xref.tmdb",
+  "valor": 1659048,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1659048"
+  }
+ },
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "xref.letterboxd",
+  "valor": "una-habitacion-en-bangkok",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "una-habitacion-en-bangkok"
+  }
+ },
+ {
+  "work_id": "w_R4KM0F9F4CEK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/una-habitacion-en-bangkok.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/una-habitacion-en-bangkok.jpg"
+  }
+ }
+]

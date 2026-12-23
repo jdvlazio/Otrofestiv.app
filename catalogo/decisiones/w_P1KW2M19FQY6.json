@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "directores",
+  "valor": [
+   "Alexis Tafur"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Alexis Tafur"
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "sinopsis.es",
+  "valor": "Abel acaba de enterrar a su padre. En busca de las raíces que nunca tuvo y tratando de entender las razones de su suicidio, viaja al pueblo de sus parientes paternos, donde deberá enfrentar las historias inquietantes y las heridas abiertas de la familia que nunca conoció.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Abel acaba de enterrar a su padre. En busca de las raíces que nunca tuvo y tratando de entender las razones de su suicidio, viaja al pueblo de sus parientes paternos, donde deberá enfrentar las historias inquietantes y las heridas abiertas de la familia que nunca conoció."
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "sinopsis.en",
+  "valor": "Abel has just buried his father. In search of the roots he never had and trying to understand the reasons behind his father’s suicide, he travels to the village of his paternal relatives. There, he will confront the haunting stories and open wounds of the family he never knew.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Abel has just buried his father. In search of the roots he never had and trying to understand the reasons behind his father’s suicide, he travels to the village of his paternal relatives. There, he will confront the haunting stories and open wounds of the family he never knew."
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "xref.tmdb",
+  "valor": 1592617,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1592617"
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "xref.letterboxd",
+  "valor": "post-family",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "post-family"
+  }
+ },
+ {
+  "work_id": "w_P1KW2M19FQY6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/post-familia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/post-familia.jpg"
+  }
+ }
+]

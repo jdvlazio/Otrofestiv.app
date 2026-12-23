@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Ángela Leyton"
+  "Ángela María Leyton"
  ],
  "sinopsis": {
   "es": "Carlina, una niña de imaginación desbordante, se refugia en un mundo mágico junto al río para sobrellevar la enfermedad irreversible de una de sus madres. Con su amiga Millita descubre instantes de libertad y fantasía, mientras en casa sus madres enfrentan en silencio el dolor. Aunque la tristeza habita el hogar, Carlina se aferra a su universo imaginario, resistiéndose a dejar que la fantasía se desvanezca frente a una realidad que apenas comienza a comprender.",
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/festicinerio-2026/carlina.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1817628,

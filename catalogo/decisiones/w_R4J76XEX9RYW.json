@@ -12,5 +12,48 @@
    "ficmontanas-2026": "Eco Corto",
    "siembrafest-2026": "Documental"
   }
+ },
+ {
+  "work_id": "w_R4J76XEX9RYW",
+  "campo": "directores",
+  "valor": [
+   "Juan Vanegas"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Juan Vanegas",
+   "siembrafest-2026": "Juan Vanegas"
+  }
+ },
+ {
+  "work_id": "w_R4J76XEX9RYW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025",
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J76XEX9RYW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
  }
 ]

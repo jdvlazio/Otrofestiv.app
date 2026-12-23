@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4J8PZQMDJKY",
+  "campo": "directores",
+  "valor": [
+   "Arturo Santana"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Arturo Santana"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZQMDJKY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZQMDJKY",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZQMDJKY",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4J8PZQMDJKY",
+  "campo": "sinopsis.es",
+  "valor": "Relato coral en La Habana: cinco historias de amor y desamor se entrelazan en torno a Yenny, una consejera amorosa que sueña con la Torre Eiffel y con reencontrar a un viejo amor.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Relato coral en La Habana: cinco historias de amor y desamor se entrelazan en torno a Yenny, una consejera amorosa que sueña con la Torre Eiffel y con reencontrar a un viejo amor."
+  }
+ },
+ {
+  "work_id": "w_R4J8PZQMDJKY",
+  "campo": "sinopsis.en",
+  "valor": "An ensemble tale set in Havana: five stories of love and heartbreak intertwine around Yenny, a love advisor who dreams of the Eiffel Tower and of rekindling an old romance.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "An ensemble tale set in Havana: five stories of love and heartbreak intertwine around Yenny, a love advisor who dreams of the Eiffel Tower and of rekindling an old romance."
+  }
+ },
+ {
+  "work_id": "w_R4J8PZQMDJKY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/cinco-historias.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/cinco-historias.jpg"
+  }
+ }
+]

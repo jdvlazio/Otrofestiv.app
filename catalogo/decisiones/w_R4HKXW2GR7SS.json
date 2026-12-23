@@ -47,5 +47,86 @@
    "ficdeh-2026": "Juan David Mesa",
    "ficidi-2026": "Juan David Mesa Buitrago"
   }
+ },
+ {
+  "work_id": "w_R4HKXW2GR7SS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025",
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2GR7SS",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia",
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2GR7SS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2GR7SS",
+  "campo": "sinopsis.en",
+  "valor": "Ángel must answer three questions and clear a series of obstacles before reaching her dream: to be crowned Trans Queen of Palmira, Colombia.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Ángel must answer three questions and clear a series of obstacles before reaching her dream: to be crowned Trans Queen of Palmira, Colombia.",
+   "ficidi-2026": "Ángel must answer three questions and clear a series of obstacles before reaching her dream: to be crowned Trans Queen of Palmira, Colombia."
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2GR7SS",
+  "campo": "xref.tmdb",
+  "valor": 1738928,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1738928"
+  }
+ },
+ {
+  "work_id": "w_R4HKXW2GR7SS",
+  "campo": "xref.letterboxd",
+  "valor": "mas-alla-de-la-corona",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "mas-alla-de-la-corona",
+   "ficidi-2026": "mas-alla-de-la-corona"
+  }
  }
 ]

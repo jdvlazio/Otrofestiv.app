@@ -17,5 +17,87 @@
    "ficidi-2026": "/assets/ficidi-2026/cielo-de-enero.jpg",
    "villadeleyvaiff-2026": "/assets/villadeleyvaiff-2026/cielo-de-enero.jpg"
   }
+ },
+ {
+  "work_id": "w_4RPR35YWZHSF",
+  "campo": "directores",
+  "valor": [
+   "Sofía Plesky"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Sofía Plesky",
+   "villadeleyvaiff-2026": "Sofía Plesky"
+  }
+ },
+ {
+  "work_id": "w_4RPR35YWZHSF",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Argentina",
+   "villadeleyvaiff-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_4RPR35YWZHSF",
+  "campo": "sinopsis.es",
+  "valor": "Durante unas vacaciones, dos jóvenes descubren un sentimiento nuevo y afrontan sus dudas.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Durante unas vacaciones, dos jóvenes descubren un sentimiento nuevo y afrontan sus dudas.",
+   "villadeleyvaiff-2026": "Durante unas vacaciones, dos jóvenes descubren un sentimiento nuevo y afrontan sus dudas."
+  }
+ },
+ {
+  "work_id": "w_4RPR35YWZHSF",
+  "campo": "sinopsis.en",
+  "valor": "During a vacation, two young women discover a new feeling and face their doubts.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "During a vacation, two young women discover a new feeling and face their doubts.",
+   "villadeleyvaiff-2026": "During a vacation, two young women discover a new feeling and face their doubts."
+  }
+ },
+ {
+  "work_id": "w_4RPR35YWZHSF",
+  "campo": "xref.tmdb",
+  "valor": 1812491,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812491",
+   "villadeleyvaiff-2026": "1812491"
+  }
+ },
+ {
+  "work_id": "w_4RPR35YWZHSF",
+  "campo": "xref.letterboxd",
+  "valor": "cielo-de-enero",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "cielo-de-enero",
+   "villadeleyvaiff-2026": "cielo-de-enero"
+  }
  }
 ]

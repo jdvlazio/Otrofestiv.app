@@ -1,7 +1,7 @@
 {
  "id": "w_R4GEZEQQVBTT",
  "titulo_original": "Horror and Love",
- "anio": 2025,
+ "anio": 2026,
  "paises": [
   "ES"
  ],
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/horror-and-love.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1548326,

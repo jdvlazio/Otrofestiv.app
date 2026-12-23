@@ -62,5 +62,74 @@
    "aff-2026": "Clara, a teenager in an Andean indigenous community, learns she was adopted from a sacred condor. As her eighteenth birthday approaches, she must choose between the human world she knows and the one she came from.",
    "ficdeh-2026": "Clara is a teenager growing up in a small indigenous community high in the Andes. Her adoptive mother, a midwife who took her in as a baby, has taught her the ancient songs used to guide women through childbirth, melodies passed down for generations, believed to bring new life safely into the world. But while her voice carries on this tradition, her dreams lie elsewhere: she longs to leave the mountains behind and become a folkloric music star in the big city."
   }
+ },
+ {
+  "work_id": "w_R4DFQP21H99Z",
+  "campo": "directores",
+  "valor": [
+   "Álvaro Olmos Torrico"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Álvaro Olmos Torrico",
+   "ficdeh-2026": "Álvaro Olmos Torrico"
+  }
+ },
+ {
+  "work_id": "w_R4DFQP21H99Z",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025",
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DFQP21H99Z",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Drama",
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DFQP21H99Z",
+  "campo": "xref.tmdb",
+  "valor": 1459062,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1459062",
+   "ficdeh-2026": "1459062"
+  }
+ },
+ {
+  "work_id": "w_R4DFQP21H99Z",
+  "campo": "xref.letterboxd",
+  "valor": "the-condor-daughter",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "the-condor-daughter",
+   "ficdeh-2026": "the-condor-daughter"
+  }
  }
 ]

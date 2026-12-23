@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "directores",
+  "valor": [
+   "Juan Felipe Orozco"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Juan Felipe Orozco"
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "anio",
+  "valor": 2011,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2011"
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "MX",
+   "US"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Colombia, México, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "sinopsis.es",
+  "valor": "Ángel y su hija son raptados por un poderoso hombre llamado Léder, quien en el pasado habría sido víctima de un grupo de secuestradores del que formaba parte Ángel. Durante el secuestro Léder perdió la movilidad de sus piernas. Ahora varios años después, en silla de ruedas, y acompañado de su hermana Oceane, Léder está dispuesto a todo con tal de lograr venganza contra quienes destruyeron su vida. Contra su voluntad, Ángel deberá ser el instrumento de venganza de Léder, aniquilando a todos los que participaron en el secuestro de Léder y quienes alguna vez fueron sus compañeros y amigos, si es que quiere ver a su hija con vida.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Ángel y su hija son raptados por un poderoso hombre llamado Léder, quien en el pasado habría sido víctima de un grupo de secuestradores del que formaba parte Ángel. Durante el secuestro Léder perdió la movilidad de sus piernas. Ahora varios años después, en silla de ruedas, y acompañado de su hermana Oceane, Léder está dispuesto a todo con tal de lograr venganza contra quienes destruyeron su vida. Contra su voluntad, Ángel deberá ser el instrumento de venganza de Léder, aniquilando a todos los que participaron en el secuestro de Léder y quienes alguna vez fueron sus compañeros y amigos, si es que quiere ver a su hija con vida."
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "sinopsis.en",
+  "valor": "A former guerrilla is reluctantly drawn into the vengeance scheme of one of his victims.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "A former guerrilla is reluctantly drawn into the vengeance scheme of one of his victims."
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "xref.tmdb",
+  "valor": 85768,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "85768"
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "xref.letterboxd",
+  "valor": "greetings-to-the-devil",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "greetings-to-the-devil"
+  }
+ },
+ {
+  "work_id": "w_R4G0HH5TZZQG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/saluda-al-diablo-de-mi-parte.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/saluda-al-diablo-de-mi-parte.jpg"
+  }
+ }
+]

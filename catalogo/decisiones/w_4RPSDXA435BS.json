@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "directores",
+  "valor": [
+   "Mike Peixoto"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Mike Peixoto"
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "sinopsis.es",
+  "valor": "Un operador de una línea erótica se proyecta en las fantasías ajenas para escapar de su soledad.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un operador de una línea erótica se proyecta en las fantasías ajenas para escapar de su soledad."
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "sinopsis.en",
+  "valor": "Arduino is an erotic hotline operator who projects himself into the fantasies of strangers to escape his own lonely reality.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Arduino is an erotic hotline operator who projects himself into the fantasies of strangers to escape his own lonely reality."
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "xref.tmdb",
+  "valor": 1722336,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1722336"
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "xref.letterboxd",
+  "valor": "tell-me-a-lie",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "tell-me-a-lie"
+  }
+ },
+ {
+  "work_id": "w_4RPSDXA435BS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/ar-dor.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/ar-dor.jpg"
+  }
+ }
+]

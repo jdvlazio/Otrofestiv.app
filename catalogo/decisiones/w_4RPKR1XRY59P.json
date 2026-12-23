@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPKR1XRY59P",
+  "campo": "directores",
+  "valor": [
+   "Álvaro J. Figueroa Garrucho"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Álvaro J. Figueroa Garrucho"
+  }
+ },
+ {
+  "work_id": "w_4RPKR1XRY59P",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPKR1XRY59P",
+  "campo": "sinopsis.es",
+  "valor": "Un joven gimnasta lucha por competir en una disciplina estigmatizada por considerarse femenina.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un joven gimnasta lucha por competir en una disciplina estigmatizada por considerarse femenina."
+  }
+ },
+ {
+  "work_id": "w_4RPKR1XRY59P",
+  "campo": "sinopsis.en",
+  "valor": "A young gymnast fights to compete in a discipline stigmatized as feminine.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A young gymnast fights to compete in a discipline stigmatized as feminine."
+  }
+ },
+ {
+  "work_id": "w_4RPKR1XRY59P",
+  "campo": "xref.tmdb",
+  "valor": 1812486,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812486"
+  }
+ },
+ {
+  "work_id": "w_4RPKR1XRY59P",
+  "campo": "xref.letterboxd",
+  "valor": "90-segundos",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "90-segundos"
+  }
+ },
+ {
+  "work_id": "w_4RPKR1XRY59P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/90-segundos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/90-segundos.jpg"
+  }
+ }
+]

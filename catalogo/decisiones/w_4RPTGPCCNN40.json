@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "directores",
+  "valor": [
+   "Pablo Chacón M."
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Pablo Chacón M."
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "sinopsis.es",
+  "valor": "Un niño a punto de hacer la primera comunión experimenta una fascinación inesperada por la figura de Cristo.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un niño a punto de hacer la primera comunión experimenta una fascinación inesperada por la figura de Cristo."
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "sinopsis.en",
+  "valor": "Counting down the days before his first communion, a young boy experiences a strange fascination with the man lying on the cross.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Counting down the days before his first communion, a young boy experiences a strange fascination with the man lying on the cross."
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "xref.tmdb",
+  "valor": 1765996,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1765996"
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "xref.letterboxd",
+  "valor": "faithfully",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "faithfully"
+  }
+ },
+ {
+  "work_id": "w_4RPTGPCCNN40",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/fielmente.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/fielmente.jpg"
+  }
+ }
+]

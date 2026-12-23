@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4J6CZAH5QJ6",
+  "campo": "directores",
+  "valor": [
+   "Álvaro Olmos Torrico"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Álvaro Olmos Torrico"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZAH5QJ6",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZAH5QJ6",
+  "campo": "paises",
+  "valor": [
+   "BO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZAH5QJ6",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4J6CZAH5QJ6",
+  "campo": "sinopsis.es",
+  "valor": "Una joven partera quechua canta a las mujeres embarazadas para aliviar su dolor. Cuando decide partir hacia la ciudad, la comunidad empieza a cuestionar su camino.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Una joven partera quechua canta a las mujeres embarazadas para aliviar su dolor. Cuando decide partir hacia la ciudad, la comunidad empieza a cuestionar su camino."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZAH5QJ6",
+  "campo": "sinopsis.en",
+  "valor": "A young Quechua midwife sings to pregnant women, soothing their pain. When she decides to leave for the city, the community begins to question her path.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "A young Quechua midwife sings to pregnant women, soothing their pain. When she decides to leave for the city, the community begins to question her path."
+  }
+ },
+ {
+  "work_id": "w_R4J6CZAH5QJ6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/la-hija-del-condor.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/la-hija-del-condor.jpg"
+  }
+ }
+]

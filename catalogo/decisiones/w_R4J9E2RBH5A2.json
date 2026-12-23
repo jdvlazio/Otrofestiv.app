@@ -9,5 +9,111 @@
   "antes": {
    "ficpa-2026": "For years, Maude has remained housebound, her home a refuge from a world that feels both hostile and alien.\r Meanwhile, Harvey —a long-forgotten imaginary friend— wanders aimlessly through a realm of the unremembered.\r Though worlds apart, their paths are destined to cross, and their lives begin to brighten as they realize that imagination hasn't faded quite yet."
   }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "directores",
+  "valor": [
+   "Alex Mineralex"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Alex Mineralex"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "sinopsis.es",
+  "valor": "Maude no sale de casa desde hace años. Su hogar es un refugio contra un mundo que le resulta temible y ajeno. Harvey, un amigo imaginario olvidado, permanece sin rumbo ni propósito en un lugar donde nadie lo recuerda. Sus vidas, separadas pero destinadas a encontrarse, comienzan a tomar color cuando descubren que la imaginación no está del todo perdida.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Maude no sale de casa desde hace años. Su hogar es un refugio contra un mundo que le resulta temible y ajeno. Harvey, un amigo imaginario olvidado, permanece sin rumbo ni propósito en un lugar donde nadie lo recuerda. Sus vidas, separadas pero destinadas a encontrarse, comienzan a tomar color cuando descubren que la imaginación no está del todo perdida."
+  }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "xref.tmdb",
+  "valor": 1688858,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1688858"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "xref.letterboxd",
+  "valor": "harvey-maude",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "harvey-maude"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2RBH5A2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/harvey-maude.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/harvey-maude.jpg"
+  }
  }
 ]

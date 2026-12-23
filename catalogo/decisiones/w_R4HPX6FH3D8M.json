@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "directores",
+  "valor": [
+   "Michaël Dudok de Wit"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Michaël Dudok de Wit"
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "anio",
+  "valor": 2016,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2016"
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "BE",
+   "JP"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia, Bélgica, Japón"
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "sinopsis.es",
+  "valor": "Historia muda sobre un náufrago en una isla tropical desierta poblada de tortugas, cangrejos y aves. Cuenta las grandes etapas de la vida de un ser humano. Debut en el largometraje del animador Michaël Dudok de Wit (ganador del Oscar por su cortometraje \"Father and Daughter\"). Coproducción de varias productoras francesas y el Studio Ghibli.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Historia muda sobre un náufrago en una isla tropical desierta poblada de tortugas, cangrejos y aves. Cuenta las grandes etapas de la vida de un ser humano. Debut en el largometraje del animador Michaël Dudok de Wit (ganador del Oscar por su cortometraje \"Father and Daughter\"). Coproducción de varias productoras francesas y el Studio Ghibli."
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "sinopsis.en",
+  "valor": "The dialogue-less film follows the major life stages of a castaway on a deserted tropical island populated by turtles, crabs and birds.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "The dialogue-less film follows the major life stages of a castaway on a deserted tropical island populated by turtles, crabs and birds."
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "xref.tmdb",
+  "valor": 337703,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "337703"
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "xref.letterboxd",
+  "valor": "the-red-turtle",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "the-red-turtle"
+  }
+ },
+ {
+  "work_id": "w_R4HPX6FH3D8M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/la-tortue-rouge.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/la-tortue-rouge.jpg"
+  }
+ }
+]

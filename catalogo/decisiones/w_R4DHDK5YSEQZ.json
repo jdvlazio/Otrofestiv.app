@@ -9,5 +9,111 @@
   "antes": {
    "aff-2026": 1027543
   }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "directores",
+  "valor": [
+   "Amanda Nell Eu"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Amanda Nell Eu"
+  }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "paises",
+  "valor": [
+   "MY"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Malasia"
+  }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "sinopsis.es",
+  "valor": "Zaffan, de 12 años, la primera de sus amigas en llegar a la pubertad, descubre un secreto aterrador sobre su cuerpo.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Zaffan, de 12 años, la primera de sus amigas en llegar a la pubertad, descubre un secreto aterrador sobre su cuerpo."
+  }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "sinopsis.en",
+  "valor": "Twelve-year-old Zaffan's body undergoes a shocking transformation, forcing her to confront the fear of those closest to her. She meets the wild, free-spirited Farrah, who refuses to be controlled, and together they push against society's expectations.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Twelve-year-old Zaffan's body undergoes a shocking transformation, forcing her to confront the fear of those closest to her. She meets the wild, free-spirited Farrah, who refuses to be controlled, and together they push against society's expectations."
+  }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "xref.letterboxd",
+  "valor": "tiger-stripes",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "tiger-stripes"
+  }
+ },
+ {
+  "work_id": "w_R4DHDK5YSEQZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/xn9jcXcSBCIFeUm94EPUTS8laos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w185/xn9jcXcSBCIFeUm94EPUTS8laos.jpg"
+  }
  }
 ]

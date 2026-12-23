@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "directores",
+  "valor": [
+   "Kai Stänicke"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Kai Stänicke"
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "sinopsis.es",
+  "valor": "Tras catorce años por fuera, Hein regresa a su pueblo natal, situado en una isla remota, solo para descubrir que la estrecha comunidad ya no lo reconoce. Sospechando que es un impostor, exigen un juicio para determinar su verdadera identidad.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Tras catorce años por fuera, Hein regresa a su pueblo natal, situado en una isla remota, solo para descubrir que la estrecha comunidad ya no lo reconoce. Sospechando que es un impostor, exigen un juicio para determinar su verdadera identidad."
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "sinopsis.en",
+  "valor": "After 14 years away, Hein returns to his home village on a remote island, only to discover that the close-knit community no longer recognises him. Suspecting him to be an impostor, they demand a trial to determine his true identity.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "After 14 years away, Hein returns to his home village on a remote island, only to discover that the close-knit community no longer recognises him. Suspecting him to be an impostor, they demand a trial to determine his true identity."
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "xref.tmdb",
+  "valor": 1476466,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1476466"
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "xref.letterboxd",
+  "valor": "trial-of-hein",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "trial-of-hein"
+  }
+ },
+ {
+  "work_id": "w_R4DQ04RAR461",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/trial-of-hein.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/trial-of-hein.jpg"
+  }
+ }
+]

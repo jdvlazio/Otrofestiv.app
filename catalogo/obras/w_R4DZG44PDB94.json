@@ -4,9 +4,9 @@
  "anio": 2026,
  "paises": [
   "CA",
+  "BE",
   "BG",
-  "IT",
-  "BE"
+  "IT"
  ],
  "directores": [
   "Geneviève Dulude-de Celles"
@@ -20,7 +20,8 @@
  ],
  "afiche": {
   "archivo": "/assets/biff-2026/nina-roza.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1527449,

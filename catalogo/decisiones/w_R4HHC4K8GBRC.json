@@ -63,5 +63,63 @@
    "ficdeh-2026": "Linda wants the lead in the school play, but when Carlos discovers the \"male\" role his daughter will perform, he tries to stop her. Moved by her daughter's sadness, María decides to help her, even if it means swimming against the current.",
    "ficica-2026": "Linda wants the lead in the school play, but when Carlos discovers the \"male\" role his daughter will perform, he tries to stop her. Moved by her daughter's sadness, María decides to help her, even if it means swimming against the current."
   }
+ },
+ {
+  "work_id": "w_R4HHC4K8GBRC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025",
+   "ficica-2026": "2025",
+   "popayan-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HHC4K8GBRC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia",
+   "ficica-2026": "Colombia",
+   "popayan-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HHC4K8GBRC",
+  "campo": "xref.tmdb",
+  "valor": 1738777,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "1738777",
+   "ficica-2026": "1738777",
+   "popayan-2026": "1738777"
+  }
+ },
+ {
+  "work_id": "w_R4HHC4K8GBRC",
+  "campo": "xref.letterboxd",
+  "valor": "los-pliegues-de-la-falda",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "los-pliegues-de-la-falda",
+   "ficica-2026": "los-pliegues-de-la-falda",
+   "popayan-2026": "los-pliegues-de-la-falda"
+  }
  }
 ]

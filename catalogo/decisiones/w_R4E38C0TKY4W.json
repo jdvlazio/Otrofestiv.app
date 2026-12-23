@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "directores",
+  "valor": [
+   "Blerta Basholli"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Blerta Basholli"
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "paises",
+  "valor": [
+   "XK",
+   "CH",
+   "FR"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Kosovo, Suiza, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "sinopsis.es",
+  "valor": "Pristina, Kosovo, a finales de la década de los noventa. Mientras se cierne la guerra y se intensifican las tensiones étnicas, Dua, de 13 años, lucha por encontrar su lugar entre sus compañeros y en su cuerpo en plena transformación. Tras un incidente que sacude a su comunidad, ella misma se convierte en un objetivo y entabla amistad con una chica intrépida, Maki, que la lleva hacia una forma inesperada de resistencia. Entre la violencia cotidiana y la creciente amenaza del exilio, hay poco espacio para los despertares silenciosos.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Pristina, Kosovo, a finales de la década de los noventa. Mientras se cierne la guerra y se intensifican las tensiones étnicas, Dua, de 13 años, lucha por encontrar su lugar entre sus compañeros y en su cuerpo en plena transformación. Tras un incidente que sacude a su comunidad, ella misma se convierte en un objetivo y entabla amistad con una chica intrépida, Maki, que la lleva hacia una forma inesperada de resistencia. Entre la violencia cotidiana y la creciente amenaza del exilio, hay poco espacio para los despertares silenciosos."
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "sinopsis.en",
+  "valor": "Prishtina, Kosova, late 1990s. As war looms and ethnic tensions escalate, 13-year-old Dua struggles to find her place among her peers and within her changing body. After an incident shakes her community, she becomes a target herself and bonds with a fearless girl, Maki, who draws her toward an unexpected form of resistance. Between the daily violence and the growing threat of exile, there is little room for quiet awakenings.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Prishtina, Kosova, late 1990s. As war looms and ethnic tensions escalate, 13-year-old Dua struggles to find her place among her peers and within her changing body. After an incident shakes her community, she becomes a target herself and bonds with a fearless girl, Maki, who draws her toward an unexpected form of resistance. Between the daily violence and the growing threat of exile, there is little room for quiet awakenings."
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "xref.tmdb",
+  "valor": 1472825,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1472825"
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "xref.letterboxd",
+  "valor": "dua",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "dua"
+  }
+ },
+ {
+  "work_id": "w_R4E38C0TKY4W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/dua.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/dua.jpg"
+  }
+ }
+]

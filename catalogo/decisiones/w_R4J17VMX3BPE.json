@@ -12,5 +12,111 @@
   "antes": {
    "ficma-2026": "A collector of records since childhood, Alex Rodriguez has turned his addiction into a career. Follow Alex across America as he discovers and curates records for Coachella Music Festival’s on-site record store. Dig into the world of record collecting, as Alex spends weeks on the road, buying records and swapping stories with fellow collectors, musicians, and producers."
   }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "directores",
+  "valor": [
+   "Vincent Vittorio"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Vincent Vittorio"
+  }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "sinopsis.en",
+  "valor": "A collector of records since childhood, Alex Rodriguez has turned his addiction into a career. Follow Alex across America as he discovers and curates records for Coachella Music Festival’s on-site record store. Dig into the world of record collecting, as Alex spends weeks on the road, buying records and swapping stories with fellow collectors, musicians, and producers.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "A collector of records since childhood, Alex Rodriguez has turned his addiction into a career. Follow Alex across America as he discovers and curates records for Coachella Music Festival’s on-site record store. Dig into the world of record collecting, as Alex spends weeks on the road, buying records and swapping stories with fellow collectors, musicians, and producers."
+  }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "xref.tmdb",
+  "valor": 696535,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "696535"
+  }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "xref.letterboxd",
+  "valor": "record-safari",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "record-safari"
+  }
+ },
+ {
+  "work_id": "w_R4J17VMX3BPE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/record-safari.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/record-safari.jpg"
+  }
  }
 ]

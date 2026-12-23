@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4DHSY2PZEAG",
+  "campo": "directores",
+  "valor": [
+   "Nurzhamal Karamoldoeva"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Nurzhamal Karamoldoeva"
+  }
+ },
+ {
+  "work_id": "w_R4DHSY2PZEAG",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DHSY2PZEAG",
+  "campo": "paises",
+  "valor": [
+   "KG",
+   "US"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Kirguistán, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4DHSY2PZEAG",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DHSY2PZEAG",
+  "campo": "sinopsis.es",
+  "valor": "En Chicago, una inmigrante kirguiza busca a su marido desaparecido y descubre deudas, traición y verdades ocultas que la llevan por un camino inesperado de libertad.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "En Chicago, una inmigrante kirguiza busca a su marido desaparecido y descubre deudas, traición y verdades ocultas que la llevan por un camino inesperado de libertad."
+  }
+ },
+ {
+  "work_id": "w_R4DHSY2PZEAG",
+  "campo": "sinopsis.en",
+  "valor": "In Chicago, a Kyrgyz immigrant searches for her missing husband and uncovers debts, betrayal, and hidden truths that lead her down an unexpected path toward freedom.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "In Chicago, a Kyrgyz immigrant searches for her missing husband and uncovers debts, betrayal, and hidden truths that lead her down an unexpected path toward freedom."
+  }
+ },
+ {
+  "work_id": "w_R4DHSY2PZEAG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/fb3olc8UzC7oNZJC096Tr7KiDDQ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w185/fb3olc8UzC7oNZJC096Tr7KiDDQ.jpg"
+  }
+ }
+]

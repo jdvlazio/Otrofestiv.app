@@ -3,8 +3,7 @@
  "titulo_original": "Bestias de la Muerte",
  "anio": 2026,
  "paises": [
-  "MX",
-  "US"
+  "IE"
  ],
  "directores": [
   "Sandra Powers"
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/bestias-de-la-muerte.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1640144,

@@ -7,5 +7,96 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/trenzando-caminos-de-paz/"
+ },
+ {
+  "work_id": "w_R4HGZYA6XQSZ",
+  "campo": "directores",
+  "valor": [
+   "Soraya Hidalides Bayuelo Castellar"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Soraya Hidalides Bayuelo Castellar"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYA6XQSZ",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYA6XQSZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYA6XQSZ",
+  "campo": "sinopsis.es",
+  "valor": "Narra la lucha, resistencia y liderazgo de las mujeres indígenas Zenú en la defensa de sus derechos, su territorio y su cultura. A través de sus voces y memorias, el documental muestra su papel en la implementación del enfoque de género del Acuerdo de Paz y los avances logrados en participación política, preservación de su identidad cultural y fortalecimiento comunitario.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Narra la lucha, resistencia y liderazgo de las mujeres indígenas Zenú en la defensa de sus derechos, su territorio y su cultura. A través de sus voces y memorias, el documental muestra su papel en la implementación del enfoque de género del Acuerdo de Paz y los avances logrados en participación política, preservación de su identidad cultural y fortalecimiento comunitario."
+  }
+ },
+ {
+  "work_id": "w_R4HGZYA6XQSZ",
+  "campo": "sinopsis.en",
+  "valor": "The struggle, resistance and leadership of Zenú Indigenous women in defense of their rights, their territory and their culture. Through their voices and memories, the documentary shows their role in implementing the gender approach of the Peace Agreement, and what has been won in political participation, cultural identity and community strength.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "The struggle, resistance and leadership of Zenú Indigenous women in defense of their rights, their territory and their culture. Through their voices and memories, the documentary shows their role in implementing the gender approach of the Peace Agreement, and what has been won in political participation, cultural identity and community strength."
+  }
+ },
+ {
+  "work_id": "w_R4HGZYA6XQSZ",
+  "campo": "xref.letterboxd",
+  "valor": "trenzando-caminos-de-paz",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "trenzando-caminos-de-paz"
+  }
+ },
+ {
+  "work_id": "w_R4HGZYA6XQSZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/trenzando-caminos-de-paz.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/trenzando-caminos-de-paz.jpg"
+  }
  }
 ]

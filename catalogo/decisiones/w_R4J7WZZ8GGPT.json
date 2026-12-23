@@ -56,5 +56,70 @@
     "quien": "Claude (encargo de Juan, 22 dic 2026)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "xref.tmdb",
+  "valor": 1719000,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1719000"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "xref.letterboxd",
+  "valor": "endemicos",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "endemicos"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZZ8GGPT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/tmdb-1719000.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/tmdb-1719000.jpg"
+  }
  }
 ]

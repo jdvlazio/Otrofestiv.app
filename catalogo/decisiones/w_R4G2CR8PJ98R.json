@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "directores",
+  "valor": [
+   "Minos Papas"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Minos Papas"
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "paises",
+  "valor": [
+   "CY",
+   "MK",
+   "US"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Chipre, Macedonia del Norte, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "sinopsis.es",
+  "valor": "Chipre, 1882: Eleni, una pintora marginada, intenta resucitar a sus hijos muertos, pero en su lugar desata criaturas míticas sobre su pueblo. Sólo si se convierte en una buena madre para un niño con talento, pero maltratado, podrá revertir la maldición.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Chipre, 1882: Eleni, una pintora marginada, intenta resucitar a sus hijos muertos, pero en su lugar desata criaturas míticas sobre su pueblo. Sólo si se convierte en una buena madre para un niño con talento, pero maltratado, podrá revertir la maldición."
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "sinopsis.en",
+  "valor": "Cyprus, 1882: Eleni, an outcast painter, tries to resurrect her dead children but instead unleashes mythical creatures upon her village. Only by becoming a good mother to a talented, but abused child can she reverse the curse.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Cyprus, 1882: Eleni, an outcast painter, tries to resurrect her dead children but instead unleashes mythical creatures upon her village. Only by becoming a good mother to a talented, but abused child can she reverse the curse."
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "xref.tmdb",
+  "valor": 1461870,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1461870"
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "xref.letterboxd",
+  "valor": "motherwitch",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "motherwitch"
+  }
+ },
+ {
+  "work_id": "w_R4G2CR8PJ98R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/motherwitch.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/motherwitch.jpg"
+  }
+ }
+]

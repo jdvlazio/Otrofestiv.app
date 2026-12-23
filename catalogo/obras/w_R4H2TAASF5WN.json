@@ -1,13 +1,12 @@
 {
  "id": "w_R4H2TAASF5WN",
  "titulo_original": "Estirpe",
- "anio": 2024,
+ "anio": 2023,
  "paises": [
   "CO"
  ],
  "directores": [
-  "Ana María Ferro Gómez",
-  "Daniela Ruiz Coconubo"
+  "Ana María Ferro"
  ],
  "aliases": [
   {
@@ -22,7 +21,8 @@
  },
  "afiche": {
   "archivo": "/assets/ficcali-2026/estirpe.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1327925,

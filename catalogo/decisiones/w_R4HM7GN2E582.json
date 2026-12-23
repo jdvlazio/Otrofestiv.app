@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4HM7GN2E582",
+  "campo": "directores",
+  "valor": [
+   "César Romero"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "César Romero"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GN2E582",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ }
+]

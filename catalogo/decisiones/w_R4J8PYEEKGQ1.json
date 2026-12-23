@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4J8PYEEKGQ1",
+  "campo": "directores",
+  "valor": [
+   "Daniela Suárez"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Daniela Suárez"
+  }
+ },
+ {
+  "work_id": "w_R4J8PYEEKGQ1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia"
+  }
+ }
+]

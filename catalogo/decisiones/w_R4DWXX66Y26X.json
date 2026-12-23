@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Sallato"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Juan Pablo Sallato"
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "paises",
+  "valor": [
+   "CL",
+   "AR",
+   "IT"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Chile, Argentina, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "sinopsis.es",
+  "valor": "Mientras el golpe militar de 1973 se despliega en Chile, el Capitán Jorge Silva – antigua cabeza de la inteligencia de la Fuerza Aérea - recibe una orden que cambiará su vida para siempre: transformar la Academia de la Fuerza Aérea, donde ahora entrena a jóvenes cadetes, en un centro de tortura. Inspirada en hechos reales, HANGAR ROJO es el primer thriller político latinoamericano que se adentra en el corazón del mundo militar durante las dictaduras de los años 70.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Mientras el golpe militar de 1973 se despliega en Chile, el Capitán Jorge Silva – antigua cabeza de la inteligencia de la Fuerza Aérea - recibe una orden que cambiará su vida para siempre: transformar la Academia de la Fuerza Aérea, donde ahora entrena a jóvenes cadetes, en un centro de tortura. Inspirada en hechos reales, HANGAR ROJO es el primer thriller político latinoamericano que se adentra en el corazón del mundo militar durante las dictaduras de los años 70."
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "sinopsis.en",
+  "valor": "Chile, 1973. The military coup will force Jorge Silva, an Air Force captain, to face the unfolding horror. Inside a military base, he must choose between becoming part of the repression or helping those fighting to stay alive.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Chile, 1973. The military coup will force Jorge Silva, an Air Force captain, to face the unfolding horror. Inside a military base, he must choose between becoming part of the repression or helping those fighting to stay alive."
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "xref.tmdb",
+  "valor": 1563588,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1563588"
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "xref.letterboxd",
+  "valor": "the-red-hangar",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "the-red-hangar"
+  }
+ },
+ {
+  "work_id": "w_R4DWXX66Y26X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/hangar-rojo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/hangar-rojo.jpg"
+  }
+ }
+]

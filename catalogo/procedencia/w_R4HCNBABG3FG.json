@@ -10,12 +10,16 @@
   "fecha": "2026-10-12"
  },
  "anio": {
-  "fuente": "tmdb:1668893",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "tmdb:1668893",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
  },
  "xref.tmdb": {
   "fuente": "humano",
@@ -40,5 +44,11 @@
   "regla": "decisión",
   "motivo": "comprobado en Letterboxd por su ficha de TMDB",
   "fecha": "2026-11-24"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
  }
 }

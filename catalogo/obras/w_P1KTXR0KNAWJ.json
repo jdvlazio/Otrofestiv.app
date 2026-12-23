@@ -6,7 +6,7 @@
   "PE"
  ],
  "directores": [
-  "Miguel Condor"
+  "Miguel Ángel Condor"
  ],
  "sinopsis": {
   "es": "Dos jóvenes periodistas, Kevin y Sara, investigan a un empresario chino que perjudica a pescadores artesanales. A dos semanas de las elecciones presencian su reunión con Méndez, el candidato que lidera las encuestas, mientras su editor les pide cubrir los mítines.",
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/festicinerio-2026/perros-guardianes.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1817629,

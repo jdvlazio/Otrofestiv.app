@@ -3,8 +3,7 @@
  "titulo_original": "The Great Arch",
  "anio": 2025,
  "paises": [
-  "FR",
-  "DK"
+  "FR"
  ],
  "directores": [
   "Stéphane Demoustier"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/the-great-arch.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1290424,

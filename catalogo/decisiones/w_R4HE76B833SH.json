@@ -46,5 +46,89 @@
    "ficci-65": "2025",
    "ficdeh-2026": "2025"
   }
+ },
+ {
+  "work_id": "w_R4HE76B833SH",
+  "campo": "directores",
+  "valor": [
+   "Yolanda Cruz"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Yolanda Cruz",
+   "ficdeh-2026": "Yolanda Cruz"
+  }
+ },
+ {
+  "work_id": "w_R4HE76B833SH",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "México",
+   "ficdeh-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4HE76B833SH",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Drama",
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HE76B833SH",
+  "campo": "sinopsis.es",
+  "valor": "La llegada de un refrigerador cambia la vida en La Raya, un pueblo abandonado en la sierra sur de Oaxaca. Sotera y su amigo Erick intentan venderlo y hacer negocio. Sin embargo, el refrigerador pronto empieza a revelar cosas misteriosas a la gente que se le acerca.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "La llegada de un refrigerador cambia la vida en La Raya, un pueblo abandonado en la sierra sur de Oaxaca. Sotera y su amigo Erick intentan venderlo y hacer negocio. Sin embargo, el refrigerador pronto empieza a revelar cosas misteriosas a la gente que se le acerca.",
+   "ficdeh-2026": "La llegada de un refrigerador cambia la vida en La Raya, un pueblo abandonado en la sierra sur de Oaxaca. Sotera y su amigo Erick intentan venderlo y hacer negocio. Sin embargo, el refrigerador pronto empieza a revelar cosas misteriosas a la gente que se le acerca."
+  }
+ },
+ {
+  "work_id": "w_R4HE76B833SH",
+  "campo": "sinopsis.en",
+  "valor": "The arrival of a refrigerator changes life in La Raya, an abandoned village in the southern mountains of Oaxaca. Sotera and her friend Erick try to sell it and make a business. However, the fridge soon begins to reveal mysterious things to the people who approach it.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "The arrival of a refrigerator changes life in La Raya, an abandoned village in the southern mountains of Oaxaca. Sotera and her friend Erick try to sell it and make a business. However, the fridge soon begins to reveal mysterious things to the people who approach it.",
+   "ficdeh-2026": "The arrival of a refrigerator changes life in La Raya, an abandoned village in the southern mountains of Oaxaca. Sotera and her friend Erick try to sell it and make a business. However, the fridge soon begins to reveal mysterious things to the people who approach it."
+  }
+ },
+ {
+  "work_id": "w_R4HE76B833SH",
+  "campo": "xref.letterboxd",
+  "valor": "town-of-la-raya",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "town-of-la-raya",
+   "ficdeh-2026": "town-of-la-raya"
+  }
  }
 ]

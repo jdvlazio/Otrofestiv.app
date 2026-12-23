@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_P1KRSW63ETH1",
+  "campo": "directores",
+  "valor": [
+   "Gabi Bania"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Gabi Bania"
+  }
+ },
+ {
+  "work_id": "w_P1KRSW63ETH1",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_P1KRSW63ETH1",
+  "campo": "sinopsis.es",
+  "valor": "Una noche, la visita de dos vampiresas a la habitación de una pareja infeliz de mediana edad cambia el destino de una esposa deprimida y adicta a la gula nocturna. Comedia negra en stop motion con títeres, con diálogos en verso, sobre la alianza entre tres mujeres.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Una noche, la visita de dos vampiresas a la habitación de una pareja infeliz de mediana edad cambia el destino de una esposa deprimida y adicta a la gula nocturna. Comedia negra en stop motion con títeres, con diálogos en verso, sobre la alianza entre tres mujeres."
+  }
+ },
+ {
+  "work_id": "w_P1KRSW63ETH1",
+  "campo": "sinopsis.en",
+  "valor": "The visit of two female vampires in the bedroom of an unhappy middle aged couple in search of a victim changes the fate of a depressed wife addicted to night's gluttony.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "The visit of two female vampires in the bedroom of an unhappy middle aged couple in search of a victim changes the fate of a depressed wife addicted to night's gluttony."
+  }
+ },
+ {
+  "work_id": "w_P1KRSW63ETH1",
+  "campo": "xref.tmdb",
+  "valor": 1306181,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1306181"
+  }
+ },
+ {
+  "work_id": "w_P1KRSW63ETH1",
+  "campo": "xref.letterboxd",
+  "valor": "nibbling-of-the-night",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "nibbling-of-the-night"
+  }
+ },
+ {
+  "work_id": "w_P1KRSW63ETH1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/nibbling-of-the-night.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/nibbling-of-the-night.jpg"
+  }
+ }
+]

@@ -4,16 +4,22 @@
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
-  "fuente": "festival",
-  "regla": "la grafía más completa que acreditan los festivales"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
  },
  "anio": {
-  "fuente": "tmdb:1670058",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "tmdb:1670058",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
  },
  "generos": {
   "fuente": "humano",
@@ -38,5 +44,17 @@
   "regla": "decisión",
   "motivo": "«carranguera», requinto, tiple y guacharaca no están en TMDB; se traduce el español.",
   "fecha": "2026-11-25"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23"
  }
 }

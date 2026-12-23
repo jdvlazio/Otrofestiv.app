@@ -42,5 +42,89 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/gugus-world/"
+ },
+ {
+  "work_id": "w_R4HAG78W53PV",
+  "campo": "directores",
+  "valor": [
+   "Allan Deberton"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Allan Deberton",
+   "ficdeh-2026": "Allan Deberton"
+  }
+ },
+ {
+  "work_id": "w_R4HAG78W53PV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2026",
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HAG78W53PV",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Brasil",
+   "ficdeh-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4HAG78W53PV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Drama",
+   "ficdeh-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HAG78W53PV",
+  "campo": "sinopsis.en",
+  "valor": "Twelve-year-old Gugu grows up in a small community on the banks of the Araújo-Lima reservoir, whose waters are slowly receding to reveal the ruins of a submerged town. He lives with his grandmother Dilma, surrounded by tenderness, mischief, and afternoons of football.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Twelve-year-old Gugu grows up in a small community on the banks of the Araújo-Lima reservoir, whose waters are slowly receding to reveal the ruins of a submerged town. He lives with his grandmother Dilma, surrounded by tenderness, mischief, and afternoons of football.",
+   "ficdeh-2026": "Twelve-year-old Gugu grows up in a small community on the banks of the Araújo-Lima reservoir, whose waters are slowly receding to reveal the ruins of a submerged town. He lives with his grandmother Dilma, surrounded by tenderness, mischief, and afternoons of football."
+  }
+ },
+ {
+  "work_id": "w_R4HAG78W53PV",
+  "campo": "xref.letterboxd",
+  "valor": "gugus-world",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "gugus-world",
+   "ficdeh-2026": "gugus-world"
+  }
  }
 ]

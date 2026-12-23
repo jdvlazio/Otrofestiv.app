@@ -12,5 +12,111 @@
   "antes": {
    "fantasmagoria-2026": "Cada noche, una familia de cuatro enfrenta el terror de habitar una casa embrujada. Solo que la casa no es una casa, sino un estudio de televisión. Una caja negra. Un escenario configurado por unos pocos muebles, donde en lugar de paredes reina la oscuridad. Una casa embrujada en la que lo siniestro surge del propio dispositivo televisivo, con sus efectos analógicos y el equipo técnico oculto detrás del decorado cual espectros atrapados en un limbo de rayos catódicos. Q&A."
   }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "directores",
+  "valor": [
+   "Cristian Ponce"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Cristian Ponce"
+  }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "sinopsis.en",
+  "valor": "Every night, a family of four faces the terror of living in a haunted house. Except the house is not really a house, but a television set where darkness reigns instead of walls. If existence is merely a grotesque performance, who is hiding behind the camera?",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Every night, a family of four faces the terror of living in a haunted house. Except the house is not really a house, but a television set where darkness reigns instead of walls. If existence is merely a grotesque performance, who is hiding behind the camera?"
+  }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "xref.tmdb",
+  "valor": 1737289,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1737289"
+  }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "xref.letterboxd",
+  "valor": "family-fears-another-night-of-terror",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "family-fears-another-night-of-terror"
+  }
+ },
+ {
+  "work_id": "w_R4G5R8V4AA18",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/familia-teme-enfrentar-una-nueva-noche-de-terror.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/familia-teme-enfrentar-una-nueva-noche-de-terror.jpg"
+  }
  }
 ]

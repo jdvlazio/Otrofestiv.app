@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_70KJ910TWMNG",
+  "campo": "directores",
+  "valor": [
+   "Yulissa Sinisterra"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Yulissa Sinisterra"
+  }
+ },
+ {
+  "work_id": "w_70KJ910TWMNG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/desde-la-otra-orilla.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/desde-la-otra-orilla.jpg"
+  }
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "directores",
+  "valor": [
+   "Camila Loboguerrero"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Camila Loboguerrero"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "anio",
+  "valor": 1980,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1980"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "sinopsis.es",
+  "valor": "Lolita, secretaria de una oficina de finca raíz, debe llevar el contrato de venta de un inmueble a donde un cliente un poco especial. Se verá envuelta en una misteriosa aventura que terminará de una manera no menos extraña.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Lolita, secretaria de una oficina de finca raíz, debe llevar el contrato de venta de un inmueble a donde un cliente un poco especial. Se verá envuelta en una misteriosa aventura que terminará de una manera no menos extraña."
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "sinopsis.en",
+  "valor": "Lolita, a secretary from an estate company, must bring the contract of the sale of a new house to a very peculiar and thirsty customer.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Lolita, a secretary from an estate company, must bring the contract of the sale of a new house to a very peculiar and thirsty customer."
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "xref.tmdb",
+  "valor": 1033710,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1033710"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "xref.letterboxd",
+  "valor": "por-que-se-esconde-dracula",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "por-que-se-esconde-dracula"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHE01K7R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/por-que-se-esconde-dracula.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/por-que-se-esconde-dracula.jpg"
+  }
+ }
+]

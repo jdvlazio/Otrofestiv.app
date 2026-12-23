@@ -4,12 +4,11 @@
  "anio": 2017,
  "paises": [
   "PL",
-  "NL",
   "GB"
  ],
  "directores": [
-  "Hugh Welchman",
-  "DK Welchman"
+  "Dorota Kobiela",
+  "Hugh Welchman"
  ],
  "sinopsis": {
   "es": "Película homenaje a Van Gogh en el que cada fotograma es un cuadro pintado sobre óleo, tal y como el propio Vincent lo hubiera pintado. Sus 80 minutos de duración están compuestos por 56.800 fotogramas que han sido pintados, uno a uno, por una gran cantidad de excelentes pintores a lo largo de varios años, todos inspirándose en el estilo y arte magistral de Van Gogh.",
@@ -20,7 +19,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/loving-vincent.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 339877,

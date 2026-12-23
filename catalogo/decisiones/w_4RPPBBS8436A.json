@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "directores",
+  "valor": [
+   "Cristian Valenciano"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Cristian Valenciano"
+  }
+ },
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "sinopsis.es",
+  "valor": "Una apuesta entre dos amigos adolescentes transforma su amistad y despierta nuevos deseos.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una apuesta entre dos amigos adolescentes transforma su amistad y despierta nuevos deseos."
+  }
+ },
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "sinopsis.en",
+  "valor": "Summer 2003. Miguel and Javi, two fourteen-year-old friends, spend their days between swims, video games, and a bet that follows them all summer long: to see who can hold their breath underwater the longest. Javi always wins; he says his swimsuit is magical. Intrigued by the mystery, Miguel begins to see his friend in a different way. In the pool, where the world seems to stand still, their friendship transforms into something neither of them can explain. In a time of change and first desires, that summer will mark the end of innocence and the beginning of everything yet to come.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Summer 2003. Miguel and Javi, two fourteen-year-old friends, spend their days between swims, video games, and a bet that follows them all summer long: to see who can hold their breath underwater the longest. Javi always wins; he says his swimsuit is magical. Intrigued by the mystery, Miguel begins to see his friend in a different way. In the pool, where the world seems to stand still, their friendship transforms into something neither of them can explain. In a time of change and first desires, that summer will mark the end of innocence and the beginning of everything yet to come."
+  }
+ },
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "xref.tmdb",
+  "valor": 1656528,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1656528"
+  }
+ },
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "xref.letterboxd",
+  "valor": "holding-your-breath-2026",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "holding-your-breath-2026"
+  }
+ },
+ {
+  "work_id": "w_4RPPBBS8436A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/el-banador.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/el-banador.jpg"
+  }
+ }
+]

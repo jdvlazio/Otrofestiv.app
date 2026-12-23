@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4H50980NGJH",
+  "campo": "directores",
+  "valor": [
+   "Edward Gómez"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Edward Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4H50980NGJH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H50980NGJH",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H50980NGJH",
+  "campo": "sinopsis.es",
+  "valor": "En un universo donde el capitalismo es la religión de la sociedad, Últimos Nietos no son indiferentes a esto, al igual que todo el mundo. Este trío de músicos tiene la necesidad de conseguir otro trabajo para poder sacar adelante su proyecto musical; por eso, paralelo a la música, estos treintañeros se dedican a cavar tumbas a sueldo en la tierra del jolgorio, la noche y la salsa.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "En un universo donde el capitalismo es la religión de la sociedad, Últimos Nietos no son indiferentes a esto, al igual que todo el mundo. Este trío de músicos tiene la necesidad de conseguir otro trabajo para poder sacar adelante su proyecto musical; por eso, paralelo a la música, estos treintañeros se dedican a cavar tumbas a sueldo en la tierra del jolgorio, la noche y la salsa."
+  }
+ },
+ {
+  "work_id": "w_R4H50980NGJH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/de-nuevo-al-final.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/de-nuevo-al-final.jpg"
+  }
+ }
+]

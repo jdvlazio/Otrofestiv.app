@@ -1,9 +1,9 @@
 {
  "id": "w_R4KM0F9F4CEK",
  "titulo_original": "Una habitación en Bangkok",
- "anio": 2026,
+ "anio": 2025,
  "paises": [
-  "AR"
+  "ES"
  ],
  "directores": [
   "Javier Olivera"
@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "/assets/mamut-2026/una-habitacion-en-bangkok.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1659048,

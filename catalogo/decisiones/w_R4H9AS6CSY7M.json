@@ -61,5 +61,74 @@
    "ficcali-2026": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
    "tiff-2026": "Conceived in 1972 by legendary filmmaker William Greaves and completed 50 years later by his son David, Once Upon a Time in Harlem is an essential work of living archive, documenting a lively gathering of luminaries from the Harlem Renaissance during a cocktail party at Duke Ellington’s home."
   }
+ },
+ {
+  "work_id": "w_R4H9AS6CSY7M",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H9AS6CSY7M",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Estados Unidos",
+   "tiff-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4H9AS6CSY7M",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "tiff-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H9AS6CSY7M",
+  "campo": "xref.tmdb",
+  "valor": 1596300,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1596300",
+   "tiff-2026": "1596300"
+  }
+ },
+ {
+  "work_id": "w_R4H9AS6CSY7M",
+  "campo": "xref.letterboxd",
+  "valor": "once-upon-a-time-in-harlem",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "once-upon-a-time-in-harlem",
+   "tiff-2026": "once-upon-a-time-in-harlem"
+  }
  }
 ]

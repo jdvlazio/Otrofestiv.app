@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4JYR7CAZWQW",
+  "campo": "directores",
+  "valor": [
+   "Roser Cussó"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Roser Cussó"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7CAZWQW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7CAZWQW",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7CAZWQW",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4JYR7CAZWQW",
+  "campo": "sinopsis.es",
+  "valor": "Una gota de agua se precipita desde una nube y cae sobre una niña que sufre las consecuencias de la sequía. Las dos se embarcan en un viaje para llegar hasta el mar, durante el cual la gota ve los problemas de la falta de agua que ponen en peligro la vida de la niña y del resto de la comunidad.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Una gota de agua se precipita desde una nube y cae sobre una niña que sufre las consecuencias de la sequía. Las dos se embarcan en un viaje para llegar hasta el mar, durante el cual la gota ve los problemas de la falta de agua que ponen en peligro la vida de la niña y del resto de la comunidad."
+  }
+ },
+ {
+  "work_id": "w_R4JYR7CAZWQW",
+  "campo": "sinopsis.en",
+  "valor": "A drop of water comes down from a cloud and falls on a little girl affected by a drought. Together they embark on a journey to reach the sea, during which the drop opens its eyes to the problems of the lack of water that endanger the life of the girl and the rest of the community.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "A drop of water comes down from a cloud and falls on a little girl affected by a drought. Together they embark on a journey to reach the sea, during which the drop opens its eyes to the problems of the lack of water that endanger the life of the girl and the rest of the community."
+  }
+ },
+ {
+  "work_id": "w_R4JYR7CAZWQW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/soc-aigua.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/soc-aigua.jpg"
+  }
+ }
+]

@@ -12,5 +12,112 @@
   "antes": {
    "ficma-2026": "Kinshasa, Democratic Republic of Congo, 2017. In the urban jungle of Kinshasa, amid social and political chaos, an eclectic and bubbling street art scene is emerging."
   }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "directores",
+  "valor": [
+   "Renaud Barret"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Renaud Barret"
+  }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "CD"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia, República Democrática del Congo"
+  }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "sinopsis.en",
+  "valor": "Kinshasa, Democratic Republic of Congo, 2017. In the urban jungle of Kinshasa, amid social and political chaos, an eclectic and bubbling street art scene is emerging.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Kinshasa, Democratic Republic of Congo, 2017. In the urban jungle of Kinshasa, amid social and political chaos, an eclectic and bubbling street art scene is emerging."
+  }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "xref.tmdb",
+  "valor": 577100,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "577100"
+  }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "xref.letterboxd",
+  "valor": "system-k",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "system-k"
+  }
+ },
+ {
+  "work_id": "w_R4HYM8GEY5W3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/system-k.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/system-k.jpg"
+  }
  }
 ]

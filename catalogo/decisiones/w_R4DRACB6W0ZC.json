@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "directores",
+  "valor": [
+   "Elías De Martino"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Elías De Martino"
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "paises",
+  "valor": [
+   "UY"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Uruguay"
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "sinopsis.es",
+  "valor": "Con la promesa de un nuevo amor, Teresa viaja desde lejos a la casa de Enrique, un hombre que conoció en línea. A medida que la noche avanza, ella se da cuenta de que él no es exactamente lo que esperaba.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Con la promesa de un nuevo amor, Teresa viaja desde lejos a la casa de Enrique, un hombre que conoció en línea. A medida que la noche avanza, ella se da cuenta de que él no es exactamente lo que esperaba."
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "sinopsis.en",
+  "valor": "Drawn by the promise of new love, Teresa travels a long way to meet Enrique, a man she met online. As the night unfolds, she begins to realize he’s not quite what she expected.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drawn by the promise of new love, Teresa travels a long way to meet Enrique, a man she met online. As the night unfolds, she begins to realize he’s not quite what she expected."
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "xref.tmdb",
+  "valor": 1598553,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1598553"
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "xref.letterboxd",
+  "valor": "quedamos-asi",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "quedamos-asi"
+  }
+ },
+ {
+  "work_id": "w_R4DRACB6W0ZC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/quedamos-asi.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/quedamos-asi.jpg"
+  }
+ }
+]

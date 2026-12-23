@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "directores",
+  "valor": [
+   "Gastón Bejas",
+   "Natalia Gelós Martín Alvarez Mullally",
+   "Nico Perrupato"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Gastón Bejas, Natalia Gelós Martín Alvarez Mullally, Nico Perrupato"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "sinopsis.es",
+  "valor": "Este documental explora la tensión en el norte de la Patagonia argentina, donde el avance del fracking amenaza al sistema hidrográfico más importante de la región y a su histórica producción frutícola. A través de diversas voces —desde científicos hasta comunidades indígenas—, la obra plantea un debate global urgente: la supervivencia de nuestras fuentes de agua y alimentos frente a la expansión de la frontera hidrocarburífera.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Este documental explora la tensión en el norte de la Patagonia argentina, donde el avance del fracking amenaza al sistema hidrográfico más importante de la región y a su histórica producción frutícola. A través de diversas voces —desde científicos hasta comunidades indígenas—, la obra plantea un debate global urgente: la supervivencia de nuestras fuentes de agua y alimentos frente a la expansión de la frontera hidrocarburífera."
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "sinopsis.en",
+  "valor": "This documentary explores the tensions in Northern Patagonia (Argentina), where the increase of fracking activities threatens the most important regional hydrographic system and its deep-rooted fruit production. With contributions from numerous experts, ranging from scientists to indigenous communities, the work raises an urgent global debate: the survival of our food and water sources versus the expansion of the hydrocarbon frontier.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "This documentary explores the tensions in Northern Patagonia (Argentina), where the increase of fracking activities threatens the most important regional hydrographic system and its deep-rooted fruit production. With contributions from numerous experts, ranging from scientists to indigenous communities, the work raises an urgent global debate: the survival of our food and water sources versus the expansion of the hydrocarbon frontier."
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "xref.tmdb",
+  "valor": 1740152,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1740152"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "xref.letterboxd",
+  "valor": "que-perforado-esta-mi-valle",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "que-perforado-esta-mi-valle"
+  }
+ },
+ {
+  "work_id": "w_R4JTRDES554B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/que-perforado-esta-mi-valle.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/que-perforado-esta-mi-valle.jpg"
+  }
+ }
+]

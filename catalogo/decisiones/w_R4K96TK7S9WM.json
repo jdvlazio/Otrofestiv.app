@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "directores",
+  "valor": [
+   "Sérgio Rezende"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Sérgio Rezende"
+  }
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "anio",
+  "valor": 2006,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2006"
+  }
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "sinopsis.en",
+  "valor": "Covering the last years of the famous Brazilian fashion designer in her doomed quest for justice, Zuzu Angel follows the case of her activist son Stuart's arrest, torture, murder, and subsequent corpse disposal by the military forces in early 1970s Rio de Janeiro, during the darkest era of Brazilian military regime and media censorship.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Covering the last years of the famous Brazilian fashion designer in her doomed quest for justice, Zuzu Angel follows the case of her activist son Stuart's arrest, torture, murder, and subsequent corpse disposal by the military forces in early 1970s Rio de Janeiro, during the darkest era of Brazilian military regime and media censorship."
+  }
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "xref.tmdb",
+  "valor": 73169,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "73169"
+  }
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "xref.letterboxd",
+  "valor": "zuzu-angel",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "zuzu-angel"
+  }
+ },
+ {
+  "work_id": "w_R4K96TK7S9WM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/zuzu-angel.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/zuzu-angel.jpg"
+  }
  }
 ]

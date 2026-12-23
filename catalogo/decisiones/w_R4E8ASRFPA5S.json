@@ -46,5 +46,89 @@
    "biff-2026": "The future. Winter. Space travel is no longer a dream. A lonely janitor tends the grounds of a dilapidated bankrupt film studio with only a former cat actor for company until he embarks on a romantic journey with a female player in a beautiful virtual world.",
    "tiff-2026": "A lonely caretaker, a dying film studio, and a seductive virtual world collide in Xu Zao’s formally daring animated debut feature: a melancholic, visionary parable about cinema, technology, alienation, and the fragile promise of renewal."
   }
+ },
+ {
+  "work_id": "w_R4E8ASRFPA5S",
+  "campo": "directores",
+  "valor": [
+   "Xu Zao"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Xu Zao",
+   "tiff-2026": "Xu Zao"
+  }
+ },
+ {
+  "work_id": "w_R4E8ASRFPA5S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E8ASRFPA5S",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "China",
+   "tiff-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_R4E8ASRFPA5S",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Animación",
+   "tiff-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4E8ASRFPA5S",
+  "campo": "xref.tmdb",
+  "valor": 1601885,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1601885",
+   "tiff-2026": "1601885"
+  }
+ },
+ {
+  "work_id": "w_R4E8ASRFPA5S",
+  "campo": "xref.letterboxd",
+  "valor": "light-pillar",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "light-pillar",
+   "tiff-2026": "light-pillar"
+  }
  }
 ]

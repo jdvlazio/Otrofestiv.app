@@ -6,5 +6,111 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "directores",
+  "valor": [
+   "Jorge Carmona"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Jorge Carmona"
+  }
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "sinopsis.en",
+  "valor": "In the heart of a ravine far from the city, a young soccer player flees from someone stalking him. When he finds himself with no way out, he is fatally wounded, causing his consciousness to split just before he dies.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "In the heart of a ravine far from the city, a young soccer player flees from someone stalking him. When he finds himself with no way out, he is fatally wounded, causing his consciousness to split just before he dies."
+  }
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "xref.tmdb",
+  "valor": 1566646,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1566646"
+  }
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "xref.letterboxd",
+  "valor": "i-is-another",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "i-is-another"
+  }
+ },
+ {
+  "work_id": "w_R4DT29E7Z50C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/yo-es-otro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/yo-es-otro.jpg"
+  }
  }
 ]

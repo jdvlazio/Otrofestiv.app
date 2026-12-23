@@ -6,5 +6,97 @@
   "motivo": "en LEVIZA es un filminuto de la clausura; en FICPA un largo español de 83 min",
   "fecha": "2026-10-12",
   "quien": "Claude, por encargo de Juan («haz la revisión vos y toma la mejor decisión»)"
+ },
+ {
+  "work_id": "w_R4JBDCE8R6S0",
+  "campo": "directores",
+  "valor": [
+   "Joaquín Lisón"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Joaquín Lisón"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCE8R6S0",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCE8R6S0",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCE8R6S0",
+  "campo": "sinopsis.es",
+  "valor": "La muerte de un bebé en una cesárea lleva a la ginecóloga Ana a buscar respuestas. Su vínculo con Nala, la madre inmigrante, destapa la dura explotación laboral en Cartagena, enfrentando a Ana a un dilema ético que transformará su vida para siempre.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "La muerte de un bebé en una cesárea lleva a la ginecóloga Ana a buscar respuestas. Su vínculo con Nala, la madre inmigrante, destapa la dura explotación laboral en Cartagena, enfrentando a Ana a un dilema ético que transformará su vida para siempre."
+  }
+ },
+ {
+  "work_id": "w_R4JBDCE8R6S0",
+  "campo": "xref.tmdb",
+  "valor": 1796542,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796542"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCE8R6S0",
+  "campo": "xref.letterboxd",
+  "valor": "el-perdon",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "el-perdon"
+  }
+ },
+ {
+  "work_id": "w_R4JBDCE8R6S0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/el-perdon.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/el-perdon.jpg"
+  }
  }
 ]

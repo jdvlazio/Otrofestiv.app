@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "directores",
+  "valor": [
+   "Paolo Sorrentino"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Paolo Sorrentino"
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "sinopsis.es",
+  "valor": "Mariano De Santis, presidente (ficiticio) de la República italiana, es un veterano político demócrata, humanista y católico, que de repente comienza a dudar sobre varias importantes decisiones que debe tomar, en especial sobre si aprueba o no una ley de eutanasia, planteándose un gran dilema moral.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Mariano De Santis, presidente (ficiticio) de la República italiana, es un veterano político demócrata, humanista y católico, que de repente comienza a dudar sobre varias importantes decisiones que debe tomar, en especial sobre si aprueba o no una ley de eutanasia, planteándose un gran dilema moral."
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "sinopsis.en",
+  "valor": "As his tenure as President of Italy nears its end, Mariano De Santis faces wrenching decisions-both political and deeply personal. Amid these moral quandaries, he must confront his own conscience and seek guidance from those closest to him, including his confidante and daughter, Dorotea.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "As his tenure as President of Italy nears its end, Mariano De Santis faces wrenching decisions-both political and deeply personal. Amid these moral quandaries, he must confront his own conscience and seek guidance from those closest to him, including his confidante and daughter, Dorotea."
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "xref.tmdb",
+  "valor": 1397364,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1397364"
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "xref.letterboxd",
+  "valor": "la-grazia",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "la-grazia"
+  }
+ },
+ {
+  "work_id": "w_R4HVXWDA8JFD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/la-grazia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/la-grazia.jpg"
+  }
+ }
+]

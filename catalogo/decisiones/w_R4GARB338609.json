@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "directores",
+  "valor": [
+   "Miguel Rodrick"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Miguel Rodrick"
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "US"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Colombia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "sinopsis.es",
+  "valor": "La mente de Jack se desmorona, retratada a través de un motel en ruinas. Atraviesa noches caóticas de llamadas misteriosas, huéspedes problemáticos, humillaciones de la infancia y batallas con la adicción.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "La mente de Jack se desmorona, retratada a través de un motel en ruinas. Atraviesa noches caóticas de llamadas misteriosas, huéspedes problemáticos, humillaciones de la infancia y batallas con la adicción."
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "sinopsis.en",
+  "valor": "The unraveling mind of Jack, depicted through a dilapidated motel. He navigates chaotic nights filled with mysterious phone calls, disruptive guests, childhood humiliation and battles with addiction.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "The unraveling mind of Jack, depicted through a dilapidated motel. He navigates chaotic nights filled with mysterious phone calls, disruptive guests, childhood humiliation and battles with addiction."
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "xref.tmdb",
+  "valor": 1461232,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1461232"
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "xref.letterboxd",
+  "valor": "no-vacancy-2025",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "no-vacancy-2025"
+  }
+ },
+ {
+  "work_id": "w_R4GARB338609",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/no-vacancy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/no-vacancy.jpg"
+  }
+ }
+]

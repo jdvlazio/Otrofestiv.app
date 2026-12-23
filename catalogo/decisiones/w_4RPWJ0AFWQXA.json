@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPWJ0AFWQXA",
+  "campo": "directores",
+  "valor": [
+   "Tonnie Zanabria"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Tonnie Zanabria"
+  }
+ },
+ {
+  "work_id": "w_4RPWJ0AFWQXA",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_4RPWJ0AFWQXA",
+  "campo": "sinopsis.es",
+  "valor": "Objetos, grabaciones y recuerdos ayudan a procesar la pérdida de una pareja.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Objetos, grabaciones y recuerdos ayudan a procesar la pérdida de una pareja."
+  }
+ },
+ {
+  "work_id": "w_4RPWJ0AFWQXA",
+  "campo": "sinopsis.en",
+  "valor": "Rafael just lost Mariano. What is left are objects, recordings, words trapped in a voice recorder and a box full of memories. In an attempt to sustain himself, he embarks on a journey with Larisa and Joel—two friends with their own ghosts—where little by little the words of other broken hearts begin to weave a new way of understanding mourning. A story about what we have left after love: the echo, the voice, and the other half of the pain.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Rafael just lost Mariano. What is left are objects, recordings, words trapped in a voice recorder and a box full of memories. In an attempt to sustain himself, he embarks on a journey with Larisa and Joel—two friends with their own ghosts—where little by little the words of other broken hearts begin to weave a new way of understanding mourning. A story about what we have left after love: the echo, the voice, and the other half of the pain."
+  }
+ },
+ {
+  "work_id": "w_4RPWJ0AFWQXA",
+  "campo": "xref.tmdb",
+  "valor": 1807031,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1807031"
+  }
+ },
+ {
+  "work_id": "w_4RPWJ0AFWQXA",
+  "campo": "xref.letterboxd",
+  "valor": "la-otra-mitad-del-dolor",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "la-otra-mitad-del-dolor"
+  }
+ },
+ {
+  "work_id": "w_4RPWJ0AFWQXA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/la-otra-mitad-del-dolor.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/la-otra-mitad-del-dolor.jpg"
+  }
+ }
+]

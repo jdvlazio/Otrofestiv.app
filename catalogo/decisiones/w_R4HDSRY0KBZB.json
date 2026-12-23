@@ -107,5 +107,69 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4HDSRY0KBZB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "ficdeh-2026": "Colombia",
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HDSRY0KBZB",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Documental",
+   "ficci-65": "Documental",
+   "ficdeh-2026": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HDSRY0KBZB",
+  "campo": "xref.tmdb",
+  "valor": 1668905,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1668905",
+   "ficci-65": "1668905",
+   "ficdeh-2026": "1668905",
+   "midbo-2026": "1668905"
+  }
+ },
+ {
+  "work_id": "w_R4HDSRY0KBZB",
+  "campo": "xref.letterboxd",
+  "valor": "the-house-of-the-wind-2026",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "the-house-of-the-wind-2026",
+   "ficci-65": "the-house-of-the-wind-2026",
+   "ficdeh-2026": "the-house-of-the-wind-2026",
+   "midbo-2026": "the-house-of-the-wind-2026"
+  }
  }
 ]

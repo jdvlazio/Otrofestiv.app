@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4J4R8E5BY56",
+  "campo": "directores",
+  "valor": [
+   "Jacobo Giraldo Ruiz"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Jacobo Giraldo Ruiz"
+  }
+ },
+ {
+  "work_id": "w_R4J4R8E5BY56",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J4R8E5BY56",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J4R8E5BY56",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4J4R8E5BY56",
+  "campo": "sinopsis.es",
+  "valor": "Días antes de mudarse a Bogotá, Tomás enfrenta la culpa de haber traicionado a su mejor amigo, al ver cómo su propia situación se refleja en las acciones de su madre.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Días antes de mudarse a Bogotá, Tomás enfrenta la culpa de haber traicionado a su mejor amigo, al ver cómo su propia situación se refleja en las acciones de su madre."
+  }
+ },
+ {
+  "work_id": "w_R4J4R8E5BY56",
+  "campo": "sinopsis.en",
+  "valor": "Days before moving to Bogotá, Tomás confronts the guilt of betraying his best friend, noticing how his own situation is reflected in his mother’s actions.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Days before moving to Bogotá, Tomás confronts the guilt of betraying his best friend, noticing how his own situation is reflected in his mother’s actions."
+  }
+ },
+ {
+  "work_id": "w_R4J4R8E5BY56",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/c-mo-limpiar-un-espejo.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/c-mo-limpiar-un-espejo.jpg"
+  }
+ }
+]

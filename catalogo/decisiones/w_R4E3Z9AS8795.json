@@ -64,5 +64,74 @@
    "biff-2026": "In a small Nepalese village nestled in the heart of a forest populated by wild elephants, Pirati is the matriarch of a Kinnar community. She dreams of escaping to a “normal” life with the man she is in love with. But when one of her daughters disappears, she must investigate and choose between love and responsibility to her community.",
    "tiff-2026": "A village matriarch (Puspa Thing Lama) must choose between her heart’s desires and her duty to her community when a young woman disappears into the forest in this delicate, riveting thriller."
   }
+ },
+ {
+  "work_id": "w_R4E3Z9AS8795",
+  "campo": "directores",
+  "valor": [
+   "Abinash Bikram Shah"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Abinash Bikram Shah",
+   "tiff-2026": "Abinash Bikram Shah"
+  }
+ },
+ {
+  "work_id": "w_R4E3Z9AS8795",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E3Z9AS8795",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Drama",
+   "tiff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4E3Z9AS8795",
+  "campo": "xref.tmdb",
+  "valor": 1661926,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1661926",
+   "tiff-2026": "1661926"
+  }
+ },
+ {
+  "work_id": "w_R4E3Z9AS8795",
+  "campo": "xref.letterboxd",
+  "valor": "elephants-in-the-fog",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "elephants-in-the-fog",
+   "tiff-2026": "elephants-in-the-fog"
+  }
  }
 ]

@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPTG9KV8NQ1",
+  "campo": "directores",
+  "valor": [
+   "Jeff Saldaña"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Jeff Saldaña"
+  }
+ },
+ {
+  "work_id": "w_4RPTG9KV8NQ1",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPTG9KV8NQ1",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre que vive con VIH enfrenta el estigma y una decisión que puede cambiar su vida.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un hombre que vive con VIH enfrenta el estigma y una decisión que puede cambiar su vida."
+  }
+ },
+ {
+  "work_id": "w_4RPTG9KV8NQ1",
+  "campo": "sinopsis.en",
+  "valor": "A man living with HIV faces stigma and a decision that could change his life.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A man living with HIV faces stigma and a decision that could change his life."
+  }
+ },
+ {
+  "work_id": "w_4RPTG9KV8NQ1",
+  "campo": "xref.tmdb",
+  "valor": 1812505,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812505"
+  }
+ },
+ {
+  "work_id": "w_4RPTG9KV8NQ1",
+  "campo": "xref.letterboxd",
+  "valor": "amor-en-positivo",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "amor-en-positivo"
+  }
+ },
+ {
+  "work_id": "w_4RPTG9KV8NQ1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/amor-en-positivo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/amor-en-positivo.jpg"
+  }
+ }
+]

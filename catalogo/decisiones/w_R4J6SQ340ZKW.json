@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "directores",
+  "valor": [
+   "Tato Moreno"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Tato Moreno"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "ES"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Argentina, España"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "sinopsis.es",
+  "valor": "Retrato paralelo de Eliseo Parada, arriero trashumante del sur de Mendoza, y Suso Garzón, pastor cántabro, unidos por la defensa de la trashumancia como práctica ancestral.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Retrato paralelo de Eliseo Parada, arriero trashumante del sur de Mendoza, y Suso Garzón, pastor cántabro, unidos por la defensa de la trashumancia como práctica ancestral."
+  }
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "sinopsis.en",
+  "valor": "Parallel portraits of Eliseo Parada, a transhumant herder from southern Mendoza, and Suso Garzón, a Cantabrian shepherd, united by their defense of transhumance as an ancestral practice.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Parallel portraits of Eliseo Parada, a transhumant herder from southern Mendoza, and Suso Garzón, a Cantabrian shepherd, united by their defense of transhumance as an ancestral practice."
+  }
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/trashumantes.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/trashumantes.jpg"
+  }
+ }
+]

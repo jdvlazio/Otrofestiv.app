@@ -1,0 +1,28 @@
+[
+ {
+  "work_id": "w_3SAEZV57CEVM",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_3SAEZV57CEVM",
+  "campo": "sinopsis.es",
+  "valor": "Del dossier de cortometrajes por Palestina de Cine x Palestina, que FESTICINERIO programa un corto por día con una reflexión colectiva. Realización colectiva, Buenos Aires, 2025. 150 segundos.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Del dossier de cortometrajes por Palestina de Cine x Palestina, que FESTICINERIO programa un corto por día con una reflexión colectiva. Realización colectiva, Buenos Aires, 2025. 150 segundos."
+  }
+ }
+]

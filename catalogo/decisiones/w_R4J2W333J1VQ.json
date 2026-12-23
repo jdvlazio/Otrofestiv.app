@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4J2W333J1VQ",
+  "campo": "directores",
+  "valor": [
+   "Diana Arias",
+   "Bruno Sandstede"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Diana Arias, Bruno Sandstede"
+  }
+ },
+ {
+  "work_id": "w_R4J2W333J1VQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J2W333J1VQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J2W333J1VQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/cuando-el-dolor-se-nombra-dialogo-abierto-y-violencia-de-gen.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/cuando-el-dolor-se-nombra-dialogo-abierto-y-violencia-de-gen.jpg"
+  }
+ }
+]

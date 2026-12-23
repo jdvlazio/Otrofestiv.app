@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPKQ7NADQVM",
+  "campo": "directores",
+  "valor": [
+   "Valeria Romina Albarracín"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Valeria Romina Albarracín"
+  }
+ },
+ {
+  "work_id": "w_4RPKQ7NADQVM",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_4RPKQ7NADQVM",
+  "campo": "sinopsis.es",
+  "valor": "La historieta y la poesía recuperan la memoria de Pepa Gaitán y su defensa de la libertad.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "La historieta y la poesía recuperan la memoria de Pepa Gaitán y su defensa de la libertad."
+  }
+ },
+ {
+  "work_id": "w_4RPKQ7NADQVM",
+  "campo": "sinopsis.en",
+  "valor": "Comics and poetry recover the memory of Pepa Gaitán and her defense of freedom.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Comics and poetry recover the memory of Pepa Gaitán and her defense of freedom."
+  }
+ },
+ {
+  "work_id": "w_4RPKQ7NADQVM",
+  "campo": "xref.tmdb",
+  "valor": 1812481,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812481"
+  }
+ },
+ {
+  "work_id": "w_4RPKQ7NADQVM",
+  "campo": "xref.letterboxd",
+  "valor": "pepa-gaitan-presente-ahora-y-siempre",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "pepa-gaitan-presente-ahora-y-siempre"
+  }
+ },
+ {
+  "work_id": "w_4RPKQ7NADQVM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/pepa-gaitan-presente-ahora-y-siempre.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/pepa-gaitan-presente-ahora-y-siempre.jpg"
+  }
+ }
+]

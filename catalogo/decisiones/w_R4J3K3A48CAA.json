@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "directores",
+  "valor": [
+   "Terry Zwigoff"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Terry Zwigoff"
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "anio",
+  "valor": 1994,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1994"
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "sinopsis.es",
+  "valor": "Documental sobre la vida del dibujante de cómics underground por excelencia, Robert Crumb, autor entre otros de personajes como Fritz el Gato. Una persona excéntrica, a partes iguales entrañable y enfermiza, cuyo arte ha estado en boca de todos desde hace más de 30 años.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental sobre la vida del dibujante de cómics underground por excelencia, Robert Crumb, autor entre otros de personajes como Fritz el Gato. Una persona excéntrica, a partes iguales entrañable y enfermiza, cuyo arte ha estado en boca de todos desde hace más de 30 años."
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "sinopsis.en",
+  "valor": "This movie chronicles the life and times of R. Crumb. Robert Crumb is the cartoonist/artist who drew Keep On Truckin', Fritz the Cat, and played a major pioneering role in the genesis of underground comix. Through interviews with his mother, two brothers, wife, ex-wife and ex-girlfriends, as well as selections from his vast quantity of graphic art, we are treated to a darkly comic ride through one man's subconscious mind.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "This movie chronicles the life and times of R. Crumb. Robert Crumb is the cartoonist/artist who drew Keep On Truckin', Fritz the Cat, and played a major pioneering role in the genesis of underground comix. Through interviews with his mother, two brothers, wife, ex-wife and ex-girlfriends, as well as selections from his vast quantity of graphic art, we are treated to a darkly comic ride through one man's subconscious mind."
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "xref.tmdb",
+  "valor": 26564,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "26564"
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "xref.letterboxd",
+  "valor": "crumb",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "crumb"
+  }
+ },
+ {
+  "work_id": "w_R4J3K3A48CAA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/crumb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/crumb.jpg"
+  }
+ }
+]

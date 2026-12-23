@@ -36,5 +36,58 @@
   "antes": {
    "cortoscali-2026": "In Barcelona, Yoly looks after Luis, a 93-year-old man, every day, while from thousands of kilometres away she accompanies her own father's terminal illness in Peru. Between video calls and shared routines, the short portrays the intimate crossing of caring for others, migrant uprooting and grief at a distance."
   }
+ },
+ {
+  "work_id": "w_SCS9C5E5NQ89",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_SCS9C5E5NQ89",
+  "campo": "xref.tmdb",
+  "valor": 1837118,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1837118"
+  }
+ },
+ {
+  "work_id": "w_SCS9C5E5NQ89",
+  "campo": "xref.letterboxd",
+  "valor": "partes-de-mi",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "partes-de-mi"
+  }
+ },
+ {
+  "work_id": "w_SCS9C5E5NQ89",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/tmdb-1837118.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/tmdb-1837118.jpg"
+  }
  }
 ]

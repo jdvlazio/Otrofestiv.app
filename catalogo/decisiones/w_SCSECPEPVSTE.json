@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "directores",
+  "valor": [
+   "Fran Zayas"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Fran Zayas"
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "PR"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Estados Unidos, Puerto Rico"
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "sinopsis.es",
+  "valor": "Después de que un huracán arrasa su pueblo natal, un hombre en duelo se mete a un cementerio de acceso prohibido para rescatar los restos perdidos de su hermano y darle una sepultura digna.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Después de que un huracán arrasa su pueblo natal, un hombre en duelo se mete a un cementerio de acceso prohibido para rescatar los restos perdidos de su hermano y darle una sepultura digna."
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "sinopsis.en",
+  "valor": "After a hurricane ravages his hometown, a grieving man breaks into an off-limits cemetery to rescue the lost remains of his brother in order to give him a proper burial.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "After a hurricane ravages his hometown, a grieving man breaks into an off-limits cemetery to rescue the lost remains of his brother in order to give him a proper burial."
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "xref.tmdb",
+  "valor": 1423668,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1423668"
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "xref.letterboxd",
+  "valor": "in-between-storms",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "in-between-storms"
+  }
+ },
+ {
+  "work_id": "w_SCSECPEPVSTE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/entre-tormentas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/entre-tormentas.jpg"
+  }
+ }
+]

@@ -3,7 +3,6 @@
  "titulo_original": "The Last Unicorn",
  "anio": 1982,
  "paises": [
-  "GB",
   "US"
  ],
  "directores": [
@@ -19,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/the-last-unicorn.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 10150,

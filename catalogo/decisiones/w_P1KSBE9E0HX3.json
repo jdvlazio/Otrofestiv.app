@@ -1,0 +1,109 @@
+[
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "directores",
+  "valor": [
+   "Esteban López",
+   "Lucy Ortega"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Esteban López, Lucy Ortega"
+  }
+ },
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "sinopsis.es",
+  "valor": "Las fachadas tradicionales de Cali exhiben una arquitectura autoconstruida nacida del deseo, reconocible por sus escaleras de caracol, cisnes y balaustres. La obra entrelaza la historia del Edificio Otero con el trabajo de los talleres de la ciudad, donde el concreto moldeado democratizó la decoración. Un ensayo visual sobre el ornamento como declaración política: un lienzo visible de la subjetividad y el imaginario popular.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Las fachadas tradicionales de Cali exhiben una arquitectura autoconstruida nacida del deseo, reconocible por sus escaleras de caracol, cisnes y balaustres. La obra entrelaza la historia del Edificio Otero con el trabajo de los talleres de la ciudad, donde el concreto moldeado democratizó la decoración. Un ensayo visual sobre el ornamento como declaración política: un lienzo visible de la subjetividad y el imaginario popular."
+  }
+ },
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "sinopsis.en",
+  "valor": "Cali’s traditional facades showcase a self-built architecture born of desire, recognizable by its spiral staircases, swans, and balustrades. Here we intertwine the history of the Otero Building with the work of the city’s workshops, where molded concrete democratized decoration. This visual essay explores ornament as a political statement—a visible canvas of subjectivity and popular imagination.",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "Cali’s traditional facades showcase a self-built architecture born of desire, recognizable by its spiral staircases, swans, and balustrades. Here we intertwine the history of the Otero Building with the work of the city’s workshops, where molded concrete democratized decoration. This visual essay explores ornament as a political statement—a visible canvas of subjectivity and popular imagination."
+  }
+ },
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "xref.tmdb",
+  "valor": 1802123,
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "1802123"
+  }
+ },
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "xref.letterboxd",
+  "valor": "ornamento",
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "ornamento"
+  }
+ },
+ {
+  "work_id": "w_P1KSBE9E0HX3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/ornamento.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde festicinerio-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/ornamento.jpg"
+  }
+ }
+]

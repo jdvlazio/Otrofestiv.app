@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4HX6ASMQBGY",
+  "campo": "directores",
+  "valor": [
+   "Charles Chaplin"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Charles Chaplin"
+  }
+ },
+ {
+  "work_id": "w_R4HX6ASMQBGY",
+  "campo": "anio",
+  "valor": 1925,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1925"
+  }
+ },
+ {
+  "work_id": "w_R4HX6ASMQBGY",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4HX6ASMQBGY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/la-quimera-de-oro.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/la-quimera-de-oro.jpg"
+  }
+ }
+]

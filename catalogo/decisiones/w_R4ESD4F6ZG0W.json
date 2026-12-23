@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4ESD4F6ZG0W",
+  "campo": "directores",
+  "valor": [
+   "Jean Paul Sánchez Flórez"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Jean Paul Sánchez Flórez",
+   "mamut-2026": "Jean Paul Sánchez Flórez"
+  }
+ },
+ {
+  "work_id": "w_R4ESD4F6ZG0W",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025",
+   "mamut-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ESD4F6ZG0W",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Colombia",
+   "mamut-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4ESD4F6ZG0W",
+  "campo": "sinopsis.es",
+  "valor": "Cuatro rostros. Una fotografía. Cuatro miradas interpelan el acto de ver. Cuatro rostros fueron testigos de la violencia en Colombia. ¿Qué nos dicen? ¿Tenemos la posibilidad de entender el acto de violencia en Colombia?",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Cuatro rostros. Una fotografía. Cuatro miradas interpelan el acto de ver. Cuatro rostros fueron testigos de la violencia en Colombia. ¿Qué nos dicen? ¿Tenemos la posibilidad de entender el acto de violencia en Colombia?",
+   "mamut-2026": "Cuatro rostros. Una fotografía. Cuatro miradas interpelan el acto de ver. Cuatro rostros fueron testigos de la violencia en Colombia. ¿Qué nos dicen? ¿Tenemos la posibilidad de entender el acto de violencia en Colombia?"
+  }
+ },
+ {
+  "work_id": "w_R4ESD4F6ZG0W",
+  "campo": "sinopsis.en",
+  "valor": "Four faces. One photograph. Four perspectives challenge the act of seeing. Four faces witnessed the violence in Colombia. What do they tell us? Do we have a chance to understand the act of violence in Colombia?",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Four faces. One photograph. Four perspectives challenge the act of seeing. Four faces witnessed the violence in Colombia. What do they tell us? Do we have a chance to understand the act of violence in Colombia?",
+   "mamut-2026": "Four faces. One photograph. Four perspectives challenge the act of seeing. Four faces witnessed the violence in Colombia. What do they tell us? Do we have a chance to understand the act of violence in Colombia?"
+  }
+ },
+ {
+  "work_id": "w_R4ESD4F6ZG0W",
+  "campo": "xref.tmdb",
+  "valor": 1547380,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1547380",
+   "mamut-2026": "1547380"
+  }
+ },
+ {
+  "work_id": "w_R4ESD4F6ZG0W",
+  "campo": "xref.letterboxd",
+  "valor": "acto-de-ver",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "acto-de-ver",
+   "mamut-2026": "acto-de-ver"
+  }
+ }
+]

@@ -85,5 +85,61 @@
    "mambe-2026": "A photo of two indigenous boys brought by force to Europe opens an investigation of the past with meditations on the filmmaker’s own family using roughly textured analogue footage. A monument for the indigenous victims of the rubber trade in Peru.",
    "mamut-2026": "A photo of two indigenous boys brought by force to Europe opens an investigation of the past with meditations on the filmmaker’s own family using roughly textured analogue footage. A monument for the indigenous victims of the rubber trade in Peru."
   }
+ },
+ {
+  "work_id": "w_R4KQGMB4710G",
+  "campo": "directores",
+  "valor": [
+   "Tatiana Fuentes Sadowski"
+  ],
+  "motivo": "alta desde mambe-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mambe-2026": "Tatiana Fuentes Sadowski",
+   "mamut-2026": "Tatiana Fuentes Sadowski"
+  }
+ },
+ {
+  "work_id": "w_R4KQGMB4710G",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mambe-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mambe-2026": "Documental",
+   "mamut-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KQGMB4710G",
+  "campo": "xref.tmdb",
+  "valor": 1418601,
+  "motivo": "alta desde mambe-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mambe-2026": "1418601",
+   "mamut-2026": "1418601"
+  }
+ },
+ {
+  "work_id": "w_R4KQGMB4710G",
+  "campo": "xref.letterboxd",
+  "valor": "the-memory-of-butterflies",
+  "motivo": "alta desde mambe-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mambe-2026": "the-memory-of-butterflies",
+   "mamut-2026": "the-memory-of-butterflies"
+  }
  }
 ]

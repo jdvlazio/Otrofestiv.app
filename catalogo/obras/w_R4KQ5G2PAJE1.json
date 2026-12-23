@@ -3,8 +3,7 @@
  "titulo_original": "Geographies of Solitude",
  "anio": 2022,
  "paises": [
-  "CA",
-  "US"
+  "CA"
  ],
  "directores": [
   "Jacquelyn Mills"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/mamut-2026/geographies-of-solitude.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 927998,

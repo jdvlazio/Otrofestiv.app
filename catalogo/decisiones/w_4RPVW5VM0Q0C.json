@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPVW5VM0Q0C",
+  "campo": "directores",
+  "valor": [
+   "Jose Provencio"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Jose Provencio"
+  }
+ },
+ {
+  "work_id": "w_4RPVW5VM0Q0C",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPVW5VM0Q0C",
+  "campo": "sinopsis.es",
+  "valor": "Tras una agresión, un joven afronta el juicio mediático y decide si cuenta su verdad.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Tras una agresión, un joven afronta el juicio mediático y decide si cuenta su verdad."
+  }
+ },
+ {
+  "work_id": "w_4RPVW5VM0Q0C",
+  "campo": "sinopsis.en",
+  "valor": "After an assault, a young man faces trial by media and decides whether to tell his truth.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "After an assault, a young man faces trial by media and decides whether to tell his truth."
+  }
+ },
+ {
+  "work_id": "w_4RPVW5VM0Q0C",
+  "campo": "xref.tmdb",
+  "valor": 1812512,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812512"
+  }
+ },
+ {
+  "work_id": "w_4RPVW5VM0Q0C",
+  "campo": "xref.letterboxd",
+  "valor": "pendiente-de-estrella",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "pendiente-de-estrella"
+  }
+ },
+ {
+  "work_id": "w_4RPVW5VM0Q0C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/pendiente-de-estrella.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/pendiente-de-estrella.jpg"
+  }
+ }
+]

@@ -23,5 +23,99 @@
   "antes": {
    "fantasmagoria-2026": "A late-night radio station, a cadaverous host, and five guests with five unusual stories of horror and science fiction are the focus of the film adaptation of the cult animated series The Kirlian Frequency.  What really happened that night to the radio station, the city, and its inhabitants? And most importantly... Why?"
   }
+ },
+ {
+  "work_id": "w_R4GEK9F91A0P",
+  "campo": "directores",
+  "valor": [
+   "Cristian Ponce"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Cristian Ponce"
+  }
+ },
+ {
+  "work_id": "w_R4GEK9F91A0P",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GEK9F91A0P",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4GEK9F91A0P",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4GEK9F91A0P",
+  "campo": "xref.tmdb",
+  "valor": 1239261,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1239261"
+  }
+ },
+ {
+  "work_id": "w_R4GEK9F91A0P",
+  "campo": "xref.letterboxd",
+  "valor": "the-kirlian-frequency",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "the-kirlian-frequency"
+  }
+ },
+ {
+  "work_id": "w_R4GEK9F91A0P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/la-frecuencia-kirlian.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/la-frecuencia-kirlian.jpg"
+  }
  }
 ]

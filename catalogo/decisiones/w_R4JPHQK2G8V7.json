@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "directores",
+  "valor": [
+   "Manolo Sarmiento"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Manolo Sarmiento"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "paises",
+  "valor": [
+   "EC",
+   "BR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Ecuador, Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "sinopsis.es",
+  "valor": "Veinticinco años después de un reconocido estudio etnobotánico en la región amazónica ecuatoriana habitada por los waorani, las figuras centrales se reúnen. Miembros de la comunidad hablan sobre la colonización genocida de su pueblo desde la llegada de los misioneros cristianos. Las principales amenazas para su supervivencia son ahora las industrias petrolera y maderera.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Veinticinco años después de un reconocido estudio etnobotánico en la región amazónica ecuatoriana habitada por los waorani, las figuras centrales se reúnen. Miembros de la comunidad hablan sobre la colonización genocida de su pueblo desde la llegada de los misioneros cristianos. Las principales amenazas para su supervivencia son ahora las industrias petrolera y maderera."
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "sinopsis.en",
+  "valor": "Twenty-five years after a renowned ethno-botanical study in the Ecuadorian Amazon region, inhabited by the Waorani, the key figures involved reunite. Members of the community talk about the genocidal colonization of their people since the arrival of Christian missionaries. The main threats to their survival are now the oil and timber industries.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Twenty-five years after a renowned ethno-botanical study in the Ecuadorian Amazon region, inhabited by the Waorani, the key figures involved reunite. Members of the community talk about the genocidal colonization of their people since the arrival of Christian missionaries. The main threats to their survival are now the oil and timber industries."
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "xref.tmdb",
+  "valor": 811169,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "811169"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "xref.letterboxd",
+  "valor": "toroboro-the-name-of-the-plants",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "toroboro-the-name-of-the-plants"
+  }
+ },
+ {
+  "work_id": "w_R4JPHQK2G8V7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/toroboro-el-nombre-de-las-plantas.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/toroboro-el-nombre-de-las-plantas.jpg"
+  }
+ }
+]

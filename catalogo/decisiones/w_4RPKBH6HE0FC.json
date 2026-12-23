@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPKBH6HE0FC",
+  "campo": "directores",
+  "valor": [
+   "Txai Ferraz"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Txai Ferraz"
+  }
+ },
+ {
+  "work_id": "w_4RPKBH6HE0FC",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_4RPKBH6HE0FC",
+  "campo": "sinopsis.es",
+  "valor": "La infancia, la imaginación y el desplazamiento se convierten en un archivo de identidad queer.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "La infancia, la imaginación y el desplazamiento se convierten en un archivo de identidad queer."
+  }
+ },
+ {
+  "work_id": "w_4RPKBH6HE0FC",
+  "campo": "sinopsis.en",
+  "valor": "In a suburb of Recife, Brazil, a lonely boy grows up watching a Mexican telenovela on television. Years later, he transforms that childhood into an imagined diary: a diary he never got to have.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "In a suburb of Recife, Brazil, a lonely boy grows up watching a Mexican telenovela on television. Years later, he transforms that childhood into an imagined diary: a diary he never got to have."
+  }
+ },
+ {
+  "work_id": "w_4RPKBH6HE0FC",
+  "campo": "xref.tmdb",
+  "valor": 1687430,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1687430"
+  }
+ },
+ {
+  "work_id": "w_4RPKBH6HE0FC",
+  "campo": "xref.letterboxd",
+  "valor": "a-diary-imagined",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "a-diary-imagined"
+  }
+ },
+ {
+  "work_id": "w_4RPKBH6HE0FC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/o-diario-imaginado.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/o-diario-imaginado.jpg"
+  }
+ }
+]

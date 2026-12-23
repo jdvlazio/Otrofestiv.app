@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "directores",
+  "valor": [
+   "Mohammadhossein Nikzad"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Mohammadhossein Nikzad"
+  }
+ },
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Irán"
+  }
+ },
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "sinopsis.es",
+  "valor": "Un soñador resiste el interrogatorio de un médico implacable, decidido a arrancarle la verdad sobre su sueño con un uso coercitivo del psicoanálisis. A medida que la presión aumenta, sus recuerdos se alteran, se borran y se reescriben a voluntad. Sin escapatoria del alcance de la autoridad, entiende que la verdad nunca fue suya para protegerla, y que la confesión era inevitable desde el principio.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Un soñador resiste el interrogatorio de un médico implacable, decidido a arrancarle la verdad sobre su sueño con un uso coercitivo del psicoanálisis. A medida que la presión aumenta, sus recuerdos se alteran, se borran y se reescriben a voluntad. Sin escapatoria del alcance de la autoridad, entiende que la verdad nunca fue suya para protegerla, y que la confesión era inevitable desde el principio."
+  }
+ },
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "sinopsis.en",
+  "valor": "A dreamer resists interrogation by a relentless doctor determined to extract the truth about his dream by coercive use of psychoanalysis. As pressure deepens, memories are altered, erased, and rewritten at will. With no escape from the authority's reach, he realizes the truth was never his to protect, and confession was inevitable from the beginning.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "A dreamer resists interrogation by a relentless doctor determined to extract the truth about his dream by coercive use of psychoanalysis. As pressure deepens, memories are altered, erased, and rewritten at will. With no escape from the authority's reach, he realizes the truth was never his to protect, and confession was inevitable from the beginning."
+  }
+ },
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "xref.tmdb",
+  "valor": 1778731,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1778731"
+  }
+ },
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "xref.letterboxd",
+  "valor": "the-third-dream",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "the-third-dream"
+  }
+ },
+ {
+  "work_id": "w_SCS89F4PR3SY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/the-third-dream.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/the-third-dream.jpg"
+  }
+ }
+]

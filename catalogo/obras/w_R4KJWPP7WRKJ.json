@@ -1,12 +1,12 @@
 {
  "id": "w_R4KJWPP7WRKJ",
  "titulo_original": "Estas imágenes fueron hechas para no mirarse",
- "anio": 2023,
+ "anio": 2022,
  "paises": [
   "MX"
  ],
  "directores": [
-  "Juan Pablo Romo Álva"
+  "Pablo Romo Á."
  ],
  "sinopsis": {
   "es": "Las imágenes son más de lo que muestran, solo es necesario volver a mirarlas. Ensayo que trata sobre unas imágenes que estaban hechas para no mirarse y que, detrás de su apariencia, revelan una oscura verdad.",
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/mamut-2026/estas-imagenes-fueron-hechas-para-no-mirarse.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1136744,

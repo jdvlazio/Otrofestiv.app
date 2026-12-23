@@ -96,5 +96,47 @@
    "ficcali-2026": "Mexico City, early 90s. The day Bruno turns 11, his growing feelings for his best friend Vladimir clash with the sudden announcement that his father has HIV. Like in salsa songs, his family tries to sing and dance their pain away. Thirty years later, Bruno films and reimagine the memory of what he could not quite perceive as a child.",
    "miradas-2026": "Mexico City, early 90s. The day Bruno turns 11, his growing feelings for his best friend Vladimir clash with the sudden announcement that his father has HIV. Like in salsa songs, his family tries to sing and dance their pain away. Thirty years later, Bruno films and reimagine the memory of what he could not quite perceive as a child."
   }
+ },
+ {
+  "work_id": "w_R4DV090A4V3B",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "ficcali-2026": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4DV090A4V3B",
+  "campo": "xref.tmdb",
+  "valor": 1025407,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1025407",
+   "ficcali-2026": "1025407",
+   "miradas-2026": "1025407"
+  }
+ },
+ {
+  "work_id": "w_R4DV090A4V3B",
+  "campo": "xref.letterboxd",
+  "valor": "six-months-in-a-pink-and-blue-building",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "six-months-in-a-pink-and-blue-building",
+   "ficcali-2026": "six-months-in-a-pink-and-blue-building",
+   "miradas-2026": "six-months-in-a-pink-and-blue-building"
+  }
  }
 ]

@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "directores",
+  "valor": [
+   "Radheya Jang"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Radheya Jang"
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "AU"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Reino Unido, Australia"
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre enigmático viaja al pasado para encontrar a su yo de niño, en apariencia para revivir la nostalgia de las cartas coleccionables. Una exploración de la identidad, la salud mental y la pérdida de la inocencia: Trading Cards es un corto animado de fantasía oscura sobre el peso de vivir con un trastorno obsesivo-compulsivo.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Un hombre enigmático viaja al pasado para encontrar a su yo de niño, en apariencia para revivir la nostalgia de las cartas coleccionables. Una exploración de la identidad, la salud mental y la pérdida de la inocencia: Trading Cards es un corto animado de fantasía oscura sobre el peso de vivir con un trastorno obsesivo-compulsivo."
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "sinopsis.en",
+  "valor": "An enigmatic man journeys back in time to find his younger self, seemingly to revisit the nostalgia of trading cards. An exploration of identity, mental health and the erosion of childhood innocence, Trading Cards is a dark fantasy animated film about the weight of living with Obsessive-compulsive disorder.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "An enigmatic man journeys back in time to find his younger self, seemingly to revisit the nostalgia of trading cards. An exploration of identity, mental health and the erosion of childhood innocence, Trading Cards is a dark fantasy animated film about the weight of living with Obsessive-compulsive disorder."
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "xref.tmdb",
+  "valor": 1616600,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1616600"
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "xref.letterboxd",
+  "valor": "trading-cards",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "trading-cards"
+  }
+ },
+ {
+  "work_id": "w_R4G4PQHMFZBK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/trading-cards.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/trading-cards.jpg"
+  }
+ }
+]

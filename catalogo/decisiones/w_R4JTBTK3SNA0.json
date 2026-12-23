@@ -9,5 +9,110 @@
   "antes": {
    "finca-2026": "Four-year-old Pedro lives in the heart of São Paulo, in a neighborhood that is about to be demolished. Through his eyes, we witness a harsh adult world dominated by real estate speculation. Blurring the boundaries between documentary and childhood imagination, the film celebrates childhood, memory and the small but meaningful details of life, in contrast with an urban system driven by profit and neglect"
   }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "directores",
+  "valor": [
+   "Ana Petta"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Ana Petta"
+  }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "sinopsis.es",
+  "valor": "Pedro tiene cuatro años y vive en una vecindad a punto de ser demolida en el corazón de São Paulo. A través de sus ojos, vemos un endurecido mundo adulto dominado por la especulación inmobiliaria. Al borrar los límites entre el documental y la fabulación infantil, la película celebra la infancia, la memoria y los pequeños detalles significativos de la vida, en contraste con un sistema urbano basado en el lucro y el olvido.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Pedro tiene cuatro años y vive en una vecindad a punto de ser demolida en el corazón de São Paulo. A través de sus ojos, vemos un endurecido mundo adulto dominado por la especulación inmobiliaria. Al borrar los límites entre el documental y la fabulación infantil, la película celebra la infancia, la memoria y los pequeños detalles significativos de la vida, en contraste con un sistema urbano basado en el lucro y el olvido."
+  }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "xref.tmdb",
+  "valor": 1557668,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1557668"
+  }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "xref.letterboxd",
+  "valor": "amora-2025",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "amora-2025"
+  }
+ },
+ {
+  "work_id": "w_R4JTBTK3SNA0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/amora.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/amora.jpg"
+  }
  }
 ]

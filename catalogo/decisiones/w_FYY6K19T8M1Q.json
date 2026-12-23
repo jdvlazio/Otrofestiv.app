@@ -10,5 +10,61 @@
    "anibia-2026": "A saxophonist demon falls into crisis after yet another mediocre concert. Alone and downcast in the city, he sets out on a surreal, colorful journey of self-discovery and passion for music.",
    "cortoscali-2026": "A saxophonist demon falls into crisis after yet another mediocre concert. Alone and downcast in the city, he sets out on a surreal, colorful journey of self-discovery and passion for music."
   }
+ },
+ {
+  "work_id": "w_FYY6K19T8M1Q",
+  "campo": "directores",
+  "valor": [
+   "Santiago Montes Pardo"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Santiago Montes Pardo",
+   "cortoscali-2026": "Santiago Montes Pardo"
+  }
+ },
+ {
+  "work_id": "w_FYY6K19T8M1Q",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "2025",
+   "cortoscali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_FYY6K19T8M1Q",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Colombia",
+   "cortoscali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FYY6K19T8M1Q",
+  "campo": "sinopsis.es",
+  "valor": "Un demonio saxofonista entra en crisis tras otro concierto mediocre. Solo y decaído en la ciudad, se embarcará en un viaje surrealista y colorido de autodescubrimiento y pasión por la música.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "anibia-2026": "Un demonio saxofonista entra en crisis tras otro concierto mediocre. Solo y decaído en la ciudad, se embarcará en un viaje surrealista y colorido de autodescubrimiento y pasión por la música.",
+   "cortoscali-2026": "Un demonio saxofonista entra en crisis tras otro concierto mediocre. Solo y decaído en la ciudad, se embarcará en un viaje surrealista y colorido de autodescubrimiento y pasión por la música."
+  }
  }
 ]

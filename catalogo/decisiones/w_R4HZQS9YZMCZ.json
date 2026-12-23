@@ -12,5 +12,74 @@
   "vistas": [
    "3510534d6848"
   ]
+ },
+ {
+  "work_id": "w_R4HZQS9YZMCZ",
+  "campo": "directores",
+  "valor": [
+   "Jörg Hiller"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Jörg Hiller"
+  }
+ },
+ {
+  "work_id": "w_R4HZQS9YZMCZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HZQS9YZMCZ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HZQS9YZMCZ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HZQS9YZMCZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/aa965-un-rescate-imposible.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/aa965-un-rescate-imposible.jpg"
+  }
  }
 ]

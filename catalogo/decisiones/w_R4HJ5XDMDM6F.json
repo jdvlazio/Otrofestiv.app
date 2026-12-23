@@ -71,5 +71,64 @@
    "ficdeh-2026": "Since 1977, peasant women weavers in the mountains of Cundinamarca have resisted the unregulated exploitation of freshwater springs by the beverage and ultra-processed food industries. As water becomes a business, communities endure drought and the decay of their ecosystems. Now, facing a new concession to bottle water, they organize to defend their territory and demand that water remain a right, not a commodity.",
    "siembrafest-2026": "Since 1977, peasant women weavers in the mountains of Cundinamarca have resisted the unregulated exploitation of freshwater springs by the beverage and ultra-processed food industries. As water becomes a business, communities endure drought and the decay of their ecosystems. Now, facing a new concession to bottle water, they organize to defend their territory and demand that water remain a right, not a commodity."
   }
+ },
+ {
+  "work_id": "w_R4HJ5XDMDM6F",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia",
+   "itagui-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5XDMDM6F",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "itagui-2026": "Documental",
+   "siembrafest-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5XDMDM6F",
+  "campo": "sinopsis.es",
+  "valor": "Desde 1977, mujeres campesinas tejedoras de las montañas de Cundinamarca resisten la explotación irregular de nacimientos de agua por industrias de bebidas y ultraprocesados. Mientras el agua se convierte en un negocio, las comunidades padecen sequías y el deterioro de sus ecosistemas. Ahora, frente a una nueva concesión para embotellar agua, se organizan para defender el territorio y exigir que el agua prevalezca como un derecho, no como una mercancía.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Desde 1977, mujeres campesinas tejedoras de las montañas de Cundinamarca resisten la explotación irregular de nacimientos de agua por industrias de bebidas y ultraprocesados. Mientras el agua se convierte en un negocio, las comunidades padecen sequías y el deterioro de sus ecosistemas. Ahora, frente a una nueva concesión para embotellar agua, se organizan para defender el territorio y exigir que el agua prevalezca como un derecho, no como una mercancía.",
+   "itagui-2026": "Desde 1977, mujeres campesinas tejedoras de las montañas de Cundinamarca resisten la explotación irregular de nacimientos de agua por industrias de bebidas y ultraprocesados. Mientras el agua se convierte en un negocio, las comunidades padecen sequías y el deterioro de sus ecosistemas. Ahora, frente a una nueva concesión para embotellar agua, se organizan para defender el territorio y exigir que el agua prevalezca como un derecho, no como una mercancía.",
+   "siembrafest-2026": "Desde 1977, mujeres campesinas tejedoras de las montañas de Cundinamarca resisten la explotación irregular de nacimientos de agua por industrias de bebidas y ultraprocesados. Mientras el agua se convierte en un negocio, las comunidades padecen sequías y el deterioro de sus ecosistemas. Ahora, frente a una nueva concesión para embotellar agua, se organizan para defender el territorio y exigir que el agua prevalezca como un derecho, no como una mercancía."
+  }
+ },
+ {
+  "work_id": "w_R4HJ5XDMDM6F",
+  "campo": "xref.letterboxd",
+  "valor": "xie-defensa-de-la-vida",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "xie-defensa-de-la-vida",
+   "siembrafest-2026": "xie-defensa-de-la-vida"
+  }
  }
 ]

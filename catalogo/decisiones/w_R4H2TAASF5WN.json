@@ -9,5 +9,97 @@
   "antes": {
    "ficcali-2026": "Among the living and the dead, there is a shared memory"
   }
+ },
+ {
+  "work_id": "w_R4H2TAASF5WN",
+  "campo": "directores",
+  "valor": [
+   "Ana María Ferro"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Ana María Ferro"
+  }
+ },
+ {
+  "work_id": "w_R4H2TAASF5WN",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4H2TAASF5WN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H2TAASF5WN",
+  "campo": "sinopsis.es",
+  "valor": "Entre los vivos y los muertos hay una memoria compartida.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Entre los vivos y los muertos hay una memoria compartida."
+  }
+ },
+ {
+  "work_id": "w_R4H2TAASF5WN",
+  "campo": "xref.tmdb",
+  "valor": 1327925,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1327925"
+  }
+ },
+ {
+  "work_id": "w_R4H2TAASF5WN",
+  "campo": "xref.letterboxd",
+  "valor": "lineage-2024",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "lineage-2024"
+  }
+ },
+ {
+  "work_id": "w_R4H2TAASF5WN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/estirpe.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/estirpe.jpg"
+  }
  }
 ]

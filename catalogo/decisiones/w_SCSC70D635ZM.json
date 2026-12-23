@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_SCSC70D635ZM",
+  "campo": "directores",
+  "valor": [
+   "Emmanuel Gonzales Morveli"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Emmanuel Gonzales Morveli"
+  }
+ },
+ {
+  "work_id": "w_SCSC70D635ZM",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Perú"
+  }
+ }
+]

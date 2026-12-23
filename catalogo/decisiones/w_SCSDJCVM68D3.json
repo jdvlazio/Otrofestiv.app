@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "directores",
+  "valor": [
+   "David Fernando Poot Fuentes"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "David Fernando Poot Fuentes"
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "sinopsis.es",
+  "valor": "En una casa antigua de Mérida, un gato naranja enfrenta la soledad cuando su cuidadora, una Abuelita, no regresa a casa tras salir por el mandado. A medida que los días pasan, la rutina cambia y su hogar comienza a cambiar.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "En una casa antigua de Mérida, un gato naranja enfrenta la soledad cuando su cuidadora, una Abuelita, no regresa a casa tras salir por el mandado. A medida que los días pasan, la rutina cambia y su hogar comienza a cambiar."
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "sinopsis.en",
+  "valor": "In a single visual plane, this animation follows the daily routine of a cat who relies on the company and care of a grandmother. But when the grandmother disappears, Cat is faced with loneliness and uncertainty. A reflection on human connection and the inevitability of change, this is an animation with a minimalist but profound narrative.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "In a single visual plane, this animation follows the daily routine of a cat who relies on the company and care of a grandmother. But when the grandmother disappears, Cat is faced with loneliness and uncertainty. A reflection on human connection and the inevitability of change, this is an animation with a minimalist but profound narrative."
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "xref.tmdb",
+  "valor": 1369344,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1369344"
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "xref.letterboxd",
+  "valor": "the-days-are-getting-shorter",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "the-days-are-getting-shorter"
+  }
+ },
+ {
+  "work_id": "w_SCSDJCVM68D3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/los-dias-cada-vez-son-mas-cortos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/los-dias-cada-vez-son-mas-cortos.jpg"
+  }
+ }
+]

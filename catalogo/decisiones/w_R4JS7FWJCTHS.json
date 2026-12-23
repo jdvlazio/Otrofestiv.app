@@ -19,5 +19,96 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4JS7FWJCTHS",
+  "campo": "directores",
+  "valor": [
+   "Sammy Baloji"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Sammy Baloji"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FWJCTHS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FWJCTHS",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FWJCTHS",
+  "campo": "sinopsis.es",
+  "valor": "Asentado en la selva tropical más grande de África se encuentra uno de los tantos vestigios del esfuerzo de Occidente por controlar tanto las naciones como la naturaleza: uno de los centros de investigación de agricultura tropical más importantes del mundo. El Instituto Nacional de Estudios e Investigaciones Agrícolas de Yangambi (INERA), ubicado a orillas del río Congo, fue un centro científico de desarrollo en su apogeo. Hoy en día, es una amalgama entre selva y ruinas, en donde las preguntas sobre el conocimiento, el poder y el acceso aún permanecen.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Asentado en la selva tropical más grande de África se encuentra uno de los tantos vestigios del esfuerzo de Occidente por controlar tanto las naciones como la naturaleza: uno de los centros de investigación de agricultura tropical más importantes del mundo. El Instituto Nacional de Estudios e Investigaciones Agrícolas de Yangambi (INERA), ubicado a orillas del río Congo, fue un centro científico de desarrollo en su apogeo. Hoy en día, es una amalgama entre selva y ruinas, en donde las preguntas sobre el conocimiento, el poder y el acceso aún permanecen."
+  }
+ },
+ {
+  "work_id": "w_R4JS7FWJCTHS",
+  "campo": "sinopsis.en",
+  "valor": "Nestled in Africa’s largest rainforest lies one of the many graves of the West’s efforts to control nations and nature—one of the world’s largest tropical agricultural research centers. Located on the banks of the Congo River, the Yangambi INERA Research Station was a booming scientific center in its heyday. Today, it is an amalgam of jungle and ruin, where questions of knowledge, power over it, and access to it linger.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Nestled in Africa’s largest rainforest lies one of the many graves of the West’s efforts to control nations and nature—one of the world’s largest tropical agricultural research centers. Located on the banks of the Congo River, the Yangambi INERA Research Station was a booming scientific center in its heyday. Today, it is an amalgam of jungle and ruin, where questions of knowledge, power over it, and access to it linger."
+  }
+ },
+ {
+  "work_id": "w_R4JS7FWJCTHS",
+  "campo": "xref.letterboxd",
+  "valor": "the-tree-of-authenticity",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "the-tree-of-authenticity"
+  }
+ },
+ {
+  "work_id": "w_R4JS7FWJCTHS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/l-arbre-de-l-authenticite.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/l-arbre-de-l-authenticite.jpg"
+  }
  }
 ]

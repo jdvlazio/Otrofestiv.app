@@ -17,5 +17,71 @@
   "motivo": "Pix & Hertz es el colectivo; TMDB acredita a Joseline Urco Sánchez",
   "fecha": "2026-11-24",
   "quien": "Claude, recomendación (plan aprobado por Juan)"
+ },
+ {
+  "work_id": "w_SCSBGTNMZM6G",
+  "campo": "directores",
+  "valor": [
+   "Colectivo Pix & Hertz"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colectivo Pix & Hertz"
+  }
+ },
+ {
+  "work_id": "w_SCSBGTNMZM6G",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "PE",
+   "PY"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia, Perú, Paraguay"
+  }
+ },
+ {
+  "work_id": "w_SCSBGTNMZM6G",
+  "campo": "sinopsis.es",
+  "valor": "Tras sobrevivir a la masacre de Lucanamarca en 1983, Edmundo Camana fue fotografiado en un hospital bajo una identidad falsa. Aquella imagen se convirtió en un símbolo del conflicto armado peruano, mientras su vida quedó atravesada por la memoria, la supervivencia y el peso público de su propio retrato.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Tras sobrevivir a la masacre de Lucanamarca en 1983, Edmundo Camana fue fotografiado en un hospital bajo una identidad falsa. Aquella imagen se convirtió en un símbolo del conflicto armado peruano, mientras su vida quedó atravesada por la memoria, la supervivencia y el peso público de su propio retrato."
+  }
+ },
+ {
+  "work_id": "w_SCSBGTNMZM6G",
+  "campo": "xref.tmdb",
+  "valor": 1693579,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1693579"
+  }
+ },
+ {
+  "work_id": "w_SCSBGTNMZM6G",
+  "campo": "xref.letterboxd",
+  "valor": "dos-veces-muerto",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "dos-veces-muerto"
+  }
  }
 ]

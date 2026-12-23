@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4J9E2BN8XQ0",
+  "campo": "directores",
+  "valor": [
+   "Alberto Moncayo"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Alberto Moncayo"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2BN8XQ0",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2BN8XQ0",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Francia, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2BN8XQ0",
+  "campo": "sinopsis.es",
+  "valor": "Milena, joven investigadora colombiana, quiere entender la controversia sobre el cambio climático. Desde la cordillera de los Andes, baja hacia la sede de la COP clima de Belém, al estuario del rio Amazonas. En el camino, encuentra varias pistas de respuesta a sus preguntas y al llegar se entera del tratamiento cientifico-politico de la crisis climática. La complejidad de las negociaciones y las diferencias de vistas al problema llevan a una nueva etapa del proceso y del viaje.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Milena, joven investigadora colombiana, quiere entender la controversia sobre el cambio climático. Desde la cordillera de los Andes, baja hacia la sede de la COP clima de Belém, al estuario del rio Amazonas. En el camino, encuentra varias pistas de respuesta a sus preguntas y al llegar se entera del tratamiento cientifico-politico de la crisis climática. La complejidad de las negociaciones y las diferencias de vistas al problema llevan a una nueva etapa del proceso y del viaje."
+  }
+ },
+ {
+  "work_id": "w_R4J9E2BN8XQ0",
+  "campo": "xref.tmdb",
+  "valor": 1796532,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1796532"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2BN8XQ0",
+  "campo": "xref.letterboxd",
+  "valor": "corrientes-del-amazonas",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "corrientes-del-amazonas"
+  }
+ },
+ {
+  "work_id": "w_R4J9E2BN8XQ0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/corrientes-del-amazonas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/corrientes-del-amazonas.jpg"
+  }
+ }
+]

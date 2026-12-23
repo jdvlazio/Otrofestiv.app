@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_R4KNRQVAWM6M",
+  "campo": "directores",
+  "valor": [
+   "Víctor Gaviria"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Víctor Gaviria"
+  }
+ },
+ {
+  "work_id": "w_R4KNRQVAWM6M",
+  "campo": "anio",
+  "valor": 1981,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1981"
+  }
+ },
+ {
+  "work_id": "w_R4KNRQVAWM6M",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KNRQVAWM6M",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Documental"
+  }
+ }
+]

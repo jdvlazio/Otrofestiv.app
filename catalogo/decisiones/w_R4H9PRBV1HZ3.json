@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "directores",
+  "valor": [
+   "Joel Calero"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Joel Calero"
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "paises",
+  "valor": [
+   "PE",
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Perú, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "sinopsis.es",
+  "valor": "Alex, que está a punto de convertirse en papá por primera vez, descubre unas antiguas fotografías familiares que sugieren la participación de su padre en hechos intrigantes vinculados a la historia de su país. Este hallazgo lo obligará a confrontar sus lealtades familiares y a preguntarse hasta qué punto es posible construir un futuro y su propia paternidad sin enfrentar las sombras del pasado.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Alex, que está a punto de convertirse en papá por primera vez, descubre unas antiguas fotografías familiares que sugieren la participación de su padre en hechos intrigantes vinculados a la historia de su país. Este hallazgo lo obligará a confrontar sus lealtades familiares y a preguntarse hasta qué punto es posible construir un futuro y su propia paternidad sin enfrentar las sombras del pasado."
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "sinopsis.en",
+  "valor": "Alex will soon become a father. In a storage room, he discovers deeply disturbing family photographs. Some suggest his mother’s marital infidelity; others indicate his father, a retired officer, was involved in various acts of violence. Alex’s investigation leads him to a town devastated years before by the violence of the Internal Armed Conflict, where he uncovers his true and intricate family album.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Alex will soon become a father. In a storage room, he discovers deeply disturbing family photographs. Some suggest his mother’s marital infidelity; others indicate his father, a retired officer, was involved in various acts of violence. Alex’s investigation leads him to a town devastated years before by the violence of the Internal Armed Conflict, where he uncovers his true and intricate family album."
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "xref.tmdb",
+  "valor": 1320915,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1320915"
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "xref.letterboxd",
+  "valor": "family-album-2024",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "family-album-2024"
+  }
+ },
+ {
+  "work_id": "w_R4H9PRBV1HZ3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficcali-2026/album-de-familia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "/assets/ficcali-2026/album-de-familia.jpg"
+  }
+ }
+]

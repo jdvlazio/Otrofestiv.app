@@ -73,5 +73,74 @@
    "ficcali-2026": "Two siblings, their queer bodies and the deep bond they share. They read the brown skin they once wished they didn’t have as a landscape. Associatively, with extreme close-ups, animations, projections or razor-sharp nature photography, pores become desert landscapes, skin cells become salt flats.",
    "midbo-2026": "Two siblings, their queer bodies and the deep bond they share. They read the brown skin they once wished they didn’t have as a landscape. Associatively, with extreme close-ups, animations, projections or razor-sharp nature photography, pores become desert landscapes, skin cells become salt flats."
   }
+ },
+ {
+  "work_id": "w_R4H0RZRPW59X",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2025",
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4H0RZRPW59X",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "México",
+   "midbo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4H0RZRPW59X",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H0RZRPW59X",
+  "campo": "xref.tmdb",
+  "valor": 1567796,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1567796",
+   "midbo-2026": "1567796"
+  }
+ },
+ {
+  "work_id": "w_R4H0RZRPW59X",
+  "campo": "xref.letterboxd",
+  "valor": "our-body-is-an-expanding-star",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "our-body-is-an-expanding-star",
+   "midbo-2026": "our-body-is-an-expanding-star"
+  }
  }
 ]

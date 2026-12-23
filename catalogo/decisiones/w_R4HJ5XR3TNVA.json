@@ -38,5 +38,72 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4HJ5XR3TNVA",
+  "campo": "directores",
+  "valor": [
+   "Frank Gutiérrez"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Frank Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5XR3TNVA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5XR3TNVA",
+  "campo": "sinopsis.es",
+  "valor": "Berta Cáceres, Paulo Paulino Guajajara y Aldo Zamora dieron la vida por defender la tierra. Estos activistas ambientales fueron brutalmente asesinados en América Latina por enfrentarse a los intereses de grandes corporaciones multinacionales y sus aliados locales. ¿Quién está detrás de estos crímenes y por qué gozan de impunidad casi total? ¿Qué consecuencias tiene esta violencia para el planeta y el futuro de la humanidad?",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Berta Cáceres, Paulo Paulino Guajajara y Aldo Zamora dieron la vida por defender la tierra. Estos activistas ambientales fueron brutalmente asesinados en América Latina por enfrentarse a los intereses de grandes corporaciones multinacionales y sus aliados locales. ¿Quién está detrás de estos crímenes y por qué gozan de impunidad casi total? ¿Qué consecuencias tiene esta violencia para el planeta y el futuro de la humanidad?"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5XR3TNVA",
+  "campo": "sinopsis.en",
+  "valor": "Berta Cáceres, Paulo Paulino Guajajara and Aldo Zamora gave their lives defending the land. These environmental activists were brutally murdered in Latin America for standing up to the interests of large multinational corporations and their local allies. Who is behind these crimes, and why do they enjoy almost total impunity? What does this violence mean for the planet and for the future of humanity?",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Berta Cáceres, Paulo Paulino Guajajara and Aldo Zamora gave their lives defending the land. These environmental activists were brutally murdered in Latin America for standing up to the interests of large multinational corporations and their local allies. Who is behind these crimes, and why do they enjoy almost total impunity? What does this violence mean for the planet and for the future of humanity?"
+  }
+ },
+ {
+  "work_id": "w_R4HJ5XR3TNVA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/el-silencio-de-la-tierra.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/el-silencio-de-la-tierra.jpg"
+  }
  }
 ]

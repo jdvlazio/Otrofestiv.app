@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "directores",
+  "valor": [
+   "Cesar Guerrero"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Cesar Guerrero"
+  }
+ },
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "sinopsis.es",
+  "valor": "Comunidades negras y afrodescendientes documentan organización, resistencia y cuidado durante el paro nacional.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Comunidades negras y afrodescendientes documentan organización, resistencia y cuidado durante el paro nacional."
+  }
+ },
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "sinopsis.en",
+  "valor": "Black and Afro-descendant communities document organizing, resistance and care during the 2021 national strike in Colombia.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Black and Afro-descendant communities document organizing, resistance and care during the 2021 national strike in Colombia."
+  }
+ },
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "xref.tmdb",
+  "valor": 1812522,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812522"
+  }
+ },
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "xref.letterboxd",
+  "valor": "y-a-mi-quien-me-cuida-experiencias-negras",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "y-a-mi-quien-me-cuida-experiencias-negras"
+  }
+ },
+ {
+  "work_id": "w_4RPW70SVJQGD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/y-a-mi-quien-me-cuida-experiencias-negras-diversas-en-el-par.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/y-a-mi-quien-me-cuida-experiencias-negras-diversas-en-el-par.jpg"
+  }
+ }
+]

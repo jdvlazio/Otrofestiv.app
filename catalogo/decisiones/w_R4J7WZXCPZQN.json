@@ -9,5 +9,105 @@
   "antes": {
    "villadelcine-2026": "le-jeune-sofiane"
   }
+ },
+ {
+  "work_id": "w_R4J7WZXCPZQN",
+  "campo": "directores",
+  "valor": [
+   "Fabien Ara"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Fabien Ara",
+   "villadelcine-2026": "Fabien Ara"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZXCPZQN",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Francia",
+   "villadelcine-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZXCPZQN",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Drama",
+   "villadelcine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZXCPZQN",
+  "campo": "sinopsis.es",
+  "valor": "Tras la muerte de Sofiane en un accidente, el informe responsabiliza al joven y atribuye lo ocurrido al alcohol. Sin embargo, su madre descubre una inconsistencia decisiva: la sangre analizada no coincide con el grupo sanguíneo de su hijo.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Tras la muerte de Sofiane en un accidente, el informe responsabiliza al joven y atribuye lo ocurrido al alcohol. Sin embargo, su madre descubre una inconsistencia decisiva: la sangre analizada no coincide con el grupo sanguíneo de su hijo.",
+   "villadelcine-2026": "Tras la muerte de Sofiane en un accidente, el informe responsabiliza al joven y atribuye lo ocurrido al alcohol. Sin embargo, su madre descubre una inconsistencia decisiva: la sangre analizada no coincide con el grupo sanguíneo de su hijo."
+  }
+ },
+ {
+  "work_id": "w_R4J7WZXCPZQN",
+  "campo": "sinopsis.en",
+  "valor": "After the sudden death of her son, a grieving mother begins to question the circumstances surrounding the tragedy.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "After the sudden death of her son, a grieving mother begins to question the circumstances surrounding the tragedy.",
+   "villadelcine-2026": "After the sudden death of her son, a grieving mother begins to question the circumstances surrounding the tragedy."
+  }
+ },
+ {
+  "work_id": "w_R4J7WZXCPZQN",
+  "campo": "xref.tmdb",
+  "valor": 1745500,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "1745500",
+   "villadelcine-2026": "1745500"
+  }
+ },
+ {
+  "work_id": "w_R4J7WZXCPZQN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/villadelcine-2026/le-jeune-sofiane.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/villadelcine-2026/le-jeune-sofiane.jpg",
+   "villadelcine-2026": "/assets/villadelcine-2026/le-jeune-sofiane.jpg"
+  }
  }
 ]

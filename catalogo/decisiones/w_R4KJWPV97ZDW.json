@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4KJWPV97ZDW",
+  "campo": "directores",
+  "valor": [
+   "Aseneth Suárez Ruiz",
+   "Patrick Alexander"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Aseneth Suárez Ruiz, Patrick Alexander"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPV97ZDW",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPV97ZDW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KJWPV97ZDW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/these-are-not-our-memories.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/these-are-not-our-memories.jpg"
+  }
+ }
+]

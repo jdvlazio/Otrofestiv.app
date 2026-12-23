@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "directores",
+  "valor": [
+   "Roberto F. Canuto",
+   "Xiaoxi Xu"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Roberto F. Canuto, Xiaoxi Xu"
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "sinopsis.es",
+  "valor": "Las raíces, los prejuicios y la conexión intergeneracional se relacionan con el arte.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Las raíces, los prejuicios y la conexión intergeneracional se relacionan con el arte."
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "sinopsis.en",
+  "valor": "Luca, a young photographer, arrives in a village in Asturias to work on an artistic project. There, he stays with Xuan, an experienced cheesemaker who is marked by a past full of rumors and prejudice. Through Luca’s camera and Xuan’s craft, the two discover unexpected connections in an intimate encounter between two seemingly opposite worlds.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Luca, a young photographer, arrives in a village in Asturias to work on an artistic project. There, he stays with Xuan, an experienced cheesemaker who is marked by a past full of rumors and prejudice. Through Luca’s camera and Xuan’s craft, the two discover unexpected connections in an intimate encounter between two seemingly opposite worlds."
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "xref.tmdb",
+  "valor": 1438237,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1438237"
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "xref.letterboxd",
+  "valor": "ius-of-time",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "ius-of-time"
+  }
+ },
+ {
+  "work_id": "w_4RPMH1J8WZFE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/ius-del-tiempo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/ius-del-tiempo.jpg"
+  }
+ }
+]

@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Alexis Lozano Tafur"
+  "Alexis Tafur"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/festicinerio-2026/post-familia.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1592617,

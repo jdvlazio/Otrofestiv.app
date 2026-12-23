@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "directores",
+  "valor": [
+   "Neeraj Ghaywan"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Neeraj Ghaywan"
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "paises",
+  "valor": [
+   "IN"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "India"
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "sinopsis.es",
+  "valor": "Dos amigos de la infancia de un pequeño pueblo del norte de India persiguen un trabajo policial que les promete dignidad. Pero la desesperación amenaza el vínculo que los une.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Dos amigos de la infancia de un pequeño pueblo del norte de India persiguen un trabajo policial que les promete dignidad. Pero la desesperación amenaza el vínculo que los une."
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "sinopsis.en",
+  "valor": "Two childhood friends from a small town in northern India pursue a police job that promises them dignity. But desperation threatens the bond between them.",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Two childhood friends from a small town in northern India pursue a police job that promises them dignity. But desperation threatens the bond between them."
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "xref.tmdb",
+  "valor": 1227739,
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "1227739"
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "xref.letterboxd",
+  "valor": "homebound-2025",
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "homebound-2025"
+  }
+ },
+ {
+  "work_id": "w_R4DM151M9ZZV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg"
+  }
+ }
+]

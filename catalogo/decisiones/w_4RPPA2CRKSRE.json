@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "directores",
+  "valor": [
+   "José Luis Ostos Molina"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "José Luis Ostos Molina"
+  }
+ },
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "sinopsis.es",
+  "valor": "Un joven confronta los prejuicios de su entorno y busca reconocerse a través de un espacio drag.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un joven confronta los prejuicios de su entorno y busca reconocerse a través de un espacio drag."
+  }
+ },
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "sinopsis.en",
+  "valor": "A young man confronts the prejudices of those around him and seeks to recognize himself through a drag space.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A young man confronts the prejudices of those around him and seeks to recognize himself through a drag space."
+  }
+ },
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "xref.tmdb",
+  "valor": 1812220,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812220"
+  }
+ },
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "xref.letterboxd",
+  "valor": "reina-de-polvo-y-luz",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "reina-de-polvo-y-luz"
+  }
+ },
+ {
+  "work_id": "w_4RPPA2CRKSRE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/reina-de-polvo-y-luz.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/reina-de-polvo-y-luz.jpg"
+  }
+ }
+]

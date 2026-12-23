@@ -16,8 +16,10 @@
   "fecha": "2026-10-12"
  },
  "paises": {
-  "fuente": "tmdb:1595081",
-  "regla": "tmdb-manda"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23"
  },
  "generos": {
   "fuente": "humano",

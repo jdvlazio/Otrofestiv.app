@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "directores",
+  "valor": [
+   "Carol Benjamin"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Carol Benjamin"
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "sinopsis.es",
+  "valor": "Con la guía del director y la ayuda de la pintura, un líder comunitario reconstruye los recuerdos de la última década de su vida. A medida que organiza su memoria de manera visual, el entrevistado va construyendo la imagen de una profunda transformación personal tras la catástrofe ambiental que marcó su destino: el mayor desastre de la historia de Brasil y uno de los más devastadores de la humanidad.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Con la guía del director y la ayuda de la pintura, un líder comunitario reconstruye los recuerdos de la última década de su vida. A medida que organiza su memoria de manera visual, el entrevistado va construyendo la imagen de una profunda transformación personal tras la catástrofe ambiental que marcó su destino: el mayor desastre de la historia de Brasil y uno de los más devastadores de la humanidad."
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "sinopsis.en",
+  "valor": "Prompted by the director, who provides tools based on plastic studies, a community leader paints a memory of his last ten years on canvas. As he visually organizes his memories, our interviewee gradually sketches an image of a deep personal transformation since when his life was crossed by a natural catastrophe, the biggest in the history of Brazil and one of the biggest in humanity.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Prompted by the director, who provides tools based on plastic studies, a community leader paints a memory of his last ten years on canvas. As he visually organizes his memories, our interviewee gradually sketches an image of a deep personal transformation since when his life was crossed by a natural catastrophe, the biggest in the history of Brazil and one of the biggest in humanity."
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "xref.tmdb",
+  "valor": 1448990,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1448990"
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "xref.letterboxd",
+  "valor": "sobre-ruinas",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "sobre-ruinas"
+  }
+ },
+ {
+  "work_id": "w_R4JXK06X3YRD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/sobre-ruinas.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/sobre-ruinas.jpg"
+  }
+ }
+]

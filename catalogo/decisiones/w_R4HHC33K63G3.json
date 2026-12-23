@@ -7,5 +7,96 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/espeletia-bk-frailejon-desarticulado/"
+ },
+ {
+  "work_id": "w_R4HHC33K63G3",
+  "campo": "directores",
+  "valor": [
+   "Raúl Antonio Estupiñan Pinto"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Raúl Antonio Estupiñan Pinto"
+  }
+ },
+ {
+  "work_id": "w_R4HHC33K63G3",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4HHC33K63G3",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HHC33K63G3",
+  "campo": "sinopsis.es",
+  "valor": "Raúl Estupiñan, recorre nuevamente el Páramo de Sumapaz en donde patrulló y combatió los momentos más cruentos de la guerra colombiana. Espeletia BK ofrece una reflexión sobre las repercusiones de la guerra en los cuerpos y en el ecosistema.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Raúl Estupiñan, recorre nuevamente el Páramo de Sumapaz en donde patrulló y combatió los momentos más cruentos de la guerra colombiana. Espeletia BK ofrece una reflexión sobre las repercusiones de la guerra en los cuerpos y en el ecosistema."
+  }
+ },
+ {
+  "work_id": "w_R4HHC33K63G3",
+  "campo": "sinopsis.en",
+  "valor": "Raúl Estupiñan returns to the Sumapaz páramo, where he once patrolled and fought through the cruellest moments of Colombia's war. Espeletia BK reflects on what war leaves behind, in bodies and in the ecosystem alike.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Raúl Estupiñan returns to the Sumapaz páramo, where he once patrolled and fought through the cruellest moments of Colombia's war. Espeletia BK reflects on what war leaves behind, in bodies and in the ecosystem alike."
+  }
+ },
+ {
+  "work_id": "w_R4HHC33K63G3",
+  "campo": "xref.letterboxd",
+  "valor": "espeletia-bk-frailejon-desarticulado",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "espeletia-bk-frailejon-desarticulado"
+  }
+ },
+ {
+  "work_id": "w_R4HHC33K63G3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/espeletia-bk-frailejon-desarticulado.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/espeletia-bk-frailejon-desarticulado.jpg"
+  }
  }
 ]

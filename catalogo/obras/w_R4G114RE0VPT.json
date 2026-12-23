@@ -3,9 +3,7 @@
  "titulo_original": "Coração das Trevas (Heart of Darkness)",
  "anio": 2025,
  "paises": [
-  "BR",
-  "FR",
-  "PT"
+  "BR"
  ],
  "directores": [
   "Rogério Nunes"
@@ -26,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/coracao-das-trevas-heart-of-darkness.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 588801,

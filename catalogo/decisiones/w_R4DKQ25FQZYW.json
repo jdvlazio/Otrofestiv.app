@@ -1,0 +1,47 @@
+[
+ {
+  "work_id": "w_R4DKQ25FQZYW",
+  "campo": "directores",
+  "valor": [
+   "Andrew Gledson",
+   "Eduardo Padrão"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Andrew Gledson, Eduardo Padrão"
+  }
+ },
+ {
+  "work_id": "w_R4DKQ25FQZYW",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4DKQ25FQZYW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://admin.alternativa.film/uploads/still_03_medomonstro_20b3d5cf67.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://admin.alternativa.film/uploads/still_03_medomonstro_20b3d5cf67.jpg"
+  }
+ }
+]

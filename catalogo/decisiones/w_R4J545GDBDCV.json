@@ -85,5 +85,59 @@
    "ficma-2026": "Documental",
    "jardin-2026": "Documental / memoria / educación / historia social"
   }
+ },
+ {
+  "work_id": "w_R4J545GDBDCV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia",
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J545GDBDCV",
+  "campo": "sinopsis.en",
+  "valor": "In 1966, a group of courageous Colombian teachers defied all odds by embarking on an epic 1,600-kilometer march in defense of public education. Fifty-seven years later, they seek to return to the trail, but the pandemic and tragedy force them into lockdown. Only one hope remains: that Sor, a young teacher inspired by their legacy, will undertake the final journey in honor of their courage, accompanied by the voices of the walking teachers.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "In 1966, a group of courageous Colombian teachers defied all odds by embarking on an epic 1,600-kilometer march in defense of public education. Fifty-seven years later, they seek to return to the trail, but the pandemic and tragedy force them into lockdown. Only one hope remains: that Sor, a young teacher inspired by their legacy, will undertake the final journey in honor of their courage, accompanied by the voices of the walking teachers.",
+   "jardin-2026": "In 1966, a group of courageous Colombian teachers defied all odds by embarking on an epic 1,600-kilometer march in defense of public education. Fifty-seven years later, they seek to return to the trail, but the pandemic and tragedy force them into lockdown. Only one hope remains: that Sor, a young teacher inspired by their legacy, will undertake the final journey in honor of their courage, accompanied by the voices of the walking teachers."
+  }
+ },
+ {
+  "work_id": "w_R4J545GDBDCV",
+  "campo": "xref.tmdb",
+  "valor": 1653698,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1653698",
+   "jardin-2026": "1653698"
+  }
+ },
+ {
+  "work_id": "w_R4J545GDBDCV",
+  "campo": "xref.letterboxd",
+  "valor": "la-marcha-del-hambre",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "la-marcha-del-hambre",
+   "jardin-2026": "la-marcha-del-hambre"
+  }
  }
 ]

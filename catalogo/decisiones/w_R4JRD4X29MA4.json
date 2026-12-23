@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "directores",
+  "valor": [
+   "Colectivo Left Hand Rotation"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Colectivo Left Hand Rotation"
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "paises",
+  "valor": [
+   "AR",
+   "ES"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Argentina, España"
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "sinopsis.es",
+  "valor": "En el Delta del Paraná nada es exactamente lo que parece: Tigre no es un tigre, sino un yaguareté, y los exclusivos countries que prometen convivir con la naturaleza avanzan sobre ella. Mientras el centro turístico exhibe una imagen idílica, un grupo de mujeres sostiene, de forma voluntaria, una tarea de reciclaje en un barrio sin recolección de residuos ni acceso al agua corriente. Un retrato de las profundas desigualdades del territorio.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "En el Delta del Paraná nada es exactamente lo que parece: Tigre no es un tigre, sino un yaguareté, y los exclusivos countries que prometen convivir con la naturaleza avanzan sobre ella. Mientras el centro turístico exhibe una imagen idílica, un grupo de mujeres sostiene, de forma voluntaria, una tarea de reciclaje en un barrio sin recolección de residuos ni acceso al agua corriente. Un retrato de las profundas desigualdades del territorio."
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "sinopsis.en",
+  "valor": "The Parana river’s delta is not quite what it seems: Called Tigre (tiger), it is wrongly named after tigers given that yaguaretés (jaguars) were there instead. The exclusive gated communities promising a life in nature are actually eating away at it. While the touristic spot shows an idyllic picture, a group of women volunteer at a recycling center because there’s no garbage collection or running water in their neighborhood. A tale of the profound inequalities on the land.",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "The Parana river’s delta is not quite what it seems: Called Tigre (tiger), it is wrongly named after tigers given that yaguaretés (jaguars) were there instead. The exclusive gated communities promising a life in nature are actually eating away at it. While the touristic spot shows an idyllic picture, a group of women volunteer at a recycling center because there’s no garbage collection or running water in their neighborhood. A tale of the profound inequalities on the land."
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "xref.tmdb",
+  "valor": 1740146,
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "1740146"
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "xref.letterboxd",
+  "valor": "tigre-es-yaguarete",
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "tigre-es-yaguarete"
+  }
+ },
+ {
+  "work_id": "w_R4JRD4X29MA4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/finca/tigre-es-yaguarete.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde finca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "finca-2026": "/assets/finca/tigre-es-yaguarete.jpg"
+  }
+ }
+]

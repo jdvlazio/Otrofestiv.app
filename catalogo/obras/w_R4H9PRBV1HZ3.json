@@ -4,7 +4,7 @@
  "anio": 2024,
  "paises": [
   "PE",
-  "ES"
+  "CO"
  ],
  "directores": [
   "Joel Calero"
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficcali-2026/album-de-familia.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1320915,

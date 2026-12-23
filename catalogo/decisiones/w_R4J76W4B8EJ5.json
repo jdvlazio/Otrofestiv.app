@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4J76W4B8EJ5",
+  "campo": "directores",
+  "valor": [
+   "Juan José Lozano"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Juan José Lozano"
+  }
+ },
+ {
+  "work_id": "w_R4J76W4B8EJ5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4J76W4B8EJ5",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "FR"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4J76W4B8EJ5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J76W4B8EJ5",
+  "campo": "sinopsis.es",
+  "valor": "Documental científico que, tras cuatro expediciones a la Serranía de Chiribiquete, registra por primera vez en cine el arte rupestre milenario del corazón de la Amazonía, con voces de investigadores y líderes indígenas.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Documental científico que, tras cuatro expediciones a la Serranía de Chiribiquete, registra por primera vez en cine el arte rupestre milenario del corazón de la Amazonía, con voces de investigadores y líderes indígenas."
+  }
+ },
+ {
+  "work_id": "w_R4J76W4B8EJ5",
+  "campo": "sinopsis.en",
+  "valor": "A scientific documentary that, after four expeditions to the Serranía de Chiribiquete, captures on film for the first time the millennia-old rock art at the heart of the Amazon, with researchers and Indigenous leaders.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "A scientific documentary that, after four expeditions to the Serranía de Chiribiquete, captures on film for the first time the millennia-old rock art at the heart of the Amazon, with researchers and Indigenous leaders."
+  }
+ },
+ {
+  "work_id": "w_R4J76W4B8EJ5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficmontanas/chiribiquete.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "/assets/ficmontanas/chiribiquete.jpg"
+  }
+ }
+]

@@ -105,5 +105,63 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4E4R74EAVJZ",
+  "campo": "directores",
+  "valor": [
+   "Lukas Dhont"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Lukas Dhont",
+   "mubibogota-2026": "Lukas Dhont",
+   "tiff-2026": "Lukas Dhont"
+  }
+ },
+ {
+  "work_id": "w_R4E4R74EAVJZ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "mubibogota-2026": "2026",
+   "tiff-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E4R74EAVJZ",
+  "campo": "xref.tmdb",
+  "valor": 1437981,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1437981",
+   "mubibogota-2026": "1437981",
+   "tiff-2026": "1437981"
+  }
+ },
+ {
+  "work_id": "w_R4E4R74EAVJZ",
+  "campo": "xref.letterboxd",
+  "valor": "coward-2026",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "coward-2026",
+   "mubibogota-2026": "coward-2026",
+   "tiff-2026": "coward-2026"
+  }
  }
 ]

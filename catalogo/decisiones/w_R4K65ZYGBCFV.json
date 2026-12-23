@@ -12,5 +12,98 @@
   "antes": {
    "itagui-2026": "En esta película el amor se manifiesta en tres momentos de la vida. El primer amor¸ que nos enseña que ésta es la única felicidad que se aprende acumulando tristezas. El amor de esposos¸ que fácilmente se ahoga en las rutinas del hogar. El último amor¸ el amor maduro¸ ese que ya está libre de las ataduras¸ de la vanidad¸ pero que no por ello deja de ser emocionante y nos recuerda que¸ cuando amamos¸ somos siempre niños."
   }
+ },
+ {
+  "work_id": "w_R4K65ZYGBCFV",
+  "campo": "directores",
+  "valor": [
+   "Darío Armando \"Dago\" García"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Darío Armando \"Dago\" García"
+  }
+ },
+ {
+  "work_id": "w_R4K65ZYGBCFV",
+  "campo": "anio",
+  "valor": 2005,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "2005"
+  }
+ },
+ {
+  "work_id": "w_R4K65ZYGBCFV",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K65ZYGBCFV",
+  "campo": "generos",
+  "valor": [
+   "Familia"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Familia"
+  }
+ },
+ {
+  "work_id": "w_R4K65ZYGBCFV",
+  "campo": "xref.tmdb",
+  "valor": 327480,
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "327480"
+  }
+ },
+ {
+  "work_id": "w_R4K65ZYGBCFV",
+  "campo": "xref.letterboxd",
+  "valor": "mi-abuelo-mi-papa-y-yo",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "mi-abuelo-mi-papa-y-yo"
+  }
+ },
+ {
+  "work_id": "w_R4K65ZYGBCFV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/itagui-2026/mi-abuelo-mi-papa-y-yo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "/assets/itagui-2026/mi-abuelo-mi-papa-y-yo.jpg"
+  }
  }
 ]

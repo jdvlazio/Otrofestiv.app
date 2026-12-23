@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_4RPV5TB0AG0Q",
+  "campo": "directores",
+  "valor": [
+   "Richard Zubelzu",
+   "Magda Calabres"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Richard Zubelzu, Magda Calabres"
+  }
+ },
+ {
+  "work_id": "w_4RPV5TB0AG0Q",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPV5TB0AG0Q",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPV5TB0AG0Q",
+  "campo": "sinopsis.es",
+  "valor": "El duelo por la pareja se convierte en un proceso de reconciliación con la ausencia y preservación del legado artístico.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "El duelo por la pareja se convierte en un proceso de reconciliación con la ausencia y preservación del legado artístico."
+  }
+ },
+ {
+  "work_id": "w_4RPV5TB0AG0Q",
+  "campo": "xref.tmdb",
+  "valor": 1705471,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1705471"
+  }
+ },
+ {
+  "work_id": "w_4RPV5TB0AG0Q",
+  "campo": "xref.letterboxd",
+  "valor": "alwasiyya",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "alwasiyya"
+  }
+ },
+ {
+  "work_id": "w_4RPV5TB0AG0Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/alwasiyya.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/alwasiyya.jpg"
+  }
+ }
+]

@@ -49,5 +49,96 @@
    "midbo-2026": "\"At 105, Sixto Muñoz, known as 'the last Tinigua man', left his home for one final journey into the Amazon and disappeared. Following his trail along the Guayabero River, the film retraces his fading world and the extinction of an entire culture.\"",
    "miradas-2026": "\"At 105, Sixto Muñoz, known as 'the last Tinigua man', left his home for one final journey into the Amazon and disappeared. Following his trail along the Guayabero River, the film retraces his fading world and the extinction of an entire culture.\""
   }
+ },
+ {
+  "work_id": "w_R4H01M6FG9XX",
+  "campo": "directores",
+  "valor": [
+   "Guillermo Quintero"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Guillermo Quintero",
+   "midbo-2026": "Guillermo Quintero",
+   "miradas-2026": "Guillermo Quintero"
+  }
+ },
+ {
+  "work_id": "w_R4H01M6FG9XX",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "midbo-2026": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4H01M6FG9XX",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "FR"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia, Francia",
+   "midbo-2026": "Colombia, Francia",
+   "miradas-2026": "Colombia, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4H01M6FG9XX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "midbo-2026": "Documental",
+   "miradas-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4H01M6FG9XX",
+  "campo": "xref.tmdb",
+  "valor": 1633353,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1633353",
+   "midbo-2026": "1633353",
+   "miradas-2026": "1633353"
+  }
+ },
+ {
+  "work_id": "w_R4H01M6FG9XX",
+  "campo": "xref.letterboxd",
+  "valor": "relicto",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "relicto",
+   "midbo-2026": "relicto",
+   "miradas-2026": "relicto"
+  }
  }
 ]

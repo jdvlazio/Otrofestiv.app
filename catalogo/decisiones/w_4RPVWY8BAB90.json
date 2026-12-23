@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPVWY8BAB90",
+  "campo": "directores",
+  "valor": [
+   "Tatiana Cantalejo"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Tatiana Cantalejo"
+  }
+ },
+ {
+  "work_id": "w_4RPVWY8BAB90",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_4RPVWY8BAB90",
+  "campo": "sinopsis.es",
+  "valor": "La separación de dos hermanos revela heridas vinculadas a la violencia, el racismo y la homofobia.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "La separación de dos hermanos revela heridas vinculadas a la violencia, el racismo y la homofobia."
+  }
+ },
+ {
+  "work_id": "w_4RPVWY8BAB90",
+  "campo": "sinopsis.en",
+  "valor": "The separation of two brothers reveals wounds tied to violence, racism and homophobia.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "The separation of two brothers reveals wounds tied to violence, racism and homophobia."
+  }
+ },
+ {
+  "work_id": "w_4RPVWY8BAB90",
+  "campo": "xref.tmdb",
+  "valor": 1812515,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812515"
+  }
+ },
+ {
+  "work_id": "w_4RPVWY8BAB90",
+  "campo": "xref.letterboxd",
+  "valor": "mil-mortes-de-um-sobrevivente",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "mil-mortes-de-um-sobrevivente"
+  }
+ },
+ {
+  "work_id": "w_4RPVWY8BAB90",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/mil-mortes-de-um-sobrevivente.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/mil-mortes-de-um-sobrevivente.jpg"
+  }
+ }
+]

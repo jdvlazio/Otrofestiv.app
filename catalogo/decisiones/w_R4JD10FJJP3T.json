@@ -1,0 +1,124 @@
+[
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "directores",
+  "valor": [
+   "Lady Vásquez",
+   "Ana Puertas",
+   "Alba Cuaspud",
+   "Amparo Cuaspud",
+   "Piedad Cuaspiud"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Lady Vásquez, Ana Puertas, Alba Cuaspud, Amparo Cuaspud, Piedad Cuaspiud"
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "sinopsis.es",
+  "valor": "Amparo y Ana son dos mujeres de la comunidad de Colimba que se levantan a las 5 a. m. para empezar el día de trabajo. Prenden el fogón para dejar el agua hirviendo, van a ordeñar las vacas, luego hacen el desayuno y mandan a la niña al colegio, lavan las marraneras, alimentan las gallinas y salen a cosechar la papa. Estas dos mujeres representan un trabajo que no se ve. Los esposos dicen que ellos trabajan y sus esposas no hacen nada, solo están en la casa. Esta es la historia de ese trabajo invisibilizado que sostiene una comunidad.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Amparo y Ana son dos mujeres de la comunidad de Colimba que se levantan a las 5 a. m. para empezar el día de trabajo. Prenden el fogón para dejar el agua hirviendo, van a ordeñar las vacas, luego hacen el desayuno y mandan a la niña al colegio, lavan las marraneras, alimentan las gallinas y salen a cosechar la papa. Estas dos mujeres representan un trabajo que no se ve. Los esposos dicen que ellos trabajan y sus esposas no hacen nada, solo están en la casa. Esta es la historia de ese trabajo invisibilizado que sostiene una comunidad."
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "sinopsis.en",
+  "valor": "Amparo and Ana get up at 5 a.m. to take care of their home, raise animals, and harvest potatoes. Their work sustains the community, even though many dismiss it by saying that “they don’t do anything.”",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Amparo and Ana get up at 5 a.m. to take care of their home, raise animals, and harvest potatoes. Their work sustains the community, even though many dismiss it by saying that “they don’t do anything.”"
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "xref.tmdb",
+  "valor": 1746367,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1746367"
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "xref.letterboxd",
+  "valor": "tambien-nosotras",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "tambien-nosotras"
+  }
+ },
+ {
+  "work_id": "w_R4JD10FJJP3T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/tambien-nosotras.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/tambien-nosotras.jpg"
+  }
+ }
+]

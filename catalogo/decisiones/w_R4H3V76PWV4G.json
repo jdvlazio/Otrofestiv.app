@@ -92,5 +92,65 @@
    "filcmar-2026": "A strange being loses its way in the chaos of the transportation system without finding an exit. The pathways are overwhelmed by accelerated flows that come and go like human waterfalls. The passersby, faceless, move automatically, creating a maze in which the routes seem endless. Sleepy and exhausted people merge with the surroundings, and as the bus continues on its way, the being finally manages to discover itself.",
    "jardin-2026": "A strange being loses its way in the chaos of the transportation system without finding an exit. The pathways are overwhelmed by accelerated flows that come and go like human waterfalls. The passersby, faceless, move automatically, creating a maze in which the routes seem endless. Sleepy and exhausted people merge with the surroundings, and as the bus continues on its way, the being finally manages to discover itself."
   }
+ },
+ {
+  "work_id": "w_R4H3V76PWV4G",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "filcmar-2026": "Colombia",
+   "jardin-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4H3V76PWV4G",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Experimental",
+   "filcmar-2026": "Experimental",
+   "jardin-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4H3V76PWV4G",
+  "campo": "xref.tmdb",
+  "valor": 1590709,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1590709",
+   "filcmar-2026": "1590709",
+   "jardin-2026": "1590709"
+  }
+ },
+ {
+  "work_id": "w_R4H3V76PWV4G",
+  "campo": "xref.letterboxd",
+  "valor": "somnolytic",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "somnolytic",
+   "filcmar-2026": "somnolytic",
+   "jardin-2026": "somnolytic"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "directores",
+  "valor": [
+   "Luis Ospina"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Luis Ospina"
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "anio",
+  "valor": 1972,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "1972"
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "generos",
+  "valor": [
+   "Bélica"
+  ],
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Bélica"
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "sinopsis.es",
+  "valor": "Film experimental hecho con materiales de archivo encontrados mediante los cuales, por medio del montaje, se crea la ilusión que Washington es bombardeada desde el aire.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Film experimental hecho con materiales de archivo encontrados mediante los cuales, por medio del montaje, se crea la ilusión que Washington es bombardeada desde el aire."
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "sinopsis.en",
+  "valor": "Satirical short comprising wartime footage, purporting to be from the Soviet Film Agency and depicting a successful bomb strike on Washington.",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "Satirical short comprising wartime footage, purporting to be from the Soviet Film Agency and depicting a successful bomb strike on Washington."
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "xref.tmdb",
+  "valor": 493152,
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "493152"
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "xref.letterboxd",
+  "valor": "the-bombing-of-washington",
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "the-bombing-of-washington"
+  }
+ },
+ {
+  "work_id": "w_R4KJJ6N6HHTR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/bombardeo-a-washington.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde mamut-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "mamut-2026": "/assets/mamut-2026/bombardeo-a-washington.jpg"
+  }
+ }
+]

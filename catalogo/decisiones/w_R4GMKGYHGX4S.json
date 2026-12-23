@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "directores",
+  "valor": [
+   "Marc Martos"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Marc Martos"
+  }
+ },
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "sinopsis.es",
+  "valor": "Después de presenciar un brutal asesinato, una joven fotógrafa deberá escapar de un asesino a través de los nevados bosques de una zona remota de alta montaña.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Después de presenciar un brutal asesinato, una joven fotógrafa deberá escapar de un asesino a través de los nevados bosques de una zona remota de alta montaña."
+  }
+ },
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "xref.tmdb",
+  "valor": 1729204,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1729204"
+  }
+ },
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "xref.letterboxd",
+  "valor": "la-caca-1",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "la-caca-1"
+  }
+ },
+ {
+  "work_id": "w_R4GMKGYHGX4S",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/la-caca.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/la-caca.jpg"
+  }
+ }
+]

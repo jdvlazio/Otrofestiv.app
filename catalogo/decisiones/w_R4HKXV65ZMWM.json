@@ -7,5 +7,112 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/kaugsankamalla-mientras-vivamos/"
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "directores",
+  "valor": [
+   "Soraida Chindoy",
+   "Karoline Pelikan"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Soraida Chindoy, Karoline Pelikan"
+  }
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "PE"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Colombia, Perú"
+  }
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "sinopsis.es",
+  "valor": "«Si yo ya no puedo luchar, ¿lo harás tú?» Seguimos de cerca la vida y la lucha de Soraida Chindoy, una mujer Inga que defiende las montañas sagradas de su comunidad en Putumayo frente a una empresa minera canadiense. A través de la voz y las imágenes de Soraida, enraizadas en su profunda conexión con la Alpa Mama, la película nos muestra una lucha urgente: no solo por la supervivencia de una comunidad, sino por el futuro mismo del planeta que todos y todas compartimos.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "«Si yo ya no puedo luchar, ¿lo harás tú?» Seguimos de cerca la vida y la lucha de Soraida Chindoy, una mujer Inga que defiende las montañas sagradas de su comunidad en Putumayo frente a una empresa minera canadiense. A través de la voz y las imágenes de Soraida, enraizadas en su profunda conexión con la Alpa Mama, la película nos muestra una lucha urgente: no solo por la supervivencia de una comunidad, sino por el futuro mismo del planeta que todos y todas compartimos."
+  }
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "sinopsis.en",
+  "valor": "“If I can no longer fight, will you?” This intimate portrait follows the life and struggle of Soraida Chindoy, an Inga woman defending the sacred mountains of her community in Putumayo against a Canadian mining company. Through Soraida’s voice and images, rooted in her deep connection to her her territory and ancestral knowledge, the film reveals an urgent struggle — not just for one community, but for the planet we all share.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "“If I can no longer fight, will you?” This intimate portrait follows the life and struggle of Soraida Chindoy, an Inga woman defending the sacred mountains of her community in Putumayo against a Canadian mining company. Through Soraida’s voice and images, rooted in her deep connection to her her territory and ancestral knowledge, the film reveals an urgent struggle — not just for one community, but for the planet we all share."
+  }
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "xref.letterboxd",
+  "valor": "kaugsankamalla-mientras-vivamos",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "kaugsankamalla-mientras-vivamos"
+  }
+ },
+ {
+  "work_id": "w_R4HKXV65ZMWM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/kaugsankamalla-mientras-vivamos.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/kaugsankamalla-mientras-vivamos.jpg"
+  }
  }
 ]

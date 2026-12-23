@@ -6,5 +6,112 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "directores",
+  "valor": [
+   "Christian Basilis",
+   "Ana Laura Gussoni"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Christian Basilis, Ana Laura Gussoni"
+  }
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "sinopsis.en",
+  "valor": "Inspired by true events, this is a nocturnal thriller that follows the 2015 kidnapping of Chichita—mother of writer Hernán Casciari—by Daniel Olesnik. Olesnik seeks to settle a blood debt: to avenge a prank played by Hernán and his friend Chiri back in 1987, which drove his own mother to suicide. It is an inescapable, suffocating, and deadly spiral of vengeance that unfolds over the course of a single night.",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "Inspired by true events, this is a nocturnal thriller that follows the 2015 kidnapping of Chichita—mother of writer Hernán Casciari—by Daniel Olesnik. Olesnik seeks to settle a blood debt: to avenge a prank played by Hernán and his friend Chiri back in 1987, which drove his own mother to suicide. It is an inescapable, suffocating, and deadly spiral of vengeance that unfolds over the course of a single night."
+  }
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "xref.tmdb",
+  "valor": 1743296,
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "1743296"
+  }
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "xref.letterboxd",
+  "valor": "cannelloni",
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "cannelloni"
+  }
+ },
+ {
+  "work_id": "w_8GJA7PBNGK30",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/guatape-2026/canelones.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde guatape-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "guatape-2026": "/assets/guatape-2026/canelones.jpg"
+  }
  }
 ]

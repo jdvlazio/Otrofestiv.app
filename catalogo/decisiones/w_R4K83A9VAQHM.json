@@ -1,0 +1,42 @@
+[
+ {
+  "work_id": "w_R4K83A9VAQHM",
+  "campo": "directores",
+  "valor": [
+   "John Bolívar"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "John Bolívar"
+  }
+ },
+ {
+  "work_id": "w_R4K83A9VAQHM",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4K83A9VAQHM",
+  "campo": "sinopsis.es",
+  "valor": "Invitados: Gustavo Nieto Roa (productor), Claudia Parra (productora), John Bolívar (Director), equipo de producción y familiares del maestro Rodrigo Arenas Betancourt.",
+  "motivo": "alta desde itagui-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "itagui-2026": "Invitados: Gustavo Nieto Roa (productor), Claudia Parra (productora), John Bolívar (Director), equipo de producción y familiares del maestro Rodrigo Arenas Betancourt."
+  }
+ }
+]

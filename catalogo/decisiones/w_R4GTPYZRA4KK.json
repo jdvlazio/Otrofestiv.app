@@ -94,5 +94,79 @@
     "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4GTPYZRA4KK",
+  "campo": "directores",
+  "valor": [
+   "Sanaz Sohrabi"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Sanaz Sohrabi",
+   "ficci-65": "Sanaz Sohrabi",
+   "olhar-2026": "Sanaz Sohrabi"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYZRA4KK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "ficci-65": "2026",
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYZRA4KK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Documental",
+   "ficci-65": "Documental",
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYZRA4KK",
+  "campo": "xref.tmdb",
+  "valor": 1633334,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1633334",
+   "ficci-65": "1633334",
+   "olhar-2026": "1633334"
+  }
+ },
+ {
+  "work_id": "w_R4GTPYZRA4KK",
+  "campo": "xref.letterboxd",
+  "valor": "an-incomplete-calendar",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "an-incomplete-calendar",
+   "ficci-65": "an-incomplete-calendar",
+   "olhar-2026": "an-incomplete-calendar"
+  }
  }
 ]

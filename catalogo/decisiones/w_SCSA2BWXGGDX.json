@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "directores",
+  "valor": [
+   "Leslye Acosta Avendaño"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Leslye Acosta Avendaño"
+  }
+ },
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "sinopsis.es",
+  "valor": "Tras años de registrar a su familia, la directora revisita el material de archivo para comprender las complejas decisiones que su familia enfrentó tras la pérdida de memoria de uno de sus miembros, redefiniendo su entendimiento de la vida y la memoria.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Tras años de registrar a su familia, la directora revisita el material de archivo para comprender las complejas decisiones que su familia enfrentó tras la pérdida de memoria de uno de sus miembros, redefiniendo su entendimiento de la vida y la memoria."
+  }
+ },
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "sinopsis.en",
+  "valor": "When Tita, the heart of her family, begins to lose her memory to Alzheimer’s, her niece looks back at years of family footage to understand the emotional impact of the disease. As the camera becomes a way to care and connect, the film gently explores the quiet struggles of those who take on the role of caregiver and asks what truly remains when memories begin to disappear.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "When Tita, the heart of her family, begins to lose her memory to Alzheimer’s, her niece looks back at years of family footage to understand the emotional impact of the disease. As the camera becomes a way to care and connect, the film gently explores the quiet struggles of those who take on the role of caregiver and asks what truly remains when memories begin to disappear."
+  }
+ },
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "xref.tmdb",
+  "valor": 1465191,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1465191"
+  }
+ },
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "xref.letterboxd",
+  "valor": "vestige-5",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "vestige-5"
+  }
+ },
+ {
+  "work_id": "w_SCSA2BWXGGDX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/vestigio.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/vestigio.jpg"
+  }
+ }
+]

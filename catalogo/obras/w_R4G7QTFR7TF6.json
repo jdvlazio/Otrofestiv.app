@@ -3,7 +3,6 @@
  "titulo_original": "Critters",
  "anio": 1986,
  "paises": [
-  "GB",
   "US"
  ],
  "directores": [
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/critters.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 3980,

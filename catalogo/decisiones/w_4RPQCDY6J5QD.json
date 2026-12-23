@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "directores",
+  "valor": [
+   "Athena Sofia"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Athena Sofia"
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer trans regresa a un entorno familiar distante tras la muerte de su madre.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una mujer trans regresa a un entorno familiar distante tras la muerte de su madre."
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "sinopsis.en",
+  "valor": "Morgana is a trans woman who was kicked out of her home at 18 and has since had little contact with her siblings. After her mother’s death, she attends her nephew’s birthday party.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Morgana is a trans woman who was kicked out of her home at 18 and has since had little contact with her siblings. After her mother’s death, she attends her nephew’s birthday party."
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "xref.tmdb",
+  "valor": 1542668,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1542668"
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "xref.letterboxd",
+  "valor": "tia-morgana",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "tia-morgana"
+  }
+ },
+ {
+  "work_id": "w_4RPQCDY6J5QD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/tia-morgana.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/tia-morgana.jpg"
+  }
+ }
+]

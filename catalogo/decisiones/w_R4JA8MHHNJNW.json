@@ -9,5 +9,111 @@
   "antes": {
    "ficpa-2026": "Brenda Romo, a strong women who grew up in the town of Jesús María, Jalisco, wants to study and become a \"maestra tequilera\"; those who overview the process in which Tequila is made. She'll have to face the outdated ideas of his town and an industry dominated by men who deem her less for being a woman.  Through the strength and unconditional support of her mother, Brenda manages to become a successful maestra tequilera, and opens up possibilities for her younger sister; showing her there isn't just one road for her future.  Three widows is a short documentary that follows the proffesional life and struggles of maestra tequilera, Brenda Romo."
   }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "directores",
+  "valor": [
+   "Clara Toscano"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Clara Toscano"
+  }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "sinopsis.es",
+  "valor": "Brenda Romo creció en Jesús María, Jalisco, y quiere estudiar para ser maestra tequilera, quien vigila el proceso con que se hace el tequila. Tendrá que enfrentar las ideas anticuadas de su pueblo y una industria dominada por hombres que la subestiman por ser mujer. Con la fuerza y el apoyo incondicional de su madre, Brenda llega a ser una maestra tequilera reconocida y le abre camino a su hermana menor. Un cortometraje documental sobre su vida profesional y sus luchas.",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "Brenda Romo creció en Jesús María, Jalisco, y quiere estudiar para ser maestra tequilera, quien vigila el proceso con que se hace el tequila. Tendrá que enfrentar las ideas anticuadas de su pueblo y una industria dominada por hombres que la subestiman por ser mujer. Con la fuerza y el apoyo incondicional de su madre, Brenda llega a ser una maestra tequilera reconocida y le abre camino a su hermana menor. Un cortometraje documental sobre su vida profesional y sus luchas."
+  }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "xref.tmdb",
+  "valor": 1644042,
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "1644042"
+  }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "xref.letterboxd",
+  "valor": "three-widows",
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "three-widows"
+  }
+ },
+ {
+  "work_id": "w_R4JA8MHHNJNW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficpa-2026/tres-viudas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficpa-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficpa-2026": "/assets/ficpa-2026/tres-viudas.jpg"
+  }
  }
 ]

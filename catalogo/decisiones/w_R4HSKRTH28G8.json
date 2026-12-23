@@ -12,5 +12,111 @@
   "vistas": [
    "e930b4da95cd"
   ]
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "directores",
+  "valor": [
+   "Juan Mauricio Piñeros"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Juan Mauricio Piñeros"
+  }
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "sinopsis.en",
+  "valor": "The Luis Ángel Arango Public Library is the largest in Colombia and one of the most important in Latin America. This landmark of Bogotá life outgrows its traditional mission to become a stage for many lives: people who find in its reading rooms a refuge, a pause, or a way out of the reality waiting beyond its doors. The film gathers the stories of some of these “locos” — the word other readers, and even the city itself, tend to use for them.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "The Luis Ángel Arango Public Library is the largest in Colombia and one of the most important in Latin America. This landmark of Bogotá life outgrows its traditional mission to become a stage for many lives: people who find in its reading rooms a refuge, a pause, or a way out of the reality waiting beyond its doors. The film gathers the stories of some of these “locos” — the word other readers, and even the city itself, tend to use for them."
+  }
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "xref.tmdb",
+  "valor": 1703481,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1703481"
+  }
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "xref.letterboxd",
+  "valor": "dicen-que-tu-y-yo-estamos-locos",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "dicen-que-tu-y-yo-estamos-locos"
+  }
+ },
+ {
+  "work_id": "w_R4HSKRTH28G8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/dicen-que-tú-y-yo-estamos-locos.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/dicen-que-tú-y-yo-estamos-locos.jpg"
+  }
  }
 ]

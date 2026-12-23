@@ -43,5 +43,87 @@
     ]
    }
   ]
+ },
+ {
+  "work_id": "w_R4HEVVW6AQR2",
+  "campo": "directores",
+  "valor": [
+   "Diego Casseres"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Diego Casseres",
+   "ficci-65": "Diego Casseres"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVW6AQR2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "ficci-65": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVW6AQR2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia",
+   "ficci-65": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVW6AQR2",
+  "campo": "sinopsis.en",
+  "valor": "Makakito tries to escape his mother’s punishment so he can play with his friends in a magical place in Palenque. His grandfather, a storyteller, captivates him with a traditional folk tale, which is interrupted by the adventures that ensnare Makakito.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Makakito tries to escape his mother’s punishment so he can play with his friends in a magical place in Palenque. His grandfather, a storyteller, captivates him with a traditional folk tale, which is interrupted by the adventures that ensnare Makakito.",
+   "ficci-65": "Makakito tries to escape his mother’s punishment so he can play with his friends in a magical place in Palenque. His grandfather, a storyteller, captivates him with a traditional folk tale, which is interrupted by the adventures that ensnare Makakito."
+  }
+ },
+ {
+  "work_id": "w_R4HEVVW6AQR2",
+  "campo": "xref.tmdb",
+  "valor": 1668919,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1668919",
+   "ficci-65": "1668919"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVW6AQR2",
+  "campo": "xref.letterboxd",
+  "valor": "kuagro",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "kuagro",
+   "ficci-65": "kuagro"
+  }
  }
 ]

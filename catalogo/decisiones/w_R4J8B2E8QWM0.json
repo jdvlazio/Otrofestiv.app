@@ -44,5 +44,74 @@
   "vistas": [
    "https://image.tmdb.org/t/p/w500/zcCPJDt2hErBD6oZ6kHTcN46XKi.jpg"
   ]
+ },
+ {
+  "work_id": "w_R4J8B2E8QWM0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "2026",
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4J8B2E8QWM0",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J8B2E8QWM0",
+  "campo": "generos",
+  "valor": [
+   "Romance"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "Romance",
+   "siembrafest-2026": "Romance"
+  }
+ },
+ {
+  "work_id": "w_R4J8B2E8QWM0",
+  "campo": "sinopsis.en",
+  "valor": "A journalist returns to her war-torn hometown to write about a cocoa contest, and there she rediscovers her past—and finds a chance for redemption—in the brother of her murdered first love.",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "A journalist returns to her war-torn hometown to write about a cocoa contest, and there she rediscovers her past—and finds a chance for redemption—in the brother of her murdered first love.",
+   "siembrafest-2026": "A journalist returns to her war-torn hometown to write about a cocoa contest, and there she rediscovers her past—and finds a chance for redemption—in the brother of her murdered first love."
+  }
+ },
+ {
+  "work_id": "w_R4J8B2E8QWM0",
+  "campo": "xref.letterboxd",
+  "valor": "el-mejor-chocolate-del-mundo",
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficmontanas-2026": "el-mejor-chocolate-del-mundo",
+   "siembrafest-2026": "el-mejor-chocolate-del-mundo"
+  }
  }
 ]

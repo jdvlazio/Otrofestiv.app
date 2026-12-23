@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "directores",
+  "valor": [
+   "Maryam Moghadam",
+   "Behtash Sanaeeha"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Maryam Moghadam, Behtash Sanaeeha"
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "paises",
+  "valor": [
+   "IR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Irán"
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "sinopsis.es",
+  "valor": "Mahin, de 70 años, vive sola en Teherán desde que murió su marido y su hija se marchó a Europa. Una tarde, un té con amigos la lleva a romper su solitaria rutina y a revitalizar su vida amorosa. Pero cuando Mahin se abre a un nuevo romance, lo que comienza como un encuentro inesperado se convierte rápidamente en una velada imprevisible e inolvidable.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Mahin, de 70 años, vive sola en Teherán desde que murió su marido y su hija se marchó a Europa. Una tarde, un té con amigos la lleva a romper su solitaria rutina y a revitalizar su vida amorosa. Pero cuando Mahin se abre a un nuevo romance, lo que comienza como un encuentro inesperado se convierte rápidamente en una velada imprevisible e inolvidable."
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "sinopsis.en",
+  "valor": "Mahin lives alone in Tehran since her husband’s death and her daughter’s departure for Europe, until an afternoon tea with friends leads her to break her solitary routine and revitalize her love life.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Mahin lives alone in Tehran since her husband’s death and her daughter’s departure for Europe, until an afternoon tea with friends leads her to break her solitary routine and revitalize her love life."
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "xref.tmdb",
+  "valor": 1234591,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1234591"
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "xref.letterboxd",
+  "valor": "my-favourite-cake",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "my-favourite-cake"
+  }
+ },
+ {
+  "work_id": "w_R4HT07KV36GV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/my-favourite-cake.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/my-favourite-cake.jpg"
+  }
+ }
+]

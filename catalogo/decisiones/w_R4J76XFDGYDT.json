@@ -12,5 +12,35 @@
    "ficica-2026": "Alvaro Cardona",
    "ficmontanas-2026": "Álvaro Cardona"
   }
+ },
+ {
+  "work_id": "w_R4J76XFDGYDT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Colombia",
+   "ficmontanas-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4J76XFDGYDT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficmontanas-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficica-2026": "Documental",
+   "ficmontanas-2026": "Documental"
+  }
  }
 ]

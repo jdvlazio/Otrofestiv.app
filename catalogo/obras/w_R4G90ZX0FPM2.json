@@ -3,7 +3,8 @@
  "titulo_original": "Historia de lo Oculto",
  "anio": 2020,
  "paises": [
-  "AR"
+  "AR",
+  "MX"
  ],
  "directores": [
   "Cristian Ponce"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/historia-de-lo-oculto.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 649294,

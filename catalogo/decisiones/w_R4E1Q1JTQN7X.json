@@ -29,5 +29,95 @@
   "antes": {
    "biff-2026": "Argentina, Brasil, España, Francia, México, Estados"
   }
+ },
+ {
+  "work_id": "w_R4E1Q1JTQN7X",
+  "campo": "directores",
+  "valor": [
+   "Lucrecia Martel"
+  ],
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Lucrecia Martel"
+  }
+ },
+ {
+  "work_id": "w_R4E1Q1JTQN7X",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4E1Q1JTQN7X",
+  "campo": "sinopsis.es",
+  "valor": "Diego de Zama es un funcionario americano de la Corona española a la espera una carta del Rey que lo aleje del puesto de frontera en el que se encuentra estancado. Su situación es delicada. Debe cuidarse de que nada empañe esa posibilidad. Se ve obligado a aceptar con sumisión cualquier tarea que le ordenen los Gobernadores que se van sucediendo mientras él permanece. Algunos años transcurren, la carta nunca llega. Tras perder todo en la espera, Zama decide sumarse a una partida de soldados en busca de un peligroso bandido.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Diego de Zama es un funcionario americano de la Corona española a la espera una carta del Rey que lo aleje del puesto de frontera en el que se encuentra estancado. Su situación es delicada. Debe cuidarse de que nada empañe esa posibilidad. Se ve obligado a aceptar con sumisión cualquier tarea que le ordenen los Gobernadores que se van sucediendo mientras él permanece. Algunos años transcurren, la carta nunca llega. Tras perder todo en la espera, Zama decide sumarse a una partida de soldados en busca de un peligroso bandido."
+  }
+ },
+ {
+  "work_id": "w_R4E1Q1JTQN7X",
+  "campo": "sinopsis.en",
+  "valor": "In a remote South American colony in the late 18th century, officer Zama of the Spanish crown waits in vain for a transfer to a more prestigious location. He suffers small humiliations and petty politicking as he increasingly succumbs to lust and paranoia.",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "In a remote South American colony in the late 18th century, officer Zama of the Spanish crown waits in vain for a transfer to a more prestigious location. He suffers small humiliations and petty politicking as he increasingly succumbs to lust and paranoia."
+  }
+ },
+ {
+  "work_id": "w_R4E1Q1JTQN7X",
+  "campo": "xref.tmdb",
+  "valor": 326382,
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "326382"
+  }
+ },
+ {
+  "work_id": "w_R4E1Q1JTQN7X",
+  "campo": "xref.letterboxd",
+  "valor": "zama",
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "zama"
+  }
+ },
+ {
+  "work_id": "w_R4E1Q1JTQN7X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/biff-2026/zama.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde biff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "/assets/biff-2026/zama.jpg"
+  }
  }
 ]

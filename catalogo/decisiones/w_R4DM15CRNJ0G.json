@@ -1,0 +1,46 @@
+[
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "directores",
+  "valor": [
+   "Ricardo Muñoz Senior"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Ricardo Muñoz Senior"
+  }
+ },
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "paises",
+  "valor": [
+   "VE",
+   "MX"
+  ],
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "Venezuela, México"
+  }
+ },
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://admin.alternativa.film/uploads/An_Island_Poster_5aa1d0a2b7.png",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde aff-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aff-2026": "https://admin.alternativa.film/uploads/An_Island_Poster_5aa1d0a2b7.png"
+  }
+ }
+]

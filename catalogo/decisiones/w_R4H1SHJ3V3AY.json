@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4H1SHJ3V3AY",
+  "campo": "directores",
+  "valor": [
+   "Jorge Navas"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Jorge Navas"
+  }
+ },
+ {
+  "work_id": "w_R4H1SHJ3V3AY",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Colombia"
+  }
+ }
+]

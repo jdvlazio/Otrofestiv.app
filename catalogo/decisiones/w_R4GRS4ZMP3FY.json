@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "directores",
+  "valor": [
+   "Michelangelo Antonioni"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Michelangelo Antonioni"
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "anio",
+  "valor": 1964,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1964"
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "paises",
+  "valor": [
+   "IT",
+   "FR"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Italia, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "sinopsis.es",
+  "valor": "Después de sufrir un grave accidente de coche, una mujer comienza a percibir la ciudad en que vive, Rávena, como un desierto tanto en el plano físico como en el de las relaciones personales. Las secuelas psicológicas le impiden llevar una vida normal y relacionarse con la gente que la rodea.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Después de sufrir un grave accidente de coche, una mujer comienza a percibir la ciudad en que vive, Rávena, como un desierto tanto en el plano físico como en el de las relaciones personales. Las secuelas psicológicas le impiden llevar una vida normal y relacionarse con la gente que la rodea."
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "sinopsis.en",
+  "valor": "In an industrializing Italian town, a married woman, rendered mentally unstable after a traffic accident, drifts into an affair with a friend of her husband.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "In an industrializing Italian town, a married woman, rendered mentally unstable after a traffic accident, drifts into an affair with a friend of her husband."
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "xref.tmdb",
+  "valor": 26638,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "26638"
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "xref.letterboxd",
+  "valor": "red-desert",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "red-desert"
+  }
+ },
+ {
+  "work_id": "w_R4GRS4ZMP3FY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/il-deserto-rosso.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/il-deserto-rosso.jpg"
+  }
+ }
+]

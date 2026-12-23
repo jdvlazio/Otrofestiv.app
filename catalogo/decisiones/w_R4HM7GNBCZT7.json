@@ -7,5 +7,97 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/onderdak/"
+ },
+ {
+  "work_id": "w_R4HM7GNBCZT7",
+  "campo": "directores",
+  "valor": [
+   "Maarten Sleegers",
+   "Anna Sherstiuk"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Maarten Sleegers, Anna Sherstiuk"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GNBCZT7",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GNBCZT7",
+  "campo": "paises",
+  "valor": [
+   "NL"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Países Bajos"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GNBCZT7",
+  "campo": "sinopsis.es",
+  "valor": "Nikita, un niño ucraniano de 10 años se mudó a los Países Bajos con su madre. A diferencia de ella, a Nikita no le gusta vivir allí. La gente habla un idioma extranjero y él no logra hacer nuevos amigos. En secreto, idea un plan para regresar en bicicleta a Kiev. El único problema es que no sabe montar en bicicleta. Para aprender, necesitará la ayuda de uno de sus compañeros de clase neerlandeses.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Nikita, un niño ucraniano de 10 años se mudó a los Países Bajos con su madre. A diferencia de ella, a Nikita no le gusta vivir allí. La gente habla un idioma extranjero y él no logra hacer nuevos amigos. En secreto, idea un plan para regresar en bicicleta a Kiev. El único problema es que no sabe montar en bicicleta. Para aprender, necesitará la ayuda de uno de sus compañeros de clase neerlandeses."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GNBCZT7",
+  "campo": "sinopsis.en",
+  "valor": "Nikita, a ten-year-old Ukrainian boy, has moved to the Netherlands with his mother. Unlike her, he does not like living there: people speak a foreign language and he cannot make friends. In secret he hatches a plan to cycle back to Kyiv. The only problem is that he cannot ride a bike, and to learn he will need help from one of his Dutch classmates.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Nikita, a ten-year-old Ukrainian boy, has moved to the Netherlands with his mother. Unlike her, he does not like living there: people speak a foreign language and he cannot make friends. In secret he hatches a plan to cycle back to Kyiv. The only problem is that he cannot ride a bike, and to learn he will need help from one of his Dutch classmates."
+  }
+ },
+ {
+  "work_id": "w_R4HM7GNBCZT7",
+  "campo": "xref.letterboxd",
+  "valor": "onderdak",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "onderdak"
+  }
+ },
+ {
+  "work_id": "w_R4HM7GNBCZT7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/el-puente-de-los-suspiros.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/el-puente-de-los-suspiros.jpg"
+  }
  }
 ]

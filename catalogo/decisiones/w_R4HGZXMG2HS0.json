@@ -7,5 +7,111 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/ninxs/"
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "directores",
+  "valor": [
+   "Kani Lapuerta"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Kani Lapuerta"
+  }
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "paises",
+  "valor": [
+   "MX",
+   "DE"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "México, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "sinopsis.es",
+  "valor": "Al pie del Tepozteco, una colina sagrada que rige los vientos y la fertilidad, se encuentra el pequeño pueblo de Tepoztlán. En este contexto, el cuerpo y la mente de Karla, de quince años, atraviesan una profunda transformación. Mientras Karla transita su proceso de transición, Kani da forma a ocho años de grabaciones, en una película conmovedora en la que ambas afrontan las vicisitudes de la adolescencia trans en el ámbito rural.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Al pie del Tepozteco, una colina sagrada que rige los vientos y la fertilidad, se encuentra el pequeño pueblo de Tepoztlán. En este contexto, el cuerpo y la mente de Karla, de quince años, atraviesan una profunda transformación. Mientras Karla transita su proceso de transición, Kani da forma a ocho años de grabaciones, en una película conmovedora en la que ambas afrontan las vicisitudes de la adolescencia trans en el ámbito rural."
+  }
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "sinopsis.en",
+  "valor": "At the foot of Tepozteco, a sacred hill that governs the winds and fertility, lies the small town of Tepoztlán. Against this backdrop, fifteen-year-old Karla's body and mind are undergoing a revolution.",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "At the foot of Tepozteco, a sacred hill that governs the winds and fertility, lies the small town of Tepoztlán. Against this backdrop, fifteen-year-old Karla's body and mind are undergoing a revolution."
+  }
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "xref.letterboxd",
+  "valor": "ninxs",
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "ninxs"
+  }
+ },
+ {
+  "work_id": "w_R4HGZXMG2HS0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficdeh/ninxs.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficdeh-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "/assets/ficdeh/ninxs.jpg"
+  }
  }
 ]

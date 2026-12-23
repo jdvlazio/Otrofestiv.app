@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "directores",
+  "valor": [
+   "Lorena González Ibáñez"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Lorena González Ibáñez"
+  }
+ },
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "sinopsis.es",
+  "valor": "Al recibir un diagnóstico de vaginismo, Lorena parte una terapia kinesiológica en la que expresa sus inseguridades con su cuerpo y toma conciencia de sus miedos.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Al recibir un diagnóstico de vaginismo, Lorena parte una terapia kinesiológica en la que expresa sus inseguridades con su cuerpo y toma conciencia de sus miedos."
+  }
+ },
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "sinopsis.en",
+  "valor": "Upon receiving a diagnosis of vaginismus, Lorena begins a kinesiological therapy in which she expresses her insecurities about her body and becomes aware of her fears.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Upon receiving a diagnosis of vaginismus, Lorena begins a kinesiological therapy in which she expresses her insecurities about her body and becomes aware of her fears."
+  }
+ },
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "xref.tmdb",
+  "valor": 1587352,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1587352"
+  }
+ },
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "xref.letterboxd",
+  "valor": "diario-disfuncional",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "diario-disfuncional"
+  }
+ },
+ {
+  "work_id": "w_SCSADNCCXEKR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/diario-dis-funcional.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/diario-dis-funcional.jpg"
+  }
+ }
+]

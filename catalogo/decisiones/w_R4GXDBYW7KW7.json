@@ -58,5 +58,89 @@
    "ficcali-2026": "Fifty-something Rosa, lying in an MRI scanner, is prompted to summon a happy memory. She plunges into a meandering, subconscious road trip with her indomitable mother, both queer, where wild imagination becomes a tender, unruly form of therapy.",
    "olhar-2026": "Surrounded by the hypnotic humming of a MRI machine, Rosa is told to think of a happy moment in her life. It is within this subconscious odyssey that she reencounters her mother, Dalva, with whom she invents non-existent memories."
   }
+ },
+ {
+  "work_id": "w_R4GXDBYW7KW7",
+  "campo": "directores",
+  "valor": [
+   "Janaína Marques"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Janaína Marques",
+   "olhar-2026": "Janaína Marques"
+  }
+ },
+ {
+  "work_id": "w_R4GXDBYW7KW7",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "2026",
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GXDBYW7KW7",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Brasil",
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4GXDBYW7KW7",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "Drama",
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4GXDBYW7KW7",
+  "campo": "xref.tmdb",
+  "valor": 1616523,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "1616523",
+   "olhar-2026": "1616523"
+  }
+ },
+ {
+  "work_id": "w_R4GXDBYW7KW7",
+  "campo": "xref.letterboxd",
+  "valor": "i-built-a-rocket-imagining-your-arrival",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficcali-2026": "i-built-a-rocket-imagining-your-arrival",
+   "olhar-2026": "i-built-a-rocket-imagining-your-arrival"
+  }
  }
 ]

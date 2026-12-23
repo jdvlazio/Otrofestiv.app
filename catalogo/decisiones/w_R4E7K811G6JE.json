@@ -82,5 +82,61 @@
    "ficcali-2026": "Drama",
    "miradas-2026": "Ficción"
   }
+ },
+ {
+  "work_id": "w_R4E7K811G6JE",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "2026",
+   "ficcali-2026": "2026",
+   "miradas-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4E7K811G6JE",
+  "campo": "sinopsis.en",
+  "valor": "Iluminada has visions. She tries to understand them by writing in private journals. Her writings are poetry that no one else hears. Her life in the peripheral neighbourhoods of Bogotá, riddled with hardships, leaves her with no time or space. Until she meets Juan, a young man who seems to open up another world for her. But her relationship with a stranger is not welcomed by those who control the neighborhood.",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "Iluminada has visions. She tries to understand them by writing in private journals. Her writings are poetry that no one else hears. Her life in the peripheral neighbourhoods of Bogotá, riddled with hardships, leaves her with no time or space. Until she meets Juan, a young man who seems to open up another world for her. But her relationship with a stranger is not welcomed by those who control the neighborhood.",
+   "ficcali-2026": "Iluminada has visions. She tries to understand them by writing in private journals. Her writings are poetry that no one else hears. Her life in the peripheral neighbourhoods of Bogotá, riddled with hardships, leaves her with no time or space. Until she meets Juan, a young man who seems to open up another world for her. But her relationship with a stranger is not welcomed by those who control the neighborhood.",
+   "miradas-2026": "Iluminada has visions. She tries to understand them by writing in private journals. Her writings are poetry that no one else hears. Her life in the peripheral neighbourhoods of Bogotá, riddled with hardships, leaves her with no time or space. Until she meets Juan, a young man who seems to open up another world for her. But her relationship with a stranger is not welcomed by those who control the neighborhood."
+  }
+ },
+ {
+  "work_id": "w_R4E7K811G6JE",
+  "campo": "xref.tmdb",
+  "valor": 1000097,
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "1000097",
+   "ficcali-2026": "1000097",
+   "miradas-2026": "1000097"
+  }
+ },
+ {
+  "work_id": "w_R4E7K811G6JE",
+  "campo": "xref.letterboxd",
+  "valor": "iluminada",
+  "motivo": "alta desde ficcali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "biff-2026": "iluminada",
+   "ficcali-2026": "iluminada",
+   "miradas-2026": "iluminada"
+  }
  }
 ]
