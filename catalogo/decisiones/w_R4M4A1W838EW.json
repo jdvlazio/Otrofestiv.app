@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "directores",
+  "valor": [
+   "Sara Gómez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Sara Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "anio",
+  "valor": 1969,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1969"
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "sinopsis.es",
+  "valor": "Usando imágenes de archivo y mosaicos fotográficos, Sara Gómez cierra la trilogía de la Isla de Pinos con un cortometraje que cuenta la historia de la isla y sus muchos nombres: desde que fue escenario de batallas de piratas y corsarios, hasta ser colonia yanqui y prisión, y finalmente convertirse en el proyecto productivo agrícola y de reeducación para la juventud de la Revolución. Al igual que en «La otra isla», el cortometraje está acompañado por la voz de Omara Portuondo, quien canta especialmente para esta trilogía. Una breve evocación poética de Sara Gómez de la isla donde Fidel Castro fue encarcelado por Batista, donde la revolución construye una nueva sociedad. Una yuxtaposición del penal Presidio Modelo con la producción de cítricos. Una visión de la Isla de Pinos desde su descubrimiento hasta la actualidad, cuando se ha convertido en la Isla de la Juventud, donde la Revolución construye una nueva sociedad con la participación activa de los jóvenes.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Usando imágenes de archivo y mosaicos fotográficos, Sara Gómez cierra la trilogía de la Isla de Pinos con un cortometraje que cuenta la historia de la isla y sus muchos nombres: desde que fue escenario de batallas de piratas y corsarios, hasta ser colonia yanqui y prisión, y finalmente convertirse en el proyecto productivo agrícola y de reeducación para la juventud de la Revolución. Al igual que en «La otra isla», el cortometraje está acompañado por la voz de Omara Portuondo, quien canta especialmente para esta trilogía. Una breve evocación poética de Sara Gómez de la isla donde Fidel Castro fue encarcelado por Batista, donde la revolución construye una nueva sociedad. Una yuxtaposición del penal Presidio Modelo con la producción de cítricos. Una visión de la Isla de Pinos desde su descubrimiento hasta la actualidad, cuando se ha convertido en la Isla de la Juventud, donde la Revolución construye una nueva sociedad con la participación activa de los jóvenes."
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "sinopsis.en",
+  "valor": "A short poetic evocation by Sara Gómez of Isla de Pinos, the island where Fidel Castro was imprisoned by Batista, where the revolution builds a new society. A juxtaposition of the Presidio Modelo prison with citrus production.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "A short poetic evocation by Sara Gómez of Isla de Pinos, the island where Fidel Castro was imprisoned by Batista, where the revolution builds a new society. A juxtaposition of the Presidio Modelo prison with citrus production."
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "xref.tmdb",
+  "valor": 470474,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "470474"
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "xref.letterboxd",
+  "valor": "treasure-island-1969",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "treasure-island-1969"
+  }
+ },
+ {
+  "work_id": "w_R4M4A1W838EW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/isla-del-tesoro.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/isla-del-tesoro.jpg"
+  }
+ }
+]

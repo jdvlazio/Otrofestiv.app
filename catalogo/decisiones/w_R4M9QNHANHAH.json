@@ -12,5 +12,85 @@
   "vistas": [
    "97724626e6e7"
   ]
+ },
+ {
+  "work_id": "w_R4M9QNHANHAH",
+  "campo": "directores",
+  "valor": [
+   "Fraktal 19"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Fraktal 19"
+  }
+ },
+ {
+  "work_id": "w_R4M9QNHANHAH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4M9QNHANHAH",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4M9QNHANHAH",
+  "campo": "xref.tmdb",
+  "valor": 1794414,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794414"
+  }
+ },
+ {
+  "work_id": "w_R4M9QNHANHAH",
+  "campo": "xref.letterboxd",
+  "valor": "legados-de-un-mismo-suelo",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "legados-de-un-mismo-suelo"
+  }
+ },
+ {
+  "work_id": "w_R4M9QNHANHAH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/legados-de-un-mismo-suelo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/legados-de-un-mismo-suelo.jpg"
+  }
  }
 ]

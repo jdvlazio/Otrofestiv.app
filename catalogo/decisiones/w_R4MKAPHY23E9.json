@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "directores",
+  "valor": [
+   "Mohamed Mesbah"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Mohamed Mesbah"
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "sinopsis.es",
+  "valor": "Cisjordania, verano de 2024. Rasheed, creador de videojuegos, intenta criar a sus dos hijos en medio de las incursiones del ejército israelí y la guerra en Gaza. Por las noches, crea videojuegos en los que las madres y los padres ya no pueden proteger a sus hijos.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cisjordania, verano de 2024. Rasheed, creador de videojuegos, intenta criar a sus dos hijos en medio de las incursiones del ejército israelí y la guerra en Gaza. Por las noches, crea videojuegos en los que las madres y los padres ya no pueden proteger a sus hijos."
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "sinopsis.en",
+  "valor": "West Bank, summer 2024: Rasheed, a video game creator, tries to raise his two sons amid Israeli army raids and the war in Gaza. At night, he creates games where mothers and fathers can no longer protect their children.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "West Bank, summer 2024: Rasheed, a video game creator, tries to raise his two sons amid Israeli army raids and the war in Gaza. At night, he creates games where mothers and fathers can no longer protect their children."
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "xref.tmdb",
+  "valor": 1510654,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1510654"
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "xref.letterboxd",
+  "valor": "still-playing",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "still-playing"
+  }
+ },
+ {
+  "work_id": "w_R4MKAPHY23E9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/still-playing.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/still-playing.jpg"
+  }
+ }
+]

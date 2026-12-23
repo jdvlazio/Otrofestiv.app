@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4KW1P8PYNPX",
+  "campo": "directores",
+  "valor": [
+   "Jean Paul Sánchez Flórez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Jean Paul Sánchez Flórez"
+  }
+ },
+ {
+  "work_id": "w_R4KW1P8PYNPX",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KW1P8PYNPX",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KW1P8PYNPX",
+  "campo": "sinopsis.es",
+  "valor": "«Lo que no está» es una pregunta abierta hacia la muerte: tras trece años de perder a un hermano, la imagen de Paulo Cesar acompaña al director en todas las imágenes que él captura con su cámara. Esta pieza es un encuentro entre la carga de un duelo y las imágenes.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "«Lo que no está» es una pregunta abierta hacia la muerte: tras trece años de perder a un hermano, la imagen de Paulo Cesar acompaña al director en todas las imágenes que él captura con su cámara. Esta pieza es un encuentro entre la carga de un duelo y las imágenes."
+  }
+ },
+ {
+  "work_id": "w_R4KW1P8PYNPX",
+  "campo": "xref.tmdb",
+  "valor": 1794415,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794415"
+  }
+ },
+ {
+  "work_id": "w_R4KW1P8PYNPX",
+  "campo": "xref.letterboxd",
+  "valor": "lo-que-no-esta",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "lo-que-no-esta"
+  }
+ },
+ {
+  "work_id": "w_R4KW1P8PYNPX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/lo-que-no-esta.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/lo-que-no-esta.jpg"
+  }
+ }
+]

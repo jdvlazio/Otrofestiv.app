@@ -60,5 +60,74 @@
    "ficci-65": "In 2017, Rafael Nahuel, a young Mapuche man, was killed by the Argentine Naval Prefecture in the Andean forest of Villa Mascardi, Patagonia.",
    "midbo-2026": "In 2017, young Mapuche Rafael Nahuel was killed by police in the Patagonian forest. Site visits, court proceedings – the film unites the elements involved in solving the crime. Meticulously observed: the struggle for civil rights and narrating history."
   }
+ },
+ {
+  "work_id": "w_R4HAT5A0J0QY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2026",
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HAT5A0J0QY",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Argentina",
+   "midbo-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4HAT5A0J0QY",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HAT5A0J0QY",
+  "campo": "xref.tmdb",
+  "valor": 1616844,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1616844",
+   "midbo-2026": "1616844"
+  }
+ },
+ {
+  "work_id": "w_R4HAT5A0J0QY",
+  "campo": "xref.letterboxd",
+  "valor": "forest-up-in-the-mountain",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "forest-up-in-the-mountain",
+   "midbo-2026": "forest-up-in-the-mountain"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "directores",
+  "valor": [
+   "Eléonore Boissinot"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Eléonore Boissinot"
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "sinopsis.es",
+  "valor": "Ahmedabad, en el estado de Gujarat, bastión político de los nacionalistas hindúes. Las hermanas Pathan, supervivientes de los pogromos antimusulmanes de 2002, viven bajo la protección de su padre y su abuela en un barrio periférico de la ciudad. A medida que crecen, el pasado las alcanza.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Ahmedabad, en el estado de Gujarat, bastión político de los nacionalistas hindúes. Las hermanas Pathan, supervivientes de los pogromos antimusulmanes de 2002, viven bajo la protección de su padre y su abuela en un barrio periférico de la ciudad. A medida que crecen, el pasado las alcanza."
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "sinopsis.en",
+  "valor": "Gujarat, West of India. Sofia and Suzain are two teenage sisters brought up in a humble household, taken care of by their father since their mother left. They were too young to remember, but 20 years ago, their family barely escaped the deadly 2002 Gujarat anti-Muslim riots. Refusing the grim day-to-day routine and the shadow of the past, Sofia and Suzain want to embrace life to the fullest. While they grow up, reality comes knocking.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Gujarat, West of India. Sofia and Suzain are two teenage sisters brought up in a humble household, taken care of by their father since their mother left. They were too young to remember, but 20 years ago, their family barely escaped the deadly 2002 Gujarat anti-Muslim riots. Refusing the grim day-to-day routine and the shadow of the past, Sofia and Suzain want to embrace life to the fullest. While they grow up, reality comes knocking."
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "xref.tmdb",
+  "valor": 1148809,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1148809"
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "xref.letterboxd",
+  "valor": "the-pathan-sisters",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-pathan-sisters"
+  }
+ },
+ {
+  "work_id": "w_R4MMSEH0SYA5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/les-s-urs-pathan.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/les-s-urs-pathan.jpg"
+  }
+ }
+]

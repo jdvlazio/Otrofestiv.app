@@ -38,5 +38,23 @@
   "regla": "decisión",
   "motivo": "traducción de la sinopsis en español; revisada por un verificador independiente",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23"
  }
 }

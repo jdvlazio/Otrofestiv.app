@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4MA36WZ9NZ8",
+  "campo": "directores",
+  "valor": [
+   "Pablo Mora"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Pablo Mora"
+  }
+ },
+ {
+  "work_id": "w_R4MA36WZ9NZ8",
+  "campo": "anio",
+  "valor": 2003,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2003"
+  }
+ },
+ {
+  "work_id": "w_R4MA36WZ9NZ8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MA36WZ9NZ8",
+  "campo": "sinopsis.es",
+  "valor": "En la selva amazónica colombiana el pueblo indígena Yucuna de Puerto Córdoba se dispone a celebrar un ritual ancestral sobre el origen sagrado de los animales. Con el fin de experimentar con nuevas formas de transmisión cultural, el chamán invita a una pareja de antropólogos documentalistas. Poco antes de su llegada el chamán muere. Sin saber los pormenores del proyecto, la comunidad espera con expectativa la llegada de los blancos. Esta es la historia contada por los indígenas.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "En la selva amazónica colombiana el pueblo indígena Yucuna de Puerto Córdoba se dispone a celebrar un ritual ancestral sobre el origen sagrado de los animales. Con el fin de experimentar con nuevas formas de transmisión cultural, el chamán invita a una pareja de antropólogos documentalistas. Poco antes de su llegada el chamán muere. Sin saber los pormenores del proyecto, la comunidad espera con expectativa la llegada de los blancos. Esta es la historia contada por los indígenas."
+  }
+ }
+]

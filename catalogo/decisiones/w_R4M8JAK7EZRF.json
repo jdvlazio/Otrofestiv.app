@@ -20,5 +20,86 @@
   "vistas": [
    "2ab1a436bf68"
   ]
+ },
+ {
+  "work_id": "w_R4M8JAK7EZRF",
+  "campo": "directores",
+  "valor": [
+   "Francisco Ciri",
+   "Ingrid Hincapie"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Francisco Ciri, Ingrid Hincapie"
+  }
+ },
+ {
+  "work_id": "w_R4M8JAK7EZRF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4M8JAK7EZRF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4M8JAK7EZRF",
+  "campo": "xref.tmdb",
+  "valor": 1794407,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794407"
+  }
+ },
+ {
+  "work_id": "w_R4M8JAK7EZRF",
+  "campo": "xref.letterboxd",
+  "valor": "el-espiritu-de-los-andes",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "el-espiritu-de-los-andes"
+  }
+ },
+ {
+  "work_id": "w_R4M8JAK7EZRF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/el-espiritu-de-los-andes.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/el-espiritu-de-los-andes.jpg"
+  }
  }
 ]

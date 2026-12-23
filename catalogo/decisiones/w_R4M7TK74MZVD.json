@@ -20,5 +20,85 @@
   "vistas": [
    "ebfc27e74c73"
   ]
+ },
+ {
+  "work_id": "w_R4M7TK74MZVD",
+  "campo": "directores",
+  "valor": [
+   "Carolina Martínez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Carolina Martínez"
+  }
+ },
+ {
+  "work_id": "w_R4M7TK74MZVD",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4M7TK74MZVD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4M7TK74MZVD",
+  "campo": "xref.tmdb",
+  "valor": 1794419,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794419"
+  }
+ },
+ {
+  "work_id": "w_R4M7TK74MZVD",
+  "campo": "xref.letterboxd",
+  "valor": "querida-engativa",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "querida-engativa"
+  }
+ },
+ {
+  "work_id": "w_R4M7TK74MZVD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/querida-engativa.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/querida-engativa.jpg"
+  }
  }
 ]

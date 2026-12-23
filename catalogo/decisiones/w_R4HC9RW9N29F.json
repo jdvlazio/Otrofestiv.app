@@ -63,5 +63,74 @@
    "fecha": "2026-11-26",
    "huella": "a0aa34599874"
   }
+ },
+ {
+  "work_id": "w_R4HC9RW9N29F",
+  "campo": "directores",
+  "valor": [
+   "Lony Welter"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Lony Welter",
+   "midbo-2026": "Lony Welter"
+  }
+ },
+ {
+  "work_id": "w_R4HC9RW9N29F",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2026",
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4HC9RW9N29F",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Colombia",
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HC9RW9N29F",
+  "campo": "xref.tmdb",
+  "valor": 1668886,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1668886",
+   "midbo-2026": "1668886"
+  }
+ },
+ {
+  "work_id": "w_R4HC9RW9N29F",
+  "campo": "xref.letterboxd",
+  "valor": "montana-luminosa",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "montana-luminosa",
+   "midbo-2026": "montana-luminosa"
+  }
  }
 ]

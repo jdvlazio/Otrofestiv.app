@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "directores",
+  "valor": [
+   "Felipe Rugeles Pineda"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Felipe Rugeles Pineda"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "sinopsis.es",
+  "valor": "Un director de cine llega a un pueblo fantasma y se encuentra con personas que hablan un lenguaje que está entre la vida y la muerte. Nadie quiere recordar lo que pasó y todos parecen atemorizados por el terror de otro tiempo. La única pista son los fragmentos de una película inconclusa que alguien rodó en el mismo pueblo hace varios años con representaciones de torturas y masacres paramilitares. La película del presente y la del pasado se van contagiando la una a la otra, en un bucle de terror infinito que nunca encuentra un final. «Muchedumbre» recoge en sus varias capas y pliegues, no solo una historia decantada de la violencia en Colombia, sino una reflexión sobre su representación.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Un director de cine llega a un pueblo fantasma y se encuentra con personas que hablan un lenguaje que está entre la vida y la muerte. Nadie quiere recordar lo que pasó y todos parecen atemorizados por el terror de otro tiempo. La única pista son los fragmentos de una película inconclusa que alguien rodó en el mismo pueblo hace varios años con representaciones de torturas y masacres paramilitares. La película del presente y la del pasado se van contagiando la una a la otra, en un bucle de terror infinito que nunca encuentra un final. «Muchedumbre» recoge en sus varias capas y pliegues, no solo una historia decantada de la violencia en Colombia, sino una reflexión sobre su representación."
+  }
+ },
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "sinopsis.en",
+  "valor": "A filmmaker accidentally comes across a ruined village where silent souls refuse to revive the past. The remnants of a film shot years earlier constitute the only clue to understanding what once happened there.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "A filmmaker accidentally comes across a ruined village where silent souls refuse to revive the past. The remnants of a film shot years earlier constitute the only clue to understanding what once happened there."
+  }
+ },
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "xref.tmdb",
+  "valor": 1708574,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1708574"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "xref.letterboxd",
+  "valor": "the-crowd-2026",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-crowd-2026"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HK5TKHP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/muchedumbre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/muchedumbre.jpg"
+  }
+ }
+]

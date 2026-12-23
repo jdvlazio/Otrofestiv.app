@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "directores",
+  "valor": [
+   "Nicolas Gourault"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Nicolas Gourault"
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "sinopsis.es",
+  "valor": "¿Cómo aprende una máquina a leer el mundo? Testimonios y grabaciones de pantalla introducen la experiencia de trabajadores digitales del Sur Global, cuyo trabajo consiste en enseñar a la inteligencia artificial de los vehículos autónomos a desplazarse por las calles del Norte Global. Mientras examinan las imágenes que reciben desde Estados Unidos, imaginan microestrategias para organizarse y devolver el golpe al sistema que explota sus manos y sus ojos.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "¿Cómo aprende una máquina a leer el mundo? Testimonios y grabaciones de pantalla introducen la experiencia de trabajadores digitales del Sur Global, cuyo trabajo consiste en enseñar a la inteligencia artificial de los vehículos autónomos a desplazarse por las calles del Norte Global. Mientras examinan las imágenes que reciben desde Estados Unidos, imaginan microestrategias para organizarse y devolver el golpe al sistema que explota sus manos y sus ojos."
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "sinopsis.en",
+  "valor": "How does a machine learn to read the world? Testimonies and screen recordings introduce the experience of online micro-workers from the Global South: their job is to teach the AI of self-driving cars to navigate the streets of the Global North.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "How does a machine learn to read the world? Testimonies and screen recordings introduce the experience of online micro-workers from the Global South: their job is to teach the AI of self-driving cars to navigate the streets of the Global North."
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "xref.tmdb",
+  "valor": 1416938,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1416938"
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "xref.letterboxd",
+  "valor": "their-eyes-2025",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "their-eyes-2025"
+  }
+ },
+ {
+  "work_id": "w_R4MF6S4B5RW7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/their-eyes.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/their-eyes.jpg"
+  }
+ }
+]

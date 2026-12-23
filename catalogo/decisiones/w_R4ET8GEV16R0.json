@@ -66,5 +66,79 @@
    "midbo-2026": "What do you tell your dead parents? Combining family archives and glimpses of today, the filmmaker weaves together fifty years of his life and the socio-political history of Chile. The montage wanders through the ages, between light and shadow, without ever leaving the joy.",
    "olhar-2026": "Raúl Ruiz, a Chilean filmmaker like Ignacio Agüero, wrote in his text For a Shamanic Cinema: “Although many philosophers have found the concepts of Dream and Memory to be contradictory […] if we blend these two terms, it should not surprise us that the person we are speaking to has been dead for years; nor should we be shocked by the dead person’s astonishment on discovering that we are alive.”"
   }
+ },
+ {
+  "work_id": "w_R4ET8GEV16R0",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "2025",
+   "midbo-2026": "2025",
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GEV16R0",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Chile",
+   "midbo-2026": "Chile",
+   "olhar-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GEV16R0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "Documental",
+   "midbo-2026": "Documental",
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GEV16R0",
+  "campo": "xref.tmdb",
+  "valor": 1493026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "1493026",
+   "midbo-2026": "1493026",
+   "olhar-2026": "1493026"
+  }
+ },
+ {
+  "work_id": "w_R4ET8GEV16R0",
+  "campo": "xref.letterboxd",
+  "valor": "letters-to-my-dead-parents",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2025": "letters-to-my-dead-parents",
+   "midbo-2026": "letters-to-my-dead-parents",
+   "olhar-2026": "letters-to-my-dead-parents"
+  }
  }
 ]

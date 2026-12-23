@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "directores",
+  "valor": [
+   "Karla Crnčević"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Karla Crnčević"
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "paises",
+  "valor": [
+   "HR",
+   "ES"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Croacia, España"
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "sinopsis.es",
+  "valor": "Mi padre utilizó una cámara una sola vez en su vida. Treinta años después, me pidió que digitalizara el material que había grabado en VHS. Me preguntaba qué recordaba él.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Mi padre utilizó una cámara una sola vez en su vida. Treinta años después, me pidió que digitalizara el material que había grabado en VHS. Me preguntaba qué recordaba él."
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "sinopsis.en",
+  "valor": "My father only used a camera once in his life. Thirty years later, he asked me to digitise the material he had filmed. I was wondering what he remembers. Created from an impulse to rethink and rewatch personal archive footage, the film explores memory and its relation to documentation and non-institutional archive practices. Connecting politics with intimate spaces, the documentary questions both the influence of war on private archives and the role of gardens as places of new begginings.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "My father only used a camera once in his life. Thirty years later, he asked me to digitise the material he had filmed. I was wondering what he remembers. Created from an impulse to rethink and rewatch personal archive footage, the film explores memory and its relation to documentation and non-institutional archive practices. Connecting politics with intimate spaces, the documentary questions both the influence of war on private archives and the role of gardens as places of new begginings."
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "xref.tmdb",
+  "valor": 1051799,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1051799"
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "xref.letterboxd",
+  "valor": "wild-flowers-2022-2",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "wild-flowers-2022-2"
+  }
+ },
+ {
+  "work_id": "w_R4M5F2WZV3HJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/wild-flowers.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/wild-flowers.jpg"
+  }
+ }
+]

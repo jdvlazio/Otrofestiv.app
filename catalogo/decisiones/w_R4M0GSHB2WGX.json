@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "directores",
+  "valor": [
+   "Ignacio Agüero"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Ignacio Agüero"
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "anio",
+  "valor": 1985,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1985"
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "sinopsis.es",
+  "valor": "El director Ignacio Agüero interrumpe el rodaje de una película que tiene lugar en Chile en 1984 para preguntar a los cineastas qué sentido tiene filmar en Chile bajo la dictadura de Pinochet.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "El director Ignacio Agüero interrumpe el rodaje de una película que tiene lugar en Chile en 1984 para preguntar a los cineastas qué sentido tiene filmar en Chile bajo la dictadura de Pinochet."
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "sinopsis.en",
+  "valor": "Agüero interrupts the filming of 5 films that are being made in Chile in 1984, to ask each director the meaning in their work, at a time when making films in Chile was almost prohibited.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Agüero interrupts the filming of 5 films that are being made in Chile in 1984, to ask each director the meaning in their work, at a time when making films in Chile was almost prohibited."
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "xref.tmdb",
+  "valor": 387705,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "387705"
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "xref.letterboxd",
+  "valor": "the-way-i-like-it",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-way-i-like-it"
+  }
+ },
+ {
+  "work_id": "w_R4M0GSHB2WGX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/como-me-da-la-gana.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/como-me-da-la-gana.jpg"
+  }
+ }
+]

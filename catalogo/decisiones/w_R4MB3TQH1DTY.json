@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4MB3TQH1DTY",
+  "campo": "directores",
+  "valor": [
+   "Esteban Prudencio"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Esteban Prudencio"
+  }
+ },
+ {
+  "work_id": "w_R4MB3TQH1DTY",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MB3TQH1DTY",
+  "campo": "paises",
+  "valor": [
+   "CU",
+   "BO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba, Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4MB3TQH1DTY",
+  "campo": "sinopsis.es",
+  "valor": "El lector es una voz y a la vez un cuerpo. ¿Cómo rearticular un lugar común para decir un texto cuando no es posible alzar ni la voz ni el cuerpo en protesta ni disidencia? Conjurar la solidaridad y el deseo de revuelta contra toda opresión. En vez de ofrecer una historia definitiva, ofrecer un mosaico, un archipiélago: destellos de personas que leen y espacios que contienen memorias.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "El lector es una voz y a la vez un cuerpo. ¿Cómo rearticular un lugar común para decir un texto cuando no es posible alzar ni la voz ni el cuerpo en protesta ni disidencia? Conjurar la solidaridad y el deseo de revuelta contra toda opresión. En vez de ofrecer una historia definitiva, ofrecer un mosaico, un archipiélago: destellos de personas que leen y espacios que contienen memorias."
+  }
+ },
+ {
+  "work_id": "w_R4MB3TQH1DTY",
+  "campo": "xref.tmdb",
+  "valor": 1794409,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794409"
+  }
+ },
+ {
+  "work_id": "w_R4MB3TQH1DTY",
+  "campo": "xref.letterboxd",
+  "valor": "escrito-sobre-un-cuerpo",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "escrito-sobre-un-cuerpo"
+  }
+ },
+ {
+  "work_id": "w_R4MB3TQH1DTY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/escrito-sobre-un-cuerpo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/escrito-sobre-un-cuerpo.jpg"
+  }
+ }
+]

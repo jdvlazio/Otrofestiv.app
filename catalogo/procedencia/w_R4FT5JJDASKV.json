@@ -22,8 +22,10 @@
   "fecha": "2026-11-24"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23"
  },
  "afiche": {
   "fuente": "humano",

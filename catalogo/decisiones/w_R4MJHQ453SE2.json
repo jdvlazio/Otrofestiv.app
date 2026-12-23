@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "directores",
+  "valor": [
+   "Sergio Fernández Borrás"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Sergio Fernández Borrás"
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "CU",
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "España, Cuba, Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "sinopsis.es",
+  "valor": "«Cuba y la noche» es un testimonio del poder del arte y de la memoria frente al silenciamiento. De cómo la internet abrió una grieta en el control monolítico del régimen, permitiendo que voces marginadas narraran en primera persona la violencia, el miedo y la esperanza de un país. Es la historia de un grupo de artistas que convirtió sus teléfonos móviles en armas de resistencia.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "«Cuba y la noche» es un testimonio del poder del arte y de la memoria frente al silenciamiento. De cómo la internet abrió una grieta en el control monolítico del régimen, permitiendo que voces marginadas narraran en primera persona la violencia, el miedo y la esperanza de un país. Es la historia de un grupo de artistas que convirtió sus teléfonos móviles en armas de resistencia."
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "sinopsis.en",
+  "valor": "Captured entirely on phone footage, a group of Cuban artists risk everything to document their uprising against a government trying to silence them.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Captured entirely on phone footage, a group of Cuban artists risk everything to document their uprising against a government trying to silence them."
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "xref.tmdb",
+  "valor": 1714180,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1714180"
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "xref.letterboxd",
+  "valor": "the-long-cuban-night",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-long-cuban-night"
+  }
+ },
+ {
+  "work_id": "w_R4MJHQ453SE2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/cuba-y-la-noche.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/cuba-y-la-noche.jpg"
+  }
+ }
+]

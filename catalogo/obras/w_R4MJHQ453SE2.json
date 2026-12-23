@@ -3,8 +3,8 @@
  "titulo_original": "Cuba y la noche",
  "anio": 2026,
  "paises": [
-  "CU",
   "ES",
+  "CU",
   "CO"
  ],
  "directores": [
@@ -26,7 +26,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/cuba-y-la-noche.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1714180,

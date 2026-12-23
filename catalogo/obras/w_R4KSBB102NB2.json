@@ -3,7 +3,8 @@
  "titulo_original": "Buenos días, Wiracocha",
  "anio": 2025,
  "paises": [
-  "PE"
+  "PE",
+  "MX"
  ],
  "directores": [
   "Mauricio Godoy"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/buenos-dias-wiracocha.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1517473,

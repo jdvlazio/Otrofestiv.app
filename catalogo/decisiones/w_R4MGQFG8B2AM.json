@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "directores",
+  "valor": [
+   "Cecilia Monroy Cuevas"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cecilia Monroy Cuevas"
+  }
+ },
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "sinopsis.es",
+  "valor": "«La impronta» muestra el proceso de un parto en un hospital en los años setenta, desde las primeras contracciones, hasta el nacimiento de la bebé. A través de una sutil introspección y de algunas memorias, la directora narra sobre el impacto que le ha causado ver las imágenes de su madre pariendo y de su propio nacimiento. El cortometraje recurre a los elementos del cine ensayo para hacer un cuestionamiento a la manera de parir y de nacer en los hospitales, y propone una reflexión sobre la impronta que dejan los partos y nacimientos en hospitales, en donde la violencia obstétrica se ejerce de manera naturalizada.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "«La impronta» muestra el proceso de un parto en un hospital en los años setenta, desde las primeras contracciones, hasta el nacimiento de la bebé. A través de una sutil introspección y de algunas memorias, la directora narra sobre el impacto que le ha causado ver las imágenes de su madre pariendo y de su propio nacimiento. El cortometraje recurre a los elementos del cine ensayo para hacer un cuestionamiento a la manera de parir y de nacer en los hospitales, y propone una reflexión sobre la impronta que dejan los partos y nacimientos en hospitales, en donde la violencia obstétrica se ejerce de manera naturalizada."
+  }
+ },
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "xref.tmdb",
+  "valor": 1604210,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1604210"
+  }
+ },
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "xref.letterboxd",
+  "valor": "la-impronta",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "la-impronta"
+  }
+ },
+ {
+  "work_id": "w_R4MGQFG8B2AM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/la-impronta.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/la-impronta.jpg"
+  }
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "work_id": "w_R4MA35A60W9B",
+  "campo": "directores",
+  "valor": [
+   "Pablo Mora Calderón"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Pablo Mora Calderón"
+  }
+ },
+ {
+  "work_id": "w_R4MA35A60W9B",
+  "campo": "anio",
+  "valor": 2000,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2000"
+  }
+ },
+ {
+  "work_id": "w_R4MA35A60W9B",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4MA35A60W9B",
+  "campo": "sinopsis.es",
+  "valor": "En un enredo futurista, este thriller satírico y de crónica roja expone de forma irónica cómo el azar y el destino juegan con la vida de una reportera (Cristina Umaña) y el último gamín bogotano (John Alex Toro).",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "En un enredo futurista, este thriller satírico y de crónica roja expone de forma irónica cómo el azar y el destino juegan con la vida de una reportera (Cristina Umaña) y el último gamín bogotano (John Alex Toro)."
+  }
+ }
+]
