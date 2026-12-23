@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4K2J11DAPDS",
+  "campo": "directores",
+  "valor": [
+   "Daniel Rúa"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Daniel Rúa"
+  }
+ },
+ {
+  "work_id": "w_R4K2J11DAPDS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/de-lo-oculto.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/de-lo-oculto.jpg"
+  }
+ }
+]

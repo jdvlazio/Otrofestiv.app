@@ -1,0 +1,92 @@
+[
+ {
+  "work_id": "w_R4JZED0C1DSQ",
+  "campo": "directores",
+  "valor": [
+   "Pablo Tobón-Gallo"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Pablo Tobón-Gallo"
+  }
+ },
+ {
+  "work_id": "w_R4JZED0C1DSQ",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4JZED0C1DSQ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JZED0C1DSQ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4JZED0C1DSQ",
+  "campo": "sinopsis.es",
+  "valor": "Ana, una talentosa programadora informática, debe salvar a su hermana de una amenaza que acecha en la oscuridad.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Ana, una talentosa programadora informática, debe salvar a su hermana de una amenaza que acecha en la oscuridad."
+  }
+ },
+ {
+  "work_id": "w_R4JZED0C1DSQ",
+  "campo": "xref.tmdb",
+  "valor": 1152273,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "1152273"
+  }
+ },
+ {
+  "work_id": "w_R4JZED0C1DSQ",
+  "campo": "xref.letterboxd",
+  "valor": "imagina",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "imagina"
+  }
+ }
+]

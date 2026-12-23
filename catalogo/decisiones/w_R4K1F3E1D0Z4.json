@@ -69,5 +69,51 @@
    "girardota-2026": "Shot on 16mm between 1954 and 1961, ELEMENTALES awakens in the viewer primal, emotional childhood memories, in which everyday moments reveal themselves as powerful marks of the first time we saw, felt or learned something. ELEMENTAL moments, actions, discoveries.",
    "jardin-2026": "Shot on 16mm between 1954 and 1961, ELEMENTALES awakens in the viewer primal, emotional childhood memories, in which everyday moments reveal themselves as powerful marks of the first time we saw, felt or learned something. ELEMENTAL moments, actions, discoveries."
   }
+ },
+ {
+  "work_id": "w_R4K1F3E1D0Z4",
+  "campo": "directores",
+  "valor": [
+   "Camilo Botero Jaramillo"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Camilo Botero Jaramillo",
+   "jardin-2026": "Camilo Botero Jaramillo",
+   "siembrafest-2026": "Camilo Botero Jaramillo"
+  }
+ },
+ {
+  "work_id": "w_R4K1F3E1D0Z4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2025",
+   "jardin-2026": "2025",
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4K1F3E1D0Z4",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia",
+   "jardin-2026": "Colombia",
+   "siembrafest-2026": "Colombia"
+  }
  }
 ]

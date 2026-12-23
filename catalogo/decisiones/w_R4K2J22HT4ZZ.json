@@ -12,5 +12,112 @@
   "vistas": [
    "99eb658e8b4b"
   ]
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "directores",
+  "valor": [
+   "Marcela Rincón"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Marcela Rincón"
+  }
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "UY"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia, Uruguay"
+  }
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "sinopsis.en",
+  "valor": "Lila, a character in a children's story book, suddenly falls out of her paper world and becomes trapped in a world where she doesn’t belong and discovers that only Ramón—the now–grown owner of the book who no longer believes in fantasy—can save her. With the help of her new friend Manuela, Lila tries to convince him of her situation, and together they embark on a risky journey to the Desert of Lost Memories to recover her lost book.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Lila, a character in a children's story book, suddenly falls out of her paper world and becomes trapped in a world where she doesn’t belong and discovers that only Ramón—the now–grown owner of the book who no longer believes in fantasy—can save her. With the help of her new friend Manuela, Lila tries to convince him of her situation, and together they embark on a risky journey to the Desert of Lost Memories to recover her lost book."
+  }
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "xref.tmdb",
+  "valor": 478795,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "478795"
+  }
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "xref.letterboxd",
+  "valor": "lilas-book",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "lilas-book"
+  }
+ },
+ {
+  "work_id": "w_R4K2J22HT4ZZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/el-libro-de-lila.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/el-libro-de-lila.jpg"
+  }
  }
 ]

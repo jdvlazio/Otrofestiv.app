@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4K2J2HSDP4T",
+  "campo": "directores",
+  "valor": [
+   "Sofía Rueda Férez"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Sofía Rueda Férez"
+  }
+ },
+ {
+  "work_id": "w_R4K2J2HSDP4T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/habitat-venus.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/habitat-venus.jpg"
+  }
+ }
+]

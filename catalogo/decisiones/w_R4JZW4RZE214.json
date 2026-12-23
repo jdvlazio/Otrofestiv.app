@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "directores",
+  "valor": [
+   "Jorge Navas"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Jorge Navas"
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "anio",
+  "valor": 1998,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "1998"
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "sinopsis.es",
+  "valor": "Heriberta, pequeña y hermosa niña, es hija de una madre de ortodoxa religiosidad y de un médico ya muerto, de quien heredó un libro de anatomía y un fino bisturí. Su madre cree que la niña va a ser médico como su padre, pero ella lo que quiere es ser vampiro. Heriberta le teme a crecer, a envejecer, a ser como su madre o a morir como su progenitor.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "Heriberta, pequeña y hermosa niña, es hija de una madre de ortodoxa religiosidad y de un médico ya muerto, de quien heredó un libro de anatomía y un fino bisturí. Su madre cree que la niña va a ser médico como su padre, pero ella lo que quiere es ser vampiro. Heriberta le teme a crecer, a envejecer, a ser como su madre o a morir como su progenitor."
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "sinopsis.en",
+  "valor": "In this silent style short, filmed in black and white with intertitles instead of spoken dialog, a precocious little girl surrounded by Tv violence and bloody church images of Catholicism, yearns to stay alive forever, as a vampire.",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "In this silent style short, filmed in black and white with intertitles instead of spoken dialog, a precocious little girl surrounded by Tv violence and bloody church images of Catholicism, yearns to stay alive forever, as a vampire."
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "xref.tmdb",
+  "valor": 453336,
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "453336"
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "xref.letterboxd",
+  "valor": "alguien-mato-algo",
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "alguien-mato-algo"
+  }
+ },
+ {
+  "work_id": "w_R4JZW4RZE214",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/girardota-2026/alguien-mato-algo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde girardota-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "girardota-2026": "/assets/girardota-2026/alguien-mato-algo.jpg"
+  }
+ }
+]

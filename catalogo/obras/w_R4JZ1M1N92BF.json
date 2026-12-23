@@ -6,7 +6,7 @@
   "CO"
  ],
  "directores": [
-  "Jeferson Cardoza Herrera"
+  "Jefferson Cardoza"
  ],
  "aliases": [
   {
@@ -24,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/girardota-2026/paloquemao.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 928875,
