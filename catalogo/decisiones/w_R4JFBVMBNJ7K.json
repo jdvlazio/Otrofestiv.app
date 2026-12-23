@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4JFBVMBNJ7K",
+  "campo": "directores",
+  "valor": [
+   "Hugo Chamorro"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Hugo Chamorro"
+  }
+ },
+ {
+  "work_id": "w_R4JFBVMBNJ7K",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JFBVMBNJ7K",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JFBVMBNJ7K",
+  "campo": "sinopsis.es",
+  "valor": "Convencido de que a Flor solo le interesan los rockeros tatuados, Raúl intenta reinventarse para conquistarla. Con la ayuda de su vecina, quien le hace un tatuaje de henna, y de su abuelo (también llamado Raúl), que le enseña a tocar la guitarra, emprende un dulce y torpe intento por llamar su atención.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Convencido de que a Flor solo le interesan los rockeros tatuados, Raúl intenta reinventarse para conquistarla. Con la ayuda de su vecina, quien le hace un tatuaje de henna, y de su abuelo (también llamado Raúl), que le enseña a tocar la guitarra, emprende un dulce y torpe intento por llamar su atención."
+  }
+ },
+ {
+  "work_id": "w_R4JFBVMBNJ7K",
+  "campo": "xref.tmdb",
+  "valor": 1794424,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1794424"
+  }
+ },
+ {
+  "work_id": "w_R4JFBVMBNJ7K",
+  "campo": "xref.letterboxd",
+  "valor": "the-raules",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "the-raules"
+  }
+ },
+ {
+  "work_id": "w_R4JFBVMBNJ7K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/the-raules.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/the-raules.jpg"
+  }
+ }
+]

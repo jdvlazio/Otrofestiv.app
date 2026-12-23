@@ -98,5 +98,59 @@
     "quien": "segunda lectura (sellos)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4JE5BEAA91G",
+  "campo": "directores",
+  "valor": [
+   "Ciro Durán"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Ciro Durán",
+   "villadelcine-2026": "Ciro Durán"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BEAA91G",
+  "campo": "anio",
+  "valor": 1968,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1968",
+   "villadelcine-2026": "1968"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BEAA91G",
+  "campo": "xref.tmdb",
+  "valor": 763505,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "763505",
+   "villadelcine-2026": "763505"
+  }
+ },
+ {
+  "work_id": "w_R4JE5BEAA91G",
+  "campo": "xref.letterboxd",
+  "valor": "aquileo-venganza",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "aquileo-venganza",
+   "villadelcine-2026": "aquileo-venganza"
+  }
  }
 ]

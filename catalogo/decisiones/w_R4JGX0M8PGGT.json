@@ -1,0 +1,109 @@
+[
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "directores",
+  "valor": [
+   "Leonardo Amaral",
+   "Roberto Cotta"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Leonardo Amaral, Roberto Cotta"
+  }
+ },
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "sinopsis.es",
+  "valor": "Murilo es un testigo. A donde quiera que vaya, suceden cosas extrañas. Sus experiencias de vida sacuden los misterios entre el cielo y la tierra. Después de todo, el cine lo permite todo.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Murilo es un testigo. A donde quiera que vaya, suceden cosas extrañas. Sus experiencias de vida sacuden los misterios entre el cielo y la tierra. Después de todo, el cine lo permite todo."
+  }
+ },
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "xref.tmdb",
+  "valor": 1519246,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1519246"
+  }
+ },
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "xref.letterboxd",
+  "valor": "testemunho",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "testemunho"
+  }
+ },
+ {
+  "work_id": "w_R4JGX0M8PGGT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/testimonio.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/testimonio.jpg"
+  }
+ }
+]

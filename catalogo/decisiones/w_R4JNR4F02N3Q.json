@@ -1,0 +1,110 @@
+[
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "directores",
+  "valor": [
+   "Emanuel Di Cunto",
+   "Rodrigo Medrano",
+   "Pablo Bochard"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Emanuel Di Cunto, Rodrigo Medrano, Pablo Bochard"
+  }
+ },
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "sinopsis.es",
+  "valor": "Andrés llega a Alberti buscando a su abuelo desaparecido. En la ciudad bonaerense se desarrolla una extraña situación relacionada con la barihuí que afecta a toda la comunidad. El joven conoce a Cosme y otros habitantes locales mientras intenta encontrar respuestas sobre el paradero de su familiar. Diversos obstáculos comienzan a interponerse en su búsqueda.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Andrés llega a Alberti buscando a su abuelo desaparecido. En la ciudad bonaerense se desarrolla una extraña situación relacionada con la barihuí que afecta a toda la comunidad. El joven conoce a Cosme y otros habitantes locales mientras intenta encontrar respuestas sobre el paradero de su familiar. Diversos obstáculos comienzan a interponerse en su búsqueda."
+  }
+ },
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "xref.tmdb",
+  "valor": 1587029,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1587029"
+  }
+ },
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "xref.letterboxd",
+  "valor": "el-vuelo-del-moscardon",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "el-vuelo-del-moscardon"
+  }
+ },
+ {
+  "work_id": "w_R4JNR4F02N3Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/el-vuelo-del-moscardon.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/el-vuelo-del-moscardon.jpg"
+  }
+ }
+]

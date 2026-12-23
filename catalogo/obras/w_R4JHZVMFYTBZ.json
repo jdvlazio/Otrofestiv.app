@@ -1,7 +1,7 @@
 {
  "id": "w_R4JHZVMFYTBZ",
  "titulo_original": "Petra y el sol",
- "anio": 2025,
+ "anio": 2026,
  "paises": [
   "CL"
  ],
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/filcmar-2026/petra-y-el-sol.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1484063,

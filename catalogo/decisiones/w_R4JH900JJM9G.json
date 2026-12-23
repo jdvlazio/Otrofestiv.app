@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "directores",
+  "valor": [
+   "Giorgio Ross"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Giorgio Ross"
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "sinopsis.es",
+  "valor": "Ziggy, una influyente en ascenso, está tratando de aumentar su número de seguidores en las redes sociales al despertar la maldición de una vieja canción. Ahora, un mariachi sombrío que hace bailar a la gente hasta que muere está persiguiendo a Ziggy hasta que cumple su sueño de hacerlo viral.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Ziggy, una influyente en ascenso, está tratando de aumentar su número de seguidores en las redes sociales al despertar la maldición de una vieja canción. Ahora, un mariachi sombrío que hace bailar a la gente hasta que muere está persiguiendo a Ziggy hasta que cumple su sueño de hacerlo viral."
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "sinopsis.en",
+  "valor": "Ziggy, a rising influencer, is trying to increase her number of followers on social media by awakening the curse of an old song. Now a gloomy mariachi who makes people dance until they die is chasing Ziggy until he fulfills her dream of making her viral.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Ziggy, a rising influencer, is trying to increase her number of followers on social media by awakening the curse of an old song. Now a gloomy mariachi who makes people dance until they die is chasing Ziggy until he fulfills her dream of making her viral."
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "xref.tmdb",
+  "valor": 1638911,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1638911"
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "xref.letterboxd",
+  "valor": "ziggys-show-the-curse-of-mariachi-bondage",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "ziggys-show-the-curse-of-mariachi-bondage"
+  }
+ },
+ {
+  "work_id": "w_R4JH900JJM9G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/show-de-ziggy-la-maldicion-del-mariachi-bondage.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/show-de-ziggy-la-maldicion-del-mariachi-bondage.jpg"
+  }
+ }
+]

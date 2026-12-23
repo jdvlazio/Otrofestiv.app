@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4JK2FR9QYAB",
+  "campo": "directores",
+  "valor": [
+   "María Elizabeth López"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "María Elizabeth López"
+  }
+ },
+ {
+  "work_id": "w_R4JK2FR9QYAB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4JK2FR9QYAB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4JK2FR9QYAB",
+  "campo": "sinopsis.es",
+  "valor": "Este cortometraje surgió como un intento de plasmar los sonidos que escuchaba por la noche. Mediante animación manual, escaneo y stop motion, el film pretende evocar la anticipación de algo que podría ocurrir durante la noche.",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "Este cortometraje surgió como un intento de plasmar los sonidos que escuchaba por la noche. Mediante animación manual, escaneo y stop motion, el film pretende evocar la anticipación de algo que podría ocurrir durante la noche."
+  }
+ },
+ {
+  "work_id": "w_R4JK2FR9QYAB",
+  "campo": "xref.tmdb",
+  "valor": 1791605,
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "1791605"
+  }
+ },
+ {
+  "work_id": "w_R4JK2FR9QYAB",
+  "campo": "xref.letterboxd",
+  "valor": "reverb-2025-2",
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "reverb-2025-2"
+  }
+ },
+ {
+  "work_id": "w_R4JK2FR9QYAB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/filcmar-2026/reverb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde filcmar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "filcmar-2026": "/assets/filcmar-2026/reverb.jpg"
+  }
+ }
+]
