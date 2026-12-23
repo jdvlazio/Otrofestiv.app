@@ -3,7 +3,7 @@ import { test } from 'node:test'; import assert from 'node:assert/strict';
 import { alas, fecha, hora, rango } from '../web/dominio/tiempo.js';
 import { contar, dosDecimales, sinEmoji, varios } from '../web/dominio/palabras.js';
 import { abrePuerta, cierraPuerta } from '../web/dominio/puerta.js';
-import { cambioDia, cambioHora, cambioSala, cubre, grupos, jornada, juntar } from '../web/dominio/jornada.js';
+import { cambioDia, cambioHora, cambioSala, cubre, grupos, jornada, juntar, otraAEsaHora, quitadas, sumadas } from '../web/dominio/jornada.js';
 import { correccion } from '../web/dominio/correccion.js';
 import { csv, puestos } from '../web/dominio/acta.js';
 import { dicho, T } from '../web/textos/coordinador.js';
@@ -61,4 +61,11 @@ test('El archivo de Excel no ejecuta títulos', () => assert.equal(csv([['=1+1',
 test('Palabras', () => {
   assert.equal(varios(1, 'obra', 'obras'), '1 obra'); assert.equal(varios(0, 'obra', 'obras'), '0 obras'); assert.equal(dosDecimales(4.1), '4,10'); assert.equal(sinEmoji('🇧🇷 Casa Brasil'), 'Casa Brasil'); assert.equal(sinEmoji(null), '');
   assert.deepEqual(contar(['b', 'a', 'b'], x => x), [['b', 2], ['a', 1]]); assert.equal(dicho('algo_nuevo'), T.salioMalAviso);
+});
+test('Lo decidido en una función manda sobre las salas, y se cuenta sin repetir ni las canceladas', () => {
+  const a = fun('a'), b = { ...fun('b'), sala: 'Dos' }, c = { ...fun('c'), sala: 'Dos', cancelada: true }, j = { deId: id => ({ a, b, c })[id] }, v = { cubre: { salas: [a.sala], dias: [] }, cambios: { a: false, b: true, c: true } };
+  assert.ok(!cubre(v, a)); assert.ok(cubre(v, b)); assert.deepEqual(sumadas(v, j), [b]); assert.deepEqual(quitadas(v, j), [a]); assert.deepEqual(sumadas({ ...v, cubre: { salas: [a.sala, 'Dos'], dias: [] } }, j), []);
+});
+test('Se cruzan las puertas, no las obras', () => {
+  const a = fun('a'), v = { cubre: { salas: [a.sala], dias: [] } }, en = min => ({ ...fun('b'), sala: 'Dos', inicio: new Date(+new Date(a.inicio) + min * 60e3).toISOString() }); assert.ok(otraAEsaHora(v, en(40), [a])); assert.ok(!otraAEsaHora(v, en(60), [a]));
 });

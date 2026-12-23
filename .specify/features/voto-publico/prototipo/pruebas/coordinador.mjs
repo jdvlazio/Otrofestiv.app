@@ -13,9 +13,9 @@ for (const [w, h] of [[320, 568], [375, 667], [393, 852], [430, 932], [768, 1024
     revisar: caso === 'dia' ? [{ titulo: T[0], hora: ya, nombre: 'Beto', motivo: 'fuera de horario' }] : [], mensajes: [{ creado: ya, correo: 'prueba@ejemplo.test', texto: 'Tu código es 000000' }] } }));
   await p.route('**/api/coord/acta', r => r.fulfill({ json: { listo: true, minimo: 5, m: 5, obras: T.map((obra, i) => ({ id: `o${i}`, obra, puesto: i + 1, votos: 20 - i, promedio: 4.5, ajustado: 4.11, seccion: i ? 'Sección A' : 'Sección B' })), funciones: [] } }));
   await p.goto(`${origen}/coordinador.html#simulado`); await p.locator('.int-item').first().waitFor(); await p.waitForTimeout(300);
-  for (const v of ['Funciones', 'Voluntarios', 'Público', 'Acta', 'contar', 'invitar']) {
+  for (const v of ['Funciones', 'Colaboradores', 'Público', 'Acta', 'contar', 'invitar']) {
     if (v === 'contar') { await p.locator('.main-nav-tab').first().click(); await p.waitForTimeout(300); const n = p.getByRole('button', { name: /^(Contar|Cambiar) asistentes/ }).first(); if (!await n.count()) continue; await n.click(); }
-    else if (v === 'invitar') { await p.keyboard.press('Escape'); await p.locator('.main-nav-tab').nth(1).click(); await p.waitForTimeout(300); const n = p.getByRole('button', { name: 'Invitar voluntario', exact: true }); if (!await n.count()) continue; await n.click(); }
+    else if (v === 'invitar') { await p.keyboard.press('Escape'); await p.locator('.main-nav-tab').nth(1).click(); await p.waitForTimeout(300); const n = p.getByRole('button', { name: 'Invitar colaborador', exact: true }); if (!await n.count()) continue; await n.click(); }
     else await p.locator('.main-nav-tab', { hasText: v }).click();
     await p.waitForTimeout(300);
     const m = await p.evaluate(() => { const q = n => n.getBoundingClientRect(), W = document.documentElement.clientWidth, caja = q(document.querySelector('main')), m = innerWidth < 768 ? 16 : parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--content-pad')) || null, mal = [], hoja = document.querySelector('.auth-sheet-body'), visto = s => [...(hoja ?? document).querySelectorAll(s)].filter(n => n.offsetParent), cabe = (a, b) => Math.abs(a - b) <= 1;

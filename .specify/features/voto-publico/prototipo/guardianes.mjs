@@ -127,7 +127,7 @@ function programaCompleto(m, pasar = convertir) {
   }
   if (bien < 40) mal.push(`solo ${bien} festivales se pueden cargar`); return mal;
 }
-const MIGRACIONES = { 'migracion-equipo.sql': 'equipo' };
+const MIGRACIONES = { 'migracion-funciones.sql': 'funciones' };
 const migraciones = m => Object.entries(MIGRACIONES).filter(([f, modo]) => execFileSync(process.execPath, [path.join(RAIZ, 'migracion.mjs'), modo], { encoding: 'utf8' }) !== m.get(f)).map(([f, modo]) => `${f} está vieja: node migracion.mjs ${modo} > ${f}`);
 
 // ── ESLint, con las mismas reglas de la app ──
@@ -156,13 +156,26 @@ export const GUARDIANES = [
   ['voto-puerta-unica', 'la hora de entrada es una sola', puertaUnica, poner('web/dominio/puerta.js', 'DESPUES = 20', 'DESPUES = 25')],
   ['voto-paridad-app', 'el programa se lee como en la app', paridadApp, poner('app:loader', 'x.date===f.day', 'x.date===f.date')],
   ['voto-programa-completo', 'todos los festivales entran enteros', programaCompleto, null, () => programaCompleto(null, (d, o) => { const r = convertir(d, o); r.festival?.funciones.pop(); return r; })],
-  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-equipo.sql', '-- a mano')],
+  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-funciones.sql', '-- a mano')],
   ['voto-eslint', 'sin nombres sueltos ni sobras', eslint, sumar('web/panel/acciones.js', 'const sobra = noExiste;')],
 ];
 
 // Lo que falta en teléfonos de antes de 2024 deja la página en «Cargando…».
 const telefonosViejos = m => [...m].filter(([f]) => /^web\/.*\.js$/.test(f)).flatMap(([f, t]) => /\b(Map|Object)\.groupBy\(|Promise\.withResolvers|\.(union|difference|intersection)\(/.test(t) ? [`${f}: usa algo que un teléfono de antes de 2024 no tiene`] : []);
 GUARDIANES.push(['voto-telefonos', 'abre en teléfonos de hace unos años', telefonosViejos, sumar('web/panel/acciones.js', 'Map.groupBy([], x => x);')]);
+// Todo campo se escribe igual de bien: sin teclado que se abra solo, letra de 16 px (con menos, el iPhone amplía la pantalla) y el teclado que corresponde.
+function escribir(m) {
+  const mal = [];
+  for (const [f, t] of js(m)) { const x = sinComentarios(t);
+    if (/autofocus/i.test(x) || /querySelector\('input'\)[^;]*focus/.test(x)) mal.push(`${f}: abre el teclado solo`);
+    if (/el\('input'[^;]*type: 'email'/.test(x)) mal.push(`${f}: un email usa EMAIL, de vista/ingreso.js`);
+    for (const [c] of x.matchAll(/el\('input', \{[^;]*?\}\)/g)) if (!/aria-label/.test(c)) mal.push(`${f}: un campo sin nombre`); }
+  if (!/abrirCapa\(telon\)/.test(m.get('web/vista/capas.js'))) mal.push('las hojas no se acomodan al teclado');
+  if (!/nombrePropio\(/.test(m.get('api.mjs'))) mal.push('api.mjs: el servidor guarda los nombres sin ordenar las mayúsculas');
+  for (const c of ['auth-email-inp', 'sheet-input']) if (!new RegExp(`\\.${c}\\{[^}]*font-size:16px`).test(m.get('app:index'))) mal.push(`.${c}: la letra tiene que medir 16 px`);
+  return mal;
+}
+GUARDIANES.push(['voto-escribir', 'se escribe siempre dentro de la caja', escribir, sumar('web/vista/capas.js', "cuerpo.querySelector('input').focus();")]);
 export async function revisar() {
   const m = mundo(), r = [];
   for (const [nombre, cuida, guardian, cebo, conCebo] of GUARDIANES) {

@@ -5,7 +5,7 @@ import { alFinal, aviso, bloque, fila, listado, parrafo, pill, sec } from '../pi
 import { alas, alMedio, dia, fecha, hora } from '../../dominio/tiempo.js';
 import { mayus } from '../../dominio/palabras.js';
 import { abrePuerta } from '../../dominio/puerta.js';
-import { empezo, entrando, grupos, paso, viene, viva } from '../../dominio/jornada.js';
+import { empezo, equipoDe, entrando, grupos, paso, viene, viva } from '../../dominio/jornada.js';
 import { asistentes, dicho, escaneados, GRUPOS, T } from '../../textos/coordinador.js';
 import { nombrar } from './nombres.js';
 
@@ -21,7 +21,8 @@ function funcion(f0, j, obras, a) {
   const contada = f.conteo != null, movida = f.antes && antesEra(f), pie = pieDe(f, j), boton = contada ? T.cambiar : T.contar;
   // Si el aviso ya dice que nadie escaneó, el dato no lo repite.
   const cuentas = viene(f, j.ahora) ? T.abre(alas(abrePuerta(f))) : [(f.escaneos || !entrando(f, j.ahora) || !pie) && escaneados(f.escaneos), contada && asistentes(f.conteo)].filter(Boolean).join(' · ');
-  return fila({ ...base, sello: movida && T.selloMovida, vivo: entrando(f, j.ahora), metas: [f.sala, movida && T.antes(movida), cuentas], pie,
+  const quienes = equipoDe(f, j.activos).estan.map(v => v.nombre).join(', '), equipo = !paso(f, j.ahora) && (quienes || T.sinVoluntario);
+  return fila({ ...base, alAbrir: () => a.abrir({ t: 'funcion', id: f.id }), sello: movida && T.selloMovida, vivo: entrando(f, j.ahora), metas: [f.sala, movida && T.antes(movida), [cuentas, equipo].filter(Boolean).join(' · ')], pie,
     fin: !j.cerrada && paso(f, j.ahora) && alFinal(pill(boton, () => a.abrir({ t: 'contar', id: f.id }), { pide: j.falta(f), nombre: T.contarEn(boton, nombrar(f)) })) });
 }
 

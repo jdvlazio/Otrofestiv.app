@@ -13,7 +13,7 @@ const vacio = (m, x) => typeof x === 'function' ? m === 'view/components.js' ? D
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-empacar-')), P = path.join(T, 'a/b/c/prototipo');
 try {
   fs.cpSync(path.join(REPO, 'src'), path.join(T, 'src'), { recursive: true }); fs.mkdirSync(P, { recursive: true });
-  for (const f of fs.readdirSync(RAIZ)) if (/^(programa|funcion)$|\.mjs$/.test(f)) fs.cpSync(path.join(RAIZ, f), path.join(P, f), { recursive: true });
+  for (const f of fs.readdirSync(RAIZ)) if (/^(programa|funcion|web)$|\.mjs$/.test(f)) fs.cpSync(path.join(RAIZ, f), path.join(P, f), { recursive: true });
   for (const m of VACIOS) fs.writeFileSync(path.join(T, 'src', m), Object.entries(await import(path.join(REPO, 'src', m))).map(([n, x]) => `export const ${n} = ${vacio(m, x)};`).join('\n'));
   const armar = (de, a) => execFileSync('deno', ['bundle', '--quiet', '--minify', '--external', 'npm:postgres@4.3.0', path.join(P, de), '-o', a], { stdio: 'inherit' });
   armar('funcion/index.ts', salida); const prueba = path.join(T, 'convertir.mjs'); armar('programa/convertir.mjs', prueba);

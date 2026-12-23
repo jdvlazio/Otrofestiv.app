@@ -40,15 +40,15 @@ const FIN = { cierre: iso(-5), funciones: [F(0, -1400, { escaneos: 41, conteo: 6
 const C = {
   '01-antes': async () => coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)] }),
   '01b-salas': async () => { const p = await coord({ funciones: DIA }); await p.getByRole('button', { name: 'Sala', exact: true }).click(); await p.locator('.filter-drop').waitFor(); return p; },
-  '02-invitar': async () => { const p = await coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)], voluntarios: [] }), k = coordina(p); await k.ir('Voluntarios'); await k.llenar('Beto'); return p; },
+  '02-invitar': async () => { const p = await coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)], voluntarios: [] }), k = coordina(p); await k.ir('Colaboradores'); await k.llenar('Beto'); return p; },
   '02b-invitacion': async () => { const p = await coord({ funciones: [F(0, 90), F(1, 200), F(2, 320)], voluntarios: [] }); await coordina(p).invitar('Beto'); return p; },
   '03-contar': async () => coord({ funciones: DIA }),
   '03b-cuantos': async () => { const p = await coord({ funciones: DIA }); await coordina(p).abrirContar(O[1]); return p; },
   '04-por-revisar': async () => coord({ funciones: DIA, revisar: [{ pase: 'p', funcion: 'f1', titulo: O[1], hora: YA - 100 * M, nombre: 'Beto', motivo: 'fuera de horario' }] }),
   '05-no-cuenta': async () => coord({ funciones: [F(0, -200, { escaneos: 30, conteo: 20, motivo: 'más escaneos que asistentes' }), F(1, -100, { cancelada: true, motivo: 'cancelada' }), F(2, 60)] }),
-  '06-funcion-equivocada': async () => { const p = await coord({ funciones: DIA, corregibles: fuera }); await coordina(p).ir('Voluntarios'); await p.getByRole('button', { name: /^Corregir una función/ }).click(); await p.locator('.sheet-title').waitFor(); return p; },
+  '06-funcion-equivocada': async () => { const p = await coord({ funciones: DIA, corregibles: fuera }); await coordina(p).ir('Colaboradores'); await p.getByRole('button', { name: /^Corregir una función/ }).click(); await p.locator('.sheet-title').waitFor(); return p; },
   '07-corregir': async () => { const p = await coord({ funciones: DIA, corregibles: fuera }); await coordina(p).corregir('Beto', O[0], O[1]); await p.getByRole('button', { name: 'Corregir', exact: true }).waitFor(); return p; },
-  '08-deshacer': async () => { const p = await coord({ funciones: DIA, correccion: { id: 'c', pases: 12, nombre: 'Beto', a: 'f1' } }); await coordina(p).ir('Voluntarios'); return p; },
+  '08-deshacer': async () => { const p = await coord({ funciones: DIA, correccion: { id: 'c', pases: 12, nombre: 'Beto', a: 'f1' } }); await coordina(p).ir('Colaboradores'); return p; },
   '08b-publico': async () => { const p = await coord({ funciones: DIA }); await coordina(p).ir('Público'); return p; },
   '09-acta-espera': async () => { const p = await coord({ funciones: DIA }, { listo: false, desde: iso(1080) }); await coordina(p).ir('Acta'); await p.getByText(/Disponible el/).waitFor(); return p; },
   '10-acta': async () => { const p = await coord(FIN, { listo: true, minimo: 5, m: 5, obras: [{ id: 'o0', puesto: 1, obra: O[0], votos: 34, promedio: 4.53, ajustado: 4.41 }, { id: 'o1', puesto: 2, obra: O[1], votos: 22, promedio: 4.18, ajustado: 4.12 }, { id: 'o2', obra: O[2], votos: null, promedio: null, ajustado: null }], funciones: [{ funcion: 'f2', no_suma: 'falta el conteo de asistentes' }] });

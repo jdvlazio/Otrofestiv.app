@@ -27,9 +27,22 @@ export const faltaContar = (f, ahora, cerrada) => viva(f) && paso(f, ahora) && f
 
 // La invitación por email que nadie usó en 14 días: el servidor ya no la deja entrar.
 export const vencida = v => v.ingreso === 'venció';
+const enSusSalas = (v, f) => v.cubre.salas.includes(f.sala) && (!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)));
+// Lo decidido para una función manda sobre las salas, igual que en el servidor (voto.va).
 export const cubre = (v, f) => v.cubre
-  ? v.cubre.salas.includes(f.sala) && (!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)))
+  ? v.cambios?.[f.id] ?? enSusSalas(v, f)
   : !!v.funciones?.includes(f.id);
+
+// Lo que se aparta de sus salas, sin las canceladas. Sumada es la que no le tocaría por sala.
+const cambiadas = (v, j, si) => Object.keys(v.cambios ?? {}).filter(id => v.cambios[id] === si).map(j.deId).filter(f => f && viva(f));
+export const sueltas = (v, j) => cambiadas(v, j, true);
+export const sumadas = (v, j) => sueltas(v, j).filter(f => !enSusSalas(v, f));
+export const quitadas = (v, j) => cambiadas(v, j, false).filter(f => enSusSalas(v, f));
+
+// Quién está en una función, quién podría, y si a esa hora ya está en otra: una persona no puede cuidar dos puertas.
+// Se cruzan las puertas, no las obras: al cerrar una entrada, esa persona ya puede ir a otra.
+export const otraAEsaHora = (v, f, funciones) => funciones.find(x => x.id !== f.id && viva(x) && cubre(v, x) && abrePuerta(x) < cierraPuerta(f) && abrePuerta(f) < cierraPuerta(x));
+export const equipoDe = (f, activos) => ({ estan: activos.filter(v => cubre(v, f)), pueden: activos.filter(v => !cubre(v, f)) });
 
 // Lo que se elige al invitar o al cambiar salas. Sin programa no hay nada que elegir; con una sola sala, es esa.
 // Lo que ya cubría y no está en la lista, porque ya pasó, se conserva. Todos los días se guarda como «todos»: si suman uno, también le toca.

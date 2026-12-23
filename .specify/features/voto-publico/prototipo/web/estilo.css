@@ -148,6 +148,10 @@ button.lugar-opt:is(:active,:hover){background-color:var(--surf-2)}
 .lugar-opt b,.lugar-opt small{display:block;overflow:hidden;text-overflow:ellipsis}
 .lugar-opt b{color:var(--white);font-weight:var(--w-semi)}.lugar-opt small{font-size:var(--t-sm);margin-top:2px;white-space:normal}
 .auth-sheet-body{max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;outline:none}
+/* Con el teclado abierto la hoja mide lo que queda a la vista y sus botones bajan con el resto: no tapan el campo. */
+.con-teclado .auth-sheet-body{max-height:100%}
+.con-teclado .auth-sheet-body .pie{position:static}
+.auth-sheet-body .sheet-input{scroll-margin:56px 0 24px}
 /* La hoja de la app tiene 24 px arriba, 20 a los lados y 40 abajo. */
 .auth-sheet-body .opciones{margin:0 -20px var(--sp-4)}
 .auth-sheet-body .lugar-opt{padding-left:20px;padding-right:20px}
@@ -183,3 +187,6 @@ input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-b
 .auth-sheet-inner{outline:none;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain}
 .auth-sheet-body .sheet-subtitle{white-space:pre-line;overflow-wrap:anywhere}
 .auth-sheet .auth-cancel{min-height:44px}
+.int-item .abrir{all:unset;flex:1;min-width:0;display:flex;align-items:inherit;gap:inherit;cursor:pointer}
+.int-item .abrir:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:var(--r-md)}
+.sheet-handle-bar+.ficha{border-top:0;padding-top:var(--sp-2)}

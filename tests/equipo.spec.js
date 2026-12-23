@@ -34,7 +34,7 @@ test('EQ1 — sin equipo, la Cuenta queda como siempre', async ({ page }) => {
 test('EQ2 — con equipo, salen sus modos, se pueden tocar y llevan a su página', async ({ page }) => {
   await abrir(page, () => ({ sesion: 's1', roles: ROLES })); await abrirHoja(page);
   await expect(page.locator('.modo')).toHaveCount(3);
-  await expect(page.locator('.modo-rol')).toHaveText(['Asistente', 'Coordinador', 'Voluntario']);
+  await expect(page.locator('.modo-rol')).toHaveText(['Asistente', 'Coordinador', 'Colaborador']);
   await expect(page.locator('.modo-festival').nth(1)).toHaveText('Festival de Jardín <b>');
   await expect(page.locator('.modo[aria-current="true"]')).toHaveText('Asistente');
   await page.waitForTimeout(500);

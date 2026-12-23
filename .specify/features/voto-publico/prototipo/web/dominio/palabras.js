@@ -1,5 +1,9 @@
 // Cómo se escriben nombres, cantidades y listas. Puro.
 export const mayus = t => t[0].toUpperCase() + t.slice(1);
+// Un nombre de persona siempre se ve igual, se escriba como se escriba: «JUAN de la CRUZ» y «juan De La cruz» son «Juan de la Cruz».
+const ENLACES = new Set(['de', 'del', 'la', 'las', 'los', 'y', 'e', 'da', 'das', 'do', 'dos', 'van', 'von', 'der', 'den']);
+export const nombrePropio = t => String(t ?? '').trim().replace(/\s+/g, ' ').toLocaleLowerCase('es').split(' ')
+  .map((p, i) => i && ENLACES.has(p) ? p : p.replace(/(^|[^\p{L}\p{M}])(\p{L})/gu, (_, antes, l) => antes + l.toLocaleUpperCase('es'))).join(' ');
 // Un nombre de sala no se corta después de una preposición, un artículo o una conjunción.
 const CORTAS = /^(de|del|la|el|los|las|y|e|o|en|a)$/i;
 export const pegar = t => t.split(' ').map((x, i, l) => i === l.length - 1 ? x : `${x}${CORTAS.test(x) ? '\u00a0' : ' '}`).join('');

@@ -1,5 +1,6 @@
 // Lo que va por encima de la pantalla, como en la app: aviso (feedback.js), confirmación, hoja y desplegable (overlays.js).
 import { el, dibujo } from './base.js';
+import { abrirCapa, cerrarCapa } from './teclado.js';
 
 const telon = el('div', { className: 'av-sheet-overlay' }), aviso = el('div', { className: 'prio-toast', role: 'status', hidden: true });
 document.body.append(telon, aviso);
@@ -36,15 +37,16 @@ let volverA = '', alCerrar = () => {};
 telon.onclick = e => { if (e.target === telon) alCerrar(); };
 telon.onkeydown = e => { if (e.key === 'Escape') alCerrar(); };
 export const recordarFoco = () => { volverA = senas(document.activeElement); };
-export function ponerHoja({ cual, titulo, sub, cerrar }, ...n) {
+export function ponerHoja({ cual, titulo, sub, cerrar, conFicha }, ...n) {
   const marca = cual + titulo, nueva = telon.dataset.hoja !== marca, sube = nueva ? 0 : telon.firstChild?.scrollTop ?? 0, tenia = conFoco(telon);
   const cuerpo = el('div', { className: 'auth-sheet-body', role: 'dialog', 'aria-modal': 'true', 'aria-label': titulo, tabIndex: -1 },
-    el('div', { className: 'sheet-handle-bar' }), el('div', { className: 'sheet-title' }, titulo), sub && el('div', { className: 'sheet-subtitle' }, sub), ...n);
-  alCerrar = cerrar; telon.dataset.hoja = marca; telon.replaceChildren(cuerpo); telon.classList.add('open'); pagina().inert = true; document.body.style.overflow = 'hidden';
-  cuerpo.scrollTop = sube; if (nueva) (cuerpo.querySelector('input') ?? cuerpo).focus({ preventScroll: true }); else enfocar(telon, tenia);
+    el('div', { className: 'sheet-handle-bar' }), !conFicha && el('div', { className: 'sheet-title' }, titulo), sub && el('div', { className: 'sheet-subtitle' }, sub), ...n);
+  alCerrar = cerrar; telon.dataset.hoja = marca; telon.replaceChildren(cuerpo); telon.classList.add('open'); pagina().inert = true; abrirCapa(telon);
+  // El teclado se abre cuando la persona toca el campo: abrirlo solo, con la hoja recién puesta, corre la barrita de escritura.
+  cuerpo.scrollTop = sube; if (nueva) cuerpo.focus({ preventScroll: true }); else enfocar(telon, tenia);
 }
 export function quitarHoja() {
-  telon.classList.remove('open'); telon.replaceChildren(); delete telon.dataset.hoja; pagina().inert = false; document.body.style.overflow = ''; enfocar(pagina(), volverA);
+  telon.classList.remove('open'); telon.replaceChildren(); delete telon.dataset.hoja; pagina().inert = false; cerrarCapa(telon); enfocar(pagina(), volverA);
 }
 
 // ── Desplegable de filtro ── Bajo el botón, alineado a su derecha; se cierra al tocar afuera o al mover la página.

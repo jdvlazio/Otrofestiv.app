@@ -1,11 +1,11 @@
 // Lo que pasa al tocar. Valida, llama al servidor, avisa y pide dibujar de nuevo. No arma pantallas.
 import { avisar, confirmar, quitarHoja, recordarFoco } from '../vista/capas.js';
 import { el } from '../vista/base.js';
-import { eleccion } from '../dominio/jornada.js';
+import { eleccion, sueltas } from '../dominio/jornada.js';
 import { csv, filas } from '../dominio/acta.js';
 import { PASOS } from '../dominio/correccion.js';
 import { dicho, T } from '../textos/coordinador.js';
-import { mayus } from '../dominio/palabras.js';
+import { mayus, nombrePropio } from '../dominio/palabras.js';
 import { E, limpio } from './estado.js';
 import { llamar } from './traer.js';
 
@@ -20,14 +20,16 @@ export function acciones({ jornada, ver, redibujar }) {
       const t = bien?.(r); if (t) avisar(t); E.acta = null; await ver(true);
     } finally { E.ocupado = false; E.quieto = Date.now() + 600; }
   }
-  const cerrar = () => { E.hoja = null; Object.assign(E.borrador, { vol: '', de: '', a: '', desde: '', hasta: '' }); quitarHoja(); };
+  // Una hoja abierta desde otra vuelve a la de antes.
+  const cerrar = () => { const antes = E.hoja?.de; E.hoja = antes ?? null; Object.assign(E.borrador, { vol: '', de: '', a: '', desde: '', hasta: '' }); if (antes) redibujar(); else quitarHoja(); };
   const abrir = hoja => { if (!suelto()) return; recordarFoco(); E.hoja = hoja; avisar(''); redibujar(); };
   const filtrar = campo => (valor, quedarse) => { E[campo] = valor; redibujar(); if (!quedarse) scrollTo(0, 0); };
   // Qué le falta a lo elegido, o nada. Sin programa se invita igual: las salas se eligen después.
-  const falla = (j, e) => e.faltaSala ? T.faltaSala : e.faltaDia ? T.faltaDia : j.porVenir.length > 0 && !e.cruza && T.sinCruce;
-  const porEmail = (nombre, correo, cubre) => hacer('invitar', { nombre, correo, ...cubre }, () => { E.hoja = { t: 'avisar', id: nombre, correo }; Object.assign(E.borrador, { quien: '', correo: '', salas: {}, sinDia: {} }); });
+  const falla = (j, e, v) => e.faltaSala && v && sueltas(v, j).length ? null : e.faltaSala ? T.faltaSala : e.faltaDia ? T.faltaDia : j.porVenir.length > 0 && !e.cruza && T.sinCruce;
+  const porEmail = (nombre, correo, cubre) => hacer('invitar', { nombre, correo, ...cubre }, () => { E.hoja = { t: 'avisar', id: nombre, correo, de: E.hoja?.de };
+    Object.assign(E.borrador, { quien: '', correo: '', salas: {}, sinDia: {} }); });
   // La invitación reemplaza a la hoja abierta: el QR se ve una sola vez.
-  const mostrarQr = (nombre, enlace) => { E.hoja = { t: 'qr', id: nombre, enlace }; };
+  const mostrarQr = (nombre, enlace) => { E.hoja = { t: 'qr', id: nombre, enlace, de: E.hoja?.de }; };
 
   return {
     cerrar, abrir, redibujar, verSala: filtrar('sala'), verSeccion: filtrar('apartado'),
@@ -45,20 +47,22 @@ export function acciones({ jornada, ver, redibujar }) {
 
     invitarASala(x) { E.borrador.salas = { [x]: true }; abrir({ t: 'invitar' }); },
     invitar() {
-      const j = jornada(), b = E.borrador, nombre = b.quien.trim(), correo = b.correo.trim(), e = eleccion(j, b);
-      const mal = !nombre ? T.faltaNombre : j.activos.some(v => v.nombre.toLowerCase() === nombre.toLowerCase()) ? T.nombreRepetido : E.conCuenta && !/^\S+@\S+\.\S+$/.test(correo) ? T.faltaEmail : falla(j, e);
+      // Desde una función se invita a esa; si no, se eligen salas y días.
+      const j = jornada(), b = E.borrador, desde = E.hoja.funcion, nombre = nombrePropio(b.quien), correo = b.correo.trim(), e = eleccion(j, b);
+      const mal = !nombre ? T.faltaNombre : j.activos.some(v => v.nombre.toLowerCase() === nombre.toLowerCase()) ? T.nombreRepetido : E.conCuenta && !/^\S+@\S+\.\S+$/.test(correo) ? T.faltaEmail : !desde && falla(j, e);
       if (mal) return avisar(mal, true);
-      const cubre = { salas: e.salas, dias: e.dias }; if (E.conCuenta) return porEmail(nombre, correo, cubre);
+      const cubre = desde ? { salas: [], dias: [], funcion: desde } : { salas: e.salas, dias: e.dias }; if (E.conCuenta) return porEmail(nombre, correo, cubre);
       return hacer('invitar', { nombre, ...cubre }, r => { mostrarQr(nombre, r.enlace); Object.assign(b, { quien: '', salas: {}, sinDia: {} }); });
     },
     invitarDeNuevo: v => porEmail(v.nombre, v.correo, v.cubre),
     elegirSalas(v) {
       const j = jornada(), { salas, dias } = v.cubre;
       E.borrador.salas = Object.fromEntries(salas.map(x => [x, true])); E.borrador.sinDia = dias.length ? Object.fromEntries(j.diasVivos.filter(x => !dias.includes(x)).map(x => [x, true])) : {};
-      E.hoja = { t: 'salas', id: v.id }; redibujar();
+      E.hoja = { t: 'salas', id: v.id, de: E.hoja }; redibujar();
     },
+    asignar: (f, v, si) => hacer('asignar', { funcion: f.id, id: v.id, si }, () => si ? T.asignado(v.nombre) : T.quitado(v.nombre)),
     cubrir(v) {
-      const j = jornada(), e = eleccion(j, E.borrador, v.cubre), mal = falla(j, e); if (mal) return avisar(mal, true);
+      const j = jornada(), e = eleccion(j, E.borrador, v.cubre), mal = falla(j, e, v); if (mal) return avisar(mal, true);
       return hacer('cubrir', { id: v.id, salas: e.salas, dias: e.dias }, () => { Object.assign(E.borrador, { salas: {}, sinDia: {} }); cerrar(); return T.salasGuardadas(v.nombre); });
     },
     renovar: v => confirmar({ titulo: T.nuevoQr, sujeto: v.nombre, textos: [T.nuevoQrQue], accion: T.crear, cancelar: T.cancelar, si: () => hacer('renovar', { id: v.id }, r => mostrarQr(v.nombre, r.enlace)) }),

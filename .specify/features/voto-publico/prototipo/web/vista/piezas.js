@@ -21,8 +21,13 @@ export const opcion = (t, n, si, onclick) => el('button', { className: `lugar-op
   el('span', {}, t), si && dibujo('check', 'txt-amber-ml'), n != null && el('span', { className: 'lugar-cnt' }, n));
 
 // La fila de lista de la app (.int-item): afiche, hora en ámbar, título, dato y, a la derecha, lo que se puede hacer.
-export function fila({ antes, cuando, titulo, sello, vivo, metas = [], pie, fin, alTocar, clase = '' }) {
+export function fila({ antes, cuando, titulo, sello, vivo, metas = [], pie, fin, alTocar, clase = '', alAbrir }) {
   const cabeza = el('div', { className: 'int-item-title' }, sello && el('span', { className: 'notice-badge' }, sello), el('span', { className: 'int-item-name' }, titulo), vivo && punto(T.enCurso));
+  // Con un botón adentro, la fila entera no puede ser otro botón: se abre desde el afiche y el texto.
+  if (alAbrir) return el('div', { className: `int-item ${clase}` }, 
+    el('button', { className: 'abrir', onclick: alAbrir }, antes, el('div', { className: 'int-item-info' },
+      cuando && el('div', { className: 'int-item-when' }, cuando), cabeza, metas.filter(Boolean).map(m => el('div', { className: 'int-item-meta' }, m)), pie)),
+    fin || dibujo('chevronR', 'int-item-actions'));
   return el(alTocar ? 'button' : 'div', { className: `int-item ${clase}`, ...(alTocar && { onclick: alTocar }) }, antes,
     el('div', { className: 'int-item-info' }, cuando && el('div', { className: 'int-item-when' }, cuando), cabeza, metas.filter(Boolean).map(m => el('div', { className: 'int-item-meta' }, m)), pie),
     fin ?? (alTocar && dibujo('chevronR', 'int-item-actions')));
