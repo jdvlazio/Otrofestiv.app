@@ -12,7 +12,7 @@ const pasos = {
   },
   'cada clave abre solo lo suyo': async () => {
     const claves = { prueba: guardada('voto-coordinador.txt'), prueba2: guardada('voto-coordinador-festival2.txt'), prueba3: guardada('voto-coordinador-festival3.txt') }, general = guardada('voto-general.txt');
-    for (const [f, clave] of Object.entries(claves)) { const v = await pedir('coord/ver', { clave }); assert.equal(v.festival?.id, f); assert.ok(v.funciones.length && v.funciones.every(x => x.festival === f));
+    for (const [f, clave] of Object.entries(claves)) { const v = await pedir('coord/ver', { clave }); assert.equal(v.festival?.id, f); assert.ok(v.funciones.length && v.funciones.every(x => ({ prueba: /^(e|f)\d/, prueba2: /^prueba2-/, prueba3: /^prueba3-/ })[f].test(x.id)), f);
       assert.ok(v.mensajes.every(m => /(@|\.)(test|example|invalid|localhost)$|[@.]example\.(com|net|org)$/i.test(m.correo)), 'se ve un email ajeno'); assert.equal((await pedir('general/ver', { clave })).error, 'clave'); }
     assert.ok((await pedir('general/ver', { clave: general })).festivales.length >= 3); assert.equal((await pedir('coord/ver', { clave: general })).error, 'clave');
   },
