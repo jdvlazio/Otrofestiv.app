@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "directores",
+  "valor": [
+   "Alain Gagnol",
+   "Jean- Loup Felicioli"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Alain Gagnol, Jean- Loup Felicioli"
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "sinopsis.es",
+  "valor": "Nina, de 10 años, está muy triste desde que su padre perdió su trabajo en una fábrica tras un desfalco llevado a cabo por el capataz. Con su amigo Mehdi, la niña se embarcará en una búsqueda que podría conducir al descubrimiento de un tesoro escondido en la fábrica en desuso.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Nina, de 10 años, está muy triste desde que su padre perdió su trabajo en una fábrica tras un desfalco llevado a cabo por el capataz. Con su amigo Mehdi, la niña se embarcará en una búsqueda que podría conducir al descubrimiento de un tesoro escondido en la fábrica en desuso."
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "sinopsis.en",
+  "valor": "The world of 10-year old Nina has been in turmoil since her father lost his job. Despite weeks of strike, his factory closed down. The manager had tampered with the accounts and precipitated its collapse. But rumour has it that a nest-egg remains hidden somewhere in the factory. Nina and her friend Mehdi spring into action to help Nina’s dad out. This tale of our times, which is also a coming-of-age story, stages the interaction between the concerns of children and those of adults.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "The world of 10-year old Nina has been in turmoil since her father lost his job. Despite weeks of strike, his factory closed down. The manager had tampered with the accounts and precipitated its collapse. But rumour has it that a nest-egg remains hidden somewhere in the factory. Nina and her friend Mehdi spring into action to help Nina’s dad out. This tale of our times, which is also a coming-of-age story, stages the interaction between the concerns of children and those of adults."
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "xref.tmdb",
+  "valor": 588524,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "588524"
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "xref.letterboxd",
+  "valor": "nina-and-the-hedgehogs-secret",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "nina-and-the-hedgehogs-secret"
+  }
+ },
+ {
+  "work_id": "w_R4HW9KVJYE7N",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/nina-y-los-cuentos-del-erizo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/nina-y-los-cuentos-del-erizo.jpg"
+  }
+ }
+]

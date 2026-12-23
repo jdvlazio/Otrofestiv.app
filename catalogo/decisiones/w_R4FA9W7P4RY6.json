@@ -97,5 +97,94 @@
     "quien": "Claude (encargo de Juan, 23 dic 2026)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4FA9W7P4RY6",
+  "campo": "directores",
+  "valor": [
+   "Deimer Quintero Vertel"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Deimer Quintero Vertel",
+   "ficci-65": "Deimer Quintero Vertel",
+   "ficdeh-2026": "Deimer Quintero Vertel",
+   "ficma-2026": "Deimer Quintero Vertel",
+   "mamut-2026": "Deimer Quintero Vertel",
+   "midbo-2026": "Deimer Quintero Vertel"
+  }
+ },
+ {
+  "work_id": "w_R4FA9W7P4RY6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026",
+   "ficci-65": "2026",
+   "ficdeh-2026": "2026",
+   "ficma-2026": "2026",
+   "mamut-2026": "2026",
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FA9W7P4RY6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia",
+   "ficci-65": "Colombia",
+   "ficdeh-2026": "Colombia",
+   "ficma-2026": "Colombia",
+   "mamut-2026": "Colombia",
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FA9W7P4RY6",
+  "campo": "xref.tmdb",
+  "valor": 1663181,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1663181",
+   "ficci-65": "1663181",
+   "ficdeh-2026": "1663181",
+   "ficma-2026": "1663181",
+   "mamut-2026": "1663181",
+   "midbo-2026": "1663181"
+  }
+ },
+ {
+  "work_id": "w_R4FA9W7P4RY6",
+  "campo": "xref.letterboxd",
+  "valor": "our-home-was-buried-in-a-land-we-could-never",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "our-home-was-buried-in-a-land-we-could-never",
+   "ficci-65": "our-home-was-buried-in-a-land-we-could-never",
+   "ficdeh-2026": "our-home-was-buried-in-a-land-we-could-never",
+   "ficma-2026": "our-home-was-buried-in-a-land-we-could-never",
+   "mamut-2026": "our-home-was-buried-in-a-land-we-could-never",
+   "midbo-2026": "our-home-was-buried-in-a-land-we-could-never"
+  }
  }
 ]

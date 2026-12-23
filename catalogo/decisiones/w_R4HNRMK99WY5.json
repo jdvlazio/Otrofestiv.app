@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "directores",
+  "valor": [
+   "Adam Elliot"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Adam Elliot"
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "paises",
+  "valor": [
+   "AU"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Australia"
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "sinopsis.es",
+  "valor": "Separada a la fuerza de su hermano gemelo cuando quedan huérfanos, una melancólica inadaptada aprende a encontrar la confianza en sí misma en medio del desorden de las desgracias y la vida cotidiana.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Separada a la fuerza de su hermano gemelo cuando quedan huérfanos, una melancólica inadaptada aprende a encontrar la confianza en sí misma en medio del desorden de las desgracias y la vida cotidiana."
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "sinopsis.en",
+  "valor": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life."
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "xref.tmdb",
+  "valor": 1064486,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1064486"
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "xref.letterboxd",
+  "valor": "memoir-of-a-snail",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "memoir-of-a-snail"
+  }
+ },
+ {
+  "work_id": "w_R4HNRMK99WY5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/memorias-de-un-caracol.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/memorias-de-un-caracol.jpg"
+  }
+ }
+]

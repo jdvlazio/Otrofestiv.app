@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "directores",
+  "valor": [
+   "Wim Wenders"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Wim Wenders"
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "anio",
+  "valor": 1999,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1999"
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "sinopsis.es",
+  "valor": "Cuando, en 1996, Ry Cooder viajó a Cuba para grabar un álbum con Ibrahim Ferrer y los músicos que habían colaborado en el disco Buena Vista Social Club (en Cuba conocidos como los superabuelos), Wenders lo siguió: observó a los músicos en el estudio y rastreó sus vidas en La Habana. Después rodó en Ámsterdam, donde la banda ofreció dos conciertos y, finalmente, en Nueva York, durante un espectáculo en el legendario Carnegie Hall.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Cuando, en 1996, Ry Cooder viajó a Cuba para grabar un álbum con Ibrahim Ferrer y los músicos que habían colaborado en el disco Buena Vista Social Club (en Cuba conocidos como los superabuelos), Wenders lo siguió: observó a los músicos en el estudio y rastreó sus vidas en La Habana. Después rodó en Ámsterdam, donde la banda ofreció dos conciertos y, finalmente, en Nueva York, durante un espectáculo en el legendario Carnegie Hall."
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "sinopsis.en",
+  "valor": "In this fascinating Oscar-nominated documentary, American guitarist Ry Cooder brings together a group of legendary Cuban folk musicians (some in their 90s) to record a Grammy-winning CD in their native city of Havana. The result is a spectacular compilation of concert footage from the group's gigs in Amsterdam and New York City's famed Carnegie Hall, with director Wim Wenders capturing not only the music -- but also the musicians' life stories.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "In this fascinating Oscar-nominated documentary, American guitarist Ry Cooder brings together a group of legendary Cuban folk musicians (some in their 90s) to record a Grammy-winning CD in their native city of Havana. The result is a spectacular compilation of concert footage from the group's gigs in Amsterdam and New York City's famed Carnegie Hall, with director Wim Wenders capturing not only the music -- but also the musicians' life stories."
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "xref.tmdb",
+  "valor": 11779,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "11779"
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "xref.letterboxd",
+  "valor": "buena-vista-social-club",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "buena-vista-social-club"
+  }
+ },
+ {
+  "work_id": "w_R4HVGWNQB3SV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/buena-vista-social-club.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/buena-vista-social-club.jpg"
+  }
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "directores",
+  "valor": [
+   "Dorota Kobiela",
+   "Hugh Welchman"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Dorota Kobiela, Hugh Welchman"
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "paises",
+  "valor": [
+   "PL",
+   "GB"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Polonia, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "sinopsis.es",
+  "valor": "Película homenaje a Van Gogh en el que cada fotograma es un cuadro pintado sobre óleo, tal y como el propio Vincent lo hubiera pintado. Sus 80 minutos de duración están compuestos por 56.800 fotogramas que han sido pintados, uno a uno, por una gran cantidad de excelentes pintores a lo largo de varios años, todos inspirándose en el estilo y arte magistral de Van Gogh.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Película homenaje a Van Gogh en el que cada fotograma es un cuadro pintado sobre óleo, tal y como el propio Vincent lo hubiera pintado. Sus 80 minutos de duración están compuestos por 56.800 fotogramas que han sido pintados, uno a uno, por una gran cantidad de excelentes pintores a lo largo de varios años, todos inspirándose en el estilo y arte magistral de Van Gogh."
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "sinopsis.en",
+  "valor": "A young man arrives at the last hometown of painter Vincent van Gogh to deliver the troubled artist's final letter and ends up investigating his final days there.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "A young man arrives at the last hometown of painter Vincent van Gogh to deliver the troubled artist's final letter and ends up investigating his final days there."
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "xref.tmdb",
+  "valor": 339877,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "339877"
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "xref.letterboxd",
+  "valor": "loving-vincent",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "loving-vincent"
+  }
+ },
+ {
+  "work_id": "w_R4HX6A4EG2QP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/loving-vincent.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/loving-vincent.jpg"
+  }
+ }
+]

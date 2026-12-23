@@ -23,5 +23,99 @@
   "antes": {
    "ficma-2026": "Documentary ﬁlmmed on the occasion of the seventy-fifth anniversary of the founding of the city in March 1925, with the record of the festivities and celebrations of the commemorative carnival. However, on July 3, 1925, the city suffered a terrible fire, which destroyed much of its historic center. The producers ﬁlmed the ruins of the city and added this footage to the original version, offering a rather bleak contrasting picture."
   }
+ },
+ {
+  "work_id": "w_R4HP5AEM0C3W",
+  "campo": "directores",
+  "valor": [
+   "Félix R. Restrepo"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Félix R. Restrepo"
+  }
+ },
+ {
+  "work_id": "w_R4HP5AEM0C3W",
+  "campo": "anio",
+  "valor": 1925,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1925"
+  }
+ },
+ {
+  "work_id": "w_R4HP5AEM0C3W",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4HP5AEM0C3W",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HP5AEM0C3W",
+  "campo": "xref.tmdb",
+  "valor": 271716,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "271716"
+  }
+ },
+ {
+  "work_id": "w_R4HP5AEM0C3W",
+  "campo": "xref.letterboxd",
+  "valor": "manizales-city",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "manizales-city"
+  }
+ },
+ {
+  "work_id": "w_R4HP5AEM0C3W",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/manizales-city.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/manizales-city.jpg"
+  }
  }
 ]

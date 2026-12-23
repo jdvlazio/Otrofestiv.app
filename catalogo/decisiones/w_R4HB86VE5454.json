@@ -63,5 +63,74 @@
    "ficci-65": "The passage from childhood to adulthood is a powerful theme, and Clarisa Navas's resonant documentary invites us to witness it through a charismatic and talkative boy in a border town between Argentina and Paraguay.",
    "ficma-2026": "On a bustling footbridge separating Argentina and Paraguay, where people traffic all kinds of things in a mix of Guarani and Spanish, we meet Angel. Over the course of the next ten years, Angel will have to make decisive choices for his future."
   }
+ },
+ {
+  "work_id": "w_R4HB86VE5454",
+  "campo": "directores",
+  "valor": [
+   "Clarisa Navas"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Clarisa Navas",
+   "ficma-2026": "Clarisa Navas"
+  }
+ },
+ {
+  "work_id": "w_R4HB86VE5454",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2025",
+   "ficma-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HB86VE5454",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HB86VE5454",
+  "campo": "xref.tmdb",
+  "valor": 808224,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "808224",
+   "ficma-2026": "808224"
+  }
+ },
+ {
+  "work_id": "w_R4HB86VE5454",
+  "campo": "xref.letterboxd",
+  "valor": "the-prince-of-nanawa",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-prince-of-nanawa",
+   "ficma-2026": "the-prince-of-nanawa"
+  }
  }
 ]

@@ -3,11 +3,7 @@
  "titulo_original": "No se admiten perros ni italianos",
  "anio": 2022,
  "paises": [
-  "BE",
-  "FR",
-  "IT",
-  "PT",
-  "CH"
+  "FR"
  ],
  "directores": [
   "Alain Ughetto"
@@ -28,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/no-se-admiten-perros-ni-italianos.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 715385,

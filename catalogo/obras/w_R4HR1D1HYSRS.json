@@ -3,10 +3,7 @@
  "titulo_original": "La Sirena (The Siren)",
  "anio": 2023,
  "paises": [
-  "BE",
-  "FR",
-  "DE",
-  "LU"
+  "FR"
  ],
  "directores": [
   "Sepideh Farsi"
@@ -27,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/ficma/la-sirena--the-siren.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 588907,

@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "directores",
+  "valor": [
+   "Pippa Ehrlich",
+   "James Reed"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Pippa Ehrlich, James Reed"
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "paises",
+  "valor": [
+   "ZA"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Sudáfrica"
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "sinopsis.es",
+  "valor": "Después de años de nadar todos los días en el océano helado en la punta de África, Craig Foster conoce a un maestro poco probable: un pulpo joven que muestra una curiosidad notable. Al visitar su guarida y seguir sus movimientos durante meses y meses, finalmente se gana la confianza del animal y desarrollan un vínculo nunca antes visto entre humanos y animales salvajes.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Después de años de nadar todos los días en el océano helado en la punta de África, Craig Foster conoce a un maestro poco probable: un pulpo joven que muestra una curiosidad notable. Al visitar su guarida y seguir sus movimientos durante meses y meses, finalmente se gana la confianza del animal y desarrollan un vínculo nunca antes visto entre humanos y animales salvajes."
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "sinopsis.en",
+  "valor": "After years of swimming every day in the freezing ocean at the tip of Africa, Craig Foster meets an unlikely teacher: a young octopus who displays remarkable curiosity. Visiting her den and tracking her movements for months on end he eventually wins the animal’s trust and they develop a never-before-seen bond between human and wild animal.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "After years of swimming every day in the freezing ocean at the tip of Africa, Craig Foster meets an unlikely teacher: a young octopus who displays remarkable curiosity. Visiting her den and tracking her movements for months on end he eventually wins the animal’s trust and they develop a never-before-seen bond between human and wild animal."
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "xref.tmdb",
+  "valor": 682110,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "682110"
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "xref.letterboxd",
+  "valor": "my-octopus-teacher",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "my-octopus-teacher"
+  }
+ },
+ {
+  "work_id": "w_R4J3XR01GK7Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/my-octopus-teacher.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/my-octopus-teacher.jpg"
+  }
+ }
+]

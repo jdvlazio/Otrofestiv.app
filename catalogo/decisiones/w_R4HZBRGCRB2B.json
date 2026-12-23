@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "directores",
+  "valor": [
+   "Dominik Moll"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Dominik Moll"
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "sinopsis.es",
+  "valor": "Stéphanie, agente de policía de Asuntos Internos, es asignada a un caso relacionado con un joven gravemente herido durante una tensa y caótica manifestación en París. Si bien no encuentra pruebas de violencia policial ilegítima, el caso adquiere un cariz personal al descubrir que la víctima es de su ciudad natal y transformará el caso 137 en algo más que un simple número.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Stéphanie, agente de policía de Asuntos Internos, es asignada a un caso relacionado con un joven gravemente herido durante una tensa y caótica manifestación en París. Si bien no encuentra pruebas de violencia policial ilegítima, el caso adquiere un cariz personal al descubrir que la víctima es de su ciudad natal y transformará el caso 137 en algo más que un simple número."
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "sinopsis.en",
+  "valor": "When Internal Affairs officer Stéphanie investigates a young man severely injured during a chaotic Paris demonstration and finds no police misconduct, the routine case hits close to home upon her discovering the victim is from her native town.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "When Internal Affairs officer Stéphanie investigates a young man severely injured during a chaotic Paris demonstration and finds no police misconduct, the routine case hits close to home upon her discovering the victim is from her native town."
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "xref.tmdb",
+  "valor": 1294698,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1294698"
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "xref.letterboxd",
+  "valor": "case-137-2025",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "case-137-2025"
+  }
+ },
+ {
+  "work_id": "w_R4HZBRGCRB2B",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/dossier-137.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/dossier-137.jpg"
+  }
+ }
+]

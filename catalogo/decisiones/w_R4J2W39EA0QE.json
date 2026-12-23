@@ -12,5 +12,111 @@
   "vistas": [
    "e8677cf26906"
   ]
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "directores",
+  "valor": [
+   "Colectiva Audiovisual Feminista"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Colectiva Audiovisual Feminista"
+  }
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "sinopsis.en",
+  "valor": "A documentary about six protagonists at the 34th Plurinational Meeting of Women, Lesbians, Trans, Transvestites, Bisexuals and Non-Binaries, held in La Plata, 2019. Through their political activism, participation in workshops, and marches, an intimate map of one of the most powerful feminist events in Abya Yala unfolds. Valentina, Urraca Negra, Micaela, Romina, Alicia, and Tata represent diverse struggles and identities. Their stories speak of a collective desire for freedom.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "A documentary about six protagonists at the 34th Plurinational Meeting of Women, Lesbians, Trans, Transvestites, Bisexuals and Non-Binaries, held in La Plata, 2019. Through their political activism, participation in workshops, and marches, an intimate map of one of the most powerful feminist events in Abya Yala unfolds. Valentina, Urraca Negra, Micaela, Romina, Alicia, and Tata represent diverse struggles and identities. Their stories speak of a collective desire for freedom."
+  }
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "xref.tmdb",
+  "valor": 1194822,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1194822"
+  }
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "xref.letterboxd",
+  "valor": "con-la-fuerza-del-rio",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "con-la-fuerza-del-rio"
+  }
+ },
+ {
+  "work_id": "w_R4J2W39EA0QE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/con-la-fuerza-del-río.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/con-la-fuerza-del-río.jpg"
+  }
  }
 ]

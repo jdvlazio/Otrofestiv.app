@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "directores",
+  "valor": [
+   "Stéphane Demoustier"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Stéphane Demoustier"
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "sinopsis.es",
+  "valor": "1983. El nuevo gobierno francés convoca el mayor concurso de arquitectura. Codiciado por los grandes estudios, el ganador es, sorprendentemente, un absoluto desconocido: Johan Otto von Spreckelsen, un profesor de arquitectura danés que hasta entonces solo había construido su casa y tres pequeñas capillas. De golpe, se ve al frente de un proyecto colosal: la construcción del Arco de la Defensa de París. “Spreck” no tardará en descubrir que, para preservar su visión, tendrá que enfrentarse al juego político. Comienza entonces el verdadero pulso entre el arte y el poder.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1983. El nuevo gobierno francés convoca el mayor concurso de arquitectura. Codiciado por los grandes estudios, el ganador es, sorprendentemente, un absoluto desconocido: Johan Otto von Spreckelsen, un profesor de arquitectura danés que hasta entonces solo había construido su casa y tres pequeñas capillas. De golpe, se ve al frente de un proyecto colosal: la construcción del Arco de la Defensa de París. “Spreck” no tardará en descubrir que, para preservar su visión, tendrá que enfrentarse al juego político. Comienza entonces el verdadero pulso entre el arte y el poder."
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "sinopsis.en",
+  "valor": "France, 1983. The biggest architectural competition in history is launched by the new socialist president, François Mitterrand. Coveted by all the biggest international architectural firms, the open-call competition is surprisingly won by an unknown: Johan Otto von Spreckelsen, an architecture teacher from Copenhagen. Until then, the fifty-year-old Dane had built only four buildings: his home, and three small chapels.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "France, 1983. The biggest architectural competition in history is launched by the new socialist president, François Mitterrand. Coveted by all the biggest international architectural firms, the open-call competition is surprisingly won by an unknown: Johan Otto von Spreckelsen, an architecture teacher from Copenhagen. Until then, the fifty-year-old Dane had built only four buildings: his home, and three small chapels."
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "xref.tmdb",
+  "valor": 1290424,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "1290424"
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "xref.letterboxd",
+  "valor": "the-great-arch-2025",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "the-great-arch-2025"
+  }
+ },
+ {
+  "work_id": "w_R4HTPNV4Y76Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/the-great-arch.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/the-great-arch.jpg"
+  }
+ }
+]

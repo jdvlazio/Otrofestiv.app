@@ -12,5 +12,112 @@
   "antes": {
    "ficma-2026": "In her village in Panama, Senobia saw art in everything. Put a broken umbrella on a bottle and you have the head of a wild man. A stick plus a plastic cup becomes a bird. She turned her house into “The Museum of Antiquities of All Species.” There are old telephones and computers, and hanging everywhere are cards on which she wrote her thoughts. Her last wish: to keep everything in her museum as it is."
   }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "directores",
+  "valor": [
+   "Ana Endara Mislov",
+   "Pilar Moreno"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Ana Endara Mislov, Pilar Moreno"
+  }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "paises",
+  "valor": [
+   "PA"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Panamá"
+  }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "sinopsis.en",
+  "valor": "In her village in Panama, Senobia saw art in everything. Put a broken umbrella on a bottle and you have the head of a wild man. A stick plus a plastic cup becomes a bird. She turned her house into “The Museum of Antiquities of All Species.” There are old telephones and computers, and hanging everywhere are cards on which she wrote her thoughts. Her last wish: to keep everything in her museum as it is.",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "In her village in Panama, Senobia saw art in everything. Put a broken umbrella on a bottle and you have the head of a wild man. A stick plus a plastic cup becomes a bird. She turned her house into “The Museum of Antiquities of All Species.” There are old telephones and computers, and hanging everywhere are cards on which she wrote her thoughts. Her last wish: to keep everything in her museum as it is."
+  }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "xref.tmdb",
+  "valor": 893380,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "893380"
+  }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "xref.letterboxd",
+  "valor": "for-your-peace-of-mind-make-your-own-museum",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "for-your-peace-of-mind-make-your-own-museum"
+  }
+ },
+ {
+  "work_id": "w_R4J0GR9BWQFZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficma/para-su-tranquilidad-haga-su-propio-museo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficma-2026": "/assets/ficma/para-su-tranquilidad-haga-su-propio-museo.jpg"
+  }
  }
 ]

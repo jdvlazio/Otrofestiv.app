@@ -46,5 +46,89 @@
    "ficdeh-2026": "How can the lineage of a healer survive without a forest? A filmmaker retraces the paths of her childhood, looking for the women in her family and the flowers that once bloomed in the mountains. But now, endless rows of pine trees cover the land—foreign, thirsty, and waiting to burn again.",
    "ficma-2026": "With anger and melancholy, the director describes her home in Chile. The former natural paradise is now covered by monotonous pine forests - alien, thirsty, waiting for the next fire."
   }
+ },
+ {
+  "work_id": "w_R4HGMP5833HG",
+  "campo": "directores",
+  "valor": [
+   "Meliza Luna Venegas"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Meliza Luna Venegas",
+   "ficma-2026": "Meliza Luna Venegas"
+  }
+ },
+ {
+  "work_id": "w_R4HGMP5833HG",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "2025",
+   "ficma-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HGMP5833HG",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Chile",
+   "ficma-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4HGMP5833HG",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "Documental",
+   "ficma-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HGMP5833HG",
+  "campo": "xref.tmdb",
+  "valor": 898274,
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "898274",
+   "ficma-2026": "898274"
+  }
+ },
+ {
+  "work_id": "w_R4HGMP5833HG",
+  "campo": "xref.letterboxd",
+  "valor": "green-desert",
+  "motivo": "alta desde ficma-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficdeh-2026": "green-desert",
+   "ficma-2026": "green-desert"
+  }
  }
 ]
