@@ -3,8 +3,7 @@
  "titulo_original": "Theatre of Horrors: The Sordid Story of Paris' Grand Guignol",
  "anio": 2025,
  "paises": [
-  "FR",
-  "US"
+  "FR"
  ],
  "directores": [
   "David Gregory"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/theatre-of-horrors-the-sordid-story-of-paris-grand-guignol.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1541286,

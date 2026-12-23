@@ -12,5 +12,111 @@
   "antes": {
    "fantasmagoria-2026": "Sara acaba de llegar a Los Ángeles y, aunque al principio se siente aislada entre sus nuevos compañeros de instituto, pronto entabla amistad con tres chicas con las que no sólo comparte la pasión por las ciencias ocultas, sino también poderes especiales. Conversatorio con Lina Parra, Ximena Escobar (Bruja Riso) y Liza Arboleda."
   }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "directores",
+  "valor": [
+   "Andrew Fleming"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Andrew Fleming"
+  }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "anio",
+  "valor": 1996,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1996"
+  }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "sinopsis.en",
+  "valor": "A Catholic school newcomer falls in with a clique of teen witches who wield their powers against all who dare to cross them -- be they teachers, rivals or meddlesome parents.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "A Catholic school newcomer falls in with a clique of teen witches who wield their powers against all who dare to cross them -- be they teachers, rivals or meddlesome parents."
+  }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "xref.tmdb",
+  "valor": 9100,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "9100"
+  }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "xref.letterboxd",
+  "valor": "the-craft",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "the-craft"
+  }
+ },
+ {
+  "work_id": "w_R4GST5PJ0R9X",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/the-craft.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/the-craft.jpg"
+  }
  }
 ]

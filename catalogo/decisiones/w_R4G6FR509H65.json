@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "directores",
+  "valor": [
+   "Louis Malle"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Louis Malle"
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "anio",
+  "valor": 1975,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1975"
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "DE"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Francia, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "sinopsis.es",
+  "valor": "Huyendo de una guerra mundial entre hombres y mujeres, la joven Lily persigue a un unicornio que la lleva a una casa donde viven una anciana que habla con las ratas, una joven que da de mamar a la anciana y el hermano mellizo y mudo de la joven, que tala árboles que sangran.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Huyendo de una guerra mundial entre hombres y mujeres, la joven Lily persigue a un unicornio que la lleva a una casa donde viven una anciana que habla con las ratas, una joven que da de mamar a la anciana y el hermano mellizo y mudo de la joven, que tala árboles que sangran."
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "sinopsis.en",
+  "valor": "There is a global gender war between men and women. A teenage girl tries to escape this reality and arrives at a hidden place where a strange unicorn lives with a family: sister, brother, many children and an old, bedridden woman who stays in contact with the world through her radio.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "There is a global gender war between men and women. A teenage girl tries to escape this reality and arrives at a hidden place where a strange unicorn lives with a family: sister, brother, many children and an old, bedridden woman who stays in contact with the world through her radio."
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "xref.tmdb",
+  "valor": 27361,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "27361"
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "xref.letterboxd",
+  "valor": "black-moon-1975",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "black-moon-1975"
+  }
+ },
+ {
+  "work_id": "w_R4G6FR509H65",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/black-moon.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/black-moon.jpg"
+  }
+ }
+]

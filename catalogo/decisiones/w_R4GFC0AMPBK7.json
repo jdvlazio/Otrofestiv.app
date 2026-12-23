@@ -43,5 +43,102 @@
     ]
    }
   ]
+ },
+ {
+  "work_id": "w_R4GFC0AMPBK7",
+  "campo": "directores",
+  "valor": [
+   "Luis Ospina"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Luis Ospina",
+   "girardota-2026": "Luis Ospina"
+  }
+ },
+ {
+  "work_id": "w_R4GFC0AMPBK7",
+  "campo": "anio",
+  "valor": 1982,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1982",
+   "girardota-2026": "1982"
+  }
+ },
+ {
+  "work_id": "w_R4GFC0AMPBK7",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Colombia",
+   "girardota-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4GFC0AMPBK7",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Crimen",
+   "girardota-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4GFC0AMPBK7",
+  "campo": "sinopsis.en",
+  "valor": "Roberto Hurtado suffers from a rare disease that requires massive transfusions of blood from children or adolescents. His son blackmails three employees to get blood for him and they resort to unscrupulous methods to obtain it.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Roberto Hurtado suffers from a rare disease that requires massive transfusions of blood from children or adolescents. His son blackmails three employees to get blood for him and they resort to unscrupulous methods to obtain it.",
+   "girardota-2026": "Roberto Hurtado suffers from a rare disease that requires massive transfusions of blood from children or adolescents. His son blackmails three employees to get blood for him and they resort to unscrupulous methods to obtain it."
+  }
+ },
+ {
+  "work_id": "w_R4GFC0AMPBK7",
+  "campo": "xref.tmdb",
+  "valor": 134245,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "134245",
+   "girardota-2026": "134245"
+  }
+ },
+ {
+  "work_id": "w_R4GFC0AMPBK7",
+  "campo": "xref.letterboxd",
+  "valor": "pure-blood-1982",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "pure-blood-1982",
+   "girardota-2026": "pure-blood-1982"
+  }
  }
 ]

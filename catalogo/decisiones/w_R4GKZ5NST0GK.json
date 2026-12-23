@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "directores",
+  "valor": [
+   "Lucien Leung"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Lucien Leung"
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "sinopsis.es",
+  "valor": "Un joven vislumbra el pasado enigmático de su difunto padre.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Un joven vislumbra el pasado enigmático de su difunto padre."
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "sinopsis.en",
+  "valor": "A young man catches a glimpse into his late father's enigmatic past.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "A young man catches a glimpse into his late father's enigmatic past."
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "xref.tmdb",
+  "valor": 1671522,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1671522"
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "xref.letterboxd",
+  "valor": "remembrance-of-night-whispers",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "remembrance-of-night-whispers"
+  }
+ },
+ {
+  "work_id": "w_R4GKZ5NST0GK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/remembrance-of-night-whispers.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/remembrance-of-night-whispers.jpg"
+  }
+ }
+]

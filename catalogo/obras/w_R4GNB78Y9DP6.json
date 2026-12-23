@@ -6,7 +6,8 @@
   "ES"
  ],
  "directores": [
-  "Santi Capuz"
+  "Santi Capuz",
+  "Diego Jiménez"
  ],
  "aliases": [
   {
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/te-debo-una.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1536706,

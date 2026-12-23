@@ -3,8 +3,7 @@
  "titulo_original": "Black Zombie",
  "anio": 2026,
  "paises": [
-  "CA",
-  "US"
+  "CA"
  ],
  "directores": [
   "Maya Annik Bedward"
@@ -18,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/black-zombie.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1629355,

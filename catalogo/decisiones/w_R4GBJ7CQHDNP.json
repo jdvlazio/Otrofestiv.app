@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "directores",
+  "valor": [
+   "John Carpenter"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "John Carpenter"
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "anio",
+  "valor": 1976,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1976"
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "sinopsis.es",
+  "valor": "Un policía de Los Angeles recibe su primer destino en una comisaría que está siendo trasladada a un nuevo edificio. Nada parece que vaya a turbiar la paz del lugar, hasta la llegada de un furgón que custodia a un famoso criminal, que ha de pasar la noche en la comisaría.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Un policía de Los Angeles recibe su primer destino en una comisaría que está siendo trasladada a un nuevo edificio. Nada parece que vaya a turbiar la paz del lugar, hasta la llegada de un furgón que custodia a un famoso criminal, que ha de pasar la noche en la comisaría."
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "sinopsis.en",
+  "valor": "A highway patrol officer, two criminals, and a station secretary form an unlikely alliance to defend a defunct Los Angeles precinct against a siege by a bloodthirsty street gang.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "A highway patrol officer, two criminals, and a station secretary form an unlikely alliance to defend a defunct Los Angeles precinct against a siege by a bloodthirsty street gang."
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "xref.tmdb",
+  "valor": 17814,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "17814"
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "xref.letterboxd",
+  "valor": "assault-on-precinct-13",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "assault-on-precinct-13"
+  }
+ },
+ {
+  "work_id": "w_R4GBJ7CQHDNP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/assault-on-precinct-13.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/assault-on-precinct-13.jpg"
+  }
+ }
+]

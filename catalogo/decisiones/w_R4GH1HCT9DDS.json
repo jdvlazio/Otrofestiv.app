@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "directores",
+  "valor": [
+   "David Gregory"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "David Gregory"
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "sinopsis.es",
+  "valor": "En 1897, Oscar Méténier inventó el Grand-Guignol. Representaciones vívidas de la muerte, melodramas sangrientos, gritos de las víctimas y del público: la historia del teatro parisino de los horrores que revolucionó la representación de la muerte en el arte.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "En 1897, Oscar Méténier inventó el Grand-Guignol. Representaciones vívidas de la muerte, melodramas sangrientos, gritos de las víctimas y del público: la historia del teatro parisino de los horrores que revolucionó la representación de la muerte en el arte."
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "sinopsis.en",
+  "valor": "In 1897, when Bram Stoker published Dracula, Oscar Méténier invented the Grand-Guignol. Live depictions of death, bloody melodramas, screams of the victims and the audience: here is the story of this Parisian theater of horrors that revolutionized the depiction of death in art.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "In 1897, when Bram Stoker published Dracula, Oscar Méténier invented the Grand-Guignol. Live depictions of death, bloody melodramas, screams of the victims and the audience: here is the story of this Parisian theater of horrors that revolutionized the depiction of death in art."
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "xref.tmdb",
+  "valor": 1541286,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1541286"
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "xref.letterboxd",
+  "valor": "theatre-of-horrors-the-sordid-story-of-paris",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "theatre-of-horrors-the-sordid-story-of-paris"
+  }
+ },
+ {
+  "work_id": "w_R4GH1HCT9DDS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/theatre-of-horrors-the-sordid-story-of-paris-grand-guignol.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/theatre-of-horrors-the-sordid-story-of-paris-grand-guignol.jpg"
+  }
+ }
+]

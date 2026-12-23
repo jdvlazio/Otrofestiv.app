@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "directores",
+  "valor": [
+   "Sidharta Tata"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Sidharta Tata"
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "paises",
+  "valor": [
+   "ID"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Indonesia"
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "sinopsis.es",
+  "valor": "Una ex atleta de artes marciales debe enfrentarse a una red de usureros para salvar a su hermano menor, atrapado en una deuda de juego online y que pone en peligro la seguridad de su familia.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Una ex atleta de artes marciales debe enfrentarse a una red de usureros para salvar a su hermano menor, atrapado en una deuda de juego online y que pone en peligro la seguridad de su familia."
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "sinopsis.en",
+  "valor": "A former martial arts athlete must face a network of loan sharks to save her younger brother, who is trapped in online gambling debt and risking their family’s safety.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "A former martial arts athlete must face a network of loan sharks to save her younger brother, who is trapped in online gambling debt and risking their family’s safety."
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "xref.tmdb",
+  "valor": 1421155,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1421155"
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "xref.letterboxd",
+  "valor": "ikatan-darah",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "ikatan-darah"
+  }
+ },
+ {
+  "work_id": "w_R4GT97FH659T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/ikatan-darah.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/ikatan-darah.jpg"
+  }
+ }
+]

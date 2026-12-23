@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "directores",
+  "valor": [
+   "Martín André",
+   "Josefina Montino"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Martín André, Josefina Montino"
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre se aísla en el bosque con su gato. Los fantasmas de su pasado empiezan a atormentarlo y lo obligan a enfrentar sus miedos y sus culpas para no dejarse consumir por la locura.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Un hombre se aísla en el bosque con su gato. Los fantasmas de su pasado empiezan a atormentarlo y lo obligan a enfrentar sus miedos y sus culpas para no dejarse consumir por la locura."
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "sinopsis.en",
+  "valor": "A man secludes himself in the forest with his cat. The ghosts of his past begin to torment him, being forced to face his fears and guilts in a try to not be consumed by madness.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "A man secludes himself in the forest with his cat. The ghosts of his past begin to torment him, being forced to face his fears and guilts in a try to not be consumed by madness."
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "xref.tmdb",
+  "valor": 1515864,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1515864"
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "xref.letterboxd",
+  "valor": "sorrow-doesnt-sleep-at-night",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "sorrow-doesnt-sleep-at-night"
+  }
+ },
+ {
+  "work_id": "w_R4G46Y3N8KNJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/la-pena-no-duerme-de-noche.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/la-pena-no-duerme-de-noche.jpg"
+  }
+ }
+]

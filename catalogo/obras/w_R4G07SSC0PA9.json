@@ -3,7 +3,8 @@
  "titulo_original": "Decorado",
  "anio": 2025,
  "paises": [
-  "ES"
+  "ES",
+  "PT"
  ],
  "directores": [
   "Alberto Vázquez"
@@ -17,7 +18,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/decorado.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1061771,

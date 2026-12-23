@@ -1,7 +1,7 @@
 {
  "id": "w_R4GMX70V5GT4",
  "titulo_original": "Don´t Watch This",
- "anio": 2025,
+ "anio": 2024,
  "paises": [
   "US"
  ],
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/don-t-watch-this.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1493377,

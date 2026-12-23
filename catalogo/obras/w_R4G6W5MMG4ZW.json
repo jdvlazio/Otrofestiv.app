@@ -3,7 +3,8 @@
  "titulo_original": "Siu Lam Juk Kau -Shaolin Soccer",
  "anio": 2001,
  "paises": [
-  "HK"
+  "HK",
+  "CN"
  ],
  "directores": [
   "Stephen Chow"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/fantasmagoria-2026/siu-lam-juk-kau-shaolin-soccer.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 11770,

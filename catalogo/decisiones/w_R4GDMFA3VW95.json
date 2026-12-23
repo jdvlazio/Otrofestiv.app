@@ -30,5 +30,70 @@
     "quien": "Claude (encargo de Juan, 22 dic 2026)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4GDMFA3VW95",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4GDMFA3VW95",
+  "campo": "sinopsis.es",
+  "valor": "Un nuevo comienzo, un pasado trágico y la esperanza de ayudar terminan convirtiendo al protagonista en el causante de un problema sin solución. Sean Daniel Quinn envuelve un drama ordinario en fantasmas atemporales, regalándonos una mirada al pasado a través de una herida que nunca termina de cerrar.",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "Un nuevo comienzo, un pasado trágico y la esperanza de ayudar terminan convirtiendo al protagonista en el causante de un problema sin solución. Sean Daniel Quinn envuelve un drama ordinario en fantasmas atemporales, regalándonos una mirada al pasado a través de una herida que nunca termina de cerrar."
+  }
+ },
+ {
+  "work_id": "w_R4GDMFA3VW95",
+  "campo": "xref.tmdb",
+  "valor": 1823363,
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "1823363"
+  }
+ },
+ {
+  "work_id": "w_R4GDMFA3VW95",
+  "campo": "xref.letterboxd",
+  "valor": "the-neighbors-2025-2",
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "the-neighbors-2025-2"
+  }
+ },
+ {
+  "work_id": "w_R4GDMFA3VW95",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/fantasmagoria-2026/tmdb-1823363.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde fantasmagoria-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "fantasmagoria-2026": "/assets/fantasmagoria-2026/tmdb-1823363.jpg"
+  }
  }
 ]
