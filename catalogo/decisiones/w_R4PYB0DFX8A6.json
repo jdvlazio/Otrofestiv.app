@@ -28,5 +28,20 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4PYB0DFX8A6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tiff-2026/tmdb-1678762.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1678762 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tiff-2026": "/assets/tiff-2026/tmdb-1678762.jpg"
+  },
+  "vistas": []
  }
 ]

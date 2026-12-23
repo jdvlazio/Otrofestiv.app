@@ -27,5 +27,20 @@
   },
   "fuente": "https://tribecafilm.com/films/humpty-dumpty-x-2026",
   "titulo": "Humpty Dumpty X"
+ },
+ {
+  "work_id": "w_R4QPX7C1CNF2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tribeca-2026/tmdb-1698494.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1698494 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tribeca-2026": "/assets/tribeca-2026/tmdb-1698494.jpg"
+  },
+  "vistas": []
  }
 ]

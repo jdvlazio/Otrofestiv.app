@@ -26,5 +26,11 @@
   "regla": "decisión",
   "motivo": "la publicada tenía un dato falso o era relleno; desde la ficha oficial",
   "fecha": "2026-11-24"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "afiche oficial de TMDB 1700760 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23"
  }
 }

@@ -7,5 +7,20 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/milk-2026/"
+ },
+ {
+  "work_id": "w_R4PYB05FCFCP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tiff-2026/tmdb-1667690.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de TMDB 1667690 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "tiff-2026": "/assets/tiff-2026/tmdb-1667690.jpg"
+  },
+  "vistas": []
  }
 ]
