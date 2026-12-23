@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "directores",
+  "valor": [
+   "Corrie Francis Parks",
+   "Daniel Nuderscher"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Corrie Francis Parks, Daniel Nuderscher"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "paises",
+  "valor": [
+   "AT"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Austria"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "sinopsis.es",
+  "valor": "Un muro de grafitis en Viena se vuelve sitio arqueológico y escultura de esgrafiado, mientras unos «skrffólogos» activan con animación stop motion las huellas del pasado. Pero ¿puede la historia recordarse con claridad en toda su complejidad?",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Un muro de grafitis en Viena se vuelve sitio arqueológico y escultura de esgrafiado, mientras unos «skrffólogos» activan con animación stop motion las huellas del pasado. Pero ¿puede la historia recordarse con claridad en toda su complejidad?"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "sinopsis.en",
+  "valor": "A graffiti wall in Vienna becomes an archeological site and a sgraffito sculpture, as skrffologists activate traces of the past with stopmotion animation. But can history ever be remembered clearly in all its complexity?",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "A graffiti wall in Vienna becomes an archeological site and a sgraffito sculpture, as skrffologists activate traces of the past with stopmotion animation. But can history ever be remembered clearly in all its complexity?"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "xref.tmdb",
+  "valor": 1329177,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1329177"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "xref.letterboxd",
+  "valor": "skrff",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "skrff"
+  }
+ },
+ {
+  "work_id": "w_X28NZT20ZYF7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/skrff.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/skrff.jpg"
+  }
+ }
+]

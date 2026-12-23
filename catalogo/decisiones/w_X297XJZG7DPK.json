@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_X297XJZG7DPK",
+  "campo": "directores",
+  "valor": [
+   "Susana Parejas"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Susana Parejas"
+  }
+ },
+ {
+  "work_id": "w_X297XJZG7DPK",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_X297XJZG7DPK",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X297XJZG7DPK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/quisiera-volverme-rio.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/quisiera-volverme-rio.jpg"
+  }
+ }
+]

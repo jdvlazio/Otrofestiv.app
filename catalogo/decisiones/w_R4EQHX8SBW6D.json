@@ -53,5 +53,21 @@
    "cineautopsia-2026": "Colombia",
    "ficfusa-2026": "Colombia"
   }
+ },
+ {
+  "work_id": "w_R4EQHX8SBW6D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/inmarcesbile.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/inmarcesbile.jpg"
+  }
  }
 ]

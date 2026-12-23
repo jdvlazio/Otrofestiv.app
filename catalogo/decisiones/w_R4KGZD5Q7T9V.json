@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "directores",
+  "valor": [
+   "Víctor Gaviria"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Víctor Gaviria"
+  }
+ },
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "anio",
+  "valor": 2004,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2004"
+  }
+ },
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "sinopsis.es",
+  "valor": "Una mirada al infame cartel de cocaína de Medellín. Focalizándose en la relación entre un constructor y un traficante.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Una mirada al infame cartel de cocaína de Medellín. Focalizándose en la relación entre un constructor y un traficante."
+  }
+ },
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "sinopsis.en",
+  "valor": "A look at Medellín's infamous cocaine cartel, focusing on the relationship between a construction contractor and a drug trafficker.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "A look at Medellín's infamous cocaine cartel, focusing on the relationship between a construction contractor and a drug trafficker."
+  }
+ },
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "xref.tmdb",
+  "valor": 258450,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "258450"
+  }
+ },
+ {
+  "work_id": "w_R4KGZD5Q7T9V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/qliOZ0X4vO9cD7oImKivGncbFrS.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/qliOZ0X4vO9cD7oImKivGncbFrS.jpg"
+  }
+ }
+]

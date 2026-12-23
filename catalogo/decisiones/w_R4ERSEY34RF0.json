@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4ERSEY34RF0",
+  "campo": "directores",
+  "valor": [
+   "Michael Martinez"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Michael Martinez"
+  }
+ },
+ {
+  "work_id": "w_R4ERSEY34RF0",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "AE"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Colombia, Emiratos Árabes Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4ERSEY34RF0",
+  "campo": "sinopsis.es",
+  "valor": "Una serie de preguntas y reflexiones se despliega en torno a la experiencia y la revelación de vivir con epilepsia. A través de un collage de material de archivo e imágenes fragmentadas, Reem busca recuperar el recuerdo que perdió durante su primera convulsión. La película entrelaza fragmentos que evocan los símbolos poéticos y frágiles que rodean una crisis epiléptica: el antes, el después y el entretiempo. La infancia y la memoria acompañan este recorrido, donde el acto de recordar se convierte en una forma de resistir al olvido y de enfrentar la naturaleza fugaz de una convulsión.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Una serie de preguntas y reflexiones se despliega en torno a la experiencia y la revelación de vivir con epilepsia. A través de un collage de material de archivo e imágenes fragmentadas, Reem busca recuperar el recuerdo que perdió durante su primera convulsión. La película entrelaza fragmentos que evocan los símbolos poéticos y frágiles que rodean una crisis epiléptica: el antes, el después y el entretiempo. La infancia y la memoria acompañan este recorrido, donde el acto de recordar se convierte en una forma de resistir al olvido y de enfrentar la naturaleza fugaz de una convulsión."
+  }
+ },
+ {
+  "work_id": "w_R4ERSEY34RF0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/lost-fragments-of-a-seizure.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/lost-fragments-of-a-seizure.jpg"
+  }
+ }
+]

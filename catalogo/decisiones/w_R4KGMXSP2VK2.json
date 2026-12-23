@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KGMXSP2VK2",
+  "campo": "directores",
+  "valor": [
+   "Samuel Lazcano"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Samuel Lazcano"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXSP2VK2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXSP2VK2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/images.jpeg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/images.jpeg"
+  }
+ }
+]

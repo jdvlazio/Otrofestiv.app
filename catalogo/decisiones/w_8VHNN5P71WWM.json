@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "directores",
+  "valor": [
+   "Alain Tanner"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Alain Tanner"
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "anio",
+  "valor": 1973,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1973"
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "paises",
+  "valor": [
+   "CH",
+   "FR"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Suiza, Francia"
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "sinopsis.es",
+  "valor": "Una joven pareja suiza, Vincent y Françoise, planea abandonar Ginebra e instalarse en África: un amigo suyo que vive en Argelia les promete darles trabajo allí.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Una joven pareja suiza, Vincent y Françoise, planea abandonar Ginebra e instalarse en África: un amigo suyo que vive en Argelia les promete darles trabajo allí."
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "sinopsis.en",
+  "valor": "A young Swiss couple, Vincent and Françoise, plan to leave Geneva and settle in Africa: a friend of theirs living in Algeria promises to give them a job there.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "A young Swiss couple, Vincent and Françoise, plan to leave Geneva and settle in Africa: a friend of theirs living in Algeria promises to give them a job there."
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "xref.tmdb",
+  "valor": 134252,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "134252"
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "xref.letterboxd",
+  "valor": "return-from-africa",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "return-from-africa"
+  }
+ },
+ {
+  "work_id": "w_8VHNN5P71WWM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/regreso-de-africa.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/regreso-de-africa.jpg"
+  }
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_R4EEMPJ0TTXQ",
+  "campo": "directores",
+  "valor": [
+   "Izibene Oñederra"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Izibene Oñederra"
+  }
+ },
+ {
+  "work_id": "w_R4EEMPJ0TTXQ",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EEMPJ0TTXQ",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4EEMPJ0TTXQ",
+  "campo": "sinopsis.es",
+  "valor": "Una pequeña comunidad ha entrado en un estado de colapso debido a una crisis ambiental y se adapta como puede a la nueva realidad. Los residentes privilegiados llevan una vida hedonista basada en el carpe diem, mientras que los demás luchan por sobrevivir sin otra alternativa. ¿Qué está por venir? Si no queda nada, ¿puede algo salvarnos?",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Una pequeña comunidad ha entrado en un estado de colapso debido a una crisis ambiental y se adapta como puede a la nueva realidad. Los residentes privilegiados llevan una vida hedonista basada en el carpe diem, mientras que los demás luchan por sobrevivir sin otra alternativa. ¿Qué está por venir? Si no queda nada, ¿puede algo salvarnos?"
+  }
+ },
+ {
+  "work_id": "w_R4EEMPJ0TTXQ",
+  "campo": "xref.tmdb",
+  "valor": 1282832,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1282832"
+  }
+ },
+ {
+  "work_id": "w_R4EEMPJ0TTXQ",
+  "campo": "xref.letterboxd",
+  "valor": "when-it-comes-it-will-have-your-eyes",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "when-it-comes-it-will-have-your-eyes"
+  }
+ },
+ {
+  "work_id": "w_R4EEMPJ0TTXQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/etorriko-da-eta-zure-begiak-izango-ditu.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/etorriko-da-eta-zure-begiak-izango-ditu.jpg"
+  }
+ }
+]

@@ -24,5 +24,111 @@
   "antes": {
    "under-2026": "Elena sostiene un peine de madera y los recuerdos la devuelven a la infancia: su madre peinándola despacio, todos los días, incluso cuando Elena ya era una mujer joven. Cuando la vida la llevó a la ciudad, Elena se cortó el pelo y, con él, el camino de regreso a casa. Los años se llenaron de razones para no volver. Elena nunca entendió por qué su madre la peinaba, hasta el día en que por fin estuvo frente a ella, sacó el peine y le peinó el cabello por primera vez."
   }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "directores",
+  "valor": [
+   "Ernesto Rodriguez Cruz"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Ernesto Rodriguez Cruz"
+  }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "sinopsis.en",
+  "valor": "Elena holds a wooden comb in her hands as memories pull her back to childhood: her mother combing her hair slowly, every single day, even when Elena was already a grown young woman. When life swept her away to the city, Elena cut her hair and with it cut her way back home. The years filled up with reasons not to return. Elena never understood why her mother combed her hair until the day she finally stood in front of her mother, took out the comb, and ran it through her hair for the very first time.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Elena holds a wooden comb in her hands as memories pull her back to childhood: her mother combing her hair slowly, every single day, even when Elena was already a grown young woman. When life swept her away to the city, Elena cut her hair and with it cut her way back home. The years filled up with reasons not to return. Elena never understood why her mother combed her hair until the day she finally stood in front of her mother, took out the comb, and ran it through her hair for the very first time."
+  }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "xref.tmdb",
+  "valor": 1829663,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1829663"
+  }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "xref.letterboxd",
+  "valor": "comb-story",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "comb-story"
+  }
+ },
+ {
+  "work_id": "w_X28MMN6HYY9P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/comb-story.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/comb-story.jpg"
+  }
  }
 ]

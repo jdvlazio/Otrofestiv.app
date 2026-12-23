@@ -24,5 +24,111 @@
   "antes": {
    "under-2026": "Salmane es un refugiado senegalés que vive en Turquía. Sueña con llegar a Europa, terminar sus estudios universitarios y ayudar económicamente a su familia. En Turquía trabaja en distintos oficios y ahorra para el viaje. Intenta varias veces cruzar a Europa por Grecia, pero cada vez lo golpean y lo devuelven a Turquía. Salmane desapareció el día en que se rodaba su documental y nunca se volvió a saber de él. Siguiendo su propio texto, la obra desentierra los recuerdos que dejó, con la ayuda de los que guardaba en su teléfono."
   }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "directores",
+  "valor": [
+   "Ozan Takış"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Ozan Takış"
+  }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "paises",
+  "valor": [
+   "TR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Turquía"
+  }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "sinopsis.en",
+  "valor": "Salmane is a Senegalese refugee living in Turkey. He dreams of moving to Europe, continuing his unfinished university life and supporting his family financially. During his time in Turkey, he works in different jobs and saves money to go to Europe. He makes several attempts to cross into Europe via Greece, but each time he is beaten and sent back to Turkey. Salmane, who disappeared on the day his documentary was shot, is never heard from again. While following Salmane's own text, the film unearths the memories he left behind with the help of the memories on his phone.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Salmane is a Senegalese refugee living in Turkey. He dreams of moving to Europe, continuing his unfinished university life and supporting his family financially. During his time in Turkey, he works in different jobs and saves money to go to Europe. He makes several attempts to cross into Europe via Greece, but each time he is beaten and sent back to Turkey. Salmane, who disappeared on the day his documentary was shot, is never heard from again. While following Salmane's own text, the film unearths the memories he left behind with the help of the memories on his phone."
+  }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "xref.tmdb",
+  "valor": 1569734,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1569734"
+  }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "xref.letterboxd",
+  "valor": "salman-wants-to-go",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "salman-wants-to-go"
+  }
+ },
+ {
+  "work_id": "w_X296PDSGZHVQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/salman-wants-to-go.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/salman-wants-to-go.jpg"
+  }
  }
 ]

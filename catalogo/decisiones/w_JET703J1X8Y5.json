@@ -36,5 +36,100 @@
   "antes": {
    "aleste-2026": "July 2023. Nagorno-Karabakh has been under siege by Azerbaijan for seven months. As war draws nearer, Comes Chahbazian asks his friend Artziv to f ilm his daily life with his wife Tatev and their five children."
   }
+ },
+ {
+  "work_id": "w_JET703J1X8Y5",
+  "campo": "directores",
+  "valor": [
+   "Comes Chahbazian"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Comes Chahbazian"
+  }
+ },
+ {
+  "work_id": "w_JET703J1X8Y5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_JET703J1X8Y5",
+  "campo": "paises",
+  "valor": [
+   "BE",
+   "AM"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Bélgica, Armenia"
+  }
+ },
+ {
+  "work_id": "w_JET703J1X8Y5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_JET703J1X8Y5",
+  "campo": "xref.tmdb",
+  "valor": 1657855,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1657855"
+  }
+ },
+ {
+  "work_id": "w_JET703J1X8Y5",
+  "campo": "xref.letterboxd",
+  "valor": "here-elsewhere-2026",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "here-elsewhere-2026"
+  }
+ },
+ {
+  "work_id": "w_JET703J1X8Y5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/aqui-en-otros-lugares.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/aqui-en-otros-lugares.jpg"
+  }
  }
 ]

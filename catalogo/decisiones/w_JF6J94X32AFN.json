@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "directores",
+  "valor": [
+   "Gaël Lepingle"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Gaël Lepingle"
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "sinopsis.es",
+  "valor": "Se trata de un hombre y su hogar, el padre en un complejo habitacional. Es después de su muerte. Se ha encontrado algo. No es un secreto, sino la cara oculta de los días, registrada con precisión obsesiva. Una lucha diaria con la vida material y el paso del tiempo.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Se trata de un hombre y su hogar, el padre en un complejo habitacional. Es después de su muerte. Se ha encontrado algo. No es un secreto, sino la cara oculta de los días, registrada con precisión obsesiva. Una lucha diaria con la vida material y el paso del tiempo."
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "sinopsis.en",
+  "valor": "It's a man and his place, the father in a housing estate. It's after his death. Something has been found. Not a secret, but the underside of days, recorded with obsessive precision. A daily struggle with material life and the passing of time.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "It's a man and his place, the father in a housing estate. It's after his death. Something has been found. Not a secret, but the underside of days, recorded with obsessive precision. A daily struggle with material life and the passing of time."
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "xref.tmdb",
+  "valor": 1633356,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1633356"
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "xref.letterboxd",
+  "valor": "back-before-3-pm",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "back-before-3-pm"
+  }
+ },
+ {
+  "work_id": "w_JF6J94X32AFN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/retorno-antes-de-las-3-p-m.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/retorno-antes-de-las-3-p-m.jpg"
+  }
+ }
+]

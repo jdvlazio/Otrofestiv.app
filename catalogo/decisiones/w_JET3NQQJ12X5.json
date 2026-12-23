@@ -9,5 +9,112 @@
   "antes": {
    "aleste-2026": "Documentary on the Amazonian sorcerer Ino Moxo"
   }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "directores",
+  "valor": [
+   "Rodolfo Arrascue"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Rodolfo Arrascue"
+  }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "paises",
+  "valor": [
+   "PE",
+   "CO"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Perú, Colombia"
+  }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "sinopsis.es",
+  "valor": "Un viaje inmersivo y de misterios a las profundidades del bosque Amazónico en busca del gran brujo Ino Moxo (Pantera Negra), retratando los saberes y conocimientos de los más grandes y últimos curanderos del bosque Amazónico. Javier va en busca de su destino mientras una pantera negra lo guía y acecha.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Un viaje inmersivo y de misterios a las profundidades del bosque Amazónico en busca del gran brujo Ino Moxo (Pantera Negra), retratando los saberes y conocimientos de los más grandes y últimos curanderos del bosque Amazónico. Javier va en busca de su destino mientras una pantera negra lo guía y acecha."
+  }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "xref.tmdb",
+  "valor": 1374972,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1374972"
+  }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "xref.letterboxd",
+  "valor": "ino-moxo-el-sueno-del-brujo",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "ino-moxo-el-sueno-del-brujo"
+  }
+ },
+ {
+  "work_id": "w_JET3NQQJ12X5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/ino-moxo-el-sueno-del-brujo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/ino-moxo-el-sueno-del-brujo.jpg"
+  }
  }
 ]

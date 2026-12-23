@@ -1,0 +1,125 @@
+[
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "directores",
+  "valor": [
+   "Visar Morina"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Visar Morina"
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "paises",
+  "valor": [
+   "DE",
+   "XK",
+   "SI",
+   "AL",
+   "MK",
+   "BE"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Alemania, Kosovo, Eslovenia, Albania, Macedonia del Norte, Bélgica"
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "sinopsis.es",
+  "valor": "Tras perder su medio de vida en su pueblo, una familia kosovar se ve obligada a trasladarse a la capital en busca de un lugar en una sociedad hipercapitalista.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Tras perder su medio de vida en su pueblo, una familia kosovar se ve obligada a trasladarse a la capital en busca de un lugar en una sociedad hipercapitalista."
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "sinopsis.en",
+  "valor": "After losing their livelihood in a village, a Kosovar family is forced to move to the capital in pursuit of a place in a hypercapitalist society.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "After losing their livelihood in a village, a Kosovar family is forced to move to the capital in pursuit of a place in a hypercapitalist society."
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "xref.tmdb",
+  "valor": 1553591,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1553591"
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "xref.letterboxd",
+  "valor": "shame-and-money",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "shame-and-money"
+  }
+ },
+ {
+  "work_id": "w_JF6HTWSRS6KF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/shame-and-money.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/shame-and-money.jpg"
+  }
+ }
+]

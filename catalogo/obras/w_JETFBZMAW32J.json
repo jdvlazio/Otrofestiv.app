@@ -3,8 +3,8 @@
  "titulo_original": "En la ciudad blanca",
  "anio": 1983,
  "paises": [
-  "PT",
-  "CH"
+  "CH",
+  "PT"
  ],
  "directores": [
   "Alain Tanner"
@@ -29,7 +29,8 @@
  ],
  "afiche": {
   "archivo": "/assets/aleste-2026/en-la-ciudad-blanca.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 33802,

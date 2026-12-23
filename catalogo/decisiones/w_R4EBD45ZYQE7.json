@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4EBD45ZYQE7",
+  "campo": "directores",
+  "valor": [
+   "Jeyun J Cloud"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Jeyun J Cloud"
+  }
+ },
+ {
+  "work_id": "w_R4EBD45ZYQE7",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EBD45ZYQE7",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4EBD45ZYQE7",
+  "campo": "sinopsis.es",
+  "valor": "Un ritual de contemplación lunar: una imagen enorme de la luna, hecha de fragmentos cosidos entre sí. A medida que la cámara se aleja, lo que hay más allá de cada fragmento se revela como lunas imaginarias distintas, y el mundo se fractura en líneas de tiempo simultáneas que se dispersan y se reúnen sin fin. La obra pregunta cuánto de nuestra experiencia de la luna es de verdad compartida.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Un ritual de contemplación lunar: una imagen enorme de la luna, hecha de fragmentos cosidos entre sí. A medida que la cámara se aleja, lo que hay más allá de cada fragmento se revela como lunas imaginarias distintas, y el mundo se fractura en líneas de tiempo simultáneas que se dispersan y se reúnen sin fin. La obra pregunta cuánto de nuestra experiencia de la luna es de verdad compartida."
+  }
+ },
+ {
+  "work_id": "w_R4EBD45ZYQE7",
+  "campo": "sinopsis.en",
+  "valor": "A ritual of moon-gazing: a massive image of the moon composed of stitched-together fragments. As the camera zooms out, the spaces beyond each fragment are revealed not as part of the same origin but as different imaginary moons, and the world fractures into concurrent timelines that scatter and reunite endlessly. The work asks how much of our experience of the moon is truly shared.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "A ritual of moon-gazing: a massive image of the moon composed of stitched-together fragments. As the camera zooms out, the spaces beyond each fragment are revealed not as part of the same origin but as different imaginary moons, and the world fractures into concurrent timelines that scatter and reunite endlessly. The work asks how much of our experience of the moon is truly shared."
+  }
+ },
+ {
+  "work_id": "w_R4EBD45ZYQE7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/are-we-gazing-at-the-same-moon.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/are-we-gazing-at-the-same-moon.jpg"
+  }
+ }
+]

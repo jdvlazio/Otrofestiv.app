@@ -1,12 +1,12 @@
 {
  "id": "w_X29635CAHBQ9",
  "titulo_original": "Sinforme sinfinal",
- "anio": 2025,
+ "anio": 2026,
  "paises": [
   "PE"
  ],
  "directores": [
-  "Patricio Lagos Bustamante"
+  "Patricio Lagos"
  ],
  "sinopsis": {
   "es": "Un documento contraficcional sobre los últimos días de un país con un mal sueño y las posibilidades que dejó atrás.",
@@ -17,7 +17,8 @@
  ],
  "afiche": {
   "archivo": "/assets/under-2026/sinforme-sinfinal.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1719008,

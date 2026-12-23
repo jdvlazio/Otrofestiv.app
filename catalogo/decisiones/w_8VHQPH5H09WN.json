@@ -34,5 +34,99 @@
   "antes": {
    "aleste-2026": "Paris 2007. Elsa, a Peruvian trans woman, is serving a sentence in a men's prison. Sergio, a detainee, makes her his sex slave. Furthermore, the administration refuses her hormone treatment. When Elsa is released, she begins a new life and meets Yena, a young Korean woman who introduces her to Aymeric, her French husband. The attraction between Elsa and him is lightning-fast, calling into question her sexual identity. However, the final obstacle is Sergio. He has just escaped from prison."
   }
+ },
+ {
+  "work_id": "w_8VHQPH5H09WN",
+  "campo": "directores",
+  "valor": [
+   "Santi Zegarra"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Santi Zegarra"
+  }
+ },
+ {
+  "work_id": "w_8VHQPH5H09WN",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_8VHQPH5H09WN",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_8VHQPH5H09WN",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_8VHQPH5H09WN",
+  "campo": "xref.tmdb",
+  "valor": 1507240,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1507240"
+  }
+ },
+ {
+  "work_id": "w_8VHQPH5H09WN",
+  "campo": "xref.letterboxd",
+  "valor": "pucallpa",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "pucallpa"
+  }
+ },
+ {
+  "work_id": "w_8VHQPH5H09WN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/pucallpa-la-europea.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/pucallpa-la-europea.jpg"
+  }
  }
 ]

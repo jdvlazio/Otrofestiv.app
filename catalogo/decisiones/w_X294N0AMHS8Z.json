@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "directores",
+  "valor": [
+   "Loana Isabel Pagani"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Loana Isabel Pagani"
+  }
+ },
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "sinopsis.es",
+  "valor": "Dos desconocidos se cruzan varias veces antes de conocerse en una fiesta. Allí la música los hace bailar y sus movimientos viajan a sus encuentros anteriores. Aparece un juego sutil que en la vida cotidiana pasa desapercibido.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Dos desconocidos se cruzan varias veces antes de conocerse en una fiesta. Allí la música los hace bailar y sus movimientos viajan a sus encuentros anteriores. Aparece un juego sutil que en la vida cotidiana pasa desapercibido."
+  }
+ },
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "sinopsis.en",
+  "valor": "Two strangers cross paths several times before meeting at a party. There, music allows them to dance and their movements travel to their previous encounters. A subtle play that remains unnoticed in everyday life emerges.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Two strangers cross paths several times before meeting at a party. There, music allows them to dance and their movements travel to their previous encounters. A subtle play that remains unnoticed in everyday life emerges."
+  }
+ },
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "xref.tmdb",
+  "valor": 1749719,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1749719"
+  }
+ },
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "xref.letterboxd",
+  "valor": "maybe-never",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "maybe-never"
+  }
+ },
+ {
+  "work_id": "w_X294N0AMHS8Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/quizas-nunca.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/quizas-nunca.jpg"
+  }
+ }
+]

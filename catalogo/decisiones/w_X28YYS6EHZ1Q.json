@@ -24,5 +24,97 @@
   "antes": {
    "under-2026": "Spheres es un homenaje a la vida, un ensayo poético que recorre una serie de esferas en expansión, cada una de las cuales revela una capa distinta de nuestra realidad compartida, de lo microscópico a lo mítico. Explora cómo las vibraciones más pequeñas de la existencia resuenan hacia la vasta arquitectura del ser y del cosmos: una meditación que respira, pensada para recordarnos las maravillas de un mundo de una belleza incomprensible. Invita a ver la vida no como una escalera sino como una constelación de esferas: interdependientes, frágiles y asombrosas."
   }
+ },
+ {
+  "work_id": "w_X28YYS6EHZ1Q",
+  "campo": "directores",
+  "valor": [
+   "Martin Gerigk"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Martin Gerigk"
+  }
+ },
+ {
+  "work_id": "w_X28YYS6EHZ1Q",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28YYS6EHZ1Q",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_X28YYS6EHZ1Q",
+  "campo": "sinopsis.en",
+  "valor": "Spheres is an homage to life, a poetic essay that drifts through a series of expanding spheres, each revealing a different layer of our shared reality, from the microscopic to the mythical. The film is an exploration of how the smallest vibrations of existence echo outward into the vast architecture of being and cosmos, a breathing meditation designed to remind us of the wonders of our incomprehensibly beautiful world. Spheres invites viewers to look closely, to listen deeply, and to remember that every sphere - no matter how small or vast - is part of one continuous unfolding. The film is an invitation to see life not as a ladder but as a constellation of spheres: interdependent, fragile, and astonishing.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Spheres is an homage to life, a poetic essay that drifts through a series of expanding spheres, each revealing a different layer of our shared reality, from the microscopic to the mythical. The film is an exploration of how the smallest vibrations of existence echo outward into the vast architecture of being and cosmos, a breathing meditation designed to remind us of the wonders of our incomprehensibly beautiful world. Spheres invites viewers to look closely, to listen deeply, and to remember that every sphere - no matter how small or vast - is part of one continuous unfolding. The film is an invitation to see life not as a ladder but as a constellation of spheres: interdependent, fragile, and astonishing."
+  }
+ },
+ {
+  "work_id": "w_X28YYS6EHZ1Q",
+  "campo": "xref.tmdb",
+  "valor": 1749579,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1749579"
+  }
+ },
+ {
+  "work_id": "w_X28YYS6EHZ1Q",
+  "campo": "xref.letterboxd",
+  "valor": "spheres-2026",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "spheres-2026"
+  }
+ },
+ {
+  "work_id": "w_X28YYS6EHZ1Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/spheres.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/spheres.jpg"
+  }
  }
 ]

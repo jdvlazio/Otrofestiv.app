@@ -46,5 +46,88 @@
    "aleste-2026": "A young doctor is tired of being sought by women. One night he meets a young girl who all but forces herself into his room where they talk of morals and love.",
    "olhar-2026": "A womanizer is tired of being sought by women. One night he meets a young girl who all but forces herself into his room, where they talk of morals and love."
   }
+ },
+ {
+  "work_id": "w_R4MQS6F8FRJP",
+  "campo": "directores",
+  "valor": [
+   "Andrzej Wajda"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Andrzej Wajda",
+   "olhar-2026": "Andrzej Wajda"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6F8FRJP",
+  "campo": "anio",
+  "valor": 1960,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1960",
+   "olhar-2026": "1960"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6F8FRJP",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Polonia",
+   "olhar-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6F8FRJP",
+  "campo": "generos",
+  "valor": [
+   "Romance"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Romance",
+   "olhar-2026": "Romance"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6F8FRJP",
+  "campo": "xref.tmdb",
+  "valor": 80324,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "80324"
+  }
+ },
+ {
+  "work_id": "w_R4MQS6F8FRJP",
+  "campo": "xref.letterboxd",
+  "valor": "innocent-sorcerers",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "innocent-sorcerers",
+   "olhar-2026": "innocent-sorcerers"
+  }
  }
 ]

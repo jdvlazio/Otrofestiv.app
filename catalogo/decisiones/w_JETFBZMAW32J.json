@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "directores",
+  "valor": [
+   "Alain Tanner"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Alain Tanner"
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "anio",
+  "valor": 1983,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1983"
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "paises",
+  "valor": [
+   "CH",
+   "PT"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Suiza, Portugal"
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "sinopsis.es",
+  "valor": "Harto del mar, Paul, un mecánico suizo que trabaja en las ruidosas entrañas de un barco mercante, desembarca en Lisboa.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Harto del mar, Paul, un mecánico suizo que trabaja en las ruidosas entrañas de un barco mercante, desembarca en Lisboa."
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "sinopsis.en",
+  "valor": "Fed up with the sea, Paul, a Swiss mechanic working in the noisy bowels of a merchant ship, lands in Lisbon.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Fed up with the sea, Paul, a Swiss mechanic working in the noisy bowels of a merchant ship, lands in Lisbon."
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "xref.tmdb",
+  "valor": 33802,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "33802"
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "xref.letterboxd",
+  "valor": "in-the-white-city",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "in-the-white-city"
+  }
+ },
+ {
+  "work_id": "w_JETFBZMAW32J",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/en-la-ciudad-blanca.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/en-la-ciudad-blanca.jpg"
+  }
+ }
+]

@@ -24,5 +24,111 @@
   "antes": {
    "under-2026": "Once músicos, dos cámaras y una sola sala se reúnen sin guion ni resultado previsto. Lo que surge es un retrato crudo y observacional de la Orquesta El Macabeo mientras graba la última canción de su nuevo disco de salsa: el proceso, la tensión, el humor, el cansancio y la creatividad tal como aparecen. En este punkumentary etnográfico, la música se vuelve archivo de «la brega», las estrategias cotidianas de supervivencia, aguante y resistencia que forja la condición de Puerto Rico bajo el dominio colonial de Estados Unidos. El resultado es una canción hecha a ritmo de amor y odio."
   }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "directores",
+  "valor": [
+   "Nelson Varas-Díaz"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Nelson Varas-Díaz"
+  }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "paises",
+  "valor": [
+   "PR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Puerto Rico"
+  }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "sinopsis.en",
+  "valor": "Eleven musicians, two cameras, and one room come together with no script and no predetermined outcome. What unfolds is a raw, observational portrait of Orquesta El Macabeo as they record the final song for their new salsa album, capturing process, tension, humor, fatigue, and creativity as they emerge. In this ethnographic punkumentary, music becomes an archive of la brega, the everyday strategies of survival, endurance, and resistance shaped by Puerto Rico’s condition under U.S. colonial rule.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Eleven musicians, two cameras, and one room come together with no script and no predetermined outcome. What unfolds is a raw, observational portrait of Orquesta El Macabeo as they record the final song for their new salsa album, capturing process, tension, humor, fatigue, and creativity as they emerge. In this ethnographic punkumentary, music becomes an archive of la brega, the everyday strategies of survival, endurance, and resistance shaped by Puerto Rico’s condition under U.S. colonial rule."
+  }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "xref.tmdb",
+  "valor": 1832931,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1832931"
+  }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "xref.letterboxd",
+  "valor": "to-the-rhythm-of-love-and-hate-a-punkumentary",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "to-the-rhythm-of-love-and-hate-a-punkumentary"
+  }
+ },
+ {
+  "work_id": "w_X291X7ETZ8HV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/to-the-rhythm-of-love-and-hate-a-punkumentary-on-salsa-with-.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/to-the-rhythm-of-love-and-hate-a-punkumentary-on-salsa-with-.jpg"
+  }
  }
 ]

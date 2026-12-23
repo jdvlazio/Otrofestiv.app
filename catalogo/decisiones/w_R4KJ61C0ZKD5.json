@@ -28,5 +28,57 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4KJ61C0ZKD5",
+  "campo": "anio",
+  "valor": 2017,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2017"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61C0ZKD5",
+  "campo": "sinopsis.es",
+  "valor": "Dos pensionistas, una cámara de video y una propuesta indecente.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Dos pensionistas, una cámara de video y una propuesta indecente."
+  }
+ },
+ {
+  "work_id": "w_R4KJ61C0ZKD5",
+  "campo": "xref.letterboxd",
+  "valor": "candelaria-2017",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "candelaria-2017"
+  }
+ },
+ {
+  "work_id": "w_R4KJ61C0ZKD5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/3xszLcSPv2ntc5QLKx86UAsp52E.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/3xszLcSPv2ntc5QLKx86UAsp52E.jpg"
+  }
  }
 ]

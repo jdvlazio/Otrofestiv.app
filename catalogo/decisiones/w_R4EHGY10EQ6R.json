@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "directores",
+  "valor": [
+   "Su Rynard"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Su Rynard"
+  }
+ },
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "sinopsis.es",
+  "valor": "Una fascinante exploración de la vida vegetal que entrelaza la investigación científica con ruinas antiguas y paisajes de ensueño misteriosos. A través de los ojos de un científico que se cuestiona la conciencia de las plantas, una guisante que sueña con su pasado en el Coliseo de Roma y un botánico que desentraña un misterio, The Everlasting Pea invita a una profunda reimaginación de nuestra relación con el mundo vegetal.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Una fascinante exploración de la vida vegetal que entrelaza la investigación científica con ruinas antiguas y paisajes de ensueño misteriosos. A través de los ojos de un científico que se cuestiona la conciencia de las plantas, una guisante que sueña con su pasado en el Coliseo de Roma y un botánico que desentraña un misterio, The Everlasting Pea invita a una profunda reimaginación de nuestra relación con el mundo vegetal."
+  }
+ },
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "sinopsis.en",
+  "valor": "An enchanting exploration of plant life that blends scientific inquiry with ancient ruins and mysterious dreamscapes. Through the eyes of a scientist questioning plant consciousness, a pea plant dreaming of its past in Rome’s Colosseum, and a botanist unravelling a mystery, The Everlasting Pea invites a profound reimagining of our relationship with the vegetal world.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "An enchanting exploration of plant life that blends scientific inquiry with ancient ruins and mysterious dreamscapes. Through the eyes of a scientist questioning plant consciousness, a pea plant dreaming of its past in Rome’s Colosseum, and a botanist unravelling a mystery, The Everlasting Pea invites a profound reimagining of our relationship with the vegetal world."
+  }
+ },
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "xref.tmdb",
+  "valor": 1266364,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1266364"
+  }
+ },
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "xref.letterboxd",
+  "valor": "the-everlasting-pea",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "the-everlasting-pea"
+  }
+ },
+ {
+  "work_id": "w_R4EHGY10EQ6R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/the-everlasting-pea.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/the-everlasting-pea.jpg"
+  }
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "work_id": "w_R4EMV4HT2YFA",
+  "campo": "directores",
+  "valor": [
+   "Philipp Ramspeck"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Philipp Ramspeck"
+  }
+ },
+ {
+  "work_id": "w_R4EMV4HT2YFA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EMV4HT2YFA",
+  "campo": "paises",
+  "valor": [
+   "AT",
+   "CH"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Austria, Suiza"
+  }
+ },
+ {
+  "work_id": "w_R4EMV4HT2YFA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/ghosts-after-noon.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/ghosts-after-noon.jpg"
+  }
+ }
+]

@@ -24,5 +24,111 @@
   "antes": {
    "aleste-2026": "Primera película de Francesco Sossai en Cannes 2025.  Carlobianchi y Doriano, dos cincuentones sin blanca con la filosofía de 'nunca te saltes la última copa', conocen a Giulio, un tímido estudiante de arquitectura a la deriva en la vida. Lo que empieza como un encuentro casual se convierte en un caótico viaje por carretera por las llanuras venecianas, donde los malos consejos, las resacas y una amistad inesperada redefinen los planes de vida y amor de Giulio."
   }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "directores",
+  "valor": [
+   "Francesco Sossai"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Francesco Sossai"
+  }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "sinopsis.en",
+  "valor": "A couple of jovial life-long drunkards run into a shy architecture undergrad, whose way of seeing things will be transformed as the trio wanders from pub to pub in search of a buried treasure.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "A couple of jovial life-long drunkards run into a shy architecture undergrad, whose way of seeing things will be transformed as the trio wanders from pub to pub in search of a buried treasure."
+  }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "xref.tmdb",
+  "valor": 1462322,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1462322"
+  }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "xref.letterboxd",
+  "valor": "the-last-one-for-the-road",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "the-last-one-for-the-road"
+  }
+ },
+ {
+  "work_id": "w_JETKX5ESK1DZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/la-ultima-ronda-en-venecia.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/la-ultima-ronda-en-venecia.jpg"
+  }
  }
 ]

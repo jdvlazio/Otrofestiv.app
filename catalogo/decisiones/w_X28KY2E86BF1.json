@@ -12,5 +12,111 @@
   "vistas": [
    "08157303babc"
   ]
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "directores",
+  "valor": [
+   "Sebastian Barnes"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Sebastian Barnes"
+  }
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "generos",
+  "valor": [
+   "Western"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Western"
+  }
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "sinopsis.en",
+  "valor": "On a nearby planet, a man lives in complete solitude, protecting Earth from exile — but to save all of humanity, he must face what he's been running from.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "On a nearby planet, a man lives in complete solitude, protecting Earth from exile — but to save all of humanity, he must face what he's been running from."
+  }
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "xref.tmdb",
+  "valor": 1313242,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1313242"
+  }
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "xref.letterboxd",
+  "valor": "duelo-2025",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "duelo-2025"
+  }
+ },
+ {
+  "work_id": "w_X28KY2E86BF1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/duelo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/duelo.jpg"
+  }
  }
 ]

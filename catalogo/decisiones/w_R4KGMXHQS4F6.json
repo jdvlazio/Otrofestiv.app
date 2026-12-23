@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4KGMXHQS4F6",
+  "campo": "directores",
+  "valor": [
+   "Laura Mora"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Laura Mora"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXHQS4F6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ }
+]

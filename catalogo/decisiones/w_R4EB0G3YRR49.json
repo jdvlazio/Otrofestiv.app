@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "directores",
+  "valor": [
+   "Sergey Prokofyev"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Sergey Prokofyev"
+  }
+ },
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "sinopsis.es",
+  "valor": "Lo que nos rodea no es un telón de fondo estático: son unidades dinámicas de tiempo y espacio que nos llevan, en silencio, por el flujo imperceptible de la vida. Eternal Habitat explora la conexión profunda entre las personas y los espacios que las forman. A través de una experiencia espacial continua, la película revela el movimiento sutil y callado del espacio a través del tiempo, e invita a pensar el juego entre los entornos que habitamos, las transformaciones que atraviesan y los momentos fugaces de nuestra vida que transcurren dentro de ellos.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Lo que nos rodea no es un telón de fondo estático: son unidades dinámicas de tiempo y espacio que nos llevan, en silencio, por el flujo imperceptible de la vida. Eternal Habitat explora la conexión profunda entre las personas y los espacios que las forman. A través de una experiencia espacial continua, la película revela el movimiento sutil y callado del espacio a través del tiempo, e invita a pensar el juego entre los entornos que habitamos, las transformaciones que atraviesan y los momentos fugaces de nuestra vida que transcurren dentro de ellos."
+  }
+ },
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "sinopsis.en",
+  "valor": "Our surroundings are not just static backdrops—they are dynamic units of time and space, quietly carrying us through the imperceptible temporal flow of life. Eternal Habitat explores the profound connection between humans and the living spaces that shape them. Through a seamless spatial experience the film reveals the subtle, unspoken movement of space through time. It invites viewers to reflect on the interplay between the environments we inhabit, the transformations they undergo, and the fleeting moments of our lives spent within them.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Our surroundings are not just static backdrops—they are dynamic units of time and space, quietly carrying us through the imperceptible temporal flow of life. Eternal Habitat explores the profound connection between humans and the living spaces that shape them. Through a seamless spatial experience the film reveals the subtle, unspoken movement of space through time. It invites viewers to reflect on the interplay between the environments we inhabit, the transformations they undergo, and the fleeting moments of our lives spent within them."
+  }
+ },
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "xref.tmdb",
+  "valor": 1628350,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1628350"
+  }
+ },
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "xref.letterboxd",
+  "valor": "eternal-habitat",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "eternal-habitat"
+  }
+ },
+ {
+  "work_id": "w_R4EB0G3YRR49",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/eternal-habitat.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/eternal-habitat.jpg"
+  }
+ }
+]

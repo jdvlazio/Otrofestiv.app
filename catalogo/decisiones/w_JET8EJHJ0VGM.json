@@ -9,5 +9,111 @@
   "antes": {
    "aleste-2026": "A feature documentary film by Kote Kalandadze"
   }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "directores",
+  "valor": [
+   "Kote Kalandadze"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Kote Kalandadze"
+  }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "paises",
+  "valor": [
+   "GE"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Georgia"
+  }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "sinopsis.es",
+  "valor": "Achiko lleva diez años en el programa estatal de terapia de sustitución, un sistema que ofrece rutina diaria pero deja pocas esperanzas de recuperación. A pesar de una soledad insoportable y una fuerte dependencia a las drogas, todavía sueña con vivir una vida plena.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Achiko lleva diez años en el programa estatal de terapia de sustitución, un sistema que ofrece rutina diaria pero deja pocas esperanzas de recuperación. A pesar de una soledad insoportable y una fuerte dependencia a las drogas, todavía sueña con vivir una vida plena."
+  }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "xref.tmdb",
+  "valor": 1594652,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1594652"
+  }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "xref.letterboxd",
+  "valor": "nobody-in-sight",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "nobody-in-sight"
+  }
+ },
+ {
+  "work_id": "w_JET8EJHJ0VGM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/nadie-a-la-vista.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/nadie-a-la-vista.jpg"
+  }
  }
 ]

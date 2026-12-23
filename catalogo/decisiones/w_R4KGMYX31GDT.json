@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KGMYX31GDT",
+  "campo": "directores",
+  "valor": [
+   "Isabella Palacio Meda"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Isabella Palacio Meda"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYX31GDT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYX31GDT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/Refraccio_n.jpeg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/Refraccio_n.jpeg"
+  }
+ }
+]

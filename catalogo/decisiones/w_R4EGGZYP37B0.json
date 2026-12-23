@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "directores",
+  "valor": [
+   "Alexandre Alagôa"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Alexandre Alagôa"
+  }
+ },
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "sinopsis.es",
+  "valor": "Una obsesiva exploración de las tres dimensiones geométricas con la esperanza de alcanzar una cuarta.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Una obsesiva exploración de las tres dimensiones geométricas con la esperanza de alcanzar una cuarta."
+  }
+ },
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "sinopsis.en",
+  "valor": "An obsessive exploration of the three geometric dimensions in hopes of reaching a fourth.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "An obsessive exploration of the three geometric dimensions in hopes of reaching a fourth."
+  }
+ },
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "xref.tmdb",
+  "valor": 1680596,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1680596"
+  }
+ },
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "xref.letterboxd",
+  "valor": "xyz-2026",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "xyz-2026"
+  }
+ },
+ {
+  "work_id": "w_R4EGGZYP37B0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/xyz.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/xyz.jpg"
+  }
+ }
+]

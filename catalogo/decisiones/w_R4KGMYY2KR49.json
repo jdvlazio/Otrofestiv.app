@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "directores",
+  "valor": [
+   "María Gamboa"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "María Gamboa"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "anio",
+  "valor": 2014,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2014"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "sinopsis.es",
+  "valor": "A la impresionante edad de 16 años, el joven Mateo enfrenta la tentación de ingresar a las pandillas del barrio o buscar otra manera de expresarse.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "A la impresionante edad de 16 años, el joven Mateo enfrenta la tentación de ingresar a las pandillas del barrio o buscar otra manera de expresarse."
+  }
+ },
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "sinopsis.en",
+  "valor": "At the striking age of 16, young Mateo faces the temptation of joining his neighborhood gangs or finding another way to express himself.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "At the striking age of 16, young Mateo faces the temptation of joining his neighborhood gangs or finding another way to express himself."
+  }
+ },
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "xref.tmdb",
+  "valor": 262229,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "262229"
+  }
+ },
+ {
+  "work_id": "w_R4KGMYY2KR49",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/5OjMb4Xa4ezZrjhHAHizFkzR2mX.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/5OjMb4Xa4ezZrjhHAHizFkzR2mX.jpg"
+  }
+ }
+]

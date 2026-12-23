@@ -6,7 +6,7 @@
   "AR"
  ],
  "directores": [
-  "Colectivo Silbando Bembas"
+  "Silbando bembas"
  ],
  "sinopsis": {
   "es": "Tras el triple lesbicidio de Pamela, Roxana y Andrea el 6 de mayo de 2024, voces lesbianas convierten el odio en memoria y resistencia.",
@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "/assets/under-2026/ser-no-ser-ser-muchas.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1814492,

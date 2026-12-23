@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "/assets/cineautopsia/la-methode-des-moments.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1628397,

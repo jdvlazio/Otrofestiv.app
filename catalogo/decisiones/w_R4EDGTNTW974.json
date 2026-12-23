@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "directores",
+  "valor": [
+   "Jean Jaubert"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Jean Jaubert"
+  }
+ },
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "sinopsis.es",
+  "valor": "¡El rostro, qué horror!",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "¡El rostro, qué horror!"
+  }
+ },
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "sinopsis.en",
+  "valor": "The face, what a horror!",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "The face, what a horror!"
+  }
+ },
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "xref.tmdb",
+  "valor": 1643353,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1643353"
+  }
+ },
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "xref.letterboxd",
+  "valor": "loss-6-aka-faciality",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "loss-6-aka-faciality"
+  }
+ },
+ {
+  "work_id": "w_R4EDGTNTW974",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/extravio-6-a-k-a-facialidad.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/extravio-6-a-k-a-facialidad.jpg"
+  }
+ }
+]

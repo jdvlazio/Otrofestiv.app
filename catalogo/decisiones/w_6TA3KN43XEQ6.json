@@ -6,5 +6,57 @@
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Aprobadas, sigue»)"
+ },
+ {
+  "work_id": "w_6TA3KN43XEQ6",
+  "campo": "directores",
+  "valor": [
+   "Juan Zapata"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Juan Zapata"
+  }
+ },
+ {
+  "work_id": "w_6TA3KN43XEQ6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_6TA3KN43XEQ6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_6TA3KN43XEQ6",
+  "campo": "sinopsis.es",
+  "valor": "Cada artista plasma su visión y sentir en los muros, gracias a una historia que se escribe desde los años 80 hasta hoy, en una Medellín que siempre ha estado en proceso de transformación.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Cada artista plasma su visión y sentir en los muros, gracias a una historia que se escribe desde los años 80 hasta hoy, en una Medellín que siempre ha estado en proceso de transformación."
+  }
  }
 ]

@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "/assets/cineautopsia/eternal-habitat.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 1628350,

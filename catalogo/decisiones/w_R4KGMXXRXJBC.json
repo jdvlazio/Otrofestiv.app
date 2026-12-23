@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KGMXXRXJBC",
+  "campo": "directores",
+  "valor": [
+   "Luis Vieira Manchego"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Luis Vieira Manchego"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXXRXJBC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMXXRXJBC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/Legado.jpeg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/Legado.jpeg"
+  }
+ }
+]

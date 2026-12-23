@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4ER5ZBZF3PQ",
+  "campo": "directores",
+  "valor": [
+   "Tianyang Hou"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Tianyang Hou"
+  }
+ },
+ {
+  "work_id": "w_R4ER5ZBZF3PQ",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_R4ER5ZBZF3PQ",
+  "campo": "sinopsis.es",
+  "valor": "Chuan es fotógrafo. Tras la pandemia, perdió su trabajo y se quedó en casa estudiando budismo. A través de antiguas visiones de animales enjaulados, historias de guerra sepultadas y profundos sutras, Chuan recordó muchos momentos del pasado, mientras su alma busca liberarse de su jaula.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Chuan es fotógrafo. Tras la pandemia, perdió su trabajo y se quedó en casa estudiando budismo. A través de antiguas visiones de animales enjaulados, historias de guerra sepultadas y profundos sutras, Chuan recordó muchos momentos del pasado, mientras su alma busca liberarse de su jaula."
+  }
+ },
+ {
+  "work_id": "w_R4ER5ZBZF3PQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/veil-s-end.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/veil-s-end.jpg"
+  }
+ }
+]

@@ -20,5 +20,99 @@
   "antes": {
    "leviza-2026": "⚠️ LB PENDIENTE"
   }
+ },
+ {
+  "work_id": "w_R4KHT2KBD0K7",
+  "campo": "directores",
+  "valor": [
+   "Rasmus A. Sivertsen"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Rasmus A. Sivertsen"
+  }
+ },
+ {
+  "work_id": "w_R4KHT2KBD0K7",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4KHT2KBD0K7",
+  "campo": "paises",
+  "valor": [
+   "NO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Noruega"
+  }
+ },
+ {
+  "work_id": "w_R4KHT2KBD0K7",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4KHT2KBD0K7",
+  "campo": "sinopsis.es",
+  "valor": "No hace falta ser un superhéroe para ser súper. Hedvig, de 11 años, encoge accidentalmente el traje de su padre, el superhéroe del pueblo, y tendrá que encontrar su propio superpoder.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "No hace falta ser un superhéroe para ser súper. Hedvig, de 11 años, encoge accidentalmente el traje de su padre, el superhéroe del pueblo, y tendrá que encontrar su propio superpoder."
+  }
+ },
+ {
+  "work_id": "w_R4KHT2KBD0K7",
+  "campo": "sinopsis.en",
+  "valor": "You don't have to be a superhero to be super. Eleven-year-old Hedvig accidentally shrinks her father's superhero suit, and will have to find her own superpower.",
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "You don't have to be a superhero to be super. Eleven-year-old Hedvig accidentally shrinks her father's superhero suit, and will have to find her own superpower."
+  }
+ },
+ {
+  "work_id": "w_R4KHT2KBD0K7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/buCip15i0a0PlT77oC7OwQD0HAC.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/buCip15i0a0PlT77oC7OwQD0HAC.jpg"
+  }
  }
 ]

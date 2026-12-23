@@ -1,0 +1,122 @@
+[
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "directores",
+  "valor": [
+   "Spiros Stathoulopoulos"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Spiros Stathoulopoulos"
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "paises",
+  "valor": [
+   "GR",
+   "CY",
+   "CO"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Grecia, Chipre, Colombia"
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "sinopsis.es",
+  "valor": "Convencida de que la cerámica antigua puede contener rastros de sonido grabado, la arqueóloga Sofía viaja a una remota isla griega para probar su teoría con Potter, un artista excéntrico que duda de su idea.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Convencida de que la cerámica antigua puede contener rastros de sonido grabado, la arqueóloga Sofía viaja a una remota isla griega para probar su teoría con Potter, un artista excéntrico que duda de su idea."
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "sinopsis.en",
+  "valor": "Convinced that ancient pottery may hold traces of recorded sound, archaeologist Sofia travels to a remote Greek island to test her theory with Potter, an eccentric artist who doubts her idea.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Convinced that ancient pottery may hold traces of recorded sound, archaeologist Sofia travels to a remote Greek island to test her theory with Potter, an eccentric artist who doubts her idea."
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "xref.tmdb",
+  "valor": 1567508,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1567508"
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "xref.letterboxd",
+  "valor": "the-megalomaniacs",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "the-megalomaniacs"
+  }
+ },
+ {
+  "work_id": "w_JETCAD2VVTFW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/the-megalomaniacs.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/the-megalomaniacs.jpg"
+  }
+ }
+]

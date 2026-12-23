@@ -1,0 +1,45 @@
+[
+ {
+  "work_id": "w_R4KGMX18577G",
+  "campo": "directores",
+  "valor": [
+   "Yesid Rengifo Sanabria"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Yesid Rengifo Sanabria"
+  }
+ },
+ {
+  "work_id": "w_R4KGMX18577G",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KGMX18577G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/leviza/LaBruja.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde leviza-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "leviza-2026": "/assets/leviza/LaBruja.jpg"
+  }
+ }
+]

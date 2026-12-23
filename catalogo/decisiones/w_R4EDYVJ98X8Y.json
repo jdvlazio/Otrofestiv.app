@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "directores",
+  "valor": [
+   "Itandehui Jansen"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Itandehui Jansen"
+  }
+ },
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "paises",
+  "valor": [
+   "MX",
+   "GB"
+  ],
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "México, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "sinopsis.es",
+  "valor": "Un joven, nacido y criado en la vastedad de la galaxia, aterriza en un planeta desconocido. Mientras contempla el paisaje, reconoce fragmentos de historias antiguas. Impulsado por una tranquila urgencia, se comunica con el mando de su nave para recuperar las grabaciones de archivo de los últimos humanos que abandonaron la Tierra. Poco a poco, comprende que ha regresado a su hogar ancestral.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "Un joven, nacido y criado en la vastedad de la galaxia, aterriza en un planeta desconocido. Mientras contempla el paisaje, reconoce fragmentos de historias antiguas. Impulsado por una tranquila urgencia, se comunica con el mando de su nave para recuperar las grabaciones de archivo de los últimos humanos que abandonaron la Tierra. Poco a poco, comprende que ha regresado a su hogar ancestral."
+  }
+ },
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "sinopsis.en",
+  "valor": "A young man, born and raised in the vastness of the galaxy, lands on an unknown planet. As he surveys the landscape, he recognises fragments from ancient stories. Driven by a quiet urgency, he contacts his ship’s command to retrieve archival recordings of the last humans to abandon earth. Slowly, it dawns on him that he has returned to his ancestral home.",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "A young man, born and raised in the vastness of the galaxy, lands on an unknown planet. As he surveys the landscape, he recognises fragments from ancient stories. Driven by a quiet urgency, he contacts his ship’s command to retrieve archival recordings of the last humans to abandon earth. Slowly, it dawns on him that he has returned to his ancestral home."
+  }
+ },
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "xref.tmdb",
+  "valor": 1654056,
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "1654056"
+  }
+ },
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "xref.letterboxd",
+  "valor": "earth-2026",
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "earth-2026"
+  }
+ },
+ {
+  "work_id": "w_R4EDYVJ98X8Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cineautopsia/nuuyii.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cineautopsia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cineautopsia-2026": "/assets/cineautopsia/nuuyii.jpg"
+  }
+ }
+]

@@ -3,8 +3,7 @@
  "titulo_original": "La última ronda en Venecia",
  "anio": 2025,
  "paises": [
-  "IT",
-  "DE"
+  "IT"
  ],
  "directores": [
   "Francesco Sossai"
@@ -25,7 +24,8 @@
  ],
  "afiche": {
   "archivo": "/assets/aleste-2026/la-ultima-ronda-en-venecia.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1462322,

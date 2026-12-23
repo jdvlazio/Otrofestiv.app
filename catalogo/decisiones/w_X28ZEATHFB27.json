@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "directores",
+  "valor": [
+   "Patrick Müller"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Patrick Müller"
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "sinopsis.es",
+  "valor": "Fragmentos, deseo y miedo: los límites entre la vida cotidiana y los sueños se desdibujan. Una obra sobre la veracidad de las cosas.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Fragmentos, deseo y miedo: los límites entre la vida cotidiana y los sueños se desdibujan. Una obra sobre la veracidad de las cosas."
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "sinopsis.en",
+  "valor": "Shards, desire and fear: the boundaries between everyday life and dreams become blurred. A film about the truthfulness of things.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Shards, desire and fear: the boundaries between everyday life and dreams become blurred. A film about the truthfulness of things."
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "xref.tmdb",
+  "valor": 1822924,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1822924"
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "xref.letterboxd",
+  "valor": "and-i-maintain",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "and-i-maintain"
+  }
+ },
+ {
+  "work_id": "w_X28ZEATHFB27",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/und-ich-behaupte.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/und-ich-behaupte.jpg"
+  }
+ }
+]

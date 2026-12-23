@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "directores",
+  "valor": [
+   "Thaïs Odermatt"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Thaïs Odermatt"
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "paises",
+  "valor": [
+   "CH"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Suiza"
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "sinopsis.es",
+  "valor": "La tenia Alexis ayuda a Maria Callas a convertirse en «Prima Assoluta»: una historia de éxito que termina en el mayor escándalo de la historia de la ópera. La voz de la diva falla y el equipo soñado tiene que esconderse.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "La tenia Alexis ayuda a Maria Callas a convertirse en «Prima Assoluta»: una historia de éxito que termina en el mayor escándalo de la historia de la ópera. La voz de la diva falla y el equipo soñado tiene que esconderse."
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "sinopsis.en",
+  "valor": "Tapeworm Alexis helps Maria Callas rise to the 'Prima Assoluta' – a success story that ends in the biggest opera scandal of all time: the diva's voice fails, and the dream team has to go into hiding.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Tapeworm Alexis helps Maria Callas rise to the 'Prima Assoluta' – a success story that ends in the biggest opera scandal of all time: the diva's voice fails, and the dream team has to go into hiding."
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "xref.tmdb",
+  "valor": 1474001,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1474001"
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "xref.letterboxd",
+  "valor": "tapeworm-alexis-the-opera-diva",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "tapeworm-alexis-the-opera-diva"
+  }
+ },
+ {
+  "work_id": "w_X28QGK9P6B1Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/tapeworm-alexis-the-opera-diva.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/tapeworm-alexis-the-opera-diva.jpg"
+  }
+ }
+]

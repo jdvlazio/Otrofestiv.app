@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "directores",
+  "valor": [
+   "Silbando bembas"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Silbando bembas"
+  }
+ },
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "sinopsis.es",
+  "valor": "Tras el triple lesbicidio de Pamela, Roxana y Andrea el 6 de mayo de 2024, voces lesbianas convierten el odio en memoria y resistencia.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Tras el triple lesbicidio de Pamela, Roxana y Andrea el 6 de mayo de 2024, voces lesbianas convierten el odio en memoria y resistencia."
+  }
+ },
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "sinopsis.en",
+  "valor": "Following the triple lesbicide of Pamela, Roxana, and Andrea on May 6, 2024, lesbian voices turn hatred into memory and resistance.",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "Following the triple lesbicide of Pamela, Roxana, and Andrea on May 6, 2024, lesbian voices turn hatred into memory and resistance."
+  }
+ },
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "xref.tmdb",
+  "valor": 1814492,
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "1814492"
+  }
+ },
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "xref.letterboxd",
+  "valor": "ser-no-ser-ser-muchas",
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "ser-no-ser-ser-muchas"
+  }
+ },
+ {
+  "work_id": "w_X28W0RA96PQR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/under-2026/ser-no-ser-ser-muchas.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde under-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "under-2026": "/assets/under-2026/ser-no-ser-ser-muchas.jpg"
+  }
+ }
+]
