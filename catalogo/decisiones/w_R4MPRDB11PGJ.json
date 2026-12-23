@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4MPRDB11PGJ",
+  "campo": "directores",
+  "valor": [
+   "Mark Wachholz"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Mark Wachholz"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDB11PGJ",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDB11PGJ",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDB11PGJ",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4MPRDB11PGJ",
+  "campo": "sinopsis.es",
+  "valor": "En un futuro cercano donde la percepción de los menores en situación de vulnerabilidad está fuertemente filtrada, la única superviviente de una ciudad arrasada por un ataque apocalíptico —una niña de 12 años— es entrevistada para contarle al mundo lo sucedido. Sin embargo, ella guarda la clave de una verdad más oscura sobre los niños en nuestra sociedad.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "En un futuro cercano donde la percepción de los menores en situación de vulnerabilidad está fuertemente filtrada, la única superviviente de una ciudad arrasada por un ataque apocalíptico —una niña de 12 años— es entrevistada para contarle al mundo lo sucedido. Sin embargo, ella guarda la clave de una verdad más oscura sobre los niños en nuestra sociedad."
+  }
+ },
+ {
+  "work_id": "w_R4MPRDB11PGJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/ceremony.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/ceremony.jpg"
+  }
+ }
+]

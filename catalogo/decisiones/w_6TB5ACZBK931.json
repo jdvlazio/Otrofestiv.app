@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_6TB5ACZBK931",
+  "campo": "directores",
+  "valor": [
+   "Jérémy Griffaud"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Jérémy Griffaud"
+  }
+ },
+ {
+  "work_id": "w_6TB5ACZBK931",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6TB5ACZBK931",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_6TB5ACZBK931",
+  "campo": "sinopsis.es",
+  "valor": "Inspirado en el ciclo pictórico del *Mensaje Bíblico* —una obra maestra de trascendencia universal y espiritual que constituye el núcleo de la colección permanente del museo—, Jérémy Griffaud creó una proyección panorámica (*mapping*) que cubre toda la superficie de las paredes...",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Inspirado en el ciclo pictórico del *Mensaje Bíblico* —una obra maestra de trascendencia universal y espiritual que constituye el núcleo de la colección permanente del museo—, Jérémy Griffaud creó una proyección panorámica (*mapping*) que cubre toda la superficie de las paredes..."
+  }
+ },
+ {
+  "work_id": "w_6TB5ACZBK931",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/under-the-sky-dome.webp",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/under-the-sky-dome.webp"
+  }
+ }
+]

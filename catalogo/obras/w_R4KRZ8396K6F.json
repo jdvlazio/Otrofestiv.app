@@ -6,8 +6,8 @@
   "MX"
  ],
  "directores": [
-  "Michelle Ibaven",
-  "Sergio Blanco Martín"
+  "Sergio Blanco",
+  "Michelle Ibaven"
  ],
  "aliases": [
   {
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/cuando-cierro-los-ojos-v2.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 584138,

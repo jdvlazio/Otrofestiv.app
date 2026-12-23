@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "directores",
+  "valor": [
+   "Albert Kuhn"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Albert Kuhn"
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "NL"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "España, Países Bajos"
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "sinopsis.es",
+  "valor": "Una fotografía, un legado silencioso del poder y las batallas ideológicas que resuenan de generación en generación. Al buscar entre fragmentos del pasado, vislumbro aquello que elegimos no ver, aquello que se escapa entre las grietas de nuestra conciencia. ¿Cómo heredamos aquello que no podemos aprehender, obligándonos a repetir una y otra vez los mismos gestos?",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Una fotografía, un legado silencioso del poder y las batallas ideológicas que resuenan de generación en generación. Al buscar entre fragmentos del pasado, vislumbro aquello que elegimos no ver, aquello que se escapa entre las grietas de nuestra conciencia. ¿Cómo heredamos aquello que no podemos aprehender, obligándonos a repetir una y otra vez los mismos gestos?"
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "sinopsis.en",
+  "valor": "Albert Kuhn uses a personal, analytical, and cinematic lens to examine how an untold family history leaves its mark on the second and third generations. Kuhn’s father emigrated from Germany to Barcelona in the 1970s, leaving behind his native country and the family he was born into.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Albert Kuhn uses a personal, analytical, and cinematic lens to examine how an untold family history leaves its mark on the second and third generations. Kuhn’s father emigrated from Germany to Barcelona in the 1970s, leaving behind his native country and the family he was born into."
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "xref.tmdb",
+  "valor": 1567968,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1567968"
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "xref.letterboxd",
+  "valor": "dreams-for-a-better-past",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "dreams-for-a-better-past"
+  }
+ },
+ {
+  "work_id": "w_R4MC9KVH0SR3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/dreams-for-a-better-past.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/dreams-for-a-better-past.jpg"
+  }
+ }
+]

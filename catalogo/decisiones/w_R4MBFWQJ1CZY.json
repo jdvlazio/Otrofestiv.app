@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "directores",
+  "valor": [
+   "Mayra Villavicencio Príncipe"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Mayra Villavicencio Príncipe"
+  }
+ },
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "paises",
+  "valor": [
+   "PE"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Perú"
+  }
+ },
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer recorre las calles de Lima, Perú, la ciudad donde alguna vez vivió, a través de Google Street View. Al transitar virtualmente esos espacios, se encuentra con cuerpos, objetos y señales de vigilancia que le recuerdan la presencia constante de la mirada estatal. Su recorrido la lleva a encontrar videos de vigilancia que documentan episodios de violencia ejercida por las fuerzas armadas durante las protestas sociales en Perú en 2022 y 2023. Frente a la saturación de imágenes sensibles que parecen no detener la violencia, surge una pregunta inevitable: ¿qué hacer con estas imágenes?",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Una mujer recorre las calles de Lima, Perú, la ciudad donde alguna vez vivió, a través de Google Street View. Al transitar virtualmente esos espacios, se encuentra con cuerpos, objetos y señales de vigilancia que le recuerdan la presencia constante de la mirada estatal. Su recorrido la lleva a encontrar videos de vigilancia que documentan episodios de violencia ejercida por las fuerzas armadas durante las protestas sociales en Perú en 2022 y 2023. Frente a la saturación de imágenes sensibles que parecen no detener la violencia, surge una pregunta inevitable: ¿qué hacer con estas imágenes?"
+  }
+ },
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "sinopsis.en",
+  "valor": "A woman wanders through the streets of Lima, Peru, using Google Street View. Faced with surveillance footage documenting state violence during the protests of 2022 and 2023, she is confronted with a question: what is to be done with these images?",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "A woman wanders through the streets of Lima, Peru, using Google Street View. Faced with surveillance footage documenting state violence during the protests of 2022 and 2023, she is confronted with a question: what is to be done with these images?"
+  }
+ },
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "xref.tmdb",
+  "valor": 1711435,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1711435"
+  }
+ },
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "xref.letterboxd",
+  "valor": "gestures-to-break-an-image",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "gestures-to-break-an-image"
+  }
+ },
+ {
+  "work_id": "w_R4MBFWQJ1CZY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/gestos-para-romper-una-imagen.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/gestos-para-romper-una-imagen.jpg"
+  }
+ }
+]

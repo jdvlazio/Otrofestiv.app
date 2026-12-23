@@ -20,5 +20,85 @@
   "vistas": [
    "2969ad50cbb0"
   ]
+ },
+ {
+  "work_id": "w_R4M9BJ4MVXMH",
+  "campo": "directores",
+  "valor": [
+   "Sindy Joya"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Sindy Joya"
+  }
+ },
+ {
+  "work_id": "w_R4M9BJ4MVXMH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4M9BJ4MVXMH",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4M9BJ4MVXMH",
+  "campo": "xref.tmdb",
+  "valor": 1794421,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794421"
+  }
+ },
+ {
+  "work_id": "w_R4M9BJ4MVXMH",
+  "campo": "xref.letterboxd",
+  "valor": "salvando-el-proyecto",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "salvando-el-proyecto"
+  }
+ },
+ {
+  "work_id": "w_R4M9BJ4MVXMH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/salvando-el-proyecto.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/salvando-el-proyecto.jpg"
+  }
  }
 ]

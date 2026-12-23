@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "directores",
+  "valor": [
+   "Santiago Álvarez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Santiago Álvarez"
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "anio",
+  "valor": 1963,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1963"
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "sinopsis.es",
+  "valor": "En octubre de 1963 el ciclón Flora devastó las provincias de Oriente y Camagüey, dejando a su paso numerosas víctimas y cuantiosos daños materiales. Este documental muestra los trabajos de salvamento y evacuación.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "En octubre de 1963 el ciclón Flora devastó las provincias de Oriente y Camagüey, dejando a su paso numerosas víctimas y cuantiosos daños materiales. Este documental muestra los trabajos de salvamento y evacuación."
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "sinopsis.en",
+  "valor": "CICLÓN is a coverage of hurricane Flora's sweeping the Cuban provinces of Camagüey and Oriente in October 1963: the damage, the evacuation of the villages, and the aid to victims.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "CICLÓN is a coverage of hurricane Flora's sweeping the Cuban provinces of Camagüey and Oriente in October 1963: the damage, the evacuation of the villages, and the aid to victims."
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "xref.tmdb",
+  "valor": 299231,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "299231"
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "xref.letterboxd",
+  "valor": "cyclone-1964",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "cyclone-1964"
+  }
+ },
+ {
+  "work_id": "w_R4M2AFS75PNT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/ciclon.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/ciclon.jpg"
+  }
+ }
+]

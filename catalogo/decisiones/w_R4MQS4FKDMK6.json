@@ -1,0 +1,83 @@
+[
+ {
+  "work_id": "w_R4MQS4FKDMK6",
+  "campo": "directores",
+  "valor": [
+   "Nathalie Erika Langner"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Nathalie Erika Langner"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4FKDMK6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4FKDMK6",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4FKDMK6",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4FKDMK6",
+  "campo": "sinopsis.es",
+  "valor": "Dos gallinas emprendedoras deciden lanzar su propia línea de huevos artesanales bajo la marca \"Hens-Made\". Desde su rústico puesto de madera, comienzan a filmar videos promocionales que cautivan a los turistas, quienes llegan en masa para tomarse fotos y hacer largas filas para comprar. Sin embargo, el éxito les dura poco: de repente aparece el Conejo de Pascua, importando desde China huevos coloridos producidos en masa y respaldados por una agresiva estrategia de marketing.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Dos gallinas emprendedoras deciden lanzar su propia línea de huevos artesanales bajo la marca \"Hens-Made\". Desde su rústico puesto de madera, comienzan a filmar videos promocionales que cautivan a los turistas, quienes llegan en masa para tomarse fotos y hacer largas filas para comprar. Sin embargo, el éxito les dura poco: de repente aparece el Conejo de Pascua, importando desde China huevos coloridos producidos en masa y respaldados por una agresiva estrategia de marketing."
+  }
+ },
+ {
+  "work_id": "w_R4MQS4FKDMK6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/hensfluenzers.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/hensfluenzers.jpg"
+  }
+ }
+]

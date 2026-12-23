@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "directores",
+  "valor": [
+   "Miryam Charles"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Miryam Charles"
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "HT"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Canadá, Haití"
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "sinopsis.es",
+  "valor": "Años después de la desaparición de su padre en Escocia, una joven recuerda su infancia en una isla del Caribe.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Años después de la desaparición de su padre en Escocia, una joven recuerda su infancia en una isla del Caribe."
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "sinopsis.en",
+  "valor": "Following the disappearance of a man in Scotland, his daughter recalls words chanted before nightfall.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Following the disappearance of a man in Scotland, his daughter recalls words chanted before nightfall."
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "xref.tmdb",
+  "valor": 856075,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "856075"
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "xref.letterboxd",
+  "valor": "song-for-the-new-world",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "song-for-the-new-world"
+  }
+ },
+ {
+  "work_id": "w_R4M1WSS5X76P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/chanson-pour-le-nouveau-monde.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/chanson-pour-le-nouveau-monde.jpg"
+  }
+ }
+]

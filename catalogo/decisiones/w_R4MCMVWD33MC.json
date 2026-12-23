@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "directores",
+  "valor": [
+   "Santiago Álvarez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Santiago Álvarez"
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "anio",
+  "valor": 1968,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1968"
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "sinopsis.es",
+  "valor": "Con una estructura poética y narrativa, teniendo como texto párrafos de José Martí escritos en 1889, se muestra cómo vive y vivió, y cómo luchó por su libertad el heroico pueblo vietnamita, a partir del primer día en que comenzaron los bombardeos a la ciudad de Hanoi durante la guerra, en la década de 1970.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Con una estructura poética y narrativa, teniendo como texto párrafos de José Martí escritos en 1889, se muestra cómo vive y vivió, y cómo luchó por su libertad el heroico pueblo vietnamita, a partir del primer día en que comenzaron los bombardeos a la ciudad de Hanoi durante la guerra, en la década de 1970."
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "sinopsis.en",
+  "valor": "In December 1967, a Cuban film crew led by Santiago Alvarez, the veteran polemicist, travelled to Hanoi. They shot the footage which constitutes this short documentary all in one day - Tuesday 13. The film is the story of that day and what happened to the North Vietnamese people in the course of it.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "In December 1967, a Cuban film crew led by Santiago Alvarez, the veteran polemicist, travelled to Hanoi. They shot the footage which constitutes this short documentary all in one day - Tuesday 13. The film is the story of that day and what happened to the North Vietnamese people in the course of it."
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "xref.tmdb",
+  "valor": 151490,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "151490"
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "xref.letterboxd",
+  "valor": "hanoi-tuesday-13th",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "hanoi-tuesday-13th"
+  }
+ },
+ {
+  "work_id": "w_R4MCMVWD33MC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/hanoi-martes-13.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/hanoi-martes-13.jpg"
+  }
+ }
+]

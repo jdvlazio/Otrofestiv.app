@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "directores",
+  "valor": [
+   "Noa Epars",
+   "Marvin Merkel"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Noa Epars, Marvin Merkel"
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "paises",
+  "valor": [
+   "CH"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Suiza"
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "sinopsis.es",
+  "valor": "Grandes cruces cristianas se alzan en las cumbres de las montañas suizas, mientras vallas publicitarias con versículos de la Biblia ocupan los espacios públicos de las ciudades. Los cineastas nunca se han sentido cómodos con la presencia de estos símbolos religiosos. En 2009, el guía de montaña Patrick Bussard derribó una cruz en los Alpes suizos y fue severamente castigado por los tribunales.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Grandes cruces cristianas se alzan en las cumbres de las montañas suizas, mientras vallas publicitarias con versículos de la Biblia ocupan los espacios públicos de las ciudades. Los cineastas nunca se han sentido cómodos con la presencia de estos símbolos religiosos. En 2009, el guía de montaña Patrick Bussard derribó una cruz en los Alpes suizos y fue severamente castigado por los tribunales."
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "sinopsis.en",
+  "valor": "Large Christian crosses stand at the summits of Swiss mountains, billboards displaying Bible verses occupy public spaces in cities. The filmmakers have never been comfortable with the presence of these religious symbols. In 2009, mountain guide Patrick Bussard sawed down a cross in the Fribourg Alps – and was severely punished by the courts for doing so.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Large Christian crosses stand at the summits of Swiss mountains, billboards displaying Bible verses occupy public spaces in cities. The filmmakers have never been comfortable with the presence of these religious symbols. In 2009, mountain guide Patrick Bussard sawed down a cross in the Fribourg Alps – and was severely punished by the courts for doing so."
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "xref.tmdb",
+  "valor": 1576256,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1576256"
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "xref.letterboxd",
+  "valor": "always-wanted-to-be-god-never-wanted-to-be",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "always-wanted-to-be-god-never-wanted-to-be"
+  }
+ },
+ {
+  "work_id": "w_R4MEVF0S5E1H",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/always-wanted-to-be-god-never-wanted-to-do-good.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/always-wanted-to-be-god-never-wanted-to-do-good.jpg"
+  }
+ }
+]

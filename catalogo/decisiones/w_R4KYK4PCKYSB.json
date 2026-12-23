@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "directores",
+  "valor": [
+   "Ignacio Agüero"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Ignacio Agüero"
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "anio",
+  "valor": 1988,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1988"
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "sinopsis.es",
+  "valor": "Un documental sobre un taller de cine para niños impartido por Alicia Vega, una profesora de un barrio marginal de Santiago, dirigido a niños cuya característica común es que nunca han ido al cine. Cien años después de la invención del cine, cien niños asisten por primera vez a una sala de cine. Luego cuentan su experiencia en una película que realizan mediante dibujos sobre fotogramas de papel.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Un documental sobre un taller de cine para niños impartido por Alicia Vega, una profesora de un barrio marginal de Santiago, dirigido a niños cuya característica común es que nunca han ido al cine. Cien años después de la invención del cine, cien niños asisten por primera vez a una sala de cine. Luego cuentan su experiencia en una película que realizan mediante dibujos sobre fotogramas de papel."
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "sinopsis.en",
+  "valor": "Tells the story of a group of Chilean children who discover a larger reality and a different world through the cinema. Each Saturday, Alicia Vega transforms the chapel of Lo Hermida into a film screening room as she conducts a workshop for children under the auspices of the Catholic church. The hundred or so children involved had never seen a movie, and in the workshop they see and learn about the cinema: photograms and moving images, projection, camera angles and movement, film genres, and much more. And they watch movies: Chaplin, Disney, Lamorisse's 'The Red Balloon,' the Lumieres' 'The Arrival of the Train to the Station.' Finally, each child designs his own film with drawings. And then, for the first time in most of their lives, the children got to the movies in downtown Santiago.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Tells the story of a group of Chilean children who discover a larger reality and a different world through the cinema. Each Saturday, Alicia Vega transforms the chapel of Lo Hermida into a film screening room as she conducts a workshop for children under the auspices of the Catholic church. The hundred or so children involved had never seen a movie, and in the workshop they see and learn about the cinema: photograms and moving images, projection, camera angles and movement, film genres, and much more. And they watch movies: Chaplin, Disney, Lamorisse's 'The Red Balloon,' the Lumieres' 'The Arrival of the Train to the Station.' Finally, each child designs his own film with drawings. And then, for the first time in most of their lives, the children got to the movies in downtown Santiago."
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "xref.tmdb",
+  "valor": 130269,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "130269"
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "xref.letterboxd",
+  "valor": "one-hundred-children-waiting-for-a-train",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "one-hundred-children-waiting-for-a-train"
+  }
+ },
+ {
+  "work_id": "w_R4KYK4PCKYSB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/cien-ninos-esperando-un-tren.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/cien-ninos-esperando-un-tren.jpg"
+  }
+ }
+]

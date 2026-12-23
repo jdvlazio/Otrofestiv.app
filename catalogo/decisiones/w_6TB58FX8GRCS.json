@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_6TB58FX8GRCS",
+  "campo": "directores",
+  "valor": [
+   "Peter Hegedüs"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Peter Hegedüs"
+  }
+ },
+ {
+  "work_id": "w_6TB58FX8GRCS",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_6TB58FX8GRCS",
+  "campo": "paises",
+  "valor": [
+   "AU"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Australia"
+  }
+ },
+ {
+  "work_id": "w_6TB58FX8GRCS",
+  "campo": "sinopsis.es",
+  "valor": "Resulta inconcebible imaginar que más de 1,5 millones de niños perecieran durante el Holocausto en la Segunda Guerra Mundial. Aquellos que sobrevivieron a tales horrores y escaparon de la muerte han tenido que convivir con el trauma al que fueron sometidos por sus verdugos...",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Resulta inconcebible imaginar que más de 1,5 millones de niños perecieran durante el Holocausto en la Segunda Guerra Mundial. Aquellos que sobrevivieron a tales horrores y escaparon de la muerte han tenido que convivir con el trauma al que fueron sometidos por sus verdugos..."
+  }
+ },
+ {
+  "work_id": "w_6TB58FX8GRCS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/we-were-children-once.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/we-were-children-once.jpg"
+  }
+ }
+]

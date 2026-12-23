@@ -4,8 +4,10 @@
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
-  "fuente": "festival",
-  "regla": "la grafía más completa que acreditan los festivales"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23"
  },
  "anio": {
   "fuente": "humano",
@@ -30,5 +32,17 @@
   "regla": "decisión",
   "motivo": "un solo afiche por obra: el sugerido de la hoja comparativa",
   "fecha": "2026-11-23"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "condensada a ≤350 desde la sinopsis del festival; revisada por un verificador independiente",
+  "fecha": "2026-12-23"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "traducción de la sinopsis en español; revisada por un verificador independiente",
+  "fecha": "2026-12-23"
  }
 }

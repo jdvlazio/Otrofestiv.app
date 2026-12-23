@@ -69,5 +69,46 @@
   "vistas": [
    "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_WINTER_BLUMEN_GARTEN_POSTER_ESP_1%20-%20EXPERIMENTA.jpg?itok=dZG03ssO"
   ]
+ },
+ {
+  "work_id": "w_R4HD23F6TYJ1",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HD23F6TYJ1",
+  "campo": "xref.tmdb",
+  "valor": 1655475,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1655475",
+   "midbo-2026": "1655475"
+  }
+ },
+ {
+  "work_id": "w_R4HD23F6TYJ1",
+  "campo": "xref.letterboxd",
+  "valor": "winter-flowers-garden",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "winter-flowers-garden",
+   "midbo-2026": "winter-flowers-garden"
+  }
  }
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "directores",
+  "valor": [
+   "Sara Gómez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Sara Gómez"
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "anio",
+  "valor": 1977,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1977"
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "sinopsis.es",
+  "valor": "El barrio de Miraflores, construido en 1962 por las mismas personas que lo habitarían, es resultado de los primeros esfuerzos de la Revolución Cubana por erradicar los barrios marginales. La película cuenta la historia de este barrio a través de la relación entre un trabajador negro y una maestra blanca. El filme combina el documental y la ficción para revelar las complejidades de la marginalización, la modernización revolucionaria, la raza y el género.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "El barrio de Miraflores, construido en 1962 por las mismas personas que lo habitarían, es resultado de los primeros esfuerzos de la Revolución Cubana por erradicar los barrios marginales. La película cuenta la historia de este barrio a través de la relación entre un trabajador negro y una maestra blanca. El filme combina el documental y la ficción para revelar las complejidades de la marginalización, la modernización revolucionaria, la raza y el género."
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "sinopsis.en",
+  "valor": "In Miraflores, Cuba, the growing romance between Mario, a factory worker, and Yolanda, a schoolteacher, throws into relief the differences in their perspectives and values in Revolutionary Cuba.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "In Miraflores, Cuba, the growing romance between Mario, a factory worker, and Yolanda, a schoolteacher, throws into relief the differences in their perspectives and values in Revolutionary Cuba."
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "xref.tmdb",
+  "valor": 162505,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "162505"
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "xref.letterboxd",
+  "valor": "one-way-or-another-1975",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "one-way-or-another-1975"
+  }
+ },
+ {
+  "work_id": "w_R4KWDRJZH0N8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/de-cierta-manera.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/de-cierta-manera.jpg"
+  }
+ }
+]

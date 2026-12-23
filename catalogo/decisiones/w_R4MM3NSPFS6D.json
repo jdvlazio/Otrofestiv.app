@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "directores",
+  "valor": [
+   "Antoine Chapon"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Antoine Chapon"
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "sinopsis.es",
+  "valor": "En 2015, el distrito de Basateen al-Razi, en Damasco, fue arrasado como castigo a la población por su levantamiento contra el régimen de Bashar al-Assad. En su lugar está prevista la construcción de Marota City, un distrito moderno y conectado con 80 rascacielos. Diez años después, dos antiguos residentes recuerdan el barrio donde alguna vez estuvieron sus hogares y los huertos más antiguos de Damasco. Tras perderlo todo, reconstruyen su memoria a través de sus testimonios y de la reutilización de animaciones 3D producidas por el régimen, haciendo que el recuerdo despierte y resista a este borrado deliberado.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "En 2015, el distrito de Basateen al-Razi, en Damasco, fue arrasado como castigo a la población por su levantamiento contra el régimen de Bashar al-Assad. En su lugar está prevista la construcción de Marota City, un distrito moderno y conectado con 80 rascacielos. Diez años después, dos antiguos residentes recuerdan el barrio donde alguna vez estuvieron sus hogares y los huertos más antiguos de Damasco. Tras perderlo todo, reconstruyen su memoria a través de sus testimonios y de la reutilización de animaciones 3D producidas por el régimen, haciendo que el recuerdo despierte y resista a este borrado deliberado."
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "sinopsis.en",
+  "valor": "In 2015, in Damascus, the Basateen al-Razi district and its orchards were razed to the ground as punishment for the population's uprising against the regime. Having lost everything, two former residents recall their neighborhood.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "In 2015, in Damascus, the Basateen al-Razi district and its orchards were razed to the ground as punishment for the population's uprising against the regime. Having lost everything, two former residents recall their neighborhood."
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "xref.tmdb",
+  "valor": 1414764,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1414764"
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "xref.letterboxd",
+  "valor": "the-orchards",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-orchards"
+  }
+ },
+ {
+  "work_id": "w_R4MM3NSPFS6D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/al-basateen.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/al-basateen.jpg"
+  }
+ }
+]

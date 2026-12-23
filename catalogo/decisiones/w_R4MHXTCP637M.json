@@ -61,5 +61,74 @@
    "midbo-2026": "In Esdras Baptista's film archives, kept at his home for decades, one can feel the fervor of those who believed in a new tomorrow. Filmed in Brazil in the early 1960s, in the heat of a libertarian political movement, the filmmaker's images materialize the incandescence of collective desires at the historic moment of their emergence. Utopia, though unattainable, is never a mere abstraction. A force that mobilizes actions and feelings, it constitutes the impetus necessary for human existence.",
    "olhar-2026": "In Esdras Baptista's film archives, kept at his home for decades, one can feel the fervor of those who believed in a new tomorrow. Filmed in Brazil in the early 1960s, in the heat of a libertarian political movement, the filmmaker's images materialize the incandescence of collective desires at the historic moment of their emergence. Utopia, though unattainable, is never a mere abstraction. A force that mobilizes actions and feelings, it constitutes the impetus necessary for human existence."
   }
+ },
+ {
+  "work_id": "w_R4MHXTCP637M",
+  "campo": "directores",
+  "valor": [
+   "Reinaldo Cardenuto"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Reinaldo Cardenuto",
+   "olhar-2026": "Reinaldo Cardenuto"
+  }
+ },
+ {
+  "work_id": "w_R4MHXTCP637M",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026",
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MHXTCP637M",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Brasil",
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MHXTCP637M",
+  "campo": "xref.tmdb",
+  "valor": 1636745,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1636745",
+   "olhar-2026": "1636745"
+  }
+ },
+ {
+  "work_id": "w_R4MHXTCP637M",
+  "campo": "xref.letterboxd",
+  "valor": "a-film-to-remind-us-of-utopia",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "a-film-to-remind-us-of-utopia",
+   "olhar-2026": "a-film-to-remind-us-of-utopia"
+  }
  }
 ]

@@ -20,5 +20,86 @@
   "vistas": [
    "739a09999070"
   ]
+ },
+ {
+  "work_id": "w_R4M87NZSQQZR",
+  "campo": "directores",
+  "valor": [
+   "Jerónimo Agudelo",
+   "Juan Fernando Ramírez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Jerónimo Agudelo, Juan Fernando Ramírez"
+  }
+ },
+ {
+  "work_id": "w_R4M87NZSQQZR",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4M87NZSQQZR",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4M87NZSQQZR",
+  "campo": "xref.tmdb",
+  "valor": 1794412,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794412"
+  }
+ },
+ {
+  "work_id": "w_R4M87NZSQQZR",
+  "campo": "xref.letterboxd",
+  "valor": "la-voz-de-los-que-no-hablan",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "la-voz-de-los-que-no-hablan"
+  }
+ },
+ {
+  "work_id": "w_R4M87NZSQQZR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/la-voz-de-los-que-no-hablan.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/la-voz-de-los-que-no-hablan.jpg"
+  }
  }
 ]

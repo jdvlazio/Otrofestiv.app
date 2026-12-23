@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "directores",
+  "valor": [
+   "Azul Aizenberg"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Azul Aizenberg"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "sinopsis.es",
+  "valor": "En 1976, durante la última dictadura militar en Argentina, 17 trabajadores de Mercedes-Benz fueron desaparecidos. Unos pocos documentos de su historia sobreviven: algunas fotografías tomadas por sus compañeros, un fragmento de película muda y documentos escritos por policías espías infiltrados en la fábrica con la complicidad del directorio. Entre estos archivos, la imagen de tres mujeres de las que sólo se adivina su nombre de pila y su oficio: taquigrafistas. Mari, una de ellas, es la destinataria de una carta que fabula su pasado entre la niebla de un presente signado por el cierre de la fábrica, luego de setenta años en el conurbano bonaerense.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "En 1976, durante la última dictadura militar en Argentina, 17 trabajadores de Mercedes-Benz fueron desaparecidos. Unos pocos documentos de su historia sobreviven: algunas fotografías tomadas por sus compañeros, un fragmento de película muda y documentos escritos por policías espías infiltrados en la fábrica con la complicidad del directorio. Entre estos archivos, la imagen de tres mujeres de las que sólo se adivina su nombre de pila y su oficio: taquigrafistas. Mari, una de ellas, es la destinataria de una carta que fabula su pasado entre la niebla de un presente signado por el cierre de la fábrica, luego de setenta años en el conurbano bonaerense."
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "sinopsis.en",
+  "valor": "In 1976, during Argentina’s last military dictatorship, 17 Mercedes-Benz workers were forcibly disappeared. Only a few documents from their story have survived: some photographs taken by their coworkers, a fragment of a silent film, and documents written by police spies who had infiltrated the factory with the complicity of the company’s board of directors. Among these archives is an image of three women whose first names and occupations can only be guessed at: stenographers. Mari, one of them, is the recipient of a letter that weaves a tale of her past amid the fog of a present marked by the factory’s closure, after seventy years in the Buenos Aires suburbs.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "In 1976, during Argentina’s last military dictatorship, 17 Mercedes-Benz workers were forcibly disappeared. Only a few documents from their story have survived: some photographs taken by their coworkers, a fragment of a silent film, and documents written by police spies who had infiltrated the factory with the complicity of the company’s board of directors. Among these archives is an image of three women whose first names and occupations can only be guessed at: stenographers. Mari, one of them, is the recipient of a letter that weaves a tale of her past amid the fog of a present marked by the factory’s closure, after seventy years in the Buenos Aires suburbs."
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "xref.tmdb",
+  "valor": 1814522,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1814522"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "xref.letterboxd",
+  "valor": "la-taquigrafista",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "la-taquigrafista"
+  }
+ },
+ {
+  "work_id": "w_R4KX4HJ2B3T3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/la-taquigrafista.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/la-taquigrafista.jpg"
+  }
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "directores",
+  "valor": [
+   "Nicolas Graux",
+   "Trương Minh Quý"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Nicolas Graux, Trương Minh Quý"
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "paises",
+  "valor": [
+   "BE",
+   "FR",
+   "VN"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Bélgica, Francia, Vietnam"
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "sinopsis.es",
+  "valor": "Nacida en una cueva y ahora en su vejez, una mujer de la etnia Rục transita entre la memoria y la vida cotidiana, transmitiendo a sus nietos una lengua que está desapareciendo.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Nacida en una cueva y ahora en su vejez, una mujer de la etnia Rục transita entre la memoria y la vida cotidiana, transmitiendo a sus nietos una lengua que está desapareciendo."
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "sinopsis.en",
+  "valor": "She was born in a cave, more than 60 years ago. Now she lives in a village, with many children and grandchildren to look after. Sometimes, she dreams of her dead mother calling her home – to the cave.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "She was born in a cave, more than 60 years ago. Now she lives in a village, with many children and grandchildren to look after. Sometimes, she dreams of her dead mother calling her home – to the cave."
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "xref.tmdb",
+  "valor": 1510333,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1510333"
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "xref.letterboxd",
+  "valor": "hair-paper-water",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "hair-paper-water"
+  }
+ },
+ {
+  "work_id": "w_R4MG068D397M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/hair-paper-water.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/hair-paper-water.jpg"
+  }
+ }
+]

@@ -11,5 +11,108 @@
   "antes": {
    "narrarelfuturo-2026": "VR Interactivo"
   }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "directores",
+  "valor": [
+   "Fang Zhou"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Fang Zhou"
+  }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "China"
+  }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "sinopsis.es",
+  "valor": "Los antiguos inmortales chinos descienden al mundo mortal en busca de empleo, compitiendo por conseguir estatuas que habitar, un reflejo de la \"involución\" social. Estas estatuas representan metafóricamente las clases sociales: las veneradas deidades de los templos simbolizan la autoridad gubernamental; las modernas figuras de oficina son un paralelismo con los trabajadores de la industria tecnológica...",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Los antiguos inmortales chinos descienden al mundo mortal en busca de empleo, compitiendo por conseguir estatuas que habitar, un reflejo de la \"involución\" social. Estas estatuas representan metafóricamente las clases sociales: las veneradas deidades de los templos simbolizan la autoridad gubernamental; las modernas figuras de oficina son un paralelismo con los trabajadores de la industria tecnológica..."
+  }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "sinopsis.en",
+  "valor": "Chinese immortals descend to a glitching, digitally scanned world, competing to inhabit statues that mirror China’s collapsing class mobility, pragmatic faith, and viral worship culture. Each statue reflects a social stratum—from state power to forgotten rural elders. A VR fable where tradition culture collides and coexists with modernity.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Chinese immortals descend to a glitching, digitally scanned world, competing to inhabit statues that mirror China’s collapsing class mobility, pragmatic faith, and viral worship culture. Each statue reflects a social stratum—from state power to forgotten rural elders. A VR fable where tradition culture collides and coexists with modernity."
+  }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "xref.tmdb",
+  "valor": 1569767,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "1569767"
+  }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "xref.letterboxd",
+  "valor": "chinese-immortals",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "chinese-immortals"
+  }
+ },
+ {
+  "work_id": "w_6TB4RYP07E0M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/xian-er-chinese-immortals.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/xian-er-chinese-immortals.jpg"
+  }
  }
 ]

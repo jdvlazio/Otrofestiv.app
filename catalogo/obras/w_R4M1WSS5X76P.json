@@ -3,7 +3,8 @@
  "titulo_original": "Chanson pour le nouveau monde",
  "anio": 2021,
  "paises": [
-  "CA"
+  "CA",
+  "HT"
  ],
  "directores": [
   "Miryam Charles"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/chanson-pour-le-nouveau-monde.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 856075,

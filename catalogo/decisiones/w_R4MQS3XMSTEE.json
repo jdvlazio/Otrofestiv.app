@@ -1,0 +1,69 @@
+[
+ {
+  "work_id": "w_R4MQS3XMSTEE",
+  "campo": "directores",
+  "valor": [
+   "Felipe Valério"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Felipe Valério"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XMSTEE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XMSTEE",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XMSTEE",
+  "campo": "sinopsis.es",
+  "valor": "A altas horas de la noche, en una ciudad donde las máquinas susurran y los objetos parecen respirar, un joven empieza a perder la noción de qué es real y qué pertenece a su propia mente.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "A altas horas de la noche, en una ciudad donde las máquinas susurran y los objetos parecen respirar, un joven empieza a perder la noción de qué es real y qué pertenece a su propia mente."
+  }
+ },
+ {
+  "work_id": "w_R4MQS3XMSTEE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/puffer-fish.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/puffer-fish.jpg"
+  }
+ }
+]

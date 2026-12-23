@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "directores",
+  "valor": [
+   "Risto-Pekka Blom"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Risto-Pekka Blom"
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "paises",
+  "valor": [
+   "FI"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Finlandia"
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "sinopsis.es",
+  "valor": "Una historia sobre el dinero, el poder, la explotación y los muchos finales posibles del mundo. Algunas personas anhelan Marte, otras el cielo. Algunas bailan la humppa en la Luna. En esta breve obra tragicómica, cada uno de nosotros tiene su pequeño papel.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Una historia sobre el dinero, el poder, la explotación y los muchos finales posibles del mundo. Algunas personas anhelan Marte, otras el cielo. Algunas bailan la humppa en la Luna. En esta breve obra tragicómica, cada uno de nosotros tiene su pequeño papel."
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "sinopsis.en",
+  "valor": "A story about money, power, exploitation, and many possible ends of the world. Some long for Mars, others for heaven. Some dance the humppa on the moon. In this short and tragicomic play, every one of us has our own small part to play.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "A story about money, power, exploitation, and many possible ends of the world. Some long for Mars, others for heaven. Some dance the humppa on the moon. In this short and tragicomic play, every one of us has our own small part to play."
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "xref.tmdb",
+  "valor": 1648311,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1648311"
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "xref.letterboxd",
+  "valor": "too-blue-a-sky",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "too-blue-a-sky"
+  }
+ },
+ {
+  "work_id": "w_R4MEEYXJGC9T",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/too-blue-a-sky.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/too-blue-a-sky.jpg"
+  }
+ }
+]

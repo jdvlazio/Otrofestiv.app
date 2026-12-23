@@ -11,5 +11,108 @@
   "antes": {
    "narrarelfuturo-2026": "VR Interactivo"
   }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "directores",
+  "valor": [
+   "Tristan Seniuk"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Tristan Seniuk"
+  }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "sinopsis.es",
+  "valor": "Desert Palms transcurre en la sala de espera de una pequeña clínica de urgencias colapsada por asistentes de un festival de música cercano. Lo que comienza como una serie de encuentros cotidianos se transforma poco a poco en una comedia existencial donde personajes cada vez más excéntricos ponen en duda la percepción de la realidad.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Desert Palms transcurre en la sala de espera de una pequeña clínica de urgencias colapsada por asistentes de un festival de música cercano. Lo que comienza como una serie de encuentros cotidianos se transforma poco a poco en una comedia existencial donde personajes cada vez más excéntricos ponen en duda la percepción de la realidad."
+  }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "sinopsis.en",
+  "valor": "Set inside a hospital waiting room across the street from a hectic outdoor music festival, Desert Palms is a single-take live action immersive film that follows a throng of injured characters as they wait to be seen by an extremely slow and overwhelmed ER facility.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Set inside a hospital waiting room across the street from a hectic outdoor music festival, Desert Palms is a single-take live action immersive film that follows a throng of injured characters as they wait to be seen by an extremely slow and overwhelmed ER facility."
+  }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "xref.tmdb",
+  "valor": 1759059,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "1759059"
+  }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "xref.letterboxd",
+  "valor": "desert-palms",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "desert-palms"
+  }
+ },
+ {
+  "work_id": "w_6TB5H86EM3SP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/desert-palms.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/desert-palms.jpg"
+  }
  }
 ]

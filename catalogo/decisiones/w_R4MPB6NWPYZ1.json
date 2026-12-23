@@ -1,0 +1,84 @@
+[
+ {
+  "work_id": "w_R4MPB6NWPYZ1",
+  "campo": "directores",
+  "valor": [
+   "Laura Baigorri"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Laura Baigorri"
+  }
+ },
+ {
+  "work_id": "w_R4MPB6NWPYZ1",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MPB6NWPYZ1",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4MPB6NWPYZ1",
+  "campo": "generos",
+  "valor": [
+   "Experimental"
+  ],
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Experimental"
+  }
+ },
+ {
+  "work_id": "w_R4MPB6NWPYZ1",
+  "campo": "sinopsis.es",
+  "valor": "Sesión de diálogo con una IA a la que le pido que me fabrique a una artista ficticia que pueda funcionar en el mercado del arte. No en el contexto del arte, sino en el mercado. Creamos la artista, tanto su físico como su correspondiente relato épico, después determinamos un estilo efectista y creamos la obra. Finalmente, establecemos la operación de marketing, desvelando cual la estrategia para posicionarse en el mercado del arte. A pesar de las apariencias, quizás no todo lo determine la IA…. la idea base es mentir para contar la verdad.",
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "Sesión de diálogo con una IA a la que le pido que me fabrique a una artista ficticia que pueda funcionar en el mercado del arte. No en el contexto del arte, sino en el mercado. Creamos la artista, tanto su físico como su correspondiente relato épico, después determinamos un estilo efectista y creamos la obra. Finalmente, establecemos la operación de marketing, desvelando cual la estrategia para posicionarse en el mercado del arte. A pesar de las apariencias, quizás no todo lo determine la IA…. la idea base es mentir para contar la verdad."
+  }
+ },
+ {
+  "work_id": "w_R4MPB6NWPYZ1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/narrarelfuturo-2026/mercado-del-arte-como-fabricar-un-artista.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde narrarelfuturo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "narrarelfuturo-2026": "/assets/narrarelfuturo-2026/mercado-del-arte-como-fabricar-un-artista.jpg"
+  }
+ }
+]

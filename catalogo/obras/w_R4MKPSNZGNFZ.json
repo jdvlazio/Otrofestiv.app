@@ -5,8 +5,8 @@
  "paises": [
   "FR",
   "MA",
-  "QA",
-  "IT"
+  "IT",
+  "QA"
  ],
  "directores": [
   "Randa Maroufi"
@@ -27,7 +27,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/l-mina.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1470482,

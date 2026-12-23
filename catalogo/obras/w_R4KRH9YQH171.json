@@ -3,7 +3,8 @@
  "titulo_original": "Hijo de tigre y mula",
  "anio": 2025,
  "paises": [
-  "PA"
+  "PA",
+  "CO"
  ],
  "directores": [
   "Annie Canavaggio"
@@ -24,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/assets/midbo-2026/hijo-de-tigre-y-mula.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1451521,

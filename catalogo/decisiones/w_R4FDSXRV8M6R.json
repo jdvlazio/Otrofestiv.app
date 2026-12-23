@@ -127,5 +127,19 @@
    "cinemancia-2026": "o-2026",
    "midbo-2026": "o-2026"
   }
+ },
+ {
+  "work_id": "w_R4FDSXRV8M6R",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
  }
 ]

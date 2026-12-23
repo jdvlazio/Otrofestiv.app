@@ -20,5 +20,86 @@
   "vistas": [
    "bda7d31c774d"
   ]
+ },
+ {
+  "work_id": "w_R4M70M3EKDZ6",
+  "campo": "directores",
+  "valor": [
+   "Santiago Pulgarin",
+   "María Isabel Santos"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Santiago Pulgarin, María Isabel Santos"
+  }
+ },
+ {
+  "work_id": "w_R4M70M3EKDZ6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4M70M3EKDZ6",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4M70M3EKDZ6",
+  "campo": "xref.tmdb",
+  "valor": 1794416,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1794416"
+  }
+ },
+ {
+  "work_id": "w_R4M70M3EKDZ6",
+  "campo": "xref.letterboxd",
+  "valor": "los-guardianes-del-agua",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "los-guardianes-del-agua"
+  }
+ },
+ {
+  "work_id": "w_R4M70M3EKDZ6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/los-guardianes-del-agua.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/los-guardianes-del-agua.jpg"
+  }
  }
 ]

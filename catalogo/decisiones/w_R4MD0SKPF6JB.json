@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "directores",
+  "valor": [
+   "Santiago Álvarez"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Santiago Álvarez"
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "anio",
+  "valor": 1973,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "1973"
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "paises",
+  "valor": [
+   "CU"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "sinopsis.es",
+  "valor": "El documental es un testimonio de la lucha del pueblo chileno y rinde homenaje al cantautor Víctor Jara, quien fue torturado y asesinado tras el golpe de Estado de la Junta Militar en septiembre de 1973. A través de canciones e imágenes de archivo, la obra denuncia la represión y la violencia de la dictadura.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "El documental es un testimonio de la lucha del pueblo chileno y rinde homenaje al cantautor Víctor Jara, quien fue torturado y asesinado tras el golpe de Estado de la Junta Militar en septiembre de 1973. A través de canciones e imágenes de archivo, la obra denuncia la represión y la violencia de la dictadura."
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "sinopsis.en",
+  "valor": "An obituary for Victor Jara, the Chilean folksinger who was murdered in a football stadium by the military junta during the days of the September 1973 coup.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "An obituary for Victor Jara, the Chilean folksinger who was murdered in a football stadium by the military junta during the days of the September 1973 coup."
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "xref.tmdb",
+  "valor": 255937,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "255937"
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "xref.letterboxd",
+  "valor": "the-tiger-leaps-and-kills-but-it-will-die-it-will-die",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "the-tiger-leaps-and-kills-but-it-will-die-it-will-die"
+  }
+ },
+ {
+  "work_id": "w_R4MD0SKPF6JB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/el-tigre-salto-y-mato-pero-morira-morira.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/el-tigre-salto-y-mato-pero-morira-morira.jpg"
+  }
+ }
+]

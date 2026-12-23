@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "directores",
+  "valor": [
+   "Sergio Blanco",
+   "Michelle Ibaven"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Sergio Blanco, Michelle Ibaven"
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "sinopsis.es",
+  "valor": "Adela y Marcelino comparten un aislamiento común entre numerosos hablantes de una lengua indígena, procesados sin intérprete por el sistema de justicia mexicano. A través de los sueños y los recuerdos que conservan de su tierra y su gente en la cárcel, externan a dos voces la desorientación y la necesidad de resistir frente a la exclusión contando su historia.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "Adela y Marcelino comparten un aislamiento común entre numerosos hablantes de una lengua indígena, procesados sin intérprete por el sistema de justicia mexicano. A través de los sueños y los recuerdos que conservan de su tierra y su gente en la cárcel, externan a dos voces la desorientación y la necesidad de resistir frente a la exclusión contando su historia."
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "sinopsis.en",
+  "valor": "The isolation of Adela and Marcelino is common among many inmates processed without an interpreter in their native language before the Mexican justice system. Through their subjective experience, the dreams and memories they preserve of their lands in prison, they express in two voices the disorientation and the need to resist against exclusion by telling their story.",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "The isolation of Adela and Marcelino is common among many inmates processed without an interpreter in their native language before the Mexican justice system. Through their subjective experience, the dreams and memories they preserve of their lands in prison, they express in two voices the disorientation and the need to resist against exclusion by telling their story."
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "xref.tmdb",
+  "valor": 584138,
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "584138"
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "xref.letterboxd",
+  "valor": "when-i-shut-my-eyes",
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "when-i-shut-my-eyes"
+  }
+ },
+ {
+  "work_id": "w_R4KRZ8396K6F",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/cuando-cierro-los-ojos-v2.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde midbo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/cuando-cierro-los-ojos-v2.jpg"
+  }
+ }
+]
