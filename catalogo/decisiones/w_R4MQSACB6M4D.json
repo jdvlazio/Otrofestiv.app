@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQSACB6M4D",
   "campo": "sinopsis.es",
-  "valor": "Cuando era un joven xondaro, guerrero del pueblo guaraní, Libório se adentraba en las haciendas y enfrentaba a los hacendados en busca de la abeja jateí. Hoy, ya anciano, les enseña a sus nietos a criar las abejas en la propia aldea: «Antes el monte era libre. Si uno quería, podía entrar y traer jateí, cazar y traer los animales. Hoy no; solo tenemos este pedacito de monte donde los ava guaraní pueden entrar».",
+  "valor": "Cuando era un joven xondaro, guerrero del pueblo guaraní, Libório se adentraba en las haciendas y enfrentaba a los hacendados en busca de la abeja jateí. Hoy, ya anciano, les enseña a sus nietos a criar las abejas en la propia aldea, en el pedacito de monte que les queda.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
-   "813d235c6e36"
+   "813d235c6e36",
+   "9eddd5d6e93f"
   ],
   "antes": {
    "olhar-2026": "Cuando era un joven xondaro, guerrero del pueblo Guaraní, Libório recorría haciendas y enfrentaba a los hacendados en busca de la abeja Jateí. Hoy, ya anciano, Libório enseña a sus nietos a criar las abejas en la propia aldea: «Antiguamente el monte era libre. Si querías, podías entrar y traer Jateí, cazar y traer los animales. Hoy en día no, solo tenemos este pedacito de monte donde los Ava Guaraní podemos entrar.»"
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Yvyra'ijá Há Jate'í Reheguá - Os quatro guerreiros e o Jatei",
+  "original": "Cuando era un joven xondaro, guerrero del pueblo guaraní, Libório se adentraba en las haciendas y enfrentaba a los hacendados en busca de la abeja jateí. Hoy, ya anciano, les enseña a sus nietos a criar las abejas en la propia aldea: «Antes el monte era libre. Si uno quería, podía entrar y traer jateí, cazar y traer los animales. Hoy no; solo tenemos este pedacito de monte donde los ava guaraní pueden entrar».",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "21c3ec8648d0"
   }
  },
  {

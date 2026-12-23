@@ -7,5 +7,28 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/past-future-continuous/"
+ },
+ {
+  "work_id": "w_R4MQS61EA1M7",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "b8856087f776"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Past Future Continuous",
+  "valor": "A los veinte años, Maryam huyó de Irán escondida en una piel de carnero. Décadas después, en los EE. UU., sigue atada a la casa a la que ya no puede volver. Las imágenes temblorosas de las cámaras de vigilancia en la casa de sus padres son su única ventana al mundo que dejó. Un documental íntimo y poético sobre el exilio y la memoria.",
+  "original": "A los veinte años, Maryam huyó de Irán escondida en una piel de carnero. Décadas después, ahora viviendo en los EE. UU., permanece atada a la casa a la que ya no puede regresar. A través de cámaras de vigilancia instaladas en la casa de sus padres ancianos, unas imágenes de video temblorosas se vuelven su única ventana a un mundo dejado atrás. Este documental íntimo y poético explora el exilio, la memoria y los lazos invisibles que persisten a través de la distancia y el tiempo.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "6ab93c44f5eb"
+  }
  }
 ]

@@ -7,5 +7,28 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/rita-moreira-cronicas-memorias-e-videotape/"
+ },
+ {
+  "work_id": "w_R4MQS70MRT5M",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "22e0ef0ff60e"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Rita Moreira: crônicas, memórias e videotape",
+  "valor": "Partiendo de la idea de que la memoria es una isla de edición, la cineasta lésbica Rita Moreira revisita su trayectoria en su cine. Entre la Nueva York de los años 1970, donde se autoexilió durante la dictadura, y obras recientes, el filme cose tiempo y experiencia para pensar los cambios políticos, sociales y afectivos de Brasil y de su vida.",
+  "original": "Partiendo de la idea de que la memoria es una isla de edición, la veterana cineasta lésbica Rita Moreira revisita su trayectoria a través de sus películas. Entre imágenes de la Nueva York de los años 1970 —donde se autoexilió durante la dictadura militar brasileña— y obras más recientes, de finales de los años 2010, el filme cose tiempo y experiencia para reflexionar sobre las transformaciones políticas, sociales y afectivas que atraviesan tanto la historia de Brasil como la vida de la directora.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "82b3c0adfb07"
+  }
  }
 ]

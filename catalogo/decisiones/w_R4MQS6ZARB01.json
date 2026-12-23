@@ -21,5 +21,28 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS6ZARB01",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "2e72af0dae12"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Kurtuluş",
+  "valor": "En una aldea remota de las montañas turcas, el regreso de un clan exiliado reaviva una antigua disputa de tierras. Mesut, hermano del líder local, es asaltado por visiones perturbadoras que cree avisos divinos. Entre convicciones religiosas y luchas por el poder, ¿la comunidad irá hacia la tragedia o hacia la salvación?",
+  "original": "En una aldea remota en lo alto de las montañas turcas, el regreso de un clan exiliado reaviva una antigua disputa de tierras. Resentimientos adormecidos resurgen y Mesut, hermano del líder local, es asaltado por visiones perturbadoras que cree que son avisos divinos. A medida que las convicciones religiosas, las luchas por el poder y las tensiones aumentan en la comunidad, ¿se encaminarán hacia la tragedia o hacia la salvación?",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "c015124add9b"
+  }
  }
 ]

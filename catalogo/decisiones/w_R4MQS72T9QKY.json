@@ -18,5 +18,28 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/telurica-a-intima-utopia/"
+ },
+ {
+  "work_id": "w_R4MQS72T9QKY",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "fdce91615c2e"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Telúrica, a Íntima Utopia",
+  "valor": "En São Paulo, la compañía teatral Ueinzz, formada por actores que viven en sufrimiento psíquico, crea una obra sobre la extinción de la Tierra y la voluntad humana de perdurar. En los ensayos, sueños, palabras y modos de existencia emergen como especies frágiles a ser preservadas.",
+  "original": "En São Paulo, la compañía teatral Ueinzz —formada por actores que viven en sufrimiento psíquico— crea una obra sobre la extinción de la Tierra y la voluntad humana de perdurar. Durante los ensayos, sueños, palabras y modos de existencia emergen como especies frágiles a ser preservadas. Mientras actúan, el grupo contempla la supervivencia, la pertenencia y la preservación continua de su propia comunidad.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "d6de58346127"
+  }
  }
 ]

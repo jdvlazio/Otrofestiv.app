@@ -7,5 +7,28 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/enluarada/"
+ },
+ {
+  "work_id": "w_R4MQS9NQ1GJW",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "46eb45592896"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Enluarada",
+  "valor": "Lucília busca paz bajo la luz de la luna, pero es asaltada por intensas manifestaciones de su subconsciente. A lo largo de una noche, sus emociones cobran forma y presencia. Con un carácter surrealista y subjetivo, la narrativa propone una inmersión en la intimidad invadida de Lucília y un proceso de escucha interior.",
+  "original": "Lucília busca paz bajo la luz de la luna, pero es asaltada por intensas manifestaciones de su subconsciente, que la obligan a buscar, en su individualidad, una forma de ver un mundo mejor dentro de su vida caótica. A lo largo de una noche atravesada por las emociones del personaje, que cobran forma y presencia, la narrativa parte de un carácter surrealista y subjetivo que propone una inmersión en la intimidad invadida de Lucília, desencadenando una jornada que representa un proceso de escucha interior.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "0a6ae9645750"
+  }
  }
 ]

@@ -18,5 +18,28 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/flora-airto-o-som-revolucionario/"
+ },
+ {
+  "work_id": "w_R4MQS5XZ4QY0",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "406c8e07eb65"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Flora & Airto: o Som Revolucionário",
+  "valor": "Documental musical sobre la célebre pareja de músicos Flora Purim y Airto Moreira, pioneros del jazz-fusión desde los años 1970. Durante una grabación en la actualidad, el filme entrelaza sus vidas personales y profesionales en el pasado y el presente.",
+  "original": "Documental musical de largometraje sobre la historia de la célebre pareja de músicos Flora Purim y Airto Moreira, que marcaron el panorama de la música mundial a partir de los años 1970 como pioneros del jazz-fusión. Durante una grabación fonográfica en la actualidad, el filme entrelaza las vidas personales y profesionales de los dos artistas en el pasado y el presente.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "1f714c904af5"
+  }
  }
 ]

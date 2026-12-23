@@ -7,5 +7,28 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/imunidade/"
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "8cbd84f0df50"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Imunidade",
+  "valor": "Inmunidad explora la fabulación de futuros en una narrativa audiovisual experimental tejida por mujeres artistas. Sustituye el discurso del apocalipsis por la urgencia de la voz situada. Con performances vocales y coreografías de palabras, el video crea un territorio vibrátil de resistencia ante el silenciamiento histórico.",
+  "original": "Inmunidad explora la fabulación de futuros a través de una narrativa audiovisual experimental tejida por mujeres artistas. Partiendo de la idea de que «decir es actuar», sustituye el discurso del apocalipsis por la urgencia de la voz situada — la «garganta de carne» que carga la memoria y la corporalidad de América Latina. Mediante performances vocales y coreografías de palabras, el video crea un territorio vibrátil de resistencia, desafiando el silenciamiento histórico para proyectar otros modos de existir.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "dff54cf2dda6"
+  }
  }
 ]

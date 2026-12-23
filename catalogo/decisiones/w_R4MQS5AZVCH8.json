@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQS5AZVCH8",
   "campo": "sinopsis.es",
-  "valor": "Literalmente encontramos nuestra película junto a un basurero. Era una bolsa con 36 rollos de negativos expuestos, de los años sesenta a los ochenta, de un fotógrafo desconocido. Lo llamamos Anton, el hijo de la tía Emma. Al examinar sus proyectos, llenos de imprecisiones —falta de nitidez, elementos fortuitos, exposiciones accidentales y dobles—, intentamos imaginar cómo serían nuestras vidas si esas fueran nuestras fotos.",
+  "valor": "Literalmente encontramos nuestra película junto a un basurero: una bolsa con 36 rollos de negativos de un fotógrafo desconocido. Lo llamamos Anton. Al examinar sus fotos, llenas de imprecisiones y exposiciones accidentales, intentamos imaginar cómo serían nuestras vidas si fueran nuestras.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
+   "107dcef0cf2e",
    "68b8024b32b8"
   ],
   "antes": {
    "olhar-2026": "Literalmente encontramos nuestra película junto a un cesto de basura. Era una bolsa con 36 rollos de negativos fotográficos expuestos entre los años 1960 y 1980 por un fotógrafo desconocido. Lo nombramos Anton, el hijo de la Tía Emma. Al examinar sus proyectos (con muchas imprecisiones: nitidez indistinta, elementos aleatorios en las tomas, transiciones en wipe, exposiciones accidentales y dobles, etc.), intentamos imaginar cómo serían nuestras vidas si esas fueran nuestras fotos."
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Es domāju par kaķi.",
+  "original": "Literalmente encontramos nuestra película junto a un basurero. Era una bolsa con 36 rollos de negativos expuestos, de los años sesenta a los ochenta, de un fotógrafo desconocido. Lo llamamos Anton, el hijo de la tía Emma. Al examinar sus proyectos, llenos de imprecisiones —falta de nitidez, elementos fortuitos, exposiciones accidentales y dobles—, intentamos imaginar cómo serían nuestras vidas si esas fueran nuestras fotos.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "16cc7fd252a4"
   }
  },
  {

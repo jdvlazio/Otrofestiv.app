@@ -7,5 +7,28 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/yellow-cake-2026/"
+ },
+ {
+  "work_id": "w_R4MQS7E337N2",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "c74488cc5662"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Yellow Cake",
+  "valor": "En Picuí, en Brasil, un grupo de científicos intenta erradicar el mortal mosquito Aedes aegypti con un experimento que utiliza uranio. Cuando el plan fracasa y el caos se instala, una científica brasileña determinada, con ayuda de mineros locales, debe detener la catástrofe antes de que sea demasiado tarde.",
+  "original": "En la ciudad de Picuí, en Brasil, un grupo de científicos intenta erradicar el mortal mosquito Aedes aegypti —transmisor del dengue— por medio de un experimento que utiliza uranio. Cuando el plan fracasa y el caos se instala, una científica brasileña determinada, con la ayuda de mineros locales, debe detener la catástrofe antes de que sea demasiado tarde.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "e7c0c7c30c8f"
+  }
  }
 ]

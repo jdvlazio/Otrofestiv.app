@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQS60DJBKG",
   "campo": "sinopsis.es",
-  "valor": "Davi Kopenawa, chamán yanomami y una de las principales voces indígenas de Brasil, enfrenta la amenaza de las grandes mineras en su territorio amazónico. Lo acompañamos hasta Brumadinho, en Minas Gerais, donde encuentra las huellas de la ruptura de una represa minera en 2019. Entre la tierra y el plano espiritual, su viaje se cruza con el de los maxita watimapë —los «comedores de tierra»— y lo reencuentra con su viejo amigo de lucha, Ailton Krenak.",
+  "valor": "Davi Kopenawa, chamán yanomami, enfrenta la amenaza de las grandes mineras en su territorio amazónico. Lo acompañamos hasta Brumadinho, donde encuentra las huellas de la ruptura de una represa minera. Entre la tierra y el plano espiritual, su viaje se cruza con el de los maxita watimapë, los «comedores de tierra».",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
+   "5f6ff49195a5",
    "d54169281883"
   ],
   "antes": {
    "olhar-2026": "Davi Kopenawa, chamán yanomami y una de las principales voces indígenas de Brasil, enfrenta la amenaza de la llegada de grandes mineras a su territorio en la Amazonía. Lo acompañamos en su travesía hasta Brumadinho, Minas Gerais, donde se topa con las marcas de la rotura de una represa minera en 2019. Entre la tierra y el plano espiritual, su jornada se cruza con la de los maxita watimapë —los “comedores de tierra”— y reencuentra a su viejo compañero de lucha, Ailton Krenak."
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Maxita",
+  "original": "Davi Kopenawa, chamán yanomami y una de las principales voces indígenas de Brasil, enfrenta la amenaza de las grandes mineras en su territorio amazónico. Lo acompañamos hasta Brumadinho, en Minas Gerais, donde encuentra las huellas de la ruptura de una represa minera en 2019. Entre la tierra y el plano espiritual, su viaje se cruza con el de los maxita watimapë —los «comedores de tierra»— y lo reencuentra con su viejo amigo de lucha, Ailton Krenak.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "452a05b15aa3"
   }
  },
  {

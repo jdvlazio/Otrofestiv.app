@@ -48,17 +48,31 @@
  {
   "work_id": "w_R4HE768025KE",
   "campo": "sinopsis.es",
-  "valor": "Pelu, de treinta y tantos, es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe convertirse en el vigilante nocturno del cine y, con el tiempo, el lugar se transforma en su nuevo hogar. Poco a poco, una pequeña comunidad empieza a formarse allí después del cierre: un grupo de cuidacarros que duermen en el cine y se vuelven sus amigos más cercanos, junto con Vale, una excompañera de colegio que usa el espacio para grabar videos para OnlyFans.",
+  "valor": "Pelu es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe volverse el vigilante nocturno del cine, que con el tiempo se transforma en su hogar. Después del cierre, una pequeña comunidad empieza a formarse allí: unos cuidacarros que duermen en el cine y Vale, una excompañera de colegio.",
   "motivo": "una sola sinopsis por obra: la sugerida de la hoja (traducción nuestra del portugués)",
   "fecha": "2026-11-23",
   "quien": "Juan, 23 nov 2026 («Sí, unifica»)",
   "vistas": [
    "3ac0aa566a92",
+   "583cca395d3d",
    "950de19a2a2e"
   ],
   "antes": {
    "ficci-65": "Esta es una comedia cinéfila atravesada por la crisis, a la vez solitaria y solidaria.",
    "olhar-2026": "Pelu, treintañero, es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe convertirse en el vigilante nocturno del cine y, con el tiempo, el lugar se transforma en su nuevo hogar.\nPoco a poco, una pequeña comunidad comienza a formarse dentro del cine tras el horario de cierre. La componen un grupo de “cuidacoches” que duermen allí y, con el tiempo, se vuelven sus amigos más cercanos, junto con Vale, una excompañera de escuela que usa el espacio para grabar videos para OnlyFans."
+  },
+  "original_de": [
+   "ficci-65",
+   "olhar-2026"
+  ],
+  "titulo": "La noche está marchándose ya",
+  "original": "Pelu, de treinta y tantos, es el humilde proyeccionista de un cineclub municipal. Ante la crisis, debe convertirse en el vigilante nocturno del cine y, con el tiempo, el lugar se transforma en su nuevo hogar. Poco a poco, una pequeña comunidad empieza a formarse allí después del cierre: un grupo de cuidacarros que duermen en el cine y se vuelven sus amigos más cercanos, junto con Vale, una excompañera de colegio que usa el espacio para grabar videos para OnlyFans.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "4068654b8cfc"
   }
  },
  {

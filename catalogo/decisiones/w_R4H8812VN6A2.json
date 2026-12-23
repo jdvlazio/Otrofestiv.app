@@ -23,7 +23,7 @@
  {
   "work_id": "w_R4H8812VN6A2",
   "campo": "sinopsis.es",
-  "valor": "En un barrio periférico donde se encuentran el mundo rural y el urbano, las casas de los primeros migrantes de la posguerra conviven con los nuevos bloques de una ciudad dormitorio donde se concentra la última oleada migratoria. Este rincón humilde se ha convertido en una auténtica aldea global, un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios del mundo actual.",
+  "valor": "En un barrio periférico donde se encuentran lo rural y lo urbano, las casas de los primeros migrantes de la posguerra conviven con los bloques de la última oleada migratoria. Este rincón humilde se ha vuelto una aldea global: un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios de hoy.",
   "motivo": "una sola sinopsis por obra: la sugerida de la hoja (ficcali-2026)",
   "fecha": "2026-11-23",
   "quien": "Juan, 23 nov 2026 («Sí, unifica»)",
@@ -36,6 +36,20 @@
    "ficcali-2026": "En un barrio periférico donde se encuentran el mundo rural y el urbano, las casas de los primeros migrantes de la posguerra conviven con los nuevos bloques de una ciudad dormitorio donde se concentra la última oleada migratoria. Este rincón humilde se ha convertido en una auténtica aldea global, un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios del mundo actual.",
    "ficci-65": "De nuevo, José Luis Guerín ofrece una lección de cine documental, como lo reconoció el jurado del Festival de Cine de San Sebastián, que le otorgó su Premio Especial.",
    "olhar-2026": "En las afueras de Barcelona, Vallbona es un enclave rodeado por un río, vías férreas y una autopista. Antonio, hijo de trabajadores catalanes, cultiva flores allí desde hace casi 90 años. Lo acompañan Makome, Norma y Tatiana, que provienen de diferentes orígenes sociales… Al ritmo de la música, de baños prohibidos y de amores florecientes, una forma poética de resistencia emerge ante los conflictos urbanos, sociales e identitarios del mundo."
+  },
+  "original_de": [
+   "ficcali-2026",
+   "ficci-65",
+   "olhar-2026"
+  ],
+  "titulo": "Histoires de la bonne vallée",
+  "original": "En un barrio periférico donde se encuentran el mundo rural y el urbano, las casas de los primeros migrantes de la posguerra conviven con los nuevos bloques de una ciudad dormitorio donde se concentra la última oleada migratoria. Este rincón humilde se ha convertido en una auténtica aldea global, un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios del mundo actual.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "f0ebae8b34f3"
   }
  },
  {

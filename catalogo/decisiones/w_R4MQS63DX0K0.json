@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQS63DX0K0",
   "campo": "sinopsis.es",
-  "valor": "La madre de Marcelo desapareció cuando él tenía diez años y le dejó un vacío sin fin. El niño se convirtió en un joven que vaga por cementerios y se refugia en recuerdos inventados para soportar la realidad. Un día, dos seres misteriosos se cruzan en su camino, y Marcelo emprende con ellos un viaje por las fronteras entre el mundo de los vivos y el de los muertos.",
+  "valor": "La madre de Marcelo desapareció cuando él tenía diez años y le dejó un vacío sin fin. Ya joven, vaga por cementerios y se refugia en recuerdos inventados para soportar la realidad. Un día, dos seres misteriosos se cruzan en su camino, y con ellos emprende un viaje entre el mundo de los vivos y el de los muertos.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
+   "14957c0025c3",
    "bbea0a1419fa"
   ],
   "antes": {
    "olhar-2026": "La madre de Marcelo desapareció cuando él tenía 10 años, dejándole un vacío sin fin. El niño se convirtió en un joven que vaga por cementerios y se refugia en memorias inventadas para soportar la realidad. Un día, dos seres misteriosos se cruzan en su camino. Marcelo emprende, con esa dupla, un viaje por las fronteras entre el mundo de los vivos y el mundo de los muertos."
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Olhe para Mim",
+  "original": "La madre de Marcelo desapareció cuando él tenía diez años y le dejó un vacío sin fin. El niño se convirtió en un joven que vaga por cementerios y se refugia en recuerdos inventados para soportar la realidad. Un día, dos seres misteriosos se cruzan en su camino, y Marcelo emprende con ellos un viaje por las fronteras entre el mundo de los vivos y el de los muertos.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "739b4020e77c"
   }
  },
  {

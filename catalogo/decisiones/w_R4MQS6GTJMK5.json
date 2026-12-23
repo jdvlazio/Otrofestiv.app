@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQS6GTJMK5",
   "campo": "sinopsis.es",
-  "valor": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y la obra del músico y activista revolucionario Julius Eastman. Se desarrolla en cuatro capítulos dedicados a cuatro piezas musicales, hilados por un montaje en capas de la voz de Eastman: interludios que conectan cada parte y hacen resonar su presencia visionaria.",
+  "valor": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y la obra del músico y activista revolucionario Julius Eastman. Cuatro capítulos, dedicados a cuatro piezas musicales, se hilan con un montaje en capas de su voz.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
-   "bd7002e200a8"
+   "bd7002e200a8",
+   "f8b7c56cd269"
   ],
   "antes": {
    "olhar-2026": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y obra del músico y activista revolucionario Julius Eastman. Desarrollándose a través de cuatro capítulos dedicados a cuatro piezas musicales, el filme está cosido con un montaje en capas de la voz de Eastman: interludios que conectan cada parte y resuenan con su presencia visionaria.\n\nCrudo, radical, cristalino. Una performance colectiva, multipartita, llamativa y transnacional de seis artistas. Un homenaje."
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Joy Boy: a tribute to Julius Eastman",
+  "original": "Joy Boy es una constelación de expresiones fílmicas, coreográficas y sonoras inspiradas en la vida y la obra del músico y activista revolucionario Julius Eastman. Se desarrolla en cuatro capítulos dedicados a cuatro piezas musicales, hilados por un montaje en capas de la voz de Eastman: interludios que conectan cada parte y hacen resonar su presencia visionaria.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "9f3ec62a6c75"
   }
  },
  {
