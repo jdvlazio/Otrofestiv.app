@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "directores",
+  "valor": [
+   "Mehmet Akif Büyükatalay"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Mehmet Akif Büyükatalay"
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "sinopsis.es",
+  "valor": "Cuando se encuentra un Corán quemado en el plató de una película, el equipo se ve envuelto en un caos. Atrapada en el fuego cruzado de las acusaciones, la becaria Elif se ve arrastrada a un peligroso juego de secretos y mentiras y se encuentra en el centro de una conspiración absorbente.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Cuando se encuentra un Corán quemado en el plató de una película, el equipo se ve envuelto en un caos. Atrapada en el fuego cruzado de las acusaciones, la becaria Elif se ve arrastrada a un peligroso juego de secretos y mentiras y se encuentra en el centro de una conspiración absorbente."
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "sinopsis.en",
+  "valor": "A film shoot takes a dark turn when the burning of a Quran throws the crew into turmoil. Caught in accusations, intern Elif is drawn into a dangerous game of secrets and lies, finding herself at the heart of an all-absorbing conspiracy.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "A film shoot takes a dark turn when the burning of a Quran throws the crew into turmoil. Caught in accusations, intern Elif is drawn into a dangerous game of secrets and lies, finding herself at the heart of an all-absorbing conspiracy."
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "xref.tmdb",
+  "valor": 1399696,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1399696"
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "xref.letterboxd",
+  "valor": "hysteria-2025-1",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "hysteria-2025-1"
+  }
+ },
+ {
+  "work_id": "w_B2TQJ9FSGSGK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/histeria.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/histeria.jpg"
+  }
+ }
+]

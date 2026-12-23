@@ -12,5 +12,112 @@
   "vistas": [
    "09054a9446b1"
   ]
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "directores",
+  "valor": [
+   "Šarūnas Bartas"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Šarūnas Bartas"
+  }
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "paises",
+  "valor": [
+   "LT",
+   "FR"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Lituania, Francia"
+  }
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "sinopsis.en",
+  "valor": "On the Mexican Pacific coast, the land Ina Marija adopted before dying too young, her father and younger sister Una embark on a journey in her footsteps. There, amidst the lush nature of the mangroves—in a lagoon ravaged by hurricanes and constantly reborn—they begin the process of mourning. As he films this journey, Sharunas Bartas lays bare his emotions and, in an act of transmission, seeks a reconstruction nourished by the natural cycles of life and nature.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "On the Mexican Pacific coast, the land Ina Marija adopted before dying too young, her father and younger sister Una embark on a journey in her footsteps. There, amidst the lush nature of the mangroves—in a lagoon ravaged by hurricanes and constantly reborn—they begin the process of mourning. As he films this journey, Sharunas Bartas lays bare his emotions and, in an act of transmission, seeks a reconstruction nourished by the natural cycles of life and nature."
+  }
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "xref.tmdb",
+  "valor": 1520513,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1520513"
+  }
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "xref.letterboxd",
+  "valor": "laguna-2025",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "laguna-2025"
+  }
+ },
+ {
+  "work_id": "w_JETAWV8S9EP5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/laguna.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/laguna.jpg"
+  }
  }
 ]

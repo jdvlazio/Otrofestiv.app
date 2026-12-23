@@ -22,8 +22,10 @@
   "fecha": "2026-12-23"
  },
  "generos": {
-  "fuente": "festival",
-  "regla": "todos los publicados, del más al menos frecuente"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23"
  },
  "afiche": {
   "fuente": "humano",

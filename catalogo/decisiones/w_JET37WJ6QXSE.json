@@ -35,5 +35,100 @@
   "antes": {
    "aleste-2026": "The documentary explores the presidency of Václav Havel, a poet who unexpectedly became president. The film, starting in 1992, captures Havel’s experiences after the breakup of Czechoslovakia, a significant defeat for him as he had campaigned for its continuation. Despite political opposition and accusations of responsibility for the breakup, Havel runs for president of the new Czech Republic. The film, a unique document, was Koutecký’s most important project, continued by Janek after Koutecký’s death in 2006."
   }
+ },
+ {
+  "work_id": "w_JET37WJ6QXSE",
+  "campo": "directores",
+  "valor": [
+   "Miroslav Janek",
+   "Pavel Koutecký"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Miroslav Janek, Pavel Koutecký"
+  }
+ },
+ {
+  "work_id": "w_JET37WJ6QXSE",
+  "campo": "anio",
+  "valor": 2008,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2008"
+  }
+ },
+ {
+  "work_id": "w_JET37WJ6QXSE",
+  "campo": "paises",
+  "valor": [
+   "CZ"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "República Checa"
+  }
+ },
+ {
+  "work_id": "w_JET37WJ6QXSE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_JET37WJ6QXSE",
+  "campo": "xref.tmdb",
+  "valor": 54346,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "54346"
+  }
+ },
+ {
+  "work_id": "w_JET37WJ6QXSE",
+  "campo": "xref.letterboxd",
+  "valor": "citizen-havel",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "citizen-havel"
+  }
+ },
+ {
+  "work_id": "w_JET37WJ6QXSE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/ciudadano-havel.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/ciudadano-havel.jpg"
+  }
  }
 ]

@@ -24,5 +24,112 @@
   "antes": {
    "aleste-2026": "Dos jóvenes escritores noveles aparecen en la vida de Rosemonde, una joven de clase trabajadora a la que conocen cuando se hallan escribiendo un drama sobre un pequeño incidente en el que su tío resultó herido, quizás mientras limpiaba su rifle o, peor, quizás le disparase a posta. Pierre, un periodista free-lance, recibe el encargo de escribir el guión, pero falto de tiempo pide ayuda a un poeta bohemio amigo suyo, Paul."
   }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "directores",
+  "valor": [
+   "Alain Tanner"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Alain Tanner"
+  }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "anio",
+  "valor": 1971,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1971"
+  }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "paises",
+  "valor": [
+   "CH",
+   "FR"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Suiza, Francia"
+  }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "sinopsis.en",
+  "valor": "Pierre and Paul, journalist and writer respectively, team up to write a screenplay based on the real story of a young woman accused by her uncle of trying to kill him. They decide to meet her.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Pierre and Paul, journalist and writer respectively, team up to write a screenplay based on the real story of a young woman accused by her uncle of trying to kill him. They decide to meet her."
+  }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "xref.tmdb",
+  "valor": 62978,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "62978"
+  }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "xref.letterboxd",
+  "valor": "the-salamander-1971",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "the-salamander-1971"
+  }
+ },
+ {
+  "work_id": "w_JET7AWMJQ4J4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/la-salamandra.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/la-salamandra.jpg"
+  }
  }
 ]

@@ -29,5 +29,111 @@
   "antes": {
    "aleste-2026": "Hace tiempo que Michi, Yunko y Yabe no tienen noticias de un amigo. Cuando Michi va a visitarlo a su casa lo encuentra un poco extraño. Aunque él dice encontrarse bien, al poco rato se encuentra colgado del techo. Por otro lado tenemos a Ryusuke, que prueba a conectarse a internet por primera vez, sin mucho éxito. De pronto su ordenador comienza a entrar solo en la red, y aparece una extraña página web, donde aparecen turbadoras imágenes de habitaciones oscuras y finalmente un inquietante mensaje: \"¿Quieres ver un fantasma?\"."
   }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "directores",
+  "valor": [
+   "Kiyoshi Kurosawa"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Kiyoshi Kurosawa"
+  }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "anio",
+  "valor": 2001,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2001"
+  }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "sinopsis.en",
+  "valor": "In the immense city of Tokyo, the darkness of the afterlife lures some of its inhabitants desperately trying to escape the sadness and isolation of the modern world.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "In the immense city of Tokyo, the darkness of the afterlife lures some of its inhabitants desperately trying to escape the sadness and isolation of the modern world."
+  }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "xref.tmdb",
+  "valor": 27324,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "27324"
+  }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "xref.letterboxd",
+  "valor": "pulse-2001",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "pulse-2001"
+  }
+ },
+ {
+  "work_id": "w_JETDDR1A4XA4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/pulse.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/pulse.jpg"
+  }
  }
 ]

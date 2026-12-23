@@ -24,5 +24,113 @@
   "antes": {
    "aleste-2026": "La vida tranquila de un hombre exitoso se desmorona cuando su bebé desaparece de la guardería. La llamada desesperada de su esposa revela una verdad devastadora. Inspirada en hechos reales en torno al llamado síndrome del bebé olvidado, la película acompaña a Michal y a su esposa Zuzka a través del duelo, de la culpa, del escarnio público y el largo proceso judicial que sigue."
   }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "directores",
+  "valor": [
+   "Tereza Nvotová"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Tereza Nvotová"
+  }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "paises",
+  "valor": [
+   "SK",
+   "CZ",
+   "PL"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Eslovaquia, República Checa, Polonia"
+  }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "sinopsis.en",
+  "valor": "The life of a man after he experiences forgotten baby syndrome, unintentionally leaving his infant daughter in the back seat of his car.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "The life of a man after he experiences forgotten baby syndrome, unintentionally leaving his infant daughter in the back seat of his car."
+  }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "xref.tmdb",
+  "valor": 1516518,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1516518"
+  }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "xref.letterboxd",
+  "valor": "father-2025-1",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "father-2025-1"
+  }
+ },
+ {
+  "work_id": "w_8VHP06GPWWSG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/padre.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/padre.jpg"
+  }
  }
 ]

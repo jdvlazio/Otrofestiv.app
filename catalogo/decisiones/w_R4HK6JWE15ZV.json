@@ -113,5 +113,17 @@
    "aleste-2026": "1982-2025",
    "ficdeh-2026": "1982-2025"
   }
+ },
+ {
+  "work_id": "w_R4HK6JWE15ZV",
+  "campo": "xref.tmdb",
+  "valor": 1517461,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1517461"
+  }
  }
 ]

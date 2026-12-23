@@ -346,7 +346,7 @@ está pasando de verdad — no lo que alguien recordaba al escribirlo.
 | `flags` | string | — | 58 fest | **derivado de `country`** — no viene de ninguna fuente Emoji de bandera. NUNCA viene de la fuente: se calcula del país. |
 | `duration` | string | `^\d+ min$` | 58 fest | «90 min». No es un número, y la doc dijo lo contrario durante meses. |
 | `language` | string | — | 10 fest |  |
-| `genre` | string | — | 50 fest |  |
+| `genre` | string | — | 51 fest |  |
 | `synopsis` | string | — | 53 fest | SIEMPRE en español. La traducción no es opcional. |
 | `synopsis_en` | string | — | 52 fest |  |
 | `synopsis_es` | string | — | 2 fest |  |

@@ -12,5 +12,111 @@
   "vistas": [
    "33196afe7780"
   ]
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "directores",
+  "valor": [
+   "Kiyoshi Kurosawa"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Kiyoshi Kurosawa"
+  }
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "anio",
+  "valor": 2003,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "2003"
+  }
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "paises",
+  "valor": [
+   "JP"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Japón"
+  }
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "sinopsis.en",
+  "valor": "Buddies working at an oshibori factory bond over an uncontrollable rage neither can control, as well as a strange jellyfish they keep as a pet.",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Buddies working at an oshibori factory bond over an uncontrollable rage neither can control, as well as a strange jellyfish they keep as a pet."
+  }
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "xref.tmdb",
+  "valor": 26886,
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "26886"
+  }
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "xref.letterboxd",
+  "valor": "bright-future",
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "bright-future"
+  }
+ },
+ {
+  "work_id": "w_JETBVFBSYK7M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/aleste-2026/bright-future.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "/assets/aleste-2026/bright-future.jpg"
+  }
  }
 ]

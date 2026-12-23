@@ -121,5 +121,19 @@
    "aleste-2026": "liminal-6",
    "cinemancia-2026": "liminal-6"
   }
+ },
+ {
+  "work_id": "w_R4F84MW9WTH9",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde aleste-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Documental"
+  }
  }
 ]
