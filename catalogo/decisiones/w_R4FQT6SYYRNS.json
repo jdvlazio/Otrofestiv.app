@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "directores",
+  "valor": [
+   "Ryan McKenna"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Ryan McKenna"
+  }
+ },
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "sinopsis.es",
+  "valor": "Híbrido de documental y ficción sobre una amistad que empieza, donde la memoria familiar se mezcla con la memoria pública.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Híbrido de documental y ficción sobre una amistad que empieza, donde la memoria familiar se mezcla con la memoria pública."
+  }
+ },
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "sinopsis.en",
+  "valor": "A docu-fiction hybrid, exploring a burgeoning friendship and blending familial with public memory.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A docu-fiction hybrid, exploring a burgeoning friendship and blending familial with public memory."
+  }
+ },
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "xref.tmdb",
+  "valor": 1507792,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1507792"
+  }
+ },
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "xref.letterboxd",
+  "valor": "solitudes-2025",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "solitudes-2025"
+  }
+ },
+ {
+  "work_id": "w_R4FQT6SYYRNS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/6qANUv4ELQgaOPmcjtSsNoYazbu.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/6qANUv4ELQgaOPmcjtSsNoYazbu.jpg"
+  }
+ }
+]

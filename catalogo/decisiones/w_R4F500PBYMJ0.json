@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "directores",
+  "valor": [
+   "Diego Hernández"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Diego Hernández"
+  }
+ },
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "paises",
+  "valor": [
+   "MX"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "México"
+  }
+ },
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "sinopsis.es",
+  "valor": "Después de abrir una caja de zapatos, Diego comienza a sentir un severo cansancio que le impide realizar actividades cotidianas y lo deja en cama. Al mismo tiempo, su amiga Liz padece de un insomnio misterioso mientras desarrolla una puesta en escena.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Después de abrir una caja de zapatos, Diego comienza a sentir un severo cansancio que le impide realizar actividades cotidianas y lo deja en cama. Al mismo tiempo, su amiga Liz padece de un insomnio misterioso mientras desarrolla una puesta en escena."
+  }
+ },
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "sinopsis.en",
+  "valor": "After opening a shoebox, Diego begins to feel severe fatigue that prevents him from performing everyday activities and leaves him bedridden. At the same time, his friend Liz suffers from a mysterious insomnia while working on a stage production.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "After opening a shoebox, Diego begins to feel severe fatigue that prevents him from performing everyday activities and leaves him bedridden. At the same time, his friend Liz suffers from a mysterious insomnia while working on a stage production."
+  }
+ },
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "xref.tmdb",
+  "valor": 1373119,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1373119"
+  }
+ },
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "xref.letterboxd",
+  "valor": "a-skyless-roof",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "a-skyless-roof"
+  }
+ },
+ {
+  "work_id": "w_R4F500PBYMJ0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4YeCy0Bus5bxqV12CKDaXI51caj.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/4YeCy0Bus5bxqV12CKDaXI51caj.jpg"
+  }
+ }
+]

@@ -9,5 +9,85 @@
   "antes": {
    "cinemancia-2026": "nos-maisons-nexistent-pas"
   }
+ },
+ {
+  "work_id": "w_R4F5CBPT861M",
+  "campo": "directores",
+  "valor": [
+   "Anna Lamour"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Anna Lamour"
+  }
+ },
+ {
+  "work_id": "w_R4F5CBPT861M",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4F5CBPT861M",
+  "campo": "paises",
+  "valor": [
+   "GR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Grecia"
+  }
+ },
+ {
+  "work_id": "w_R4F5CBPT861M",
+  "campo": "sinopsis.es",
+  "valor": "Rodada en un Super 8 granulado, sigue la historia de una casa familiar. Mientras la cineasta recorre barrios que alguna vez le fueron familiares, la historia íntima de una familia se abre hacia una meditación más amplia sobre la ausencia, el exilio y los fantasmas de la memoria. En el espacio difuso entre las casas habitadas y las abandonadas, entre lo cuir y la nostalgia del hogar, empieza a asomar una pertenencia nueva, frágil y colectiva.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Rodada en un Super 8 granulado, sigue la historia de una casa familiar. Mientras la cineasta recorre barrios que alguna vez le fueron familiares, la historia íntima de una familia se abre hacia una meditación más amplia sobre la ausencia, el exilio y los fantasmas de la memoria. En el espacio difuso entre las casas habitadas y las abandonadas, entre lo cuir y la nostalgia del hogar, empieza a asomar una pertenencia nueva, frágil y colectiva."
+  }
+ },
+ {
+  "work_id": "w_R4F5CBPT861M",
+  "campo": "xref.tmdb",
+  "valor": 1645704,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1645704"
+  }
+ },
+ {
+  "work_id": "w_R4F5CBPT861M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/A6X3xnhhq4RuCb2Fsg45AnnWpdP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/A6X3xnhhq4RuCb2Fsg45AnnWpdP.jpg"
+  }
  }
 ]

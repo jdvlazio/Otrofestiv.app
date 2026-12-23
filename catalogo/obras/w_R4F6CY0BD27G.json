@@ -3,9 +3,7 @@
  "titulo_original": "Bright Summer Days",
  "anio": 2025,
  "paises": [
-  "RS",
-  "MK",
-  "PT"
+  "RS"
  ],
  "directores": [
   "Nevena Desivojevic"
@@ -16,7 +14,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/aTwLabtZ5BU2DpqvlSVEOu2tTqe.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1485440,

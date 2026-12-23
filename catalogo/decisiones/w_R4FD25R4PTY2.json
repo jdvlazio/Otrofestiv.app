@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "directores",
+  "valor": [
+   "Elodie Arpa"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Elodie Arpa"
+  }
+ },
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "sinopsis.es",
+  "valor": "En la Amazonía colombiana, una mirada deriva entre las aguas turbias de los ríos y la selva, testigo callado de la convivencia entre los elementos y los habitantes de Puerto Nariño.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "En la Amazonía colombiana, una mirada deriva entre las aguas turbias de los ríos y la selva, testigo callado de la convivencia entre los elementos y los habitantes de Puerto Nariño."
+  }
+ },
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "sinopsis.en",
+  "valor": "In the Colombian Amazon, a gaze drifts between the murky waters of the rivers and the forest, a silent witness to the coexistence between the elements and the inhabitants of Puerto Nariño.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "In the Colombian Amazon, a gaze drifts between the murky waters of the rivers and the forest, a silent witness to the coexistence between the elements and the inhabitants of Puerto Nariño."
+  }
+ },
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "xref.tmdb",
+  "valor": 1645136,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1645136"
+  }
+ },
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "xref.letterboxd",
+  "valor": "feet-the-other-way-around",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "feet-the-other-way-around"
+  }
+ },
+ {
+  "work_id": "w_R4FD25R4PTY2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/fE00OvtKSrqGC7sjpYZLxffBKGz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/fE00OvtKSrqGC7sjpYZLxffBKGz.jpg"
+  }
+ }
+]

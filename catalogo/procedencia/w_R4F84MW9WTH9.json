@@ -10,12 +10,16 @@
   "fecha": "2026-11-24"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23"
  },
  "generos": {
   "fuente": "festival",
@@ -38,5 +42,17 @@
   "regla": "decisión",
   "motivo": "traducida de su española; verificada por otro agente",
   "fecha": "2026-11-24"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23"
  }
 }

@@ -760,6 +760,7 @@
    "sha1": "df6ea1687c5d73d3681dd0d93e4ba4c6a315599d",
    "veredicto": "afiche",
    "usado_en": [
+    "cinetoro-2026",
     "jardin-2026"
    ]
   },
@@ -860,6 +861,7 @@
    "sha1": "e7b767dea25aa15eba68d7e03157dff90a5a7ab5",
    "veredicto": "afiche",
    "usado_en": [
+    "anibia-2026",
     "siembrafest-2026"
    ]
   },
@@ -1930,7 +1932,8 @@
    "sha1": "e930ddc74cd36d5619cdd5d0a3571be5c06c2ff0",
    "veredicto": "afiche",
    "usado_en": [
-    "miradas-2026"
+    "miradas-2026",
+    "vartex-2026"
    ]
   },
   "/assets/jardin-2026/la-reserva.jpg": {
@@ -2141,6 +2144,13 @@
     "ficci-65",
     "qaff-2026",
     "under-2026"
+   ]
+  },
+  "/assets/midbo-2026/trizas-afiche.jpg": {
+   "sha1": "d129b3b00d36b4ff2ffc6c7504cb3f52911ccd6d",
+   "veredicto": "afiche",
+   "usado_en": [
+    "cinemancia-2026"
    ]
   },
   "/assets/miradas-2026/corazon-azul.jpg": {
@@ -2381,6 +2391,7 @@
    "sha1": "f2d2880210c2d764e60c4087d78bdbfeae296bc2",
    "veredicto": "afiche",
    "usado_en": [
+    "girardota-2026",
     "jardin-2026"
    ]
   },
@@ -2484,6 +2495,7 @@
    "sha1": "b7a1fb7d8a8dfb4a2bd4bbda51fd268078fd5276",
    "veredicto": "afiche",
    "usado_en": [
+    "ficica-2026",
     "jardin-2026"
    ]
   },

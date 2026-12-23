@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "directores",
+  "valor": [
+   "Thomas Fürhapter"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Thomas Fürhapter"
+  }
+ },
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "anio",
+  "valor": 2022,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2022"
+  }
+ },
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "paises",
+  "valor": [
+   "AT"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Austria"
+  }
+ },
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "sinopsis.es",
+  "valor": "Hubo un tiempo en el que existía un lugar en Viena donde la gente podía estudiar y aprender a convivir. Bajo los auspicios del gobierno de Viena, se desarrollaron una serie de procesos en el marco de un proyecto conjunto financiado por la UE con el fin de facilitar a los refugiados —pero también a los recién llegados en general— la orientación en la ciudad. La financiación de la UE se ha agotado. Lo que queda es un documental de Thomas Fürhapter, que recorre el variado programa de cursos y procesos, escucha a las personas que buscan posibles soluciones y, sobre todo, observa los rostros con auténtica devoción.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Hubo un tiempo en el que existía un lugar en Viena donde la gente podía estudiar y aprender a convivir. Bajo los auspicios del gobierno de Viena, se desarrollaron una serie de procesos en el marco de un proyecto conjunto financiado por la UE con el fin de facilitar a los refugiados —pero también a los recién llegados en general— la orientación en la ciudad. La financiación de la UE se ha agotado. Lo que queda es un documental de Thomas Fürhapter, que recorre el variado programa de cursos y procesos, escucha a las personas que buscan posibles soluciones y, sobre todo, observa los rostros con auténtica devoción."
+  }
+ },
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "sinopsis.en",
+  "valor": "A documentary following immigrants attending voluntary integration courses in Vienna.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A documentary following immigrants attending voluntary integration courses in Vienna."
+  }
+ },
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "xref.tmdb",
+  "valor": 1041158,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1041158"
+  }
+ },
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "xref.letterboxd",
+  "valor": "zusammenleben",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "zusammenleben"
+  }
+ },
+ {
+  "work_id": "w_R4EXEB6404J1",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/cWzTw5fHetqFEqh8qLkpTQKQV5H.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/cWzTw5fHetqFEqh8qLkpTQKQV5H.jpg"
+  }
+ }
+]

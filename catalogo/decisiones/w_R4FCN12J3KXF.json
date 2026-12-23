@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "directores",
+  "valor": [
+   "Evgenia Arbugaeva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Evgenia Arbugaeva"
+  }
+ },
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "paises",
+  "valor": [
+   "RU",
+   "GB"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Rusia, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "sinopsis.es",
+  "valor": "En el remoto Ártico siberiano, un científico indígena sakha desciende a las profundidades del permafrost que se derrite. En busca de una criatura antigua, se abre paso por cuevas peligrosas y claustrofóbicas hasta el reino mítico del inframundo.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "En el remoto Ártico siberiano, un científico indígena sakha desciende a las profundidades del permafrost que se derrite. En busca de una criatura antigua, se abre paso por cuevas peligrosas y claustrofóbicas hasta el reino mítico del inframundo."
+  }
+ },
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "sinopsis.en",
+  "valor": "In the remote Siberian Arctic, an Indigenous Sakha scientist descends into the depths of the melting permafrost. Searching for an ancient creature, he makes his way through the dangerous, claustrophobic caves to the mythical realm of the Underworld.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "In the remote Siberian Arctic, an Indigenous Sakha scientist descends into the depths of the melting permafrost. Searching for an ancient creature, he makes his way through the dangerous, claustrophobic caves to the mythical realm of the Underworld."
+  }
+ },
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "xref.tmdb",
+  "valor": 1614693,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1614693"
+  }
+ },
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "xref.letterboxd",
+  "valor": "chuuraa",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "chuuraa"
+  }
+ },
+ {
+  "work_id": "w_R4FCN12J3KXF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/u3ZxWARL2C2VooiHKsGrRyHiEU7.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/u3ZxWARL2C2VooiHKsGrRyHiEU7.jpg"
+  }
+ }
+]

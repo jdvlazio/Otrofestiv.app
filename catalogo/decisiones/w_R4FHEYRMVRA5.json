@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "directores",
+  "valor": [
+   "Jean-Gabriel Périot"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Jean-Gabriel Périot"
+  }
+ },
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "sinopsis.es",
+  "valor": "La vida de Michèle Firk —periodista, crítica de cine, aspirante a directora y militante comunista francesa, pionera, implicada en varias luchas de liberación de la segunda mitad del siglo XX— contada por la voz de Alice Diop.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "La vida de Michèle Firk —periodista, crítica de cine, aspirante a directora y militante comunista francesa, pionera, implicada en varias luchas de liberación de la segunda mitad del siglo XX— contada por la voz de Alice Diop."
+  }
+ },
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "sinopsis.en",
+  "valor": "The life of Michèle Firk — a trailblazing French journalist, film critic, aspiring director and communist activist involved in various liberation struggles in the second half of the 20th century — as told by narrator Alice Diop, modern day French director.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The life of Michèle Firk — a trailblazing French journalist, film critic, aspiring director and communist activist involved in various liberation struggles in the second half of the 20th century — as told by narrator Alice Diop, modern day French director."
+  }
+ },
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "xref.tmdb",
+  "valor": 1483908,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1483908"
+  }
+ },
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "xref.letterboxd",
+  "valor": "a-life-a-manifesto",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "a-life-a-manifesto"
+  }
+ },
+ {
+  "work_id": "w_R4FHEYRMVRA5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/qO2Kir2yyz2sr8j4UxXXhrsuLS.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/qO2Kir2yyz2sr8j4UxXXhrsuLS.jpg"
+  }
+ }
+]

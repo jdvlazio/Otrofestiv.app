@@ -44,5 +44,72 @@
    "aleste-2026": "Argentina, Austria",
    "cinemancia-2026": "Argentina"
   }
+ },
+ {
+  "work_id": "w_R4FNJ4ZGYTT9",
+  "campo": "directores",
+  "valor": [
+   "Gastón Solnicki"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Gastón Solnicki",
+   "cinemancia-2026": "Gastón Solnicki"
+  }
+ },
+ {
+  "work_id": "w_R4FNJ4ZGYTT9",
+  "campo": "sinopsis.es",
+  "valor": "Lucius Glantz, un veterano director de hotel en Viena, lucha por salvar su querido establecimiento del plan de un intrigante agente inmobiliario para demolerlo, lo que lleva a un choque de voluntades que afecta incluso a la famosa receta del soufflé del hotel.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Lucius Glantz, un veterano director de hotel en Viena, lucha por salvar su querido establecimiento del plan de un intrigante agente inmobiliario para demolerlo, lo que lleva a un choque de voluntades que afecta incluso a la famosa receta del soufflé del hotel.",
+   "cinemancia-2026": "Lucius Glantz, un veterano director de hotel en Viena, lucha por salvar su querido establecimiento del plan de un intrigante agente inmobiliario para demolerlo, lo que lleva a un choque de voluntades que afecta incluso a la famosa receta del soufflé del hotel."
+  }
+ },
+ {
+  "work_id": "w_R4FNJ4ZGYTT9",
+  "campo": "sinopsis.en",
+  "valor": "Lucius Glantz, a veteran hotel manager in Vienna, fights to save his beloved establishment from a scheming realtor's plan to demolish it, leading to a clash of wills that even affects the hotel's renowned soufflé recipe.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "Lucius Glantz, a veteran hotel manager in Vienna, fights to save his beloved establishment from a scheming realtor's plan to demolish it, leading to a clash of wills that even affects the hotel's renowned soufflé recipe.",
+   "cinemancia-2026": "Lucius Glantz, a veteran hotel manager in Vienna, fights to save his beloved establishment from a scheming realtor's plan to demolish it, leading to a clash of wills that even affects the hotel's renowned soufflé recipe."
+  }
+ },
+ {
+  "work_id": "w_R4FNJ4ZGYTT9",
+  "campo": "xref.tmdb",
+  "valor": 1418361,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "1418361",
+   "cinemancia-2026": "1418361"
+  }
+ },
+ {
+  "work_id": "w_R4FNJ4ZGYTT9",
+  "campo": "xref.letterboxd",
+  "valor": "the-souffleur",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "aleste-2026": "the-souffleur",
+   "cinemancia-2026": "the-souffleur"
+  }
  }
 ]

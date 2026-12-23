@@ -6,7 +6,7 @@
   "BO"
  ],
  "directores": [
-  "Luciana Decker Orozco"
+  "Luciana Decker"
  ],
  "sinopsis": {
   "es": "En ese breve instante en que no es ni día ni noche, mientras la luz se desvanece y los perros ladran, se experimenta una epifanía desde la ventana. Filmado durante la cuarentena y las protestas que exigían elecciones tras el golpe de Estado de 2019 en Bolivia.",
@@ -14,7 +14,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/f2cr1upXqrflDx5r0zkiyD8GUCl.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 848611,

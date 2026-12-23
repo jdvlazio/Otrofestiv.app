@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/3vBg5czvNlm7h01Gra86Zmq16tT.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 512555,

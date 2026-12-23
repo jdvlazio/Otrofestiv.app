@@ -21,7 +21,8 @@
  },
  "afiche": {
   "archivo": "/assets/cinemancia/caminito-al-cielo.jpg",
-  "veredicto": "fotograma"
+  "veredicto": "fotograma",
+  "elegido": true
  },
  "xref": {
   "tmdb": 615840,

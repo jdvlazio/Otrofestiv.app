@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4FN86E7BP9A",
+  "campo": "directores",
+  "valor": [
+   "Delia Yujra Chura"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Delia Yujra Chura"
+  }
+ },
+ {
+  "work_id": "w_R4FN86E7BP9A",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4FN86E7BP9A",
+  "campo": "paises",
+  "valor": [
+   "BO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bolivia"
+  }
+ },
+ {
+  "work_id": "w_R4FN86E7BP9A",
+  "campo": "sinopsis.es",
+  "valor": "Tres generaciones de mujeres aimaras, habitantes del lago Titicaca en Bolivia, trabajan la tierra siguiendo una larga tradición familiar. La textura de manos y pies, así como la del material fílmico, protagonizan esta propuesta, reflejando la mirada personal e íntima de la directora hacia su familia y cultura.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Tres generaciones de mujeres aimaras, habitantes del lago Titicaca en Bolivia, trabajan la tierra siguiendo una larga tradición familiar. La textura de manos y pies, así como la del material fílmico, protagonizan esta propuesta, reflejando la mirada personal e íntima de la directora hacia su familia y cultura."
+  }
+ },
+ {
+  "work_id": "w_R4FN86E7BP9A",
+  "campo": "xref.tmdb",
+  "valor": 873182,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "873182"
+  }
+ },
+ {
+  "work_id": "w_R4FN86E7BP9A",
+  "campo": "xref.letterboxd",
+  "valor": "jakawisa",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "jakawisa"
+  }
+ },
+ {
+  "work_id": "w_R4FN86E7BP9A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/jHW7MMORHTccJ3UgiHJSaNQtPMl.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/jHW7MMORHTccJ3UgiHJSaNQtPMl.jpg"
+  }
+ }
+]

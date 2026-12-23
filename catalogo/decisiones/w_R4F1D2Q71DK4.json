@@ -77,5 +77,47 @@
    "ficci-65": "Fragments of pottery. Gold, silver, jewellery. Contemporary art. Luciana Decker Orozco visits various museums and collections in London, tracing a homegrown past present on another continent. Each piece are windows that open and close, briefly revealing what they hide, a mystery that she encapsulates in her celluloid and magical editing.",
    "midbo-2026": "Fragments of pottery. Gold, silver, jewellery. Contemporary art. Luciana Decker Orozco visits various museums and collections in London, tracing a homegrown past present on another continent. Each piece are windows that open and close, briefly revealing what they hide, a mystery that she encapsulates in her celluloid and magical editing."
   }
+ },
+ {
+  "work_id": "w_R4F1D2Q71DK4",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026",
+   "ficci-65": "2026",
+   "midbo-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4F1D2Q71DK4",
+  "campo": "xref.tmdb",
+  "valor": 1604094,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1604094",
+   "ficci-65": "1604094",
+   "midbo-2026": "1604094"
+  }
+ },
+ {
+  "work_id": "w_R4F1D2Q71DK4",
+  "campo": "xref.letterboxd",
+  "valor": "shards-2026",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "shards-2026",
+   "ficci-65": "shards-2026",
+   "midbo-2026": "shards-2026"
+  }
  }
 ]

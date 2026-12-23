@@ -79,5 +79,61 @@
    "cinemancia-2026": "disciplina-1",
    "olhar-2026": "disciplina-1"
   }
+ },
+ {
+  "work_id": "w_R4FPCCFFNW4V",
+  "campo": "directores",
+  "valor": [
+   "Affonso Uchôa"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Affonso Uchôa",
+   "olhar-2026": "Affonso Uchôa"
+  }
+ },
+ {
+  "work_id": "w_R4FPCCFFNW4V",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026",
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FPCCFFNW4V",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Brasil",
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4FPCCFFNW4V",
+  "campo": "xref.tmdb",
+  "valor": 1639721,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1639721",
+   "olhar-2026": "1639721"
+  }
  }
 ]

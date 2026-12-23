@@ -67,5 +67,61 @@
    "ficci-65": "Colombia/Canadá",
    "midbo-2026": "Colombia, Canadá"
   }
+ },
+ {
+  "work_id": "w_R4FT5JJDASKV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025",
+   "ficci-65": "2025",
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FT5JJDASKV",
+  "campo": "sinopsis.en",
+  "valor": "Drifting between moving-image formats and collaging local textures and bygone voices, Oscar Ruiz Navia’s film reflects on loss and mourning as experiences of temporal dislocation.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Drifting between moving-image formats and collaging local textures and bygone voices, Oscar Ruiz Navia’s film reflects on loss and mourning as experiences of temporal dislocation.",
+   "ficci-65": "Drifting between moving-image formats and collaging local textures and bygone voices, Oscar Ruiz Navia’s film reflects on loss and mourning as experiences of temporal dislocation.",
+   "midbo-2026": "Drifting between moving-image formats and collaging local textures and bygone voices, Oscar Ruiz Navia’s film reflects on loss and mourning as experiences of temporal dislocation."
+  }
+ },
+ {
+  "work_id": "w_R4FT5JJDASKV",
+  "campo": "xref.tmdb",
+  "valor": 1526866,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1526866",
+   "ficci-65": "1526866",
+   "midbo-2026": "1526866"
+  }
+ },
+ {
+  "work_id": "w_R4FT5JJDASKV",
+  "campo": "xref.letterboxd",
+  "valor": "tigers-can-be-seen-in-the-rain",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "tigers-can-be-seen-in-the-rain",
+   "ficci-65": "tigers-can-be-seen-in-the-rain",
+   "midbo-2026": "tigers-can-be-seen-in-the-rain"
+  }
  }
 ]

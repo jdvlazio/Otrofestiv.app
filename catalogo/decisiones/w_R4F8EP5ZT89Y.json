@@ -1,0 +1,94 @@
+[
+ {
+  "work_id": "w_R4F8EP5ZT89Y",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Castro"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Juan Pablo Castro"
+  }
+ },
+ {
+  "work_id": "w_R4F8EP5ZT89Y",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4F8EP5ZT89Y",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4F8EP5ZT89Y",
+  "campo": "sinopsis.es",
+  "valor": "Una reunión laboral regular se convierte en una discusión sobre los deberes y derechos de los trabajadores.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Una reunión laboral regular se convierte en una discusión sobre los deberes y derechos de los trabajadores."
+  }
+ },
+ {
+  "work_id": "w_R4F8EP5ZT89Y",
+  "campo": "xref.tmdb",
+  "valor": 1743120,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1743120"
+  }
+ },
+ {
+  "work_id": "w_R4F8EP5ZT89Y",
+  "campo": "xref.letterboxd",
+  "valor": "pausas-activas",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "pausas-activas"
+  }
+ },
+ {
+  "work_id": "w_R4F8EP5ZT89Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/kIQJPs5yxOYrkz9A19yxgR5BFBz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/kIQJPs5yxOYrkz9A19yxgR5BFBz.jpg"
+  }
+ }
+]

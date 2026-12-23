@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "directores",
+  "valor": [
+   "Luciana Decker"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Luciana Decker"
+  }
+ },
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "paises",
+  "valor": [
+   "BO",
+   "US"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bolivia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "sinopsis.es",
+  "valor": "Colección de flores salvajes y botines de guerra. Trofeos de caza, ojos falsos. Desperdicio de comida y fósiles.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colección de flores salvajes y botines de guerra. Trofeos de caza, ojos falsos. Desperdicio de comida y fósiles."
+  }
+ },
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "sinopsis.en",
+  "valor": "A collection of spring colours, food spoils, spoils of war, emptied creatures, and fossils. In-camera edit, a diary-like rhythm of first impressions of the US without wanting to waste film.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A collection of spring colours, food spoils, spoils of war, emptied creatures, and fossils. In-camera edit, a diary-like rhythm of first impressions of the US without wanting to waste film."
+  }
+ },
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "xref.tmdb",
+  "valor": 1123071,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1123071"
+  }
+ },
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "xref.letterboxd",
+  "valor": "spoils",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "spoils"
+  }
+ },
+ {
+  "work_id": "w_R4F12V8EVT1E",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/2qyZWNWI14eCi6ESYO0R7oe2stz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/2qyZWNWI14eCi6ESYO0R7oe2stz.jpg"
+  }
+ }
+]

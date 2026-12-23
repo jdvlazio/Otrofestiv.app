@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "directores",
+  "valor": [
+   "Rajendra Gour"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Rajendra Gour"
+  }
+ },
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "anio",
+  "valor": 1967,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1967"
+  }
+ },
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "paises",
+  "valor": [
+   "SG"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Singapur"
+  }
+ },
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "sinopsis.es",
+  "valor": "Un filme experimental sobre el dolor y el sufrimiento que provoca en el mundo la falta de entendimiento entre los seres humanos, mirado todo a través de los «ojos» de la gente.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Un filme experimental sobre el dolor y el sufrimiento que provoca en el mundo la falta de entendimiento entre los seres humanos, mirado todo a través de los «ojos» de la gente."
+  }
+ },
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "sinopsis.en",
+  "valor": "This is an experimental film that explores the pain and suffering in the world caused by a lack of understanding amongst mankind. All of this is viewed through the \"eyes\" of the people of the world.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "This is an experimental film that explores the pain and suffering in the world caused by a lack of understanding amongst mankind. All of this is viewed through the \"eyes\" of the people of the world."
+  }
+ },
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "xref.tmdb",
+  "valor": 912349,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "912349"
+  }
+ },
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "xref.letterboxd",
+  "valor": "eyes-1967",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "eyes-1967"
+  }
+ },
+ {
+  "work_id": "w_R4FX7MCEAKRD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4LkplijLlt9si9OYjAqXjBvxGKB.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/4LkplijLlt9si9OYjAqXjBvxGKB.jpg"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "directores",
+  "valor": [
+   "Abdellah Taïa"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Abdellah Taïa"
+  }
+ },
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "paises",
+  "valor": [
+   "EG"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Egipto"
+  }
+ },
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "sinopsis.es",
+  "valor": "Enero de 2007: he vuelto a El Cairo. Por trabajo. Has cambiado de número, Omar. Tengo que encontrarte… Te quiero. Abdellah.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Enero de 2007: he vuelto a El Cairo. Por trabajo. Has cambiado de número, Omar. Tengo que encontrarte… Te quiero. Abdellah."
+  }
+ },
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "sinopsis.en",
+  "valor": "January, 2007: I am back in Cairo. For work. You have changed your phone number, Omar. I must find you... I love you. Abdellah.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "January, 2007: I am back in Cairo. For work. You have changed your phone number, Omar. I must find you... I love you. Abdellah."
+  }
+ },
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "xref.tmdb",
+  "valor": 1506824,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1506824"
+  }
+ },
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "xref.letterboxd",
+  "valor": "cairo-streets",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "cairo-streets"
+  }
+ },
+ {
+  "work_id": "w_R4EY71SVXD70",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/4QXDMHcpG3rKvJ7sLP1Fac4lmfn.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/4QXDMHcpG3rKvJ7sLP1Fac4lmfn.jpg"
+  }
+ }
+]

@@ -12,5 +12,86 @@
   "vistas": [
    "191273424389"
   ]
+ },
+ {
+  "work_id": "w_R4FMFQ0XEHF2",
+  "campo": "directores",
+  "valor": [
+   "Esteban Prudencio"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Esteban Prudencio"
+  }
+ },
+ {
+  "work_id": "w_R4FMFQ0XEHF2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FMFQ0XEHF2",
+  "campo": "paises",
+  "valor": [
+   "BO",
+   "CU"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bolivia, Cuba"
+  }
+ },
+ {
+  "work_id": "w_R4FMFQ0XEHF2",
+  "campo": "xref.tmdb",
+  "valor": 1744062,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1744062"
+  }
+ },
+ {
+  "work_id": "w_R4FMFQ0XEHF2",
+  "campo": "xref.letterboxd",
+  "valor": "derroteros-derroteros-derroteros-derroteros",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "derroteros-derroteros-derroteros-derroteros"
+  }
+ },
+ {
+  "work_id": "w_R4FMFQ0XEHF2",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/derroteros.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/derroteros.jpg"
+  }
  }
 ]

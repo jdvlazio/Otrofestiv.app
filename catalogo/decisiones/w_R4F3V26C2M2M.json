@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "directores",
+  "valor": [
+   "Marthe Peters"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Marthe Peters"
+  }
+ },
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "paises",
+  "valor": [
+   "BE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "sinopsis.es",
+  "valor": "La cineasta le escribe una carta a su gato, Henry. Busca un lugar blando y tierno donde habitar, un refugio callado y cálido al que retirarse cuando el mundo se vuelve demasiado ruidoso. Una oda a los animales que tenemos en cautiverio y a los mundos íntimos que construimos con ellos.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "La cineasta le escribe una carta a su gato, Henry. Busca un lugar blando y tierno donde habitar, un refugio callado y cálido al que retirarse cuando el mundo se vuelve demasiado ruidoso. Una oda a los animales que tenemos en cautiverio y a los mundos íntimos que construimos con ellos."
+  }
+ },
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "sinopsis.en",
+  "valor": "The filmmaker writes a letter to her cat, Henry. She is looking for a soft and tender place to inhabit – a quiet refuge of warmth to retreat into when the world becomes too loud. An ode to our captive pets and the intimate worlds we build together.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The filmmaker writes a letter to her cat, Henry. She is looking for a soft and tender place to inhabit – a quiet refuge of warmth to retreat into when the world becomes too loud. An ode to our captive pets and the intimate worlds we build together."
+  }
+ },
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "xref.tmdb",
+  "valor": 1614674,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1614674"
+  }
+ },
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "xref.letterboxd",
+  "valor": "henry-is-a-girl-who-likes-to-sleep",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "henry-is-a-girl-who-likes-to-sleep"
+  }
+ },
+ {
+  "work_id": "w_R4F3V26C2M2M",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/hLX85aV7xgT7AfkyLTnTgxKEnDl.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/hLX85aV7xgT7AfkyLTnTgxKEnDl.jpg"
+  }
+ }
+]

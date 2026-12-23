@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "directores",
+  "valor": [
+   "Marlon Weber"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Marlon Weber"
+  }
+ },
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "sinopsis.es",
+  "valor": "Dos figuras al atardecer. Al día siguiente se encuentran con una tercera.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Dos figuras al atardecer. Al día siguiente se encuentran con una tercera."
+  }
+ },
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "sinopsis.en",
+  "valor": "Two figures at sunset. The next day they meet a third.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Two figures at sunset. The next day they meet a third."
+  }
+ },
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "xref.tmdb",
+  "valor": 1537273,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1537273"
+  }
+ },
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "xref.letterboxd",
+  "valor": "only-making-out",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "only-making-out"
+  }
+ },
+ {
+  "work_id": "w_R4F2TAKH3DAT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/rx4q8WfoW1w80K8QYB9heQsBaK9.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/rx4q8WfoW1w80K8QYB9heQsBaK9.jpg"
+  }
+ }
+]

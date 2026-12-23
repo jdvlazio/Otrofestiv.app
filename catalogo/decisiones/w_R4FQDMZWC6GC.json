@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_R4FQDMZWC6GC",
+  "campo": "directores",
+  "valor": [
+   "Philippe Van Cutsem"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Philippe Van Cutsem"
+  }
+ },
+ {
+  "work_id": "w_R4FQDMZWC6GC",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4FQDMZWC6GC",
+  "campo": "paises",
+  "valor": [
+   "BE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bélgica"
+  }
+ },
+ {
+  "work_id": "w_R4FQDMZWC6GC",
+  "campo": "sinopsis.es",
+  "valor": "En 1964, el poeta Joseph Brodsky, de veinticuatro años, fue juzgado por lo que el régimen soviético llamaba «parasitismo social» y condenado a cinco años de trabajos forzados en el extremo norte de Rusia. La periodista Frida Vigdórova asistió al juicio y tomó notas a escondidas, pese a la prohibición del juez. Su relato circuló por la URSS y por Occidente, y movilizó a la intelectualidad hasta lograr la liberación de Brodsky tras dieciocho meses. A partir de ese documento, la película vuelve sobre un episodio histórico que resuena con fuerza en el presente.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "En 1964, el poeta Joseph Brodsky, de veinticuatro años, fue juzgado por lo que el régimen soviético llamaba «parasitismo social» y condenado a cinco años de trabajos forzados en el extremo norte de Rusia. La periodista Frida Vigdórova asistió al juicio y tomó notas a escondidas, pese a la prohibición del juez. Su relato circuló por la URSS y por Occidente, y movilizó a la intelectualidad hasta lograr la liberación de Brodsky tras dieciocho meses. A partir de ese documento, la película vuelve sobre un episodio histórico que resuena con fuerza en el presente."
+  }
+ },
+ {
+  "work_id": "w_R4FQDMZWC6GC",
+  "campo": "xref.tmdb",
+  "valor": 1563010,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1563010"
+  }
+ },
+ {
+  "work_id": "w_R4FQDMZWC6GC",
+  "campo": "xref.letterboxd",
+  "valor": "proces-dun-jeune-poete",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "proces-dun-jeune-poete"
+  }
+ },
+ {
+  "work_id": "w_R4FQDMZWC6GC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/juicio-a-un-joven-poeta.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/juicio-a-un-joven-poeta.jpg"
+  }
+ }
+]

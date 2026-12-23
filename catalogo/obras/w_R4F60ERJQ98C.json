@@ -3,7 +3,6 @@
  "titulo_original": "Mirando al sur",
  "anio": 2026,
  "paises": [
-  "CA",
   "CO"
  ],
  "directores": [
@@ -22,7 +21,8 @@
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/iVHZ1lC2Ste5289HAOkk5ft6c6e.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 1657831,

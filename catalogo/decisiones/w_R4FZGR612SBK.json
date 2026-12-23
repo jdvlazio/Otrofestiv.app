@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "directores",
+  "valor": [
+   "Elfi Mikesch"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Elfi Mikesch"
+  }
+ },
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "anio",
+  "valor": 1980,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1980"
+  }
+ },
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "paises",
+  "valor": [
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "sinopsis.es",
+  "valor": "Documental sobre la vida en una residencia de mayores de Hamburgo. Durante seis meses, Elfi Mikesch entrevistó y filmó a sus habitantes, y se detuvo en una pareja de mujeres que pasa junto el resto de su vida, en una relación estrecha e íntima.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Documental sobre la vida en una residencia de mayores de Hamburgo. Durante seis meses, Elfi Mikesch entrevistó y filmó a sus habitantes, y se detuvo en una pareja de mujeres que pasa junto el resto de su vida, en una relación estrecha e íntima."
+  }
+ },
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "sinopsis.en",
+  "valor": "A documentary film showing life in one of Hamburg’s homes for seniors. Over the course of six months, Elfi Mikesch interviewed and filmed the inhabitants, concentrating on a female couple who are spending the rest of their lives together in a close and intimate relationship.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A documentary film showing life in one of Hamburg’s homes for seniors. Over the course of six months, Elfi Mikesch interviewed and filmed the inhabitants, concentrating on a female couple who are spending the rest of their lives together in a close and intimate relationship."
+  }
+ },
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "xref.tmdb",
+  "valor": 544319,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "544319"
+  }
+ },
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "xref.letterboxd",
+  "valor": "what-shall-we-do-without-death",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "what-shall-we-do-without-death"
+  }
+ },
+ {
+  "work_id": "w_R4FZGR612SBK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/lOBASl74QYuMPKpzkJOIZpZkT9E.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/lOBASl74QYuMPKpzkJOIZpZkT9E.jpg"
+  }
+ }
+]

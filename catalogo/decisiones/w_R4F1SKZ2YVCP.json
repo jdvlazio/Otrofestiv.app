@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "directores",
+  "valor": [
+   "Alejandro Fernández Mouján"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Alejandro Fernández Mouján"
+  }
+ },
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "sinopsis.es",
+  "valor": "Esta es la historia de una muerte, la de José Luis Alvarenga. Según la sección policiales de un diario provincial fue informada como producto de un “singular duelo criollo”. En vísperas de una navidad. Un pueblo rural del interior chaqueño, una provocación, la reacción, un desigual enfrentamiento que termina con José Luis muerto. Varios vecinos son testigos del hecho, uno de ellos dice que: “mataron a Lorenzo Lamas”. Así comienza esta historia, simple, desconocida, a la que busca dar vida esta película.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Esta es la historia de una muerte, la de José Luis Alvarenga. Según la sección policiales de un diario provincial fue informada como producto de un “singular duelo criollo”. En vísperas de una navidad. Un pueblo rural del interior chaqueño, una provocación, la reacción, un desigual enfrentamiento que termina con José Luis muerto. Varios vecinos son testigos del hecho, uno de ellos dice que: “mataron a Lorenzo Lamas”. Así comienza esta historia, simple, desconocida, a la que busca dar vida esta película."
+  }
+ },
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "sinopsis.en",
+  "valor": "This is the story of a death, that of José Luis Alvarenga. According to the police section of a provincial newspaper, it was reported as the result of a \"unique Creole duel.\" On Christmas Eve. A rural town in the interior of Chaco, a provocation, a reaction, an unequal confrontation that ends with José Luis dead. Several neighbors witness the incident, one of whom says, \"They killed Lorenzo Lamas.\" Thus begins this simple, unknown story, which this film seeks to bring to life.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "This is the story of a death, that of José Luis Alvarenga. According to the police section of a provincial newspaper, it was reported as the result of a \"unique Creole duel.\" On Christmas Eve. A rural town in the interior of Chaco, a provocation, a reaction, an unequal confrontation that ends with José Luis dead. Several neighbors witness the incident, one of whom says, \"They killed Lorenzo Lamas.\" Thus begins this simple, unknown story, which this film seeks to bring to life."
+  }
+ },
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "xref.tmdb",
+  "valor": 1564971,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1564971"
+  }
+ },
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "xref.letterboxd",
+  "valor": "dice-que",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "dice-que"
+  }
+ },
+ {
+  "work_id": "w_R4F1SKZ2YVCP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/2org5wSI7ke454OGGQHW33kAidz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/2org5wSI7ke454OGGQHW33kAidz.jpg"
+  }
+ }
+]

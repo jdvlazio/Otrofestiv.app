@@ -23,5 +23,85 @@
   "antes": {
    "cinemancia-2026": "The life of young people in the Villa Wolf sector in the town of La Pincoya at the end of the eighties.\r Work carried out thanks to the Soinde health program, Conchalí office and the La Ventana cultural center."
   }
+ },
+ {
+  "work_id": "w_R4EW0QVRJDZM",
+  "campo": "directores",
+  "valor": [
+   "Sergio Navarro"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Sergio Navarro"
+  }
+ },
+ {
+  "work_id": "w_R4EW0QVRJDZM",
+  "campo": "anio",
+  "valor": 1989,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1989"
+  }
+ },
+ {
+  "work_id": "w_R4EW0QVRJDZM",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4EW0QVRJDZM",
+  "campo": "xref.tmdb",
+  "valor": 615840,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "615840"
+  }
+ },
+ {
+  "work_id": "w_R4EW0QVRJDZM",
+  "campo": "xref.letterboxd",
+  "valor": "caminito-al-cielo",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "caminito-al-cielo"
+  }
+ },
+ {
+  "work_id": "w_R4EW0QVRJDZM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/caminito-al-cielo.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/caminito-al-cielo.jpg"
+  }
  }
 ]

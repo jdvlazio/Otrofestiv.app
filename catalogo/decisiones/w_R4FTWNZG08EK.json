@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "directores",
+  "valor": [
+   "Pablo Martín Weber"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pablo Martín Weber"
+  }
+ },
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "anio",
+  "valor": 2020,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2020"
+  }
+ },
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "sinopsis.es",
+  "valor": "Sentado en su computadora, un director argentino reflexiona sobre los postulados metafísicos del historiador natural británico Philip Henry Gosse mientras experimenta con imágenes y sonidos guardados en su base de datos personal.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Sentado en su computadora, un director argentino reflexiona sobre los postulados metafísicos del historiador natural británico Philip Henry Gosse mientras experimenta con imágenes y sonidos guardados en su base de datos personal."
+  }
+ },
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "sinopsis.en",
+  "valor": "Sitting at his computer, an Argentine director reflects on the metaphysical postulates of British natural historian Philip Henry Gosse, while he experiments with images and sounds saved in his personal database.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Sitting at his computer, an Argentine director reflects on the metaphysical postulates of British natural historian Philip Henry Gosse, while he experiments with images and sounds saved in his personal database."
+  }
+ },
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "xref.tmdb",
+  "valor": 764439,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "764439"
+  }
+ },
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "xref.letterboxd",
+  "valor": "homage-to-the-work-of-philip-henry-gosse",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "homage-to-the-work-of-philip-henry-gosse"
+  }
+ },
+ {
+  "work_id": "w_R4FTWNZG08EK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3TitWtQ1TYwy6XxYas0xSwvxfZk.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/3TitWtQ1TYwy6XxYas0xSwvxfZk.jpg"
+  }
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "directores",
+  "valor": [
+   "Santiago Quirama"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Santiago Quirama"
+  }
+ },
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "sinopsis.es",
+  "valor": "Al anochecer, la casa de Héctor se convierte en un lugar de excesos. Allí ocurre la rutina de descanso donde las historias y misterios que abundan en su comunidad se comparten sin afán ni orden, delineando una silueta íntima del territorio. Esta es una película ociosa y derrochona.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Al anochecer, la casa de Héctor se convierte en un lugar de excesos. Allí ocurre la rutina de descanso donde las historias y misterios que abundan en su comunidad se comparten sin afán ni orden, delineando una silueta íntima del territorio. Esta es una película ociosa y derrochona."
+  }
+ },
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "sinopsis.en",
+  "valor": "At sundown, Hector’s home becomes a place of excess. There, the day dissolves into a ritual of rest where the community’s stories and mysteries are shared freely, without order, tracing an intimate silhouette of the whole territory. This film is about this necessary waste of gossip.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "At sundown, Hector’s home becomes a place of excess. There, the day dissolves into a ritual of rest where the community’s stories and mysteries are shared freely, without order, tracing an intimate silhouette of the whole territory. This film is about this necessary waste of gossip."
+  }
+ },
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "xref.tmdb",
+  "valor": 1661938,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1661938"
+  }
+ },
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "xref.letterboxd",
+  "valor": "it-seems-the-world",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "it-seems-the-world"
+  }
+ },
+ {
+  "work_id": "w_R4FWJ8JCXAFF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/dGRVXgQEv0mncpyLI5nqu9KsMVF.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/dGRVXgQEv0mncpyLI5nqu9KsMVF.jpg"
+  }
+ }
+]

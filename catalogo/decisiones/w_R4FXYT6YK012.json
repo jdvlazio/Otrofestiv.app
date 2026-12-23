@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "directores",
+  "valor": [
+   "Rajendra Gour"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Rajendra Gour"
+  }
+ },
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "anio",
+  "valor": 1978,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1978"
+  }
+ },
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "paises",
+  "valor": [
+   "SG"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Singapur"
+  }
+ },
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer piensa en voz alta sobre quién es y sobre su papel de madre. En el recuento aparecen su amor, lo que ha sacrificado por sus hijos y los muchos recuerdos felices que guarda de ellos.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Una mujer piensa en voz alta sobre quién es y sobre su papel de madre. En el recuento aparecen su amor, lo que ha sacrificado por sus hijos y los muchos recuerdos felices que guarda de ellos."
+  }
+ },
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "sinopsis.en",
+  "valor": "The film begins with a woman reflecting about her role as a person and as a mother. Her love and the sacrifices she has made for her children are evident and she has many happy memories of her time spent with them.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "The film begins with a woman reflecting about her role as a person and as a mother. Her love and the sacrifices she has made for her children are evident and she has many happy memories of her time spent with them."
+  }
+ },
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "xref.tmdb",
+  "valor": 912351,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "912351"
+  }
+ },
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "xref.letterboxd",
+  "valor": "my-child-my-child",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "my-child-my-child"
+  }
+ },
+ {
+  "work_id": "w_R4FXYT6YK012",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/e3lSvyAjbBh2uTLIWjxsdI9KBXZ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/e3lSvyAjbBh2uTLIWjxsdI9KBXZ.jpg"
+  }
+ }
+]

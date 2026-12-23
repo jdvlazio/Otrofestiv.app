@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "directores",
+  "valor": [
+   "Pere Portabella"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Pere Portabella"
+  }
+ },
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "anio",
+  "valor": 2003,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2003"
+  }
+ },
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "sinopsis.es",
+  "valor": "Cuerpos desnudos golpeados por el agua, con la música de Il Temporale, de la ópera La Cenerentola, y la obertura de Il Barbiere di Siviglia, ambas de Gioacchino Rossini.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Cuerpos desnudos golpeados por el agua, con la música de Il Temporale, de la ópera La Cenerentola, y la obertura de Il Barbiere di Siviglia, ambas de Gioacchino Rossini."
+  }
+ },
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "sinopsis.en",
+  "valor": "Naked bodies are buffeted by water accompanied by the music Il Temporale from the opera La Cenerentola and the overture to Il Barbiere di Siviglia both by Gioacchino Rossini.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Naked bodies are buffeted by water accompanied by the music Il Temporale from the opera La Cenerentola and the overture to Il Barbiere di Siviglia both by Gioacchino Rossini."
+  }
+ },
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "xref.tmdb",
+  "valor": 257770,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "257770"
+  }
+ },
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "xref.letterboxd",
+  "valor": "the-tempest-2003",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "the-tempest-2003"
+  }
+ },
+ {
+  "work_id": "w_R4EYH1BH8MES",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/loK8dBOpWOD5WEnCPQM35ryGRhm.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/loK8dBOpWOD5WEnCPQM35ryGRhm.jpg"
+  }
+ }
+]

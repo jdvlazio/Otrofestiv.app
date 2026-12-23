@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4F96KRB2WPB",
+  "campo": "directores",
+  "valor": [
+   "Sergio Navarro"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Sergio Navarro"
+  }
+ },
+ {
+  "work_id": "w_R4F96KRB2WPB",
+  "campo": "anio",
+  "valor": 1993,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1993"
+  }
+ },
+ {
+  "work_id": "w_R4F96KRB2WPB",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4F96KRB2WPB",
+  "campo": "sinopsis.es",
+  "valor": "A través de testimonios de personas contemporáneas a él, la película se centra en la figura del padre Alberto Hurtado explorando su legado y dimensión humana y espiritual en la sociedad chilena.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A través de testimonios de personas contemporáneas a él, la película se centra en la figura del padre Alberto Hurtado explorando su legado y dimensión humana y espiritual en la sociedad chilena."
+  }
+ },
+ {
+  "work_id": "w_R4F96KRB2WPB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/el-santo-y-el-milagro.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/el-santo-y-el-milagro.jpg"
+  }
+ }
+]

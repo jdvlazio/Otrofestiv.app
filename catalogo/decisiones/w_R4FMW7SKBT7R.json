@@ -1,0 +1,95 @@
+[
+ {
+  "work_id": "w_R4FMW7SKBT7R",
+  "campo": "directores",
+  "valor": [
+   "Fatmeh Villalba"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Fatmeh Villalba"
+  }
+ },
+ {
+  "work_id": "w_R4FMW7SKBT7R",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4FMW7SKBT7R",
+  "campo": "paises",
+  "valor": [
+   "BO",
+   "DE"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Bolivia, Alemania"
+  }
+ },
+ {
+  "work_id": "w_R4FMW7SKBT7R",
+  "campo": "sinopsis.es",
+  "valor": "Esquivo es una performance audiovisual que concibe el paisaje no como un escenario estático, sino como un organismo vivo en violenta metamorfosis y un territorio de resistencia política. A través de imágenes intervenidas de quebradas, cañones y cascadas que desbordan sus propios límites, la obra altera las referencias habituales de escala y orientación. El ímpetu del agua actúa como una fuerza corrosiva y vital, sumergiendo al espectador en un espacio donde la materia, el tiempo y la percepción se vuelven profundamente inestables.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Esquivo es una performance audiovisual que concibe el paisaje no como un escenario estático, sino como un organismo vivo en violenta metamorfosis y un territorio de resistencia política. A través de imágenes intervenidas de quebradas, cañones y cascadas que desbordan sus propios límites, la obra altera las referencias habituales de escala y orientación. El ímpetu del agua actúa como una fuerza corrosiva y vital, sumergiendo al espectador en un espacio donde la materia, el tiempo y la percepción se vuelven profundamente inestables."
+  }
+ },
+ {
+  "work_id": "w_R4FMW7SKBT7R",
+  "campo": "xref.tmdb",
+  "valor": 1744060,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1744060"
+  }
+ },
+ {
+  "work_id": "w_R4FMW7SKBT7R",
+  "campo": "xref.letterboxd",
+  "valor": "hiding-esquivo",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "hiding-esquivo"
+  }
+ },
+ {
+  "work_id": "w_R4FMW7SKBT7R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/esquivo.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/esquivo.jpg"
+  }
+ }
+]

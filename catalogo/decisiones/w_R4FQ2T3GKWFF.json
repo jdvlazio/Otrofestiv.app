@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "directores",
+  "valor": [
+   "Santiago Sein"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Santiago Sein"
+  }
+ },
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "sinopsis.es",
+  "valor": "A fines de 2019, son halladas en la Universidad de Córdoba decenas de latas con películas realizadas por estudiantes de cine en los años 60 y 70. Hasta entonces se creía que habían sido destruidas durante la última dictadura militar. Cincuenta años después, aquellas imágenes vuelven a proyectarse, trasladándonos a un periodo casi desconocido del cine cordobés y a una época de efervescencia política, social y cultural sin precedentes. Cada fotograma excede su intención original, para hablarnos de un grupo de jóvenes apasionados por el cine y los intereses que los movilizaban: la psicología, la militancia, la música, la libertad sexual. Pero la aparición de un extraño personaje ligado al destino de las latas nos recuerda el final abrupto y violento de los sueños de aquella generación.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "A fines de 2019, son halladas en la Universidad de Córdoba decenas de latas con películas realizadas por estudiantes de cine en los años 60 y 70. Hasta entonces se creía que habían sido destruidas durante la última dictadura militar. Cincuenta años después, aquellas imágenes vuelven a proyectarse, trasladándonos a un periodo casi desconocido del cine cordobés y a una época de efervescencia política, social y cultural sin precedentes. Cada fotograma excede su intención original, para hablarnos de un grupo de jóvenes apasionados por el cine y los intereses que los movilizaban: la psicología, la militancia, la música, la libertad sexual. Pero la aparición de un extraño personaje ligado al destino de las latas nos recuerda el final abrupto y violento de los sueños de aquella generación."
+  }
+ },
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "sinopsis.en",
+  "valor": "At the end of 2019, dozens of cans with films made by film students in the 60s and 70s were found at the University of Córdoba. Until then, it was believed that they had been destroyed during the last military dictatorship. Fifty years later, those images are projected again, taking us to an almost unknown period of Córdoba cinema and a time of unprecedented political, social and cultural effervescence. Each frame exceeds its original intention, to tell us about a group of young people passionate about cinema and the interests that mobilized them: psychology, militancy, music, sexual freedom. But the appearance of a strange character linked to the fate of the cans reminds us of the abrupt and violent end of the dreams of that generation.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "At the end of 2019, dozens of cans with films made by film students in the 60s and 70s were found at the University of Córdoba. Until then, it was believed that they had been destroyed during the last military dictatorship. Fifty years later, those images are projected again, taking us to an almost unknown period of Córdoba cinema and a time of unprecedented political, social and cultural effervescence. Each frame exceeds its original intention, to tell us about a group of young people passionate about cinema and the interests that mobilized them: psychology, militancy, music, sexual freedom. But the appearance of a strange character linked to the fate of the cans reminds us of the abrupt and violent end of the dreams of that generation."
+  }
+ },
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "xref.tmdb",
+  "valor": 1196863,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "1196863"
+  }
+ },
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "xref.letterboxd",
+  "valor": "all-you-need-to-make-a-movie-is-a-gun",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "all-you-need-to-make-a-movie-is-a-gun"
+  }
+ },
+ {
+  "work_id": "w_R4FQ2T3GKWFF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yUCtz2Daw4pmDSWc0A0jjmHf3f4.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "https://image.tmdb.org/t/p/w500/yUCtz2Daw4pmDSWc0A0jjmHf3f4.jpg"
+  }
+ }
+]

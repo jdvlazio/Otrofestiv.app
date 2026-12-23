@@ -1,0 +1,106 @@
+[
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "directores",
+  "valor": [
+   "José Luis Torres Leiva"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "José Luis Torres Leiva"
+  }
+ },
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "anio",
+  "valor": 2005,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "2005"
+  }
+ },
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "sinopsis.es",
+  "valor": "Es un día arduo en el trabajo. Un grupo de mujeres termina la jornada, sin embargo, la salida no es solo el fin de la jornada, es el inicio a un viaje, un día de vacaciones.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "Es un día arduo en el trabajo. Un grupo de mujeres termina la jornada, sin embargo, la salida no es solo el fin de la jornada, es el inicio a un viaje, un día de vacaciones."
+  }
+ },
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "sinopsis.en",
+  "valor": "An atmospheric portrait of four women who leave the factory where they work to go to the beach.",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "An atmospheric portrait of four women who leave the factory where they work to go to the beach."
+  }
+ },
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "xref.tmdb",
+  "valor": 182746,
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "182746"
+  }
+ },
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "xref.letterboxd",
+  "valor": "women-workers-leaving-the-factory",
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "women-workers-leaving-the-factory"
+  }
+ },
+ {
+  "work_id": "w_R4F9ZXPCPDDS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinemancia/obreras-saliendo-de-la-fabrica.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde cinemancia-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cinemancia-2026": "/assets/cinemancia/obreras-saliendo-de-la-fabrica.jpg"
+  }
+ }
+]
