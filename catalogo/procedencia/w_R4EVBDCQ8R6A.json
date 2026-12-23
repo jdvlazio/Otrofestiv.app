@@ -8,11 +8,19 @@
   "regla": "la grafía más completa que acreditan los festivales"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "TMDB 487692 y Letterboxd: 2009 (Cinemancia decía 2007); misma directora y 15 min. Juan, 23 dic: «Dale» a cargarla con la duración como prueba",
+  "fecha": "2026-12-23"
  },
  "paises": {
-  "fuente": "festival",
-  "regla": "pais-union"
+  "fuente": "tmdb:487692",
+  "regla": "tmdb-manda"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "traducida del español de Cinemancia 2025",
+  "fecha": "2026-12-23"
  }
 }

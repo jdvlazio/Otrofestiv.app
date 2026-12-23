@@ -10,14 +10,23 @@
  ],
  "aliases": [
   {
+   "titulo": "El hogar fue sepultado en esa tierra",
+   "tipo": "festival"
+  },
+  {
    "titulo": "Our Home Was Buried in a Land We Could Never Find",
+   "idioma": "en",
+   "tipo": "traduccion"
+  },
+  {
+   "titulo": "que nunca pudimos encontrar",
    "idioma": "en",
    "tipo": "traduccion"
   }
  ],
  "sinopsis": {
-  "es": "El hogar ha desaparecido; la casa fue paraíso, pero también infierno. Aunque la guerra intentó destruirlo todo a su paso, la familia intenta volver. Entre anhelos y pesadillas crean un nuevo territorio, un refugio donde se reencuentran con sus amigos y su comunidad. Allí logran volver a la casa grande, el parque de diversiones de la infancia, ahora habitado por seres fantásticos y espectros, en donde buscan conjurar un abrazo.",
-  "en": "Home is gone; the house was paradise, and also hell. Though the war tried to destroy everything in its path, the family tries to return. Between longing and nightmare they build a new territory, a refuge where they find their friends and their community again. There they make it back to the big house, the amusement park of childhood, now inhabited by fantastical beings and spectres, where they try to conjure an embrace."
+  "es": "El hogar ha desaparecido; la casa fue paraíso y también infierno. Aunque la guerra intentó destruirlo todo, la familia intenta volver. Entre anhelos y pesadillas crean un refugio con su comunidad y regresan a la casa grande, el parque de la infancia, ahora habitado por seres fantásticos y espectros, donde buscan conjurar un abrazo.",
+  "en": "Home is gone; the house was paradise and also hell. Though the war tried to destroy everything, the family tries to return. Between longing and nightmare they build a refuge with their community and make it back to the big house, the playground of childhood, now inhabited by fantastical beings and spectres, where they try to conjure an embrace."
  },
  "generos": [
   "Documental"
@@ -42,6 +51,7 @@
  ],
  "presentaciones": [
   "cinemancia-2026",
+  "ficci-65",
   "ficdeh-2026",
   "ficma-2026",
   "mamut-2026",

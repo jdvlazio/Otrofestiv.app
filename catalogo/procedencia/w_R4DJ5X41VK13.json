@@ -14,5 +14,11 @@
  "paises": {
   "fuente": "festival",
   "regla": "pais-union"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "traducida del español de AFF, contrastada con el inglés de TMDB 1714900",
+  "fecha": "2026-12-23"
  }
 }

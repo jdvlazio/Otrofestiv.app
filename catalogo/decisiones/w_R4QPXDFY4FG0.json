@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "obras juntadas: TMDB 1829504 y Under dicen 2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "under-2026": "2026",
+   "vartex-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4QPXDFY4FG0",
+  "campo": "sinopsis.es",
+  "valor": "Cosmopoética es un cortometraje experimental sobre la transformación y la vulnerabilidad del cambio. Traza un paralelo entre el ciclo de vida de una estrella masiva y el proceso íntimo de una actriz que se despide del teatro, y piensa los finales como origen de lo nuevo.",
+  "motivo": "obras juntadas: la sinopsis de Under (la presentación con ficha TMDB)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (encargo de Juan, 23 dic 2026)",
+  "antes": {
+   "under-2026": "Cosmopoética es un cortometraje experimental sobre la transformación y la vulnerabilidad del cambio. Traza un paralelo entre el ciclo de vida de una estrella masiva y el proceso íntimo de una actriz que se despide del teatro, y piensa los finales como origen de lo nuevo.",
+   "vartex-2026": "Cosmopoética es un cortometraje experimental que explora la transformación y la vulnerabilidad del cambio. A partir del paralelo entre el ciclo vital de una estrella masiva y el proceso interior de una actriz que se despide del teatro, la obra propone una reflexión sobre los finales como origen de lo nuevo."
+  },
+  "vistas": [
+   "0aca892403c9",
+   "4de55f5dc150"
+  ]
+ }
+]

@@ -8,11 +8,19 @@
   "regla": "la grafía más completa que acreditan los festivales"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "obras juntadas: TMDB 1829504 y Under dicen 2026",
+  "fecha": "2026-12-23"
  },
  "paises": {
   "fuente": "festival",
   "regla": "pais-union"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "obras juntadas: la sinopsis de Under (la presentación con ficha TMDB)",
+  "fecha": "2026-12-23"
  }
 }
