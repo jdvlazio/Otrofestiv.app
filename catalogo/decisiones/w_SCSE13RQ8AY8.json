@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "directores",
+  "valor": [
+   "Guilherme Guedes"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Guilherme Guedes"
+  }
+ },
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "sinopsis.es",
+  "valor": "Cuando la revisora Isabel encuentra una película perdida, una adaptación del mito de Orfeo, se obsesiona con dar con su final.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Cuando la revisora Isabel encuentra una película perdida, una adaptación del mito de Orfeo, se obsesiona con dar con su final."
+  }
+ },
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "xref.tmdb",
+  "valor": 1705886,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1705886"
+  }
+ },
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "xref.letterboxd",
+  "valor": "memorias-de-nitrato",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "memorias-de-nitrato"
+  }
+ },
+ {
+  "work_id": "w_SCSE13RQ8AY8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/memorias-de-nitrato.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/memorias-de-nitrato.jpg"
+  }
+ }
+]

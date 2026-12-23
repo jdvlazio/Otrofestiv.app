@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_SCSE0Q8GWPAB",
+  "campo": "directores",
+  "valor": [
+   "Juan David Mesa"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Juan David Mesa"
+  }
+ },
+ {
+  "work_id": "w_SCSE0Q8GWPAB",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia"
+  }
+ }
+]

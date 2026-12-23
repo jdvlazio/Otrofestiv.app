@@ -1,0 +1,120 @@
+[
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "directores",
+  "valor": [
+   "Julián Camilo Lloves"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Julián Camilo Lloves"
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "sinopsis.es",
+  "valor": "Un estudiante de cine, que niega estar enamorado de su profesora, se pregunta qué es el cine, qué es el amor y por qué hacemos lo que hacemos.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Un estudiante de cine, que niega estar enamorado de su profesora, se pregunta qué es el cine, qué es el amor y por qué hacemos lo que hacemos."
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "sinopsis.en",
+  "valor": "A film student, who denies being in love with his teacher, wonders what cinema is, what love is, and why we do what we do.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "A film student, who denies being in love with his teacher, wonders what cinema is, what love is, and why we do what we do."
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "xref.tmdb",
+  "valor": 1654079,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1654079"
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "xref.letterboxd",
+  "valor": "amor-y-cine",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "amor-y-cine"
+  }
+ },
+ {
+  "work_id": "w_SCS9CGM0HSST",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cortoscali-2026/amor-cine.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/cortoscali-2026/amor-cine.jpg"
+  }
+ }
+]

@@ -52,5 +52,93 @@
    "ficci-65": "Meme Cabello, Antonia Martínez Valls",
    "midbo-2026": "Meme Cabello y Antonia Martínez Valls"
   }
+ },
+ {
+  "work_id": "w_R4HEGBYCA03G",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025",
+   "ficci-65": "2025",
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HEGBYCA03G",
+  "campo": "paises",
+  "valor": [
+   "CL"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Chile",
+   "ficci-65": "Chile",
+   "midbo-2026": "Chile"
+  }
+ },
+ {
+  "work_id": "w_R4HEGBYCA03G",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Documental",
+   "ficci-65": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HEGBYCA03G",
+  "campo": "sinopsis.en",
+  "valor": "Ángel and Kimberly, two children affected by migration, turn a parked van into an imaginary vessel to go look for their friend Sofía, who returned to her homeland, Colombia. In this space between reality and fantasy, they build their sense of identity, belonging, and friendship amid uprooting.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Ángel and Kimberly, two children affected by migration, turn a parked van into an imaginary vessel to go look for their friend Sofía, who returned to her homeland, Colombia. In this space between reality and fantasy, they build their sense of identity, belonging, and friendship amid uprooting.",
+   "ficci-65": "Ángel and Kimberly, two children affected by migration, turn a parked van into an imaginary vessel to go look for their friend Sofía, who returned to her homeland, Colombia. In this space between reality and fantasy, they build their sense of identity, belonging, and friendship amid uprooting.",
+   "midbo-2026": "Ángel and Kimberly, two children affected by migration, turn a parked van into an imaginary vessel to go look for their friend Sofía, who returned to her homeland, Colombia. In this space between reality and fantasy, they build their sense of identity, belonging, and friendship amid uprooting."
+  }
+ },
+ {
+  "work_id": "w_R4HEGBYCA03G",
+  "campo": "xref.tmdb",
+  "valor": 1562451,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1562451",
+   "ficci-65": "1562451",
+   "midbo-2026": "1562451"
+  }
+ },
+ {
+  "work_id": "w_R4HEGBYCA03G",
+  "campo": "xref.letterboxd",
+  "valor": "agua-fria-2025",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "agua-fria-2025",
+   "ficci-65": "agua-fria-2025",
+   "midbo-2026": "agua-fria-2025"
+  }
  }
 ]

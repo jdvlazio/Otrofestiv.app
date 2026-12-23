@@ -47,5 +47,85 @@
    "cortoscali-2026": "China, Malaysia, Switzerland",
    "ficica-2026": "China"
   }
+ },
+ {
+  "work_id": "w_6XS3FP1HZPJ6",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025",
+   "ficica-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS3FP1HZPJ6",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Drama",
+   "ficica-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_6XS3FP1HZPJ6",
+  "campo": "sinopsis.es",
+  "valor": "La fuga de un tigre rompe el largo silencio entre un padre y su hijo, y por la grieta asoma un amor contenido.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "La fuga de un tigre rompe el largo silencio entre un padre y su hijo, y por la grieta asoma un amor contenido.",
+   "ficica-2026": "La fuga de un tigre rompe el largo silencio entre un padre y su hijo, y por la grieta asoma un amor contenido."
+  }
+ },
+ {
+  "work_id": "w_6XS3FP1HZPJ6",
+  "campo": "sinopsis.en",
+  "valor": "A tiger's escape shatters the long silence between a father and his son, with suppressed love shining through the crack.",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "A tiger's escape shatters the long silence between a father and his son, with suppressed love shining through the crack.",
+   "ficica-2026": "A tiger's escape shatters the long silence between a father and his son, with suppressed love shining through the crack."
+  }
+ },
+ {
+  "work_id": "w_6XS3FP1HZPJ6",
+  "campo": "xref.tmdb",
+  "valor": 1555607,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1555607",
+   "ficica-2026": "1555607"
+  }
+ },
+ {
+  "work_id": "w_6XS3FP1HZPJ6",
+  "campo": "xref.letterboxd",
+  "valor": "when-the-tiger-roars",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "when-the-tiger-roars",
+   "ficica-2026": "when-the-tiger-roars"
+  }
  }
 ]

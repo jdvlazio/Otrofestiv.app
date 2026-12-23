@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_SCSEPSWK2A4Q",
+  "campo": "directores",
+  "valor": [
+   "Diego Hernán Gómez Gutiérrez"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Diego Hernán Gómez Gutiérrez"
+  }
+ },
+ {
+  "work_id": "w_SCSEPSWK2A4Q",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia"
+  }
+ }
+]

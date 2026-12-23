@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_SCSECA55GZFT",
+  "campo": "directores",
+  "valor": [
+   "María Cristina Rubio Salcedo"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "María Cristina Rubio Salcedo"
+  }
+ },
+ {
+  "work_id": "w_SCSECA55GZFT",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "España"
+  }
+ }
+]

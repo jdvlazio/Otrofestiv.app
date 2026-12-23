@@ -70,5 +70,96 @@
     "quien": "segunda lectura (sellos)"
    }
   ]
+ },
+ {
+  "work_id": "w_R4KN0D6XG540",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025",
+   "mamut-2026": "2025",
+   "midbo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4KN0D6XG540",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia",
+   "mamut-2026": "Colombia",
+   "midbo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4KN0D6XG540",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Documental",
+   "mamut-2026": "Documental",
+   "midbo-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4KN0D6XG540",
+  "campo": "xref.tmdb",
+  "valor": 1593592,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1593592",
+   "mamut-2026": "1593592",
+   "midbo-2026": "1593592"
+  }
+ },
+ {
+  "work_id": "w_R4KN0D6XG540",
+  "campo": "xref.letterboxd",
+  "valor": "the-fire-of-this-moon-shall-not-wane",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "the-fire-of-this-moon-shall-not-wane",
+   "mamut-2026": "the-fire-of-this-moon-shall-not-wane",
+   "midbo-2026": "the-fire-of-this-moon-shall-not-wane"
+  }
+ },
+ {
+  "work_id": "w_R4KN0D6XG540",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/mamut-2026/no-menguara-el-fuego-de-esta-luna.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "/assets/mamut-2026/no-menguara-el-fuego-de-esta-luna.jpg",
+   "mamut-2026": "/assets/mamut-2026/no-menguara-el-fuego-de-esta-luna.jpg",
+   "midbo-2026": "/assets/mamut-2026/no-menguara-el-fuego-de-esta-luna.jpg"
+  }
  }
 ]

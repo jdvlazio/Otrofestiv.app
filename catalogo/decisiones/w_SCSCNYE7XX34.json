@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_SCSCNYE7XX34",
+  "campo": "directores",
+  "valor": [
+   "Juana Pombo Ramirez",
+   "Juan Pablo Marin Londoño"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Juana Pombo Ramirez, Juan Pablo Marin Londoño"
+  }
+ },
+ {
+  "work_id": "w_SCSCNYE7XX34",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia"
+  }
+ }
+]

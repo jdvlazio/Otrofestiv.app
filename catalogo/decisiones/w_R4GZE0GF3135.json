@@ -55,5 +55,67 @@
    "ficica-2026": "Paula Ortiz",
    "ficpa-2026": "Paula Ortiz Gónima"
   }
+ },
+ {
+  "work_id": "w_R4GZE0GF3135",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "2025",
+   "ficcali-2026": "2025",
+   "ficica-2026": "2025",
+   "ficpa-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4GZE0GF3135",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "Colombia",
+   "ficcali-2026": "Colombia",
+   "ficica-2026": "Colombia",
+   "ficpa-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4GZE0GF3135",
+  "campo": "xref.tmdb",
+  "valor": 1791688,
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "1791688",
+   "ficcali-2026": "1791688",
+   "ficica-2026": "1791688",
+   "ficpa-2026": "1791688"
+  }
+ },
+ {
+  "work_id": "w_R4GZE0GF3135",
+  "campo": "xref.letterboxd",
+  "valor": "el-mundo-de-humberto",
+  "motivo": "alta desde cortoscali-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "cortoscali-2026": "el-mundo-de-humberto",
+   "ficcali-2026": "el-mundo-de-humberto",
+   "ficica-2026": "el-mundo-de-humberto",
+   "ficpa-2026": "el-mundo-de-humberto"
+  }
  }
 ]
