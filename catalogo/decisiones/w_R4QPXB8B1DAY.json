@@ -42,5 +42,34 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1702025.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXB8B1DAY",
+  "campo": "directores",
+  "valor": [
+   "Inês Pedrosa e Melo"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Inês Pedrosa e Melo"
+  }
+ },
+ {
+  "work_id": "w_R4QPXB8B1DAY",
+  "campo": "paises",
+  "valor": [
+   "PT",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Portugal, Estados Unidos"
+  }
  }
 ]

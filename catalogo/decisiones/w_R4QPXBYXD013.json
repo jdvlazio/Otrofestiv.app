@@ -42,5 +42,33 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1702880.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBYXD013",
+  "campo": "directores",
+  "valor": [
+   "Elena Parasco"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Elena Parasco"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYXD013",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
  }
 ]

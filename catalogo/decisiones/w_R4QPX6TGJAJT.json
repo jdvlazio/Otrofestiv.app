@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX6TGJAJT",
+  "campo": "directores",
+  "valor": [
+   "Katie Holmes"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Katie Holmes"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6TGJAJT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6TGJAJT",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6TGJAJT",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6TGJAJT",
+  "campo": "sinopsis.es",
+  "valor": "Liz, recién divorciada, se reencuentra con su novio del secundario y retoman su chispa. A medida que la fantasía de una vida juntos se acerca, debe decidir si está lista para amar de nuevo.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Liz, recién divorciada, se reencuentra con su novio del secundario y retoman su chispa. A medida que la fantasía de una vida juntos se acerca, debe decidir si está lista para amar de nuevo."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6TGJAJT",
+  "campo": "sinopsis.en",
+  "valor": "Freshly divorced Liz crosses paths with her high school boyfriend — now a travel writer — and they rekindle their spark. As the fantasy of a life with him feels closer, she must decide if she's ready to love again.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Freshly divorced Liz crosses paths with her high school boyfriend — now a travel writer — and they rekindle their spark. As the fantasy of a life with him feels closer, she must decide if she's ready to love again."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6TGJAJT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7057/medium_Happy_Hour_clean_16x9.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7057/medium_Happy_Hour_clean_16x9.jpg"
+  }
+ }
+]

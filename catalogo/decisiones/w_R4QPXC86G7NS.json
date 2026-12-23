@@ -65,5 +65,60 @@
    "https://image.tmdb.org/t/p/w500/eVJjg1IwSBwzBc3X4tpFpkCeIX4.jpg"
   ],
   "fuente": "https://www.themoviedb.org/movie/1206695"
+ },
+ {
+  "work_id": "w_R4QPXC86G7NS",
+  "campo": "directores",
+  "valor": [
+   "Tusk"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Tusk"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC86G7NS",
+  "campo": "paises",
+  "valor": [
+   "ES",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "España, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC86G7NS",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC86G7NS",
+  "campo": "xref.letterboxd",
+  "valor": "ripe-2024",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "ripe-2024"
+  }
  }
 ]

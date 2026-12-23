@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_R4QPXCYHHVCW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCYHHVCW",
+  "campo": "sinopsis.es",
+  "valor": "Una selección curada de los mejores cortometrajes del Festival de Tribeca 2026.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una selección curada de los mejores cortometrajes del Festival de Tribeca 2026."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCYHHVCW",
+  "campo": "sinopsis.en",
+  "valor": "A curated selection of the finest short films from the 2026 Tribeca Festival.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A curated selection of the finest short films from the 2026 Tribeca Festival."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCYHHVCW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7230/medium_Shorts_HudsonYards.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7230/medium_Shorts_HudsonYards.jpg"
+  }
+ }
+]

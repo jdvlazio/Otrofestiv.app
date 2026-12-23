@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4QPXAE7ZJM9",
+  "campo": "directores",
+  "valor": [
+   "Jean-Luc Mwepu",
+   "Desirée Mwepu"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jean-Luc Mwepu, Desirée Mwepu"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAE7ZJM9",
+  "campo": "paises",
+  "valor": [
+   "SE"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Suecia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAE7ZJM9",
+  "campo": "sinopsis.es",
+  "valor": "En las brutales audiciones de la Royal Ballet School, dos chicas negras compiten por un lugar en un mundo que no fue hecho para ellas, pero se encuentran la una a la otra en el camino.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En las brutales audiciones de la Royal Ballet School, dos chicas negras compiten por un lugar en un mundo que no fue hecho para ellas, pero se encuentran la una a la otra en el camino."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAE7ZJM9",
+  "campo": "sinopsis.en",
+  "valor": "At the Royal Ballet School's brutal auditions, two Black girls compete for a place in a world that wasn't made for them — but find each other along the way.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "At the Royal Ballet School's brutal auditions, two Black girls compete for a place in a world that wasn't made for them — but find each other along the way."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAE7ZJM9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6973/large_Ultimatum-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6973/large_Ultimatum-Clean-16x9-01.jpg"
+  }
+ }
+]

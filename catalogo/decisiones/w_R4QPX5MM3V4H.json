@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674241.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX5MM3V4H",
+  "campo": "directores",
+  "valor": [
+   "Jason Bergh"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jason Bergh"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MM3V4H",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MM3V4H",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MM3V4H",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MM3V4H",
+  "campo": "sinopsis.es",
+  "valor": "Lo que comienza como una mirada al backstage de una gira de danza se transforma cuando Hayley Hough enfrenta una crisis de salud inesperada. Las cámaras siguen su difícil recuperación, desde apenas caminar hasta volver a bailar.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Lo que comienza como una mirada al backstage de una gira de danza se transforma cuando Hayley Hough enfrenta una crisis de salud inesperada. Las cámaras siguen su difícil recuperación, desde apenas caminar hasta volver a bailar."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5MM3V4H",
+  "campo": "sinopsis.en",
+  "valor": "What begins as a behind-the-scenes look at a touring dance show becomes something else when Hayley Hough faces a sudden health crisis. She allows cameras to follow her painful recovery — from barely walking to dancing again.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "What begins as a behind-the-scenes look at a touring dance show becomes something else when Hayley Hough faces a sudden health crisis. She allows cameras to follow her painful recovery — from barely walking to dancing again."
+  }
  }
 ]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX9TZE62C",
+  "campo": "directores",
+  "valor": [
+   "Elisee Junior St Preux"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Elisee Junior St Preux"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TZE62C",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TZE62C",
+  "campo": "paises",
+  "valor": [
+   "HT"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Haití"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TZE62C",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TZE62C",
+  "campo": "sinopsis.es",
+  "valor": "Ruben regresa a Haití a pie para reconectarse con su padre distanciado. Cuando un niño callejero persistente negocia acompañarlo, los dos navegan Cap-Haïtien en un debut melancólico y silenciosamente luminoso.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ruben regresa a Haití a pie para reconectarse con su padre distanciado. Cuando un niño callejero persistente negocia acompañarlo, los dos navegan Cap-Haïtien en un debut melancólico y silenciosamente luminoso."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TZE62C",
+  "campo": "sinopsis.en",
+  "valor": "Ruben returns to Haiti on foot to reconnect with his estranged father. When a persistent street kid makes a deal with him, the two navigate Cap-Haïtien in a debut that is both melancholic and quietly luminous.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ruben returns to Haiti on foot to reconnect with his estranged father. When a persistent street kid makes a deal with him, the two navigate Cap-Haïtien in a debut that is both melancholic and quietly luminous."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9TZE62C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/iiSTkTSxKlYlqjwRulQK6XAVrKE.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/iiSTkTSxKlYlqjwRulQK6XAVrKE.jpg"
+  }
+ }
+]

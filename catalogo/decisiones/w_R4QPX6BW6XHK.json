@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4QPX6BW6XHK",
+  "campo": "directores",
+  "valor": [
+   "Rachel Rose"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rachel Rose"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BW6XHK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BW6XHK",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BW6XHK",
+  "campo": "sinopsis.es",
+  "valor": "Una madre en Nueva York lucha con el bloqueo creativo y el duelo sin resolver mientras organiza una fiesta del 4 de julio. El encuentro con una joven madre que lucha con depresión posparto la obliga a reexaminar su identidad.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una madre en Nueva York lucha con el bloqueo creativo y el duelo sin resolver mientras organiza una fiesta del 4 de julio. El encuentro con una joven madre que lucha con depresión posparto la obliga a reexaminar su identidad."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BW6XHK",
+  "campo": "sinopsis.en",
+  "valor": "A mother in New York struggles with writer's block and unresolved grief while planning a Fourth of July party. Crossing paths with a young mom fighting postpartum depression forces her to reckon with her own sense of self.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A mother in New York struggles with writer's block and unresolved grief while planning a Fourth of July party. Crossing paths with a young mom fighting postpartum depression forces her to reckon with her own sense of self."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BW6XHK",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xFFnbhUIddss60t9LQuouqdMcuU.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/xFFnbhUIddss60t9LQuouqdMcuU.jpg"
+  }
+ }
+]

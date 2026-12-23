@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4QPXA1ZFV43",
+  "campo": "directores",
+  "valor": [
+   "Diêm Camille"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Diêm Camille"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA1ZFV43",
+  "campo": "paises",
+  "valor": [
+   "DK"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dinamarca"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA1ZFV43",
+  "campo": "sinopsis.es",
+  "valor": "Mientras un niño en acogida busca un lugar de pertenencia en una barbería negra de Copenhague, se encuentra luchando por ser «suficientemente negro» en un sitio que debería sentir como su hogar.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mientras un niño en acogida busca un lugar de pertenencia en una barbería negra de Copenhague, se encuentra luchando por ser «suficientemente negro» en un sitio que debería sentir como su hogar."
+  }
+ },
+ {
+  "work_id": "w_R4QPXA1ZFV43",
+  "campo": "sinopsis.en",
+  "valor": "As a young foster child searches for belonging in a black barbershop in Copenhagen, he finds himself struggling to be black enough in a place that should feel like home.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "As a young foster child searches for belonging in a black barbershop in Copenhagen, he finds himself struggling to be black enough in a place that should feel like home."
+  }
+ },
+ {
+  "work_id": "w_R4QPXA1ZFV43",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6941/medium_Barbershop_01_clean_16x9.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6941/medium_Barbershop_01_clean_16x9.jpg"
+  }
+ }
+]

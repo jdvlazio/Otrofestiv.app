@@ -13,5 +13,57 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1700765.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXC9ZY83R",
+  "campo": "directores",
+  "valor": [
+   "João Lauro Fonte"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "João Lauro Fonte"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC9ZY83R",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC9ZY83R",
+  "campo": "sinopsis.es",
+  "valor": "Para algunos, todos los días son día de pierna…",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Para algunos, todos los días son día de pierna…"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC9ZY83R",
+  "campo": "sinopsis.en",
+  "valor": "To some, every day is leg day...",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "To some, every day is leg day..."
+  }
  }
 ]

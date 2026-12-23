@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX6ZEQYEW",
+  "campo": "directores",
+  "valor": [
+   "Alex Vlack"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alex Vlack"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6ZEQYEW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6ZEQYEW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6ZEQYEW",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6ZEQYEW",
+  "campo": "sinopsis.es",
+  "valor": "Una novelista exitosa con bloqueo creativo comienza a manipular sutilmente a quienes la rodean como personajes de una novela. Cuando un viejo amigo regresa, la línea entre ficción y realidad se disuelve peligrosamente.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una novelista exitosa con bloqueo creativo comienza a manipular sutilmente a quienes la rodean como personajes de una novela. Cuando un viejo amigo regresa, la línea entre ficción y realidad se disuelve peligrosamente."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6ZEQYEW",
+  "campo": "sinopsis.en",
+  "valor": "A successful novelist with writer's block begins subtly manipulating the people closest to her like characters in a book. When an old friend returns to town, the line between fiction and reality dissolves dangerously.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A successful novelist with writer's block begins subtly manipulating the people closest to her like characters in a book. When an old friend returns to town, the line between fiction and reality dissolves dangerously."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6ZEQYEW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6913/medium_The_Revisionist-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6913/medium_The_Revisionist-Clean-16x9-01.jpg"
+  }
+ }
+]

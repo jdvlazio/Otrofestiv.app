@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX7CQJHZW",
+  "campo": "directores",
+  "valor": [
+   "Peter Kunhardt",
+   "George Kunhardt",
+   "Teddy Kunhardt"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Peter Kunhardt, George Kunhardt, Teddy Kunhardt"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CQJHZW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CQJHZW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CQJHZW",
+  "campo": "generos",
+  "valor": [
+   "Familia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Familia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CQJHZW",
+  "campo": "sinopsis.es",
+  "valor": "Mario Cuomo, hijo de inmigrantes italianos, se convirtió en Gobernador de Nueva York y defendió un liderazgo basado en la compasión. Archivo inédito y fragmentos de su diario revelan a un político moldeado por la humildad.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mario Cuomo, hijo de inmigrantes italianos, se convirtió en Gobernador de Nueva York y defendió un liderazgo basado en la compasión. Archivo inédito y fragmentos de su diario revelan a un político moldeado por la humildad."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CQJHZW",
+  "campo": "sinopsis.en",
+  "valor": "Mario Cuomo, son of Italian immigrants, became Governor of New York and championed leadership built on compassion. Unseen archival footage and personal diary excerpts reveal a politician shaped by humility and unwavering duty.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mario Cuomo, son of Italian immigrants, became Governor of New York and championed leadership built on compassion. Unseen archival footage and personal diary excerpts reveal a politician shaped by humility and unwavering duty."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7CQJHZW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6968/medium_CUOMO-CLEAN-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6968/medium_CUOMO-CLEAN-16x9-01.jpg"
+  }
+ }
+]

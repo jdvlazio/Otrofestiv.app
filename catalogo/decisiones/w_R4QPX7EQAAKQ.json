@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX7EQAAKQ",
+  "campo": "directores",
+  "valor": [
+   "Avi Belkin"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Avi Belkin"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7EQAAKQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7EQAAKQ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7EQAAKQ",
+  "campo": "generos",
+  "valor": [
+   "Aventura"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Aventura"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7EQAAKQ",
+  "campo": "sinopsis.es",
+  "valor": "A través de la experiencia personal del astronauta Jim Lovell, el film recorre el programa Apolo de la NASA, desde el triunfo del Apolo 11 hasta la crisis del Apolo 13 y el mundo mirando a su tripulación regresar sanos.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A través de la experiencia personal del astronauta Jim Lovell, el film recorre el programa Apolo de la NASA, desde el triunfo del Apolo 11 hasta la crisis del Apolo 13 y el mundo mirando a su tripulación regresar sanos."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7EQAAKQ",
+  "campo": "sinopsis.en",
+  "valor": "Through astronaut Jim Lovell's personal experience with space flight, the film traces NASA's Apollo program — from the triumph of Apollo 11 to the crisis of Apollo 13 and the world watching its crew return safely home.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Through astronaut Jim Lovell's personal experience with space flight, the film traces NASA's Apollo program — from the triumph of Apollo 11 to the crisis of Apollo 13 and the world watching its crew return safely home."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7EQAAKQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6909/medium_Odyssey-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6909/medium_Odyssey-Clean-16x9-01.jpg"
+  }
+ }
+]

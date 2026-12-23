@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX68YY00P",
+  "campo": "directores",
+  "valor": [
+   "Jon Erwin"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jon Erwin"
+  }
+ },
+ {
+  "work_id": "w_R4QPX68YY00P",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX68YY00P",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX68YY00P",
+  "campo": "generos",
+  "valor": [
+   "Historia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Historia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX68YY00P",
+  "campo": "sinopsis.es",
+  "valor": "Un biopic histórico que reconstruye un período poco explorado en la vida del primer presidente de Estados Unidos, antes de la fama y el mito, en el calor de la ambición temprana.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un biopic histórico que reconstruye un período poco explorado en la vida del primer presidente de Estados Unidos, antes de la fama y el mito, en el calor de la ambición temprana."
+  }
+ },
+ {
+  "work_id": "w_R4QPX68YY00P",
+  "campo": "sinopsis.en",
+  "valor": "A historical biopic reconstructing a little-explored period in the life of the first US president — before fame, before myth, in the heat of early ambition and military recklessness.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A historical biopic reconstructing a little-explored period in the life of the first US president — before fame, before myth, in the heat of early ambition and military recklessness."
+  }
+ },
+ {
+  "work_id": "w_R4QPX68YY00P",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ntW9zzhDmbt3sXDyPXb7SHVuDdB.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/ntW9zzhDmbt3sXDyPXb7SHVuDdB.jpg"
+  }
+ }
+]

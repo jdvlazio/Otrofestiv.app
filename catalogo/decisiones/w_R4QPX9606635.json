@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "directores",
+  "valor": [
+   "Malcolm ingram"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Malcolm ingram"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "sinopsis.es",
+  "valor": "Dos bares gay en pequeños pueblos de Misisipi luchan por la comunidad, la expresión y la supervivencia frente a la ignorancia y la opresión.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dos bares gay en pequeños pueblos de Misisipi luchan por la comunidad, la expresión y la supervivencia frente a la ignorancia y la opresión."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "sinopsis.en",
+  "valor": "Two small-town Mississippi gay bars fight for community, expression, and survival in the face of ignorance and oppression.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Two small-town Mississippi gay bars fight for community, expression, and survival in the face of ignorance and oppression."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/pmtStF3fFKohqL1uteBkIDSd2no.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/pmtStF3fFKohqL1uteBkIDSd2no.jpg"
+  }
+ }
+]

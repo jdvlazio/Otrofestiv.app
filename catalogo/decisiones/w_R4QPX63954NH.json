@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX63954NH",
+  "campo": "directores",
+  "valor": [
+   "Jamie Adams"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jamie Adams"
+  }
+ },
+ {
+  "work_id": "w_R4QPX63954NH",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX63954NH",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "FR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reino Unido, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX63954NH",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX63954NH",
+  "campo": "sinopsis.es",
+  "valor": "Una célebre bailarina del Moulin Rouge, desestabilizada por las palabras despectivas de su ex coreógrafo, viaja a casa con su hermana. Allí, un benefactor adinerado y viejos conocidos la obligan a cuestionar el precio de su arte.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una célebre bailarina del Moulin Rouge, desestabilizada por las palabras despectivas de su ex coreógrafo, viaja a casa con su hermana. Allí, un benefactor adinerado y viejos conocidos la obligan a cuestionar el precio de su arte."
+  }
+ },
+ {
+  "work_id": "w_R4QPX63954NH",
+  "campo": "sinopsis.en",
+  "valor": "A celebrated Moulin Rouge performer, destabilized by her former choreographer's dismissive words, travels home with her sister. There, a wealthy patron and old acquaintances force her to question the price of her art.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A celebrated Moulin Rouge performer, destabilized by her former choreographer's dismissive words, travels home with her sister. There, a wealthy patron and old acquaintances force her to question the price of her art."
+  }
+ },
+ {
+  "work_id": "w_R4QPX63954NH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/nXsJyp8pZBwKzJfsVdr7z18BfIc.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/nXsJyp8pZBwKzJfsVdr7z18BfIc.jpg"
+  }
+ }
+]

@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1462184.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX8ZHYE57",
+  "campo": "directores",
+  "valor": [
+   "Doron Max Hagay"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Doron Max Hagay"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8ZHYE57",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8ZHYE57",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8ZHYE57",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8ZHYE57",
+  "campo": "sinopsis.es",
+  "valor": "Dos amigas de mediana edad comparten un vínculo codependiente hasta que una entabla amistad con una adolescente directa. La nueva amistad despierta una confianza que desestabiliza a la otra. Una sátira mordaz de la amistad femenina.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dos amigas de mediana edad comparten un vínculo codependiente hasta que una entabla amistad con una adolescente directa. La nueva amistad despierta una confianza que desestabiliza a la otra. Una sátira mordaz de la amistad femenina."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8ZHYE57",
+  "campo": "sinopsis.en",
+  "valor": "Two middle-aged friends share a codependent bond until one befriends a forthright teenager. The new friendship awakens a confidence that unsettles the other. A biting, droll satire of female friendship and its unspoken rules.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Two middle-aged friends share a codependent bond until one befriends a forthright teenager. The new friendship awakens a confidence that unsettles the other. A biting, droll satire of female friendship and its unspoken rules."
+  }
  }
 ]

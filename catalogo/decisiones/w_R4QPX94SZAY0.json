@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1632613.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX94SZAY0",
+  "campo": "directores",
+  "valor": [
+   "Gar O'Rourke"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Gar O'Rourke"
+  }
+ },
+ {
+  "work_id": "w_R4QPX94SZAY0",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX94SZAY0",
+  "campo": "paises",
+  "valor": [
+   "IE",
+   "CH"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Irlanda, Suiza"
+  }
+ },
+ {
+  "work_id": "w_R4QPX94SZAY0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX94SZAY0",
+  "campo": "sinopsis.es",
+  "valor": "Las Cinque Terre en Italia se ahogan en turistas. Las familias locales lidian con lo que significa llamar hogar a una postal, mientras dos creadoras de contenido americanas lo filman todo. Quién pertenece realmente a un lugar.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Las Cinque Terre en Italia se ahogan en turistas. Las familias locales lidian con lo que significa llamar hogar a una postal, mientras dos creadoras de contenido americanas lo filman todo. Quién pertenece realmente a un lugar."
+  }
+ },
+ {
+  "work_id": "w_R4QPX94SZAY0",
+  "campo": "sinopsis.en",
+  "valor": "Cinque Terre, Italy, is drowning in tourists. Local families grapple with what it means to call a postcard home, while two American content creators film every moment. A quiet film about who a place really belongs to.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Cinque Terre, Italy, is drowning in tourists. Local families grapple with what it means to call a postcard home, while two American content creators film every moment. A quiet film about who a place really belongs to."
+  }
  }
 ]

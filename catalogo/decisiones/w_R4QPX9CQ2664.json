@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_R4QPX9CQ2664",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9CQ2664",
+  "campo": "sinopsis.es",
+  "valor": "Una premiere que presenta historias vitales de voces emergentes en el Festival de Tribeca.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una premiere que presenta historias vitales de voces emergentes en el Festival de Tribeca."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9CQ2664",
+  "campo": "sinopsis.en",
+  "valor": "A premiere showcasing vital stories from emerging voices at the Tribeca Festival.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A premiere showcasing vital stories from emerging voices at the Tribeca Festival."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9CQ2664",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7167/large_Lilly-Home-Desktop_1_.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7167/large_Lilly-Home-Desktop_1_.jpg"
+  }
+ }
+]

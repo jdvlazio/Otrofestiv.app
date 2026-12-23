@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4QPX9GC41WM",
+  "campo": "directores",
+  "valor": [
+   "Anthony Columbus"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Anthony Columbus"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9GC41WM",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9GC41WM",
+  "campo": "sinopsis.es",
+  "valor": "Una serie documental oscuramente cómica que sigue a un grupo milenarista de Michigan mientras se prepara para el inminente apocalipsis.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una serie documental oscuramente cómica que sigue a un grupo milenarista de Michigan mientras se prepara para el inminente apocalipsis."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9GC41WM",
+  "campo": "sinopsis.en",
+  "valor": "The Little Cult That Could is a darkly comedic documentary series following a Michigan doomsday group as they prepare for the soon-to-come apocalypse.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "The Little Cult That Could is a darkly comedic documentary series following a Michigan doomsday group as they prepare for the soon-to-come apocalypse."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9GC41WM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7156/large_TheLittleCultThatCould-clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7156/large_TheLittleCultThatCould-clean-16x9-01.jpg"
+  }
+ }
+]

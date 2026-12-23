@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX78RJZ7V",
+  "campo": "directores",
+  "valor": [
+   "Alex Goyette"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alex Goyette"
+  }
+ },
+ {
+  "work_id": "w_R4QPX78RJZ7V",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX78RJZ7V",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Canadá, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX78RJZ7V",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4QPX78RJZ7V",
+  "campo": "sinopsis.es",
+  "valor": "Un estudiante universitario desesperado por financiamiento para salvar las abejas acepta una oferta de una criadora de caniches fuera de la red. Una vez en su rancho aislado, descubre que la oferta tiene un costo perturbador.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un estudiante universitario desesperado por financiamiento para salvar las abejas acepta una oferta de una criadora de caniches fuera de la red. Una vez en su rancho aislado, descubre que la oferta tiene un costo perturbador."
+  }
+ },
+ {
+  "work_id": "w_R4QPX78RJZ7V",
+  "campo": "sinopsis.en",
+  "valor": "A college student desperate for funding to save bees accepts a financial offer from an off-grid poodle breeder. Once on her isolated ranch, he realizes the offer comes with a disturbing additional cost.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A college student desperate for funding to save bees accepts a financial offer from an off-grid poodle breeder. Once on her isolated ranch, he realizes the offer comes with a disturbing additional cost."
+  }
+ },
+ {
+  "work_id": "w_R4QPX78RJZ7V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg"
+  }
+ }
+]

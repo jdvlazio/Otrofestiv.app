@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX8FR4G58",
+  "campo": "directores",
+  "valor": [
+   "Sam Scott"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sam Scott"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FR4G58",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FR4G58",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FR4G58",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FR4G58",
+  "campo": "sinopsis.es",
+  "valor": "La vocalista de una banda de rock independiente aprende un riff que lo mejora todo, incluida, de algún modo, la apertura de un portal a otra dimensión. Lo último que necesitaba en su ya caótica vida.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "La vocalista de una banda de rock independiente aprende un riff que lo mejora todo, incluida, de algún modo, la apertura de un portal a otra dimensión. Lo último que necesitaba en su ya caótica vida."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FR4G58",
+  "campo": "sinopsis.en",
+  "valor": "A struggling indie rock frontwoman learns a riff that makes everything better — including, somehow, opening a portal to another dimension. The last thing she needed in her already chaotic life.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A struggling indie rock frontwoman learns a riff that makes everything better — including, somehow, opening a portal to another dimension. The last thing she needed in her already chaotic life."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8FR4G58",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gMheU7MHkqM4uq8p1NhdXol7nXE.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/gMheU7MHkqM4uq8p1NhdXol7nXE.jpg"
+  }
+ }
+]

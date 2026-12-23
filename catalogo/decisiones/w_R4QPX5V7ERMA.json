@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX5V7ERMA",
+  "campo": "directores",
+  "valor": [
+   "Josh Greenbaum"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Josh Greenbaum"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5V7ERMA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5V7ERMA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5V7ERMA",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5V7ERMA",
+  "campo": "sinopsis.es",
+  "valor": "La comedia política moldea cómo los estadounidenses perciben a sus líderes y puede alterar el resultado de las elecciones. El film pregunta qué papel juega el humor en la democracia y quién lo controla.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "La comedia política moldea cómo los estadounidenses perciben a sus líderes y puede alterar el resultado de las elecciones. El film pregunta qué papel juega el humor en la democracia y quién lo controla."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5V7ERMA",
+  "campo": "sinopsis.en",
+  "valor": "Political comedy shapes how Americans perceive their leaders and may even alter election outcomes. As entertainment and politics converge, the film asks what role humor plays in a healthy democracy — and who controls it.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Political comedy shapes how Americans perceive their leaders and may even alter election outcomes. As entertainment and politics converge, the film asks what role humor plays in a healthy democracy — and who controls it."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5V7ERMA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6950/large_Playing_POTUS-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6950/large_Playing_POTUS-Clean-16x9-01.jpg"
+  }
+ }
+]

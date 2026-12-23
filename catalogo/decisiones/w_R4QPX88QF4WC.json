@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX88QF4WC",
+  "campo": "directores",
+  "valor": [
+   "Joe Kowalski"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Joe Kowalski"
+  }
+ },
+ {
+  "work_id": "w_R4QPX88QF4WC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX88QF4WC",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX88QF4WC",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX88QF4WC",
+  "campo": "sinopsis.es",
+  "valor": "En algún lugar, un hombre ha declarado su patio trasero nación soberana. Un retrato documental de personas que han inventado su propio sentido de pertenencia, desde pequeñas parcelas hasta constituciones micronacionales.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En algún lugar, un hombre ha declarado su patio trasero nación soberana. Un retrato documental de personas que han inventado su propio sentido de pertenencia, desde pequeñas parcelas hasta constituciones micronacionales."
+  }
+ },
+ {
+  "work_id": "w_R4QPX88QF4WC",
+  "campo": "sinopsis.en",
+  "valor": "Somewhere, a man has declared his backyard a sovereign nation. A documentary portrait of people who have invented their own sense of belonging — from small plots of land to full-blown micronational constitutions.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Somewhere, a man has declared his backyard a sovereign nation. A documentary portrait of people who have invented their own sense of belonging — from small plots of land to full-blown micronational constitutions."
+  }
+ },
+ {
+  "work_id": "w_R4QPX88QF4WC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/b2kX8NXDOVk32M7OZoDw2aCNqOS.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/b2kX8NXDOVk32M7OZoDw2aCNqOS.jpg"
+  }
+ }
+]

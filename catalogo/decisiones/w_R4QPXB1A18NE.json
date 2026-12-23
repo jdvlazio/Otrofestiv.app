@@ -42,5 +42,33 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1702009.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXB1A18NE",
+  "campo": "directores",
+  "valor": [
+   "Taz F. Stark"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Taz F. Stark"
+  }
+ },
+ {
+  "work_id": "w_R4QPXB1A18NE",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
  }
 ]

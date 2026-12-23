@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674167.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX5GED3J2",
+  "campo": "directores",
+  "valor": [
+   "Chris Levitus",
+   "Zane Rubin"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Chris Levitus, Zane Rubin"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5GED3J2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5GED3J2",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5GED3J2",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5GED3J2",
+  "campo": "sinopsis.es",
+  "valor": "El elenco de Boy Meets World se reúne 30 años después y descubre que su podcast se convirtió en una gira nacional. Una celebración de amistades duraderas y el impacto del programa en toda una generación.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "El elenco de Boy Meets World se reúne 30 años después y descubre que su podcast se convirtió en una gira nacional. Una celebración de amistades duraderas y el impacto del programa en toda una generación."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5GED3J2",
+  "campo": "sinopsis.en",
+  "valor": "The Boy Meets World cast reunites 30 years later and finds their re-watch podcast has turned into a national tour. A celebration of lasting friendships and the show's deep impact on a generation of fans.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "The Boy Meets World cast reunites 30 years later and finds their re-watch podcast has turned into a national tour. A celebration of lasting friendships and the show's deep impact on a generation of fans."
+  }
  }
 ]

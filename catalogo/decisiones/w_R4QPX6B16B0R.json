@@ -29,5 +29,72 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1087393.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX6B16B0R",
+  "campo": "directores",
+  "valor": [
+   "Michael Gallagher"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Michael Gallagher"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6B16B0R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6B16B0R",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "CA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6B16B0R",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6B16B0R",
+  "campo": "sinopsis.en",
+  "valor": "In the 1970s, two people convince dozens that they are extraterrestrials sent to guide humanity to the next level of existence. The true story of Heaven's Gate, one of the most notorious cults in American history.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In the 1970s, two people convince dozens that they are extraterrestrials sent to guide humanity to the next level of existence. The true story of Heaven's Gate, one of the most notorious cults in American history."
+  }
  }
 ]

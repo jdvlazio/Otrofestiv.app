@@ -1,0 +1,31 @@
+[
+ {
+  "work_id": "w_R4QPXA033B2R",
+  "campo": "directores",
+  "valor": [
+   "Rui Wang",
+   "Yu-Ming Huang"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rui Wang, Yu-Ming Huang"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA033B2R",
+  "campo": "paises",
+  "valor": [
+   "CN"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "China"
+  }
+ }
+]

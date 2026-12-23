@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1676399.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX85W0B9E",
+  "campo": "directores",
+  "valor": [
+   "Cynthia Lowen",
+   "Jon Cohrs"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Cynthia Lowen, Jon Cohrs"
+  }
+ },
+ {
+  "work_id": "w_R4QPX85W0B9E",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX85W0B9E",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX85W0B9E",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX85W0B9E",
+  "campo": "sinopsis.es",
+  "valor": "Oliver, de doce años, crece con discapacidades y una pasión imparable por crear historias de misterio. Al acercarse a la adolescencia, surgen nuevas complejidades, incluida la historia que aún no sabe cómo contar.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Oliver, de doce años, crece con discapacidades y una pasión imparable por crear historias de misterio. Al acercarse a la adolescencia, surgen nuevas complejidades, incluida la historia que aún no sabe cómo contar."
+  }
+ },
+ {
+  "work_id": "w_R4QPX85W0B9E",
+  "campo": "sinopsis.en",
+  "valor": "Twelve-year-old Oliver grows up with disabilities and an unstoppable passion for crafting murder mystery stories. As his teenage years approach, new complexities surface — including the one story he hasn't figured out how to tell yet.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Twelve-year-old Oliver grows up with disabilities and an unstoppable passion for crafting murder mystery stories. As his teenage years approach, new complexities surface — including the one story he hasn't figured out how to tell yet."
+  }
  }
 ]

@@ -22,5 +22,70 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1628844.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXAZWDCJQ",
+  "campo": "directores",
+  "valor": [
+   "Adrian Moyse Dullin",
+   "Jawahine Zentar"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Adrian Moyse Dullin, Jawahine Zentar"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAZWDCJQ",
+  "campo": "paises",
+  "valor": [
+   "FR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAZWDCJQ",
+  "campo": "sinopsis.es",
+  "valor": "En una playa, en verano, Abel, de 12 años, siente vergüenza del cuerpo de su padre, marcado por el cáncer.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En una playa, en verano, Abel, de 12 años, siente vergüenza del cuerpo de su padre, marcado por el cáncer."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAZWDCJQ",
+  "campo": "sinopsis.en",
+  "valor": "On a beach in summer, 12-year-old Abel is ashamed of his father's body, marked by cancer.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "On a beach in summer, 12-year-old Abel is ashamed of his father's body, marked by cancer."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAZWDCJQ",
+  "campo": "xref.letterboxd",
+  "valor": "pale-sun",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "pale-sun"
+  }
  }
 ]

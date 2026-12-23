@@ -40,5 +40,45 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1635850.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXCWN2KBV",
+  "campo": "directores",
+  "valor": [
+   "Keelan Williams"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Keelan Williams"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWN2KBV",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCWN2KBV",
+  "campo": "xref.letterboxd",
+  "valor": "paving-the-way",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "paving-the-way"
+  }
  }
 ]

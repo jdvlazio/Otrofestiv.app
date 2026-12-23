@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674258.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX548P8AS",
+  "campo": "directores",
+  "valor": [
+   "Rob Arthur"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rob Arthur"
+  }
+ },
+ {
+  "work_id": "w_R4QPX548P8AS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX548P8AS",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX548P8AS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX548P8AS",
+  "campo": "sinopsis.es",
+  "valor": "Peter Frampton revisita 50 años de carrera, desde The Herd y Humble Pie hasta el estrellato en estadios y de regreso. Una retrospectiva construida con sus propias palabras.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Peter Frampton revisita 50 años de carrera, desde The Herd y Humble Pie hasta el estrellato en estadios y de regreso. Una retrospectiva construida con sus propias palabras."
+  }
+ },
+ {
+  "work_id": "w_R4QPX548P8AS",
+  "campo": "sinopsis.en",
+  "valor": "Peter Frampton revisits 50 years of a career — from The Herd and Humble Pie to stadium stardom and back. A retrospective built from his own words, told by his longtime bandleader.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Peter Frampton revisits 50 years of a career — from The Herd and Humble Pie to stadium stardom and back. A retrospective built from his own words, told by his longtime bandleader."
+  }
  }
 ]

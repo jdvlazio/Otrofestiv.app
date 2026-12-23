@@ -36,5 +36,62 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-baddest-speechwriter-of-all/"
+ },
+ {
+  "work_id": "w_R4QPXBTZCW37",
+  "campo": "directores",
+  "valor": [
+   "Ben Proudfoot",
+   "Stephen Curry"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ben Proudfoot, Stephen Curry"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBTZCW37",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBTZCW37",
+  "campo": "xref.letterboxd",
+  "valor": "the-baddest-speechwriter-of-all",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "the-baddest-speechwriter-of-all"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBTZCW37",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/a600xi9rnKkvgwBgHIwWgIDxoaK.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/a600xi9rnKkvgwBgHIwWgIDxoaK.jpg"
+  }
  }
 ]

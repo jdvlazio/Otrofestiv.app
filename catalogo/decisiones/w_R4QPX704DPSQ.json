@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX704DPSQ",
+  "campo": "directores",
+  "valor": [
+   "Robe Imbriano",
+   "Valerie Hong"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Robe Imbriano, Valerie Hong"
+  }
+ },
+ {
+  "work_id": "w_R4QPX704DPSQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX704DPSQ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX704DPSQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX704DPSQ",
+  "campo": "sinopsis.es",
+  "valor": "Reginald Dwayne Betts fue encarcelado en una prisión para adultos a los 16 años. Tras su liberación, se convirtió en poeta aclamado, abogado, activista y ganador del Premio MacArthur. Un retrato de una vida extraordinaria.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reginald Dwayne Betts fue encarcelado en una prisión para adultos a los 16 años. Tras su liberación, se convirtió en poeta aclamado, abogado, activista y ganador del Premio MacArthur. Un retrato de una vida extraordinaria."
+  }
+ },
+ {
+  "work_id": "w_R4QPX704DPSQ",
+  "campo": "sinopsis.en",
+  "valor": "Reginald Dwayne Betts was jailed in an adult prison at 16 years old. After his release, he became an acclaimed poet, lawyer, activist, and MacArthur Genius Award winner. A mixed-media portrait of an extraordinary life.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reginald Dwayne Betts was jailed in an adult prison at 16 years old. After his release, he became an acclaimed poet, lawyer, activist, and MacArthur Genius Award winner. A mixed-media portrait of an extraordinary life."
+  }
+ },
+ {
+  "work_id": "w_R4QPX704DPSQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6975/large_March_Forth-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6975/large_March_Forth-Clean-16x9-01.jpg"
+  }
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX86S6Y9A",
+  "campo": "directores",
+  "valor": [
+   "Ellie Sachs"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ellie Sachs"
+  }
+ },
+ {
+  "work_id": "w_R4QPX86S6Y9A",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX86S6Y9A",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX86S6Y9A",
+  "campo": "generos",
+  "valor": [
+   "Romance"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Romance"
+  }
+ },
+ {
+  "work_id": "w_R4QPX86S6Y9A",
+  "campo": "sinopsis.es",
+  "valor": "Una joven en Nueva York se va descubriendo a sí misma, en la línea de Frances Ha, donde la ciudad y el personaje son inseparables. Bajo en drama, alto en la especificidad de observación que le otorga una calidez duradera.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una joven en Nueva York se va descubriendo a sí misma, en la línea de Frances Ha, donde la ciudad y el personaje son inseparables. Bajo en drama, alto en la especificidad de observación que le otorga una calidez duradera."
+  }
+ },
+ {
+  "work_id": "w_R4QPX86S6Y9A",
+  "campo": "sinopsis.en",
+  "valor": "A young woman in New York slowly figures herself out — in the vein of Frances Ha, where the city and the character feel inseparable. Low-stakes by design, with the specificity of observation that gives it lasting warmth.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A young woman in New York slowly figures herself out — in the vein of Frances Ha, where the city and the character feel inseparable. Low-stakes by design, with the specificity of observation that gives it lasting warmth."
+  }
+ },
+ {
+  "work_id": "w_R4QPX86S6Y9A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6914/medium_Lucy_Schulman-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6914/medium_Lucy_Schulman-Clean-16x9-01.jpg"
+  }
+ }
+]

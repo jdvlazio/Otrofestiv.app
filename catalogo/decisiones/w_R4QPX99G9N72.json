@@ -13,5 +13,86 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1454004.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX99G9N72",
+  "campo": "directores",
+  "valor": [
+   "Dina Duma"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dina Duma"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99G9N72",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99G9N72",
+  "campo": "paises",
+  "valor": [
+   "MK",
+   "BE",
+   "SI",
+   "HR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Macedonia del Norte, Bélgica, Eslovenia, Croacia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99G9N72",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99G9N72",
+  "campo": "sinopsis.es",
+  "valor": "En Macedonia del Norte, las hermanas romaníes Adela y Zara navegan entre la escuela y el skateboard mientras sostienen a su familia. Cuando un familiar propone vender a Zara a un mercado nupcial, Adela lucha para impedirlo.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En Macedonia del Norte, las hermanas romaníes Adela y Zara navegan entre la escuela y el skateboard mientras sostienen a su familia. Cuando un familiar propone vender a Zara a un mercado nupcial, Adela lucha para impedirlo."
+  }
+ },
+ {
+  "work_id": "w_R4QPX99G9N72",
+  "campo": "sinopsis.en",
+  "valor": "In Northern Macedonia, Romani sisters Adela and Zara navigate school and skateboards while helping their mother survive. When a relative proposes selling Zara to a traditional bridal market, Adela fights back.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In Northern Macedonia, Romani sisters Adela and Zara navigate school and skateboards while helping their mother survive. When a relative proposes selling Zara to a traditional bridal market, Adela fights back."
+  }
  }
 ]

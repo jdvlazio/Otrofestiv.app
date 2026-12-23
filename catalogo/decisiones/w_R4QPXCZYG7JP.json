@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPXCZYG7JP",
+  "campo": "directores",
+  "valor": [
+   "Nia DaCosta"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Nia DaCosta"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZYG7JP",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZYG7JP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZYG7JP",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZYG7JP",
+  "campo": "sinopsis.es",
+  "valor": "Dos hermanas distanciadas en un pueblo petrolero de Dakota del Norte tienen una semana para pagar la hipoteca de su madre fallecida. La desesperación las lleva a los extremos.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dos hermanas distanciadas en un pueblo petrolero de Dakota del Norte tienen una semana para pagar la hipoteca de su madre fallecida. La desesperación las lleva a los extremos."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZYG7JP",
+  "campo": "sinopsis.en",
+  "valor": "Two estranged sisters in a North Dakota fracking boomtown have one week to pay back their late mother's mortgage. Desperation drives them to extremes in this thriller set against the unforgiving boomtown landscape.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Two estranged sisters in a North Dakota fracking boomtown have one week to pay back their late mother's mortgage. Desperation drives them to extremes in this thriller set against the unforgiving boomtown landscape."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZYG7JP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/gvyikwFv2pwUyapTPx8Mx6JKZzX.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/gvyikwFv2pwUyapTPx8Mx6JKZzX.jpg"
+  }
+ }
+]

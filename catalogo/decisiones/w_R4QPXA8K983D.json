@@ -36,5 +36,61 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/i-think-about-killing-you/"
+ },
+ {
+  "work_id": "w_R4QPXA8K983D",
+  "campo": "directores",
+  "valor": [
+   "Ran Ran Wang"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ran Ran Wang"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA8K983D",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA8K983D",
+  "campo": "xref.letterboxd",
+  "valor": "i-think-about-killing-you",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "i-think-about-killing-you"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA8K983D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/bHx1gKtymZ6Vd2vCr4jlyPYzr2e.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/bHx1gKtymZ6Vd2vCr4jlyPYzr2e.jpg"
+  }
  }
 ]

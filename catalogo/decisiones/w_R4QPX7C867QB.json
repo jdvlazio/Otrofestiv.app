@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1513261.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "directores",
+  "valor": [
+   "Hugo Ruíz"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Hugo Ruíz"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "generos",
+  "valor": [
+   "Acción"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Acción"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "sinopsis.es",
+  "valor": "Lo que debería ser una llamada de emergencia rutinaria se convierte en pesadilla cuando un joven paramédico entra en un apartamento donde un jefe criminal se desangra y sus hombres armados no lo dejan irse hasta que termine.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Lo que debería ser una llamada de emergencia rutinaria se convierte en pesadilla cuando un joven paramédico entra en un apartamento donde un jefe criminal se desangra y sus hombres armados no lo dejan irse hasta que termine."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "sinopsis.en",
+  "valor": "What should be a routine emergency call becomes a nightmare when a young paramedic walks into an apartment where a crime boss is bleeding out — and armed men won't let him leave until the job is done.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "What should be a routine emergency call becomes a nightmare when a young paramedic walks into an apartment where a crime boss is bleeding out — and armed men won't let him leave until the job is done."
+  }
  }
 ]

@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX8N14Z6R",
+  "campo": "directores",
+  "valor": [
+   "Elle Sofe Sara"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Elle Sofe Sara"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8N14Z6R",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8N14Z6R",
+  "campo": "paises",
+  "valor": [
+   "NO",
+   "SE",
+   "FI"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Noruega, Suecia, Finlandia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8N14Z6R",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8N14Z6R",
+  "campo": "sinopsis.es",
+  "valor": "La pastora de renos sami Maia lucha contra una mina de cobre que devastaría la tierra de su familia. Pero al buscar la ayuda de su influyente tío, un trauma de infancia enterrado resurge y ya no puede ignorarlo.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "La pastora de renos sami Maia lucha contra una mina de cobre que devastaría la tierra de su familia. Pero al buscar la ayuda de su influyente tío, un trauma de infancia enterrado resurge y ya no puede ignorarlo."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8N14Z6R",
+  "campo": "sinopsis.en",
+  "valor": "Sámi reindeer herder Maia fights a proposed copper mine that would devastate her family's land. But as she enlists her politically connected uncle for help, a buried childhood trauma resurfaces that she can no longer avoid.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sámi reindeer herder Maia fights a proposed copper mine that would devastate her family's land. But as she enlists her politically connected uncle for help, a buried childhood trauma resurfaces that she can no longer avoid."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8N14Z6R",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/UFAIK0f9qvQYndcUF6i2hrSqSb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/UFAIK0f9qvQYndcUF6i2hrSqSb.jpg"
+  }
+ }
+]

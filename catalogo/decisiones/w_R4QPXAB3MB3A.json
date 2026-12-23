@@ -7,5 +7,86 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/greetings-from-sumatra/"
+ },
+ {
+  "work_id": "w_R4QPXAB3MB3A",
+  "campo": "directores",
+  "valor": [
+   "Karolina Fronik",
+   "Marta Kowalska"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Karolina Fronik, Marta Kowalska"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAB3MB3A",
+  "campo": "paises",
+  "valor": [
+   "PL"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Polonia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAB3MB3A",
+  "campo": "sinopsis.es",
+  "valor": "Aga es una popular periodista de guerra que lo comparte todo con sus espectadores, hasta que un error de filmación en Indonesia revela un secreto que la obliga a preguntarse si su trabajo es verdaderamente ético.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Aga es una popular periodista de guerra que lo comparte todo con sus espectadores, hasta que un error de filmación en Indonesia revela un secreto que la obliga a preguntarse si su trabajo es verdaderamente ético."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAB3MB3A",
+  "campo": "sinopsis.en",
+  "valor": "Aga is a popular war journalist who shares everything with her viewers — until a filmmaking mistake in Indonesia reveals a secret that forces her to reckon with whether her work is truly ethical.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Aga is a popular war journalist who shares everything with her viewers — until a filmmaking mistake in Indonesia reveals a secret that forces her to reckon with whether her work is truly ethical."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAB3MB3A",
+  "campo": "xref.letterboxd",
+  "valor": "greetings-from-sumatra",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "greetings-from-sumatra"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAB3MB3A",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6898/large_Greetings_from_Sumatra-Bug-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6898/large_Greetings_from_Sumatra-Bug-16x9-01.jpg"
+  }
  }
 ]

@@ -13,5 +13,57 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1688435.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXAFVYXJN",
+  "campo": "directores",
+  "valor": [
+   "Harald Swinkels"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Harald Swinkels"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAFVYXJN",
+  "campo": "paises",
+  "valor": [
+   "NL"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Países Bajos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAFVYXJN",
+  "campo": "sinopsis.es",
+  "valor": "En los días posteriores a la Segunda Guerra Mundial, un padre entregado guía a su familia en fuga a través de los Dolomitas. Es tierno con su hijo. Y huye por una razón.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En los días posteriores a la Segunda Guerra Mundial, un padre entregado guía a su familia en fuga a través de los Dolomitas. Es tierno con su hijo. Y huye por una razón."
+  }
+ },
+ {
+  "work_id": "w_R4QPXAFVYXJN",
+  "campo": "sinopsis.en",
+  "valor": "In the wake of WWII, a devoted father guides his fleeing family across the Dolomites. He is gentle with his child. And running for a reason.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In the wake of WWII, a devoted father guides his fleeing family across the Dolomites. He is gentle with his child. And running for a reason."
+  }
  }
 ]

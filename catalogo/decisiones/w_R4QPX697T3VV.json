@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "directores",
+  "valor": [
+   "David Wain"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "David Wain"
+  }
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "sinopsis.es",
+  "valor": "Cuando su prometido actúa en su 'pase de celebridad', Gail y su mejor amigo vuelan a Los Ángeles para buscar a Jon Hamm. En el camino conocen inadaptados de Hollywood y atraen a un jefe de la mafia.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Cuando su prometido actúa en su 'pase de celebridad', Gail y su mejor amigo vuelan a Los Ángeles para buscar a Jon Hamm. En el camino conocen inadaptados de Hollywood y atraen a un jefe de la mafia."
+  }
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "sinopsis.en",
+  "valor": "When her fiancé acts on his celebrity free pass, Gail and her best friend fly to Los Angeles to find Jon Hamm. En route, they befriend Hollywood misfits and attract a mob boss chasing a missing briefcase.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "When her fiancé acts on his celebrity free pass, Gail and her best friend fly to Los Angeles to find Jon Hamm. En route, they befriend Hollywood misfits and attract a mob boss chasing a missing briefcase."
+  }
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/iGAa5sndcGIIq6icQ4155TnL3vz.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/iGAa5sndcGIIq6icQ4155TnL3vz.jpg"
+  }
+ }
+]

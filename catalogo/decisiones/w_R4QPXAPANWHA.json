@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXAPANWHA",
+  "campo": "directores",
+  "valor": [
+   "Ivy Tellin"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ivy Tellin"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAPANWHA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

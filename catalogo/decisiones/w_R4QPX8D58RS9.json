@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674087.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX8D58RS9",
+  "campo": "directores",
+  "valor": [
+   "Jyllian Gunther",
+   "Stephanie Schwam"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jyllian Gunther, Stephanie Schwam"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8D58RS9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8D58RS9",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8D58RS9",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8D58RS9",
+  "campo": "sinopsis.es",
+  "valor": "De 1977 a 1998, Robin Byrd condujo la fiesta sex-positive definitiva de la televisión por cable de Nueva York, más de 600 transmisiones originales hechas por ella sola. Pionera de la TV interactiva y defensora feroz de la libertad de expresión.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "De 1977 a 1998, Robin Byrd condujo la fiesta sex-positive definitiva de la televisión por cable de Nueva York, más de 600 transmisiones originales hechas por ella sola. Pionera de la TV interactiva y defensora feroz de la libertad de expresión."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8D58RS9",
+  "campo": "sinopsis.en",
+  "valor": "From 1977 to 1998, Robin Byrd hosted the ultimate sex-positive party on New York cable television — 600+ original broadcasts made entirely by herself. A pioneer of interactive TV and a fierce champion of free speech.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "From 1977 to 1998, Robin Byrd hosted the ultimate sex-positive party on New York cable television — 600+ original broadcasts made entirely by herself. A pioneer of interactive TV and a fierce champion of free speech."
+  }
  }
 ]

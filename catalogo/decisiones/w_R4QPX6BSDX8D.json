@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1542102.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX6BSDX8D",
+  "campo": "directores",
+  "valor": [
+   "David Drake"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "David Drake"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BSDX8D",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BSDX8D",
+  "campo": "paises",
+  "valor": [
+   "GB",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reino Unido, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BSDX8D",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BSDX8D",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer de clase trabajadora y pocas palabras navega la tenue luz y los largos silencios de una película que anuncia a un cineasta con ojo de fotógrafo. Pequeña, melancólica y dolorosamente precisa.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una mujer de clase trabajadora y pocas palabras navega la tenue luz y los largos silencios de una película que anuncia a un cineasta con ojo de fotógrafo. Pequeña, melancólica y dolorosamente precisa."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6BSDX8D",
+  "campo": "sinopsis.en",
+  "valor": "A working-class woman of few words navigates low light and long silences in a debut that announces a filmmaker with a photographer's eye. Small, melancholic, and achingly precise.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A working-class woman of few words navigates low light and long silences in a debut that announces a filmmaker with a photographer's eye. Small, melancholic, and achingly precise."
+  }
  }
 ]

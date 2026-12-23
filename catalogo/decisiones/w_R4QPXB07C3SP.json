@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXB07C3SP",
+  "campo": "directores",
+  "valor": [
+   "Rebecca Thomas"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rebecca Thomas"
+  }
+ },
+ {
+  "work_id": "w_R4QPXB07C3SP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

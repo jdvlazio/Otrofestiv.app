@@ -27,5 +27,49 @@
   },
   "fuente": "https://tribecafilm.com/films/fault-2026",
   "titulo": "Fault"
+ },
+ {
+  "work_id": "w_R4QPXA4KWZN4",
+  "campo": "directores",
+  "valor": [
+   "Misha Calvert"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Misha Calvert"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA4KWZN4",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA4KWZN4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7025/medium_Fault_RobertNewman-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7025/medium_Fault_RobertNewman-Clean-16x9-01.jpg"
+  }
  }
 ]

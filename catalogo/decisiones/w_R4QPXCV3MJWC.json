@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPXCV3MJWC",
+  "campo": "directores",
+  "valor": [
+   "Ani Simon-Kennedy"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ani Simon-Kennedy"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCV3MJWC",
+  "campo": "anio",
+  "valor": 2019,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2019"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCV3MJWC",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCV3MJWC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCV3MJWC",
+  "campo": "sinopsis.es",
+  "valor": "Para la adolescente Nola, el hogar es la carretera abierta y su padre autosuficiente. Cuando su existencia nómada se desestabiliza, debe decidir si la vida como forastera es su única opción o simplemente la que heredó.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Para la adolescente Nola, el hogar es la carretera abierta y su padre autosuficiente. Cuando su existencia nómada se desestabiliza, debe decidir si la vida como forastera es su única opción o simplemente la que heredó."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCV3MJWC",
+  "campo": "sinopsis.en",
+  "valor": "For teenage Nola, home is the open road and her self-reliant father. When their nomadic existence is upended, she must decide whether life as an outsider is her only choice — or just the one she inherited.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "For teenage Nola, home is the open road and her self-reliant father. When their nomadic existence is upended, she must decide whether life as an outsider is her only choice — or just the one she inherited."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCV3MJWC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/chTc0F8B9YOiwZDea5LJ8h2q2Qx.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/chTc0F8B9YOiwZDea5LJ8h2q2Qx.jpg"
+  }
+ }
+]

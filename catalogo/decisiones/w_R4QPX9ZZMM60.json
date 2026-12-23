@@ -13,5 +13,57 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1700767.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX9ZZMM60",
+  "campo": "directores",
+  "valor": [
+   "Juan Carlos Mostaza"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Juan Carlos Mostaza"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9ZZMM60",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9ZZMM60",
+  "campo": "sinopsis.es",
+  "valor": "En un mundo poblado por personajes de alambre, sin rostro ni expresión, un hombre vive con su hijo cerca de un hermoso lago. Un día, su hijo rescata a un hombre malherido que llega a la orilla.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En un mundo poblado por personajes de alambre, sin rostro ni expresión, un hombre vive con su hijo cerca de un hermoso lago. Un día, su hijo rescata a un hombre malherido que llega a la orilla."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9ZZMM60",
+  "campo": "sinopsis.en",
+  "valor": "In a world populated by wire characters, faceless and expressionless, a man lives with his son near a beautiful lake. One day, his son rescues a badly injured man who reaches the shore.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In a world populated by wire characters, faceless and expressionless, a man lives with his son near a beautiful lake. One day, his son rescues a badly injured man who reaches the shore."
+  }
  }
 ]

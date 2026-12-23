@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPXCESTTJ0",
+  "campo": "directores",
+  "valor": [
+   "Ben Proudfoot"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ben Proudfoot"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCESTTJ0",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCESTTJ0",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCESTTJ0",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCESTTJ0",
+  "campo": "sinopsis.es",
+  "valor": "Ganó tres campeonatos nacionales, jugó en los Juegos Olímpicos de 1976 y fue elegida en el draft de la NBA. Pero ¿alguna vez has oído hablar de Lucy Harris? Parte de la serie Almost Famous.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ganó tres campeonatos nacionales, jugó en los Juegos Olímpicos de 1976 y fue elegida en el draft de la NBA. Pero ¿alguna vez has oído hablar de Lucy Harris? Parte de la serie Almost Famous."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCESTTJ0",
+  "campo": "sinopsis.en",
+  "valor": "She won three national championships, played in the 1976 Olympics, and was drafted to the NBA. But have you ever heard of Lucy Harris? Part of the Almost Famous series.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "She won three national championships, played in the 1976 Olympics, and was drafted to the NBA. But have you ever heard of Lucy Harris? Part of the Almost Famous series."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCESTTJ0",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/8RjXNAvpH4SsBkEDRsCrEXxOcnd.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/8RjXNAvpH4SsBkEDRsCrEXxOcnd.jpg"
+  }
+ }
+]

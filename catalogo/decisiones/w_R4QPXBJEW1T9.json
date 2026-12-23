@@ -7,5 +7,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/a-crime-across-four-landscapes/"
+ },
+ {
+  "work_id": "w_R4QPXBJEW1T9",
+  "campo": "directores",
+  "valor": [
+   "Aidan Weaver"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Aidan Weaver"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBJEW1T9",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBJEW1T9",
+  "campo": "sinopsis.es",
+  "valor": "Un crimen en un pequeño pueblo dispersa sus pistas por cuatro paisajes pintorescos del sur americano, invitando al espectador a reconstruir lo ocurrido.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un crimen en un pequeño pueblo dispersa sus pistas por cuatro paisajes pintorescos del sur americano, invitando al espectador a reconstruir lo ocurrido."
+  }
+ },
+ {
+  "work_id": "w_R4QPXBJEW1T9",
+  "campo": "sinopsis.en",
+  "valor": "A small-town crime scatters its evidence across four picturesque landscapes in the American South, inviting viewers to piece together what happened.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A small-town crime scatters its evidence across four picturesque landscapes in the American South, inviting viewers to piece together what happened."
+  }
+ },
+ {
+  "work_id": "w_R4QPXBJEW1T9",
+  "campo": "xref.letterboxd",
+  "valor": "a-crime-across-four-landscapes",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "a-crime-across-four-landscapes"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBJEW1T9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xyJc46QkEAE35PVyyCT8JguQrTO.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/xyJc46QkEAE35PVyyCT8JguQrTO.jpg"
+  }
  }
 ]

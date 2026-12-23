@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXBF98Q3G",
+  "campo": "directores",
+  "valor": [
+   "Julius Charles Ritter"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Julius Charles Ritter"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBF98Q3G",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

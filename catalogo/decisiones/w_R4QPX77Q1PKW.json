@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "directores",
+  "valor": [
+   "Jake Rogal"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jake Rogal"
+  }
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "sinopsis.es",
+  "valor": "En un momento decisivo, Carmelo Anthony se redefine como jugador y padre, mientras su hijo Kiyan encuentra su propio lugar en el deporte que los formó a ambos.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En un momento decisivo, Carmelo Anthony se redefine como jugador y padre, mientras su hijo Kiyan encuentra su propio lugar en el deporte que los formó a ambos."
+  }
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "sinopsis.en",
+  "valor": "At a crossroads, Carmelo Anthony redefines himself as both a basketball player and a father, watching his son Kiyan find his own place in the sport that shaped them both.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "At a crossroads, Carmelo Anthony redefines himself as both a basketball player and a father, watching his son Kiyan find his own place in the sport that shaped them both."
+  }
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7056/large_Carmelo_Anthony-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7056/large_Carmelo_Anthony-Clean-16x9-01.jpg"
+  }
+ }
+]

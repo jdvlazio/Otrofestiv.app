@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXARP0CTP",
+  "campo": "directores",
+  "valor": [
+   "Matt Muir"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Matt Muir"
+  }
+ },
+ {
+  "work_id": "w_R4QPXARP0CTP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

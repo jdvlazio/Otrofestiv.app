@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1674139.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "directores",
+  "valor": [
+   "Sean Ono Lennon",
+   "Brian Gonzalez"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sean Ono Lennon, Brian Gonzalez"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "sinopsis.es",
+  "valor": "Durante 25 años, el colectivo de diseño threeASFOUR ha priorizado la colaboración sobre el beneficio, fusionando alta costura y tecnología para Björk y Chloë Sevigny, mientras lucha contra las deudas y la industria.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Durante 25 años, el colectivo de diseño threeASFOUR ha priorizado la colaboración sobre el beneficio, fusionando alta costura y tecnología para Björk y Chloë Sevigny, mientras lucha contra las deudas y la industria."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "sinopsis.en",
+  "valor": "Over 25 years, the design collective threeASFOUR has prioritized collaboration over profit, merging couture and technology for Björk and Chloë Sevigny — while battling debt and an industry that values commerce over vision.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Over 25 years, the design collective threeASFOUR has prioritized collaboration over profit, merging couture and technology for Björk and Chloë Sevigny — while battling debt and an industry that values commerce over vision."
+  }
  }
 ]

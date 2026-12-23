@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1579624.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX6MB8EHS",
+  "campo": "directores",
+  "valor": [
+   "Gabriel Basso"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Gabriel Basso"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6MB8EHS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6MB8EHS",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6MB8EHS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6MB8EHS",
+  "campo": "sinopsis.es",
+  "valor": "Un thriller psicológico de tensión lenta y deliberada que explota en un final que nadie anticipa. Oscuro, preciso e inquietante: un debut que anuncia a un cineasta con algo verdadero que decir.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un thriller psicológico de tensión lenta y deliberada que explota en un final que nadie anticipa. Oscuro, preciso e inquietante: un debut que anuncia a un cineasta con algo verdadero que decir."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6MB8EHS",
+  "campo": "sinopsis.en",
+  "valor": "A slow-burn psychological thriller that builds its tension quietly and deliberately before detonating in a final act nobody sees coming. Dark, precise, and unsettling — a debut that announces a filmmaker with something real to say.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A slow-burn psychological thriller that builds its tension quietly and deliberately before detonating in a final act nobody sees coming. Dark, precise, and unsettling — a debut that announces a filmmaker with something real to say."
+  }
  }
 ]

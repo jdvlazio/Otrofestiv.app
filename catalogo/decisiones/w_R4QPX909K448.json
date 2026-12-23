@@ -1,0 +1,70 @@
+[
+ {
+  "work_id": "w_R4QPX909K448",
+  "campo": "directores",
+  "valor": [
+   "Bianca Giaever"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Bianca Giaever"
+  }
+ },
+ {
+  "work_id": "w_R4QPX909K448",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX909K448",
+  "campo": "sinopsis.es",
+  "valor": "Free Help sigue a la cineasta Bianca Giaever quien, tras ser llamada egoísta por su padre, decide ofrecer ayuda gratuita a cualquiera que la quiera. En cada episodio, Bianca se adentra en la vida de desconocidos para resolver sus problemas, pero lo que comienza como un gesto simple pronto la lleva a un territorio mucho más complicado.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Free Help sigue a la cineasta Bianca Giaever quien, tras ser llamada egoísta por su padre, decide ofrecer ayuda gratuita a cualquiera que la quiera. En cada episodio, Bianca se adentra en la vida de desconocidos para resolver sus problemas, pero lo que comienza como un gesto simple pronto la lleva a un territorio mucho más complicado."
+  }
+ },
+ {
+  "work_id": "w_R4QPX909K448",
+  "campo": "sinopsis.en",
+  "valor": "Free Help follows filmmaker Bianca Giaever who, after being called selfish by her dad, decides to offer free help to anyone who wants it. In every episode, Bianca takes on a few strangers, stepping into their lives to help solve their problems. But what begins as a straightforward offer quickly pulls her into more complicated territory than she ever expected.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Free Help follows filmmaker Bianca Giaever who, after being called selfish by her dad, decides to offer free help to anyone who wants it. In every episode, Bianca takes on a few strangers, stepping into their lives to help solve their problems. But what begins as a straightforward offer quickly pulls her into more complicated territory than she ever expected."
+  }
+ },
+ {
+  "work_id": "w_R4QPX909K448",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7157/large_FreeHelp-clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7157/large_FreeHelp-clean-16x9-01.jpg"
+  }
+ }
+]

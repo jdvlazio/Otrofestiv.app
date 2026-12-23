@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1675205.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7YEV6RT",
+  "campo": "directores",
+  "valor": [
+   "Sean Wilsey"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sean Wilsey"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YEV6RT",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YEV6RT",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YEV6RT",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YEV6RT",
+  "campo": "sinopsis.es",
+  "valor": "Doce desconocidos comparten sus recuerdos de Nueva York y el World Trade Center antes del 11 de septiembre, y dónde estaban cuando cayeron las torres. Sus historias convergen en la geometría de la pérdida.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Doce desconocidos comparten sus recuerdos de Nueva York y el World Trade Center antes del 11 de septiembre, y dónde estaban cuando cayeron las torres. Sus historias convergen en la geometría de la pérdida."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7YEV6RT",
+  "campo": "sinopsis.en",
+  "valor": "Twelve unrelated strangers share their memories of New York and the World Trade Center before September 11, and where they were when the towers fell. Their stories converge in the geometry of loss.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Twelve unrelated strangers share their memories of New York and the World Trade Center before September 11, and where they were when the towers fell. Their stories converge in the geometry of loss."
+  }
  }
 ]

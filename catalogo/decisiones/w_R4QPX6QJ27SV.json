@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX6QJ27SV",
+  "campo": "directores",
+  "valor": [
+   "Rob Burnett"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rob Burnett"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6QJ27SV",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6QJ27SV",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6QJ27SV",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6QJ27SV",
+  "campo": "sinopsis.es",
+  "valor": "Un actor de televisión estancado en el pasado recibe un diagnóstico terminal. Su respuesta inesperada: asegurarse un lugar en el segmento In Memoriam de los Premios Óscar antes de que sea demasiado tarde.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un actor de televisión estancado en el pasado recibe un diagnóstico terminal. Su respuesta inesperada: asegurarse un lugar en el segmento In Memoriam de los Premios Óscar antes de que sea demasiado tarde."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6QJ27SV",
+  "campo": "sinopsis.en",
+  "valor": "A once-respected television actor stuck in the past and plagued by regret receives a terminal diagnosis. His unlikely response: securing a spot in the Academy Awards' In Memoriam segment before it's too late.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A once-respected television actor stuck in the past and plagued by regret receives a terminal diagnosis. His unlikely response: securing a spot in the Academy Awards' In Memoriam segment before it's too late."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6QJ27SV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/m4RJbZax1UwzmW6WZyDJ1EP1CfW.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/m4RJbZax1UwzmW6WZyDJ1EP1CfW.jpg"
+  }
+ }
+]

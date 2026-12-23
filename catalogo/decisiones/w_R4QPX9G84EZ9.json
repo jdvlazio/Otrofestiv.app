@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX9G84EZ9",
+  "campo": "directores",
+  "valor": [
+   "Thomas Bangalter",
+   "Guy-Manuel De Homem-Christo"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Thomas Bangalter, Guy-Manuel De Homem-Christo"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9G84EZ9",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9G84EZ9",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Francia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9G84EZ9",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9G84EZ9",
+  "campo": "sinopsis.es",
+  "valor": "Dos robots buscan convertirse en humanos en el film de ciencia ficción vanguardista de Daft Punk de 2006, ahora meticulosamente restaurado en 4K para su proyección del 20 aniversario.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dos robots buscan convertirse en humanos en el film de ciencia ficción vanguardista de Daft Punk de 2006, ahora meticulosamente restaurado en 4K para su proyección del 20 aniversario."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9G84EZ9",
+  "campo": "sinopsis.en",
+  "valor": "Two robots quest to become human in Daft Punk's 2006 avant-garde science fiction film, now meticulously restored in 4K for its 20th anniversary screening.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Two robots quest to become human in Daft Punk's 2006 avant-garde science fiction film, now meticulously restored in 4K for its 20th anniversary screening."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9G84EZ9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7140/large_Daftpunk-clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7140/large_Daftpunk-clean-16x9-01.jpg"
+  }
+ }
+]

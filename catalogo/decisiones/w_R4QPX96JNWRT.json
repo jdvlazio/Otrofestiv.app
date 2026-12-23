@@ -1,0 +1,73 @@
+[
+ {
+  "work_id": "w_R4QPX96JNWRT",
+  "campo": "directores",
+  "valor": [
+   "Isabelle Platt",
+   "Sofya Levitsky-Weitz",
+   "Jean Liu",
+   "Jaki Bradley"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Isabelle Platt, Sofya Levitsky-Weitz, Jean Liu, Jaki Bradley"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96JNWRT",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96JNWRT",
+  "campo": "sinopsis.es",
+  "valor": "Maxine nunca ha tenido una relación. Lena nunca ha estado con otra mujer. Cuando Maxine le propone ser novias, Lena acepta con una sola preocupación: no se imagina teniendo sexo con una sola persona el resto de su vida.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Maxine nunca ha tenido una relación. Lena nunca ha estado con otra mujer. Cuando Maxine le propone ser novias, Lena acepta con una sola preocupación: no se imagina teniendo sexo con una sola persona el resto de su vida."
+  }
+ },
+ {
+  "work_id": "w_R4QPX96JNWRT",
+  "campo": "sinopsis.en",
+  "valor": "Maxine's never been in a relationship. Lena's never been in a relationship with another woman. When Maxine asks her to be her girlfriend, Lena's all in with one concern: she doesn't see herself having sex with one person for the rest of her life.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Maxine's never been in a relationship. Lena's never been in a relationship with another woman. When Maxine asks her to be her girlfriend, Lena's all in with one concern: she doesn't see herself having sex with one person for the rest of her life."
+  }
+ },
+ {
+  "work_id": "w_R4QPX96JNWRT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7081/large_Switch_Alyssa-Brocato-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7081/large_Switch_Alyssa-Brocato-Clean-16x9-01.jpg"
+  }
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX8PPK13K",
+  "campo": "directores",
+  "valor": [
+   "Daniel Blake Schwartz"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Daniel Blake Schwartz"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8PPK13K",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8PPK13K",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8PPK13K",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8PPK13K",
+  "campo": "sinopsis.es",
+  "valor": "James recae en el consumo y el trapicheo a pesar del embarazo de su novia. Ella también recae. A su alrededor, otros van y vienen en destellos de supervivencia. Un retrato compasivo del ritmo no lineal de la adicción.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "James recae en el consumo y el trapicheo a pesar del embarazo de su novia. Ella también recae. A su alrededor, otros van y vienen en destellos de supervivencia. Un retrato compasivo del ritmo no lineal de la adicción."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8PPK13K",
+  "campo": "sinopsis.en",
+  "valor": "James slips back into using and dealing despite his girlfriend's pregnancy. She relapses too. Around them, others come and go in fleeting moments of survival and care — a compassionate portrait of addiction's nonlinear cadence.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "James slips back into using and dealing despite his girlfriend's pregnancy. She relapses too. Around them, others come and go in fleeting moments of survival and care — a compassionate portrait of addiction's nonlinear cadence."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8PPK13K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6885/medium_Cotton_Fever-Clean-16x9-01-v2.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6885/medium_Cotton_Fever-Clean-16x9-01-v2.jpg"
+  }
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_R4QPX9ZM2N1V",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9ZM2N1V",
+  "campo": "sinopsis.es",
+  "valor": "Avance de dos próximas series documentales de HBO: Ronan Farrow investiga la historia de una ex reina de belleza más extraña que la ficción, y rastrea el asesinato del legendario detective privado Jack Palladino.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Avance de dos próximas series documentales de HBO: Ronan Farrow investiga la historia de una ex reina de belleza más extraña que la ficción, y rastrea el asesinato del legendario detective privado Jack Palladino."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9ZM2N1V",
+  "campo": "sinopsis.en",
+  "valor": "A preview of two upcoming HBO documentary crime series: Ronan Farrow investigates a former beauty queen's stranger-than-fiction story, and traces the murder of legendary private eye Jack Palladino through his celebrity case files.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A preview of two upcoming HBO documentary crime series: Ronan Farrow investigates a former beauty queen's stranger-than-fiction story, and traces the murder of legendary private eye Jack Palladino through his celebrity case files."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9ZM2N1V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7066/large_TF26-TV-RonanFarrow.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7066/large_TF26-TV-RonanFarrow.jpg"
+  }
+ }
+]

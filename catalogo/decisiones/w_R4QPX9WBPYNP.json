@@ -1,0 +1,56 @@
+[
+ {
+  "work_id": "w_R4QPX9WBPYNP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WBPYNP",
+  "campo": "sinopsis.es",
+  "valor": "Un evento especial que explora qué impulsa a la próxima generación de narradores e innovadores.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un evento especial que explora qué impulsa a la próxima generación de narradores e innovadores."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WBPYNP",
+  "campo": "sinopsis.en",
+  "valor": "A special event exploring what drives the next generation of storytellers and innovators.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A special event exploring what drives the next generation of storytellers and innovators."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9WBPYNP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7169/large_OpenAI_x_Tribeca_website_image.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7169/large_OpenAI_x_Tribeca_website_image.jpg"
+  }
+ }
+]

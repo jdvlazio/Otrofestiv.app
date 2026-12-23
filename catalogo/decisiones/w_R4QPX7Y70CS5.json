@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX7Y70CS5",
+  "campo": "directores",
+  "valor": [
+   "Lyle Lindgren"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Lyle Lindgren"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Y70CS5",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Y70CS5",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "GB",
+   "FR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, Reino Unido, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Y70CS5",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Y70CS5",
+  "campo": "sinopsis.es",
+  "valor": "Las grills, la joyería dental dorada nacida en los barrios de Nueva York, trazan su camino desde los orígenes humildes hasta convertirse en una fuerza cultural global.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Las grills, la joyería dental dorada nacida en los barrios de Nueva York, trazan su camino desde los orígenes humildes hasta convertirse en una fuerza cultural global."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Y70CS5",
+  "campo": "sinopsis.en",
+  "valor": "Grills — the gold dental jewelry born in New York's boroughs — trace their journey from humble origins to a global cultural force. Each piece beams with the personality of the people who fashion and wear them.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Grills — the gold dental jewelry born in New York's boroughs — trace their journey from humble origins to a global cultural force. Each piece beams with the personality of the people who fashion and wear them."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7Y70CS5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tLQzj2qP7RnfmmSiaZ7M9yeDHT0.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/tLQzj2qP7RnfmmSiaZ7M9yeDHT0.jpg"
+  }
+ }
+]

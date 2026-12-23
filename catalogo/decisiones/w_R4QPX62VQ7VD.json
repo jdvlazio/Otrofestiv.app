@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX62VQ7VD",
+  "campo": "directores",
+  "valor": [
+   "Haifaa Al Mansour"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Haifaa Al Mansour"
+  }
+ },
+ {
+  "work_id": "w_R4QPX62VQ7VD",
+  "campo": "anio",
+  "valor": 2013,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2013"
+  }
+ },
+ {
+  "work_id": "w_R4QPX62VQ7VD",
+  "campo": "paises",
+  "valor": [
+   "SA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Arabia Saudita"
+  }
+ },
+ {
+  "work_id": "w_R4QPX62VQ7VD",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4QPX62VQ7VD",
+  "campo": "sinopsis.es",
+  "valor": "La galardonada guionista y directora Haifaa Al Mansour regresa con un thriller criminal de suspenso que sigue la búsqueda de justicia de una mujer cuando el cuerpo de una adolescente aparece en el desierto.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "La galardonada guionista y directora Haifaa Al Mansour regresa con un thriller criminal de suspenso que sigue la búsqueda de justicia de una mujer cuando el cuerpo de una adolescente aparece en el desierto."
+  }
+ },
+ {
+  "work_id": "w_R4QPX62VQ7VD",
+  "campo": "sinopsis.en",
+  "valor": "Award-winning writer-director Haifaa Al Mansour returns with a suspenseful crime thriller, following one woman's journey for justice when the body of a teenage girl is discovered in the desert.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Award-winning writer-director Haifaa Al Mansour returns with a suspenseful crime thriller, following one woman's journey for justice when the body of a teenage girl is discovered in the desert."
+  }
+ },
+ {
+  "work_id": "w_R4QPX62VQ7VD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7002/medium_Unidentified-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7002/medium_Unidentified-Clean-16x9-01.jpg"
+  }
+ }
+]
