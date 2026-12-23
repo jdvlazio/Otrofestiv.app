@@ -6,5 +6,99 @@
   "motivo": "traducida de su sinopsis en inglés; verificada por otro agente",
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)"
+ },
+ {
+  "work_id": "w_FMSMYR6H8CG8",
+  "campo": "directores",
+  "valor": [
+   "Ana Sofía Osorio Ruiz"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Ana Sofía Osorio Ruiz"
+  }
+ },
+ {
+  "work_id": "w_FMSMYR6H8CG8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_FMSMYR6H8CG8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_FMSMYR6H8CG8",
+  "campo": "sinopsis.en",
+  "valor": "Adrian (42) and Emma (38), two divorced parents, meet for the first time in fifteen years to honor the memory of Malena, their only daughter. Before she died, Malena wrote her parents a travel journal, which they must follow together, in each other's company. The trip will not only be a light that allows them to cope with their pain, but also an opportunity to listen to each other and forgive one another. To reconnect.",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Adrian (42) and Emma (38), two divorced parents, meet for the first time in fifteen years to honor the memory of Malena, their only daughter. Before she died, Malena wrote her parents a travel journal, which they must follow together, in each other's company. The trip will not only be a light that allows them to cope with their pain, but also an opportunity to listen to each other and forgive one another. To reconnect."
+  }
+ },
+ {
+  "work_id": "w_FMSMYR6H8CG8",
+  "campo": "xref.tmdb",
+  "valor": 1623557,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "1623557"
+  }
+ },
+ {
+  "work_id": "w_FMSMYR6H8CG8",
+  "campo": "xref.letterboxd",
+  "valor": "lejos-aqui",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "lejos-aqui"
+  }
+ },
+ {
+  "work_id": "w_FMSMYR6H8CG8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/semanacine-2026/lejos-aqui.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "/assets/semanacine-2026/lejos-aqui.jpg"
+  }
  }
 ]

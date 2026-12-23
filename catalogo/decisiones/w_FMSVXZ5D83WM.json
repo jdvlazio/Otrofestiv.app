@@ -1,0 +1,121 @@
+[
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "directores",
+  "valor": [
+   "Alfredo Soderguit"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Alfredo Soderguit"
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "anio",
+  "valor": 2013,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "2013"
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "paises",
+  "valor": [
+   "CO",
+   "UY"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Colombia, Uruguay"
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "generos",
+  "valor": [
+   "Aventura"
+  ],
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Aventura"
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "sinopsis.es",
+  "valor": "Una película de animación que relata las aventuras de una niña que debe resistir las burlas de sus compañeros de colegio por la particularidad de su nombre y apellidos: Anina Yatay Salas, ya que los tres se leen igual en ambos sentidos. Incluida en el apartado Generación del Festival de Cine de Berlín del 2013.",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Una película de animación que relata las aventuras de una niña que debe resistir las burlas de sus compañeros de colegio por la particularidad de su nombre y apellidos: Anina Yatay Salas, ya que los tres se leen igual en ambos sentidos. Incluida en el apartado Generación del Festival de Cine de Berlín del 2013."
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "sinopsis.en",
+  "valor": "Anina Yatay Salas is a ten-year-old whose name spells trouble: those three palindromes in a row are an ongoing source of teasing at school. When a playground fight results in mysterious punishment, Anina will learn to put her problems in perspective and empathize with others in this sweet little daydream of a tale.",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "Anina Yatay Salas is a ten-year-old whose name spells trouble: those three palindromes in a row are an ongoing source of teasing at school. When a playground fight results in mysterious punishment, Anina will learn to put her problems in perspective and empathize with others in this sweet little daydream of a tale."
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "xref.tmdb",
+  "valor": 180644,
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "180644"
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "xref.letterboxd",
+  "valor": "anina",
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "anina"
+  }
+ },
+ {
+  "work_id": "w_FMSVXZ5D83WM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/semanacine-2026/anina.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde semanacine-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "semanacine-2026": "/assets/semanacine-2026/anina.jpg"
+  }
+ }
+]
