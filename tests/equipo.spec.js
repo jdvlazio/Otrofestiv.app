@@ -94,3 +94,27 @@ test('EQ7 — lo escaneado sin señal se sube al cerrar sesión, antes de soltar
   expect(pedidos.at(-2)).toEqual(['escaneos', { sesion: 's1', festival: 'jardin', lista: [{ qr: 'q', funcion: 'f', hora: 1 }] }]);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('voto.lector.jardin.ana@x.co')).cola)).toEqual([]);
 });
+
+test('EQ8 — recién ingresó: a quien está en un equipo se le abre la Cuenta con sus modos; a los demás, nada', async ({ page }) => {
+  let roles = ROLES; await abrir(page, () => roles.length ? { sesion: 's1', roles } : { roles });
+  const entrar = () => page.evaluate(async () => (await import('/src/controller/equipo.js')).equipoAlEntrar());
+  await entrar(); await expect(page.locator('#auth-sheet.open')).toBeVisible(); await expect(page.locator('.modo')).toHaveCount(3);
+  await page.evaluate(async () => { (await import('/src/view/sheets.js')).closeAuthSheet(); localStorage.removeItem('otrofestiv_equipo'); }); await page.waitForTimeout(500);
+  roles = []; await entrar(); await page.waitForTimeout(300); await expect(page.locator('#auth-sheet.open')).toHaveCount(0);
+});
+
+test('EQ9 — quien ya no está en el equipo igual sube lo que había escaneado', async ({ page }) => {
+  const pedidos = await abrir(page, r => r === 'escaneos' ? { resultados: ['revisar'] } : { roles: [] });
+  await page.evaluate(r => { localStorage.setItem('otrofestiv_equipo', JSON.stringify({ sesion: 's1', roles: r, correo: 'ana@x.co', app: true })); localStorage.setItem('voto.lector.jardin.ana@x.co', JSON.stringify({ cola: [{ qr: 'q', funcion: 'f', hora: 1 }] })); }, ROLES);
+  await abrirHoja(page); await expect.poll(() => pedidos.map(p => p[0])).toContain('escaneos'); await expect(page.locator('.modo')).toHaveCount(0);
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('voto.lector.jardin.ana@x.co')).cola.length)).toBe(0);
+});
+
+test('EQ10 — eliminar la cuenta borra también lo del equipo', async ({ page }) => {
+  const pedidos = await abrir(page, r => r === 'equipo/olvidar' ? { ok: true } : { sesion: 's1', roles: ROLES });
+  await abrirHoja(page); await expect(page.locator('.modo')).toHaveCount(3);
+  await page.evaluate(() => { globalThis._sb.rpc = async () => ({}); });
+  await page.locator('#auth-delete-btn').click(); await page.locator('#auth-delete-btn').click();
+  await expect.poll(() => pedidos.at(-1)).toEqual(['equipo/olvidar', { sesion: 's1' }]);
+  expect(await page.evaluate(() => localStorage.getItem('otrofestiv_equipo'))).toBeNull();
+});

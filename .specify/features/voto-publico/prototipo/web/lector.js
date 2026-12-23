@@ -2,6 +2,7 @@ import { abrePuerta as abre, cierraPuerta as cierra } from './dominio/puerta.js'
 import { $, el, icono, encabezado, vista, seccion, vacio, cargando } from './vista/base.js';
 import { pedir, alDia } from './datos/red.js';
 import { alas, dia } from './dominio/tiempo.js';
+import { agrupar } from './dominio/palabras.js';
 import { cajon } from './datos/cajon.js';
 import { ficha } from './vista/obra.js';
 import { cajaDelLector, CON_CUENTA, credencial } from './datos/acceso.js';
@@ -54,7 +55,7 @@ function elegir(d) {
   const grandes = abiertas.length ? abiertas : proximas.slice(0, 1), resto = [...proximas, ...d.funciones.filter(tarde)].filter(f => !grandes.includes(f));
   const texto = f => (antes(f) || tarde(f)) && el('p', { className: 'texto' }, antes(f) ? `Abre ${alas(abre(f))}` : 'Entrada cerrada');
   // Con muchas funciones, el resto va por día: primero hoy, después lo que sigue. Lo de días anteriores ya no se muestra.
-  const porDia = [...Map.groupBy(resto, f => dia(f.inicio))].filter(([, l]) => l.some(f => !tarde(f)) || l.some(f => dia(f.inicio) === dia(t))), unDia = new Set(d.funciones.map(f => dia(f.inicio))).size < 2;
+  const porDia = [...agrupar(resto, f => dia(f.inicio))].filter(([, l]) => l.some(f => !tarde(f)) || l.some(f => dia(f.inicio) === dia(t))), unDia = new Set(d.funciones.map(f => dia(f.inicio))).size < 2;
   const accion = f => abiertas.includes(f) && el('button', { className: 'auth-send-btn', onclick: () => escanear(f) }, 'Escanear');
   if (!d.funciones.length) return app.replaceChildren(cabeza(), vacio('ticket', C.sinFunciones, C.sinFuncionesQue));
   app.replaceChildren(cabeza(), vista(...[seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, abiertas.length ? 'Elegí tu función.' : proximas.length ? 'Todavía no podés escanear.' : 'Ya no quedan funciones por escanear.'), g.cola.length > 0 && el('p', { id: 'pendientes', className: 'texto' }),

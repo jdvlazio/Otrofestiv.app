@@ -36,7 +36,7 @@ jobs:
         run: node --no-warnings guardianes.mjs
       - name: Reglas
         working-directory: .specify/features/voto-publico/prototipo
-        run: node --test pruebas/dominio.test.mjs pruebas/almacen.test.mjs pruebas/reglas.test.mjs pruebas/festivales.test.mjs pruebas/equipo.test.mjs pruebas/azar.test.mjs
+        run: node --test pruebas/dominio.test.mjs pruebas/almacen.test.mjs pruebas/reglas.test.mjs pruebas/festivales.test.mjs pruebas/equipo.test.mjs pruebas/aislamiento.test.mjs pruebas/azar.test.mjs
       # Lo mismo que hace pages.yml: si acá no se arma, allá frenaría la publicación.
       - name: Páginas del equipo
         run: node .specify/features/voto-publico/prototipo/compilar.mjs --equipo https://ejemplo.test/voto "$(mktemp -d)"

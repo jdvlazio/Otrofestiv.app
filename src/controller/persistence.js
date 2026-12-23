@@ -17,7 +17,7 @@ import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
 import { blockDuration, delayMinOf } from '../domain/film.js';
-import { olvidarEquipo } from './equipo.js';
+import { equipoAlEntrar, olvidarEquipo } from './equipo.js';
 import { programarAvisoRecap } from './aviso-recap.js';
 import { posterModel, faltaBoleta, claveBoleta } from '../view/helpers.js';
 
@@ -477,6 +477,7 @@ export async function submitOTP(){
       document.getElementById('auth-sheet-step1').style.display='block';
       document.getElementById('auth-sheet-step2').style.display='none';
       document.getElementById('auth-otp-inp').value='';
+      equipoAlEntrar();
     }
   }catch(e){
     msg.textContent=t('toast_algo_mal');
@@ -508,6 +509,7 @@ export async function deleteAccount(){
   try{
     const{error}=await _sb.rpc('delete_user');
     if(error) throw error;
+    olvidarEquipo(true);
     await _sbSignOut();
     closeAuthSheet();
     showToast(t('toast_cuenta_eliminada'),'info');

@@ -8,5 +8,7 @@ export const dosDecimales = n => Number(n).toLocaleString('es-CO', { minimumFrac
 export const sinEmoji = t => (t ?? '').replace(/^[^\p{L}\p{N}(«]+/u, '');
 export const porNombre = (x, y) => x.localeCompare(y, 'es', { numeric: true });
 export const sinRepetir = (filas, campo) => [...new Map(filas.map(x => [x[campo], x])).values()];
+// Como Map.groupBy, que en teléfonos de antes de 2024 no existe.
+export const agrupar = (lista, de) => { const m = new Map(); for (const x of lista) { const k = de(x); m.has(k) ? m.get(k).push(x) : m.set(k, [x]); } return m; };
 // [valor, cuántas veces], de más a menos; a igual cantidad, por nombre.
-export const contar = (lista, de) => [...Map.groupBy(lista, de)].map(([v, l]) => [v, l.length]).sort((x, y) => y[1] - x[1] || porNombre(x[0], y[0]));
+export const contar = (lista, de) => [...agrupar(lista, de)].map(([v, l]) => [v, l.length]).sort((x, y) => y[1] - x[1] || porNombre(x[0], y[0]));

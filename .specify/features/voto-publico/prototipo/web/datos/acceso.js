@@ -10,12 +10,12 @@ const enlace = location.hash.slice(1);
 
 export function leerCuenta() { try { const c = JSON.parse(cajon.leer(LLAVE) || 'null'); return c?.sesion && Array.isArray(c.roles) ? c : null; } catch { return null; } }
 const guardarCuenta = c => cajon.poner(LLAVE, c ? JSON.stringify(c) : '');
-// Se lee en cada pedido: si la sesión se renovó en otra pestaña, sirve la nueva. Si ahí entró otra persona, esta página no actúa en su nombre: empieza de nuevo.
+// Se lee en cada pedido: si la sesión se renovó en otra pestaña, sirve la nueva. Si ahí entró otra persona, esta página no actúa en su nombre: empieza de nuevo. Sin sesión no se recarga: el servidor contesta que no y la página lo dice.
 const MIO = leerCuenta()?.correo;
 export function credencial(nombre) {
   if (!CON_CUENTA) return { [nombre]: enlace };
-  const c = leerCuenta(), sirve = c && c.correo === MIO; if (!sirve) location.reload();
-  return { sesion: sirve ? c.sesion : '', festival: FESTIVAL };
+  const c = leerCuenta(), otra = c && c.correo !== MIO; if (otra) location.reload();
+  return { sesion: c && !otra ? c.sesion : '', festival: FESTIVAL };
 }
 // Lo escaneado se guarda por persona y festival, no por sesión: al volver a entrar, lo que faltaba subir sigue ahí.
 export const cajaDelLector = () => CON_CUENTA ? `voto.lector.${FESTIVAL}.${MIO ?? ''}` : `voto.lector.${enlace}`;

@@ -6,7 +6,7 @@
 // (storage.getEquipo): { sesion, roles, correo, app }.
 
 import { storage } from '../storage/storage.js';
-import { pintarModos, alAbrirCuenta, closeAuthSheet } from '../view/sheets.js';
+import { pintarModos, alAbrirCuenta, closeAuthSheet, openAuthSheet } from '../view/sheets.js';
 
 const API='https://isyvfjjnlgyewkpufcjs.supabase.co/functions/v1/voto';
 const PAGINA={ coordinador:'coordinador.html', voluntario:'lector.html' };
@@ -55,7 +55,23 @@ async function mostrarModos(){
     }
     storage.setEquipo(c);
     pintarModos(c?.roles);
+    if(c?.roles.length) _guardarPaginas();
+    _subirPendientes(c);
   }catch(e){ /* sin red o servidor caído: queda lo guardado */ }
+}
+
+// Deja las páginas del equipo guardadas: la primera vez también abren sin señal.
+function _guardarPaginas(){
+  if('serviceWorker' in navigator) navigator.serviceWorker.register('/equipo/sw.js',{scope:'/equipo/'}).catch(()=>{});
+}
+
+// Recién ingresó con su código: si está en un equipo, la Cuenta se abre con sus modos.
+// A los demás no se les abre nada. Si tarda, no interrumpe: los verá en su Cuenta.
+export async function equipoAlEntrar(){
+  const desde=Date.now();
+  while(!_miCorreo()&&Date.now()-desde<3000) await new Promise(r=>setTimeout(r,100));
+  await mostrarModos();
+  if(_guardado(_miCorreo())?.roles.length&&Date.now()-desde<5000) openAuthSheet();
 }
 
 export function abrirModo(rol,festival){
@@ -65,16 +81,17 @@ export function abrirModo(rol,festival){
 
 // Al cerrar sesión o eliminar la cuenta, el celular olvida también el equipo.
 // Antes de soltar la sesión sube lo que haya quedado escaneado.
-export function olvidarEquipo(){
+// Con `borrar` (eliminó su cuenta), el servidor borra también su email y su nombre.
+export function olvidarEquipo(borrar=false){
   const c=storage.getEquipo();
   _turno++;
   storage.setEquipo(null);
-  if(c) _subirPendientes(c).finally(()=>pedir('equipo/salir',{sesion:c.sesion}).catch(()=>{}));
+  if(c) _subirPendientes(c).finally(()=>pedir(borrar?'equipo/olvidar':'equipo/salir',{sesion:c.sesion}).catch(()=>{}));
 }
 
 async function _subirPendientes(c=storage.getEquipo()){
-  for(const {rol,festival} of c?.roles||[]){
-    if(rol!=='voluntario') continue;
+  if(!c?.sesion) return;
+  for(const festival of storage.festivalesConCola(c.correo)){
     try{
       for(let lote; (lote=storage.getColaEquipo(festival,c.correo).slice(0,20)).length;){
         const r=await pedir('escaneos',{sesion:c.sesion,festival,lista:lote});

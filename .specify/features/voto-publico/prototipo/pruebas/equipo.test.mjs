@@ -61,6 +61,18 @@ test('quitar el permiso corta al instante y cierra la sesión: si vuelve, entra 
   assert.deepEqual(await m.general('quitar', { id: 'uno', correo: 'ana@festival.co' }), { error: 'correo' }); await m.general('sumar', { id: 'uno', correo: 'ana@festival.co' }); assert.deepEqual(await m.con('ver'), { error: 'clave' });
   assert.equal((await m.pedir('coord/ver', { sesion: await m.entrar('ana@festival.co'), festival: 'uno' })).festival.id, 'uno');
 });
+test('quitar a quien coordina deja sin efecto el enlace con clave, y la lista dice quién está', async () => {
+  const m = await mundo(), { enlace } = await m.general('crear', { vacio: { id: 'z', nombre: 'Z', almacen: 'z' } }), clave = enlace.split('#')[1], lista = async () => (await m.general('ver')).festivales.find(f => f.id === 'z').coordinadores;
+  await m.general('sumar', { id: 'z', correo: 'Eva@x.co' }); assert.deepEqual(await lista(), [{ correo: 'Eva@x.co', estado: 'todavía no entró' }]);
+  await m.entrar('eva@x.co'); assert.equal((await lista())[0].estado, 'entró'); assert.equal((await m.pedir('coord/ver', { clave })).festival.id, 'z');
+  assert.deepEqual(await m.general('quitar', { id: 'z', correo: 'eva@x.co' }), { ok: true }); assert.deepEqual(await m.pedir('coord/ver', { clave }), { error: 'clave' }); assert.deepEqual(await lista(), []);
+  await m.general('sumar', { id: 'z', correo: 'fe@x.co' }); m.pasar(15 * DIA); assert.equal((await lista())[0].estado, 'venció');
+});
+test('eliminar la cuenta borra el email y el nombre, y lo escaneado queda', async () => {
+  const m = await dos(), a = await m.pase('p1@x.co'); await m.con('invitar', { nombre: 'Beto', correo: 'beto@x.co', salas: ['S1'] }); const beto = await m.entrar('beto@x.co'); m.hora('10T19:00'); assert.equal((await m.escanear(beto, a)).estado, 'ok');
+  assert.deepEqual(await m.pedir('equipo/olvidar', { sesion: beto }), { ok: true }); assert.deepEqual(await m.pedir('equipo/olvidar', { sesion: beto }), { error: 'sesión' }); assert.ok((await m.pedir('lector', { sesion: beto, festival: 'uno' })).error);
+  const v = JSON.stringify(await m.con('ver')); assert.ok(!/beto/i.test(v)); assert.ok(/"escaneos":1/.test(v));
+});
 test('cerrar sesión y el vencimiento dejan afuera', async () => {
   const m = await dos(), otra = await m.entrar('ana@festival.co'); await m.pedir('equipo/salir', { sesion: m.ana }); assert.deepEqual(await m.con('ver'), { error: 'clave' }); assert.ok((await m.pedir('equipo/roles', { sesion: otra })).roles.length);
   m.pasar(61 * DIA); assert.deepEqual(await m.pedir('equipo/roles', { sesion: otra }), { error: 'sesión' }); assert.deepEqual(await m.pedir('equipo/salir', {}), { ok: true });

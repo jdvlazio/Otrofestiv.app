@@ -1,6 +1,7 @@
 // El equipo con su cuenta, de punta a punta en un celular: un festival sin programa, invitar por email, la llegada del programa, elegir salas,
 // escanear sin señal, cambiar de modo, cerrar sesión y quedarse sin permiso. Con el FICCI 65 de verdad, un mes antes de su fecha.
 // Uso: node pruebas/cuenta.mjs [carpeta para las capturas]
+import { execFile } from 'node:child_process'; import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import assert from 'node:assert/strict'; import crypto from 'node:crypto';
 process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
@@ -11,7 +12,7 @@ indice({}); fs.mkdirSync(`${T}/datos`, { mode: 0o700 }); const HOY = +new Date('
 const prender = async () => { const h = spawn('node', ['servidor.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, VOTO_PRUEBA: '1', VOTO_DATOS: `${T}/datos`, VOTO_ALMACEN: A, VOTO_IP: '127.0.0.1', PORT: `${PUERTO}` }, stdio: ['ignore', 'pipe', 'inherit'] });
   await new Promise((r, x) => { h.stdout.once('data', r); h.once('exit', () => x(Error('no arrancó'))); }); return h; };
 const apagar = h => new Promise(r => { h.removeAllListeners('exit'); h.on('exit', r); h.kill(); });
-let s = await prender(); const b = await chromium.launch({ args: ['--ignore-certificate-errors', '--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] }), errores = [];
+const raizAlta = new URL('..', import.meta.url).pathname; let s = await prender(); const b = await chromium.launch({ args: ['--ignore-certificate-errors', '--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] }), errores = [];
 const general = async (r, x) => (await fetch(`${U}/api/general/${r}`, { method: 'POST', body: JSON.stringify({ clave: JSON.parse(fs.readFileSync(`${T}/datos/llaves.json`)).general, ...x }) })).json();
 const celular = async (w = 390, h = 844) => { const c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true, locale: 'es-CO', timezoneId: 'America/Bogota' }), p = await c.newPage();
   p.on('pageerror', e => errores.push(e.message)); return p; };
@@ -32,6 +33,10 @@ const ingresar = async (p, correo) => { await p.goto(`${U}/equipo/`); await p.ge
 const invitar = async (p, nombre, correo) => { await B(p, 'Voluntarios').click(); await p.waitForTimeout(700); await B(p, 'Invitar voluntario').click(); await p.getByLabel('Nombre del voluntario').fill(nombre); await p.getByLabel('Email del voluntario').fill(correo); };
 try {
   assert.ok((await general('crear', { vacio: { id: 'ficci66', nombre: 'FICCI 66', almacen: 'ficci66' } })).enlace); assert.deepEqual(await general('sumar', { id: 'ficci66', correo: 'coordinacion@ejemplo.com' }), { ok: true });
+  // El comando con que Otrofestiv da de alta: crea, suma, lista y quita, y nunca muestra una clave.
+  const alta = async (...x) => (await promisify(execFile)('node', ['--no-warnings', 'alta.mjs', ...x], { cwd: raizAlta, env: { ...process.env, VOTO_API: `${U}/api`, VOTO_ORIGEN: U, VOTO_GENERAL: JSON.parse(fs.readFileSync(`${T}/datos/llaves.json`)).general, NODE_TLS_REJECT_UNAUTHORIZED: '0' } })).stdout;
+  let dicho = await alta('crear', 'otro27', 'Otro 27') + await alta('sumar', 'otro27', 'eva@ejemplo.com'); const verlos = await alta(); assert.match(verlos, /otro27 · Otro 27 · 0 funciones\n {3}eva@ejemplo\.com: todavía no entró/); dicho += verlos + await alta('quitar', 'otro27', 'eva@ejemplo.com');
+  assert.ok(!/#|https?:|clave/.test(dicho)); assert.match(await alta(), /Otro 27 · 0 funciones\n {3}sin coordinador/); await assert.rejects(alta('sumar', 'nada', 'eva@ejemplo.com'));
   // La puerta: un código malo, un email sin equipo y quien coordina.
   const p = await celular(); await p.goto(`${U}/equipo/`); await p.getByLabel('Tu email').waitFor(); await foto(p, '01-entrar');
   await p.getByLabel('Tu email').fill('nadie@ejemplo.com'); await B(p, 'Enviar código').click(); await p.getByLabel('Código').fill('00000000'); await foto(p, '02-codigo'); await B(p, 'Confirmar').click(); await ve(p, 'Código incorrecto o expirado.');
@@ -73,6 +78,13 @@ try {
   await p.waitForTimeout(700); await B(p, 'Cuenta').click(); await B(p, 'Cerrar sesión').click(); await p.getByLabel('Tu email').waitFor(); assert.equal(await p.evaluate(() => localStorage.getItem('otrofestiv_equipo')), '');
   await p.goto(`${U}/equipo/coordinador.html?f=ficci66`); await p.waitForURL(/\/equipo\/$/); // sin sesión no se ve nada
   assert.deepEqual(errores, []);
+  // Sin sesión, o con una que ya no sirve, ninguna página se queda recargando.
+  const w = await celular(); let cargas = 0; w.on('framenavigated', f => { if (f === w.mainFrame()) cargas++; });
+  for (const [pagina, sesion] of [['coordinador', null], ['lector', null], ['coordinador', 'vencida'], ['lector', 'vencida']]) {
+    await w.goto(`${U}/equipo/`); await w.evaluate(x => localStorage.setItem('otrofestiv_equipo', x ? JSON.stringify({ sesion: x, correo: 'nadie@ejemplo.com', roles: [{ festival: 'ficci66', nombre: 'FICCI 66', rol: 'voluntario' }] }) : ''), sesion);
+    cargas = 0; await w.goto(`${U}/equipo/${pagina}.html?f=ficci66`).catch(() => {}); await w.waitForTimeout(6000); assert.ok(cargas <= 3, `${pagina}, sesión ${sesion}: cargó ${cargas} veces`);
+    const quieta = cargas; await w.waitForTimeout(2000); assert.equal(cargas, quieta);
+  }
   // El celular más chico, con dos modos y un email largo.
   const q = await celular(320, 568); assert.deepEqual(await general('sumar', { id: 'ficci66', correo: 'un.email.bastante.largo.de.verdad@festivaldecine.ejemplo.com' }), { ok: true });
   await ingresar(q, 'un.email.bastante.largo.de.verdad@festivaldecine.ejemplo.com'); await q.locator('.dtab').first().waitFor(); await q.waitForTimeout(1500); await foto(q, '20-chico'); await B(q, 'Cuenta').click(); await foto(q, '21-chico-cuenta'); await B(q, 'Cancelar').click();

@@ -46,7 +46,8 @@ function colgar(sitio) {
 // Con { robots }: la clave pública del control antirobots.
 // Con { equipo }: las de quien coordina y quien escanea, con cuenta.
 export function paginas({ api, robots, equipo } = {}) {
-  const origen = { '/jsqr.js': 'node_modules/jsqr/dist/jsQR.js', '/qrcode.js': 'node_modules/qrcode-generator/dist/qrcode.mjs' };
+  // Copias fijas (librerias/): publicar la app no depende de bajar nada.
+  const origen = { '/jsqr.js': 'librerias/jsQR.js', '/qrcode.js': 'librerias/qrcode.mjs' };
   for (const f of fs.readdirSync(aca('./web'), { recursive: true })) if (/\.\w+$/.test(f) && !(equipo ? SOLO_PUBLICO : SOLO_EQUIPO).test(f)) origen[`/${f}`] = `web/${f}`;
   // Fuentes, módulos y estilo salen de la app misma, en lista cerrada: nunca una copia.
   for (const p of [400, 500, 600, 700, 800]) origen[`/fonts/plus-jakarta-sans-latin-${p}-normal.woff2`] = `${raizRepo}fonts/plus-jakarta-sans-latin-${p}-normal.woff2`;

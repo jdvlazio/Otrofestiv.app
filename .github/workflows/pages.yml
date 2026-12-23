@@ -82,8 +82,6 @@ jobs:
       - name: Armar las páginas del equipo
         run: |
           VOTO=.specify/features/voto-publico/prototipo
-          instalar() { npm ci --prefix $VOTO --omit=dev --ignore-scripts --no-audit --no-fund; }
-          instalar || { sleep 20; instalar; } || { sleep 60; instalar; }
           node $VOTO/compilar.mjs --equipo https://isyvfjjnlgyewkpufcjs.supabase.co/functions/v1/voto .
           rm -rf .specify/features/voto-publico   # solo en la copia: el código del servidor no se publica
           test -s equipo/index.html && test -s equipo/sw.js

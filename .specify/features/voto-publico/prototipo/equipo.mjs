@@ -35,6 +35,13 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
     },
     async rolesDe(sesion) { const c = await deSesion(sesion); return c ? { roles: await roles(c) } : { error: 'sesión' }; },
     async salirEquipo(sesion) { await q('delete from voto.equipo_sesion where hash=$1', [clave(texto(sesion))]); return { ok: true }; },
+    // Eliminó su cuenta de Otrofestiv: se borran su email, sus sesiones y su nombre. Lo que escaneó queda, sin decir quién fue.
+    async olvidarPersona(sesion) {
+      const c = await deSesion(sesion); if (!c) return { error: 'sesión' };
+      await q(`with s as (delete from voto.equipo_sesion where correo_norm=$1), e as (delete from voto.equipo where correo_norm=$1 returning voluntario)
+        update voto.voluntario set activo=false,nombre='Voluntario' where id in(select voluntario from e where voluntario is not null)`, [c]);
+      return { ok: true };
+    },
     // El festival que coordina esa sesión, o null. Nunca se confía en el que mande la página.
     async coordina(sesion, fest) {
       const c = await deSesion(sesion); return c ? (await uno(`select e.festival from voto.equipo e where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador' and voto.vigente(e,$3)`, [texto(fest), c, ahora()]))?.festival ?? null : null;

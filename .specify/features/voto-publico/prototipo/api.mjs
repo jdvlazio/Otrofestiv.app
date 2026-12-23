@@ -18,7 +18,7 @@ export const publicas = (api, humano) => ({
   lector: b => api.verLector(puerta(b)), escaneos: b => Array.isArray(b.lista) ? api.subir(puerta(b), b.lista) : { error: 'lista' },
 });
 // El equipo: se cambia la sesión de Otrofestiv por una propia, y cada quien ve solo sus permisos.
-export const cuentas = api => ({ entrar: b => api.entrarEquipo(b.token), roles: b => api.rolesDe(b.sesion), salir: b => api.salirEquipo(b.sesion) });
+export const cuentas = api => ({ entrar: b => api.entrarEquipo(b.token), roles: b => api.rolesDe(b.sesion), salir: b => api.salirEquipo(b.sesion), olvidar: b => api.olvidarPersona(b.sesion) });
 // Cada ruta recibe el festival que abrió la clave o la cuenta (f), nunca uno que mande la página.
 export const coordinacion = (api, { prueba, controles, url }) => ({
   // Se pregunta cada 10 segundos: si nada cambió, la respuesta es «igual»; si solo cambiaron las cuentas, el programa no se repite.
@@ -45,7 +45,9 @@ export const generales = (api, { url }) => {
   return { ver: () => api.festivales(), crear: async b => enlace(await (b.vacio ? api.crearVacio(b.vacio) : b.almacen ? api.crearDelAlmacen(b.almacen, b.dias) : api.crearFestival(b.festival))),
     // Aceptar a mano un cambio de programa muy grande, que solo no entra.
     programa: b => api.ponerAlDia(String(b.id), { ya: true, forzar: b.forzar === true }), clave: async b => enlace(await api.nuevaClave(b.id)),
-    sumar: b => api.sumarCoordinador(b.id, b.correo), quitar: b => api.quitarCoordinador(b.id, b.correo) };
+    sumar: b => api.sumarCoordinador(b.id, b.correo), 
+    // Quien coordinaba pudo tener también el enlace con clave: al quitarlo, ese enlace deja de abrir.
+    quitar: async b => { const r = await api.quitarCoordinador(b.id, b.correo); if (r.ok) await api.nuevaClave(b.id); return r; } };
 };
 // uno/dos: las dos partes de la dirección después de la base (p. ej. «coord/ver»). Sin clave configurada, lo general no abre.
 export const atender = ({ rutas, coord, general, clave, festivalDe, coordina = () => null, cuentas = {} }) => async (uno, dos, b, ip) => {

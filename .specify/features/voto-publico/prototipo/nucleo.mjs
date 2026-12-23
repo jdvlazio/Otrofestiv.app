@@ -149,7 +149,8 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     async heredarClave(id, clave) { if (clave) await q('update voto.festival set clave_hash=$2 where id=$1 and clave_hash is null', [id, hash(`coord|${clave}`)]); },
     async festivales() {
       return { festivales: await q(`select t.id,t.nombre,t.prueba,(select count(*)::int from voto.estado_funcion e where e.festival=t.id) funciones,
-        (select a.detalle-'festival' from voto.auditoria a where a.accion='programa' and a.detalle->>'festival'=t.id order by a.hora desc,a.id desc limit 1) programa from voto.festival t order by t.nombre`) };
+        (select coalesce(jsonb_agg(jsonb_build_object('correo',e.correo,'estado',case when not voto.vigente(e,$1) then 'venció' when e.entro is null then 'todavía no entró' else 'entró' end) order by e.correo),'[]') from voto.equipo e where e.festival=t.id and e.rol='coordinador' and e.activo) coordinadores,
+        (select a.detalle-'festival' from voto.auditoria a where a.accion='programa' and a.detalle->>'festival'=t.id order by a.hora desc,a.id desc limit 1) programa from voto.festival t order by t.nombre`, [ahora()]) };
     },
     // Se puede crear sin programa: el equipo entra antes, y las funciones llegan solas cuando «almacen» aparezca publicado.
     crearVacio(d) { return typeof d?.almacen === 'string' && /^[\w-]{1,60}$/.test(d.almacen) ? api.crearFestival({ id: d.id, nombre: d.nombre, obras: [], funciones: [], fuente: { festival: d.almacen, archivo: null, dias: 0 } }, true) : { error: 'datos', detalle: 'almacen' }; },

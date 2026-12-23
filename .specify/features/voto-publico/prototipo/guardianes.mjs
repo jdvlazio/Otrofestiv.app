@@ -160,6 +160,9 @@ export const GUARDIANES = [
   ['voto-eslint', 'sin nombres sueltos ni sobras', eslint, sumar('web/panel/acciones.js', 'const sobra = noExiste;')],
 ];
 
+// Lo que falta en teléfonos de antes de 2024 deja la página en «Cargando…».
+const telefonosViejos = m => [...m].filter(([f]) => /^web\/.*\.js$/.test(f)).flatMap(([f, t]) => /\b(Map|Object)\.groupBy\(|Promise\.withResolvers|\.(union|difference|intersection)\(/.test(t) ? [`${f}: usa algo que un teléfono de antes de 2024 no tiene`] : []);
+GUARDIANES.push(['voto-telefonos', 'abre en teléfonos de hace unos años', telefonosViejos, sumar('web/panel/acciones.js', 'Map.groupBy([], x => x);')]);
 export async function revisar() {
   const m = mundo(), r = [];
   for (const [nombre, cuida, guardian, cebo, conCebo] of GUARDIANES) {
