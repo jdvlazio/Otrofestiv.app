@@ -18,5 +18,84 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-kick-1/"
+ },
+ {
+  "work_id": "w_R4NEB4NDTQV4",
+  "campo": "directores",
+  "valor": [
+   "Mengshi Hu"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Mengshi Hu"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4NDTQV4",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4NDTQV4",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4NDTQV4",
+  "campo": "sinopsis.es",
+  "valor": "Un relato animado que explora los sueños, desafíos y emociones que rodean el acto más simple y universal del fútbol: patear un balón.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Un relato animado que explora los sueños, desafíos y emociones que rodean el acto más simple y universal del fútbol: patear un balón."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4NDTQV4",
+  "campo": "sinopsis.en",
+  "valor": "An animated tale exploring the dreams, challenges and emotions surrounding football's simplest and most universal act: kicking a ball.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "An animated tale exploring the dreams, challenges and emotions surrounding football's simplest and most universal act: kicking a ball."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4NDTQV4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/el-remate.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/el-remate.jpg"
+  }
  }
 ]

@@ -25,5 +25,84 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB3TNQA8Z",
+  "campo": "paises",
+  "valor": [
+   "PT"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Portugal"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3TNQA8Z",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3TNQA8Z",
+  "campo": "sinopsis.es",
+  "valor": "Master Bruno vive inmerso en un universo fantástico donde el fútbol, la magia y la imaginación se entrelazan. A través de una aventura llena de humor y situaciones inesperadas, deberá enfrentarse a las misteriosas Macumbas of the Ball, descubriendo que el verdadero poder se encuentra en la amistad, la valentía y la pasión por el juego.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Master Bruno vive inmerso en un universo fantástico donde el fútbol, la magia y la imaginación se entrelazan. A través de una aventura llena de humor y situaciones inesperadas, deberá enfrentarse a las misteriosas Macumbas of the Ball, descubriendo que el verdadero poder se encuentra en la amistad, la valentía y la pasión por el juego."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3TNQA8Z",
+  "campo": "sinopsis.en",
+  "valor": "Master Bruno lives immersed in a fantastic universe where football, magic and imagination intertwine. Through an adventure full of humor and unexpected situations, he must face the mysterious Macumbas of the Ball, discovering that true power lies in friendship, courage and passion for the game.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Master Bruno lives immersed in a fantastic universe where football, magic and imagination intertwine. Through an adventure full of humor and unexpected situations, he must face the mysterious Macumbas of the Ball, discovering that true power lies in friendship, courage and passion for the game."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3TNQA8Z",
+  "campo": "xref.letterboxd",
+  "valor": "master-bruno-and-the-perfidious-macumbas",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "master-bruno-and-the-perfidious-macumbas"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3TNQA8Z",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/master-bruno.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/master-bruno.jpg"
+  }
  }
 ]

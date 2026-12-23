@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "directores",
+  "valor": [
+   "David Carlier",
+   "Mario Mantilla",
+   "Cata Serrano"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "David Carlier, Mario Mantilla, Cata Serrano"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "sinopsis.es",
+  "valor": "Ximena, una adolescente venezolana recién llegada a Colombia, desafía prejuicios y barreras sociales para formar un equipo femenino de fútbol y competir en la liga interbarrios.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Ximena, una adolescente venezolana recién llegada a Colombia, desafía prejuicios y barreras sociales para formar un equipo femenino de fútbol y competir en la liga interbarrios."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "sinopsis.en",
+  "valor": "Ximena, a Venezuelan teenager newly arrived in Colombia, defies prejudice and social barriers to form a women's football team and compete in the inter-neighborhood league.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Ximena, a Venezuelan teenager newly arrived in Colombia, defies prejudice and social barriers to form a women's football team and compete in the inter-neighborhood league."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "xref.tmdb",
+  "valor": 1733726,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "1733726"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "xref.letterboxd",
+  "valor": "juegan-como-ninas",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "juegan-como-ninas"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4P1S6D5",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/juegan-como-ninas.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/juegan-como-ninas.jpg"
+  }
+ }
+]

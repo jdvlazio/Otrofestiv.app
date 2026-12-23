@@ -1,0 +1,81 @@
+[
+ {
+  "work_id": "w_R4NEB3Q7JC1N",
+  "campo": "directores",
+  "valor": [
+   "Diego Armando Izquierdo"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Diego Armando Izquierdo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3Q7JC1N",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3Q7JC1N",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3Q7JC1N",
+  "campo": "sinopsis.es",
+  "valor": "Un recorrido por las expresiones populares del fútbol colombiano donde la pasión, la fiesta y la apropiación comunitaria convierten el juego en un fenómeno cultural que trasciende las canchas.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Un recorrido por las expresiones populares del fútbol colombiano donde la pasión, la fiesta y la apropiación comunitaria convierten el juego en un fenómeno cultural que trasciende las canchas."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3Q7JC1N",
+  "campo": "sinopsis.en",
+  "valor": "A journey through the popular expressions of Colombian football, where passion, celebration and community ownership turn the game into a cultural phenomenon that transcends the pitch.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A journey through the popular expressions of Colombian football, where passion, celebration and community ownership turn the game into a cultural phenomenon that transcends the pitch."
+  }
+ },
+ {
+  "work_id": "w_R4NEB3Q7JC1N",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/la-fiesta-del-futbol-popular.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/la-fiesta-del-futbol-popular.jpg"
+  }
+ }
+]

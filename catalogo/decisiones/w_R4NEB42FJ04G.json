@@ -15,5 +15,84 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB42FJ04G",
+  "campo": "directores",
+  "valor": [
+   "Massimiliano Pacifico"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Massimiliano Pacifico"
+  }
+ },
+ {
+  "work_id": "w_R4NEB42FJ04G",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB42FJ04G",
+  "campo": "sinopsis.es",
+  "valor": "Un recorrido por los murales dedicados a Diego Maradona y el legado cultural que sigue vivo en las calles.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Un recorrido por los murales dedicados a Diego Maradona y el legado cultural que sigue vivo en las calles."
+  }
+ },
+ {
+  "work_id": "w_R4NEB42FJ04G",
+  "campo": "sinopsis.en",
+  "valor": "A journey through the murals dedicated to Diego Maradona and the cultural legacy still alive in the streets.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A journey through the murals dedicated to Diego Maradona and the cultural legacy still alive in the streets."
+  }
+ },
+ {
+  "work_id": "w_R4NEB42FJ04G",
+  "campo": "xref.letterboxd",
+  "valor": "il-murales-del-campione",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "il-murales-del-campione"
+  }
+ },
+ {
+  "work_id": "w_R4NEB42FJ04G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/los-murales-del-campeon.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/los-murales-del-campeon.jpg"
+  }
  }
 ]

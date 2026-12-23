@@ -26,5 +26,70 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB4QJHPRY",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QJHPRY",
+  "campo": "sinopsis.es",
+  "valor": "Una mirada cultural y profundamente humana sobre la vida de Diego Maradona contada a través de la música, la literatura, la poesía y las artes. Más de cuarenta artistas reflexionan sobre la huella que dejó el Diez en sus obras y en sus vidas.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Una mirada cultural y profundamente humana sobre la vida de Diego Maradona contada a través de la música, la literatura, la poesía y las artes. Más de cuarenta artistas reflexionan sobre la huella que dejó el Diez en sus obras y en sus vidas."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QJHPRY",
+  "campo": "sinopsis.en",
+  "valor": "A cultural and deeply human look at the life of Diego Maradona, told through music, literature, poetry and the arts. More than forty artists reflect on the mark El Diez left on their work and their lives.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A cultural and deeply human look at the life of Diego Maradona, told through music, literature, poetry and the arts. More than forty artists reflect on the mark El Diez left on their work and their lives."
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QJHPRY",
+  "campo": "xref.letterboxd",
+  "valor": "el-documental-del-10",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "el-documental-del-10"
+  }
+ },
+ {
+  "work_id": "w_R4NEB4QJHPRY",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/el-documental-del-10.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/el-documental-del-10.jpg"
+  }
  }
 ]

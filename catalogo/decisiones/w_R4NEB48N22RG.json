@@ -15,5 +15,84 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB48N22RG",
+  "campo": "directores",
+  "valor": [
+   "Jefferson Rodrigues"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Jefferson Rodrigues"
+  }
+ },
+ {
+  "work_id": "w_R4NEB48N22RG",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4NEB48N22RG",
+  "campo": "sinopsis.es",
+  "valor": "Un relato sobre tradición familiar, pasión futbolera y el legado que atraviesa generaciones en una comunidad brasileña.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "Un relato sobre tradición familiar, pasión futbolera y el legado que atraviesa generaciones en una comunidad brasileña."
+  }
+ },
+ {
+  "work_id": "w_R4NEB48N22RG",
+  "campo": "sinopsis.en",
+  "valor": "A tale of family tradition, football passion and a legacy that runs through generations in a Brazilian community.",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "A tale of family tradition, football passion and a legacy that runs through generations in a Brazilian community."
+  }
+ },
+ {
+  "work_id": "w_R4NEB48N22RG",
+  "campo": "xref.letterboxd",
+  "valor": "a-heranca-de-chico",
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "a-heranca-de-chico"
+  }
+ },
+ {
+  "work_id": "w_R4NEB48N22RG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/tercertiempo/la-herencia-de-chico.jpg",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde tercertiempo-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tercertiempo-2026": "/assets/tercertiempo/la-herencia-de-chico.jpg"
+  }
  }
 ]
