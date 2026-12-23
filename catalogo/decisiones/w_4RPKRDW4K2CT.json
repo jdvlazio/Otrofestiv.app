@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPKRDW4K2CT",
+  "campo": "directores",
+  "valor": [
+   "Ines Serrano"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Ines Serrano"
+  }
+ },
+ {
+  "work_id": "w_4RPKRDW4K2CT",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_4RPKRDW4K2CT",
+  "campo": "sinopsis.es",
+  "valor": "La confesión de bisexualidad de una joven deja al descubierto las dinámicas dañinas de una amistad de muchos años.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "La confesión de bisexualidad de una joven deja al descubierto las dinámicas dañinas de una amistad de muchos años."
+  }
+ },
+ {
+  "work_id": "w_4RPKRDW4K2CT",
+  "campo": "sinopsis.en",
+  "valor": "A young woman’s confession of bisexuality exposes the harmful dynamics of a long friendship.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A young woman’s confession of bisexuality exposes the harmful dynamics of a long friendship."
+  }
+ },
+ {
+  "work_id": "w_4RPKRDW4K2CT",
+  "campo": "xref.tmdb",
+  "valor": 1812488,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812488"
+  }
+ },
+ {
+  "work_id": "w_4RPKRDW4K2CT",
+  "campo": "xref.letterboxd",
+  "valor": "young-wild-things",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "young-wild-things"
+  }
+ },
+ {
+  "work_id": "w_4RPKRDW4K2CT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/young-wild-things.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/young-wild-things.jpg"
+  }
+ }
+]

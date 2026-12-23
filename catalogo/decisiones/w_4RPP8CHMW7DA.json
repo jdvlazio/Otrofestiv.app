@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_4RPP8CHMW7DA",
+  "campo": "directores",
+  "valor": [
+   "Norberto Díaz"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Norberto Díaz"
+  }
+ },
+ {
+  "work_id": "w_4RPP8CHMW7DA",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPP8CHMW7DA",
+  "campo": "sinopsis.es",
+  "valor": "Historias de personas LGBTIQA+ en Colombia visibilizan identidades diversas y experiencias de exclusión.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Historias de personas LGBTIQA+ en Colombia visibilizan identidades diversas y experiencias de exclusión."
+  }
+ },
+ {
+  "work_id": "w_4RPP8CHMW7DA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/yo-soy-yo.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/yo-soy-yo.jpg"
+  }
+ }
+]

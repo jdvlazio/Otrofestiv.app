@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "directores",
+  "valor": [
+   "Fran Expósito"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Fran Expósito"
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "sinopsis.es",
+  "valor": "Un adolescente busca refugio frente a la violencia doméstica y encuentra un espacio de confianza.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un adolescente busca refugio frente a la violencia doméstica y encuentra un espacio de confianza."
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "sinopsis.en",
+  "valor": "Álvaro lives trapped between the demands of his sport and the silent violence of his home. While protecting his sister and discovering love outside the family, a pivotal night forces him to confront the burden he has silently carried for far too long.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Álvaro lives trapped between the demands of his sport and the silent violence of his home. While protecting his sister and discovering love outside the family, a pivotal night forces him to confront the burden he has silently carried for far too long."
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "xref.tmdb",
+  "valor": 1707240,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1707240"
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "xref.letterboxd",
+  "valor": "los-pajaros-2026",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "los-pajaros-2026"
+  }
+ },
+ {
+  "work_id": "w_4RPVGQ25BYWC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/los-pajaros.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/los-pajaros.jpg"
+  }
+ }
+]

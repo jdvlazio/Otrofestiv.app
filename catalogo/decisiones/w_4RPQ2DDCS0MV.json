@@ -9,5 +9,97 @@
   "antes": {
    "ficidi-2026": "Celia and Judit are two friends who move in together. Their relationship becomes a loving one but not under the same conditions"
   }
+ },
+ {
+  "work_id": "w_4RPQ2DDCS0MV",
+  "campo": "directores",
+  "valor": [
+   "Verónica Sáenz",
+   "Raquel Durán"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Verónica Sáenz, Raquel Durán"
+  }
+ },
+ {
+  "work_id": "w_4RPQ2DDCS0MV",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPQ2DDCS0MV",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPQ2DDCS0MV",
+  "campo": "sinopsis.es",
+  "valor": "Una relación se transforma cuando una mujer embarazada vuelve a convivir con la persona que ama.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una relación se transforma cuando una mujer embarazada vuelve a convivir con la persona que ama."
+  }
+ },
+ {
+  "work_id": "w_4RPQ2DDCS0MV",
+  "campo": "xref.tmdb",
+  "valor": 1548621,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1548621"
+  }
+ },
+ {
+  "work_id": "w_4RPQ2DDCS0MV",
+  "campo": "xref.letterboxd",
+  "valor": "blue-berri",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "blue-berri"
+  }
+ },
+ {
+  "work_id": "w_4RPQ2DDCS0MV",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/blue-berri.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/blue-berri.jpg"
+  }
  }
 ]

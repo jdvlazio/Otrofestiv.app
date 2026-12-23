@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "directores",
+  "valor": [
+   "Ángela Angulo"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Ángela Angulo"
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "sinopsis.es",
+  "valor": "Una mujer mayor busca orientación para acercarse a otra mujer por quien siente algo.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una mujer mayor busca orientación para acercarse a otra mujer por quien siente algo."
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "sinopsis.en",
+  "valor": "Pilar and Isabel are stunned when a woman approaches them and asks how they do it. She just wants to know how they flirt; at her age, she's fallen in love with a woman and is completely lost.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Pilar and Isabel are stunned when a woman approaches them and asks how they do it. She just wants to know how they flirt; at her age, she's fallen in love with a woman and is completely lost."
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "xref.tmdb",
+  "valor": 1572696,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1572696"
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "xref.letterboxd",
+  "valor": "at-my-age",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "at-my-age"
+  }
+ },
+ {
+  "work_id": "w_4RPPP69XXC4G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/a-mi-edad.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/a-mi-edad.jpg"
+  }
+ }
+]

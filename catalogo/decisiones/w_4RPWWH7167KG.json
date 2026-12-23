@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPWWH7167KG",
+  "campo": "directores",
+  "valor": [
+   "Luis Daniel Abril"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Luis Daniel Abril"
+  }
+ },
+ {
+  "work_id": "w_4RPWWH7167KG",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPWWH7167KG",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre intenta construir un futuro con su pareja más joven, pero pierde de vista los deseos de él.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un hombre intenta construir un futuro con su pareja más joven, pero pierde de vista los deseos de él."
+  }
+ },
+ {
+  "work_id": "w_4RPWWH7167KG",
+  "campo": "sinopsis.en",
+  "valor": "A man tries to build a future with his younger partner, but loses sight of what he wants.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A man tries to build a future with his younger partner, but loses sight of what he wants."
+  }
+ },
+ {
+  "work_id": "w_4RPWWH7167KG",
+  "campo": "xref.tmdb",
+  "valor": 1812527,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812527"
+  }
+ },
+ {
+  "work_id": "w_4RPWWH7167KG",
+  "campo": "xref.letterboxd",
+  "valor": "no-3",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "no-3"
+  }
+ },
+ {
+  "work_id": "w_4RPWWH7167KG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/no.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/no.jpg"
+  }
+ }
+]

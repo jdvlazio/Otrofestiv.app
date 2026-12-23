@@ -1,0 +1,108 @@
+[
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "directores",
+  "valor": [
+   "Julie-estel Soard",
+   "Noelia Fluxá"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Julie-estel Soard, Noelia Fluxá"
+  }
+ },
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "sinopsis.es",
+  "valor": "Testimonios y recreaciones reconstruyen la historia de un bar convertido en símbolo de libertad.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Testimonios y recreaciones reconstruyen la historia de un bar convertido en símbolo de libertad."
+  }
+ },
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "sinopsis.en",
+  "valor": "Testimonies and reenactments reconstruct the story of a bar that became a symbol of freedom.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Testimonies and reenactments reconstruct the story of a bar that became a symbol of freedom."
+  }
+ },
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "xref.tmdb",
+  "valor": 1812508,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812508"
+  }
+ },
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "xref.letterboxd",
+  "valor": "kiboko",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "kiboko"
+  }
+ },
+ {
+  "work_id": "w_4RPV5D5QB53Q",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/kiboko.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/kiboko.jpg"
+  }
+ }
+]

@@ -17,5 +17,98 @@
     "quien": "Juan («voy con las cinco»)"
    }
   ]
+ },
+ {
+  "work_id": "w_4RPM4K5DTTHR",
+  "campo": "directores",
+  "valor": [
+   "Ander Parra"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Ander Parra"
+  }
+ },
+ {
+  "work_id": "w_4RPM4K5DTTHR",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPM4K5DTTHR",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_4RPM4K5DTTHR",
+  "campo": "sinopsis.es",
+  "valor": "Tres jóvenes viajan en busca de su identidad a través de la memoria y el deseo.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Tres jóvenes viajan en busca de su identidad a través de la memoria y el deseo."
+  }
+ },
+ {
+  "work_id": "w_4RPM4K5DTTHR",
+  "campo": "sinopsis.en",
+  "valor": "Three young people travel in search of their identity through memory and desire.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Three young people travel in search of their identity through memory and desire."
+  }
+ },
+ {
+  "work_id": "w_4RPM4K5DTTHR",
+  "campo": "xref.tmdb",
+  "valor": 1812216,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812216"
+  }
+ },
+ {
+  "work_id": "w_4RPM4K5DTTHR",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/exilio.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/exilio.jpg"
+  }
  }
 ]

@@ -1,0 +1,107 @@
+[
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "directores",
+  "valor": [
+   "Efra"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Efra"
+  }
+ },
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "sinopsis.es",
+  "valor": "Un archivo visual y afectivo recoge experiencias trans y no binarias, vínculos y memorias.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un archivo visual y afectivo recoge experiencias trans y no binarias, vínculos y memorias."
+  }
+ },
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "sinopsis.en",
+  "valor": "A visual and affective archive gathers trans and non-binary experiences, bonds and memories.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A visual and affective archive gathers trans and non-binary experiences, bonds and memories."
+  }
+ },
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "xref.tmdb",
+  "valor": 1812222,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812222"
+  }
+ },
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "xref.letterboxd",
+  "valor": "miradas-trans-parentes",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "miradas-trans-parentes"
+  }
+ },
+ {
+  "work_id": "w_4RPPAG69S6BC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/miradas-trans-parentes.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/miradas-trans-parentes.jpg"
+  }
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPQR6Z291PC",
+  "campo": "directores",
+  "valor": [
+   "Camila Andrea Elizalde Carabali"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Camila Andrea Elizalde Carabali"
+  }
+ },
+ {
+  "work_id": "w_4RPQR6Z291PC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPQR6Z291PC",
+  "campo": "sinopsis.es",
+  "valor": "Un fotógrafo y su novio emprenden una aventura atravesada por la ausencia.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Un fotógrafo y su novio emprenden una aventura atravesada por la ausencia."
+  }
+ },
+ {
+  "work_id": "w_4RPQR6Z291PC",
+  "campo": "sinopsis.en",
+  "valor": "A photographer and his boyfriend set out on an adventure marked by absence.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A photographer and his boyfriend set out on an adventure marked by absence."
+  }
+ },
+ {
+  "work_id": "w_4RPQR6Z291PC",
+  "campo": "xref.tmdb",
+  "valor": 1812490,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812490"
+  }
+ },
+ {
+  "work_id": "w_4RPQR6Z291PC",
+  "campo": "xref.letterboxd",
+  "valor": "quien-se-lleva-las-estrellas",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "quien-se-lleva-las-estrellas"
+  }
+ },
+ {
+  "work_id": "w_4RPQR6Z291PC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/quien-se-lleva-las-estrellas.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/quien-se-lleva-las-estrellas.jpg"
+  }
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_4RPRTJCWG9HC",
+  "campo": "directores",
+  "valor": [
+   "Jano Rhode Pineda"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Jano Rhode Pineda"
+  }
+ },
+ {
+  "work_id": "w_4RPRTJCWG9HC",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPRTJCWG9HC",
+  "campo": "sinopsis.es",
+  "valor": "Archivos personales y dibujos narran transformaciones íntimas y redes de protección entre personas maricas.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Archivos personales y dibujos narran transformaciones íntimas y redes de protección entre personas maricas."
+  }
+ },
+ {
+  "work_id": "w_4RPRTJCWG9HC",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/1-ano-y-un-mes-en-colombiamaricx.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/1-ano-y-un-mes-en-colombiamaricx.jpg"
+  }
+ }
+]

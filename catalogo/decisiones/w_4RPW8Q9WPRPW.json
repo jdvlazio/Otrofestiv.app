@@ -1,0 +1,119 @@
+[
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "directores",
+  "valor": [
+   "Eleggua Luna Laverde"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Eleggua Luna Laverde"
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "sinopsis.es",
+  "valor": "Una sabedora trans negra debe decidir si abandona la Tierra y a sus amores para emigrar a Marte.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una sabedora trans negra debe decidir si abandona la Tierra y a sus amores para emigrar a Marte."
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "sinopsis.en",
+  "valor": "Keke has the opportunity to move to Mars and this implies moving away from the communal life she leads with other trans and queer people on Earth. It is an opportunity to invent an ancestry versed in the inauguration of a new future, as well as to compose the outlines of a dream: a black, fluid and inhabited utopia in which bodies can transit between genders as easily as they do between planets.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Keke has the opportunity to move to Mars and this implies moving away from the communal life she leads with other trans and queer people on Earth. It is an opportunity to invent an ancestry versed in the inauguration of a new future, as well as to compose the outlines of a dream: a black, fluid and inhabited utopia in which bodies can transit between genders as easily as they do between planets."
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "xref.tmdb",
+  "valor": 1456289,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1456289"
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "xref.letterboxd",
+  "valor": "dancing-fireflies",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "dancing-fireflies"
+  }
+ },
+ {
+  "work_id": "w_4RPW8Q9WPRPW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/danzan-las-luciernagas.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/danzan-las-luciernagas.jpg"
+  }
+ }
+]

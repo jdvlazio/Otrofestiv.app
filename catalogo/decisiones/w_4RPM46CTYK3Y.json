@@ -1,0 +1,93 @@
+[
+ {
+  "work_id": "w_4RPM46CTYK3Y",
+  "campo": "directores",
+  "valor": [
+   "David Santiago Martinez Rojas"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "David Santiago Martinez Rojas"
+  }
+ },
+ {
+  "work_id": "w_4RPM46CTYK3Y",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_4RPM46CTYK3Y",
+  "campo": "sinopsis.es",
+  "valor": "En terapia, Noa revive un conflicto familiar y enfrenta las consecuencias emocionales del rechazo.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "En terapia, Noa revive un conflicto familiar y enfrenta las consecuencias emocionales del rechazo."
+  }
+ },
+ {
+  "work_id": "w_4RPM46CTYK3Y",
+  "campo": "sinopsis.en",
+  "valor": "In therapy, Noa relives a family conflict and faces the emotional consequences of rejection.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "In therapy, Noa relives a family conflict and faces the emotional consequences of rejection."
+  }
+ },
+ {
+  "work_id": "w_4RPM46CTYK3Y",
+  "campo": "xref.tmdb",
+  "valor": 1812489,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1812489"
+  }
+ },
+ {
+  "work_id": "w_4RPM46CTYK3Y",
+  "campo": "xref.letterboxd",
+  "valor": "tuesday-session",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "tuesday-session"
+  }
+ },
+ {
+  "work_id": "w_4RPM46CTYK3Y",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/tuesday-session.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/tuesday-session.jpg"
+  }
+ }
+]

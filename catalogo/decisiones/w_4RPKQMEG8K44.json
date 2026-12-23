@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_4RPKQMEG8K44",
+  "campo": "directores",
+  "valor": [
+   "Camila Andrea Pérez León"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Camila Andrea Pérez León"
+  }
+ },
+ {
+  "work_id": "w_4RPKQMEG8K44",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_4RPKQMEG8K44",
+  "campo": "sinopsis.es",
+  "valor": "Una videodanza explora la construcción de la identidad drag mediante el movimiento, el maquillaje y el vestuario.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Una videodanza explora la construcción de la identidad drag mediante el movimiento, el maquillaje y el vestuario."
+  }
+ },
+ {
+  "work_id": "w_4RPKQMEG8K44",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/fragmentos.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/fragmentos.jpg"
+  }
+ }
+]

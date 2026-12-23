@@ -1,0 +1,105 @@
+[
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "directores",
+  "valor": [
+   "Ignacio Ondaro"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Ignacio Ondaro"
+  }
+ },
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "paises",
+  "valor": [
+   "ES"
+  ],
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "España"
+  }
+ },
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "sinopsis.es",
+  "valor": "Dos hombres se encuentran por última vez y deben decidir si expresan lo que han callado.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "Dos hombres se encuentran por última vez y deben decidir si expresan lo que han callado."
+  }
+ },
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "sinopsis.en",
+  "valor": "A celebration on the terrace. Memories of the first date, of the time when it seemed that their dreams did not match. Or maybe they did. Javi and Diego, will they dare to tell each other this time what they have not dared to until now? They may not have any more chances.",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "A celebration on the terrace. Memories of the first date, of the time when it seemed that their dreams did not match. Or maybe they did. Javi and Diego, will they dare to tell each other this time what they have not dared to until now? They may not have any more chances."
+  }
+ },
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "xref.tmdb",
+  "valor": 1653100,
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "1653100"
+  }
+ },
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "xref.letterboxd",
+  "valor": "verdades",
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "verdades"
+  }
+ },
+ {
+  "work_id": "w_4RPQRKFERVTB",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficidi-2026/verdades.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde ficidi-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficidi-2026": "/assets/ficidi-2026/verdades.jpg"
+  }
+ }
+]
