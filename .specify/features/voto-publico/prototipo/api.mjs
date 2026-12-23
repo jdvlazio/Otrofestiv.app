@@ -8,7 +8,7 @@ export const igual = (a, b) => { const h = x => crypto.createHash('sha256').upda
 // humano: la comprobación de robots.mjs, o null. Un email mal escrito no la gasta: cada prueba sirve una sola vez.
 export const publicas = (api, humano) => ({
   codigo: async (b, ip) => humano && normalizar(b.correo) && !await humano(b.robots) ? { error: 'robot' } : api.pedirCodigo(b.correo, ip), entrar: b => api.entrar(b.correo, b.codigo),
-  pase: async b => { const p = await api.deSesion(b.sesion); return p ? { ...await api.verPase(p), wallet: false, google: false } : { error: 'sesion' }; },
+  // «pase», «wallet» y «google» están en billetera.mjs.
   salir: b => api.salir(b.sesion),
   boleta: b => api.verBoleta(b.boleta), votar: b => api.votar(b.boleta, b.puntaje),
   lector: b => api.verLector(b.token), escaneos: b => Array.isArray(b.lista) ? api.subir(b.token, b.lista) : { error: 'lista' },

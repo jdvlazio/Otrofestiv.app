@@ -1,6 +1,7 @@
 // Qué archivos forman las páginas del voto. Los usan el servidor del computador y compilar.mjs, para que no haya dos listas.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+import { IMAGENES } from './billetera.mjs';
 
 const aca = r => new URL(r, import.meta.url), raizRepo = '../../../../';
 const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', woff2: 'font/woff2', svg: 'image/svg+xml', png: 'image/png' };
@@ -17,6 +18,8 @@ export function paginas({ api, robots } = {}) {
   // Fuentes, módulos y estilo salen de la app misma, en lista cerrada: nunca una copia.
   for (const p of [400, 500, 600, 700, 800]) origen[`/fonts/plus-jakarta-sans-latin-${p}-normal.woff2`] = `${raizRepo}fonts/plus-jakarta-sans-latin-${p}-normal.woff2`;
   for (const m of ['view/components', 'config', 'fichas', 'storage/storage', 'domain/time', 'domain/film', 'i18n/i18n', 'state/state']) origen[`/src/${m}.js`] = `${raizRepo}src/${m}.js`;
+  // Las imágenes de la tarjeta de Apple: las lee la función de internet. No se guardan en el celular.
+  for (const n of IMAGENES) origen[`/wallet/${n}`] = `wallet/${n}`;
   origen['/'] = 'web/index.html';
   const csp = api && `default-src 'self'; ${robots ? CSP_ROBOTS : ''}connect-src 'self' ${new URL(api).origin}; img-src 'self' data:; media-src 'self' blob:; object-src 'none'; form-action 'self'; base-uri 'none'`;
   const sitio = { '/app.css': { tipo: MIME.css, leer: () => [...fs.readFileSync(aca(`${raizRepo}index.html`), 'utf8').matchAll(/^<style[^>]*>([\s\S]*?)<\/style>/gm)].slice(0, 2).map(m => m[1]).join('\n') } };
@@ -27,7 +30,7 @@ export function paginas({ api, robots } = {}) {
       : ruta === '/comun.js' ? () => cambiar(String(crudo()), "const API = '/api';", `const API = ${JSON.stringify(api.replace(/\/$/, ''))};`) : crudo };
   }
   if (robots) { const { leer } = sitio['/robots.js']; sitio['/robots.js'].leer = () => cambiar(String(leer()), "const CLAVE = '';", `const CLAVE = ${JSON.stringify(robots)};`); }
-  const guardadas = Object.keys(sitio).filter(r => r !== '/sw.js'), plantilla = sitio['/sw.js'].leer;
+  const guardadas = Object.keys(sitio).filter(r => r !== '/sw.js' && !r.startsWith('/wallet/')), plantilla = sitio['/sw.js'].leer;
   sitio['/sw.js'].leer = () => { const h = crypto.createHash('sha256'); for (const r of guardadas) h.update(r).update(sitio[r].leer());
     return String(plantilla()).replace('VERSION', h.digest('hex').slice(0, 12)).replace('LISTA = []', `LISTA = ${JSON.stringify(guardadas)}`); };
   return sitio;

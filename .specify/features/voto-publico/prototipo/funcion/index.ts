@@ -1,11 +1,13 @@
 // El voto en internet: solo datos (JSON), nunca páginas. Corre como función de Supabase; sin publicar.
 // Entra a la base con el rol voto_servidor. Nunca usa SUPABASE_DB_URL ni las llaves que Supabase pone por defecto.
 // No tiene reloj de prueba, relleno ni borrar todo: eso solo existe en el computador.
+import { Buffer } from 'node:buffer';
 import crypto from 'node:crypto';
 import postgres from 'npm:postgres@4.3.0';
 import { crear } from '../nucleo.mjs';
 import { conexion } from '../db-postgres.mjs';
 import { publicas, coordinacion, generales, atender, igual, TOPE } from '../api.mjs';
+import { billetera, tarjetaApple, tarjetaGoogle, IMAGENES } from '../billetera.mjs';
 import { robots, dePrueba } from '../robots.mjs';
 import { correo, recordatorio } from '../correo.mjs';
 
@@ -39,9 +41,18 @@ let avisoRed = false;
 const claveAvisos = secreto('VOTO_CLAVE_AVISOS');
 // La clave de siempre sigue abriendo solo el festival de prueba.
 await api.heredarClave('prueba', Deno.env.get('VOTO_CLAVE_COORD') || leerla('VOTO_CLAVE_COORD'));
+// Las tarjetas de Apple y Google. Opcional: un secreto aparte, VOTO_WALLET, que arma empacar-wallet.mjs. Sin él, o si está mal, no salen los botones y lo demás sigue igual.
+let llaveros: { apple?: Record<string, string>; google?: Record<string, string> } = {};
+try { llaveros = JSON.parse(atob(Deno.env.get('VOTO_WALLET') || 'e30=')); } catch { console.error('VOTO_WALLET no se puede leer: sin tarjetas'); }
+// Las imágenes están publicadas con las páginas; se piden una vez y quedan en memoria.
+let fotos: Promise<Record<string, Uint8Array>> | null = null;
+const traer = () => fotos ??= Promise.all(IMAGENES.map(async (n: string) => { const r = await fetch(`${origen}/wallet/${n}`, { signal: AbortSignal.timeout(8000) }); if (!r.ok) throw new Error(`Falta la imagen ${n}`); return [n, Buffer.from(await r.arrayBuffer())]; }))
+  .then(x => Object.fromEntries(x)).catch(e => { fotos = null; throw e; });
+const { apple, google } = llaveros, tarjetas = billetera({ api, secreto: secreto('VOTO_SECRETO'), base: leerla('VOTO_API') ?? `${Deno.env.get('SUPABASE_URL')}/functions/v1/voto`,
+  apple: apple && (async (d: unknown) => tarjetaApple(apple, await traer())(d)), google: google && tarjetaGoogle(google, origen) });
 const responder = atender({
   // La llama una tarea programada, con su propia clave.
-  rutas: { ...publicas(api, humano), avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
+  rutas: { ...publicas(api, humano), ...tarjetas.rutas, avisar: async (b: { clave?: string }) => igual(b.clave, claveAvisos) ? { avisos: await api.avisar() } : { error: 'clave' } },
   coord: coordinacion(api, { prueba: leerla('VOTO_PRUEBA') === '1', controles: false, url: origen }), general: generales(api, { url: origen }), festivalDe: api.festivalDe,
   // Clave general, opcional: suma festivales y renueva sus claves; sin ella eso queda cerrado. Cada festival coordina con la suya, que está en la base (solo un resumen).
   clave: leerla('VOTO_CLAVE_GENERAL'),
@@ -53,13 +64,21 @@ Deno.serve({ port: +(Deno.env.get('PORT') || 8000) }, async req => {
   // No reemplaza a las claves: solo evita que otra página use esta función desde el navegador de alguien.
   if (pide && pide !== origen) return dar(403, { error: 'origen' });
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'access-control-allow-origin': origen, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'Origin' } });
+  // El iPhone abre la tarjeta como una dirección común, con un vale que vence en dos minutos.
+  const lugar = new URL(req.url);
+  if (req.method === 'GET' && lugar.pathname.endsWith('/pase.pkpass')) {
+    try { const p = await tarjetas.archivo(lugar.searchParams.get('v'));
+      return p ? new Response(p, { headers: { 'content-type': 'application/vnd.apple.pkpass', 'content-disposition': 'attachment; filename="otrofestiv.pkpass"', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' } })
+        : new Response('El enlace venció. Volvé a tu QR.', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
+    } catch (e) { console.error((e as Error).message); return new Response('No se pudo. Volvé a tu QR.', { status: 500, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } }); }
+  }
   if (req.method !== 'POST') return dar(405, { error: 'ruta' });
   try {
     let txt = ''; const leer = new TextDecoder();
     for await (const t of req.body ?? []) { txt += leer.decode(t, { stream: true }); if (txt.length > TOPE) return dar(413, { error: 'tamaño' }); }
     let b; try { b = JSON.parse(txt || '{}'); } catch { return dar(400, { error: 'datos' }); }
     // En Supabase la dirección llega con el nombre de la función adelante: /voto/pase.
-    const partes = new URL(req.url).pathname.split('/').filter(Boolean); if (partes[0] === 'voto') partes.shift();
+    const partes = lugar.pathname.split('/').filter(Boolean); if (partes[0] === 'voto') partes.shift();
     // Solo el encabezado de Cloudflare, que está delante de Supabase: x-forwarded-for lo puede inventar el visitante.
     // Si falta, quedan el tope por correo y el total. Al desplegar, probar que uno inventado no llegue hasta acá.
     const ip = req.headers.get('cf-connecting-ip');

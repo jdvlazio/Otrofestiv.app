@@ -1,5 +1,5 @@
 // Dibujo aproximado del pase en Wallet (el real lo compone el iPhone), con las medidas de los pases de referencia. Uso: node pruebas/wallet-vista.mjs <salida.png> [guias]
-import { chromium } from 'playwright'; import fs from 'node:fs'; import jsQR from 'jsqr'; import qrcode from 'qrcode-generator'; import { contenido } from '../wallet.mjs';
+import { chromium } from 'playwright'; import fs from 'node:fs'; import jsQR from 'jsqr'; import qrcode from 'qrcode-generator'; import { contenido } from '../billetera.mjs';
 const c = contenido({ pase: 'x', qr: `OV2|k1|${'a1'.repeat(16)}|${'MVILxlWzSVrUtwCSFsAHFaFz5dxhqgOqQp0XT3TQ36A0M9QiTX'.padEnd(86, 'k')}`, correo: 'juan@ejemplo.test' });
 const q = qrcode(0, 'M'); q.addData(c.barcodes[0].message); q.make(); const img = n => `data:image/png;base64,${fs.readFileSync(new URL(`../wallet/${n}@3x.png`, import.meta.url)).toString('base64')}`;
 const campo = (f, t) => `${f.label ? `<small>${f.label}</small>` : ""}<b style="font-size:${t}px">${f.value}</b>`, s = c.storeCard;

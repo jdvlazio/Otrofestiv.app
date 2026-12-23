@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { llavesNuevas, sembrar } from './nucleo.mjs'; import { abrir } from './db-local.mjs';
 import { publicas, coordinacion, generales, atender, TOPE } from './api.mjs'; import { paginas, CSP_ROBOTS } from './paginas.mjs'; import { robots } from './robots.mjs';
-import { pasarela } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
+import { billetera } from './billetera.mjs'; import { pasarela } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
 
 const aca = r => new URL(r, import.meta.url);
 const LOCAL = new URL(process.env.VOTO_DATOS ? `file://${process.env.VOTO_DATOS}/` : './.local/', import.meta.url);
@@ -67,26 +67,12 @@ async function relleno(f) {
   }
   return { ok: true };
 }
-const sesion = async (b, f) => { const p = await api.deSesion(b.sesion); return p ? f(p) : { error: 'sesion' }; };
-// Apple Wallet: la página pide un enlace que vence en dos minutos y el iPhone lo abre. La sesión nunca va en la dirección.
-const armar = pasarela(), armarGoogle = pasarelaGoogle(URL_BASE), vales = new Map();
-const valeWallet = p => {
-  if (!armar) return { error: 'wallet' };
-  for (const [k, v] of vales) if (v.vence < Date.now()) vales.delete(k);
-  const t = crypto.randomBytes(18).toString('base64url'); vales.set(t, { pase: p, vence: Date.now() + 120000 }); return { enlace: `/pase.pkpass?v=${t}` };
-};
-async function datosWallet(pase) {
-  const { correo, qr } = await api.verPase(pase);
-  return { pase, qr, correo };
-}
-const paseWallet = async t => { const v = vales.get(t); return armar && v && v.vence > Date.now() ? armar(await datosWallet(v.pase)) : null; };
-// Google Wallet: el enlace ya lleva el pase firmado y lo abre Google.
-const enlaceGoogle = async p => armarGoogle ? { enlace: armarGoogle(await datosWallet(p)) } : { error: 'wallet' };
+// Apple y Google Wallet, con las llaves de este computador si están.
+const tarjetas = billetera({ api, secreto: g.secreto, apple: pasarela(), google: pasarelaGoogle(URL_BASE) });
 // Opcional en el computador: VOTO_ROBOTS_SITIO (clave pública) y VOTO_ROBOTS_SECRETA, siempre las dos.
 const { VOTO_ROBOTS_SITIO: robotsSitio, VOTO_ROBOTS_SECRETA: robotsSecreta } = process.env;
 if (!robotsSitio !== !robotsSecreta) throw new Error('Faltan VOTO_ROBOTS_SITIO o VOTO_ROBOTS_SECRETA');
-const rutas = { ...publicas(api, robots({ clave: robotsSecreta, sitio: ip })), wallet: b => sesion(b, valeWallet), google: b => sesion(b, enlaceGoogle),
-  pase: b => sesion(b, async p => ({ ...await api.verPase(p), wallet: !!armar, google: !!armarGoogle })) };
+const rutas = { ...publicas(api, robots({ clave: robotsSecreta, sitio: ip })), ...tarjetas.rutas };
 const coord = coordinacion(api, { prueba: PRUEBA, controles: PRUEBA, url: URL_BASE });
 // Reloj, relleno y borrar tocan toda la base: solo desde el festival de prueba.
 if (PRUEBA) Object.assign(coord, Object.fromEntries(Object.entries({
@@ -101,7 +87,7 @@ https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readF
   try {
     const ruta = req.url.split('?')[0];
     if (req.method === 'GET') {
-      if (ruta === '/pase.pkpass') { const p = await paseWallet(new URL(req.url, URL_BASE).searchParams.get('v')); return p ? dar(200, 'application/vnd.apple.pkpass', p) : dar(404, 'text/plain; charset=utf-8', 'El enlace venció. Volvé a tu QR.'); }
+      if (ruta === '/pase.pkpass') { const p = await tarjetas.archivo(new URL(req.url, URL_BASE).searchParams.get('v')); return p ? dar(200, 'application/vnd.apple.pkpass', p) : dar(404, 'text/plain; charset=utf-8', 'El enlace venció. Volvé a tu QR.'); }
       return Object.hasOwn(sitio, ruta) ? dar(200, sitio[ruta].tipo, sitio[ruta].leer()) : dar(404, 'text/plain', 'No está');
     }
     let txt = ''; for await (const t of req) { txt += t; if (txt.length > TOPE) return dar(413, 'text/plain', 'Demasiado'); }

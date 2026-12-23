@@ -26,7 +26,7 @@ export function el(etiqueta, props = {}, ...hijos) {
   n.append(...hijos.flat().filter(h => h != null && h !== false)); return n;
 }
 const tz = 'America/Bogota';
-export const hora = d => new Date(d).toLocaleTimeString('es-CO', { hour: 'numeric', minute: '2-digit', timeZone: tz });
+export const hora = d => new Date(d).toLocaleTimeString('es-CO', { hour: 'numeric', minute: '2-digit', timeZone: tz }).replace(/\s/g, '\u00a0'); // la hora nunca se parte en dos renglones
 export const alas = d => `${/^1:/.test(hora(d)) ? 'a la' : 'a las'} ${hora(d)}`, desde = d => `desde ${alas(d).slice(2)}`;
 export const dia = d => new Date(d).toLocaleDateString('es-CO', { weekday: 'long', day: 'numeric', timeZone: tz });
 // Si el teléfono no deja guardar, queda en memoria mientras la página siga abierta; poner avisa con false.

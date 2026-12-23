@@ -11,6 +11,7 @@ const lista = [
   ['Una noche con tropiezos', 1, ['pruebas/noche.mjs']], ['El momento de votar', 1, ['pruebas/apertura.mjs']], ['Control antirobots de verdad', 1, ['pruebas/robots.mjs']], ['Cerrar sesión', 1, ['pruebas/salir.mjs']], ['Sin internet', 1, ['pruebas/sin-internet.mjs']],
   ['Fallas graves que no pueden volver', 1, ['pruebas/graves.mjs', ORIGEN]], ['Cuidados de quien coordina', 1, ['pruebas/cuidados.mjs', ORIGEN]],
   ['Pantallas del público', 1, ['pruebas/ficha.mjs', ORIGEN, T]], ['Pantallas del voluntario', 1, ['pruebas/voluntario.mjs', ORIGEN, T]], ['Pantallas de quien coordina', 1, ['pruebas/coordinador.mjs', ORIGEN, T]],
+  ['Todas las pantallas de la noche', 1, ['pruebas/pantallas.mjs', T]], ['Tarjeta de Apple', 1, ['pruebas/wallet.mjs']], ['Tarjeta de Google', 1, ['pruebas/wallet-google.mjs']],
   ['Las pruebas notan los errores', 6, ['pruebas/mutaciones.mjs']], ...(process.argv.includes('--internet') ? [['Lo publicado en internet', 1, ['pruebas/vivo.mjs']]] : []),
 ].filter(([, , c]) => c.filter(x => x.startsWith('pruebas/')).every(x => fs.existsSync(path.join(raiz, x))));
 const LARGAS = ['mutaciones', 'salir', 'cuidados', 'robots.mjs', 'graves', 'reglas', 'recorrido', 'noche', 'azar'], largo = ([, , c]) => { const i = LARGAS.findIndex(x => c.join().includes(x)); return i < 0 ? 0 : LARGAS.length - i; };

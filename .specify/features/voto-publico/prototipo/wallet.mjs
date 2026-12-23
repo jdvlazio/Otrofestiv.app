@@ -1,41 +1,11 @@
-// El QR en Apple Wallet, igual para todos los festivales: el mismo QR de la página, firmado con el certificado de Otrofestiv (vence el 15 ene 2028).
-// La llave vive fuera del repositorio. Sin ella, pasarela() da null y la página sigue igual.
-import crypto from 'node:crypto'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import zlib from 'node:zlib';
-import { execFileSync } from 'node:child_process';
+// Apple Wallet en el computador: lee las llaves de ~/.otrofestiv y arma la tarjeta con billetera.mjs. El certificado de Otrofestiv vence el 15 ene 2028.
+// Las llaves viven fuera del repositorio. Sin ellas, pasarela() da null y la página sigue igual.
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { IMAGENES, tarjetaApple } from './billetera.mjs';
 
-const DIR = process.env.VOTO_WALLET || path.join(os.homedir(), '.otrofestiv');
-const CERT = path.join(DIR, 'wallet-voto.pem'), LLAVE = path.join(DIR, 'wallet-voto.key'), INTERMEDIO = path.join(DIR, 'wwdrg4.pem');
-const IMAGENES = ['icon', 'logo', 'strip'].flatMap(n => ['', '@2x', '@3x'].map(e => `${n}${e}.png`));
-
-// Formato «tarjeta de tienda», el de Starbucks y Dunkin': cabecera, banda, un dato y el QR. El tamaño del QR y del pase los fija el iPhone.
-export const contenido = ({ pase, qr, correo }) => ({
-  formatVersion: 1, passTypeIdentifier: 'pass.app.otrofestiv.voto', teamIdentifier: 'SA6AP6G8L7', organizationName: 'Otrofestiv', description: 'Voto del público',
-  // El identificador interno nunca va en claro.
-  serialNumber: crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32), sharingProhibited: true,
-  backgroundColor: 'rgb(11,10,8)', foregroundColor: 'rgb(240,237,232)', labelColor: 'rgb(245,158,11)',
-  barcodes: [{ format: 'PKBarcodeFormatQR', message: qr, messageEncoding: 'iso-8859-1' }],
-  storeCard: { secondaryFields: [{ key: 'voto', value: 'Voto del público' }],
-    backFields: [{ key: 'despues', label: 'Tu QR', value: 'Mostralo en la entrada. Al terminar la función, votá en la web.' }, { key: 'email', label: 'Email', value: correo }] } });
-
-// Zip sin comprimir: son pocos archivos chicos.
-export function zip(archivos) {
-  const partes = [], indice = []; let pos = 0;
-  for (const [nombre, d] of Object.entries(archivos)) {
-    const n = Buffer.from(nombre), c = Buffer.alloc(26); c.writeUInt16LE(20, 0); c.writeUInt16LE(0x21, 8); c.writeUInt32LE(zlib.crc32(d), 10); c.writeUInt32LE(d.length, 14); c.writeUInt32LE(d.length, 18); c.writeUInt16LE(n.length, 22);
-    const i = Buffer.alloc(16); i.writeUInt32LE(pos, 12); const v = Buffer.alloc(2); v.writeUInt16LE(20);
-    partes.push(Buffer.from('PK\x03\x04'), c, n, d); indice.push(Buffer.from('PK\x01\x02'), v, c, i.subarray(2), n); pos += 30 + n.length + d.length;
-  }
-  const ind = Buffer.concat(indice), fin = Buffer.alloc(22), k = Object.keys(archivos).length; fin.write('PK\x05\x06'); fin.writeUInt16LE(k, 8); fin.writeUInt16LE(k, 10); fin.writeUInt32LE(ind.length, 12); fin.writeUInt32LE(pos, 16);
-  return Buffer.concat([...partes, ind, fin]);
+const DIR = process.env.VOTO_WALLET || path.join(os.homedir(), '.otrofestiv'), ARCHIVOS = { cert: 'wallet-voto.pem', llave: 'wallet-voto.key', intermedio: 'wwdrg4.pem' };
+export function clavesApple() {
+  const r = Object.entries(ARCHIVOS).map(([n, f]) => [n, path.join(DIR, f)]);
+  return r.every(([, f]) => fs.existsSync(f)) ? Object.fromEntries(r.map(([n, f]) => [n, fs.readFileSync(f, 'utf8')])) : null;
 }
-
-export function pasarela() {
-  if (![CERT, LLAVE, INTERMEDIO].every(f => fs.existsSync(f))) return null;
-  const fijas = Object.fromEntries(IMAGENES.map(n => [n, fs.readFileSync(new URL(`./wallet/${n}`, import.meta.url))]));
-  return datos => {
-    const a = { 'pass.json': Buffer.from(JSON.stringify(contenido(datos))), ...fijas };
-    a['manifest.json'] = Buffer.from(JSON.stringify(Object.fromEntries(Object.entries(a).map(([n, d]) => [n, crypto.createHash('sha1').update(d).digest('hex')]))));
-    a.signature = execFileSync('openssl', ['smime', '-sign', '-binary', '-signer', CERT, '-inkey', LLAVE, '-certfile', INTERMEDIO, '-outform', 'DER'], { input: a['manifest.json'], stdio: ['pipe', 'pipe', 'ignore'] });
-    return zip(a);
-  };
-}
+export const imagenes = () => Object.fromEntries(IMAGENES.map(n => [n, fs.readFileSync(new URL(`./wallet/${n}`, import.meta.url))]));
+export function pasarela() { const c = clavesApple(); return c && tarjetaApple(c, imagenes()); }

@@ -14,7 +14,10 @@ try {
   sitio = http.createServer((q, r) => { const a = path.join(`${T}/sitio`, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.existsSync(a) ? r.writeHead(200, { 'content-type': MIME[a.split('.').pop()] ?? 'text/plain' }).end(fs.readFileSync(a)) : r.writeHead(404).end(); }).listen(8561, '127.0.0.1');
   // Resend simulado: ningún correo sale de este computador.
   const cartas = []; let resend = 200; buzon = http.createServer((q, r) => { let t = ''; q.on('data', d => { t += d; }).on('end', () => { cartas.push({ ...JSON.parse(t), clave: q.headers.authorization }); r.writeHead(resend, { 'content-type': 'application/json' }).end(JSON.stringify(resend === 200 ? { id: 'x' } : { name: 'daily_quota_exceeded' })); }); }).listen(8563, '127.0.0.1');
-  const env = { VOTO_RESEND_CLAVE: 're_inventada', VOTO_RESEND_URL: 'http://127.0.0.1:8563', PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: DESIEMPRE, VOTO_CLAVE_GENERAL: COORD, VOTO_CONFIG: btoa(JSON.stringify({ VOTO_CLAVE_COORD: 'vieja' })), VOTO_PRUEBA: '1', VOTO_ROBOTS_SECRETA: '1x0000000000000000000000000000000AA', VOTO_LIMITES: '{"red":2}' };
+  // Tarjetas con llaves inventadas: que Apple reconozca las de verdad se comprueba en wallet.mjs.
+  execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', `${T}/k.pem`, '-out', `${T}/c.pem`, '-days', '2', '-subj', '/CN=Prueba/O=Otrofestiv'], { stdio: 'ignore' }); const lee = n => fs.readFileSync(`${T}/${n}.pem`, 'utf8');
+  const VOTO_WALLET = btoa(JSON.stringify({ apple: { cert: lee('c'), llave: lee('k'), intermedio: lee('c') }, google: { iss: 'prueba@ejemplo.test', llave: lee('k'), emisor: '33880000' } }));
+  const env = { VOTO_WALLET, VOTO_API: API, VOTO_RESEND_CLAVE: 're_inventada', VOTO_RESEND_URL: 'http://127.0.0.1:8563', PATH: process.env.PATH, HOME: process.env.HOME, PORT: '8562', VOTO_DB_URL: `postgres://voto_servidor:local@127.0.0.1:${pg.port}/${base}`, VOTO_ORIGEN: WEB, VOTO_LLAVE: llaves.privada.export({ type: 'pkcs8', format: 'pem' }).replaceAll('\n', '\\n'), VOTO_SECRETO: llaves.secreto, VOTO_CLAVE_AVISOS: AVISOS, VOTO_CLAVE_COORD: DESIEMPRE, VOTO_CLAVE_GENERAL: COORD, VOTO_CONFIG: btoa(JSON.stringify({ VOTO_CLAVE_COORD: 'vieja' })), VOTO_PRUEBA: '1', VOTO_ROBOTS_SECRETA: '1x0000000000000000000000000000000AA', VOTO_LIMITES: '{"red":2}' };
   const deno = e => spawn('deno', ['run', '--no-check', '--allow-env', '--allow-net', '--allow-read', '--allow-sys', 'funcion/index.ts'], { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] });
   // Con cualquier otro usuario de la base, no arranca.
   const mala = deno({ ...env, VOTO_DB_URL: env.VOTO_DB_URL.replace('voto_servidor', 'postgres') }); let dijo = ''; mala.stderr.on('data', d => { dijo += d; }); assert.notEqual(await new Promise(r => mala.on('exit', r)), 0); assert.match(dijo, /tiene que entrar como voto_servidor/);
@@ -37,7 +40,8 @@ try {
   assert.deepEqual([suyo2.festival.id, suyo2.prueba, suyo2.funciones.map(x => x.id)], ['otro', false, ['otro-f1']]);
   assert.deepEqual(await json('coord/conteo', { clave: OTRA, funcion: 'f1', conteo: 3 }), { error: 'función' });
   for (const r of ['reiniciar', 'relleno', 'reloj', 'constructor']) assert.deepEqual(await json(`coord/${r}`, { clave: CLAVE }), { error: 'clave' }, r);
-  for (const r of ['wallet', 'google', 'constructor', '']) assert.deepEqual(await json(r), { error: 'ruta' }, r);
+  for (const r of ['wallet', 'google']) assert.deepEqual(await json(r), { error: 'sesion' }, r); assert.equal((await fetch(`${API}/pase.pkpass?v=x`)).status, 404);
+  for (const r of ['constructor', '']) assert.deepEqual(await json(r), { error: 'ruta' }, r);
   assert.deepEqual(await json('avisar', { clave: CLAVE }), { error: 'clave' }); assert.deepEqual(await json('avisar', { clave: AVISOS }), { avisos: 0 });
   assert.equal((await llamar('pase', {}, { method: 'GET', body: undefined })).status, 405); assert.equal((await llamar('pase', {}, { body: '{' })).status, 400); assert.equal((await llamar('pase', {}, { body: `"${'x'.repeat(200001)}"` })).status, 413); assert.equal((await llamar('pase', {}, { method: 'OPTIONS', body: undefined })).status, 204);
 
@@ -62,6 +66,15 @@ try {
   // La cámara ya se prueba en recorrido.mjs; acá el escaneo llega por la misma puerta que usa el lector.
   const qr = JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr, subida = await json('escaneos', { token: enlace.split('#')[1], lista: [{ qr, funcion: 'f1', hora: Date.now() }] }); assert.equal(subida.resultados[0].estado, 'ok');
   await alDia(a); await a.getByText('Entrada registrada', { exact: true }).waitFor();
+  // La tarjeta de Apple sale de la función, con el QR de la página, firma válida y un vale que no sirve cambiado. La de Google, por su enlace.
+  const ses = await a.evaluate(() => localStorage.getItem('voto.sesion')), va = await json('wallet', { sesion: ses }); assert.ok(va.enlace.startsWith(`${API}/pase.pkpass?v=`) && !va.enlace.includes(ses));
+  const tarjeta = await fetch(va.enlace); assert.equal(tarjeta.headers.get('content-type'), 'application/vnd.apple.pkpass', registro); fs.writeFileSync(`${T}/p.zip`, Buffer.from(await tarjeta.arrayBuffer())); execFileSync('unzip', ['-q', `${T}/p.zip`, '-d', `${T}/p`]);
+  assert.equal(JSON.parse(fs.readFileSync(`${T}/p/pass.json`)).barcodes[0].message, JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr); assert.equal(fs.readdirSync(`${T}/p`).length, 12);
+  execFileSync('openssl', ['smime', '-verify', '-noverify', '-binary', '-inform', 'DER', '-in', `${T}/p/signature`, '-content', `${T}/p/manifest.json`], { stdio: 'ignore' });
+  const malo = va.enlace.slice(0, -6) + (va.enlace.endsWith('AAAAAA') ? 'BBBBBB' : 'AAAAAA'); assert.equal((await fetch(malo)).status, 404);
+  assert.match((await json('google', { sesion: ses })).enlace, /^https:\/\/pay\.google\.com\/gp\/v\/save\/[\w-]+\.[\w-]+\.[\w-]+$/); assert.ok(!registro.includes('pkpass'));
+  for (const [ua, nombre] of [['iPhone', 'Agregar a Apple Wallet'], ['Android', 'Agregar a la Billetera de Google']]) { const c2 = await b.newContext({ userAgent: `Mozilla/5.0 (${ua})`, viewport: { width: 390, height: 844 } }), p2 = await c2.newPage(); await p2.goto(WEB); await p2.evaluate(x => localStorage.setItem('voto.sesion', x), ses); await p2.reload(); await p2.getByRole('button', { name: nombre }).waitFor();
+    if (ua === 'iPhone') { const [d] = await Promise.all([p2.waitForEvent('download'), p2.getByRole('button', { name: nombre }).click()]); assert.equal(d.suggestedFilename(), 'otrofestiv.pkpass'); } await c2.close(); }
   // La función no tiene reloj de prueba: se corre la obra dos horas y media atrás, como si ya hubiera terminado.
   await jefe.unsafe(`update voto.funcion set inicio=inicio-interval '150 min' where id not like 'otro-%'; update voto.escaneo set hora=hora-interval '150 min'; update voto.pase set creado=creado-interval '1 day'`);
   // Cerca de la medianoche el plazo (mediodía siguiente) sigue abierto, porque la obra empezó hace menos de tres horas.

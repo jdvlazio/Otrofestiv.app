@@ -1,29 +1,15 @@
 // El QR en Google Wallet: el mismo diseño y el mismo QR que en Apple, en un enlace firmado que abre Google.
 // Hacen falta dos archivos fuera del repositorio: la llave de la cuenta de servicio y el número de emisor. Sin ellos, pasarelaGoogle() da null y la página sigue igual.
-import crypto from 'node:crypto'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { pathToFileURL } from 'node:url'; import { clase, firmar, tarjetaGoogle } from './billetera.mjs';
 
 const DIR = process.env.VOTO_WALLET || path.join(os.homedir(), '.otrofestiv'), LLAVE = path.join(DIR, 'wallet-google.json'), EMISOR = path.join(DIR, 'wallet-google-emisor.txt');
-const texto = value => ({ defaultValue: { language: 'es-419', value } }), b64 = x => Buffer.from(typeof x === 'string' ? x : JSON.stringify(x)).toString('base64url');
-
-// Lo que es igual para todos va en la plantilla, que se crea una sola vez (node wallet-google.mjs): el enlace entero no debería pasar de 1800 caracteres.
-export const clase = emisor => ({ id: `${emisor}.voto`, textModulesData: [{ id: 'despues', header: 'Tu QR', body: 'Mostralo en la entrada. Al terminar la función, votá en la web.' }] });
-// El email no va: estos datos viajan dentro de la dirección del enlace.
-export const objeto = (emisor, { pase, qr }) => ({
-  id: `${emisor}.${crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32)}`, classId: `${emisor}.voto`, genericType: 'GENERIC_ENTRY_TICKET', state: 'ACTIVE',
-  hexBackgroundColor: '#0B0A08', logo: { sourceUri: { uri: 'https://otrofestiv.app/icon-512.png' }, contentDescription: texto('Otrofestiv') },
-  cardTitle: texto('Otrofestiv'), header: texto('Voto del público'), barcode: { type: 'QR_CODE', value: qr } });
-
-const firmar = (datos, llave) => { const c = `${b64({ alg: 'RS256', typ: 'JWT' })}.${b64(datos)}`; return `${c}.${crypto.sign('RSA-SHA256', Buffer.from(c), llave).toString('base64url')}`; };
-function cuenta() {
+export function cuenta() {
   if (![LLAVE, EMISOR].every(f => fs.existsSync(f))) return null;
   const { client_email: iss, private_key: llave } = JSON.parse(fs.readFileSync(LLAVE)), emisor = fs.readFileSync(EMISOR, 'utf8').trim();
   if (!/^\d+$/.test(emisor)) throw new Error('El número de emisor de Google Wallet lleva solo cifras');
   return { iss, llave, emisor };
 }
-export function pasarelaGoogle(origen) {
-  const c = cuenta();
-  return c && (datos => `https://pay.google.com/gp/v/save/${firmar({ iss: c.iss, aud: 'google', typ: 'savetowallet', iat: Math.floor(Date.now() / 1000), origins: [origen], payload: { genericObjects: [objeto(c.emisor, datos)] } }, c.llave)}`);
-}
+export function pasarelaGoogle(origen) { const c = cuenta(); return c && tarjetaGoogle(c, origen); }
 
 // Crea o actualiza la plantilla en la cuenta de Google.
 if (process.argv[1] && import.meta.url === pathToFileURL(fs.realpathSync(process.argv[1])).href) {
