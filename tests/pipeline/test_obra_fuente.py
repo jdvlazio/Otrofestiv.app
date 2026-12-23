@@ -1,5 +1,5 @@
 """La obra es la fuente; el festival pone función y lugar (paso 7). Y deshacer (paso 8)."""
-import copy, json, os, sys, unittest
+import copy, json, os, sys, unittest, unittest.mock
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'pipeline'))
 import catalogo, deshacer, obra_fuente as of, obra_unica as ou
 
@@ -84,6 +84,12 @@ class Fuente(unittest.TestCase):
 
 
 class Deshacer(unittest.TestCase):
+    # Festivales inventados: los reales van saliendo del legado y la prueba dependía de cuáles quedaran.
+    def setUp(self):
+        p = unittest.mock.patch.object(of, 'enrolado', lambda f: f not in ('viejo-1', 'viejo-2'))
+        p.start()
+        self.addCleanup(p.stop)
+
     def test_vuelve_al_valor_anterior(self):
         vals = {'w_1': {'year': {'2024': ['a']}}}
         decs = [{'work_id': 'w_1', 'campo': 'anio', 'valor': 2024, 'motivo': 'm', 'fecha': 'f', 'quien': 'q'}]
@@ -97,17 +103,17 @@ class Deshacer(unittest.TestCase):
         self.assertEqual(decs, antes)
 
     def test_la_primera_decision_devuelve_lo_de_cada_festival(self):
-        fs = {'ficci-65': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}, 'tiff-2026': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}}
-        decs = [{'work_id': 'w_1', 'campo': 'anio', 'valor': 2025, 'antes': {'ficci-65': '2023', 'tiff-2026': 2024}}]
+        fs = {'viejo-1': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}, 'viejo-2': {'films': [{'title': 'X', 'type': 'film', 'work_id': 'w_1', 'year': 2025}]}}
+        decs = [{'work_id': 'w_1', 'campo': 'anio', 'valor': 2025, 'antes': {'viejo-1': '2023', 'viejo-2': 2024}}]
         deshacer.deshacer(decs, fs, 'w_1', 'anio')
-        self.assertEqual((decs, fs['ficci-65']['films'][0]['year'], fs['tiff-2026']['films'][0]['year']), ([], 2023, 2024))
+        self.assertEqual((decs, fs['viejo-1']['films'][0]['year'], fs['viejo-2']['films'][0]['year']), ([], 2023, 2024))
 
     def test_no_corre_los_reemplazos_ni_deshace_lo_que_no_puede(self):
-        a = {'work_id': 'w_1', 'campo': 'anio', 'valor': 1, 'antes': {'ficci-65': 2}}
+        a = {'work_id': 'w_1', 'campo': 'anio', 'valor': 1, 'antes': {'viejo-1': 2}}
         decs = [a, {'work_id': 'w_2', 'campo': 'anio', 'valor': 1}, {'work_id': 'w_2', 'campo': 'anio', 'valor': 2, 'reemplaza': 1}]
         deshacer.deshacer(decs, {}, 'w_1', 'anio')
         self.assertEqual(decs[1]['reemplaza'], 0)
-        for x in (dict(a, sembrada=True), dict(a, campo='afiche', valor={'archivo': 'x', 'veredicto': 'oficial'}), dict(a, antes={'ficci-65': [1, 2]}), dict(a, antes={'nuevo-2027': 1})):
+        for x in (dict(a, sembrada=True), dict(a, campo='afiche', valor={'archivo': 'x', 'veredicto': 'oficial'}), dict(a, antes={'viejo-1': [1, 2]}), dict(a, antes={'nuevo-2027': 1})):
             with self.assertRaises(SystemExit):
                 deshacer.deshacer([x], {}, 'w_1', x['campo'])
 
