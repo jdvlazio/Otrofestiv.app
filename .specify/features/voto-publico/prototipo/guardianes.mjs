@@ -163,6 +163,16 @@ export const GUARDIANES = [
 // Lo que falta en teléfonos de antes de 2024 deja la página en «Cargando…».
 const telefonosViejos = m => [...m].filter(([f]) => /^web\/.*\.js$/.test(f)).flatMap(([f, t]) => /\b(Map|Object)\.groupBy\(|Promise\.withResolvers|\.(union|difference|intersection)\(/.test(t) ? [`${f}: usa algo que un teléfono de antes de 2024 no tiene`] : []);
 GUARDIANES.push(['voto-telefonos', 'abre en teléfonos de hace unos años', telefonosViejos, sumar('web/panel/acciones.js', 'Map.groupBy([], x => x);')]);
+// Un texto borrado de más deja un botón mudo; uno que nadie usa es una sobra. Lee la tabla de verdad, no su letra.
+const tablas = Object.fromEntries(await Promise.all(['coordinador', 'cuenta'].map(async n => [n, Object.keys((await import(`./web/textos/${n}.js`)).T ?? {})])));
+function textosExisten(m) {
+  return Object.entries(tablas).flatMap(([n, hay]) => {
+    const usan = js(m).map(([f, t]) => [f, sinComentarios(t)]).filter(([f, t]) => f === `web/textos/${n}.js` || new RegExp(`\\bT\\b[^;]*from '[^']*textos/${n}\\.js'`).test(t));
+    const usados = usan.flatMap(([f, t]) => [...t.matchAll(/\bT\.(\w+)/g)].map(x => [f, x[1]])), vistos = new Set(usados.map(x => x[1]));
+    return [...usados.filter(([, k]) => !hay.includes(k)).map(([f, k]) => `${f}: T.${k} no existe`), ...hay.filter(k => !vistos.has(k)).map(k => `web/textos/${n}.js: nadie usa «${k}»`)];
+  });
+}
+GUARDIANES.push(['voto-textos-existen', 'cada texto que se usa existe, y no sobra ninguno', textosExisten, poner('web/vista/panel/hojas.js', 'T.guardar,', 'T.guardarlo,')]);
 // Todo campo se escribe igual de bien: sin teclado que se abra solo, letra de 16 px (con menos, el iPhone amplía la pantalla) y el teclado que corresponde.
 function escribir(m) {
   const mal = [];

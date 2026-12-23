@@ -24,7 +24,7 @@ export const T = {
   cambioMucho: 'El programa cambió mucho', cambioMuchoQue: 'No lo actualizamos solos, para no borrar funciones por error. Hablá con Otrofestiv para\u00a0revisarlo.',
   porRevisar: 'Por revisar', actaCerro: 'El acta ya cerró.', aceptar: 'Aceptar', rechazar: 'Rechazar', aceptada: 'Entrada aceptada', rechazada: 'Entrada rechazada',
   // Colaboradores. En el código se siguen llamando «voluntarios»; en pantalla, nunca.
-  invitarVoluntario: 'Invitar colaborador', invitar: 'Invitar', invitarA: sala => `Invitar a ${sala}`,
+  guardar: 'Guardar', invitarVoluntario: 'Invitar colaborador', invitar: 'Invitar', invitarA: sala => `Invitar a ${sala}`,
   sinVoluntario: 'Sin colaboradores', asignar: 'Asignar', asignado: n => `${n} quedó en esta función`, quitado: n => `${n} ya no está en esta función`,
   seCruza: (h, sala) => `Se cruza: ${h} · ${sala}`, masVoluntarios: 'Más colaboradores', quitar: 'Quitar', quitarA: n => `Quitar a ${n}`, asignarA: n => `Asignar a ${n}`,
   salasSin: 'Salas sin colaboradores', voluntarios: 'Colaboradores', sinVoluntarios: 'Todavía no hay colaboradores', retirado: 'Retirado', todosLosDias: 'Todos los días',
