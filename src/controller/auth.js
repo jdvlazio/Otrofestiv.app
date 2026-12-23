@@ -64,7 +64,7 @@ export function _sbInit(){
     });
     _sb.auth.getSession().then(({data:{session}})=>{
       // Cerró sesión en las páginas del equipo: acá se termina de cerrar.
-      if(storage.tomarCierreEquipo()&&session){ _sbSignOut(); return; }
+      if(storage.getCierreEquipo()){ if(session){ _sbSignOut(); return; } storage.olvidarCierreEquipo(); }
       _sbUser=session?.user??null;
       if(session?.access_token) try{ _sb.realtime.setAuth(session.access_token); }catch(e){} // token al socket de Realtime (cold start)
       _sbUpdateUI();

@@ -10,7 +10,8 @@ const lista = [
   ['El equipo por email', 1, u('equipo')], ['El equipo por email, en la base real', 1, u('equipo'), pg],
   ['Noches al azar', 1, u('azar')], ['Muchos a la vez', 2, u('a-la-vez')], ['Permisos, correo y antirobots', 1, u('aislamiento', 'correo', 'robots', 'abre', 'conexion')],
   ['Tres mil personas en una noche', 2, ['pruebas/carga.mjs']], ['Recorrido completo con cámara', 2, ['pruebas/recorrido.mjs']], ['Copia de internet en este computador', 2, ['pruebas/internet.mjs']],
-  ['Una noche con tropiezos', 1, ['pruebas/noche.mjs']], ['El momento de votar', 1, ['pruebas/apertura.mjs']], ['Control antirobots de verdad', 1, ['pruebas/robots.mjs']], ['Cerrar sesión', 1, ['pruebas/salir.mjs']], ['Sin internet', 1, ['pruebas/sin-internet.mjs']],
+  ['Una noche con tropiezos', 1, ['pruebas/noche.mjs']], ['El momento de votar', 1, ['pruebas/apertura.mjs']], ['Control antirobots de verdad', 1, ['pruebas/robots.mjs']], ['Cerrar sesión', 1, ['pruebas/salir.mjs']], ['El equipo con su cuenta', 1, ['pruebas/cuenta.mjs']], ['La app y el equipo en el mismo sitio', 1, ['pruebas/convivencia.mjs']],
+  ['Sin internet', 1, ['pruebas/sin-internet.mjs']],
   ['Fallas graves que no pueden volver', 1, ['pruebas/graves.mjs', ORIGEN]], ['Cuidados de quien coordina', 1, ['pruebas/cuidados.mjs', ORIGEN]],
   ['Pantallas del público', 1, ['pruebas/ficha.mjs', ORIGEN, T]], ['Pantallas del voluntario', 1, ['pruebas/voluntario.mjs', ORIGEN, T]], ['Pantallas de quien coordina', 1, ['pruebas/coordinador.mjs', ORIGEN, T]],
   ['Todas las pantallas de la noche', 1, ['pruebas/pantallas.mjs', T]], ['Tarjeta de Apple', 1, ['pruebas/wallet.mjs']], ['Tarjeta de Google', 1, ['pruebas/wallet-google.mjs']],
@@ -19,7 +20,7 @@ const lista = [
 const LARGAS = ['mutaciones', 'salir', 'cuidados', 'robots.mjs', 'graves', 'reglas', 'recorrido', 'noche', 'azar'], largo = ([, , c]) => { const i = LARGAS.findIndex(x => c.join().includes(x)); return i < 0 ? 0 : LARGAS.length - i; };
 const abrir = (args, env = {}) => { const e = { ...process.env, ...env }; delete e.NODE_TEST_CONTEXT; const h = spawn('node', args, { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] }); abiertos.add(h); h.on('exit', () => abiertos.delete(h)); return h; };
 const correr = ([nombre, , args, env]) => new Promise(r => { const a = Date.now(), h = abrir(args, env); let s = ''; for (const x of [h.stdout, h.stderr]) x.on('data', d => { s += d; });
-  const plazo = setTimeout(() => { s += '\nse pasó de 5 minutos'; h.kill(); }, 300e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
+  const plazo = setTimeout(() => { s += '\nse pasó del tiempo'; h.kill(); }, c.join().includes('mutaciones') ? 600e3 : 300e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
 const sitio = abrir(['servidor.mjs'], { VOTO_PRUEBA: '1', VOTO_DATOS: path.join(T, 'datos'), VOTO_IP: '127.0.0.1', PORT: `${PUERTO}` }); const r = [], inicio = Date.now();
 try {
   await new Promise((ok, no) => { sitio.stdout.once('data', ok); sitio.once('exit', () => no(Error('el servidor de prueba no arrancó'))); });

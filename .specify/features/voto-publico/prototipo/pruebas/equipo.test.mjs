@@ -56,9 +56,10 @@ test('una persona puede tener varios permisos en varios festivales', async () =>
   const m = await dos(); await m.general('sumar', { id: 'dos', correo: 'ana@festival.co' }); await m.con('invitar', { nombre: 'Ana', correo: 'ana@festival.co', salas: ['S1'] });
   assert.deepEqual((await m.pedir('equipo/roles', { sesion: m.ana })).roles.map(r => [r.festival, r.rol]), [['dos', 'coordinador'], ['uno', 'coordinador'], ['uno', 'voluntario']]);
 });
-test('quitar el permiso corta al instante, aunque la sesión siga', async () => {
-  const m = await dos(); assert.deepEqual(await m.general('quitar', { id: 'uno', correo: 'ANA@festival.co' }), { ok: true }); assert.deepEqual(await m.con('ver'), { error: 'clave' }); assert.deepEqual((await m.pedir('equipo/roles', { sesion: m.ana })).roles, []);
-  assert.deepEqual(await m.general('quitar', { id: 'uno', correo: 'ana@festival.co' }), { error: 'correo' }); await m.general('sumar', { id: 'uno', correo: 'ana@festival.co' }); assert.equal((await m.con('ver')).festival.id, 'uno');
+test('quitar el permiso corta al instante y cierra la sesión: si vuelve, entra de nuevo', async () => {
+  const m = await dos(); assert.deepEqual(await m.general('quitar', { id: 'uno', correo: 'ANA@festival.co' }), { ok: true }); assert.deepEqual(await m.con('ver'), { error: 'clave' }); assert.deepEqual(await m.pedir('equipo/roles', { sesion: m.ana }), { error: 'sesión' });
+  assert.deepEqual(await m.general('quitar', { id: 'uno', correo: 'ana@festival.co' }), { error: 'correo' }); await m.general('sumar', { id: 'uno', correo: 'ana@festival.co' }); assert.deepEqual(await m.con('ver'), { error: 'clave' });
+  assert.equal((await m.pedir('coord/ver', { sesion: await m.entrar('ana@festival.co'), festival: 'uno' })).festival.id, 'uno');
 });
 test('cerrar sesión y el vencimiento dejan afuera', async () => {
   const m = await dos(), otra = await m.entrar('ana@festival.co'); await m.pedir('equipo/salir', { sesion: m.ana }); assert.deepEqual(await m.con('ver'), { error: 'clave' }); assert.ok((await m.pedir('equipo/roles', { sesion: otra })).roles.length);
@@ -75,7 +76,8 @@ test('lo escaneado después de la baja llega y va a revisión; si vuelve, es la 
   const m = await dos(), a = await m.pase('p1@x.co'), b = await m.pase('p2@x.co'), { id } = await m.con('invitar', { nombre: 'Beto', correo: 'beto@x.co', salas: ['S1'] }), beto = await m.entrar('beto@x.co'); m.hora('10T19:00');
   assert.equal((await m.escanear(beto, a)).estado, 'ok'); assert.ok((await m.con('baja', { id })).ok); assert.deepEqual(await m.pedir('lector', { sesion: beto, festival: 'uno' }), { error: 'invitación' });
   assert.equal((await m.escanear(beto, b)).estado, 'revisar'); assert.deepEqual((await m.pedir('equipo/roles', { sesion: beto })).roles, []);
-  assert.equal((await m.con('invitar', { nombre: 'Beto', correo: 'beto@x.co', salas: ['S1'] })).id, id); assert.equal((await m.pedir('lector', { sesion: beto, festival: 'uno' })).funciones.length, 1);
+  assert.equal((await m.con('invitar', { nombre: 'Beto', correo: 'beto@x.co', salas: ['S1'] })).id, id); assert.ok((await m.pedir('lector', { sesion: beto, festival: 'uno' })).error);
+  assert.equal((await m.pedir('lector', { sesion: await m.entrar('beto@x.co'), festival: 'uno' })).funciones.length, 1);
 });
 test('lo de un festival no se toca desde otro', async () => {
   const m = await dos(); await m.general('sumar', { id: 'dos', correo: 'eva@x.co' }); const eva = await m.entrar('eva@x.co'), { id } = await m.con('invitar', { nombre: 'Beto', correo: 'beto@x.co', salas: ['S1'] }), beto = await m.entrar('beto@x.co'), suyo = { sesion: eva, festival: 'dos' };

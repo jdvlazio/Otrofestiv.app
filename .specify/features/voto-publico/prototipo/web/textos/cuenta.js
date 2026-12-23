@@ -1,6 +1,6 @@
 // Lo que lee el equipo al entrar y en su Cuenta. Los que ya existen en la app se dicen igual que allá (src/i18n/i18n.js).
 export const C = {
-  cuenta: 'Cuenta', cerrarSesion: 'Cerrar sesión', cerrando: 'Cerrando…', cancelar: 'Cancelar',
+  cuenta: 'Cuenta', cerrarSesion: 'Cerrar sesión', cerrando: 'Cerrando…', cancelar: 'Cancelar', salirIgual: 'Cerrar sesión igual', sinSubir: n => `Sin subir: ${n}. Esperá a\u00a0tener conexión.`,
   modos: { asistente: 'Asistente', coordinador: 'Coordinador', voluntario: 'Voluntario' },
   entrar: 'Entrar', entrarQue: 'Ingresá tu email y te enviamos un\u00a0código de 8 dígitos.', email: 'tu@email.com', tuEmail: 'Tu email', enviar: 'Enviar código',
   revisa: 'Revisá tu email', revisaQue: correo => `Enviamos un código de 8 dígitos a\u00a0${correo}`, codigo: 'Código', confirmar: 'Confirmar',

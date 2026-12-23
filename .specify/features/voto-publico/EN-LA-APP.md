@@ -1,6 +1,6 @@
 # Coordinador y voluntario dentro de Otrofestiv — propuesta (23 dic 2026)
 
-**Estado: diseño, sin construir. Espera la aprobación de Juan.** Pantallas: `node maqueta-en-la-app/maqueta.mjs <carpeta>`.
+**Estado: construido y probado en el computador (23 dic). SIN PUBLICAR. Falta probar en iPhone y Android reales; la cámara dentro de la app necesita versión nueva de tiendas (mientras, `otrofestiv.app/equipo` en el navegador).** Pantallas: `node maqueta-en-la-app/maqueta.mjs <carpeta>`.
 Reemplaza la primera versión (entrada en el inicio, con enlace): Juan pidió que viva en la cuenta y que el acceso lo dé el correo.
 
 ## La idea

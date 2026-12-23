@@ -41,6 +41,11 @@ const roturas = [
   ['se pide contar una función sin entradas', J, '&& f.escaneos > 0 && f.conteo', '&& f.conteo'],
   ['la puerta de la página cierra tarde', 'web/dominio/puerta.js', 'DESPUES = 20', 'DESPUES = 25'],
   ['un voluntario cubre cualquier día', J, '(!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)))', 'true'],
+  ['equipo: no cortar la sesión al quitar a alguien', 'equipo.mjs', "await q('delete from voto.equipo_sesion where correo_norm=$1', [cuenta(correo)]); await suma('quitar", "await suma('quitar"],
+  ['equipo: revivir la sesión al invitar de nuevo', E, '    delete from voto.equipo_sesion where correo_norm=p_norm;', ''],
+  ['equipo: coordinar cualquier festival', 'equipo.mjs', "where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador'", "where $1::text is not null and e.correo_norm=$2 and e.rol='coordinador'"],
+  ['equipo: un voluntario que coordina', 'equipo.mjs', "and e.correo_norm=$2 and e.rol='coordinador' and voto", "and e.correo_norm=$2 and voto"],
+  ['equipo: aceptar la cuenta de demostración', 'equipo.mjs', "if (!c || c === DEMO) return { roles: [] };", "if (!c) return { roles: [] };"],
 ].filter(r => r[0].includes(process.argv[2] ?? ''));
 // Primero, sin romper nada: si algo ya falla, cualquier rotura parecería detectada.
 roturas.unshift(['sin romper nada', E, '', '']);
@@ -52,7 +57,7 @@ const correr = async ([nombre, archivo, de, a], i) => {
   const t = fs.readFileSync(path.join(d, archivo), 'utf8'); if (de && t.split(de).length !== 2) return [nombre, 'NO SE PUDO ROMPER: el texto cambió'];
   fs.writeFileSync(path.join(d, archivo), t.replace(de, () => a));
   // Alcanza con la primera que falle.
-  const quien = await new Promise(r => { const env = { ...process.env, NOCHES: '40' }; delete env.NODE_TEST_CONTEXT; const h = spawn('node', ['--test', '--test-reporter=tap', ...['dominio', 'almacen', 'reglas', 'festivales', 'azar'].map(x => `pruebas/${x}.test.mjs`).filter(x => fs.existsSync(path.join(d, x)))], { cwd: d, env, detached: true, stdio: ['ignore', 'pipe', 'ignore'] }); let s = '';
+  const quien = await new Promise(r => { const env = { ...process.env, NOCHES: '40' }; delete env.NODE_TEST_CONTEXT; const h = spawn('node', ['--test', '--test-reporter=tap', ...['dominio', 'almacen', 'reglas', 'festivales', 'equipo', 'azar'].map(x => `pruebas/${x}.test.mjs`).filter(x => fs.existsSync(path.join(d, x)))], { cwd: d, env, detached: true, stdio: ['ignore', 'pipe', 'ignore'] }); let s = '';
     h.stdout.on('data', x => { s += x; const m = /^\s*not ok \d+ - (.*)\n/m.exec(s); if (m) { r(m[1]); try { process.kill(-h.pid); } catch {} } }); h.on('exit', () => r(null)); });
   if (!de) return [nombre, quien && `ya falla «${quien}»`, 'nada'];
   return [nombre, quien ? null : 'NINGUNA PRUEBA LO NOTÓ', quien];

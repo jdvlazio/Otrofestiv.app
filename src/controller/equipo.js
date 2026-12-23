@@ -42,13 +42,17 @@ async function _traerModos(correo){
 
 // Primero lo que ya se sabía, sin esperar a la red; después, lo de ahora. Sin
 // conexión queda lo guardado: quien escanea puede volver a su página sin señal.
+let _turno=0; // cambia al cerrar sesión: lo que llegue de antes ya no vale
 async function mostrarModos(){
-  const correo=_miCorreo();
+  const correo=_miCorreo(), turno=_turno;
   pintarModos(_guardado(correo)?.roles);
   if(!correo||!_sb) return;
   try{
     const c=await _traerModos(correo);
-    if(_miCorreo()!==correo) return; // cerró sesión mientras tanto
+    if(turno!==_turno||_miCorreo()!==correo){ // cerró sesión mientras tanto
+      if(c) pedir('equipo/salir',{sesion:c.sesion}).catch(()=>{});
+      return;
+    }
     storage.setEquipo(c);
     pintarModos(c?.roles);
   }catch(e){ /* sin red o servidor caído: queda lo guardado */ }
@@ -60,10 +64,29 @@ export function abrirModo(rol,festival){
 }
 
 // Al cerrar sesión o eliminar la cuenta, el celular olvida también el equipo.
+// Antes de soltar la sesión sube lo que haya quedado escaneado.
 export function olvidarEquipo(){
   const c=storage.getEquipo();
+  _turno++;
   storage.setEquipo(null);
-  if(c) pedir('equipo/salir',{sesion:c.sesion}).catch(()=>{});
+  if(c) _subirPendientes(c).finally(()=>pedir('equipo/salir',{sesion:c.sesion}).catch(()=>{}));
 }
 
-export function initEquipo(){ alAbrirCuenta(mostrarModos); }
+async function _subirPendientes(c=storage.getEquipo()){
+  for(const {rol,festival} of c?.roles||[]){
+    if(rol!=='voluntario') continue;
+    try{
+      for(let lote; (lote=storage.getColaEquipo(festival,c.correo).slice(0,20)).length;){
+        const r=await pedir('escaneos',{sesion:c.sesion,festival,lista:lote});
+        if(!r.resultados) break;
+        storage.quitarDeColaEquipo(festival,c.correo,lote);
+      }
+    }catch(e){ /* sin red: queda para la próxima */ }
+  }
+}
+
+export function initEquipo(){
+  alAbrirCuenta(mostrarModos);
+  _subirPendientes();
+  addEventListener('online',()=>_subirPendientes());
+}

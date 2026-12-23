@@ -64,7 +64,9 @@ try {
   const clave = await v.evaluate(() => Object.keys(localStorage).find(k => k.startsWith('voto.lector.'))); assert.equal(clave, 'voto.lector.ficci66.voluntario@ejemplo.com');
   await apagar(s); s = null; await v.reload(); await v.getByRole('heading', { name: 'Hola, Vale' }).waitFor({ timeout: 10000 });
   await v.evaluate(k => { const g = JSON.parse(localStorage.getItem(k)); g.cola = [{ qr: `OV2|k1|inventado|${'A'.repeat(86)}`, funcion: g.datos.funciones[0].id, hora: Date.now() + g.desfase }]; localStorage.setItem(k, JSON.stringify(g)); }, clave);
-  await v.reload(); await ve(v, 'Sin subir: 1'); await foto(v, '18-sin-senal'); s = await prender(); await v.waitForFunction(k => JSON.parse(localStorage.getItem(k)).cola.length === 0, clave, { timeout: 20000 });
+  await v.reload(); await ve(v, 'Sin subir: 1'); await foto(v, '18-sin-senal');
+  // Salir con algo sin subir avisa, y no se va en el primer toque.
+  await B(v, 'Cuenta').click(); await B(v, 'Cerrar sesión').click(); await ve(v, 'Esperá a'); await B(v, 'Cerrar sesión igual').waitFor(); await foto(v, '18-salir-sin-subir'); assert.ok(await v.evaluate(() => JSON.parse(localStorage.getItem('otrofestiv_equipo')).sesion)); await B(v, 'Cancelar').click(); s = await prender(); await v.waitForFunction(k => JSON.parse(localStorage.getItem(k)).cola.length === 0, clave, { timeout: 20000 });
   // Retirar la deja afuera, y cerrar sesión la olvida en el celular.
   await p.reload(); await B(p, 'Voluntarios').click(); await p.waitForTimeout(900); await p.getByRole('button', { name: /^Vale/ }).click(); await p.waitForTimeout(400); await B(p, 'Retirar').click(); await p.waitForTimeout(300); await p.locator('.conflict-modal-btn.confirm').click(); await ve(p, 'Vale ya no puede escanear');
   await v.reload(); await ve(v, 'Ya no estás en este equipo'); await foto(v, '19-sin-permiso'); await B(v, 'Volver a entrar').click(); await ve(v, 'Ese email no está en ningún equipo');

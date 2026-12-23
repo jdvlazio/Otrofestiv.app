@@ -10,11 +10,13 @@ const fila = ({ rol, nombre }, activo, alTocar) => el('button', { className: `mo
 export function abrirHojaDeCuenta({ correo, roles, activo, ir, salir }) {
   const app = document.querySelector('#app'), antes = document.activeElement, esta = r => activo?.rol === r.rol && activo.festival === r.festival;
   const cerrar = () => { fondo.remove(); app.inert = false; if (antes?.isConnected) antes.focus(); };
-  const tocar = r => () => esta(r) ? cerrar() : ir(r), asistente = { rol: 'asistente' };
-  const boton = el('button', { className: 'auth-signout-btn', onclick: () => { boton.disabled = true; boton.textContent = C.cerrando; salir(); } }, C.cerrarSesion);
+  const nota = el('p', { className: 'auth-msg', role: 'alert' }), avisar = n => { if (n) nota.textContent = C.sinSubir(n); return n; };
+  const tocar = r => async () => esta(r) ? cerrar() : avisar(await ir(r)), asistente = { rol: 'asistente' };
+  const alSalir = async () => { boton.disabled = true; boton.textContent = C.cerrando; if (avisar(await salir())) { boton.disabled = false; boton.textContent = C.salirIgual; } };
+  const boton = el('button', { className: 'auth-signout-btn', onclick: alSalir }, C.cerrarSesion);
   const cuerpo = el('div', { className: 'auth-sheet-inner', tabIndex: -1 }, el('h2', { className: 'auth-sheet-title' }, C.cuenta), el('div', { className: 'auth-sheet-sub quien' }, correo),
     el('div', { className: 'modos' }, fila(asistente, false, tocar(asistente)), roles.map(r => fila(r, esta(r), tocar(r)))),
-    boton, el('button', { className: 'auth-cancel', onclick: () => activo ? cerrar() : ir(asistente) }, C.cancelar));
+    nota, boton, el('button', { className: 'auth-cancel', onclick: () => activo ? cerrar() : ir(asistente) }, C.cancelar));
   const fondo = el('div', { className: 'auth-sheet open', style: 'display:flex', role: 'dialog', 'aria-modal': 'true', 'aria-label': C.cuenta,
     onclick: e => activo && e.target === fondo && cerrar(), onkeydown: e => activo && e.key === 'Escape' && cerrar() }, cuerpo);
   document.body.append(fondo); app.inert = true; cuerpo.focus({ preventScroll: true });

@@ -384,6 +384,7 @@ const _esDemo=email=>String(email||'').trim().toLowerCase()===DEMO_REVIEW_EMAIL;
 
 async function _sbSignIn(email){
   if(!_sb) return {error:'no client'};
+  storage.olvidarCierreEquipo(); // quiere entrar: un cierre que quedó a medias ya no corre
   if(_esDemo(email)) return {error:null}; // no se manda ningún email: el código es fijo
   const{error}=await _sb.auth.signInWithOtp({
     email,
@@ -395,7 +396,9 @@ async function _sbSignIn(email){
 export async function _sbSignOut(){
   if(!_sb) return;
   olvidarEquipo();
-  await _sb.auth.signOut();
+  const r=await _sb.auth.signOut();
+  // Sin red la sesión sigue guardada: la marca queda y se cierra al volver a abrir.
+  if(!r?.error) storage.olvidarCierreEquipo();
   _sbUser=null;
   _sbUpdateUI();
 }

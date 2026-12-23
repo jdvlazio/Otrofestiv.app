@@ -169,6 +169,11 @@ export const storage = {
   // página cuando se cierra sesión allá, para que la app termine de cerrar la suya.
   getEquipo() { try { const c = JSON.parse(localStorage.getItem('otrofestiv_equipo') || 'null'); return c && c.sesion && Array.isArray(c.roles) ? c : null; } catch(e) { return null; } },
   setEquipo(c) { try { if (c) localStorage.setItem('otrofestiv_equipo', JSON.stringify(c)); else localStorage.removeItem('otrofestiv_equipo'); } catch(e) {} },
-  tomarCierreEquipo() { try { const v = localStorage.getItem('otrofestiv_equipo_cerrar') === '1'; localStorage.removeItem('otrofestiv_equipo_cerrar'); return v; } catch(e) { return false; } },
+  getCierreEquipo() { try { return localStorage.getItem('otrofestiv_equipo_cerrar') === '1'; } catch(e) { return false; } },
+  olvidarCierreEquipo() { try { localStorage.removeItem('otrofestiv_equipo_cerrar'); } catch(e) {} },
+  // Lo que alguien escaneó sin señal y todavía no subió (lo guarda /equipo/lector.js,
+  // una caja por festival y persona). La app lo sube si esa página no alcanzó.
+  getColaEquipo(festival, correo) { try { return JSON.parse(localStorage.getItem(`voto.lector.${festival}.${correo}`) || 'null')?.cola || []; } catch(e) { return []; } },
+  quitarDeColaEquipo(festival, correo, subidos) { try { const k = `voto.lector.${festival}.${correo}`, g = JSON.parse(localStorage.getItem(k)), id = x => `${x.qr} ${x.funcion} ${x.hora}`, ya = new Set(subidos.map(id)); g.cola = g.cola.filter(x => !ya.has(id(x))); localStorage.setItem(k, JSON.stringify(g)); } catch(e) {} },
 };
 // ── STORAGE ADAPTER END ──────────────────────────────────────────────

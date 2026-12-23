@@ -7,13 +7,13 @@ import { ficha } from './vista/obra.js';
 import { cajaDelLector, CON_CUENTA, credencial } from './datos/acceso.js';
 import { prepararCuenta } from './cuenta.js';
 import { C } from './textos/cuenta.js';
-const app = $('#app'), K = cajaDelLector(), festival = prepararCuenta('voluntario'), cabeza = () => encabezado(festival);
+const app = $('#app'), K = cajaDelLector(), festival = prepararCuenta('voluntario', async () => { await subir(); return g.cola.length; }), cabeza = () => encabezado(festival);
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
 // La misma invitación puede estar abierta en dos pestañas: antes de cambiar algo se toma lo guardado, para que una no pise lo de la otra.
 const alCorriente = () => { const x = JSON.parse(cajon.leer(K) || 'null'); if (x) { g.cola = x.cola ?? []; g.vistos = x.vistos ?? {}; } };
 const ahora = () => Date.now() + (g.desfase || 0);
-let apagar = null, llave = null, subiendo = false, funcion = null, rota = false;
+let apagar = null, llave = null, funcion = null, rota = false;
 
 async function cargar() {
   try { const t0 = Date.now(), d = await pedir('lector', credencial('token')); rota = !!d.error; if (rota) return d;
@@ -30,12 +30,15 @@ async function valido(t) {
   if (!llave) return true;
   try { return await crypto.subtle.verify('Ed25519', llave, Uint8Array.from(atob(p[3].replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0)), new TextEncoder().encode(p.slice(0, 3).join('|'))); } catch { return false; }
 }
-async function subir() {
-  if (subiendo || !g.cola.length) return; subiendo = true;
+// Quien la llama espera a que termine, también si ya estaba subiendo.
+let subida = null;
+const subir = () => subida ??= subirCola().finally(() => { subida = null; });
+async function subirCola() {
+  if (!g.cola.length) return;
   // Lotes chicos y seguidos: con mala señal, cada uno que llega ya queda guardado.
   const clave = x => `${x.qr} ${x.funcion} ${x.hora}`;
   try { while (g.cola.length) { const lote = g.cola.slice(0, 20), r = await pedir('escaneos', { ...credencial('token'), lista: lote }); if (!r.resultados) break; const listos = new Set(lote.map(clave)); alCorriente(); g.cola = g.cola.filter(x => !listos.has(clave(x))); guardar(); estado(); } } catch { /* se queda en cola */ }
-  subiendo = false; estado();
+  estado();
 }
 // Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el QR no lo lleva.
 const AYUDA = 'Si no lee, que suba el brillo.', LECTURA = {

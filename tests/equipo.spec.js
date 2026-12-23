@@ -76,3 +76,21 @@ test('EQ5 — cerrar sesión también cierra la del equipo', async ({ page }) =>
   await expect.poll(() => pedidos.at(-1)).toEqual(['equipo/salir', { sesion: 's1' }]);
   expect(await page.evaluate(() => localStorage.getItem('otrofestiv_equipo'))).toBeNull();
 });
+
+test('EQ6 — cerrar sesión con la respuesta en camino no deja nada guardado', async ({ page }) => {
+  const pedidos = await abrir(page, r => r === 'equipo/salir' ? { ok: true } : { sesion: 's9', roles: ROLES });
+  let soltar; const espera = new Promise(ok => { soltar = ok; });
+  await page.route(`${API}equipo/entrar`, async r => { await espera; await r.fallback(); });
+  await abrirHoja(page); await page.locator('#auth-sheet .auth-signout-btn').click(); await page.waitForTimeout(200); soltar();
+  await expect.poll(() => pedidos.at(-1)).toEqual(['equipo/salir', { sesion: 's9' }]);
+  expect(await page.evaluate(() => localStorage.getItem('otrofestiv_equipo'))).toBeNull();
+});
+
+test('EQ7 — lo escaneado sin señal se sube al cerrar sesión, antes de soltarla', async ({ page }) => {
+  const pedidos = await abrir(page, r => r === 'escaneos' ? { resultados: ['ok'] } : r === 'equipo/salir' ? { ok: true } : { roles: ROLES });
+  await page.evaluate(r => { localStorage.setItem('otrofestiv_equipo', JSON.stringify({ sesion: 's1', roles: r, correo: 'ana@x.co', app: true })); localStorage.setItem('voto.lector.jardin.ana@x.co', JSON.stringify({ cola: [{ qr: 'q', funcion: 'f', hora: 1 }], vistos: {} })); }, ROLES);
+  await abrirHoja(page); await page.locator('#auth-sheet .auth-signout-btn').click();
+  await expect.poll(() => pedidos.at(-1)?.[0]).toBe('equipo/salir');
+  expect(pedidos.at(-2)).toEqual(['escaneos', { sesion: 's1', festival: 'jardin', lista: [{ qr: 'q', funcion: 'f', hora: 1 }] }]);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('voto.lector.jardin.ana@x.co')).cola)).toEqual([]);
+});

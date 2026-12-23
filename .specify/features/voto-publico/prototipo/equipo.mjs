@@ -61,7 +61,9 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
     },
     async quitarCoordinador(fest, correo) {
       const r = await uno(`update voto.equipo set activo=false where festival=$1 and correo_norm=$2 and rol='coordinador' and activo returning id`, [texto(fest), cuenta(correo)]);
-      if (!r) return { error: 'correo' }; await suma('quitar coordinador', fest, r.id); return { ok: true };
+      if (!r) return { error: 'correo' };
+      // Si se la vuelve a sumar, entra de nuevo: un celular perdido no recupera el acceso solo.
+      await q('delete from voto.equipo_sesion where correo_norm=$1', [cuenta(correo)]); await suma('quitar coordinador', fest, r.id); return { ok: true };
     },
   };
 };
