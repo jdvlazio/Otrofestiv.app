@@ -18,5 +18,11 @@
  "generos": {
   "fuente": "festival",
   "regla": "todos los publicados, del más al menos frecuente"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "afiche oficial de la ficha de TMDB 259882: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
+  "fecha": "2026-12-22"
  }
 }

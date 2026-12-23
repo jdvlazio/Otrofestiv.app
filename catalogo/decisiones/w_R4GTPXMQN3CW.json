@@ -77,16 +77,30 @@
   "work_id": "w_R4GTPXMQN3CW",
   "campo": "afiche",
   "valor": {
-   "archivo": "/assets/fantasofest/corto-el-gato-cosmico.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/fantasofest/tmdb-981698.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde fantasofest-2026",
+  "motivo": "afiche oficial de la ficha de TMDB 981698: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
   "fecha": "2026-12-22",
-  "quien": "Claude, verificación (encargo de Juan)",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
   "sembrada": true,
   "antes": {
    "fantasofest-2026": "/assets/fantasofest/corto-el-gato-cosmico.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/fantasofest/corto-el-gato-cosmico.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde fantasofest-2026",
+    "fecha": "2026-12-22",
+    "quien": "Claude, verificación (encargo de Juan)"
+   }
+  ],
+  "vistas": [
+   "/assets/fantasofest/corto-el-gato-cosmico.jpg"
+  ]
  }
 ]

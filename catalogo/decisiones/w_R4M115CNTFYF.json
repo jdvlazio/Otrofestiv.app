@@ -1,0 +1,19 @@
+[
+ {
+  "work_id": "w_R4M115CNTFYF",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/midbo-2026/tmdb-1815663.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche oficial de la ficha de TMDB 1815663: candado verificado contra la API (título, director, año ±1) y la imagen revisada a ojo: afiche vertical con título de la obra (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "quien": "Claude (encargo de Juan, 22 dic 2026)",
+  "antes": {
+   "midbo-2026": "/assets/midbo-2026/un-rio-de-aguas-profundas-y-luminosas.jpg"
+  },
+  "vistas": [
+   "/assets/midbo-2026/un-rio-de-aguas-profundas-y-luminosas.jpg"
+  ]
+ }
+]
