@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXBP6TGZX",
+  "campo": "directores",
+  "valor": [
+   "Matt Eastin"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Matt Eastin"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBP6TGZX",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

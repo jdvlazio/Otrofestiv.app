@@ -25,5 +25,73 @@
   "fecha": "2026-11-24",
   "quien": "Juan («Apruebo ambas»)",
   "fuente": "https://www.themoviedb.org/movie/271412"
+ },
+ {
+  "work_id": "w_R4NEB3VXJ6PN",
+  "campo": "directores",
+  "valor": [
+   "Samuel Velasquez"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Samuel Velasquez"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VXJ6PN",
+  "campo": "anio",
+  "valor": 1924,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "1924"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VXJ6PN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VXJ6PN",
+  "campo": "xref.letterboxd",
+  "valor": "madre-1924",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "madre-1924"
+  }
+ },
+ {
+  "work_id": "w_R4NEB3VXJ6PN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/oB765L88GmwWNis8Dd4byVBsxuE.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/oB765L88GmwWNis8Dd4byVBsxuE.jpg"
+  }
  }
 ]

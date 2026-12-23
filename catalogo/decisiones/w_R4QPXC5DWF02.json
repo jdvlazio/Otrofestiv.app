@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPXC5DWF02",
+  "campo": "directores",
+  "valor": [
+   "Julia Aks",
+   "Steve Pinder"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Julia Aks, Steve Pinder"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC5DWF02",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC5DWF02",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC5DWF02",
+  "campo": "generos",
+  "valor": [
+   "Comedia"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Comedia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC5DWF02",
+  "campo": "sinopsis.es",
+  "valor": "Inglaterra, 1813. En medio de una largamente esperada propuesta de matrimonio, Miss Estrogenia Talbot tiene su período. Su pretendiente confunde la sangre con una herida, revelando que su costosa educación tuvo un vacío notable.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Inglaterra, 1813. En medio de una largamente esperada propuesta de matrimonio, Miss Estrogenia Talbot tiene su período. Su pretendiente confunde la sangre con una herida, revelando que su costosa educación tuvo un vacío notable."
+  }
+ },
+ {
+  "work_id": "w_R4QPXC5DWF02",
+  "campo": "sinopsis.en",
+  "valor": "England, 1813. In the middle of a long-awaited marriage proposal, Miss Estrogenia Talbot gets her period. Her suitor mistakes the blood for an injury — revealing that his expensive education missed a rather important spot.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "England, 1813. In the middle of a long-awaited marriage proposal, Miss Estrogenia Talbot gets her period. Her suitor mistakes the blood for an injury — revealing that his expensive education missed a rather important spot."
+  }
+ },
+ {
+  "work_id": "w_R4QPXC5DWF02",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/tlQfsrxKLdrpQBlWUrUlpTamOBy.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/tlQfsrxKLdrpQBlWUrUlpTamOBy.jpg"
+  }
+ }
+]

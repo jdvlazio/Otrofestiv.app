@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4NEB1289RGJ",
+  "campo": "directores",
+  "valor": [
+   "Ernesto Lozano Redondo"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Ernesto Lozano Redondo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1289RGJ",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1289RGJ",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1289RGJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/herminda.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/herminda.jpg"
+  }
+ }
+]

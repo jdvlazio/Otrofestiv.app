@@ -13,5 +13,85 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1676498.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX80QNGTK",
+  "campo": "directores",
+  "valor": [
+   "Habiba Nosheen"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Habiba Nosheen"
+  }
+ },
+ {
+  "work_id": "w_R4QPX80QNGTK",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX80QNGTK",
+  "campo": "paises",
+  "valor": [
+   "CA",
+   "PK",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Canadá, Pakistán, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX80QNGTK",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX80QNGTK",
+  "campo": "sinopsis.es",
+  "valor": "Un equipo de gimnasia le da a un grupo de niñas no documentadas en una colonia pesquera de Karachi un sentido de propósito mientras se preparan para la competencia nacional. Saben exactamente cuál es su lugar y están decididas a cambiarlo.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un equipo de gimnasia le da a un grupo de niñas no documentadas en una colonia pesquera de Karachi un sentido de propósito mientras se preparan para la competencia nacional. Saben exactamente cuál es su lugar y están decididas a cambiarlo."
+  }
+ },
+ {
+  "work_id": "w_R4QPX80QNGTK",
+  "campo": "sinopsis.en",
+  "valor": "A gymnastics team gives a group of undocumented girls in a Karachi fishing colony a sense of purpose as they train for the National Women's Gymnastics Competition. They know exactly where they stand — and are determined to change it.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A gymnastics team gives a group of undocumented girls in a Karachi fishing colony a sense of purpose as they train for the National Women's Gymnastics Competition. They know exactly where they stand — and are determined to change it."
+  }
  }
 ]

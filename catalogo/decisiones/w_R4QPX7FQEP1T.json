@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1676486.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7FQEP1T",
+  "campo": "directores",
+  "valor": [
+   "Hao Wu"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Hao Wu"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7FQEP1T",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7FQEP1T",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7FQEP1T",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7FQEP1T",
+  "campo": "sinopsis.es",
+  "valor": "Cuando TikTok enfrenta una prohibición nacional, tres creadores de contenido luchan por sus medios de vida y su libertad de expresión. El caso llega a la Corte Suprema.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Cuando TikTok enfrenta una prohibición nacional, tres creadores de contenido luchan por sus medios de vida y su libertad de expresión. El caso llega a la Corte Suprema."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7FQEP1T",
+  "campo": "sinopsis.en",
+  "valor": "When TikTok faces a nationwide ban, three influencers fight for their livelihoods and their First Amendment rights. As their effort advances to the Supreme Court, the stakes of the social media battle become impossible to ignore.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "When TikTok faces a nationwide ban, three influencers fight for their livelihoods and their First Amendment rights. As their effort advances to the Supreme Court, the stakes of the social media battle become impossible to ignore."
+  }
  }
 ]

@@ -72,5 +72,47 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1426957"
+ },
+ {
+  "work_id": "w_R4HCNCZMMKWN",
+  "campo": "generos",
+  "valor": [
+   "Música"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Música"
+  }
+ },
+ {
+  "work_id": "w_R4HCNCZMMKWN",
+  "campo": "xref.letterboxd",
+  "valor": "the-loneliest-man-in-town-2026",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-loneliest-man-in-town-2026"
+  }
+ },
+ {
+  "work_id": "w_R4HCNCZMMKWN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/ho5fr5Zlepoo2c4P9NTed3D6B0m.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/ho5fr5Zlepoo2c4P9NTed3D6B0m.jpg"
+  }
  }
 ]

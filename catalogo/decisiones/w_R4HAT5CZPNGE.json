@@ -71,5 +71,47 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1493050"
+ },
+ {
+  "work_id": "w_R4HAT5CZPNGE",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4HAT5CZPNGE",
+  "campo": "xref.letterboxd",
+  "valor": "that-other-white-jungle",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "that-other-white-jungle"
+  }
+ },
+ {
+  "work_id": "w_R4HAT5CZPNGE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/uV83oiGDsgRWnNNWdTpxvXdGpuK.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/uV83oiGDsgRWnNNWdTpxvXdGpuK.jpg"
+  }
  }
 ]

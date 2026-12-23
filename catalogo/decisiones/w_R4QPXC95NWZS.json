@@ -1,0 +1,82 @@
+[
+ {
+  "work_id": "w_R4QPXC95NWZS",
+  "campo": "directores",
+  "valor": [
+   "Michelle Buteau"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Michelle Buteau"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC95NWZS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC95NWZS",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXC95NWZS",
+  "campo": "sinopsis.es",
+  "valor": "La temporada 3 de Survival of the Thickest se centra en Mavis Beaumont. Negra, talla grande y enamorándose mientras se ama a sí misma, Mavis trabaja duro para hacer crecer su marca como estilista y diseñadora. La comedia está inspirada en el aclamado libro de ensayos de Michelle Buteau.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "La temporada 3 de Survival of the Thickest se centra en Mavis Beaumont. Negra, talla grande y enamorándose mientras se ama a sí misma, Mavis trabaja duro para hacer crecer su marca como estilista y diseñadora. La comedia está inspirada en el aclamado libro de ensayos de Michelle Buteau."
+  }
+ },
+ {
+  "work_id": "w_R4QPXC95NWZS",
+  "campo": "sinopsis.en",
+  "valor": "Season 3 of Survival of the Thickest centers on Mavis Beaumont. Black, plus-size, and falling in love while loving herself, Mavis works hard to grow her brand as a stylist and designer. The scripted comedy is inspired by Michelle Buteau's acclaimed book of essays.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Season 3 of Survival of the Thickest centers on Mavis Beaumont. Black, plus-size, and falling in love while loving herself, Mavis works hard to grow her brand as a stylist and designer. The scripted comedy is inspired by Michelle Buteau's acclaimed book of essays."
+  }
+ },
+ {
+  "work_id": "w_R4QPXC95NWZS",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7155/large_SOTT-CLEAN-16x9-02.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7155/large_SOTT-CLEAN-16x9-02.jpg"
+  }
+ }
+]

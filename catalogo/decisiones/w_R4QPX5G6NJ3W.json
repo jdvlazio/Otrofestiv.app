@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1361071.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX5G6NJ3W",
+  "campo": "directores",
+  "valor": [
+   "Ahmir \"Questlove\" Thompson"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ahmir \"Questlove\" Thompson"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5G6NJ3W",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5G6NJ3W",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5G6NJ3W",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5G6NJ3W",
+  "campo": "sinopsis.es",
+  "valor": "Questlove recorre los orígenes de Earth, Wind & Fire hasta su legado de actuaciones en vivo. Amigos y familia revelan cómo Maurice White construyó la banda y su amor por lo teatral.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Questlove recorre los orígenes de Earth, Wind & Fire hasta su legado de actuaciones en vivo. Amigos y familia revelan cómo Maurice White construyó la banda y su amor por lo teatral."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5G6NJ3W",
+  "campo": "sinopsis.en",
+  "valor": "Questlove traces Earth, Wind & Fire from their origins to a legacy of electrifying live performance. Friends and family reveal how founder Maurice White built the band — and its appetite for the theatrical.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Questlove traces Earth, Wind & Fire from their origins to a legacy of electrifying live performance. Friends and family reveal how founder Maurice White built the band — and its appetite for the theatrical."
+  }
  }
 ]

@@ -1,0 +1,49 @@
+[
+ {
+  "work_id": "w_R4QPXAQA3EJZ",
+  "campo": "directores",
+  "valor": [
+   "Richard Kaufman"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Richard Kaufman"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAQA3EJZ",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "DO",
+   "IN",
+   "IT"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, República Dominicana, India, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXAQA3EJZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7004/large_Oscar-de-la-Renta_ALifeWellLived-Clean-16x9.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7004/large_Oscar-de-la-Renta_ALifeWellLived-Clean-16x9.jpg"
+  }
+ }
+]

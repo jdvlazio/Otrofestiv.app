@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4NEB1QYVQZ7",
+  "campo": "directores",
+  "valor": [
+   "Gustavo Alejandro Valcárcel Sierra"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Gustavo Alejandro Valcárcel Sierra"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1QYVQZ7",
+  "campo": "anio",
+  "valor": 2023,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2023"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1QYVQZ7",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1QYVQZ7",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1QYVQZ7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/la-muerte-de-elias.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/la-muerte-de-elias.jpg"
+  }
+ }
+]

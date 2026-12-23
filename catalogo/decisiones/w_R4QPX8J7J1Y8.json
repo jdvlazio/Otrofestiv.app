@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-983635.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "directores",
+  "valor": [
+   "Mickey Keating"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mickey Keating"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "sinopsis.es",
+  "valor": "Un thriller policial retorcido con el corazón contundente de una novela pulp de época: iluminación noir clásica, pistas de spaghetti western y diálogos veloces que merecen cada comparación con los maestros del género.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un thriller policial retorcido con el corazón contundente de una novela pulp de época: iluminación noir clásica, pistas de spaghetti western y diálogos veloces que merecen cada comparación con los maestros del género."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "sinopsis.en",
+  "valor": "A twisty crime thriller with the punchy heart of a vintage pulp novel — classic noir lighting, spaghetti-western cues, and rat-a-tat dialogue that earns every comparison to the genre masters.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A twisty crime thriller with the punchy heart of a vintage pulp novel — classic noir lighting, spaghetti-western cues, and rat-a-tat dialogue that earns every comparison to the genre masters."
+  }
  }
 ]

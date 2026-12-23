@@ -60,5 +60,33 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1073292"
+ },
+ {
+  "work_id": "w_R4HAG88CEBDH",
+  "campo": "xref.letterboxd",
+  "valor": "flowers-from-another-garden",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "flowers-from-another-garden"
+  }
+ },
+ {
+  "work_id": "w_R4HAG88CEBDH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w92/icXmSR2VtpFsfeP0BHHvVwehP8g.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w92/icXmSR2VtpFsfeP0BHHvVwehP8g.jpg"
+  }
  }
 ]

@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "directores",
+  "valor": [
+   "Carlitos Ruiz-Ruiz"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Carlitos Ruiz-Ruiz"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "paises",
+  "valor": [
+   "PR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Puerto Rico"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "sinopsis.es",
+  "valor": "De regreso en Puerto Rico para el funeral de su abuelo, Javi se junta con dos inadaptados que recorren la isla como si les perteneciera. Un triángulo amoroso florece mientras la isla impone preguntas sobre el amor y la pérdida.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "De regreso en Puerto Rico para el funeral de su abuelo, Javi se junta con dos inadaptados que recorren la isla como si les perteneciera. Un triángulo amoroso florece mientras la isla impone preguntas sobre el amor y la pérdida."
+  }
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "sinopsis.en",
+  "valor": "Back in Puerto Rico for his grandfather's funeral, Javi falls in with two social misfits who run the island like they own it. A love triangle blossoms, and the island's beauty makes way for questions about love, friendship, and loss.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Back in Puerto Rico for his grandfather's funeral, Javi falls in with two social misfits who run the island like they own it. A love triangle blossoms, and the island's beauty makes way for questions about love, friendship, and loss."
+  }
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/wL8zEII7tZh8Li0s1RnENTBX2Ty.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/wL8zEII7tZh8Li0s1RnENTBX2Ty.jpg"
+  }
+ }
+]

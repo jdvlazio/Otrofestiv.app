@@ -44,5 +44,11 @@
   "regla": "decisión",
   "motivo": "el anterior era de otra película del mismo título; visto uno al lado del otro",
   "fecha": "2026-11-24"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23"
  }
 }

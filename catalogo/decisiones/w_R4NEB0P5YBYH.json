@@ -84,17 +84,34 @@
   "work_id": "w_R4NEB0P5YBYH",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://otrofestiv.app/assets/siembrafest/animero-son-de-la-muerte.jpg",
-   "veredicto": "fotograma"
+   "archivo": "/assets/siembrafest/animero-son-de-la-muerte.jpg",
+   "veredicto": "oficial-festival",
+   "solo": [
+    "siembrafest-2026"
+   ]
   },
-  "motivo": "es la tarjeta de SiembraFest, no un afiche de la obra: SiembraFest la conserva y nadie la hereda",
-  "fecha": "2026-11-25",
-  "quien": "Claude (festicineantioquia-2026), por decisión de Juan",
+  "motivo": "decisión de Juan 25 nov: la tarjeta es de SiembraFest y solo ella la usa",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
   "antes": {
    "siembrafest-2026": "/assets/siembrafest/animero-son-de-la-muerte.jpg"
   },
   "vistas": [
    "/assets/siembrafest/animero-son-de-la-muerte.jpg"
+  ],
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://otrofestiv.app/assets/siembrafest/animero-son-de-la-muerte.jpg",
+     "veredicto": "fotograma"
+    },
+    "motivo": "es la tarjeta de SiembraFest, no un afiche de la obra: SiembraFest la conserva y nadie la hereda",
+    "fecha": "2026-11-25",
+    "quien": "Claude (festicineantioquia-2026), por decisión de Juan",
+    "vistas": [
+     "/assets/siembrafest/animero-son-de-la-muerte.jpg"
+    ]
+   }
   ]
  }
 ]

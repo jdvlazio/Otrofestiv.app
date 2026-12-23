@@ -61,5 +61,19 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1547878.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXCSFGXFE",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
  }
 ]

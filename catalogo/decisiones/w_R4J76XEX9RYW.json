@@ -55,5 +55,23 @@
    "ficmontanas-2026": "Colombia",
    "siembrafest-2026": "Colombia"
   }
+ },
+ {
+  "work_id": "w_R4J76XEX9RYW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/donde-nace-el-nombre.jpg",
+   "veredicto": "oficial-festival",
+   "solo": [
+    "siembrafest-2026"
+   ]
+  },
+  "motivo": "tarjeta de sección de SiembraFest (OCR): como Juan decidió el 25 nov para Animero, solo ella la usa",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/donde-nace-el-nombre.jpg"
+  },
+  "vistas": []
  }
 ]

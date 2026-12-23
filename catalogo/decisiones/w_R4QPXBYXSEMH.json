@@ -7,5 +7,86 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/daddys-little-meatball/"
+ },
+ {
+  "work_id": "w_R4QPXBYXSEMH",
+  "campo": "directores",
+  "valor": [
+   "Yael Grunseit"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Yael Grunseit"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYXSEMH",
+  "campo": "paises",
+  "valor": [
+   "AU",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Australia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYXSEMH",
+  "campo": "sinopsis.es",
+  "valor": "Un vendedor australiano de ropa interior de período y su hija adolescente navegan la ciudad de Nueva York y su tensa relación.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un vendedor australiano de ropa interior de período y su hija adolescente navegan la ciudad de Nueva York y su tensa relación."
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYXSEMH",
+  "campo": "sinopsis.en",
+  "valor": "An Australian period-underwear salesman and his teenage daughter navigate New York City and their strained relationship.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "An Australian period-underwear salesman and his teenage daughter navigate New York City and their strained relationship."
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYXSEMH",
+  "campo": "xref.letterboxd",
+  "valor": "daddys-little-meatball",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "daddys-little-meatball"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBYXSEMH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/sQQJuqFrjy5HhsZOUzTNptMk742.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/sQQJuqFrjy5HhsZOUzTNptMk742.jpg"
+  }
  }
 ]

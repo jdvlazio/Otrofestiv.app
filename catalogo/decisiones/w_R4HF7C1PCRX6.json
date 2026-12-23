@@ -59,5 +59,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1668939"
+ },
+ {
+  "work_id": "w_R4HF7C1PCRX6",
+  "campo": "xref.letterboxd",
+  "valor": "piratas-de-la-boquilla",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "piratas-de-la-boquilla"
+  }
+ },
+ {
+  "work_id": "w_R4HF7C1PCRX6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_Portada%20piratas%20de%20la%20boquilla.jpg%20-%20Cra%2073%20Club.jpeg?itok=WV1ROqrJ",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_Portada%20piratas%20de%20la%20boquilla.jpg%20-%20Cra%2073%20Club.jpeg?itok=WV1ROqrJ"
+  }
  }
 ]

@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4NEB1H9WAJ8",
+  "campo": "directores",
+  "valor": [
+   "Laurence Paciarelli"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Laurence Paciarelli"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1H9WAJ8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1H9WAJ8",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1H9WAJ8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1H9WAJ8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/guatape-no-ha-muerto.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/guatape-no-ha-muerto.jpg"
+  }
+ }
+]

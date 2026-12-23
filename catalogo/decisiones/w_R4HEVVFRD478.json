@@ -59,5 +59,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1668920"
+ },
+ {
+  "work_id": "w_R4HEVVFRD478",
+  "campo": "xref.letterboxd",
+  "valor": "angeles-somos",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "angeles-somos"
+  }
+ },
+ {
+  "work_id": "w_R4HEVVFRD478",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_angeles%20somos%20poster%20-%20KIZZIS%20RADE.png?itok=9K9uH-kw",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_angeles%20somos%20poster%20-%20KIZZIS%20RADE.png?itok=9K9uH-kw"
+  }
  }
 ]

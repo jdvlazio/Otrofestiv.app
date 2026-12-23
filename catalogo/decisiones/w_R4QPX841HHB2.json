@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1675324.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX841HHB2",
+  "campo": "directores",
+  "valor": [
+   "Shan Jiang"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Shan Jiang"
+  }
+ },
+ {
+  "work_id": "w_R4QPX841HHB2",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX841HHB2",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "SG"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, Singapur"
+  }
+ },
+ {
+  "work_id": "w_R4QPX841HHB2",
+  "campo": "generos",
+  "valor": [
+   "Fantasía"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Fantasía"
+  }
+ },
+ {
+  "work_id": "w_R4QPX841HHB2",
+  "campo": "sinopsis.es",
+  "valor": "En Shanghái pospandémica, Asher pasa una de sus últimas noches con su profesora de baile, vagando por la antigua Concesión Francesa y descubriendo cuánto tienen para ofrecerse mutuamente con exactamente una noche de retraso.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En Shanghái pospandémica, Asher pasa una de sus últimas noches con su profesora de baile, vagando por la antigua Concesión Francesa y descubriendo cuánto tienen para ofrecerse mutuamente con exactamente una noche de retraso."
+  }
+ },
+ {
+  "work_id": "w_R4QPX841HHB2",
+  "campo": "sinopsis.en",
+  "valor": "In post-pandemic Shanghai, Asher spends one of her last nights with her hip-hop dance teacher — wandering the old French Concession, sneaking into a closed mall, discovering how much they have to offer each other one night too late.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "In post-pandemic Shanghai, Asher spends one of her last nights with her hip-hop dance teacher — wandering the old French Concession, sneaking into a closed mall, discovering how much they have to offer each other one night too late."
+  }
  }
 ]

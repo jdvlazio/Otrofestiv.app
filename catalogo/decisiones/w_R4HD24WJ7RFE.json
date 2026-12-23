@@ -73,5 +73,33 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/1450272"
+ },
+ {
+  "work_id": "w_R4HD24WJ7RFE",
+  "campo": "xref.letterboxd",
+  "valor": "the-world-upside-down-2025",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-world-upside-down-2025"
+  }
+ },
+ {
+  "work_id": "w_R4HD24WJ7RFE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w185/83LgjGtqICpHSjBU5mcxOVhQ56u.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w185/83LgjGtqICpHSjBU5mcxOVhQ56u.jpg"
+  }
  }
 ]

@@ -13,5 +13,33 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1703408.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBM6K6TA",
+  "campo": "directores",
+  "valor": [
+   "Richer Huynh"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Richer Huynh"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBM6K6TA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
  }
 ]

@@ -13,5 +13,57 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1612369.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXA5N30Q8",
+  "campo": "directores",
+  "valor": [
+   "Ingrid Runde Saxegaard"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ingrid Runde Saxegaard"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA5N30Q8",
+  "campo": "paises",
+  "valor": [
+   "NO"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Noruega"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA5N30Q8",
+  "campo": "sinopsis.es",
+  "valor": "Aurora, de 16 años, intenta llevar al límite cuán íntimamente puede hablar de sexo con su madre antes de cruzar la línea.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Aurora, de 16 años, intenta llevar al límite cuán íntimamente puede hablar de sexo con su madre antes de cruzar la línea."
+  }
+ },
+ {
+  "work_id": "w_R4QPXA5N30Q8",
+  "campo": "sinopsis.en",
+  "valor": "16-year-old Aurora tries to push the boundaries of how intimately she can talk about sex with her mother before crossing the line.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "16-year-old Aurora tries to push the boundaries of how intimately she can talk about sex with her mother before crossing the line."
+  }
  }
 ]

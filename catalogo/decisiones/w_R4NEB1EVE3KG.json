@@ -7,5 +7,111 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/trigos/"
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "directores",
+  "valor": [
+   "Enrique Uribe White"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Enrique Uribe White"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "anio",
+  "valor": 1941,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "1941"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "sinopsis.es",
+  "valor": "Una película sobre la siembra y cosecha del trigo en el altiplano cundiboyacense. Entre intertítulos bíblicos y escenas pastoriles, emerge un poema bucólico sobre el trabajo agrícola, los ritmos de la tierra y la vida campesina.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Una película sobre la siembra y cosecha del trigo en el altiplano cundiboyacense. Entre intertítulos bíblicos y escenas pastoriles, emerge un poema bucólico sobre el trabajo agrícola, los ritmos de la tierra y la vida campesina."
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "sinopsis.en",
+  "valor": "A film about the sowing and harvesting of wheat in Colombia’s Cundiboyacense high plateau. Through biblical intertitles and pastoral scenes, a bucolic poem unfolds—evoking the rhythms of the land, the dignity of agricultural labor, and the soul of rural life.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "A film about the sowing and harvesting of wheat in Colombia’s Cundiboyacense high plateau. Through biblical intertitles and pastoral scenes, a bucolic poem unfolds—evoking the rhythms of the land, the dignity of agricultural labor, and the soul of rural life."
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "xref.letterboxd",
+  "valor": "trigos",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "trigos"
+  }
+ },
+ {
+  "work_id": "w_R4NEB1EVE3KG",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/q0e0O9T1HbVvdLkSvQ7JxnNKI6Z.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/q0e0O9T1HbVvdLkSvQ7JxnNKI6Z.jpg"
+  }
  }
 ]

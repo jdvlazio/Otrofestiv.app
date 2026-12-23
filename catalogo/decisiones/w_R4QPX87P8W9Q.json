@@ -13,5 +13,69 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1448496.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX87P8W9Q",
+  "campo": "directores",
+  "valor": [
+   "Rob Rice"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rob Rice"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87P8W9Q",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87P8W9Q",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX87P8W9Q",
+  "campo": "sinopsis.es",
+  "valor": "Una familia intenta construir una nueva vida mientras las tensiones generacionales y las imágenes desorientadoras acumulan algo inquietante. Cada encuadre lleva intención, cada esquina esconde una sorpresa.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una familia intenta construir una nueva vida mientras las tensiones generacionales y las imágenes desorientadoras acumulan algo inquietante. Cada encuadre lleva intención, cada esquina esconde una sorpresa."
+  }
+ },
+ {
+  "work_id": "w_R4QPX87P8W9Q",
+  "campo": "sinopsis.en",
+  "valor": "A family attempts to forge a new life as generational tensions and disorienting imagery build toward something unnerving. Every frame carries intent, every corner hides a surprise.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A family attempts to forge a new life as generational tensions and disorienting imagery build toward something unnerving. Every frame carries intent, every corner hides a surprise."
+  }
  }
 ]

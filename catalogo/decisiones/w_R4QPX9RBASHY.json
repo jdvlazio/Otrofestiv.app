@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1281096.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX9RBASHY",
+  "campo": "directores",
+  "valor": [
+   "Rodrigue Jean"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Rodrigue Jean"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9RBASHY",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9RBASHY",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9RBASHY",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9RBASHY",
+  "campo": "sinopsis.es",
+  "valor": "En la última travesía ártica de un carguero, un mecánico inuit secretamente enamorado del cocinero se enfrenta a un acto violento que deja al hombre muerto. Acosado por la policía, se niega a revelar lo que sabe.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En la última travesía ártica de un carguero, un mecánico inuit secretamente enamorado del cocinero se enfrenta a un acto violento que deja al hombre muerto. Acosado por la policía, se niega a revelar lo que sabe."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9RBASHY",
+  "campo": "sinopsis.en",
+  "valor": "On a cargo freighter's final Arctic run, an Inuk mechanic secretly in love with the ship's cook faces a violent act that leaves the man dead. Hounded by the RCMP, he refuses to reveal what he knows.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "On a cargo freighter's final Arctic run, an Inuk mechanic secretly in love with the ship's cook faces a violent act that leaves the man dead. Hounded by the RCMP, he refuses to reveal what he knows."
+  }
  }
 ]

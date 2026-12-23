@@ -27,5 +27,58 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1004354.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX9GSJNK3",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9GSJNK3",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "LU",
+   "PT",
+   "SE"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Francia, Luxemburgo, Portugal, Suecia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9GSJNK3",
+  "campo": "sinopsis.es",
+  "valor": "Dayao y su esposa embarazada trabajan en la ciudad pero sueñan en direcciones opuestas. Cuando él sufre una grave lesión en una obra, ella enfrenta decisiones que le pertenecen solo a ella.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dayao y su esposa embarazada trabajan en la ciudad pero sueñan en direcciones opuestas. Cuando él sufre una grave lesión en una obra, ella enfrenta decisiones que le pertenecen solo a ella."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9GSJNK3",
+  "campo": "sinopsis.en",
+  "valor": "Dayao and his pregnant wife work in the city but dream in different directions — he wants the countryside, she wants the city. When he is seriously injured at a construction site, she faces choices that belong to her alone.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Dayao and his pregnant wife work in the city but dream in different directions — he wants the countryside, she wants the city. When he is seriously injured at a construction site, she faces choices that belong to her alone."
+  }
  }
 ]

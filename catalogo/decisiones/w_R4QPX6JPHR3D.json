@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX6JPHR3D",
+  "campo": "directores",
+  "valor": [
+   "Erika Burke Rossa"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Erika Burke Rossa"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6JPHR3D",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6JPHR3D",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6JPHR3D",
+  "campo": "generos",
+  "valor": [
+   "Aventura"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Aventura"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6JPHR3D",
+  "campo": "sinopsis.es",
+  "valor": "El compromiso inquebrantable de una niña neurodivergente con hacer lo correcto desafía a su padre soltero y a todos a su alrededor. Un drama familiar construido sobre el corazón y el amor que resiste bajo presión.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "El compromiso inquebrantable de una niña neurodivergente con hacer lo correcto desafía a su padre soltero y a todos a su alrededor. Un drama familiar construido sobre el corazón y el amor que resiste bajo presión."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6JPHR3D",
+  "campo": "sinopsis.en",
+  "valor": "A neurodivergent child's unwavering commitment to doing the right thing challenges her single father and everyone around her. A family drama built on heart, crisis, and the love that holds even under pressure.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A neurodivergent child's unwavering commitment to doing the right thing challenges her single father and everyone around her. A family drama built on heart, crisis, and the love that holds even under pressure."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6JPHR3D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6936/large_Rain_Reign-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6936/large_Rain_Reign-Clean-16x9-01.jpg"
+  }
+ }
+]

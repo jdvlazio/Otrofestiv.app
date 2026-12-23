@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX81GHCDQ",
+  "campo": "directores",
+  "valor": [
+   "Quinn Whitney Wilson",
+   "Viridiana Lieberman"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Quinn Whitney Wilson, Viridiana Lieberman"
+  }
+ },
+ {
+  "work_id": "w_R4QPX81GHCDQ",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX81GHCDQ",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX81GHCDQ",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX81GHCDQ",
+  "campo": "sinopsis.es",
+  "valor": "Treinta y ocho años después de su muerte, Jean-Michel Basquiat está en todas partes. Sus hermanas Lisane y Jeanine ofrecen una mirada íntima a la vida privada detrás de las pinturas y el mito que crece.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Treinta y ocho años después de su muerte, Jean-Michel Basquiat está en todas partes. Sus hermanas Lisane y Jeanine ofrecen una mirada íntima a la vida privada detrás de las pinturas y el mito que crece."
+  }
+ },
+ {
+  "work_id": "w_R4QPX81GHCDQ",
+  "campo": "sinopsis.en",
+  "valor": "Thirty-eight years after his death, Jean-Michel Basquiat is everywhere. His sisters Lisane and Jeanine offer an intimate glimpse into the private life behind the paintings and the growing myth that threatens to eclipse the person.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Thirty-eight years after his death, Jean-Michel Basquiat is everywhere. His sisters Lisane and Jeanine offer an intimate glimpse into the private life behind the paintings and the growing myth that threatens to eclipse the person."
+  }
+ },
+ {
+  "work_id": "w_R4QPX81GHCDQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/3V75ESlmejJPp92WOZ7AKfmKxhC.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/3V75ESlmejJPp92WOZ7AKfmKxhC.jpg"
+  }
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX925DGQ8",
+  "campo": "directores",
+  "valor": [
+   "Fernanda Tovar"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Fernanda Tovar"
+  }
+ },
+ {
+  "work_id": "w_R4QPX925DGQ8",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX925DGQ8",
+  "campo": "paises",
+  "valor": [
+   "MX",
+   "FR",
+   "ES"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "México, Francia, España"
+  }
+ },
+ {
+  "work_id": "w_R4QPX925DGQ8",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX925DGQ8",
+  "campo": "sinopsis.es",
+  "valor": "Las mejores amigas y nadadoras La Maestra y Paula tienen todo en orden para un viaje a Brasil, hasta que algo le ocurre a Paula en una fiesta. La Maestra debe elegir entre la venganza y respetar lo que Paula quiere.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Las mejores amigas y nadadoras La Maestra y Paula tienen todo en orden para un viaje a Brasil, hasta que algo le ocurre a Paula en una fiesta. La Maestra debe elegir entre la venganza y respetar lo que Paula quiere."
+  }
+ },
+ {
+  "work_id": "w_R4QPX925DGQ8",
+  "campo": "sinopsis.en",
+  "valor": "Best friends and top swimmers La Maestra and Paula are on track for a team trip to Brazil — until something happens to Paula at a party. La Maestra must choose between vengeance and honoring what Paula actually wants.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Best friends and top swimmers La Maestra and Paula are on track for a team trip to Brazil — until something happens to Paula at a party. La Maestra must choose between vengeance and honoring what Paula actually wants."
+  }
+ },
+ {
+  "work_id": "w_R4QPX925DGQ8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/daj02QrJmvhLvmVUuoxa1Srq02y.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/daj02QrJmvhLvmVUuoxa1Srq02y.jpg"
+  }
+ }
+]

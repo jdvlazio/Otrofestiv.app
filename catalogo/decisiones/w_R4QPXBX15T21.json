@@ -27,5 +27,49 @@
   },
   "fuente": "https://tribecafilm.com/films/holo-2026",
   "titulo": "Holo"
+ },
+ {
+  "work_id": "w_R4QPXBX15T21",
+  "campo": "directores",
+  "valor": [
+   "Alexander DeSouza"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alexander DeSouza"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBX15T21",
+  "campo": "paises",
+  "valor": [
+   "CA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Canadá"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBX15T21",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/u9nOV6leaAoRe8BpkZS0Q9S2Ams.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/u9nOV6leaAoRe8BpkZS0Q9S2Ams.jpg"
+  }
  }
 ]

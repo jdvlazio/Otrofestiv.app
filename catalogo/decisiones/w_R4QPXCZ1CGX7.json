@@ -11,5 +11,87 @@
   },
   "fuente": "https://tribecafilm.com/films/ascension-2026",
   "titulo": "Ascension"
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "directores",
+  "valor": [
+   "Jessica Kingdon"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jessica Kingdon"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "sinopsis.es",
+  "valor": "Explora la persecución de \"el sueño chino\", el mundo del trabajo en el gigante asiatico, presentando una visión contemporánea de una China que da prioridad a la productividad y la innovación por encima de todo.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Explora la persecución de \"el sueño chino\", el mundo del trabajo en el gigante asiatico, presentando una visión contemporánea de una China que da prioridad a la productividad y la innovación por encima de todo."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/8Tng4QWveeazE2gFcrZxvbyvvl8.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/8Tng4QWveeazE2gFcrZxvbyvvl8.jpg"
+  }
  }
 ]

@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1655544.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "directores",
+  "valor": [
+   "Sophia Takal"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sophia Takal"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "sinopsis.es",
+  "valor": "Una aspirante a actriz ingresa a un prestigioso estudio de actuación tras ser ignorada en la obra de su escuela. Su vínculo con una instructora carismática se profundiza hasta que la línea entre mentoría y manipulación se borra.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una aspirante a actriz ingresa a un prestigioso estudio de actuación tras ser ignorada en la obra de su escuela. Su vínculo con una instructora carismática se profundiza hasta que la línea entre mentoría y manipulación se borra."
+  }
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "sinopsis.en",
+  "valor": "A lonely aspiring actress joins a prestigious acting studio after being passed over for her school play. Her bond with a magnetic instructor deepens until the line between mentorship and manipulation blurs.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A lonely aspiring actress joins a prestigious acting studio after being passed over for her school play. Her bond with a magnetic instructor deepens until the line between mentorship and manipulation blurs."
+  }
  }
 ]

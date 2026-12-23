@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4NEB2SJRMTD",
+  "campo": "directores",
+  "valor": [
+   "Yesid Soacha"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Yesid Soacha"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2SJRMTD",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2024"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2SJRMTD",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2SJRMTD",
+  "campo": "generos",
+  "valor": [
+   "Animación"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Animación"
+  }
+ },
+ {
+  "work_id": "w_R4NEB2SJRMTD",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/extinta.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/extinta.jpg"
+  }
+ }
+]

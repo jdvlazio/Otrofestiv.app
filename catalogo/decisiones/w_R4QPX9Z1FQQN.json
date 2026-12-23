@@ -13,5 +13,84 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1675138.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX9Z1FQQN",
+  "campo": "directores",
+  "valor": [
+   "Ruthy Pribar"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ruthy Pribar"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9Z1FQQN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9Z1FQQN",
+  "campo": "paises",
+  "valor": [
+   "IL",
+   "GB"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Israel, Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9Z1FQQN",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9Z1FQQN",
+  "campo": "sinopsis.es",
+  "valor": "Cuando Yehudit descubre que ha heredado las deudas de su esposo fallecido, se marcha sola sin decírselo a nadie. Lo que comienza como una huida se convierte en un viaje tardío hacia la amistad, el trabajo, el amor y ella misma.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Cuando Yehudit descubre que ha heredado las deudas de su esposo fallecido, se marcha sola sin decírselo a nadie. Lo que comienza como una huida se convierte en un viaje tardío hacia la amistad, el trabajo, el amor y ella misma."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9Z1FQQN",
+  "campo": "sinopsis.en",
+  "valor": "When Yehudit discovers she has inherited her late husband's debts, she sets off on a solo trip without telling anyone. What begins as an escape unfolds as a late-life journey toward friendship, work, love, and herself.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "When Yehudit discovers she has inherited her late husband's debts, she sets off on a solo trip without telling anyone. What begins as an escape unfolds as a late-life journey toward friendship, work, love, and herself."
+  }
  }
 ]

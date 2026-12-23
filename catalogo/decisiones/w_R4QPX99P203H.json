@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX99P203H",
+  "campo": "directores",
+  "valor": [
+   "Alex Camilleri"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alex Camilleri"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99P203H",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99P203H",
+  "campo": "paises",
+  "valor": [
+   "MT",
+   "DE",
+   "QA"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Malta, Alemania, Catar"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99P203H",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX99P203H",
+  "campo": "sinopsis.es",
+  "valor": "Mar hereda tres parcelas en Malta de su madre distanciada, junto con la posibilidad de romper definitivamente con su tierra natal. Contrata a un trovador local octogenario como guía y descubre que su amargura se disuelve lentamente.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mar hereda tres parcelas en Malta de su madre distanciada, junto con la posibilidad de romper definitivamente con su tierra natal. Contrata a un trovador local octogenario como guía y descubre que su amargura se disuelve lentamente."
+  }
+ },
+ {
+  "work_id": "w_R4QPX99P203H",
+  "campo": "sinopsis.en",
+  "valor": "Mar inherits three plots of land across Malta from her estranged mother — and with them, a chance to finally cut ties with home. She enlists an octogenarian local troubadour as guide, and finds her bitterness slowly dissolving.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mar inherits three plots of land across Malta from her estranged mother — and with them, a chance to finally cut ties with home. She enlists an octogenarian local troubadour as guide, and finds her bitterness slowly dissolving."
+  }
+ },
+ {
+  "work_id": "w_R4QPX99P203H",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/LocCeo7mZ0PBibKioNjJwPHihb.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/LocCeo7mZ0PBibKioNjJwPHihb.jpg"
+  }
+ }
+]

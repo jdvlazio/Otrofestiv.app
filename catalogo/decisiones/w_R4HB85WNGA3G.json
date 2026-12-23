@@ -71,5 +71,47 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/177579"
+ },
+ {
+  "work_id": "w_R4HB85WNGA3G",
+  "campo": "generos",
+  "valor": [
+   "Crimen"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Crimen"
+  }
+ },
+ {
+  "work_id": "w_R4HB85WNGA3G",
+  "campo": "xref.letterboxd",
+  "valor": "rodrigo-d-no-future",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "rodrigo-d-no-future"
+  }
+ },
+ {
+  "work_id": "w_R4HB85WNGA3G",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/AqsLzU6AQUIHuDsQnqHT1qy0HVV.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/AqsLzU6AQUIHuDsQnqHT1qy0HVV.jpg"
+  }
  }
 ]

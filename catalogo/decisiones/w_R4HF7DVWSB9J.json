@@ -60,5 +60,32 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «Sí, publica»)",
   "fuente": "https://www.themoviedb.org/movie/752481"
+ },
+ {
+  "work_id": "w_R4HF7DVWSB9J",
+  "campo": "xref.letterboxd",
+  "valor": "ali-in-wonderland-1975",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "ali-in-wonderland-1975"
+  }
+ },
+ {
+  "work_id": "w_R4HF7DVWSB9J",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/images-original%20%281%29.jpg?itok=ldu9nBqc",
+   "veredicto": "oficial-festival"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/images-original%20%281%29.jpg?itok=ldu9nBqc"
+  }
  }
 ]

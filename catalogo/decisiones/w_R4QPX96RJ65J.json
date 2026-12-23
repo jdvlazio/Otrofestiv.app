@@ -13,5 +13,33 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1700769.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX96RJ65J",
+  "campo": "directores",
+  "valor": [
+   "Wesley Wang"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Wesley Wang"
+  }
+ },
+ {
+  "work_id": "w_R4QPX96RJ65J",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
  }
 ]

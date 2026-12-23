@@ -27,5 +27,49 @@
   },
   "fuente": "https://tribecafilm.com/films/am-i-a-bad-person-2026",
   "titulo": "Am I a Bad Person?"
+ },
+ {
+  "work_id": "w_R4QPXANJ8YQ9",
+  "campo": "directores",
+  "valor": [
+   "Alanna Longo"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alanna Longo"
+  }
+ },
+ {
+  "work_id": "w_R4QPXANJ8YQ9",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXANJ8YQ9",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7028/medium_Am_I_a_Bad_Person_Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7028/medium_Am_I_a_Bad_Person_Clean-16x9-01.jpg"
+  }
  }
 ]

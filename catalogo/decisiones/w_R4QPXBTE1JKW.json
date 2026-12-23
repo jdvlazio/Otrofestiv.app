@@ -51,5 +51,46 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1692965.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBTE1JKW",
+  "campo": "directores",
+  "valor": [
+   "Sari Arambulo"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Sari Arambulo"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBTE1JKW",
+  "campo": "paises",
+  "valor": [
+   "FR",
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Francia, Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBTE1JKW",
+  "campo": "xref.letterboxd",
+  "valor": "cookie-love",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "cookie-love"
+  }
  }
 ]

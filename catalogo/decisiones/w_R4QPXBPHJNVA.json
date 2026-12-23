@@ -42,5 +42,34 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1702903.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBPHJNVA",
+  "campo": "directores",
+  "valor": [
+   "Michael Gugger",
+   "Varvara Kanellakopoulou"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Michael Gugger, Varvara Kanellakopoulou"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBPHJNVA",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
  }
 ]

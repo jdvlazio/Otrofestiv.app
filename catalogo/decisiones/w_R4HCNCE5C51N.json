@@ -88,5 +88,17 @@
   "antes": {
    "ficci-65": "https://image.tmdb.org/t/p/w185/nNf90VVYTRnVQAGdhWm31cMQyWe.jpg"
   }
+ },
+ {
+  "work_id": "w_R4HCNCE5C51N",
+  "campo": "xref.letterboxd",
+  "valor": "doggerland-2026",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "doggerland-2026"
+  }
  }
 ]

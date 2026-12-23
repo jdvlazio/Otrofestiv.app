@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX8VTQBCM",
+  "campo": "directores",
+  "valor": [
+   "Carlos Key",
+   "Kalijah Rowe"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Carlos Key, Kalijah Rowe"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8VTQBCM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8VTQBCM",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8VTQBCM",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8VTQBCM",
+  "campo": "sinopsis.es",
+  "valor": "En una prestigiosa institución Ivy League, dos estudiantes en una relación ambigua, una joven de primera generación que se enfrenta al elitismo y un profesor innovador navegan un campus construido sobre el prestigio y la contradicción.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "En una prestigiosa institución Ivy League, dos estudiantes en una relación ambigua, una joven de primera generación que se enfrenta al elitismo y un profesor innovador navegan un campus construido sobre el prestigio y la contradicción."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8VTQBCM",
+  "campo": "sinopsis.en",
+  "valor": "At a prestigious Ivy League institution, two students in a situationship, a first-generation woman pushing back against elitism, and an innovative professor each navigate a campus built on prestige and contradiction.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "At a prestigious Ivy League institution, two students in a situationship, a first-generation woman pushing back against elitism, and an innovative professor each navigate a campus built on prestige and contradiction."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8VTQBCM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yUIaUf9jE1dNlc8WFyEf0mVUSEK.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/yUIaUf9jE1dNlc8WFyEf0mVUSEK.jpg"
+  }
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXBNF9F0G",
+  "campo": "directores",
+  "valor": [
+   "Samuel Bayer"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Samuel Bayer"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBNF9F0G",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

@@ -13,5 +13,83 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1633500.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX7NRF0TS",
+  "campo": "directores",
+  "valor": [
+   "Jessica Chandler"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jessica Chandler"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NRF0TS",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NRF0TS",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NRF0TS",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NRF0TS",
+  "campo": "sinopsis.es",
+  "valor": "Los 80 millones de personas nacidas en el Baby Boom están comenzando a morir, y la industria funeraria podría no estar preparada para el volumen. Un documental sobre el próximo 'Death Boom'.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Los 80 millones de personas nacidas en el Baby Boom están comenzando a morir, y la industria funeraria podría no estar preparada para el volumen. Un documental sobre el próximo 'Death Boom'."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7NRF0TS",
+  "campo": "sinopsis.en",
+  "valor": "The 80 million people born during the Baby Boom are now dying — and the funeral industry may not be ready for the volume. A documentary about the coming Death Boom and what it means for how we handle the dead.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "The 80 million people born during the Baby Boom are now dying — and the funeral industry may not be ready for the volume. A documentary about the coming Death Boom and what it means for how we handle the dead."
+  }
  }
 ]

@@ -27,5 +27,50 @@
   },
   "fuente": "https://tribecafilm.com/films/one-night-2026",
   "titulo": "One Night"
+ },
+ {
+  "work_id": "w_R4QPXA1AY97C",
+  "campo": "directores",
+  "valor": [
+   "Maggie Brown",
+   "Tyler Brown"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Maggie Brown, Tyler Brown"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA1AY97C",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA1AY97C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6880/medium_One-Night_Jacob-Kuba-Bojsza_Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6880/medium_One-Night_Jacob-Kuba-Bojsza_Clean-16x9-01.jpg"
+  }
  }
 ]

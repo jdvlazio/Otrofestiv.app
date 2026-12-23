@@ -7,5 +7,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/el-silbido-del-canaduzal/"
+ },
+ {
+  "work_id": "w_R4NEB0027V52",
+  "campo": "directores",
+  "valor": [
+   "Juan Fernando Murillo"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Juan Fernando Murillo"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0027V52",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0027V52",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0027V52",
+  "campo": "sinopsis.es",
+  "valor": "Christian y Gustavo se pierden en un vasto cañaveral en el Valle del Cauca, Colombia, conocido por las misteriosas desapariciones de niños. Mientras intentan escapar del inquietante silbido que llena el aire, son capturados por un despiadado asesino en serie.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Christian y Gustavo se pierden en un vasto cañaveral en el Valle del Cauca, Colombia, conocido por las misteriosas desapariciones de niños. Mientras intentan escapar del inquietante silbido que llena el aire, son capturados por un despiadado asesino en serie."
+  }
+ },
+ {
+  "work_id": "w_R4NEB0027V52",
+  "campo": "xref.letterboxd",
+  "valor": "el-silbido-del-canaduzal",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "el-silbido-del-canaduzal"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0027V52",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/kwZgjSqAL9KKXBVnfsLlXHSjpig.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/kwZgjSqAL9KKXBVnfsLlXHSjpig.jpg"
+  }
  }
 ]

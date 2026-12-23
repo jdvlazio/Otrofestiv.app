@@ -22,8 +22,11 @@
   "Drama"
  ],
  "afiche": {
-  "archivo": "https://otrofestiv.app/assets/siembrafest/make-up-el-arte-de-amar.jpg",
-  "veredicto": "fotograma"
+  "archivo": "/assets/siembrafest/make-up-el-arte-de-amar.jpg",
+  "veredicto": "oficial-festival",
+  "solo": [
+   "siembrafest-2026"
+  ]
  },
  "xref": {},
  "versiones": [

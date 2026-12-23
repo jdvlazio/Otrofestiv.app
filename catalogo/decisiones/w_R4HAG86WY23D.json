@@ -64,5 +64,59 @@
   "antes": {
    "ficci-65": "The sound of the trees seems to ease the restlessness that inhabits Stefan. The need to face the pain of his mother's death drives him to return to his hometown."
   }
+ },
+ {
+  "work_id": "w_R4HAG86WY23D",
+  "campo": "generos",
+  "valor": [
+   "Familia"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Familia"
+  }
+ },
+ {
+  "work_id": "w_R4HAG86WY23D",
+  "campo": "xref.tmdb",
+  "valor": 1247811,
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "1247811"
+  }
+ },
+ {
+  "work_id": "w_R4HAG86WY23D",
+  "campo": "xref.letterboxd",
+  "valor": "wind-talk-to-me",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "wind-talk-to-me"
+  }
+ },
+ {
+  "work_id": "w_R4HAG86WY23D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/2LfVaLTEgd8tPDxVCNXoBKiJ6qJ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "https://image.tmdb.org/t/p/w500/2LfVaLTEgd8tPDxVCNXoBKiJ6qJ.jpg"
+  }
  }
 ]

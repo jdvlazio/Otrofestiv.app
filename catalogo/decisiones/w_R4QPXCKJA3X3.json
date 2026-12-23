@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPXCKJA3X3",
+  "campo": "directores",
+  "valor": [
+   "Tomas Alfredson"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Tomas Alfredson"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCKJA3X3",
+  "campo": "anio",
+  "valor": 2008,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2008"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCKJA3X3",
+  "campo": "paises",
+  "valor": [
+   "SE"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Suecia"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCKJA3X3",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4QPXCKJA3X3",
+  "campo": "sinopsis.es",
+  "valor": "Oskar, un chico de 12 años acosado, encuentra su primer romance con la misteriosa chica de al lado, que también resulta ser una vampira. Una historia bellamente conmovedora adaptada de la novela bestseller.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Oskar, un chico de 12 años acosado, encuentra su primer romance con la misteriosa chica de al lado, que también resulta ser una vampira. Una historia bellamente conmovedora adaptada de la novela bestseller."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCKJA3X3",
+  "campo": "sinopsis.en",
+  "valor": "Bullied 12-year-old Oskar finds his first romance with the mysterious girl next door — who also happens to be a vampire. A beautifully touching tale from the bestselling novel.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Bullied 12-year-old Oskar finds his first romance with the mysterious girl next door — who also happens to be a vampire. A beautifully touching tale from the bestselling novel."
+  }
+ },
+ {
+  "work_id": "w_R4QPXCKJA3X3",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/7IG4WjaAOVDlLvLUkh513HSwhW8.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/7IG4WjaAOVDlLvLUkh513HSwhW8.jpg"
+  }
+ }
+]

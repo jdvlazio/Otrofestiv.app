@@ -1,0 +1,71 @@
+[
+ {
+  "work_id": "w_R4NEB001TAJN",
+  "campo": "directores",
+  "valor": [
+   "Juan Pablo Ríos"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Juan Pablo Ríos"
+  }
+ },
+ {
+  "work_id": "w_R4NEB001TAJN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4NEB001TAJN",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB001TAJN",
+  "campo": "generos",
+  "valor": [
+   "Suspenso"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Suspenso"
+  }
+ },
+ {
+  "work_id": "w_R4NEB001TAJN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/nativos-de-la-tierra-negra.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/nativos-de-la-tierra-negra.jpg"
+  }
+ }
+]

@@ -7,5 +7,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/kiloran-bay/"
+ },
+ {
+  "work_id": "w_R4QPXA6YTDBQ",
+  "campo": "directores",
+  "valor": [
+   "Michael Bruce"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Michael Bruce"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA6YTDBQ",
+  "campo": "paises",
+  "valor": [
+   "GB"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Reino Unido"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA6YTDBQ",
+  "campo": "sinopsis.es",
+  "valor": "Un hombre gay regresa a Escocia después de décadas para asistir a una boda tradicional y se enfrenta a un pasado que pasó toda su vida evitando. Un cortometraje musical.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Un hombre gay regresa a Escocia después de décadas para asistir a una boda tradicional y se enfrenta a un pasado que pasó toda su vida evitando. Un cortometraje musical."
+  }
+ },
+ {
+  "work_id": "w_R4QPXA6YTDBQ",
+  "campo": "sinopsis.en",
+  "valor": "A gay man returns to Scotland after decades away to attend a traditional wedding — and faces a past he spent a lifetime avoiding. A musical short film.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A gay man returns to Scotland after decades away to attend a traditional wedding — and faces a past he spent a lifetime avoiding. A musical short film."
+  }
+ },
+ {
+  "work_id": "w_R4QPXA6YTDBQ",
+  "campo": "xref.letterboxd",
+  "valor": "kiloran-bay",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "kiloran-bay"
+  }
+ },
+ {
+  "work_id": "w_R4QPXA6YTDBQ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/deBNC4AYcIWn5PDOzQIyE3YDQEY.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/deBNC4AYcIWn5PDOzQIyE3YDQEY.jpg"
+  }
  }
 ]

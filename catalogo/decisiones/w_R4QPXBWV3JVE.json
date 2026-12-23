@@ -1,0 +1,30 @@
+[
+ {
+  "work_id": "w_R4QPXBWV3JVE",
+  "campo": "directores",
+  "valor": [
+   "Richard Burrowes"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Richard Burrowes"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBWV3JVE",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ }
+]

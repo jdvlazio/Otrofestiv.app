@@ -1,0 +1,57 @@
+[
+ {
+  "work_id": "w_R4NEB18PKBV7",
+  "campo": "directores",
+  "valor": [
+   "Mike Pitalua"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Mike Pitalua"
+  }
+ },
+ {
+  "work_id": "w_R4NEB18PKBV7",
+  "campo": "anio",
+  "valor": 2021,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2021"
+  }
+ },
+ {
+  "work_id": "w_R4NEB18PKBV7",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB18PKBV7",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/siembrafest/desde-la-ventana.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "/assets/siembrafest/desde-la-ventana.jpg"
+  }
+ }
+]

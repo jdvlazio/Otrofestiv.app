@@ -73,5 +73,61 @@
    "ficci-65": "This is a cinephile comedy shot through with crisis — simultaneously solitary and solidary.",
    "olhar-2026": "Pelu, in his thirties, is the modest projectionist of a municipal film club. Faced with the crisis, he must become the cinema’s night watchman and over time, it turns into his new home.\nLittle by little, a small community begins to take shape inside the cinema after closing hours. It consists of a group of “naranjitas” (informal parking attendants) who sleep there and, eventually, become his closest friends, along with Vale, a former classmate who uses the space to record OnlyFans videos."
   }
+ },
+ {
+  "work_id": "w_R4HE768025KE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "2025",
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4HE768025KE",
+  "campo": "paises",
+  "valor": [
+   "AR"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Argentina",
+   "olhar-2026": "Argentina"
+  }
+ },
+ {
+  "work_id": "w_R4HE768025KE",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "Drama",
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4HE768025KE",
+  "campo": "xref.letterboxd",
+  "valor": "the-night-is-fading-away",
+  "motivo": "alta desde ficci-65",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "ficci-65": "the-night-is-fading-away",
+   "olhar-2026": "the-night-is-fading-away"
+  }
  }
 ]

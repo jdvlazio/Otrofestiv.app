@@ -1,0 +1,40 @@
+[
+ {
+  "work_id": "w_R4QPX56Z6QKW",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX56Z6QKW",
+  "campo": "sinopsis.es",
+  "valor": "Jane Rosenthal y Robert De Niro reflexionan sobre 25 años del Festival de Tribeca, cómo nació tras el 11 de septiembre y en qué se ha convertido.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jane Rosenthal y Robert De Niro reflexionan sobre 25 años del Festival de Tribeca, cómo nació tras el 11 de septiembre y en qué se ha convertido."
+  }
+ },
+ {
+  "work_id": "w_R4QPX56Z6QKW",
+  "campo": "sinopsis.en",
+  "valor": "Jane Rosenthal and Robert De Niro reflect on 25 years of the Tribeca Festival — how it began in the aftermath of 9/11 and what it has become.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Jane Rosenthal and Robert De Niro reflect on 25 years of the Tribeca Festival — how it began in the aftermath of 9/11 and what it has become."
+  }
+ }
+]

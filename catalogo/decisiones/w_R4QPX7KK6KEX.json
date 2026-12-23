@@ -1,0 +1,98 @@
+[
+ {
+  "work_id": "w_R4QPX7KK6KEX",
+  "campo": "directores",
+  "valor": [
+   "Mohammed Ali Naqvi"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Mohammed Ali Naqvi"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7KK6KEX",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7KK6KEX",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "GB",
+   "PK"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, Reino Unido, Pakistán"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7KK6KEX",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7KK6KEX",
+  "campo": "sinopsis.es",
+  "valor": "Una comunidad en crisis se aferra a una infraestructura en colapso mientras las autoridades marginan a los expertos locales. Un documental vívido sobre supervivencia, intervención y cuyo conocimiento cuenta.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una comunidad en crisis se aferra a una infraestructura en colapso mientras las autoridades marginan a los expertos locales. Un documental vívido sobre supervivencia, intervención y cuyo conocimiento cuenta."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7KK6KEX",
+  "campo": "sinopsis.en",
+  "valor": "A community in crisis holds onto a failing infrastructure system while government authorities sideline local experts. A vivid documentary about survival, intervention, and whose knowledge counts.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "A community in crisis holds onto a failing infrastructure system while government authorities sideline local experts. A vivid documentary about survival, intervention, and whose knowledge counts."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7KK6KEX",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/xQJsujphh0k9fJKFVcolow5OrjQ.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/xQJsujphh0k9fJKFVcolow5OrjQ.jpg"
+  }
+ }
+]

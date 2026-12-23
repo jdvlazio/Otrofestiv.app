@@ -101,5 +101,19 @@
    "popayan-2026": "la-despedida-del-rio",
    "siembrafest-2026": "la-despedida-del-rio"
   }
+ },
+ {
+  "work_id": "w_R4MRJRMEE8KW",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Documental"
+  }
  }
 ]

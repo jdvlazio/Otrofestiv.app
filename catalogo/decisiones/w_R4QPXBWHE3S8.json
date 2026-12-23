@@ -42,5 +42,33 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1702890.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBWHE3S8",
+  "campo": "directores",
+  "valor": [
+   "Ran Jing"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ran Jing"
+  }
+ },
+ {
+  "work_id": "w_R4QPXBWHE3S8",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
  }
 ]

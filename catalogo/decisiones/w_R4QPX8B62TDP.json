@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX8B62TDP",
+  "campo": "directores",
+  "valor": [
+   "Natalie Baszile",
+   "Hyacinth Parker"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Natalie Baszile, Hyacinth Parker"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8B62TDP",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8B62TDP",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8B62TDP",
+  "campo": "generos",
+  "valor": [
+   "Terror"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Terror"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8B62TDP",
+  "campo": "sinopsis.es",
+  "valor": "Los hermanos Nelson pueden estar cortos de dinero pero son ricos en familia y ambición. Con un nuevo arrendamiento de tierra en el profundo sur americano, enfrentan el cambio climático, costos crecientes y tensiones familiares.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Los hermanos Nelson pueden estar cortos de dinero pero son ricos en familia y ambición. Con un nuevo arrendamiento de tierra en el profundo sur americano, enfrentan el cambio climático, costos crecientes y tensiones familiares."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8B62TDP",
+  "campo": "sinopsis.en",
+  "valor": "The Nelson brothers may be short on finances but are rich in family and ambition. Taking on a new land lease in the deep American South, they face climate change, rising costs, and brotherly tensions that threaten everything.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "The Nelson brothers may be short on finances but are rich in family and ambition. Taking on a new land lease in the deep American South, they face climate change, rising costs, and brotherly tensions that threaten everything."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8B62TDP",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7011/medium_Harvest-Clean-16x9-01.jpg",
+   "veredicto": "fotograma",
+   "elegido": true
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7011/medium_Harvest-Clean-16x9-01.jpg"
+  }
+ }
+]

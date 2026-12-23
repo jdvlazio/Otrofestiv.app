@@ -13,5 +13,86 @@
    "tribeca-2026": "/assets/tribeca-2026/tmdb-1247058.jpg"
   },
   "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX9VG9XPW",
+  "campo": "directores",
+  "valor": [
+   "Alicia Scherson"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Alicia Scherson"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9VG9XPW",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9VG9XPW",
+  "campo": "paises",
+  "valor": [
+   "CL",
+   "AR",
+   "UY",
+   "IT"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Chile, Argentina, Uruguay, Italia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9VG9XPW",
+  "campo": "generos",
+  "valor": [
+   "Misterio"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Misterio"
+  }
+ },
+ {
+  "work_id": "w_R4QPX9VG9XPW",
+  "campo": "sinopsis.es",
+  "valor": "Chile, 1989. Udo, un campeón estadounidense de wargames, llega a un soleado resort de playa para unas vacaciones tranquilas con su novia. Cuando otro turista desaparece misteriosamente en el mar, Udo decide no buscar a su amigo perdido, sino invitar a un enigmático lugareño a jugar su wargame favorito: un juego de mesa en el que se simula el teatro europeo de la Segunda Guerra Mundial.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Chile, 1989. Udo, un campeón estadounidense de wargames, llega a un soleado resort de playa para unas vacaciones tranquilas con su novia. Cuando otro turista desaparece misteriosamente en el mar, Udo decide no buscar a su amigo perdido, sino invitar a un enigmático lugareño a jugar su wargame favorito: un juego de mesa en el que se simula el teatro europeo de la Segunda Guerra Mundial."
+  }
+ },
+ {
+  "work_id": "w_R4QPX9VG9XPW",
+  "campo": "sinopsis.en",
+  "valor": "Chile, 1989. Udo, an American wargaming champion, arrives at a sunny beach resort for a peaceful vacation with his girlfriend. When another tourist mysteriously disappears at sea, Udo decides not to search for his missing friend but to instead invite a mysterious local to play his wargame of choice — a tabletop game where players simulate the European theater of World War II.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Chile, 1989. Udo, an American wargaming champion, arrives at a sunny beach resort for a peaceful vacation with his girlfriend. When another tourist mysteriously disappears at sea, Udo decides not to search for his missing friend but to instead invite a mysterious local to play his wargame of choice — a tabletop game where players simulate the European theater of World War II."
+  }
  }
 ]

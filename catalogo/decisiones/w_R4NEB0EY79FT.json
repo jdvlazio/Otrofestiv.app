@@ -26,5 +26,85 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4NEB0EY79FT",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0EY79FT",
+  "campo": "paises",
+  "valor": [
+   "CO"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0EY79FT",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0EY79FT",
+  "campo": "sinopsis.en",
+  "valor": "Cristina lives in La Oscurana, about to give birth and sensing her death. At this crossroads, she decides to look for Rafael -the painter and photographer of this Colombian Caribbean town- to make a portrait of her. A play of light: giving birth and the image sees the light, in La Oscurana. His daughter Emérita has returned to the village and the ritual of making the image is an event: Rafael wants to capture even the silence. Silence that seems to linger in the image until the arrival of the new life.",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "Cristina lives in La Oscurana, about to give birth and sensing her death. At this crossroads, she decides to look for Rafael -the painter and photographer of this Colombian Caribbean town- to make a portrait of her. A play of light: giving birth and the image sees the light, in La Oscurana. His daughter Emérita has returned to the village and the ritual of making the image is an event: Rafael wants to capture even the silence. Silence that seems to linger in the image until the arrival of the new life."
+  }
+ },
+ {
+  "work_id": "w_R4NEB0EY79FT",
+  "campo": "xref.letterboxd",
+  "valor": "cristinas-baby",
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "cristinas-baby"
+  }
+ },
+ {
+  "work_id": "w_R4NEB0EY79FT",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/yYkKFEuNyaCZwC16SyMDa5AideG.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde siembrafest-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "siembrafest-2026": "https://image.tmdb.org/t/p/w500/yYkKFEuNyaCZwC16SyMDa5AideG.jpg"
+  }
  }
 ]

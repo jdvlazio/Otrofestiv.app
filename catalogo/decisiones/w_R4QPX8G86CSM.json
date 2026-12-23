@@ -1,0 +1,99 @@
+[
+ {
+  "work_id": "w_R4QPX8G86CSM",
+  "campo": "directores",
+  "valor": [
+   "Hamed Zolfaghari"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Hamed Zolfaghari"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8G86CSM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8G86CSM",
+  "campo": "paises",
+  "valor": [
+   "IR",
+   "FR",
+   "NO",
+   "KR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Irán, Francia, Noruega, Corea del Sur"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8G86CSM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX8G86CSM",
+  "campo": "sinopsis.es",
+  "valor": "Una familia iraní viaja por un paisaje cambiante atrapado entre tradición y modernidad, campo y ciudad, pasado y futuro. Un documental cálido y reflexivo narrado con material de archivo y fotografía exuberante.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Una familia iraní viaja por un paisaje cambiante atrapado entre tradición y modernidad, campo y ciudad, pasado y futuro. Un documental cálido y reflexivo narrado con material de archivo y fotografía exuberante."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8G86CSM",
+  "campo": "sinopsis.en",
+  "valor": "An Iranian family travels through a changing landscape caught between tradition and modernity, rural and urban, past and future. A warm and pensive documentary told with archival footage and lush cinematography.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "An Iranian family travels through a changing landscape caught between tradition and modernity, rural and urban, past and future. A warm and pensive documentary told with archival footage and lush cinematography."
+  }
+ },
+ {
+  "work_id": "w_R4QPX8G86CSM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/vlu5cD2FZ4CQ4ulYagzwTrWozwo.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/vlu5cD2FZ4CQ4ulYagzwTrWozwo.jpg"
+  }
+ }
+]

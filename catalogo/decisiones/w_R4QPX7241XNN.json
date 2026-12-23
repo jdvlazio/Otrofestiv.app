@@ -1,0 +1,96 @@
+[
+ {
+  "work_id": "w_R4QPX7241XNN",
+  "campo": "directores",
+  "valor": [
+   "Ian Thuillier"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Ian Thuillier"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7241XNN",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7241XNN",
+  "campo": "paises",
+  "valor": [
+   "IE"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Irlanda"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7241XNN",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX7241XNN",
+  "campo": "sinopsis.es",
+  "valor": "El artista irlandés Guggi, moldeado por la amistad, el trauma y un compromiso sin concesiones con su obra, crea pinturas de boles y recipientes despojados de todo contexto. Un retrato paciente de una vida creativa recluida.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "El artista irlandés Guggi, moldeado por la amistad, el trauma y un compromiso sin concesiones con su obra, crea pinturas de boles y recipientes despojados de todo contexto. Un retrato paciente de una vida creativa recluida."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7241XNN",
+  "campo": "sinopsis.en",
+  "valor": "Irish artist Guggi, shaped by friendship, trauma, and an uncompromising commitment to his work, creates paintings of bowls and vessels stripped of all context. A patient portrait of a withdrawn creative life.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Irish artist Guggi, shaped by friendship, trauma, and an uncompromising commitment to his work, creates paintings of bowls and vessels stripped of all context. A patient portrait of a withdrawn creative life."
+  }
+ },
+ {
+  "work_id": "w_R4QPX7241XNN",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/9rzmWBISWM6Pcdeug6eMUDJjxvt.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/9rzmWBISWM6Pcdeug6eMUDJjxvt.jpg"
+  }
+ }
+]

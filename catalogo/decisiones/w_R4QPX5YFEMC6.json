@@ -1,0 +1,97 @@
+[
+ {
+  "work_id": "w_R4QPX5YFEMC6",
+  "campo": "directores",
+  "valor": [
+   "Paul Dugdale"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Paul Dugdale"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5YFEMC6",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5YFEMC6",
+  "campo": "paises",
+  "valor": [
+   "US",
+   "FR"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Estados Unidos, Francia"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5YFEMC6",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4QPX5YFEMC6",
+  "campo": "sinopsis.es",
+  "valor": "Katy Perry interpreta su gira Lifetimes desde París, volando en cables, cantando boca abajo y comandando un espectáculo de pirotecnia diseñado para el puro entretenimiento sin disculpas.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Katy Perry interpreta su gira Lifetimes desde París, volando en cables, cantando boca abajo y comandando un espectáculo de pirotecnia diseñado para el puro entretenimiento sin disculpas."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5YFEMC6",
+  "campo": "sinopsis.en",
+  "valor": "Katy Perry performs her Lifetimes Tour from Paris — flying on wire, singing upside down, commanding a spectacle of pyrotechnics and aerial choreography designed for maximum, unapologetic entertainment.",
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "Katy Perry performs her Lifetimes Tour from Paris — flying on wire, singing upside down, commanding a spectacle of pyrotechnics and aerial choreography designed for maximum, unapologetic entertainment."
+  }
+ },
+ {
+  "work_id": "w_R4QPX5YFEMC6",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "https://image.tmdb.org/t/p/w500/aW1dUvEpqGCpEVQ7hRmb0tkZQAq.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde tribeca-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "tribeca-2026": "https://image.tmdb.org/t/p/w500/aW1dUvEpqGCpEVQ7hRmb0tkZQAq.jpg"
+  }
+ }
+]
