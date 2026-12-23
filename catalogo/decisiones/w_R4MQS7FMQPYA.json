@@ -32,5 +32,73 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/a-menina-que-queria-ser-pedra/"
+ },
+ {
+  "work_id": "w_R4MQS7FMQPYA",
+  "campo": "directores",
+  "valor": [
+   "Jackson Abacatu"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Jackson Abacatu"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7FMQPYA",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7FMQPYA",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7FMQPYA",
+  "campo": "sinopsis.en",
+  "valor": "A curious boy and a serene girl meet near a lake. There, in a subtle and unexpected way, reflections on life emerge. After all, what is it like to be a stone?",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "A curious boy and a serene girl meet near a lake. There, in a subtle and unexpected way, reflections on life emerge. After all, what is it like to be a stone?"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7FMQPYA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/pzSYQNSgmkWKSr5iz143lkaq8vX.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/pzSYQNSgmkWKSr5iz143lkaq8vX.jpg"
+  }
  }
 ]

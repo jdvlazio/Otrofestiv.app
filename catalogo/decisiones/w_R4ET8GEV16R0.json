@@ -23,7 +23,7 @@
  {
   "work_id": "w_R4ET8GEV16R0",
   "campo": "sinopsis.es",
-  "valor": "El cineasta se propone crear una forma de poner al día a sus padres sobre los asuntos íntimos de la familia y los acontecimientos sociopolíticos, desde la muerte de su padre, ocurrida pocos días después de la elección de Allende, hasta la actualidad. Cincuenta años de su vida y de la historia de Chile se entrelazan a partir de una combinación de material de archivo familiar y nuevas imágenes, dando lugar a un tejido íntimo y sociopolítico que mantiene la forma investigativa y exploratoria de las películas de Agüero, a la que él mismo denomina cine de la divagación.",
+  "valor": "El cineasta se propone poner al día a sus padres sobre los asuntos íntimos de la familia y los acontecimientos sociopolíticos desde la muerte de su padre, poco después de la elección de Allende. Cincuenta años de su vida y de la historia de Chile se entrelazan con archivo familiar e imágenes nuevas, en lo que él llama cine de la divagación.",
   "motivo": "una sola sinopsis por obra: la sugerida de la hoja (midbo-2026)",
   "fecha": "2026-11-23",
   "quien": "Juan, 23 nov 2026 («Sí, unifica»)",
@@ -36,6 +36,20 @@
    "cinemancia-2025": "Ignacio Agüero realiza un viaje íntimo a través de las cartas de sus padres muertos, construyendo un documental sobre la memoria familiar y el tiempo.",
    "midbo-2026": "El cineasta se propone crear una forma de poner al día a sus padres sobre los asuntos íntimos de la familia y los acontecimientos sociopolíticos, desde la muerte de su padre, ocurrida pocos días después de la elección de Allende, hasta la actualidad. Cincuenta años de su vida y de la historia de Chile se entrelazan a partir de una combinación de material de archivo familiar y nuevas imágenes, dando lugar a un tejido íntimo y sociopolítico que mantiene la forma investigativa y exploratoria de las películas de Agüero, a la que él mismo denomina cine de la divagación.",
    "olhar-2026": "Raúl Ruiz, cineasta chileno como Ignacio Agüero, escribió en su texto Para un Cine Chamánico: “Aunque muchos filósofos hayan considerado contradictorios los conceptos de Sueño y Memoria […] si mezclamos esos dos términos, no debería sorprendernos que la persona con quien hablamos esté muerta hace años; ni debería conmocionarnos el asombro del muerto al descubrir que estamos vivos.”"
+  },
+  "original_de": [
+   "cinemancia-2025",
+   "midbo-2026",
+   "olhar-2026"
+  ],
+  "titulo": "Cartas a mis padres muertos",
+  "original": "El cineasta se propone crear una forma de poner al día a sus padres sobre los asuntos íntimos de la familia y los acontecimientos sociopolíticos, desde la muerte de su padre, ocurrida pocos días después de la elección de Allende, hasta la actualidad. Cincuenta años de su vida y de la historia de Chile se entrelazan a partir de una combinación de material de archivo familiar y nuevas imágenes, dando lugar a un tejido íntimo y sociopolítico que mantiene la forma investigativa y exploratoria de las películas de Agüero, a la que él mismo denomina cine de la divagación.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "6d0c9cbc3ec3"
   }
  },
  {

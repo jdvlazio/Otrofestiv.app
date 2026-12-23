@@ -42,5 +42,71 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS7223HZA",
+  "campo": "anio",
+  "valor": 2000,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2000"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7223HZA",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7223HZA",
+  "campo": "sinopsis.en",
+  "valor": "With the arrival of a strange circus — consisting mainly of a decomposing whale — in a small Hungarian village, the film constructs its visual and narrative metaphor about how a leader can exploit the fear and paranoia of a community to create violence and chaos. At the dawn of the new century, Béla Tarr and Ágnes Hranitzky use their particular aesthetic to speak of the nightmares of Hungarian (and perhaps global) history, which the following years would prove were not far from resurfacing. (E.V.)",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "With the arrival of a strange circus — consisting mainly of a decomposing whale — in a small Hungarian village, the film constructs its visual and narrative metaphor about how a leader can exploit the fear and paranoia of a community to create violence and chaos. At the dawn of the new century, Béla Tarr and Ágnes Hranitzky use their particular aesthetic to speak of the nightmares of Hungarian (and perhaps global) history, which the following years would prove were not far from resurfacing. (E.V.)"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7223HZA",
+  "campo": "xref.letterboxd",
+  "valor": "werckmeister-harmonies",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "werckmeister-harmonies"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7223HZA",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/ix3pquGqTkCW86UbVTdRcrhGEFm.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/ix3pquGqTkCW86UbVTdRcrhGEFm.jpg"
+  }
  }
 ]

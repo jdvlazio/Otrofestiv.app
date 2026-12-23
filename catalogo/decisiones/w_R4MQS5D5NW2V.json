@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/blue-velvet/"
+ },
+ {
+  "work_id": "w_R4MQS5D5NW2V",
+  "campo": "directores",
+  "valor": [
+   "David Lynch"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "David Lynch"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5D5NW2V",
+  "campo": "anio",
+  "valor": 1986,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1986"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5D5NW2V",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5D5NW2V",
+  "campo": "generos",
+  "valor": [
+   "Misterio"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Misterio"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5D5NW2V",
+  "campo": "sinopsis.en",
+  "valor": "The atmosphere is calm and colorful. It's another American Dream. Until Jeffrey (Kyle MacLachlan) finds a human ear in a field. The young man finds himself drawn into an increasingly deep conspiracy in the underworld of his once-perfect hometown. In surreal airs, the noir and detective atmosphere takes over the intricate plot, set in a world of sensuality and violence. One of David Lynch's (1946-2025) most recognized works is screened 40 years after its release, in the year the filmmaker would have turned 80 years old. (G.B.)",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "The atmosphere is calm and colorful. It's another American Dream. Until Jeffrey (Kyle MacLachlan) finds a human ear in a field. The young man finds himself drawn into an increasingly deep conspiracy in the underworld of his once-perfect hometown. In surreal airs, the noir and detective atmosphere takes over the intricate plot, set in a world of sensuality and violence. One of David Lynch's (1946-2025) most recognized works is screened 40 years after its release, in the year the filmmaker would have turned 80 years old. (G.B.)"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5D5NW2V",
+  "campo": "xref.letterboxd",
+  "valor": "blue-velvet",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "blue-velvet"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5D5NW2V",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg"
+  }
  }
 ]

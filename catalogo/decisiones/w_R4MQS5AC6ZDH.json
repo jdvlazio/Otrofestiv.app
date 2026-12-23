@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/high-school/"
+ },
+ {
+  "work_id": "w_R4MQS5AC6ZDH",
+  "campo": "directores",
+  "valor": [
+   "Frederick Wiseman"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Frederick Wiseman"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AC6ZDH",
+  "campo": "anio",
+  "valor": 1968,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1968"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AC6ZDH",
+  "campo": "paises",
+  "valor": [
+   "US"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Estados Unidos"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AC6ZDH",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AC6ZDH",
+  "campo": "sinopsis.en",
+  "valor": "The film documents the daily life of a public school in 1960s Philadelphia. In one of his most acclaimed features, Wiseman investigates the educational system of a society in turmoil, caught between traditional values and winds of change. Paying close attention to space and the network of relationships that constitute it, the film records a myriad of situations and their protagonists, elaborating a mosaic of norms and values that structured American thought at the time, like a time capsule illuminating questions of control, power and freedom. (C.I.)",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "The film documents the daily life of a public school in 1960s Philadelphia. In one of his most acclaimed features, Wiseman investigates the educational system of a society in turmoil, caught between traditional values and winds of change. Paying close attention to space and the network of relationships that constitute it, the film records a myriad of situations and their protagonists, elaborating a mosaic of norms and values that structured American thought at the time, like a time capsule illuminating questions of control, power and freedom. (C.I.)"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AC6ZDH",
+  "campo": "xref.letterboxd",
+  "valor": "high-school",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "high-school"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AC6ZDH",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/d3R2ELJJJtsdC722O63BVLmcxSe.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/d3R2ELJJJtsdC722O63BVLmcxSe.jpg"
+  }
  }
 ]

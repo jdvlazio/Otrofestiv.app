@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQSACB6M4D",
   "campo": "sinopsis.es",
-  "valor": "Cuando era un joven xondaro, guerrero del pueblo guaraní, Libório se adentraba en las haciendas y enfrentaba a los hacendados en busca de la abeja jateí. Hoy, ya anciano, les enseña a sus nietos a criar las abejas en la propia aldea: «Antes el monte era libre. Si uno quería, podía entrar y traer jateí, cazar y traer los animales. Hoy no; solo tenemos este pedacito de monte donde los ava guaraní pueden entrar».",
+  "valor": "Cuando era un joven xondaro, guerrero del pueblo guaraní, Libório se adentraba en las haciendas y enfrentaba a los hacendados en busca de la abeja jateí. Hoy, ya anciano, les enseña a sus nietos a criar las abejas en la propia aldea, en el pedacito de monte que les queda.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
-   "813d235c6e36"
+   "813d235c6e36",
+   "9eddd5d6e93f"
   ],
   "antes": {
    "olhar-2026": "Cuando era un joven xondaro, guerrero del pueblo Guaraní, Libório recorría haciendas y enfrentaba a los hacendados en busca de la abeja Jateí. Hoy, ya anciano, Libório enseña a sus nietos a criar las abejas en la propia aldea: «Antiguamente el monte era libre. Si querías, podías entrar y traer Jateí, cazar y traer los animales. Hoy en día no, solo tenemos este pedacito de monte donde los Ava Guaraní podemos entrar.»"
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Yvyra'ijá Há Jate'í Reheguá - Os quatro guerreiros e o Jatei",
+  "original": "Cuando era un joven xondaro, guerrero del pueblo guaraní, Libório se adentraba en las haciendas y enfrentaba a los hacendados en busca de la abeja jateí. Hoy, ya anciano, les enseña a sus nietos a criar las abejas en la propia aldea: «Antes el monte era libre. Si uno quería, podía entrar y traer jateí, cazar y traer los animales. Hoy no; solo tenemos este pedacito de monte donde los ava guaraní pueden entrar».",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "21c3ec8648d0"
   }
  },
  {
@@ -21,5 +34,84 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/yvyraija-ha-jatei-rehegua-os-quatro-guerreiros/"
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "sinopsis.en",
+  "valor": "When he was a young xondaro, a warrior of the Guarani people, Libório explored farms and confronted farmers in search of the Jateí bee. Today, as an elder, Libório teaches his grandchildren to raise bees in their own village, where only a little piece of forest is left for the Ava Guarani to enter.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "When he was a young xondaro, a warrior of the Guarani people, Libório explored farms and confronted farmers in search of the Jateí bee. Today, as an elder, Libório teaches his grandchildren to raise bees in their own village: \"In the old days, the forest was free. If you wanted, you could go in and bring Jateí, hunt and bring animals. Nowadays, no, we only have this little piece of forest where the Ava Guarani can enter.\""
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "directores",
+  "valor": [
+   "Coletivo Ava Guarani de Cinema"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Coletivo Ava Guarani de Cinema"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "xref.letterboxd",
+  "valor": "yvyraija-ha-jatei-rehegua-os-quatro-guerreiros",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "yvyraija-ha-jatei-rehegua-os-quatro-guerreiros"
+  }
+ },
+ {
+  "work_id": "w_R4MQSACB6M4D",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/gLlM0S01TXZbpPT2QpKsdkEpUOP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/gLlM0S01TXZbpPT2QpKsdkEpUOP.jpg"
+  }
  }
 ]

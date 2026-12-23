@@ -35,5 +35,69 @@
   "vistas": [
    "https://ocqclhzawyqhjwaiwvee.supabase.co/storage/v1/object/public/film-public-assets/4613601a-f36c-4379-bd9c-68d887fb9d1c/34ed2efd-fe65-4d32-95df-e1f4f7fda7c9/promo_photo_1776353705682_0.png"
   ]
+ },
+ {
+  "work_id": "w_R4MQS9GWYVCG",
+  "campo": "directores",
+  "valor": [
+   "Maryn Marynho"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Maryn Marynho"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GWYVCG",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GWYVCG",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GWYVCG",
+  "campo": "sinopsis.es",
+  "valor": "El pensamiento de Marimbã recorre diversos sueños a través de las aguas, tejiendo relaciones de afecto para cuerpos disidentes, en un vislumbre de futuro posible. Transparentalidad, red de apoyo, infancia, envejecimiento, espiritualidad… ¿cómo nos imaginamos, las personas trans, dentro de 20, 40, 60 años?",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "El pensamiento de Marimbã recorre diversos sueños a través de las aguas, tejiendo relaciones de afecto para cuerpos disidentes, en un vislumbre de futuro posible. Transparentalidad, red de apoyo, infancia, envejecimiento, espiritualidad… ¿cómo nos imaginamos, las personas trans, dentro de 20, 40, 60 años?"
+  }
+ },
+ {
+  "work_id": "w_R4MQS9GWYVCG",
+  "campo": "sinopsis.en",
+  "valor": "Marimbã's thoughts traverse various dreams through the waters, weaving relationships of affection for dissident bodies, in a glimpse of a possible future. Trans-parenthood, support networks, childhood, aging, spirituality… how do we, trans people, imagine ourselves to be in 20, 40, 60 years?",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Marimbã's thoughts traverse various dreams through the waters, weaving relationships of affection for dissident bodies, in a glimpse of a possible future. Trans-parenthood, support networks, childhood, aging, spirituality… how do we, trans people, imagine ourselves to be in 20, 40, 60 years?"
+  }
  }
 ]

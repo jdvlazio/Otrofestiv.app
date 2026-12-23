@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-night-and-the-days-of-miguel-burnier/"
+ },
+ {
+  "work_id": "w_R4MQS4Y57TBM",
+  "campo": "directores",
+  "valor": [
+   "João Dumans"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "João Dumans"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4Y57TBM",
+  "campo": "anio",
+  "valor": 2026,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2026"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4Y57TBM",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4Y57TBM",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4Y57TBM",
+  "campo": "sinopsis.en",
+  "valor": "Dealing with boredom and the lack of opportunities, embracing alcohol as their only companion for nights and days, a group of friends struggles to move on with life in a small mining district in the countryside of Brazil.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Dealing with boredom and the lack of opportunities, embracing alcohol as their only companion for nights and days, a group of friends struggles to move on with life in a small mining district in the countryside of Brazil."
+  }
+ },
+ {
+  "work_id": "w_R4MQS4Y57TBM",
+  "campo": "xref.letterboxd",
+  "valor": "the-night-and-the-days-of-miguel-burnier",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "the-night-and-the-days-of-miguel-burnier"
+  }
+ },
+ {
+  "work_id": "w_R4MQS4Y57TBM",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/seGEYu3x8FpwFYGpNtudlVVIClx.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/seGEYu3x8FpwFYGpNtudlVVIClx.jpg"
+  }
  }
 ]

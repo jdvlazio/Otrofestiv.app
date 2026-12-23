@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/north-wind/"
+ },
+ {
+  "work_id": "w_R4MQS7F2BTRJ",
+  "campo": "directores",
+  "valor": [
+   "Salomão Scliar"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Salomão Scliar"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7F2BTRJ",
+  "campo": "anio",
+  "valor": 1951,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "1951"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7F2BTRJ",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7F2BTRJ",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7F2BTRJ",
+  "campo": "sinopsis.en",
+  "valor": "The wind is strong and howls over the dunes. The setting is the coast of the extreme South of Brazil. The routine of a fishing village is transformed by the arrival of a foreigner, in this film that is considered the first fictional feature with synchronized sound produced in the south of the country. With nods to codes of Italian neorealism, in a social portrait of profound rawness, filmed in high-contrast and stunning black and white compositions, Salomão Scliar turns the Gaucho landscapes into the setting for a tragic journey of passion and violence. (G.B.)",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "The wind is strong and howls over the dunes. The setting is the coast of the extreme South of Brazil. The routine of a fishing village is transformed by the arrival of a foreigner, in this film that is considered the first fictional feature with synchronized sound produced in the south of the country. With nods to codes of Italian neorealism, in a social portrait of profound rawness, filmed in high-contrast and stunning black and white compositions, Salomão Scliar turns the Gaucho landscapes into the setting for a tragic journey of passion and violence. (G.B.)"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7F2BTRJ",
+  "campo": "xref.letterboxd",
+  "valor": "north-wind",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "north-wind"
+  }
+ },
+ {
+  "work_id": "w_R4MQS7F2BTRJ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/nnPRFpOVVsEUxvvJLwOnyUebkqv.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/nnPRFpOVVsEUxvvJLwOnyUebkqv.jpg"
+  }
  }
 ]

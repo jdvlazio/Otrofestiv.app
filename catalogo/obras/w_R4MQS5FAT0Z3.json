@@ -3,8 +3,8 @@
  "titulo_original": "Ashbah Beyrouth",
  "anio": 1998,
  "paises": [
-  "FR",
-  "LB"
+  "LB",
+  "FR"
  ],
  "directores": [
   "Ghassan Salhab"
@@ -25,7 +25,8 @@
  ],
  "afiche": {
   "archivo": "/t3Als0ITZfWeVRTc9tfYb5mKzF1.jpg",
-  "veredicto": "oficial"
+  "veredicto": "oficial",
+  "fuente": "tmdb"
  },
  "xref": {
   "tmdb": 327874,

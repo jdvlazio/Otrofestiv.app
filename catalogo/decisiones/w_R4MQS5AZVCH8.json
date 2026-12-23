@@ -2,15 +2,28 @@
  {
   "work_id": "w_R4MQS5AZVCH8",
   "campo": "sinopsis.es",
-  "valor": "Literalmente encontramos nuestra película junto a un basurero. Era una bolsa con 36 rollos de negativos expuestos, de los años sesenta a los ochenta, de un fotógrafo desconocido. Lo llamamos Anton, el hijo de la tía Emma. Al examinar sus proyectos, llenos de imprecisiones —falta de nitidez, elementos fortuitos, exposiciones accidentales y dobles—, intentamos imaginar cómo serían nuestras vidas si esas fueran nuestras fotos.",
+  "valor": "Literalmente encontramos nuestra película junto a un basurero: una bolsa con 36 rollos de negativos de un fotógrafo desconocido. Lo llamamos Anton. Al examinar sus fotos, llenas de imprecisiones y exposiciones accidentales, intentamos imaginar cómo serían nuestras vidas si fueran nuestras.",
   "motivo": "corrección de «en portugués»: traducción nuestra del texto del festival",
   "fecha": "2026-11-23",
   "quien": "Claude, por encargo de Juan («Corregir defectuosas»)",
   "vistas": [
+   "107dcef0cf2e",
    "68b8024b32b8"
   ],
   "antes": {
    "olhar-2026": "Literalmente encontramos nuestra película junto a un cesto de basura. Era una bolsa con 36 rollos de negativos fotográficos expuestos entre los años 1960 y 1980 por un fotógrafo desconocido. Lo nombramos Anton, el hijo de la Tía Emma. Al examinar sus proyectos (con muchas imprecisiones: nitidez indistinta, elementos aleatorios en las tomas, transiciones en wipe, exposiciones accidentales y dobles, etc.), intentamos imaginar cómo serían nuestras vidas si esas fueran nuestras fotos."
+  },
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Es domāju par kaķi.",
+  "original": "Literalmente encontramos nuestra película junto a un basurero. Era una bolsa con 36 rollos de negativos expuestos, de los años sesenta a los ochenta, de un fotógrafo desconocido. Lo llamamos Anton, el hijo de la tía Emma. Al examinar sus proyectos, llenos de imprecisiones —falta de nitidez, elementos fortuitos, exposiciones accidentales y dobles—, intentamos imaginar cómo serían nuestras vidas si esas fueran nuestras fotos.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "16cc7fd252a4"
   }
  },
  {
@@ -21,5 +34,98 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/cat-on-my-mind/"
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "sinopsis.en",
+  "valor": "Next to a garbage bin, the filmmakers find a bag with 36 rolls of photo negatives shot from the 60s to the 80s by an unknown photographer, whom they name Anton. Looking through his imprecise images, with blurred focus, double exposures and stray elements, they imagine what their lives would be if these were their photos.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "We literally had found our film next to garbage bin. It was a bag with 36 rolls of photo negatives exposed from 60's till 80's by unknown photographer. We have named him as Anton, the son of Aunt Emma. Looking through his blueprints (with many imprecisions: indistinct sharpness, random elements in the shot, wipes, accidental and double exposures, etc), we try to imagine what our lives would be if these were our photos."
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "directores",
+  "valor": [
+   "Laila Pakalnina"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Laila Pakalnina"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "paises",
+  "valor": [
+   "LV"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Letonia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "generos",
+  "valor": [
+   "Documental"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Documental"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "xref.letterboxd",
+  "valor": "cat-on-my-mind",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "cat-on-my-mind"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5AZVCH8",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/A0tk3rqeWytTaRqLBl9veSfu9Kh.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/A0tk3rqeWytTaRqLBl9veSfu9Kh.jpg"
+  }
  }
 ]

@@ -7,5 +7,108 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/imunidade/"
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "sinopsis.es",
+  "motivo": "síntesis de la sinopsis (sinopsis_cortas.py)",
+  "fecha": "2026-12-23",
+  "quien": "Juan",
+  "vistas": [
+   "8cbd84f0df50"
+  ],
+  "original_de": [
+   "olhar-2026"
+  ],
+  "titulo": "Imunidade",
+  "valor": "Inmunidad explora la fabulación de futuros en una narrativa audiovisual experimental tejida por mujeres artistas. Sustituye el discurso del apocalipsis por la urgencia de la voz situada. Con performances vocales y coreografías de palabras, el video crea un territorio vibrátil de resistencia ante el silenciamiento histórico.",
+  "original": "Inmunidad explora la fabulación de futuros a través de una narrativa audiovisual experimental tejida por mujeres artistas. Partiendo de la idea de que «decir es actuar», sustituye el discurso del apocalipsis por la urgencia de la voz situada — la «garganta de carne» que carga la memoria y la corporalidad de América Latina. Mediante performances vocales y coreografías de palabras, el video crea un territorio vibrátil de resistencia, desafiando el silenciamiento histórico para proyectar otros modos de existir.",
+  "sintesis": {
+   "redacta": "agente redactor (Claude, sinopsis-corta)",
+   "verifica": "agente verificador independiente (Claude, sinopsis-corta)",
+   "veredicto": "fiel",
+   "fecha": "2026-12-23",
+   "huella": "dff54cf2dda6"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "sinopsis.en",
+  "valor": "Women artists weave an experimental audiovisual narrative that fabulates futures. Grounded in the idea that \"to speak is to act\", it replaces apocalyptic discourse with the urgency of the situated voice. Through vocal performances and word choreographies, the video creates a vibratory territory of resistance that challenges historical silence.",
+  "motivo": "síntesis 23 dic de la sinopsis en inglés del festival (redactor y verificador distintos; 2 con el ajuste del verificador)",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sinopsis-corta, Olhar; Juan «continuemos con el proceso»)",
+  "antes": {
+   "olhar-2026": "Immunity explores the fabulation of futures through an experimental audiovisual narrative weaved by women artists. Grounded in the idea that \"to speak is to act\", it replaces apocalyptic discourse with the urgency of the situated voice — the \"throat of flesh\" carrying Latin America’s memory and corporeality. Through vocal performances and word choreographies, the video creates a vibratory territory of resistance, challenging historical silence to project other ways of existing."
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "directores",
+  "valor": [
+   "Milla Jung",
+   "Candida Monte"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Milla Jung, Candida Monte"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "xref.letterboxd",
+  "valor": "imunidade",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "imunidade"
+  }
+ },
+ {
+  "work_id": "w_R4MQS97D1KXE",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/amDkYeST7HFm5NDNM03oqN0LGtP.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/amDkYeST7HFm5NDNM03oqN0LGtP.jpg"
+  }
  }
 ]

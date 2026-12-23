@@ -18,5 +18,85 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/the-enemy-2025-1/"
+ },
+ {
+  "work_id": "w_R4MQS813Z70K",
+  "campo": "directores",
+  "valor": [
+   "Andrej Chinappi"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Andrej Chinappi"
+  }
+ },
+ {
+  "work_id": "w_R4MQS813Z70K",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS813Z70K",
+  "campo": "paises",
+  "valor": [
+   "IT"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Italia"
+  }
+ },
+ {
+  "work_id": "w_R4MQS813Z70K",
+  "campo": "sinopsis.es",
+  "valor": "Durante un viaje a la montaña, un grupo de niños pasa la tarde jugando a la guerra. Cuando un niño del lugar pide unirse a ellos, recibe el papel de «enemigo». Esa elección aparentemente inocente llevará a consecuencias inesperadas.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Durante un viaje a la montaña, un grupo de niños pasa la tarde jugando a la guerra. Cuando un niño del lugar pide unirse a ellos, recibe el papel de «enemigo». Esa elección aparentemente inocente llevará a consecuencias inesperadas."
+  }
+ },
+ {
+  "work_id": "w_R4MQS813Z70K",
+  "campo": "xref.letterboxd",
+  "valor": "the-enemy-2025-1",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "the-enemy-2025-1"
+  }
+ },
+ {
+  "work_id": "w_R4MQS813Z70K",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/7J8QLlSx3djoIX6Qyc5BMAkw2Gg.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/7J8QLlSx3djoIX6Qyc5BMAkw2Gg.jpg"
+  }
  }
 ]

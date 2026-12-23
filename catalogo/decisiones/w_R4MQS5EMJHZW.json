@@ -21,5 +21,99 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/future-future/"
+ },
+ {
+  "work_id": "w_R4MQS5EMJHZW",
+  "campo": "directores",
+  "valor": [
+   "Davi Pretto"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Davi Pretto"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5EMJHZW",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5EMJHZW",
+  "campo": "paises",
+  "valor": [
+   "BR"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Brasil"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5EMJHZW",
+  "campo": "generos",
+  "valor": [
+   "Ciencia ficción"
+  ],
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "Ciencia ficción"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5EMJHZW",
+  "campo": "sinopsis.en",
+  "valor": "In a Brazilian city of a rainy near future, an amnesic man called K embarks on a tragic and absurd journey to find his place in the world after using an AI device created to help people with a new and strange neurological syndrome.",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "In a Brazilian city of a rainy near future, an amnesic man called K embarks on a tragic and absurd journey to find his place in the world after using an AI device created to help people with a new and strange neurological syndrome."
+  }
+ },
+ {
+  "work_id": "w_R4MQS5EMJHZW",
+  "campo": "xref.letterboxd",
+  "valor": "future-future",
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "future-future"
+  }
+ },
+ {
+  "work_id": "w_R4MQS5EMJHZW",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/xWzYDoeAmQeR0N1YgMV2h1xB5Do.jpg",
+   "veredicto": "oficial",
+   "fuente": "tmdb"
+  },
+  "motivo": "alta desde olhar-2026",
+  "fecha": "2026-12-23",
+  "quien": "Claude (sesión de datos)",
+  "sembrada": true,
+  "antes": {
+   "olhar-2026": "/xWzYDoeAmQeR0N1YgMV2h1xB5Do.jpg"
+  }
  }
 ]
