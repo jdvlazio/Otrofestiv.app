@@ -2,10 +2,11 @@
 // p8 Step 7e — Auth-UI Supabase: init + re-render post-sync + display name. _sbReady module-local; _sb vía bridge.
 
 import { _renderProgramaContent } from '../view/programa.js';
-import { _cloudLoad, _cloudSave, _sbUpdateUI, subscribePlanCloud, unsubscribePlanCloud, _hasLocalPlan } from './persistence.js';
+import { _cloudLoad, _cloudSave, _sbSignOut, _sbUpdateUI, subscribePlanCloud, unsubscribePlanCloud, _hasLocalPlan } from './persistence.js';
 import { subscribeDelaysCloud } from './delays-cloud.js';
 import { showDayView } from './pipeline.js';
 import { t } from '../i18n/i18n.js';
+import { storage } from '../storage/storage.js';
 import { onWindowLoad } from '../util/ready.js';
 
 // _sb/_sbUser viven en main.js (backing del STATE BRIDGE); aquí solo el flag interno.
@@ -62,6 +63,8 @@ export function _sbInit(){
       if(event==='SIGNED_OUT'){ unsubscribePlanCloud(); _sbUpdateUI(); subscribeDelaysCloud(); }
     });
     _sb.auth.getSession().then(({data:{session}})=>{
+      // Cerró sesión en las páginas del equipo: acá se termina de cerrar.
+      if(storage.tomarCierreEquipo()&&session){ _sbSignOut(); return; }
       _sbUser=session?.user??null;
       if(session?.access_token) try{ _sb.realtime.setAuth(session.access_token); }catch(e){} // token al socket de Realtime (cold start)
       _sbUpdateUI();

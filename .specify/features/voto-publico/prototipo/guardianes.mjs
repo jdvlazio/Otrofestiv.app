@@ -81,12 +81,12 @@ function iconos(m) {
 
 // ── Textos ──
 const TECNICOS = /^(Escape|Enter|Arrow(Down|Up)|INPUT|Content-Type)$/;
-const textosAparte = m => js(m).filter(([f]) => f === 'web/coordinador.js' || /^web\/(panel|vista\/(panel|capas|piezas))/.test(f)).flatMap(([f, t]) =>
+const textosAparte = m => js(m).filter(([f]) => ['web/coordinador.js', 'web/cuenta.js', 'web/equipo.js', 'web/vista/cuenta.js'].includes(f) || /^web\/(panel|vista\/(panel|capas|piezas))/.test(f)).flatMap(([f, t]) =>
   textos(t).filter(x => /(^|\s|[¿¡>])[A-ZÁÉÍÓÚ][a-záéíóúñ]{2,}|[áéíóúñ¿¡]/.test(x) && !TECNICOS.test(x.trim())).map(x => `${f}: «${x.trim().slice(0, 50)}» va en textos/coordinador.js`));
 // Códigos que nunca le llegan a quien coordina, y por qué.
 const NO_LE_LLEGAN = new Set(['zona horaria', 'datos', 'festival', 'lista', 'ya existe', 'almacén', 'cambio muy grande', // solo Otrofestiv
   'clave', 'ruta', 'hora', // la página los resuelve sola, o no pasan
-  'robot', 'sesion', 'wallet', 'codigo', 'correo', 'envio', 'enlace', 'limite', 'invitación', 'desconocido', 'puntaje', 'cerrado', 'cerrado_aun', 'espera', 'sin_entrada', 'ya_voto_obra', // público y voluntarios
+  'robot', 'sesion', 'wallet', 'codigo', 'envio', 'enlace', 'limite', 'invitación', 'desconocido', 'puntaje', 'cerrado', 'cerrado_aun', 'espera', 'sin_entrada', 'ya_voto_obra', // público y voluntarios
   'voluntario', 'reasignado']);
 function codigosDichos(m) {
   const sql = m.get('esquema.sql') + m.get('limites.sql'), codigos = new Set([...sql.matchAll(/'error',\s*'([^']+)'/g), ...sql.matchAll(/mot:='([^']+)'/g)].map(x => x[1]));

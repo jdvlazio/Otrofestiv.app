@@ -31,7 +31,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys => {
       // Se borran los cachés versionados; ASSETS_CACHE (inmutables) sobrevive deploys.
-      return Promise.all(keys.filter(key => key !== ASSETS_CACHE).map(key => caches.delete(key)))
+      return Promise.all(keys.filter(key => key !== ASSETS_CACHE && !key.startsWith('voto-')).map(key => caches.delete(key)))
         .then(() => caches.open(CACHE_NAME).then(c => c.addAll(STATIC_ASSETS)))
         .then(() => self.clients.claim())
         .then(() => self.clients.matchAll({type:'window'}).then(clients => {
@@ -39,7 +39,9 @@ self.addEventListener('activate', event => {
           // cacheado por el browser/WKWebView. Antes solo en first-install,
           // pero controllerchange en iOS WebView es flaky. Este navigate es
           // la garantía dura de que el HTML viejo se reemplaza inmediatamente.
-          clients.forEach(client => client.navigate(client.url));
+          // Las páginas de /equipo/ tienen su propio sw.js y sus cachés «voto-»: recargarlas
+          // desde acá cortaría a quien está escaneando en la puerta de una sala.
+          clients.filter(c => !new URL(c.url).pathname.startsWith('/equipo/')).forEach(client => client.navigate(client.url));
         }));
     })
   );
@@ -70,6 +72,7 @@ self.addEventListener('fetch', event => {
     return;
   }
   if (url.origin !== location.origin) return;
+  if (url.pathname.startsWith('/equipo/')) return; // las atiende /equipo/sw.js
 
   // HTML → siempre desde red. no-cache (no no-store): revalida con ETag contra
   // el servidor — 304 de ~cientos de bytes cuando no cambió, cuerpo completo

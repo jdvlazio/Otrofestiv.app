@@ -16,8 +16,12 @@ const DIBUJOS = { ...ICONS, programa: '<svg width="20" height="20" viewBox="0 0 
 export const icono = (nombre, clase = 'icono') => svg(clase, DIBUJOS[nombre]);
 // El dibujo suelto, como lo pone la app dentro de sus bandas, avisos y botones.
 export const dibujo = (nombre, clase) => { const n = icono(nombre).firstElementChild; n.setAttribute('aria-hidden', 'true'); if (clase) n.classList.add(...clase.split(' ')); return n; };
+// La inicial de la cuenta, arriba a la derecha como en la app. Solo en las páginas que se abren con cuenta.
+let cuenta = null;
+export const conCuenta = (correo, nombre, abrir) => { cuenta = { correo, nombre, abrir }; };
+const botonCuenta = () => cuenta && el('button', { className: 'auth-btn signed-in', 'aria-label': cuenta.nombre, onclick: cuenta.abrir }, el('span', { className: 'auth-avatar' }, cuenta.correo[0].toUpperCase()));
 export const encabezado = (festival, fechas) => el('header', { className: 'topbar' }, el('div', { className: 'hdr' },
-  el('div', { className: 'hdr-top' }, el('div', { className: 'hdr-wordmark' }, 'Otro', el('span', {}, 'festiv'))),
+  el('div', { className: 'hdr-top' }, el('div', { className: 'hdr-wordmark' }, 'Otro', el('span', {}, 'festiv')), botonCuenta()),
   festival && el('div', { className: 'hdr-fest-bar' }, el('div', { className: 'hdr-fest-selector' }, el('div', { className: 'hdr-fest-left' },
     el('div', { className: 'hdr-fest-dot' }), el('div', { className: 'hdr-fest-namedate' }, el('span', { className: 'hdr-fest-name' }, festival)),
     fechas && el('span', { className: 'hdr-fest-dates' }, fechas))))));

@@ -7,6 +7,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { llavesNuevas, sembrar } from './nucleo.mjs'; import { abrir } from './db-local.mjs';
 import { publicas, coordinacion, generales, cuentas, atender, TOPE } from './api.mjs'; import { paginas, CSP_ROBOTS } from './paginas.mjs'; import { robots } from './robots.mjs';
+import { almacen } from './programa/almacen.mjs';
 import { billetera } from './billetera.mjs'; import { pasarela } from './wallet.mjs'; import { pasarelaGoogle } from './wallet-google.mjs';
 
 const LOCAL = new URL(process.env.VOTO_DATOS ? `file://${process.env.VOTO_DATOS}/` : './.local/', import.meta.url);
@@ -39,7 +40,9 @@ fs.chmodSync(de(`llave-${ip}.pem`), 0o600);
 
 let desfase = PRUEBA && fs.existsSync(de('reloj')) ? +fs.readFileSync(de('reloj'), 'utf8') : 0;
 const reloj = ms => { desfase = ms; guardar('reloj', String(ms)); };
-const api = await abrir({ dir: de('db').pathname, llaves, ahora: () => new Date(Date.now() + desfase), url: URL_BASE,
+// VOTO_ALMACEN: una carpeta con la forma del almacén, para probar la llegada del programa sin tocar el de verdad.
+const { VOTO_ALMACEN } = process.env, deCarpeta = VOTO_ALMACEN && almacen({ base: VOTO_ALMACEN, buscar: async u => new Response(fs.readFileSync(u.split('?')[0])) });
+const api = await abrir({ ...(deCarpeta && { almacen: deCarpeta }), dir: de('db').pathname, llaves, ahora: () => new Date(Date.now() + desfase), url: URL_BASE,
   // En el computador no hay cuentas de verdad: en modo prueba, la sesión «prueba:email» es de ese email.
   identidad: async t => PRUEBA && t.startsWith('prueba:') ? { correo: t.slice(7) } : { error: 'cuenta' } });
 // La clave del festival de prueba se guarda acá: el enlace del coordinador sigue igual al apagar y prender.
@@ -80,7 +83,9 @@ if (PRUEBA) Object.assign(coord, Object.fromEntries(Object.entries({
   reiniciar, relleno: b => relleno(b.funcion),
   reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
 }).map(([n, hacer]) => [n, (b, f) => f === 'prueba' ? hacer(b) : { error: 'clave' }])));
-const responder = atender({ rutas, coord, general: generales(api, { url: URL_BASE }), clave: g.general, festivalDe: api.festivalDe, coordina: api.coordina, cuentas: cuentas(api) }), sitio = paginas({ robots: robotsSitio });
+const responder = atender({ rutas, coord, general: generales(api, { url: URL_BASE }), clave: g.general, festivalDe: api.festivalDe, coordina: api.coordina, cuentas: cuentas(api) }), sitio = { ...paginas({ robots: robotsSitio }), ...paginas({ equipo: true }) };
+// La cuenta de Otrofestiv, de mentira y solo en modo prueba: cualquier email entra con el código 12345678.
+const cuentaDePrueba = (ruta, b) => ruta.endsWith('/otp') ? {} : ruta.endsWith('/verify') ? b.token === '12345678' ? { access_token: `prueba:${b.email}` } : null : {};
 
 https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readFileSync(de(`cert-${ip}.pem`)) }, async (req, res) => {
   const dar = (c, t, cuerpo) => res.writeHead(c, { 'content-type': t, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer', 'x-content-type-options': 'nosniff',
@@ -92,6 +97,7 @@ https.createServer({ key: fs.readFileSync(de(`llave-${ip}.pem`)), cert: fs.readF
       return Object.hasOwn(sitio, ruta) ? dar(200, sitio[ruta].tipo, sitio[ruta].leer()) : dar(404, 'text/plain', 'No está');
     }
     let txt = ''; for await (const t of req) { txt += t; if (txt.length > TOPE) return dar(413, 'text/plain', 'Demasiado'); }
+    if (PRUEBA && ruta.startsWith('/auth/v1/')) { const r = cuentaDePrueba(ruta, JSON.parse(txt || '{}')); return dar(r ? 200 : 403, 'application/json', JSON.stringify(r ?? {})); }
     const b = JSON.parse(txt || '{}'), [, , uno, dos] = ruta.split('/');
     const r = await responder(uno, dos, b, req.socket.remoteAddress);
     dar(200, 'application/json', JSON.stringify(r));

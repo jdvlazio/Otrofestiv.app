@@ -25,12 +25,24 @@ export const viene = (f, ahora) => viva(f) && ahora < abrePuerta(f);
 export const entrando = (f, ahora) => viva(f) && !paso(f, ahora) && ahora >= abrePuerta(f);
 export const faltaContar = (f, ahora, cerrada) => viva(f) && paso(f, ahora) && f.escaneos > 0 && f.conteo == null && !cerrada;
 
+// La invitación por email que nadie usó en 14 días: el servidor ya no la deja entrar.
+export const vencida = v => v.ingreso === 'venció';
 export const cubre = (v, f) => v.cubre
   ? v.cubre.salas.includes(f.sala) && (!v.cubre.dias.length || v.cubre.dias.includes(fecha(f.inicio)))
   : !!v.funciones?.includes(f.id);
 
+// Lo que se elige al invitar o al cambiar salas. Sin programa no hay nada que elegir; con una sola sala, es esa.
+// Lo que ya cubría y no está en la lista, porque ya pasó, se conserva. Todos los días se guarda como «todos»: si suman uno, también le toca.
+export function eleccion(j, b, antes) {
+  const { salasVivas, diasVivos } = j, de = (lista, vivos) => (lista ?? []).filter(x => !vivos.includes(x));
+  const salas = salasVivas.length === 1 && !antes ? salasVivas : salasVivas.filter(x => b.salas[x]), dias = diasVivos.filter(x => !b.sinDia[x]), todos = dias.length === diasVivos.length;
+  const cruza = j.porVenir.some(f => salas.includes(f.sala) && dias.includes(fecha(f.inicio)));
+  return { cruza, faltaSala: salasVivas.length > 0 && !salas.length, faltaDia: diasVivos.length > 0 && !dias.length,
+    salas: [...de(antes?.salas, salasVivas), ...salas], dias: todos ? [] : [...de(antes?.dias, diasVivos), ...dias] };
+}
+
 export function jornada(d, elegido) {
-  const { ahora } = d, hoy = fecha(ahora), cerrada = ahora >= +new Date(d.cierre), dias = unicos(d.funciones.map(f => fecha(f.inicio))).sort();
+  const { ahora } = d, hoy = fecha(ahora), cerrada = !!d.cierre && ahora >= +new Date(d.cierre), dias = unicos(d.funciones.map(f => fecha(f.inicio))).sort();
   const salas = unicos(d.funciones.map(f => f.sala)).sort(porNombre), sala = salas.includes(elegido.sala) ? elegido.sala : '', modo = cerrada ? 'programa' : elegido.modo;
   const deEntrada = dias.find(x => x >= hoy) ?? dias.at(-1), esteDia = dias.includes(elegido.elDia) ? elegido.elDia : deEntrada;
   const falta = f => faltaContar(f, ahora, cerrada), pendientes = d.funciones.filter(falta);

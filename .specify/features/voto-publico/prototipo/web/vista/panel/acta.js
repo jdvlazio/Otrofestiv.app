@@ -1,5 +1,5 @@
 // Vista «Acta»: antes del cierre, qué falta para que cuente; después, los puestos.
-import { el, seccion } from '../base.js';
+import { el, seccion, vacio } from '../base.js';
 import { cara } from '../obra.js';
 import { aviso, bloque, fila, listado, parrafo, primario, sec } from '../piezas.js';
 import { alas, dia, fecha } from '../../dominio/tiempo.js';
@@ -20,6 +20,7 @@ function antesDelCierre({ d, j }, a) {
 
 export function acta(m, a) {
   const { j, obras, acta: hecha, apartado } = m;
+  if (!j.dias.length) return [vacio('award', T.sinFunciones)];
   if (!j.cerrada) return antesDelCierre(m, a);
   if (!hecha) return [sec('award', T.acta, parrafo(T.cargando))];
   const { lista, pocas } = puestos(hecha.obras, apartado), fuera = (hecha.funciones ?? []).filter(x => x.no_suma && !['sin escaneos', 'cancelada'].includes(x.no_suma) && j.deId(x.funcion));

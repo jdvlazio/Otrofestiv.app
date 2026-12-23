@@ -8,6 +8,8 @@ import { publico } from './vista/panel/publico.js';
 import { acta } from './vista/panel/acta.js';
 import { ponerLaHoja } from './vista/panel/hojas.js';
 import { alDia } from './datos/red.js';
+import { CON_CUENTA } from './datos/acceso.js';
+import { prepararCuenta } from './cuenta.js';
 import { jornada } from './dominio/jornada.js';
 import { contar, sinEmoji } from './dominio/palabras.js';
 import { MINUTO } from './dominio/tiempo.js';
@@ -21,7 +23,8 @@ const redibujar = () => E.ult && pintar(E.ult), a = acciones({ jornada: () => jo
 let huella = '';
 
 function pintar(d) {
-  if (!d.funciones.length) return app.replaceChildren(encabezado(d.festival?.nombre), vista(vacio('film', T.sinFunciones)));
+  // Con cuenta, el festival puede estar antes que su programa: se ve entero y ya se puede invitar.
+  if (!d.funciones.length && !E.conCuenta) return app.replaceChildren(encabezado(d.festival?.nombre), vista(vacio('film', T.sinFunciones)));
   const j = jornada(d, E); E.modo = j.modo; E.sala = j.sala; if (E.acta && !j.cerrada) E.acta = null;
   const partes = E.donde === 'acta' && E.acta ? contar(E.acta.obras.filter(o => sinEmoji(o.seccion)), o => sinEmoji(o.seccion)) : [];
   if (E.acta && !partes.some(x => x[0] === E.apartado)) E.apartado = '';
@@ -40,6 +43,7 @@ function diaALaVista(corrida = 0) {
 
 function sinDatos(error) {
   huella = '';
+  if (error === 'clave' && CON_CUENTA) return location.replace('/equipo/'); // la puerta decide: entrar de nuevo, otro modo o ninguno
   if (error === 'clave') { E.ult = null; if (E.hoja) a.cerrar(); document.body.classList.remove('con-barra'); return app.replaceChildren(encabezado(), vacio('link', T.enlaceMalo, T.enlaceMaloQue)); }
   // Lo que ya estaba en pantalla se queda; solo se avisa.
   if (app.querySelector('.ag-view')) return error === 'red' && fijar(T.sinConexion);
@@ -55,5 +59,6 @@ async function ver(forzar) {
   huella = h; pintar(d);
 }
 
+E.conCuenta = CON_CUENTA; prepararCuenta('coordinador');
 ancha.addEventListener('change', redibujar);
 app.replaceChildren(encabezado(), cargando()); ver(true); alDia(() => ver(), 10e3);

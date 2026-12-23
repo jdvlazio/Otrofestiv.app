@@ -1,7 +1,7 @@
 // Lo que pasa al tocar. Valida, llama al servidor, avisa y pide dibujar de nuevo. No arma pantallas.
 import { avisar, confirmar, quitarHoja, recordarFoco } from '../vista/capas.js';
 import { el } from '../vista/base.js';
-import { fecha } from '../dominio/tiempo.js';
+import { eleccion } from '../dominio/jornada.js';
 import { csv, filas } from '../dominio/acta.js';
 import { PASOS } from '../dominio/correccion.js';
 import { dicho, T } from '../textos/coordinador.js';
@@ -23,6 +23,9 @@ export function acciones({ jornada, ver, redibujar }) {
   const cerrar = () => { E.hoja = null; Object.assign(E.borrador, { vol: '', de: '', a: '', desde: '', hasta: '' }); quitarHoja(); };
   const abrir = hoja => { if (!suelto()) return; recordarFoco(); E.hoja = hoja; avisar(''); redibujar(); };
   const filtrar = campo => (valor, quedarse) => { E[campo] = valor; redibujar(); if (!quedarse) scrollTo(0, 0); };
+  // Qué le falta a lo elegido, o nada. Sin programa se invita igual: las salas se eligen después.
+  const falla = (j, e) => e.faltaSala ? T.faltaSala : e.faltaDia ? T.faltaDia : j.porVenir.length > 0 && !e.cruza && T.sinCruce;
+  const porEmail = (nombre, correo, cubre) => hacer('invitar', { nombre, correo, ...cubre }, () => { E.hoja = { t: 'avisar', id: nombre, correo }; Object.assign(E.borrador, { quien: '', correo: '', salas: {}, sinDia: {} }); });
   // La invitación reemplaza a la hoja abierta: el QR se ve una sola vez.
   const mostrarQr = (nombre, enlace) => { E.hoja = { t: 'qr', id: nombre, enlace }; };
 
@@ -42,11 +45,21 @@ export function acciones({ jornada, ver, redibujar }) {
 
     invitarASala(x) { E.borrador.salas = { [x]: true }; abrir({ t: 'invitar' }); },
     invitar() {
-      const j = jornada(), b = E.borrador, nombre = b.quien.trim(), salas = j.salasVivas.length === 1 ? j.salasVivas : j.salasVivas.filter(x => b.salas[x]), dias = j.diasVivos.filter(x => !b.sinDia[x]);
-      const mal = !nombre ? T.faltaNombre : j.activos.some(v => v.nombre.toLowerCase() === nombre.toLowerCase()) ? T.nombreRepetido : !salas.length ? T.faltaSala : !dias.length ? T.faltaDia
-        : !j.porVenir.some(f => salas.includes(f.sala) && dias.includes(fecha(f.inicio))) && T.sinCruce;
+      const j = jornada(), b = E.borrador, nombre = b.quien.trim(), correo = b.correo.trim(), e = eleccion(j, b);
+      const mal = !nombre ? T.faltaNombre : j.activos.some(v => v.nombre.toLowerCase() === nombre.toLowerCase()) ? T.nombreRepetido : E.conCuenta && !/^\S+@\S+\.\S+$/.test(correo) ? T.faltaEmail : falla(j, e);
       if (mal) return avisar(mal, true);
-      return hacer('invitar', { nombre, salas, dias: dias.length === j.diasVivos.length ? [] : dias }, r => { mostrarQr(nombre, r.enlace); Object.assign(b, { quien: '', salas: {}, sinDia: {} }); });
+      const cubre = { salas: e.salas, dias: e.dias }; if (E.conCuenta) return porEmail(nombre, correo, cubre);
+      return hacer('invitar', { nombre, ...cubre }, r => { mostrarQr(nombre, r.enlace); Object.assign(b, { quien: '', salas: {}, sinDia: {} }); });
+    },
+    invitarDeNuevo: v => porEmail(v.nombre, v.correo, v.cubre),
+    elegirSalas(v) {
+      const j = jornada(), { salas, dias } = v.cubre;
+      E.borrador.salas = Object.fromEntries(salas.map(x => [x, true])); E.borrador.sinDia = dias.length ? Object.fromEntries(j.diasVivos.filter(x => !dias.includes(x)).map(x => [x, true])) : {};
+      E.hoja = { t: 'salas', id: v.id }; redibujar();
+    },
+    cubrir(v) {
+      const j = jornada(), e = eleccion(j, E.borrador, v.cubre), mal = falla(j, e); if (mal) return avisar(mal, true);
+      return hacer('cubrir', { id: v.id, salas: e.salas, dias: e.dias }, () => { Object.assign(E.borrador, { salas: {}, sinDia: {} }); cerrar(); return T.salasGuardadas(v.nombre); });
     },
     renovar: v => confirmar({ titulo: T.nuevoQr, sujeto: v.nombre, textos: [T.nuevoQrQue], accion: T.crear, cancelar: T.cancelar, si: () => hacer('renovar', { id: v.id }, r => mostrarQr(v.nombre, r.enlace)) }),
     retirar: v => confirmar({ titulo: T.retirarVoluntario, sujeto: v.nombre, textos: [T.retirarQue], accion: T.retirar, cancelar: T.cancelar, si: () => hacer('baja', { id: v.id }, () => { cerrar(); return T.yaRetirado(v.nombre); }) }),

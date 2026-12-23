@@ -3,6 +3,7 @@ import { pedir, alDia } from './datos/red.js';
 import { alas, desde, dia } from './dominio/tiempo.js';
 import { cajon } from './datos/cajon.js';
 import { ficha, confirmado, porConfirmar, notaChica, SIN_CONFIRMAR } from './vista/obra.js';
+import { hojaDeIngreso as hoja } from './vista/ingreso.js';
 import { control } from './robots.js';
 import qrcode from '/qrcode.js';
 const app = $('#app'); let correo = '', ultimo = '', pidiendo = false;
@@ -10,9 +11,6 @@ const enviar = (r, b, plazo) => pedir(r, b, plazo).catch(() => ({ error: 'red' }
 const falta = m => m > 60 ? `${Math.ceil(m / 60)} h` : `${m} min`;
 const pintar = (...n) => app.replaceChildren(...n);
 
-// Hoja de entrada de la app: se abre sobre la vista.
-const hoja = (titulo, sub, alEnviar, campo, error, boton, ...fin) => el('div', { className: 'auth-sheet open', style: 'display:flex' }, el('form', { className: 'auth-sheet-inner', onsubmit: async e => { e.preventDefault(); const b = e.target.querySelector('.auth-send-btn'); if (b.disabled) return; b.disabled = true; b.textContent = 'Enviando…'; await alEnviar(); } },
-  el('h1', { className: 'auth-sheet-title' }, titulo), el('p', { className: 'auth-sheet-sub' }, sub), ...[campo].flat(), el('button', { className: 'auth-send-btn' }, boton), error && el('p', { className: 'auth-msg', role: 'alert' }, error), ...fin));
 function inscripcion(error) {
   const humano = control(si => { const b = $('.auth-send-btn'); if (b) b.disabled = si; });
   const campo = el('input', { className: 'auth-email-inp', type: 'email', autocomplete: 'email', placeholder: 'Tu email', required: true, value: correo, 'aria-label': 'Tu email' });

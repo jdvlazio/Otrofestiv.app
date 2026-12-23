@@ -24,7 +24,7 @@ export const coordinacion = (api, { prueba, controles, url }) => ({
   // Se pregunta cada 10 segundos: si nada cambió, la respuesta es «igual»; si solo cambiaron las cuentas, el programa no se repite.
   ver: async (b, f) => {
     await api.ponerAlDia(f);
-    const { ahora, ...d } = await api.coordinador(f, { prueba, controles, vol: String(b.vol ?? ''), de: String(b.de ?? '') }), h = huella(d); if (b.huella === h) return { igual: true, ahora };
+    const { ahora, ...d } = await api.coordinador(f, { prueba, controles, vol: String(b.vol ?? ''), de: String(b.de ?? '') }); d.publico = `${url}/`; const h = huella(d); if (b.huella === h) return { igual: true, ahora };
     const programa = huella(d.funciones.map(({ escaneos, por_revisar, conteo, motivo, ...x }) => x)); if (b.programa !== programa) return { ahora, ...d, huella: h, programa };
     const { funciones, ...resto } = d;
     return { ahora, ...resto, huella: h, programa, cuentas: Object.fromEntries(funciones.filter(x => x.escaneos || x.por_revisar || x.conteo != null).map(x => [x.id, [x.escaneos, x.por_revisar, x.conteo, x.motivo]])) };

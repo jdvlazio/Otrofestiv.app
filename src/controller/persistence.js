@@ -17,6 +17,7 @@ import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
 import { blockDuration, delayMinOf } from '../domain/film.js';
+import { olvidarEquipo } from './equipo.js';
 import { programarAvisoRecap } from './aviso-recap.js';
 import { posterModel, faltaBoleta, claveBoleta } from '../view/helpers.js';
 
@@ -391,8 +392,9 @@ async function _sbSignIn(email){
   return{error};
 }
 
-async function _sbSignOut(){
+export async function _sbSignOut(){
   if(!_sb) return;
+  olvidarEquipo();
   await _sb.auth.signOut();
   _sbUser=null;
   _sbUpdateUI();

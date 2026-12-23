@@ -1,5 +1,8 @@
 // Cómo se escriben nombres, cantidades y listas. Puro.
 export const mayus = t => t[0].toUpperCase() + t.slice(1);
+// Un nombre de sala no se corta después de una preposición, un artículo o una conjunción.
+const CORTAS = /^(de|del|la|el|los|las|y|e|o|en|a)$/i;
+export const pegar = t => t.split(' ').map((x, i, l) => i === l.length - 1 ? x : `${x}${CORTAS.test(x) ? '\u00a0' : ' '}`).join('');
 export const varios = (n, uno, muchos) => `${n} ${n === 1 ? uno : muchos}`;
 export const dosDecimales = n => Number(n).toLocaleString('es-CO', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 export const sinEmoji = t => (t ?? '').replace(/^[^\p{L}\p{N}(«]+/u, '');

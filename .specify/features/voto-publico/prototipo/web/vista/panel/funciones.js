@@ -32,6 +32,7 @@ function porRevisar(r, j, a) {
 }
 
 export function funciones({ d, j, obras }, a) {
+  if (!j.dias.length) return [vacio('film', T.sinFunciones, T.sinFuncionesQue)];
   const filas = lista => lista.map(f => funcion(f, j, obras, a)), g = grupos(j), hoy = j.esteDia === j.hoy;
   const partes = j.modo === 'contar' ? j.dias.map(x => ['calendar', mayus(dia(alMedio(x))), j.delDia.filter(f => fecha(f.inicio) === x)])
     : [['ticket', GRUPOS.entrando, g.entrando], ['alert', hoy ? GRUPOS.contarHoy : GRUPOS.contar, g.contar, 'amber'],

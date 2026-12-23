@@ -17,7 +17,8 @@ export const T = {
   prueba: 'Prueba · ', hoy: ', hoy', faltaContar: ', falta contar', enCurso: 'En curso', cancelar: 'Cancelar', cerrar: 'Cerrar', volver: 'Volver', listo: 'Listo', reintentar: 'Reintentar', cargando: 'Cargando…',
   quitarFiltro: t => `Quitar filtro ${t}`, porRevisarN: n => `${n} por revisar`,
   // Estados de toda la página
-  sinConexion: 'Sin conexión', salioMal: 'Algo salió mal', salioMalAviso: 'Algo salió mal. Intentá de nuevo.', enlaceMalo: 'El enlace no funciona', enlaceMaloQue: 'Pedí uno nuevo a Otrofestiv.', sinFunciones: 'Todavía no hay funciones',
+  sinConexion: 'Sin conexión', salioMal: 'Algo salió mal', salioMalAviso: 'Algo salió mal. Intentá de nuevo.',
+  enlaceMalo: 'El enlace no funciona', enlaceMaloQue: 'Pedí uno nuevo a Otrofestiv.', sinFunciones: 'Todavía no hay funciones', sinFuncionesQue: 'Van a aparecer acá cuando\u00a0tengamos el programa.\nYa podés invitar voluntarios.',
   // Funciones
   selloCancelada: 'CANCELADA', selloMovida: 'REPROG.', antes: t => `Antes: ${t}`, abre: t => `Abre ${t}`, noCuenta: t => `No cuenta: ${t}`, cuenta: 'Cuenta para el resultado',
   contar: 'Contar', cambiar: 'Cambiar', contarEn: (t, donde) => `${t} asistentes en ${donde}`, nadaPorContar: 'Nada por contar', sinFuncionesEseDia: 'Sin funciones ese día',
@@ -30,6 +31,9 @@ export const T = {
   salasSin: 'Salas sin voluntario', voluntarios: 'Voluntarios', sinVoluntarios: 'Todavía no hay voluntarios', retirado: 'Retirado', todosLosDias: 'Todos los días',
   nombre: 'Nombre', nombreDe: 'Nombre del voluntario', queDias: '¿Qué días?', queSalas: '¿En qué salas?', crearInvitacion: 'Crear invitación',
   faltaNombre: 'Escribí el nombre.', nombreRepetido: 'Ese nombre ya está. Usá otro.', faltaSala: 'Elegí una sala.', faltaDia: 'Elegí un día.', sinCruce: 'Esas salas no tienen funciones esos días.',
+  email: 'Email', emailDe: 'Email del voluntario', faltaEmail: 'Revisá el email.', sinSalas: 'Sin salas', elegirSalas: 'Elegir salas', salasGuardadas: n => `Salas de ${n} guardadas`,
+  todaviaNoEntro: 'Todavía no entró', invitacionVencida: 'La invitación venció', invitarDeNuevo: 'Invitar de nuevo',
+  yaPuedeEntrar: n => `${n} ya puede entrar`, avisale: correo => `Avisale que entre a su Cuenta de\u00a0Otrofestiv\ncon\u00a0${correo}.`, sinApp: 'Si no tiene la app: otrofestiv.app/equipo',
   invitacionDe: n => `Invitación de ${n}`, queEscanee: 'Que la escanee con su cámara.', nuevoQr: 'Nuevo QR', nuevoQrQue: 'El QR anterior deja de funcionar.', crear: 'Crear',
   retirar: 'Retirar', retirarVoluntario: 'Retirar voluntario', retirarQue: 'No va a poder escanear más. Lo que ya escaneó sigue contando.', yaRetirado: n => `${n} ya no puede escanear`,
   // Función equivocada
@@ -55,6 +59,7 @@ export const T = {
 
 // Los códigos del servidor no salen a pantalla: acá se dicen en palabras simples. Guardián [voto-codigos-dichos].
 const DICHO = {
+  'ya está': 'Ese email ya está invitado.', correo: 'Revisá el email.', cuenta: 'Entrá de nuevo.',
   red: 'Sin conexión. Intentá de nuevo.', servidor: T.salioMalAviso, cancelada: 'función cancelada', 'función cancelada': 'función cancelada', 'número': T.faltaNumero, 'función': 'Elegí otra función.', 'acta cerrada': T.actaCerro,
   'sin pases': 'No hay entradas para corregir.', 'ya cambió': 'Eso ya cambió. Revisá de nuevo.', 'no hay nada por revisar': 'Ya estaba revisado.', 'primero invita a un voluntario': 'Primero invitá a alguien.',
   'pase creado después de la entrada': 'QR creado tarde', 'voluntario dado de baja': 'voluntario retirado', 'puerta no asignada': 'no era su función', 'fuera de horario': 'fuera de hora',

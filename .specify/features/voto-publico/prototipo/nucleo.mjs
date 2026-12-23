@@ -284,7 +284,9 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     },
     async conteo(fest, f, n) {
       if (!Number.isInteger(n) || n < 0 || n > 99999) return { error: 'número' };
-      const { c } = await uno('select voto.cierre_general($1) c', [fest]); if (c && ahora() >= c) return { error: 'acta cerrada' };
+      const { c } = await uno('select voto.cierre_general($1) c', [fest]); 
+      // Sin hora de cierre: o todavía no hay programa, o se canceló todo y ya no hay nada que contar.
+      if (c ? ahora() >= c : await uno('select 1 from voto.funcion where voto.festival_de(id)=$1 limit 1', [fest])) return { error: 'acta cerrada' };
       const r = await uno('update voto.funcion set conteo=$2 where (id=voto.principal($1) or con=voto.principal($1)) and voto.festival_de(id)=$3 returning id', [f, n, fest]);
       if (!r) return { error: 'función' };
       await q(`insert into voto.auditoria(hora,accion,detalle) values($1,'conteo',$2::text::jsonb)`, [ahora(), JSON.stringify({ funcion: f, conteo: n })]);

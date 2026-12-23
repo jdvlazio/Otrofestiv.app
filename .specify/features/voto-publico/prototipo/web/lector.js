@@ -4,7 +4,10 @@ import { pedir, alDia } from './datos/red.js';
 import { alas, dia } from './dominio/tiempo.js';
 import { cajon } from './datos/cajon.js';
 import { ficha } from './vista/obra.js';
-const app = $('#app'), token = location.hash.slice(1), K = `voto.lector.${token}`;
+import { cajaDelLector, CON_CUENTA, credencial } from './datos/acceso.js';
+import { prepararCuenta } from './cuenta.js';
+import { C } from './textos/cuenta.js';
+const app = $('#app'), K = cajaDelLector(), festival = prepararCuenta('voluntario'), cabeza = () => encabezado(festival);
 const g = { cola: [], vistos: {}, ...JSON.parse(cajon.leer(K) || '{}') };
 const guardar = () => cajon.poner(K, JSON.stringify(g));
 // La misma invitación puede estar abierta en dos pestañas: antes de cambiar algo se toma lo guardado, para que una no pise lo de la otra.
@@ -13,7 +16,7 @@ const ahora = () => Date.now() + (g.desfase || 0);
 let apagar = null, llave = null, subiendo = false, funcion = null, rota = false;
 
 async function cargar() {
-  try { const t0 = Date.now(), d = await pedir('lector', { token }); rota = !!d.error; if (rota) return d;
+  try { const t0 = Date.now(), d = await pedir('lector', credencial('token')); rota = !!d.error; if (rota) return d;
     alCorriente(); g.desfase = d.hora - (t0 + Date.now()) / 2; g.datos = d; guardar(); } catch { /* sin señal: lo guardado */ }
   await abrirLlave(); return g.datos || { error: 'conexión' };
 }
@@ -31,7 +34,7 @@ async function subir() {
   if (subiendo || !g.cola.length) return; subiendo = true;
   // Lotes chicos y seguidos: con mala señal, cada uno que llega ya queda guardado.
   const clave = x => `${x.qr} ${x.funcion} ${x.hora}`;
-  try { while (g.cola.length) { const lote = g.cola.slice(0, 20), r = await pedir('escaneos', { token, lista: lote }); if (!r.resultados) break; const listos = new Set(lote.map(clave)); alCorriente(); g.cola = g.cola.filter(x => !listos.has(clave(x))); guardar(); estado(); } } catch { /* se queda en cola */ }
+  try { while (g.cola.length) { const lote = g.cola.slice(0, 20), r = await pedir('escaneos', { ...credencial('token'), lista: lote }); if (!r.resultados) break; const listos = new Set(lote.map(clave)); alCorriente(); g.cola = g.cola.filter(x => !listos.has(clave(x))); guardar(); estado(); } } catch { /* se queda en cola */ }
   subiendo = false; estado();
 }
 // Qué ve el voluntario en cada lectura: color, dibujo, resultado y qué hacer. Nunca el correo: el QR no lo lleva.
@@ -50,7 +53,8 @@ function elegir(d) {
   // Con muchas funciones, el resto va por día: primero hoy, después lo que sigue. Lo de días anteriores ya no se muestra.
   const porDia = [...Map.groupBy(resto, f => dia(f.inicio))].filter(([, l]) => l.some(f => !tarde(f)) || l.some(f => dia(f.inicio) === dia(t))), unDia = new Set(d.funciones.map(f => dia(f.inicio))).size < 2;
   const accion = f => abiertas.includes(f) && el('button', { className: 'auth-send-btn', onclick: () => escanear(f) }, 'Escanear');
-  app.replaceChildren(encabezado(), vista(...[seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, abiertas.length ? 'Elegí tu función.' : proximas.length ? 'Todavía no podés escanear.' : 'Ya no quedan funciones por escanear.'), g.cola.length > 0 && el('p', { id: 'pendientes', className: 'texto' }),
+  if (!d.funciones.length) return app.replaceChildren(cabeza(), vacio('ticket', C.sinFunciones, C.sinFuncionesQue));
+  app.replaceChildren(cabeza(), vista(...[seccion('ticket', `Hola, ${d.nombre}`), el('p', { className: 'texto' }, abiertas.length ? 'Elegí tu función.' : proximas.length ? 'Todavía no podés escanear.' : 'Ya no quedan funciones por escanear.'), g.cola.length > 0 && el('p', { id: 'pendientes', className: 'texto' }),
     grandes.map(f => ficha(f, true, texto(f), accion(f))), unDia ? resto.map(f => ficha(f, false, texto(f))) : porDia.map(([n, l]) => [seccion('calendar', dia(t) === n ? 'Hoy' : n[0].toUpperCase() + n.slice(1)), l.map(f => ficha(f, false, texto(f)))])].flat(3).filter(Boolean))); estado();
 }
 async function escanear(f) {
@@ -58,7 +62,7 @@ async function escanear(f) {
   const video = el('video', { playsInline: true, muted: true }), sello = el('div', { className: 'sello', 'aria-hidden': 'true' }), marco = el('div', { className: 'camara' }, video, sello), aviso = el('h2', { className: 'pv-question-text aviso', role: 'status' }, 'Apuntá al QR'), pista = el('p', { className: 'texto aviso' }, AYUDA);
   let viva = true, flujo, vigilia, prendiendo = false;
   const salir = async () => { viva = false; document.removeEventListener('visibilitychange', volver); vigilia?.release().catch(() => {}); flujo?.getTracks().forEach(t => t.stop()); funcion = null; elegir(g.datos); };
-  app.replaceChildren(encabezado(), vista(el('div', { className: 'bloque' }, ficha(f, false, el('p', { id: 'cuenta', className: 'texto' })), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'pendientes', className: 'texto aviso' }),
+  app.replaceChildren(cabeza(), vista(el('div', { className: 'bloque' }, ficha(f, false, el('p', { id: 'cuenta', className: 'texto' })), marco, el('div', { className: 'lectura' }, aviso, pista), el('p', { id: 'pendientes', className: 'texto aviso' }),
     el('button', { className: 'auth-signout-btn', onclick: salir }, 'Cambiar de función'))));
   estado();
   const despierta = () => navigator.wakeLock?.request('screen').then(w => viva ? vigilia = w : w.release()).catch(() => {});
@@ -96,9 +100,10 @@ async function escanear(f) {
   }
 }
 // Con la lista guardada no se espera a la red: la fila no para.
-if (g.datos) { await abrirLlave(); elegir(g.datos); } else app.replaceChildren(encabezado(), cargando());
+if (g.datos) { await abrirLlave(); elegir(g.datos); } else app.replaceChildren(cabeza(), cargando());
 const d = await cargar();
-const sinServir = x => app.replaceChildren(encabezado(), vacio(x.error === 'conexión' ? 'alert' : 'link', x.error === 'conexión' ? 'Sin conexión' : 'La invitación no funciona', x.error === 'conexión' ? 'Intentá de nuevo.' : 'Pedile otra a quien coordina.'));
+// Con cuenta, la puerta del equipo decide si hay que entrar de nuevo. Lo que falta subir queda guardado.
+const sinServir = x => CON_CUENTA && x.error !== 'conexión' ? app.replaceChildren(cabeza(), vacio('user', C.sinPermiso, C.sinPermisoQue, el('button', { className: 'empty-state-cta', onclick: () => location.replace('/equipo/') }, C.volverAEntrar))) : app.replaceChildren(cabeza(), vacio(x.error === 'conexión' ? 'alert' : 'link', x.error === 'conexión' ? 'Sin conexión' : 'La invitación no funciona', x.error === 'conexión' ? 'Intentá de nuevo.' : 'Pedile otra a quien coordina.'));
 if (!funcion) d.error ? sinServir(d) : elegir(d);
 setInterval(subir, 4000); addEventListener('online', subir);
 // Las puertas abren y cierran por la hora del teléfono; al servidor se le pregunta cada minuto.

@@ -35,9 +35,9 @@ export const barraDeVistas = (donde, porRevisar, a) => el('nav', { className: 'm
 }));
 
 export function cabeza({ d, j, donde, partes, apartado }, a, barra) {
-  const cab = encabezado(d.festival.nombre, `${d.prueba ? T.prueba : ''}${rango(j.dias[0], j.dias.at(-1))}`), sumar = (...n) => cab.append(...n.filter(Boolean));
+  const cab = encabezado(d.festival.nombre, `${d.prueba ? T.prueba : ''}${j.dias.length ? rango(j.dias[0], j.dias.at(-1)) : ''}`), sumar = (...n) => cab.append(...n.filter(Boolean));
   sumar(barra);
-  if (donde === 'funciones') {
+  if (donde === 'funciones' && j.dias.length) {
     const modos = [pestana(T.programa, j.modo === 'programa', () => a.irA('funciones', { modo: 'programa' })),
       !j.cerrada && pestana(T.porContar, j.modo === 'contar', () => a.irA('funciones', { modo: 'contar' }), j.pendientes.length)];
     const salas = j.salas.length > 1 && filtro({ clase: 'lugar-btn', ic: 'pin', conIcono: true, t: T.sala, todas: T.todasLasSalas, lista: contar(j.lasDe, f => f.sala), valor: j.sala, poner: a.verSala });

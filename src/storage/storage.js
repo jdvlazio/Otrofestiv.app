@@ -163,5 +163,12 @@ export const storage = {
   // Vivia como localStorage crudo en view/sheets.js.
   getReviewOk() { try { return JSON.parse(localStorage.getItem('otrofestiv_review_ok') || '[]') || []; } catch(e) { return []; } },
   addReviewOk(id) { try { const v = this.getReviewOk(); if (!v.includes(id)) { v.push(id); localStorage.setItem('otrofestiv_review_ok', JSON.stringify(v)); } } catch(e) {} },
+
+  // equipo — los modos de quien coordina o escanea, compartidos con las páginas de
+  // /equipo/ (web/datos/acceso.js usa las mismas dos llaves). La segunda la deja esa
+  // página cuando se cierra sesión allá, para que la app termine de cerrar la suya.
+  getEquipo() { try { const c = JSON.parse(localStorage.getItem('otrofestiv_equipo') || 'null'); return c && c.sesion && Array.isArray(c.roles) ? c : null; } catch(e) { return null; } },
+  setEquipo(c) { try { if (c) localStorage.setItem('otrofestiv_equipo', JSON.stringify(c)); else localStorage.removeItem('otrofestiv_equipo'); } catch(e) {} },
+  tomarCierreEquipo() { try { const v = localStorage.getItem('otrofestiv_equipo_cerrar') === '1'; localStorage.removeItem('otrofestiv_equipo_cerrar'); return v; } catch(e) { return false; } },
 };
 // ── STORAGE ADAPTER END ──────────────────────────────────────────────

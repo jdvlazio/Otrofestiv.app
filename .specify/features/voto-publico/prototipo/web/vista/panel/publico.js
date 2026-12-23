@@ -22,5 +22,5 @@ function soloPrueba({ d, j, armado }, a) {
 }
 
 export const publico = (m, a) => [
-  sec('ticket', T.paginaPublico, el('div', { className: 'bloque centro' }, qr(`${location.origin}/`, T.paginaPublico), parrafo(T.paginaPublicoQue))),
-  m.d.prueba && soloPrueba(m, a)];
+  sec('ticket', T.paginaPublico, el('div', { className: 'bloque centro' }, qr(m.d.publico ?? `${location.origin}/`, T.paginaPublico), parrafo(T.paginaPublicoQue))),
+  m.d.prueba && m.j.dias.length > 0 && soloPrueba(m, a)];

@@ -2,7 +2,7 @@ import { editorialFrame } from '/src/view/helpers.js';
 import { _posterForma, _sectionColor, makeMesaDeLuzSVG } from '/src/view/components.js';
 import { el, icono, svg } from './base.js';
 import { dia, hora } from '../dominio/tiempo.js';
-import { mayus } from '../dominio/palabras.js';
+import { mayus, pegar } from '../dominio/palabras.js';
 import { cambioDia, cambioHora, cambioSala } from '../dominio/jornada.js';
 // La obra se dibuja como en la app: su afiche; un programa de cortos, con los afiches de sus obras; un fotograma, enmarcado; y sin nada de eso, la boleta con el título.
 // Los dibujos se guardan: al refrescar la pantalla los afiches no parpadean.
@@ -32,7 +32,7 @@ export const ficha = (f, grande, estado, accion) => el('article', { className: `
   // Regla de la ficha: si el título está al lado, el afiche generado no lo repite.
   cara(f, 'pel-sheet-poster', grande ? '' : f.titulo),
   el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo), f.direccion && el('div', { className: 'pel-sheet-metaline' }, f.direccion),
-    el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), f.sala),
+    el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), pegar(f.sala)),
       f.antes && el('p', { className: 'texto' }, `Antes: ${antesEra(f)}`)), estado && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
   grande && accion && el('div', { className: 'ficha-accion' }, accion));
 // Dicho igual en el QR y en la hoja de votar. El corte va antes del verbo.

@@ -8,6 +8,7 @@ export const diaEntero = x => mayus(dia(alMedio(x)));
 export const diaChico = x => `${mayus(diaCorto(x))} ${numero(x)}`;
 export function loQueCubre(v, j) {
   if (!v.cubre) return (v.funciones ?? []).map(id => j.deId(id)).filter(Boolean).map(nombrar).join(' · ');
+  if (!v.cubre.salas.length) return T.sinSalas;
   const dias = v.cubre.dias.length ? v.cubre.dias.map(diaChico).join(', ') : j.dias.length > 1 && T.todosLosDias;
   return [v.cubre.salas.join(', '), dias].filter(Boolean).join(' · ');
 }

@@ -177,3 +177,9 @@ input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-b
 .con-barra .main-nav-tab{flex:none}
 .con-barra .main-nav-ico svg{width:14px;height:14px}
 }
+/* ── Con cuenta ── La inicial de arriba y las filas de modos de la Cuenta. */
+.hdr-top>.auth-btn{margin-left:auto}
+.auth-sheet-sub.quien{color:var(--white);overflow-wrap:anywhere}
+.auth-sheet-inner{outline:none;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain}
+.auth-sheet-body .sheet-subtitle{white-space:pre-line;overflow-wrap:anywhere}
+.auth-sheet .auth-cancel{min-height:44px}

@@ -11,7 +11,7 @@
      ([sin-eval]). style-src conserva 'unsafe-inline' (atributos style=).
      worker-src blob: para el worker del Planner. frame-ancestors/report-* se
      ignoran en <meta> (requieren header). -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-E9KLqj/d+lR4SmCA/13sQPiJWXxFRx63fuEFO4TYyLg=' 'sha256-93yZSNsoeIZSeI8S7Xk0ZG25l0zzMkGo4QUxQK3zix4=' 'sha256-ip/SWKhYrDHjDplX7eMAeo75Sfr3m2kR875XPpLtSDU=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/ https://js.sentry-cdn.com/f9a3edecb09ba965c5426d617e1cf7de.min.js https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://eytxrvbnwzxuedbmnnqr.supabase.co wss://eytxrvbnwzxuedbmnnqr.supabase.co https://*.ingest.sentry.io https://api.themoviedb.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-E9KLqj/d+lR4SmCA/13sQPiJWXxFRx63fuEFO4TYyLg=' 'sha256-93yZSNsoeIZSeI8S7Xk0ZG25l0zzMkGo4QUxQK3zix4=' 'sha256-ip/SWKhYrDHjDplX7eMAeo75Sfr3m2kR875XPpLtSDU=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/ https://js.sentry-cdn.com/f9a3edecb09ba965c5426d617e1cf7de.min.js https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://isyvfjjnlgyewkpufcjs.supabase.co https://eytxrvbnwzxuedbmnnqr.supabase.co wss://eytxrvbnwzxuedbmnnqr.supabase.co https://*.ingest.sentry.io https://api.themoviedb.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <!-- Sentry error monitoring — captura errores JS en producción en tiempo real -->
 <script>
 // CSP estricta (26 oct 2026): todo lo que el navegador bloquee en un teléfono
@@ -535,6 +535,16 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 
 .auth-delete-btn{display:block;width:100%;padding:var(--sp-btn);margin-top:var(--sp-1);border:none;background:transparent;color:var(--red);font-size:var(--t-sm);font-weight:var(--w-med);cursor:pointer;transition:opacity .2s}
 .auth-delete-btn:hover{opacity:.7}
+/* Los modos de la Cuenta: quien coordina o escanea en un festival. También los usan las páginas de /equipo/. */
+.modos{margin:0 calc(-1*var(--sp-5)) var(--sp-5);border-bottom:1px solid var(--bdr)}
+.modo{display:flex;align-items:center;gap:var(--sp-3);width:100%;min-height:56px;padding:var(--sp-2) var(--sp-5);background:none;border:0;border-top:1px solid var(--bdr);text-align:left;color:var(--gray);cursor:pointer}
+.modo svg{flex:none;width:20px;height:20px}
+.modo-rol{font-size:var(--t-base);font-weight:var(--w-semi)}
+.modo-festival{font-size:var(--t-sm);overflow-wrap:anywhere}
+.modo.on{color:var(--white)}.modo.on .modo-festival{color:var(--gray)}.modo.on svg{color:var(--amber)}
+.modo .modo-si{margin-left:auto}
+.modo:focus-visible{outline-offset:-2px}
+.modos[hidden]{display:none}
 .auth-signout-btn{width:100%;padding:var(--sp-btn);background:var(--surf-2);color:var(--white-60);border:1px solid var(--bdr);border-radius:var(--r);font-size:var(--t-base);cursor:pointer;margin-top:var(--sp-3)}
 /* Barra de contexto — Opción C
    Vive dentro de .hdr (padding:var(--sp-5)).
@@ -4081,6 +4091,7 @@ setTimeout(function(){
     <div id="auth-sheet-step3" style="display:none">
       <div class="auth-sheet-title" data-i18n="auth_cuenta">Cuenta</div>
       <div class="auth-sheet-sub" id="auth-signed-email" style="color:var(--white)"></div>
+      <div class="modos" id="auth-modos" hidden></div>
       <div class="mt-2 auth-sheet-sub"><span data-i18n="plan_sincroniza">Tu Plan se sincroniza automáticamente entre todos tus dispositivos.</span></div>
       <div class="mt-2 auth-sheet-sub" data-i18n="auth_eliminar_aviso" style="color:var(--gray2);font-size:var(--t-xs)"></div>
       <button class="auth-signout-btn" data-action="signOutAndClose" data-i18n="auth_cerrar">Cerrar sesión</button>

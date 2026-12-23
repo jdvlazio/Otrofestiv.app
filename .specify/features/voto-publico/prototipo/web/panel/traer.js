@@ -1,10 +1,10 @@
 // Pide los datos y los deja en el estado. Quien arranca decide qué se dibuja.
 import { pedir } from '../datos/red.js';
+import { credencial } from '../datos/acceso.js';
 import { juntar } from '../dominio/jornada.js';
 import { E } from './estado.js';
 
-const clave = location.hash.slice(1);
-export const llamar = (ruta, datos = {}) => pedir(`coord/${ruta}`, { ...datos, clave }).catch(e => ({ error: e.servidor ? 'servidor' : 'red' }));
+export const llamar = (ruta, datos = {}) => pedir(`coord/${ruta}`, { ...datos, ...credencial('clave') }).catch(e => ({ error: e.servidor ? 'servidor' : 'red' }));
 
 let turno = 0, pidio = 0, pidiendoActa = false;
 // Devuelve null si mientras tanto se pidió algo más nuevo.
