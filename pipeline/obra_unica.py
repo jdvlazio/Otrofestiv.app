@@ -12,11 +12,12 @@ es de la copia de cada festival.
 
     python3 pipeline/obra_unica.py [<festival>]          # lo que diverge
     python3 pipeline/obra_unica.py --decidir <work_id> <campo> <valor> --motivo "…" --quien "…"
-        (afiche nuevo: además --veredicto oficial|oficial-festival|fotograma)
+        (afiche nuevo: además --veredicto oficial|oficial-festival|fotograma;
+         si la imagen es de un festival y no de la obra: --solo <festival>[,<festival>])
         campo: directores («A, B») · anio · paises («CO,FR») · generos · sinopsis.en · sinopsis.es · afiche · xref.tmdb · xref.letterboxd («-» = no tiene, solo con --borrar)
         --bajar: además lo lleva a todos los festivales que publican la obra (bajar.py)
     python3 pipeline/obra_unica.py --decidir-lote <archivo.json> [--bajar]
-        [{"work_id", "campo", "valor", "motivo", "quien", "veredicto"?, "borrar"?}] — entran todas o ninguna
+        [{"work_id", "campo", "valor", "motivo", "quien", "veredicto"?, "solo"? (lista), "borrar"?}] — entran todas o ninguna
 Lo decidido sin --bajar se baja después: bajar.py --escribir [--obra <work_id>].
 La decisión guarda en `antes` qué publicaba cada festival.
 El primer inglés de una obra que solo publica español se decide igual (sinopsis.en):
@@ -135,7 +136,7 @@ def texto(x):
         ' | '.join(f'{str(a)[:60]} [{", ".join(f[:4])}]' for a, f in v.items())
 
 
-def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None, borrar=False):
+def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None, borrar=False, solo=None):
     """Agrega (o cambia) la decisión, guardando en `antes` qué publicaba cada festival.
     Una que dice «no tiene» QUITA el dato en todos: solo con `borrar`."""
     pub = next((k for k, c in CAMPO.items() if c == campo), None)
@@ -163,6 +164,10 @@ def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None, b
         if veredicto and veredicto not in afiches_unicos._FUENTE:
             raise SystemExit(f'✗ veredicto desconocido: {veredicto}')
         v = dict(d['valor'], **({'veredicto': veredicto} if veredicto else {})) if d and d['valor']['archivo'] == valor else {'archivo': valor, 'veredicto': veredicto or sys.exit('✗ falta --veredicto oficial|oficial-festival|fotograma')}
+        if solo:
+            if set(solo) - set(vals.get(w, {}).get(pub, {}).get(valor, [])):
+                raise SystemExit(f'✗ --solo {",".join(solo)}: ese festival no publica {valor}')
+            v = {**v, 'solo': sorted(solo)}
     if campo == 'paises':
         from herencia import _pais_es
         if not _pais_es(v):
@@ -205,7 +210,7 @@ def decidir_lote(decs, vals, lote, fecha):
             if not isinstance(e, dict):
                 raise SystemExit('✗ no es una decisión')
             falta = [k for k in ('work_id', 'campo', 'motivo', 'quien') if not str(e.get(k) or '').strip()]
-            de_mas = sorted(set(e) - {'work_id', 'campo', 'valor', 'motivo', 'quien', 'veredicto', 'borrar'})
+            de_mas = sorted(set(e) - {'work_id', 'campo', 'valor', 'motivo', 'quien', 'veredicto', 'solo', 'borrar'})
             if falta or de_mas:
                 raise SystemExit('✗ ' + ' · '.join([f'falta {k}' for k in falta] + [f'sobra {k}' for k in de_mas]))
             if (e['work_id'], e['campo']) in vistas:
@@ -213,7 +218,7 @@ def decidir_lote(decs, vals, lote, fecha):
             vistas.add((e['work_id'], e['campo']))
             v = e.get('valor')
             v = '' if v is None else ', '.join(map(str, v)) if isinstance(v, list) else str(v)
-            decidir(nuevas, vals, e['work_id'], e['campo'], v, e['motivo'], e['quien'], fecha, veredicto=e.get('veredicto'), borrar=e.get('borrar') is True)
+            decidir(nuevas, vals, e['work_id'], e['campo'], v, e['motivo'], e['quien'], fecha, veredicto=e.get('veredicto'), borrar=e.get('borrar') is True, solo=e.get('solo'))
         except (SystemExit, ValueError) as x:
             mal.append(f'{i}. {e.get("work_id") if isinstance(e, dict) else e} {e.get("campo") if isinstance(e, dict) else ""}: {x}')
     if mal:
@@ -237,7 +242,8 @@ if __name__ == '__main__':
                 sys.exit(__doc__)
             v = '' if len(a) < 4 or a[3].startswith('--') else a[3]
             d = decidir(decs, publicado(fs)[0], a[1], a[2], v, arg('--motivo'), arg('--quien'), hoy,
-                        veredicto=arg('--veredicto') if '--veredicto' in a else None, borrar=borrar)
+                        veredicto=arg('--veredicto') if '--veredicto' in a else None, borrar=borrar,
+                        solo=arg('--solo').split(',') if '--solo' in a else None)
             ws = [a[1]]
             print(json.dumps(d, ensure_ascii=False))
         else:

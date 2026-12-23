@@ -69,10 +69,10 @@ _VALOR = {
     'director_heredado': lambda w: ', '.join(w['directores']) if w.get('directores') else None,
     # una sola duración entre sus versiones; con dos (corte del director…) no se elige
     'duracion_tmdb': lambda w: _uno(v.get('duracion_min') for v in w.get('versiones') or []),
-    # EL AFICHE: nunca un fotograma (veredicto del catálogo)
+    # EL AFICHE: nunca un fotograma (veredicto del catálogo) ni la imagen de `solo` un festival
     'tmdb_id': lambda w: (w.get('xref') or {}).get('tmdb'),
     'poster': lambda w: (w.get('afiche') or {}).get('archivo')
-              if (w.get('afiche') or {}).get('veredicto') != 'fotograma' else None,
+              if (w.get('afiche') or {}).get('veredicto') != 'fotograma' and not (w.get('afiche') or {}).get('solo') else None,
 }
 
 

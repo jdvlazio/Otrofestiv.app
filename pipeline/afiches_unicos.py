@@ -155,9 +155,17 @@ def fuente(e):
     return e['valor'].get('fuente') or _FUENTE[e['valor']['veredicto']]
 
 
+def vale_en(e, fid=None):
+    """¿Esta imagen es para `fid`? `solo` en el valor = la imagen es de esa
+    presentación (la tarjeta de un festival), no de la obra: se arma ahí y no viaja
+    a ningún otro. Sin `fid` se pregunta por la obra, y ahí una así no cuenta."""
+    solo = e['valor'].get('solo')
+    return not solo or fid in solo
+
+
 def elegidos(decs):
-    """{work_id: decisión} de los afiches que viajan (un fotograma remoto no)."""
-    return {x['work_id']: x for x in decs if x['campo'] == 'afiche'
+    """{work_id: decisión} de los afiches que viajan (un fotograma remoto no, uno de `solo` un festival tampoco)."""
+    return {x['work_id']: x for x in decs if x['campo'] == 'afiche' and vale_en(x)
             and (x['valor']['veredicto'] != 'fotograma' or x['valor']['archivo'].startswith('/assets/'))}
 
 

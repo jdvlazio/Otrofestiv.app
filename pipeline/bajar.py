@@ -53,7 +53,7 @@ def bajar(d, fid, decs=None, obs=None, viejo=None, obra=None):
         if img:
             avisos.append((f'afiches nuevos sin comparar ({len(img)})',
                            f'{len(img)} afiche(s) nuevos sin comparar con el del almacén — afiches_unicos.py --revisar: ' + ' · '.join(img[:5])))
-        cambios += obra_fuente.componer(d, decs)
+        cambios += obra_fuente.componer(d, decs, fid)
         pf = obra_fuente.problemas(fid, d, todas)
         if pf:
             avisos.append((f'datos de obra sin dueño en el almacén ({len(pf)})',
