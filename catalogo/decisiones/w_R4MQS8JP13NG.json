@@ -18,5 +18,19 @@
   "motivo": "lo acreditado por los festivales; TMDB dice otra cosa y no lo reemplaza sin fuente",
   "fecha": "2026-11-24",
   "quien": "plan del almacén (revisión)"
+ },
+ {
+  "work_id": "w_R4MQS8JP13NG",
+  "campo": "sinopsis.es",
+  "valor": "En un pequeño pueblo dominado por el marañón, en el interior de Rio Grande do Norte, una niña nacida y criada allí confiesa que detesta el fruto. Película realizada a partir de un taller de cine del Projeto Animação (IMA).",
+  "motivo": "ajuste del verificador contra el original portugués de la ficha del festival",
+  "fecha": "2026-12-23",
+  "quien": "Claude (traducción revisada contra el original portugués de Olhar)",
+  "antes": {
+   "olhar-2026": "En un pequeño pueblo dominado por el marañón, en el interior de Rio Grande do Norte, una niña nacida y criada allí confiesa que detesta el fruto. Película realizada a partir de un taller de cine del Proyecto Animación (IMA)."
+  },
+  "vistas": [
+   "36d15c02d257"
+  ]
  }
 ]

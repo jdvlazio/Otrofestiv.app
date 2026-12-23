@@ -7327,6 +7327,15 @@
   "veredicto": "fiel",
   "verifica": "agente verificador independiente (Claude, sinopsis-corta)"
  },
+ "w_R4MQS4EH5016": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/295baec0-3908-4834-a4c8-c1f2a271a502.txt",
+  "contra": "fuentes/olhar-2026/fichas/295baec0-3908-4834-a4c8-c1f2a271a502.txt",
+  "fecha": "2026-12-23",
+  "huella": "c739f7616ec9",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
+ },
  "w_R4MQS5AZVCH8": {
   "comprobado": "máquina: fuentes/olhar-2026/fichas/7bd3f0a9-804b-40d5-9fdc-3f073d558311.txt",
   "contra": "fuentes/olhar-2026/fichas/7bd3f0a9-804b-40d5-9fdc-3f073d558311.txt",
@@ -7372,6 +7381,15 @@
   "veredicto": "fiel",
   "verifica": "agente verificador independiente (Claude, sinopsis-corta)"
  },
+ "w_R4MQS67SRE8G": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/7f14dd2e-3a03-4350-8374-c875ba05a5b7.txt",
+  "contra": "fuentes/olhar-2026/fichas/7f14dd2e-3a03-4350-8374-c875ba05a5b7.txt",
+  "fecha": "2026-12-23",
+  "huella": "39042067db4a",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
+ },
  "w_R4MQS6F8FRJP": {
   "comprobado": "máquina: TMDB 80324",
   "contra": "https://www.themoviedb.org/movie/80324",
@@ -7389,6 +7407,15 @@
   "redacta": "agente redactor (Claude, sinopsis-corta)",
   "veredicto": "fiel",
   "verifica": "agente verificador independiente (Claude, sinopsis-corta)"
+ },
+ "w_R4MQS6M4CYGJ": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/15c813bc-e231-4eda-b064-17adbefac547.txt",
+  "contra": "fuentes/olhar-2026/fichas/15c813bc-e231-4eda-b064-17adbefac547.txt",
+  "fecha": "2026-12-23",
+  "huella": "a217d3832462",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
  },
  "w_R4MQS6ZARB01": {
   "comprobado": "máquina: fuentes/olhar-2026/fichas/c66fb9be-865d-4f28-95ec-74b47b35c494.txt",
@@ -7435,6 +7462,24 @@
   "veredicto": "fiel",
   "verifica": "primera lectura"
  },
+ "w_R4MQS7VQZA5D": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/0edd2b78-bba4-4c15-831d-0920759c268b.txt",
+  "contra": "fuentes/olhar-2026/fichas/0edd2b78-bba4-4c15-831d-0920759c268b.txt",
+  "fecha": "2026-12-23",
+  "huella": "9d149675c4e1",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
+ },
+ "w_R4MQS813Z70K": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/166a0bc6-15ca-4eb1-9a7e-76cbe2a2af82.txt",
+  "contra": "fuentes/olhar-2026/fichas/166a0bc6-15ca-4eb1-9a7e-76cbe2a2af82.txt",
+  "fecha": "2026-12-23",
+  "huella": "e35041b1de69",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
+ },
  "w_R4MQS8CME573": {
   "comprobado": "máquina: fuentes/olhar-2026/fichas/df8bffff-a9e5-41a7-ac91-04f73f68e463.txt",
   "contra": "fuentes/olhar-2026/fichas/df8bffff-a9e5-41a7-ac91-04f73f68e463.txt",
@@ -7452,6 +7497,24 @@
   "redacta": "agente redactor (Claude, sinopsis-corta)",
   "veredicto": "fiel",
   "verifica": "agente verificador independiente (Claude, sinopsis-corta)"
+ },
+ "w_R4MQS8JP13NG": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/33f498f8-1bff-4ceb-8f50-f0ad7ed43b65.txt",
+  "contra": "fuentes/olhar-2026/fichas/33f498f8-1bff-4ceb-8f50-f0ad7ed43b65.txt",
+  "fecha": "2026-12-23",
+  "huella": "28cc2002e717",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
+ },
+ "w_R4MQS8Z2V2PX": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/5aae9911-790b-4a86-8fc9-bdbe4753e949.txt",
+  "contra": "fuentes/olhar-2026/fichas/5aae9911-790b-4a86-8fc9-bdbe4753e949.txt",
+  "fecha": "2026-12-23",
+  "huella": "8673513cd23a",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
  },
  "w_R4MQS8Z7ZWWD": {
   "comprobado": "máquina: fuentes/olhar-2026/fichas/a5eefb7a-b599-4cec-97c4-66e78741ed40.txt",
@@ -7480,6 +7543,15 @@
   "veredicto": "fiel",
   "verifica": "agente verificador independiente (Claude, sinopsis-corta)"
  },
+ "w_R4MQS9A8EPRR": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/4bf3e238-a644-4851-a3c4-a21d4553b045.txt",
+  "contra": "fuentes/olhar-2026/fichas/4bf3e238-a644-4851-a3c4-a21d4553b045.txt",
+  "fecha": "2026-12-23",
+  "huella": "31c22ab96cae",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
+ },
  "w_R4MQS9FB722B": {
   "comprobado": "máquina: fuentes/olhar-2026/fichas/ddd95b73-a6ed-4437-a0e5-1e0de55dfb02.txt",
   "contra": "fuentes/olhar-2026/fichas/ddd95b73-a6ed-4437-a0e5-1e0de55dfb02.txt",
@@ -7488,6 +7560,15 @@
   "redacta": "agente redactor (Claude, sinopsis-corta)",
   "veredicto": "fiel",
   "verifica": "agente verificador independiente (Claude, sinopsis-corta)"
+ },
+ "w_R4MQS9GWYVCG": {
+  "comprobado": "máquina: fuentes/olhar-2026/fichas/34ed2efd-fe65-4d32-95df-e1f4f7fda7c9.txt",
+  "contra": "fuentes/olhar-2026/fichas/34ed2efd-fe65-4d32-95df-e1f4f7fda7c9.txt",
+  "fecha": "2026-12-23",
+  "huella": "cec2888f834f",
+  "redacta": "traducción del festival / pipeline de Olhar",
+  "veredicto": "fiel",
+  "verifica": "agente verificador independiente contra el original portugués (Claude)"
  },
  "w_R4MQS9MT64C2": {
   "comprobado": "máquina: fuentes/olhar-2026/fichas/4da695ea-eebd-4f38-bcc5-37691c0c300d.txt",

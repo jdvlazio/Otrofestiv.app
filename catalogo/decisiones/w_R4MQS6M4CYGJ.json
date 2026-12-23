@@ -7,5 +7,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/dont-let-me-die/"
+ },
+ {
+  "work_id": "w_R4MQS6M4CYGJ",
+  "campo": "sinopsis.en",
+  "valor": "One morning, Maria discovers the body of a neighbor at the entrance of the building. The neighbor's death begins to haunt her, and the nights grow longer.",
+  "motivo": "ajuste del verificador contra el original portugués de la ficha del festival",
+  "fecha": "2026-12-23",
+  "quien": "Claude (traducción revisada contra el original portugués de Olhar)",
+  "antes": {
+   "olhar-2026": "One morning, Maria discovers the body of a neighbor at the entrance of the building. The death begins to haunt her and the nights grow longer."
+  }
  }
 ]

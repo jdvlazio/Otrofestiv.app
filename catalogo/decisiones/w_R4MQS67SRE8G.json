@@ -7,5 +7,16 @@
   "fecha": "2026-11-24",
   "quien": "plan del almacén (Juan, «sigue con el plan»)",
   "fuente": "https://letterboxd.com/film/o-mez-da-grippe/"
+ },
+ {
+  "work_id": "w_R4MQS67SRE8G",
+  "campo": "sinopsis.en",
+  "valor": "In Curitiba, a university professor begins researching the Spanish flu. As he gathers photographs, testimonies and fragments of memory, the investigation starts to slip out of control. Amid immigrant voices, archival images and echoes of a haunted city, the past returns as an enigma that insists on remaining alive.",
+  "motivo": "ajuste del verificador contra el original portugués de la ficha del festival",
+  "fecha": "2026-12-23",
+  "quien": "Claude (traducción revisada contra el original portugués de Olhar)",
+  "antes": {
+   "olhar-2026": "In Curitiba, a university professor starts a research about the Spanish flu. As he gathers photographs, testimonies and fragments of memory, the investigation starts to slip out of control. Amidst immigrant voices, archival images and echoes of a haunted city, the past returns as an enigma that insists on remaining alive."
+  }
  }
 ]

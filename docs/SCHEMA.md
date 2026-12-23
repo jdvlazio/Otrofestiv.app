@@ -349,7 +349,7 @@ está pasando de verdad — no lo que alguien recordaba al escribirlo.
 | `genre` | string | — | 51 fest |  |
 | `synopsis` | string | — | 53 fest | SIEMPRE en español. La traducción no es opcional. |
 | `synopsis_en` | string | — | 52 fest |  |
-| `synopsis_es` | string | — | 1 fest |  |
+| `synopsis_es` | string | — | — |  |
 | `synopsis_lang` | string | `es` · `en` · `pt` | 53 fest | no lo lee la vista: guardianes No lo lee la vista: lo consumen los guardianes ([paridad-derivados]). |
 | `description` | string | — | 52 fest | Texto de un PROGRAMA o una ACTIVIDAD (no de una obra: eso es synopsis). En español; lib.separar_descripcion es la regla. |
 | `description_en` | string | — | 5 fest |  |
