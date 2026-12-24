@@ -58,8 +58,13 @@ const roturas = [
   ['equipo: no cortar la sesión al quitar a alguien', 'equipo.mjs', "await q('delete from voto.equipo_sesion where correo_norm=$1', [cuenta(correo)]); await suma('quitar", "await suma('quitar"],
   ['equipo: revivir la sesión al invitar de nuevo', E, '    delete from voto.equipo_sesion where correo_norm=p_norm;', ''],
   ['equipo: coordinar cualquier festival', 'equipo.mjs', "where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador'", "where $1::text is not null and e.correo_norm=$2 and e.rol='coordinador'"],
-  ['equipo: un voluntario que coordina', 'equipo.mjs', "and e.correo_norm=$2 and e.rol='coordinador' and voto", "and e.correo_norm=$2 and voto"],
-  ['equipo: aceptar la cuenta de demostración', 'equipo.mjs', "if (!c || c === DEMO) return { roles: [] };", "if (!c) return { roles: [] };"],
+  ['equipo: un voluntario que coordina', 'equipo.mjs', "and e.correo_norm=$2 and e.rol='coordinador' and ${PERMITIDO}", "and e.correo_norm=$2 and ${PERMITIDO}"],
+  ['equipo: la cuenta de revisores entra a cualquier festival', 'equipo.mjs', "where correo_norm=$1 and ${PERMITIDO} and voto", "where correo_norm=$1 and voto"],
+  ['equipo: la cuenta de revisores coordina', 'equipo.mjs', "and e.rol='coordinador' and ${PERMITIDO} and voto", "and e.rol='coordinador' and voto"],
+  ['equipo: la cuenta de revisores escanea en un festival de verdad', 'equipo.mjs', "and e.rol='voluntario' and ${PERMITIDO}`", "and e.rol='voluntario'`"],
+  ['equipo: el QR de una persona entra al festival de muestra', 'nucleo.mjs', 'if (pase && deAca(pase, v.festival) &&', 'if (pase &&'],
+  ['equipo: un revisor que elimina su cuenta saca a los demás', 'equipo.mjs', "where hash=$1', [clave(sesion)]); return { ok: true }; }", "where correo_norm=$1', [c]); return { ok: true }; }"],
+  ['equipo: un revisor elimina su cuenta y deja afuera al próximo', 'equipo.mjs', "if (c === DEMO) {", "if (false) {"],
 ].filter((r, i) => { const [, n, de] = /^(\d)\/(\d)$/.exec(process.argv[2] ?? '') ?? []; return n ? i % de === n - 1 : r[0].includes(process.argv[2] ?? ''); });
 // Primero, sin romper nada: si algo ya falla, cualquier rotura parecería detectada.
 roturas.unshift(['sin romper nada', E, '', '']);

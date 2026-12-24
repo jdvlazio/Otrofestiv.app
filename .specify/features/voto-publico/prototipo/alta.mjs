@@ -3,6 +3,7 @@
 // node alta.mjs crear <id> «<nombre>»        → festival sin programa. El id es el que va a tener en la app: así las funciones llegan solas
 // node alta.mjs sumar <id> <email>           → ese email coordina. No se envía correo: hay que avisarle
 // node alta.mjs quitar <id> <email>          → deja de coordinar al instante, y el enlace con clave que hubiera deja de abrir
+// node alta.mjs muestra                      → el festival de muestra, para que Apple y Google revisen la cámara (muestra.mjs). Se puede repetir
 // La clave general vive en ~/.otrofestiv y nunca se muestra; los enlaces con clave tampoco.
 import fs from 'node:fs'; import os from 'node:os';
 const API = process.env.VOTO_API ?? 'https://isyvfjjnlgyewkpufcjs.supabase.co/functions/v1/voto', ORIGEN = process.env.VOTO_ORIGEN ?? 'https://voto.otrofestiv.app';
@@ -17,4 +18,5 @@ if (que === 'ver') for (const f of (await pedir('ver')).festivales) console.log(
 else if (que === 'crear') { await pedir('crear', { vacio: { id, nombre: dato, almacen: id } }); console.log(`${dato}: creado, sin programa todavía.`); }
 else if (que === 'sumar') { await pedir('sumar', { id, correo: dato }); console.log(`${dato} ya puede entrar: Cuenta → Coordinador. Tiene 14 días para su primer ingreso. Falta avisarle.`); }
 else if (que === 'quitar') { await pedir('quitar', { id, correo: dato }); console.log(`${dato} ya no coordina. Si alguien más usaba el enlace con clave de ese festival, también dejó de abrir.`); }
+else if (que === 'muestra') { const { qr } = await pedir('muestra'); console.log(`Festival de muestra listo. QR del público de muestra:\n${qr.join('\n')}`); }
 else { console.error('Uso: node alta.mjs [crear|sumar|quitar] <id> <nombre o email>'); process.exit(1); }

@@ -5,6 +5,7 @@ import { contar, dosDecimales, sinEmoji, varios } from '../web/dominio/palabras.
 import { abrePuerta, cierraPuerta } from '../web/dominio/puerta.js';
 import { cambioDia, cambioHora, cambioSala, cubre, grupos, jornada, juntar, otraAEsaHora, quitadas, sumadas } from '../web/dominio/jornada.js';
 import { correccion } from '../web/dominio/correccion.js';
+import { deAca, olvidarVuelta } from '../web/dominio/muestra.js';
 import { csv, puestos } from '../web/dominio/acta.js';
 import { dicho, T } from '../web/textos/coordinador.js';
 
@@ -63,4 +64,10 @@ test('Lo decidido en una función manda sobre las salas, y se cuenta sin repetir
 });
 test('Se cruzan las puertas, no las obras', () => {
   const a = fun('a'), v = { cubre: { salas: [a.sala], dias: [] } }, en = min => ({ ...fun('b'), sala: 'Dos', inicio: new Date(+new Date(a.inicio) + min * 60e3).toISOString() }); assert.ok(otraAEsaHora(v, en(40), [a])); assert.ok(!otraAEsaHora(v, en(60), [a]));
+});
+test('el festival de muestra: solo sus QR, y cada vuelta empieza limpia', () => {
+  assert.deepEqual([deAca('muestra-a', 'muestra'), deAca('real', 'muestra'), deAca('muestra-a', 'uno'), deAca('real', 'uno')], [true, false, false, true]);
+  const antes = [{ id: 'a', inicio: '1' }, { id: 'b', inicio: '1' }], van = [{ id: 'a', inicio: '2' }, { id: 'b', inicio: '1' }], v = () => ({ a: { x: 1 }, b: { x: 1 } });
+  const m = v(); olvidarVuelta(m, antes, van, 'muestra'); assert.deepEqual(m, { b: { x: 1 } });
+  const r = v(); olvidarVuelta(r, antes, van, 'uno'); assert.deepEqual(r, v(), 'en un festival de verdad, un cambio de hora no borra a nadie');
 });

@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { isIP } from 'node:net';
 import { inventado } from './correo.mjs';
-import { equipo, cobertura } from './equipo.mjs';
+import { equipo, cobertura } from './equipo.mjs'; import { muestra, MUESTRA } from './muestra.mjs'; import { deAca } from './web/dominio/muestra.js';
 import { almacen as elAlmacen } from './programa/almacen.mjs';
 import { convertir } from './programa/convertir.mjs';
 import { revisarFestival } from './programa/revisar.mjs';
@@ -144,7 +144,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return (await uno('select voto.votar($1,$2,$3,$4) r', [b.pase, b.funcion, puntaje, ahora()])).r;
     },
 
-    ...equipo({ q, uno, ahora, hash, azar, identidad }),
+    ...equipo({ q, uno, ahora, hash, azar, identidad }), ...muestra({ q, uno, ahora, qrDe }),
     // Con el enlace de siempre, o con la cuenta: { sesion, festival }.
     async voluntario(token) { return token && typeof token === 'object' ? api.escanea(token.sesion, token.festival) : uno('select id,nombre,activo,festival from voto.voluntario where token_hash=$1', [hash(token ?? '')]); },
     // Quién coordina qué: cada festival tiene su clave, y con ella solo se llega a lo suyo.
@@ -165,6 +165,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     crearVacio(d) { return typeof d?.almacen === 'string' && /^[\w-]{1,60}$/.test(d.almacen) ? api.crearFestival({ id: d.id, nombre: d.nombre, obras: [], funciones: [], fuente: { festival: d.almacen, archivo: null, dias: 0 } }, true) : { error: 'datos', detalle: 'almacen' }; },
     async crearFestival(d, vacio = false) {
       const mal = revisarFestival(d, vacio); if (mal) return { error: 'datos', detalle: mal };
+      if (d.id === MUESTRA) return { error: 'datos', detalle: 'ese id es del festival de muestra' };
       const clave = azar(24), r = (await uno('select voto.crear_festival($1::text::jsonb,$2,$3) r', [JSON.stringify(d), hash(`coord|${clave}`), ahora()])).r;
       return r.ok ? { clave } : r;
     },
@@ -181,6 +182,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     },
     // Se mira solo, cada dos minutos como mucho, cuando alguien del festival tiene su página abierta. Si el almacén no responde, todo sigue como estaba.
     async ponerAlDia(fest, { ya = false, forzar = false } = {}) {
+      if (fest === MUESTRA) { await api.renovarMuestra(); return { igual: true }; }
       const t = ahora(), x = await uno(`update voto.festival set revisado=$2 where id=$1 and fuente is not null and ($3 or revisado is null or abs(extract(epoch from $2::timestamptz-revisado))>=${REVISION}) returning nombre,fuente,pendiente`, [fest, t, ya || forzar]);
       if (!x) return { igual: true };
       try {
@@ -233,7 +235,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const t = ahora(), buenos = [], r = lista.map(() => ({ estado: 'no', motivo: 'código inválido' }));
       for (const [i, e] of lista.entries()) {
         const pase = await leerQr(e?.qr), h = new Date(e?.hora);
-        if (pase && Math.abs(h - t) < ANIO && /^[\w-]{1,80}$/.test(e.funcion)) buenos.push({ i, pase, funcion: e.funcion, hora: h });
+        if (pase && deAca(pase, v.festival) && Math.abs(h - t) < ANIO && /^[\w-]{1,80}$/.test(e.funcion)) buenos.push({ i, pase, funcion: e.funcion, hora: h });
       }
       // Todo el lote en una consulta. Siempre en orden de pase: dos lotes con los mismos pases no se traban entre sí.
       if (buenos.length) for (const x of await q(`select x.i,voto.escanear($1,x.funcion,x.pase,x.hora,$2) r from
