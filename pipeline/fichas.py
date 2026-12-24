@@ -483,15 +483,15 @@ def cobertura(ahora, solo=None, ruta_bandeja=None, vigia=None, escribir=True, fe
     ruta_bandeja = ruta_bandeja or bandeja.RUTA
     fests = festivales() if fests is None else fests
     hoy = ahora.date()
+    b, anteriores = bandeja.cargar(ruta_bandeja), bandeja.ediciones()
     por_cuenta = {}
     for fid, f in fests.items():
         if not f.get('cuenta') or (solo and fid != solo.replace('-', '')):
             continue
         ini = datetime.strptime(f['inicio'], '%Y-%m-%d').date()
         fin = datetime.strptime(f['fin'], '%Y-%m-%d').date()
-        if ini - timedelta(days=ig_vigia.CAMINO) <= hoy <= fin + timedelta(days=ig_vigia.TERMINADO):
+        if ini - timedelta(days=ig_vigia.CAMINO) <= hoy and (hoy <= fin or bandeja.se_mira(fid, f['fin'], hoy, b, anteriores)):
             por_cuenta.setdefault(f['cuenta'].lower(), []).append((fid, f['fin'], ini - timedelta(days=ANTES)))
-    b = bandeja.cargar(ruta_bandeja)
     faltan = []
     for p in sorted(glob.glob(f'{vigia or VIGIA}/*.json')):
         try:

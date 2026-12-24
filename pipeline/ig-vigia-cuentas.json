@@ -171,6 +171,19 @@
       "fin": "2026-11-29"
     }
   ],
+  "palmares_anterior": {
+    "_nota": "Edición ANTERIOR de cada festival: día de cierre y día en que publicó ganadores. Da la ventana del vigía (pipeline/bandeja.py: lo que tardó + margen). ganadores null = se buscó y no se halló; decir dónde en `fuente`. Sin esta entrada no se puede cerrar como sin_palmares_publicado.",
+    "ficcmoravia2026": {
+      "cierre": "2025-12-05",
+      "ganadores": "2025-12-23",
+      "fuente": "@ficcmoravia publicó los ganadores de Emergentes el 23 dic 2025, 18 días después del cierre (revisión de sus posts, 14 dic 2026)"
+    },
+    "ficgo2026": {
+      "cierre": null,
+      "ganadores": null,
+      "fuente": "@ficgo_oficial, posts de oct 2025 a ene 2026 leídos el 23 dic 2026: no publicó ganadores"
+    }
+  },
   "canales": {
     "_nota": "Por dónde comunica cada festival por montar; lo exige pipeline/canales.py. null en redes = se buscó y no tiene. Las fechas salen del propio festival, no de Festhome/FilmFreeway.",
     "provinciadevelez2026": {
