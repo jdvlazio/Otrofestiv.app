@@ -37,7 +37,7 @@ const conRenglones = page => page.evaluate(() => {
   };
 });
 
-test('SP1 — siempre hay un festival elegido, y es el del centro', async ({ page }) => {
+test('SP1 — siempre hay un festival elegido, y es el del centro', async ({ page, browserName }) => {
   await abrir(page);
   const lee = () => page.evaluate(() => {
     const r = document.getElementById('splash-rail'), m = innerWidth / 2;
@@ -50,6 +50,7 @@ test('SP1 — siempre hay un festival elegido, y es el del centro', async ({ pag
   expect(a.centro).toBe(a.elegido);
   expect(a.lejos).toBeLessThan(1.5);
   expect(a.n, 'el riel es corto').toBeLessThanOrEqual(6);
+  if (browserName === 'webkit') return; // WebKit móvil no simula la rueda; el resto se midió arriba
   // Deslizar elige mientras se mueve.
   await page.mouse.move(195, 300); await page.mouse.wheel(190, 0);
   await page.waitForTimeout(900); await page.clock.runFor(300);
