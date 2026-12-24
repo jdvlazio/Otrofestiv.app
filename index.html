@@ -2892,7 +2892,9 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 #otrofestiv-splash{--poster-h:clamp(184px,30dvh,252px);--curva:cubic-bezier(.2,0,0,1)}
 #otrofestiv-splash .splash-rail{width:calc(100% + 64px);gap:14px;padding-inline:calc(50% + 32px - var(--poster-w)/2)}
 #otrofestiv-splash .splash-card{transition:transform .2s var(--curva),opacity .2s var(--curva)}
-#otrofestiv-splash .splash-card.past:not(.on){opacity:.5;filter:none}
+/* Lo que ya pasó va apagado, también en el centro: que no parezca vigente. */
+#otrofestiv-splash .splash-card.past.on{opacity:.6;filter:grayscale(.6)}
+#otrofestiv-splash .splash-rail-div:last-child{margin-right:-29px} /* 15 + 14: el último afiche descansa al centro */
 /* El filo del afiche va ENCIMA de la imagen: uno negro no se pierde en el fondo. */
 #otrofestiv-splash .splash-card-tpl,.sm-art{position:relative;border:0}
 #otrofestiv-splash .splash-card-tpl::after,.sm-art::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--white-15);pointer-events:none}
@@ -2909,9 +2911,9 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .splash-info-linea{height:16px;margin-top:var(--sp-4);white-space:nowrap}
 .splash-info-linea .live-dot,.sm-dato .live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:1px}
 .splash-info-linea .live-dot{position:absolute;margin:5px 0 0 -12px} /* cuelga: no descentra la línea */
-/* «Ver todos»: centrado en el hueco que deja el último afiche. El margen negativo
+/* «Ver todos»: centrado en el hueco que deja el primer afiche. El margen negativo
    evita que el riel siga de largo: el último afiche también descansa al centro. */
-.splash-mas{flex:none;display:grid;place-items:center;position:relative;width:52px;height:52px;padding:0;margin:0 -80px 0 calc((100vw - var(--poster-w) - 104px)/4 - 14px);border-radius:50%;border:1px solid var(--white-20);background:var(--surf-2);color:var(--white);cursor:pointer}
+.splash-mas{flex:none;display:grid;place-items:center;position:relative;width:52px;height:52px;padding:0;margin:0 calc((100vw - var(--poster-w) - 104px)/4 - 14px) 0 -80px;border-radius:50%;border:1px solid var(--white-20);background:var(--surf-2);color:var(--white);cursor:pointer}
 .splash-mas::after{content:'';position:absolute;inset:-12px -12px -36px}
 .splash-mas span{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);white-space:nowrap;font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);line-height:1}
 .splash-elige,.splash-mas,.sm-cerrar,.sm-art,#otrofestiv-splash .splash-card-tpl{transition:opacity .16s var(--curva)}

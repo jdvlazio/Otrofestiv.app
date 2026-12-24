@@ -65,18 +65,21 @@ export function textosSplash(cfg,lang='es'){
 // ── Riel ─────────────────────────────────────────────────────────────────────
 // Lo que está pasando, lo que empieza en 14 días y lo recién terminado: cinco
 // afiches, más los que hagan falta si hay más en curso. El resto está en «Ver
-// todos». El festival elegido entra siempre, aunque no le toque.
-const CORTO=5, CERCA=14*864e5;
+// todos». Siempre hay al menos dos terminados: hacia la izquierda tiene que haber algo,
+// y «Ver todos» va a continuación. El festival elegido entra siempre, aunque no le toque.
+const CORTO=5, ATRAS=2, CERCA=14*864e5;
 export function idsDelRiel(elegido, ahora=Date.now()){
   const L=_sortFestivals(visibles(),null), clase=([,c])=>_postponedElapsed(c)?'past':_classifyFestival(c);
   const de=k=>L.filter(e=>clase(e)===k), vivos=[...de('ongoing'),...de('postponed')], prox=de('upcoming');
   const cerca=prox.filter(([,c])=>new Date(c.festivalStartStr)-ahora<=CERCA);
   const van=[...vivos,...(vivos.length+cerca.length<CORTO?prox.slice(0,CORTO-vivos.length):cerca)];
-  const ids=new Set([...van,...de('past').slice(0,Math.max(0,CORTO-van.length))].map(([id])=>id));
+  const ids=new Set([...van,...de('past').slice(0,Math.max(ATRAS,CORTO-van.length))].map(([id])=>id));
   if(elegido) ids.add(elegido);
   return ids;
 }
-export const verTodosHTML=()=>`<button class="splash-mas" data-action="abrirMeses" aria-label="${t('splash_todos')}">${ICONS.arrowR}<span aria-hidden="true">${t('splash_ver_todos')}</span></button>`;
+// Al final de los anteriores, donde el recorrido hacia atrás se acaba. Sin pasados
+// no sale: quedaría en el arranque, que va limpio (Juan, 24 dic 2026).
+export const verTodosHTML=()=>`<button class="splash-mas" data-action="abrirMeses" aria-label="${t('splash_todos')}">${ICONS.arrowL}<span aria-hidden="true">${t('splash_ver_todos')}</span></button>`;
 
 // ── Meses ────────────────────────────────────────────────────────────────────
 const MES=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];

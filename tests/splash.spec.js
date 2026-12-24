@@ -66,20 +66,22 @@ test('SP1b — deslizar elige mientras se mueve', async ({ page, browserName }) 
   expect(b.lejos).toBeLessThan(1.5);
 });
 
-test('SP2 — «Ver todos» se alcanza y el último afiche descansa al centro', async ({ page }) => {
+test('SP2 — «Ver todos» queda al final de los anteriores, y no en el arranque', async ({ page }) => {
   for (const [width, height] of [[360, 640], [390, 844], [430, 932]]) {
     await page.setViewportSize({ width, height });
     await abrir(page);
     const r = await page.evaluate(async () => {
-      const rail = document.getElementById('splash-rail'), ul = [...rail.querySelectorAll('.splash-card')].pop();
+      const rail = document.getElementById('splash-rail'), ul = rail.querySelector('.splash-card');
+      const alAbrir = document.querySelector('.splash-mas').getBoundingClientRect().right;
       selectSplashFest(null, null, ul.dataset.fest);
       const b = ul.getBoundingClientRect(), m = document.querySelector('.splash-mas').getBoundingClientRect();
       const t = document.querySelector('.splash-mas span').getBoundingClientRect();
-      return { centro: Math.abs(b.left + b.width / 2 - innerWidth / 2), izq: m.left - b.right, der: innerWidth - m.right, texto: innerWidth - t.right };
+      return { centro: Math.abs(b.left + b.width / 2 - innerWidth / 2), izq: m.left, der: b.left - m.right, texto: t.left, alAbrir };
     });
     expect(r.centro, `${width}`).toBeLessThan(1.5);
     expect(Math.abs(r.izq - r.der), `${width}: la flecha va al medio del hueco`).toBeLessThan(10);
     expect(r.texto).toBeGreaterThan(4);
+    expect(r.alAbrir, 'el arranque va limpio').toBeLessThan(0);
   }
 });
 
@@ -163,17 +165,48 @@ test('SP7 — el tiempo corre igual en el riel y en los meses: lo pasado, a la i
     const r = await page.evaluate(async () => {
       const { mesesConFestivales } = await import('/src/view/splash.js');
       const hijos = [...document.getElementById('splash-rail').children], grupo = [];
-      let g = '';
-      for (const e of hijos) { if (e.matches('.splash-rail-div')) g = e.textContent.trim(); else if (e.dataset.fest) grupo.push([g, e.dataset.fest]); }
-      const fin = grupo.filter(([x]) => x === 'Anteriores').map(([, id]) => FESTIVAL_CONFIG[id].festivalEndStr);
+      let g = '', ver = hijos[0].matches('.splash-mas');
+      for (const e of hijos) { if (e.matches('.splash-rail-div')) g = e.textContent.trim(); else if (e.dataset.fest) grupo.push([e.matches('.past') ? 'pasado' : g, e.dataset.fest]); }
+      const fin = grupo.filter(([x]) => x === 'pasado').map(([, id]) => FESTIVAL_CONFIG[id].festivalEndStr);
       const ini = grupo.filter(([x]) => x === 'Próximos').map(([, id]) => FESTIVAL_CONFIG[id].festivalStartStr);
       const meses = mesesConFestivales().map(([k]) => k);
-      return { rotulos: [...new Set(grupo.map(([x]) => x))], fin, ini, meses, ver: hijos.at(-1).matches('.splash-mas') };
+      return { rotulos: [...new Set(grupo.map(([x]) => x))], fin, ini, meses, ver, hayPasado: !!document.querySelector('#splash-rail .past') };
     });
-    const orden = ['Anteriores', '', 'En curso', 'Próximos'];
+    const orden = ['pasado', '', 'En curso', 'Próximos'];
     expect(r.rotulos, hoy).toEqual(orden.filter(x => r.rotulos.includes(x)));
     for (const l of [r.fin, r.ini, r.meses]) expect(l, hoy).toEqual([...l].sort());
-    expect(r.ver).toBe(true);
+    expect(r.ver, 'la flecha sale si y solo si hay pasados').toBe(r.hayPasado);
+  }
+});
+
+test('SP8 — «Ver todos» sigue el recorrido: abre en el mes del último afiche', async ({ page }) => {
+  await abrir(page, '2026-10-24T10:00:00-05:00');
+  const [mes, deHoy] = await page.evaluate(async () => {
+    const { mesesDe } = await import('/src/view/splash.js');
+    const c = document.querySelector('#splash-rail .splash-card.past').dataset.fest;
+    FESTIVAL_CONFIG[c].dates_en = 'AUG 1–5'; // un mes que no es el de hoy
+    selectSplashFest(null, null, c);
+    return [mesesDe(FESTIVAL_CONFIG[c])[0], '2026-10'];
+  });
+  expect(mes).not.toBe(deHoy);
+  await page.locator('.splash-mas').click();
+  const abierto = await page.evaluate(() => { const a = document.querySelector('#sm-meses [aria-selected="true"]'); return a.dataset.anio + '-' + a.dataset.mes.padStart(2, '0'); });
+  expect(abierto).toBe(mes);
+});
+
+test('SP9 — lo que ya pasó se ve apagado y con «Anteriores» al lado, también al abrir', async ({ page }) => {
+  for (const [hoy, pasado] of [[HOY, true], ['2026-10-24T10:00:00-05:00', false]]) {
+    await abrir(page, hoy);
+    const r = await page.evaluate(() => {
+      const c = document.querySelector('#splash-rail .splash-card.on'), s = getComputedStyle(c);
+      const d = [...document.querySelectorAll('#splash-rail .splash-rail-div')].find(e => e.textContent.trim() === 'Anteriores').getBoundingClientRect();
+      return { past: c.matches('.past'), op: +s.opacity, gris: s.filter, visible: d.left > 0 && d.right < innerWidth,
+        n: document.querySelectorAll('#splash-rail .past').length };
+    });
+    expect(r.past, hoy).toBe(pasado);
+    expect(r.op < 1 && r.gris.includes('grayscale'), hoy).toBe(pasado);
+    expect(r.n).toBeGreaterThanOrEqual(2);
+    if (pasado) expect(r.visible, 'la marca se ve sin deslizar').toBe(true);
   }
 });
 

@@ -164,7 +164,8 @@ function _centeredCard(rail){
 export function _renderSplashRail(activeFestId){
   const rail=document.getElementById('splash-rail');
   if(!rail) return null;
-  rail.innerHTML=_renderSplashRailHTML(state, activeFestId, 'selectSplashFest', true, idsDelRiel(activeFestId))+verTodosHTML();
+  rail.innerHTML=_renderSplashRailHTML(state, activeFestId, 'selectSplashFest', true, idsDelRiel(activeFestId));
+  if(rail.querySelector('.splash-card.past')) rail.insertAdjacentHTML('afterbegin',verTodosHTML());
   _centrarRiel(rail);
   if(!rail.dataset.snapWired){
     rail.dataset.snapWired='1';

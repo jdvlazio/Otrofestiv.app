@@ -30,7 +30,8 @@ function irAlAnio(y){
   if(!quieto()) for(const id of ['sm-meses','sm-pags']) $(id).animate([{opacity:0},{opacity:1}],{duration:240,easing:'cubic-bezier(.2,0,0,1)'});
 }
 
-export function abrirMeses(){
+// Con `desde` (la flecha «Ver todos») abre en el mes de ese festival: sigue el recorrido.
+export function abrirMeses(desde){
   const sp=$('otrofestiv-splash');
   if(!sp||$('splash-meses')) return;
   const lang=state.snapshot()._lang, M=mesesConFestivales(), anios=[...new Set(M.map(([k])=>k.slice(0,4)))];
@@ -62,7 +63,7 @@ export function abrirMeses(){
   mt.addEventListener('click',e=>{ tira=false; const i=[...mt.children].indexOf(e.target.closest('button')); if(i>=0) irA(i,true); });
   addEventListener('resize',alGirar);
   // Abre en el mes actual o en el siguiente que tenga festivales; si no, en el último.
-  const i=M.findIndex(([k])=>k>=hoy);
+  const i=M.findIndex(([k,L])=>desde?L.some(([id])=>id===desde):k>=hoy);
   irA(i<0?M.length-1:i); acompanar();
   el.querySelector('.sm-cerrar').focus({preventScroll:true});
 }

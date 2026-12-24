@@ -75,12 +75,12 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
       aplazadosVencidos: aplazadosVencidos.map(id => {
         const hijos = [...document.querySelector('#splash-rail').children];
         const idxDiv = hijos.findIndex(el => el.classList.contains('splash-rail-div')
-          && /anteriores|previous|anteriores/i.test(el.textContent));
+          && /anteriores|previous/i.test(el.textContent));
         const idxCard = hijos.findIndex(el => el.dataset && el.dataset.fest === id);
         return {
           id,
-          // «Anteriores» está siempre que haya pasados (17 dic 2026).
-          enPasados: idxDiv !== -1 && idxCard > idxDiv && hijos[idxCard].classList.contains('past'),
+          // «Anteriores» cierra el tramo de los pasados (24 dic 2026).
+          enPasados: idxDiv !== -1 && idxCard < idxDiv && hijos[idxCard].classList.contains('past'),
           marcado: !!document.querySelector(`#splash-rail .splash-card[data-fest="${id}"].postponed`),
         };
       }),
@@ -100,8 +100,7 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
   expect(r.revisionAlFinal, 'las cards en revisión van al final del riel').toBe(true);
   expect(r.tieringOk, 'los pasados van a la izquierda de los vigentes').toBe(true);
   expect(r.arrancaBien, 'el riel arranca en lo vigente, o en lo más reciente').toBe(true);
-  // "ANTERIORES" existe siempre que haya pasados, aunque abra el riel (Juan, 17 dic
-  // 2026). Los otros dos SEPARAN: salen solo si hay algo de los dos lados.
+  // «Anteriores» existe siempre que haya pasados (Juan, 17 y 24 dic 2026).
   expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast);
   // Con el divisor de primero, el centro sigue siendo una card (la que describe el info).
   expect(r.desvioCentro, 'la card elegida o la primera queda al centro').toBeLessThan(2);
@@ -341,7 +340,7 @@ test('P06 — el riel separa PRÓXIMOS y arranca en lo que está en curso', asyn
     const { FESTIVAL_CONFIG } = await import('/src/config.js');
     const riel = document.getElementById('splash-rail');
     // La tira TAL CUAL se lee: cards y divisores en orden de aparición.
-    const tira = [...riel.children].map(e => e.classList.contains('splash-rail-div')
+    const tira = [...riel.children].filter(e => !e.matches('.splash-mas')).map(e => e.classList.contains('splash-rail-div')
       ? { div: e.textContent.trim() }
       : { cls: _classifyFestival(FESTIVAL_CONFIG[e.dataset.fest] || {}) });
     const on = document.querySelector('#splash-rail .splash-card.on');

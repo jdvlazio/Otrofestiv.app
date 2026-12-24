@@ -76,8 +76,8 @@ test('_renderSplashRailHTML — cards de los 8 festivales visibles + divisor con
     .some(([, c]) => esPasado(c));
   const iAnt = html.search(/srd-lbl">(splash_anteriores|Anteriores)</);
   assert.strictEqual(iAnt !== -1, anyPast, 'divisor presente si y solo si hay pasados');
-  // Va justo antes del primer pasado: ni uno antes, ni un vigente después.
-  if (anyPast) assert.ok(html.search(/splash-card past/) > iAnt, 'ningún pasado antes del divisor');
+  // Cierra el tramo de los pasados, que van a la izquierda: ninguno después (24 dic 2026).
+  if (anyPast) assert.ok(html.lastIndexOf('splash-card past') < iAnt, 'ningún pasado después del divisor');
   assert.ok(html.includes('data-fest="fantasofest2026"'), 'incluye el festival activo');
   assert.ok(!html.includes('cinemancia2025'), 'excluye group:test');
 });
