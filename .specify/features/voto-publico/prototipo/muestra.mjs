@@ -1,6 +1,8 @@
 // El festival de muestra: para que Apple y Google revisen la cámara cualquier día y a cualquier hora, con todo inventado.
 // La cuenta de revisores (DEMO) tiene un código fijo: solo entra acá, y solo a escanear. No sirve en ningún festival de verdad.
-export const MUESTRA = 'muestra', DEMO = 'demo@otrofestiv.app';
+import { MUESTRA } from './web/dominio/muestra.js';
+export { MUESTRA };
+export const DEMO = 'demo@otrofestiv.app';
 // Se agrega a cada consulta de permisos (e = voto.equipo).
 export const PERMITIDO = `(e.correo_norm<>'${DEMO}' or (e.festival='${MUESTRA}' and e.rol='voluntario'))`;
 const OBRAS = [['muestra-a', 'Obra de muestra A', 'Dirección A', 'Sala 1'], ['muestra-b', 'Obra de muestra B', 'Dirección B', 'Sala 2']], PASES = ['a', 'b', 'c'];
@@ -8,7 +10,7 @@ const OBRAS = [['muestra-a', 'Obra de muestra A', 'Dirección A', 'Sala 1'], ['m
 export const muestra = ({ q, uno, ahora, qrDe }) => {
   // Las horas se corren solas: al abrir el lector quedan siempre 15 minutos o más para escanear. Al correrlas, lo escaneado antes se borra y se empieza limpio.
   const renovarMuestra = () => q(`with f as (update voto.funcion set inicio=$1::timestamptz+interval '10 min' where obra in(select id from voto.obra where festival=$2)
-      and inicio not between $1::timestamptz-interval '5 min' and $1::timestamptz+interval '10 min' returning id),
+      and inicio not between $1::timestamptz-interval '5 min' and $1::timestamptz+interval '11 min' returning id),
     v as (delete from voto.voto where funcion in(select id from f)) delete from voto.escaneo where funcion in(select id from f)`, [ahora(), MUESTRA]);
   return {
     renovarMuestra,

@@ -4,8 +4,9 @@ import { pedir, alDia } from './datos/red.js';
 import { alas, dia } from './dominio/tiempo.js';
 import { agrupar } from './dominio/palabras.js';
 import { cajon } from './datos/cajon.js';
+import { deAca, olvidarVuelta } from './dominio/muestra.js';
 import { ficha } from './vista/obra.js';
-import { cajaDelLector, CON_CUENTA, credencial } from './datos/acceso.js';
+import { cajaDelLector, CON_CUENTA, credencial, FESTIVAL } from './datos/acceso.js';
 import { prepararCuenta } from './cuenta.js';
 import { C } from './textos/cuenta.js';
 const app = $('#app'), K = cajaDelLector(), festival = prepararCuenta('voluntario', async () => { await subir(); return g.cola.length; }), cabeza = () => encabezado(festival);
@@ -18,7 +19,7 @@ let apagar = null, llave = null, funcion = null, rota = false;
 
 async function cargar() {
   try { const t0 = Date.now(), d = await pedir('lector', credencial('token')); rota = !!d.error; if (rota) return d;
-    alCorriente(); g.desfase = d.hora - (t0 + Date.now()) / 2; g.datos = d; guardar(); } catch { /* sin señal: lo guardado */ }
+    alCorriente(); g.desfase = d.hora - (t0 + Date.now()) / 2; olvidarVuelta(g.vistos, g.datos?.funciones, d.funciones, FESTIVAL); g.datos = d; guardar(); } catch { /* sin señal: lo guardado */ }
   await abrirLlave(); return g.datos || { error: 'conexión' };
 }
 async function abrirLlave() {
@@ -27,7 +28,7 @@ async function abrirLlave() {
 }
 async function valido(t) {
   // Largo fijo: en un teléfono que no puede revisar la firma, un QR enorme trababa lo que faltaba subir.
-  const p = t.split('|'); if (!/^OV2\|k1\|[\w-]{1,64}\|[\w-]{86}$/.test(t)) return false;
+  const p = t.split('|'); if (!/^OV2\|k1\|[\w-]{1,64}\|[\w-]{86}$/.test(t) || !deAca(p[2], FESTIVAL)) return false;
   if (!llave) return true;
   try { return await crypto.subtle.verify('Ed25519', llave, Uint8Array.from(atob(p[3].replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0)), new TextEncoder().encode(p.slice(0, 3).join('|'))); } catch { return false; }
 }

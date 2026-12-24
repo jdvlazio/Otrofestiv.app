@@ -57,9 +57,18 @@ test('los revisores de las tiendas escanean en el festival de muestra, cualquier
   await m.q(`insert into voto.voluntario(id,nombre,festival) values('malo','M','uno')`); await m.q(`insert into voto.equipo(festival,correo,correo_norm,rol,voluntario,desde,entro) values('uno',$1,$1,'voluntario','malo',$2,$2),('uno',$1,$1,'coordinador',null,$2,$2),('muestra',$1,$1,'coordinador',null,$2,$2)`, [DEMO, m.ahora()]);
   assert.equal((await m.pedir('equipo/roles', { sesion: s2 })).roles.length, 1); assert.deepEqual(await m.pedir('lector', { sesion: s2, festival: 'uno' }), { error: 'invitación' });
   for (const festival of ['uno', 'muestra']) assert.deepEqual(await m.pedir('coord/ver', { sesion: s2, festival }), { error: 'clave' });
-  // Elimina la cuenta, como prueba Apple: el próximo revisor entra igual.
-  assert.deepEqual(await m.pedir('equipo/olvidar', { sesion: s2 }), { ok: true }); assert.deepEqual(await m.pedir('lector', { sesion: s2, festival: 'muestra' }), { error: 'invitación' }); assert.equal((await m.pedir('equipo/entrar', { token: DEMO })).roles.length, 1);
+  // Un QR de una persona de verdad no entra al de muestra, ni uno de muestra a un festival de verdad.
+  const real = await m.pase('real1');
+  assert.equal(await otra(real), 'no'); assert.equal((await m.q(`select 1 from voto.escaneo where pase='real1'`)).length, 0);
+  // Elimina la cuenta, como prueba Apple: el próximo revisor entra igual, y el que está probando a la vez sigue adentro.
+  const s3 = await m.entrar(DEMO);
+  assert.deepEqual(await m.pedir('equipo/olvidar', { sesion: s2 }), { ok: true }); assert.deepEqual(await m.pedir('lector', { sesion: s2, festival: 'muestra' }), { error: 'invitación' }); assert.equal((await m.pedir('lector', { sesion: s3, festival: 'muestra' })).funciones.length, 2); assert.equal((await m.pedir('equipo/entrar', { token: DEMO })).roles.length, 1);
   assert.deepEqual(await m.pedir('general/muestra', { clave: 'otra' }), { error: 'clave' });
+});
+test('un QR de muestra no sirve en un festival de verdad, y nadie puede ocupar el nombre del de muestra', async () => {
+  const m = await dos(), { qr } = await m.general('muestra'), real = await m.pase('real1'); await m.con('invitar', { nombre: 'Beto', correo: 'beto@x.co', salas: ['S1'] }); const beto = await m.entrar('beto@x.co'); m.hora('10T19:00');
+  assert.equal((await m.escanear(beto, real)).estado, 'ok'); assert.deepEqual(await m.escanear(beto, qr[0]), { estado: 'no', motivo: 'código inválido' });
+  assert.equal((await m.general('crear', { festival: programa('muestra', 'Otro') })).error, 'datos');
 });
 test('coordina el suyo y ningún otro', async () => {
   const m = await dos(); assert.deepEqual((await m.pedir('equipo/roles', { sesion: m.ana })).roles, [{ festival: 'uno', nombre: 'Uno', rol: 'coordinador' }]); assert.equal((await m.con('ver')).festival.id, 'uno');

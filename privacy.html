@@ -34,7 +34,7 @@ footer{font-size:12px;color:#444;margin-top:48px}
 <ul>
   <li><strong>Correo electrónico</strong> — cuando creas una cuenta con autenticación OTP para sincronizar tu agenda entre dispositivos.</li>
   <li><strong>Datos de uso de la app</strong> — tus intereses, calificaciones, disponibilidad horaria y plan generado. Se almacenan localmente y, si tienes cuenta, en nuestros servidores.</li>
-  <li><strong>Votación del público</strong> — si votas en un festival asociado: tu correo, el código QR de tu pase, las funciones a las que entraste y tus votos.</li>
+  <li><strong>Votación del público</strong> — si votas en un festival asociado: tu correo, el código QR de tu pase, las funciones a las que entraste y tus votos. Al pedir el código guardamos por poco tiempo un rastro cifrado de tu conexión, para evitar abusos.</li>
   <li><strong>Equipo de los festivales</strong> — si un festival te suma a su equipo: tu nombre, tu correo y las entradas que registras.</li>
   <li><strong>Informes de errores</strong> — si algo falla, recibimos datos técnicos del error y del dispositivo para corregirlo.</li>
 </ul>
@@ -51,7 +51,7 @@ footer{font-size:12px;color:#444;margin-top:48px}
 
 <h2>3. Almacenamiento y seguridad</h2>
 <p>Los datos de cuenta se almacenan en Supabase, una plataforma de base de datos segura con cifrado en tránsito y en reposo. Tu correo electrónico nunca es visible para otros usuarios, salvo que hagas parte del equipo de un festival: ahí lo ve quien coordina.</p>
-<p>También usamos Resend para enviar los códigos por correo, Sentry para los informes de errores y Cloudflare para evitar votos automáticos.</p>
+<p>También usamos Resend para enviar los códigos por correo, Sentry para los informes de errores y Cloudflare para evitar votos automáticos. Si guardas tu pase en la billetera del teléfono, esta recibe tu código QR.</p>
 
 <h2>4. Cuenta y eliminación de datos</h2>
 <p>Puedes usar Otrofestiv sin crear una cuenta. Si tienes cuenta, puedes eliminarla en la app: Cuenta → Eliminar cuenta. Para eliminar también tus datos de la votación, o si prefieres que lo hagamos nosotros, escríbenos a <a href="mailto:hola@otrofestiv.app">hola@otrofestiv.app</a> y eliminaremos tu información en un plazo de 30 días.</p>

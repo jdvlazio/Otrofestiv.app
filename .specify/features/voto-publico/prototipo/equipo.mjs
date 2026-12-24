@@ -38,8 +38,8 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
     // Eliminó su cuenta de Otrofestiv: se borran su email, sus sesiones y su nombre. Lo que escaneó queda, sin decir quién fue.
     async olvidarPersona(sesion) {
       const c = await deSesion(sesion); if (!c) return { error: 'sesión' };
-      // Los revisores también prueban «Eliminar cuenta»: su lugar en el festival de muestra queda, para el próximo.
-      if (c === DEMO) { await q('delete from voto.equipo_sesion where correo_norm=$1', [c]); return { ok: true }; }
+      // Los revisores también prueban «Eliminar cuenta»: solo se cierra su sesión. El lugar en el festival de muestra queda para los demás.
+      if (c === DEMO) { await q('delete from voto.equipo_sesion where hash=$1', [clave(sesion)]); return { ok: true }; }
       await q(`with s as (delete from voto.equipo_sesion where correo_norm=$1), e as (delete from voto.equipo where correo_norm=$1 returning voluntario)
         update voto.voluntario set activo=false,nombre='Colaborador' where id in(select voluntario from e where voluntario is not null)`, [c]);
       return { ok: true };
