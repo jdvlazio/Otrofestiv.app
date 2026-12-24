@@ -14,7 +14,7 @@ button,input,select{font-family:var(--font)}
 .botones>:last-child:nth-child(odd){grid-column:1/-1}
 .bloque>.pv-btn-later,.botones>.pv-btn-later{min-height:44px}
 .auth-delete-btn{min-height:44px}.auth-delete-btn.armado{font-weight:var(--w-bold)}
-:not(.con-barra)>.prio-toast{bottom:calc(max(env(safe-area-inset-bottom),20px))}.prio-toast[hidden]{display:none}
+:not(.con-barra)>.prio-toast{bottom:calc(max(env(safe-area-inset-bottom),20px))}.prio-toast[hidden],.auth-send-btn[hidden]{display:none}
 .pv-stars-area{touch-action:none;cursor:pointer}.pv-stars-area .pv-range{pointer-events:none}
 .cargando{text-align:center;padding:var(--sp-7) var(--sp-5);animation:aparece .2s 1s both}@keyframes aparece{from{opacity:0}}
 .pv-stars-area:has(.pv-range:focus-visible){outline:2px solid var(--amber);outline-offset:-2px}
