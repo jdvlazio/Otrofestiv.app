@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { isIP } from 'node:net';
 import { inventado } from './correo.mjs';
-import { equipo, cobertura } from './equipo.mjs'; import { muestra, MUESTRA } from './muestra.mjs'; import { deAca } from './web/dominio/muestra.js';
+import { equipo, cobertura } from './equipo.mjs'; import { muestra, MUESTRA } from './muestra.mjs'; import { deAca } from './web/dominio/muestra.js'; import { armar, leer, para } from './web/dominio/qr.js';
 import { almacen as elAlmacen } from './programa/almacen.mjs';
 import { convertir } from './programa/convertir.mjs';
 import { revisarFestival } from './programa/revisar.mjs';
@@ -61,16 +61,27 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
   const { privada, publica, secreto } = llaves;
   const hash = t => crypto.createHmac('sha256', secreto).update(String(t)).digest('base64url');
 
+  // La clave con la que se firmaron los QR ya entregados queda anotada en la base. Con otra, todos dejarían de servir en la puerta:
+  // antes que eso, no se entrega ni se rechaza ninguno, y lo escaneado espera en el teléfono.
+  const huellaLlave = crypto.createHash('sha256').update(publica.export({ format: 'der', type: 'spki' })).digest('hex'); let llaveBien = false;
+  async function mismaLlave() {
+    if (llaveBien) return;
+    await q(`insert into voto.llave(id,huella) values('k1',$1) on conflict do nothing`, [huellaLlave]);
+    if ((await uno(`select huella from voto.llave where id='k1'`)).huella !== huellaLlave) throw new Error('La clave de los QR no es la de los ya entregados');
+    llaveBien = true;
+  }
   // El QR sirve para cualquier festival: solo lleva un código al azar firmado. Qué festival es lo dice quien escanea.
+  // Es uno solo por persona y puede quedar en su billetera para siempre: antes de entregarlo se lee como lo va a leer la puerta.
   async function qrDe(pase) {
-    const { qr } = await uno('select qr from voto.pase where id=$1', [pase]), base = `OV2|k1|${qr}`;
-    return `${base}|${b64(crypto.sign(null, Buffer.from(base), privada))}`;
+    await mismaLlave();
+    const { qr } = await uno('select qr from voto.pase where id=$1', [pase]), base = armar(qr), t = `${base}|${b64(crypto.sign(null, Buffer.from(base), privada))}`;
+    if (!para(t, pase.startsWith(`${MUESTRA}-`) ? MUESTRA : '') || await leerQr(t) !== pase) throw new Error('Un QR no pasó su propia lectura: no se entrega');
+    return t;
   }
   async function leerQr(txt) {
-    const p = String(txt ?? '').split('|');
-    if (p.length !== 4 || p[0] !== 'OV2' || p[1] !== 'k1') return null;
-    const ok = crypto.verify(null, Buffer.from(p.slice(0, 3).join('|')), publica, Buffer.from(p[3], 'base64url'));
-    return ok ? (await uno('select id from voto.pase where qr=$1', [p[2]]))?.id ?? null : null;
+    await mismaLlave();
+    const x = leer(txt); if (!x || !crypto.verify(null, Buffer.from(x.base), publica, Buffer.from(x.firma, 'base64url'))) return null;
+    return (await uno('select id from voto.pase where qr=$1', [x.codigo]))?.id ?? null;
   }
   const boleta = (pase, funcion) => `${pase}.${funcion}.${hash(`votar|${pase}|${funcion}`)}`;
   function leerBoleta(t) {
@@ -222,7 +233,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     async baja(fest, id) { return await uno('with v as (update voto.voluntario set activo=false where id=$1 and festival=$2 returning id), e as (update voto.equipo set activo=false where voluntario in(select id from v)) select id from v', [id, fest]) ? { ok: true } : { error: 'voluntario' }; },
     async verLector(token) {
       const v = await api.voluntario(token); if (!v?.activo) return { error: 'invitación' };
-      await api.ponerAlDia(v.festival);
+      await api.ponerAlDia(v.festival); await mismaLlave();
       return { nombre: v.nombre, publica: publica.export({ format: 'der', type: 'spki' }).toString('base64'),
         hora: +ahora(), funciones: await q(`select f.id,${JUNTAS} titulo,f.sala,f.inicio,f.antes,${CARA},o.direccion,o.datos,o.titulo propio,${DURA} from voto.asignacion a join voto.funcion f on f.id=a.funcion
           join voto.obra o on o.id=f.obra where a.voluntario=$1 and not f.cancelada order by f.inicio`, [v.id])

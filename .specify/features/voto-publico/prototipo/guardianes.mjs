@@ -130,7 +130,7 @@ function programaCompleto(m, pasar = convertir) {
   }
   if (bien < 40) mal.push(`solo ${bien} festivales se pueden cargar`); return mal;
 }
-const MIGRACIONES = { 'migracion-cortos.sql': 'cortos' };
+const MIGRACIONES = { 'migracion-qr-fijo.sql': 'qr-fijo' };
 const migraciones = m => Object.entries(MIGRACIONES).filter(([f, modo]) => execFileSync(process.execPath, [path.join(RAIZ, 'migracion.mjs'), modo], { encoding: 'utf8' }) !== m.get(f)).map(([f, modo]) => `${f} está vieja: node migracion.mjs ${modo} > ${f}`);
 
 // ── ESLint, con las mismas reglas de la app ──
@@ -159,12 +159,15 @@ export const GUARDIANES = [
   ['voto-puerta-unica', 'la hora de entrada es una sola', puertaUnica, poner('web/dominio/puerta.js', 'DESPUES = 20', 'DESPUES = 25')],
   ['voto-paridad-app', 'el programa se lee como en la app', paridadApp, poner('app:loader', 'x.date===f.day', 'x.date===f.date')],
   ['voto-programa-completo', 'todos los festivales entran enteros', programaCompleto, null, () => programaCompleto(null, (d, o) => { const r = convertir(d, o); r.festival?.funciones.pop(); return r; })],
-  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-cortos.sql', '-- a mano')],
+  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-qr-fijo.sql', '-- a mano')],
   ['voto-eslint', 'sin nombres sueltos ni sobras', eslint, sumar('web/panel/acciones.js', 'const sobra = noExiste;')],
 ];
 
 // Lo que falta en teléfonos de antes de 2024 deja la página en «Cargando…».
 const telefonosViejos = m => [...m].filter(([f]) => /^web\/.*\.js$/.test(f)).flatMap(([f, t]) => /\b(Map|Object)\.groupBy\(|Promise\.withResolvers|\.(union|difference|intersection)\(/.test(t) ? [`${f}: usa algo que un teléfono de antes de 2024 no tiene`] : []);
+// El formato del QR se escribe una sola vez: el 24 dic quien lo armaba y quien lo leía pensaban distinto, y la puerta rechazó QR buenos.
+const qrUnico = m => [...m].filter(([f, t]) => /\.m?js$/.test(f) && !f.startsWith('app:') && !['web/dominio/qr.js', 'guardianes.mjs'].includes(f) && /OV\d\\?\|/.test(sinComentarios(t))).map(([f]) => `${f}: arma o lee el QR por su cuenta; va con web/dominio/qr.js`);
+GUARDIANES.push(['voto-qr-unico', 'el QR se arma y se lee con lo mismo', qrUnico, sumar('web/lector.js', "const otro = 'OV2|k1|';")]);
 GUARDIANES.push(['voto-telefonos', 'abre en teléfonos de hace unos años', telefonosViejos, sumar('web/panel/acciones.js', 'Map.groupBy([], x => x);')]);
 // Un texto borrado de más deja un botón mudo; uno que nadie usa es una sobra. Lee la tabla de verdad, no su letra.
 const tablas = Object.fromEntries(await Promise.all(['coordinador', 'cuenta'].map(async n => [n, Object.keys((await import(`./web/textos/${n}.js`)).T ?? {})])));

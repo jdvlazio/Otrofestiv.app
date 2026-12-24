@@ -4,7 +4,8 @@ import { pedir, alDia } from './datos/red.js';
 import { alas, dia } from './dominio/tiempo.js';
 import { agrupar } from './dominio/palabras.js';
 import { cajon } from './datos/cajon.js';
-import { deAca, olvidarVuelta } from './dominio/muestra.js';
+import { olvidarVuelta } from './dominio/muestra.js';
+import { para } from './dominio/qr.js';
 import { ficha } from './vista/obra.js';
 import { cajaDelLector, CON_CUENTA, credencial, FESTIVAL } from './datos/acceso.js';
 import { prepararCuenta } from './cuenta.js';
@@ -27,10 +28,9 @@ async function abrirLlave() {
     catch { llave = null; } // teléfono viejo: la firma la revisa el servidor al subir
 }
 async function valido(t) {
-  // Largo fijo: en un teléfono que no puede revisar la firma, un QR enorme trababa lo que faltaba subir.
-  const p = t.split('|'); if (!/^OV2\|k1\|[\w-]{1,64}\|[\w-]{86}$/.test(t) || !deAca(p[2], FESTIVAL)) return false;
+  const q = para(t, FESTIVAL); if (!q) return false;
   if (!llave) return true;
-  try { return await crypto.subtle.verify('Ed25519', llave, Uint8Array.from(atob(p[3].replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0)), new TextEncoder().encode(p.slice(0, 3).join('|'))); } catch { return false; }
+  try { return await crypto.subtle.verify('Ed25519', llave, Uint8Array.from(atob(q.firma.replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0)), new TextEncoder().encode(q.base)); } catch { return false; }
 }
 // Quien la llama espera a que termine, también si ya estaba subiendo.
 let subida = null;

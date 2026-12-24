@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import crypto from 'node:crypto';
+import { leer, para } from '../web/dominio/qr.js'; import { contenido, objeto } from '../billetera.mjs';
 import { llavesNuevas, normalizar, plazo, red } from '../nucleo.mjs'; import { abrir } from '../db-local.mjs'; import { atar, base, POSTGRES } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`); // '10T19:00'
@@ -101,11 +103,39 @@ test('el QR no lleva festival, persona ni correo, y sirve en otro festival', asy
   await m.q(`update voto.festival set nombre='Otro festival'`);
   assert.equal(await m.qrDe(p), qr); assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:50')).estado, 'ok');
 });
-test('si se cambia el código, el QR anterior deja de servir', async () => {
-  const m = await mundo(), p = await m.sacar('a@x.co'), viejo = await m.qrDe(p); m.hora('10T18:50');
-  await m.q(`update voto.pase set qr='nuevo' where id=$1`, [p]);
-  assert.equal((await m.subir(m.ana.token, [{ qr: viejo, funcion: 'f1', hora: +H('10T18:50') }])).resultados[0].estado, 'no');
-  assert.equal((await m.escanear(m.ana, 'f1', p, '10T18:50')).estado, 'ok');
+test('un QR entregado no cambia nunca', async () => {
+  const m = await mundo(), p = await m.sacar('a@x.co'), qr = await m.qrDe(p);
+  await assert.rejects(m.q(`update voto.pase set qr='nuevo' where id=$1`, [p])); await assert.rejects(m.q(`update voto.pase set id='otro' where id=$1`, [p]));
+  await m.q(`update voto.pase set correo='A@x.co' where id=$1`, [p]); assert.equal(await m.qrDe(p), qr);
+});
+test('todo QR que sale lo lee la puerta, y es el mismo en las dos billeteras', async () => {
+  const m = await mundo(), vistos = new Set(); m.hora('10T18:50');
+  for (let i = 0; i < 40; i++) {
+    const p = await m.sacar(`q${i}@x.co`), qr = await m.qrDe(p), { codigo } = para(qr, 'uno'); vistos.add(codigo); assert.equal(para(qr, 'muestra'), null);
+    assert.equal(contenido({ pase: p, qr, correo: 'x' }).barcodes[0].message, qr); assert.equal(objeto('1', { pase: p, qr }).barcode.value, qr);
+    assert.equal((await m.subir(m.ana.token, [{ qr, funcion: 'f1', hora: +H('10T18:50') }])).resultados[0].estado, 'ok');
+  }
+  assert.equal(vistos.size, 40);
+});
+test('un QR que la puerta no leería no llega a existir', async () => {
+  const m = await mundo(), meter = (id, qr) => m.q('insert into voto.pase(id,correo,correo_norm,creado,qr) values($1,$1,$1,now(),$2)', [id, qr]);
+  // El del 24 dic: un pase de muestra con un código sin la marca. Y al revés, y uno que el lector no sabe leer.
+  for (const [id, qr] of [['muestra-x', 'a'.repeat(32)], ['persona', 'muestra-1'], ['raro', 'con|barra'], ['largo', 'a'.repeat(65)]]) await assert.rejects(meter(id, qr), /qr_legible/);
+  // Aunque la base lo dejara pasar, no se entrega.
+  await m.q('alter table voto.pase drop constraint qr_legible'); await meter('muestra-x', 'a'.repeat(32)); await assert.rejects(m.qrDe('muestra-x'), /no se entrega/);
+});
+test('los QR de hoy se siguen leyendo aunque cambie el programa', () => {
+  // Uno de verdad, con su clave pública de prueba. Si esta prueba falla, las tarjetas ya guardadas dejarían de servir: no se cambia el dato, se arregla el lector.
+  const x = leer('OV2|k1|f1b75cb9b78baa8c743ffc78c9302646|eRyDYgsZVT4s7a15ijieLy8J1xEwOss2qF6JTcq8CH6ZPp_O4LnZuhwZJCYHG-EKwohVqCv-Ea3k2hA1OhAkCA'), llave = crypto.createPublicKey({ key: Buffer.from('MCowBQYDK2VwAyEABV96kji1y6/ROz631/BSPHxCt8DFuloLfFiqFLwO/eU=', 'base64'), format: 'der', type: 'spki' });
+  assert.ok(x && crypto.verify(null, Buffer.from(x.base), llave, Buffer.from(x.firma, 'base64url')));
+});
+test('con otra clave no se entrega ni se rechaza ningún QR', { skip: POSTGRES && 'solo del computador' }, async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), llaves = llavesNuevas();
+  try {
+    const a = await abrir({ dir, llaves }); await a.q(`insert into voto.pase values('1','a','a',now())`); const qr = await a.qrDe('1'); await a.db.close();
+    const b = await abrir({ dir, llaves: llavesNuevas() }); await assert.rejects(b.qrDe('1'), /clave de los QR/); await assert.rejects(b.leerQr(qr), /clave de los QR/); await b.db.close();
+    const c = await abrir({ dir, llaves }); assert.equal(await c.qrDe('1'), qr); await c.db.close();
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
 test('escanear dos veces el mismo pase cuenta una', async () => {
   const m = await mundo(), p = await m.sacar('a@x.co'); m.hora('10T18:50');
@@ -337,7 +367,7 @@ test('una base que ya existía recibe las reglas nuevas sin perder datos', { ski
   try {
     const a = await abrir({ dir, llaves });
     await a.q(`insert into voto.festival values('p','P','America/Bogota',10,5)`);
-    await a.db.exec(`insert into voto.obra values('o','O','D','p'); alter table voto.obra drop column festival cascade; create unique index festival_unico on voto.festival((true)); alter table voto.pase drop column qr; insert into voto.pase values('1','a','a',now()),('2','b','b',now()); drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
+    await a.db.exec(`insert into voto.obra values('o','O','D','p'); alter table voto.obra drop column festival cascade; create unique index festival_unico on voto.festival((true)); alter table voto.pase drop column qr cascade; insert into voto.pase values('1','a','a',now()),('2','b','b',now()); drop table if exists voto.voto_anulado; alter table voto.escaneo drop column if exists decidido;
       create or replace function voto.escanear(p_vol text, p_funcion text, p_pase text, p_hora timestamptz, p_ahora timestamptz) returns jsonb language sql as $$ select '{"estado":"vieja"}'::jsonb $$;`);
     await a.db.close();
     const b = await abrir({ dir, llaves });

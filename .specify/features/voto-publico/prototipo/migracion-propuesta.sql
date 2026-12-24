@@ -16,8 +16,19 @@ create table if not exists voto.asignacion(voluntario text references voto.volun
   primary key(voluntario,funcion));
 create table if not exists voto.pase(id text primary key, correo text not null, correo_norm text unique not null,
   creado timestamptz not null);
--- Lo que lleva el QR: un código al azar, sin festival ni datos de la persona. Cambiarlo anula el QR anterior.
+-- Lo que lleva el QR: un código al azar, sin festival ni datos de la persona. No cambia nunca.
 alter table voto.pase add column if not exists qr text unique not null default replace(gen_random_uuid()::text,'-','');
+-- QR fijo (desde acá): la persona lo guarda una sola vez en su billetera. Cambiarlo dejaría esa tarjeta sin servir, así que la base no deja.
+create or replace function voto.qr_fijo() returns trigger language plpgsql as $$ begin
+  raise exception 'El QR de un pase no cambia: puede estar guardado en una billetera';
+end $$;
+create or replace trigger qr_fijo before update of id,qr on voto.pase for each row when (old.id is distinct from new.id or old.qr is distinct from new.qr) execute function voto.qr_fijo();
+-- Lo que el lector sabe leer, y los de muestra con su marca en los dos lados.
+alter table voto.pase drop constraint if exists qr_legible;
+alter table voto.pase add constraint qr_legible check(qr ~ '^[A-Za-z0-9_-]{1,64}$' and (qr like 'muestra-%')=(id like 'muestra-%'));
+-- La huella de la clave que firma los QR entregados (nunca la clave).
+create table if not exists voto.llave(id text primary key, huella text not null, desde timestamptz not null default now());
+-- QR fijo (hasta acá).
 create table if not exists voto.codigo(correo_norm text primary key, hash text not null, creado timestamptz not null,
   vence timestamptz not null, intentos int not null default 0);
 create table if not exists voto.sesion(hash text primary key, pase text not null references voto.pase);
@@ -632,6 +643,8 @@ grant usage on schema voto to voto_servidor;
 grant select, insert, update, delete on all tables in schema voto to voto_servidor;
 -- El registro de correcciones solo crece.
 revoke update, delete on voto.auditoria from voto_servidor;
+-- La huella de la clave de los QR se anota una vez.
+do $$ begin if to_regclass('voto.llave') is not null then revoke update, delete on voto.llave from voto_servidor; end if; end $$;
 grant execute on all functions in schema voto to voto_servidor;
 do $$ declare x record; begin
   for x in select c.oid::regclass t from pg_class c where c.relnamespace='voto'::regnamespace and c.relkind='r' loop
