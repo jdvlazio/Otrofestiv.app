@@ -504,7 +504,7 @@ export const FESTIVAL_CONFIG={
     // Alta con pipeline/alta-festival.py (2026-11-24): lo editorial sale de
     // pipeline/provinciadevelez-2026.plan.json; los días, de festivalStartStr/festivalEndStr.
     name:'Provincia de Vélez',displayName:'Provincia de Vélez',fullName:'9.º Festival de Cine Provincia de Vélez',shortName:'PROVINCIA DE VÉLEZ',
-    city:'Barbosa',country:'CO',
+    city:'Barbosa',region:'Santander',country:'CO',
     dates:'30 NOV–6 DIC',dates_en:'NOV 30–DEC 6',year:2026,timezoneOffset:'-05:00',
     keyArt:'/assets/keyart/provinciadevelez2026.jpg',
     tagline:'Festival de Cine',
@@ -541,6 +541,8 @@ export const FESTIVAL_CONFIG={
   //   name, city, dates, dates_en, year, keyArt → _renderSplashRail()
   //   storageKey                        → identificar localStorage
   //   festivalEndStr                    → _DEFAULT_FEST_ID
+  // region (opcional) → el departamento, SOLO si el municipio se llama igual en otro
+  // departamento (Barbosa, Riosucio, Florencia). Lo exige y lo prohíbe [municipio-repetido].
   // keyArt es WRITE-ONCE: el SW cachea /assets/ cache-first para siempre (sobrevive
   // deploys, sin ?v=). Para cambiar el afiche de un festival, usar un filename NUEVO
   // (p.ej. tercertiempo2026-v2.jpg) y actualizar este path — nunca sobreescribir el
@@ -1093,7 +1095,7 @@ export const FESTIVAL_CONFIG={
     // Afiche oficial de Giovany Ladino, p/Derkk2ex3Up (1080×1440, estirado a 400×600).
     name:'FESTICINERIO',displayName:'FESTICINERIO',
     fullName:'FESTICINERIO V — Festival Internacional de Cine de Riosucio',shortName:'FESTICINERIO',
-    city:'Riosucio',country:'CO',
+    city:'Riosucio',region:'Caldas',country:'CO',
     dates:'8–13 NOV',dates_en:'NOV 8–13',year:2026,timezoneOffset:'-05:00',
     // el subtítulo expande el nombre
     tagline:'Festival Internacional de Cine de Riosucio',
@@ -1458,7 +1460,7 @@ export const FESTIVAL_CONFIG={
     keyArt:'/assets/keyart/mambe2026-v2.jpg',
     // PENDIENTE DE JUAN: del pie de la programación («Cinco días de cine ambiental y étnico»)
     tagline:'Cine Ambiental y Étnico',
-    city:'Florencia',country:'CO',
+    city:'Florencia',region:'Caquetá',country:'CO',
     instagram:'festivalmambe',
     dates:'3–7 NOV',dates_en:'NOV 3–7',year:2026,timezoneOffset:'-05:00',
     storageKey:'mambe2026_',festivalStartStr:'2026-11-03T00:00:00',festivalEndStr:'2026-11-07T23:59:00',
