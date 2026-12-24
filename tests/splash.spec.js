@@ -3,6 +3,10 @@
 // meses. Lo que se mide es lo PINTADO —renglones, posiciones—, no las clases.
 const { test, expect } = require('@playwright/test');
 
+// Sin service worker: al instalarse, recarga la página una vez (sw.js, activate) y
+// partía la prueba por la mitad — en WebKit tumbó la corrida de main (24 dic 2026).
+test.use({ serviceWorkers: 'block' });
+
 const HOY = '2026-12-24T10:00:00-05:00';
 const CONSENSO = 'https://eytxrvbnwzxuedbmnnqr.supabase.co/rest/v1/rpc/consenso_festival';
 const ANCHOS = [[360, 640], [375, 667], [390, 844], [430, 932]];
