@@ -58,7 +58,7 @@ const roturas = [
   ['equipo: no cortar la sesión al quitar a alguien', 'equipo.mjs', "await q('delete from voto.equipo_sesion where correo_norm=$1', [cuenta(correo)]); await suma('quitar", "await suma('quitar"],
   ['equipo: revivir la sesión al invitar de nuevo', E, '    delete from voto.equipo_sesion where correo_norm=p_norm;', ''],
   ['equipo: coordinar cualquier festival', 'equipo.mjs', "where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador'", "where $1::text is not null and e.correo_norm=$2 and e.rol='coordinador'"],
-  ['equipo: un voluntario que coordina', 'equipo.mjs', "and e.correo_norm=$2 and e.rol='coordinador' and voto", "and e.correo_norm=$2 and voto"],
+  ['equipo: un voluntario que coordina', 'equipo.mjs', "and e.correo_norm=$2 and e.rol='coordinador' and ${PERMITIDO}", "and e.correo_norm=$2 and ${PERMITIDO}"],
   ['equipo: la cuenta de revisores entra a cualquier festival', 'equipo.mjs', "where correo_norm=$1 and ${PERMITIDO} and voto", "where correo_norm=$1 and voto"],
   ['equipo: la cuenta de revisores coordina', 'equipo.mjs', "and e.rol='coordinador' and ${PERMITIDO} and voto", "and e.rol='coordinador' and voto"],
   ['equipo: la cuenta de revisores escanea en un festival de verdad', 'equipo.mjs', "and e.rol='voluntario' and ${PERMITIDO}`", "and e.rol='voluntario'`"],
