@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { isIP } from 'node:net';
 import { inventado } from './correo.mjs';
-import { equipo, cobertura } from './equipo.mjs';
+import { equipo, cobertura } from './equipo.mjs'; import { muestra, MUESTRA } from './muestra.mjs';
 import { almacen as elAlmacen } from './programa/almacen.mjs';
 import { convertir } from './programa/convertir.mjs';
 import { revisarFestival } from './programa/revisar.mjs';
@@ -144,7 +144,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       return (await uno('select voto.votar($1,$2,$3,$4) r', [b.pase, b.funcion, puntaje, ahora()])).r;
     },
 
-    ...equipo({ q, uno, ahora, hash, azar, identidad }),
+    ...equipo({ q, uno, ahora, hash, azar, identidad }), ...muestra({ q, uno, ahora, qrDe }),
     // Con el enlace de siempre, o con la cuenta: { sesion, festival }.
     async voluntario(token) { return token && typeof token === 'object' ? api.escanea(token.sesion, token.festival) : uno('select id,nombre,activo,festival from voto.voluntario where token_hash=$1', [hash(token ?? '')]); },
     // Quién coordina qué: cada festival tiene su clave, y con ella solo se llega a lo suyo.
@@ -181,6 +181,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     },
     // Se mira solo, cada dos minutos como mucho, cuando alguien del festival tiene su página abierta. Si el almacén no responde, todo sigue como estaba.
     async ponerAlDia(fest, { ya = false, forzar = false } = {}) {
+      if (fest === MUESTRA) { await api.renovarMuestra(); return { igual: true }; }
       const t = ahora(), x = await uno(`update voto.festival set revisado=$2 where id=$1 and fuente is not null and ($3 or revisado is null or abs(extract(epoch from $2::timestamptz-revisado))>=${REVISION}) returning nombre,fuente,pendiente`, [fest, t, ya || forzar]);
       if (!x) return { igual: true };
       try {

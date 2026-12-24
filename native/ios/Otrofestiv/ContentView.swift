@@ -33,6 +33,7 @@ struct WebViewContainer: UIViewRepresentable {
 
     func makeUIView(context: Context) -> WKWebView {
         let config = WKWebViewConfiguration()
+        config.allowsInlineMediaPlayback = true   // el escáner del equipo: sin esto el video se abre a pantalla completa
         config.userContentController.add(context.coordinator, name: "calendar")
         config.userContentController.add(context.coordinator, name: "notifications")   // ← avisos del Plan
         config.userContentController.add(context.coordinator.live, name: "liveActivity") // ← Live Activity
@@ -90,6 +91,19 @@ struct WebViewContainer: UIViewRepresentable {
                 UIApplication.shared.open(url)
             }
             return nil
+        }
+
+        // ── Cámara (23 dic 2026) ───────────────────────────────────────────────
+        // El equipo de un festival escanea el QR del público (/equipo/lector.html).
+        // iOS ya pregunta con NSCameraUsageDescription; sin esto preguntaría otra vez
+        // en cada visita. Solo la cámara, y solo para nuestra página.
+        func webView(_ webView: WKWebView,
+                     requestMediaCapturePermissionFor origin: WKSecurityOrigin,
+                     initiatedByFrame frame: WKFrameInfo,
+                     type: WKMediaCaptureType,
+                     decisionHandler: @escaping @MainActor (WKPermissionDecision) -> Void) {
+            let propia = origin.protocol == "https" && origin.host == "otrofestiv.app"
+            decisionHandler(propia && type == .camera ? .grant : .deny)
         }
 
         // ── Avisos del Plan (27 sep 2026, copy aprobado por Juan) ──────────────

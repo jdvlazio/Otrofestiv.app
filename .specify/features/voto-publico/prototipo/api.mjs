@@ -47,7 +47,7 @@ export const generales = (api, { url }) => {
   return { ver: () => api.festivales(), crear: async b => enlace(await (b.vacio ? api.crearVacio(b.vacio) : b.almacen ? api.crearDelAlmacen(b.almacen, b.dias) : api.crearFestival(b.festival))),
     // Aceptar a mano un cambio de programa muy grande, que solo no entra.
     programa: b => api.ponerAlDia(String(b.id), { ya: true, forzar: b.forzar === true }), clave: async b => enlace(await api.nuevaClave(b.id)),
-    sumar: b => api.sumarCoordinador(b.id, b.correo), 
+    sumar: b => api.sumarCoordinador(b.id, b.correo), muestra: () => api.crearMuestra(),
     // Quien coordinaba pudo tener también el enlace con clave: al quitarlo, ese enlace deja de abrir.
     quitar: async b => { const r = await api.quitarCoordinador(b.id, b.correo); if (r.ok) await api.nuevaClave(b.id); return r; } };
 };

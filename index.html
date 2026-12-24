@@ -532,6 +532,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
    un reset de botón y solo esta clase no lo era. El anillo de foco ya
    existía: `:focus-visible{outline:2px solid var(--amber)}`. */
 .auth-cancel{display:block;width:100%;text-align:center;margin-top:var(--sp-3)}
+.auth-privacidad{display:flex;align-items:center;justify-content:center;min-height:44px;color:var(--gray);font-size:var(--t-sm);text-decoration:none}
 
 .auth-delete-btn{display:block;width:100%;padding:var(--sp-btn);margin-top:var(--sp-1);border:none;background:transparent;color:var(--red);font-size:var(--t-sm);font-weight:var(--w-med);cursor:pointer;transition:opacity .2s}
 .auth-delete-btn:hover{opacity:.7}
@@ -4098,6 +4099,7 @@ setTimeout(function(){
       <button class="auth-delete-btn" id="auth-delete-btn" data-action="deleteAccount" data-i18n="auth_eliminar">Eliminar cuenta</button>
       <button type="button" class="auth-cancel" data-action="closeAuthSheet" data-i18n="misc_cancelar">Cancelar</button>
     </div>
+    <a class="auth-privacidad" href="/privacy.html" target="_blank" rel="noopener" data-i18n="auth_privacidad">Política de privacidad</a>
   </div>
 </div>
 <div class="fs-overlay" id="fs-overlay" data-action="closeFestivalSheet"></div>

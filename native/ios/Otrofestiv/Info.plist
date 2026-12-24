@@ -26,6 +26,8 @@
 	<string>Otrofestiv necesita acceso a tu Calendario para agregar las funciones de tu plan</string>
 	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
 	<string>Otrofestiv necesita acceso a tu Calendario para agregar las funciones de tu plan</string>
+	<key>NSCameraUsageDescription</key>
+	<string>El equipo del festival usa la cámara para escanear el QR del público que va a votar. No se guardan imágenes.</string>
 	<key>NSSupportsLiveActivities</key>
 	<true/>
 	<key>UIInterfaceOrientation</key>

@@ -2,8 +2,8 @@
 // La cuenta es la de Otrofestiv: la página manda esa sesión una vez, acá se pregunta de quién es (identidad.mjs) y se da una propia, que solo sirve para esto.
 // Los permisos se leen en cada pedido: quitar a alguien lo deja afuera al instante.
 const SESION = 60 * 864e5;
-// Tiene un código fijo, para que las tiendas revisen la app: nunca puede tener un permiso de verdad.
-export const DEMO = 'demo@otrofestiv.app';
+// La cuenta de revisores tiene un código fijo: nunca puede tener un permiso de verdad (muestra.mjs).
+import { DEMO, PERMITIDO } from './muestra.mjs'; export { DEMO };
 
 // Más estricto que el del voto: ahí conviene juntar a una persona que escribe su email de dos formas; acá, dos cuentas distintas nunca pueden abrir lo mismo.
 export function cuenta(correo) {
@@ -17,7 +17,7 @@ export const cobertura = que => { const salas = lista(que?.salas ?? [], 200), di
 
 export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
   const clave = s => hash(`equipo|${s}`), texto = x => typeof x === 'string' ? x : '';
-  const roles = async correo => (await q(`with e as (update voto.equipo e set entro=coalesce(entro,$2) where correo_norm=$1 and voto.vigente(e,$2) returning festival,rol)
+  const roles = async correo => (await q(`with e as (update voto.equipo e set entro=coalesce(entro,$2) where correo_norm=$1 and ${PERMITIDO} and voto.vigente(e,$2) returning festival,rol)
     select e.festival,t.nombre,e.rol from e join voto.festival t on t.id=e.festival order by t.nombre,e.rol`, [correo, ahora()]));
   const deSesion = async s => s && typeof s === 'string' ? (await uno('select correo_norm from voto.equipo_sesion where hash=$1 and vence>$2', [clave(s), ahora()]))?.correo_norm ?? null : null;
   const suma = async (accion, fest, id) => q(`insert into voto.auditoria(hora,accion,detalle) values($1,$2,$3::text::jsonb)`, [ahora(), accion, JSON.stringify({ festival: fest, equipo: +id })]);
@@ -26,7 +26,7 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
     async entrarEquipo(token) {
       if (typeof token !== 'string' || token.length > 4000 || !identidad) return { error: 'cuenta' };
       const quien = await identidad(token); if (quien.error) return quien;
-      const c = cuenta(quien.correo); if (!c || c === DEMO) return { roles: [] };
+      const c = cuenta(quien.correo); if (!c) return { roles: [] };
       const r = await roles(c); if (!r.length) return { roles: r };
       const sesion = azar(32), t = ahora();
       await q('delete from voto.equipo_sesion where vence<=$1', [t]);
@@ -38,18 +38,20 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
     // Eliminó su cuenta de Otrofestiv: se borran su email, sus sesiones y su nombre. Lo que escaneó queda, sin decir quién fue.
     async olvidarPersona(sesion) {
       const c = await deSesion(sesion); if (!c) return { error: 'sesión' };
+      // Los revisores también prueban «Eliminar cuenta»: su lugar en el festival de muestra queda, para el próximo.
+      if (c === DEMO) { await q('delete from voto.equipo_sesion where correo_norm=$1', [c]); return { ok: true }; }
       await q(`with s as (delete from voto.equipo_sesion where correo_norm=$1), e as (delete from voto.equipo where correo_norm=$1 returning voluntario)
         update voto.voluntario set activo=false,nombre='Colaborador' where id in(select voluntario from e where voluntario is not null)`, [c]);
       return { ok: true };
     },
     // El festival que coordina esa sesión, o null. Nunca se confía en el que mande la página.
     async coordina(sesion, fest) {
-      const c = await deSesion(sesion); return c ? (await uno(`select e.festival from voto.equipo e where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador' and voto.vigente(e,$3)`, [texto(fest), c, ahora()]))?.festival ?? null : null;
+      const c = await deSesion(sesion); return c ? (await uno(`select e.festival from voto.equipo e where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador' and ${PERMITIDO} and voto.vigente(e,$3)`, [texto(fest), c, ahora()]))?.festival ?? null : null;
     },
     // Quién escanea con esa sesión. También quien ya no está: lo que registró antes de saberlo llega igual, y va a revisión.
     async escanea(sesion, fest) {
       const c = await deSesion(sesion); return c ? uno(`select v.id,v.nombre,v.activo and voto.vigente(e,$3) activo,v.festival from voto.equipo e join voto.voluntario v on v.id=e.voluntario
-        where e.festival=$1 and e.correo_norm=$2 and e.rol='voluntario'`, [texto(fest), c, ahora()]) : undefined;
+        where e.festival=$1 and e.correo_norm=$2 and e.rol='voluntario' and ${PERMITIDO}`, [texto(fest), c, ahora()]) : undefined;
     },
     async invitarCorreo(fest, nombre, correo, que) {
       const c = cuenta(correo), cubre = cobertura(que); if (!c || c === DEMO) return { error: 'correo' }; if (!cubre) return { error: 'función' };
