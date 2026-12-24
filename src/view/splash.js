@@ -48,6 +48,7 @@ function cuando(cfg,lang,hoy=new Date()){
   let d=_langDates(cfg,lang).toLowerCase();
   if(_classifyFestival(cfg)==='postponed') return d[0].toUpperCase()+d.slice(1);
   if(lang==='en') d=d.replace(/(^|[^a-z])([a-z])/g,(_,a,b)=>a+b.toUpperCase());
+  else d=d.replace(/^([a-z]{3}) (\d+(?:–\d+)?)$/,'$2 $1'); // «JUL 1–5» → «1–5 jul»
   const y=(cfg.festivalStartStr||'').slice(0,4);
   return y&&+y!==hoy.getFullYear()?`${d}${lang==='en'?', ':' '}${y}`:d;
 }

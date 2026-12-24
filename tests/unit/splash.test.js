@@ -36,3 +36,8 @@ test('idsDelRiel: corto, y el elegido entra siempre', () => {
   assert.ok(ids.has('ficci65'));
   assert.ok(S.idsDelRiel().size >= 5);
 });
+
+test('en español la fecha siempre es día y después mes', () => {
+  for (const [id, c] of Object.entries(CFG)) if (c.name && c.group !== 'test' && !c.status)
+    assert.match(S.textosSplash(c).linea, /\d+( [a-z]{3})?–\d+ [a-z]{3}( \d{4})?$|^(.* · )?\d+ [a-z]{3}( \d{4})?$/, id);
+});
