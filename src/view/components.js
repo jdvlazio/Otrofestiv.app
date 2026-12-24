@@ -1495,31 +1495,26 @@ export function _renderSplashRailHTML(state, activeFestId, action='selectSplashF
   // FECHA del info, y solo si el año de ESE festival DIFIERE de la temporada
   // (festivalSeasonYear) — ver _fillSplashInfo. A FUTURO, cuando el riel mezcle años,
   // acá cabría un divisor de año (mismo patrón que "ANTERIORES", agrupando por año).
-  // «Próximos» y «En revisión» SEPARAN dos grupos: solo salen si hay algo de los dos
-  // lados. «Anteriores» además NOMBRA el suyo (ver abajo). Si queda de primero corre
-  // el snap inicial: por eso _centrarRiel (controller/festival.js) centra el afiche.
+  // UN SOLO SENTIDO DEL TIEMPO (Juan, 24 dic 2026): lo que ya pasó a la izquierda, lo
+  // que viene a la derecha, igual que en la vista por meses. El riel arranca en lo
+  // que está pasando (_cardDeArranque, controller/festival.js), no en el borde.
+  // Cada rótulo NOMBRA lo que sigue a su derecha.
   const div=lbl=>`<span class="splash-rail-div" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${lbl}</span><span class="srd-bar"></span></span>`;
   const ongoing =current.filter(([,cfg])=>_classifyFestival(cfg)==='ongoing');
   const upcoming=current.filter(([,cfg])=>_classifyFestival(cfg)!=='ongoing');
-  // "PRÓXIMOS" — en curso y por empezar viajaban en el MISMO grupo, sin nada que los
-  // distinga: con FICMA abierto y FICDEH/FINCA a dos días, las tres cards se leían
-  // igual de disponibles. El tier ya existía en _sortFestivals; lo que faltaba era
-  // decirlo en pantalla. Misma tira y misma dirección: los próximos NO se mudan a la
-  // izquierda —eso haría correr el tiempo de derecha a izquierda y obligaría a
-  // arrancar el riel desplazado, que es de lo que depende la preselección—.
   // Aplazados: dentro de los vigentes (siguen siendo noticia, no historia) pero
   // FUERA del grupo «Próximos» — un aplazado no es un próximo: no tiene fecha. Van
   // al final del grupo vigente, con su distintivo como única etiqueta.
   const _upc=upcoming.filter(([,cfg])=>_classifyFestival(cfg)!=='postponed');
   const _post=upcoming.filter(([,cfg])=>_classifyFestival(cfg)==='postponed');
-  let html=ongoing.map(e=>mkCard(e,false)).join('');
-  if((ongoing.length||solo) && _upc.length) html+=div(t('fs_proximos'));
+  // «Anteriores» va SIEMPRE que haya pasados (Juan, 17 dic 2026).
+  let html=past.length?div(t('splash_anteriores')):'';
+  html+=past.reverse().map(e=>mkCard(e,true)).join('');
+  if(past.length && ongoing.length) html+=div(t('splash_en_curso'));
+  html+=ongoing.map(e=>mkCard(e,false)).join('');
+  if((past.length||ongoing.length||solo) && _upc.length) html+=div(t('fs_proximos'));
   html+=_upc.map(e=>mkCard(e,false)).join('');
   html+=_post.map(e=>mkCard(e,false)).join('');
-  // «Anteriores» va SIEMPRE que haya pasados, aunque el riel arranque ahí (Juan,
-  // 17 dic 2026): sin vigentes desaparecía, y nada decía que todo había terminado.
-  if(past.length) html+=div(t('splash_anteriores'));
-  html+=past.map(e=>mkCard(e,true)).join('');
   // Al FINAL de todo y con divisor propio: no compite con los vigentes ni se
   // confunde con un pasado. Un divisor separa dos grupos, así que solo se emite
   // si hay algo antes.

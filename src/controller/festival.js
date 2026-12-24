@@ -135,11 +135,12 @@ function _fillSplashInfo(festId, suave){
   info.classList.remove('cambia');
 }
 
-// _centrarRiel — deja al centro la card elegida o, sin elección, la PRIMERA (la que
-// describe el info). Sin vigentes el riel arranca con el divisor «Anteriores», que
-// de otro modo ocuparía el centro. Solo mueve el scroll: no elige nada.
+// _cardDeArranque — la elegida o, sin elección, lo que está pasando o lo próximo; si
+// todo terminó, lo más reciente, que es lo último de los pasados.
+const _cardDeArranque=rail=>rail.querySelector('.splash-card.on')||rail.querySelector('.splash-card:not(.past,.review)')
+  ||[...rail.querySelectorAll('.splash-card:not(.review)')].pop();
 function _centrarRiel(rail){
-  const card=rail&&(rail.querySelector('.splash-card.on')||rail.querySelector('.splash-card'));
+  const card=rail&&_cardDeArranque(rail);
   if(card) card.scrollIntoView({inline:'center',block:'nearest'});
 }
 
@@ -178,7 +179,7 @@ export function _renderSplashRail(activeFestId){
       if(q&&!q.classList.contains('on')) _marcarSplash(rail,q,true);
     },{passive:true});
   }
-  return activeFestId||rail.querySelector('.splash-card')?.dataset.fest||null;
+  return activeFestId||_cardDeArranque(rail)?.dataset.fest||null;
 }
 let _gestoRiel=false;
 function _marcarSplash(rail,card,suave){

@@ -58,7 +58,7 @@ test('SP1b — deslizar elige mientras se mueve', async ({ page, browserName }) 
   test.skip(browserName === 'webkit', 'WebKit móvil no simula la rueda; SP1 mide el resto');
   await abrir(page);
   const a = await elegido(page);
-  await page.mouse.move(195, 300); await page.mouse.wheel(190, 0);
+  await page.mouse.move(195, 300); await page.mouse.wheel(-190, 0); // hacia atrás: en diciembre todo terminó
   await page.waitForTimeout(900); await page.clock.runFor(300);
   const b = await elegido(page);
   expect(b.elegido).not.toBe(a.elegido);
@@ -155,6 +155,27 @@ for (const [width, height] of ANCHOS) for (const lang of ['es', 'en']) {
     expect(r.botones).toBe(0);
   });
 }
+
+test('SP7 — el tiempo corre igual en el riel y en los meses: lo pasado, a la izquierda', async ({ page }) => {
+  // 24 oct 2026: hay terminados, en curso y próximos a la vez.
+  for (const hoy of [HOY, '2026-10-24T10:00:00-05:00', '2026-08-10T10:00:00-05:00', '2026-01-05T10:00:00-05:00']) {
+    await abrir(page, hoy);
+    const r = await page.evaluate(async () => {
+      const { mesesConFestivales } = await import('/src/view/splash.js');
+      const hijos = [...document.getElementById('splash-rail').children], grupo = [];
+      let g = '';
+      for (const e of hijos) { if (e.matches('.splash-rail-div')) g = e.textContent.trim(); else if (e.dataset.fest) grupo.push([g, e.dataset.fest]); }
+      const fin = grupo.filter(([x]) => x === 'Anteriores').map(([, id]) => FESTIVAL_CONFIG[id].festivalEndStr);
+      const ini = grupo.filter(([x]) => x === 'Próximos').map(([, id]) => FESTIVAL_CONFIG[id].festivalStartStr);
+      const meses = mesesConFestivales().map(([k]) => k);
+      return { rotulos: [...new Set(grupo.map(([x]) => x))], fin, ini, meses, ver: hijos.at(-1).matches('.splash-mas') };
+    });
+    const orden = ['Anteriores', '', 'En curso', 'Próximos'];
+    expect(r.rotulos, hoy).toEqual(orden.filter(x => r.rotulos.includes(x)));
+    for (const l of [r.fin, r.ini, r.meses]) expect(l, hoy).toEqual([...l].sort());
+    expect(r.ver).toBe(true);
+  }
+});
 
 test('SP5 — años: tocar uno lleva al mismo mes o al más cercano', async ({ page }) => {
   await abrir(page);
