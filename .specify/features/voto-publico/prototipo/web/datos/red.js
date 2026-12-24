@@ -1,6 +1,7 @@
 // Lo único que habla con el servidor.
+import { alDiaConLaVersion } from './version.js';
 // Sin certificado de confianza el navegador no lo permite: la página funciona igual, pero sin internet no vuelve a abrir.
-navigator.serviceWorker?.register('/sw.js').catch(() => {});
+alDiaConLaVersion('/sw.js', () => conPlazo(8000, signal => fetch('/version.json', { cache: 'no-store', signal }).then(r => r.ok ? r.json() : {}).then(x => x.version)));
 // Al publicar las páginas aparte, compilar.mjs pone acá la dirección de la función.
 const API = '/api';
 // Dónde se inicia sesión con la cuenta de Otrofestiv. compilar.mjs pone la dirección y la clave pública que usa la app.

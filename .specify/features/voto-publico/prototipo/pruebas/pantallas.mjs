@@ -27,7 +27,7 @@ const HOY = [F(0, -10), F(1, 120), F(2, -200)], V = {
   '07-dos-abiertas': async () => { const p = await lector([F(0, -10), F(1, 15), F(2, 200)]); await p.getByRole('button', { name: 'Escanear' }).nth(1).waitFor(); return p; },
   '08-todavia-no': async () => { const p = await lector([F(0, 90), F(1, 200)]); await p.getByText('Todavía no podés escanear.').waitFor(); return p; },
   '09-ya-no-quedan': async () => { const p = await lector([F(0, -200), F(1, -90)]); await p.getByText('Ya no quedan funciones por escanear.').waitFor(); return p; },
-  '10-sin-permiso': async () => { const p = await lector(HOY, { camara: false }); await p.getByRole('button', { name: 'Escanear' }).click(); await p.getByText('Permití usar la cámara').waitFor(); return p; },
+  '10-sin-permiso': async () => { const p = await lector(HOY, { camara: false }); await p.getByRole('button', { name: 'Escanear' }).click(); await p.getByText('Permití usar la cámara').waitFor(); await p.getByRole('button', { name: 'Reintentar' }).waitFor(); return p; },
   '11-invitacion-mala': async () => { const p = await lector([], { error: 'invitación' }); await p.getByText('La invitación no funciona').waitFor(); return p; } };
 
 // Coordinación, como la vería un festival: sin lo que solo existe en la prueba.

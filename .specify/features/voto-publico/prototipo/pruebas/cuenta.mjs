@@ -93,6 +93,16 @@ try {
   // La Cuenta: ahora con dos modos. Va y vuelve por el mismo lugar.
   await p.reload(); await p.locator('.dtab').first().waitFor(); await p.waitForTimeout(800); await B(p, 'Cuenta').click(); await foto(p, '14-cuenta'); assert.equal(await p.locator('.modo').count(), 3);
   await p.locator('.modo', { hasText: 'Colaborador' }).click(); await p.waitForURL(/lector\.html/); await ve(p, 'Hola, Coordi'); await B(p, 'Cuenta').click(); await foto(p, '15-cuenta-voluntario'); await p.keyboard.press('Escape'); assert.equal(await p.locator('.modo').count(), 0);
+  // Como la app: con el servidor mudo abre al instante con lo último que se vio, y se pone al día cuando contesta.
+  await p.goto(`${U}/equipo/coordinador.html?f=ficci66`); await p.locator('.dtab').first().waitFor(); await p.waitForTimeout(1500);
+  const caja = 'voto.coord.ficci66.coordinacion@ejemplo.com', guardada = await p.evaluate(k => localStorage.getItem(k), caja); assert.ok(guardada); assert.deepEqual(JSON.parse(guardada).d.mensajes, []);
+  let soltar; const mudo = new Promise(r => { soltar = r; }); await p.route('**/api/coord/ver', async r => { await mudo; await r.continue(); });
+  await p.reload(); await p.locator('.dtab').first().waitFor({ timeout: 3000 }); assert.equal(await p.getByText('Cargando…').count(), 0); await foto(p, '15b-al-instante');
+  const alDia = p.waitForResponse('**/api/coord/ver'); soltar(); assert.ok((await (await alDia).json()).funciones.length); await p.unroute('**/api/coord/ver');
+  // Lo guardado que ya no sirve no estorba, y una respuesta que no se puede dibujar ofrece reintentar.
+  const antes = errores.length; await p.evaluate(k => localStorage.setItem(k, JSON.stringify({ d: { funciones: [null] } })), caja); await p.reload(); await p.locator('.dtab').first().waitFor();
+  await p.route('**/api/coord/ver', r => r.fulfill({ json: { ahora: Date.now(), funciones: [null] } })); await p.evaluate(k => localStorage.removeItem(k), caja); await p.reload();
+  await B(p, 'Reintentar').waitFor(); assert.equal(await p.getByText('Cargando…').count(), 0); await p.unroute('**/api/coord/ver'); await B(p, 'Reintentar').click(); await p.locator('.dtab').first().waitFor(); errores.length = antes;
   await p.goto(`${U}/equipo/`); await p.locator('.modo').first().waitFor(); await foto(p, '16-elegir-modo'); await p.locator('.modo', { hasText: 'Coordinador' }).click(); await p.waitForURL(/coordinador\.html/);
   // El día del festival, con la puerta abierta: escanea sin señal, cierra, vuelve a abrir y todo sube.
   await apagar(s); poner(HOY); s = await prender(); await v.goto(`${U}/equipo/`); await v.getByRole('heading', { name: 'Hola, Vale' }).waitFor(); await v.waitForTimeout(1200); await foto(v, '17-voluntario');
@@ -106,7 +116,7 @@ try {
   // Retirar la deja afuera, y cerrar sesión la olvida en el celular.
   await p.reload(); await B(p, 'Equipo').click(); await p.waitForTimeout(900); await p.getByRole('button', { name: /^Vale/ }).click(); await p.waitForTimeout(400); await B(p, 'Retirar').click(); await p.waitForTimeout(300); await p.locator('.conflict-modal-btn.confirm').click(); await ve(p, 'Vale ya no puede escanear');
   await v.reload(); await ve(v, 'Ya no estás en este equipo'); await foto(v, '19-sin-permiso'); await B(v, 'Volver a entrar').click(); await ve(v, 'Ese email no está en ningún equipo');
-  await p.waitForTimeout(700); await B(p, 'Cuenta').click(); await B(p, 'Cerrar sesión').click(); await p.getByLabel('Tu email').waitFor(); assert.equal(await p.evaluate(() => localStorage.getItem('otrofestiv_equipo')), '');
+  await p.waitForTimeout(700); await B(p, 'Cuenta').click(); await B(p, 'Cerrar sesión').click(); await p.getByLabel('Tu email').waitFor(); assert.equal(await p.evaluate(() => localStorage.getItem('otrofestiv_equipo')), ''); assert.equal(await p.evaluate(() => Object.keys(localStorage).filter(k => k.startsWith('voto.coord.')).length), 0);
   await p.goto(`${U}/equipo/coordinador.html?f=ficci66`); await p.waitForURL(/\/equipo\/$/); // sin sesión no se ve nada
   assert.deepEqual(errores, []);
   // Sin sesión, o con una que ya no sirve, ninguna página se queda recargando.

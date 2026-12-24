@@ -72,10 +72,13 @@ async function escanear(f) {
   const despierta = () => navigator.wakeLock?.request('screen').then(w => viva ? vigilia = w : w.release()).catch(() => {});
   const prender = async () => { const x = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); if (!viva) return x.getTracks().forEach(t => t.stop()); flujo = x; x.getTracks().forEach(t => t.addEventListener('ended', volver)); video.srcObject = x; await video.play(); };
   // Una llamada o cambiar de aplicación puede cortar la cámara y dejar que la pantalla se apague: al volver se piden otra vez.
-  const volver = async () => { if (!viva || document.hidden || prendiendo) return; if (!vigilia || vigilia.released) despierta(); if (flujo?.getTracks().some(t => t.readyState === 'live')) return video.paused && video.play().catch(() => {});
-    prendiendo = true; try { await prender(); } catch { /* se intenta al volver otra vez */ } finally { prendiendo = false; } };
-  try { await prender(); if (!viva) return; despierta(); document.addEventListener('visibilitychange', volver); apagar = salir; }
-  catch { aviso.textContent = 'Permití usar la cámara'; pista.textContent = ''; return; }
+  // Sin permiso no se queda ahí: se intenta otra vez al volver a la página, por ejemplo después de permitirla en los ajustes, o con el botón.
+  const otraVez = el('button', { className: 'auth-send-btn', hidden: true, onclick: () => intentar() }, 'Reintentar'); aviso.parentNode.append(otraVez);
+  const intentar = async () => { if (prendiendo) return; prendiendo = true;
+    try { await prender(); if (viva && (!vigilia || vigilia.released)) despierta(); if (viva && !otraVez.hidden) { otraVez.hidden = true; aviso.textContent = 'Apuntá al QR'; pista.textContent = AYUDA; } }
+    catch { if (viva) { otraVez.hidden = false; aviso.textContent = 'Permití usar la cámara'; pista.textContent = ''; } } finally { prendiendo = false; } };
+  const volver = async () => { if (!viva || document.hidden || prendiendo) return; if (flujo?.getTracks().some(t => t.readyState === 'live')) { if (!vigilia || vigilia.released) despierta(); return video.paused && video.play().catch(() => {}); } await intentar(); };
+  apagar = salir; document.addEventListener('visibilitychange', volver); await intentar();
   const lienzo = document.createElement('canvas'), c = lienzo.getContext('2d', { willReadFrequently: true });
   // Mientras la cámara siga viendo el mismo QR, el resultado no cambia; otro QR lo reemplaza al instante.
   // Un solo plazo: si la pantalla ya volvió a «Apuntá al QR», la próxima lectura es nueva. Con dos plazos, un QR mostrado otra vez repetía «Registrado».
