@@ -37,24 +37,30 @@ const conRenglones = page => page.evaluate(() => {
   };
 });
 
-test('SP1 — siempre hay un festival elegido, y es el del centro', async ({ page, browserName }) => {
+// Qué festival está elegido y cuál quedó al centro.
+const elegido = page => page.evaluate(() => {
+  const r = document.getElementById('splash-rail'), m = innerWidth / 2;
+  const c = [...r.querySelectorAll('.splash-card')].map(e => { const b = e.getBoundingClientRect(); return [Math.abs(b.left + b.width / 2 - m), e.dataset.fest]; }).sort((a, b) => a[0] - b[0])[0];
+  return { on: r.querySelector('.on')?.dataset.fest, elegido: _splashSelectedFestId, centro: c[1], lejos: c[0], entrar: !document.getElementById('splash-enter-btn').disabled, n: r.querySelectorAll('.splash-card').length };
+});
+
+test('SP1 — siempre hay un festival elegido, y es el del centro', async ({ page }) => {
   await abrir(page);
-  const lee = () => page.evaluate(() => {
-    const r = document.getElementById('splash-rail'), m = innerWidth / 2;
-    const c = [...r.querySelectorAll('.splash-card')].map(e => { const b = e.getBoundingClientRect(); return [Math.abs(b.left + b.width / 2 - m), e.dataset.fest]; }).sort((a, b) => a[0] - b[0])[0];
-    return { on: r.querySelector('.on')?.dataset.fest, elegido: _splashSelectedFestId, centro: c[1], lejos: c[0], entrar: !document.getElementById('splash-enter-btn').disabled, n: r.querySelectorAll('.splash-card').length };
-  });
-  const a = await lee();
+  const a = await elegido(page);
   expect(a.entrar).toBe(true);
   expect(a.on).toBe(a.elegido);
   expect(a.centro).toBe(a.elegido);
   expect(a.lejos).toBeLessThan(1.5);
   expect(a.n, 'el riel es corto').toBeLessThanOrEqual(6);
-  if (browserName === 'webkit') return; // WebKit móvil no simula la rueda; el resto se midió arriba
-  // Deslizar elige mientras se mueve.
+});
+
+test('SP1b — deslizar elige mientras se mueve', async ({ page, browserName }) => {
+  test.skip(browserName === 'webkit', 'WebKit móvil no simula la rueda; SP1 mide el resto');
+  await abrir(page);
+  const a = await elegido(page);
   await page.mouse.move(195, 300); await page.mouse.wheel(190, 0);
   await page.waitForTimeout(900); await page.clock.runFor(300);
-  const b = await lee();
+  const b = await elegido(page);
   expect(b.elegido).not.toBe(a.elegido);
   expect(b.centro).toBe(b.elegido);
   expect(b.lejos).toBeLessThan(1.5);
