@@ -121,7 +121,8 @@ test('un QR que la puerta no leería no llega a existir', async () => {
   const m = await mundo(), meter = (id, qr) => m.q('insert into voto.pase(id,correo,correo_norm,creado,qr) values($1,$1,$1,now(),$2)', [id, qr]);
   // El del 24 dic: un pase de muestra con un código sin la marca. Y al revés, y uno que el lector no sabe leer.
   for (const [id, qr] of [['muestra-x', 'a'.repeat(32)], ['persona', 'muestra-1'], ['raro', 'con|barra'], ['largo', 'a'.repeat(65)]]) await assert.rejects(meter(id, qr), /qr_legible/);
-  // Aunque la base lo dejara pasar, no se entrega.
+  // Aunque la base lo dejara pasar, no se entrega. En la base real el servidor no tiene permiso ni para probarlo.
+  if (POSTGRES) return assert.rejects(m.q('alter table voto.pase drop constraint qr_legible'), /must be owner/);
   await m.q('alter table voto.pase drop constraint qr_legible'); await meter('muestra-x', 'a'.repeat(32)); await assert.rejects(m.qrDe('muestra-x'), /no se entrega/);
 });
 test('los QR de hoy se siguen leyendo aunque cambie el programa', () => {
