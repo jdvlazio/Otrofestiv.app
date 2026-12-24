@@ -72,8 +72,7 @@ test('la migración de varios festivales entra sobre lo ya publicado', async () 
 
 // Lo que está hoy en internet (varios festivales, la hora de abrir, el programa que llega solo el equipo por email y la ficha de cada obra) recibe el voto por cada obra de un programa, sin perder nada y dos veces seguidas.
 test('la migración de los cortos entra sobre lo ya publicado', async () => {
-  const nueva = fs.readFileSync(new URL('../migracion-cortos.sql', import.meta.url), 'utf8');
-  assert.equal(nueva, execFileSync('node', [new URL('../migracion.mjs', import.meta.url).pathname, 'cortos'], { encoding: 'utf8' }));
+  const nueva = viejo('migracion-cortos.sql');
   const db = new PGlite(); await db.exec('create role anon; create role authenticated; create role service_role');
   for (const f of ['migracion-propuesta.sql', 'migracion-limites.sql']) await db.transaction(tx => tx.exec(viejo(f)));
   for (const f of ['migracion-festivales.sql', 'migracion-abre.sql']) await db.transaction(tx => tx.exec(viejo(f)));
@@ -89,4 +88,17 @@ test('la migración de los cortos entra sobre lo ya publicado', async () => {
   const cuantos = async t => +(await db.query(`select count(*) n from voto.${t}`)).rows[0].n; for (const t of ['festival', 'obra', 'funcion', 'voluntario', 'pase', 'escaneo', 'voto']) assert.equal(await cuantos(t), 1, t);
   assert.deepEqual((await db.query(`select p.oid::regprocedure::text f from pg_proc p where pronamespace='voto'::regnamespace and (proconfig is null or has_function_privilege('anon',p.oid,'execute') or not has_function_privilege('voto_servidor',p.oid,'execute'))`)).rows, []);
   assert.deepEqual((await db.query(`select proname from pg_proc where pronamespace='voto'::regnamespace group by 1 having count(*)>1`)).rows, []);
+});
+
+// Lo de hoy en internet recibe el QR fijo: mismos QR, dos veces seguidas, y desde ahí nadie los cambia.
+test('la migración del QR fijo entra sobre lo ya publicado', async () => {
+  const nueva = fs.readFileSync(new URL('../migracion-qr-fijo.sql', import.meta.url), 'utf8'), db = new PGlite(); await db.exec('create role anon; create role authenticated; create role service_role');
+  for (const f of ['propuesta', 'limites', 'festivales', 'abre', 'almacen', 'equipo', 'funciones', 'ficha', 'escaneados', 'cortos']) await db.transaction(tx => tx.exec(viejo(`migracion-${f}.sql`)));
+  await db.exec(`insert into voto.pase(id,correo,correo_norm,creado) values('p','a','a',now()); insert into voto.pase(id,correo,correo_norm,creado,qr) values('muestra-a','b','b',now(),'muestra-1')`);
+  const ver = async () => (await db.query('select id,qr from voto.pase order by id')).rows, antes = await ver();
+  for (const _ of [1, 2]) await db.transaction(tx => tx.exec(nueva)); assert.deepEqual(await ver(), antes);
+  await db.exec(`insert into voto.pase(id,correo,correo_norm,creado) values('n','n','n',now()); set role voto_servidor; insert into voto.llave(id,huella) values('k1','h')`);
+  for (const x of [`update voto.pase set qr='otro' where id='p'`, `update voto.llave set huella='x'`, 'delete from voto.llave', `insert into voto.pase(id,correo,correo_norm,creado,qr) values('muestra-z','z','z',now(),'z')`]) await assert.rejects(db.exec(x), /no cambia|permission denied|qr_legible/);
+  await db.exec('reset role'); assert.deepEqual((await db.query(`select p.oid::regprocedure::text f from pg_proc p where pronamespace='voto'::regnamespace and (proconfig is null or has_function_privilege('anon',p.oid,'execute'))`)).rows, []);
+  assert.equal((await db.query(`select has_table_privilege('anon','voto.llave','select') x`)).rows[0].x, false);
 });

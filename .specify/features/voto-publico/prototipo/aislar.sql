@@ -15,6 +15,8 @@ grant usage on schema voto to voto_servidor;
 grant select, insert, update, delete on all tables in schema voto to voto_servidor;
 -- El registro de correcciones solo crece.
 revoke update, delete on voto.auditoria from voto_servidor;
+-- La huella de la clave de los QR se anota una vez.
+do $$ begin if to_regclass('voto.llave') is not null then revoke update, delete on voto.llave from voto_servidor; end if; end $$;
 grant execute on all functions in schema voto to voto_servidor;
 do $$ declare x record; begin
   for x in select c.oid::regclass t from pg_class c where c.relnamespace='voto'::regnamespace and c.relkind='r' loop

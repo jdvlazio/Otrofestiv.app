@@ -11,6 +11,8 @@ if (process.argv[2] === '--equipo') {
   const sitio = paginas({ api, equipo: true }), destino = path.join(app, 'equipo');
   if (fs.existsSync(destino)) throw Error(`${destino} ya existe`);
   for (const [ruta, { leer }] of Object.entries(sitio)) { const a = path.join(app, ruta.endsWith('/') ? `${ruta}index.html` : ruta); fs.mkdirSync(path.dirname(a), { recursive: true }); fs.writeFileSync(a, leer()); }
+  // El QR del festival de muestra, en una dirección fija: Google la pide para revisar la cámara. No sirve en ningún otro festival. Sale de qr-muestra.mjs.
+  fs.copyFileSync(new URL('qr-muestra.png', import.meta.url), path.join(destino, 'qr-muestra.png'));
   console.log(`${Object.keys(sitio).length} archivos en ${destino}`); process.exit(0);
 }
 const [, , api, web, salida = new URL('./salida', import.meta.url).pathname] = process.argv;
