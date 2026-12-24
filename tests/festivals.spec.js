@@ -75,11 +75,10 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
       aplazadosVencidos: aplazadosVencidos.map(id => {
         const hijos = [...document.querySelector('#splash-rail').children];
         const idxDiv = hijos.findIndex(el => el.classList.contains('splash-rail-div')
-          && /anteriores|previous/i.test(el.textContent));
+          && /anteriores|previous|próximos|upcoming/i.test(el.textContent)); // la raya que cierra a los pasados
         const idxCard = hijos.findIndex(el => el.dataset && el.dataset.fest === id);
         return {
           id,
-          // «Anteriores» cierra el tramo de los pasados (24 dic 2026).
           enPasados: idxDiv !== -1 && idxCard < idxDiv && hijos[idxCard].classList.contains('past'),
           marcado: !!document.querySelector(`#splash-rail .splash-card[data-fest="${id}"].postponed`),
         };
@@ -100,14 +99,14 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
   expect(r.revisionAlFinal, 'las cards en revisión van al final del riel').toBe(true);
   expect(r.tieringOk, 'los pasados van a la izquierda de los vigentes').toBe(true);
   expect(r.arrancaBien, 'el riel arranca en lo vigente, o en lo más reciente').toBe(true);
-  // «Anteriores» existe siempre que haya pasados (Juan, 17 y 24 dic 2026).
-  expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast);
+  // Una raya por frontera: «Anteriores», o «Próximos» si vienen pegados (24 dic 2026).
+  expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast && (r.hasOngoing || !r.hasUpcoming));
   // Con el divisor de primero, el centro sigue siendo una card (la que describe el info).
   expect(r.desvioCentro, 'la card elegida o la primera queda al centro').toBeLessThan(2);
   // Cuarto sumando: «En revisión» separa ese grupo del resto, y se emite con la
   // misma regla —solo si hay algo antes—. Un festival en revisión existe pocos
   // días al año, así que este término es 0 casi siempre.
-  const esperados = (r.hasPast ? 1 : 0) + (r.hasPast && r.hasOngoing ? 1 : 0) + (r.hasUpcoming ? 1 : 0)
+  const esperados = (r.hasPast && (r.hasOngoing || !r.hasUpcoming) ? 1 : 0) + (r.hasUpcoming ? 1 : 0)
     + (r.hayRevision && (r.hasCurrent || r.hasPast) ? 1 : 0);
   expect(r.divisores.length, `divisores: ${JSON.stringify(r.divisores)}`).toBe(esperados);
 });

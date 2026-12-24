@@ -166,15 +166,17 @@ test('SP7 — el tiempo corre igual en el riel y en los meses: lo pasado, a la i
       const { mesesConFestivales } = await import('/src/view/splash.js');
       const hijos = [...document.getElementById('splash-rail').children], grupo = [];
       let g = '', ver = hijos[0].matches('.splash-mas');
-      for (const e of hijos) { if (e.matches('.splash-rail-div')) g = e.textContent.trim(); else if (e.dataset.fest) grupo.push([e.matches('.past') ? 'pasado' : g, e.dataset.fest]); }
+      for (const e of hijos) { if (e.matches('.splash-rail-div')) g = e.textContent.trim(); else if (e.dataset.fest) grupo.push([e.matches('.past') ? 'pasado' : g === 'Anteriores' ? 'en curso' : g || 'en curso', e.dataset.fest]); }
       const fin = grupo.filter(([x]) => x === 'pasado').map(([, id]) => FESTIVAL_CONFIG[id].festivalEndStr);
       const ini = grupo.filter(([x]) => x === 'Próximos').map(([, id]) => FESTIVAL_CONFIG[id].festivalStartStr);
       const meses = mesesConFestivales().map(([k]) => k);
-      return { rotulos: [...new Set(grupo.map(([x]) => x))], fin, ini, meses, ver, hayPasado: !!document.querySelector('#splash-rail .past') };
+      const seguidas = hijos.some((e, i) => i && e.matches('.splash-rail-div') && hijos[i - 1].matches('.splash-rail-div'));
+      return { rotulos: [...new Set(grupo.map(([x]) => x))], fin, ini, meses, seguidas, ver, hayPasado: !!document.querySelector('#splash-rail .past') };
     });
-    const orden = ['pasado', '', 'En curso', 'Próximos'];
+    const orden = ['pasado', 'en curso', 'Próximos'];
     expect(r.rotulos, hoy).toEqual(orden.filter(x => r.rotulos.includes(x)));
     for (const l of [r.fin, r.ini, r.meses]) expect(l, hoy).toEqual([...l].sort());
+    expect(r.seguidas, `${hoy}: dos rayas seguidas`).toBe(false);
     expect(r.ver, 'la flecha sale si y solo si hay pasados').toBe(r.hayPasado);
   }
 });

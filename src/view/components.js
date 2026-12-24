@@ -1498,7 +1498,8 @@ export function _renderSplashRailHTML(state, activeFestId, action='selectSplashF
   // UN SOLO SENTIDO DEL TIEMPO (Juan, 24 dic 2026): lo que ya pasó a la izquierda, lo
   // que viene a la derecha, igual que en la vista por meses. El riel arranca en lo
   // que está pasando (_cardDeArranque, controller/festival.js), no en el borde.
-  // «Anteriores» nombra lo de su izquierda; los demás, lo de su derecha.
+  // «Anteriores» nombra lo de su izquierda; los demás, lo de su derecha. En curso no
+  // lleva rótulo (Juan, 24 dic 2026): va encendido, con punto verde y justo después.
   const div=lbl=>`<span class="splash-rail-div" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${lbl}</span><span class="srd-bar"></span></span>`;
   const ongoing =current.filter(([,cfg])=>_classifyFestival(cfg)==='ongoing');
   const upcoming=current.filter(([,cfg])=>_classifyFestival(cfg)!=='ongoing');
@@ -1507,11 +1508,11 @@ export function _renderSplashRailHTML(state, activeFestId, action='selectSplashF
   // al final del grupo vigente, con su distintivo como única etiqueta.
   const _upc=upcoming.filter(([,cfg])=>_classifyFestival(cfg)!=='postponed');
   const _post=upcoming.filter(([,cfg])=>_classifyFestival(cfg)==='postponed');
-  // «Anteriores» va SIEMPRE que haya pasados, en la frontera donde terminan: es lo
+  // UNA raya por frontera, nunca dos seguidas: si tras los pasados vienen directo los
+  // próximos, la raya dice «Próximos», que es donde abre el riel. Si no, «Anteriores»: es lo
   // que se ve al lado del afiche cuando el riel abre en uno que ya pasó (Juan, 24 dic).
   let html=past.reverse().map(e=>mkCard(e,true)).join('');
-  if(past.length) html+=div(t('splash_anteriores'));
-  if(past.length && ongoing.length) html+=div(t('splash_en_curso'));
+  if(past.length && (ongoing.length||!_upc.length)) html+=div(t('splash_anteriores'));
   html+=ongoing.map(e=>mkCard(e,false)).join('');
   if((past.length||ongoing.length||solo) && _upc.length) html+=div(t('fs_proximos'));
   html+=_upc.map(e=>mkCard(e,false)).join('');
