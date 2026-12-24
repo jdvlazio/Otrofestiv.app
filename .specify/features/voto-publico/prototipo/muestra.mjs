@@ -27,7 +27,9 @@ export const muestra = ({ q, uno, ahora, qrDe }) => {
       await q(`insert into voto.equipo(festival,correo,correo_norm,rol,voluntario,desde,entro) values($1,$2,$2,'voluntario',$1,$3,$3) on conflict do nothing`, [MUESTRA, DEMO, t]);
       const qr = [];
       for (const p of PASES) {
-        const correo = `${p}@muestra.test`; await q('insert into voto.pase(id,correo,correo_norm,creado) values($1,$2,$2,$3) on conflict do nothing', [`muestra-${p}`, correo, t]);
+        const correo = `${p}@muestra.test`;
+        // El celular solo ve el código del QR, nunca el id del pase: el código también tiene que decir que es de muestra (web/dominio/muestra.js).
+        await q(`insert into voto.pase(id,correo,correo_norm,creado,qr) values($1,$2,$2,$3,'${MUESTRA}-'||replace(gen_random_uuid()::text,'-','')) on conflict do nothing`, [`muestra-${p}`, correo, t]);
         qr.push(await qrDe((await uno('select id from voto.pase where correo_norm=$1', [correo])).id));
       }
       await renovarMuestra(); return { ok: true, qr };

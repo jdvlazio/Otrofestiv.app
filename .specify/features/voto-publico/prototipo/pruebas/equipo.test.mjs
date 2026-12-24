@@ -1,6 +1,6 @@
 // El equipo por email: quién entra, a qué festival, y qué pasa cuando deja de estar. Y un festival que empieza sin programa.
 import { test } from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
-import { llavesNuevas } from '../nucleo.mjs'; import { cuenta, DEMO } from '../equipo.mjs'; import { identidad } from '../identidad.mjs';
+import { llavesNuevas } from '../nucleo.mjs'; import { cuenta, DEMO } from '../equipo.mjs'; import { identidad } from '../identidad.mjs'; import { deAca } from '../web/dominio/muestra.js';
 import { atender, coordinacion, cuentas, generales, publicas } from '../api.mjs'; import { base } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`), GENERAL = 'clave-general', DIA = 864e5;
@@ -43,6 +43,8 @@ test('la cuenta de demostración nunca tiene un permiso', async () => {
 });
 test('los revisores de las tiendas escanean en el festival de muestra, cualquier día, y en ningún otro', async () => {
   const m = await dos(), { qr } = await m.general('muestra'), sesion = await m.entrar(DEMO), t = () => +m.ahora();
+  // Lo mismo que mira el celular antes de aceptarlo: con el QR de verdad, no con un nombre inventado (24 dic: el lector rechazaba los tres).
+  for (const x of qr) assert.ok(deAca(x.split('|')[2], 'muestra') && !deAca(x.split('|')[2], 'uno'));
   assert.deepEqual((await m.pedir('equipo/roles', { sesion })).roles, [{ festival: 'muestra', nombre: 'Festival de muestra', rol: 'voluntario' }]);
   // Un año de días salteados, a horas distintas: siempre hay dos funciones abiertas, con tiempo, y los mismos QR sirven.
   for (let i = 0; i < 25; i++) {
