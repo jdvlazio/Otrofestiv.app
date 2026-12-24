@@ -36,7 +36,7 @@ function cuentasDeLaApp() {
 }
 // Todo lo propio pasa a colgar de /equipo: así el guardado sin internet de estas páginas no depende del de la app, ni lo toca.
 function colgar(sitio) {
-  const rutas = new Set(Object.keys(sitio).filter(r => r !== '/')), mudar = t => t.replace(/(["'])(\/[\w./-]+)\1/g, (x, c, r) => rutas.has(r) ? `${c}${EQUIPO}${r}${c}` : x);
+  const rutas = new Set(Object.keys(sitio).filter(r => r !== '/')), mudar = t => t.replace(/(["'])(\/[\w./-]+)\1/g, (x, c, r) => rutas.has(r) || r === '/version.json' ? `${c}${EQUIPO}${r}${c}` : x);
   const una = x => /^(text\/|font)/.test(x.tipo) && !x.tipo.startsWith('font') ? { ...x, leer: () => mudar(String(x.leer())) } : x;
   return Object.fromEntries(Object.entries(sitio).filter(([r]) => r !== '/equipo.html').map(([r, x]) => [`${EQUIPO}${r}`, una(x)]));
 }
@@ -71,9 +71,23 @@ export function paginas({ api, robots, equipo } = {}) {
   return conGuardado(equipo ? colgar(sitio) : sitio, equipo ? `${EQUIPO}/sw.js` : '/sw.js');
 }
 // La lista y la versión de lo que queda en el celular se sacan de lo que de verdad se publica.
+// La versión va también en la dirección de cada pieza: el celular nunca junta piezas de dos versiones, aunque no pueda guardar las páginas.
+const PIDE = /((?:\bfrom|\bimport)\s*\(?\s*)(['"])((?:\.{0,2}\/)[^'"?]+\.js)\2/g;
 function conGuardado(sitio, sw) {
-  const guardadas = Object.keys(sitio).filter(r => r !== sw && !r.startsWith('/wallet/')), plantilla = sitio[sw].leer;
-  sitio[sw].leer = () => { const h = crypto.createHash('sha256'); for (const r of guardadas) h.update(r).update(sitio[r].leer());
-    return String(plantilla()).replace('VERSION', h.digest('hex').slice(0, 12)).replace('LISTA = []', `LISTA = ${JSON.stringify(guardadas)}`); };
+  const base = sw.slice(0, -'/sw.js'.length), guardadas = Object.keys(sitio).filter(r => r !== sw && !r.startsWith('/wallet/')), crudas = Object.fromEntries(Object.entries(sitio).map(([r, x]) => [r, x.leer]));
+  let hecha; const version = () => { if (!hecha) { const h = crypto.createHash('sha256'); for (const r of guardadas) h.update(r).update(crudas[r]()); hecha = h.digest('hex').slice(0, 12); } return hecha; };
+  const sinNotas = t => t.replace(/(^|\s)\/\/.*$/gm, '$1');
+  // Todo lo que pide una página, para bajarlo junto y no de a una pieza.
+  const piezas = desde => { const son = new Set(), cola = [desde]; while (cola.length) { const r = cola.pop(); if (son.has(r) || !crudas[r]) continue; son.add(r);
+    for (const m of sinNotas(String(crudas[r]())).matchAll(PIDE)) cola.push(path.posix.resolve(path.posix.dirname(r), m[3])); } return [...son]; };
+  for (const r of guardadas) {
+    const { tipo } = sitio[r];
+    if (tipo === MIME.js) sitio[r].leer = () => String(crudas[r]()).replace(PIDE, (x, a, c, d) => `${a}${c}${d}?v=${version()}${c}`).replace("const VERSION = '';", () => `const VERSION = '${version()}';`);
+    if (tipo === MIME.html) sitio[r].leer = () => { const t = String(crudas[r]()), entrada = /type="module" src="([^"]+)"/.exec(t)[1];
+      return t.replace(/(href|src)="(\/[^"?]+\.(?:css|js))"/g, (x, a, d) => `${a}="${d}?v=${version()}"`)
+        .replace('</head>', () => `${piezas(entrada).map(p => `<link rel="modulepreload" href="${p}?v=${version()}">`).join('')}</head>`); };
+  }
+  sitio[`${base}/version.json`] = { tipo: 'application/json', leer: () => JSON.stringify({ version: version() }) };
+  sitio[sw].leer = () => String(crudas[sw]()).replace('VERSION', version()).replace('LISTA = []', `LISTA = ${JSON.stringify(guardadas)}`);
   return sitio;
 }
