@@ -15,7 +15,7 @@ await p.goto(`${origen}/coordinador.html#simulado`); await B('Rechazar').waitFor
 // Doble toque: resuelve uno solo.
 const caja = await B('Rechazar').boundingBox(), x = caja.x + 20, y = caja.y + 10; await p.touchscreen.tap(x, y); await p.waitForTimeout(250); await p.touchscreen.tap(x, y); await calma(); assert.equal(cuantos('resolver'), 1);
 // Lo escrito sobrevive a un dato nuevo, a cerrar la hoja y a tocar afuera, que cierra sin invitar.
-await ir('Colaboradores'); await llenar('Carla'); await soltar(); extra = 1; await p.waitForTimeout(10600); assert.equal(await campo.inputValue(), 'Carla'); await B('Cancelar').click(); await calma();
+await ir('Equipo'); await llenar('Carla'); await soltar(); extra = 1; await p.waitForTimeout(10600); assert.equal(await campo.inputValue(), 'Carla'); await B('Cancelar').click(); await calma();
 await B('Invitar colaborador').click(); assert.equal(await campo.inputValue(), 'Carla'); await calma(); await p.touchscreen.tap(200, 60); await hoja.waitFor({ state: 'detached' }); assert.equal(cuantos('invitar'), 0); await B('Invitar colaborador').click();
 // Sin red: avisa, conserva el nombre y se recupera.
 red = false; await B('Crear invitación').click(); await toast.filter({ hasText: 'Sin conexión. Intentá de nuevo.' }).waitFor(); assert.equal(await campo.inputValue(), 'Carla'); assert.ok(await toast.evaluate(n => { const r = n.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight && document.elementFromPoint(r.left + 5, r.top + 5) !== null; })); await foto('sin-red');

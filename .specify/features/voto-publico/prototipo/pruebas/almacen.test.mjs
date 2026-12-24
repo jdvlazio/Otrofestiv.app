@@ -15,10 +15,10 @@ const escanear = async (s, vol, f, pase, hora) => (await s.api.uno('select voto.
 const uno = FICCI.films.find(f => f.title === 'Feito Pipa'), doble = FICCI.films.filter(f => ['Planas, testimonio de un etnocidio', 'Campesinos'].includes(f.title) && f.day === 'Viernes');
 
 test('FICCI entero: nada se pierde y todo trae afiche', async () => {
-  const s = await armar(), r = await s.api.crearDelAlmacen('ficci-65'); assert.equal(r.funciones, 168); assert.equal(r.obras, 100); assert.equal(r.nombre, 'FICCI 65'); assert.equal(r.id, F); assert.ok(r.clave);
+  const s = await armar(), r = await s.api.crearDelAlmacen('ficci-65'); assert.equal(r.funciones, 168); assert.equal(r.obras, 195, '75 obras solas, 25 programas y las 95 obras de adentro'); assert.equal(r.nombre, 'FICCI 65'); assert.equal(r.id, F); assert.ok(r.clave);
   const d = await s.coord.ver({}, F); assert.equal(d.funciones.length, 167, 'la función doble se ve una sola vez');
   for (const f of FICCI.films) { const x = await s.fun(f.id); assert.equal(+x.inicio, +new Date(`${FICCI.festivalDates[f.day]}T${f.time}:00-05:00`)); assert.equal(x.sala, f.venue); }
-  const { obras } = await s.api.afiches(F); assert.equal(Object.keys(obras).length, 100); for (const o of Object.values(obras)) assert.ok(o.afiche || o.piezas?.length > 1); assert.ok(Object.values(obras).every(o => !o.afiche || /^(https:|data:image)/.test(o.afiche)));
+  const { obras } = await s.api.afiches(F); assert.equal(Object.keys(obras).length, 195); const solas = new Set(FICCI.films.map(f => `${F}-${f.work_id ?? ''}`)); for (const [id, o] of Object.entries(obras)) if (solas.has(id) || o.piezas) assert.ok(o.afiche || o.piezas?.length > 1, id); assert.ok(Object.values(obras).every(o => !o.afiche || /^(https:|data:image)/.test(o.afiche)));
   assert.equal(r.avisos.filter(a => a.startsWith('misma sala')).length, 2);
 });
 test('Todos los festivales publicados se convierten, o dicen por qué no', () => {
@@ -32,9 +32,9 @@ test('La ficha lleva banderas, duración, género y año, y en una función dobl
   const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const { obras } = await s.api.afiches(F), o = Object.values(obras); assert.ok(o.every(x => x.datos.banderas && x.datos.duracion > 0));
   const v = await s.api.invitar(F, 'Ana', { salas: [...new Set(FICCI.films.map(f => f.venue))].slice(0, 200) }), l = (await s.api.verLector(v.token)).funciones, suya = l.find(f => f.id === `${F}-${uno.id}`);
   assert.ok(suya.datos.banderas); assert.equal(suya.dura, suya.datos.duracion); assert.equal(suya.propio, suya.titulo); assert.equal(typeof suya.direccion, 'string');
-  const dobles = await s.api.q('select con,array_agg((o.datos->>\'duracion\')::int) d from voto.funcion f join voto.obra o on o.id=f.obra where con is not null group by con'); assert.ok(dobles.length);
+  const dobles = await s.api.q('select con,array_agg((o.datos->>\'duracion\')::int) d from voto.funcion f join voto.obra o on o.id=f.obra where con is not null and programa is null group by con'); assert.ok(dobles.length);
   for (const { con, d } of dobles) { const f = l.find(x => x.id === con); assert.notEqual(f.propio, f.titulo); assert.equal(f.dura, f.datos.duracion + d.reduce((a, b) => a + b, 0)); }
-  await s.api.q('update voto.obra set datos=null where id=(select obra from voto.funcion where con=$1 limit 1)', [dobles[0].con]); assert.equal((await s.api.verLector(v.token)).funciones.find(x => x.id === dobles[0].con).dura, null, 'si falta una no se inventa');
+  await s.api.q('update voto.obra set datos=null where id=(select obra from voto.funcion where con=$1 and programa is null limit 1)', [dobles[0].con]); assert.equal((await s.api.verLector(v.token)).funciones.find(x => x.id === dobles[0].con).dura, null, 'si falta una no se inventa');
 });
 test('Afiches: dirección completa y segura', () => {
   assert.equal(afiche('/assets/a/b.jpg'), 'https://otrofestiv.app/assets/a/b.jpg'); assert.equal(afiche('/abc.jpg'), 'https://image.tmdb.org/t/p/w342/abc.jpg'); assert.equal(afiche('https://image.tmdb.org/t/p/w185/a.jpg'), 'https://image.tmdb.org/t/p/w342/a.jpg');
@@ -86,6 +86,39 @@ test('Función doble: una entrada, dos votos, y una corrección mueve las dos', 
   const m = await s.api.q('select motivo from voto.por_que_no_suma where id=any($1::text[])', [[`${F}-${p.id}`, `${F}-${c.id}`]]); assert.deepEqual(m.map(x => x.motivo), [null, null]);
   const otra = (await s.coord.ver({}, F)).funciones.find(f => f.sala === p.venue && +new Date(f.inicio) > ini + 60 * MIN), r = await s.api.reasignar(F, v.id, `${F}-${c.id}`, otra.id); assert.equal(r.escaneos, 6); y = await s.api.verPase('p0'); assert.deepEqual(y.funciones.map(f => f.id), [otra.id]);
   const k = (await s.coord.ver({}, F)).correccion; assert.ok((await s.api.deshacer(F, k.id)).ok); assert.equal((await s.api.verPase('p0')).funciones.length, 2); assert.deepEqual((await s.api.verPase('p0')).funciones.map(f => f.puntaje), [4, 4]);
+});
+// Dos programas distintos de FICCI, y uno de ellos en dos funciones.
+const conPartes = FICCI.films.filter(f => f.film_list?.length > 2);
+test('Programa de cortos: un escaneo, un voto por obra, y el programa no se califica', async () => {
+  const s = await armar(), pr = conPartes[0], n = pr.film_list.length, h = +new Date(`${FICCI.festivalDates[pr.day]}T${pr.time}:00-05:00`); await s.api.crearDelAlmacen('ficci-65'); const fin = h + pr.duration.match(/\d+/)[0] * MIN;
+  s.hora(new Date(h - 3 * 864e5)); const v = await s.api.invitar(F, 'Ana', { salas: [pr.venue] }), gente = await Promise.all(Array.from({ length: 6 }, (_, i) => persona(s.api, `c${i}`, new Date(h - 864e5)))); s.hora(new Date(h));
+  assert.ok((await s.api.verLector(v.token)).funciones.every(f => !f.programa), 'quien escanea ve el programa, no sus obras'); for (const p of gente) assert.equal((await escanear(s, v.id, pr.id, p, new Date(h))).estado, 'ok');
+  s.hora(new Date(h + 25 * MIN)); const pase = () => s.api.verPase('c0').then(x => x.funciones); let [f, ...otras] = await pase(); assert.equal(otras.length, 0, 'en el pase va una sola vez'); assert.deepEqual(f.programa, { obras: n, votadas: 0, en_otra: 0 }); assert.equal(f.estado, 'espera');
+  let b = await s.api.verBoleta(f.boleta); assert.deepEqual(b.obras.map(o => o.titulo), pr.film_list.map(x => x.title), 'en el orden del programa'); assert.equal((await s.api.votar(b.obras[0].boleta, 5)).error, 'cerrado_aun'); s.hora(new Date(fin - 9 * MIN));
+  assert.equal((await s.api.votar(f.boleta, 5)).error, 'desconocido', 'el programa no se vota'); assert.deepEqual(await s.api.votar(b.obras[0].boleta, 5), { ok: true, pendiente: false }); assert.ok((await s.api.votar(b.obras[1].boleta, 2)).ok);
+  b = await s.api.verBoleta(f.boleta); assert.deepEqual(b.obras.slice(0, 3).map(o => o.puntaje), [5, 2, null], 'cada una con su voto, y opcional'); assert.equal((await pase())[0].programa.votadas, 2);
+  for (const p of gente.slice(1)) { const x = await s.api.verBoleta((await s.api.verPase(p)).funciones[0].boleta); assert.ok((await s.api.votar(x.obras[0].boleta, 4)).ok); }
+  s.hora((await s.api.uno('select voto.cierre_general($1) x', [F])).x); const a = await s.api.acta(F), titulos = a.obras.map(o => o.obra); assert.ok(!titulos.includes(pr.title)); for (const x of pr.film_list) assert.ok(titulos.includes(x.title), x.title);
+  const programas = new Set(FICCI.films.filter(x => x.film_list?.length).map(x => x.title)); assert.ok(!titulos.some(x => programas.has(x)), 'ningún programa en el acta'); const con = a.obras.filter(o => o.puesto); assert.equal(con.length, 1); assert.equal(con[0].obra, pr.film_list[0].title); assert.equal(con[0].votos, 6);
+});
+test('Programa: corregir la función lleva los votos si la obra también está ahí, y deshacer los devuelve', async () => {
+  const datos = copia(FICCI), pr = datos.films.find(f => f.id === conPartes[0].id), otra = datos.films.find(f => f.film_list?.length > 2 && f.title !== pr.title); const dos = { ...copia(pr), id: 'repetida', time: pr.time === '23:00' ? '22:00' : '23:00' }; dos.film_list = pr.film_list.slice(0, 2); datos.films.push(dos);
+  const s = await armar(datos), h = +new Date(`${FICCI.festivalDates[pr.day]}T${pr.time}:00-05:00`); assert.ok(!(await s.api.crearDelAlmacen('ficci-65')).error); s.hora(new Date(h - 3 * 864e5)); const v = await s.api.invitar(F, 'Ana', { salas: [...new Set(datos.films.map(f => f.venue))] }), p = await persona(s.api, 'k', new Date(h - 864e5)); s.hora(new Date(h)); await escanear(s, v.id, pr.id, p, new Date(h));
+  s.hora(new Date(h + 200 * MIN)); const b = await s.api.verBoleta((await s.api.verPase(p)).funciones[0].boleta); for (const [i, o] of b.obras.slice(0, 3).entries()) assert.ok((await s.api.votar(o.boleta, i + 1)).ok);
+  const donde = async () => Object.fromEntries((await s.api.q('select o.titulo,f.programa,v.puntaje from voto.voto v join voto.funcion f on f.id=v.funcion join voto.obra o on o.id=v.obra')).map(x => [x.titulo, [x.programa, x.puntaje]])), T3 = pr.film_list.slice(0, 3).map(x => x.title), A = `${F}-${pr.id}`, B = `${F}-repetida`, inicio = await donde();
+  const r = await s.api.reasignar(F, v.id, A, B); assert.deepEqual([r.ok, r.escaneos, r.votos_anulados], [true, 1, 1], JSON.stringify(r)); let d = await donde(); assert.deepEqual([d[T3[0]], d[T3[1]], d[T3[2]]], [[B, 1], [B, 2], [A, 3]]);
+  const c = (await s.api.uno('select max(id)::int id from voto.correccion')).id; assert.ok((await s.api.deshacer(F, c)).ok); assert.deepEqual(await donde(), inicio, 'todo vuelve a como estaba');
+  assert.ok((await s.api.reasignar(F, v.id, A, `${F}-${otra.id}`)).ok); assert.equal((await s.api.q(`select 1 from voto.voto v join voto.escaneo e on e.pase=v.pase and e.funcion=v.funcion`)).length, 0, 'en otro programa esos votos no cuentan'); assert.ok((await s.api.deshacer(F, c + 1)).ok); assert.deepEqual(await donde(), inicio);
+});
+test('Programa: el recordatorio es uno solo, y calla con un voto', async () => {
+  const s = await armar(), pr = conPartes[0], h = +new Date(`${FICCI.festivalDates[pr.day]}T${pr.time}:00-05:00`); await s.api.crearDelAlmacen('ficci-65'); s.hora(new Date(h - 3 * 864e5)); const v = await s.api.invitar(F, 'Ana', { salas: [pr.venue] }); for (const n of ['r1', 'r2']) { await persona(s.api, n, new Date(h - 864e5)); s.hora(new Date(h)); await escanear(s, v.id, pr.id, n, new Date(h)); }
+  const cierra = (await s.api.uno('select voto.cierra($1) x', [`${F}-${pr.id}`])).x; s.hora(new Date(+cierra - 60 * MIN)); const b = await s.api.verBoleta((await s.api.verPase('r1')).funciones[0].boleta); await s.api.votar(b.obras[1].boleta, 3);
+  const l = await s.api.q('select * from voto.recordar($1,80,40)', [new Date(+cierra - 60 * MIN)]); assert.deepEqual(l.map(x => [x.pase, x.obras.map(o => o.titulo)]), [['r2', [pr.title]]]);
+});
+test('Un festival ya cargado recibe las obras de sus programas, y una que se suma o se va', async () => {
+  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); await s.api.q('delete from voto.funcion where programa is not null'); await s.api.q(`update voto.festival set fuente=jsonb_set(fuente,'{archivo}','null')`); const cuantas = async f => (await s.api.uno('select count(*)::int n from voto.funcion where programa=$1 and not cancelada', [`${F}-${f}`])).n;
+  const r = await s.api.ponerAlDia(F, { ya: true }); assert.deepEqual([r.ok, r.nuevas, r.cambiadas, r.canceladas], [true, 0, 0, 0], JSON.stringify(r)); const pr = conPartes[0]; assert.equal(await cuantas(pr.id), pr.film_list.length);
+  const d = copia(FICCI); d.films.find(f => f.id === pr.id).film_list.pop(); s.publicar(d); s.mas(3); assert.ok((await s.api.ponerAlDia(F)).ok); assert.equal(await cuantas(pr.id), pr.film_list.length - 1);
 });
 test('Ensayo: las fechas se corren y queda marcado como prueba', async () => {
   const s = await armar(FICCI, '2027-01-15T12:00:00Z'), r = await s.api.crearDelAlmacen('ficci-65', 276); assert.equal(r.id, 'ensayoficci65'); const x = await s.api.uno('select inicio from voto.funcion where id=$1', [`ensayoficci65-${uno.id}`]); assert.equal(x.inicio.toISOString(), '2027-01-16T00:00:00.000Z'); assert.equal((await s.api.uno('select prueba from voto.festival')).prueba, true);

@@ -99,6 +99,12 @@ button,input,select{font-family:var(--font)}
 /* Afiches del almacén: el programa de cortos y el fotograma ocupan la misma caja que un afiche. */
 div.pel-sheet-poster,div.pv-poster-img{overflow:hidden}
 .pel-sheet-poster>svg,.pv-poster-img>svg{display:block;width:100%;height:100%}
+/* Votar un programa, obra por obra: el título arriba y las filas de la app. */
+.programa .bloque{justify-items:start;text-align:left;padding:var(--sp-5) 0 var(--sp-3);gap:var(--sp-2)}
+.programa .bloque>*{margin:0}.programa .texto{font-size:var(--t-base)}.programa .pel-sheet-title{font-size:var(--t-lg);line-height:1.15;text-wrap:balance}.programa .pel-sheet-title::before{content:none}
+.programa .estado{min-height:2.8em;white-space:pre-line}
+.programa .int-item-name{white-space:normal;overflow-wrap:anywhere;text-wrap:pretty}
+.programa .dw-stars{margin-top:var(--sp-1)}
 /* ── Quien coordina ── Las barras, filas, bandas, filtros y hojas son las de la app; acá va solo lo que cambia al usarlas en esta página. */
 html:has(.con-barra){scroll-padding:180px 0 100px}
 .con-barra .ag-view{padding-bottom:calc(80px + max(env(safe-area-inset-bottom),20px))}
@@ -111,8 +117,6 @@ html:has(.con-barra){scroll-padding:180px 0 100px}
 .lugar-btn svg{width:11px;height:11px}
 .suggestion-add,.av-day-chip,.auth-sheet-body .auth-cancel{position:relative}
 .suggestion-add.pide{color:var(--amber);border-color:var(--amber-30)}
-/* Cada pestaña mide lo que mide su nombre y el aire se reparte igual: la misma distancia entre las cuatro. */
-.con-barra .main-nav-tab{flex:1 1 auto}
 .con-barra .main-nav-ico svg{width:20px;height:20px}
 .main-nav-tab .row-dot{position:absolute;top:var(--sp-2);left:calc(50% + var(--sp-3))}
 .dtab:focus-visible{outline-offset:-2px}
