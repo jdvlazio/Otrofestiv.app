@@ -28,7 +28,8 @@ const origenes = new Set([origen, APP]);
 
 const claveCorreo = leerla('VOTO_RESEND_CLAVE');
 if (!claveCorreo) console.error('Sin VOTO_RESEND_CLAVE: no sale ningún correo, el código queda en el coordinador');
-const privada = crypto.createPrivateKey(secreto('VOTO_LLAVE').replaceAll('\\n', '\n'));
+// La clave de los QR va en su propio secreto, con copia (llave-qr.mjs). Si falta, no arranca: con otra, ningún QR entregado serviría.
+const privada = crypto.createPrivateKey(atob(secreto('VOTO_LLAVE_QR').trim()));
 const api = await crear({ db, url: origen, identidad: identidad(CUENTAS), llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') },
   // Opcional, en JSON: cambia los topes de códigos sin tocar el programa.
   limites: JSON.parse(leerla('VOTO_LIMITES') || '{}'),
