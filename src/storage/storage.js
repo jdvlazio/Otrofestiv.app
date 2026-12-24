@@ -168,7 +168,8 @@ export const storage = {
   // /equipo/ (web/datos/acceso.js usa las mismas dos llaves). La segunda la deja esa
   // página cuando se cierra sesión allá, para que la app termine de cerrar la suya.
   getEquipo() { try { const c = JSON.parse(localStorage.getItem('otrofestiv_equipo') || 'null'); return c && c.sesion && Array.isArray(c.roles) ? c : null; } catch(e) { return null; } },
-  setEquipo(c) { try { if (c) localStorage.setItem('otrofestiv_equipo', JSON.stringify(c)); else localStorage.removeItem('otrofestiv_equipo'); } catch(e) {} },
+  // Al cerrar, también se borra lo último que vio quien coordina (lo guarda /equipo/coordinador.js).
+  setEquipo(c) { try { if (c) { localStorage.setItem('otrofestiv_equipo', JSON.stringify(c)); return; } localStorage.removeItem('otrofestiv_equipo'); Object.keys(localStorage).filter(k => k.startsWith('voto.coord.')).forEach(k => localStorage.removeItem(k)); } catch(e) {} },
   getCierreEquipo() { try { return localStorage.getItem('otrofestiv_equipo_cerrar') === '1'; } catch(e) { return false; } },
   olvidarCierreEquipo() { try { localStorage.removeItem('otrofestiv_equipo_cerrar'); } catch(e) {} },
   // Lo que alguien escaneó sin señal y todavía no subió (lo guarda /equipo/lector.js,

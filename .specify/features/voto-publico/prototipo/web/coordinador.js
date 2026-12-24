@@ -8,14 +8,14 @@ import { publico } from './vista/panel/publico.js';
 import { acta } from './vista/panel/acta.js';
 import { ponerLaHoja } from './vista/panel/hojas.js';
 import { alDia } from './datos/red.js';
-import { CON_CUENTA } from './datos/acceso.js';
+import { CON_CUENTA, olvidarPaneles } from './datos/acceso.js';
 import { prepararCuenta } from './cuenta.js';
 import { jornada } from './dominio/jornada.js';
 import { contar, sinEmoji } from './dominio/palabras.js';
 import { MINUTO } from './dominio/tiempo.js';
 import { T } from './textos/coordinador.js';
 import { E } from './panel/estado.js';
-import { traer, traerActa, traerAfiches } from './panel/traer.js';
+import { loUltimo, recordar, traer, traerActa, traerAfiches } from './panel/traer.js';
 import { acciones } from './panel/acciones.js';
 
 const app = $('#app'), VISTAS = { funciones, voluntarios, publico, acta }, ancha = matchMedia('(min-width:768px)');
@@ -43,7 +43,7 @@ function diaALaVista(corrida = 0) {
 
 function sinDatos(error) {
   huella = '';
-  if (error === 'clave' && CON_CUENTA) return location.replace('/equipo/'); // la puerta decide: entrar de nuevo, otro modo o ninguno
+  if (error === 'clave' && CON_CUENTA) { olvidarPaneles(); return location.replace('/equipo/'); } // la puerta decide: entrar de nuevo, otro modo o ninguno
   if (error === 'clave') { E.ult = null; if (E.hoja) a.cerrar(); document.body.classList.remove('con-barra'); return app.replaceChildren(encabezado(), vacio('link', T.enlaceMalo, T.enlaceMaloQue)); }
   // Lo que ya estaba en pantalla se queda; solo se avisa.
   if (app.querySelector('.ag-view')) return error === 'red' && fijar(T.sinConexion);
@@ -54,11 +54,19 @@ async function ver(forzar) {
   if (!forzar && (escribiendo() || E.ocupado)) return;
   const d = await traer(); if (!d || (!forzar && escribiendo())) return;
   if (d.error) return sinDatos(d.error);
-  E.ult = d; fijar(''); traerAfiches(() => ver(true));
+  E.ult = d; fijar(''); recordar(d); traerAfiches(() => ver(true));
   const h = JSON.stringify({ ...d, ahora: 0 }) + Math.floor(d.ahora / MINUTO); if (!forzar && h === huella) return;
-  huella = h; pintar(d);
+  huella = h;
+  // Si no se puede dibujar, se dice y se ofrece reintentar: nunca un «Cargando…» para siempre.
+  try { pintar(d); } catch (e) { olvidarPaneles(); sinDatos('servidor'); throw e; }
+}
+// Lo guardado puede ser de una versión anterior: si no se deja dibujar, se empieza de cero.
+function abrirConLoUltimo() {
+  const x = loUltimo(); if (!x) return false;
+  try { E.obras = x.obras ?? {}; E.ult = { ...x.d, ahora: Date.now() }; pintar(E.ult); return true; } catch { E.ult = null; E.obras = {}; olvidarPaneles(); return false; }
 }
 
-E.conCuenta = CON_CUENTA; prepararCuenta('coordinador');
+E.conCuenta = CON_CUENTA; const festival = prepararCuenta('coordinador');
 ancha.addEventListener('change', redibujar);
-app.replaceChildren(encabezado(), cargando()); ver(true); alDia(() => ver(), 10e3);
+if (!abrirConLoUltimo()) app.replaceChildren(encabezado(festival), cargando());
+ver(true); alDia(() => ver(), 10e3);
