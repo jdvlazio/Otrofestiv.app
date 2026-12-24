@@ -8,6 +8,7 @@ import { createRequire } from 'node:module';
 import { cssDeLaApp, modulosDeLaApp } from './paginas.mjs';
 import { convertir } from './programa/convertir.mjs';
 import { revisarFestival } from './programa/revisar.mjs';
+import { roturas } from './pruebas/roturas.mjs';
 
 const RAIZ = new URL('.', import.meta.url).pathname, REPO = path.join(RAIZ, '../../../..');
 const leer = f => fs.readFileSync(path.join(REPO, f), 'utf8');
@@ -192,6 +193,9 @@ function escribir(m) {
   return mal;
 }
 GUARDIANES.push(['voto-escribir', 'se escribe siempre dentro de la caja', escribir, sumar('web/vista/capas.js', "cuerpo.querySelector('input').focus();")]);
+// Una prueba que rompe un texto que ya no existe no prueba nada: así quedó sin vigilancia la firma del QR (24 dic 2026).
+const roturasVivas = m => roturas.filter(([, f, hoy]) => (m.get(f) ?? '').split(hoy).length !== 2).map(([n, f]) => `«${n}»: lo que rompe no está una sola vez en ${f}`);
+GUARDIANES.push(['voto-roturas-vivas', 'cada prueba de rotura apunta a algo que existe', roturasVivas, poner('nucleo.mjs', '!crypto.verify(', '!verificar(')]);
 export async function revisar() {
   const m = mundo(), r = [];
   for (const [nombre, cuida, guardian, cebo, conCebo] of GUARDIANES) {
