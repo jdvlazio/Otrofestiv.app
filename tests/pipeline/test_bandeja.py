@@ -91,7 +91,63 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(self.guardian(datetime(2026, 11, 23, 12)), 0)   # día 8: aún en ventana
         self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 1)   # salió sin cierre
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite'), 2)    # sin evidencia
-        self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite', '--evidencia', 'sin jurado en 2025 ni 2026'), 0)
+        self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite', '--evidencia', 'sin jurado en 2025 ni 2026'), 2)   # FICGO
+        self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 1)
+        self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite', '--evidencia', 'las bases no dan premios',
+                                  '--convocatoria', 'https://filmfreeway.com/vdc'), 0)
+        self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 0)
+
+    def test_no_compite_exige_la_convocatoria(self):
+        def c(conv, ev='leído'):
+            return self.cli('--cierre', 'f', 'no_compite', '--evidencia', ev, '--convocatoria', conv)
+        for malo in ('', 'no hay', 'https://www.instagram.com/p/x/', 'https://m.facebook.com/x', 'ninguna'):
+            self.assertEqual(c(malo), 2, malo)
+        self.assertEqual(c('ninguna', 'busqué en la web y FilmFreeway'), 2)
+        self.assertEqual(c('ninguna', 'busqué en la web, FilmFreeway y Festhome: es una muestra'), 0)
+
+    def _f(self):
+        return {'posts': {}, 'festivales': {'m': {'fin': '2026-12-05'}}}
+
+    def test_sin_palmares_espera_lo_que_tardo_la_edicion_anterior(self):
+        ant = {'m': {'cierre': '2025-12-05', 'ganadores': '2025-12-23', 'fuente': 'x'}}
+        cerrar = lambda d, a: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'todo leído', datetime(2026, 12, d, 9), anteriores=a)
+        with self.assertRaisesRegex(ValueError, 'edición anterior'):
+            cerrar(31, {})
+        with self.assertRaisesRegex(ValueError, '2026-12-30'):
+            cerrar(14, ant)
+        self.assertEqual(cerrar(31, ant)['cierre']['motivo'], 'sin_palmares_publicado')
+        self.assertEqual(bj.problemas(self._f(), datetime(2026, 12, 30, 9), ant), [])
+        self.assertEqual(len(bj.problemas(self._f(), datetime(2026, 12, 31, 9), ant)), 1)
+
+    def test_una_salvedad_no_cierra(self):
+        for ev in ('un palmarés tardío no está descartado', 'Ojo: en 2025 tardaron 18 días', 'no se descarta', 'falta confirmar la gala', 'podrían publicarlo'):
+            for motivo in ('sin_palmares_publicado', 'palmares_cargado'):
+                with self.assertRaisesRegex(ValueError, 'salvedad', msg=ev):
+                    bj.cierre(self._f(), 'm', motivo, ev, datetime(2026, 12, 31, 9), anteriores={'m': {}})
+        b = self._f()
+        b['festivales']['m']['cierre'] = {'motivo': 'sin_palmares_publicado', 'evidencia': 'no está descartado'}
+        self.assertIn('CON SALVEDAD', bj.problemas(b, datetime(2026, 12, 31, 9), {})[0])
+
+    def test_reabrir_un_cierre_equivocado(self):
+        b = self._f()
+        with self.assertRaises(ValueError):
+            bj.reabrir(b, 'm', '2027-01-10', 'x', datetime(2026, 12, 24, 9))      # no había cierre
+        bj.cierre(b, 'm', 'no_compite', 'bases', datetime(2026, 12, 13, 9), 'https://x.co/bases')
+        for hasta, ev in ((None, 'x'), ('2026-12-01', 'x'), ('2027-01-10', '')):
+            with self.assertRaises(ValueError):
+                bj.reabrir(b, 'm', hasta, ev, datetime(2026, 12, 24, 9))
+        f = bj.reabrir(b, 'm', '2027-01-10', 'la convocatoria sí da premios', datetime(2026, 12, 24, 9))
+        self.assertEqual(f['cierres_anulados'][0]['motivo'], 'no_compite')
+        self.assertTrue(bj.se_mira('m', '2026-12-05', datetime(2027, 1, 10).date(), b, {}))
+        self.assertEqual(bj.problemas(b, datetime(2027, 1, 10, 9), {}), [])
+        self.assertEqual(len(bj.problemas(b, datetime(2027, 1, 11, 9), {})), 1)
+
+    def test_las_ediciones_anteriores_estan_bien_escritas(self):
+        for fid, a in bj.ediciones().items():
+            self.assertTrue(a['fuente'].strip(), fid)
+            self.assertIn('ganadores', a, fid)
+            if a['ganadores']:
+                self.assertGreaterEqual(a['ganadores'], a['cierre'], fid)
 
     def test_cierre_descartado_exige_el_radar(self):
         self.assertEqual(self.cli('--cierre', 'tf', 'descartado', '--evidencia', 'Juan lo descartó'), 2)

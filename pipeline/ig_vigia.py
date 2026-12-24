@@ -10,7 +10,8 @@ está pensado para gastar lo mínimo.
 
 Qué cuentas y cada cuánto (tiers):
   - en camino (empieza en ≤ CAMINO días) y en curso → cada corrida
-  - terminado hace ≤ TERMINADO días (palmarés tardío) → una vez al día
+  - terminado y sin cierre firme (palmarés tardío) → una vez al día, durante la
+    ventana de ESE festival (bandeja.ventana)
   - el resto no se mira.
 Las cuentas salen de `instagram:` en src/config.js y, para las que no lo
 traen, de pipeline/ig-vigia-cuentas.json (que también lista pre-onboardings).
@@ -51,7 +52,6 @@ CERRADOS = os.path.expanduser('~/.otrofestiv/palmares-cerrados.json')
 SALIDA = os.path.join(RAIZ, 'fuentes', 'ig-vigia')
 
 CAMINO = 7        # días antes del inicio en que se empieza a mirar
-TERMINADO = 8     # días después del fin en que se sigue mirando (palmarés)
 DIARIO_H = 20     # horas mínimas entre consultas de un festival terminado
 LIMITE = 5        # posts máximos por cuenta y corrida (26 oct: 10→5 para no pasar el plan gratis; 3 corridas al día bastan)
 PRIMERA_VEZ_D = 3  # sin historial: mirar solo los últimos N días
@@ -61,6 +61,7 @@ PRIMERA_VEZ_D = 3  # sin historial: mirar solo los últimos N días
 # sin gastar de más); la primera lectura trae una sola vez su HISTORIAL.
 HISTORIAL_D = 90
 HISTORIAL_LIMITE = 40
+SIN_BANDEJA = {'posts': {}, 'festivales': {}}
 HISTORIAL = set()  # cuentas por montar; la llena main() (solo Bright Data trae historial)
 ACTOR = 'apify~instagram-post-scraper'
 # RESPALDO (2 nov 2026): lobstr.io, plan gratis de 100 posts/mes, sin cuenta de
@@ -108,7 +109,14 @@ def festivales_config(texto):
     return out
 
 
-def vigilados(config, cuentas, ahora, cerrados=()):
+def palmares_completo(fid, cerrados):
+    """palmares-cerrados.json solo cierra con la lista de categorías del festival
+    y premios publicados: «no compite» no va ahí, va en la bandeja con su convocatoria."""
+    c = (cerrados or {}).get(fid) or {}
+    return bool(c.get('categorias_anunciadas') and c.get('fuente_categorias') and c.get('premios_publicados'))
+
+
+def vigilados(config, cuentas, ahora, cerrados=None, band=None):
     """Lista de {id, cuenta, tier} que tocan hoy. tier: 'vivo' (en curso o
     empieza mañana: cada corrida) | 'camino' | 'terminado' (una vez al día)."""
     fests = dict(config)
@@ -118,6 +126,7 @@ def vigilados(config, cuentas, ahora, cerrados=()):
     for p in cuentas.get('preonboarding', []):
         fests.setdefault(p['id'], {'cuenta': p['cuenta'], 'inicio': p['inicio'], 'fin': p['fin'], 'pre': True})
     hoy = ahora.date()
+    band, anteriores = band or SIN_BANDEJA, cuentas.get('palmares_anterior', {})
     out = []
     for fid, f in sorted(fests.items()):
         if not f['cuenta']:
@@ -131,7 +140,7 @@ def vigilados(config, cuentas, ahora, cerrados=()):
             # posts nuevos (~US$0,003 por cuenta): mirar 3 veces al día una cuenta
             # que publica una selección por semana era casi todo el gasto (26 oct).
             out.append({'id': fid, 'cuenta': f['cuenta'], 'tier': 'camino', 'fin': f['fin'], 'pre': bool(f.get('pre'))})
-        elif fin < hoy <= fin + timedelta(days=TERMINADO) and fid not in cerrados:
+        elif fin < hoy and not palmares_completo(fid, cerrados) and bandeja.se_mira(fid, f['fin'], hoy, band, anteriores):
             # Terminado: solo se mira por el palmarés. Si el vigía lo declaró
             # COMPLETO (todas las categorías anunciadas tienen ganadora publicada,
             # con evidencia en palmares-cerrados.json) deja de mirarse.
@@ -139,8 +148,8 @@ def vigilados(config, cuentas, ahora, cerrados=()):
     return out
 
 
-def sin_cuenta(config, cuentas, ahora, dias=45):
-    """Festivales del config vivos, terminados hace ≤TERMINADO días o que
+def sin_cuenta(config, cuentas, ahora, dias=45, band=None):
+    """Festivales del config vivos, terminados y aún en su ventana, o que
     empiezan en ≤`dias` días SIN cuenta de IG: el vigía no los puede mirar y
     nadie se entera (25 oct: Villa de Leyva y Miradas quedaron afuera)."""
     extra = dict(cuentas.get('festivales', {}))
@@ -152,21 +161,21 @@ def sin_cuenta(config, cuentas, ahora, dias=45):
             continue
         ini = datetime.strptime(f['inicio'], '%Y-%m-%d').date()
         fin = datetime.strptime(f['fin'], '%Y-%m-%d').date()
-        if ini - timedelta(days=dias) <= hoy <= fin + timedelta(days=TERMINADO):
+        if ini - timedelta(days=dias) <= hoy and (hoy <= fin or bandeja.se_mira(fid, f['fin'], hoy, band or SIN_BANDEJA, cuentas.get('palmares_anterior', {}))):
             out.append(fid)
     return out
 
 
-def paginas_fb(cuentas, ahora):
+def paginas_fb(cuentas, ahora, band=None):
     """Páginas de Facebook a mirar hoy (festivales que no usan IG: Funza, 25 oct).
     En ig-vigia-cuentas.json: "facebook": [{"id","url","inicio","fin"}]. Mismos
-    tiers que IG (en camino / en curso / terminado ≤8 días)."""
+    tiers que IG (en camino / en curso / terminado, en su ventana)."""
     hoy = ahora.date()
     out = []
     for p in cuentas.get('facebook', []):
         ini = datetime.strptime(p['inicio'], '%Y-%m-%d').date()
         fin = datetime.strptime(p['fin'], '%Y-%m-%d').date()
-        if ini - timedelta(days=CAMINO) <= hoy <= fin + timedelta(days=TERMINADO):
+        if ini - timedelta(days=CAMINO) <= hoy and (hoy <= fin or bandeja.se_mira(p['id'], p['fin'], hoy, band or SIN_BANDEJA, cuentas.get('palmares_anterior', {}))):
             out.append(p)
     return out
 
@@ -385,7 +394,7 @@ def cascada_fb(paginas, estado, ahora, fuentes):
 
 
 def vigilar_fb(cuentas_json, estado, ahora, token, informe, saldo_apify=None, fuentes=None):
-    paginas = paginas_fb(cuentas_json, ahora)
+    paginas = paginas_fb(cuentas_json, ahora, bandeja.cargar(bandeja.RUTA))
     informe['facebook_consultadas'] = [f"{p['id']} {p['url']}" for p in paginas]
     informe['nuevos_facebook'] = []
     if not paginas:
@@ -749,10 +758,11 @@ def main():
     ahora = datetime.fromisoformat(a.hoy) if a.hoy else datetime.now()
     estado = json.load(open(ESTADO)) if os.path.exists(ESTADO) else {}
     cerrados = json.load(open(CERRADOS)) if os.path.exists(CERRADOS) else {}
-    vig = vigilados(festivales_config(open(CONFIG).read()), json.load(open(CUENTAS)), ahora, cerrados)
+    band = bandeja.cargar(bandeja.RUTA)
+    vig = vigilados(festivales_config(open(CONFIG).read()), json.load(open(CUENTAS)), ahora, cerrados, band)
     ahora_toca = [v for v in vig if toca(v, estado, ahora)]
     HISTORIAL.update(v['cuenta'] for v in vig if v.get('pre'))
-    faltan = sin_cuenta(festivales_config(open(CONFIG).read()), json.load(open(CUENTAS)), ahora)
+    faltan = sin_cuenta(festivales_config(open(CONFIG).read()), json.load(open(CUENTAS)), ahora, band=band)
     cuentas = sorted({v['cuenta'] for v in ahora_toca})
     informe = {'hora': ahora.isoformat(timespec='minutes'),
                'consultadas': [f"{v['id']} @{v['cuenta']} ({v['tier']})" for v in ahora_toca],

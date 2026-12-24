@@ -48,9 +48,33 @@ class Vigilados(unittest.TestCase):
         self.assertEqual(v.desde(['cuentames'], {}, AHORA)[:10], '2026-10-18')
 
     def test_palmares_cerrado_deja_de_mirarse(self):
-        vig = {x['id'] for x in v.vigilados(v.festivales_config(CONFIG), CUENTAS, AHORA, {'termino': {}})}
-        self.assertNotIn('termino', vig)
-        self.assertIn('vivo1', vig)
+        completo = {'categorias_anunciadas': ['Largo'], 'fuente_categorias': 'https://x.co', 'premios_publicados': 1}
+        self.assertNotIn('termino', self.ids(AHORA, {'termino': completo}))
+        self.assertIn('vivo1', self.ids(AHORA, {'termino': completo}))
+
+    def ids(self, ahora, cerrados=None, band=None, extra=None):
+        return {x['id'] for x in v.vigilados(v.festivales_config(CONFIG), {**CUENTAS, **(extra or {})}, ahora, cerrados, band)}
+
+    def test_cierre_sin_categorias_no_deja_de_mirarse(self):
+        for c in ({}, {'evidencia': 'sin jurado ni premios: no compite'}, {'categorias_anunciadas': [], 'fuente_categorias': 'x', 'premios_publicados': 0}):
+            self.assertIn('termino', self.ids(AHORA, {'termino': c}))
+
+    def test_la_ventana_es_la_de_cada_festival(self):
+        ant = {'palmares_anterior': {'termino': {'cierre': '2025-10-15', 'ganadores': '2025-11-02', 'fuente': 'x'}}}
+        dia = lambda d, m=11: datetime(2026, m, d, 13)
+        self.assertNotIn('termino', self.ids(dia(24, 10)))               # sin dato: 8 días
+        self.assertIn('termino', self.ids(dia(9), extra=ant))            # 18 + 7 días: hasta el 9 nov
+        self.assertNotIn('termino', self.ids(dia(10), extra=ant))
+
+    def test_cierre_con_salvedad_se_sigue_mirando_y_el_firme_no(self):
+        def b(ev):
+            return {'posts': {}, 'festivales': {'termino': {'fin': '2026-10-15', 'cierre': {'motivo': 'sin_palmares_publicado', 'evidencia': ev}}}}
+        self.assertIn('termino', self.ids(datetime(2026, 11, 20, 13), band=b('Ojo: un palmarés tardío no está descartado')))
+        self.assertNotIn('termino', self.ids(datetime(2026, 12, 1, 13), band=b('Ojo: puede salir')))   # tope: 45 días
+        self.assertNotIn('termino', self.ids(AHORA, band=b('todo leído, sin ganadores')))
+        fb = {'facebook': [{'id': 'termino', 'url': 'u', 'inicio': '2026-10-10', 'fin': '2026-10-15'}]}
+        self.assertEqual(len(v.paginas_fb(fb, datetime(2026, 11, 20, 13), b('no descartado'))), 1)
+        self.assertEqual(v.paginas_fb(fb, AHORA, b('todo leído')), [])
 
     def test_config_manda_sobre_el_json(self):
         self.assertEqual(self.vig['vivo1']['cuenta'], 'cuentaviva')
