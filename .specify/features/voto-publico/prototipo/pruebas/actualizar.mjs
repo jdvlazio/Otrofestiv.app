@@ -29,9 +29,9 @@ async function celular(guarda) {
   return { p, U, errores, pedidas, dentro, lleva, irYVolver, llega, publicar: v => { version = v; }, sinPieza: f => { falta = f; }, cargas: () => cargas, cerrar: async () => { await c.close(); s.close(); } };
 }
 
-async function versionNueva(guarda) {
+async function versionNueva(guarda, primera) {
   const x = await celular(guarda), { p } = x; await p.goto(x.U); await x.dentro(); assert.deepEqual(await x.lleva(), [V1]);
-  if (guarda) { await p.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 15000 }); await p.reload(); await x.dentro(); }
+  if (guarda) { await p.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 15000 }); if (!primera) { await p.reload(); await x.dentro(); } }
   // Sin novedades, ir y volver no recarga.
   let antes = x.cargas(); await x.irYVolver(); await p.waitForTimeout(800); assert.equal(x.cargas(), antes, 'sin versión nueva no se recarga');
   // Con una hoja abierta espera; al cerrarla y volver, se pone al día.
@@ -48,4 +48,4 @@ async function piezaPerdida() {
   if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/reintentar.png` });
   x.sinPieza(''); await p.getByRole('button', { name: 'Reintentar' }).click(); await x.dentro(); await x.cerrar();
 }
-try { await Promise.all([versionNueva(true), versionNueva(false), piezaPerdida()]); console.log('ACTUALIZAR OK'); } finally { await b.close(); fs.rmSync(T, { recursive: true, force: true }); }
+try { await Promise.all([versionNueva(true), versionNueva(true, true), versionNueva(false), piezaPerdida()]); console.log('ACTUALIZAR OK'); } finally { await b.close(); fs.rmSync(T, { recursive: true, force: true }); }

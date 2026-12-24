@@ -13,8 +13,8 @@ function ponerse(alVolver) {
 // pregunta: cómo se averigua la versión publicada. La trae red.js, que es quien habla con el servidor.
 export function alDiaConLaVersion(ruta, pregunta) {
   // La primera vez que se guarda no hay nada que cambiar.
-  const habia = !!guardado?.controller, registro = guardado?.register(ruta).catch(() => null);
-  guardado?.addEventListener('controllerchange', () => { if (habia) { lista = true; ponerse(); } });
+  let habia = !!guardado?.controller; const registro = guardado?.register(ruta).catch(() => null);
+  guardado?.addEventListener('controllerchange', () => { if (habia) { lista = true; ponerse(); } habia = true; });
   for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => { toco = Date.now(); }, true);
   const mirar = async alVolver => {
     if (document.hidden) return; ponerse(alVolver); const v = await pregunta().catch(() => null);
