@@ -1086,6 +1086,7 @@ export const ICONS={
   calendarPlus: `<svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8M3 10h18M16 19h6M19 16v6"/></svg>`,
   alert:    `<svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>`,
   chevronR: `<svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>`,
+  arrowL:   `<svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>`,
   chevronD: `<svg aria-hidden="true" focusable="false" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>`,
   share:    `<svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/></svg>`,
   image:    `<svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>`,
@@ -1451,7 +1452,8 @@ function _festivalCardHTML([id,cfg], {isPast, isActive, action, lang, review}){
 
 // `action` parametriza la superficie (20 jul 2026): el splash SELECCIONA (confirma
 // con "Entrar"); el sheet "cambiar festival" CARGA directo. Todo lo demás —orden,
-// partición vigentes/pasados, divisor "ANTERIORES"— es idéntico, así que el riel es
+// partición vigentes/pasados, divisor "ANTERIORES"— es idéntico (`solo`: los ids que
+// entran en el riel corto del splash, ver idsDelRiel en splash.js), así que el riel es
 // UNO SOLO y no dos implementaciones que se desincronizan.
 // _enRevision — ¿este festival está en revisión del propio festival, y todavía?
 // Vive en el riel pero SOLO dentro de la app: en un navegador el store gate ya
@@ -1465,10 +1467,10 @@ function _enRevision(cfg){
   return globalThis.__otfIsApp===true||globalThis.__otfIsDev===true;
 }
 
-export function _renderSplashRailHTML(state, activeFestId, action='selectSplashFest', conRevision=true){
+export function _renderSplashRailHTML(state, activeFestId, action='selectSplashFest', conRevision=true, solo=null){
   const {_lang} = state.snapshot();
   const _todos=Object.entries(FESTIVAL_CONFIG).filter(([,cfg])=>cfg.name);
-  const entries=_sortFestivals(_todos.filter(([,cfg])=>cfg.group!=='test'), null);
+  const entries=_sortFestivals(_todos.filter(([id,cfg])=>cfg.group!=='test'&&(!solo||solo.has(id))), null);
   // Los de revisión salen aparte: group:'test' los mantiene fuera de todo lo
   // demás —validadores, sheet de festivales, preselección— y esto los devuelve
   // solo acá, al final del riel.
@@ -1493,31 +1495,27 @@ export function _renderSplashRailHTML(state, activeFestId, action='selectSplashF
   // FECHA del info, y solo si el año de ESE festival DIFIERE de la temporada
   // (festivalSeasonYear) — ver _fillSplashInfo. A FUTURO, cuando el riel mezcle años,
   // acá cabría un divisor de año (mismo patrón que "ANTERIORES", agrupando por año).
-  // «Próximos» y «En revisión» SEPARAN dos grupos: solo salen si hay algo de los dos
-  // lados. «Anteriores» además NOMBRA el suyo (ver abajo). Si queda de primero corre
-  // el snap inicial: por eso _centrarRiel (controller/festival.js) centra el afiche.
+  // UN SOLO SENTIDO DEL TIEMPO (Juan, 24 dic 2026): lo que ya pasó a la izquierda, lo
+  // que viene a la derecha, igual que en la vista por meses. El riel arranca en lo
+  // que está pasando (_cardDeArranque, controller/festival.js), no en el borde.
   const div=lbl=>`<span class="splash-rail-div" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${lbl}</span><span class="srd-bar"></span></span>`;
   const ongoing =current.filter(([,cfg])=>_classifyFestival(cfg)==='ongoing');
   const upcoming=current.filter(([,cfg])=>_classifyFestival(cfg)!=='ongoing');
-  // "PRÓXIMOS" — en curso y por empezar viajaban en el MISMO grupo, sin nada que los
-  // distinga: con FICMA abierto y FICDEH/FINCA a dos días, las tres cards se leían
-  // igual de disponibles. El tier ya existía en _sortFestivals; lo que faltaba era
-  // decirlo en pantalla. Misma tira y misma dirección: los próximos NO se mudan a la
-  // izquierda —eso haría correr el tiempo de derecha a izquierda y obligaría a
-  // arrancar el riel desplazado, que es de lo que depende la preselección—.
   // Aplazados: dentro de los vigentes (siguen siendo noticia, no historia) pero
   // FUERA del grupo «Próximos» — un aplazado no es un próximo: no tiene fecha. Van
   // al final del grupo vigente, con su distintivo como única etiqueta.
   const _upc=upcoming.filter(([,cfg])=>_classifyFestival(cfg)!=='postponed');
   const _post=upcoming.filter(([,cfg])=>_classifyFestival(cfg)==='postponed');
-  let html=ongoing.map(e=>mkCard(e,false)).join('');
-  if(ongoing.length && _upc.length) html+=div(t('fs_proximos'));
+  // UNA raya por frontera, y su palabra nombra lo que SIGUE: «En curso» o «Próximos».
+  // «Anteriores» queda para cuando no sigue nada: todo terminó (Juan, 24 dic 2026; con
+  // «Anteriores» pegado al afiche vigente, parecía que ese ya había pasado).
+  let html=past.reverse().map(e=>mkCard(e,true)).join('');
+  if(past.length && ongoing.length) html+=div(t('splash_en_curso'));
+  else if(past.length && !_upc.length) html+=div(t('splash_anteriores'));
+  html+=ongoing.map(e=>mkCard(e,false)).join('');
+  if((past.length||ongoing.length||solo) && _upc.length) html+=div(t('fs_proximos'));
   html+=_upc.map(e=>mkCard(e,false)).join('');
   html+=_post.map(e=>mkCard(e,false)).join('');
-  // «Anteriores» va SIEMPRE que haya pasados, aunque el riel arranque ahí (Juan,
-  // 17 dic 2026): sin vigentes desaparecía, y nada decía que todo había terminado.
-  if(past.length) html+=div(t('splash_anteriores'));
-  html+=past.map(e=>mkCard(e,true)).join('');
   // Al FINAL de todo y con divisor propio: no compite con los vigentes ni se
   // confunde con un pasado. Un divisor separa dos grupos, así que solo se emite
   // si hay algo antes.

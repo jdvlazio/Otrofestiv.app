@@ -951,6 +951,10 @@ riel de afiches de la entrada y una lista de texto (miniaturas de 27px) en el sh
   si está en curso / FECHAS), que se actualiza con la card centrada al desplazar.
   `_fillFestInfo(festId, scope)` sirve a las dos superficies (busca por CLASE dentro
   del scope, no por id global, para que ambos bloques convivan).
+- **Desde el splash 2027 (24 dic 2026)** comparten la fábrica de cards y los divisores,
+  pero no el contenido: el splash muestra un riel corto con su propio bloque de tres
+  datos (`textosSplash`) y una vista por meses; el sheet sigue con todos los festivales
+  y las 4 líneas de `_fillFestInfo`. En los dos, lo pasado va a la izquierda. Reglas en la skill `splash-selector`.
 - **Ojo con los dos rieles:** desde este rediseño hay DOS `.splash-rail` en el DOM (el
   del splash y el del sheet, que se renderiza en el boot). Toda query de `.splash-card`
   debe ir **acotada a su riel** — con `document.querySelectorAll` global, elegir en el

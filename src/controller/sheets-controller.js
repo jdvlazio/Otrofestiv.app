@@ -6,6 +6,7 @@
 // la importa (sin ciclo). Lets de UI-state module-local; LB_SLUGS vía bridge
 // (lo escribe loadFestival). Roster/viewstate vía bridge.
 
+import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
 import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel } from '../view/helpers.js';
@@ -640,7 +641,7 @@ export function _refreshDiaryIfOpen(){
 
 export function _closeTopSheet(){
   // Cerrar en orden de prioridad (el más reciente primero)
-  const _ra=document.getElementById('recap-anual'); if(_ra){_ra.dispatchEvent(new Event('ra-atras'));return true;}
+  const _ra=document.getElementById('recap-anual'); if(_ra){_ra.dispatchEvent(new Event('ra-atras'));return true;} if(cerrarMeses()) return true;
   if(document.getElementById('venue-sheet')?.classList.contains('open')){closeVenueSheet();return true;}
   if(document.getElementById('pv-rating-sheet')?.classList.contains('open')){closePVRating();return true;}
   if(document.getElementById('conflict-sheet')?.classList.contains('open')){closeConflictSheet();return true;}

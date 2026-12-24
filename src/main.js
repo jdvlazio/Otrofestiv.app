@@ -38,6 +38,7 @@ import { LANGS, t, _applyI18nDOM } from './i18n/i18n.js';
 //   FESTIVAL_BUFFER, FESTIVAL_CONFIG) y leen festival-state vía bridge. El worker
 //   las consume vía fn.toString() (calc.js, sin eval desde el 26 oct); sus copias worker-local se quedan. ──
 import { programarAvisoRecap, tocarAvisoRecap, esAvisoRecap } from './controller/aviso-recap.js';
+import { abrirMeses, cerrarMeses } from './controller/splash-meses.js';
 import { recapVigente } from './domain/recap-anual.js';
 import { toMin, parseDur, minToStr, _festDate, simNow, simTodayStr, dayFullyPassed, festivalEnded } from './domain/time.js';
 import { _djb2, _titleSeed, _mulberry32, shuffle, scoreFilm, effectiveDuration, screeningPassed, _classifyTodayScreenings, _endedStats, normTitle } from './domain/film.js';
@@ -248,7 +249,10 @@ const ACTION_REGISTRY = {
   searchOpen:            ()      => searchOpen(),
   searchClose:           ()      => searchClose(),
   openPostViewRating:    (el)    => openPostViewRating(el.dataset.title, el.dataset.day, el.dataset.time, el.dataset.venue, el.dataset.duration),
-  selectSplashFest:      (el)    => selectSplashFest(el.dataset.name, el.dataset.meta, el.dataset.fest),
+  selectSplashFest:      (el)    => selectSplashFest(el.dataset.name, el.dataset.meta, el.dataset.fest, true),
+  abrirMeses:            (el)    => abrirMeses(el?.matches('.splash-mas')&&_splashSelectedFestId),
+  cerrarMeses:           ()      => cerrarMeses(),
+  entrarDesdeMeses:      (el)    => { if(document.querySelector('.splash-enter-btn.loading')) return; selectSplashFest(null,null,el.dataset.fest); el.parentNode.parentNode.querySelector('.va')?.classList.remove('va'); el.classList.add('va'); dismissSplash(); },
   selectFromDetail:      (el)    => selectFromDetail(el),
   openCombinedFilmSheet: (el)    => _openCombinedFilmSheet(JSON.parse(el.dataset.film)),
   searchOpenFilm:        (el)    => _searchOpenFilm(el.dataset.title),
@@ -1343,15 +1347,9 @@ state.subscribeRender(
     return inProgress||nextUp||mostRecent||_DEFAULT_FEST_ID;
   }
   const activeFest=detectActiveFest();
-  // Regla del selector (decisión Juan, 5 jul 2026):
-  //   · EXACTAMENTE 1 festival en curso → se pre-selecciona SOLO: barra con el
-  //     nombre, "Entrar" habilitado, cero interacción necesaria.
-  //   · 0 o 2+ en curso → acordeón cerrado (.compact): barra mínima solo con el
-  //     chevron, el usuario elige. (Reemplaza la regla anterior "el usuario
-  //     elige siempre".)
-  // Se decide ANTES del reveal (splash aún invisible) → sin flash ni brinco.
-  const _ongoingIds=Object.entries(FESTIVAL_CONFIG)
-    .filter(([,c])=>_classifyFestival(c)==='ongoing').map(([id])=>id);
+  // Regla del selector (decisión Juan, 24 dic 2026; reemplaza la del 5 jul): el
+  // splash SIEMPRE llega con un festival elegido y «Entrar» encendido — el que se
+  // recuerda o, si no, el primero del riel (el que está en curso va primero).
   // Memoria de la elección (decisión Juan, 16 ago 2026): la regla de arriba
   // decide qué mostrar la PRIMERA vez; no dice nada sobre recordar lo que el
   // usuario ya eligió. Con 3 festivales en curso, el auditor de FINCA elegía
@@ -1368,27 +1366,12 @@ state.subscribeRender(
   // porque sea quien la hace cumplir.
   const _recordado=(_storedFestId&&!_storedFestEnded&&FESTIVAL_CONFIG[_storedFestId])
     ?_storedFestId:null;
-  if(_recordado){
-    _renderSplashRail(_recordado);
-    selectSplashFest(null,null,_recordado);
-  } else if(_ongoingIds.length===1){
-    // Preselección automática: card .on + "Entrar" habilitado, cero interacción.
-    _renderSplashRail(_ongoingIds[0]);
-    selectSplashFest(null,null,_ongoingIds[0]);
-  } else {
-    // 0 o 2+ en curso → el usuario elige. El riel arranca centrado en el primer
-    // festival y el info lo muestra como PREVIEW; ninguna card .on, "Entrar"
-    // disabled hasta un tap (regla 5 jul preservada).
-    _splashSelectedFestId=null;
-    _renderSplashRail(null);
-  }
+  selectSplashFest(null,null,_renderSplashRail(_recordado));
   // Splash entrada: la animación es 100% CSS (@keyframes en index.html). El
   // contenido es visible por default y JS NO toca opacity → imposible que quede
   // atascado invisible en WKWebView (Bug 1 se resuelve en la capa CSS).
   _renderFestivalSelector(activeFest);
   _fichasYPortada();   // FICHAS FRESCAS (B1) — ver la función, junto a los canales
-  // El selector del splash NO se rellena — queda el placeholder del markup
-  // (data-i18n="splash_elegi"). "Entrar" arranca disabled hasta que se elige.
   // Revelar el splash recién cuando el selector YA tiene el festival correcto:
   // el cambio placeholder→activo ocurre tras opacity:0 (invisible). Doble rAF
   // asegura que el contenido poblado se commitee antes de animar la entrada.

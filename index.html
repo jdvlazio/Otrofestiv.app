@@ -11,7 +11,7 @@
      ([sin-eval]). style-src conserva 'unsafe-inline' (atributos style=).
      worker-src blob: para el worker del Planner. frame-ancestors/report-* se
      ignoran en <meta> (requieren header). -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-E9KLqj/d+lR4SmCA/13sQPiJWXxFRx63fuEFO4TYyLg=' 'sha256-93yZSNsoeIZSeI8S7Xk0ZG25l0zzMkGo4QUxQK3zix4=' 'sha256-ip/SWKhYrDHjDplX7eMAeo75Sfr3m2kR875XPpLtSDU=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/ https://js.sentry-cdn.com/f9a3edecb09ba965c5426d617e1cf7de.min.js https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://isyvfjjnlgyewkpufcjs.supabase.co https://eytxrvbnwzxuedbmnnqr.supabase.co wss://eytxrvbnwzxuedbmnnqr.supabase.co https://*.ingest.sentry.io https://api.themoviedb.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-E9KLqj/d+lR4SmCA/13sQPiJWXxFRx63fuEFO4TYyLg=' 'sha256-NPxAMS+ft8n+gJfQN95z0emDLVAg6egK7FVjpe3xEm0=' 'sha256-ip/SWKhYrDHjDplX7eMAeo75Sfr3m2kR875XPpLtSDU=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/ https://js.sentry-cdn.com/f9a3edecb09ba965c5426d617e1cf7de.min.js https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://isyvfjjnlgyewkpufcjs.supabase.co https://eytxrvbnwzxuedbmnnqr.supabase.co wss://eytxrvbnwzxuedbmnnqr.supabase.co https://*.ingest.sentry.io https://api.themoviedb.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <!-- Sentry error monitoring — captura errores JS en producción en tiempo real -->
 <script>
 // CSP estricta (26 oct 2026): todo lo que el navegador bloquee en un teléfono
@@ -2874,16 +2874,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 } /* anatomía: regla dueña BOTÓN PRIMARIO (spinner .loading abajo) */
 .splash-enter-btn:active{opacity:.75}
 .splash-enter-btn:disabled{opacity:.22;filter:saturate(.4);cursor:default}
-.splash-enter-btn:disabled:active{opacity:.22}
-/* Splash A (QA ojos frescos, 15 ago 2026): sin festival elegido el botón se ve
-   APAGADO de verdad y una línea dice qué hacer. visibility (no display): el
-   hint reserva su alto y el splash no salta al elegir. Cero JS: el estado ya
-   vive en el disabled del botón. */
-.splash-hint-pick{visibility:hidden;font-size:var(--t-sm);color:var(--gray);text-align:center;margin-top:var(--sp-2)}
-.splash-enter-btn:disabled+.splash-hint-pick{visibility:visible}
-/* Landscape (T41): el splash cabe sin scroll — el hint es mejora progresiva y
-   ahí se omite; el botón apagado sigue contando el estado. */
-@media (orientation:landscape){.splash-hint-pick{display:none}}
 .splash-enter-btn.loading{pointer-events:none;color:transparent}
 .splash-enter-btn.loading::after{
   content:'';position:absolute;inset:0;margin:auto;
@@ -2895,6 +2885,78 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 }
 @keyframes splashSpin{to{transform:rotate(360deg)}}
 
+/* ── Splash 2027 (Juan, 24 dic 2026) ─────────────────────────────────────────
+   Riel corto + «Ver todos» por meses. Todo va ACOTADO al splash: el sheet «cambiar
+   festival» comparte riel y afiches, y conserva sus medidas. Los renglones del
+   info tienen alto fijo: al deslizar cambia el texto y nada brinca (guardián SP4). */
+#otrofestiv-splash{--poster-h:clamp(184px,30dvh,252px);--curva:cubic-bezier(.2,0,0,1)}
+#otrofestiv-splash .splash-rail{width:calc(100% + 64px);gap:14px;padding-inline:calc(50% + 32px - var(--poster-w)/2)}
+#otrofestiv-splash .splash-card{transition:transform .2s var(--curva),opacity .2s var(--curva)}
+/* Lo que ya pasó va apagado, también en el centro: que no parezca vigente. */
+#otrofestiv-splash .splash-card.past.on{opacity:.6;filter:grayscale(.6)}
+#otrofestiv-splash .splash-rail-div:last-child{margin-right:-29px} /* 15 + 14: el último afiche descansa al centro */
+/* El filo del afiche va ENCIMA de la imagen: uno negro no se pierde en el fondo. */
+#otrofestiv-splash .splash-card-tpl,.sm-art{position:relative;border:0}
+#otrofestiv-splash .splash-card-tpl::after,.sm-art::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--white-15);pointer-events:none}
+#otrofestiv-splash .splash-rail-div{height:var(--poster-h)}
+#otrofestiv-splash .srd-bar{flex:1;height:auto}
+#otrofestiv-splash .srd-lbl{font-size:var(--t-caption);letter-spacing:0;text-transform:none;color:var(--white-65)}
+.splash-elige{position:relative;display:inline-flex;align-items:center;gap:6px;height:var(--sp-6);padding:0 var(--sp-3) 0 var(--sp-4);margin-bottom:var(--sp-1);border:1px solid var(--white-20);border-radius:var(--r-pill);background:var(--surf-2);font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);line-height:1;color:var(--white);cursor:pointer}
+.splash-elige::after{content:'';position:absolute;inset:-7px} /* 32 de alto a la vista, 44 al dedo */
+#otrofestiv-splash .splash-info{padding:0;min-height:108px;margin-bottom:var(--sp-5);transition:opacity .16s var(--curva)}
+#otrofestiv-splash .splash-info.cambia{opacity:0;transition:opacity .08s linear}
+#otrofestiv-splash .splash-info-name{height:23px;white-space:nowrap}
+#otrofestiv-splash .splash-info-tag,.splash-info-linea{font-size:var(--t-caption);line-height:16px;color:var(--white-65)}
+#otrofestiv-splash .splash-info-tag{height:32px}
+.splash-info-linea{height:16px;margin-top:var(--sp-4);white-space:nowrap}
+.splash-info-linea .live-dot,.sm-dato .live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:1px}
+.splash-info-linea .live-dot{position:absolute;margin:5px 0 0 -12px} /* cuelga: no descentra la línea */
+/* «Ver todos»: centrado en el hueco que deja el primer afiche. El margen negativo
+   evita que el riel siga de largo: el último afiche también descansa al centro. */
+.splash-mas{flex:none;display:grid;place-items:center;position:relative;width:52px;height:52px;padding:0;margin:0 calc((100vw - var(--poster-w) - 104px)/4 - 14px) 0 -80px;border-radius:50%;border:1px solid var(--white-20);background:var(--surf-2);color:var(--white);cursor:pointer}
+.splash-mas::after{content:'';position:absolute;inset:-12px -12px -36px}
+.splash-mas span{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);white-space:nowrap;font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);line-height:1}
+.splash-elige,.splash-mas,.sm-cerrar,.sm-art,#otrofestiv-splash .splash-card-tpl{transition:opacity .16s var(--curva)}
+.splash-elige:active,.splash-mas:active,.sm-cerrar:active,.sm-card:active .sm-art,#otrofestiv-splash .splash-card:active .splash-card-tpl{opacity:.7;transition-duration:0s}
+
+/* Todos los festivales, una página por mes (src/controller/splash-meses.js) */
+#splash-meses{--sm-top:max(env(safe-area-inset-top),5dvh);position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;padding-top:var(--sm-top);background:var(--bg);animation:smEntra .24s var(--curva)}
+#splash-meses.sale{opacity:0;pointer-events:none;transition:opacity .16s var(--curva)}
+@keyframes smEntra{from{opacity:0}}
+/* Los afiches se desvanecen bajo los meses en vez de cortarse. */
+#splash-meses::after{content:'';position:absolute;left:0;right:0;top:calc(var(--sm-top) + 88px);height:var(--sp-4);background:linear-gradient(var(--bg),transparent);pointer-events:none}
+.sm-cab{flex:none;position:relative;height:44px}
+#sm-anio{display:flex;justify-content:center}
+#sm-anio>*{min-width:52px;height:44px;display:grid;place-items:center;padding:0;background:none;border:none;font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);color:var(--white-60);transition:color .2s}
+#sm-anio>button{cursor:pointer}
+#sm-anio>button[aria-current]{color:var(--white)}
+.sm-cerrar{position:absolute;right:var(--sp-2);top:0;width:44px;height:44px;display:grid;place-items:center;padding:0;background:none;border:none;color:var(--white);cursor:pointer}
+.sm-cerrar svg{width:20px;height:20px}
+#sm-meses{flex:none;position:relative;display:flex;align-items:center;gap:var(--sp-5);height:44px;padding:0 50%;overflow-x:auto;scrollbar-width:none}
+#sm-meses button{flex:none;position:relative;min-width:44px;height:44px;padding:0;background:none;border:none;font-family:var(--font);font-size:var(--t-md);font-weight:var(--w-semi);letter-spacing:-.01em;line-height:1;color:var(--white-60);cursor:pointer;transition:color .2s}
+#sm-meses button[aria-selected=true]{color:var(--white)}
+#sm-meses .otro{margin-left:25px} /* cambio de año: una raya fina, como Próximos/Anteriores */
+#sm-meses .otro::before{content:'';position:absolute;left:-25px;top:var(--sp-3);width:1px;height:20px;background:var(--white-30)}
+#sm-pags{flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.sm-pag{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;scrollbar-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px;align-content:start;padding:var(--sp-4) max(20px,calc(50% - 220px)) calc(env(safe-area-inset-bottom) + var(--sp-7))}
+#sm-meses::-webkit-scrollbar,#sm-pags::-webkit-scrollbar,.sm-pag::-webkit-scrollbar{display:none}
+.sm-card{display:block;min-width:0;padding:0;background:none;border:none;font-family:var(--font);text-align:left;color:var(--white);cursor:pointer;touch-action:manipulation}
+.sm-art{display:flex;align-items:center;justify-content:center;aspect-ratio:2/3;border-radius:var(--r);overflow:hidden;background:var(--black)}
+.sm-nombre{display:block;margin-top:10px;font-size:14px;font-weight:var(--w-bold);letter-spacing:-.01em;line-height:18px}
+.sm-nombre.dos{min-height:36px}
+.sm-dato{display:block;font-size:var(--t-caption);line-height:17px;white-space:nowrap;color:var(--white-65)}
+.sm-nombre+.sm-dato{margin-top:2px}
+.sm-dato.dos{min-height:34px}
+/* Entrando desde un mes: la espera se ve sobre el afiche tocado. */
+#otrofestiv-splash:has(.splash-enter-btn.loading) .sm-card.va .sm-art::before{content:'';position:absolute;inset:0;margin:auto;z-index:1;width:28px;height:28px;border:2.5px solid var(--white-30);border-top-color:var(--white);border-radius:50%;animation:splashSpin .7s linear infinite}
+#otrofestiv-splash:has(.splash-enter-btn.loading) .sm-card.va img{opacity:.4}
+/* Pantalla baja: cede el aire, no el tamaño del afiche. */
+@media (max-height:700px){
+  #otrofestiv-splash{padding-block:calc(env(safe-area-inset-top) + 5dvh) calc(env(safe-area-inset-bottom) + 5dvh);--poster-h:184px}
+  #otrofestiv-splash .splash-info{margin-bottom:var(--sp-3)}
+  .splash-tagline{margin-block:0}
+}
+
 /* ── Splash en viewport corto (landscape de teléfono / alturas ≤480px) ──────
    #otrofestiv-splash es position:fixed sin scroll; en portrait el clamp del
    póster + info + padding dvh caben, pero en landscape (~390px de alto) el piso
@@ -2904,8 +2966,11 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 @media (max-height:480px){
   #otrofestiv-splash{--poster-h:clamp(92px,18dvh,184px)}
   #otrofestiv-splash{padding:calc(env(safe-area-inset-top) + 4dvh) 32px calc(env(safe-area-inset-bottom) + 3dvh)}
-  .splash-info{min-height:0;margin-bottom:0}
-  .splash-rail{margin:var(--sp-1) 0}
+  #otrofestiv-splash .splash-info{min-height:0;margin-bottom:var(--sp-2)}
+  #otrofestiv-splash .splash-rail{margin:var(--sp-1) 0}
+  #otrofestiv-splash .splash-info-tag{height:16px;white-space:nowrap}
+  .splash-info-tag br{display:none}
+  .splash-info-linea{margin-top:var(--sp-1)}
   /* En altura escasa, el ritmo aireado del info cede a compacto: cada línea vuelve
      a su margen mínimo para que los 3 actores + "Entrar" entren completos. */
   .splash-info-tag{margin-top:3px}
@@ -3446,18 +3511,17 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 <div id="otrofestiv-splash" role="dialog" data-i18n-aria="aria_bienvenida" aria-label="Bienvenida" aria-modal="true">
   <div class="splash-wordmark">Otro<span>festiv</span></div>
   <div class="splash-action">
-    <div class="splash-fest-label" data-i18n="splash_festival">¿A cuál festival vas?</div>
+    <button class="splash-elige" id="splash-todos" data-action="abrirMeses" aria-haspopup="dialog"><span data-i18n="splash_festival">¿A cuál festival vas?</span><span class="sr-only" data-i18n="splash_todos">Todos los festivales</span><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
     <div class="splash-rail" id="splash-rail" role="listbox" data-i18n-aria="splash_festival" aria-label="¿A cuál festival vas?">
       <!-- Generado dinámicamente por _renderSplashRail() en init -->
     </div>
-    <div class="splash-info" id="splash-info">
-      <div class="splash-info-name" id="splash-info-name"></div>
-      <div class="splash-info-tag" id="splash-info-tag"></div>
-      <div class="splash-info-city" id="splash-info-city"></div>
-      <div class="splash-info-dates" id="splash-info-dates"></div>
+    <div class="splash-info" id="splash-info" aria-live="polite">
+      <div class="splash-info-name"></div>
+      <div class="splash-info-tag"></div>
+      <span class="sr-only"></span>
+      <div class="splash-info-linea"></div>
     </div>
     <button class="splash-enter-btn" id="splash-enter-btn" data-i18n="auth_entrar" data-action="dismissSplash" disabled>Entrar</button>
-    <div class="splash-hint-pick" data-i18n="splash_hint_pick">Tocá un afiche para elegir</div>
   </div>
   <div class="splash-tagline">
     <div class="splash-tagline-line" data-i18n="splash_tagline">Más de lo que crees</div>
@@ -3479,7 +3543,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   var l=(s==='es'||s==='en')?s:(n.indexOf('en')===0?'en':'es');
   window.__otfLang=l;
   if(l==='es') return; // ES = default del HTML
-  var M={en:{splash_festival:'Which festival?',splash_elegi:'Choose one',auth_entrar:'Enter',splash_tagline:'More than you think',splash_tagline_2:'possible.'}};
+  var M={en:{splash_festival:'Which festival?',auth_entrar:'Enter',splash_tagline:'More than you think',splash_tagline_2:'possible.'}};
   var m=M[l]; if(!m) return;
   document.querySelectorAll('#otrofestiv-splash [data-i18n]').forEach(function(el){
     var v=m[el.getAttribute('data-i18n')];if(v)el.textContent=v;

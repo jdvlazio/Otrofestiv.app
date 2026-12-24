@@ -68,7 +68,7 @@ module.exports = defineConfig({
     // suite de comportamiento — sólo miden invariantes de layout deterministas.
     {
       name: 'ios-mobile',      // WebKit @390 — motor de iOS (Safari/WKWebView)
-      testMatch: /responsive\.spec\.js/,
+      testMatch: /(responsive|splash)\.spec\.js/,  // el splash parte renglones: cada motor mide distinto
       use: { ...devices['iPhone 14'] },
     },
     {

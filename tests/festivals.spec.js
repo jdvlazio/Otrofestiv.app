@@ -45,15 +45,17 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
     // La regla nueva, comprobada donde se ve: un aplazado con fechas vencidas se
     // dibuja entre los pasados, y sigue marcado como aplazado.
     const aplazadosVencidos = ids.filter(id => _postponedElapsed(FESTIVAL_CONFIG[id]));
-    const firstPastIdx = cls.indexOf('past');
-    const lastCurrentIdx = cls.reduce((mx, c, i) => (c !== 'past' ? i : mx), -1);
+    const lastPastIdx = cls.lastIndexOf('past');
+    const firstCurrentIdx = cls.findIndex(c => c !== 'past');
+    const arranque = [...document.querySelectorAll('#splash-rail .splash-card')].findIndex(c => c.classList.contains('on'));
     return {
       count: ids.length,
       hasCurrent: cls.some(c => c !== 'past'),
       hasPast: cls.some(c => c === 'past'),
-      // invariante de tiering: ningún vigente aparece DESPUÉS de un pasado
-      tieringOk: firstPastIdx === -1 || lastCurrentIdx < firstPastIdx,
-      firstIsCurrent: cls[0] !== 'past',
+      // Un solo sentido del tiempo: lo pasado a la izquierda (Juan, 24 dic 2026).
+      tieringOk: firstCurrentIdx === -1 || lastPastIdx < firstCurrentIdx,
+      // Arranca en lo primero vigente; sin vigentes, en lo más reciente.
+      arrancaBien: arranque === (firstCurrentIdx === -1 ? cls.length - 1 : firstCurrentIdx),
       desvioCentro: (() => {
         const rail = document.querySelector('#splash-rail');
         const b = (rail.querySelector('.splash-card.on') || rail.querySelector('.splash-card')).getBoundingClientRect();
@@ -64,7 +66,6 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
       divisores: [...document.querySelectorAll('#splash-rail .splash-rail-div')].map(d => d.textContent.trim()),
       hasUpcoming: cls.some(c => c === 'upcoming'),
       hasOngoing: cls.some(c => c === 'ongoing'),
-      leviza: ids.some(id => id.includes('leviza')),
       // Si hay cards de revisión, van TODAS al final del riel.
       // cada aplazado vencido: ¿está en el tramo de pasados y conserva su marca?
       // Se mide contra el DIVISOR en pantalla, no contra un índice derivado de la
@@ -74,12 +75,11 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
       aplazadosVencidos: aplazadosVencidos.map(id => {
         const hijos = [...document.querySelector('#splash-rail').children];
         const idxDiv = hijos.findIndex(el => el.classList.contains('splash-rail-div')
-          && /anteriores|previous|anteriores/i.test(el.textContent));
+          && /anteriores|en curso|próximos/i.test(el.textContent)); // la raya que cierra a los pasados
         const idxCard = hijos.findIndex(el => el.dataset && el.dataset.fest === id);
         return {
           id,
-          // «Anteriores» está siempre que haya pasados (17 dic 2026).
-          enPasados: idxDiv !== -1 && idxCard > idxDiv,
+          enPasados: idxDiv !== -1 && idxCard < idxDiv && hijos[idxCard].classList.contains('past'),
           marcado: !!document.querySelector(`#splash-rail .splash-card[data-fest="${id}"].postponed`),
         };
       }),
@@ -89,7 +89,6 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
     };
   });
   expect(r.count).toBeGreaterThan(1);
-  expect(r.leviza).toBe(true); // leviza (pasado) presente en el riel
   // Un aplazado cuyas fechas anunciadas pasaron se dibuja con los pasados, SIN
   // dejar de estar marcado como aplazado (DESIGN.md §5.10). Si el clasificador
   // aprendiera la bisagra, `marcado` se caería: perdería su estado y su banner.
@@ -98,17 +97,17 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
     expect(a.marcado, `«${a.id}» sigue marcado como aplazado`).toBe(true);
   }
   expect(r.revisionAlFinal, 'las cards en revisión van al final del riel').toBe(true);
-  expect(r.tieringOk).toBe(true); // vigentes siempre antes que pasados
-  if (r.hasCurrent) expect(r.firstIsCurrent).toBe(true); // un vigente encabeza
-  // "ANTERIORES" existe siempre que haya pasados, aunque abra el riel (Juan, 17 dic
-  // 2026). Los otros dos SEPARAN: salen solo si hay algo de los dos lados.
-  expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast);
+  expect(r.tieringOk, 'los pasados van a la izquierda de los vigentes').toBe(true);
+  expect(r.arrancaBien, 'el riel arranca en lo vigente, o en lo más reciente').toBe(true);
+  // Una raya por frontera, y nombra lo que sigue; «Anteriores» solo si todo terminó (24 dic 2026).
+  expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast && !r.hasOngoing && !r.hasUpcoming);
+  expect(r.divisores.some(d => /en curso/i.test(d))).toBe(r.hasPast && r.hasOngoing);
   // Con el divisor de primero, el centro sigue siendo una card (la que describe el info).
   expect(r.desvioCentro, 'la card elegida o la primera queda al centro').toBeLessThan(2);
   // Cuarto sumando: «En revisión» separa ese grupo del resto, y se emite con la
   // misma regla —solo si hay algo antes—. Un festival en revisión existe pocos
   // días al año, así que este término es 0 casi siempre.
-  const esperados = (r.hasOngoing && r.hasUpcoming ? 1 : 0) + (r.hasPast ? 1 : 0)
+  const esperados = (r.hasPast && (r.hasOngoing || !r.hasUpcoming) ? 1 : 0) + (r.hasUpcoming ? 1 : 0)
     + (r.hayRevision && (r.hasCurrent || r.hasPast) ? 1 : 0);
   expect(r.divisores.length, `divisores: ${JSON.stringify(r.divisores)}`).toBe(esperados);
 });
@@ -177,11 +176,7 @@ test('T41 — splash: cabe en landscape (844×390) y "Entrar" es alcanzable', as
 // dos bugs: auto-selección con 0 vigentes (divisor descentra → snap dispara scroll)
 // y el override de la selección al navegar con teclado hacia "Entrar".
 test('T42b — el scroll sin gesto de usuario no auto-selecciona (gate)', async ({ page }) => {
-  // El reloj se congela: la premisa del test es "0 o 2+ festivales en curso", y eso
-  // depende del CALENDARIO. El 10 ago 2026 quedó EXACTAMENTE uno en curso (FICMA
-  // abrió; FICDEH y FINCA abrían el 12) → el riel pre-selecciona, "Entrar" se
-  // habilita y el test caía — sin que nada de la app estuviera roto. El 13 los tres
-  // corren a la vez, que es el escenario que este gate quiere vigilar.
+  // Reloj fijo: el riel depende del calendario.
   await page.clock.install({ time: new Date('2026-08-13T10:00:00-05:00') });
   await page.goto('/');
   await page.waitForSelector('html[data-app-ready="1"]', { state: 'attached', timeout: 15000 });
@@ -195,11 +190,9 @@ test('T42b — el scroll sin gesto de usuario no auto-selecciona (gate)', async 
     disabled: document.getElementById('splash-enter-btn').disabled,
   });
   const before = await page.evaluate(sel);
-  // La premisa, explícita: con 0 o 2+ en curso no hay preselección. Si esto falla no
-  // es el gate — es que el calendario o FESTIVAL_CONFIG cambiaron y hay que mover la
-  // fecha congelada de arriba.
-  expect(before.on, 'premisa rota: se esperaba NINGUNA preselección (0 o 2+ en curso)').toBeNull();
-  expect(before.disabled, 'premisa rota: "Entrar" debería arrancar deshabilitado').toBe(true);
+  // Splash 2027: siempre hay uno elegido y «Entrar» siempre está encendido.
+  expect(before.on).not.toBeNull();
+  expect(before.disabled).toBe(false);
   // Scroll PROGRAMÁTICO (sin pointerdown/touchstart) → dispara 'scroll' pero el gate
   // no está armado → no debe seleccionar nada tras el debounce.
   const afterProgrammatic = await page.evaluate(async () => {
@@ -224,11 +217,11 @@ test('T42b — el scroll sin gesto de usuario no auto-selecciona (gate)', async 
       disabled: document.getElementById('splash-enter-btn').disabled,
     };
   });
-  // Sin gesto: la selección no cambió (sigue sin .on, "Entrar" disabled).
+  // Sin gesto: la selección no cambió.
   expect(afterProgrammatic.on).toBe(before.on);
-  expect(afterProgrammatic.disabled).toBe(true);
-  // Con gesto: sí eligió (hay .on, "Entrar" habilitado).
+  // Con gesto: eligió otra.
   expect(afterGesture.on).not.toBeNull();
+  expect(afterGesture.on).not.toBe(before.on);
   expect(afterGesture.disabled).toBe(false);
 });
 
@@ -322,18 +315,15 @@ for (const festId of MAIN_FESTIVALS) {
 // igual de disponibles (Juan, 9 ago 2026). El tier ya existía en _sortFestivals;
 // faltaba decirlo en pantalla.
 //
-// Se descartó mudar los próximos a la IZQUIERDA: haría correr el tiempo de derecha
-// a izquierda —al revés de como se lee una línea de tiempo— y obligaría a arrancar
-// el riel DESPLAZADO. Eso último es el riesgo real: la preselección con un solo
-// festival en curso depende de que la card correcta quede centrada al abrir, y hoy
-// eso se cumple porque el riel arranca en scrollLeft 0. Este test fija las dos
-// cosas: el orden de los grupos y que el arranque no se movió.
+// El tiempo corre de izquierda a derecha, igual que en la vista por meses (Juan, 24
+// dic 2026): pasados, en curso, próximos. Este test fija el orden de los grupos y
+// que al abrir quede centrado el que está en curso.
 //
 // RELOJ FIJO: _classifyFestival lee new Date() real (no _simTime), así que sin
 // congelarlo el test diría cosas distintas cada día. 11 AGO 2026 es una fecha con
 // al menos un festival en curso y uno por empezar; si el config cambia y deja de
 // haberlos, el test lo dice y se saltea en vez de fallar por una premisa vieja.
-test('P06 — el riel separa PRÓXIMOS sin mover el arranque del snap', async ({ page }) => {
+test('P06 — el riel separa PRÓXIMOS y arranca en lo que está en curso', async ({ page }) => {
   // FECHA — 14 MAY 2026, no 11 AGO. La original la invalidó un hecho REAL: el
   // sismo del Chocó aplazó FICMA el 10 de agosto (`status.kind='postponed'`) y
   // _classifyFestival dejó de contarlo como en curso, así que al 11 AGO quedaban
@@ -350,7 +340,7 @@ test('P06 — el riel separa PRÓXIMOS sin mover el arranque del snap', async ({
     const { FESTIVAL_CONFIG } = await import('/src/config.js');
     const riel = document.getElementById('splash-rail');
     // La tira TAL CUAL se lee: cards y divisores en orden de aparición.
-    const tira = [...riel.children].map(e => e.classList.contains('splash-rail-div')
+    const tira = [...riel.children].filter(e => !e.matches('.splash-mas')).map(e => e.classList.contains('splash-rail-div')
       ? { div: e.textContent.trim() }
       : { cls: _classifyFestival(FESTIVAL_CONFIG[e.dataset.fest] || {}) });
     const on = document.querySelector('#splash-rail .splash-card.on');
@@ -363,7 +353,6 @@ test('P06 — el riel separa PRÓXIMOS sin mover el arranque del snap', async ({
       proximos: tira.filter(x => x.cls === 'upcoming').length,
       preseleccionado: on ? on.dataset.fest : null,
       entrarHabilitado: btn ? !btn.disabled : null,
-      scrollInicial: riel.scrollLeft,
       centrado: oc ? Math.abs(((oc.left + oc.right) / 2) - ((cr.left + cr.right) / 2)) : null,
     };
   });
@@ -375,7 +364,7 @@ test('P06 — el riel separa PRÓXIMOS sin mover el arranque del snap', async ({
   expect(r.proximos, 'y también PRÓXIMOS: son los dos grupos que el divisor separa').toBeGreaterThan(0);
 
   // ORDEN: ningún próximo antes de un en-curso, y el divisor justo entre los grupos.
-  const idxDivProx = r.tira.findIndex(x => x.div);
+  const idxDivProx = r.tira.findIndex(x => /próximos/i.test(x.div || ''));
   const ultimoEnCurso = r.tira.reduce((mx, x, i) => (x.cls === 'ongoing' ? i : mx), -1);
   const primerProximo = r.tira.findIndex(x => x.cls === 'upcoming');
   expect(ultimoEnCurso, 'un próximo se coló antes de un festival en curso').toBeLessThan(primerProximo);
@@ -386,28 +375,17 @@ test('P06 — el riel separa PRÓXIMOS sin mover el arranque del snap', async ({
   if (r.enCurso === 1) {
     expect(r.preseleccionado, 'se perdió la preselección del único festival en curso').toBeTruthy();
     expect(r.entrarHabilitado, '«Entrar» quedó deshabilitado con un festival preseleccionado').toBe(true);
-    expect(r.scrollInicial, 'el riel ya no arranca en 0 — el divisor movió el arranque').toBe(0);
     expect(r.centrado, `la card preseleccionada quedó descentrada ${r.centrado}px`).toBeLessThanOrEqual(2);
   }
 });
 
-// ── P07 — el selector ES el riel del splash, no una copia ─────────────────────
-// `_renderFestivalSelectorHTML` delega en `_renderSplashRailHTML` y solo cambia la
-// acción; el info de las dos superficies sale de `_fillFestInfo`. Por eso todo
-// ajuste del splash aparece en el selector sin tocarlo — el arreglo del país de
-// FINCA y el divisor PRÓXIMOS entraron en ambos sin una línea extra.
-//
-// Eso se sostiene mientras el selector DELEGUE. El día que alguien copie el render
-// «para tocar solo el selector», nada lo detiene: las dos superficies empiezan a
-// derivar y la divergencia se descubre meses después, en una captura. Ya pasó con
-// el marco editorial del póster (7 copias) y con los tres radios.
-//
-// Este test compara los DOS markups renderizados. La única diferencia legítima es
-// la acción —el splash selecciona y espera «Entrar», el selector carga directo—, y
-// es lo único que se normaliza. Se entra al festival EN CURSO a propósito: así la
-// card marcada `.on` es la misma en ambos (preselección en el splash, activo en el
-// selector) y no hay que aflojar la comparación para que pase.
-test('P07 — el markup del selector es el mismo del splash (una implementación)', async ({ page }) => {
+// ── P07 — una sola fábrica de cards para el splash y el selector ──────────────
+// Desde el splash 2027 las dos superficies muestran cosas distintas (el splash, un
+// riel corto; el selector, todos), pero la CARD sigue saliendo de la misma fábrica.
+// Se compara el markup de cada festival que está en los dos rieles; la única
+// diferencia legítima es la acción. El día que alguien copie el render para tocar
+// solo uno, esto suena.
+test('P07 — la card del selector es la misma del splash (una implementación)', async ({ page }) => {
   // Reloj fijo: 11 AGO 2026 tiene un festival en curso y dos por empezar, así que
   // la comparación ejerce las cards Y los dos divisores. Sin congelarlo, el test
   // compararía rieles distintos según el día.
@@ -435,10 +413,9 @@ test('P07 — el markup del selector es el mismo del splash (una implementación
   expect(enCurso.length, 'al 14 MAY 2026 hay exactamente un festival en curso').toBe(1);
   const fest = enCurso[0];
 
-  const splash = await page.evaluate(() => ({
-    riel: document.getElementById('splash-rail').innerHTML,
-    info: (document.querySelector('#splash-info')?.textContent || '').replace(/\s+/g, ' ').trim(),
-  }));
+  const cards = raiz => page.evaluate(q => Object.fromEntries([...document.querySelectorAll(q + ' .splash-card')]
+    .map(e => [e.dataset.fest, e.outerHTML.replace(/data-action="[^"]*"/g, 'data-action="·"').replace(/\s+/g, ' ')])), raiz);
+  const splash = await cards('#splash-rail');
 
   await page.evaluate((id) => {
     const c = FESTIVAL_CONFIG[id];
@@ -450,24 +427,11 @@ test('P07 — el markup del selector es el mismo del splash (una implementación
   await page.waitForSelector('#fs-festival-list .splash-rail .splash-card', { timeout: 8000 });
   await page.waitForTimeout(600);
 
-  const sel = await page.evaluate(() => ({
-    riel: document.querySelector('#fs-festival-list .splash-rail').innerHTML,
-    info: (document.getElementById('fs-info')?.textContent || '').replace(/\s+/g, ' ').trim(),
-  }));
-
-  // ÚNICA diferencia legítima: la acción de la card.
-  const norm = h => h.replace(/data-action="[^"]*"/g, 'data-action="·"').replace(/\s+/g, ' ').trim();
-  const a = norm(splash.riel), b = norm(sel.riel);
-  // Se afirma el PUNTO de divergencia, no la igualdad de los dos markups enteros:
-  // un `toBe` sobre 4 KB de HTML vuelca las dos cadenas completas y el fallo se
-  // vuelve ilegible. Así el mensaje trae la ventana donde empiezan a diferir.
-  let i = -1;
-  if (a !== b) { i = 0; while (i < a.length && i < b.length && a[i] === b[i]) i++; }
-  const ventana = i < 0 ? '' :
-    `\n  splash  …${a.slice(Math.max(0, i - 70), i + 70)}\n  selector…${b.slice(Math.max(0, i - 70), i + 70)}`;
-  expect(i, `el selector dejó de delegar en el riel del splash — hay dos implementaciones.${ventana}`).toBe(-1);
-  expect(sel.info, 'el info del selector dejó de salir de _fillFestInfo').toBe(splash.info);
-  expect(a).toContain('splash-rail-div'); // la comparación ejerció los divisores
+  const sel = await cards('#fs-festival-list');
+  const comunes = Object.keys(splash).filter(id => sel[id]);
+  expect(comunes.length, 'todo lo del splash está en el selector').toBe(Object.keys(splash).length);
+  expect(comunes.length).toBeGreaterThan(1);
+  for (const id of comunes) expect(sel[id], `la card de ${id} dejó de salir de la misma fábrica`).toBe(splash[id]);
 });
 
 // ── P08 — filtrar por una sede nunca cruza ciudades (invariante, no mecanismo) ─
@@ -533,7 +497,7 @@ test('AP01 — aplazado: distintivo + banda + sin AHORA + sin «hoy»', async ({
     const { _classifyFestival, _renderSplashRailHTML } = await import('/src/view/components.js');
     const { state } = await import('/src/state/state.js');
     const html = _renderSplashRailHTML(state, null);
-    // Orden en el riel: la card aplazada va DESPUÉS de los próximos y ANTES de ANTERIORES.
+    // Orden en el riel: la card aplazada va con los vigentes, después de los próximos.
     // El divisor se busca POR SU RÓTULO, no por la clase. El riel emite DOS divisores
     // con la misma clase —«Próximos» y «Anteriores»— y buscar el primero daba con el
     // que no era en cuanto existía algún festival próximo: al publicar CineAutopsia
@@ -541,25 +505,26 @@ test('AP01 — aplazado: distintivo + banda + sin AHORA + sin «hoy»', async ({
     // «Próximos» delante de FICMA y el test señaló una regresión que no ocurrió.
     const { t } = await import('/src/i18n/i18n.js');
     const iFicma = html.indexOf('data-fest="ficma2026"');
-    const iAnteriores = html.indexOf(`<span class="srd-lbl">${t('splash_anteriores')}</span>`);
+    const iProximos = html.indexOf(`<span class="srd-lbl">${t('fs_proximos')}</span>`);
     return { cls: _classifyFestival(cfg), badge: html.includes('splash-card-badge'),
              postponedClass: /splash-card[^"]*postponed/.test(html),
-             ficmaAntesDeAnteriores: iFicma >= 0 && iAnteriores > iFicma };
+             ficmaTrasProximos: iProximos >= 0 && iFicma > iProximos };
   });
   // Con fechas «en curso», el estado declarado gana.
   expect(rail.cls).toBe('postponed');
   expect(rail.badge).toBe(true);
   expect(rail.postponedClass).toBe(true);
-  expect(rail.ficmaAntesDeAnteriores).toBe(true);
+  expect(rail.ficmaTrasProximos).toBe(true);
   // NO REPETIR (regla de Juan): la card ya lleva el distintivo APLAZADO — la línea
-  // de fechas del info dice solo «FECHAS POR ANUNCIAR», sin repetir el estado.
+  // de fechas del info dice solo «Fechas por anunciar», sin repetir el estado.
   const infoFechas = await page.evaluate(async () => {
     const { FESTIVAL_CONFIG } = await import('/src/config.js');
     const c = FESTIVAL_CONFIG['ficma2026'];
     selectSplashFest(c.name, `${c.city} · ${c.dates}`, 'ficma2026');
-    return document.querySelector('#otrofestiv-splash .splash-info-dates')?.textContent || '';
+    return document.querySelector('#otrofestiv-splash .splash-info-linea')?.textContent || '';
   });
-  expect(infoFechas).toBe('FECHAS POR ANUNCIAR');
+  expect(infoFechas).toContain('Fechas por anunciar');
+  expect(infoFechas).not.toMatch(/aplazado|\d/i);
   // Entrar al festival aplazado: banda con las palabras del festival, sin AHORA,
   // y la vista NO aterriza en «hoy» (se abre como festival futuro: grilla TODO).
   await page.evaluate(() => { const c = FESTIVAL_CONFIG['ficma2026']; selectSplashFest(c.name, `${c.city} · ${c.dates}`, 'ficma2026'); });
@@ -626,7 +591,6 @@ test('AP02 — aplazado: Mi Plan avisa y no entra en Modo Recuerdo', async ({ pa
   await page.clock.install({ time: new Date('2027-01-01T12:00:00-05:00') });
   await page.goto('/');
   await page.waitForSelector('html[data-app-ready="1"]', { state: 'attached', timeout: 15000 });
-  await page.waitForSelector('#splash-rail .splash-card[data-fest="ficma2026"]', { timeout: 15000 });
   // El estado de aplazado se INYECTA, no se toma prestado de la producción.
   //
   // Antes esta prueba usaba a FICMA tal cual venía, porque estaba aplazado de
