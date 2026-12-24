@@ -166,14 +166,14 @@ test('SP7 — el tiempo corre igual en el riel y en los meses: lo pasado, a la i
       const { mesesConFestivales } = await import('/src/view/splash.js');
       const hijos = [...document.getElementById('splash-rail').children], grupo = [];
       let g = '', ver = hijos[0].matches('.splash-mas');
-      for (const e of hijos) { if (e.matches('.splash-rail-div')) g = e.textContent.trim(); else if (e.dataset.fest) grupo.push([e.matches('.past') ? 'pasado' : g === 'Anteriores' ? 'en curso' : g || 'en curso', e.dataset.fest]); }
+      for (const e of hijos) { if (e.matches('.splash-rail-div')) g = e.textContent.trim(); else if (e.dataset.fest) grupo.push([e.matches('.past') ? 'pasado' : g || 'En curso', e.dataset.fest]); }
       const fin = grupo.filter(([x]) => x === 'pasado').map(([, id]) => FESTIVAL_CONFIG[id].festivalEndStr);
       const ini = grupo.filter(([x]) => x === 'Próximos').map(([, id]) => FESTIVAL_CONFIG[id].festivalStartStr);
       const meses = mesesConFestivales().map(([k]) => k);
       const seguidas = hijos.some((e, i) => i && e.matches('.splash-rail-div') && hijos[i - 1].matches('.splash-rail-div'));
       return { rotulos: [...new Set(grupo.map(([x]) => x))], fin, ini, meses, seguidas, ver, hayPasado: !!document.querySelector('#splash-rail .past') };
     });
-    const orden = ['pasado', 'en curso', 'Próximos'];
+    const orden = ['pasado', 'En curso', 'Próximos'];
     expect(r.rotulos, hoy).toEqual(orden.filter(x => r.rotulos.includes(x)));
     for (const l of [r.fin, r.ini, r.meses]) expect(l, hoy).toEqual([...l].sort());
     expect(r.seguidas, `${hoy}: dos rayas seguidas`).toBe(false);
@@ -201,14 +201,15 @@ test('SP9 — lo que ya pasó se ve apagado y con «Anteriores» al lado, tambi�
     await abrir(page, hoy);
     const r = await page.evaluate(() => {
       const c = document.querySelector('#splash-rail .splash-card.on'), s = getComputedStyle(c);
-      const d = [...document.querySelectorAll('#splash-rail .splash-rail-div')].find(e => e.textContent.trim() === 'Anteriores').getBoundingClientRect();
-      return { past: c.matches('.past'), op: +s.opacity, gris: s.filter, visible: d.left > 0 && d.right < innerWidth,
+      const d = document.querySelector('#splash-rail .splash-rail-div').getBoundingClientRect();
+      return { marca: document.querySelector('#splash-rail .splash-rail-div').textContent.trim(), past: c.matches('.past'), op: +s.opacity, gris: s.filter, visible: d.left > 0 && d.right < innerWidth,
         n: document.querySelectorAll('#splash-rail .past').length };
     });
     expect(r.past, hoy).toBe(pasado);
     expect(r.op < 1 && r.gris.includes('grayscale'), hoy).toBe(pasado);
     expect(r.n).toBeGreaterThanOrEqual(2);
-    if (pasado) expect(r.visible, 'la marca se ve sin deslizar').toBe(true);
+    expect(r.marca, hoy).toBe(pasado ? 'Anteriores' : 'En curso');
+    expect(r.visible, 'la marca se ve sin deslizar').toBe(true);
   }
 });
 

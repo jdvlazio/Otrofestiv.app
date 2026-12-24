@@ -76,7 +76,7 @@ test('_renderSplashRailHTML — cards de los 8 festivales visibles + divisor con
     .some(([, c]) => esPasado(c));
   const iAnt = html.search(/srd-lbl">(splash_anteriores|Anteriores)</);
   const hay = k => Object.values(CFG).some(c => c.name && c.group !== 'test' && !esPasado(c) && C._classifyFestival(c) === k);
-  const toca = anyPast && (hay('ongoing') || !hay('upcoming')); // pegados a los próximos, la raya es de ellos
+  const toca = anyPast && !hay('ongoing') && !hay('upcoming'); // si algo sigue, la raya lo nombra a él
   assert.strictEqual(iAnt !== -1, toca, 'una sola raya al final de los pasados');
   // Cierra el tramo de los pasados, que van a la izquierda: ninguno después (24 dic 2026).
   if (toca) assert.ok(html.lastIndexOf('splash-card past') < iAnt, 'ningún pasado después del divisor');

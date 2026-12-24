@@ -75,7 +75,7 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
       aplazadosVencidos: aplazadosVencidos.map(id => {
         const hijos = [...document.querySelector('#splash-rail').children];
         const idxDiv = hijos.findIndex(el => el.classList.contains('splash-rail-div')
-          && /anteriores|previous|próximos|upcoming/i.test(el.textContent)); // la raya que cierra a los pasados
+          && /anteriores|en curso|próximos/i.test(el.textContent)); // la raya que cierra a los pasados
         const idxCard = hijos.findIndex(el => el.dataset && el.dataset.fest === id);
         return {
           id,
@@ -99,8 +99,9 @@ test('T08 — selector-carrusel: vigentes encabezan, divisor separa grupos', asy
   expect(r.revisionAlFinal, 'las cards en revisión van al final del riel').toBe(true);
   expect(r.tieringOk, 'los pasados van a la izquierda de los vigentes').toBe(true);
   expect(r.arrancaBien, 'el riel arranca en lo vigente, o en lo más reciente').toBe(true);
-  // Una raya por frontera: «Anteriores», o «Próximos» si vienen pegados (24 dic 2026).
-  expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast && (r.hasOngoing || !r.hasUpcoming));
+  // Una raya por frontera, y nombra lo que sigue; «Anteriores» solo si todo terminó (24 dic 2026).
+  expect(r.divisores.some(d => /anteriores|previous/i.test(d))).toBe(r.hasPast && !r.hasOngoing && !r.hasUpcoming);
+  expect(r.divisores.some(d => /en curso/i.test(d))).toBe(r.hasPast && r.hasOngoing);
   // Con el divisor de primero, el centro sigue siendo una card (la que describe el info).
   expect(r.desvioCentro, 'la card elegida o la primera queda al centro').toBeLessThan(2);
   // Cuarto sumando: «En revisión» separa ese grupo del resto, y se emite con la
