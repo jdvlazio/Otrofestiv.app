@@ -79,8 +79,7 @@ const KEYART = ALMACEN + 'keyart/aaaaaaaaaaaa.jpg';
 async function indiceConFicha(page, ficha) {
   await page.route(ALMACEN + 'indice.json*', r => r.fulfill({ contentType: 'application/json',
     body: JSON.stringify({ version: 1, festivales: { 'leviza-2026': { archivo: ARCH, ficha } } }) }));
-  await page.route(KEYART + '*', async r => r.fulfill({ contentType: 'image/jpeg',
-    body: (await page.request.get('/assets/keyart/leviza2026.jpg')).body() }));
+  await page.route(KEYART + '*', r => r.fulfill({ contentType: 'image/jpeg', path: 'assets/keyart/leviza2026.jpg' }));
 }
 // El riel del splash es corto (2027): con el reloj en sus fechas, Leviza sale en él.
 const enFechasDeLeviza = page => page.clock.setFixedTime(new Date(SIM));
