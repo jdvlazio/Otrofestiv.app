@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-22",
+ "_actualizado": "2026-12-24",
  "festivales": [
   {
    "clave": "fecisla",
@@ -511,8 +511,8 @@
    "fuente": [
     "https://www.proimagenescolombia.com/secciones/eventos/eventos.php?pagina=8",
     "https://filmmakers.festhome.com/en/festival/8051",
-   "https://www.facebook.com/profile.php?id=100091473804929",
-   "https://www.instagram.com/ficsanjorge/"
+    "https://www.facebook.com/profile.php?id=100091473804929",
+    "https://www.instagram.com/ficsanjorge/"
    ],
    "nota": "2025: 30 MAY–2 JUN por varios municipios de Córdoba. Fichas Festhome contradictorias (9ª vs 11ª); próxima anunciada 21–24 ABR 2027. Sin web oficial; canales: Instagram @ficsanjorge (el viejo @festcine_sanjorge ya no existe) y Facebook. 2026 confirmado en Instagram y Facebook (programación 16 abr, ganadores 28 abr; último post de IG 28 abr). 11ª edición: convocatoria abierta hasta el 15 FEB 2027 (post del 2 dic); fechas 21–24 ABR 2027 solo en Festhome. Revisado 15 dic.",
    "discrepancias": null,
@@ -10012,6 +10012,300 @@
     "ancla_2026-10-11": null,
     "fuentes_lista_2026-10-20": null
    }
+  },
+  {
+   "clave": "historias-de-region",
+   "nombre": "Historias de Región Fest (antes TameCine Fest)",
+   "sigla": null,
+   "ciudad": "Guasca, Sopó, Tocancipá y Sesquilé",
+   "departamento": "Cundinamarca",
+   "region": "Andina",
+   "mes": 12,
+   "mes_texto": "diciembre",
+   "fechas_2026": "3–5 DIC 2026 (6ª; fechas propias, IG 3 y 11 nov)",
+   "web": "https://historias-de-region-fest.webnode.com.co",
+   "ig": "@historiasderegionfest",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.instagram.com/historiasderegionfest/p/DfR_eo2RbbJ/",
+    "https://www.instagram.com/historiasderegionfest/p/DfngzzIlULx/",
+    "https://filmmakers.festhome.com/en/festival/6641"
+   ],
+   "nota": "Mediano por municipios. NO está confirmado que la edición 2026 se haya realizado: solo hay un anuncio del organizador (Cinema Luna) de cine el 5 dic en Sesquilé, sin nombrar el festival. Mirar en junio 2027.",
+   "discrepancias": "Las bases viejas decían 12–15 nov 2026.",
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "la-fabrica-tocancipa",
+   "nombre": "Festival de Cine La Fábrica",
+   "sigla": null,
+   "ciudad": "Tocancipá",
+   "departamento": "Cundinamarca",
+   "region": "Andina",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": "10–27 NOV 2026 (6ª; muestra y gala el 26; realizado)",
+   "web": null,
+   "ig": "@culturaypatrimoniotocancipa",
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.instagram.com/culturaypatrimoniotocancipa/p/DgIhjpYGk_9/",
+    "https://www.instagram.com/culturaypatrimoniotocancipa/p/DgX2oX0Go5l/",
+    "https://www.instagram.com/cinemalunafilms/p/DgQVktPlnat/",
+    "https://extrategiamedios.com/la-fabrica-una-experiencia-de-pelicula/"
+   ],
+   "nota": "Organiza la Secretaría de Cultura de Tocancipá con Los Sordos Films. Mediano por sedes; las funciones vistas son de un solo día. Mirar en septiembre 2027.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "fencine",
+   "nombre": "FENCINE",
+   "sigla": null,
+   "ciudad": "Buga",
+   "departamento": "Valle del Cauca",
+   "region": "Pacífica",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": "sin 5ª edición con programa (funciones sueltas 25–26 sep; Gran Ruta Rural 26–29 nov)",
+   "web": "https://www.fencine.org",
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.fencine.org",
+    "https://www.instagram.com/fencine_festival/p/DdomYzDt-Cq/"
+   ],
+   "nota": "4ª edición en nov 2025. Mirar en septiembre 2027.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "ipiales-cine-sin-fronteras",
+   "nombre": "Ipiales Cine Sin Fronteras",
+   "sigla": null,
+   "ciudad": "Ipiales",
+   "departamento": "Nariño",
+   "region": "Andina",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": "sin edición 2025 ni 2026 hallada (última: 1–5 OCT 2024)",
+   "web": null,
+   "ig": "@icsinfronteras",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.instagram.com/icsinfronteras/"
+   ],
+   "nota": "Real y con tamaño (6ª ed.: más de 70 funciones según prensa local). En espera, sin fecha; lo último en sus redes es un homenaje del 7 oct 2025.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "ficabc",
+   "nombre": "Atlantic International Film Festival",
+   "sigla": "FICABC",
+   "ciudad": "Barranquilla",
+   "departamento": "Atlántico",
+   "region": "Caribe",
+   "mes": 6,
+   "mes_texto": "junio",
+   "fechas_2026": "27–30 JUN 2026 (12ª, según su web)",
+   "web": "https://festivalatlanticowordpress.wordpress.com",
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/AtlanticInternationalFilmFestival",
+    "https://festivalatlanticowordpress.wordpress.com"
+   ],
+   "nota": "FilmFreeway lo declara «Online Festival / Awards Event», sede «Online Event»; ninguna función presencial ni prensa hallada.",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 24 dic 2026: descartado (evento en línea, sin funciones presenciales).",
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "ficbaq",
+   "nombre": "FICBAQ",
+   "sigla": "FICBAQ",
+   "ciudad": "Barranquilla",
+   "departamento": "Atlántico",
+   "region": "Caribe",
+   "mes": 3,
+   "mes_texto": "marzo",
+   "fechas_2026": "inactivo (última edición hallada: mar 2017)",
+   "web": null,
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://www.facebook.com/ficbaqfan"
+   ],
+   "nota": "Su Facebook dice «Próxima versión: Indeterminada».",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 24 dic 2026: descartado (inactivo desde 2017).",
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "cine-tepui",
+   "nombre": "Cine Tepui",
+   "sigla": null,
+   "ciudad": "San José del Guaviare",
+   "departamento": "Guaviare",
+   "region": "Amazonía",
+   "mes": 8,
+   "mes_texto": "agosto",
+   "fechas_2026": "sin edición 2026 (última: 1–4 AGO 2024)",
+   "web": null,
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [],
+   "nota": "Fuentes de 2024: ICANH y Radio Nacional.",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 24 dic 2026: descartado (sin edición posterior a 2024).",
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "caja-de-cine",
+   "nombre": "Caja de Cine",
+   "sigla": null,
+   "ciudad": "Santa Marta",
+   "departamento": "Magdalena",
+   "region": "Caribe",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": "solo 2023; dominio vencido",
+   "web": null,
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [],
+   "nota": "Su organizador, Fedecajas, hace desde 2024 CONEXCINE (ya descartado).",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 24 dic 2026: descartado (solo 2023).",
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "smartfilms",
+   "nombre": "SMARTFILMS",
+   "sigla": null,
+   "ciudad": "Bogotá (y capítulos regionales)",
+   "departamento": "Bogotá D.C. (y otras)",
+   "region": "Andina",
+   "mes": null,
+   "mes_texto": null,
+   "fechas_2026": "galas de premiación 2026 (Bogotá ago y sep; Barranquilla dic); sin funciones con programa",
+   "web": "https://smartfilms.com.co",
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://smartfilms.com.co",
+    "https://canaltrece.com.co/noticias/smartfilms-2026-convocatoria-2/"
+   ],
+   "nota": "Concurso de cortos hechos con celular, con talleres y galas.",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 24 dic 2026: descartado (concurso, no festival con funciones).",
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "ciclos-shorts-fest",
+   "nombre": "Ciclos Shorts Fest",
+   "sigla": null,
+   "ciudad": "Riosucio",
+   "departamento": "Caldas",
+   "region": "Andina",
+   "mes": 2,
+   "mes_texto": "febrero",
+   "fechas_2026": "3 FEB 2027 (un día, Presenza; una sola fuente: FilmFreeway)",
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/ciclosshortsfest3"
+   ],
+   "nota": "De lado por chico, no descartado: no se monta. Convocatoria hasta el 26 ene 2027. No confundir con Ecos Shorts (Pereira).",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-24",
+   "origen": [
+    "descubridor 24 dic",
+    "Juan 24 dic"
+   ]
   }
  ]
 }
