@@ -82,9 +82,12 @@ async function indiceConFicha(page, ficha) {
   await page.route(KEYART + '*', async r => r.fulfill({ contentType: 'image/jpeg',
     body: (await page.request.get('/assets/keyart/leviza2026.jpg')).body() }));
 }
+// El riel del splash es corto (2027): con el reloj en sus fechas, Leviza sale en él.
+const enFechasDeLeviza = page => page.clock.setFixedTime(new Date(SIM));
 const cardLeviza = page => page.locator('#splash-rail .splash-card[data-fest="leviza2026"]');
 
 test('DF7 — una ficha nueva en el índice cambia la portada sin publicar la app', async ({ page }) => {
+  await enFechasDeLeviza(page);
   await indiceConFicha(page, { city: 'Ciudad Prueba', keyArt: KEYART });
   await page.goto('/?almacen=1&simTime=' + encodeURIComponent(SIM));
   await page.waitForSelector('html[data-app-ready="1"]', { state: 'attached', timeout: 15000 });
@@ -96,6 +99,7 @@ test('DF7 — una ficha nueva en el índice cambia la portada sin publicar la ap
 });
 
 test('DF8 — el próximo arranque sale YA con la ficha guardada, aunque no haya red', async ({ page }) => {
+  await enFechasDeLeviza(page);
   await page.addInitScript(([k]) => {
     if (!localStorage.getItem(k)) localStorage.setItem(k, JSON.stringify({ leviza2026: { city: 'Guardada' } }));
   }, ['otf_fichas_v1']);
@@ -106,6 +110,7 @@ test('DF8 — el próximo arranque sale YA con la ficha guardada, aunque no haya
 });
 
 test('DF9 — almacén apagado: la portada vuelve a la copia de la app', async ({ page }) => {
+  await enFechasDeLeviza(page);
   await page.route(ALMACEN + 'indice.json*', r => r.fulfill({ contentType: 'application/json',
     body: JSON.stringify({ version: 1, apagado: true, festivales: { 'leviza-2026': { archivo: ARCH, ficha: { city: 'NO' } } } }) }));
   await page.goto('/?almacen=1&simTime=' + encodeURIComponent(SIM));

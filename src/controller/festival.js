@@ -8,6 +8,7 @@ import { _renderFestivalSelectorHTML, _renderSplashRailHTML, _classifyFestival, 
 import { _langDates, setPosters } from '../view/helpers.js';
 import { render } from '../view/programa.js';
 import { state } from '../state/state.js';
+import { idsDelRiel, textosSplash, verTodosHTML } from '../view/splash.js';
 
 // _renderFestivalSelector — el chooser del sheet, con la MISMA estructura del splash
 // (20 jul 2026): riel de afiches + bloque .splash-info de 4 líneas que se actualiza
@@ -115,10 +116,23 @@ function _fillFestInfo(festId, scope){
   }
 }
 
-// _fillSplashInfo — el info del SPLASH. Scope acotado a #otrofestiv-splash para no
-// pisar el bloque gemelo del sheet (ambos usan las clases .splash-info-*).
-function _fillSplashInfo(festId){
-  return _fillFestInfo(festId, document.getElementById('otrofestiv-splash')||document);
+// _fillSplashInfo — el info del SPLASH: nombre, frase en uno o dos renglones y UNA
+// línea con lugar y fecha. Los renglones tienen alto fijo: nada brinca al deslizar.
+// `suave` lo desvanece antes de cambiarlo, para que el texto siga al dedo.
+let _tInfo;
+function _fillSplashInfo(festId, suave){
+  const info=document.getElementById('splash-info'), cfg=FESTIVAL_CONFIG[festId];
+  if(!info||!cfg) return;
+  clearTimeout(_tInfo);
+  if(suave){ info.classList.add('cambia'); _tInfo=setTimeout(()=>_fillSplashInfo(festId),80); return; }
+  const x=textosSplash(cfg, state.snapshot()._lang), cls=_classifyFestival(cfg);
+  info.querySelector('.splash-info-name').textContent=x.nombre;
+  info.querySelector('.splash-info-tag').innerHTML=x.frase;
+  const linea=info.querySelector('.splash-info-linea');
+  linea.textContent=x.linea;
+  if(cls==='ongoing'||cls==='postponed') linea.insertAdjacentHTML('afterbegin',`<span class="live-dot${cls==='postponed'?' postponed-dot':''}"></span>`);
+  info.querySelector('.sr-only').textContent=x.voz;
+  info.classList.remove('cambia');
 }
 
 // _centrarRiel — deja al centro la card elegida o, sin elección, la PRIMERA (la que
@@ -143,49 +157,34 @@ function _centeredCard(rail){
   return best;
 }
 
-// _selectCenteredCard — tras el scroll-snap, selecciona la card más cercana al
-// centro del riel (el gesto de arrastrar = elegir).
-function _selectCenteredCard(rail){
-  const best=_centeredCard(rail);
-  const cur=rail.querySelector('.splash-card.on')?.dataset.fest;
-  if(best && best.dataset.fest!==cur){
-    selectSplashFest(best.dataset.name,best.dataset.meta,best.dataset.fest);
-  }
-}
-
-// _renderSplashRail — renderiza el riel de afiches + puebla el info. `activeFestId`
-// = el marcado .on (preselección); si es null, el info muestra el PRIMER festival
-// del riel como preview (sin selección → "Entrar" sigue disabled: regla 5 jul).
-// Cablea (idempotente) la selección-por-scroll GATEADA por gesto de usuario.
+// _renderSplashRail — pinta el riel corto y deja SIEMPRE un festival elegido: el
+// que se pide o, si no, el primero (Juan, 24 dic 2026: «Entrar» siempre encendido).
+// Devuelve su id. Cablea (idempotente) la selección por scroll, GATEADA por gesto.
 export function _renderSplashRail(activeFestId){
   const rail=document.getElementById('splash-rail');
-  if(rail){
-    rail.innerHTML=_renderSplashRailHTML(state, activeFestId);
-    // Re-render con selección (p.ej. setLang): re-centrar la card .on para que
-    // el centro del scroll y la selección queden alineados. selectSplashFest ya
-    // centra, pero aquí la marca .on vino del HTML (activeFestId), no de un tap.
-    _centrarRiel(rail);
-    if(!rail.dataset.snapWired){
-      rail.dataset.snapWired='1';
-      // GATE DE GESTO: solo un ARRASTRE real del usuario (pointer/touch sobre el
-      // riel) puede elegir por scroll. Sin esto, el re-snap programático del
-      // render (0 vigentes → divisor descentra → snap mandatory dispara scroll)
-      // auto-seleccionaba sin interacción, y el focus-scroll del teclado (Tab
-      // entre cards) pisaba la selección explícita. El teclado elige activando la
-      // card enfocada (Enter → selectSplashFest), no por scroll.
-      let _tmo, _armed=false;
-      const _arm=()=>{ _armed=true; };
-      rail.addEventListener('pointerdown',_arm,{passive:true});
-      rail.addEventListener('touchstart',_arm,{passive:true});
-      rail.addEventListener('scroll',()=>{
-        if(!_armed) return;
-        clearTimeout(_tmo);
-        _tmo=setTimeout(()=>{ _armed=false; _selectCenteredCard(rail); },90);
-      },{passive:true});
-    }
+  if(!rail) return null;
+  rail.innerHTML=_renderSplashRailHTML(state, activeFestId, 'selectSplashFest', true, idsDelRiel(activeFestId))+verTodosHTML();
+  _centrarRiel(rail);
+  if(!rail.dataset.snapWired){
+    rail.dataset.snapWired='1';
+    // GATE DE GESTO: solo un ARRASTRE real elige por scroll. El re-snap del render,
+    // el foco del teclado y el centrado de un toque también mueven el riel, y no
+    // son una elección. Se elige MIENTRAS se desliza: el afiche del centro manda.
+    for(const x of ['pointerdown','touchstart','wheel']) rail.addEventListener(x,()=>{ _gestoRiel=true; },{passive:true});
+    rail.addEventListener('keydown',()=>{ _gestoRiel=false; });
+    rail.addEventListener('scroll',()=>{
+      if(!_gestoRiel) return;
+      const q=_centeredCard(rail);
+      if(q&&!q.classList.contains('on')) _marcarSplash(rail,q,true);
+    },{passive:true});
   }
-  const previewId=activeFestId || rail?.querySelector('.splash-card')?.dataset.fest || null;
-  _fillSplashInfo(previewId);
+  return activeFestId||rail.querySelector('.splash-card')?.dataset.fest||null;
+}
+let _gestoRiel=false;
+function _marcarSplash(rail,card,suave){
+  rail.querySelectorAll('.splash-card').forEach(c=>{ const si=c===card; c.classList.toggle('on',si); c.setAttribute('aria-selected',String(si)); });
+  _splashSelectedFestId=card.dataset.fest;
+  _fillSplashInfo(card.dataset.fest,suave);
 }
 
 // selectSplashFest — el usuario (o la preselección) elige un festival. Marca la
@@ -253,22 +252,20 @@ export function renderEndedBanner(cfg){
   _hdrP.insertAdjacentHTML('beforeend', endedBannerHTML(cfg,{id:'fest-ended-banner'}));
 }
 
-export function selectSplashFest(name,meta,festId){
-  _splashSelectedFestId=festId||_DEFAULT_FEST_ID;
-  // ACOTADO al riel del splash: desde el rediseño del chooser (20 jul 2026) hay DOS
-  // rieles en el DOM —el del splash y el del sheet "cambiar festival", que se renderiza
-  // en el boot—. Con querySelectorAll global, elegir en el splash le borraba la marca
-  // .on al riel del sheet (y el querySelector de la card dependía del orden del DOM).
-  // Cazado por 4 tests flaky, entre ellos T08 del carrusel.
-  const scope=document.getElementById('splash-rail')||document;
-  scope.querySelectorAll('.splash-card').forEach(el=>{el.classList.remove('on');el.setAttribute('aria-selected','false');});
-  const card=scope.querySelector('.splash-card[data-fest="'+_splashSelectedFestId+'"]');
+export function selectSplashFest(name,meta,festId,tocado){
+  const id=_splashSelectedFestId=festId||_DEFAULT_FEST_ID;
+  _gestoRiel=false;
+  // ACOTADO al riel del splash: hay DOS rieles en el DOM (el otro es el del sheet
+  // «cambiar festival», que se renderiza en el boot).
+  const rail=document.getElementById('splash-rail'), busca=()=>rail?.querySelector('.splash-card[data-fest="'+id+'"]');
+  let card=busca();
+  // Elegido fuera del riel corto (memoria o vista por meses): se le hace lugar.
+  if(rail&&!card&&FESTIVAL_CONFIG[id]?.group!=='test'){ _renderSplashRail(id); card=busca(); }
   if(card){
-    card.classList.add('on'); card.setAttribute('aria-selected','true');
-    // Instant (sin behavior:'smooth'): snap mandatory pelea el smooth programático.
-    card.scrollIntoView({inline:'center',block:'nearest'});
-  }
-  _fillSplashInfo(_splashSelectedFestId);
+    _marcarSplash(rail,card,tocado);
+    const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    rail.scrollTo({left:card.offsetLeft-rail.offsetLeft-(rail.clientWidth-card.offsetWidth)/2,behavior:tocado&&!quieto?'smooth':'instant'});
+  } else _fillSplashInfo(id);
   const enterBtn=document.getElementById('splash-enter-btn');
   if(enterBtn) enterBtn.disabled=false;
 }

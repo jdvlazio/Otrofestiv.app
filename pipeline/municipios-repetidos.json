@@ -1,0 +1,292 @@
+{
+ "_fuente": "DANE, Divipola (1.122 municipios). Solo los nombres que existen en más de un departamento.",
+ "municipios": {
+  "Albán": [
+   "Cundinamarca",
+   "Nariño"
+  ],
+  "Albania": [
+   "Caquetá",
+   "La Guajira",
+   "Santander"
+  ],
+  "Argelia": [
+   "Antioquia",
+   "Cauca",
+   "Valle del Cauca"
+  ],
+  "Armenia": [
+   "Antioquia",
+   "Quindío"
+  ],
+  "Balboa": [
+   "Cauca",
+   "Risaralda"
+  ],
+  "Barbosa": [
+   "Antioquia",
+   "Santander"
+  ],
+  "Belén": [
+   "Boyacá",
+   "Nariño"
+  ],
+  "Betulia": [
+   "Antioquia",
+   "Santander"
+  ],
+  "Bolívar": [
+   "Cauca",
+   "Santander",
+   "Valle del Cauca"
+  ],
+  "Briceño": [
+   "Antioquia",
+   "Boyacá"
+  ],
+  "Buenavista": [
+   "Boyacá",
+   "Córdoba",
+   "Quindío",
+   "Sucre"
+  ],
+  "Cabrera": [
+   "Cundinamarca",
+   "Santander"
+  ],
+  "Calamar": [
+   "Bolívar",
+   "Guaviare"
+  ],
+  "Caldas": [
+   "Antioquia",
+   "Boyacá"
+  ],
+  "Candelaria": [
+   "Atlántico",
+   "Valle del Cauca"
+  ],
+  "Chimá": [
+   "Córdoba",
+   "Santander"
+  ],
+  "Colón": [
+   "Nariño",
+   "Putumayo"
+  ],
+  "Concepción": [
+   "Antioquia",
+   "Santander"
+  ],
+  "Concordia": [
+   "Antioquia",
+   "Magdalena"
+  ],
+  "Córdoba": [
+   "Bolívar",
+   "Nariño",
+   "Quindío"
+  ],
+  "El Peñón": [
+   "Bolívar",
+   "Cundinamarca",
+   "Santander"
+  ],
+  "El Tambo": [
+   "Cauca",
+   "Nariño"
+  ],
+  "Florencia": [
+   "Caquetá",
+   "Cauca"
+  ],
+  "Granada": [
+   "Antioquia",
+   "Cundinamarca",
+   "Meta"
+  ],
+  "Guadalupe": [
+   "Antioquia",
+   "Huila",
+   "Santander"
+  ],
+  "Guamal": [
+   "Magdalena",
+   "Meta"
+  ],
+  "Jericó": [
+   "Antioquia",
+   "Boyacá"
+  ],
+  "La Paz": [
+   "Cesar",
+   "Santander"
+  ],
+  "La Unión": [
+   "Antioquia",
+   "Nariño",
+   "Sucre",
+   "Valle del Cauca"
+  ],
+  "La Vega": [
+   "Cauca",
+   "Cundinamarca"
+  ],
+  "La Victoria": [
+   "Amazonas",
+   "Boyacá",
+   "Valle del Cauca"
+  ],
+  "Miraflores": [
+   "Boyacá",
+   "Guaviare"
+  ],
+  "Morales": [
+   "Bolívar",
+   "Cauca"
+  ],
+  "Mosquera": [
+   "Cundinamarca",
+   "Nariño"
+  ],
+  "Nariño": [
+   "Antioquia",
+   "Cundinamarca",
+   "Nariño"
+  ],
+  "Páez": [
+   "Boyacá",
+   "Cauca"
+  ],
+  "Palestina": [
+   "Caldas",
+   "Huila"
+  ],
+  "Providencia": [
+   "Archipiélago de San Andrés, Providencia y Santa Catalina",
+   "Nariño"
+  ],
+  "Puerto Colombia": [
+   "Atlántico",
+   "Guainía"
+  ],
+  "Puerto Rico": [
+   "Caquetá",
+   "Meta"
+  ],
+  "Puerto Santander": [
+   "Amazonas",
+   "Norte de Santander"
+  ],
+  "Restrepo": [
+   "Meta",
+   "Valle del Cauca"
+  ],
+  "Ricaurte": [
+   "Cundinamarca",
+   "Nariño"
+  ],
+  "Rionegro": [
+   "Antioquia",
+   "Santander"
+  ],
+  "Riosucio": [
+   "Caldas",
+   "Chocó"
+  ],
+  "Sabanalarga": [
+   "Antioquia",
+   "Atlántico",
+   "Casanare"
+  ],
+  "Salamina": [
+   "Caldas",
+   "Magdalena"
+  ],
+  "San Andrés": [
+   "Archipiélago de San Andrés, Providencia y Santa Catalina",
+   "Santander"
+  ],
+  "San Bernardo": [
+   "Cundinamarca",
+   "Nariño"
+  ],
+  "San Carlos": [
+   "Antioquia",
+   "Córdoba"
+  ],
+  "San Cayetano": [
+   "Cundinamarca",
+   "Norte de Santander"
+  ],
+  "San Francisco": [
+   "Antioquia",
+   "Cundinamarca",
+   "Putumayo"
+  ],
+  "San Luis": [
+   "Antioquia",
+   "Tolima"
+  ],
+  "San Martín": [
+   "Cesar",
+   "Meta"
+  ],
+  "San Miguel": [
+   "Putumayo",
+   "Santander"
+  ],
+  "San Pablo": [
+   "Bolívar",
+   "Nariño"
+  ],
+  "San Pedro": [
+   "Sucre",
+   "Valle del Cauca"
+  ],
+  "Santa Bárbara": [
+   "Antioquia",
+   "Nariño",
+   "Santander"
+  ],
+  "Santa María": [
+   "Boyacá",
+   "Huila"
+  ],
+  "Santa Rosa": [
+   "Bolívar",
+   "Cauca"
+  ],
+  "Santiago": [
+   "Norte de Santander",
+   "Putumayo"
+  ],
+  "Suárez": [
+   "Cauca",
+   "Tolima"
+  ],
+  "Sucre": [
+   "Cauca",
+   "Santander",
+   "Sucre"
+  ],
+  "Toledo": [
+   "Antioquia",
+   "Norte de Santander"
+  ],
+  "Valparaíso": [
+   "Antioquia",
+   "Caquetá"
+  ],
+  "Venecia": [
+   "Antioquia",
+   "Cundinamarca"
+  ],
+  "Villanueva": [
+   "Bolívar",
+   "Casanare",
+   "La Guajira",
+   "Santander"
+  ]
+ }
+}
