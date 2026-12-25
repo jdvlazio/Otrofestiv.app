@@ -174,6 +174,10 @@ silencio (es la regla de «sin ficha no se publica», llevada a la obra).
   (o está en `fusiones` como redirigida).
 - `[candidato-sin-resolver]`: un onboarding no publica con candidatos abiertos.
 - `[catalogo-ids]`: todo id con la forma `w_` + 12 caracteres Crockford, y cada archivo se llama como su id.
+- `[catalogo-fusiones]` (24 dic 2026): toda fusión termina en una obra vigente, sin ciclos, y lo absorbido ya no es obra.
+- `[catalogo-presentaciones]` (24 dic 2026): las `presentaciones` de cada obra son justo los festivales que la enlazan; ninguna obra huérfana.
+- `[catalogo-procedencia]` (24 dic 2026): toda obra tiene su `procedencia/` y toda procedencia su obra.
+- `[catalogo-esquema]` (24 dic 2026): toda obra cumple `catalogo/esquema.json` (validador propio sin dependencias, `catalogo._contra`). Antes nadie leía el esquema.
 - `[tmdb-ficha-ruidosa]`: `lib.tmdb_ficha` (toda ficha pedida por id) distingue «llegó», «no existe» (34) y «no respondió»; la última para la corrida antes de escribir. Corre su autoprueba.
 - `[dato-que-no-viaja]`: por campo de obra (género, EN, sinopsis, año, país, duración, director, afiche, Letterboxd), las presentaciones vacías de una obra que otro festival nuestro sí publicó. Trinquete **por festival** sobre `catalogo/techo.json` (15 oct 2026; antes un techo global que un montaje nuevo con huecos obligaba a subir, y al subir tapaba los retrocesos de los demás): falla si un festival pasa SU techo —el de otro no lo cubre—, y uno que no está tiene techo 0. Entrar con huecos se declara midiendo: `python3 pipeline/catalogo.py --medir <fest>`; sin festival, el comando solo baja techos.
 - **Festivales sin pipeline** (montados a mano antes de la v2): `python3 pipeline/heredar.py <fest>` muestra lo que heredarían del catálogo sobre su JSON publicado, y `--escribir` lo guarda (anotado en `_src.heredado`; después `catalogo.py --medir`). Las reglas son las de `enriquecer.py`, no una copia: las dos llaman a `pipeline/herencia.py` (15 oct 2026). Lo publicado manda; un fotograma ya publicado no se pisa. Un festival CON pipeline se re-arma, no se hereda.

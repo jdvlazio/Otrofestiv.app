@@ -5758,6 +5758,12 @@ try:
         _sc = [x['nombre'] for x in _S.values() if not _sm.limpia_ciudad(x.get('ciudad'))]
         if _sc:
             _p.append(f'{len(_sc)} lugar(es) sin ciudad válida (python3 pipeline/sedes.py --completar-ciudades): ' + ', '.join(_sc[:5]))
+        _fn = _sm.funciones_sin_sede()   # 24 dic 2026: todos los festivales, vivos o no
+        if _fn:
+            _p.append(f'{len(_fn)} función(es) con sede inexistente o sin pin (no virtual): ' + ', '.join(f'{a}:{b} ({c})' for a, b, c in _fn[:5]))
+        _np = _sm.almacen_sin_pin()
+        if _np:
+            _p.append(f'{len(_np)} lugar(es) del almacén sin lat/lng numéricos: ' + ', '.join(_np[:5]))
         if _p:
             fail(check, ' · '.join(_p))
         else:
@@ -7353,7 +7359,11 @@ try:
             'presentacion-con-obra': _cat.presentacion_sin_obra(_fests, _obs, _fus, exigir=bool(_obs)),
             'candidato-sin-resolver': _cat.candidatos_abiertos(),
             'catalogo-ids': _cat.ids_validos(_obs),
-            'dato-que-no-viaja': _cat.techo_superado(_fests)}
+            'dato-que-no-viaja': _cat.techo_superado(_fests),
+            'catalogo-fusiones': _cat.fusiones_invalidas(_obs, _fus),
+            'catalogo-presentaciones': _cat.presentaciones_desfasadas(_fests, _obs),
+            'catalogo-procedencia': _cat.procedencia_faltante(_obs),
+            'catalogo-esquema': _cat.fuera_de_esquema(_obs)}
 except Exception as _e:
     _CAT = {'catalogo-autoprueba': [f'el guardián no pudo correr: {_e}']}
 
@@ -7382,6 +7392,18 @@ check = 'candidato-sin-resolver'
 _cat_rep(check, 'sin pares de obras pendientes de decisión')
 check = 'catalogo-ids'
 _cat_rep(check, 'toda obra con id válido y archivo con su nombre')
+# 24 dic 2026 (auditoría por mutación): una fusión en ciclo o a un id que no
+# existe, una obra huérfana, una presentación fantasma, una procedencia borrada
+# o un campo fuera del esquema pasaban todo validate.py; solo los veía
+# catalogo_construir.py --comprobar, que no corre en el CI.
+check = 'catalogo-fusiones'
+_cat_rep(check, 'toda fusión termina en una obra vigente, sin ciclos')
+check = 'catalogo-presentaciones'
+_cat_rep(check, 'cada obra lista justo los festivales que la enlazan; ninguna huérfana')
+check = 'catalogo-procedencia'
+_cat_rep(check, 'toda obra con su procedencia y toda procedencia con su obra')
+check = 'catalogo-esquema'
+_cat_rep(check, 'toda obra cumple catalogo/esquema.json')
 # [dato-que-no-viaja] lo que un festival nuestro ya publicó de una obra y otro
 # festival nuestro publica vacío (14 oct 2026: La paga, «Drama» en Cinemancia
 # 2025 y sin género en FILCMAR y MUBI). Trinquete: falla si sube del techo
