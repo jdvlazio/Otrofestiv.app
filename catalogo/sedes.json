@@ -9226,18 +9226,15 @@
   },
   "s_bc531678": {
    "nombre": "Banco de la República",
-   "lat": 1.2112072,
-   "lng": -77.2770962,
+   "lat": 1.211553,
+   "lng": -77.276609,
    "evidencia": {
     "nivel": "maps",
-    "url": "https://maps.google.com/?cid=6012023193350319948&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "place_id": "ChIJ-XyNL4XULo4RTC8OxT3_blM",
-    "fecha": "2026-11-28",
-    "fuente": "Google Places, tanda de deuda (antes: manual)",
-    "antes": {
-     "nivel": "manual",
-     "fuente": "ficpa-2026-venues-geo.json"
-    }
+    "url": "https://www.google.com/maps/place/Centro+Cultural+Leopoldo+López+Álvarez/@1.211553,-77.276609,17z/data=!4m2!3m1!1s0x8e2ed4853f0a20a3:0x4e4f30edaf2da8f",
+    "fecha": "2026-12-25",
+    "fuente": "verificado en Google Maps",
+    "place_id": "ChIJoyAKP4XULo4Rj9ry2g7z5AQ",
+    "nota": "25 dic 2026: el place_id era el de la oficina del banco (Cl. 18 #21-20, tipo bank), a 66 m; las salas de FICPA son del Centro Cultural del Banco de la República, Cl. 19 #21-27 (banrep.gov.co ubica ahí la EMI)."
    },
    "alias": [],
    "festivales": [
@@ -9250,7 +9247,7 @@
    ],
    "ciudad": "Pasto",
    "corto": "Banco de la República",
-   "coords_fecha": "2026-11-28"
+   "coords_fecha": "2026-12-25"
   },
   "s_bc53ff29": {
    "nombre": "Universidad Tecnológica de Pereira -UTP",
@@ -10607,14 +10604,15 @@
   },
   "s_df30b46a": {
    "nombre": "Universidad de la Costa – CUC",
-   "lat": 10.9951685,
-   "lng": -74.7908003,
+   "lat": 10.9953387,
+   "lng": -74.78881,
    "evidencia": {
     "nivel": "maps",
-    "url": "https://www.google.com/maps/place/Universidad+De+La+Costa,+CUC/@10.9951685,-74.7908003,17z/data=!3m1!4b1!4m6!3m5!1s0x8ef42d7974b945fd:0x58d2cc28a018ba1!8m2!3d10.9951685!4d-74.7908003!16s%2Fg%2F1hhzg57mq",
-    "fecha": "2026-11-27",
+    "url": "https://www.google.com/maps/place/Universidad+De+La+Costa,+CUC+entrada+%232/@10.9953387,-74.78881,17z/data=!4m2!3m1!1s0x8ef42d9da9bbc25d:0x3d53e067dc681312",
+    "fecha": "2026-12-25",
     "fuente": "verificado en Google Maps",
-    "place_id": "ChIJ_UW5dHkt9I4RoYsBisIsjQU"
+    "place_id": "ChIJXcK7qZ0t9I4REhNo3GfgUz0",
+    "nota": "25 dic 2026: el place_id era el de la sede principal (Cl. 58 #55-66) y el refresco había corrido el pin 218 m; FICICA y FICIDI publican «Entrada #2, Calle 52 #56A-75», que en Places tiene ficha propia («CUC entrada #2»)."
    },
    "address": "Entrada #2, Calle 52 #56A-75",
    "alias": [],
@@ -10630,7 +10628,7 @@
    ],
    "ciudad": "Barranquilla",
    "corto": "Universidad de la Costa – CUC",
-   "coords_fecha": "2026-11-27"
+   "coords_fecha": "2026-12-25"
   },
   "s_dfa5ca4b": {
    "nombre": "Coliseo Municipal",
