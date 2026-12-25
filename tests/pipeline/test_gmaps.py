@@ -126,6 +126,44 @@ class Almacen(unittest.TestCase):
         self.assertEqual(S.leer(self.r)['sedes'][sid]['coords_fecha'], '2026-11-27')
         self.assertEqual(S.refrescar(self.r, hoy=date(2026, 11, 28), detalle=lambda pid: 1 / 0), [])
 
+    def _vencida(self, nombre='Teatro Colón'):
+        self.geo('a-2026', {nombre: {'lat': 4.5967, 'lng': -74.0744, '_prec': 'maps', '_place_id': 'p1'}})
+        S.construir(self.r)
+        m = S.leer(self.r)
+        sid = next(iter(m['sedes']))
+        m['sedes'][sid]['coords_fecha'] = '2026-10-01'
+        S._escribir(m, self.r)
+        return sid
+
+    def test_refrescar_no_corre_el_pin_hacia_una_clinica(self):
+        # 24 dic 2026: Comfama San Ignacio tenía el place_id de un centro médico a 76 m
+        sid = self._vencida('Comfama San Ignacio')
+        fr = []
+        r = S.refrescar(self.r, hoy=date(2026, 12, 24), frenados=fr, detalle=lambda pid: gmaps._lugar(
+            lugar(pid, 'Comfama San Ignacio', 4.59672, -74.0744, tipos=('medical_clinic', 'health'))))
+        self.assertEqual(r, [])
+        self.assertEqual([x[0] for x in fr], [sid])
+        e = S.leer(self.r)['sedes'][sid]
+        self.assertEqual((e['lat'], e['lng'], e['coords_fecha']), (4.5967, -74.0744, '2026-10-01'))
+
+    def test_refrescar_no_corre_el_pin_mas_de_50_m(self):
+        # 24 dic 2026: Las Américas, 121 m hacia la Clínica Las Américas
+        sid = self._vencida()
+        fr = []
+        r = S.refrescar(self.r, hoy=date(2026, 12, 24), frenados=fr,
+                        detalle=lambda pid: gmaps._lugar(lugar(pid, 'Clinica Teatro Colón', 4.5978, -74.0744)))
+        self.assertEqual(r, [])
+        self.assertIn('m (tope 50)', fr[0][2])
+        self.assertEqual(S.leer(self.r)['sedes'][sid]['lat'], 4.5967)
+
+    def test_refrescar_deja_pasar_el_ajuste_chico(self):
+        sid = self._vencida()
+        fr = []
+        r = S.refrescar(self.r, hoy=date(2026, 12, 24), frenados=fr,
+                        detalle=lambda pid: gmaps._lugar(lugar(pid, 'Teatro Colón', 4.5970, -74.0744)))
+        self.assertEqual((len(r), fr), (1, []))
+        self.assertEqual(S.leer(self.r)['sedes'][sid]['lat'], 4.597)
+
     def test_enlazar_google_solo_con_candidato_seguro(self):
         self.geo('a-2026', {'Teatro Colón': {'lat': 4.5967, 'lng': -74.0744, '_prec': 'manual'},
                             'Casa B': {'lat': 4.55, 'lng': -74.10, '_prec': 'manual'}})

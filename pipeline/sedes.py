@@ -761,11 +761,38 @@ def sin_enlace(raiz=REPO):
 VENCE_DIAS = 25
 
 
-def refrescar(raiz=REPO, hoy=None, maximo=280, detalle=None):
-    """→ [(sid, nombre, metros que se movió)] de los refrescados."""
+# El candado del refresco (24 dic 2026): dos pines del almacén (Las Américas
+# y Comfama San Ignacio, Medellín) los corrió este mismo refresco hacia la
+# clínica vecina, porque el place_id guardado era el de la clínica y nadie
+# miraba qué lugar devolvía Google. Ahora no se mueve en silencio: si Google
+# lo corre más de REFRESCO_MAX_M (o de ENLACE_MAX_M en el primer refresco tras
+# enlazar, que es el radio con que se eligió) o el lugar es de salud, el pin
+# se queda y el lugar sale en la lista de frenados, para revisar a mano.
+REFRESCO_MAX_M = 50
+ENLACE_MAX_M = 150
+TIPOS_AJENOS = {'hospital', 'medical_clinic', 'medical_center', 'medical_lab', 'doctor',
+                'dentist', 'dental_clinic', 'pharmacy', 'drugstore', 'physiotherapist'}
+
+
+def _freno_refresco(e, g, d):
+    """Por qué no se mueve el pin, o None si se puede mover."""
+    ajenos = sorted(set(g.get('tipos') or []) & TIPOS_AJENOS)
+    if ajenos:
+        return f'Google dice que es {", ".join(ajenos)} («{g.get("nombre") or "?"}»)'
+    tope = ENLACE_MAX_M if not e.get('coords_fecha') else REFRESCO_MAX_M
+    if d > tope:
+        return f'Google lo corre {round(d)} m (tope {tope}) hacia «{g.get("nombre") or "?"}»'
+    return None
+
+
+def refrescar(raiz=REPO, hoy=None, maximo=280, detalle=None, frenados=None):
+    """→ [(sid, nombre, metros que se movió)] de los refrescados. Los que el
+    candado frena no se mueven y van a `frenados` (lista que se pasa) como
+    (sid, nombre, por qué)."""
     import gmaps
     detalle = detalle or gmaps.detalle
     hoy = hoy or date.today()
+    frenados = [] if frenados is None else frenados
     m = leer(raiz)
     out = []
     for sid, e in sorted((m.get('sedes') or {}).items()):
@@ -773,12 +800,16 @@ def refrescar(raiz=REPO, hoy=None, maximo=280, detalle=None):
         f = e.get('coords_fecha')
         if not pid or (f and (hoy - date.fromisoformat(f)).days < VENCE_DIAS):
             continue
-        if len(out) >= maximo:
+        if len(out) + len(frenados) >= maximo:
             break
         g = detalle(pid)
         if g.get('lat') is None:
             continue
         d = metros((e['lat'], e['lng']), (g['lat'], g['lng']))
+        por = _freno_refresco(e, g, d)
+        if por:
+            frenados.append((sid, e['nombre'], por))
+            continue
         e['lat'], e['lng'] = round(g['lat'], 7), round(g['lng'], 7)
         e['coords_fecha'] = hoy.isoformat()
         out.append((sid, e['nombre'], round(d)))
@@ -1315,11 +1346,11 @@ def main():
         r = enlazar()
         print(f'✓ {sum(r.values())} pines enlazados en {len(r)} festivales' if r else '✓ todo enlazado')
     elif '--refrescar' in a:
-        r = refrescar(maximo=int(_arg('--max')) if '--max' in a else 280)
-        for sid, n, d in r:
-            if d > 150:
-                print(f'  ⚠ {sid} {n}: Google lo movió {d} m — revisar los festivales que lo usan')
-        print(f'✓ {len(r)} lugares con coordenadas de Google renovadas')
+        fr = []
+        r = refrescar(maximo=int(_arg('--max')) if '--max' in a else 280, frenados=fr)
+        for sid, n, por in fr:
+            print(f'  ⚠ {sid} {n}: no se movió — {por}. Revisar el place_id a mano')
+        print(f'✓ {len(r)} lugares con coordenadas de Google renovadas · {len(fr)} frenados')
     elif '--enlazar-google' in a:
         h, sin = enlazar_google(maximo=int(_arg('--max')) if '--max' in a else 280)
         for sid, n, por in sin:
