@@ -1228,14 +1228,15 @@
   },
   "s_1347d668": {
    "nombre": "Comfama San Ignacio",
-   "lat": 6.2455057,
-   "lng": -75.5645708,
+   "lat": 6.2458698,
+   "lng": -75.5639884,
    "evidencia": {
     "nivel": "maps",
     "url": "https://www.google.com/maps/place/Comfama+Claustro+San+Ignacio/@6.2458698,-75.5639884,17z/data=!3m1!4b1!4m6!3m5!1s0x8e442857089d860b:0x30ea326f2cf3897e!8m2!3d6.2458698!4d-75.5639884!16s%2Fg%2F120qd1wg",
-    "fecha": "2026-11-27",
+    "fecha": "2026-12-24",
     "fuente": "verificado en Google Maps",
-    "place_id": "ChIJpwtqGYEpRI4R-nDqP_F5Jjs"
+    "place_id": "ChIJC4adCFcoRI4RfonzLG8y6jA",
+    "nota": "24 dic 2026: el place_id era el de «Comfama San Ignacio», un centro médico (Cl. 48 #43-87, medical_clinic), y --refrescar había corrido el pin 76 m hacia él; Places da Claustro Comfama (event_venue), Cra. 44 #48-18, la dirección del almacén y de los festivales."
    },
    "address": "Claustro Comfama San Ignacio, Cra. 44 #48-18",
    "alias": [
@@ -1255,7 +1256,7 @@
    "ciudad": "Medellín",
    "corto": "Comfama San Ignacio",
    "institucion": "i_0b12d8c2",
-   "coords_fecha": "2026-11-27"
+   "coords_fecha": "2026-12-24"
   },
   "s_148dd95b": {
    "nombre": "Calimateca",
@@ -8742,14 +8743,15 @@
   },
   "s_b3c7c07a": {
    "nombre": "Las Américas",
-   "lat": 6.2141427,
-   "lng": -75.5953494,
+   "lat": 6.2145832,
+   "lng": -75.5963458,
    "evidencia": {
     "nivel": "maps",
     "url": "https://www.google.com/maps/place/CineProx+Las+Am%C3%A9ricas/@6.2145832,-75.5963458,17z",
-    "fecha": "2026-11-26",
+    "fecha": "2026-12-24",
     "fuente": "verificado en Google Maps",
-    "place_id": "ChIJNRigOdwpRI4RXK_pHr4aWoM"
+    "place_id": "ChIJ9YArkt0pRI4RP3NVdAGaHUw",
+    "nota": "24 dic 2026: el place_id era el de la Clínica Las Américas (ChIJNRigOdwpRI4RXK_pHr4aWoM) y --refrescar había corrido el pin 121 m hacia ella; Places da Procinal - Las Américas (movie_theater), Dg. 75B #2A-120, la dirección que publican los 7 festivales."
    },
    "address": "Dg. 75B #2A-120",
    "alias": [
@@ -8784,7 +8786,7 @@
    "salas_alias": {
     "SALA 3": "Sala 3"
    },
-   "coords_fecha": "2026-11-27"
+   "coords_fecha": "2026-12-24"
   },
   "s_b5d25cab": {
    "nombre": "Centro Colombo Americano",
