@@ -565,7 +565,7 @@ def cercanos(raiz=REPO):
     m = leer(raiz)
     S = m.get('sedes') or {}
     dist = {frozenset(map(plano, x[:2])) for x in (m.get('decisiones') or {}).get('distintos') or []}
-    ks = sorted(S.items())
+    ks = sorted((k, v) for k, v in S.items() if v.get('lat') is not None and v.get('lng') is not None)   # sin pin: almacen_sin_pin
     out = []
     for i, (a, x) in enumerate(ks):
         na = {plano(n) for n in [x['nombre']] + x.get('alias', [])}
@@ -584,10 +584,52 @@ def vivo(fid, raiz=REPO):
     """¿El festival no ha terminado? Por `festivalEndStr` de su plan. Sin plan
     (los viejos sin pipeline) o ya terminado: no se reescribe, no se mide."""
     p = f'{raiz}/pipeline/{fid}.plan.json'
-    if not os.path.exists(p):
-        return False
-    fin = ((json.load(open(p, encoding='utf-8')).get('festival') or {}).get('festivalEndStr') or '')[:10]
+    if os.path.exists(p):
+        fin = ((json.load(open(p, encoding='utf-8')).get('festival') or {}).get('festivalEndStr') or '')[:10]
+    else:
+        # 24 dic 2026: 12 publicados sin plan (FICCI, TIFF, Tribeca, Olhar…) no se
+        # medían NUNCA, ni en curso. Sin plan, la fecha del JSON publicado.
+        q = f'{raiz}/festivals/{fid}.json'
+        try:
+            fin = ((json.load(open(q, encoding='utf-8')) or {}).get('festivalEndStr') or '')[:10] if os.path.exists(q) else ''
+        except (ValueError, AttributeError):
+            fin = ''
     return bool(fin) and fin >= date.today().isoformat()
+
+
+VIRTUAL = re.compile(r'\b(zoom|twitch|youtube|meet|streaming|virtual|en l[ií]nea|online)\b', re.I)
+
+
+def funciones_sin_sede(raiz=REPO):
+    """Toda función de un festival publicado apunta a una sede de su `venues`, y
+    esa sede tiene pin, salvo que sea virtual (24 dic 2026: una función con sede
+    inexistente o una sede sin pin pasaban todo validate.py; la app la muestra sin
+    pin y con 0 min de viaje en los conflictos). Todos los festivales, vivos o no:
+    hoy hay 0 casos. Devuelve [(fid, sede, motivo)]."""
+    out = []
+    for p in sorted(glob.glob(f'{raiz}/festivals/*.json')):
+        fid = os.path.basename(p)[:-5]
+        try:
+            d = json.load(open(p, encoding='utf-8')) or {}
+        except (ValueError, AttributeError):
+            continue
+        V = d.get('venues') if isinstance(d.get('venues'), dict) else {}
+        usadas = {f.get('venue') for f in d.get('films') or [] if isinstance(f, dict) and f.get('venue')}
+        for k in sorted(usadas):
+            v = V.get(k)
+            if v is None:
+                out.append((fid, k, 'no está en venues'))
+            elif isinstance(v, dict) and v.get('lat') is None and not VIRTUAL.search(k + ' ' + str(v.get('short') or '')):
+                out.append((fid, k, 'sin pin'))
+    return out
+
+
+def almacen_sin_pin(raiz=REPO):
+    """Toda sede del almacén tiene lat/lng numéricos (24 dic 2026: una con lat null
+    rompía el guardián con un TypeError y --encontrar la daba como FIRME)."""
+    ok = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+    return sorted(f'{sid} ({e.get("nombre")})' for sid, e in (leer(raiz).get('sedes') or {}).items()
+                  if not (ok(e.get('lat')) and ok(e.get('lng'))))
 
 
 def publicadas_fuera(raiz=REPO):
@@ -639,10 +681,14 @@ def apartados(raiz=REPO, solo_vivos=True):
             continue
         n = plano(nombre)
         for sid, e in S.items():
-            if sid in D or n not in {plano(nombre_de(a)) for a in [e['nombre']] + e.get('alias', [])}:
+            if sid in D or e.get('lat') is None or n not in {plano(nombre_de(a)) for a in [e['nombre']] + e.get('alias', [])}:
                 continue
             d = metros((e['lat'], e['lng']), (v['lat'], v['lng']))
-            if e.get('campus', {}).get('radio_m', TOLERANCIA_M) < d < MISMO_LUGAR_M:
+            # 24 dic 2026: el tope MISMO_LUGAR_M separa homónimos («Parque
+            # principal» a 30 km); si el lugar ya es de ESTE festival no es un
+            # homónimo, y un pin corrido 300 km pasaba callado.
+            tope = float('inf') if fid in (e.get('festivales') or []) else MISMO_LUGAR_M
+            if e.get('campus', {}).get('radio_m', TOLERANCIA_M) < d < tope:
                 out.append((fid, k, sid, round(d)))
     return out
 

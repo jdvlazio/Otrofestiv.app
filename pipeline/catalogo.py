@@ -553,6 +553,104 @@ def medir(festivales, solo=None, archivo=TECHO_ARCHIVO):
 
 
 # ── autoprueba: cada invariante atrapa su caso roto ──────────────────────────
+def fusiones_invalidas(obs, fus):
+    """Cada fusión termina en una obra vigente, sin ciclos, y lo absorbido ya no
+    es obra (24 dic 2026: una fusión en ciclo o a un id inexistente pasaba todo
+    validate.py; `redirige` corta el ciclo en silencio)."""
+    m, prob = {f.get('absorbido'): f.get('superviviente') for f in fus}, []
+    for a in m:
+        w, vistos = a, []
+        while w in m and w not in vistos:
+            vistos.append(w)
+            w = m[w]
+        if w in vistos:
+            prob.append(f'{a}: fusión en ciclo ({" → ".join(vistos + [w])})')
+        elif w not in obs:
+            prob.append(f'{a}: la fusión termina en {w}, que no es una obra')
+        if a in obs:
+            prob.append(f'{a}: absorbida en una fusión pero sigue como obra')
+    return prob
+
+
+def presentaciones_desfasadas(festivales, obs):
+    """`presentaciones` de cada obra = los festivales que la enlazan, ni más ni
+    menos; y ninguna obra sin festival (24 dic 2026: una obra huérfana o una
+    presentación fantasma solo las veía catalogo_construir.py --comprobar, que no
+    corre en el CI)."""
+    reales = {}
+    for fid, d in festivales.items():
+        for f in d.get('films', []):
+            for o in obras_de(f):
+                if o.get('work_id'):
+                    reales.setdefault(o['work_id'], set()).add(fid)
+    prob = []
+    for wid, o in obs.items():
+        dice, hay = set(o.get('presentaciones') or []), reales.get(wid, set())
+        if not hay:
+            prob.append(f'{wid}: ningún festival la enlaza (obra huérfana)')
+        elif dice != hay:
+            prob.append(f'{wid}: presentaciones {sorted(dice)} pero la enlazan {sorted(hay)}')
+    return prob
+
+
+def procedencia_faltante(obs, raiz=DIR):
+    """Toda obra tiene su procedencia y toda procedencia su obra."""
+    proc = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(raiz, 'procedencia', 'w_*.json'))}
+    return [f'{w}: sin procedencia/{w}.json' for w in sorted(set(obs) - proc)] + \
+           [f'procedencia/{w}.json: sin obra' for w in sorted(proc - set(obs))]
+
+
+def _contra(v, s, raiz, ruta, prob):
+    """Un subconjunto de JSON Schema (lo que usa esquema.json): $ref, type, enum,
+    required, additionalProperties false, properties, items, pattern, minLength,
+    minimum, maximum, not/anyOf/required. Sin dependencias: el CI no tiene jsonschema."""
+    if '$ref' in s:
+        s = raiz['$defs'][s['$ref'].split('/')[-1]]
+    T = {'string': str, 'integer': int, 'array': list, 'object': dict, 'null': type(None), 'number': (int, float), 'boolean': bool}
+    if 'type' in s:
+        ts = s['type'] if isinstance(s['type'], list) else [s['type']]
+        if not any(isinstance(v, T[t]) and not (t in ('integer', 'number') and isinstance(v, bool)) for t in ts):
+            return prob.append(f'{ruta}: {type(v).__name__}, se espera {"/".join(ts)}')
+    if 'enum' in s and v not in s['enum']:
+        prob.append(f'{ruta}: {v!r} fuera de {s["enum"]}')
+    if isinstance(v, str):
+        if 'pattern' in s and not re.search(s['pattern'], v):
+            prob.append(f'{ruta}: {v!r} no cumple {s["pattern"]}')
+        if len(v) < s.get('minLength', 0):
+            prob.append(f'{ruta}: vacío')
+    if isinstance(v, (int, float)) and not isinstance(v, bool):
+        if v < s.get('minimum', v) or v > s.get('maximum', v):
+            prob.append(f'{ruta}: {v} fuera de rango')
+    if isinstance(v, dict):
+        for k in s.get('required', []):
+            if k not in v:
+                prob.append(f'{ruta}: falta «{k}»')
+        P = s.get('properties', {})
+        for k, x in v.items():
+            if k in P:
+                _contra(x, P[k], raiz, f'{ruta}.{k}', prob)
+            elif s.get('additionalProperties') is False:
+                prob.append(f'{ruta}: campo «{k}» fuera del esquema')
+        prohibidos = [r for a in (s.get('not') or {}).get('anyOf', []) for r in a.get('required', [])]
+        for k in prohibidos:
+            if k in v:
+                prob.append(f'{ruta}: «{k}» no va en este nivel')
+    if isinstance(v, list) and 'items' in s:
+        for i, x in enumerate(v):
+            _contra(x, s['items'], raiz, f'{ruta}[{i}]', prob)
+    return prob
+
+
+def fuera_de_esquema(obs, raiz=DIR):
+    """Cada obra contra catalogo/esquema.json (24 dic 2026: nadie lo leía y 1.647
+    obras no lo cumplían)."""
+    esq = json.load(io.open(os.path.join(raiz, 'esquema.json'), encoding='utf-8'))
+    prob = []
+    for wid, o in obs.items():
+        _contra({k: v for k, v in o.items() if not k.startswith('_')}, {'$ref': '#/$defs/obra'}, esq, wid, prob)
+    return prob
+
+
 def autoprueba():
     """Cebos en memoria (prefijo zzz, nunca en disco: un cebo en disco pisó un
     crudo real una vez). Devuelve la lista de invariantes CIEGOS: vacía = sanos."""
@@ -587,6 +685,19 @@ def autoprueba():
         ciegos.append('techo_holgado')
     if not ID.match(nuevo_id()):
         ciegos.append('nuevo_id')
+    _fz = lambda a_, s_: {'absorbido': a_, 'superviviente': s_}
+    if fusiones_invalidas(sana, [_fz(b, a)]) or not fusiones_invalidas(sana, [_fz(b, _w), _fz(_w, b)]) \
+            or not fusiones_invalidas(sana, [_fz(b, _w)]) or not fusiones_invalidas(sana, [_fz(a, a)]):
+        ciegos.append('fusiones_invalidas')
+    _o = {a: dict(sana[a], presentaciones=['zzz-2026'])}
+    if presentaciones_desfasadas(fest_ok, _o) or not presentaciones_desfasadas({}, _o) \
+            or not presentaciones_desfasadas(fest_ok, {a: dict(sana[a], presentaciones=['zzz-2026', 'zzz-2025'])}):
+        ciegos.append('presentaciones_desfasadas')
+    _e = {'$defs': {'obra': {'type': 'object', 'additionalProperties': False, 'required': ['id'],
+                             'properties': {'id': {'type': 'string', 'pattern': '^w_'}}}}}
+    _ok = lambda o_: _contra(o_, {'$ref': '#/$defs/obra'}, _e, 'zzz', [])
+    if _ok({'id': a}) or not _ok({'id': a, 'zzz': 1}) or not _ok({'id': 'x'}) or not _ok({}):
+        ciegos.append('fuera_de_esquema')
     return ciegos
 
 

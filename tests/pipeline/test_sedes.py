@@ -521,5 +521,39 @@ class EnlaceManda(Base):
         self.assertEqual(e['festivales'], ['a-2026', 'b-2026'])
 
 
+class GuardianesDic24(Base):
+    """Huecos que la auditoría por mutación del 24 dic 2026 encontró abiertos."""
+    def pub(self, fid, venues, films, fin='2099-12-31'):
+        json.dump({'festivalEndStr': fin + 'T23:59:00', 'venues': venues, 'films': films},
+                  open(f'{self.r}/festivals/{fid}.json', 'w'), ensure_ascii=False)
+
+    def test_funcion_con_sede_inexistente_o_sin_pin(self):
+        self.pub('a-2026', {'Teatro': {'lat': 6.0, 'lng': -75.0}, 'Sala Z': {'lat': None},
+                            'Zoom - Manizales': {'short': 'Zoom', 'lat': None}},
+                 [{'venue': 'Teatro'}, {'venue': 'Fantasma'}, {'venue': 'Sala Z'}, {'venue': 'Zoom - Manizales'}])
+        self.assertEqual(S.funciones_sin_sede(self.r),
+                         [('a-2026', 'Fantasma', 'no está en venues'), ('a-2026', 'Sala Z', 'sin pin')])
+
+    def test_sin_plan_vive_por_el_publicado(self):
+        self.pub('a-2026', {}, [])
+        self.pub('b-2026', {}, [], fin='2000-01-01')
+        self.assertEqual((S.vivo('a-2026', self.r), S.vivo('b-2026', self.r)), (True, False))
+
+    def test_pin_corrido_300_km_en_su_propio_festival_frena(self):
+        self.geo('a-2026', {'Teatro X': {'lat': 6.0, 'lng': -75.0, '_prec': 'manual'}})
+        S.construir(self.r)
+        self.geo('a-2026', {'Teatro X': {'lat': 8.7, 'lng': -75.0, '_prec': 'manual'}})
+        self.assertEqual([x[0] for x in S.apartados(self.r)], ['a-2026'])
+
+    def test_lugar_sin_pin_en_el_almacen(self):
+        self.geo('a-2026', {'Teatro X': {'lat': 6.0, 'lng': -75.0, '_prec': 'manual'}})
+        S.construir(self.r)
+        m = S.leer(self.r)
+        next(iter(m['sedes'].values()))['lat'] = None
+        json.dump(m, open(f'{self.r}/catalogo/sedes.json', 'w'))
+        self.assertEqual(len(S.almacen_sin_pin(self.r)), 1)
+        self.assertEqual(S.cercanos(self.r), [])
+
+
 if __name__ == '__main__':
     unittest.main()

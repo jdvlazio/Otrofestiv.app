@@ -27,7 +27,10 @@
     "generos": {"type": "array", "items": {"type": "string", "minLength": 1},
      "description": "Los que publicaron los festivales, del más al menos frecuente. Se hereda solo si es uno (enriquecer.py)."},
     "afiche": {"type": ["object", "null"], "additionalProperties": false,
-     "properties": {"archivo": {"type": "string"}, "veredicto": {"enum": ["oficial", "oficial-festival", "compuesto", "fotograma", "sin-afiche"]}}},
+     "properties": {"archivo": {"type": "string"}, "veredicto": {"enum": ["oficial", "oficial-festival", "compuesto", "fotograma", "sin-afiche"]},
+      "fuente": {"enum": ["tmdb"], "description": "de dónde salió el archivo (posterSource del festival)"},
+      "elegido": {"type": "boolean", "description": "afiche elegido a mano (posterSource editorial)"},
+      "solo": {"type": "array", "items": {"type": "string"}, "description": "festivales donde vale esta decisión de afiche (#1854)"}}},
     "xref": {"type": "object", "additionalProperties": false,
      "properties": {"tmdb": {"type": ["integer", "null"]}, "imdb": {"type": ["string", "null"], "pattern": "^tt\\d+$"},
       "wikidata": {"type": ["string", "null"], "pattern": "^Q\\d+$"}, "letterboxd": {"type": ["string", "null"]},
@@ -37,7 +40,7 @@
      "properties": {"etiqueta": {"type": "string"}, "duracion_min": {"type": ["integer", "null"]},
       "idioma_audio": {"type": ["string", "null"]}, "subtitulos": {"type": "array", "items": {"type": "string"}},
       "corte": {"type": ["string", "null"]}}}},
-    "presentaciones": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+-\\d{4}$"}}
+    "presentaciones": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "id del festival (ficci-65 no lleva año)"}}
    },
    "not": {"anyOf": [{"required": ["duracion_min"]}, {"required": ["duration"]}]}
   },
