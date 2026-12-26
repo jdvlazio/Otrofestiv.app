@@ -19,7 +19,7 @@ test('ante la duda no marca nada', () => {
   assert.equal(funcionMovida(GUARDADA, [VIVA, { ...VIVA, time: '20:00' }]), null, 'código repetido');
   assert.equal(funcionMovida(GUARDADA, [{ ...VIVA, _cancelled: true }]), null, 'cancelada');
   assert.equal(funcionMovida(GUARDADA, [{ ...VIVA, info: true }]), null, 'sin hora fija');
-  assert.equal(funcionMovida({ ...GUARDADA, time: '16:30' }, [{ ...VIVA, venue: 'Sala renombrada' }]), null, 'solo cambió la sede');
+  assert.equal(funcionMovida({ ...GUARDADA, time: '16:30', venue: '' }, [VIVA]), null, 'plan sin sede');
 });
 test('el código anterior también vale', () => {
   assert.equal(funcionMovida(GUARDADA, [{ ...VIVA, id: 'f_9', ids_anteriores: ['f_1'] }]).id, 'f_9');
@@ -43,4 +43,23 @@ test('si el llamador no la sigue (otro día), queda intacta', () => {
 });
 test('«Ir a las dos»: la salida calculada con la hora vieja no viaja', () => {
   assert.equal(syncScheduleWithCatalog([{ ...GUARDADA, salida: '18:10' }], [VIVA], mismoDia)[0].salida, undefined);
+});
+
+// Cambio de SEDE (Juan, 26 dic 2026). Caso real: Mu-ki-ra, Miradas, 8 nov.
+const EN_SEDE = { ...VIVA, _title: 'La salamandra' }, OTRA = { ...VIVA, venue: 'Comfama Aranjuez' };
+test('misma hora en otra sede: el plan la sigue y recuerda la vieja', () => {
+  assert.equal(funcionMovida(EN_SEDE, [OTRA]).venue, 'Comfama Aranjuez');
+  const [e] = syncScheduleWithCatalog([{ ...EN_SEDE, salida: '18:10' }], [OTRA], mismoDia);
+  assert.equal(e.venue, 'Comfama Aranjuez'); assert.equal(e._antesSede, 'Cinemateca');
+  assert.equal('_antes' in e, false); assert.equal(e.salida, undefined);
+  assert.deepEqual(syncScheduleWithCatalog([e], [OTRA], mismoDia)[0], e, 'la marca sigue hasta «Actualizar»');
+  assert.equal('_antesSede' in syncScheduleWithCatalog([e], [VIVA], mismoDia)[0], false, 'volvió: sin marca');
+});
+test('el mismo lugar con otro nombre: toma el nombre nuevo sin avisar', () => {
+  const [e] = syncScheduleWithCatalog([{ ...EN_SEDE, salida: '18:10' }], [OTRA], mismoDia, () => true);
+  assert.equal(e.venue, 'Comfama Aranjuez'); assert.equal('_antesSede' in e, false); assert.equal(e.salida, '18:10');
+});
+test('mismo título y hora en dos ciudades: cada plan se queda en la suya', () => {
+  const ibague = { ...VIVA, id: 'f_2', venue: 'Ibagué' };
+  assert.equal(syncScheduleWithCatalog([EN_SEDE], [ibague, VIVA], mismoDia)[0].venue, 'Cinemateca');
 });

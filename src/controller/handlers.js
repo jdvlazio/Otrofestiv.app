@@ -11,7 +11,7 @@ import { closeAuthSheet, closeCitySheet, closePrioLimit } from '../view/sheets.j
 import { showActionModal, showToast } from '../view/feedback.js';
 import { _renderProgramaContent, lugarClose, render, renderNoticesBanner, _noticeKey, scrollDtabsToActive } from '../view/programa.js';
 import { renderAgenda, updateCardState, updateHorarioPrioBtn, soloSinBoleta, setSoloSinBoleta, funcionesSinBoleta } from '../view/agenda.js';
-import { keepCityOnly, planCityVenues } from '../view/helpers.js';
+import { keepCityOnly, planCityVenues, claveBoleta } from '../view/helpers.js';
 import { runCalc, _planCityVenues } from './calc.js';
 import { commitPlan, saveDelays, saveLastSlot, savePrio, saveSavedAgenda, saveState, saveWL, saveWatched, saveNotWatched, saveWatchedMeta, saveTicketed } from './persistence.js';
 import { cloudReportDelay, cloudClearDelay, cloudScreeningKey } from './delays-cloud.js';
@@ -396,11 +396,11 @@ export function _planFixNotice(title, day, time){
   const {FILMS, savedAgenda} = state.snapshot();
   if(!savedAgenda||!savedAgenda.schedule.some(s=>s._title===title)) return;
   const _es=s=>s._title===title&&(!day||s.day===day)&&(!time||s.time===time);
-  // Cambio de hora el mismo día: el plan ya está en la hora nueva (sincronizarPlan);
+  // Cambio de hora o de sede el mismo día: el plan ya está al día (sincronizarPlan);
   // «Actualizar» acepta el cambio y retira la marca. Va antes que el taller: la
   // sesión ya está en su lugar y no hay bloque que rehacer.
-  if(savedAgenda.schedule.some(s=>_es(s)&&s._antes&&!FILMS.some(f=>f._cancelled&&sameEntry(f,s)))){
-    commitPlan(a=>({...a, schedule:a.schedule.map(s=>{ if(!_es(s)) return s; const {_antes,...r}=s; void _antes; return r; })}));
+  if(savedAgenda.schedule.some(s=>_es(s)&&(s._antes||s._antesSede)&&!FILMS.some(f=>f._cancelled&&sameEntry(f,s)))){
+    commitPlan(a=>({...a, schedule:a.schedule.map(s=>{ if(!_es(s)) return s; const {_antes,_antesSede,...r}=s; void _antes; void _antesSede; return r; })}));
     saveSavedAgenda();
     renderAgenda();
     return;
@@ -409,7 +409,17 @@ export function _planFixNotice(title, day, time){
   // el swap con filter(_title!==title)+insertar UNA, y sobre un bloque eso borraba
   // la sesión hermana —2→1, sin aviso y sin quedar restaurable—. Cubierto por T109.
   if(FILMS.some(f=>f.title===title&&f.is_recurring)){ addRecurringBlock(title); return; }
-  const moved=funcionMovida(savedAgenda.schedule.find(_es),FILMS)||FILMS.find(f=>f.title===title&&f._movedFrom&&!f._cancelled);
+  const _e=savedAgenda.schedule.find(_es), _m=funcionMovida(_e,FILMS);
+  // Misma hora en otra ciudad: por título y hora habría dos candidatas; manda el código.
+  if(_m&&_m.day===_e.day&&_m.time===_e.time){
+    const _choca=savedAgenda.schedule.find(s=>s.id!==_m.id&&s.day===_m.day&&screensConflict(s,_m));
+    if(_choca){ openConflictSheet(title,_m,_choca); return; }
+    commitPlan(a=>({...a, schedule:a.schedule.map(s=>_es(s)?{..._m,_title:title}:s)}));
+    saveSavedAgenda();
+    renderAgenda();
+    return;
+  }
+  const moved=_m||FILMS.find(f=>f.title===title&&f._movedFrom&&!f._cancelled);
   // {mudar:true}: quien toca «Actualizar» sobre una función reprogramada YA declaró
   // su intención — preguntarle «¿verla dos veces?» sería inventarle una duda. Sin
   // la bandera, addSuggestion abre el modal y el aviso deja de mudar (lo cazaron
@@ -1083,6 +1093,21 @@ export function _toggleWLFromList(title,btn){
   },50);
 }
 
+// _boletasFuera — las funciones con boleta que la opción en pantalla deja afuera
+// (Juan, 26 dic 2026). No cambia el cálculo: lo dice antes de reemplazar.
+function _boletasFuera(){
+  const sc=cachedResult.scenarios[cachedResult.currentIdx], nuevas=squeezeExcluded(sc.schedule,sc.excluded||[]);
+  const fuera=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled&&!screeningPassed(s)&&ticketed.has(claveBoleta(s))
+    &&!nuevas.some(x=>claveBoleta(x)===claveBoleta(s)||(s.id&&x.id===s.id)));
+  if(!fuera.length) return '';
+  const ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
+  const una=s=>{ const d=(ds[s.day]||s.day||'').toLowerCase(), {displayTitle:x}=parseProgramTitle(s._title||'');
+    return `<b>${x.length>36?x.slice(0,34)+'…':x}</b> (${_lang==='en'?d.charAt(0).toUpperCase()+d.slice(1):d}, ${s.time})`; };
+  const l=fuera.length>3?[...fuera.slice(0,2).map(una),t('aviso_boleta_mas',{k:fuera.length-2})]:fuera.map(una);
+  const lista=l.length>1?`${l.slice(0,-1).join(', ')} ${t('misc_y')} ${l[l.length-1]}`:l[0];
+  return `<div class="cm-boleta">${t(fuera.length>1?'plan_boletas_fuera':'plan_boleta_fuera',{a:lista})}</div>`;
+}
+
 export function saveCurrentScenario(){
   if(!cachedResult||!cachedResult.scenarios.length) return;
   const _doSave=()=>{
@@ -1106,7 +1131,7 @@ export function saveCurrentScenario(){
     const n=_futureN;
     showActionModal(
       `${ICONS.calendar} ${t('plan_reemplazar_plan')}`,
-      `<div>${t('plan_ya_tenes_n',{count:`<b>${n} ${n!==1?t('misc_peliculas'):t('misc_pelicula')}</b>`})}</div><div>${t('plan_reemplazar')}.</div>`,
+      `<div>${t('plan_ya_tenes_n',{count:`<b>${n} ${n!==1?t('misc_peliculas'):t('misc_pelicula')}</b>`})}</div>${_boletasFuera()}<div>${t('plan_reemplazar')}.</div>`,
       t('misc_si_reemplazar'),
       _doSave,
       t('plan_conservar_actual')

@@ -70,7 +70,7 @@ import {
 
 // ── Step 6c: view/programa.js — builders del programa view (notices + chips).
 //   Scope STRICT; el programa render pesado va a Wave 7 (controller). ──────────
-import {
+import { marcarPlanEnLista,
   getActiveNotices, _computeProgramaChips, renderNoticesBannerHTML,
   renderProgramaChipsHTML, renderNoticesBanner,
 } from './view/programa.js';
@@ -1254,6 +1254,8 @@ state.subscribeRender(
    'filmDelays', 'filmDelaysHistory', '_simTime'],
   _pipelineRenderMain
 );
+
+state.subscribe('savedAgenda', marcarPlanEnLista);   // la barra «En tu Plan» de Programa, sin redibujar la lista
 
 /* ── Splash de primer encuentro ──────────────────────────────────
    Solo se muestra si no hay datos previos del usuario.

@@ -16,6 +16,7 @@ import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStac
  abiertaLabel } from './helpers.js';
 import { festivalEnded, toMin } from '../domain/time.js';
 import { screeningPassed } from '../domain/film.js';
+import { sameEntry } from '../domain/schedule.js';
 import { state } from '../state/state.js';
 import { t } from '../i18n/i18n.js';
 
@@ -158,6 +159,16 @@ function vacioDelDia(){
   return emptyState(ICONS.search, t('filter_sin_actividades'), t('empty_filtros'));
 }
 
+// «En tu Plan» en la lista: la misma barra ámbar de la ficha (Juan, 26 dic 2026).
+const _enPlan=f=>((state.get('savedAgenda')||{}).schedule||[]).some(e=>sameEntry(e,f));
+// Con la ficha abierta la lista no se vuelve a dibujar: solo se mueven las marcas.
+export function marcarPlanEnLista(){
+  document.querySelectorAll('.plist-item[data-hora]').forEach(el=>{
+    const d=el.dataset, on=_enPlan({title:d.title,day:activeDay,time:d.hora,venue:d.sede});
+    el.classList.toggle('in-plan',on);
+    const sr=el.querySelector('.plist-enplan'); if(sr) sr.textContent=on?t('plan_en_tu_plan'):'';
+  });
+}
 function renderProgramaListHTML(state){
   try{
   const {FILMS, watchlist} = state.snapshot();
@@ -216,7 +227,9 @@ function renderProgramaListHTML(state){
       // badge y el tachado de la meta, que sí son señales propias suyas.
       const itemStyle=passed&&!isNow&&!festivalEnded()?'opacity:.45':'';
       const _stk=_programaStack(f);
-      return`<div class="plist-item js-open-pel${f._cancelled?' is-cancelled':''}" style="${itemStyle}" data-title="${escXML(f.title)}">
+      const enPlan=_enPlan(f);
+      return`<div class="plist-item js-open-pel${enPlan?' in-plan':''}${f._cancelled?' is-cancelled':''}" style="${itemStyle}" data-title="${escXML(f.title)}" data-hora="${f.time}" data-sede="${escXML(f.venue||'')}">
+        <span class="sr-only plist-enplan">${enPlan?t('plan_en_tu_plan'):''}</span>
         ${_stk||_plistPosterHtml(f,src)}
         <div class="plist-info">
           <div class="plist-title">${noticeBadge}<span class="plist-title-txt">${dt}</span>${nowDot}</div>

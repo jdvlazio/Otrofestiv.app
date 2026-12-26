@@ -20,6 +20,7 @@ import { FESTIVAL_CONFIG, mergeFestivalSections } from '../config.js';
 import { _ingerirDatosFestival, loadFestival, publicarCatalogo } from './loader.js';
 import { cargarDatosFestival } from './datos-fuente.js';
 import { clasificarRefresco } from '../domain/refresh-diff.js';
+import { mismaSede } from '../domain/festival.js';
 import { _djb2, explodeScreenings, normTitle } from '../domain/film.js';
 import { renderActiveView } from './pipeline.js';
 import { showActionToast } from './sheets-controller.js';
@@ -56,7 +57,7 @@ export async function refrescarDatosFestival(){
     const cambio = clasificarRefresco({
       oldFns: _explotar(cfg._rawFilms), newFns: _explotar(data.films),
       oldDays: cfg._rawDayKeys, newDays: data.dayKeys || cfg._rawDayKeys,
-      plan: _plan,
+      plan: _plan, misma: mismaSede,
     });
     // Si el clasificador no ve estructura, TODO lo demás es un cambio de valor
     // (sede, duración, sinopsis, póster…): regla 1, se aplica en silencio — el

@@ -182,7 +182,7 @@ function extractObject(source, name) {
 const DEFAULT_FNS = [
   'toMin', 'minToStr', 'parseDur', 'durEstimada', '_cutSalida', 'blockDuration', 'effectiveDuration', 'durationForTravel', 'screeningEndDate',
   'screeningEndMin', 'screeningEnded', 'screeningNow', 'abiertaFase',
-  '_resolveVenue', 'venueTravelMins', 'travelMins',
+  '_resolveVenue', '_lugar', 'mismaSede', 'otraCiudad', 'venueTravelMins', 'travelMins',
   'screensConflict', 'verifyPlan', '_cityOf', // helper local de schedule.js (kind 'ciudad')
   'funcionMovida',    // la función viva a la que se movió una entrada — la fase de Mi Plan la usa
   'sameEntry',        // dueño de la identidad de entrada — verifyPlan lo usa para 'duplicado'

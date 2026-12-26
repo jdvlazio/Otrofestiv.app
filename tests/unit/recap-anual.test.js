@@ -96,3 +96,12 @@ test('los festivales van en el orden en que fuiste, no por cantidad de obras', (
   // sin función conocida, el inicio del festival
   assert.deepStrictEqual(orden(fest('b', [F('A')], ['A'], { inicio: '2026-05-01' }), fest('a', [F('C')], ['C'], { meta: {} })), ['a', 'b']);
 });
+test('una función cancelada del plan no cuenta como vista', () => {
+  const e = { watched: new Set(), notWatched: new Set(), savedAgenda: { schedule: [{ ...F('Sí'), _title: 'Sí' }, { ...F('No'), _title: 'No', _cancelled: true }] } };
+  assert.deepStrictEqual([...vistasDe(e, { d1: '2026-03-01' }, '-05:00')], ['Sí']);
+});
+test('si la función agendada se canceló, el recuento toma la que sí viste', () => {
+  const X = F('X'), Y = F('X', { day: 'd2', venue: 'S2' });
+  const r = recuentoDe({ films: [X, Y], vistas: new Set(['X']), schedule: [{ ...X, _title: 'X', _cancelled: true }], meta: { X: { day: 'd2', time: '18:00', venue: 'S2' } }, ratings: {}, venues: {} });
+  assert.strictEqual(r.obras[0].day, 'd2');
+});

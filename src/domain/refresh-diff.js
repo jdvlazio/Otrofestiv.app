@@ -34,7 +34,8 @@ const _elegida = (fns, p) => (p.venue ? fns.find(f => sameEntry(f, p)) : null);
 // clasificarRefresco({oldFns, newFns, oldDays, newDays, plan}) →
 //   { hay, estructural, calendario, valores:[{title,day,time,campo}], plan:[{title,tipo}] }
 // plan: [{title,day,time}] — las elecciones del usuario (savedAgenda.schedule).
-export function clasificarRefresco({ oldFns, newFns, oldDays, newDays, plan }){
+// misma(a,b): otra sala o un renombre no es un cambio de sede (mismaSede).
+export function clasificarRefresco({ oldFns, newFns, oldDays, newDays, plan, misma = (a, b) => a === b }){
   const om = new Map(), nm = new Map();
   (oldFns||[]).forEach(f => om.set(_key(f), f));
   (newFns||[]).forEach(f => nm.set(_key(f), f));
@@ -69,7 +70,7 @@ export function clasificarRefresco({ oldFns, newFns, oldDays, newDays, plan }){
     const viva = _elegida(newFns||[], p) || nm.get(k);
     if (viva) {
       const vieja = _elegida(oldFns||[], p) || om.get(k);
-      if (vieja && (viva.venue||'') !== (vieja.venue||'')) planCambios.push({ title: p.title, tipo: 'sede' });
+      if (vieja && !misma(viva.venue||'', vieja.venue||'')) planCambios.push({ title: p.title, tipo: 'sede' });
       continue;
     }
     // La identidad exacta murió: ¿se movió o se fue?

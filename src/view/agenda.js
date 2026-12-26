@@ -33,7 +33,7 @@ import {
 import { sameEntry, funcionMovida,
   isScreeningBlocked, screeningPlannable, screensConflict, screensConflictReason,
 } from '../domain/schedule.js';
-import {
+import { _lugar,
   _getFestivalPhase, travelMins, festivalRecap,
 } from '../domain/festival.js';
 import { recapTitular, renderRecapExtraHTML } from './recap.js';
@@ -670,11 +670,16 @@ export function renderMiPlanCalendar(state){
       const _scr=FILMS.find(fi=>sameEntry(fi,s)), _movida=_scr?null:funcionMovida(s,FILMS), _void=_scr?!!_scr._cancelled:!!(_movida&&!isPast)||!!(_mf&&(_mf._movedFrom||FILMS.some(fi=>fi.title===s._title&&fi._movedFrom)));
       const _voidCanc=!!(_scr&&_scr._cancelled);
       const _reprog=!!s._antes&&!_void&&!isPast;   // misma fecha, otra hora: ya está en la nueva
-      const _voidBadge=_void||_reprog
-        ?`<span class="notice-badge">${_voidCanc?t('notice_cancelada'):t('notice_reprog_short')}</span>`:'';
+      // Otra sede a la misma hora. En la misma ciudad el plan ya la sigue; en otra,
+      // la fila lo muestra igual y el plan se muda solo con «Actualizar».
+      const _mudada=_void&&_movida&&_movida.day===s.day&&_movida.time===s.time?_movida:null;
+      const _sedeVieja=_mudada?s.venue:(!_void&&!isPast&&s._antesSede)||'', _sv=_mudada||s;
+      const _tacha=_void&&!_mudada;
+      const _voidBadge=_void||_reprog||_sedeVieja
+        ?`<span class="notice-badge">${_voidCanc?t('notice_cancelada'):_sedeVieja&&!_reprog?t('notice_otra_sede'):t('notice_reprog_short')}</span>`:'';
       // La salida, en la propia fila: el badge dice QUÉ pasó, el botón dice QUÉ
       // HAGO. Sin él la entrada quedaba marcada y sin camino.
-      const _voidFix=_void||_reprog
+      const _voidFix=_void||_reprog||_sedeVieja
         ?`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${_voidCanc?t('plan_fix_cancelada'):t('plan_fix_movida')}</button>`:'';
       const _isEventRow=_mf&&_mf.type==='event';
       const _mphInner=_mp
@@ -686,7 +691,7 @@ export function renderMiPlanCalendar(state){
       listHtml+=`<div class="mplan-row${_rowKey===_activeMiPlanFilm?' active':''}${isSeen?' mp-seen':''}" style="cursor:pointer" data-rkey="${_safeRowKey}" data-action="selectFromDetail">
         ${_mph}
         <div class="mplan-ri">
-          <div class="mplan-t1${isPast?' mp-past':''}${_void?' mp-void-t':''}" ${!isPast?`data-action="toggleFilmAlternatives" data-key="${(s._title||'')+(s.day||'')+(s.time||'')}" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-stop="1"`:''} title="${!isPast?t('tooltip_cambiar_horario'):''}">${delayMinOf(s)?`<s class="mp-late-orig">${s.time}</s>${minToStr(toMin(s.time)+delayMinOf(s))}`:(_reprog?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${!isPast?ICONS.chevronD:''}</div>
+          <div class="mplan-t1${isPast?' mp-past':''}${_tacha?' mp-void-t':''}" ${!isPast?`data-action="toggleFilmAlternatives" data-key="${(s._title||'')+(s.day||'')+(s.time||'')}" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-stop="1"`:''} title="${!isPast?t('tooltip_cambiar_horario'):''}">${delayMinOf(s)?`<s class="mp-late-orig">${s.time}</s>${minToStr(toMin(s.time)+delayMinOf(s))}`:(_reprog?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${!isPast?ICONS.chevronD:''}</div>
           <div class="mplan-t2">${_voidBadge}${(()=>{
             // «hasta 16:00» y no un «16:00» suelto (revisión de UX Writer, 16 ago):
             // la fila muestra dos horas y no decía cuál era cuál — y la duración,
@@ -702,7 +707,7 @@ export function renderMiPlanCalendar(state){
             // Retraso v2: la fila dice el final REAL y cuánto tarde empezó.
             const _dl=delayMinOf(s);
             const _fin=t('plan_hasta',{h:(_durEst?'~':'')+mplanEndStr(s.time,dur+_dl)})+(_dl?` · <span class="mp-late">${t('retraso_fila',{n:_dl})}</span>`:'');
-            if(!_void) return _fin;
+            if(!_tacha) return _fin;
             // REPROGRAMADA: DÓNDE quedó, no dónde estaba (30 ago 2026). La fila
             // mostraba la hora VIEJA («17:00 · REPROG. · hasta 18:30») y el día y
             // la hora nuevos no aparecían en ningún lado: «Actualizar» era un botón
@@ -720,7 +725,8 @@ export function renderMiPlanCalendar(state){
             return `<span class="mp-void-t">${_fin}</span>`;
           })()}${_voidFix}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div>
           <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<span class="meta-badge sm">Q&A</span>`:'';return`<div class="mplan-rtitle${_isEventRow?' mp-event-title':''}"><span class="mplan-rtitle-txt">${_dt}</span>${_qab}</div>${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
-          <div class="mplan-rvenue${_isEventRow?' mp-event-venue':''}" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}${sala(s)?' \u00b7 '+sala(s):''}</div>
+          ${_sedeVieja?`<div class="mplan-rvenue"><s class="mp-late-orig">${_lugar(_sedeVieja).short}</s></div>`:''}
+          <div class="mplan-rvenue${_isEventRow?' mp-event-venue':''}" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(_sv.venue).short||_sv.venue}${venueCity(_sv.venue)?` · <span class="plist-city">${venueCity(_sv.venue)}</span>`:''}${sala(_sv)?' \u00b7 '+sala(_sv):''}</div>
           ${_sesionDeBloque(s)}
           ${_filaBoleta(s)}
           ${(()=>{const _mf=FILMS.find(fi=>sameEntry(fi,s));if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length) return'';return`<button class="row-xs mplan-prog-toggle" data-action="toggleMplanProg">${ICONS.chevronR} ${t('label_programa')}</button>`;})()}

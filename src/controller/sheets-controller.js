@@ -993,7 +993,8 @@ function confirmConflictReplace(){
   // 3. MUTATE — quitar la existente e insertar la nueva
   commitPlan(a=>{const b=a||{schedule:[]};return {...b,
     schedule: [
-      ...b.schedule.filter(s=>!sameEntry(s,existingEntry)),
+      // …y la misma función en su lugar o día anterior: si no, quedaría dos veces.
+      ...b.schedule.filter(s=>!sameEntry(s,existingEntry)&&!(s.id&&s.id===incomingScreen.id)),
       {...incomingScreen,_title:incomingTitle}
     ].sort((x,y)=>x.day_order!==y.day_order?x.day_order-y.day_order:toMin(x.time)-toMin(y.time))
   };});
