@@ -486,7 +486,8 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .auth-btn.signed-in .auth-avatar{display:flex}
 .sync-dot{position:absolute;bottom:0;right:0;width:7px;height:7px;border-radius:50%;border:1.5px solid transparent;display:none} /* anillo transparente: sobre glass no hay fondo sólido que imitar */
 /* Estados del sync-dot (F0.5). Antes _sbShowSyncDot seteaba sync-ok/sync-err sin CSS → el punto nunca fue visible. */
-.sync-dot.sync-live{display:block;background:var(--green)}      /* la última subida falló */
+.sync-dot.sync-live{display:block;background:var(--green)}
+.auth-btn .sync-dot.sync-err{display:block;width:12px;height:12px;background:var(--red);border:2px solid var(--bg);top:-3px;right:-4px;bottom:auto} /* la última subida falló */
 
 .lang-toggle{position:relative;margin-left:var(--sp-2);flex-shrink:0}
 .lang-trigger{display:flex;align-items:center;gap:var(--sp-1);background:none;border:none;cursor:pointer;padding:var(--sp-1);border-radius:var(--r-sm);-webkit-tap-highlight-color:transparent}

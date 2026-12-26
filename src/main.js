@@ -105,7 +105,7 @@ import { runCalc } from './controller/calc.js';
 
 // ── Step 7b: controller/persistence.js — saves + cloud sync + Supabase auth. ──
 import {
-  saveWL, saveWatched, saveRating, saveAV, saveSavedAgenda, savePrio, saveLastSlot, saveDelays, saveState, loadState, pushLiveActivity, _cloudLoad, _cloudSave, _sbUpdateUI, submitAuthEmail, submitOTP, deleteAccount, signOutAndClose, setPlanRerender, _applyCloudRow, commitPlan,
+  saveWL, saveWatched, saveRating, saveAV, saveSavedAgenda, savePrio, saveLastSlot, saveDelays, saveState, loadState, pushLiveActivity, reintentarNube, _sbUpdateUI, submitAuthEmail, submitOTP, deleteAccount, signOutAndClose, setPlanRerender, _applyCloudRow, commitPlan,
 } from './controller/persistence.js';
 
 // ── Step 7c: controller/pipeline.js — render dispatchers. ────────────────────
@@ -1834,7 +1834,7 @@ document.addEventListener('visibilitychange', function(){
 // no-store y es no-op si nada cambió. El re-push de boot permanece como red
 // de seguridad — este listener no lo reemplaza.
 window.addEventListener('online', function(){
-  if(storage.getCloudDirty()) _cloudSave();
+  reintentarNube();
   if(!_reloading){
     _checkVersionJson();
     _swRecheck();
