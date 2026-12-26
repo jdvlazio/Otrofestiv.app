@@ -13,7 +13,7 @@ import { closeFestivalSheet, openCitySheet, openReviewSheet, _reviewDesbloqueado
 import { showToast } from '../view/feedback.js';
 import { _renderProgramaContent, lugarClose, scrollDtabsToActive } from '../view/programa.js';
 import { _fixStickyOffset, renderAgenda } from '../view/agenda.js';
-import { loadState, _cloudLoad, _cloudSave, subscribePlanCloud, _flushCloudSave, sincronizarPlan } from './persistence.js';
+import { loadState, bajarOSubir, subscribePlanCloud, _flushCloudSave, sincronizarPlan } from './persistence.js';
 import { report } from '../telemetry.js';
 import { cargarDatosFestival } from './datos-fuente.js';
 import { subscribeDelaysCloud } from './delays-cloud.js';
@@ -639,12 +639,11 @@ export async function loadFestival(id){
   // Fire-and-forget; re-renderiza la vista activa al aplicar la nube.
   const _u=state.get('_sbUser');
   if(_u&&!_u.is_anonymous){
-    _cloudLoad({guard:true}).then((applied)=>{
+    bajarOSubir({guard:true}).then(()=>{
       // Si el boot-load NO aplicó nube y hay edición local sin subir (dirty —
       // p.ej. el upsert falló offline en la sala), re-empujarla AHORA. Antes
       // quedaba pendiente hasta que el usuario mutara algo de nuevo, y mientras
-      // tanto este dispositivo también ignoraba el Realtime entrante.
-      if(!applied && storage.getCloudDirty()) _cloudSave();
+      // tanto este dispositivo también ignoraba el Realtime entrante. (bajarOSubir)
       showDayView(); _renderProgramaContent();
     }).catch(()=>{});
     // F0.5: sync EN VIVO — al cambiar el plan en otro dispositivo (o el Watch),
