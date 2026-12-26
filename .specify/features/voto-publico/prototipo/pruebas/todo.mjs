@@ -16,17 +16,19 @@ const lista = [
   ['Fallas graves que no pueden volver', 1, ['pruebas/graves.mjs', ORIGEN]], ['Cuidados de quien coordina', 1, ['pruebas/cuidados.mjs', ORIGEN]],
   ['Pantallas del público', 1, ['pruebas/ficha.mjs', ORIGEN, T]], ['Pantallas del voluntario', 1, ['pruebas/voluntario.mjs', ORIGEN, T]], ['Pantallas de quien coordina', 1, ['pruebas/coordinador.mjs', ORIGEN, T]],
   ['Todas las pantallas de la noche', 1, ['pruebas/pantallas.mjs', T]], ['Tarjeta de Apple', 1, ['pruebas/wallet.mjs']], ['Tarjeta de Google', 1, ['pruebas/wallet-google.mjs']],
-  ...[1, 2, 3].map(n => [`Las pruebas notan los errores, tanda ${n}`, 6, ['pruebas/mutaciones.mjs', `${n}/3`]]), ...(process.argv.includes('--internet') ? [['Lo publicado en internet', 1, ['pruebas/vivo.mjs']]] : []),
+  // Sola: ocupa todo el cupo, y ella misma cuida la memoria.
+  ['Las pruebas notan los errores', 99, ['pruebas/mutaciones.mjs']], ...(process.argv.includes('--internet') ? [['Lo publicado en internet', 1, ['pruebas/vivo.mjs']]] : []),
 ].filter(([, , c]) => c.filter(x => x.startsWith('pruebas/')).every(x => fs.existsSync(path.join(raiz, x))));
 const LARGAS = ['mutaciones', 'salir', 'cuidados', 'robots.mjs', 'graves', 'reglas', 'recorrido', 'noche', 'azar'], largo = ([, , c]) => { const i = LARGAS.findIndex(x => c.join().includes(x)); return i < 0 ? 0 : LARGAS.length - i; };
 const abrir = (args, env = {}) => { const e = { ...process.env, ...env }; delete e.NODE_TEST_CONTEXT; const h = spawn('node', args, { cwd: raiz, env: e, stdio: ['ignore', 'pipe', 'pipe'] }); abiertos.add(h); h.on('exit', () => abiertos.delete(h)); return h; };
 const correr = ([nombre, , args, env]) => new Promise(r => { const a = Date.now(), h = abrir(args, env); let s = ''; for (const x of [h.stdout, h.stderr]) x.on('data', d => { s += d; });
-  const plazo = setTimeout(() => { s += '\nse pasó del tiempo'; h.kill(); }, args.join().includes('mutaciones') ? 600e3 : 300e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
+  const plazo = setTimeout(() => { s += '\nse pasó del tiempo'; h.kill(); }, args.join().includes('mutaciones') ? 2 * 36e5 : 600e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
 const sitio = abrir(['servidor.mjs'], { VOTO_PRUEBA: '1', VOTO_DATOS: path.join(T, 'datos'), VOTO_IP: '127.0.0.1', PORT: `${PUERTO}` }); const r = [], inicio = Date.now();
 try {
   await new Promise((ok, no) => { sitio.stdout.once('data', ok); sitio.once('exit', () => no(Error('el servidor de prueba no arrancó'))); });
   // Lo que más demora primero, sin pasar de un cupo: que el computador siga sirviendo para otra cosa.
-  const cupo = Math.max(6, Math.floor(os.cpus().length * .6)), cola = [...lista].sort((x, y) => largo(y) - largo(x)); let uso = 0;
+  // Cada una ocupa entre 1 y 2 GB: con más de cuatro a la vez el Mac se quedó sin memoria (25 dic 2026). No subirlo.
+  const cupo = 4, cola = [...lista].sort((x, y) => largo(y) - largo(x)); let uso = 0;
   await new Promise(listo => { const seguir = () => { if (!cola.length && !uso) return listo(); for (let i = 0; i < cola.length;) { const p = cola[i], peso = Math.min(p[1], cupo); if (uso + peso > cupo) { i++; continue; } cola.splice(i, 1); uso += peso;
     correr(p).then(x => { uso -= peso; r.push(x); console.log(`${x.bien ? 'bien ' : 'MAL  '} ${x.nombre} (${x.seg} s)`); seguir(); }); } }; seguir(); });
 } finally { for (const h of abiertos) h.kill(); }

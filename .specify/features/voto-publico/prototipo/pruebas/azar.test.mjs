@@ -277,6 +277,7 @@ test('noches al azar: el modelo y la base coinciden en cada paso y en el acta', 
 });
 // Empate exacto en el ajustado (5 votos que suman 5, 8 que suman 9, y otra obra con 3 que suman 10: las dos dan 4/3). Va primero la de más votos.
 test('empate exacto: va primero la de más votos', async () => {
+  api = null; vueltas = 0; // la base de la prueba anterior ya se cerró
   const notas = [[1, 1, 1, 1, 1], [2, 1, 1, 1, 1, 1, 1, 1], [4, 3, 3]], t = T0 + 19 * HORA, acciones = [];
   notas.forEach((l, f) => l.forEach((n, p) => acciones.push({ t, k: 'subir', v: 0, lista: [{ p, f, h: t }] }, { t: t + 3 * HORA, k: 'votar', p, f, n })));
   assert.equal(await correr({ fests: [{ tz: 'America/Bogota', m: 10, minimo: 5 }, { tz: 'America/Bogota', m: 10, minimo: 5 }], obras: notas.map(() => ({ fest: 0 })), funciones: notas.map((_, obra) => ({ obra, inicio: t, dur: 90 })),
