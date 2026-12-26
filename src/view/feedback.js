@@ -21,7 +21,8 @@ export const _SIM_TOTAL=()=>((_simFestEnd()-_simFestStart())/60000)||1;
 // (city, fs, auth, pel, pv-rating): se verificó una por una.
 export function _toastArriba(t){
   if(!t) return;
-  t.classList.toggle('arriba', !!document.querySelector('[id$="-sheet"].open, [id$="-overlay"].open'));
+  // En la portada también: abajo está «Entrar».
+  t.classList.toggle('arriba', !!document.querySelector('#otrofestiv-splash:not(.fade-out), [id$="-sheet"].open, [id$="-overlay"].open'));
 }
 
 export function showToast(msg,type='info',duration=2800){

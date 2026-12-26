@@ -20,6 +20,7 @@ import { blockDuration, delayMinOf } from '../domain/film.js';
 import { equipoAlEntrar, olvidarEquipo } from './equipo.js';
 import { programarAvisoRecap } from './aviso-recap.js';
 import { posterModel, faltaBoleta, claveBoleta } from '../view/helpers.js';
+import { ICONS } from '../view/components.js';
 
 // Debounce timer de _cloudSave — module-local (solo _cloudSave lo usa).
 let _cloudSaveTimer=null;
@@ -29,6 +30,9 @@ let _cloudSaveTimer=null;
 // Se limpia al confirmar la subida (solo los campos subidos; una edición durante el await
 // queda dirty y se sube en el próximo ciclo).
 let _dirtyFields=new Set();
+// _subiendo: hay una subida en vuelo. _falloNube: la última del festival visible no
+// llegó → punto rojo y aviso (una vez por corte) hasta que una subida confirme.
+let _subiendo=false, _falloNube=false;
 // Canal Realtime del sync del plan EN VIVO (F0.5) — module-local.
 // _planLive: el canal está SUBSCRIBED → alimenta el estado base del sync-dot.
 let _planChannel=null, _planChannelKey=null, _planRerenderCb=null, _planLive=false;
@@ -153,7 +157,13 @@ export function _cloudSave(field){
   if(_esRevisionActiva()) return;
   if(field) _dirtyFields.add(field);
   else FESTIVAL_STATE.forEach(e=>{ if(e.cloud) _dirtyFields.add(e.key); });
-  if(!_sb||!_sbUser||_sbUser.is_anonymous) return; // anon = solo identidad de reportes, no sync de plan
+  if(!_sb||!_sbUser){
+    // Tiene cuenta, pero sin señal la sesión no se pudo renovar: el cambio queda
+    // marcado para subir. Antes no se anotaba y la nube lo pisaba después.
+    if(storage.getCuenta()){ storage.setCloudDirty(true); if(navigator.onLine===false) _avisarFalloNube(); }
+    return;
+  }
+  if(_sbUser.is_anonymous) return; // anon = solo identidad de reportes, no sync de plan
   // Hay mutación local pendiente de subir → dirty. El boot-load no debe pisarla.
   storage.setCloudDirty(true);
   _sbShowSyncDot('dirty'); // ámbar mientras hay cambio local sin subir
@@ -165,6 +175,7 @@ export function _cloudSave(field){
 // festival_id y los arrays (watchlist/…) se capturan síncronamente al construir el
 // objeto (antes del primer await) → si se llama con los globals correctos, sube esos.
 async function _doCloudSave(){
+  _cloudSaveTimer=null;
   if(!_sb||!_sbUser||_sbUser.is_anonymous) return;
   // Capturar festival + su storageKey ANTES del await. El upsert async puede
   // resolver tras un cambio de festival (garantizado por _flushCloudSave, que
@@ -175,44 +186,73 @@ async function _doCloudSave(){
   // Snapshot SÍNCRONO (antes de todo await): la fila local y qué campos venían dirty.
   // Un edit durante el await NO entra en este snapshot → re-marca _dirtyFields y sube en
   // el próximo ciclo (no se pierde, no se limpia de más).
-  const _localRow=deriveCloudSave();
+  const _localRow=deriveCloudSave(), _uid=_sbUser.id;
   // Capturar el SET vivo (no solo su binding): _flushCloudSave lo reasigna a uno nuevo en
   // la frontera de festival → la limpieza-al-éxito de esta subida saliente debe tocar SU
   // set, no el del festival entrante (si no, borraba un campo que el entrante acaba de marcar).
   const _dirtySet=_dirtyFields;
   const _dirtySnap=new Set(_dirtySet);
+  // Se vacía al SALIR, no al llegar: un segundo cambio al mismo campo durante el viaje
+  // queda anotado y sube después. Si la subida falla, lo que iba vuelve al set.
+  _dirtySet.clear();
+  _subiendo=true;
   try{
     const _ts=new Date().toISOString();
     // Merge por-campo contra la fila remota fresca: releer lo que hay en la nube y subir
     // local solo en los campos que ESTE dispositivo tocó; los demás conservan el valor
-    // remoto → una edición concurrente de otro dispositivo a OTRO campo no se pisa. Si el
-    // fetch falla, se sube todo local (deriveCloudMerge con remote=null): nunca se pierde
-    // la edición local por un fallo de red.
-    let _remote=null;
-    try{
-      const{data}=await _sb.from('user_festival_state').select('*')
-        .eq('user_id',_sbUser.id).eq('festival_id',_fest).single();
-      _remote=data||null;
-    }catch(e){ /* fila inexistente o red caída → merge degrada a todo-local */ }
-    const _row=deriveCloudMerge(_localRow, _remote, _dirtySnap);
-    await _sb.from('user_festival_state').upsert({
-      user_id:_sbUser.id,
+    // remoto → una edición concurrente de otro dispositivo a OTRO campo no se pisa. Si la
+    // lectura falla NO se sube a ciegas (pisaría lo del otro dispositivo): queda pendiente.
+    // supabase-js no lanza: el fallo viene en `error`, y sin mirarlo parecía guardado.
+    const{data:_remote,error:_e1}=await _sb.from('user_festival_state').select('*')
+      .eq('user_id',_uid).eq('festival_id',_fest).maybeSingle();
+    if(_e1) throw _e1;
+    const _row=deriveCloudMerge(_localRow, _remote||null, _dirtySnap);
+    const{error:_e2}=await _sb.from('user_festival_state').upsert({
+      user_id:_uid,
       festival_id:_fest,
       ..._row,
       updated_at:_ts
     },{onConflict:'user_id,festival_id'});
-    // Subida OK → limpiar solo los campos que subimos, del set CAPTURADO (un edit durante
-    // el await queda dirty; un cambio de festival ya reasignó _dirtyFields → no lo tocamos).
-    _dirtySnap.forEach(f=>_dirtySet.delete(f));
+    if(_e2) throw _e2;
     storage.setCloudSyncedAt(_ts, _sk);
-    storage.setCloudDirty(false, _sk);
-    if(_fest===_activeFestId) _sbShowSyncDot('ok'); // el dot refleja el festival visible
+    if(!_dirtySet.size) storage.setCloudDirty(false, _sk);
+    if(_fest===_activeFestId){ _falloNube=false; _sbShowSyncDot('ok'); } // el dot refleja el festival visible
     // El plan ya está en la nube → el reloj puede releerlo (solo si subió savedAgenda)
     if(_dirtySnap.has('savedAgenda')) window.__otfPushWatchPlan?.(_fest);
   }catch(e){
-    report(e,'cloudSave');
-    if(_fest===_activeFestId) _sbShowSyncDot('err'); // queda dirty → reintenta en la próxima mutación/boot
-  }
+    _dirtySnap.forEach(f=>_dirtySet.add(f));
+    if(navigator.onLine!==false&&!_falloNube) report(e,'cloudSave'); // sin señal es lo esperado; y una vez por corte
+    if(_fest===_activeFestId){ // queda dirty → reintenta solo (online, volver a la app, 30 s)
+      _avisarFalloNube();
+      if(!_cloudSaveTimer) _cloudSaveTimer=setTimeout(_doCloudSave,30000);
+    }
+  }finally{ _subiendo=false; }
+}
+
+function _avisarFalloNube(){
+  if(!_falloNube) showToast(`${ICONS.cloudOff}<span>${t('nube_falta_guardar')}</span>`,'info',6000);
+  _falloNube=true;
+  _sbShowSyncDot('err');
+}
+
+// reintentarNube — sube ya lo pendiente del festival abierto (volvió la señal o la
+// app). Si se sabe qué campos cambiaron, solo esos; tras reabrir no se sabe → todos.
+export function reintentarNube(){
+  if(_subiendo||!storage.getCloudDirty()) return;
+  if(!_dirtyFields.size||!_sb||!_sbUser) return _cloudSave();
+  clearTimeout(_cloudSaveTimer);
+  _cloudSaveTimer=setTimeout(_doCloudSave,500);
+}
+
+// bajarOSubir — dueño único del encuentro con la nube al abrir o iniciar sesión: baja
+// y, si no aplicó nada, sube lo que falte. Con error de red (null) NO se sube el plan
+// del teléfono: antes «no pude leer» valía igual que «la nube está vacía» y lo pisaba.
+export async function bajarOSubir(opts){
+  const r=await _cloudLoad(opts);
+  if(r===true) return true;
+  if(storage.getCloudDirty()) reintentarNube();
+  else if(r===false&&_hasLocalPlan()) _cloudSave();
+  return false;
 }
 
 // _flushCloudSave — dispara YA el save pendiente (si hay timer armado) con los
@@ -230,6 +270,7 @@ export function _flushCloudSave(){
   // ya capturó SU set (arriba) → esta reasignación no la afecta. Se corre siempre (aun sin
   // timer), para no arrastrar dirty de un upload saliente fallido al festival entrante.
   _dirtyFields=new Set();
+  _falloNube=false; // el punto habla del festival visible
 }
 
 // _cloudGuardSkip — decisión PURA del boot-load multi-dispositivo. true = NO
@@ -246,13 +287,13 @@ export function _cloudGuardSkip({guard, dirty, cloudUpdatedAt, localSyncedAt}){
   return false;
 }
 
-// _cloudLoad — baja el plan de la nube. Devuelve true SI aplicó datos de la nube,
-//   false si no había fila (nube vacía), hubo error, o el guard saltó. El caller
-//   de sign-in usa el false de "nube vacía" para SUBIR el plan local (primera vez).
+// _cloudLoad — baja el plan de la nube. true = aplicó datos; false = la nube está
+//   VACÍA (se puede subir el plan local); null = no se sabe o no toca (error de red,
+//   el guard saltó, cambió el festival). Se usa vía bajarOSubir.
 //   opts.guard=true (BOOT): multi-dispositivo. Ver _cloudGuardSkip.
 //   Sin guard (SIGN-IN): la nube gana siempre — el usuario firma para restaurar.
 export async function _cloudLoad(opts){
-  if(!_sb||!_sbUser) return false;
+  if(!_sb||!_sbUser) return null;
   const _guard = !!(opts&&opts.guard);
   // Festival al momento de disparar la consulta. Se re-verifica tras el await: si el
   // usuario cambió de festival mientras la nube respondía (red lenta de cine), NO
@@ -265,14 +306,15 @@ export async function _cloudLoad(opts){
       .select('*')
       .eq('user_id',_sbUser.id)
       .eq('festival_id',_fest)
-      .single();
-    if(_fest!==_activeFestId) return false; // el usuario cambió de festival durante el await
-    if(error||!data) return false; // Sin datos en nube — conservar local (y, en sign-in, subir)
-    if(_cloudGuardSkip({guard:_guard, dirty:storage.getCloudDirty(), cloudUpdatedAt:data.updated_at, localSyncedAt:storage.getCloudSyncedAt()})) return false;
+      .maybeSingle();
+    if(_fest!==_activeFestId) return null; // el usuario cambió de festival durante el await
+    if(error) return null;
+    if(!data) return false; // Sin datos en nube — conservar local y subirlo
+    if(_cloudGuardSkip({guard:_guard, dirty:storage.getCloudDirty(), cloudUpdatedAt:data.updated_at, localSyncedAt:storage.getCloudSyncedAt()})) return null;
     // Boot/sign-in: aplicar solo campos NO vacíos (defensivo — una fila incompleta
     // no debe borrar datos locales). El Realtime usa wholesale (ver _applyCloudRow).
     return _applyCloudRow(data, {wholesale:false});
-  }catch(e){report(e,'cloudLoad');return false;}
+  }catch(e){report(e,'cloudLoad');return null;}
 }
 
 // _applyCloudRow — aplica una fila de user_festival_state al estado local y persiste
@@ -409,6 +451,7 @@ export async function _sbSignOut(){
   const r=await _sb.auth.signOut();
   // Sin red la sesión sigue guardada: la marca queda y se cierra al volver a abrir.
   if(!r?.error) storage.olvidarCierreEquipo();
+  storage.setCuenta(''); _falloNube=false;
   _sbUser=null;
   _sbUpdateUI();
 }
@@ -437,6 +480,7 @@ export function _sbUpdateUI(){
 export function _sbShowSyncDot(state){
   const dot=document.getElementById('sync-dot');
   if(!dot) return;
+  if(_falloNube){ dot.className='sync-dot sync-err'; return; } // el rojo se va solo cuando sube
   if(state==='ok'||state==='live'){ dot.className=_planLive?'sync-dot sync-live':'sync-dot'; return; }
   dot.className='sync-dot sync-'+state;
 }

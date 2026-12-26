@@ -41,5 +41,11 @@
 	</dict>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>PlusJakartaSans-400.woff2</string>
+		<string>PlusJakartaSans-700.ttf</string>
+		<string>PlusJakartaSans-800.ttf</string>
+	</array>
 </dict>
 </plist>

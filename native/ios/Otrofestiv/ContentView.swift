@@ -25,7 +25,8 @@ import UserNotifications
 // WKUIDelegate: createWebViewWith abre target="_blank" en Safari del sistema.
 // isInspectable: habilita Web Inspector en builds debug (iOS 16.4+).
 struct WebViewContainer: UIViewRepresentable {
-    func makeCoordinator() -> Coordinator { Coordinator() }
+    let conexion: Conexion
+    func makeCoordinator() -> Coordinator { Coordinator(conexion) }
 
     // Fondo del chrome nativo = --bg del web (#0A0A0A). Debe coincidir con el
     // launch screen y el <html>/body del HTML para una transición sin flash.
@@ -44,6 +45,7 @@ struct WebViewContainer: UIViewRepresentable {
         context.coordinator.watchAuth.webView = webView   // ← reloj
         context.coordinator.watchAuth.activate()          // ← reloj
         webView.uiDelegate = context.coordinator
+        webView.navigationDelegate = context.coordinator   // ← pantalla «Sin conexión»
         // ── Fix del flash blanco (capa 2: el WKWebView nace OPACO y BLANCO) ──
         // isOpaque=false + bg #0A0A0A hacen que la ventana del WebView sea oscura
         // (no blanca) mientras otrofestiv.app carga — tras el launch screen, antes
@@ -56,9 +58,13 @@ struct WebViewContainer: UIViewRepresentable {
         if #available(iOS 16.4, *) {
             webView.isInspectable = true
         }
-        var request = URLRequest(url: URL(string: "https://otrofestiv.app")!)
-        request.cachePolicy = .reloadIgnoringLocalAndRemoteCacheData
-        webView.load(request)
+        let abrir = { [weak webView] in
+            var request = URLRequest(url: URL(string: "https://otrofestiv.app")!)
+            request.cachePolicy = .reloadIgnoringLocalAndRemoteCacheData
+            webView?.load(request)
+        }
+        conexion.reintentar = { abrir() }
+        abrir()
         return webView
     }
 
@@ -67,13 +73,17 @@ struct WebViewContainer: UIViewRepresentable {
         // del WebView (scroll, navegación interna, JS state, autenticación).
     }
 
-    final class Coordinator: NSObject, WKScriptMessageHandler, WKUIDelegate, UNUserNotificationCenterDelegate {
+    final class Coordinator: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigationDelegate, UNUserNotificationCenterDelegate {
         weak var webView: WKWebView?
         let store = EKEventStore()
         let watchAuth = WatchAuthBridge()   // ← puente del reloj
         let live = LiveActivityBridge()     // ← Live Activity (fase 1)
 
-        override init() {
+        private let conexion: Conexion
+        private var hayPagina = false   // ya se vio una página: un fallo posterior no la tapa
+
+        init(_ conexion: Conexion) {
+            self.conexion = conexion
             super.init()
             // Tocar la Live Activity abre la app EN MI PLAN (otrofestiv://plan).
             NotificationCenter.default.addObserver(forName: .otfOpenPlan, object: nil, queue: .main) { [weak self] _ in
@@ -91,6 +101,23 @@ struct WebViewContainer: UIViewRepresentable {
                 UIApplication.shared.open(url)
             }
             return nil
+        }
+
+        // ── Sin conexión al abrir (26 dic 2026) ────────────────────────────────
+        func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
+            hayPagina = true
+            conexion.cargo()
+        }
+        func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
+            // -999: la carga se canceló porque arrancó otra. No es falta de red.
+            if hayPagina || (error as NSError).code == NSURLErrorCancelled { return }
+            conexion.fallo()
+        }
+        // iOS mató el proceso web (memoria): se recarga, como hacía sin delegado; y si
+        // en ese momento no hay red, tampoco queda en negro.
+        func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
+            hayPagina = false
+            conexion.reintentar()
         }
 
         // ── Cámara (23 dic 2026) ───────────────────────────────────────────────
@@ -246,14 +273,16 @@ struct WebViewContainer: UIViewRepresentable {
 }
 
 struct ContentView: View {
+    @StateObject private var conexion = Conexion()
     var body: some View {
         ZStack {
             // Capa oscura (#0A0A0A) detrás del WebView — defensiva: con
             // isOpaque=false, cualquier pixel sin contenido del WebView deja ver
             // esta capa en vez del blanco por default de SwiftUI.
             Color(red: 0.039, green: 0.039, blue: 0.039).ignoresSafeArea()
-            WebViewContainer()
+            WebViewContainer(conexion: conexion)
                 .ignoresSafeArea(.container, edges: .bottom)
+            if conexion.sinRed { SinConexionView(conexion: conexion) }
         }
     }
 }

@@ -170,6 +170,9 @@ export const storage = {
   getEquipo() { try { const c = JSON.parse(localStorage.getItem('otrofestiv_equipo') || 'null'); return c && c.sesion && Array.isArray(c.roles) ? c : null; } catch(e) { return null; } },
   // Al cerrar, también se borra lo último que vio quien coordina (lo guarda /equipo/coordinador.js).
   setEquipo(c) { try { if (c) { localStorage.setItem('otrofestiv_equipo', JSON.stringify(c)); return; } localStorage.removeItem('otrofestiv_equipo'); Object.keys(localStorage).filter(k => k.startsWith('voto.coord.')).forEach(k => localStorage.removeItem(k)); } catch(e) {} },
+  // Cuenta de este teléfono (id): sobrevive a que la sesión no se pueda renovar sin señal.
+  getCuenta() { try { return localStorage.getItem('otrofestiv_cuenta') || ''; } catch(e) { return ''; } },
+  setCuenta(id) { try { id ? localStorage.setItem('otrofestiv_cuenta', id) : localStorage.removeItem('otrofestiv_cuenta'); } catch(e) {} },
   getCierreEquipo() { try { return localStorage.getItem('otrofestiv_equipo_cerrar') === '1'; } catch(e) { return false; } },
   olvidarCierreEquipo() { try { localStorage.removeItem('otrofestiv_equipo_cerrar'); } catch(e) {} },
   // Lo que alguien escaneó sin señal y todavía no subió (lo guarda /equipo/lector.js,

@@ -2,7 +2,7 @@
 // p8 Step 7e — Auth-UI Supabase: init + re-render post-sync + display name. _sbReady module-local; _sb vía bridge.
 
 import { _renderProgramaContent } from '../view/programa.js';
-import { _cloudLoad, _cloudSave, _sbSignOut, _sbUpdateUI, subscribePlanCloud, unsubscribePlanCloud, _hasLocalPlan } from './persistence.js';
+import { bajarOSubir, _sbSignOut, _sbUpdateUI, subscribePlanCloud, unsubscribePlanCloud } from './persistence.js';
 import { subscribeDelaysCloud } from './delays-cloud.js';
 import { showDayView } from './pipeline.js';
 import { t } from '../i18n/i18n.js';
@@ -23,7 +23,10 @@ export function _sbInit(){
   try{
     _sb=supabase.createClient(_SB_URL,_SB_KEY);
     _sb.auth.onAuthStateChange(async(event,session)=>{
+      const _antes=_sbUser;
       _sbUser=session?.user??null;
+      const _cuenta=_sbUser&&!_sbUser.is_anonymous?_sbUser.id:'', _yaEstaba=!!_cuenta&&storage.getCuenta()===_cuenta;
+      if(_cuenta) storage.setCuenta(_cuenta);
       // CRÍTICO para el sync en vivo: pasar el JWT al socket de Realtime. supabase-js
       // SOLO auto-setea en SIGNED_IN/TOKEN_REFRESHED, NO en INITIAL_SESSION — y al
       // reabrir la app con sesión persistida (WKWebView) el evento es INITIAL_SESSION.
@@ -38,9 +41,10 @@ export function _sbInit(){
       // Sin festival abierto (se entró a la cuenta desde el inicio, por el recap) no
       // hay nada hidratado que bajar ni subir: aplicar la fila acá pisaría lo guardado
       // en el teléfono. Al entrar al festival, loader.js baja con guard.
+      // supabase-js también dispara SIGNED_IN cada vez que la app vuelve al frente. Ahí
+      // no se está entrando: va con guard, o la nube pisaba lo marcado sin señal.
       if(event==='SIGNED_IN' && !session?.user?.is_anonymous && FILMS.length){
-        const _applied=await _cloudLoad();
-        if(!_applied && _hasLocalPlan()) _cloudSave();
+        await bajarOSubir({guard:_yaEstaba});
         subscribePlanCloud();      // sync EN VIVO desde ya
         // …y los retrasos: la suscripción se crea al CARGAR el festival, cuando
         // todavía no había sesión. Sin esto, quien inicia sesión después de
@@ -52,10 +56,11 @@ export function _sbInit(){
       // boot-load — loader.js puede correr antes de que getSession resuelva _sbUser,
       // saltándose la bajada. Acá, con la sesión ya lista, bajamos con guard y
       // suscribimos en vivo. No-op si el festival aún no cargó (loader lo hará).
-      if(event==='INITIAL_SESSION' && session?.user && !session.user.is_anonymous){
+      // TOKEN_REFRESHED sin usuario previo = se abrió sin señal y la sesión recién revive.
+      if((event==='INITIAL_SESSION' || (event==='TOKEN_REFRESHED' && !_antes)) && session?.user && !session.user.is_anonymous){
         // Con el festival sin cargar el state está vacío: aplicar la fila guardaría ese
         // vacío sobre lo del teléfono. loader.js baja al entrar.
-        if(FILMS.length) await _cloudLoad({guard:true});
+        if(FILMS.length) await bajarOSubir({guard:true});
         subscribePlanCloud();
         subscribeDelaysCloud();   // si el festival cargó antes, cambia el sondeo sin cuenta por el canal en vivo
         _renderAfterSync();
