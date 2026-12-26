@@ -1,6 +1,6 @@
 // La base de las pruebas: PGlite, o un Postgres real en este computador con MOTOR=postgres.
 // En Postgres se entra como voto_servidor, con la migración y el ingreso tal como se aplicarían.
-import { after } from 'node:test';
+import { after, afterEach, beforeEach } from 'node:test';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import net from 'node:net';
 import { abrir } from '../db-local.mjs'; import { crear } from '../nucleo.mjs'; import { conexion } from '../db-postgres.mjs';
 // Las pruebas de un solo festival no lo repiten en cada llamada: quedan atadas a ese.
@@ -23,8 +23,11 @@ export async function prender() {
     apagar: async () => { await Promise.all(abiertas.map(s => s.end({ timeout: 1 }))); await jefe.end({ timeout: 1 }); await pg.stop(); fs.rmSync(dir, { recursive: true, force: true }); } };
 }
 let pg; if (POSTGRES) { pg = await prender(); after(() => pg.apagar()); }
+// Cada base ocupa cientos de MB: sin cerrarlas al terminar su prueba, un solo archivo pasaba los 6 GB y el Mac se quedó sin memoria (25 dic 2026). Las que se abren fuera de una prueba las comparten todas.
+let dentro = false; const deEstaPrueba = [];
+beforeEach(() => { dentro = true; }); afterEach(async () => { dentro = false; for (const db of deEstaPrueba.splice(0)) await db.close().catch(() => {}); });
 export async function base(o) {
-  if (!pg) return abrir(o);
+  if (!pg) return abrir({ ...o, alAbrir: db => dentro && deEstaPrueba.push(db) });
   const sql = pg.como(await pg.nueva(), 'voto_servidor', { max: 2, idle_timeout: 1 });
   return crear({ db: conexion(sql), ...o });
 }
