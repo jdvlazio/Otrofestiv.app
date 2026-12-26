@@ -7,8 +7,8 @@
 // Roster (watchlist/watched/…) vía bridge.
 
 import { FESTIVAL_CONFIG } from '../config.js';
-import { _festDate, simNow } from '../domain/time.js';
-import { syncScheduleWithCatalog, verifyPlan, clavesMovidas } from '../domain/schedule.js';
+import { _festDate, simNow, simTodayStr, toMin } from '../domain/time.js';
+import { syncScheduleWithCatalog, verifyPlan, clavesMovidas, funcionMovida } from '../domain/schedule.js';
 import { report } from '../telemetry.js';
 import { FESTIVAL_STATE, deriveHydrate, deriveCloudSave, deriveCloudApply, deriveCloudMerge, migrarTitulosAnteriores } from '../state/festival-context.js';
 import { closeAuthSheet, _esRevisionActiva } from '../view/sheets.js';
@@ -42,17 +42,27 @@ export function saveWatchedMeta(){ storage.setWatchedMeta(watchedMeta); _cloudSa
 // (el festival la movió y el plan la siguió por su código estable, 18 oct 2026)
 // lleva con ella su retraso y su boleta, que están atados a «título|día|hora».
 // Sin código no hay movidas: el sync deja la entrada intacta, como siempre.
+// CAMBIO DE HORA EL MISMO DÍA (Juan, 26 dic 2026): el plan pasa a la hora nueva y
+// marca la vieja (`_antes`). Si cambió de DÍA no se muda sola —puede ser
+// inaceptable para quien viaja—: la fila dice a dónde se fue y ofrece
+// «Actualizar». Los días que ya pasaron no se tocan: son lo que viviste.
+const _seguirMovida=(e,f)=>f.day===e.day&&(FESTIVAL_DATES[f.day]||'')>=simTodayStr();
 export function sincronizarPlan(films){
   const antes=((state.get('savedAgenda')||{}).schedule)||[];
   if(!antes.length) return;
-  const despues=syncScheduleWithCatalog(antes, films);
-  state.update('savedAgenda', a=>({...a, schedule: despues}));
+  const despues=syncScheduleWithCatalog(antes, films, _seguirMovida);
   const mov=clavesMovidas(antes, despues);
+  // clavesMovidas compara 1 a 1: el orden por hora se rehace DESPUÉS.
+  const orden=mov.length?[...despues].sort((x,y)=>DAY_KEYS.indexOf(x.day)-DAY_KEYS.indexOf(y.day)||toMin(x.time)-toMin(y.time)):despues;
+  state.update('savedAgenda', a=>({...a, schedule: orden}));
+  // El recordatorio ya programado en el teléfono suena a la hora vieja: se rehace.
+  if(mov.length||despues.some(e=>funcionMovida(e, films))) setTimeout(_scheduleNotifications,0);
   if(!mov.length) return;
   const {filmDelays, ticketed}=state.snapshot();
   let fd=null, tk=null;
   mov.forEach(([v,n])=>{
-    if(filmDelays&&filmDelays[v]!=null&&filmDelays[n]==null){ fd=fd||{...filmDelays}; fd[n]=fd[v]; delete fd[v]; }
+    // Un retraso se reportó contra SU hora: con otra hora ya no dice nada.
+    if(filmDelays&&filmDelays[v]!=null&&filmDelays[n]==null&&v.split('|').pop()===n.split('|').pop()){ fd=fd||{...filmDelays}; fd[n]=fd[v]; delete fd[v]; }
     if(ticketed&&ticketed.has(v)&&!ticketed.has(n)){ tk=tk||new Set(ticketed); tk.delete(v); tk.add(n); }
   });
   if(fd){ state.set('filmDelays', fd); saveDelays(); }
@@ -549,7 +559,8 @@ function _notifBase(festId){
 // Argentina, 21 jul 2026: sin offset sonaban corridos desde otra zona).
 function _planAvisos(){
   const out=[];
-  const sch=(savedAgenda&&savedAgenda.schedule)||[];
+  // Movida a otro día y sin «Actualizar» todavía: se avisa cuándo ES, no cuándo era.
+  const sch=((savedAgenda&&savedAgenda.schedule)||[]).map(s=>{ const f=funcionMovida(s,FILMS); return f?{...s,day:f.day,time:f.time,venue:f.venue,salida:undefined}:s; });
   const now=simNow().getTime(); // = Date.now() en producción; el reloj simulado en tests
   const at=(day,time)=>{ const d=FESTIVAL_DATES[day]; if(!d||!time) return null; const x=_festDate(d,time); return isNaN(x.getTime())?null:x; };
   sch.forEach((s,i)=>{

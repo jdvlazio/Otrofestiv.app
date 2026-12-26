@@ -278,4 +278,4 @@ Contra `main`: (a) todo `id` publicado antes sigue publicado, o figura `ausente`
 2. ✓ `id` publicado + `ids_anteriores` + guardián, en los 3 festivales que ya tienen registro (BHFF, Fantasmagoría, Ficcali). La app no lo lee todavía.
 3. ✓ Reglas nuevas (trasladada, decisión registrada, partir/fusionar), con tests primero.
 4. ✓ Todo festival: el ensamblador da id a todos (`funcion.ids_del_montaje`) y `pipeline/ids-legado.py` lo dio a los 31 publicados sin rearmarlos, por el invariante de `publicar-datos.py` (si `publicar.py` reproduce lo publicado, va al build; si no, al JSON publicado). Rearmar conserva cada id por clave exacta: 21/21 verificados.
-5. (Main) la app: plan, retrasos, boleta y avisos apuntan al `id`.
+5. ✓ (Main) la app: plan, retrasos, boleta y avisos apuntan al `id`. Desde el 26 dic 2026, si una función del plan cambia de hora el mismo día, el plan pasa a la hora nueva y guarda la vieja en `_antes`: se ve tachada, con «REPROG.» y «Actualizar», y el recordatorio se corrige. Si cambia de día no se muda sola. Los días pasados no se tocan (`funcionMovida`, `sincronizarPlan`).
