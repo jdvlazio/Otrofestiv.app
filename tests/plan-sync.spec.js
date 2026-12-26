@@ -597,7 +597,7 @@ test('PS14 — tras subir saved_agenda a la nube, el teléfono avisa al reloj {t
     window.webkit = { messageHandlers: { watchAuth: { postMessage: m => msgs.push({ ...m, upserted: window.__ups }) } } };
     window.__ups = 0;
     // Supabase de mentira: la lectura previa no encuentra fila, el upsert «tarda» 150 ms
-    const q = { select: () => q, eq: () => q, single: async () => ({ data: null }) };
+    const q = { select: () => q, eq: () => q, maybeSingle: async () => ({ data: null, error: null }) };
     _sb = { from: () => ({ ...q, upsert: async () => { await new Promise(r => setTimeout(r, 150)); window.__ups++; return { data: null, error: null }; } }) };
     _sbUser = { id: 'u-test', email: 'test@test.com', is_anonymous: false };
     const f = FILMS.find(x => x.day === '2026-09-11');
