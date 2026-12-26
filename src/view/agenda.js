@@ -30,7 +30,7 @@ import {
   screeningPassed, screeningEnded, screeningNow, screeningQaOnly, blockDuration, delayedEndMin, _delayKey, delayMinOf, seCalifica, _endedStats, prioLiveCount, effectiveWatched, abiertaFase,
   screeningEndDate,
 } from '../domain/film.js';
-import { sameEntry,
+import { sameEntry, funcionMovida,
   isScreeningBlocked, screeningPlannable, screensConflict, screensConflictReason,
 } from '../domain/schedule.js';
 import {
@@ -531,7 +531,7 @@ export function renderMiPlanCalendar(state){
       const vc2=vcfg(s.venue);
       return`<div class="mplan-wk-block ${type}${stateClass}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
         ${isPrio?`<div class="mplan-wk-badge">${ICONS.bookmarkFill}</div>`:''}
-        <div class="mplan-wk-time${isEvent?' mp-event-time':''}">${_dly?minToStr(fMin):s.time}</div>
+        <div class="mplan-wk-time${isEvent?' mp-event-time':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}</div>
         ${_grp.items.map(it=>`<div class="mplan-wk-title${isEvent?' mp-event-title':''}${_grp.items.length>1?' mp-multi':''}">${parseProgramTitle(it._title||'').displayTitle}</div>`).join('')}
         ${showVenue?`<div class="mplan-wk-venue">${ICONS.pin} ${vc2.short}</div>`:''}
         ${_dly?`<span class="mplan-wk-late">${t('retraso_tag',{n:_dly})}</span>`:''}
@@ -667,15 +667,15 @@ export function renderMiPlanCalendar(state){
       // es una que se movió, y una que la encuentra cancelada es una que se cayó.
       // NUNCA se borra en silencio: se marca y el usuario decide. Sacarle a
       // alguien una función del Plan sin avisar es peor que el aviso mismo.
-      const _scr=FILMS.find(fi=>sameEntry(fi,s));
-      const _void=_scr?!!_scr._cancelled:!!(_mf&&(_mf._movedFrom||FILMS.some(fi=>fi.title===s._title&&fi._movedFrom)));
+      const _scr=FILMS.find(fi=>sameEntry(fi,s)), _movida=_scr?null:funcionMovida(s,FILMS), _void=_scr?!!_scr._cancelled:!!(_movida&&!isPast)||!!(_mf&&(_mf._movedFrom||FILMS.some(fi=>fi.title===s._title&&fi._movedFrom)));
       const _voidCanc=!!(_scr&&_scr._cancelled);
-      const _voidBadge=_void
+      const _reprog=!!s._antes&&!_void&&!isPast;   // misma fecha, otra hora: ya está en la nueva
+      const _voidBadge=_void||_reprog
         ?`<span class="notice-badge">${_voidCanc?t('notice_cancelada'):t('notice_reprog_short')}</span>`:'';
       // La salida, en la propia fila: el badge dice QUÉ pasó, el botón dice QUÉ
       // HAGO. Sin él la entrada quedaba marcada y sin camino.
-      const _voidFix=_void
-        ?`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-action="planFixNotice" data-stop="1">${_voidCanc?t('plan_fix_cancelada'):t('plan_fix_movida')}</button>`:'';
+      const _voidFix=_void||_reprog
+        ?`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${_voidCanc?t('plan_fix_cancelada'):t('plan_fix_movida')}</button>`:'';
       const _isEventRow=_mf&&_mf.type==='event';
       const _mphInner=_mp
           ?_posterThumb(_mf,'lb-poster')
@@ -686,7 +686,7 @@ export function renderMiPlanCalendar(state){
       listHtml+=`<div class="mplan-row${_rowKey===_activeMiPlanFilm?' active':''}${isSeen?' mp-seen':''}" style="cursor:pointer" data-rkey="${_safeRowKey}" data-action="selectFromDetail">
         ${_mph}
         <div class="mplan-ri">
-          <div class="mplan-t1${isPast?' mp-past':''}${_void?' mp-void-t':''}" ${!isPast?`data-action="toggleFilmAlternatives" data-key="${(s._title||'')+(s.day||'')+(s.time||'')}" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-stop="1"`:''} title="${!isPast?t('tooltip_cambiar_horario'):''}">${delayMinOf(s)?`<s class="mp-late-orig">${s.time}</s>${minToStr(toMin(s.time)+delayMinOf(s))}`:s.time}${!isPast?ICONS.chevronD:''}</div>
+          <div class="mplan-t1${isPast?' mp-past':''}${_void?' mp-void-t':''}" ${!isPast?`data-action="toggleFilmAlternatives" data-key="${(s._title||'')+(s.day||'')+(s.time||'')}" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-stop="1"`:''} title="${!isPast?t('tooltip_cambiar_horario'):''}">${delayMinOf(s)?`<s class="mp-late-orig">${s.time}</s>${minToStr(toMin(s.time)+delayMinOf(s))}`:(_reprog?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${!isPast?ICONS.chevronD:''}</div>
           <div class="mplan-t2">${_voidBadge}${(()=>{
             // «hasta 16:00» y no un «16:00» suelto (revisión de UX Writer, 16 ago):
             // la fila muestra dos horas y no decía cuál era cuál — y la duración,
@@ -711,7 +711,7 @@ export function renderMiPlanCalendar(state){
             // escrita cuatro líneas arriba —«una reprogramada MUEVE su día/hora: la
             // verdad es la nueva»—, solo que la fila no la honraba. La cancelada no
             // se movió a ninguna parte, así que conserva su hora tachada.
-            const _mv=!_voidCanc&&_mf&&FILMS.find(fi=>fi.title===s._title&&fi._movedFrom);
+            const _mv=_movida||!_voidCanc&&_mf&&FILMS.find(fi=>fi.title===s._title&&fi._movedFrom);
             if(_mv&&(_mv.day!==s.day||_mv.time!==s.time)){
               const _ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
               const _dest=`${_ds[_mv.day]||_mv.day||''} · ${_mv.time||''}`;
@@ -1015,7 +1015,7 @@ export function renderContextualHeader(state, consensus){
             <div class="ctx-next-title">${dt}</div>
             ${badge}
           </div>
-          <div class="ctx-next-detail">${next.time} · ${vc.short}${sala(next)?' \u00b7 '+sala(next):''}</div>
+          <div class="ctx-next-detail">${next._antes&&!isNow?`<s class="mp-late-orig">${next._antes}</s>`:''}${next.time} · ${vc.short}${sala(next)?' \u00b7 '+sala(next):''}</div>
         </div>
       </div>
       ${consensusHtml}${delayHtml}${warnHtml}
@@ -1055,7 +1055,7 @@ export function renderContextualHeader(state, consensus){
         <span>${t('misc_tiempo_libre')}</span>
       </div>
       <div class="ctx-main-title">${gapLabel} ${t('misc_hasta_sig')}</div>
-      <div class="txt-gray-sm-vm">${next.time} · ${(()=>{const{displayTitle:dt}=parseProgramTitle(next._title||'');return dt.length>28?dt.slice(0,26)+'…':dt;})()}</div>
+      <div class="txt-gray-sm-vm">${next._antes?`<s class="mp-late-orig">${next._antes}</s>`:''}${next.time} · ${(()=>{const{displayTitle:dt}=parseProgramTitle(next._title||'');return dt.length>28?dt.slice(0,26)+'…':dt;})()}</div>
       ${suggest?`<div class="mt-3">${suggest}</div>`:''}
     </div>`;
   }

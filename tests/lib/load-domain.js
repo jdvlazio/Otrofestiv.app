@@ -184,6 +184,7 @@ const DEFAULT_FNS = [
   'screeningEndMin', 'screeningEnded', 'screeningNow', 'abiertaFase',
   '_resolveVenue', 'venueTravelMins', 'travelMins',
   'screensConflict', 'verifyPlan', '_cityOf', // helper local de schedule.js (kind 'ciudad')
+  'funcionMovida',    // la función viva a la que se movió una entrada — la fase de Mi Plan la usa
   'sameEntry',        // dueño de la identidad de entrada — verifyPlan lo usa para 'duplicado'
   // Fase 2 — festival phase helpers
   'seCalifica', 'obrasDe', '_endedStats', 'effectiveWatched', 'festivalRecap', '_classifyTodayScreenings', '_gapSuggestion', '_getFestivalPhase',

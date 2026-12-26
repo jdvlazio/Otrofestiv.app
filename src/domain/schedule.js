@@ -499,7 +499,25 @@ export function sameEntry(a, b){
   return (!a.venue || !b.venue || a.venue === b.venue);
 }
 
-export function syncScheduleWithCatalog(schedule, films){
+// funcionMovida — la función viva a la que se movió una entrada del plan: mismo
+// código, otro día u otra hora. null si no se movió, si no trae código o si no
+// se puede afirmar (cancelada, sin hora fija, más de una candidata): ante la
+// duda no se marca nada. Medido el 26 dic 2026 sobre el historial de datos: los
+// cambios de día u hora desde el 18 oct conservaron el código de la función.
+export function funcionMovida(e, films){
+  if(!e||!e.id||!e.time) return null;
+  const c=(films||[]).filter(f=>f.id&&(f.id===e.id||(Array.isArray(f.ids_anteriores)&&f.ids_anteriores.includes(e.id))));
+  if(c.length!==1) return null;
+  const f=c[0];
+  if(f._cancelled||f.info||!f.day||!f.time) return null;
+  return f.day===e.day&&f.time===e.time?null:f;
+}
+
+// seguir(entrada, función): opcional. Si devuelve true, la entrada pasa a la hora
+// nueva y guarda la vieja en `_antes` hasta que el usuario toque «Actualizar»: se
+// mueve A LA VISTA, nunca en silencio (Juan, 26 dic 2026). Quién se sigue lo
+// decide el llamador; sin `seguir`, la movida queda intacta como siempre.
+export function syncScheduleWithCatalog(schedule, films, seguir){
   if(!schedule||!schedule.length) return schedule;
   return schedule.map(e=>{
     // La identidad de una función incluye su SEDE. FICDEH programa el mismo
@@ -511,8 +529,12 @@ export function syncScheduleWithCatalog(schedule, films){
     // del QA de ojos frescos. Si la entrada trae sede y esa sede ya no existe
     // en el catálogo, la entrada queda INTACTA: es el camino reprogramada/
     // cancelada que los avisos marcan con badge y salida — nunca un swap mudo.
-    const live=(films||[]).find(f=>sameEntry(f, e));
-    if(!live) return e;
+    let live=(films||[]).find(f=>sameEntry(f, e)), antes=e._antes;
+    if(!live){
+      const mov=seguir&&funcionMovida(e, films);
+      if(!mov||!seguir(e, mov)) return e;
+      live=mov; antes=e._antes||e.time;   // movida dos veces: vale la hora que el usuario eligió
+    }
     // _title es la elección del usuario (normalizada); si la función se reconoció
     // por su CÓDIGO y el festival le cambió el título, se toma el título nuevo.
     const _renombrada=e.id&&live.id&&(live.title||'')!==(e._title||e.title||'');
@@ -520,7 +542,9 @@ export function syncScheduleWithCatalog(schedule, films){
     if(e._squeezed) out._squeezed=e._squeezed;
     // La salida es una decisión del USUARIO sobre esa entrada, no un dato del
     // catálogo: sin esta línea «Ir a las dos» se deshacía solo al recargar.
-    if(e.salida) out.salida=e.salida;
+    // Si la función cambió de hora, la salida calculada con la vieja ya no vale.
+    if(e.salida&&e.time===live.time) out.salida=e.salida;
+    if(antes&&antes!==live.time) out._antes=antes;   // volvió a su hora: no hay nada que avisar
     return out;
   });
 }

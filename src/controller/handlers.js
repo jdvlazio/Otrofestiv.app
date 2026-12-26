@@ -19,7 +19,7 @@ import { _getProgramaPhase, _reRenderIntereses, _updateProgramaActiveFilter, ini
 import { searchClose, seccionClose } from './overlays.js';
 import { dayFullyPassed, festivalEnded, simNow, toMin } from '../domain/time.js';
 import { scoreFilm, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase } from '../domain/film.js';
-import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry } from '../domain/schedule.js';
+import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida } from '../domain/schedule.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
@@ -391,15 +391,25 @@ export function removeFromAgenda(title){
 //   Cancelada → se quita y se va a Sugerencias, con el hueco ya libre. Quitar
 //     sola deja un agujero; el valor está en llenarlo, y el motor de sugerencias
 //     ya sabe qué cabe ahí.
-export function _planFixNotice(title){
+export function _planFixNotice(title, day, time){
   title=normTitle(title);
   const {FILMS, savedAgenda} = state.snapshot();
   if(!savedAgenda||!savedAgenda.schedule.some(s=>s._title===title)) return;
+  const _es=s=>s._title===title&&(!day||s.day===day)&&(!time||s.time===time);
+  // Cambio de hora el mismo día: el plan ya está en la hora nueva (sincronizarPlan);
+  // «Actualizar» acepta el cambio y retira la marca. Va antes que el taller: la
+  // sesión ya está en su lugar y no hay bloque que rehacer.
+  if(savedAgenda.schedule.some(s=>_es(s)&&s._antes&&!FILMS.some(f=>f._cancelled&&sameEntry(f,s)))){
+    commitPlan(a=>({...a, schedule:a.schedule.map(s=>{ if(!_es(s)) return s; const {_antes,...r}=s; void _antes; return r; })}));
+    saveSavedAgenda();
+    renderAgenda();
+    return;
+  }
   // Un TALLER entra y sale ENTERO (regla de Juan, 8 ago): addSuggestion resuelve
   // el swap con filter(_title!==title)+insertar UNA, y sobre un bloque eso borraba
   // la sesión hermana —2→1, sin aviso y sin quedar restaurable—. Cubierto por T109.
   if(FILMS.some(f=>f.title===title&&f.is_recurring)){ addRecurringBlock(title); return; }
-  const moved=FILMS.find(f=>f.title===title&&f._movedFrom&&!f._cancelled);
+  const moved=funcionMovida(savedAgenda.schedule.find(_es),FILMS)||FILMS.find(f=>f.title===title&&f._movedFrom&&!f._cancelled);
   // {mudar:true}: quien toca «Actualizar» sobre una función reprogramada YA declaró
   // su intención — preguntarle «¿verla dos veces?» sería inventarle una duda. Sin
   // la bandera, addSuggestion abre el modal y el aviso deja de mudar (lo cazaron

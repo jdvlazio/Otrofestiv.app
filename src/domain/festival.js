@@ -21,6 +21,7 @@
 import { FESTIVAL_CONFIG, DEFAULT_DURATION_MIN, FESTIVAL_BUFFER } from "../config.js";
 import { toMin, simNow, simTodayStr, festivalEnded, _festNowMin, parseDur, durEstimada } from "./time.js";
 import { blockDuration } from "./film.js";
+import { funcionMovida } from "./schedule.js";
 import { screeningPassed, _classifyTodayScreenings, _endedStats, effectiveWatched, seCalifica, obrasDe } from "./film.js";
 export function _resolveVenue(name,venues){
   if(!name) return{short:''};
@@ -94,7 +95,8 @@ export function _getFestivalPhase(){
   const todayDay=DAY_KEYS.find(d=>FESTIVAL_DATES[d]===todayStr);
   if(!todayDay) return null;
   const todayScreenings=savedAgenda.schedule
-    .filter(s=>s.day===todayDay&&!s.info)   // una abierta no es «la próxima»: no tiene hora a la que llegar
+    // Ni una abierta (no tiene hora a la que llegar) ni una que el festival pasó a OTRO día.
+    .filter(s=>s.day===todayDay&&!s.info&&(funcionMovida(s,FILMS)||s).day===todayDay)
     .sort((a,b)=>toMin(a.time)-toMin(b.time));
   if(!todayScreenings.length) return null;
 
