@@ -15,6 +15,8 @@ const BUILD = '202610192124';
 // en activate. Durante un festival deployamos a diario; sin esto, cada deploy
 // obligaba a re-descargar ~8MB de pósters ya vistos (señal rural en sede).
 const ASSETS_CACHE = 'otrofestiv-assets-v1';
+// La última programación de cada festival (controller/copia-local.js): sobrevive deploys.
+const CACHE_DATOS = 'otrofestiv-datos-v1';
 const ALMACEN_KEYART = 'https://eytxrvbnwzxuedbmnnqr.supabase.co/storage/v1/object/public/datos/keyart/';
 
 const STATIC_ASSETS = [
@@ -31,7 +33,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys => {
       // Se borran los cachés versionados; ASSETS_CACHE (inmutables) sobrevive deploys.
-      return Promise.all(keys.filter(key => key !== ASSETS_CACHE && !key.startsWith('voto-')).map(key => caches.delete(key)))
+      return Promise.all(keys.filter(key => key !== ASSETS_CACHE && key !== CACHE_DATOS && !key.startsWith('voto-')).map(key => caches.delete(key)))
         .then(() => caches.open(CACHE_NAME).then(c => c.addAll(STATIC_ASSETS)))
         .then(() => self.clients.claim())
         .then(() => self.clients.matchAll({type:'window'}).then(clients => {
@@ -120,6 +122,8 @@ self.addEventListener('fetch', event => {
   // se cuelga, sirve la última copia buena en vez de quedar con films=0 (grid
   // vacío). Solo se cachean respuestas ok — un cuerpo colgado nunca completa el
   // put, así que no envenena el caché.
+  // La copia sale MARCADA (x-otf-copia): sin la marca, la app la tomaba por recién
+  // bajada y no podía decir que estás viendo algo guardado.
   if (url.pathname.startsWith('/festivals/')) {
     event.respondWith(
       fetch(new Request(request, { cache: 'no-cache' }))
@@ -127,7 +131,11 @@ self.addEventListener('fetch', event => {
           if (res.ok) { const clone = res.clone(); caches.open(CACHE_NAME).then(c => c.put(request, clone)); }
           return res;
         })
-        .catch(() => caches.match(request))
+        .catch(() => caches.match(request).then(c => {
+          if (!c) return Response.error();
+          const h = new Headers(c.headers); h.set('x-otf-copia', '1');
+          return new Response(c.body, { status: 200, headers: h });
+        }))
     );
     return;
   }

@@ -10,6 +10,7 @@
 import { report } from '../telemetry.js';
 import { _fetchFestivalJson, festivalJsonUrl } from './loader.js';
 import { FESTIVAL_CONFIG } from '../config.js';
+import { guardarCopia, leerCopia } from './copia-local.js';
 import { aplicarFichas, fichasDelIndice, guardarFichas } from '../fichas.js';
 
 export const DATOS_URL='https://eytxrvbnwzxuedbmnnqr.supabase.co/storage/v1/object/public/datos/';
@@ -38,6 +39,36 @@ const _servidorDePruebas=()=>{ try{
     && !new URLSearchParams(L.search).has('almacen');
 }catch(e){ return false; } };
 export async function cargarDatosFestival(id, tries=3, timeoutMs=6000){
+  const d=await _bajar(id, tries, timeoutMs);
+  if(d && Array.isArray(d.films) && d.films.length) guardarCopia(id, d);
+  return d;
+}
+
+// cargarConCopia — para ABRIR un festival: la red primero; si no hay señal, o tarda
+// más de 5 s, lo último que bajó este teléfono. Devuelve {data, copiaAt}: copiaAt es
+// null si vino de la red, o la hora de la copia. Si la red llega tarde, `otf-datos-tarde`
+// avisa y el refresco en caliente la aplica. Sin copia, espera a la red como siempre.
+const ESPERA_CON_COPIA=5000;
+export async function cargarConCopia(id){
+  const copia=await leerCopia(id);
+  if(copia && navigator.onLine===false) return {data:copia.data, copiaAt:copia.at};
+  const red=cargarDatosFestival(id);
+  try{
+    if(!copia) return {data:await red, copiaAt:null};
+    let to; const tarde=new Promise(r=>{ to=setTimeout(()=>r(null), ESPERA_CON_COPIA); });
+    const d=await Promise.race([red, tarde]);
+    clearTimeout(to);
+    if(d) return {data:d, copiaAt:null};
+    red.then(()=>dispatchEvent(new Event('otf-datos-tarde'))).catch(()=>{});
+    return {data:copia.data, copiaAt:copia.at};
+  }catch(e){
+    if(copia) return {data:copia.data, copiaAt:copia.at};
+    if(e.copia) return {data:e.copia.data, copiaAt:e.copia.at};   // la del service worker
+    throw e;
+  }
+}
+
+async function _bajar(id, tries, timeoutMs){
   if(_servidorDePruebas()){ origenDatos[id]='web'; return _fetchFestivalJson(festivalJsonUrl(id),tries,timeoutMs); }
   const archivo=festivalJsonUrl(id).replace(/^festivals\//,'').replace(/\.json$/,'');
   const ix=await _indiceDatos();

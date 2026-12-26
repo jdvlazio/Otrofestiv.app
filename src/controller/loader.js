@@ -15,7 +15,8 @@ import { _renderProgramaContent, lugarClose, scrollDtabsToActive } from '../view
 import { _fixStickyOffset, renderAgenda } from '../view/agenda.js';
 import { loadState, bajarOSubir, subscribePlanCloud, _flushCloudSave, sincronizarPlan } from './persistence.js';
 import { report } from '../telemetry.js';
-import { cargarDatosFestival } from './datos-fuente.js';
+import { cargarConCopia } from './datos-fuente.js';
+import { avisarCopia } from './copia-local.js';
 import { subscribeDelaysCloud } from './delays-cloud.js';
 import { renderFestBar } from './festival.js';
 import { _updateProgramaActiveFilter, initProgramaModeBar, showAgView, showDayView, switchMainNav, _syncPmodeTabs, diasVisibles, _syncDiasCiudad } from './pipeline.js';
@@ -45,10 +46,13 @@ export async function _fetchFestivalJson(url, tries=3, timeoutMs=6000){
       if(!r.ok) throw new Error('HTTP '+r.status+' — '+url);
       const json=await r.json(); // bajo el mismo timeout: si el cuerpo se cuelga, aborta
       clearTimeout(to);
+      // El service worker no llegó a la red y dio su copia: no es una descarga.
+      if(r.headers?.get('x-otf-copia')) throw Object.assign(new Error('sin red — '+url),{copia:{data:json, at:Date.parse(r.headers.get('date'))||0}});
       return json;
     }catch(e){
       clearTimeout(to);
       lastErr=e;
+      if(e.copia) break;
       // Backoff con jitter entre reintentos (no tras el último): si no, los 3
       // intentos caen en la MISMA ventana de congestión de la red del cine y
       // fallan juntos. ~0.6s, ~1.2s + jitter → cruzan la ventana sin alargar de más.
@@ -375,14 +379,16 @@ export async function loadFestival(id){
     showToast(t('error_festival_nd'),'error');
     return false;
   }
+  let _copiaAt=null;   // ≠ null: se abrió con lo guardado, y se dice
   // ── Fase 1: cargar datos del festival desde JSON si no están en memoria ──
   if(!cfg.films){
     try{
       // Sin banner de error: el catch externo muestra el toast y reporta a Sentry.
       // (El banner rojo fixed nunca se removía → quedaba tapando el topbar tras un
       // retry exitoso.)
-      const data=await cargarDatosFestival(id);
-      _ingerirDatosFestival(id, cfg, data);
+      const r=await cargarConCopia(id);
+      _copiaAt=r.copiaAt;
+      _ingerirDatosFestival(id, cfg, r.data);
 
     }catch(e){
       console.error('Error cargando festival '+id+':',e);
@@ -630,6 +636,7 @@ export async function loadFestival(id){
     switchMainNav('mnav-miplan');
     showAgView();
   }
+  if(_copiaAt!=null) avisarCopia(_copiaAt);
   // Resolver posters via TMDB en background — no bloquea la UI
   _autoResolveFestivalPosters().catch(()=>{});
   // F0 sync multi-dispositivo: si el usuario está firmado (no anónimo), bajar el

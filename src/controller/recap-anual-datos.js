@@ -5,7 +5,7 @@
 // activo y lo que haya abierto quedan como estaban.
 import { FESTIVAL_CONFIG, mergeFestivalSections } from '../config.js';
 import { storage } from '../storage/storage.js';
-import { cargarDatosFestival } from './datos-fuente.js';
+import { cargarConCopia } from './datos-fuente.js';
 import { _ingerirDatosFestival } from './loader.js';
 import { guardarRespaldo } from './poster-err.js';
 import { _modeloAfiche } from './story.js';
@@ -56,7 +56,7 @@ export async function abrirFestival(id, estado){
   const ya=_abiertos.get(id);
   if(ya){ if(estado){ ya.estado=_alDia(ya,estado); _contar(ya); } return ya; }
   const cfg={...FESTIVAL_CONFIG[id], films:null};
-  _ingerirDatosFestival(id, cfg, await cargarDatosFestival(id));
+  _ingerirDatosFestival(id, cfg, (await cargarConCopia(id)).data);
   mergeFestivalSections(cfg.sections);
   const prensa=storage.getShowPress(cfg.storageKey);
   const todas=cfg.films.map(f=>({...f,title:normTitle(f.title)})).filter(f=>!validateFilm(f,cfg.dayKeys,cfg.venues).drop);

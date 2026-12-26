@@ -132,3 +132,6 @@ function _avisarPlan(cambios){
   }
   showToast(t('refresco_plan_varias', { n: cambios.length }), 'info', 7000);
 }
+
+// Se abrió con la copia guardada y la red llegó después (datos-fuente.js, cargarConCopia).
+addEventListener('otf-datos-tarde', () => { refrescarDatosFestival(); });
