@@ -174,7 +174,7 @@ function renderProgramaListHTML(state){
   const byTime={};
   films.forEach(f=>{if(!byTime[f.time])byTime[f.time]=[];byTime[f.time].push(f);});
   return Object.entries(byTime).map(([time,fs])=>`
-    <div class="plist-time-hdr">${time}</div>
+    <div class="plist-time-hdr"${screeningPassed(fs[0])?' data-paso="1"':''}>${time}</div>
     ${fs.map(f=>{
       const inWL=watchlist.has(f.title);
       const passed=screeningPassed(f);
@@ -253,6 +253,18 @@ export function scrollDtabsToActive(){
   dt.scrollLeft=Math.max(0,Math.min(max,target));
 }
 
+// _topeDeLaLista — dónde abre la lista de un día. HOY abre en la primera función que
+// todavía se alcanza; lo que ya pasó queda arriba, a un gesto (Juan, 26 dic 2026).
+// Los demás días, o si ya pasó todo, desde el principio: solo hoy mezcla las dos.
+function _topeDeLaLista(lista){
+  if(!lista.querySelector('.plist-time-hdr[data-paso]')) return 0;
+  const sig=lista.querySelector('.plist-time-hdr:not([data-paso])');
+  if(!sig) return 0;
+  window.scrollTo({top:0,behavior:'instant'});   // el encabezado es sticky: se mide sin desplazar
+  const alto=q=>document.querySelector(q)?.getBoundingClientRect().height||0;
+  return Math.max(0,sig.getBoundingClientRect().top-alto('.topbar')-alto('#notices-banner'));
+}
+
 export function _renderProgramaContent(resetScroll=false){
   // resetScroll: true solo en navegación (cambio de día/filtro/vista). En re-renders
   // por estado (toggle WL/prio, sync nube) queda false → preserva el scroll del usuario.
@@ -299,7 +311,7 @@ export function _renderProgramaContent(resetScroll=false){
       renderProgramaList();
       if(resetScroll){
         lista.scrollTop=0;
-        window.scrollTo({top:0,behavior:'instant'});
+        window.scrollTo({top:_topeDeLaLista(lista),behavior:'instant'});
       }
     }
   }
