@@ -252,7 +252,7 @@ export function renderAgenda(){
           // «No incluidas» dice la suya.
           const _aviso=(_cr&&!cachedResult)?`<span class="dato-alerta">${ICONS.alert} ${_cr===1?t('pre_cruce'):t('pre_cruces',{n:_cr})}</span>`:'';
           return`<div class="pre-resumen">
-            <div class="dato-linea">${_obras}${_aviso?` · ${_aviso}`:''}</div>
+            <div class="dato-linea"><span>${_obras}</span>${_aviso}</div>
           </div>`;
         })()}
         <div class="av-calc-wrap">
