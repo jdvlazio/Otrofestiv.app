@@ -342,12 +342,14 @@ export function clearDelay(title,day,time,venue){
 // modal) y el arreglo de una función cancelada, que NO pide confirmación: el
 // usuario está actuando sobre algo que ya no existe, y preguntarle "¿seguro?"
 // sería pedirle que confirme la realidad.
-function _dropFromPlan(title){
+// Con día y hora sale SOLO esa función: la obra puede estar en otra más.
+function _dropFromPlan(title,day,time){
+  const _sale={title,day,time};
   const {savedAgenda} = state.snapshot();
   if(!savedAgenda) return;
-  const rem=savedAgenda.schedule.find(s=>s._title===title);
+  const rem=savedAgenda.schedule.find(s=>esLaQueSale(s,_sale));
   if(rem){state.update('lastRemovedSlots', arr => [{...rem,_isRestored:true}, ...arr.filter(r=>r._title!==rem._title)].slice(0,MAX_REMEMBERED_SLOTS));saveLastSlot();}
-  commitPlan(a=>{const sch=a.schedule.filter(s=>s._title!==title);return sch.length?{...a,schedule:sch}:null;});
+  commitPlan(a=>{const sch=a.schedule.filter(s=>!esLaQueSale(s,_sale));return sch.length?{...a,schedule:sch}:null;});
   saveSavedAgenda();
   // CTA B: mostrar aviso contextual post-eliminación
   _ctaRemovedVisible=true;
@@ -366,7 +368,7 @@ function _dropFromPlan(title){
   },6000);
 }
 
-export function removeFromAgenda(title){
+export function removeFromAgenda(title,day,time){
   // 1. READ + 2. GUARD — el outer handler solo abre el modal de confirmación
   const {savedAgenda} = state.snapshot();
   if(!savedAgenda) return;
@@ -378,7 +380,7 @@ export function removeFromAgenda(title){
   const _cuerpo=_rec>1?t('bloque_quitar_aviso',{n:_rec}):t('plan_restaurar_suger');
   // Solo pregunta cuando quitar hace MÁS de lo que parece: un taller sale con
   // todas sus sesiones. Lo demás se quita directo, con Deshacer en el aviso.
-  if(_rec<=1){ _dropFromPlan(title); return; }
+  if(_rec<=1){ _dropFromPlan(title,day,time); return; }
   showActionModal(t('plan_quitar_plan'),`<div class="cm-subject">${_s}</div><div>${_cuerpo}</div>`,t('misc_sacar'),()=>_dropFromPlan(title));
 }
 
@@ -427,7 +429,7 @@ export function _planFixNotice(title, day, time){
   // la bandera, addSuggestion abre el modal y el aviso deja de mudar (lo cazaron
   // T52 y AV04: addSuggestion es dueño compartido, y cada llamador declara la suya).
   if(moved){ addSuggestion(title, moved.day, moved.time, {mudar:true}); return; }
-  _dropFromPlan(title);
+  _dropFromPlan(title,day,time);
   setTimeout(_scrollToSuggestions, 350);
 }
 

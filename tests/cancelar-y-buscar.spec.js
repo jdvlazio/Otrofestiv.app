@@ -210,3 +210,41 @@ test('CB14 — el botón de alternativas dice qué función se cambia', async ({
   });
   expect(r).toEqual([true, true]);
 });
+
+// Quitar una de dos funciones de la misma obra, por cada camino que quita.
+const dosFunciones = (page, extra = {}) => page.evaluate(([D30, SALEN, extra]) => {
+  const a = { ...FILMS.find(x => x.title === SALEN[0] && x.day === D30), _title: SALEN[0], ...(extra.taller ? { is_recurring: true } : {}) };
+  state.set('savedAgenda', { schedule: [a, { ...a, id: 'otra-funcion', day: '2026-10-31', day_order: a.day_order + 1 }] });
+  saveSavedAgenda(); switchMainNav('mnav-miplan'); showAgView();
+}, [D30, SALEN, extra]);
+const quedan = page => page.evaluate(() => ((savedAgenda && savedAgenda.schedule) || []).map(s => s.day));
+
+test('CB15 — la «x» quita solo esa función, y Deshacer la devuelve', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  await dosFunciones(page);
+  await page.locator(`[data-action="removeFromAgenda"][data-day="${D30}"]`).first().click();
+  expect(await quedan(page)).toEqual(['2026-10-31']);
+  await page.getByText('Deshacer').click();
+  expect(await quedan(page)).toEqual([D30, '2026-10-31']);
+});
+
+for (const via of ['día entero', 'franja']) test(`CB16 — bloquear un horario (${via}) quita solo la función de ese día`, async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  await dosFunciones(page);
+  await page.evaluate(async ([via, D30]) => {
+    const S = await import('/src/controller/sheets-controller.js');
+    if (via === 'día entero') return S.toggleFullDay(D30);
+    for (const [id, v] of [['av-from-', '14:00'], ['av-to-', '17:00']]) { document.getElementById(id + D30)?.remove(); const i = document.createElement('input'); i.id = id + D30; i.value = v; document.body.appendChild(i); }
+    S.addBlock(D30);
+  }, [via, D30]);
+  await page.locator('#conflict-ok').click();
+  expect(await quedan(page)).toEqual(['2026-10-31']);
+});
+
+test('CB17 — bloquear la franja de una sesión de taller lo saca entero', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  await dosFunciones(page, { taller: true });
+  await page.evaluate(async d => { (await import('/src/controller/sheets-controller.js')).toggleFullDay(d); }, D30);
+  await page.locator('#conflict-ok').click();
+  expect(await quedan(page)).toEqual([]);
+});
