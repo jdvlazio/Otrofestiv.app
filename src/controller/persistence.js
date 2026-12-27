@@ -346,7 +346,12 @@ export async function _cloudLoad(opts){
     // Boot/sign-in: aplicar solo campos NO vacíos (defensivo — una fila incompleta
     // no debe borrar datos locales). El Realtime usa wholesale (ver _applyCloudRow).
     const _sueltos=storage.getCloudSyncedAt()?null:{watchlist:[...watchlist],watched:[...watched],prioritized:[...prioritized]};
-    const _ok=_applyCloudRow(data, {wholesale:false});
+    // Ya sincronizado, sin cambios propios y con la nube más nueva: la fila es la verdad,
+    // vacíos incluidos (si no, lo quitado en otro teléfono volvía). Columna nula = nunca
+    // se subió → vale lo local; el Plan nulo sí es un Plan vaciado.
+    const _manda=_guard&&!!storage.getCloudSyncedAt();
+    if(_manda){ const _aca=deriveCloudSave(); Object.keys(_aca).forEach(k=>{ if(data[k]==null&&k!=='saved_agenda') data[k]=_aca[k]; }); }
+    const _ok=_applyCloudRow(data, {wholesale:_manda});
     if(_ok&&_sueltos) _sumarSueltos(_sueltos);
     return _ok;
   }catch(e){report(e,'cloudLoad');return null;}

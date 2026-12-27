@@ -386,7 +386,7 @@ function _filaBoleta(s){
 function _horaInicial(min){ return Math.min(Math.floor(min/60),Math.max(9,Math.floor((min-30)/60))); }
 
 export function renderMiPlanCalendar(state){
-  const {savedAgenda, FILMS, prioritized, watched, filmRatings, FESTIVAL_DATES, _activeFestId} = state.snapshot();
+  const {savedAgenda, FILMS, prioritized, watched, filmRatings, FESTIVAL_DATES} = state.snapshot();
   if(!savedAgenda||!savedAgenda.schedule.length) return'';
   const schedule=savedAgenda.schedule;
   const todayStr=simTodayStr();
@@ -446,7 +446,7 @@ export function renderMiPlanCalendar(state){
   const axisHtml=Array.from({length:EH-SH+1},(_,k)=>{
     const h=SH+k;
     const top=PHDR+toPx(h*60);
-    const lbl=(h%24)+':00';
+    const lbl=String(h%24).padStart(2,'0')+':00';   // columna: con cero, como las horas de las funciones
     return`<div class="mplan-wk-htick" style="top:${top.toFixed(0)}px">${lbl}</div>`;
   }).join('');
 
@@ -725,8 +725,7 @@ export function renderMiPlanCalendar(state){
             // se movió a ninguna parte, así que conserva su hora tachada.
             const _mv=_movida||!_voidCanc&&_mf&&FILMS.find(fi=>fi.title===s._title&&fi._movedFrom);
             if(_mv&&(_mv.day!==s.day||_mv.time!==s.time)){
-              const _ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
-              const _dest=`${_ds[_mv.day]||_mv.day||''} · ${_mv.time||''}`;
+              const _dest=`${dayLabel(_mv.day||'')} · ${_mv.time||''}`;
               return `<span class="mp-void-t">${_fin}</span> <span class="txt-amber60-xs">→ ${_dest}</span>`;
             }
             return `<span class="mp-void-t">${_fin}</span>`;
@@ -2216,8 +2215,8 @@ export function getSuggestions(){
     // Calcular huecos del día
     const slots=[];
     if(dayItems.length===0){
-      // Día completamente libre — cubre hasta la 1am
-      slots.push({start:0,end:25*60});
+      // Día completamente libre — la noche no se corta: una función de las 23:59 es de este día
+      slots.push({start:0,end:Infinity});
     } else {
       // Antes de la primera
       if(toMin(dayItems[0].time)>60)
@@ -2230,11 +2229,11 @@ export function getSuggestions(){
         if(bStart>aEnd)
           slots.push({start:aEnd,end:bStart});
       }
-      // Después de la última — siempre se crea, extiende hasta la 1am
+      // Después de la última — siempre se crea, sin tope: la función de medianoche termina a las 2:00
       // Bug fix: el if(lastEnd<22*60) cortaba noches con película tardía (ej: 20:00+90min=22:10 → sin slot)
       const last=dayItems[dayItems.length-1];
       const lastEnd=toMin(last.time)+blockDuration(last)+FESTIVAL_BUFFER;
-      slots.push({start:lastEnd,end:25*60});
+      slots.push({start:lastEnd,end:Infinity});
     }
 
     // Bloque 1 — Descubrimiento: películas del festival que quepan en huecos

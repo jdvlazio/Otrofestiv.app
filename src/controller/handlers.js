@@ -5,13 +5,13 @@
 // controller + pipeline + persistence + calc + view. normTitle/selectedIdx vía
 // bridge. _ctaRemovedTimer module-local;
 
-import { FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS } from '../config.js';
+import { MAX_REMEMBERED_SLOTS } from '../config.js';
 import { ICONS, escXML, parseProgramTitle } from '../view/components.js';
 import { closeAuthSheet, closeCitySheet, closePrioLimit } from '../view/sheets.js';
 import { showActionModal, showToast } from '../view/feedback.js';
 import { _renderProgramaContent, lugarClose, render, renderNoticesBanner, _noticeKey, scrollDtabsToActive } from '../view/programa.js';
 import { renderAgenda, updateCardState, updateHorarioPrioBtn, soloSinBoleta, setSoloSinBoleta, funcionesSinBoleta } from '../view/agenda.js';
-import { keepCityOnly, planCityVenues, claveBoleta } from '../view/helpers.js';
+import { dayLabel, keepCityOnly, planCityVenues, claveBoleta } from '../view/helpers.js';
 import { runCalc, _planCityVenues } from './calc.js';
 import { commitPlan, saveDelays, saveLastSlot, savePrio, saveSavedAgenda, saveState, saveWL, saveWatched, saveNotWatched, saveWatchedMeta, saveTicketed } from './persistence.js';
 import { cloudReportDelay, cloudClearDelay, cloudScreeningKey } from './delays-cloud.js';
@@ -458,8 +458,7 @@ export function addRecurringBlock(title){
   const choque=ses.map(sc=>({sc, con:otras.find(e=>e.day===sc.day&&screensConflict(e,sc))})).find(x=>x.con);
   if(choque){
     const{displayTitle:conDT}=parseProgramTitle(choque.con._title||'');
-    const _ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
-    showToast(`${ICONS.alert} ${t('bloque_no_cabe',{obra:conDT,cuando:(_ds[choque.con.day]||choque.con.day||'')+' · '+(choque.con.time||'')})}`,'warn',5000);
+    showToast(`${ICONS.alert} ${t('bloque_no_cabe',{obra:conDT,cuando:dayLabel(choque.con.day||'')+' · '+(choque.con.time||'')})}`,'warn',5000);
     return;
   }
   commitPlan(a=>{const b=a||{schedule:[]};return {...b,
@@ -501,7 +500,7 @@ export function addSuggestion(title,day,time,opts){
   opts=opts||{};
   title=normTitle(title);
   // 1. READ
-  const {FILMS, _activeFestId, watchlist, watched} = state.snapshot();
+  const {FILMS, watchlist, watched} = state.snapshot();
   // 2. GUARD
   if(festivalEnded()) return;
   // 3. MUTATE (step 1): Add to watchlist if not already there.
@@ -540,10 +539,9 @@ export function addSuggestion(title,day,time,opts){
       // Son DOS intenciones opuestas —verla dos veces o corregir el horario— y
       // el modal no puede resolverlas con un botón que solo cierra.
       if(_otras.length&&!opts.repetir&&!opts.mudar){
-        const _ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
         // TODAS las que ya tiene, no la primera: nombrar una sola mentía sobre
         // el estado del plan justo cuando el usuario decide sobre él.
-        const _una=o=>`${_ds[o.day]||o.day||''} · ${o.time||''}`;
+        const _una=o=>`${dayLabel(o.day||'')} · ${o.time||''}`;
         const _cuando=_otras.map(_una).join(' · ');
         // La boleta marcada es para ESA función: se dice antes de elegir.
         const _bol=_otras.filter(o=>ticketed.has(claveBoleta(o))).map(_una).join(` ${t('misc_y')} `);
@@ -581,8 +579,7 @@ export function addSuggestion(title,day,time,opts){
       // 5. UI EFFECT: toast informativo con día y hora
       const{displayTitle:dt}=parseProgramTitle(title);
       const shortT=dt.length>20?dt.slice(0,18)+'…':dt;
-      const _dayShortMap=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
-      const dayShort=_dayShortMap[day]||day||'';
+      const dayShort=dayLabel(day||'');
       showToast(`${ICONS.calendar} ${shortT} · ${dayShort} · ${time}${_sumoInt?' · '+t('toast_tambien_int'):''}`,'info');
     }
   }
@@ -1130,8 +1127,7 @@ function _quedanFuera(){
   // Por OBRA: si entra en otro horario no queda fuera, y un taller se nombra una vez.
   const resto=plan.filter((s,i)=>!nuevas.some(x=>x._title===s._title)&&!conBoleta.some(x=>x._title===s._title)
     &&plan.findIndex(x=>x._title===s._title)===i);
-  const ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
-  const una=s=>{ const d=(ds[s.day]||s.day||'').toLowerCase(), {displayTitle:x}=parseProgramTitle(s._title||'');
+  const una=s=>{ const d=dayLabel(s.day||'').toLowerCase(), {displayTitle:x}=parseProgramTitle(s._title||'');
     return `<b>${x.length>36?x.slice(0,34)+'…':x}</b> (${_lang==='en'?d.charAt(0).toUpperCase()+d.slice(1):d}, ${s.time})`; };
   const lista=fs=>{ const l=fs.length>3?[...fs.slice(0,2).map(una),t('aviso_boleta_mas',{k:fs.length-2})]:fs.map(una);
     if(l.length<2) return l[0];
