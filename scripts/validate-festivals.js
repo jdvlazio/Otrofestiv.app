@@ -222,6 +222,13 @@ function validateFestival(fname, data) {
         if (!n.id) errors.push(`GATE BLOQUEANTE [avisos-palmares-forma]: ${q} informativo sin \`id\` (es su clave de descarte)`);
         if (!n.note) errors.push(`GATE BLOQUEANTE [avisos-palmares-forma]: ${q} informativo sin \`note\``);
         if (n.title || n.date || n.cities) errors.push(`GATE BLOQUEANTE [avisos-palmares-forma]: ${q} informativo con title/date/cities — no tiene alcance; usar cancelled/rescheduled`);
+        if (n.hasta && !/^\d{4}-\d{2}-\d{2}$/.test(n.hasta)) errors.push(`GATE BLOQUEANTE [avisos-palmares-forma]: ${q}.hasta no es YYYY-MM-DD`);
+        // Todo informativo dice hasta cuándo vale (Juan, 27 dic 2026): «hoy, 2:00 p.m.»
+        // seguía en MIDBO 9 días después. Un festival terminado no cuenta: la app ya no
+        // muestra sus avisos.
+        const _vivo = !data.festivalEndStr || new Date(data.festivalEndStr + (data.timezoneOffset || '-05:00')) > new Date();
+        if (_vivo && !n.hasta) errors.push(`GATE BLOQUEANTE [avisos-palmares-forma]: ${q} informativo sin \`hasta\` (último día en que se muestra)`);
+        if (n.hasta && data.festivalEndStr && n.hasta > data.festivalEndStr.slice(0, 10)) errors.push(`GATE BLOQUEANTE [avisos-palmares-forma]: ${q}.hasta es posterior al último día del festival`);
         if (n.festival !== undefined) errors.push(`GATE BLOQUEANTE [avisos-palmares-forma]: ${q} trae \`festival\` — en el JSON sobra (lo pone el loader)`);
         return;
       }
