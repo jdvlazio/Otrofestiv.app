@@ -180,10 +180,17 @@ function _seccionLabel(sec){
   return sec.match(/^\S+/)?.[0] || sec.slice(0,4);
 }
 
+// Dónde estaba la lista al abrir el buscador: cerrarlo te devuelve ahí. Elegir un
+// lugar o un día NO (searchClose(false)): cambia la lista.
+let _searchDesde=null;
 export function searchOpen(){
   const overlay = document.getElementById('search-overlay');
   const inp = document.getElementById('search-input');
   if(!overlay) return;
+  if(getComputedStyle(overlay).display==='none'){
+    _searchDesde={y:window.scrollY, nav:activeMNav};
+    try{history.pushState({sheet:true},'','');}catch(e){}   // «Atrás» lo cierra, como a las hojas
+  }
   window.scrollTo({top:0, behavior:'instant'});
   // Posicionar ANTES de mostrar para evitar flash sin top
   const tb = document.querySelector('.topbar');
@@ -202,7 +209,7 @@ export function searchOpen(){
   });
 }
 
-export function searchClose(){
+export function searchClose(volver=true){
   const overlay = document.getElementById('search-overlay');
   const inp = document.getElementById('search-input');
   const results = document.getElementById('search-results');
@@ -212,6 +219,8 @@ export function searchClose(){
   }
   if(inp){ inp.value = ''; inp.blur(); }
   if(results) results.innerHTML = '';
+  if(volver&&_searchDesde&&_searchDesde.nav===activeMNav) window.scrollTo({top:_searchDesde.y, behavior:'instant'});
+  _searchDesde=null;
 }
 
 export function searchPositionOverlay(){
@@ -344,7 +353,14 @@ export function _searchAll(q){
     });
   });
 
-  return results.sort((a,b)=>b._score-a._score).slice(0,10);
+  return results.sort((a,b)=>b._score-a._score);   // cuántas se ven lo decide searchQuery
+}
+
+// «Ver las N obras»: vale para lo que está escrito; al cambiarlo, vuelve el corte.
+let _searchTodas=null;
+export function searchTodas(){
+  _searchTodas=document.getElementById('search-input')?.value.trim()||null;
+  searchQuery();
 }
 
 export function searchQuery(){
@@ -363,7 +379,10 @@ export function searchQuery(){
     : _searchAll(q);
   const g = _pf ? {personas:[],lugares:[],dias:[]} : _searchGroups(q);
   // Con grupos debajo, 5 obras: con 10 los grupos quedaban fuera de la pantalla.
-  if(!_pf&&(g.personas.length||g.lugares.length||g.dias.length)) matches.length=Math.min(matches.length,5);
+  // El corte se DICE: «colombia» en MIDBO mostraba 5 de 26 como si fueran todas.
+  const _total=matches.length, _tope=(g.personas.length||g.lugares.length||g.dias.length)?5:10;
+  const _corta=!_pf&&_searchTodas!==q&&_total>_tope;
+  if(_corta) matches.length=_tope;
 
   if(!matches.length&&!g.personas.length&&!g.lugares.length&&!g.dias.length){
     results.innerHTML = `<div class="search-empty">${emptyState(ICONS.search,t('search_sin_res_para')+' “'+q+'”')}</div>`;
@@ -404,7 +423,8 @@ export function searchQuery(){
     +'<div class="search-item-meta">'+meta+'</div></div>'
     +'<div class="search-item-arrow">›</div></div>';
   const _grp=(key,items)=>items.length?`<div class="search-section-hdr">${t(key)}</div>`+items.join(''):'';
-  results.innerHTML = obras
+  const _mas=_corta?`<div class="search-item search-todas" role="button" data-action="searchTodas"><div class="search-item-info"><div class="search-item-title">${t('search_ver_todas',{n:_total})}</div></div><div class="search-item-arrow">${ICONS.chevronD}</div></div>`:'';
+  results.innerHTML = obras + _mas
     + _grp('search_grp_personas', g.personas.map(p=>_row(`data-action="searchPersona" data-name="${_q(p.name)}"`,ICONS.user,p.name,_cnt(p.n,'search_1_obra','search_n_obras'))))
     + _grp('search_grp_lugares', g.lugares.map(l=>_row(`data-action="searchVenue" data-venue="${_q(l.key)}"`,ICONS.pin,l.label,(l.city&&festivalCities(FILMS).length>1?_q(l.city)+' · ':'')+_cnt(l.n,'search_1_funcion','search_n_funciones'))))
     + _grp('search_grp_filtrar', g.dias.map(d=>_row(`data-action="searchDay" data-day="${_q(d.key)}"`,ICONS.calendar,d.label,_cnt(d.n,'search_1_funcion','search_n_funciones'))));
