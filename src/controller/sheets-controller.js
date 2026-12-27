@@ -1493,7 +1493,7 @@ export function confirmAvBlock(){
   // 3. MUTATE — diferido via conflict modal si hay conflictos
   const _conflicts=checkPlanConflictsWithBlock(_avSheetDay,from,to);
   const _doAdd=()=>{
-    _conflicts.forEach(s=>_removePlanItem(s._title));
+    _conflicts.forEach(s=>_removePlanItem(s._title,{title:s._title,day:s.day,time:s.time}));
     state.update('availability', a => ({
       ...a,
       [_avSheetDay]: {...a[_avSheetDay], blocks: [...a[_avSheetDay].blocks, {from,to}].sort((x,y)=>toMin(x.from)-toMin(y.from))}
@@ -1571,7 +1571,7 @@ export function addBlock(day){
   // 3. MUTATE — diferida via conflict modal si hay conflictos
   const _blockConflicts=checkPlanConflictsWithBlock(day,f,toVal);
   const _doAdd=()=>{
-    _blockConflicts.forEach(s=>_removePlanItem(s._title));
+    _blockConflicts.forEach(s=>_removePlanItem(s._title,{title:s._title,day:s.day,time:s.time}));
     state.update('availability', a => ({
       ...a,
       [day]: {...a[day], blocks: [...a[day].blocks, {from:f,to:toVal}].sort((x,y)=>toMin(x.from)-toMin(y.from))}
@@ -1607,7 +1607,7 @@ export function toggleFullDay(day){
   // Branch B: bloquea — con confirm modal si hay conflictos
   const _conflicts=checkPlanConflictsWithBlock(day,'00:00','23:59');
   const _doBlock=()=>{
-    _conflicts.forEach(s=>_removePlanItem(s._title));
+    _conflicts.forEach(s=>_removePlanItem(s._title,{title:s._title,day:s.day,time:s.time}));
     state.update('availability', a => ({...a, [day]: {...a[day], blocks: [{from:'00:00',to:'23:59'}]}}));
     avAddOpen[day]=false;
     cachedResult=null;saveAV();renderAvBlocks();invalidateCalcResult();
