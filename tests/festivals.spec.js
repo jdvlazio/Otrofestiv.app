@@ -777,8 +777,8 @@ test('AP04 — cancelada por obra: marca solo las totales, y el Diario no ofrece
     switchMainNav('mnav-seleccion'); showAgView();
     await new Promise(r => requestAnimationFrame(r));
     const v = document.getElementById('ag-view');
-    const fila = [...v.querySelectorAll('.saved-item')].find(e => e.textContent.includes(titulo.slice(0, 20)));
-    const filaViva = [...v.querySelectorAll('.saved-item')].find(e => e.textContent.includes(viva.title.slice(0, 20)));
+    const fila = [...v.querySelectorAll('.saved-item')].find(e => e.textContent.replace(/\u00a0/g, ' ').includes(titulo.slice(0, 20)));
+    const filaViva = [...v.querySelectorAll('.saved-item')].find(e => e.textContent.replace(/\u00a0/g, ' ').includes(viva.title.slice(0, 20)));
     return {
       apareceCancelada: !!fila,
       marcada: !!fila && /CANCELADA/i.test(fila.textContent),

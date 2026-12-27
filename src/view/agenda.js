@@ -14,7 +14,7 @@ import {
 } from './components.js';
 import {
   DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
- abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
+ tituloCortes, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
 } from '../domain/time.js';
@@ -89,7 +89,7 @@ export function renderAgenda(){
         return`<div class="saved-item${seen&&!_canc?' done':''}"${seen&&!_canc?'':' style="opacity:.65"'}>
           ${poster}
           <div class="saved-info">
-            <div class="saved-title">${title}</div>
+            <div class="saved-title">${tituloCortes(title)}</div>
             <div class="saved-venue">${meta}</div>
           </div>
           ${_canc?'':`<button class="saved-check${seen?' done':''}" data-title="${title.replace(/"/g,'&quot;')}" data-action="toggleWatched">${seen?ICONS.check+' '+t('cta_vista'):t('cta_vista')}</button>`}
@@ -1266,7 +1266,7 @@ export function renderFilmListHTML(state){
     return`<div class="int-item js-open-pel${!next&&!_canc?' gone':''}" style="${!next&&!_canc&&!festivalEnded()?'opacity:.35':''}" data-title="${escXML(title)}">
       ${posterHtml}
       <div class="int-item-info">
-        <div class="int-item-title"><span class="int-item-name">${displayTitle}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
+        <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
         ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
         <div class="int-item-meta"><span>${venueStr}</span><span>${masStr}${venueStr&&durStr?'&nbsp;· ':''}${durStr}</span></div>
         <div class="int-item-sec">${_secLabelFull(f?.section||'')}</div>
@@ -1307,7 +1307,7 @@ export function renderFilmListHTML(state){
     return`<div class="int-item js-open-pel" data-title="${escXML(title)}">
       ${posterHtml}
       <div class="int-item-info">
-        <div class="int-item-title"><span class="int-item-name">${displayTitle}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
+        <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
         <div class="int-item-sec">${_secLabelFull(f?.section||'')}</div>
         ${ratingHtml}
       </div>
@@ -1955,7 +1955,7 @@ export function buildResultHTML(scenarios){
       return{k:_kind,ciudad:_ciudadPlan,prio:prioritized.has(excTitle)?1:0,html:`<div class="int-item js-open-pel" style="${opacity}" data-title="${escXML(f.title)}">
         ${posterHtml}
         <div class="int-item-info">
-          <div class="int-item-title"><span class="int-item-name">${dt}</span>${prioritized.has(excTitle)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_excCanc?`<span class="notice-badge">${t('notice_cancelada')}</span>`:''}</div>
+          <div class="int-item-title"><span class="int-item-name">${tituloCortes(dt)}</span>${prioritized.has(excTitle)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_excCanc?`<span class="notice-badge">${t('notice_cancelada')}</span>`:''}</div>
           <div class="int-item-sec">${flagFmt(f?.flags)||''}${flagFmt(f?.flags)?' ':''} ${secLabel}</div>
           ${_when?`<div class="int-item-when">${_when}</div>`:''}
           ${_esCiudad?'':reason}
@@ -2123,7 +2123,7 @@ export function mkAgendaRow(s, mode='saved'){
     ${mode==='saved'?_timeHTML:''}
     <div class="saved-info">
       ${mode==='scenario'?_timeHTML:''}
-      <div class="saved-title">${displayTitle}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
+      <div class="saved-title">${tituloCortes(displayTitle)}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
       <div class="saved-venue">${ICONS.pin} ${vc2.short}${venueCity(s.venue)?`&nbsp;· <span class="plist-city">${venueCity(s.venue)}</span>`:''}${sl?'&nbsp;· '+_junto(sl):''}${s.duration?'&nbsp;· '+_junto(durFmt(s.duration)):''}</div>
       ${_sesionDeBloque(s)}
       ${_progBtn}

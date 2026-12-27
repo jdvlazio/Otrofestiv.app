@@ -1256,7 +1256,7 @@ test('T77 — los chips de días en Intereses solo muestran días con función f
     document.getElementById('mnav-seleccion').click();
     await new Promise(r => setTimeout(r, 1400));
     const filas = [...document.querySelectorAll('.int-item')].map(it => ({
-      titulo: it.querySelector('.int-item-title')?.textContent.trim(),
+      titulo: it.querySelector('.int-item-title')?.textContent.trim().replace(/\u00a0/g, ' '),   // los cortes de título
       chips: [...it.querySelectorAll('.pelicula-day')].map(e => e.dataset.day),
     }));
     const futurasDe = t => new Set(FILMS.filter(f => f.title === t && !D.screeningPassed(f)).map(f => f.day));
@@ -3437,7 +3437,7 @@ test('T158 — el punto verde de un corto se apaga cuando termina la charla que 
     await page.waitForTimeout(1200);
     return page.evaluate(() => {
       const vis = e => { const b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0; };
-      const fila = [...document.querySelectorAll('.plist-item')].filter(vis).find(e => e.innerText.includes('Los pliegues de la falda'));
+      const fila = [...document.querySelectorAll('.plist-item')].filter(vis).find(e => e.innerText.replace(/\u00a0/g, ' ').includes('Los pliegues de la falda'));
       if (!fila) return null;
       const dot = fila.querySelector('.live-dot,.row-dot');
       return { enCurso: !!dot, aria: dot ? dot.getAttribute('aria-label') : null, opacity: getComputedStyle(fila).opacity };
@@ -3706,7 +3706,7 @@ test('T182 — evento con afiche propio lo conserva en la lista; sin afiche, el 
     const src = (f) => {
       if (!f) return null;
       const fila = [...document.querySelectorAll('.plist-item')]
-        .find(e => e.textContent.includes(f.title.slice(0, 20)));
+        .find(e => e.textContent.replace(/\u00a0/g, ' ').includes(f.title.slice(0, 20)));
       return fila?.querySelector('img')?.getAttribute('src') || null;
     };
     return { conPoster: con?.poster || null, conPinta: src(con), sinPinta: src(sin) };

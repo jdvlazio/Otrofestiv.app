@@ -103,7 +103,7 @@ function _obra(o,qs,qf,parecido){
   let frase=0;
   o.frases.forEach(T=>{frase=Math.max(frase,T===qf?20:T.startsWith(qf)?8:(' '+T).includes(' '+qf)?5:qf.length>3&&T.includes(qf)?2:0);});
   return {x:o.x,s:s+frase,funciones,titulo:frase>0||qs.some(q=>_casa(o.entradas.filter(e=>e[1]==='titulo'),q,parecido)),
-    soloFuncion:faltan.length===qs.length,exactas};
+    nombre:frase>=8,soloFuncion:faltan.length===qs.length,exactas};
 }
 
 export function buscar(ix,texto){

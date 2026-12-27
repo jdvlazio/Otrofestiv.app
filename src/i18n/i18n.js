@@ -1027,7 +1027,7 @@ export const _I18N = {
     "plan_reemplazar_n_body": "Remove {old}, and add {new} to the Plan.",
     "search_ver_todas": "See all {n} titles",
     "plan_anadir_plan": "Schedule in My Plan?",
-    "conflict_titulo": "Scheduling conflict",
+    "conflict_titulo": "They overlap in time",
     "conflict_plan_titulo": "Conflicts with your Plan",
     "conflict_choca_intro": "This screening conflicts with:",
     "conflict_choca_intro_bloque": "This conflicts with:",
