@@ -267,6 +267,12 @@ export function screeningEndDate(s,dates=FESTIVAL_DATES,tz=TZ_OFFSET){
 export function isShortFilm(f){ const d=parseDur(f&&f.duration); return d>0&&d<=40; }
 export function screeningEnded(s,nowMin){ return screeningEndMin(s)<=nowMin; }
 export function screeningNow(s,nowMin){ return toMin(s.time)<=nowMin&&!screeningEnded(s,nowMin); }
+// nowMinDe — «ahora» en minutos desde las 00:00 del día de ESTA función: a las 00:30
+// del jueves son 1470 para una del miércoles, que así sigue en curso pasada la medianoche.
+export function nowMinDe(s){
+  const d=FESTIVAL_DATES[s.day];
+  return d?Math.floor((simNow()-_festDate(d,'00:00'))/60000):-1;
+}
 // abiertaFase — la FASE de una actividad ABIERTA (info:true, drop-in con ventana)
 // respecto a un instante: 'antes' | 'abierta' | 'despues'; '' si no es abierta.
 // Es el dueño único de esa lectura porque tres superficies la necesitan con la
@@ -369,6 +375,18 @@ export function vistasDe(st,dates=FESTIVAL_DATES,tz=TZ_OFFSET){
     });
   }
   st.notWatched.forEach(t=>out.delete(t));
+  return out;
+}
+
+// yaVistas — la misma regla, para decidir qué queda POR VER (Planear, Intereses,
+// Sugerencias): un taller con sesiones pendientes en tu Plan todavía no se cerró.
+export function yaVistas(){
+  const out=effectiveWatched(), now=simNow();
+  ((savedAgenda&&savedAgenda.schedule)||[]).forEach(s=>{
+    if(watched.has(s._title)||caida(s)) return;
+    const end=screeningEndDate(s);
+    if(end&&end>=now) out.delete(s._title);
+  });
   return out;
 }
 

@@ -28,7 +28,7 @@ import { storage } from '../storage/storage.js';
 import { getConsensusMap } from '../controller/delays-cloud.js';
 import {
   screeningPassed, screeningEnded, screeningNow, screeningQaOnly, blockDuration, delayedEndMin, _delayKey, delayMinOf, seCalifica, _endedStats, prioLiveCount, effectiveWatched, abiertaFase,
-  screeningEndDate, caida,
+  screeningEndDate, caida, nowMinDe, yaVistas,
 } from '../domain/film.js';
 import { sameEntry, funcionMovida,
   isScreeningBlocked, screeningPlannable, screensConflict, screensConflictReason,
@@ -49,7 +49,7 @@ export function renderAgenda(){
   // branch-específicos (_scrollMiPlanToNow, renderAvBlocks,
   // _agHi.style.display, requestAnimationFrame(_fixStickyOffset)). Split impráctico
   // — body se queda monolítico con state.snapshot() destructure al top.
-  const {savedAgenda, FILMS, _activeFestId, watched, watchlist} = state.snapshot();
+  const {savedAgenda, FILMS, _activeFestId, watchlist} = state.snapshot();
   const view=document.getElementById('ag-view');
   if(activeMNav==='mnav-seleccion'){
     // ── Modo Recuerdo (RFC docs/RFC-modo-recuerdo.md): Intereses deja de ser
@@ -144,8 +144,9 @@ export function renderAgenda(){
     // `pending` —no cuenta como «por planear»— y se cuenta aparte mientras su
     // ventana siga abierta, para que el vacío no diga «ya pasó» a las 11 de la
     // mañana de una maratón que cierra a las 6 (7 sep 2026).
-    const pending=[...watchlist].filter(titleStr=>!watched.has(titleStr)&&FILMS.some(f=>f.title===titleStr&&!f.info&&!screeningPassed(f)));
-    const abiertas=[...watchlist].filter(titleStr=>!watched.has(titleStr)&&FILMS.some(f=>f.title===titleStr&&f.info&&abiertaFase(f,simNow())!=='despues'));
+    const _vistas=yaVistas();
+    const pending=[...watchlist].filter(titleStr=>!_vistas.has(titleStr)&&FILMS.some(f=>f.title===titleStr&&!f.info&&!screeningPassed(f)));
+    const abiertas=[...watchlist].filter(titleStr=>!_vistas.has(titleStr)&&FILMS.some(f=>f.title===titleStr&&f.info&&abiertaFase(f,simNow())!=='despues'));
 
     // ── Estado A: nada que planear ────────────────────────────────────────
     // `pending` vacío tenía UNA sola pantalla: la de primer uso («Tu Plan
@@ -381,6 +382,9 @@ function _filaBoleta(s){
   return `<div class="mplan-boleta"><button class="mplan-prog-toggle boleta-marcar" data-action="toggleBoleta" data-key="${k}" data-stop="1">${ICONS.ticket} ${t('boleta_ya_tengo')}</button>${url?`<a class="boleta-comprar" href="${url.replace(/"/g,'&quot;')}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a>`:''}</div>`;
 }
 
+// _horaInicial — primera hora del calendario: 9:00, o la de tu primera función si es antes.
+function _horaInicial(min){ return Math.min(Math.floor(min/60),Math.max(9,Math.floor((min-30)/60))); }
+
 export function renderMiPlanCalendar(state){
   const {savedAgenda, FILMS, prioritized, watched, filmRatings, FESTIVAL_DATES, _activeFestId} = state.snapshot();
   if(!savedAgenda||!savedAgenda.schedule.length) return'';
@@ -390,7 +394,8 @@ export function renderMiPlanCalendar(state){
   const nowMin=_festNowMin();
   if(activeMiPlanDay===null){
     const firstDayWithFilm=DAY_KEYS.findIndex(d=>schedule.some(s=>s.day===d));
-    activeMiPlanDay=nowDayIdx>=0?nowDayIdx:Math.max(0,firstDayWithFilm);
+    const _enCurso=nowDayIdx>=0?schedule.find(s=>!s.info&&!caida(s)&&screeningNow(s,nowMinDe(s))):null; // la de anoche puede seguir
+    activeMiPlanDay=_enCurso?DAY_KEYS.indexOf(_enCurso.day):nowDayIdx>=0?nowDayIdx:Math.max(0,firstDayWithFilm);
     // Alinear viewport con el día activo — replicable en futuros festivales
     miPlanViewStart=Math.max(0,Math.min(activeMiPlanDay,DAY_KEYS.length-2));
   }
@@ -402,7 +407,7 @@ export function renderMiPlanCalendar(state){
   // REGLA: rango dinámico — calcular desde los días visibles solamente.
   // Si los días visibles están vacíos, fallback al plan completo.
   // Buffer 30min en cada extremo, snapped a hora entera.
-  // Límites absolutos: nunca antes de las 9:00, nunca después de las 26:00.
+  // Límites absolutos: las 9:00 (o la hora de tu primera función, si es antes) y nunca después de las 26:00.
   // Clamp defensivo: vs/ve siempre dentro de [0, DAYS.length-1]. Si
   // miPlanViewStart quedó fuera de rango (festival más corto, estado restaurado,
   // race en el switch), no debe romper la pantalla. ve colapsa a vs en el último
@@ -431,7 +436,7 @@ export function renderMiPlanCalendar(state){
   });
   const _minStart=Math.min(..._allMins);
   const _maxEnd=Math.max(..._allMins);
-  const SH=Math.max(9, Math.floor((_minStart-30)/60));
+  const SH=_horaInicial(_minStart);
   const EH=Math.min(26, Math.ceil((_maxEnd+30)/60));
 
   const TOTAL=(EH-SH)*PPH;
@@ -474,7 +479,6 @@ export function renderMiPlanCalendar(state){
   const renderCol=(i,extraClass='')=>{
     const day=DAY_KEYS[i];
     const dayFilms=schedule.filter(s=>s.day===day).sort((a,b)=>toMin(a.time)-toMin(b.time));
-    const isPastDay=nowDayIdx>=0&&i<nowDayIdx;
     const isToday=i===nowDayIdx;
     const isActive=i===activeMiPlanDay;
 
@@ -519,9 +523,9 @@ export function renderMiPlanCalendar(state){
       const fMin=toMin(s.time)+_dly,dur=blockDuration(s);
       const top=PHDR+toPx(fMin);
       const blockH=Math.max(dur/60*PPH-4,20);
-      const isPast=isPastDay||(isToday&&screeningEnded(s,nowMin));
+      const isPast=nowDayIdx>=0&&screeningEnded(s,nowMinDe(s));
       const _cae=_grp.items.every(caida);
-      const isNow=!_cae&&isToday&&screeningNow(s,nowMin);
+      const isNow=!_cae&&nowDayIdx>=0&&screeningNow(s,nowMinDe(s));
       const type=mplanBlockType(s);
       const filmKey=(s._title||'')+s.time;
       const isActive=filmKey===_activeMiPlanFilm;
@@ -619,8 +623,8 @@ export function renderMiPlanCalendar(state){
     });
     dayTimed.forEach((s,idx)=>{
       const fMin=toMin(s.time),dur=blockDuration(s);
-      const isPast=isPastDay||(activeMiPlanDay===nowDayIdx&&screeningEnded(s,nowMin));
-      const isNow=!caida(s)&&activeMiPlanDay===nowDayIdx&&screeningNow(s,nowMin);
+      const isPast=nowDayIdx>=0&&screeningEnded(s,nowMinDe(s));
+      const isNow=!caida(s)&&nowDayIdx>=0&&screeningNow(s,nowMinDe(s));
       // F1 (Diario, 17 jul): el estado Vista vive EN LA FILA (in-situ, modelo
       // calendario) — atenuada + ✓ verde + estrellas. El Historial colapsable que
       // duplicaba esto se retiró; el repaso cross-día es el Diario (openDiary).
@@ -903,7 +907,7 @@ export function renderContextualHeader(state, consensus){
     //   En curso, "Termina en X min" (o Q&A) va en la línea del eyebrow, no en
     //   badge: así el título se lee completo (Juan, 16 dic 2026).
     //   Todo estado nuevo debe pasar este filtro antes de añadir badge.
-    const _nowMin=_festNowMin();
+    const _nowMin=nowMinDe(next);
     const _endMin=delayedEndMin(next); // fin de bloque + retraso (dueño único)
     const _leftMin=Math.max(0,_endMin-_nowMin);
     // Horas + minutos cuando pasa de 59 min ("En 5 h 35"), minutos pelados por debajo
@@ -1179,10 +1183,11 @@ export function renderPrioStrip(state, opts={}){
 }
 
 export function renderFilmListHTML(state){
-  const {FILMS, filmRatings, PRIO_LIMIT, prioritized, savedAgenda, watched, watchlist} = state.snapshot();
-  const prioList=[...prioritized].filter(titleStr=>!watched.has(titleStr));
-  const nonPrioList=[...watchlist].filter(titleStr=>!watched.has(titleStr)&&!prioritized.has(titleStr));
-  const watchedList=[...watched];
+  const {FILMS, filmRatings, PRIO_LIMIT, prioritized, savedAgenda, watchlist} = state.snapshot();
+  const vistas=yaVistas(); // también lo de tu Plan que ya terminó, como la ficha
+  const prioList=[...prioritized].filter(titleStr=>!vistas.has(titleStr));
+  const nonPrioList=[...watchlist].filter(titleStr=>!vistas.has(titleStr)&&!prioritized.has(titleStr));
+  const watchedList=[...vistas];
 
   if(!prioList.length&&!nonPrioList.length&&!watchedList.length){
     return emptyStateHero(ICONS.heart,t('empty_lo_que_agg'),t('empty_intereses_2'),t('plan_ir_programa'),'mnav-cartelera');
@@ -2012,7 +2017,7 @@ export function buildResultHTML(scenarios){
   const _fuera=_cola?` <span class="dato-linea">· ${_cola}</span>`:'';
   // Cuántas prioridades entraron (#1060): «· 3 prioridades» o «· 2 de 3
   // prioridades». Las vistas no cuentan: el planificador tampoco las busca.
-  const _prioVivas=[...prioritized].filter(x=>!watched.has(x)&&FILMS.some(fi=>fi.title===x&&!screeningPassed(fi)));
+  const _vistas=yaVistas(), _prioVivas=[...prioritized].filter(x=>!_vistas.has(x)&&FILMS.some(fi=>fi.title===x&&!screeningPassed(fi)));
   const _prioDentro=_prioVivas.filter(x=>sc.schedule.some(s=>s._title===x)).length;
   const _prioTxt=!_prioVivas.length?''
     :_prioDentro===_prioVivas.length
@@ -2182,7 +2187,7 @@ export function getSuggestions(){
   const byDay={};
 
   // Excluir siempre: ya en agenda o ya vistas
-  const hardExclude=new Set([...savedTitles,...watched]);
+  const hardExclude=new Set([...savedTitles,...yaVistas()]);
   // Para descubrimiento (Bloque 1): también excluir watchlist (ya las conoces)
   const seenDiscover=new Set([...hardExclude,...watchlist]);
   // Para recuperación (Bloque 2): solo excluir hardExclude
@@ -2394,14 +2399,15 @@ export function _scrollMiPlanToNow(){
     const todayStr = simTodayStr();
     const nowDayIdx = DAY_KEYS.findIndex(d => FESTIVAL_DATES[d] === todayStr);
     if(nowDayIdx < 0) return; // festival no en curso — no scrollear
-    const nowMin = _festNowMin();
+    const _viva = savedAgenda && savedAgenda.schedule.find(s => !s.info && !caida(s) && screeningNow(s, nowMinDe(s)));
+    const nowMin = _viva ? nowMinDe(_viva) : _festNowMin(); // la de anoche: al final de su día
     // Calcular SH igual que renderMiPlanCalendar (usamos plan completo como fallback)
     if(!savedAgenda || !savedAgenda.schedule.length) return;
     const allMins = savedAgenda.schedule.flatMap(s => {
       const st = toMin(s.time), en = st + blockDuration(s);
       return [st, en];
     });
-    const SH = Math.max(9, Math.floor((Math.min(...allMins) - 30) / 60));
+    const SH = _horaInicial(Math.min(...allMins));
     const nowTop = PHDR + (nowMin - SH * 60) / 60 * PPH;
     const viewH  = outer.clientHeight;
     // Centrar la nowline en el viewport, con un margen superior de 20%

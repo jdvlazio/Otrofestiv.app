@@ -11,7 +11,7 @@
 import { FESTIVAL_CONFIG } from '../config.js';
 import { toMin, minToStr, _durMatch, parseDur, _festDate, festivalEnded } from '../domain/time.js';
 import { _resolveVenue } from '../domain/festival.js';
-import { _cutSalida, blockDuration, effectiveDuration, durationForTravel, screeningPassed, _djb2, _titleSeed, _mulberry32, shuffle, scoreFilm } from '../domain/film.js';
+import { _cutSalida, blockDuration, effectiveDuration, durationForTravel, screeningPassed, _djb2, _titleSeed, _mulberry32, shuffle, scoreFilm, yaVistas } from '../domain/film.js';
 // screeningPlannable: NO lo usa este módulo directamente — lo consume
 // _mkCalcWorker vía _SCHED_PURE_FNS. Sin este import el build del worker moría con
 // ReferenceError y TODO cálculo caía al fallback síncrono en el main thread —
@@ -133,6 +133,10 @@ document.addEventListener('visibilitychange',function(){
 // caminos: worker, fallback síncrono y sugerencias.
 export function _planCityVenues(){ return planCityVenues(); } // dueño: view/helpers
 
+// _porPlanear — tus Intereses que faltan por ver: lo que tu Plan ya cumplió no se
+// vuelve a proponer en otra función.
+function _porPlanear(){ const v=yaVistas(); return [...watchlist].filter(x=>!v.has(x)); }
+
 export function runCalc(){
   if(festivalEnded()){showToast(t('notice_fest_term'),'info');return;}
   // Queda constancia de que en este festival YA se calculó. Va acá, en la única
@@ -195,7 +199,7 @@ export function runCalc(){
       _runCalcSync(btn,res);
     };
     worker.postMessage({
-      titles:[...watchlist],
+      titles:_porPlanear(),
       films:FILMS,
       planVenues:globalThis.PLAN_CITY_VENUES?[...globalThis.PLAN_CITY_VENUES]:null,
       watched:[...watched],
@@ -216,7 +220,7 @@ export function runCalc(){
 
 function _runCalcSync(btn,res){
   try{
-    const scenarios=computeScenarios([...watchlist]);
+    const scenarios=computeScenarios(_porPlanear());
     cachedResult={scenarios,currentIdx:0,_algorithmCount:scenarios.length,_inputSnapshot:planInputSignature()};
     renderAgenda(); // re-render Planear → Estado 2 (corpus muta + strip resuelto + resultado)
   }catch(err){

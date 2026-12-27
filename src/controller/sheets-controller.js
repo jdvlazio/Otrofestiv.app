@@ -25,7 +25,7 @@ import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
-import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, caida } from '../domain/film.js';
+import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
 // Vivía acá un driver rAF que pisaba radio+opacidad por frame. Medido en device
@@ -1826,15 +1826,17 @@ function _coord(sc, conCiudad){
 
 function _checkRecalcOpportunity(){
   if(!savedAgenda||!savedAgenda.schedule.length) return;
-  const planTitles=new Set(savedAgenda.schedule.map(s=>s._title));
-  const candidates=[...watchlist].filter(t=>!planTitles.has(t)&&!watched.has(t));
+  const planTitles=new Set(savedAgenda.schedule.map(s=>s._title)), vistas=yaVistas();
+  const vivas=savedAgenda.schedule.filter(s=>!caida(s));
+  const candidates=[...watchlist].filter(t=>!planTitles.has(t)&&!vistas.has(t));
   const hasOpportunity=candidates.some(t=>{
     // El aviso ofrece algo para AGREGAR AL PLAN → mismo predicado que el plan
     // (si no, ofrece una oportunidad en una ciudad que el filtro descartó).
-    return plannableScreens(t).length>0;
+    // Y que quepa: si toda función choca con tu Plan, no hay nada que recalcular.
+    return plannableScreens(t).some(f=>!vivas.some(s=>s.day===f.day&&screensConflict(s,f)));
   });
   if(hasOpportunity){
-    showActionToast(t('toast_horario_lib'),'Recalcular',()=>{
+    showActionToast(t('toast_horario_lib'),t('av_recalcular'),()=>{
       switchMainNav('mnav-planner');showAgView();setTimeout(runCalc,300);
     },5000);
   }

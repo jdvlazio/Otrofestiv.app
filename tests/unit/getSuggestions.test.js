@@ -55,6 +55,8 @@ function load(opts = {}) {
       savedAgenda: 'savedAgenda' in opts ? opts.savedAgenda : { schedule: [] },
       watchlist: opts.watchlist || new Set(),
       watched: opts.watched || new Set(),
+      // yaVistas (27 dic): vistas a mano + lo que el Plan ya cumplió; la cubre cinco-verdades-3.
+      yaVistas: opts.yaVistas || (() => opts.watched || new Set()),
       lastRemovedSlots: opts.lastRemovedSlots || [],
       screeningPassed: s => passed.has(s._title || s.title),
       // «Sigue en el Plan» (20 sep 2026, #918): lo que no TERMINÓ, no lo que «ya
