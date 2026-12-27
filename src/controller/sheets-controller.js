@@ -26,7 +26,7 @@ import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveStat
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
 import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica } from '../domain/film.js';
-import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas } from '../domain/schedule.js';
+import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
 // Vivía acá un driver rAF que pisaba radio+opacidad por frame. Medido en device
 // con el video de Juan (7 de 7 aperturas): progresaba hasta ~68%, se congelaba
@@ -860,7 +860,7 @@ function _findParentPrograms(cortoTitle){
 }
 
 // `existentes`: la entrada que choca, o la lista entera (cada una con su tarjeta,
-// y confirmar saca esas mismas). `sale`: título que el usuario ya pidió cambiar y
+// y confirmar saca esas mismas). `sale`: la función que el usuario ya pidió cambiar y
 // que se va SOLO al confirmar; cancelar no toca el Plan.
 export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sale=null}={}){
   const _todas=[].concat(existentes), existingEntry=_todas[0];
@@ -958,7 +958,7 @@ function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale){
   if(!r) return null;
   const inc={...incomingScreen,_title:incomingTitle};
   const primera=r.primera==='a'?inc:existingEntry;
-  const otras=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!sameEntry(s,existingEntry)&&s._title!==sale);
+  const otras=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!sameEntry(s,existingEntry)&&!esLaQueSale(s,sale));
   // la nueva (recortada si es la primera) no puede chocar con el resto del Plan
   const nueva=r.primera==='a'?{...inc,salida:r.salida}:inc;
   if(otras.some(s=>screensConflict(nueva,s))) return null;
@@ -968,8 +968,8 @@ function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale){
 // Lo que el cambio dejó pendiente hasta confirmar: sacar la vieja (recordándola
 // para poder restaurarla) y sumar la nueva a Intereses.
 function _aplicarCambioPendiente(incomingTitle, sale){
-  if(sale&&sale===incomingTitle) commitPlan(a=>a&&{...a,schedule:a.schedule.filter(s=>s._title!==sale)});
-  else if(sale) _removePlanItem(sale);
+  if(sale&&sale.title===incomingTitle) commitPlan(a=>a&&{...a,schedule:a.schedule.filter(s=>!esLaQueSale(s,sale))});
+  else if(sale) _removePlanItem(sale.title, sale);
   if(!watchlist.has(incomingTitle)){
     state.batchUpdate({watchlist:state._addToSet(watchlist,incomingTitle), watched:state._delFromSet(watched,incomingTitle)});
     saveState('wl','watched');
@@ -1829,14 +1829,14 @@ function _checkRecalcOpportunity(){
   }
 }
 
-export function _removePlanItem(title){
+export function _removePlanItem(title, sale={title}){
   if(!savedAgenda) return;
-  const removed=savedAgenda.schedule.find(s=>s._title===title);
+  const removed=savedAgenda.schedule.find(s=>esLaQueSale(s,sale));
   if(removed){
     state.update('lastRemovedSlots', arr => [{...removed,_isRestored:true}, ...arr.filter(r=>r._title!==removed._title)].slice(0,MAX_REMEMBERED_SLOTS));
     saveLastSlot();
   }
-  commitPlan(a=>{const sch=a.schedule.filter(s=>s._title!==title);return sch.length?{...a,schedule:sch}:null;});
+  commitPlan(a=>{const sch=a.schedule.filter(s=>!esLaQueSale(s,sale));return sch.length?{...a,schedule:sch}:null;});
   saveSavedAgenda();
 }
 

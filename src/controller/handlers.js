@@ -19,7 +19,7 @@ import { _getProgramaPhase, _reRenderIntereses, _updateProgramaActiveFilter, ini
 import { searchClose, seccionClose } from './overlays.js';
 import { dayFullyPassed, festivalEnded, simNow, toMin } from '../domain/time.js';
 import { scoreFilm, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase } from '../domain/film.js';
-import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida, loQueDesplaza } from '../domain/schedule.js';
+import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida, loQueDesplaza, esLaQueSale } from '../domain/schedule.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
@@ -562,7 +562,7 @@ export function addSuggestion(title,day,time,opts){
       // obra el mismo día pueden solaparse, y sin esto se agenda un imposible.
       const _chocan=loQueDesplaza(sa.schedule, screen, opts.repetir?[]:[title]);
       if(_chocan.length){
-        openConflictSheet(title, screen, _chocan, {sale:opts.repetir?null:title});
+        openConflictSheet(title, screen, _chocan, {sale:opts.repetir?null:{title}});
         return;
       }
       // En `repetir` la otra función SE QUEDA; en add/swap el filter no-opea
@@ -622,7 +622,7 @@ export function forceInclude(title){
   for(const s of screens){
     for(const c of sc.schedule){
       if(screensConflict(s,c)){
-        confirmReplace(c._title, title, s.day, s.time, true);
+        confirmReplace(c._title, title, s.day, s.time, true, c);
         return;
       }
     }
@@ -753,7 +753,9 @@ function _salenDelEscenario(newTitle,day,time){
   return screen?loQueDesplaza(sc.schedule,screen,[newTitle]).map(s=>s._title):[];
 }
 
-export function confirmReplace(removedTitle,newTitle,day,time,isScenario){
+// `rm`: día y hora de la función que se cambia (la obra puede estar en otra más).
+export function confirmReplace(removedTitle,newTitle,day,time,isScenario,rm){
+  const _sale=removedTitle?{title:removedTitle,day:rm&&rm.day,time:rm&&rm.time}:null;
   // 1. READ — args + state (snapshot del state se hace dentro del closure
   // porque el handler se ejecuta tras el user click, no inmediato)
   const{displayTitle:dt}=parseProgramTitle(newTitle);
@@ -794,7 +796,7 @@ export function confirmReplace(removedTitle,newTitle,day,time,isScenario){
           const idx=cachedResult.currentIdx||0;
           const sc=cachedResult.scenarios[idx];
           const _fuera=loQueDesplaza(sc.schedule,screen,[newTitle]);
-          let newSchedule=sc.schedule.filter(s=>s._title!==removedTitle&&s._title!==newTitle&&!_fuera.includes(s));
+          let newSchedule=sc.schedule.filter(s=>!esLaQueSale(s,_sale)&&s._title!==newTitle&&!_fuera.includes(s));
           newSchedule=[...newSchedule,{...screen,_title:newTitle}]
             .sort((x,y)=>DAY_KEYS.indexOf(x.day)-DAY_KEYS.indexOf(y.day)||toMin(x.time)-toMin(y.time));
           let newExcluded=(sc.excluded||[]).filter(t=>t!==newTitle);
@@ -821,9 +823,9 @@ export function confirmReplace(removedTitle,newTitle,day,time,isScenario){
         // cancelar en la hoja dejaba el Plan sin ella. Ahora la saca la hoja al
         // confirmar (`sale`); cancelar deja el Plan y los Intereses como estaban.
         const _sa=state.get('savedAgenda');
-        const _chocan=loQueDesplaza(_sa&&_sa.schedule, screen, [newTitle,removedTitle]);
-        if(_chocan.length){ _expandedFilm=''; renderAgenda(); openConflictSheet(newTitle, screen, _chocan, {sale:removedTitle}); return; }
-        if(removedTitle) _removePlanItem(removedTitle);
+        const _chocan=loQueDesplaza(_sa&&_sa.schedule.filter(s=>!esLaQueSale(s,_sale)), screen, [newTitle]);
+        if(_chocan.length){ _expandedFilm=''; renderAgenda(); openConflictSheet(newTitle, screen, _chocan, {sale:_sale}); return; }
+        if(_sale) _removePlanItem(removedTitle, _sale);
         if(!watchlist.has(newTitle)){state.update('watchlist', s=>state._addToSet(s,newTitle));saveWL();}
         commitPlan(a=>{const b=a||{schedule:[]};return {...b,
           schedule: [...b.schedule.filter(s=>s._title!==newTitle), {...screen,_title:newTitle}]
