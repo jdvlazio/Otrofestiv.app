@@ -4,6 +4,7 @@
 // (runCalc). Cero lets unbridged (todo viewstate ya bridgeado). Sin ciclos:
 // view no importa controller; calc es leaf.
 
+import { searchClose } from './overlays.js';
 import { FESTIVAL_CONFIG } from '../config.js';
 import { ICONS, _secLabelFull } from '../view/components.js';
 import { venueSelLabel, diasDeCiudad } from '../view/helpers.js';
@@ -48,6 +49,8 @@ export function renderActiveView(){
 export function switchMainNav(id){
   if(id==='mnav-miplan') activeMiPlanDay=null; // recalcula día actual al entrar
   activeMNav=id;
+  // La ficha se abre encima del buscador: si desde ella te vas a otra pestaña, no queda tapándola.
+  if(document.getElementById('search-input')?.value) searchClose(false);
   document.querySelectorAll('.main-nav-tab').forEach(t=>t.classList.remove('on'));
   const el=document.getElementById(id);if(el) el.classList.add('on');
   // nav-row solo visible en tab Programa

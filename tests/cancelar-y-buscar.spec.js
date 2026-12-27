@@ -114,9 +114,9 @@ test('CB8 — la búsqueda dice cuántas hay y las muestra todas; al escribir ot
   await page.locator('#search-input').fill('colombia');
   const obras = page.locator('[data-action="searchOpenFilm"],[data-action="searchOpenCorto"]');
   await expect(obras).toHaveCount(5);
-  await expect(page.locator('.search-todas')).toHaveText('Ver las 26 obras');
+  await expect(page.locator('.search-todas')).toHaveText('Ver las 64 obras');   // desde el 27 dic 2026 también los cortos de Colombia
   await page.locator('.search-todas').click();
-  await expect(obras).toHaveCount(26);
+  await expect(obras).toHaveCount(64);
   await expect(page.locator('.search-todas')).toHaveCount(0);
   await expect(page.locator('[data-action="searchVenue"]').first()).toBeAttached();
   await page.locator('#search-input').fill('colombi');

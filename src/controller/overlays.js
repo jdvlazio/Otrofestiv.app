@@ -1,17 +1,20 @@
 // ── src/controller/overlays.js ────────────────────────────────────────────────
 // p8 Step 7d-2 — Overlays del controller (leaf): seccion + search + lugar
-// dropdowns + fuzzyMatch/normalize (utils de búsqueda). No llama a mutators/
+// dropdowns; el motor de búsqueda vive en domain/busqueda.js. No llama a mutators/
 // filters (7d-3); importa view + pipeline + sheets-controller. normTitle vía
 // globalThis bridge. Roster/viewstate vía bridge.
 
 import { FILM_CATEGORY_LABEL, FILM_CATEGORY_ORDER, SECTION_ORDER_LIST } from '../config.js';
 import { ICONS, _secLabelFull, parseProgramTitle, SEC_GRATIS, SEC_QA, SEC_FILTRO_EMOJI } from '../view/components.js';
-import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, secMatches } from '../view/helpers.js';
+import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel } from '../view/helpers.js';
 import { storage } from '../storage/storage.js';
 import { _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
 import { t } from '../i18n/i18n.js';
+import { buscar, crearIndice, gentilicios } from '../domain/busqueda.js';
+import { isShortFilm, screeningPassed } from '../domain/film.js';
+import { festivalEnded } from '../domain/time.js';
 import { _updateProgramaActiveFilter } from './pipeline.js';
-import { countryToFlags } from './sheets-controller.js';
+import { countryToFlags, _genreEN } from './sheets-controller.js';
 import { paisesEn } from '../domain/banderas.js';
 
 // _dropRight — posición horizontal de un panel de filtro, ACOTADA al viewport.
@@ -204,7 +207,7 @@ export function searchOpen(){
     if(inp){
       inp.focus();
       // Si hay texto previo, disparar búsqueda inmediatamente
-      if(inp.value.trim()) searchQuery();
+      _pintado=null; searchQuery();   // sin texto pinta las recientes
     }
   });
 }
@@ -218,6 +221,7 @@ export function searchClose(volver=true){
     setTimeout(()=>{ overlay.style.display = 'none'; }, 150);
   }
   if(inp){ inp.value = ''; inp.blur(); }
+  _sIdx=null; _personaSel=null; _pintado=null;
   if(results) results.innerHTML = '';
   if(volver&&_searchDesde&&_searchDesde.nav===activeMNav) window.scrollTo({top:_searchDesde.y, behavior:'instant'});
   _searchDesde=null;
@@ -248,58 +252,57 @@ export function searchPositionOverlay(){
 // DÍAS, cada grupo con su conteo. Obra → abre la ficha; persona → muestra sus
 // obras; lugar y día → aplican el filtro que ya existe en Programa. El índice se
 // arma una vez por catálogo (FILMS cambia de identidad al cargar un festival).
-const _fold=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
 let _sIdx=null, _sIdxFilms=null;
+const _corto=(prog,item)=>({_isCortoItem:true,_prog:prog,title:item.title,country:item.country,duration:item.duration,
+  flags:item.flags||countryToFlags(item.country||''),section:prog.section,is_cortos:false});
 function _searchIndex(){
   if(_sIdx&&_sIdxFilms===FILMS) return _sIdx;
-  const personas={}, lugares={}, dias={};
-  const vistas=new Set();
+  const personas={}, lugares={}, dias={}, obras=new Map();
+  // «A, B y C» → tres personas.
+  const _dirs=d=>String(d||'').split(/\s*(?:,|;|\sy\s|\s&\s|\sand\s)\s*/).map(x=>x.trim()).filter(x=>x.length>2);
+  const _suma=(n,k,x)=>{ (personas[n]=personas[n]||new Map()).set(k,x); };
+  const _campos=(o,sec)=>({persona:o.director,pais:[o.country,paisesEn(o.country,_lang),gentilicios(o.country)],genero:[o.genre,_genreEN(o.genre)],seccion:sec});
+  const _dia=d=>{const m=+(FESTIVAL_DATES[d]||d).slice(5,7);
+    return dayLabelLong(d)+' '+(m?['es-CO','en-US'].map(l=>new Date(2026,m-1,15).toLocaleDateString(l,{month:'long'})).join(' '):'');};
   FILMS.forEach(f=>{
-    // Personas: una vez por obra (no por función). «A, B y C» → tres personas.
-    // Los cortos de un programa cuentan con su propia dirección: en Popayán los
-    // 116 créditos están ahí y ninguno en el programa.
-    const _dirs=d=>String(d||'').split(/\s*(?:,|;|\sy\s|\s&\s|\sand\s)\s*/).map(x=>x.trim()).filter(x=>x.length>2);
-    const _suma=(n,k,item)=>{ (personas[n]=personas[n]||new Map()).set(k,item); };
-    if(!vistas.has(f.title)){
-      vistas.add(f.title);
-      if(!f.film_list?.length) _dirs(f.director).forEach(n=>_suma(n,f.title,f));
-      (f.film_list||[]).forEach(item=>_dirs(item.director).forEach(n=>_suma(n,'c:'+item.title,
-        {_isCortoItem:true,_prog:f,title:item.title,country:item.country,duration:item.duration,
-         flags:item.flags||countryToFlags(item.country||''),section:f.section,is_cortos:false})));
+    const cortos=f.film_list||[];
+    // Una vez por obra (no por función).
+    if(!obras.has(f.title)){
+      const etiqueta=[cortos.length||f.is_cortos||isShortFilm(f)?'cortos '+t('label_cortos'):''];
+      obras.set(f.title,{x:f,titulos:[f.title,f.title_en,f.title_es],funciones:[],
+        campos:{..._campos(f,f.section),etiqueta,programa:cortos.flatMap(i=>[i.title,i.title_en,i.title_es,i.director,i.genre])}});
+      if(!cortos.length) _dirs(f.director).forEach(n=>_suma(n,f.title,f));
     }
-    const filas=f.screenings&&f.screenings.length?f.screenings:[f];
-    filas.forEach(s=>{
-      const v=s.venue||f.venue;
+    // Los cortos cuentan con su propia dirección: en Popayán los 116 créditos están
+    // ahí y ninguno en el programa. Su título en inglés también se busca.
+    cortos.forEach(i=>{
+      const k='c:'+i.title;
+      _dirs(i.director).forEach(n=>_suma(n,k,_corto(f,i)));
+      if(!obras.has(k)&&!obras.has(i.title)) obras.set(k,{x:_corto(f,i),titulos:[i.title,i.title_en,i.title_es],funciones:[],
+        campos:{..._campos(i,f.section),etiqueta:'cortos '+t('label_cortos')}});
+    });
+    (f.screenings?.length?f.screenings.map(s=>({...f,...s})):[f]).forEach(s=>{
+      const v=s.venue, c=v?vcfg(v):{}, city=v?filterCity(v):'';
       if(v){
-        const c=vcfg(v), short=c.short||v, city=filterCity(v);
-        const k=city+SEDE_SEP+short;
+        const short=c.short||v, k=city+SEDE_SEP+short;
         (lugares[k]=lugares[k]||{key:'sede:'+k,label:short,city,n:0}).n++;
       }
-      const d=s.day||f.day;
-      if(d) dias[d]=(dias[d]||0)+1;
+      if(s.day) dias[s.day]=(dias[s.day]||0)+1;
+      const fn={x:s,campos:{sede:v?[c.short||v,sala(s)]:[],ciudad:[c.city,city],dia:s.day?_dia(s.day):[],
+        etiqueta:[s.is_free===true?'gratis free':'',s.has_qa?'qa':'']}};
+      if(!s._cancelled) [f.title,...cortos.map(i=>'c:'+i.title)].forEach(k=>obras.get(k)?.funciones.push(fn));
     });
   });
-  _sIdx={
-    personas:Object.entries(personas).map(([name,m])=>({name,fold:_fold(name),n:m.size,obras:[...m.values()]})),
-    lugares:Object.values(lugares).map(l=>({...l,fold:_fold(l.label)})),
-    dias:Object.entries(dias).map(([key,n])=>{const lbl=dayLabelLong(key);return{key,label:lbl,fold:_fold(lbl)+' '+_fold(key),n};}),
-  };
+  _sIdx=crearIndice([...obras.values()],{
+    personas:Object.entries(personas).map(([name,m])=>({x:{name,n:m.size,obras:[...m.values()]},n:m.size,texto:name})),
+    lugares:Object.values(lugares).map(l=>({x:l,n:l.n,texto:l.label+' '+l.city})),
+    dias:Object.entries(dias).map(([key,n])=>({x:{key,label:dayLabelLong(key),n},texto:_dia(key)})),
+  });
+  _sIdx.porObra=new Map([...obras].map(([k,o])=>[k,o.funciones.map(fn=>fn.x)]));
   _sIdxFilms=FILMS;
   return _sIdx;
 }
 const _cnt=(n,uno,varios)=>n===1?t(uno):t(varios,{n});
-export function _searchGroups(q){
-  const qf=_fold(q);
-  if(qf.length<2) return {personas:[],lugares:[],dias:[]};
-  const idx=_searchIndex();
-  // Palabra que EMPIEZA con lo escrito: «mar» halla «Marta» y «martes», no «Omar».
-  const hit=fold=>fold.split(/[\s·\-–—]+/).some(w=>w.startsWith(qf))||fold.startsWith(qf);
-  return {
-    personas:idx.personas.filter(p=>hit(p.fold)).sort((a,b)=>b.n-a.n).slice(0,3),
-    lugares:idx.lugares.filter(l=>hit(l.fold)).sort((a,b)=>b.n-a.n).slice(0,3),
-    dias:idx.dias.filter(d=>hit(d.fold)).slice(0,3),
-  };
-}
 let _personaSel=null;
 export function searchPersona(name){
   _personaSel=name;
@@ -308,56 +311,36 @@ export function searchPersona(name){
   searchQuery();
 }
 
-export function _searchAll(q){
-  // Motor único: fuzzyMatch scoring en títulos + cortos individuales.
-  // Reemplaza los tres motores paralelos anteriores.
-  if(!q) return[];
-  const ql=_fold(q);
-  const seen=new Set();
-  const results=[];
+export function _searchAll(q){ return buscar(_searchIndex(),q).obras.map(o=>o.x); }
 
-  // 1. Programas y películas (deduplicados por título)
-  const titleMap={};
-  FILMS.forEach(f=>{if(!titleMap[f.title]) titleMap[f.title]=f;});
-  Object.values(titleMap).forEach(f=>{
-    const r1=fuzzyMatch(q,f.title);
-    // Títulos alternos: el usuario busca lo que TIENE DELANTE, y la única pista
-    // frente a él es el afiche. Cuando nuestro póster viene con el arte de
-    // distribución en español y el festival titula en otro idioma, esas dos
-    // cosas no coinciden: «Hoja seca» en el afiche sobre una ficha que se llama
-    // «Dry Leaf» (Cinemancia 2026, título correcto por doctrina — así lo publica
-    // el festival). Medido: buscar «hoja» daba «Sin resultados».
-    // Un solo dueño para todos los alternos, así agregar otro idioma no vuelve
-    // a tocar la fórmula del puntaje.
-    const rAlt=[f.title_en,f.title_es].filter(Boolean)
-      .reduce((mej,alt)=>{const r=fuzzyMatch(q,alt);return r.score>mej.score?r:mej;},{match:false,score:0});
-    const secScore=_fold(f.section).includes(ql)?0.3:0;
-    const cntScore=_fold(`${f.country||''} ${paisesEn(f.country,_lang)}`).includes(ql)?0.2:0;
-    const score=Math.max(r1.score,rAlt.score)+secScore+cntScore;
-    if((r1.match||rAlt.match||secScore||cntScore)&&!seen.has(f.title)){
-      seen.add(f.title);
-      results.push({...f,_score:score});
-    }
-  });
-
-  // 2. Cortos individuales dentro de film_list
-  FILMS.filter(f=>f.film_list?.length).forEach(prog=>{
-    prog.film_list.forEach(item=>{
-      const r=fuzzyMatch(q,item.title);
-      if(r.match&&!seen.has(item.title)){
-        seen.add(item.title);
-        results.push({_isCortoItem:true,_prog:prog,_score:r.score,
-          title:item.title,country:item.country,duration:item.duration,
-          flags:item.flags||countryToFlags(item.country||''),section:prog.section,is_cortos:false});
-      }
-    });
-  });
-
-  return results.sort((a,b)=>b._score-a._score);   // cuántas se ven lo decide searchQuery
+// _proxima — cuándo y dónde se ve: la primera función que todavía alcanzás, en tu
+// ciudad si elegiste una. Si lo escrito nombra un día o un lugar, la de ese día o lugar.
+function _siguiente(f,funciones){
+  const todas=funciones||_searchIndex().porObra.get((f._isCortoItem?'c:':'')+f.title)||[];
+  if(!todas.length) return 'cancelada';          // el índice solo guarda las que siguen en pie
+  let l=todas.filter(s=>s.day&&s.time&&!screeningPassed(s));
+  if(!l.length) return todas.some(s=>s.day&&s.time)?'paso':null;
+  if(isCitySel(activeVenue)&&!funciones){ const aca=l.filter(s=>venueMatches(s.venue,activeVenue)); if(aca.length) l=aca; }
+  return l.sort((a,b)=>_cuando(a).localeCompare(_cuando(b)))[0];
 }
+function _proxima(s){
+  if(!s||festivalEnded()) return '';
+  if(typeof s==='string') return t(s==='paso'?'ya_paso':'notice_cancelada');
+  const lugar=[s.venue?vcfg(s.venue).short||s.venue:'',venueCity(s.venue)].filter(Boolean).join(' · ');
+  return [isToday(s.day)?t('bar_hoy'):dayLabel(s.day),s.info?abiertaLabel(s):s.time,lugar].filter(Boolean).join(' · ');
+}
+const _cuando=s=>(FESTIVAL_DATES[s.day]||s.day)+' '+s.time.padStart(5,'0');
+
+// Recientes: lo último que ABRISTE desde el buscador (no cada letra). Solo en este
+// teléfono y por festival.
+export function searchReciente(texto){
+  storage.setBuscadas([texto,...storage.getBuscadas().filter(x=>x!==texto)].slice(0,5));
+}
+export function searchUsar(texto){ const i=document.getElementById('search-input'); if(i) i.value=texto; searchQuery(); }
+export function searchBorrar(){ storage.setBuscadas([]); _pintado=null; searchQuery(); }
 
 // «Ver las N obras»: vale para lo que está escrito; al cambiarlo, vuelve el corte.
-let _searchTodas=null;
+let _searchTodas=null, _pintado=null;
 export function searchTodas(){
   _searchTodas=document.getElementById('search-input')?.value.trim()||null;
   searchQuery();
@@ -369,42 +352,65 @@ export function searchQuery(){
   if(!inp || !results) return;
   const q = inp.value.trim();
   if(_personaSel&&q!==_personaSel) _personaSel=null;
+  // El campo avisa hasta tres veces por tecla (sin-inline.js): se pinta una.
+  const _pide=[q,_searchTodas===q,_personaSel].join('|');
+  if(_pide===_pintado) return;
+  _pintado=_pide;
 
-  if(!q){ results.innerHTML = ''; return; }
-
-  // Persona elegida → sus obras, y nada más (ya se sabe a quién busca).
-  const _pf=_personaSel?_fold(_personaSel):null;
-  const matches = _pf
-    ? ((_searchIndex().personas.find(p=>p.fold===_pf)||{}).obras||[])
-    : _searchAll(q);
-  const g = _pf ? {personas:[],lugares:[],dias:[]} : _searchGroups(q);
-  // Con grupos debajo, 5 obras: con 10 los grupos quedaban fuera de la pantalla.
-  // El corte se DICE: «colombia» en MIDBO mostraba 5 de 26 como si fueran todas.
-  const _total=matches.length, _tope=(g.personas.length||g.lugares.length||g.dias.length)?5:10;
-  const _corta=!_pf&&_searchTodas!==q&&_total>_tope;
-  if(_corta) matches.length=_tope;
-
-  if(!matches.length&&!g.personas.length&&!g.lugares.length&&!g.dias.length){
-    results.innerHTML = `<div class="search-empty">${emptyState(ICONS.search,t('search_sin_res_para')+' “'+q+'”')}</div>`;
+  const _q=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  // Grupos sin póster: el ícono ocupa su lugar, mismo renglón que una obra.
+  const _row=(attrs,icon,label,meta)=>'<div class="search-item" role="button" '+attrs+'>'
+    +'<div class="search-item-icon">'+icon+'</div>'
+    +'<div class="search-item-info"><div class="search-item-title">'+_q(label)+'</div>'
+    +(meta?'<div class="search-item-meta">'+meta+'</div>':'')+'</div>'
+    +'<div class="search-item-arrow">›</div></div>';
+  if(!q){
+    const rec=storage.getBuscadas();
+    results.innerHTML = rec.length?`<div class="search-section-hdr search-rec">${t('search_recientes')}<button data-action="searchBorrar">${t('search_borrar')}</button></div>`
+      +rec.map(x=>_row(`data-action="searchUsar" data-texto="${_q(x)}"`,ICONS.history,x,'')).join(''):'';
     return;
   }
 
-  const _q=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  // Persona elegida → sus obras, y nada más (ya se sabe a quién busca).
+  const idx=_searchIndex();
+  const _pf=_personaSel&&idx.grupos.personas.find(p=>p.x.name===_personaSel);
+  const r=_pf?{obras:_pf.x.obras.map(x=>({x,titulo:true})),personas:[],lugares:[],dias:[]}:buscar(idx,q);
+  const g=r;
+  // Con grupos, 5 obras: con 10 los grupos quedaban fuera de la pantalla.
+  // El corte se DICE: «colombia» en MIDBO mostraba 5 de 26 como si fueran todas.
+  // Un lugar o un día trae obras por su función: primero la que sigue, al final las que ya pasaron.
+  const _sig=o=>o.sig===undefined?(o.sig=_siguiente(o.x,o.funciones)):o.sig;
+  const _orden=o=>_sig(o)&&typeof o.sig!=='string'?_cuando(o.sig):'9999';
+  if(r.obras.length&&r.obras.every(o=>o.soloFuncion)) r.obras.sort((a,b)=>_orden(a).localeCompare(_orden(b)));
+  const _total=r.obras.length, _tope=(g.personas.length||g.lugares.length||g.dias.length)?5:10;
+  const _corta=!_pf&&_searchTodas!==q&&_total>_tope;
+  const vistas=_corta?r.obras.slice(0,_tope):r.obras;
+  const matches=vistas.map(o=>o.x);
+  // Lo que se escribió es una persona, un lugar o un día, no un título: va primero.
+  const _gruposAntes=!vistas.some(o=>o.titulo);
+
+  if(!matches.length&&!g.personas.length&&!g.lugares.length&&!g.dias.length){
+    results.innerHTML = `<div class="search-empty">${emptyState(ICONS.search,t('search_sin_res_para')+' “'+_q(q)+'”')}</div>`;
+    return;
+  }
+
   const hasCortos=matches.some(f=>f._isCortoItem);
   const hasFilms=matches.some(f=>!f._isCortoItem);
   const hdr=hasFilms&&hasCortos?t('search_resultados')||'Resultados':hasCortos?t('label_cortos')||'Cortometrajes':t('planear_peliculas');
   const obras = !matches.length ? '' : `<div class="search-section-hdr">${hdr}</div>`
-    + matches.map(f=>{
+    + vistas.map(o=>{
+      const f=o.x;
       const{displayTitle,progSuffix}=parseProgramTitle(f.title);
       const poster=getFilmPoster(f)||'';
       const _dur=f.duration!=null?String(f.duration):'';
       const meta=f._isCortoItem
         ?t('label_cortometraje')+(f._prog?' · '+parseProgramTitle(f._prog.title).displayTitle:'')
         :(_dur?_dur.replace(/\s*min\s*$/i,'')+' min':'')+(f.section?' · '+f.section.replace(/^[^ ]+ /,''):'');
+      const prox=_proxima(_sig(o));
       const _siAttrs=f._isCortoItem
         ?`data-action="searchOpenCorto" data-title="${_q(f.title)}" data-country="${_q(f.country||'')}" data-dur="${_q(_dur)}" data-section="${_q(f.section||'')}" data-flags="${_q(f.flags||'🌍')}"`
         :`data-action="searchOpenFilm" data-title="${_q(f.title)}"`;
-      return '<div class="search-item" '+_siAttrs+'>'
+      return '<div class="search-item" role="button" '+_siAttrs+'>'
         +(poster?'<img class="search-item-poster" src="'+poster+'" data-err="quitar" alt="" loading="lazy">'
                 :'<div class="search-item-poster"></div>')
         +'<div class="search-item-info">'
@@ -412,22 +418,19 @@ export function searchQuery(){
         +(progSuffix?'<span class="txt-amber-sm"> '+progSuffix+'</span>':'')
         +'</div>'
         +'<div class="search-item-meta">'+meta+'</div>'
+        +(prox?'<div class="search-item-meta search-item-prox">'+_q(prox)+'</div>':'')
         +'</div>'
         +'<div class="search-item-arrow">›</div>'
         +'</div>';
     }).join('');
-  // Grupos sin póster: el ícono ocupa su lugar, mismo renglón que una obra.
-  const _row=(attrs,icon,label,meta)=>'<div class="search-item" '+attrs+'>'
-    +'<div class="search-item-icon">'+icon+'</div>'
-    +'<div class="search-item-info"><div class="search-item-title">'+_q(label)+'</div>'
-    +'<div class="search-item-meta">'+meta+'</div></div>'
-    +'<div class="search-item-arrow">›</div></div>';
   const _grp=(key,items)=>items.length?`<div class="search-section-hdr">${t(key)}</div>`+items.join(''):'';
   const _mas=_corta?`<div class="search-item search-todas" role="button" data-action="searchTodas"><div class="search-item-info"><div class="search-item-title">${t('search_ver_todas',{n:_total})}</div></div><div class="search-item-arrow">${ICONS.chevronD}</div></div>`:'';
-  results.innerHTML = obras + _mas
-    + _grp('search_grp_personas', g.personas.map(p=>_row(`data-action="searchPersona" data-name="${_q(p.name)}"`,ICONS.user,p.name,_cnt(p.n,'search_1_obra','search_n_obras'))))
+  const _bloqueObras=obras+_mas;
+  const _bloqueGrupos=_grp('search_grp_personas', g.personas.map(p=>_row(`data-action="searchPersona" data-name="${_q(p.name)}"`,ICONS.user,p.name,_cnt(p.n,'search_1_obra','search_n_obras'))))
     + _grp('search_grp_lugares', g.lugares.map(l=>_row(`data-action="searchVenue" data-venue="${_q(l.key)}"`,ICONS.pin,l.label,(l.city&&festivalCities(FILMS).length>1?_q(l.city)+' · ':'')+_cnt(l.n,'search_1_funcion','search_n_funciones'))))
     + _grp('search_grp_filtrar', g.dias.map(d=>_row(`data-action="searchDay" data-day="${_q(d.key)}"`,ICONS.calendar,d.label,_cnt(d.n,'search_1_funcion','search_n_funciones'))));
+  results.innerHTML=(r.parecido?`<div class="search-parecido">${t('search_parecido')}</div>`:'')
+    +(_gruposAntes?_bloqueGrupos+_bloqueObras:_bloqueObras+_bloqueGrupos);
 }
 
 export function lugarOpen(){
@@ -589,32 +592,6 @@ export function lugarToggle(){
   if(document.getElementById('seccion-drop')) seccionClose();
   if(document.getElementById('lugar-drop')) lugarClose();
   else lugarOpen();
-}
-
-export function fuzzyMatch(query,title){
-  const q=normalize(query),t=normalize(title);
-  if(t.includes(q)) return{match:true,score:100+q.length};
-  if(!q.length) return{match:false,score:0};
-  // La subsecuencia vale SOLO si es compacta: las letras tienen que caber en una
-  // ventana de como mucho el doble de lo escrito. Sin este techo, «techo» casaba
-  // con «The Children's Hour» (5 letras repartidas en 17) y con cuatro títulos
-  // más, uno de 57 caracteres — 6 resultados de los que 1 tenía que ver. Medido
-  // sobre el catálogo: una errata real (una letra caída) se pasa de la consulta
-  // por 1 en 29 de 35 casos; el ruido empieza en 9. El umbral vive en ese hueco
-  // y escala solo con lo escrito, sin constante mágica.
-  // Se busca la ocurrencia MÁS COMPACTA, no la primera: arrancar por la primera
-  // letra disponible puede desparramar un match que más adelante era estrecho.
-  let best=-1;
-  for(let s0=0;s0<t.length;s0++){
-    if(t[s0]!==q[0]) continue;
-    let qi=0,last=-1;
-    for(let i=s0;i<t.length&&qi<q.length;i++) if(t[i]===q[qi]){ last=i; qi++; }
-    if(qi<q.length) break;                       // desde acá ya no alcanza
-    const sp=last-s0+1;
-    if(best<0||sp<best) best=sp;
-  }
-  if(best>0&&best<=q.length*2) return{match:true,score:q.length};
-  return{match:false,score:0};
 }
 
 export function normalize(str){

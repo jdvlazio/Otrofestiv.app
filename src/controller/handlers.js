@@ -16,7 +16,7 @@ import { runCalc, _planCityVenues } from './calc.js';
 import { commitPlan, saveDelays, saveLastSlot, savePrio, saveSavedAgenda, saveState, saveWL, saveWatched, saveNotWatched, saveWatchedMeta, saveTicketed } from './persistence.js';
 import { cloudReportDelay, cloudClearDelay, cloudScreeningKey } from './delays-cloud.js';
 import { _getProgramaPhase, _reRenderIntereses, _updateProgramaActiveFilter, initProgramaModeBar, showAgView, showDayView, switchMainNav, updateAgTab, _syncPmodeTabs, primerDiaVigente, _hoyManana, _syncVistaIconos } from './pipeline.js';
-import { searchClose, seccionClose } from './overlays.js';
+import { searchReciente, seccionClose } from './overlays.js';
 import { dayFullyPassed, festivalEnded, simNow, toMin } from '../domain/time.js';
 import { scoreFilm, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase, caida } from '../domain/film.js';
 import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida, loQueDesplaza, esLaQueSale } from '../domain/schedule.js';
@@ -1325,13 +1325,14 @@ export function _scrollToTop() {
   window.scrollTo({top:0, behavior:'smooth'});
 }
 
+// La ficha se abre ENCIMA del buscador: al cerrarla, tu búsqueda sigue ahí.
 export function _searchOpenFilm(title) {
-  searchClose();
+  document.getElementById('search-input')?.blur(); searchReciente(title);
   openPelSheet(title);
 }
 
 export function _searchOpenCorto(title, country, dur, section, flags) {
-  searchClose();
+  document.getElementById('search-input')?.blur(); searchReciente(title);
   openCortoSheet(title, country, dur, section, flags);
 }
 

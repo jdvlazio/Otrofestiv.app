@@ -87,8 +87,10 @@ test('S07 — «techo» no trae títulos con las letras sueltas', async ({ page 
     titulos.slice(0, 60).forEach(t => {
       const w = O.normalize(t).split(' ').find(x => x.length >= 6);
       if (!w) return;
-      total++;
       const q = w.slice(0, 3) + w.slice(4, 7);
+      // Si lo escrito mal es, tal cual, el comienzo de otro nombre («soln» → Solnicki), no es errata.
+      if (FILMS.some(f => O.normalize(f.director || '').split(' ').some(x => x.startsWith(q.replace(/'/g, ''))))) return;
+      total++;
       if (O._searchAll(q).some(x => x.title === t)) ok++;
     });
     return {
@@ -260,4 +262,67 @@ test('S12 — un programa doble sin director propio se encuentra por los de sus 
   await page.evaluate(t => { searchClose(); openPelSheet(t); }, titulo);
   await expect(page.locator('#pel-sheet-inner .pel-sheet-metaline').first()).toContainText('Zulema Prueba, Wenceslao Prueba');
   await expect(page.locator('#pel-sheet-inner .pel-sheet-metaline').first()).toContainText('2025');
+});
+
+// ── S13–S18 · el buscador nuevo (27 dic 2026, aprobado por Juan) ─────────────
+const abrir = async (page, id, sim) => { await enterFestival(page, id, sim); await page.evaluate(() => searchOpen()); };
+const busca = async (page, q) => {
+  await page.locator('#search-input').fill(q);
+  return page.evaluate(() => [...document.querySelectorAll('#search-results .search-section-hdr, #search-results .search-item-title, #search-results .search-parecido')].map(e => e.textContent.trim()));
+};
+test('S13 — perdona una letra equivocada y lo dice; bien escrito no lo dice', async ({ page }) => {
+  await abrir(page, 'ficci65', '2026-04-15T10:00:00-05:00');
+  expect((await busca(page, 'gabiria')).slice(0, 3)).toEqual(['Quizás buscabas', 'Personas', 'Víctor Gaviria']);
+  expect((await busca(page, 'gaviria victor')).slice(0, 2)).toEqual(['Personas', 'Víctor Gaviria']);
+});
+test('S14 — género, gentilicio y la persona antes que un título ajeno', async ({ page }) => {
+  await abrir(page, 'tiff2026', '2026-09-11T10:00:00-04:00');
+  expect(await busca(page, 'terror')).toContain('Carrie');
+  expect((await busca(page, 'japonesa')).length).toBeGreaterThan(3);
+  const l = await busca(page, 'leigh');
+  expect(l.slice(0, 2)).toEqual(['Personas', 'Mike Leigh']);
+  expect(l).not.toContain('Bleeding Hearts');
+});
+test('S15 — varias palabras: ciudad y día se cumplen en la MISMA función', async ({ page }) => {
+  await enterFestival(page, 'ficdeh2026', '2026-08-12T09:00:00-05:00');
+  await page.locator('text=Medellín').first().click(); await page.waitForTimeout(400);
+  const r = await page.evaluate(async () => {
+    const O = await import('/src/controller/overlays.js'), H = await import('/src/view/helpers.js');
+    const res = O._searchAll('medellin sabado');
+    const cumple = x => FILMS.some(f => (f.title === x.title || (f.film_list || []).some(i => i.title === x.title))
+      && !f._cancelled && H.filterCity(f.venue) === 'Medellín' && /^s[aá]b/i.test(H.dayLabelLong(f.day)));
+    return { n: res.length, mal: res.filter(x => !cumple(x)).map(x => x.title) };
+  });
+  expect(r.n).toBeGreaterThan(0);
+  expect(r.mal).toEqual([]);
+});
+test('S16 — cada obra dice su próxima función; un corto se halla por su título en inglés', async ({ page }) => {
+  await abrir(page, 'bogoshorts2026', '2026-12-08T10:00:00-05:00');
+  expect(await busca(page, 'yellow moon')).toContain('Žuti mjesec');
+  await expect(page.locator('.search-item-prox').first()).toHaveText('Hoy · 16:00 · Alianza Francesa');
+});
+test('S17 — cerrar la ficha te devuelve a tu búsqueda; otra pestaña la cierra; quedan las recientes', async ({ page }) => {
+  await abrir(page, 'midbo2026', '2026-10-30T10:00:00-05:00');
+  await busca(page, 'notre corps');
+  await page.locator('[data-action="searchOpenFilm"]').first().click();
+  await expect(page.locator('#pel-sheet.open')).toBeVisible();
+  await page.waitForTimeout(500);
+  await page.evaluate(() => history.back());
+  await expect(page.locator('#pel-sheet.open')).toHaveCount(0);
+  await expect(page.locator('#search-overlay')).toBeVisible();
+  await expect(page.locator('#search-input')).toHaveValue('notre corps');
+  await page.locator('#mnav-miplan').click();
+  await expect(page.locator('#search-overlay')).toBeHidden();
+  await page.evaluate(() => searchOpen());
+  await page.locator('[data-action="searchUsar"]').first().click();
+  await expect(page.locator('#search-input')).toHaveValue('Notre corps');
+  await page.locator('#search-input').fill('');
+  await page.locator('[data-action="searchBorrar"]').click();
+  await expect(page.locator('#search-results')).toBeEmpty();
+});
+test('S18 — lo escrito nunca entra como HTML', async ({ page }) => {
+  await abrir(page, 'midbo2026', '2026-10-30T10:00:00-05:00');
+  await page.locator('#search-input').fill('zzqx<b id="colado">');
+  await expect(page.locator('.search-empty')).toContainText('zzqx<b');
+  expect(await page.locator('#colado').count()).toBe(0);
 });
