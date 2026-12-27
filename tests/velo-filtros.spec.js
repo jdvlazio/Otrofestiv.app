@@ -15,7 +15,10 @@ test('VF1 — Lugar y Sección desenfocan lo de abajo, y tocar fuera solo cierra
         barra: document.querySelector('.programa-mode-bar').getBoundingClientRect().bottom }; });
     expect(m.f).toContain('blur'); expect(m.top).toBeCloseTo(m.barra, 0); expect(m.bot).toBe(844);
   }
-  await page.mouse.click(120, 700);                       // encima de una obra: cierra, no la abre
+  // Debajo de la lista, encima de las obras: cierra, no abre ninguna.
+  const fin = await page.locator('#seccion-drop').evaluate(e => e.getBoundingClientRect().bottom);
+  await page.waitForTimeout(100);                         // el cierre por toque afuera se arma un instante después de abrir
+  await page.mouse.click(120, fin + 20);
   await expect(page.locator('.filter-drop')).toHaveCount(0);
   expect(await velos(page)).toBe(0);
   await expect(page.locator('.pel-sheet-overlay.open')).toHaveCount(0);
