@@ -1734,6 +1734,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    margen que el botón reserva para no quedar bajo la barra de navegación. */
 .saved-agenda:has(.ag-save-btn) .ag-save-btn:has(+ .invitar-cuenta){margin-bottom:0}
 .saved-agenda:has(.ag-save-btn) .ag-save-btn + .invitar-cuenta{margin-bottom:calc(var(--nav-h,56px) + max(env(safe-area-inset-bottom),20px) + 16px)}
+/* Con el Diario debajo ya no son lo último: la reserva de la barra la pone él. */
+.saved-agenda .ag-save-btn[data-action="abrirCompartirFestival"]:has(~ .ag-section){margin-bottom:var(--sp-4)}
+.saved-agenda .ag-save-btn[data-action="abrirCompartirFestival"]:has(+ .invitar-cuenta){margin-bottom:0}
+.saved-agenda .ag-save-btn + .invitar-cuenta:has(~ .ag-section){margin-bottom:var(--sp-2)}
 .rating-action-btn.skip{background:none;color:var(--gray)}
 .rating-action-btn.save{background:var(--amber-10);border:1px solid var(--amber-30);color:var(--amber)}
 

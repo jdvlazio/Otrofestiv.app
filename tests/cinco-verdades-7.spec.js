@@ -46,3 +46,14 @@ test('CV7-1b — en una abierta, día, horario y sede van en columnas', async ({
     const y = s => Math.round(r.querySelector(s).getBoundingClientRect().top); return { dia: x('.pelicula-day'), hora: x('.pelicula-time'), sede: x('.venue-text'), arriba: y('.pelicula-day') - y('.venue-text') }; }));
   expect(f.length).toBe(3); for (const r of f) { expect(r.dia).toBe(r.hora); expect(r.sede).toBe(f[0].sede); expect(Math.abs(r.arriba)).toBeLessThanOrEqual(1); }
 });
+for (const sesion of [false, true]) test(`CV7-6 — sin hueco antes del Diario, y su final libra la barra (${sesion ? 'con' : 'sin'} sesión)`, async ({ page }) => {
+  await enterFestival(page, 'tiff2026', '2026-09-25T12:00:00-04:00');
+  await page.evaluate(() => { [...new Set(FILMS.filter(f => f.type !== 'event').map(f => f.title))].slice(0, 14).forEach(t => { watchlist.add(t); watched.add(t); filmRatings[t] = 4; }); switchMainNav('mnav-miplan'); showAgView(); });
+  await expect(page.locator('.saved-agenda > .ag-section').first()).toBeVisible();
+  // con sesión, la línea del email no se dibuja
+  if (sesion) await page.evaluate(() => document.querySelector('.saved-agenda > .invitar-cuenta').remove());
+  const r = await page.evaluate(() => { const d = document.querySelector('.saved-agenda > .ag-section'); const hueco = d.getBoundingClientRect().top - d.previousElementSibling.getBoundingClientRect().bottom;
+    window.scrollTo(0, 1e6); const fin = Math.max(...[...d.querySelectorAll('*')].filter(e => e.offsetParent && !e.children.length).map(e => e.getBoundingClientRect().bottom));
+    return { hueco, libre: document.querySelector('#mnav-miplan').getBoundingClientRect().top - fin }; });
+  expect(r.hueco).toBeGreaterThanOrEqual(8); expect(r.hueco).toBeLessThanOrEqual(16); expect(r.libre).toBeGreaterThan(0);
+});
