@@ -124,3 +124,52 @@ test('CB8 — la búsqueda dice cuántas hay y las muestra todas; al escribir ot
   await page.locator('#search-input').fill('muchedumbre');
   await expect(page.locator('.search-todas')).toHaveCount(0);
 });
+
+test('CB9 — cancelar el choque al agendar desde la ficha no suma la obra a Intereses', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  const r = await page.evaluate(async ([D30, SALEN, NUEVA]) => {
+    const f = t => FILMS.find(x => x.title === t && x.day === D30), n = f(NUEVA);
+    state.set('watchlist', new Set(SALEN)); state.set('savedAgenda', { schedule: SALEN.map(t => ({ ...f(t), _title: t })) });
+    const H = await import('/src/controller/handlers.js'), S = await import('/src/controller/sheets-controller.js');
+    H.addSuggestion(NUEVA, n.day, n.time); S.closeConflictSheet(); const cancelar = watchlist.has(NUEVA);
+    H.addSuggestion(NUEVA, n.day, n.time); document.getElementById('cs-replace-btn').click();
+    return [cancelar, watchlist.has(NUEVA)];
+  }, [D30, SALEN, NUEVA]);
+  expect(r).toEqual([false, true]);
+});
+
+test('CB10 — un taller que choca en una sesión sale entero, y la hoja muestra todas sus sesiones', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  const r = await page.evaluate(async ([D30, SALEN, NUEVA]) => {
+    const f = t => FILMS.find(x => x.title === t && x.day === D30), n = f(NUEVA), a = { ...f(SALEN[0]), _title: SALEN[0], is_recurring: true };
+    const { loQueDesplaza } = await import('/src/domain/schedule.js');
+    const S = await import('/src/controller/sheets-controller.js');
+    const sch = [a, { ...a, day: '2026-10-31', id: 'hermana' }]; state.set('savedAgenda', { schedule: sch });
+    S.openConflictSheet(NUEVA, n, loQueDesplaza(sch, n));
+    const tarjetas = document.querySelectorAll('.conflict-card.existing').length;
+    document.getElementById('cs-replace-btn').click();
+    return [tarjetas, savedAgenda.schedule.map(s => s._title)];
+  }, [D30, SALEN, NUEVA]);
+  expect(r).toEqual([2, [NUEVA]]);
+});
+
+test('CB11 — buscar un día desde Mi Plan lleva a Programa, sin dos pantallas a la vez', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  await page.locator('#mnav-miplan').click();
+  await page.locator('#hdr-search-icon').click();
+  await page.locator('#search-input').fill('sábado');
+  await page.locator('[data-action="searchDay"]').first().click();
+  await expect(page.locator('#ag-view')).toBeHidden();
+  await expect(page.locator('#mnav-cartelera')).toHaveClass(/on/);
+});
+
+test('CB12 — «Atrás» cierra primero el aviso que está encima de la hoja', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  await midbo(page, true); await page.waitForTimeout(400);
+  const r = await page.evaluate(async () => {
+    const S = await import('/src/controller/sheets-controller.js'), F = await import('/src/view/feedback.js');
+    F.showActionModal('x', 'y', 'z', () => {}); S._closeTopSheet();
+    return [!!document.querySelector('.conflict-modal'), document.getElementById('conflict-sheet').classList.contains('open')];
+  });
+  expect(r).toEqual([false, true]);
+});

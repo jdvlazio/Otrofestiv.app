@@ -17,12 +17,12 @@ import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel,
 // el dato. Se re-exporta para no mover a sus llamadores.
 import { countryToFlags, paisesEn } from '../domain/banderas.js';
 export { countryToFlags };
-import { closeAuthSheet, closeAvSheet, closeCitySheet, closeFestivalSheet, closePVRating, closePrioLimit, openAuthSheet } from '../view/sheets.js';
+import { closeAuthSheet, closeAvSheet, closeCitySheet, closeFestivalSheet, closePVRating, closePrioLimit, closeReviewSheet, openAuthSheet } from '../view/sheets.js';
 import { showActionModal, showConflictModal, showToast, _toastArriba } from '../view/feedback.js';
 import { renderAgenda, renderAvBlocks, renderDiaryHTML } from '../view/agenda.js';
 import { runCalc } from './calc.js';
 import { _tactoEstrellas } from './estrellas.js';
-import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveWL } from './persistence.js';
+import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
 import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica } from '../domain/film.js';
@@ -642,6 +642,9 @@ export function _refreshDiaryIfOpen(){
 export function _closeTopSheet(){
   // Cerrar en orden de prioridad (el más reciente primero)
   const _ra=document.getElementById('recap-anual'); if(_ra){_ra.dispatchEvent(new Event('ra-atras'));return true;} if(cerrarMeses()) return true;
+  // El aviso va antes que las hojas: se pinta encima de todas (z 9999).
+  const modal=document.querySelector('.conflict-modal');
+  if(modal){modal.remove();return true;}
   if(document.getElementById('venue-sheet')?.classList.contains('open')){closeVenueSheet();return true;}
   if(document.getElementById('pv-rating-sheet')?.classList.contains('open')){closePVRating();return true;}
   if(document.getElementById('conflict-sheet')?.classList.contains('open')){closeConflictSheet();return true;}
@@ -649,14 +652,12 @@ export function _closeTopSheet(){
   if(document.getElementById('rating-overlay')?.classList.contains('open')){closeRatingSheet();return true;}
   if(document.getElementById('pel-sheet')?.classList.contains('open')){closePelSheet();return true;}
   if(document.getElementById('diary-sheet')?.classList.contains('open')){closeDiary();return true;}
-  // Action modal dinámico
-  const modal=document.querySelector('.conflict-modal');
-  if(modal){modal.remove();return true;}
   // Las que faltaban (26 dic 2026): «Atrás» de Android minimizaba la app con una de
   // estas abierta. El buscador va último: es la capa más baja (z 201).
   const _ab=id=>document.getElementById(id)?.classList.contains('open');
   const _vis=id=>{const e=document.getElementById(id);return !!e&&getComputedStyle(e).display!=='none';};
   if(_ab('auth-sheet')){closeAuthSheet();return true;}
+  if(_ab('review-sheet')){closeReviewSheet();return true;}
   if(_ab('city-sheet')){closeCitySheet();return true;}
   if(_ab('plan-confirm-sheet')){closePlanConfirm();return true;}
   if(_ab('palm-sheet')){closePalmares();return true;}
@@ -969,7 +970,10 @@ function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale){
 function _aplicarCambioPendiente(incomingTitle, sale){
   if(sale&&sale===incomingTitle) commitPlan(a=>a&&{...a,schedule:a.schedule.filter(s=>s._title!==sale)});
   else if(sale) _removePlanItem(sale);
-  if(!watchlist.has(incomingTitle)){ state.update('watchlist', s=>state._addToSet(s,incomingTitle)); saveWL(); }
+  if(!watchlist.has(incomingTitle)){
+    state.batchUpdate({watchlist:state._addToSet(watchlist,incomingTitle), watched:state._delFromSet(watched,incomingTitle)});
+    saveState('wl','watched');
+  }
 }
 
 function confirmConflictBoth(r){

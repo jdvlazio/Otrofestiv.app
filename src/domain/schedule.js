@@ -22,7 +22,10 @@ import { travelMins, _resolveVenue } from "./festival.js";
 // cada camino buscaba «el primer choque» y el resto salía sin aviso o quedaba
 // encimado (26 dic 2026). `fuera`: títulos que no cuentan porque ya se van.
 export function loQueDesplaza(schedule, screen, fuera=[]){
-  return (schedule||[]).filter(s=>!fuera.includes(s._title)&&s.day===screen.day&&screensConflict(s,screen));
+  const sch=schedule||[];
+  const c=sch.filter(s=>!fuera.includes(s._title)&&s.day===screen.day&&screensConflict(s,screen));
+  // Un taller sale ENTERO: si choca una sesión, se van (y se nombran) las hermanas.
+  return [...c,...sch.filter(s=>s.is_recurring&&!c.includes(s)&&c.some(x=>x._title===s._title))];
 }
 
 export function screensConflict(a,b){

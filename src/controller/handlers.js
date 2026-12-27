@@ -414,8 +414,8 @@ export function _planFixNotice(title, day, time){
   const _e=savedAgenda.schedule.find(_es), _m=funcionMovida(_e,FILMS);
   // Misma hora en otra ciudad: por título y hora habría dos candidatas; manda el código.
   if(_m&&_m.day===_e.day&&_m.time===_e.time){
-    const _choca=savedAgenda.schedule.find(s=>s.id!==_m.id&&s.day===_m.day&&screensConflict(s,_m));
-    if(_choca){ openConflictSheet(title,_m,_choca); return; }
+    const _chocan=loQueDesplaza(savedAgenda.schedule.filter(s=>s.id!==_m.id),_m);
+    if(_chocan.length){ openConflictSheet(title,_m,_chocan); return; }
     commitPlan(a=>({...a, schedule:a.schedule.map(s=>_es(s)?{..._m,_title:title}:s)}));
     saveSavedAgenda();
     renderAgenda();
@@ -506,14 +506,17 @@ export function addSuggestion(title,day,time,opts){
   // Writer, 16 ago). Agendar tocaba DOS conjuntos y solo nombraba uno; el usuario
   // se encontraba después con una lista que no armó. Solo cuando de verdad pasa:
   // si ya estaba en Intereses, el toast queda como siempre.
+  // Se suma al AGENDAR, no antes de preguntar (26 dic 2026): cancelar un aviso
+  // dejaba la obra en Intereses sin que nadie lo dijera.
   const _sumoInt=!watchlist.has(title);
-  if(_sumoInt){
+  const _sumar=()=>{
+    if(!_sumoInt) return;
     state.batchUpdate({
       watchlist:state._addToSet(watchlist,title),
       watched:state._delFromSet(watched,title),
     });
     saveState('wl','watched');updateCardState(title);updateAgTab();
-  }
+  };
   // 3. MUTATE (step 2): Add specific screening to saved agenda
   const screen=_pickScreen(title,day,time);
   if(screen){
@@ -521,7 +524,7 @@ export function addSuggestion(title,day,time,opts){
     // Un TALLER se toma ENTERO: «añadir esta sesión» no existe como intención.
     // Sin esto, el filter(_title!==title) de más abajo borra las sesiones
     // hermanas al insertar una — la misma pérdida que #763 arregló en el aviso.
-    if(FILMS.some(f=>f.title===title&&f.is_recurring)){ addRecurringBlock(title); return; }
+    if(FILMS.some(f=>f.title===title&&f.is_recurring)){ _sumar(); addRecurringBlock(title); return; }
     // add / repetir / mudar / no-op. La identidad de una entrada la decide
     // sameEntry (título+día+hora+sede), NUNCA el título: `find(s._title===title)`
     // devolvía la PRIMERA entrada, así que al tocar «Agendar» sobre una función
@@ -577,6 +580,7 @@ export function addSuggestion(title,day,time,opts){
       showToast(`${ICONS.calendar} ${shortT} · ${dayShort} · ${time}${_sumoInt?' · '+t('toast_tambien_int'):''}`,'info');
     }
   }
+  _sumar();
   // 3. MUTATE (step 3): Quitar de lista de restaurables
   state.update('lastRemovedSlots', arr => arr.filter(r=>r._title!==title));
   // 4. PERSIST
@@ -965,7 +969,7 @@ export function filterByDay(day){
   document.querySelectorAll('.dtab').forEach(t=>t.classList.toggle('on',t.dataset.day===day));
   _syncPmodeTabs(); // la píldora Hoy/Mañana espeja al día elegido (y se apaga si no es ninguno)
   requestAnimationFrame(scrollDtabsToActive);
-  switchMainNav('mnav-cartelera');
+  if(activeView!=='day') showDayView(); else switchMainNav('mnav-cartelera');   // desde Mi Plan quedaban dos pantallas a la vez
   _renderProgramaContent(true); // cambio de día → scroll al tope
   _updateProgramaActiveFilter();
 }
