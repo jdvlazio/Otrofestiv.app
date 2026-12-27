@@ -289,6 +289,13 @@ export function abiertaFase(f,now){
   const end=new Date(start.getTime()+blockDuration(f)*60000);
   return now<=end?'abierta':'despues';
 }
+// abiertaVigente — de los días de una misma actividad abierta, el que cuenta AHORA:
+// el abierto; si no, el próximo; si ya no queda ninguno, el último. Hablar por el
+// primero decía «Ya pasó» de una que estaba abierta hasta las 18:00 (27 dic 2026).
+export function abiertaVigente(fs,now){
+  const l=(fs||[]).filter(f=>f&&f.info&&!f._cancelled), de=x=>l.find(f=>abiertaFase(f,now)===x);
+  return de('abierta')||de('antes')||l[l.length-1]||(fs||[])[0];
+}
 // screeningQaOnly — la ventana en la que la PELÍCULA ya terminó pero la función
 // sigue: los ~30 min estimados del Q&A. Dueño único de la distinción, porque la
 // pantalla la necesita en dos lugares y con la misma respuesta.

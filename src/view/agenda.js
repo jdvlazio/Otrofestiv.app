@@ -27,7 +27,7 @@ import { storage } from '../storage/storage.js';
 // Es la ÚNICA dependencia view→controller permitida (fijada en validate.py [view-purity]).
 import { getConsensusMap } from '../controller/delays-cloud.js';
 import {
-  screeningPassed, screeningEnded, screeningNow, screeningQaOnly, blockDuration, delayedEndMin, _delayKey, delayMinOf, seCalifica, _endedStats, prioLiveCount, effectiveWatched, abiertaFase,
+  screeningPassed, screeningEnded, screeningNow, screeningQaOnly, blockDuration, delayedEndMin, _delayKey, delayMinOf, seCalifica, _endedStats, prioLiveCount, effectiveWatched, abiertaFase, abiertaVigente,
   screeningEndDate, caida, nowMinDe, yaVistas,
 } from '../domain/film.js';
 import { sameEntry, funcionMovida,
@@ -1256,7 +1256,7 @@ export function renderFilmListHTML(state){
     const _sede=f=>vcfg(f.venue).short||f.venue;
     const _otras=new Set(future.map(_sede)).size-1;                          // varios días, varias sedes: se dice
     const venueStr=next?_sede(next):'', masStr=_otras>0?`&nbsp;${t(_otras===1?'mas_sede':'mas_sedes',{n:_otras})}`:''; // la próxima + cuántas más
-    const durStr=f?.info?abiertaLabel(f):durFmt(f?.duration);                // abierta: la fase, no los minutos
+    const durStr=f?.info?abiertaLabel(abiertaVigente(FILMS.filter(x=>x.title===title),simNow())):durFmt(f?.duration);                // abierta: la fase, no los minutos
     const conflictHtml=conflict
       ?`<div class="int-item-conflict">
           ${ICONS.alert}

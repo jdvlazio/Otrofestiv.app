@@ -1051,7 +1051,7 @@ export const _lblLocalized = lbl => {
   return key ? t(key) : lbl;
 };
 
-export const durFmt    = d   => d ? (String(d).includes('min') ? String(d) : String(d)+' min') : '';
+export const durFmt    = d   => d ? (String(d).includes('min') ? String(d) : String(d)+' min').replace(/ /g,'\u00a0') : ''; // «109 min» no se parte
 // abiertaLabel — lo que se DICE de una actividad abierta donde las demás dicen su
 // duración: por fase (abiertaFase, dominio) y con verbo, sin adjetivo — «Abierta»
 // concordaba con la maratón y fallaba con el recorrido y el taller (UX Writer,

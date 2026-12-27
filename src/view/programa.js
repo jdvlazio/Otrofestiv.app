@@ -14,8 +14,8 @@ import { FESTIVAL_CONFIG, SECTION_ORDER_LIST, _DEFAULT_FEST_ID } from '../config
 import { ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle } from './components.js';
 import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, dayLabel, ventanaDias, durFmt, emptyState, getFilmPoster, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
  abiertaLabel } from './helpers.js';
-import { festivalEnded, porHora, simTodayStr, toMin } from '../domain/time.js';
-import { screeningPassed } from '../domain/film.js';
+import { festivalEnded, porHora, simTodayStr, toMin, simNow } from '../domain/time.js';
+import { screeningPassed, abiertaVigente } from '../domain/film.js';
 import { sameEntry } from '../domain/schedule.js';
 import { state } from '../state/state.js';
 import { t } from '../i18n/i18n.js';
@@ -237,7 +237,7 @@ function renderProgramaListHTML(state){
         <div class="plist-info">
           <div class="plist-title">${noticeBadge}<span class="plist-title-txt">${dt}</span>${nowDot}</div>
           ${(()=>{const _mb=_metaBadges(f);return _mb||qaDot?`<div class="plist-badges">${_mb}${qaDot}</div>`:'';})()}
-          <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${vc.short}${sala(f)?' · '+sala(f):''}${venueCity(f.venue)?` · <span class="plist-city">${venueCity(f.venue)}</span>`:''}${f.duration&&!f.info?' · '+durFmt(f.duration):''}${f.info?` · <span class="plist-abierta">${abiertaLabel(f)}</span>`:''}</div>
+          <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${vc.short}${sala(f)?' · '+sala(f):''}${venueCity(f.venue)?` · <span class="plist-city">${venueCity(f.venue)}</span>`:''}${f.duration&&!f.info?'&nbsp;· '+durFmt(f.duration):''}${f.info?` · <span class="plist-abierta">${abiertaLabel(f)}</span>`:''}</div>
           ${noticeNote||`<div class="plist-sec">${_secLabelFull(f.section||'')}</div>`}
         </div>
         <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>
@@ -411,7 +411,7 @@ function _renderExploreListaHTML(state){
       <img class="plist-poster" src="${src}" alt="${dt}" loading="lazy">
       <div class="plist-info">
         <div class="plist-title">${dt}</div>
-        <div class="plist-meta">${days?`${daysHtml} · `:''}${f.info?abiertaLabel(f):durFmt(f.duration)}${_metaBadges(f)?` · ${_metaBadges(f)}`:''}</div>
+        <div class="plist-meta">${days?`${daysHtml} · `:''}${f.info?abiertaLabel(abiertaVigente(screenings,simNow())):durFmt(f.duration)}${_metaBadges(f)?` · ${_metaBadges(f)}`:''}</div>
         <div class="plist-sec">${_secLabelFull(f.section||'')}</div>
       </div>
       <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>
