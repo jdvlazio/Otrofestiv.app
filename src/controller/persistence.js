@@ -345,8 +345,29 @@ export async function _cloudLoad(opts){
     if(_cloudGuardSkip({guard:_guard, dirty:storage.getCloudDirty(), cloudUpdatedAt:data.updated_at, localSyncedAt:storage.getCloudSyncedAt()})) return null;
     // Boot/sign-in: aplicar solo campos NO vacíos (defensivo — una fila incompleta
     // no debe borrar datos locales). El Realtime usa wholesale (ver _applyCloudRow).
-    return _applyCloudRow(data, {wholesale:false});
+    const _sueltos=storage.getCloudSyncedAt()?null:{watchlist:[...watchlist],watched:[...watched],prioritized:[...prioritized]};
+    const _ok=_applyCloudRow(data, {wholesale:false});
+    if(_ok&&_sueltos) _sumarSueltos(_sueltos);
+    return _ok;
   }catch(e){report(e,'cloudLoad');return null;}
+}
+
+// _sumarSueltos — lo marcado SIN cuenta se suma a lo que la cuenta ya tenía; antes la
+//   nube lo reemplazaba sin avisar. Solo si este teléfono nunca sincronizó el festival:
+//   si ya lo hizo, un título que falta en la nube es uno que se quitó. El Plan guardado
+//   de la cuenta manda, y las prioridades se suman hasta el tope.
+export function _sumarSueltos(antes){
+  const wl=new Set([...watchlist,...antes.watchlist]);
+  const w=new Set([...watched,...antes.watched.filter(x=>!notWatched.has(x))]);
+  const pr=new Set(prioritized);
+  antes.prioritized.forEach(x=>{ if(pr.size<PRIO_LIMIT) pr.add(x); });
+  const _set={watchlist:[wl,watchlist],watched:[w,watched],prioritized:[pr,prioritized]};
+  for(const [k,[nuevo,actual]] of Object.entries(_set)){
+    if(nuevo.size===actual.size) continue;
+    state.set(k,nuevo);
+    storage['set'+k[0].toUpperCase()+k.slice(1)](nuevo);
+    _cloudSave(k);
+  }
 }
 
 // _applyCloudRow — aplica una fila de user_festival_state al estado local y persiste

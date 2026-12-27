@@ -257,12 +257,13 @@ export function togglePelWL(title,e){
   title=normTitle(title);
   const wasInWL=watchlist.has(title);
   toggleWL(title,e);
-  const btn=document.getElementById('pel-wl-btn');
+  const _corto=document.getElementById('corto-wl-btn');
+  const btn=document.getElementById('pel-wl-btn')||_corto;
   if(!btn) return;
   const inWL=watchlist.has(title);
   btn.innerHTML=(inWL?ICONS.heartFill:ICONS.heart)+' '+(inWL?t('cta_en_intereses'):t('cta_intereses'));
   btn.className='pel-sheet-action-btn'+(inWL?' act-on btn-primary':' btn-primary');
-  if(wasInWL&&!inWL) closePelSheet(); // quitar de intereses → cerrar sheet
+  if(wasInWL&&!inWL&&!_corto) closePelSheet(); // quitar de intereses → cerrar sheet
   // SIN toast propio: el dueño del mensaje es toggleWL, que ya distingue los
   // cuatro casos. Este envoltorio tiraba el suyo DESPUÉS y pisaba el verdadero:
   // agregar desde la ficha una obra que ancla a otras sumaba 12 y anunciaba solo
