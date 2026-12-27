@@ -9,7 +9,7 @@
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
-import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra } from '../view/helpers.js';
+import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
 // literal escrito a mano y en pipeline/lib.py otro: divergieron en contenido y
@@ -24,7 +24,7 @@ import { runCalc } from './calc.js';
 import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
-import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin, simNow } from '../domain/time.js';
+import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin, simNow, _festNowMin } from '../domain/time.js';
 import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida, abiertaVigente } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
@@ -1456,18 +1456,31 @@ export function openAvSheet(){
     }).join('');
   }
   // Poblar selects de horas
-  const timeOpts=['08:00','08:30','09:00','09:30','10:00','10:30','11:00','11:30','12:00','12:30','13:00','13:30','14:00','14:30','15:00','15:30','16:00','16:30','17:00','17:30','18:00','18:30','19:00','19:30','20:00','20:30','21:00','21:30','22:00','22:30','23:00','23:30'];
-  const optsHtml=timeOpts.map(t=>`<option value="${t}">${t}</option>`).join('');
-  const fromEl=document.getElementById('av-sheet-from');
-  const toEl=document.getElementById('av-sheet-to');
-  if(fromEl){fromEl.innerHTML=optsHtml;fromEl.value='09:00';}
-  if(toEl){toEl.innerHTML=optsHtml+`<option value="23:59">${t('av_fin_dia')}</option>`;toEl.value='12:00';}
+  _avHoras(true);
   setAvType('hours');
   ov.style.display='flex';
 }
 
+// Las horas del día elegido. Hoy arranca en la media hora en curso: ofrecía bloquear
+// de 09:00 a 12:00 a las tres de la tarde. Lo ya elegido se respeta si sigue sirviendo.
+function _avHoras(nuevo){
+  const fromEl=document.getElementById('av-sheet-from'), toEl=document.getElementById('av-sheet-to');
+  if(!fromEl||!toEl) return;
+  const hoy=isToday(_avSheetDay), piso=hoy?Math.floor(_festNowMin()/30)*30:0;
+  const horas=['08:00','08:30','09:00','09:30','10:00','10:30','11:00','11:30','12:00','12:30','13:00','13:30','14:00','14:30','15:00','15:30','16:00','16:30','17:00','17:30','18:00','18:30','19:00','19:30','20:00','20:30','21:00','21:30','22:00','22:30','23:00','23:30'].filter(h=>toMin(h)>=piso);
+  const [de,a]=[fromEl.value,toEl.value], antes=fromEl.dataset.def===de+a;
+  const opts=horas.map(h=>`<option value="${h}">${h}</option>`).join('');
+  fromEl.innerHTML=opts; toEl.innerHTML=opts+`<option value="23:59">${t('av_fin_dia')}</option>`;
+  if(!nuevo&&!antes&&horas.includes(de)&&a>de){ fromEl.value=de; toEl.value=a; return; }
+  fromEl.value=toMin('09:00')>=piso?'09:00':horas[0];
+  const fin=toMin(fromEl.value)+180;
+  toEl.value=horas.find(h=>toMin(h)===fin)||'23:59';
+  fromEl.dataset.def=fromEl.value+toEl.value;
+}
+
 export function selectAvDay(day){
   _avSheetDay=day;
+  _avHoras();
   _refreshAvDayChips();
 }
 

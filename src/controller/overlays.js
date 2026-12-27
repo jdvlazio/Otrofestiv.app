@@ -394,6 +394,8 @@ export function searchQuery(){
   const _sig=o=>o.sig===undefined?(o.sig=_siguiente(o.x,o.funciones)):o.sig;
   const _orden=o=>_sig(o)&&typeof o.sig!=='string'?_cuando(o.sig):'9999';
   if(r.obras.length&&r.obras.every(o=>o.soloFuncion)) r.obras.sort((a,b)=>_orden(a).localeCompare(_orden(b)));
+  // Lo que ya no se puede ver va después, salvo que se busque por su nombre.
+  else if(!festivalEnded()){ const _atras=o=>typeof _sig(o)==='string'&&!o.nombre; r.obras.sort((a,b)=>_atras(a)-_atras(b)); }
   const _total=r.obras.length, _tope=(g.personas.length||g.lugares.length||g.dias.length)?5:10;
   const _corta=!_pf&&_searchTodas!==q&&_total>_tope;
   const vistas=_corta?r.obras.slice(0,_tope):r.obras;
