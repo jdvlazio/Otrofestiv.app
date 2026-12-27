@@ -1119,19 +1119,26 @@ export function _toggleWLFromList(title,btn){
   },50);
 }
 
-// _boletasFuera — las funciones con boleta que la opción en pantalla deja afuera
-// (Juan, 26 dic 2026). No cambia el cálculo: lo dice antes de reemplazar.
-function _boletasFuera(){
+// _quedanFuera — lo que la opción en pantalla saca de tu Plan, por su nombre: primero
+// las funciones con boleta, después las demás (Juan, 26 y 27 dic 2026). No cambia el
+// cálculo: lo dice antes de reemplazar.
+function _quedanFuera(){
   const sc=cachedResult.scenarios[cachedResult.currentIdx], nuevas=squeezeExcluded(sc.schedule,sc.excluded||[]);
-  const fuera=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s)&&!screeningPassed(s)&&ticketed.has(claveBoleta(s))
+  const plan=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s)&&!screeningPassed(s));
+  const conBoleta=plan.filter(s=>ticketed.has(claveBoleta(s))
     &&!nuevas.some(x=>claveBoleta(x)===claveBoleta(s)||(s.id&&x.id===s.id)));
-  if(!fuera.length) return '';
+  // Por OBRA: si entra en otro horario no queda fuera, y un taller se nombra una vez.
+  const resto=plan.filter((s,i)=>!nuevas.some(x=>x._title===s._title)&&!conBoleta.some(x=>x._title===s._title)
+    &&plan.findIndex(x=>x._title===s._title)===i);
   const ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
   const una=s=>{ const d=(ds[s.day]||s.day||'').toLowerCase(), {displayTitle:x}=parseProgramTitle(s._title||'');
     return `<b>${x.length>36?x.slice(0,34)+'…':x}</b> (${_lang==='en'?d.charAt(0).toUpperCase()+d.slice(1):d}, ${s.time})`; };
-  const l=fuera.length>3?[...fuera.slice(0,2).map(una),t('aviso_boleta_mas',{k:fuera.length-2})]:fuera.map(una);
-  const lista=l.length>1?`${l.slice(0,-1).join(', ')} ${t('misc_y')} ${l[l.length-1]}`:l[0];
-  return `<div class="cm-boleta">${t(fuera.length>1?'plan_boletas_fuera':'plan_boleta_fuera',{a:lista})}</div>`;
+  const lista=fs=>{ const l=fs.length>3?[...fs.slice(0,2).map(una),t('aviso_boleta_mas',{k:fs.length-2})]:fs.map(una);
+    if(l.length<2) return l[0];
+    const u=l[l.length-1], y=_lang==='es'&&/^<b>[¡¿«"]*h?[ií](?![aeou])/i.test(u)?'e':t('misc_y');
+    return `${l.slice(0,-1).join(', ')} ${y} ${u}`; };
+  return (conBoleta.length?`<div class="cm-boleta">${t(conBoleta.length>1?'plan_boletas_fuera':'plan_boleta_fuera',{a:lista(conBoleta)})}</div>`:'')
+    +(resto.length?`<div class="cm-fuera">${t('plan_quedan_fuera',{a:lista(resto)})}</div>`:'');
 }
 
 export function saveCurrentScenario(){
@@ -1157,7 +1164,7 @@ export function saveCurrentScenario(){
     const n=_futureN;
     showActionModal(
       `${ICONS.calendar} ${t('plan_reemplazar_plan')}`,
-      `<div>${t('plan_ya_tenes_n',{count:`<b>${n} ${n!==1?t('misc_peliculas'):t('misc_pelicula')}</b>`})}</div>${_boletasFuera()}<div>${t('plan_reemplazar')}.</div>`,
+      `<div>${t('plan_ya_tenes_n',{count:`<b>${n} ${n!==1?t('misc_peliculas'):t('misc_pelicula')}</b>`})}</div>${_quedanFuera()}<div>${t('plan_reemplazar')}</div>`,
       t('misc_si_reemplazar'),
       _doSave,
       t('plan_conservar_actual')

@@ -1205,9 +1205,14 @@ export function renderFilmListHTML(state){
     // Plan. Se prefiere la de tu ciudad (venueMatches, el dueño del predicado de
     // lugar) y solo si no hay ninguna se cae al catálogo entero: la obra sigue
     // existiendo en otra parte, que es lo que el comentario de arriba protegía.
-    const _aqui=(typeof activeVenue!=='undefined'&&activeVenue&&activeVenue!=='all')
-      ?future.filter(f=>venueMatches(f.venue,activeVenue)):[];
-    return _aqui[0]||future[0]||null;
+    return _deTuLugar(future)[0]||null;
+  }
+  // _deTuLugar — las del lugar elegido; si ahí no queda ninguna, todas. Lo usan la
+  // próxima función y los días de la fila: con Bogotá, «MIÉ 19» era de Barranquilla.
+  function _deTuLugar(fs){
+    const aqui=(typeof activeVenue!=='undefined'&&activeVenue&&activeVenue!=='all')
+      ?fs.filter(f=>venueMatches(f.venue,activeVenue)):[];
+    return aqui.length?aqui:fs;
   }
 
 
@@ -1235,7 +1240,7 @@ export function renderFilmListHTML(state){
     // p8: jerarquía aprobada (mismo orden que Programa lista) — Título / Días
     // disponibles (ámbar) / Venue·Duración (gris) / Sección+flags (blanco 60%).
     // plannable-ok: días del CATÁLOGO para los chips de la obra (informativo).
-    const future=_vigentes(title); // días disponibles = futuras y sin cancelar
+    const future=_deTuLugar(_vigentes(title)); // días disponibles = futuras y sin cancelar
     const _canc=!next&&FILMS.some(fi=>fi.title===title&&fi._cancelled&&!screeningPassed(fi));
     const daysHtml=_dayChips(future);                                       // ámbar "THU 4 · FRI 5"
     // `short||venue`: sin el respaldo, una sede sin `short` pintaba la palabra
@@ -1824,6 +1829,11 @@ export function buildResultHTML(scenarios){
       let reason='',canInclude=false;
       if(!screens.length){
         reason=`<div class="excl-reason">${t(_yaPaso)}</div>`;
+      } else if(_cand.every(fi=>fi.by_invitation)){
+        // El motor no propone una función con invitación (screeningPlannable): esa es
+        // la razón, no un choque. Quien está invitado la agenda desde la ficha.
+        reason=`<div class="excl-reason">${t('aviso_invitacion')}</div>`;
+        _cuando=`${dayLabel(_cand[0].day)||_cand[0].day||''}${_cand[0].time?' '+_cand[0].time:''}`;
       } else {
         // Buscar conflicto con el schedule actual
         let conflictWith=null,conflictWhen=null;
@@ -1900,7 +1910,9 @@ export function buildResultHTML(scenarios){
             _kind='ciudad'; _ciudadFn=_cityFn; _ciudadPlan=_cityPlan;
             _cuando=`${dayLabel(_fc.day)||_fc.day||''}${_fc.time?' '+_fc.time:''}`;
           } else {
-            reason=`<div class="excl-reason">${t('plan_choca')}</div>`;
+            // Un taller se toma entero: con una sesión en un horario bloqueado no entra.
+            const _tallerBloq=_cand[0].is_recurring&&FILMS.some(fi=>fi.title===excTitle&&!fi._cancelled&&isScreeningBlocked(fi)); // plannable-ok: busca justo la bloqueada
+            reason=`<div class="excl-reason">${t(_tallerBloq?'plan_choca_dispo':'plan_choca')}</div>`;
           }
         } else {
           reason=`<div class="excl-reason">${t(_yaPaso)}</div>`;

@@ -66,6 +66,7 @@ function _noticeAfecta(n,f){
 
 export function getActiveNotices(){
   const festId=(_activeFestId||_DEFAULT_FEST_ID);
+  if(festivalEnded()) return []; // terminado el festival, ningún aviso sirve
   const today=new Date(); today.setHours(0,0,0,0);
   return ((FESTIVAL_CONFIG[festId]||{}).avisos||[]).filter(n=>{
     if(_dismissedNotices.has(_noticeKey(noticeId(n)))) return false;

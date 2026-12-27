@@ -1169,7 +1169,7 @@ export function renderAvBlocksHTML(state, dayLabel){
       visible.forEach(b=>{
         items.push(`<div class="av-block-item">
           <span class="av-block-day">${lbl}</span>
-          <span class="av-block-time">${b.from} – ${b.to}</span>
+          <span class="av-block-time">${b.from} – ${b.to==='23:59'?t('av_fin_dia'):b.to}</span>
           <button class="av-block-rm" data-action="removeBlock" data-day="${day}" data-from="${b.from}" data-to="${b.to}" title="${t('misc_quitar')}">${ICONS.x}</button>
         </div>`);
       });
