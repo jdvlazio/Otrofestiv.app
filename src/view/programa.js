@@ -14,7 +14,7 @@ import { FESTIVAL_CONFIG, SECTION_ORDER_LIST, _DEFAULT_FEST_ID } from '../config
 import { ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle } from './components.js';
 import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, dayLabel, ventanaDias, durFmt, emptyState, getFilmPoster, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
  abiertaLabel } from './helpers.js';
-import { festivalEnded, toMin } from '../domain/time.js';
+import { festivalEnded, simTodayStr, toMin } from '../domain/time.js';
 import { screeningPassed } from '../domain/film.js';
 import { sameEntry } from '../domain/schedule.js';
 import { state } from '../state/state.js';
@@ -67,15 +67,12 @@ function _noticeAfecta(n,f){
 export function getActiveNotices(){
   const festId=(_activeFestId||_DEFAULT_FEST_ID);
   if(festivalEnded()) return []; // terminado el festival, ningún aviso sirve
-  const today=new Date(); today.setHours(0,0,0,0);
+  const hoy=simTodayStr(); // hora del festival, no la del teléfono
   return ((FESTIVAL_CONFIG[festId]||{}).avisos||[]).filter(n=>{
     if(_dismissedNotices.has(_noticeKey(noticeId(n)))) return false;
-    // Banner desaparece al día siguiente de la función cancelada
-    if(n.date){
-      const funcDate=new Date(n.date+'T00:00:00');
-      funcDate.setDate(funcDate.getDate()+1); // día siguiente
-      if(today>=funcDate) return false;
-    }
+    // Se va al día siguiente de la función afectada o, si es informativo, de su `hasta`.
+    const ultimo=n.date||n.hasta;
+    if(ultimo&&hoy>ultimo) return false;
     // ── Un aviso se muestra si INTERSECTA con lo que hay en pantalla ──────────
     // (regla de Juan, 12 ago 2026.) Filtrando BOGOTÁ —donde FICDEH no canceló
     // nada— el banner seguía hablando de las 4 ciudades del sismo: no es ruido,

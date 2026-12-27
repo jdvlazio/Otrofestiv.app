@@ -37,6 +37,9 @@ test('CV4 — un aviso no sobrevive a su día ni al festival', async ({ page }) 
   const avisos = () => page.evaluate(async () => (await import('/src/view/programa.js')).getActiveNotices().map(n => n.id));
   await enterFestival(page, 'midbo2026', '2026-11-01T09:00:00-05:00'); await sale(page);
   expect(await avisos()).toContain('midbo2026-aguero-1nov');
+  const conHasta = h => page.evaluate(async h => { const c = FESTIVAL_CONFIG[state.get('_activeFestId')]; c.avisos = [{ type: 'info', id: 'x', note: 'hoy', hasta: h }]; return (await import('/src/view/programa.js')).getActiveNotices().length; }, h);
+  expect(await conHasta('2026-11-01')).toBe(1);             // su propio día todavía se ve
+  expect(await conHasta('2026-10-31')).toBe(0);
   await enterFestival(page, 'midbo2026', '2026-11-10T10:00:00-05:00'); await sale(page);
   expect(await avisos()).toEqual([]);
 });

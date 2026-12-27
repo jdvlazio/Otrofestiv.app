@@ -43,6 +43,8 @@ si no lo trae, la app usa todavía `NOTICES` / `PALMARES` de `src/config.js`
 El banner de Programa lo muestra con «AVISO DEL FESTIVAL» y el texto según idioma,
 siempre (con cualquier filtro de lugar) hasta que se descarte. No sella funciones:
 ni la card ni la Ficha lo heredan. Primer uso: Festival de Cine Funza (ejemplo abajo).
+Opcional `hasta` (`AAAA-MM-DD`): último día en que se muestra. **Obligatorio si la nota dice
+«hoy», «mañana» o «esta noche»** (27 dic 2026). Terminado el festival, no se muestra ningún aviso.
 
 ```json
 "avisos": [
