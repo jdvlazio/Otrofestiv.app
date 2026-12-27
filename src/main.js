@@ -121,7 +121,7 @@ import {
 
 // ── Step 7d-2: controller/overlays.js — seccion/search/lugar dropdowns. ──────
 import {
-  seccionClose, seccionToggle, searchOpen, searchClose, searchPositionOverlay, searchQuery, searchPersona, searchTodas, lugarOpen, lugarToggle,
+  seccionClose, seccionToggle, searchOpen, searchClose, searchPositionOverlay, searchQuery, searchPersona, searchTodas, searchReciente, searchUsar, searchBorrar, lugarOpen, lugarToggle,
 } from './controller/overlays.js';
 
 // ── Step 7d-3: controller/handlers.js — mutators+filters+composites. ─────────
@@ -259,7 +259,9 @@ const ACTION_REGISTRY = {
   searchOpenCorto:       (el)    => _searchOpenCorto(el.dataset.title, el.dataset.country, el.dataset.dur, el.dataset.section, el.dataset.flags),
   searchTodas:           ()      => searchTodas(),
   searchPersona:         (el)    => searchPersona(el.dataset.name),
-  searchVenue:           (el)    => { searchClose(false); filterByVenue(el.dataset.venue); },
+  searchUsar:            (el)    => searchUsar(el.dataset.texto),
+  searchBorrar:          ()      => searchBorrar(),
+  searchVenue:           (el)    => { searchReciente(el.querySelector('.search-item-title').textContent); searchClose(false); filterByVenue(el.dataset.venue); },
   searchDay:             (el)    => { searchClose(false); filterByDay(el.dataset.day); },
 
   // ── C: Navigation (12) ──
