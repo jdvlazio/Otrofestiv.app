@@ -8,7 +8,7 @@
 
 import { FESTIVAL_CONFIG } from '../config.js';
 import { _festDate, simNow, simTodayStr, toMin } from '../domain/time.js';
-import { syncScheduleWithCatalog, verifyPlan, clavesMovidas, funcionMovida, obraRetirada } from '../domain/schedule.js';
+import { syncScheduleWithCatalog, verifyPlan, clavesMovidas, funcionMovida, obraRetirada, planVivo } from '../domain/schedule.js';
 import { report } from '../telemetry.js';
 import { FESTIVAL_STATE, deriveHydrate, deriveCloudSave, deriveCloudApply, deriveCloudMerge, migrarTitulosAnteriores } from '../state/festival-context.js';
 import { closeAuthSheet, _esRevisionActiva } from '../view/sheets.js';
@@ -103,10 +103,7 @@ function _avisarCanceladas(){
   };
   _cancelTo=setTimeout(decir,600);
 }
-// _planVivo — el plan como ES hoy: sin las caídas, y la movida que todavía
-// no se aceptó en su día, hora y sede nuevos. De acá salen avisos y tarjeta.
-const _planVivo=()=>((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s))
-  .map(s=>{ const f=funcionMovida(s,FILMS); return f?{...s,day:f.day,time:f.time,venue:f.venue,salida:undefined}:s; });
+const _planVivo=()=>planVivo(savedAgenda&&savedAgenda.schedule,FILMS); // de acá salen avisos y tarjeta
 export function saveTicketed(){ storage.setTicketed(ticketed); _cloudSave('ticketed'); _scheduleNotifications(); }
 export function saveNotWatched(){ storage.setNotWatched(notWatched); _cloudSave('notWatched'); }
 

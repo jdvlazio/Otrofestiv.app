@@ -1533,6 +1533,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    negativo = ancho de la barra + su separación; padding igual → el contenido NO se
    desplaza respecto a las filas sin plan (día/hora siguen alineados). Reemplaza al
    viejo badge derecho, que robaba ancho al venue (20 jul 2026). */
+/* sede + su enlace de compra; el enlace arranca donde arranca el nombre de la sede */
+.scr-lugar{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.scr-lugar .pelicula-venue{flex:none;max-width:100%}
+.scr-lugar .boleta-comprar{padding-left:calc(13px + var(--sp-1))}
 .pel-sheet-screening.in-plan{position:relative;margin-left:-10px;padding-left:10px}
 .pel-sheet-screening.in-plan::before{content:'';position:absolute;left:0;top:6px;bottom:6px;width:2px;border-radius:1px;background:var(--amber)}
 /* Solo lectores de pantalla — la barra comunica el estado visualmente. */

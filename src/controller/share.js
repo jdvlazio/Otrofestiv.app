@@ -4,7 +4,7 @@
 import { FESTIVAL_CONFIG } from '../config.js';
 import {vcfg, icsUid, icsNuevas, icsFantasmas, icsCampos, icsHuella, icsSeq, _icsEntrega, _icsUtc} from '../view/helpers.js';
 import { parseProgramTitle } from '../view/components.js';
-import { caida } from '../domain/film.js';
+import { planVivo } from '../domain/schedule.js';
 import { showToast, showActionModal } from '../view/feedback.js';
 import { _esRevisionActiva } from '../view/sheets.js';
 import { t } from '../i18n/i18n.js';
@@ -56,8 +56,9 @@ export async function shareDiary(){
   return S.shareGrilla();
 }
 
-// _vivas — lo que se comparte y va al calendario: el Plan sin lo que se canceló.
-const _vivas=()=>((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s));
+// _vivas — lo que se comparte y va al calendario: el Plan sin lo que se canceló y con lo
+// que cambió de día en su día nuevo, aunque no se haya tocado «Actualizar».
+const _vivas=()=>planVivo(savedAgenda&&savedAgenda.schedule,FILMS);
 
 export async function sharePlan(_yaPregunte){
   // RESTRICCIÓN 2 — de un festival en revisión no sale nada. Su programación

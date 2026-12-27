@@ -2160,7 +2160,8 @@ export function getSuggestions(){
   // deja hueco ni se puede pisar; la que terminó sale como siempre.
   const _now=simNow();
   const _sigue=s=>{ if(!screeningPassed(s)) return true; const e=screeningEndDate(s); return !!e&&_now<e; };
-  const saved=savedAgenda.schedule.filter(_sigue);
+  // Una caída tampoco: libera su hora, y la obra se vuelve a ofrecer en otra función.
+  const saved=savedAgenda.schedule.filter(s=>!caida(s)&&_sigue(s));
   // OJO: NO early-return si saved quedó vacío. "Todo mi plan ya pasó" ≠ "no tengo
   // plan": en el último día de festival, con el plan de días anteriores ya cumplido,
   // el return {} dejaba CERO sugerencias (y el copy "plan cubierto" mintiendo)
@@ -2181,7 +2182,7 @@ export function getSuggestions(){
   // ── Slots reservados: todas las películas recientemente quitadas ──
   // Solo muestra "← Restaurar" si el slot original está libre (sin conflicto)
   // Si el slot está ocupado, la película cae a Bloque 2 para buscar slot alternativo
-  const currentSaved=savedAgenda?savedAgenda.schedule:[];
+  const currentSaved=savedAgenda.schedule.filter(s=>!caida(s));
   lastRemovedSlots.forEach(rs=>{
     if(savedTitles.has(rs._title)||screeningPassed(rs)) return;
     if(!FILMS.some(f=>sameEntry(f,rs)&&!f._cancelled)) return; // cancelada, movida o retirada: esa función ya no está

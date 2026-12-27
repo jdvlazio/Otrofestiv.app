@@ -9,7 +9,7 @@
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
-import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel } from '../view/helpers.js';
+import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
 // literal escrito a mano y en pipeline/lib.py otro: divergieron en contenido y
@@ -25,7 +25,7 @@ import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
-import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica } from '../domain/film.js';
+import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, caida } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
 // Vivía acá un driver rAF que pisaba radio+opacidad por frame. Medido en device
@@ -80,6 +80,8 @@ let _cortoParentHtml=null;
 // «En tu Plan» que le robaba ancho a la sede. El texto queda en sr-only.
 const _PRESS_ICO=`<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a1 1 0 011-1h11a1 1 0 011 1v18"/><path d="M17 8h2a1 1 0 011 1v10a2 2 0 01-2 2H4"/><line x1="7" y1="7" x2="14" y2="7"/><line x1="7" y1="11" x2="14" y2="11"/><line x1="7" y1="15" x2="11" y2="15"/></svg>`;
 
+// _seCompra — a esta función todavía se le puede comprar boleta.
+const _seCompra=s=>funcionPaga(s)&&!screeningPassed(s)&&!festivalEnded();
 function _screeningRows(pairs, opts){
   // Una abierta de VARIOS días es UNA fila: «22 oct – 13 nov · 8:00 a 17:00»
   // (Juan, 21 oct 2026). Sus copias por día (expandVentanas) se cuentan una vez.
@@ -124,12 +126,13 @@ function _screeningRows(pairs, opts){
         _addCtrl=`<button class="suggestion-add" data-action="addSuggestion" data-title="${owner.title.replace(/"/g,'&quot;')}" data-day="${s.day}" data-time="${s.time}" data-stop="1">${ICONS.plus} ${t('plan_agendar')}</button>`;
       }
     }
+    const _compra=opts&&opts.compraPorFila&&_seCompra(s)?urlCompra(s):'';
     return`<div class="pel-sheet-screening${_planned?' in-plan':''}${s._cancelled?' scr-void':''}"${isPast?' style="opacity:.4"':''}>
       ${_planned?`<span class="sr-only">${t('plan_en_tu_plan')}</span>`:''}
       ${s._ventana?`<span class="pelicula-ventana"><span class="pelicula-day">${dayAbb}</span><span class="pelicula-time">${abiertaRango(owner)}</span></span>`
       :`<span class="pelicula-day" data-day="${s.day}">${dayAbb}</span>
       <span class="pelicula-time">${owner&&owner.info?abiertaRango(owner):s.time}</span>`}
-      <span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${vc.short}${sl?' · '+sl:''}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>
+      ${_compra?'<span class="scr-lugar">':''}<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${vc.short}${sl?' · '+sl:''}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
       ${_addCtrl}
     </div>`;
   }).join('');
@@ -157,7 +160,7 @@ function _cortoScreeningPairs(cortoTitle){
 // marcar Vista desde la ficha dejaba el botón idéntico — mismo control con el
 // significado opuesto, el siguiente toque la desmarcaba).
 function pelFootHTML(f){
-  const inWL=watchlist.has(f.title),inW=watched.has(f.title),inPrio=prioritized.has(f.title);
+  const inWL=watchlist.has(f.title),inW=effectiveWatched().has(f.title),inPrio=prioritized.has(f.title);
   const _inPlan=savedAgenda&&savedAgenda.schedule.some(s=>s._title===f.title);
   return `<div class="pel-sheet-foot">
         ${inW?`<div class="pel-sheet-ctas-watched">
@@ -277,7 +280,12 @@ export function openPelSheet(title){
   const _ocultas=_todas.length-allScr.length;
   // La ciudad se dice UNA vez, en el banner de Funciones (Juan, 7 ago): repetirla
   // bajo cada sede cuando ya filtraste por ella es decir dos veces lo mismo.
-  const rows=_screeningRows(allScr.map(s=>({s,owner:f})), {sinCiudad:!!_ciudadSel});
+  // BOLETA POR FUNCIÓN (27 dic 2026): si las funciones se venden en sitios distintos,
+  // cada fila lleva su enlace; el único de abajo abría siempre la venta de la primera.
+  // Un taller se toma entero: conserva el suyo.
+  const _porComprar=allScr.filter(_seCompra), _enlaces=new Set(_porComprar.map(urlCompra));
+  const _compraPorFila=!f.is_recurring&&_enlaces.size>1;
+  const rows=_screeningRows(allScr.map(s=>({s,owner:f})), {sinCiudad:!!_ciudadSel, compraPorFila:_compraPorFila});
   // ── TALLER MULTI-DÍA (is_recurring): el control es del BLOQUE ─────────────
   // Un taller de varios días se toma entero: quien se inscribe va a todas las
   // sesiones. Por eso las filas quedan informativas (sin botón propio, ver
@@ -374,8 +382,8 @@ export function openPelSheet(title){
       const _tk=FESTIVAL_CONFIG[_activeFestId]||{};
       // ticket_url por FILM pisa al global (Tercer Tiempo 2026: cada sesión tiene
       // su checkout directo de tuboleta en el PDF oficial). Fallback: el del festival.
-      const _turl=(f.ticket_url&&/^https:\/\//.test(f.ticket_url))?f.ticket_url:_tk.ticket_url;
-      if(!_turl||festivalEnded()) return '';
+      const _fc=_porComprar[0]||f, _turl=urlCompra(_fc);
+      if(!_turl||festivalEnded()||_compraPorFila) return '';
       if(_tk.ticketing_model==='paid')
         return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid')}</a>`;
       if(_tk.ticketing_model==='mixed'){
@@ -383,7 +391,7 @@ export function openPelSheet(title){
         const _allFree=screenings.length>0&&screenings.every(s=>s.is_free===true);
         if(_allFree) return '';
         // Con link directo por film, CTA directo (sin banner genérico de mixto).
-        if(f.ticket_url&&_turl===f.ticket_url)
+        if(_turl===_fc.ticket_url)
           return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid')}</a>`;
         return `<div class="meta-banner"><div class="meta-banner-dot"></div><div><div class="meta-banner-text">${t('ticket_mixed_body')}</div><a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_mixed_link')}</a></div></div>`;
       }
@@ -958,7 +966,7 @@ function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale){
   if(!r) return null;
   const inc={...incomingScreen,_title:incomingTitle};
   const primera=r.primera==='a'?inc:existingEntry;
-  const otras=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!sameEntry(s,existingEntry)&&!esLaQueSale(s,sale));
+  const otras=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s)&&!sameEntry(s,existingEntry)&&!esLaQueSale(s,sale));
   // la nueva (recortada si es la primera) no puede chocar con el resto del Plan
   const nueva=r.primera==='a'?{...inc,salida:r.salida}:inc;
   if(otras.some(s=>screensConflict(nueva,s))) return null;
@@ -1844,7 +1852,7 @@ function checkPlanConflictsWithBlock(day, fromStr, toStr){
   if(!savedAgenda||!savedAgenda.schedule.length) return[];
   const bFrom=toMin(fromStr), bTo=toMin(toStr);
   return savedAgenda.schedule.filter(s=>{
-    if(s.day!==day) return false;
+    if(s.day!==day||caida(s)) return false;
     const sStart=toMin(s.time), sEnd=sStart+blockDuration(s); // SIN Q&A, emparejado con isScreeningBlocked (doctrina 30 jul)
     return sStart<bTo&&sEnd>bFrom;
   });

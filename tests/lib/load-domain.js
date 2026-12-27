@@ -211,12 +211,14 @@ function configConst(name, fallback) {
 // nadie los pide por nombre, pero sin ellos la fn que los llama tira
 // ReferenceError. Agregar `_durMatch` a DEFAULT_FNS no alcanzaba — 60 tests
 // pasan su propia lista de `functions` y DEFAULT_FNS no les aplica (4 sep 2026).
-const DEPS_INTERNAS = { parseDur: ['_durMatch'], durEstimada: ['_durMatch'],
+const DEPS_INTERNAS = { getSuggestions: ['caida'], parseDur: ['_durMatch'], durEstimada: ['_durMatch'],
   effectiveWatched: ['vistasDe', 'caida'], vistasDe: ['caida'], festivalRecap: ['recuentoDe', 'caida'], recuentoDe: ['caida'],
-  planRecap: ['caida'], _getFestivalPhase: ['caida'], _gapSuggestion: ['screeningPlannable', 'isScreeningBlocked'] };
+  planRecap: ['caida'], _getFestivalPhase: ['caida'], loQueDesplaza: ['caida'], verifyPlan: ['caida'],
+  _gapSuggestion: ['screeningPlannable', 'isScreeningBlocked', 'loQueDesplaza', 'screensConflict', 'caida'] };
 
 function loadDomain(opts = {}) {
-  const globals = { FESTIVAL_QA_MIN: configConst('FESTIVAL_QA_MIN', 30), ...(opts.globals || {}) };
+  const globals = { FESTIVAL_QA_MIN: configConst('FESTIVAL_QA_MIN', 30), FESTIVAL_BUFFER: configConst('FESTIVAL_BUFFER', 15),
+    prioritized: new Set(), watchlist: new Set(), ...(opts.globals || {}) };
   const pedidas = opts.functions || DEFAULT_FNS;
   // se arrastran las deps internas de lo pedido, sin duplicar ni reordenar
   const _extra = [...new Set(pedidas.flatMap(n => DEPS_INTERNAS[n] || []))].filter(n => !pedidas.includes(n));
