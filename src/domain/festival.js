@@ -22,7 +22,7 @@ import { FESTIVAL_CONFIG, DEFAULT_DURATION_MIN, FESTIVAL_BUFFER } from "../confi
 import { toMin, simNow, simTodayStr, festivalEnded, _festNowMin, parseDur, durEstimada } from "./time.js";
 import { blockDuration } from "./film.js";
 import { funcionMovida, loQueDesplaza, screeningPlannable } from "./schedule.js";
-import { screeningPassed, _classifyTodayScreenings, _endedStats, effectiveWatched, seCalifica, obrasDe, caida } from "./film.js";
+import { screeningPassed, _classifyTodayScreenings, _endedStats, effectiveWatched, nowMinDe, screeningNow, seCalifica, obrasDe, caida } from "./film.js";
 export function _resolveVenue(name,venues){
   if(!name) return{short:''};
   if(!venues) return{short:name};
@@ -121,6 +121,9 @@ export function _getFestivalPhase(){
 
   const todayStr=simTodayStr();
   const todayDay=DAY_KEYS.find(d=>FESTIVAL_DATES[d]===todayStr);
+  // Pasada la medianoche, la función de anoche sigue siendo la que está en curso.
+  const anoche=savedAgenda.schedule.find(s=>s.day!==todayDay&&!s.info&&!caida(s)&&!funcionMovida(s,FILMS)&&screeningNow(s,nowMinDe(s)));
+  if(anoche) return{phase:'next',next:anoche,minsUntil:0,isNow:true};
   if(!todayDay) return null;
   const todayScreenings=savedAgenda.schedule
     // Ni una caída (cancelada o retirada: la próxima es la siguiente que sí va),

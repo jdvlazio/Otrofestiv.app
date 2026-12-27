@@ -213,7 +213,7 @@ function configConst(name, fallback) {
 // pasan su propia lista de `functions` y DEFAULT_FNS no les aplica (4 sep 2026).
 const DEPS_INTERNAS = { getSuggestions: ['caida'], parseDur: ['_durMatch'], durEstimada: ['_durMatch'],
   effectiveWatched: ['vistasDe', 'caida'], vistasDe: ['caida'], festivalRecap: ['recuentoDe', 'caida'], recuentoDe: ['caida'],
-  planRecap: ['caida'], _getFestivalPhase: ['caida'], loQueDesplaza: ['caida'], verifyPlan: ['caida'],
+  planRecap: ['caida'], _getFestivalPhase: ['caida', 'nowMinDe', 'screeningNow', 'screeningEnded', 'screeningEndMin', 'effectiveDuration', 'blockDuration', '_festDate', 'simNow'], loQueDesplaza: ['caida'], verifyPlan: ['caida'],
   _gapSuggestion: ['screeningPlannable', 'isScreeningBlocked', 'loQueDesplaza', 'screensConflict', 'caida'] };
 
 function loadDomain(opts = {}) {
