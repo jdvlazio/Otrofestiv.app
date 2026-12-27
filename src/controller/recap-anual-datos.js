@@ -10,7 +10,7 @@ import { _ingerirDatosFestival } from './loader.js';
 import { guardarRespaldo } from './poster-err.js';
 import { _modeloAfiche } from './story.js';
 import { validateFilm, normTitle, vistasDe, seCalifica, screeningEndDate } from '../domain/film.js';
-import { simNow } from '../domain/time.js';
+import { horas24, simNow } from '../domain/time.js';
 import { recuentoDe } from '../domain/festival.js';
 import { renamesDe, migrarEstado } from '../domain/titulos.js';
 import { syncScheduleWithCatalog } from '../domain/schedule.js';
@@ -29,7 +29,7 @@ export const conCuenta=()=>!!(_sb&&_sbUser&&!_sbUser.is_anonymous);
 const _titulos=s=>new Set([...(Array.isArray(s)||s instanceof Set?s:[])].map(normTitle));
 function _normal(e){
   const plan=e.savedAgenda&&Array.isArray(e.savedAgenda.schedule)?e.savedAgenda:null;
-  return {watched:_titulos(e.watched), notWatched:_titulos(e.notWatched), watchedMeta:e.watchedMeta||{}, ratings:e.ratings||{}, savedAgenda:plan};
+  return {watched:_titulos(e.watched), notWatched:_titulos(e.notWatched), watchedMeta:horas24(e.watchedMeta||{}), ratings:e.ratings||{}, savedAgenda:horas24(plan)};
 }
 const _deFila=r=>({..._normal({watched:r.watched, notWatched:r.notwatched, watchedMeta:r.watched_meta, ratings:r.ratings, savedAgenda:r.saved_agenda}), updated_at:r.updated_at});
 

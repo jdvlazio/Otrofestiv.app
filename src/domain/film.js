@@ -11,7 +11,7 @@
 //   worker las consume vía fn.toString() (calc.js, sin eval desde el 26 oct). [worker-overlap] valida.
 
 import { FESTIVAL_QA_MIN } from "../config.js";
-import { parseDur, _festDate, simNow, festivalEnded, toMin } from "./time.js";
+import { parseDur, _festDate, simNow, festivalEnded, toMin, hora24 } from "./time.js";
 
 // p8 Step 8d-1: normTitle — normaliza comillas tipográficas en títulos (punto
 // único). Puro. Reubicado desde main.js; main.js lo re-importa + re-expone global
@@ -441,7 +441,7 @@ export function explodeScreenings(films){
       delete base.id; delete base.ids_anteriores;
       f.screenings.forEach((s,i)=>{
         exploded.push(Object.assign({},base,{
-          day:s.day||s.date,date:s.date||s.day,time:s.time,venue:s.venue||'',
+          day:s.day||s.date,date:s.date||s.day,time:hora24(s.time),venue:s.venue||'',
           day_order:s.day_order!==undefined?s.day_order:i,
           sala:s.sala||'',
           // el código estable es de la FUNCIÓN, no de la obra (docs/FUNCION.md §11)
@@ -462,7 +462,7 @@ export function explodeScreenings(films){
         }));
       });
     } else {
-      exploded.push(f);
+      f.time=hora24(f.time); exploded.push(f);
     }
   });
   return exploded;

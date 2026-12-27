@@ -641,6 +641,7 @@ Y lo que un hook no puede cortar, lo vigila `validate.py`:
 | `[close-bg-registrado]` | que toda hoja con `data-close-bg="X"` tenga su `closeX` en ACTION_REGISTRY — sin él el toque en el fondo no hace NADA, y en silencio (la hoja de ciudad fue así desde siempre) |
 | `[sello-funcion]` | sellos de función y acceso con fuente (`pipeline/sello_funcion.py`): frena un archivo inválido (mismo lector, acceso sin documentos) y avisa contradicciones y pendientes de los festivales vivos; la primera publicación (o un programa mayoritariamente nuevo) la frenan `publicar-datos.py` y el paso «Sello de función» del CI |
 | `[doc-cadena]` | que esta documentación y los guardianes se citen mutuamente |
+| `[hora-unica]` | que la hora sea una sola: «HH:MM» de 24 h en todos los idiomas, convertida al ENTRAR (`hora24` en `explodeScreenings`, `horas24` en lo guardado) y ordenada con `porHora`, nunca como texto (27 dic 2026) |
 
 #### La identidad nunca sale de una etiqueta
 
