@@ -1573,29 +1573,26 @@ function _renderSavedAgendaHTML(state, consensus){
 // de app. Un solo tamaño de póster (4 col), un solo label de día, estrellas
 // SIEMPRE bajo el afiche (Letterboxd), un solo ojo. Las 13 violaciones del
 // muro doble murieron aquí de raíz.
-function _dwCard(state,{title,poster,posterSVG,rating,off,califica=true}){
-  const safe=escXML(title||'');
+function _dwCard(state,{title,duena=title,poster,posterSVG,rating,off,califica=true}){
+  // `duena`: un corto no es entrada de FILMS; su ficha y su «vista» son las del programa.
+  const safe=escXML(title||''), safeD=escXML(duena||'');
   // El AFICHE es solo afiche (Juan, 18 ago): nada encima, y su tap abre la
   // ficha como en toda la app. Estado y acciones viven en la fila de control,
   // centrada bajo el póster, a la altura de las estrellas: la negada ofrece
   // el ojo tachado (devolverla a vista) y la no calificada, la estrella
   // opaca. Ambos son INVITACIONES (misma opacidad), no estados afirmados.
   // La fila reserva su alto siempre → los pósters de una fila no bailan.
-  // El ojo abierto (24 sep 2026, aprobado por Juan): «no la vi» a mano en cada
-  // obra — la deducción por el Plan era invisible y no tenía salida a la vista.
-  // Mismo ícono que el tachado que la devuelve: sacar y devolver, un solo gesto.
+  // Solo las estrellas GANADAS, centradas (Juan, 27 dic 2026): crecen con la nota.
+  // El ojo ámbar salió: con cinco estrellas no cabía en el póster. Sacar una obra
+  // se hace en su ficha («Vista»), con «Deshacer»; la nota de arriba lo dice.
   const ctrl=off
-    ?`<button class="dw-ctrl" data-action="diaryToggleVista" data-title="${safe}" data-stop="1" aria-label="${t('aria_marcar_vista')}">${ICONS.eyeOff}</button>`
+    ?`<button class="dw-ctrl" data-action="diaryToggleVista" data-title="${safeD}" data-stop="1" aria-label="${t('aria_marcar_vista')}">${ICONS.eyeOff}</button>`
     :(!califica?''
       :rating
-      ?`<div class="dw-stars">${[1,2,3,4,5].map(i=>`<span class="dw-star${i<=rating?' on':''}">${ICONS.starFill}</span>`).join('')}</div>`
-      :`<button class="dw-ctrl dw-ctrl-star" data-action="openRatingSheet" data-title="${safe}" data-stop="1" aria-label="${t('aria_calificar')}">${ICONS.starFill}</button>`)
-     // El ojo de una VISTA es su estado, en ámbar (Juan, 12 oct): gris se leía
-     // «apagado». Tocarlo la saca —con «Deshacer»—; la estrella sigue siendo la
-     // invitación tenue mientras no esté calificada.
-     +`<button class="dw-ctrl dw-vista" data-action="diaryToggleVista" data-title="${safe}" data-stop="1" aria-label="${t('aria_no_la_vi')}">${ICONS.eye}</button>`;
+      ?`<div class="dw-stars">${`<span class="dw-star on">${ICONS.starFill}</span>`.repeat(Math.floor(rating))}${rating%1?`<span class="dw-star on dw-media">${ICONS.starFill}</span>`:''}</div>`
+      :`<button class="dw-ctrl dw-ctrl-star" data-action="openRatingSheet" data-title="${safe}" data-stop="1" aria-label="${t('aria_calificar')}">${ICONS.star}</button>`);
   return`<div class="dw-card">
-    <div class="dw-poster${off?' dw-off':''} js-open-pel" data-title="${safe}">
+    <div class="dw-poster${off?' dw-off':''} js-open-pel" data-title="${safeD}">
       ${posterSVG
         // SVG INLINE y no <img src>: la forma C lleva <image> con afiches
         // remotos, y dentro de un <img> un SVG es documento aislado que tiene
@@ -1622,7 +1619,7 @@ function renderDiaryWall(state){
     const off=notWatched.has(title);
     // el Diario cuenta por OBRAS: el programa se explota en sus películas
     if(f.is_cortos&&f.film_list&&f.film_list.length){
-      f.film_list.forEach(it=>cards.push({title:it.title,poster:getCortoItemPoster(it),rating:filmRatings[it.title]||0,off}));
+      f.film_list.forEach(it=>cards.push({title:it.title,duena:title,poster:getCortoItemPoster(it),rating:filmRatings[it.title]||0,off}));
     } else {
       // Programa legacy «A + B»: getFilmPoster devuelve el afiche de la PRIMERA
       // obra, así que la tarjeta se hacía pasar por esa obra sola. Con la forma C
