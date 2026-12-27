@@ -48,6 +48,8 @@ export const storage = {
   getNotWatched() { try { const r=localStorage.getItem(FESTIVAL_STORAGE_KEY+'notWatched'); return r?new Set(JSON.parse(r)):new Set(); } catch(e) { return new Set(); } },
   // ticketed — funciones del Plan marcadas «Tengo boleta» (#1077). Claves
   // «título|día|hora» (una función, no una obra: se compra la entrada a ESA).
+  getCanceladasDichas() { try { const r=localStorage.getItem(FESTIVAL_STORAGE_KEY+'canceladas_dichas'); return r?new Set(JSON.parse(r)):new Set(); } catch(e) { return new Set(); } },
+  setCanceladasDichas(s) { try { localStorage.setItem(FESTIVAL_STORAGE_KEY+'canceladas_dichas', JSON.stringify([...s])); } catch(e) {} },
   getTicketed() { try { const r=localStorage.getItem(FESTIVAL_STORAGE_KEY+'tickets'); return r?new Set(JSON.parse(r)):new Set(); } catch(e) { return new Set(); } },
   setTicketed(s) { try { localStorage.setItem(FESTIVAL_STORAGE_KEY+'tickets', JSON.stringify([...s])); } catch(e) {} },
   setNotWatched(s) { try { localStorage.setItem(FESTIVAL_STORAGE_KEY+'notWatched', JSON.stringify([...s])); } catch(e) {} },

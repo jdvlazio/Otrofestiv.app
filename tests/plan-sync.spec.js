@@ -366,8 +366,8 @@ test('PS09 — el mismo pase se llama igual en las dos exportaciones, y todo eve
   await enterFestival(page, 'ficdeh2026', '2026-08-15T10:00');
   const r = await icsDe(page, async () => {
     const w = ms => new Promise(r => setTimeout(r, ms));
-    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !screeningPassed(f)).map(f => f.title))];
-    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt); return { ...f, _title: tt }; });
+    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !f._cancelled && !screeningPassed(f)).map(f => f.title))];
+    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt && !x._cancelled); return { ...f, _title: tt }; });
     state.set('icsEntregados', []);
     state.set('savedAgenda', { schedule: mk(vivas.slice(0, 3)) });
     await exportICS('todo'); await w(300);
@@ -391,8 +391,8 @@ test('PS10 — «solo lo nuevo» manda la resta, no el plan entero', async ({ pa
   await enterFestival(page, 'ficdeh2026', '2026-08-15T10:00');
   const r = await icsDe(page, async () => {
     const w = ms => new Promise(r => setTimeout(r, ms));
-    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !screeningPassed(f)).map(f => f.title))];
-    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt); return { ...f, _title: tt }; });
+    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !f._cancelled && !screeningPassed(f)).map(f => f.title))];
+    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt && !x._cancelled); return { ...f, _title: tt }; });
     state.set('icsEntregados', []);
     state.set('savedAgenda', { schedule: mk(vivas.slice(0, 3)) });
     await exportICS('todo'); await w(300);
@@ -425,8 +425,8 @@ test('PS11 — cuando volver a mandar duplicaría, la elección es del usuario',
     const w = ms => new Promise(r => setTimeout(r, ms));
     const caps = []; const orig = URL.createObjectURL;
     URL.createObjectURL = b => { caps.push(b.text()); return 'blob:x'; };
-    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !screeningPassed(f)).map(f => f.title))];
-    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt); return { ...f, _title: tt }; });
+    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !f._cancelled && !screeningPassed(f)).map(f => f.title))];
+    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt && !x._cancelled); return { ...f, _title: tt }; });
     const modal = () => { const m = document.getElementById('conflict-modal'); if (!m) return null;
       return { cuerpo: m.querySelector('.conflict-modal-body').textContent.trim(),
                btns: [...m.querySelectorAll('.conflict-modal-btn')].map(b => b.textContent.trim()),
@@ -489,8 +489,8 @@ test('PS12 — lo colgado se dice al exportar, una vez y sin bloque permanente',
   const r = await page.evaluate(async () => {
     const w = ms => new Promise(r => setTimeout(r, ms));
     const orig = URL.createObjectURL; URL.createObjectURL = () => 'blob:x';
-    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !screeningPassed(f)).map(f => f.title))];
-    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt); return { ...f, _title: tt }; });
+    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !f._cancelled && !screeningPassed(f)).map(f => f.title))];
+    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt && !x._cancelled); return { ...f, _title: tt }; });
     const modal = () => { const m = document.getElementById('conflict-modal'); if (!m) return null;
       return { titulo: m.querySelector('.conflict-modal-hdr').textContent.trim(),
                cuerpo: m.querySelector('.conflict-modal-body').textContent.replace(/\s+/g, ' ').trim(),
@@ -546,8 +546,8 @@ test('PS13 — la versión sube al corregir y se queda al repetir', async ({ pag
     const w = ms => new Promise(r => setTimeout(r, ms));
     const caps = []; const orig = URL.createObjectURL;
     URL.createObjectURL = b => { caps.push(b.text()); return 'blob:x'; };
-    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !screeningPassed(f)).map(f => f.title))];
-    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt); return { ...f, _title: tt }; });
+    const vivas = [...new Set(FILMS.filter(f => f.day && f.time && !f.info && !f._cancelled && !screeningPassed(f)).map(f => f.title))];
+    const mk = ts => ts.map(tt => { const f = FILMS.find(x => x.title === tt && !x._cancelled); return { ...f, _title: tt }; });
     state.set('icsEntregados', []);
     const plan = mk(vivas.slice(0, 2));
     state.set('savedAgenda', { schedule: plan });

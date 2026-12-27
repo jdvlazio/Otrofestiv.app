@@ -16,7 +16,8 @@ import { showToast } from '../view/feedback.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
-import { blockDuration, delayMinOf } from '../domain/film.js';
+import { blockDuration, delayMinOf, screeningPassed } from '../domain/film.js';
+import { mismaSede, otraCiudad } from '../domain/festival.js';
 import { equipoAlEntrar, olvidarEquipo } from './equipo.js';
 import { programarAvisoRecap } from './aviso-recap.js';
 import { posterModel, faltaBoleta, claveBoleta } from '../view/helpers.js';
@@ -49,18 +50,20 @@ export function saveWatchedMeta(){ storage.setWatchedMeta(watchedMeta); _cloudSa
 // CAMBIO DE HORA EL MISMO DÍA (Juan, 26 dic 2026): el plan pasa a la hora nueva y
 // marca la vieja (`_antes`). Si cambió de DÍA no se muda sola —puede ser
 // inaceptable para quien viaja—: la fila dice a dónde se fue y ofrece
-// «Actualizar». Los días que ya pasaron no se tocan: son lo que viviste.
-const _seguirMovida=(e,f)=>f.day===e.day&&(FESTIVAL_DATES[f.day]||'')>=simTodayStr();
+// «Actualizar». Con la SEDE igual: sigue a la nueva y marca la vieja
+// (`_antesSede`), salvo que sea en otra ciudad. Los días que ya pasaron no se tocan: son lo que viviste.
+const _seguirMovida=(e,f)=>f.day===e.day&&(FESTIVAL_DATES[f.day]||'')>=simTodayStr()&&!otraCiudad(e.venue,f.venue);
 export function sincronizarPlan(films){
   const antes=((state.get('savedAgenda')||{}).schedule)||[];
   if(!antes.length) return;
-  const despues=syncScheduleWithCatalog(antes, films, _seguirMovida);
+  const despues=syncScheduleWithCatalog(antes, films, _seguirMovida, mismaSede);
   const mov=clavesMovidas(antes, despues);
   // clavesMovidas compara 1 a 1: el orden por hora se rehace DESPUÉS.
   const orden=mov.length?[...despues].sort((x,y)=>DAY_KEYS.indexOf(x.day)-DAY_KEYS.indexOf(y.day)||toMin(x.time)-toMin(y.time)):despues;
   state.update('savedAgenda', a=>({...a, schedule: orden}));
   // El recordatorio ya programado en el teléfono suena a la hora vieja: se rehace.
-  if(mov.length||despues.some(e=>funcionMovida(e, films))) setTimeout(_scheduleNotifications,0);
+  if(mov.length||despues.some((e,i)=>e._cancelled||e.venue!==antes[i].venue||funcionMovida(e, films))) setTimeout(_scheduleNotifications,0);
+  _avisarCanceladas();
   if(!mov.length) return;
   const {filmDelays, ticketed}=state.snapshot();
   let fd=null, tk=null;
@@ -72,6 +75,29 @@ export function sincronizarPlan(films){
   if(fd){ state.set('filmDelays', fd); saveDelays(); }
   if(tk){ state.set('ticketed', tk); saveTicketed(); }
 }
+// _avisarCanceladas — una función del plan se canceló: se dice UNA vez. Lo ya
+// dicho se recuerda en el teléfono: el plan que baja de la nube llega sin el
+// sello, y sin esa memoria el aviso saldría en cada apertura.
+// Espera su turno: hay UN aviso en pantalla, y si otro la pisara quedaría dicha sin
+// que nadie la leyera. Se anota recién al mostrarla.
+let _cancelTo=0;
+function _avisarCanceladas(){
+  const pend=()=>{ const dichas=storage.getCanceladasDichas();
+    return (((state.get('savedAgenda')||{}).schedule)||[]).filter(e=>e._cancelled&&!screeningPassed(e)&&!dichas.has(claveBoleta(e))); };
+  clearTimeout(_cancelTo);
+  if(!pend().length) return;
+  const decir=()=>{
+    const nuevas=pend(); if(!nuevas.length) return;
+    if(+(document.getElementById('prio-toast')?.style.opacity||0)){ _cancelTo=setTimeout(decir,500); return; }
+    storage.setCanceladasDichas(new Set([...storage.getCanceladasDichas(),...nuevas.map(claveBoleta)]));
+    showToast(nuevas.length===1?t('refresco_plan_cancelada',{t:nuevas[0]._title||''}):t('refresco_plan_varias',{n:nuevas.length}),'info',7000);
+  };
+  _cancelTo=setTimeout(decir,600);
+}
+// _planVivo — el plan como ES hoy: sin las canceladas, y la movida que todavía
+// no se aceptó en su día, hora y sede nuevos. De acá salen avisos y tarjeta.
+const _planVivo=()=>((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled)
+  .map(s=>{ const f=funcionMovida(s,FILMS); return f?{...s,day:f.day,time:f.time,venue:f.venue,salida:undefined}:s; });
 export function saveTicketed(){ storage.setTicketed(ticketed); _cloudSave('ticketed'); _scheduleNotifications(); }
 export function saveNotWatched(){ storage.setNotWatched(notWatched); _cloudSave('notWatched'); }
 
@@ -603,8 +629,7 @@ function _notifBase(festId){
 // Argentina, 21 jul 2026: sin offset sonaban corridos desde otra zona).
 function _planAvisos(){
   const out=[];
-  // Movida a otro día y sin «Actualizar» todavía: se avisa cuándo ES, no cuándo era.
-  const sch=((savedAgenda&&savedAgenda.schedule)||[]).map(s=>{ const f=funcionMovida(s,FILMS); return f?{...s,day:f.day,time:f.time,venue:f.venue,salida:undefined}:s; });
+  const sch=_planVivo();
   const now=simNow().getTime(); // = Date.now() en producción; el reloj simulado en tests
   const at=(day,time)=>{ const d=FESTIVAL_DATES[day]; if(!d||!time) return null; const x=_festDate(d,time); return isNaN(x.getTime())?null:x; };
   sch.forEach((s,i)=>{
@@ -642,7 +667,7 @@ const _DIAS_BOLETA=12, _SLOT_BOLETA0=_SLOT_RECAP-_DIAS_BOLETA;
 // (faltaBoleta, el mismo dueño que la banda de Mi Plan). Se recalcula con cada
 // cambio: marcar la última retira el aviso. Copy aprobado por Juan (#1077).
 function _avisosBoleta(now){
-  const out=[], sch=(savedAgenda&&savedAgenda.schedule)||[];
+  const out=[], sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled);
   const dias=Object.keys(FESTIVAL_DATES||{}).filter(k=>FESTIVAL_DATES[k]).sort((a,b)=>FESTIVAL_DATES[a].localeCompare(FESTIVAL_DATES[b]));
   const films=(typeof FILMS!=='undefined'?FILMS:[]);
   dias.slice(0,_DIAS_BOLETA).forEach((k,idx)=>{
@@ -667,7 +692,7 @@ function _avisosBoleta(now){
 function _avisoRecap(now){
   const dias=Object.values(FESTIVAL_DATES||{}).filter(Boolean).sort();
   const ultimo=dias[dias.length-1]; if(!ultimo) return null;
-  const sch=(savedAgenda&&savedAgenda.schedule)||[];
+  const sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled);
   const previstas=new Set([...watched, ...sch.map(s=>s._title).filter(Boolean)]);
   notWatched.forEach(x=>previstas.delete(x));
   if(!previstas.size) return null;
@@ -688,7 +713,7 @@ function _avisoRecap(now){
 // contradicen. Sin función → item null y el iPhone cierra la tarjeta.
 // Solo existe en el wrapper de iOS (messageHandler «liveActivity»); en el resto no hace nada.
 export function _planLiveActivity(){
-  const sch=(savedAgenda&&savedAgenda.schedule)||[];
+  const sch=_planVivo();
   const now=simNow().getTime();
   const cands=[];
   for(const s of sch){

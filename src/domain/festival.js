@@ -33,6 +33,31 @@ export function _resolveVenue(name,venues){
   return k?venues[k]:{short:name};
 }
 
+// _lugar — sede resuelta para comparar. Si el festival ya la quitó de su lista,
+// la ciudad sale del nombre («Biblioteca X - Bogotá»), que es como la escribimos.
+export function _lugar(name){
+  const v=_resolveVenue(name,(FESTIVAL_CONFIG[_activeFestId]||{}).venues||{}), m=/^(.*\S) - ([^-]+)$/.exec(name||'');
+  const short=(m&&v.short===name?m[1]:v.short||'').trim();
+  return {short, city:v.city||(m?m[2].trim():''), base:short.toLowerCase().split(/\s*[,(·–]|\s+-\s|\s+(?:sala|auditorio|edificio)\s/)[0].trim(), lat:v.lat, lng:v.lng??v.lon};
+}
+// mismaSede — ¿los dos nombres llevan al mismo lugar? Otra sala o un nombre más
+// largo no es otra sede. Las coordenadas solas no bastan: hay sedes distintas
+// con el mismo punto (Malecón y Bahía Plus, en Guatapé).
+export function mismaSede(a,b){
+  if(!a||!b||a===b) return true;
+  const x=_lugar(a), y=_lugar(b);
+  if(otraCiudad(a,b)) return false;
+  if(x.short.toLowerCase()===y.short.toLowerCase()) return true;
+  if(!x.base||x.base!==y.base) return false;
+  if(x.lat&&y.lat) return x.lat===y.lat&&x.lng===y.lng;
+  return x.short.toLowerCase()===x.base||y.short.toLowerCase()===y.base;
+}
+// otraCiudad — solo cuando se conoce la ciudad de las dos sedes.
+export function otraCiudad(a,b){
+  const x=_lugar(a).city, y=_lugar(b).city;
+  return !!(x&&y)&&x!==y;
+}
+
 // venueTravelMins/travelMins (main-thread): tiempo de viaje entre sedes vía
 // coords del festival activo. Leen FESTIVAL_CONFIG (config) + _activeFestId /
 // FESTIVAL_TRANSPORT (bridge). El worker mantiene SUS copias (lee _venueCoords/
@@ -95,8 +120,8 @@ export function _getFestivalPhase(){
   const todayDay=DAY_KEYS.find(d=>FESTIVAL_DATES[d]===todayStr);
   if(!todayDay) return null;
   const todayScreenings=savedAgenda.schedule
-    // Ni una abierta (no tiene hora a la que llegar) ni una que el festival pasó a OTRO día.
-    .filter(s=>s.day===todayDay&&!s.info&&(funcionMovida(s,FILMS)||s).day===todayDay)
+    // Ni una abierta (no tiene hora a la que llegar) ni una que el festival pasó a OTRO día o a otra ciudad.
+    .filter(s=>{ if(s.day!==todayDay||s.info) return false; const m=funcionMovida(s,FILMS); return !m||(m.day===todayDay&&!otraCiudad(s.venue,m.venue)); })
     .sort((a,b)=>toMin(a.time)-toMin(b.time));
   if(!todayScreenings.length) return null;
 
@@ -173,7 +198,7 @@ export function planRecap(){
   // Solo lo que FALTA (auditoría UX Writer, 10 oct): «Voy a ver» es futuro, y a
   // mitad del festival el Plan entero contaba también lo ya visto. Fuera las
   // funciones a las que ya no se llega (screeningPassed) y lo marcado como visto.
-  const sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>s&&s._title&&!screeningPassed(s)&&!watched.has(s._title));
+  const sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>s&&s._title&&!s._cancelled&&!screeningPassed(s)&&!watched.has(s._title));
   const _vs=(FESTIVAL_CONFIG[_activeFestId]||{}).venues||{};
   const dias=new Set(), sedes=new Set(), ciudades=new Set(), vistos=new Set();
   const obras=[], prios=[];
@@ -206,7 +231,7 @@ export function recuentoDe({films, vistas, schedule, meta, ratings, venues}){
   (films||[]).forEach(f=>{ if(!_byTitle.has(f.title)) _byTitle.set(f.title,[]); _byTitle.get(f.title).push(f); });
   // Función conocida por título: el Plan manda (es la elección), luego watchedMeta.
   const _fn=new Map();
-  (schedule||[]).forEach(s=>{ if(s&&s._title&&s.day&&!_fn.has(s._title)) _fn.set(s._title,{day:s.day,time:s.time||'',venue:s.venue||''}); });
+  (schedule||[]).forEach(s=>{ if(s&&s._title&&s.day&&!s._cancelled&&!_fn.has(s._title)) _fn.set(s._title,{day:s.day,time:s.time||'',venue:s.venue||''}); });
   Object.entries(meta||{}).forEach(([t,m])=>{ if(m&&m.day&&!_fn.has(t)) _fn.set(t,m); });
   const _vs=venues||{};
   const _city=v=>v?(_resolveVenue(v,_vs).city||''):'';

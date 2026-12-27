@@ -1143,6 +1143,8 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .plist-time-hdr{padding:var(--sp-2) var(--sp-4);font-size:var(--t-label);font-weight:var(--w-bold);color:var(--amber);letter-spacing:.1em;background:var(--surf-2);position:sticky;top:var(--sticky-top-lista,0px);z-index:2;flex-shrink:0}
 .plist-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-2) var(--sp-4);border-bottom:1px solid var(--bdr-l);cursor:pointer}
 .plist-item:active{background:var(--surf-2)}
+.plist-item{position:relative}
+.plist-item.in-plan::before{content:'';position:absolute;left:6px;top:var(--sp-2);bottom:var(--sp-2);width:2px;border-radius:1px;background:var(--amber)}
 .plist-poster{width:56px;height:84px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-2)}
 .plist-poster-stack{position:relative;width:56px;height:84px;flex-shrink:0}
 .plist-poster-stack .ps-back{position:absolute;top:0;right:0;width:46px;height:72px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3);opacity:.6;border:1px solid var(--bdr)}
@@ -2146,6 +2148,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-rtitle-txt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mplan-rtitle.mp-event-title{color:var(--event-blue-title)}
 .mplan-rvenue{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
+.mplan-rvenue .mp-late-orig{margin:0;font-size:inherit;color:var(--gray);font-weight:inherit}
+.cm-boleta{color:var(--white)}
 .mplan-rvenue.mp-event-venue{color:var(--event-blue-60)}
 
 .mplan-warn-row{font-size:var(--t-xs);color:var(--amber-60);padding:4px var(--sp-3);border-bottom:1px solid var(--bdr-l);border-top:1px solid var(--amber-30);display:flex;align-items:center;gap:var(--sp-1)}

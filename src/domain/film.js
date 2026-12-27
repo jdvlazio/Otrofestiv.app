@@ -358,6 +358,7 @@ export function vistasDe(st,dates=FESTIVAL_DATES,tz=TZ_OFFSET){
   if(st.savedAgenda&&st.savedAgenda.schedule){
     const now=simNow();
     st.savedAgenda.schedule.forEach(s=>{
+      if(s._cancelled) return;   // nadie vio una función que no se hizo
       const end=screeningEndDate(s,dates,tz);
       if(end&&end<now&&s._title) out.add(s._title);
     });

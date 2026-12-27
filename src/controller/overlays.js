@@ -303,7 +303,7 @@ export function _searchAll(q){
   // Motor único: fuzzyMatch scoring en títulos + cortos individuales.
   // Reemplaza los tres motores paralelos anteriores.
   if(!q) return[];
-  const ql=q.toLowerCase();
+  const ql=_fold(q);
   const seen=new Set();
   const results=[];
 
@@ -322,8 +322,8 @@ export function _searchAll(q){
     // a tocar la fórmula del puntaje.
     const rAlt=[f.title_en,f.title_es].filter(Boolean)
       .reduce((mej,alt)=>{const r=fuzzyMatch(q,alt);return r.score>mej.score?r:mej;},{match:false,score:0});
-    const secScore=(f.section||'').toLowerCase().includes(ql)?0.3:0;
-    const cntScore=`${f.country||''} ${paisesEn(f.country,_lang)}`.toLowerCase().includes(ql)?0.2:0;
+    const secScore=_fold(f.section).includes(ql)?0.3:0;
+    const cntScore=_fold(`${f.country||''} ${paisesEn(f.country,_lang)}`).includes(ql)?0.2:0;
     const score=Math.max(r1.score,rAlt.score)+secScore+cntScore;
     if((r1.match||rAlt.match||secScore||cntScore)&&!seen.has(f.title)){
       seen.add(f.title);

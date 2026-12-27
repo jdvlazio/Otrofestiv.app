@@ -55,6 +55,9 @@ export async function shareDiary(){
   return S.shareGrilla();
 }
 
+// _vivas — lo que se comparte y va al calendario: el Plan sin lo que se canceló.
+const _vivas=()=>((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled);
+
 export async function sharePlan(_yaPregunte){
   // RESTRICCIÓN 2 — de un festival en revisión no sale nada. Su programación
   // es provisional y compartirla la hace circular como si fuera definitiva:
@@ -62,7 +65,7 @@ export async function sharePlan(_yaPregunte){
   // la revisión y ya no se pueden desmentir. Se avisa, no se falla en silencio.
   if(_esRevisionActiva()){ showToast(t('review_no_compartir')); return; }
 
-  if(!savedAgenda||!savedAgenda.schedule||!savedAgenda.schedule.length){
+  if(!_vivas().length){
     showToast(t('plan_sin_plan'),'warn');return;
   }
   // Pedir nombre si no existe. El flag corta la RECURSIÓN: el nombre es
@@ -116,7 +119,7 @@ function _buildAgendaCanvas(){
   const DN=festDays.map(d=>String(d.d));
   const byDay={};
   DAYS.forEach(d=>{byDay[d]=[];});
-  (savedAgenda.schedule||[]).forEach(s=>{if(byDay[s.day])byDay[s.day].push(s);});
+  _vivas().forEach(s=>{if(byDay[s.day])byDay[s.day].push(s);});
   DAYS.forEach(d=>{byDay[d].sort((a,b)=>a.time.localeCompare(b.time));});
   const active=DAYS; // Todos los días del festival — registro completo independiente del plan
   const nC=active.length||1;
@@ -169,7 +172,7 @@ function _buildAgendaCanvas(){
   // Misma derivación que la línea de resultado de Planear (días con algo
   // adentro), no el lapso entre la primera y la última: con una obra el lunes y
   // otra el viernes, tu Plan es de 2 días, no de 5.
-  const _diasPlan=new Set((savedAgenda.schedule||[]).map(s=>s.day)).size||1;
+  const _diasPlan=new Set(_vivas().map(s=>s.day)).size||1;
   const _sub=(_dn?_dn+' · ':'')+t('share_mi_plan')+' · '+(cfg.name||'Festival')+' · '+_diasPlan+' '+(_diasPlan!==1?t('misc_dias'):t('misc_dia'));
   c.fillText(_sub,PAD,HDR/2+20);
   active.forEach((day,ci)=>{
@@ -340,7 +343,7 @@ export async function exportICS(modo){
   // la revisión y ya no se pueden desmentir. Se avisa, no se falla en silencio.
   if(_esRevisionActiva()){ showToast(t('review_no_compartir')); return; }
 
-  if(!savedAgenda||!savedAgenda.schedule.length){showToast(t('plan_sin_plan'),'warn');return;}
+  if(!_vivas().length){showToast(t('plan_sin_plan'),'warn');return;}
   // fmt y to24h se mudaron a view/helpers junto al UID: los tres son la misma
   // pregunta —cómo se nombra este pase en un calendario— y tenerlos acá los
   // dejaba a un refactor de distancia de discrepar con el UID.
@@ -349,17 +352,17 @@ export async function exportICS(modo){
   // la salida de emergencia: al que perdió su calendario le sirve pedirlo todo.
   const _entregados=state.get('icsEntregados')||[];
   const _previos=new Map(_entregados.map(_icsEntrega).filter(e=>e.uid).map(e=>[e.uid,e]));
-  const _nuevas=icsNuevas(savedAgenda.schedule,_entregados);
+  const _nuevas=icsNuevas(_vivas(),_entregados);
   // Lo ya entregado que SIGUE en el plan: es lo único que se duplicaría al
   // mandar todo. Si es cero no hay disyuntiva —nada que duplicar— y preguntar
   // sería un peaje sin motivo, así que el primer export de la vida no ve nada.
-  const _yaEnPlan=savedAgenda.schedule.length-_nuevas.length;
+  const _yaEnPlan=_vivas().length-_nuevas.length;
   // LO QUE QUEDÓ COLGADO se dice ACÁ y no en la pantalla (Juan, 11 sep 2026):
   // un bloque permanente en Mi Plan era ruido, y el momento en que esto importa
   // es el único en que ella está pensando en su calendario. Una línea, con
   // nombres para poder encontrarlos —máximo dos, o no se lee— y sin botón
   // propio: se dice una vez y no se insiste.
-  const _fant=icsFantasmas(savedAgenda.schedule,_entregados);
+  const _fant=icsFantasmas(_vivas(),_entregados);
   const _lista=_fant.slice(0,2).map(e=>{
     const{displayTitle}=parseProgramTitle(e.title||'');
     // Recorte de la casa (el mismo de confirmReplace): un título largo convierte
@@ -374,7 +377,7 @@ export async function exportICS(modo){
   if(!modo&&(( _nuevas.length&&_yaEnPlan)||_fant.length)){
     const _hayEleccion=!!(_nuevas.length&&_yaEnPlan);
     const _cuerpo=_hayEleccion
-      ? [t('ics_elegir_cuerpo',{m:_yaEnPlan,n:savedAgenda.schedule.length}),_avisoFant].filter(Boolean).join('<br>')
+      ? [t('ics_elegir_cuerpo',{m:_yaEnPlan,n:_vivas().length}),_avisoFant].filter(Boolean).join('<br>')
       : _lista;
     showActionModal(
       _hayEleccion?t('ics_elegir_titulo'):t('ics_fantasma_titulo'),
@@ -388,7 +391,7 @@ export async function exportICS(modo){
     );
     return;
   }
-  const _lote=modo==='nuevas'?_nuevas:savedAgenda.schedule;
+  const _lote=modo==='nuevas'?_nuevas:_vivas();
   if(!_lote.length){ showToast(t('ics_nada_nuevo'),'info'); return; }
   // DTSTAMP lo exige el RFC 5545 §3.6.1 en TODO VEVENT y no lo teníamos (medido:
   // false). Es la marca de cuándo se publicó este objeto, y es parte de lo que un
@@ -473,7 +476,7 @@ export async function exportICS(modo){
     // la pantalla. Costo asumido: si no los borró y esa misma función vuelve al
     // Plan, se la mandamos como nueva y le queda duplicada — un caso de borde
     // contra un aviso permanente, y el aviso permanente era peor.
-    const _fantUid=new Set(icsFantasmas(savedAgenda.schedule,[..._map.values()]).map(e=>e.uid));
+    const _fantUid=new Set(icsFantasmas(_vivas(),[..._map.values()]).map(e=>e.uid));
     const _arr=[..._map.values()].filter(e=>!_fantUid.has(e.uid));
     state.set('icsEntregados',_arr); storage.setIcsEntregados(_arr);
   };
