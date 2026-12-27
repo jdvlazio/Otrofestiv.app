@@ -17,6 +17,14 @@ import { FESTIVAL_BUFFER, FESTIVAL_CONFIG } from "../config.js";
 import { toMin } from "./time.js";
 import { blockDuration, durationForTravel, screeningPassed, shuffle, scoreFilm, _titleSeed, _mulberry32 } from "./film.js";
 import { travelMins, _resolveVenue } from "./festival.js";
+// loQueDesplaza — TODAS las entradas que salen si entra `screen`, no solo la
+// primera. Dueño único: el aviso las nombra y el cambio quita esas mismas; antes
+// cada camino buscaba «el primer choque» y el resto salía sin aviso o quedaba
+// encimado (26 dic 2026). `fuera`: títulos que no cuentan porque ya se van.
+export function loQueDesplaza(schedule, screen, fuera=[]){
+  return (schedule||[]).filter(s=>!fuera.includes(s._title)&&s.day===screen.day&&screensConflict(s,screen));
+}
+
 export function screensConflict(a,b){
   // Eventos informativos (info:true) — drop-in / sin hora fija: nunca generan
   // conflicto (no se planifican). Ver docs/SCHEMA.md.

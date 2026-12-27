@@ -6,7 +6,7 @@
 // bridge. _ctaRemovedTimer module-local;
 
 import { FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS } from '../config.js';
-import { ICONS, parseProgramTitle } from '../view/components.js';
+import { ICONS, escXML, parseProgramTitle } from '../view/components.js';
 import { closeAuthSheet, closeCitySheet, closePrioLimit } from '../view/sheets.js';
 import { showActionModal, showToast } from '../view/feedback.js';
 import { _renderProgramaContent, lugarClose, render, renderNoticesBanner, _noticeKey, scrollDtabsToActive } from '../view/programa.js';
@@ -19,7 +19,7 @@ import { _getProgramaPhase, _reRenderIntereses, _updateProgramaActiveFilter, ini
 import { searchClose, seccionClose } from './overlays.js';
 import { dayFullyPassed, festivalEnded, simNow, toMin } from '../domain/time.js';
 import { scoreFilm, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase } from '../domain/film.js';
-import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida } from '../domain/schedule.js';
+import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida, loQueDesplaza } from '../domain/schedule.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
@@ -87,7 +87,7 @@ export function toggleWL(title,e){
             state.batchUpdate(_quitarTodas(watchlist, watched, prioritized));
           });
           saveSavedAgenda();
-          saveState('wl','watched');updateCardState(title);   // render automático vía pipeline
+          saveState('wl','watched','prio');updateCardState(title);   // render automático vía pipeline
           _hermanas.forEach(h=>updateCardState(h));
         });return;
     }
@@ -97,10 +97,12 @@ export function toggleWL(title,e){
     // sin red: la obra, sus compañeras de función y su prioridad, en silencio.
     // Se guardan los TRES conjuntos antes de mutar (los Sets del snapshot son
     // inmutables: _delFromSet devuelve uno nuevo) y el deshacer los repone tal
-    // cual, sin recalcular hermanas ni prioridades. Persiste también 'prio',
-    // que el quitar no toca.
+    // cual, sin recalcular hermanas ni prioridades.
+    // El quitar guarda 'prio' (26 dic 2026): sin eso la prioridad seguía escrita, y
+    // al reabrir loadState devolvía a Intereses la obra que acababas de quitar.
     const _antes={watchlist, watched, prioritized};
     state.batchUpdate(_quitarTodas(watchlist, watched, prioritized));
+    savePrio();
     showActionToast(t('toast_fuera_intereses'),t('cta_deshacer'),()=>{
       state.batchUpdate(_antes);
       saveState('wl','watched','prio');
@@ -555,9 +557,9 @@ export function addSuggestion(title,day,time,opts){
       // Excluir el propio título es correcto en el SWAP (no chocar consigo misma),
       // pero en `repetir` es justo lo que hay que mirar: dos funciones de la misma
       // obra el mismo día pueden solaparse, y sin esto se agenda un imposible.
-      const realConflict=sa.schedule.find(s=>(opts.repetir||s._title!==title)&&s.day===day&&screensConflict(s,screen));
-      if(realConflict){
-        openConflictSheet(title, screen, realConflict);
+      const _chocan=loQueDesplaza(sa.schedule, screen, opts.repetir?[]:[title]);
+      if(_chocan.length){
+        openConflictSheet(title, screen, _chocan, {sale:opts.repetir?null:title});
         return;
       }
       // En `repetir` la otra función SE QUEDA; en add/swap el filter no-opea
@@ -740,19 +742,29 @@ export function markWatchedFromPlan(title, day, time, venue, duration, e){
   if(seCalifica(FILMS.find(fi=>fi.title===title))) setTimeout(()=>openPostViewRating(title, day, time, venue, duration), 250);
 }
 
+// Títulos que saldrían del escenario visible de Planear si entra esa función.
+function _salenDelEscenario(newTitle,day,time){
+  const sc=cachedResult&&cachedResult.scenarios&&cachedResult.scenarios[cachedResult.currentIdx||0];
+  const screen=sc&&_pickScreen(newTitle,day,time);
+  return screen?loQueDesplaza(sc.schedule,screen,[newTitle]).map(s=>s._title):[];
+}
+
 export function confirmReplace(removedTitle,newTitle,day,time,isScenario){
   // 1. READ — args + state (snapshot del state se hace dentro del closure
   // porque el handler se ejecuta tras el user click, no inmediato)
   const{displayTitle:dt}=parseProgramTitle(newTitle);
   const shortNew=dt.length>22?dt.slice(0,20)+'…':dt;
-  const{displayTitle:dr}=parseProgramTitle(removedTitle||'');
-  const shortRem=dr.length>22?dr.slice(0,20)+'…':dr;
+  // En Planear el cambio saca TODO lo que choca: el aviso nombra eso mismo. En Mi
+  // Plan solo sale la que se reemplaza; si choca con otras, pregunta la hoja.
+  const _salen=[...new Set([removedTitle,...(isScenario?_salenDelEscenario(newTitle,day,time):[])].filter(Boolean))];
+  const _b=x=>`<b>${escXML(parseProgramTitle(x).displayTitle)}</b>`;
+  const _old=_salen.length>1?_salen.slice(0,-1).map(_b).join(', ')+` ${t('misc_y')} `+_b(_salen[_salen.length-1]):_salen.map(_b).join('');
   const existing=document.getElementById('conflict-modal');if(existing) existing.remove();
   const modal=document.createElement('div');
   modal.id='conflict-modal';modal.className='conflict-modal';
   modal.innerHTML=`<div class="conflict-modal-box">
-    <div class="conflict-modal-hdr">${removedTitle?t('plan_reemplazar_funcion'):t('plan_anadir_plan')}</div>
-    <div class="conflict-modal-body">${removedTitle?t('plan_reemplazar_funcion_body',{old:`<b>${shortRem}</b>`,new:`<b>${shortNew}</b>`}):t('plan_anadir_plan_body',{new:`<b>${shortNew}</b>`})}</div>
+    <div class="conflict-modal-hdr">${_salen.length>1?t('plan_reemplazar_n',{n:_salen.length}):removedTitle?t('plan_reemplazar_funcion'):t('plan_anadir_plan')}</div>
+    <div class="conflict-modal-body"><div>${_salen.length>1?t('plan_reemplazar_n_body',{old:_old,new:_b(newTitle)}):removedTitle?t('plan_reemplazar_funcion_body',{old:_old,new:_b(newTitle)}):t('plan_anadir_plan_body',{new:_b(newTitle)})}</div></div>
     <div class="conflict-modal-btns">
       <button class="conflict-modal-btn confirm" id="replace-ok">${removedTitle?t('misc_si_reemplazar'):t('misc_si_anadir')}</button>
       <button class="conflict-modal-btn cancel" data-action="removeConflictModal">${t('search_cancelar')}</button>
@@ -777,23 +789,20 @@ export function confirmReplace(removedTitle,newTitle,day,time,isScenario){
         if(cachedResult&&cachedResult.scenarios&&cachedResult.scenarios.length){
           const idx=cachedResult.currentIdx||0;
           const sc=cachedResult.scenarios[idx];
-          let newSchedule=sc.schedule;
-          if(removedTitle) newSchedule=newSchedule.filter(s=>s._title!==removedTitle);
-          // Quitar cualquier screening conflictiva con la nueva.
-          newSchedule=newSchedule.filter(s=>!screensConflict(s,screen)&&s._title!==newTitle);
+          const _fuera=loQueDesplaza(sc.schedule,screen,[newTitle]);
+          let newSchedule=sc.schedule.filter(s=>s._title!==removedTitle&&s._title!==newTitle&&!_fuera.includes(s));
           newSchedule=[...newSchedule,{...screen,_title:newTitle}]
             .sort((x,y)=>DAY_KEYS.indexOf(x.day)-DAY_KEYS.indexOf(y.day)||toMin(x.time)-toMin(y.time));
           let newExcluded=(sc.excluded||[]).filter(t=>t!==newTitle);
-          if(removedTitle&&!newSchedule.some(s=>s._title===removedTitle)&&watchlist.has(removedTitle)&&!newExcluded.includes(removedTitle)){
-            newExcluded.push(removedTitle);
-          }
+          // Todas las que salen pasan a «No incluidas», no solo la nombrada.
+          [removedTitle,..._fuera.map(s=>s._title)].forEach(x=>{
+            if(x&&!newSchedule.some(s=>s._title===x)&&watchlist.has(x)&&!newExcluded.includes(x)) newExcluded.push(x);
+          });
           cachedResult.scenarios[idx]={...sc,schedule:newSchedule,excluded:newExcluded};
           cachedResult._prioSnapshot=[...state.get('prioritized')];
         }
       } else {
         // Mi Plan (saved): escribe a savedAgenda.
-        if(removedTitle) _removePlanItem(removedTitle);
-        if(!watchlist.has(newTitle)){state.update('watchlist', s=>state._addToSet(s,newTitle));saveWL();}
         // REVALIDA antes de escribir (defecto verificado en prod, 20 sep 2026): la
         // función nueva puede chocar con OTRA del Plan, no solo con la que
         // reemplaza. Planear filtra lo que choca en silencio —es exploración—;
@@ -804,9 +813,14 @@ export function confirmReplace(removedTitle,newTitle,day,time,isScenario){
         // avisos, y verifyPlan reportándolo a Sentry — escrito para nosotros, no
         // para ella. La rama de Planear lleva esta revalidación desde #243 y la
         // doctrina desde #485; esta rama nunca recibió ninguna de las dos.
+        // Se pregunta ANTES de tocar nada (26 dic 2026): la vieja salía primero, y
+        // cancelar en la hoja dejaba el Plan sin ella. Ahora la saca la hoja al
+        // confirmar (`sale`); cancelar deja el Plan y los Intereses como estaban.
         const _sa=state.get('savedAgenda');
-        const _choca=_sa&&_sa.schedule.find(s=>s._title!==newTitle&&s._title!==removedTitle&&s.day===screen.day&&screensConflict(s,screen));
-        if(_choca){ _expandedFilm=''; renderAgenda(); openConflictSheet(newTitle, screen, _choca); return; }
+        const _chocan=loQueDesplaza(_sa&&_sa.schedule, screen, [newTitle,removedTitle]);
+        if(_chocan.length){ _expandedFilm=''; renderAgenda(); openConflictSheet(newTitle, screen, _chocan, {sale:removedTitle}); return; }
+        if(removedTitle) _removePlanItem(removedTitle);
+        if(!watchlist.has(newTitle)){state.update('watchlist', s=>state._addToSet(s,newTitle));saveWL();}
         commitPlan(a=>{const b=a||{schedule:[]};return {...b,
           schedule: [...b.schedule.filter(s=>s._title!==newTitle), {...screen,_title:newTitle}]
             .sort((x,y)=>DAY_KEYS.indexOf(x.day)-DAY_KEYS.indexOf(y.day)||toMin(x.time)-toMin(y.time))

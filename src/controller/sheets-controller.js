@@ -17,12 +17,12 @@ import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel,
 // el dato. Se re-exporta para no mover a sus llamadores.
 import { countryToFlags, paisesEn } from '../domain/banderas.js';
 export { countryToFlags };
-import { closeAvSheet, closePVRating, closePrioLimit, openAuthSheet } from '../view/sheets.js';
+import { closeAuthSheet, closeAvSheet, closeCitySheet, closeFestivalSheet, closePVRating, closePrioLimit, openAuthSheet } from '../view/sheets.js';
 import { showActionModal, showConflictModal, showToast, _toastArriba } from '../view/feedback.js';
 import { renderAgenda, renderAvBlocks, renderDiaryHTML } from '../view/agenda.js';
 import { runCalc } from './calc.js';
 import { _tactoEstrellas } from './estrellas.js';
-import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda } from './persistence.js';
+import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveWL } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
 import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica } from '../domain/film.js';
@@ -652,6 +652,17 @@ export function _closeTopSheet(){
   // Action modal dinámico
   const modal=document.querySelector('.conflict-modal');
   if(modal){modal.remove();return true;}
+  // Las que faltaban (26 dic 2026): «Atrás» de Android minimizaba la app con una de
+  // estas abierta. El buscador va último: es la capa más baja (z 201).
+  const _ab=id=>document.getElementById(id)?.classList.contains('open');
+  const _vis=id=>{const e=document.getElementById(id);return !!e&&getComputedStyle(e).display!=='none';};
+  if(_ab('auth-sheet')){closeAuthSheet();return true;}
+  if(_ab('city-sheet')){closeCitySheet();return true;}
+  if(_ab('plan-confirm-sheet')){closePlanConfirm();return true;}
+  if(_ab('palm-sheet')){closePalmares();return true;}
+  if(_ab('fs-sheet')){closeFestivalSheet();return true;}
+  if(_vis('av-sheet-overlay')){closeAvSheet();return true;}
+  if(_vis('search-overlay')){document.querySelector('.search-cancel')?.click();return true;}
   return false;
 }
 
@@ -847,7 +858,11 @@ function _findParentPrograms(cortoTitle){
   return out;
 }
 
-export function openConflictSheet(incomingTitle, incomingScreen, existingEntry){
+// `existentes`: la entrada que choca, o la lista entera (cada una con su tarjeta,
+// y confirmar saca esas mismas). `sale`: título que el usuario ya pidió cambiar y
+// que se va SOLO al confirmar; cancelar no toca el Plan.
+export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sale=null}={}){
+  const _todas=[].concat(existentes), existingEntry=_todas[0];
   const{displayTitle:inDT}=parseProgramTitle(incomingTitle);
   const{displayTitle:exDT}=parseProgramTitle(existingEntry._title||'');
 
@@ -873,8 +888,13 @@ export function openConflictSheet(incomingTitle, incomingScreen, existingEntry){
   // porque ninguna de estas clases lleva `nowrap` y la caja sobraba.
   setEl('cs-incoming-when', `${dayLabel(incomingScreen.day)||''} · ${incomingScreen.time} · ${inF?.duration||''}`);
   setEl('cs-existing-name', exDT);
-  const exWhen=existingEntry.day?`${dayLabel(existingEntry.day)||''} · ${existingEntry.time} · ${exF?.duration||''}`:'';
-  setEl('cs-existing-when', exWhen);
+  const _when=(e,f)=>e.day?`${dayLabel(e.day)||''} · ${e.time} · ${f?.duration||''}`:'';
+  setEl('cs-existing-when', _when(existingEntry,exF));
+  document.querySelectorAll('.conflict-card.extra').forEach(e=>e.remove());
+  document.querySelector('.conflict-card.existing')?.insertAdjacentHTML('afterend', _todas.slice(1).map(e=>{
+    const f=FILMS.find(x=>x.title===e._title);
+    return `<div class="conflict-card existing extra"><img class="conflict-poster" src="${getFilmPoster(f)||''}" alt="" data-err="quitar"><div style="flex:1;min-width:0"><div class="conflict-role">${t('conflict_ya_plan')}</div><div class="conflict-name">${escXML(parseProgramTitle(e._title||'').displayTitle)}</div><div class="conflict-when">${_when(e,f)}</div></div></div>`;
+  }).join(''));
 
   // Título del sheet: si el conflicto es por margen (salas/viaje), el título
   // ES la cuenta — «se solapan en el mismo tramo» era falso cuando las horas
@@ -884,7 +904,7 @@ export function openConflictSheet(incomingTitle, incomingScreen, existingEntry){
   const _titleEl=document.getElementById('conflict-title-el');
   if(_titleEl){
     const _r=screensConflictReason(incomingScreen,existingEntry);
-    const _cuenta=conflictAccount(incomingScreen,existingEntry,_r);
+    const _cuenta=_todas.length===1&&conflictAccount(incomingScreen,existingEntry,_r);
     _titleEl.classList.toggle('cuenta',!!_cuenta);
     if(_cuenta) _titleEl.innerHTML=_cuenta;
     else _titleEl.textContent=t('conflict_titulo');
@@ -892,7 +912,7 @@ export function openConflictSheet(incomingTitle, incomingScreen, existingEntry){
 
   // Botón de reemplazo con nombre exacto
   // Guardar pendiente para ejecutar al confirmar
-  _conflictPending={incomingTitle, incomingScreen, existingEntry};
+  _conflictPending={incomingTitle, incomingScreen, existingEntry, todas:_todas, sale};
 
   const btn=document.getElementById('cs-replace-btn');
   const keepBtn=document.getElementById('cs-keep-btn');
@@ -902,7 +922,7 @@ export function openConflictSheet(incomingTitle, incomingScreen, existingEntry){
   // «Ir a las dos» (25 sep 2026): solo si salir de la primera deja llegar a la
   // otra Y la nueva no choca con NADA más del Plan. Nunca lo propone el planeador.
   const bothBtn=document.getElementById('cs-both-btn');
-  const _ambas=_salidaOfrecible(incomingTitle, incomingScreen, existingEntry);
+  const _ambas=_salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale);
   if(bothBtn){
     bothBtn.style.display=_ambas?'':'none';
     if(_ambas){
@@ -932,23 +952,32 @@ function _tituloCorto(tt){
   return c.length>32?c.slice(0,30)+'…':c;
 }
 
-function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry){
+function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale){
   const r=salidaParaAmbas(incomingScreen, existingEntry);
   if(!r) return null;
   const inc={...incomingScreen,_title:incomingTitle};
   const primera=r.primera==='a'?inc:existingEntry;
-  const otras=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!sameEntry(s,existingEntry));
+  const otras=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!sameEntry(s,existingEntry)&&s._title!==sale);
   // la nueva (recortada si es la primera) no puede chocar con el resto del Plan
   const nueva=r.primera==='a'?{...inc,salida:r.salida}:inc;
   if(otras.some(s=>screensConflict(nueva,s))) return null;
   return {...r, primeraEsNueva: primera===inc};
 }
 
+// Lo que el cambio dejó pendiente hasta confirmar: sacar la vieja (recordándola
+// para poder restaurarla) y sumar la nueva a Intereses.
+function _aplicarCambioPendiente(incomingTitle, sale){
+  if(sale&&sale===incomingTitle) commitPlan(a=>a&&{...a,schedule:a.schedule.filter(s=>s._title!==sale)});
+  else if(sale) _removePlanItem(sale);
+  if(!watchlist.has(incomingTitle)){ state.update('watchlist', s=>state._addToSet(s,incomingTitle)); saveWL(); }
+}
+
 function confirmConflictBoth(r){
   if(!_conflictPending) return;
-  const{incomingTitle, incomingScreen, existingEntry}=_conflictPending;
+  const{incomingTitle, incomingScreen, existingEntry, sale}=_conflictPending;
   const _primera=r.primera==='a'?{...incomingScreen,_title:incomingTitle}:existingEntry;
   const _hacer=()=>{
+    _aplicarCambioPendiente(incomingTitle, sale);
     commitPlan(a=>{const b=a||{schedule:[]};return {...b,
       schedule: [
         ...b.schedule.map(s=>(!r.primeraEsNueva&&sameEntry(s,existingEntry))?{...s,salida:r.salida}:s),
@@ -989,12 +1018,13 @@ export function quedarmeHastaFinal(title, day, time){
 function confirmConflictReplace(){
   // 1. READ + 2. GUARD
   if(!_conflictPending) return;
-  const{incomingTitle, incomingScreen, existingEntry}=_conflictPending;
-  // 3. MUTATE — quitar la existente e insertar la nueva
+  const{incomingTitle, incomingScreen, todas, sale}=_conflictPending;
+  // 3. MUTATE — quitar las que chocan (todas las mostradas) e insertar la nueva
+  _aplicarCambioPendiente(incomingTitle, sale);
   commitPlan(a=>{const b=a||{schedule:[]};return {...b,
     schedule: [
       // …y la misma función en su lugar o día anterior: si no, quedaría dos veces.
-      ...b.schedule.filter(s=>!sameEntry(s,existingEntry)&&!(s.id&&s.id===incomingScreen.id)),
+      ...b.schedule.filter(s=>!todas.some(x=>sameEntry(s,x))&&!(s.id&&s.id===incomingScreen.id)),
       {...incomingScreen,_title:incomingTitle}
     ].sort((x,y)=>x.day_order!==y.day_order?x.day_order-y.day_order:toMin(x.time)-toMin(y.time))
   };});
