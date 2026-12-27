@@ -533,6 +533,14 @@ export function funcionMovida(e, films){
   return f.day===e.day&&f.time===e.time&&(!e.venue||!f.venue||f.venue===e.venue)?null:f;
 }
 
+// obraRetirada — el festival sacó la OBRA entera: en el catálogo no queda ni su título
+// ni el código de su función. Si la obra sigue con otras funciones no se afirma nada.
+export function obraRetirada(e, films){
+  const t=e&&(e._title||e.title);
+  return !!t&&!!(films&&films.length)&&!films.some(f=>f.title===t
+    ||(e.id&&(f.id===e.id||(Array.isArray(f.ids_anteriores)&&f.ids_anteriores.includes(e.id)))));
+}
+
 // seguir(entrada, función): opcional. Si devuelve true, la entrada pasa a la hora
 // nueva y guarda la vieja en `_antes` hasta que el usuario toque «Actualizar»: se
 // mueve A LA VISTA, nunca en silencio (Juan, 26 dic 2026). Quién se sigue lo

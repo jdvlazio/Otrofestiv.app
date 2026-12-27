@@ -18,7 +18,7 @@
 // en un poll — si la red falla, la próxima vuelta reintenta sola.
 import { FESTIVAL_CONFIG, mergeFestivalSections } from '../config.js';
 import { _ingerirDatosFestival, loadFestival, publicarCatalogo } from './loader.js';
-import { cargarDatosFestival } from './datos-fuente.js';
+import { cargarDatosFestival, alDia } from './datos-fuente.js';
 import { clasificarRefresco } from '../domain/refresh-diff.js';
 import { mismaSede } from '../domain/festival.js';
 import { _djb2, explodeScreenings, normTitle } from '../domain/film.js';
@@ -103,6 +103,7 @@ export async function refrescarDatosFestival(){
 function _aplicar(id, cfg, data){
   _ingerirDatosFestival(id, cfg, data);
   mergeFestivalSections(cfg.sections);
+  cfg._alDia=!!alDia[id];
   publicarCatalogo(id, cfg);
   renderActiveView();
 }

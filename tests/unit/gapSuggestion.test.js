@@ -18,6 +18,7 @@ function load(opts) {
       watched: opts.watched || new Set(),
       savedAgenda: opts.savedAgenda || { schedule: [] },
       DEFAULT_DURATION_MIN: 90,
+      availability: {},
       screeningPassed: () => false,
     },
   });
@@ -69,6 +70,7 @@ function loadWithVenues(opts) {
       watched: new Set(),
       savedAgenda: { schedule: [] },
       DEFAULT_DURATION_MIN: 90,
+      availability: {},
       FESTIVAL_BUFFER: 15,
       screeningPassed: () => false,
       _activeFestId: 'F',

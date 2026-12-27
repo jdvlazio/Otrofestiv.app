@@ -212,13 +212,14 @@ function configConst(name, fallback) {
 // ReferenceError. Agregar `_durMatch` a DEFAULT_FNS no alcanzaba — 60 tests
 // pasan su propia lista de `functions` y DEFAULT_FNS no les aplica (4 sep 2026).
 const DEPS_INTERNAS = { parseDur: ['_durMatch'], durEstimada: ['_durMatch'],
-  effectiveWatched: ['vistasDe'], festivalRecap: ['recuentoDe'] };
+  effectiveWatched: ['vistasDe', 'caida'], vistasDe: ['caida'], festivalRecap: ['recuentoDe', 'caida'], recuentoDe: ['caida'],
+  planRecap: ['caida'], _getFestivalPhase: ['caida'], _gapSuggestion: ['screeningPlannable', 'isScreeningBlocked'] };
 
 function loadDomain(opts = {}) {
   const globals = { FESTIVAL_QA_MIN: configConst('FESTIVAL_QA_MIN', 30), ...(opts.globals || {}) };
   const pedidas = opts.functions || DEFAULT_FNS;
   // se arrastran las deps internas de lo pedido, sin duplicar ni reordenar
-  const _extra = pedidas.flatMap(n => DEPS_INTERNAS[n] || []).filter(n => !pedidas.includes(n));
+  const _extra = [...new Set(pedidas.flatMap(n => DEPS_INTERNAS[n] || []))].filter(n => !pedidas.includes(n));
   const fns = _extra.length ? [..._extra, ...pedidas] : pedidas;
   const objects = opts.objects || [];
   const source = readScripts();
