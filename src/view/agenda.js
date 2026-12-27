@@ -815,7 +815,7 @@ export function renderFilmAlternatives(state,title,day,time){
         <div class="checkin-opt-title">${short}</div>
         <div class="checkin-opt-venue">${ICONS.pin} ${vc2.short}${sala(f)?' \u00b7 '+sala(f):''}</div>
       </div>
-      <div class="checkin-opt-add" data-action="confirmReplace" data-rmtitle="${safeT}" data-newtitle="${safeTNew}" data-day="${f.day}" data-time="${f.time}">${ICONS.plus}</div>
+      <div class="checkin-opt-add" data-action="confirmReplace" data-rmtitle="${safeT}" data-rmday="${day}" data-rmtime="${time}" data-newtitle="${safeTNew}" data-day="${f.day}" data-time="${f.time}">${ICONS.plus}</div>
     </div>`;
   }).join('');
 

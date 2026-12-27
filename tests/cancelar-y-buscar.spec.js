@@ -173,3 +173,40 @@ test('CB12 — «Atrás» cierra primero el aviso que está encima de la hoja', 
   });
   expect(r).toEqual([false, true]);
 });
+
+// Una obra puede estar dos veces en el Plan: cambiar una función no toca la otra.
+const repetida = (page, extra) => page.evaluate(async ([D30, SALEN, NUEVA, extra]) => {
+  const f = t => FILMS.find(x => x.title === t && x.day === D30), a = { ...f(SALEN[0]), _title: SALEN[0] }, n = f(NUEVA);
+  const otra = { ...a, id: 'otra-funcion', day: '2026-10-31', day_order: a.day_order + 1, ...(extra.taller ? { is_recurring: true } : {}) };
+  if (extra.taller) a.is_recurring = true;
+  const sch = [a, otra, ...(extra.choca ? [{ ...f(SALEN[1]), _title: SALEN[1] }] : [])];
+  if (extra.planear) cachedResult = { scenarios: [{ schedule: sch, excluded: [NUEVA] }], currentIdx: 0 };
+  else { state.set('savedAgenda', { schedule: sch }); saveSavedAgenda(); }
+  const H = await import('/src/controller/handlers.js');
+  H.confirmReplace(SALEN[0], NUEVA, n.day, n.time, !!extra.planear, { day: a.day, time: a.time });
+}, [D30, SALEN, NUEVA, extra]);
+const dias = l => l.map(s => s._title + ' ' + s.day.slice(-2));
+
+for (const [nombre, extra, queda] of [
+  ['sin choque', {}, [NUEVA + ' 30', SALEN[0] + ' 31']],
+  ['con choque', { choca: true }, [NUEVA + ' 30', SALEN[0] + ' 31']],
+  ['en Planear', { planear: true, choca: true }, [NUEVA + ' 30', SALEN[0] + ' 31']],
+  ['un taller sale entero', { taller: true }, [NUEVA + ' 30']],
+]) test(`CB13 — cambiar una de dos funciones de la misma obra: ${nombre}`, async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  await repetida(page, extra); await page.waitForTimeout(150);
+  await page.locator('#replace-ok').click();
+  if (extra.choca && !extra.planear) { await page.waitForTimeout(400); await page.locator('#cs-replace-btn').click(); }
+  expect(dias(await page.evaluate(p => p ? cachedResult.scenarios[0].schedule : savedAgenda.schedule, !!extra.planear))).toEqual(queda);
+  if (!extra.planear) expect(await page.evaluate(() => lastRemovedSlots[0].day)).toBe(D30);
+});
+
+test('CB14 — el botón de alternativas dice qué función se cambia', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-27T09:00:00-05:00');
+  const r = await page.evaluate(async () => {
+    const V = await import('/src/view/agenda.js'), d = document.createElement('div');
+    for (const f of FILMS) { d.innerHTML = V.renderFilmAlternatives(state, f.title, f.day, f.time); const b = d.querySelector('[data-action="confirmReplace"]'); if (b) return [b.dataset.rmday === f.day, b.dataset.rmtime === f.time]; }
+    return null;
+  });
+  expect(r).toEqual([true, true]);
+});

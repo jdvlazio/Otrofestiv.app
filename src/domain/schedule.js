@@ -17,6 +17,15 @@ import { FESTIVAL_BUFFER, FESTIVAL_CONFIG } from "../config.js";
 import { toMin } from "./time.js";
 import { blockDuration, durationForTravel, screeningPassed, shuffle, scoreFilm, _titleSeed, _mulberry32 } from "./film.js";
 import { travelMins, _resolveVenue } from "./festival.js";
+// esLaQueSale — ¿es ESTA la entrada que se cambia? Una obra puede estar dos veces en
+// el Plan: por título solo, cambiar la del jueves borraba también la del sábado
+// (26 dic 2026). Sin día (mudar todas) o si es un taller, que sale entero, manda el
+// título. sale: {title, day, time}.
+export function esLaQueSale(s, sale){
+  if(!sale||!s||s._title!==sale.title) return false;
+  return !sale.day||!!s.is_recurring||(s.day===sale.day&&s.time===sale.time);
+}
+
 // loQueDesplaza — TODAS las entradas que salen si entra `screen`, no solo la
 // primera. Dueño único: el aviso las nombra y el cambio quita esas mismas; antes
 // cada camino buscaba «el primer choque» y el resto salía sin aviso o quedaba
