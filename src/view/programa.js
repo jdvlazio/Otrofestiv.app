@@ -93,7 +93,10 @@ export function renderNoticesBannerHTML(state){
   const active=getActiveNotices();
   if(!active.length) return '';
   const {_lang}=state.snapshot();
-  return active.map(n=>{
+  // Con varios, el primero entero y el resto a un toque: tres tapaban un tercio de la pantalla.
+  const n=active.length-1;
+  const mas=n?`<button class="notice-mas" data-action="alternarAvisos" aria-expanded="${_avisosAbiertos}">${_avisosAbiertos?t('avisos_ver_menos'):n===1?t('avisos_ver_uno'):t('avisos_ver_mas',{n})}</button>`:'';
+  return (_avisosAbiertos?active:active.slice(0,1)).map(n=>{
     const label=n.type==='info'?t('notice_banner_label'):n.type==='cancelled'?t('notice_cancelada'):t('notice_reprogramada');
     // Aviso CON causa (note): habla el festival, con sus palabras y su enlace. Es
     // el único sitio donde se explica el porqué — las cards solo marcan CANCELADA.
@@ -123,8 +126,10 @@ export function renderNoticesBannerHTML(state){
       </div>
       <button class="notice-banner-close" data-action="dismissNotice" aria-label="${t('misc_cerrar')}" data-title="${n.title.replace(/"/g,'&quot;')}">✕</button>
     </div>`;
-  }).join('');
+  }).join('')+mas;
 }
+let _avisosAbiertos=false;
+export function alternarAvisos(){ _avisosAbiertos=!_avisosAbiertos; renderNoticesBanner(); }
 
 export function renderNoticesBanner(){
   const el=document.getElementById('notices-banner');
@@ -401,7 +406,7 @@ function _renderExploreListaHTML(state){
     const src=getFilmPoster(f)||'';
     const allPast=screenings.every(s=>screeningPassed(s));
     const days=[...new Set(screenings.map(s=>dayLabel(s.day)||s.day))].join(' · ');
-    const daysHtml=screenings[0]&&screenings[0]._ventana?ventanaDias(screenings[0]):_dayChips(screenings); // abierta de varios días: el rango (21 oct 2026)
+    const daysHtml=screenings[0]&&screenings[0]._ventana?ventanaDias(screenings[0]):_dayChips(allPast?screenings:screenings.filter(s=>!screeningPassed(s))); // los que faltan; abierta de varios días: el rango (21 oct 2026)
     if(isEvent) return`<div class="plist-item plist-event js-open-pel" style="${allPast?'opacity:.35':''}" data-title="${escXML(f.title)}">
       <img class="plist-poster" src="${src}" alt="${dt}" loading="lazy">
       <div class="plist-info">

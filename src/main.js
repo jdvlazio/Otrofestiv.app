@@ -71,7 +71,7 @@ import {
 // ── Step 6c: view/programa.js — builders del programa view (notices + chips).
 //   Scope STRICT; el programa render pesado va a Wave 7 (controller). ──────────
 import { marcarPlanEnLista,
-  getActiveNotices, _computeProgramaChips, renderNoticesBannerHTML,
+  alternarAvisos, getActiveNotices, _computeProgramaChips, renderNoticesBannerHTML,
   renderProgramaChipsHTML, renderNoticesBanner,
 } from './view/programa.js';
 
@@ -213,6 +213,7 @@ const ACTION_REGISTRY = {
   forceInclude:       (el)    => forceInclude(el.dataset.title),
   includeAnyway:      (el)    => includeAnyway(el.dataset.title, el.dataset.day, el.dataset.time),
   dismissNotice:      (el)    => _dismissNotice(el.dataset.title),
+  alternarAvisos:     ()      => alternarAvisos(),
   swapPriority:       (el)    => swapPriority(el.dataset.rmtitle, el.dataset.addtitle),
 
   // ── B: Sheets open/close (26) ──

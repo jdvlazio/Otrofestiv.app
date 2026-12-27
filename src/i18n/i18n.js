@@ -606,6 +606,8 @@ export const _I18N = {
     "error_calcular": "Error al calcular:",
     "plan_fecha_pendiente": "Pendiente nueva fecha.",
     "notice_link": "Leer el comunicado →",
+    "avisos_ver_mas": "Ver {n} avisos más", "avisos_ver_uno": "Ver 1 aviso más", "avisos_ver_menos": "Ver menos", "mas_sede": "+{n} sede", "mas_sedes": "+{n} sedes",
+    "pre_ya_en_plan": "{n} ya en tu Plan", "pre_obra_ya": "1 obra, ya en tu Plan", "pre_obras_ya": "{n} obras, ya en tu Plan", "pre_actividad_ya": "1 actividad, ya en tu Plan", "pre_actividades_ya": "{n} actividades, ya en tu Plan",
     "cartelera_hint_sfx": "en cualquier título para agregarlo a Intereses",
   },
   en: {
@@ -1203,6 +1205,8 @@ export const _I18N = {
     "error_calcular": "Error calculating:",
     "plan_fecha_pendiente": "Date pending.",
     "notice_link": "Read the festival's statement →",
+    "avisos_ver_mas": "See {n} more notices", "avisos_ver_uno": "See 1 more notice", "avisos_ver_menos": "See less", "mas_sede": "+{n} venue", "mas_sedes": "+{n} venues",
+    "pre_ya_en_plan": "{n} already in your Plan", "pre_obra_ya": "1 title, already in your Plan", "pre_obras_ya": "{n} titles, already in your Plan", "pre_actividad_ya": "1 activity, already in your Plan", "pre_actividades_ya": "{n} activities, already in your Plan",
     "cartelera_hint_sfx": "on any title to add it to Interests",
   },
   // pt-BR (Paso 2, editorial por lotes con sign-off de Content Designer). Las
@@ -1578,6 +1582,8 @@ export const _I18N = {
     "plan_otra_ciudad_sub": "Seu Plano acontece em {city}.",
     "plan_fecha_pendiente": "Nova data pendente.",
     "notice_link": "Ler o comunicado →",
+    "avisos_ver_mas": "Ver mais {n} avisos", "avisos_ver_uno": "Ver mais 1 aviso", "avisos_ver_menos": "Ver menos", "mas_sede": "+{n} local", "mas_sedes": "+{n} locais",
+    "pre_ya_en_plan": "{n} já no seu Plano", "pre_obra_ya": "1 obra, já no seu Plano", "pre_obras_ya": "{n} obras, já no seu Plano", "pre_actividad_ya": "1 atividade, já no seu Plano", "pre_actividades_ya": "{n} atividades, já no seu Plano",
     // ── Lote 11: alertas del sistema — notice + warn + error ──
     "notice_fest_term": "O festival já terminou",
     "notice_cancelada": "CANCELADA",
