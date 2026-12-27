@@ -24,8 +24,8 @@ import { runCalc } from './calc.js';
 import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
-import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin } from '../domain/time.js';
-import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida } from '../domain/film.js';
+import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin, simNow } from '../domain/time.js';
+import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida, abiertaVigente } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
 // Vivía acá un driver rAF que pisaba radio+opacidad por frame. Medido en device
@@ -85,7 +85,7 @@ const _seCompra=s=>funcionPaga(s)&&!screeningPassed(s)&&!festivalEnded();
 function _screeningRows(pairs, opts){
   // Una abierta de VARIOS días es UNA fila: «22 oct – 13 nov · 8:00 a 17:00»
   // (Juan, 21 oct 2026). Sus copias por día (expandVentanas) se cuentan una vez.
-  const _vVista=new Set();
+  const _vVista=new Set(), _vViva=new Set(pairs.filter(({s})=>s._ventana&&!screeningPassed(s)).map(({s})=>s._ventana)); // el rango sigue vivo si le queda un día
   pairs=pairs.filter(({s,owner})=>{
     if(!s._ventana) return true;
     const k=owner.title+'|'+s._ventana.desde+'|'+s.venue;
@@ -97,7 +97,7 @@ function _screeningRows(pairs, opts){
     const _festCity=(FESTIVAL_CONFIG[_activeFestId]||{}).city||'';
     // sinCiudad: la ficha ya filtró por ciudad y la nombra arriba — acá sobra.
     const _city=(opts&&opts.sinCiudad)?'':(_festCity&&vc.city&&vc.city!==_festCity?vc.city:'');
-    const isPast=screeningPassed(s)&&!festivalEnded();
+    const isPast=screeningPassed(s)&&!_vViva.has(s._ventana)&&!festivalEnded();
     // Mitad B (pin-funcion): control "Añadir esta función al Plan" por fila.
     // Recurrentes: sin control (informativo). Si esta función ya está en el
     // Plan → indicador "En tu Plan"; si no, y la función no pasó ni terminó el
@@ -129,9 +129,9 @@ function _screeningRows(pairs, opts){
     const _compra=opts&&opts.compraPorFila&&_seCompra(s)?urlCompra(s):'';
     return`<div class="pel-sheet-screening${_planned?' in-plan':''}${s._cancelled?' scr-void':''}"${isPast?' style="opacity:.4"':''}>
       ${_planned?`<span class="sr-only">${t('plan_en_tu_plan')}</span>`:''}
-      ${s._ventana?`<span class="pelicula-ventana"><span class="pelicula-day">${dayAbb}</span><span class="pelicula-time">${abiertaRango(owner)}</span></span>`
+      ${s._ventana?`<span class="pelicula-ventana"><span class="pelicula-day">${dayAbb}</span><span class="pelicula-time">${abiertaRango(s)}</span></span>`
       :`<span class="pelicula-day" data-day="${s.day}">${dayAbb}</span>
-      <span class="pelicula-time">${owner&&owner.info?abiertaRango(owner):s.time}</span>`}
+      <span class="pelicula-time">${owner&&owner.info?abiertaRango(s):s.time}</span>`}
       ${_compra?'<span class="scr-lugar">':''}<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${vc.short}${sl?' · '+sl:''}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
       ${_addCtrl}
     </div>`;
@@ -339,7 +339,7 @@ export function openPelSheet(title, volver){
       const r=filmRatings[item.title]||0;
       const ratingEl=r
         ?`<span class="corto-rating-stars">${starsText(r)}</span>`
-:`<button class="corto-rate-btn" data-title="${escXML(item.title||'')}" data-action="closePelAndRate" data-stop="1">★</button>`;
+:`<button class="corto-rate-btn" data-title="${escXML(item.title||'')}" data-action="closePelAndRate" data-stop="1" aria-label="${t('aria_calificar')}">${ICONS.star}</button>`;
       return _mkCortoItemHtml(item,n,{
         cls:'pel-sheet-corto-item',
         section:f.section||'',
@@ -364,7 +364,7 @@ export function openPelSheet(title, volver){
         <div class="pel-sheet-title">${(()=>{const _dt=filmDisplayTitle(f);return _dt.original?`${_dt.main}<div class="pel-sheet-original">${_dt.original}</div>`:_dt.main;})()}</div>
         ${f.type!=='event'
           ?`<div class="pel-sheet-flags-dur">${flagFmt(f.flags)||''}${f.duration?` · ${durFmt(f.duration)}`:''}</div>`
-          :(f.info?`<div class="pel-sheet-flags-dur pel-sheet-abierta">${abiertaLabel(f)}</div>`
+          :(f.info?`<div class="pel-sheet-flags-dur pel-sheet-abierta">${abiertaLabel(abiertaVigente(screenings,simNow()))}</div>`
             :f.duration?`<div class="pel-sheet-flags-dur">${durFmt(f.duration)}</div>`:'')}
         ${f.type!=='event'&&_metaLine?`<div class="pel-sheet-metaline">${_metaLine}</div>`:''}
         ${f.section?`<div class="pel-sheet-sec" data-section="${f.section.replace(/"/g,'&quot;')}" data-action="filterBySection">${secLabel}&nbsp;<span class="pel-sheet-sec-arrow">›</span></div>`:''}
@@ -530,11 +530,12 @@ export function openVenueSheet(venueName){
     .sort((a,b)=>(a.day_order-b.day_order)||(toMin(a.time)-toMin(b.time)));
   // Lo que falta, desde hoy. Si ya no falta nada (o el festival terminó), la historia completa.
   const _faltan=festivalEnded()?[]:_todas.filter(f=>!screeningPassed(f)), fns=_faltan.length?_faltan:_todas;
+  const _sala=f=>{const s=sala(f); return s&&!name.includes(s)?`<span class="venue-fn-sala">${s}</span>`:'';};
   const _fnRow=f=>{
     const _inPlan=savedAgenda&&savedAgenda.schedule.some(e=>sameEntry(e,f));
     return`<div class="venue-fn-row${f._cancelled?' scr-void':''}" data-action="openPelFromVenue" data-title="${f.title.replace(/"/g,'&quot;')}">
       <span class="venue-fn-time">${f.time}</span>
-      <span class="venue-fn-title">${filmDisplayTitle(f).main}</span>
+      <span class="venue-fn-title">${filmDisplayTitle(f).main}${_sala(f)}</span>
       ${f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:''}
     </div>`;
   };
