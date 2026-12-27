@@ -223,8 +223,10 @@ export function renderAgenda(){
           // Las líneas que faltaban (auditoría 18 ago): la pantalla pedía
           // calcular sin decir QUÉ iba a procesar. Insumo y pre-diagnóstico,
           // en texto — comunicar mejor sin agregar un solo control.
-          const _nP=pending.length;
-          if(!_nP) return '';
+          if(!pending.length) return '';
+          // Lo que ya está en tu Plan no está «por planear»: se cuenta aparte.
+          const _plan=new Set((savedAgenda?.schedule||[]).filter(s=>!caida(s)).map(s=>s._title));
+          const _nP=pending.filter(x=>!_plan.has(x)).length, _ya=pending.length-_nP;
           const _prio=prioLiveCount();
           const _cr=_crucesEntrePendientes(pending);
           // Una sola línea (Juan, 18 ago): la advertencia sube a la misma fila
@@ -242,7 +244,8 @@ export function renderAgenda(){
           const _clave=_nP===1
             ?(_ev?'pre_actividad_planear':'pre_obra_planear')
             :(_ev?'pre_actividades_planear':'pre_obras_planear');
-          const _obras=`${t(_clave,{n:_nP})}${_prio?t('pre_con_prio',{m:_prio}):''}${abiertas.length?` · ${t('pre_sin_hora_fija',{n:abiertas.length})}`:''}`;
+          const _yaTxt=_ya?t(_nP?'pre_ya_en_plan':_ev?(_ya===1?'pre_actividad_ya':'pre_actividades_ya'):_ya===1?'pre_obra_ya':'pre_obras_ya',{n:_ya}):'';
+          const _obras=`${[_nP?t(_clave,{n:_nP}):'',_yaTxt].filter(Boolean).join(' · ')}${_prio?t('pre_con_prio',{m:_prio}):''}${abiertas.length?` · ${t('pre_sin_hora_fija',{n:abiertas.length})}`:''}`;
           // La alerta vive SOLO antes de calcular (auditoría 18 ago): es un
           // PRE-diagnóstico —«esto va a costar»— y sobrevivía al cálculo, en
           // ámbar y con ícono, justo encima del resultado. Ahí se leía como «tu
@@ -1250,7 +1253,9 @@ export function renderFilmListHTML(state){
     // `short||venue`: sin el respaldo, una sede sin `short` pintaba la palabra
     // «undefined» en la ficha. Toda otra superficie va por venueLabel(), que ya
     // cae al nombre completo; estas dos —Mi Plan y esta— leían el campo crudo.
-    const venueStr=next?(vcfg(next.venue).short||next.venue):'';             // venue de la próxima función
+    const _sede=f=>vcfg(f.venue).short||f.venue;
+    const _otras=new Set(future.map(_sede)).size-1;                          // varios días, varias sedes: se dice
+    const venueStr=next?_sede(next):'', masStr=_otras>0?`&nbsp;${t(_otras===1?'mas_sede':'mas_sedes',{n:_otras})}`:''; // la próxima + cuántas más
     const durStr=f?.info?abiertaLabel(f):durFmt(f?.duration);                // abierta: la fase, no los minutos
     const conflictHtml=conflict
       ?`<div class="int-item-conflict">
@@ -1263,7 +1268,7 @@ export function renderFilmListHTML(state){
       <div class="int-item-info">
         <div class="int-item-title"><span class="int-item-name">${displayTitle}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
         ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
-        <div class="int-item-meta">${venueStr}${venueStr&&durStr?' · ':''}${durStr}</div>
+        <div class="int-item-meta"><span>${venueStr}</span><span>${masStr}${venueStr&&durStr?'&nbsp;· ':''}${durStr}</span></div>
         <div class="int-item-sec">${_secLabelFull(f?.section||'')}</div>
         ${conflictHtml}
       </div>

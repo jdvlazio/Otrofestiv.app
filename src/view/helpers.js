@@ -1131,10 +1131,8 @@ export function starsText(r){
 }
 
 export function _dayChips(screenings){
-  const seen=new Set();
-  return screenings
-    .map(s=>s.day)
-    .filter(d=>{if(seen.has(d))return false;seen.add(d);return true;})
+  // En orden de calendario: el catálogo no siempre viene ordenado (TIFF, 27 dic 2026).
+  return [...new Set(screenings.map(s=>s.day))].sort((a,b)=>DAY_KEYS.indexOf(a)-DAY_KEYS.indexOf(b))
     .map(d=>`<span class="pelicula-day" data-day="${d}">${dayLabel(d)}</span>`)
     .join('<span style="color:var(--gray2)"> · </span>');
 }
