@@ -1685,7 +1685,7 @@ function renderDiarioSection(state){
 export function renderAvBlocks(){
   const el=document.getElementById('av-disponibilidad');
   if(!el) return;
-  el.innerHTML=renderAvFilaHTML()+`<div id="av-blocks-list">${renderAvBlocksHTML(state)}</div>`;
+  el.innerHTML=renderAvFilaHTML()+`<div id="av-blocks-list">${renderAvBlocksHTML(state, dayLabel)}</div>`;
 }
 
 // p8 (fix urgente): buildResultHTML reubicado desde view/components.js — usa
