@@ -506,7 +506,10 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .hdr-top{display:flex;align-items:center;padding:var(--sp-2) var(--sp-4);min-height:36px;width:100%}
 .hdr-top .hdr-wordmark{flex:none;margin:0}
 .hdr-top .lang-toggle{margin-left:auto}
-.hdr-top .auth-btn{margin-left:var(--sp-2)}
+/* COLUMNA DERECHA: el dibujo de cuenta, buscar, vista y corazón termina a 16px
+   del borde (--sp-4), no la caja del botón. Guardián: tests/alineacion.spec.js. */
+.hdr-top .auth-btn{margin-left:var(--sp-2);margin-right:-10px}
+.hdr-top .auth-btn.signed-in{margin-right:-2px}
 .sync-dot{position:absolute;top:2px;right:2px;width:6px;height:6px;border-radius:50%;display:none}
 
 /* Auth sheet */
@@ -991,6 +994,9 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
    sp-1 entre hermanas y sp-2/sp-4 hacia fuera del grupo — la proporción 1:2
    de la ley de proximidad. Guardián [dato-linea]. */
 .dato-linea{display:flex;align-items:center;flex-wrap:wrap;gap:5px;font-size:var(--t-base);line-height:1.4;color:var(--gray)}
+.pre-resumen .dato-linea{gap:0;margin-left:-14px;clip-path:inset(0 0 0 14px)} /* el «·» se recorta solo si el aviso baja de renglón */
+.pre-resumen .dato-linea>span{padding-left:14px;position:relative}
+.pre-resumen .dato-alerta::before{content:'·';position:absolute;left:5px;color:var(--gray)}
 .dato-linea+.dato-linea{margin-top:var(--sp-1)}
 /* Línea de RESULTADO: el desenlace del cálculo, no una nota al pie. Gemela de
    .dato-linea en fórmula («texto · texto») pero en blanco y t-md, para que el
@@ -1113,7 +1119,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 /* view toggle — icono único, sin contenedor, mismo peso visual que lupa */
 .pmode-view-switch{display:flex}
 .pmode-view-btn{display:none} /* ocultar botones legacy */
-.view-toggle-btn{width:32px;min-height:34px;display:flex;align-items:center;justify-content:center;padding-right:4px;background:none;border:none;cursor:pointer;color:var(--gray);flex-shrink:0;-webkit-tap-highlight-color:transparent;font-family:var(--font);transition:color var(--tr-base);position:relative;touch-action:manipulation;position:relative}
+.view-toggle-btn{margin-right:3px;width:32px;min-height:34px;display:flex;align-items:center;justify-content:center;padding-right:4px;background:none;border:none;cursor:pointer;color:var(--gray);flex-shrink:0;-webkit-tap-highlight-color:transparent;font-family:var(--font);transition:color var(--tr-base);position:relative;touch-action:manipulation;position:relative}
 .view-toggle-btn::after{content:'';position:absolute;inset:-6px -4px}
 .view-toggle-btn::before{content:'';position:absolute;left:0;top:15%;bottom:15%;width:1px;background:var(--bdr)}
 .view-toggle-btn:active{color:var(--white)}
@@ -1181,6 +1187,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 
 /* Switch en progress bar */
 
+.plist-heart{margin-right:-8px}.plist-heart::after{right:-8px} /* sin salirse de la pantalla */
 .plist-heart.empty{color:var(--gray)}
 .plist-heart:active{background:var(--amber-10)}
 /* ── Grid Por Película ── */
@@ -1364,8 +1371,9 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    perdía un 8%. Afectaba SEIS superficies, no solo la ficha: Programa (día y
    TODO), Mi Plan, Intereses y el sheet de sede comparten esta fila.
    Reportado por Juan el 9 ago 2026. Guardián: G03 en tests/geometry.spec.js. */
-.pelicula-venue>svg{margin-top:3px;flex-shrink:0}
+.pelicula-venue>svg{margin-top:1px;flex-shrink:0}
 .saved-venue svg,.mplan-rvenue svg,.mplan-wk-venue svg,.checkin-opt-venue svg{vertical-align:middle}
+.saved-venue svg{position:relative;top:-2px}
 .venue-text{line-height:1.4}
 
 /* municipio — subordinado al venue, solo ciudades distintas a la sede principal del festival */
@@ -1521,7 +1529,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* actividad abierta (info:true): la fase en vez de la duración, en la voz azul de evento */
 .pel-sheet-abierta,.plist-abierta{color:var(--event-blue-70)}
 .pel-sheet-metaline{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
-.pel-sheet-sec{font-size:var(--t-sm);color:var(--amber);font-weight:var(--w-semi);margin-top:2px;cursor:pointer;display:inline-flex;align-items:center;gap:3px;transition:opacity var(--tr-base);touch-action:manipulation;position:relative}
+.pel-sheet-sec{font-size:var(--t-sm);color:var(--amber);font-weight:var(--w-semi);margin-top:2px;cursor:pointer;display:inline-block;transition:opacity var(--tr-base);touch-action:manipulation;position:relative}
 .pel-sheet-sec::after{content:'';position:absolute;inset:-8px -4px}
 .pel-sheet-sec:active{opacity:.6}
 .pel-sheet-sec-arrow{opacity:.5;font-size:var(--t-label)}
@@ -3278,7 +3286,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    El teclado ajusta su altura via visualViewport.
    La página detrás no se ve, no interfiere.                              */
 .hdr-search-icon{
-  width:32px;min-height:34px;
+  margin-right:4px;width:32px;min-height:34px;
   display:flex;align-items:center;justify-content:center;padding-right:4px;
   background:none;border:none;cursor:pointer;
   color:var(--gray);flex-shrink:0;

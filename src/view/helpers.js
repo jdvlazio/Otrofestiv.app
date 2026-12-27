@@ -491,6 +491,7 @@ export function isNowShowing(f){
   // en el dato, a propósito); el estado declarado gana.
   const _cfg=FESTIVAL_CONFIG[state.snapshot()._activeFestId];
   if(_cfg&&_cfg.status&&_cfg.status.kind==='postponed') return false;
+  if(f._cancelled) return false;   // cancelada: su hora llega, la función no
   const dateStr=FESTIVAL_DATES[f.day];if(!dateStr) return false;
   const now=simNow();
   const start=_festDate(dateStr,f.time);
