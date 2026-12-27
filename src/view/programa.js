@@ -806,9 +806,12 @@ function renderSbar(){
   });
 }
 
+export function _quitarVelo(){ document.getElementById('filter-velo')?.remove(); }
+
 export function lugarClose(){
   const drop = document.getElementById('lugar-drop');
   if(drop) drop.remove();
+  _quitarVelo();
   document.removeEventListener('click', lugarOutside);
   window.removeEventListener('scroll', lugarClose);
   const btn = document.getElementById('lugar-btn');

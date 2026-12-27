@@ -3275,6 +3275,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    Antes: ~11 líneas de cssText inline DUPLICADAS que además divergieron
    (max-width 300 vs 280, max-height 55vh vs 50vh, scroll props solo en lugar).
    El build sólo aporta position top/right. Guardián [filter-drop-canon]. */
+/* Velo de los dos paneles (Juan, 27 dic 2026): lo de abajo se desenfoca. Arranca bajo
+   la barra de los botones (top lo pone el build): tocar el otro botón sigue siendo un toque. */
+.filter-velo{position:fixed;left:0;right:0;bottom:0;background:var(--overlay-50);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9998;animation:filterVeloIn .12s ease}
+@keyframes filterVeloIn{from{opacity:0}to{opacity:1}}
 .filter-drop{position:fixed;min-width:200px;max-width:calc(100vw - 16px);max-height:55vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r);box-shadow:0 8px 24px var(--overlay-55);z-index:9999;animation:lugarFadeIn .12s ease}
 /* El pie se desvanece SOLO mientras queda lista por debajo (clase puesta por
    _velaElCorte). Fija, la máscara se comía la última opción al llegar al final:
