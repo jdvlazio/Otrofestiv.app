@@ -594,8 +594,10 @@ export async function loadFestival(id){
   const _ts=simTodayStr();
   const _ni=_postponed?-1:DAY_KEYS.findIndex(d=>FESTIVAL_DATES[d]===_ts);
   if(_ni>=0){
-    activeDay=DAY_KEYS[_ni];
-    programaSubMode='hoy'; // Durante el festival → ir directo a Hoy
+    // Durante el festival → directo a Hoy; si lo de hoy ya terminó, al próximo día.
+    const _sig=dayFullyPassed(DAY_KEYS[_ni])?DAY_KEYS.slice(_ni+1).find(d=>!dayFullyPassed(d)):null;
+    activeDay=_sig||DAY_KEYS[_ni];
+    programaSubMode=_sig?'manana':'hoy';
   }
   _syncDiasCiudad();   // ciudad recordada: la tira se recorta a sus días
   // Regla global inamovible: navegación por día específico → lista por defecto

@@ -2,7 +2,7 @@
 // p8 Step 7e — Compartir plan (canvas/imagen) + export ICS.
 
 import { FESTIVAL_CONFIG } from '../config.js';
-import {vcfg, icsUid, icsNuevas, icsFantasmas, icsCampos, icsHuella, icsSeq, _icsEntrega, _icsUtc} from '../view/helpers.js';
+import {dayLabel, vcfg, icsUid, icsNuevas, icsFantasmas, icsCampos, icsHuella, icsSeq, _icsEntrega, _icsUtc} from '../view/helpers.js';
 import { parseProgramTitle } from '../view/components.js';
 import { porHora } from '../domain/time.js';
 import { planVivo } from '../domain/schedule.js';
@@ -118,7 +118,7 @@ function _buildAgendaCanvas(){
   const cfg=FESTIVAL_CONFIG[_activeFestId]||{};
   const festDays=cfg.days||DAY_KEYS.map(k=>({k,lbl:k.slice(0,3).toUpperCase(),d:parseInt(k.slice(-2))||''}));
   const DAYS=festDays.map(d=>d.k);
-  const DS=festDays.map(d=>d.lbl);
+  const DS=festDays.map(d=>_lang==='en'?dayLabel(d.k).split(' ')[0]:d.lbl);
   const DN=festDays.map(d=>String(d.d));
   const byDay={};
   DAYS.forEach(d=>{byDay[d]=[];});
