@@ -360,8 +360,12 @@ function _filtrarEntradas(titleMap){
     const v=e.screenings.filter(s=>!s._cancelled);
     if(!v.length||v.length===e.screenings.length) return e;
     return {...e, screenings:v, film:e.film._cancelled?[...v].sort((a,b)=>(a.day_order||0)-(b.day_order||0)||toMin(a.time||'00:00')-toMin(b.time||'00:00'))[0]:e.film};
-  }).filter(e=>e.screenings.some(s=>
-    s.screenings&&s.screenings.length?s.screenings.some(sc=>_ok({...s,...sc})):_ok(s)));
+  }).map(e=>{
+    // Los días y el «ya pasó» son los del lugar elegido, no los de todo el festival.
+    const suyas=e.screenings.filter(s=>
+      s.screenings&&s.screenings.length?s.screenings.some(sc=>_ok({...s,...sc})):_ok(s));
+    return {...e, screenings:suyas, film:suyas.includes(e.film)||!suyas.length?e.film:suyas[0]};
+  }).filter(e=>e.screenings.length);
 }
 
 function _renderExploreListaHTML(state){

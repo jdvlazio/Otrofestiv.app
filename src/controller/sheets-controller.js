@@ -65,7 +65,7 @@ let _pvQueue=null, _pvQueueIdx=0, _pvRatedCount=0, _pvSection='';
 let _conflictPending=null;
 let _ratingTitle='';
 let _currentRating=0;
-let _cortoParentHtml=null;
+let _cortoParentHtml=null, _cortoParentTit=null, _pelTit=null;
 
 // _screeningRows — DUEÑO ÚNICO de la fila de función (día · hora · sede [· Añadir]),
 // para la ficha de película/programa y la de corto: es la MISMA cosa en ambas, y
@@ -186,7 +186,7 @@ export function repaintPelFoot(title){
   foot.outerHTML=pelFootHTML(f);
 }
 
-export function openPelSheet(title){
+export function openPelSheet(title, volver){
   // Decodificar entidades HTML que el inline onclick puede pasar (&#39; → ')
   const _d=document.createElement('textarea');
   _d.innerHTML=title;
@@ -197,6 +197,7 @@ export function openPelSheet(title){
     return m;
   })()).find(e=>e.film.title===title);
   if(!entry) return;
+  _cortoParentHtml=null; _pelTit=title;
   const{film:f,screenings}=entry;
   const posterSrc=getFilmPoster(f);
   let posterHtml;
@@ -351,7 +352,7 @@ export function openPelSheet(title){
 
   const _ps=document.getElementById('pel-sheet');
   if(_ps) _ps.scrollTop=0;
-  _pushSheetState();
+  if(volver!==true) _pushSheetState();
   // Metadata consolidada: director · género · año
   const {director:_dir,year:_yr}=creditoDe(f);const _gnYr=f.genre?_genreEN(f.genre)+(_yr?' · '+_yr:''):_yr;
   const _metaLine=[_dir,_gnYr].filter(Boolean).join(' · ');
@@ -455,6 +456,8 @@ document.addEventListener('pointerdown', (e) => {
 
 export function closePelSheet(){
   // Si hay contenido padre guardado, volvemos al programa en lugar de cerrar
+  // De un corto se vuelve al programa con lo que se acaba de marcar, no a su copia vieja.
+  if(_cortoParentHtml&&_cortoParentTit) return openPelSheet(_cortoParentTit, true);
   if(_cortoParentHtml){
     const inner=document.getElementById('pel-sheet-inner');
     if(inner){
@@ -523,14 +526,16 @@ export function openVenueSheet(venueName){
   if(v.city&&v.city!==_festCity&&!(v.address||'').includes(v.city)) _addr.push(v.city);
   const addr=_addr.filter(Boolean).join(' · ');
   const hasGeo=v.lat!=null&&v.lng!=null, _dirQ=/* Apple Maps busca por nombre: el pin viene de Google (27 nov 2026) */[name,v.address||'',v.city||_festCity].filter(Boolean).join(', ');
-  const fns=FILMS.filter(f=>f.venue===venueName)
+  const _todas=FILMS.filter(f=>f.venue===venueName)
     .sort((a,b)=>(a.day_order-b.day_order)||(toMin(a.time)-toMin(b.time)));
+  // Lo que falta, desde hoy. Si ya no falta nada (o el festival terminó), la historia completa.
+  const _faltan=festivalEnded()?[]:_todas.filter(f=>!screeningPassed(f)), fns=_faltan.length?_faltan:_todas;
   const _fnRow=f=>{
     const _inPlan=savedAgenda&&savedAgenda.schedule.some(e=>sameEntry(e,f));
-    return`<div class="venue-fn-row" data-action="openPelFromVenue" data-title="${f.title.replace(/"/g,'&quot;')}">
+    return`<div class="venue-fn-row${f._cancelled?' scr-void':''}" data-action="openPelFromVenue" data-title="${f.title.replace(/"/g,'&quot;')}">
       <span class="venue-fn-time">${f.time}</span>
       <span class="venue-fn-title">${filmDisplayTitle(f).main}</span>
-      ${_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:''}
+      ${f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:''}
     </div>`;
   };
   // Agrupado por día (discrimina días: misma hora en días distintos ya no se
@@ -680,7 +685,7 @@ export function openCortoSheet(title, country, duration, section, flags, directo
   if(!inner) return;
   const pelSheet=document.getElementById('pel-sheet');
   if(pelSheet&&pelSheet.classList.contains('open')){
-    _cortoParentHtml=inner.innerHTML;
+    _cortoParentHtml=inner.innerHTML; _cortoParentTit=document.getElementById('pel-wl-btn')?_pelTit:null;
   } else {
     _cortoParentHtml=null;
   }
@@ -768,7 +773,7 @@ export function openCortoSheet(title, country, duration, section, flags, directo
         ${syn?`<div class="sec-hdr sm">${ICONS.text} <span>${t('label_sinopsis')}</span></div><div class="pel-sheet-synopsis">${syn}</div>`:''}
     <div class="pel-sheet-foot">
     <div class="pel-sheet-ctas">
-      <button id="corto-wl-btn" class="row-center-xs pel-sheet-action-btn${inWL?' act-on btn-primary':' btn-primary'}" data-title="${escXML(parentTitle||title)}" data-action="toggleWL">${inWL?ICONS.heartFill:ICONS.heart} ${inWL?t('cta_en_intereses'):t('cta_intereses')}</button>
+      <button id="corto-wl-btn" class="row-center-xs pel-sheet-action-btn${inWL?' act-on btn-primary':' btn-primary'}" data-title="${escXML(parentTitle||title)}" data-action="togglePelWL">${inWL?ICONS.heartFill:ICONS.heart} ${inWL?t('cta_en_intereses'):t('cta_intereses')}</button>
       ${festivalEnded()?'':`<button id="corto-prio-btn" class="row-center-xs pel-sheet-action-btn${inPrio?' act-prio':' btn-secondary'}" data-title="${escXML(parentTitle||title)}" data-action="togglePelPrio">${inPrio?ICONS.bookmarkFill:ICONS.bookmark} ${inPrio?t('cta_priorizada'):t('cta_priorizar')}</button>`}
       <button class="row-center-xs pel-sheet-action-btn${filmRatings[title]?' act-on':' btn-secondary'}" data-title="${escXML(title)}" data-action="closePelAndRate">${ICONS.star} ${filmRatings[title]?t('misc_cambiar'):t('cta_calificar')}</button>
     </div>
@@ -808,7 +813,7 @@ export function _openCombinedFilmSheet(filmData){
   if(!inner) return;
   const pelSheet=document.getElementById('pel-sheet');
   if(pelSheet&&pelSheet.classList.contains('open')){
-    _cortoParentHtml=inner.innerHTML;
+    _cortoParentHtml=inner.innerHTML; _cortoParentTit=document.getElementById('pel-wl-btn')?_pelTit:null;
   }
   const{title='',director='',year='',duration='',flags='🌐',lbSlug='',poster:_fPoster='',posterSource:_fPS=''}=filmData;
   const posterUrl=_fPoster?((_fPoster.startsWith('http')||_fPoster.startsWith('/assets/'))?_fPoster:TMDB_IMG+_fPoster):getPosterSrc(title,false)||null;
@@ -848,7 +853,7 @@ export function _openCombinedFilmSheet(filmData){
 }
 
 export function _findParentProgram(cortoTitle){
-  return FILMS.find(f=>f.is_cortos&&f.film_list?.some(c=>c.title===cortoTitle))||null;
+  return FILMS.find(f=>f.film_list?.some(c=>c.title===cortoTitle))||null;
 }
 
 // _findParentPrograms — TODOS los programas que incluyen este corto. El singular
@@ -860,7 +865,7 @@ export function _findParentProgram(cortoTitle){
 function _findParentPrograms(cortoTitle){
   const out=[],seen=new Set();
   FILMS.forEach(f=>{
-    if(!f.is_cortos||!f.film_list?.some(c=>c.title===cortoTitle)) return;
+    if(!f.film_list?.some(c=>c.title===cortoTitle)) return;
     if(seen.has(f.title)) return;
     seen.add(f.title); out.push(f);
   });

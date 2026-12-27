@@ -341,7 +341,7 @@ export function _searchAll(q){
   });
 
   // 2. Cortos individuales dentro de film_list
-  FILMS.filter(f=>f.is_cortos&&f.film_list?.length).forEach(prog=>{
+  FILMS.filter(f=>f.film_list?.length).forEach(prog=>{
     prog.film_list.forEach(item=>{
       const r=fuzzyMatch(q,item.title);
       if(r.match&&!seen.has(item.title)){
