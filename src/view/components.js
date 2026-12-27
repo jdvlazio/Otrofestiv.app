@@ -1151,24 +1151,24 @@ export function renderAvFilaHTML(){
   </div>`;
 }
 
-export function renderAvBlocksHTML(state){
+// dayLabel llega de helpers (capa de arriba): da el día en el idioma de la app.
+export function renderAvBlocksHTML(state, dayLabel){
   const {availability} = state.snapshot();
   const items=[];
   DAY_KEYS.forEach(day=>{
-    const lbl=(DAY_ABBR&&DAY_ABBR[day])||day.slice(0,3).toUpperCase();
-    const num=(DAY_NUM&&DAY_NUM[day])||'';
+    const lbl=dayLabel(day);
     const fullBlocked=isFullDayBlocked(day);
     const visible=availability[day]?.blocks.filter(b=>!(toMin(b.from)<=0&&toMin(b.to)>=toMin('23:59')))||[];
     if(fullBlocked){
       items.push(`<div class="av-block-item is-full">
-        <span class="av-block-day">${lbl} ${num}</span>
+        <span class="av-block-day">${lbl}</span>
         <span class="av-block-time">${t('av_todo_el_dia')}</span>
         <button class="av-block-rm" data-action="toggleFullDay" data-day="${day}" title="${t('misc_quitar')}">${ICONS.x}</button>
       </div>`);
     } else {
       visible.forEach(b=>{
         items.push(`<div class="av-block-item">
-          <span class="av-block-day">${lbl} ${num}</span>
+          <span class="av-block-day">${lbl}</span>
           <span class="av-block-time">${b.from} – ${b.to}</span>
           <button class="av-block-rm" data-action="removeBlock" data-day="${day}" data-from="${b.from}" data-to="${b.to}" title="${t('misc_quitar')}">${ICONS.x}</button>
         </div>`);

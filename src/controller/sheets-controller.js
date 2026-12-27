@@ -1445,13 +1445,11 @@ export function openAvSheet(){
   if(chipsEl){
     chipsEl.innerHTML=DAY_KEYS.map(d=>{
       const isPast=dayFullyPassed(d);
-      const lbl=(DAY_ABBR&&DAY_ABBR[d])||d.slice(0,3).toUpperCase();
-      const num=(DAY_NUM&&DAY_NUM[d])||'';
       // ' on', no ' selected': el CSS solo pinta .av-day-chip.on, así que el día
       // preseleccionado se veía IDÉNTICO a los no elegidos — y «Confirmar» sin
       // tocar nada bloqueaba ese día en silencio.
       const sel=_avSheetDay===d?' on':'';
-      return`<button class="av-day-chip${isPast?' past':''}${sel}" data-day="${d}" data-action="selectAvDay">${lbl} ${num}</button>`;
+      return`<button class="av-day-chip${isPast?' past':''}${sel}" data-day="${d}" data-action="selectAvDay">${dayLabel(d)}</button>`;
     }).join('');
   }
   // Poblar selects de horas
