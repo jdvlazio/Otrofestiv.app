@@ -13,7 +13,7 @@ import {
   ICONS, _secLabel, _secLabelFull, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
 } from './components.js';
 import {
-  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
+  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
  abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
@@ -594,7 +594,7 @@ export function renderMiPlanCalendar(state){
       // Sin nada que ofrecer: se dice el hecho y no se ofrece un destino vacío.
       // Nota, no CTA — sin borde ámbar ni tap, para no prometer con la forma lo
       // que el texto ya no promete.
-      listHtml+=emptyState(ICONS.calendar, t('plan_dia_libre'), t('plan_sin_opciones_dia',{day:dayLabel(activeKey)}));
+      listHtml+=emptyState(ICONS.calendar, t('plan_dia_libre'), t('plan_sin_opciones_dia',{day:dayEnFrase(activeKey)}));
     } else {
       listHtml+=emptyState(ICONS.calendar, t('plan_nada_dia'));
     }
@@ -1551,7 +1551,7 @@ function _renderSavedAgendaHTML(state, consensus){
             <div class="suggestion-time">${f.time}</div>
             <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return _dt;})()}</div>
             <div class="suggestion-sec">${_secLabelFull(f.section||'')}</div>
-            <div class="suggestion-meta">${f.info?abiertaLabel(f):durFmt(f.duration)}${vc2.short?' · '+vc2.short+(sl?' · '+sl:''):''}</div>
+            <div class="suggestion-meta">${f.info?abiertaLabel(f):durFmt(f.duration)}${vc2.short?'&nbsp;· '+vc2.short+(sl?'&nbsp;· '+_junto(sl):''):''}</div>
           </div>
           <button class="suggestion-add" data-action="addSuggestion"${f._isRestored?' data-restaurar="1"':''} data-title="${f.title.replace(/"/g,'&quot;')}" data-day="${f.day}" data-time="${f.time}" data-stop="1" style="${f._isRestored?'border-color:var(--amber);color:var(--amber);background:var(--amber-10)':''}">
             ${f._isRestored?`${ICONS.undo} ${t('misc_restaurar')}`:`${ICONS.plus} ${t('plan_agendar')}`}
@@ -1570,7 +1570,7 @@ function _renderSavedAgendaHTML(state, consensus){
     // que el contenido real. Y la lupa era la metáfora equivocada: sugiere
     // búsqueda fallida, no catálogo agotado; el icono de la sección (sparkles)
     // ya está en la banda, así que la línea va sola.
-    html+=`<div class="sug-vacio">${t('plan_sin_opciones_dia',{day:dayLabel(_selKey)})}</div>`;
+    html+=`<div class="sug-vacio">${t('plan_sin_opciones_dia',{day:dayEnFrase(_selKey)})}</div>`;
   }
   html+='</div>'; // close suggestion-wrap
   } // end !festivalEnded
@@ -2124,7 +2124,7 @@ export function mkAgendaRow(s, mode='saved'){
     <div class="saved-info">
       ${mode==='scenario'?_timeHTML:''}
       <div class="saved-title">${displayTitle}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
-      <div class="saved-venue">${ICONS.pin} ${vc2.short}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}${sl?' · '+sl:''}${s.duration?' · '+durFmt(s.duration):''}</div>
+      <div class="saved-venue">${ICONS.pin} ${vc2.short}${venueCity(s.venue)?`&nbsp;· <span class="plist-city">${venueCity(s.venue)}</span>`:''}${sl?'&nbsp;· '+_junto(sl):''}${s.duration?'&nbsp;· '+_junto(durFmt(s.duration)):''}</div>
       ${_sesionDeBloque(s)}
       ${_progBtn}
     </div>
@@ -2161,6 +2161,9 @@ export function updateHorarioPrioBtn(title){
     btn.innerHTML=(inPrio?ICONS.bookmarkFill:ICONS.bookmark)+' '+t('lbl_prio_corto');
   });
 }
+
+// Un dato corto («Sala 2», «79 min») no se parte entre dos líneas.
+const _junto=x=>String(x).length>14?x:String(x).replace(/ /g,'&nbsp;');
 
 export function getSuggestions(){
   if(!savedAgenda||!savedAgenda.schedule.length) return{};

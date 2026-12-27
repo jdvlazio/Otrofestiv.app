@@ -1035,6 +1035,8 @@ export const dayLabel  = key => (_lang==='en' ? DAY_SHORT_EN : DAY_SHORT)[key] |
 // dayLabelLong — formato largo "Viernes 5" / "Friday 5" / "Sexta 5". Mismo
 // patrón que Planear (buildResultHTML). Pensado para el landmark del día en
 // Mi Plan, unificando la lectura entre tabs.
+// Dentro de una frase el día va en minúscula («el viernes 16»); en inglés, no.
+export const dayEnFrase = key => _lang==='en'?dayLabelLong(key):dayLabelLong(key).toLowerCase();
 export const dayLabelLong = key => {
   const dow = ['day_dom','day_lun','day_mar','day_mie','day_jue','day_vie','day_sab'];
   const iso = FESTIVAL_DATES[key] || key;

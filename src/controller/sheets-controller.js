@@ -172,7 +172,7 @@ function pelFootHTML(f){
         ${festivalEnded()||f.info?'':`<button id="pel-prio-btn" class="row-center-xs pel-sheet-action-btn${inPrio?' act-prio':' btn-secondary'}" data-title="${escXML(f.title)}" data-action="togglePelPrio">${inPrio?ICONS.bookmarkFill:ICONS.bookmark} ${inPrio?t('cta_priorizada'):t('cta_priorizar')}</button>`}
         <button id="pel-vista-btn" class="row-center-xs pel-sheet-action-btn btn-secondary" data-title="${escXML(f.title)}" data-action="toggleWatched">${ICONS.eye} ${t('cta_vista')}</button>
       </div>`}
-    ${_inPlan&&activeView==='agenda'?`<button data-title="${escXML(f.title)}" data-action="closePelAndRemove" class="pel-sheet-remove-plan">${ICONS.x} ${t('plan_quitar_plan')}</button>`:''}
+    ${_inPlan&&activeView==='agenda'&&!festivalEnded()?`<button data-title="${escXML(f.title)}" data-action="closePelAndRemove" class="pel-sheet-remove-plan">${ICONS.x} ${t('plan_quitar_plan')}</button>`:''}
         </div>`;
 }
 export function repaintPelFoot(title){
@@ -1730,7 +1730,8 @@ function _avisosBand(f, opts){
   // leían del film y por eso la ficha de un CORTO no mostraba el Q&A de su
   // programa: esa ficha no tiene film propio, solo las funciones que hereda.
   // Derivarlos de las funciones sirve a las dos fichas con un solo camino.
-  const _src=(opts&&opts.scrs&&opts.scrs.length)?opts.scrs:(f?[f]:[]);
+  // Solo de las que faltan: «Reservá tu lugar» en una función de ayer no se puede cumplir.
+  const _src=((opts&&opts.scrs&&opts.scrs.length)?opts.scrs:(f?[f]:[])).filter(x=>x&&!festivalEnded()&&(x._cancelled||!screeningPassed(x))); // las canceladas se quedan: _soloVivas las aparta
   const _con=k=>_src.filter(x=>x&&x[k]);
   // Si el rasgo está en ALGUNAS funciones y no en todas, el aviso nombra cuáles
   // —si no, mentiría sobre las otras—. FICDEH 2026 lo ejerce en 43 obras, y ahí

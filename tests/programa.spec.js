@@ -759,14 +759,14 @@ test('T66 — Sugerencias habla del día que mirás, y no promete lo que no tien
   expect(seco19.bloqueSugs, 'el 19 no pasó: la sección sigue ahí').toBe(true);
   expect(seco19.sugs, 'pero Tunja no programa ese día').toBe(0);
   expect(await page.evaluate(() => document.querySelector('.suggestion-wrap')?.innerText || ''),
-    'el vacío de la sección nombra el día').toContain('Sin más opciones para el MIÉ 19');
+    'el vacío de la sección nombra el día').toContain('Sin más opciones para el miércoles 19');
 
   // 3· El día en curso ya sin nada: nombra el día y NO ofrece destino.
   await sembrar('2026-08-19T22:30:00-05:00', '2026-08-17');
   const seco = await mirarDia('2026-08-19');
   expect(seco.sugs, 'a las 22:30 del último día no queda nada').toBe(0);
   expect(seco.ctaConDestino, 'sin material, no manda a ningún lado').toBe(false);
-  expect(seco.txt, 'y nombra el día en vez de decir «hoy»').toContain('Sin más opciones para el MIÉ 19');
+  expect(seco.txt, 'y nombra el día en vez de decir «hoy»').toContain('Sin más opciones para el miércoles 19');
 });
 
 // Ronda 3 (FINCA): el Diario tenía UNA puerta —el chip del progreso— y no decía
@@ -1763,7 +1763,7 @@ test('T88 — el vacío de Sugerencias es una línea, no una pantalla', async ({
       txt: linea?.textContent.trim() };
   });
   expect(r.hay, 'el vacío existe y nombra el día').toBe(true);
-  expect(r.txt, 'con el día, no un «hoy» falso').toMatch(/MAR 18/);
+  expect(r.txt, 'con el día, no un «hoy» falso').toMatch(/martes 18/);
   expect(r.alto, 'y cabe en una línea').toBeLessThanOrEqual(30);
   expect(r.pantallaVieja, 'sin la pantalla vacía con lupa').toBe(false);
 });

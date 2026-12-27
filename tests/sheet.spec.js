@@ -339,7 +339,7 @@ test('AF12 — el corto hereda el Q&A de su programa, y nombra cuál función', 
 // AF13 — GRATIS aparece en la banda AVISOS (festival mixto)
 // Ya era badge en las cards del listado; faltaba en la ficha, que es donde se decide.
 test('AF13 — la ficha muestra GRATIS en un festival de ticketing mixto', async ({ page }) => {
-  await enterFestival(page, 'tercertiempo2026');
+  await enterFestival(page, 'tercertiempo2026', '2026-07-13T08:00:00-05:00');
   const title = await page.evaluate(() => (FILMS.find(f => f.is_free === true && !f.info) || {}).title);
   if (!title) { test.skip(true, 'AF13: sin función gratuita, skip'); return; }
   await page.evaluate((t) => openPelSheet(t), title);

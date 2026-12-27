@@ -594,7 +594,7 @@ export const _I18N = {
     "diary_lo_que_viste": "Lo que viste",
     "diary_vacio": "Nada visto todavía.",
     "diary_nota_plan": "Contamos lo que estaba en tu Plan.",
-    "diary_nota_ojo": "Si no viste alguna, ábrela y toca «Vista».",
+    "diary_nota_ojo": "Si no viste alguna, abrila y tocá «Vista».",
     "label_cortos": "Cortometrajes",
     "plan_restaurar_suger": "Lo podés encontrar de nuevo en Sugerencias.",
     "error_cargar_miplan": "Error al cargar Mi Plan:",
