@@ -1297,7 +1297,7 @@ export function diaryNotaCerrar() {
 }
 
 export function _toggleWatchedAndClose(title, e) {
-  toggleWatched(title, e);
+  diaryToggleVista(title, e); // con «Deshacer», y repinta el Diario si está detrás
   closePelSheet();
 }
 
