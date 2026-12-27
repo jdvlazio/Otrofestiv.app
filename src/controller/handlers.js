@@ -452,7 +452,7 @@ export function addRecurringBlock(title){
   if(ses.some(sc=>screeningPassed(sc))) return;
   if(!ses.length) return;
   const sa=savedAgenda||{schedule:[]};
-  const otras=sa.schedule.filter(e=>e._title!==title);
+  const otras=sa.schedule.filter(e=>e._title!==title&&!caida(e));
   // ¿alguna sesión choca con algo que YA está en el plan?
   const choque=ses.map(sc=>({sc, con:otras.find(e=>e.day===sc.day&&screensConflict(e,sc))})).find(x=>x.con);
   if(choque){
@@ -533,7 +533,7 @@ export function addSuggestion(title,day,time,opts){
     // que YA estaba, el guard comparaba contra la OTRA y la daba por nueva.
     const _esta={_title:title, title, day, time, venue:screen.venue};
     const _yaEstaEsta=sa.schedule.some(s=>sameEntry(s,_esta));
-    const _otras=sa.schedule.filter(s=>s._title===title&&!sameEntry(s,_esta));
+    const _otras=sa.schedule.filter(s=>s._title===title&&!caida(s)&&!sameEntry(s,_esta)); // la caída se reemplaza sin preguntar
     if(!_yaEstaEsta){
       // El título ya está en OTRA función y nadie declaró intención: preguntar.
       // Son DOS intenciones opuestas —verla dos veces o corregir el horario— y

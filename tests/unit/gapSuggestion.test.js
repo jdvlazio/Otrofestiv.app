@@ -116,3 +116,21 @@ test('la misma obra anclada SÍ cabe cuando el hueco cubre el bloque', () => {
   const { _gapSuggestion } = load({ FILMS: [corto] });
   assert.strictEqual(_gapSuggestion('MAR 21', 600, 600 + 111), corto);
 });
+
+// ── 27 dic 2026: lo tuyo primero, y nada que choque ───────────────────────────
+test('Prioridad gana a Interés, e Interés al resto', () => {
+  const f = t => ({ title: t, day: 'D', time: '10:30', duration: '60 min' });
+  const FILMS = [f('Resto'), f('Interés'), f('Prioridad')];
+  const con = g => loadDomain({ globals: { FILMS, watched: new Set(), savedAgenda: { schedule: [] }, availability: {}, screeningPassed: () => false, ...g } })._gapSuggestion('D', 600, 720).title;
+  assert.strictEqual(con({}), 'Resto');
+  assert.strictEqual(con({ watchlist: new Set(['Interés']) }), 'Interés');
+  assert.strictEqual(con({ watchlist: new Set(['Interés']), prioritized: new Set(['Prioridad']) }), 'Prioridad');
+});
+
+test('lo que choca con el Plan no se sugiere; una cancelada no choca', () => {
+  const FILMS = [{ title: 'X', day: 'D', time: '10:30', duration: '60 min' }];
+  const con = extra => loadDomain({ globals: { FILMS, watched: new Set(), availability: {}, screeningPassed: () => false,
+    savedAgenda: { schedule: [{ _title: 'Y', title: 'Y', day: 'D', time: '11:25', duration: '60 min', ...extra }] } } })._gapSuggestion('D', 600, 685);
+  assert.strictEqual(con({}), null);
+  assert.strictEqual(con({ _cancelled: true }).title, 'X');
+});

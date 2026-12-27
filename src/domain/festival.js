@@ -21,7 +21,7 @@
 import { FESTIVAL_CONFIG, DEFAULT_DURATION_MIN, FESTIVAL_BUFFER } from "../config.js";
 import { toMin, simNow, simTodayStr, festivalEnded, _festNowMin, parseDur, durEstimada } from "./time.js";
 import { blockDuration } from "./film.js";
-import { funcionMovida, screeningPlannable } from "./schedule.js";
+import { funcionMovida, loQueDesplaza, screeningPlannable } from "./schedule.js";
 import { screeningPassed, _classifyTodayScreenings, _endedStats, effectiveWatched, seCalifica, obrasDe, caida } from "./film.js";
 export function _resolveVenue(name,venues){
   if(!name) return{short:''};
@@ -90,10 +90,13 @@ export function _gapSuggestion(todayDay,gapFromMin,gapToMin,lastDone,next){
     if(!fromVenue||!toVenue) return true;
     return availMin>=Math.max(FESTIVAL_BUFFER, travelMins(fromVenue,toVenue)+FESTIVAL_BUFFER);
   };
+  const _plan=savedAgenda.schedule;
+  // Lo tuyo primero: Prioridades, luego Intereses, luego el resto (27 dic 2026).
+  const _rango=f=>prioritized.has(f.title)?0:watchlist.has(f.title)?1:2;
   return FILMS.filter(f=>{
     if(f.day!==todayDay) return false;
     if(watched.has(f.title)) return false;
-    if(savedAgenda.schedule.some(s=>s._title===f.title)) return false;
+    if(_plan.some(s=>s._title===f.title&&!caida(s))) return false;
     if(!screeningPlannable(f)) return false;   // ni pasada, ni cancelada, ni solo con invitación
     const fStart=toMin(f.time);
     // blockDuration: una obra anclada OCUPA su función entera (un corto de 5 min
@@ -103,8 +106,8 @@ export function _gapSuggestion(todayDay,gapFromMin,gapToMin,lastDone,next){
     // Viaje desde la anterior y hacia la siguiente (si las hay).
     if(lastDone&&!_reachOK(lastDone.venue,f.venue,fStart-gapFromMin)) return false;
     if(next&&!_reachOK(f.venue,next.venue,gapToMin-fEnd)) return false;
-    return true;
-  })[0]||null;
+    return !loQueDesplaza(_plan,f).length; // el mismo criterio de choque que al agendar
+  }).sort((a,b)=>_rango(a)-_rango(b))[0]||null;
 }
 
 export function _getFestivalPhase(){

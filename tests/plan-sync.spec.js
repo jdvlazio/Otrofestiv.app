@@ -554,13 +554,16 @@ test('PS13 — la versión sube al corregir y se queda al repetir', async ({ pag
     await exportICS('todo'); await w(300);              // 1ª entrega
     await exportICS('todo'); await w(300);              // re-envío idéntico
     // misma obra, misma hora → MISMO UID; cambia la sede
-    state.set('savedAgenda', { schedule: plan.map((f, i) => i === 0 ? { ...f, venue: 'Sala Inventada' } : f) });
+    // (la cambia el festival, o sea en el programa: es la sede que va al calendario, 27 dic)
+    const sede = v => { FILMS.find(f => f.id === plan[0].id && f.title === plan[0].title).venue = v;
+      state.set('savedAgenda', { schedule: plan.map((f, i) => i === 0 ? { ...f, venue: v } : f) }); };
+    sede('Sala Inventada');
     await exportICS('todo'); await w(300);
     // SEGUNDA corrección: la versión tiene que ACUMULAR. Si se mandara sin
     // guardarse, cada corrección saldría como la 1 y un calendario que ya tiene
     // la 1 ignoraría la segunda — justo lo que esto vino a evitar. Este caso lo
     // agregué porque el cebo «se manda pero no se guarda» NO sonaba sin él.
-    state.set('savedAgenda', { schedule: plan.map((f, i) => i === 0 ? { ...f, venue: 'Otra Sala Más' } : f) });
+    sede('Otra Sala Más');
     await exportICS('todo'); await w(300);
     // apunte VIEJO, sin huella (lo que ya tiene guardado quien viene de la versión
     // anterior): no sabemos si cambió, así que se asume que sí

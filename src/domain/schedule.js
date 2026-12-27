@@ -15,7 +15,7 @@
 
 import { FESTIVAL_BUFFER, FESTIVAL_CONFIG } from "../config.js";
 import { toMin } from "./time.js";
-import { blockDuration, durationForTravel, screeningPassed, shuffle, scoreFilm, _titleSeed, _mulberry32 } from "./film.js";
+import { blockDuration, caida, durationForTravel, screeningPassed, shuffle, scoreFilm, _titleSeed, _mulberry32 } from "./film.js";
 import { travelMins, _resolveVenue } from "./festival.js";
 // esLaQueSale — ¿es ESTA la entrada que se cambia? Una obra puede estar dos veces en
 // el Plan: por título solo, cambiar la del jueves borraba también la del sábado
@@ -30,9 +30,10 @@ export function esLaQueSale(s, sale){
 // primera. Dueño único: el aviso las nombra y el cambio quita esas mismas; antes
 // cada camino buscaba «el primer choque» y el resto salía sin aviso o quedaba
 // encimado (26 dic 2026). `fuera`: títulos que no cuentan porque ya se van.
+// Una caída (cancelada o retirada) no ocupa su hora: no desplaza ni sale (27 dic).
 export function loQueDesplaza(schedule, screen, fuera=[]){
   const sch=schedule||[];
-  const c=sch.filter(s=>!fuera.includes(s._title)&&s.day===screen.day&&screensConflict(s,screen));
+  const c=sch.filter(s=>!fuera.includes(s._title)&&s.day===screen.day&&!caida(s)&&screensConflict(s,screen));
   // Un taller sale ENTERO: si choca una sesión, se van (y se nombran) las hermanas.
   return [...c,...sch.filter(s=>s.is_recurring&&!c.includes(s)&&c.some(x=>x._title===s._title))];
 }
@@ -533,6 +534,14 @@ export function funcionMovida(e, films){
   return f.day===e.day&&f.time===e.time&&(!e.venue||!f.venue||f.venue===e.venue)?null:f;
 }
 
+// planVivo — el plan como ES hoy: sin las caídas, y la movida que todavía no se
+// aceptó en su día, hora y sede nuevos. Dueño único: avisos, tarjeta, imagen y
+// calendario salen de acá (27 dic 2026: la imagen llevaba el día viejo).
+export function planVivo(schedule, films){
+  return (schedule||[]).filter(s=>!caida(s))
+    .map(s=>{ const f=funcionMovida(s,films); return f?{...s,day:f.day,time:f.time,venue:f.venue,salida:undefined}:s; });
+}
+
 // obraRetirada — el festival sacó la OBRA entera: en el catálogo no queda ni su título
 // ni el código de su función. Si la obra sigue con otras funciones no se afirma nada.
 export function obraRetirada(e, films){
@@ -634,6 +643,7 @@ export function verifyPlan(schedule, opts){
       // Sesiones de un mismo taller el mismo día (14–16 y 16–18, Miradas): se toman
       // en bloque, y el margen entre funciones no aplica entre ellas.
       if(a.is_recurring&&b.is_recurring&&(a._title||a.title)===(b._title||b.title)) continue;
+      if(caida(a)||caida(b)) continue; // no ocupa su hora
       if(screensConflict(a,b)) v.push({kind:'conflicto', title:a._title||a.title, with:b._title||b.title});
     }
   }
