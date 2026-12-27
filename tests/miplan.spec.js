@@ -921,7 +921,7 @@ test('T129 — los programas numerados se distinguen entre sí en Intereses', as
     if (typeof showAgView === 'function') showAgView();
     await new Promise(r => setTimeout(r, 1400));
     const filas = [...document.querySelectorAll('.int-item-name')]
-      .filter(e => /Programa \d/i.test(e.innerText));
+      .filter(e => /Programa\s\d/i.test(e.innerText));
     return {
       candidatos: nums.length,
       filas: filas.length,
