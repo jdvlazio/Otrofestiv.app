@@ -15,6 +15,7 @@ import { aplicarFichas, fichasDelIndice, guardarFichas } from '../fichas.js';
 
 export const DATOS_URL='https://eytxrvbnwzxuedbmnnqr.supabase.co/storage/v1/object/public/datos/';
 let _indice=null, _indiceAt=0;
+export const alDia={};         // ¿lo último bajado es lo ÚLTIMO del festival? false si el almacén falló
 export const origenDatos={};   // de dónde salió cada festival cargado (diagnóstico y tests)
 async function _indiceDatos(){
   if(_indice && Date.now()-_indiceAt<60000) return _indice;   // un minuto de caché
@@ -69,7 +70,8 @@ export async function cargarConCopia(id){
 }
 
 async function _bajar(id, tries, timeoutMs){
-  if(_servidorDePruebas()){ origenDatos[id]='web'; return _fetchFestivalJson(festivalJsonUrl(id),tries,timeoutMs); }
+  alDia[id]=false;
+  if(_servidorDePruebas()){ origenDatos[id]='web'; alDia[id]=true; return _fetchFestivalJson(festivalJsonUrl(id),tries,timeoutMs); }
   const archivo=festivalJsonUrl(id).replace(/^festivals\//,'').replace(/\.json$/,'');
   const ix=await _indiceDatos();
   const e=ix && !ix.apagado && ix.festivales[archivo];
@@ -77,10 +79,11 @@ async function _bajar(id, tries, timeoutMs){
     try{
       const d=await _fetchFestivalJson(DATOS_URL+e.archivo,2,timeoutMs);
       // sin marcar el dato: la huella del refresco compara el JSON tal cual
-      if(d && Array.isArray(d.films) && d.films.length){ origenDatos[id]='almacen'; return d; }
+      if(d && Array.isArray(d.films) && d.films.length){ origenDatos[id]='almacen'; alDia[id]=true; return d; }
     }catch(err){ report(err,'datos-almacen:'+id); }
   }
   origenDatos[id]='web';
+  alDia[id]=!!ix && !e;   // el índice respondió y este festival vive en la web
   return _fetchFestivalJson(festivalJsonUrl(id),tries,timeoutMs);
 }
 

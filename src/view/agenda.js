@@ -28,7 +28,7 @@ import { storage } from '../storage/storage.js';
 import { getConsensusMap } from '../controller/delays-cloud.js';
 import {
   screeningPassed, screeningEnded, screeningNow, screeningQaOnly, blockDuration, delayedEndMin, _delayKey, delayMinOf, seCalifica, _endedStats, prioLiveCount, effectiveWatched, abiertaFase,
-  screeningEndDate,
+  screeningEndDate, caida,
 } from '../domain/film.js';
 import { sameEntry, funcionMovida,
   isScreeningBlocked, screeningPlannable, screensConflict, screensConflictReason,
@@ -501,7 +501,7 @@ export function renderMiPlanCalendar(state){
     // que es lo único que le dice al usuario a qué está entrando.
     const _abiertasDia=dayFilms.filter(s=>s.info);
     const _laneHtml=_laneH?`<div class="mplan-wk-lane">${_abiertasDia.map(s=>{
-      const fase=abiertaFase(s,simNow())||'abierta';
+      const fase=caida(s)?'antes mp-void':abiertaFase(s,simNow())||'abierta';
       const{displayTitle:_dt}=parseProgramTitle(s._title||'');
       return`<div class="mplan-wk-open ${fase} js-open-pel" data-title="${escXML(s._title||'')}" data-stop="1">${fase==='abierta'?'<span class="live-dot"></span>':''}${_dt} · ${(l=>l.charAt(0).toLowerCase()+l.slice(1))(abiertaLabel(s))}</div>`;
     }).join('')}</div>`:'';
@@ -520,7 +520,8 @@ export function renderMiPlanCalendar(state){
       const top=PHDR+toPx(fMin);
       const blockH=Math.max(dur/60*PPH-4,20);
       const isPast=isPastDay||(isToday&&screeningEnded(s,nowMin));
-      const isNow=isToday&&screeningNow(s,nowMin);
+      const _cae=_grp.items.every(caida);
+      const isNow=!_cae&&isToday&&screeningNow(s,nowMin);
       const type=mplanBlockType(s);
       const filmKey=(s._title||'')+s.time;
       const isActive=filmKey===_activeMiPlanFilm;
@@ -529,9 +530,9 @@ export function renderMiPlanCalendar(state){
       const isEvent=type==='mp-event';
       const showVenue=blockH>44;
       const vc2=vcfg(s.venue);
-      return`<div class="mplan-wk-block ${type}${stateClass}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
+      return`<div class="mplan-wk-block ${type}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
         ${isPrio?`<div class="mplan-wk-badge">${ICONS.bookmarkFill}</div>`:''}
-        <div class="mplan-wk-time${isEvent?' mp-event-time':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}</div>
+        <div class="mplan-wk-time${isEvent?' mp-event-time':''}${_cae?' mp-void-t':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}</div>
         ${_grp.items.map(it=>`<div class="mplan-wk-title${isEvent?' mp-event-title':''}${_grp.items.length>1?' mp-multi':''}">${parseProgramTitle(it._title||'').displayTitle}</div>`).join('')}
         ${showVenue?`<div class="mplan-wk-venue">${ICONS.pin} ${vc2.short}</div>`:''}
         ${_dly?`<span class="mplan-wk-late">${t('retraso_tag',{n:_dly})}</span>`:''}
@@ -601,13 +602,13 @@ export function renderMiPlanCalendar(state){
       const _mf=FILMS.find(fi=>fi.title===s._title);
       const safeT=(s._title||'').replace(/"/g,'&quot;');
       const{displayTitle:_dt}=parseProgramTitle(s._title||'');
-      const _lbl=isPastDay?t('ya_paso'):abiertaLabel(s);
+      const _cae=caida(s), _lbl=isPastDay?t('ya_paso'):abiertaLabel(s);
       const _isPastRow=isPastDay||abiertaFase(s,simNow())==='despues';
       listHtml+=`<div class="mplan-row mp-abierta-row${_isPastRow?' mp-seen':''}" data-rkey="${safeT}">
         <div class="js-open-pel" data-title="${escXML(s._title||'')}" style="flex-shrink:0;cursor:pointer" data-stop="1">${_posterThumb(_mf||s,'lb-poster')}</div>
         <div class="mplan-ri">
-          <div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}">${_lbl}</div>
-          <div class="mplan-t2">${t('vas_cuando_quieras')}</div>
+          <div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
+          <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:t('vas_cuando_quieras')}</div>
           <div>${_dt}</div>
           <div class="mplan-rvenue mp-event-venue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
         </div>
@@ -619,7 +620,7 @@ export function renderMiPlanCalendar(state){
     dayTimed.forEach((s,idx)=>{
       const fMin=toMin(s.time),dur=blockDuration(s);
       const isPast=isPastDay||(activeMiPlanDay===nowDayIdx&&screeningEnded(s,nowMin));
-      const isNow=activeMiPlanDay===nowDayIdx&&screeningNow(s,nowMin);
+      const isNow=!caida(s)&&activeMiPlanDay===nowDayIdx&&screeningNow(s,nowMin);
       // F1 (Diario, 17 jul): el estado Vista vive EN LA FILA (in-situ, modelo
       // calendario) — atenuada + ✓ verde + estrellas. El Historial colapsable que
       // duplicaba esto se retiró; el repaso cross-día es el Diario (openDiary).
@@ -637,8 +638,9 @@ export function renderMiPlanCalendar(state){
         // «Ir a las dos»: la salida ya descuenta traslado + margen y el usuario
         // decidió irse (sin Q&A) — avisarle del hueco o del Q&A sería repetirle
         // lo que eligió a sabiendas.
-        const _salio=!!prev.salida;
-        if(_salio){ /* nada: la fila ya dice «Salís HH:MM» */ }
+        // Una caída no ocupa tu tiempo: ni solapa, ni tiene Q&A, ni hay que viajar.
+        const _nada=caida(prev)||caida(s), _salio=!!prev.salida||_nada;
+        if(_salio){ /* nada: la fila ya dice «Salís HH:MM», o la función no va */ }
         else if(gap<0){
           listHtml+=`<div class="mplan-warn-row" style="color:var(--red)">${ICONS.alert} ${t('warn_se_solapan',{n:-gap})}</div>`;
         } else if(gap<25){
@@ -654,12 +656,12 @@ export function renderMiPlanCalendar(state){
         // aritmética de la estimación —la charla contra el reloj— y el usuario
         // decide. Nunca afirmamos: sugerimos, presupuestamos.
         if(!_salio&&_slotHasQa(prev)){const qaGap=gap-FESTIVAL_QA_MIN;qaGap<0?listHtml+=`<div class="mplan-warn-row" style="color:var(--red)">${t('warn_qa_cruza',{qa:FESTIVAL_QA_MIN,n:Math.abs(qaGap)})}</div>`:listHtml+=`<div class="mplan-warn-row">${t('warn_qa_tiempo',{qa:FESTIVAL_QA_MIN,n:qaGap})}</div>`;}
-        const tw=travelWarn(prev,s);
+        const tw=_nada?'':travelWarn(prev,s);
         if(tw) listHtml+=`<div class="mplan-warn-row">${tw}</div>`;
       }
       const _rowKey=(s._title||'')+s.time;
       const _safeRowKey=_rowKey.replace(/"/g,'&quot;');
-      const _mf=FILMS.find(fi=>fi.title===s._title);const _mp=_mf?getFilmPoster(_mf):null;
+      const _mf=FILMS.find(fi=>fi.title===s._title)||{...s,title:s._title,_movedFrom:undefined};const _mp=_mf?getFilmPoster(_mf):null;
       // ── La función de tu Plan ya no existe ──────────────────────────────────
       // El loader sella el aviso en la función: una cancelada queda con
       // `_cancelled`, y una reprogramada MUEVE su día/hora (la verdad es la
@@ -667,7 +669,7 @@ export function renderMiPlanCalendar(state){
       // es una que se movió, y una que la encuentra cancelada es una que se cayó.
       // NUNCA se borra en silencio: se marca y el usuario decide. Sacarle a
       // alguien una función del Plan sin avisar es peor que el aviso mismo.
-      const _scr=FILMS.find(fi=>sameEntry(fi,s)), _movida=_scr?null:funcionMovida(s,FILMS), _void=_scr?!!_scr._cancelled:!!(_movida&&!isPast)||!!(_mf&&(_mf._movedFrom||FILMS.some(fi=>fi.title===s._title&&fi._movedFrom)));
+      const _scr=FILMS.find(fi=>sameEntry(fi,s)), _movida=_scr?null:funcionMovida(s,FILMS), _void=_scr?!!_scr._cancelled:!!s._retirada||!!(_movida&&!isPast)||!!(_mf&&(_mf._movedFrom||FILMS.some(fi=>fi.title===s._title&&fi._movedFrom)));
       const _voidCanc=!!(_scr&&_scr._cancelled);
       const _reprog=!!s._antes&&!_void&&!isPast;   // misma fecha, otra hora: ya está en la nueva
       // Otra sede a la misma hora. En la misma ciudad el plan ya la sigue; en otra,
@@ -676,18 +678,19 @@ export function renderMiPlanCalendar(state){
       const _sedeVieja=_mudada?s.venue:(!_void&&!isPast&&s._antesSede)||'', _sv=_mudada||s;
       const _tacha=_void&&!_mudada;
       const _voidBadge=_void||_reprog||_sedeVieja
-        ?`<span class="notice-badge">${_voidCanc?t('notice_cancelada'):_sedeVieja&&!_reprog?t('notice_otra_sede'):t('notice_reprog_short')}</span>`:'';
+        ?`<span class="notice-badge">${_voidCanc?t('notice_cancelada'):s._retirada?t('notice_retirada'):_sedeVieja&&!_reprog?t('notice_otra_sede'):t('notice_reprog_short')}</span>`:'';
       // La salida, en la propia fila: el badge dice QUÉ pasó, el botón dice QUÉ
       // HAGO. Sin él la entrada quedaba marcada y sin camino.
       const _voidFix=_void||_reprog||_sedeVieja
-        ?`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${_voidCanc?t('plan_fix_cancelada'):t('plan_fix_movida')}</button>`:'';
+        ?`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${_voidCanc||s._retirada?t('plan_fix_cancelada'):t('plan_fix_movida')}</button>`:'';
       const _isEventRow=_mf&&_mf.type==='event';
       const _mphInner=_mp
           ?_posterThumb(_mf,'lb-poster')
           :_isEventRow
             ?`<img class="lb-poster" src="${makeEventPoster(state,_mf.title,_mf.duration,_mf.event_kind)}" alt="" loading="lazy" data-err="quitar">`
             :_posterThumb(_mf,'lb-poster');
-      const _mph=`<div class="js-open-pel" data-title="${escXML(s._title||'')}" style="flex-shrink:0;cursor:pointer" data-stop="1">${_mphInner}</div>`
+      // Retirada: ya no hay ficha que abrir; el toque queda para la fila.
+      const _mph=`<div class="${s._retirada?'':'js-open-pel'}" data-title="${escXML(s._title||'')}" style="flex-shrink:0;cursor:pointer" data-stop="1">${_mphInner}</div>`
       listHtml+=`<div class="mplan-row${_rowKey===_activeMiPlanFilm?' active':''}${isSeen?' mp-seen':''}" style="cursor:pointer" data-rkey="${_safeRowKey}" data-action="selectFromDetail">
         ${_mph}
         <div class="mplan-ri">
@@ -844,6 +847,7 @@ export function renderDiaryHTML(state){
 
 export function renderContextualHeader(state, consensus){
   const {savedAgenda, FILMS, filmRatings, filmDelays, _activeFestId, _lang} = state.snapshot();
+  globalThis.PLAN_CITY_VENUES=planCityVenues(); // el hueco usa screeningPlannable, que lee de acá
   const ph=_getFestivalPhase();
   if(!ph) return '';
 
@@ -888,15 +892,8 @@ export function renderContextualHeader(state, consensus){
   // ── NEXT ────────────────────────────────────────────────────
   if(ph.phase==='next'){
     const{next,minsUntil,isNow}=ph;
-    // CANCELADA EN EL HERO (30 ago 2026). El hero es lo ÚNICO que mira quien abre
-    // la app en la calle, y le contaba atrás —«En 7 h»— a una función que el
-    // festival había cancelado, mientras la fila de abajo la marcaba CANCELADA:
-    // dos vistas de la misma pantalla diciéndose lo contrario. La verdad la tiene
-    // el mismo dueño que usa la fila (sameEntry + _cancelled), no un cálculo
-    // aparte. Si está caída, el hero lo DICE y calla el countdown: la cuenta
-    // regresiva a algo que no va a pasar es peor que no decir nada.
-    const _heroScr=FILMS.find(fi=>sameEntry(fi,next));
-    const _heroCanc=!!(_heroScr&&_heroScr._cancelled);
+    // Una cancelada o retirada no llega acá: _getFestivalPhase salta a la siguiente
+    // que sí va (Juan, 26 dic 2026). La marca la lleva su fila.
     const{displayTitle:dt}=parseProgramTitle(next._title||'');
     const vc=vcfg(next.venue);
     const src=getFilmPoster(next)||'';
@@ -918,11 +915,9 @@ export function renderContextualHeader(state, consensus){
     // hasta 20:41, función hasta 21:11): a las 20:50 y a las 21:05 decía cero.
     // En esa ventana el aviso dice Q&A, que es lo único cierto que queda.
     const _qaAhora=isNow&&screeningQaOnly(next,_nowMin);
-    const badge=_heroCanc
-      ?`<span class="ctx-next-badge cancelada">${t('notice_cancelada')}</span>`
-      :isNow?''
+    const badge=isNow?''
       :`<span class="ctx-next-badge">${t('plan_en_min')} ${_minFmt(minsUntil)}</span>`;
-    const _resta=!isNow||_heroCanc?''
+    const _resta=!isNow?''
       :_qaAhora
         ?`<span class="ctx-resta qa-only">${t('label_qa_ahora')}</span>`
         :`<span class="ctx-resta">${t('plan_termina_en')} ${_minFmt(_leftMin)}</span>`;
@@ -984,7 +979,7 @@ export function renderContextualHeader(state, consensus){
         // esa consecuencia era lo único que no se mostraba nunca. Mismo orden que
         // computeScenarios y commitPlan; los otros seis sort por hora de src/ ya
         // vienen filtrados a un día antes de ordenar.
-        const upcoming=schedule.filter(s=>!screeningPassed(s)&&s._title!==next._title)
+        const upcoming=schedule.filter(s=>!screeningPassed(s)&&!caida(s)&&s._title!==next._title)
           .sort((a,b)=>DAY_KEYS.indexOf(a.day)-DAY_KEYS.indexOf(b.day)||toMin(a.time)-toMin(b.time));
         const nextFilm=upcoming[0];
         if(nextFilm&&nextFilm.day===next.day){
@@ -1193,11 +1188,15 @@ export function renderFilmListHTML(state){
     return emptyStateHero(ICONS.heart,t('empty_lo_que_agg'),t('empty_intereses_2'),t('plan_ir_programa'),'mnav-cartelera');
   }
 
+  // _vigentes — las funciones que todavía se pueden ver: ni pasadas ni canceladas.
+  // plannable-ok: es el dato de la obra (días, sede), no lo que cabe en el plan.
+  const _vigentes=title=>FILMS.filter(f=>f.title===title&&!f._cancelled&&!screeningPassed(f));
+
   // ── Próxima función futura de un film ──────────────────────────────────
   function _nextScreening(title){
     // plannable-ok: la próxima función del CATÁLOGO (dato de la obra), no del
     // plan — filtrarla por ciudad escondería que la obra existe en otra parte.
-    const future=FILMS.filter(f=>f.title===title&&!screeningPassed(f))
+    const future=_vigentes(title)
       .sort((a,b)=>{ const d=(a.day_order||0)-(b.day_order||0); return d||toMin(a.time)-toMin(b.time); });
     // …PERO si la obra tiene función viva EN TU CIUDAD, esa es la próxima que
     // te importa (auditoría B-5, 2 sep 2026). Con Bogotá elegida, «Sukua» decía
@@ -1207,7 +1206,7 @@ export function renderFilmListHTML(state){
     // lugar) y solo si no hay ninguna se cae al catálogo entero: la obra sigue
     // existiendo en otra parte, que es lo que el comentario de arriba protegía.
     const _aqui=(typeof activeVenue!=='undefined'&&activeVenue&&activeVenue!=='all')
-      ?future.filter(f=>!f._cancelled&&venueMatches(f.venue,activeVenue)):[];
+      ?future.filter(f=>venueMatches(f.venue,activeVenue)):[];
     return _aqui[0]||future[0]||null;
   }
 
@@ -1215,16 +1214,13 @@ export function renderFilmListHTML(state){
   // ── Detecta conflicto con agenda guardada ──────────────────────────────
   function _hasConflict(title){
     if(!savedAgenda?.schedule?.length) return null;
-    const next=_nextScreening(title);
-    if(!next) return null;
-    for(const s of savedAgenda.schedule){
-      const sf=FILMS.find(f=>f.title===s.filmTitle&&f.day===s.day&&f.time===s.time);
-      if(sf&&screensConflict(next,sf)){
-        const{displayTitle}=parseProgramTitle(sf.title);
-        return displayTitle;
-      }
-    }
-    return null;
+    const plan=savedAgenda.schedule.filter(s=>!caida(s)), vivas=_vigentes(title);
+    if(!vivas.length||plan.some(s=>s._title===title)) return null;
+    // Solo si chocan TODAS: con una libre, la obra todavía te cabe. Un taller se toma
+    // entero, así que le basta con una.
+    const con=vivas.map(f=>plan.find(s=>screensConflict(f,s)));
+    const s=vivas[0].is_recurring?con.find(Boolean):con.every(Boolean)&&con[0];
+    return s?parseProgramTitle(s._title||'').displayTitle:null;
   }
 
   // ── Item de lista ──────────────────────────────────────────────────────
@@ -1239,7 +1235,8 @@ export function renderFilmListHTML(state){
     // p8: jerarquía aprobada (mismo orden que Programa lista) — Título / Días
     // disponibles (ámbar) / Venue·Duración (gris) / Sección+flags (blanco 60%).
     // plannable-ok: días del CATÁLOGO para los chips de la obra (informativo).
-    const future=FILMS.filter(fi=>fi.title===title&&!screeningPassed(fi)); // días disponibles = futuras
+    const future=_vigentes(title); // días disponibles = futuras y sin cancelar
+    const _canc=!next&&FILMS.some(fi=>fi.title===title&&fi._cancelled&&!screeningPassed(fi));
     const daysHtml=_dayChips(future);                                       // ámbar "THU 4 · FRI 5"
     // `short||venue`: sin el respaldo, una sede sin `short` pintaba la palabra
     // «undefined» en la ficha. Toda otra superficie va por venueLabel(), que ya
@@ -1252,11 +1249,11 @@ export function renderFilmListHTML(state){
           ${t('conflict_con')} ${conflict}
         </div>`
       :'';
-    return`<div class="int-item js-open-pel${!next?' gone':''}" style="${!next&&!festivalEnded()?'opacity:.35':''}" data-title="${escXML(title)}">
+    return`<div class="int-item js-open-pel${!next&&!_canc?' gone':''}" style="${!next&&!_canc&&!festivalEnded()?'opacity:.35':''}" data-title="${escXML(title)}">
       ${posterHtml}
       <div class="int-item-info">
         <div class="int-item-title"><span class="int-item-name">${displayTitle}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
-        ${next?`<div class="int-item-days">${daysHtml}</div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
+        ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
         <div class="int-item-meta">${venueStr}${venueStr&&durStr?' · ':''}${durStr}</div>
         <div class="int-item-sec">${_secLabelFull(f?.section||'')}</div>
         ${conflictHtml}
@@ -2187,6 +2184,7 @@ export function getSuggestions(){
   const currentSaved=savedAgenda?savedAgenda.schedule:[];
   lastRemovedSlots.forEach(rs=>{
     if(savedTitles.has(rs._title)||screeningPassed(rs)) return;
+    if(!FILMS.some(f=>sameEntry(f,rs)&&!f._cancelled)) return; // cancelada, movida o retirada: esa función ya no está
     const slotFree=!currentSaved.some(s=>screensConflict(s,rs));
     if(!slotFree) return; // slot ocupado — cae a Bloque 2
     const day=rs.day;
@@ -2236,7 +2234,7 @@ export function getSuggestions(){
         // Su camino es el control de bloque de la ficha.
         if(f.is_recurring) return;
         if(f.info) return; // abierta: no se sugiere en un hueco, se lleva desde Interés
-        if(seenDiscover.has(f.title)||screeningPassed(f)||f.day!==day||isScreeningBlocked(f)) return;
+        if(seenDiscover.has(f.title)||f.day!==day||!screeningPlannable(f)) return;
         const fStart=toMin(f.time),fEnd=fStart+blockDuration(f);
         // Verificar que hay un slot de tiempo (check rápido)
         // gapCtx retirado (31 jul 2026): se calculaba un rótulo por slot ("Antes de

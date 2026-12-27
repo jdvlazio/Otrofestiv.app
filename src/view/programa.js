@@ -351,18 +351,17 @@ function _renderExploreLista(){
 // distintas a propósito y cada una tiene su porqué escrito donde vive.
 // Lee activeSec/activeVenue en el momento de la llamada, igual que antes.
 function _filtrarEntradas(titleMap){
-  let entries=Object.values(titleMap);
-  if(activeSec!=='all'){
-    // Gratis y Q&A son de la FUNCIÓN: la obra entra si alguna de las suyas cumple.
-    entries=entries.filter(e=>(e.screenings&&e.screenings.length?e.screenings:[e.film]).some(sc=>secMatches({...e.film,...sc},activeSec)));
-  }
-  if(activeVenue!=='all'){
-    entries=entries.filter(e=>e.screenings.some(s=>{
-      if(s.screenings&&s.screenings.length) return s.screenings.some(sc=>venueMatches(sc.venue,activeVenue));
-      return venueMatches(s.venue,activeVenue);
-    }));
-  }
-  return entries;
+  // Gratis y Q&A son de la FUNCIÓN, y el lugar también: los dos filtros tienen que
+  // cumplirse en la MISMA. Por separado, «Gratis» en Tunja mostraba obras gratis en
+  // Bogotá y pagas en Tunja (26 dic 2026).
+  const _ok=sc=>secMatches(sc,activeSec)&&(activeVenue==='all'||venueMatches(sc.venue,activeVenue));
+  // Y con una función en pie, las canceladas no cuentan: ni filtran ni representan.
+  return Object.values(titleMap).map(e=>{
+    const v=e.screenings.filter(s=>!s._cancelled);
+    if(!v.length||v.length===e.screenings.length) return e;
+    return {...e, screenings:v, film:e.film._cancelled?[...v].sort((a,b)=>(a.day_order||0)-(b.day_order||0)||toMin(a.time||'00:00')-toMin(b.time||'00:00'))[0]:e.film};
+  }).filter(e=>e.screenings.some(s=>
+    s.screenings&&s.screenings.length?s.screenings.some(sc=>_ok({...s,...sc})):_ok(s)));
 }
 
 function _renderExploreListaHTML(state){

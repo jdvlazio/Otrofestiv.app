@@ -15,7 +15,7 @@ import { _renderProgramaContent, lugarClose, scrollDtabsToActive } from '../view
 import { _fixStickyOffset, renderAgenda } from '../view/agenda.js';
 import { loadState, bajarOSubir, subscribePlanCloud, _flushCloudSave, sincronizarPlan } from './persistence.js';
 import { report } from '../telemetry.js';
-import { cargarConCopia } from './datos-fuente.js';
+import { cargarConCopia, alDia } from './datos-fuente.js';
 import { avisarCopia } from './copia-local.js';
 import { subscribeDelaysCloud } from './delays-cloud.js';
 import { renderFestBar } from './festival.js';
@@ -351,9 +351,10 @@ export function publicarCatalogo(id, cfg){
   // Solo persiste en LOCAL: es una corrección derivada e idempotente — subirla
   // a la nube crearía ping-pong entre dispositivos que se normalizan solos.
   if(savedAgenda&&savedAgenda.schedule&&savedAgenda.schedule.length){
-    sincronizarPlan(_newFilms);   // + retraso y boleta viajan con la función movida
+    sincronizarPlan(_newFilms, cfg._alDia);   // + retraso y boleta viajan con la función movida
     storage.setSavedAgenda(state.get('savedAgenda'));
   }
+  cfg._alDia=false;   // vale para ESTA publicación: reentrar sin bajar nada no prueba nada
 }
 
 export async function loadFestival(id){
@@ -389,6 +390,7 @@ export async function loadFestival(id){
       const r=await cargarConCopia(id);
       _copiaAt=r.copiaAt;
       _ingerirDatosFestival(id, cfg, r.data);
+      cfg._alDia=_copiaAt==null&&!!alDia[id];
 
     }catch(e){
       console.error('Error cargando festival '+id+':',e);

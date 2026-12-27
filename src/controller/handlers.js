@@ -18,7 +18,7 @@ import { cloudReportDelay, cloudClearDelay, cloudScreeningKey } from './delays-c
 import { _getProgramaPhase, _reRenderIntereses, _updateProgramaActiveFilter, initProgramaModeBar, showAgView, showDayView, switchMainNav, updateAgTab, _syncPmodeTabs, primerDiaVigente, _hoyManana, _syncVistaIconos } from './pipeline.js';
 import { searchClose, seccionClose } from './overlays.js';
 import { dayFullyPassed, festivalEnded, simNow, toMin } from '../domain/time.js';
-import { scoreFilm, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase } from '../domain/film.js';
+import { scoreFilm, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase, caida } from '../domain/film.js';
 import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida, loQueDesplaza, esLaQueSale } from '../domain/schedule.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
@@ -403,7 +403,7 @@ export function _planFixNotice(title, day, time){
   // Cambio de hora o de sede el mismo día: el plan ya está al día (sincronizarPlan);
   // «Actualizar» acepta el cambio y retira la marca. Va antes que el taller: la
   // sesión ya está en su lugar y no hay bloque que rehacer.
-  if(savedAgenda.schedule.some(s=>_es(s)&&(s._antes||s._antesSede)&&!FILMS.some(f=>f._cancelled&&sameEntry(f,s)))){
+  if(savedAgenda.schedule.some(s=>_es(s)&&!s._retirada&&(s._antes||s._antesSede)&&!FILMS.some(f=>f._cancelled&&sameEntry(f,s)))){
     commitPlan(a=>({...a, schedule:a.schedule.map(s=>{ if(!_es(s)) return s; const {_antes,_antesSede,...r}=s; void _antes; void _antesSede; return r; })}));
     saveSavedAgenda();
     renderAgenda();
@@ -542,11 +542,14 @@ export function addSuggestion(title,day,time,opts){
         const _ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};
         // TODAS las que ya tiene, no la primera: nombrar una sola mentía sobre
         // el estado del plan justo cuando el usuario decide sobre él.
-        const _cuando=_otras.map(o=>`${_ds[o.day]||o.day||''} · ${o.time||''}`).join(' · ');
+        const _una=o=>`${_ds[o.day]||o.day||''} · ${o.time||''}`;
+        const _cuando=_otras.map(_una).join(' · ');
+        // La boleta marcada es para ESA función: se dice antes de elegir.
+        const _bol=_otras.filter(o=>ticketed.has(claveBoleta(o))).map(_una).join(` ${t('misc_y')} `);
         const{displayTitle:_dt}=parseProgramTitle(title);
         showActionModal(
           t('vov_titulo'),
-          `<div class="cm-subject">${_dt}</div><div>${t('vov_cuerpo',{cuando:_cuando})}</div>`,
+          `<div class="cm-subject">${_dt}</div><div>${t('vov_cuerpo',{cuando:_cuando})}</div>${_bol?`<div class="cm-boleta ambar">${t('vov_boleta',{cuando:_bol})}</div>`:''}`,
           t('vov_repetir'), ()=>addSuggestion(title,day,time,{repetir:true}),
           t('misc_cancelar'),
           { altLabel:t('vov_mudar'), altCb:()=>addSuggestion(title,day,time,{mudar:true}) }
@@ -1119,7 +1122,7 @@ export function _toggleWLFromList(title,btn){
 // (Juan, 26 dic 2026). No cambia el cálculo: lo dice antes de reemplazar.
 function _boletasFuera(){
   const sc=cachedResult.scenarios[cachedResult.currentIdx], nuevas=squeezeExcluded(sc.schedule,sc.excluded||[]);
-  const fuera=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled&&!screeningPassed(s)&&ticketed.has(claveBoleta(s))
+  const fuera=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s)&&!screeningPassed(s)&&ticketed.has(claveBoleta(s))
     &&!nuevas.some(x=>claveBoleta(x)===claveBoleta(s)||(s.id&&x.id===s.id)));
   if(!fuera.length) return '';
   const ds=(FESTIVAL_CONFIG[_activeFestId]||{}).dayShort||{};

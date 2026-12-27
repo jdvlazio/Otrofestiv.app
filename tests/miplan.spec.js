@@ -684,7 +684,8 @@ test('T120 — el día preseleccionado de Disponibilidad se ve elegido', async (
 // T121 — el hero no puede contarle atrás a una función cancelada.
 // Medido por el agente: hero «Próxima función · En 7 h · 17:00» sin marca, y la
 // fila de abajo con CANCELADA. Dos vistas de la misma pantalla contradiciéndose.
-test('T121 — el hero dice CANCELADA en vez de contar atrás', async ({ page }) => {
+// Desde el 26 dic 2026 (Juan) el hero salta a la siguiente que sí va; la marca la lleva la fila.
+test('T121 — el hero no anuncia una cancelada; la fila la marca', async ({ page }) => {
   await enterFestival(page, 'ficdeh2026', '2026-08-16T10:00');
   const r = await page.evaluate(async () => {
     const tap = (a, ds) => { const b = document.createElement('button'); b.setAttribute('data-action', a);
@@ -694,16 +695,16 @@ test('T121 — el hero dice CANCELADA en vez de contar atrás', async ({ page })
     if (!f) return { falta: true };
     tap('addSuggestion', { title: f.title, day: f.day, time: f.time });
     FILMS.forEach(x => { if (x.title === f.title && x.day === '2026-08-16') x._cancelled = true; });
+    (await import('/src/controller/persistence.js')).sincronizarPlan(FILMS); // como al llegar el catálogo nuevo
     switchMainNav('mnav-miplan'); showAgView();
     await new Promise(r => setTimeout(r, 1100));
-    const hero = document.querySelector('.ctx-header');
-    if (!hero) return { sinHero: true };
-    const txt = hero.innerText.replace(/\s+/g, ' ').trim();
-    return { txt, marca: /cancel/i.test(txt), countdown: /\bEn \d+\s*(min|h)\b/i.test(txt) };
+    const txt = (document.querySelector('.ctx-header')?.innerText || '').replace(/\s+/g, ' ').trim();
+    const fila = [...document.querySelectorAll('.mplan-row')].find(x => /verano de Jahia/i.test(x.textContent));
+    return { hero: /Jahia/i.test(txt), marca: /cancelada/i.test(fila?.innerText || ''), countdown: /\bEn \d+\s*(min|h)\b/i.test(txt) };
   });
   expect(r.falta, 'el fixture trae la función cancelada que este test mira').toBeUndefined();
-  expect(r.sinHero, 'y el hero está en pantalla: es donde se lee CANCELADA').toBeUndefined();
-  expect(r.marca, 'el hero dice que está cancelada').toBe(true);
+  expect(r.hero, 'el hero no la anuncia').toBe(false);
+  expect(r.marca, 'la fila dice que está cancelada').toBe(true);
   expect(r.countdown, 'y NO cuenta atrás hacia algo que no va a pasar').toBe(false);
 });
 

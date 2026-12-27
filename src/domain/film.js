@@ -348,6 +348,11 @@ export function obrasDe(f){
   return (f.is_cortos&&lista)?lista:[f];
 }
 
+// caida — DUEÑA ÚNICA de «esta entrada del Plan ya no va»: la función se canceló, o
+// el festival retiró la obra entera del catálogo (sello `_retirada`, lo pone
+// sincronizarPlan). No suena, no se comparte, no es la próxima, no cuenta como vista.
+export function caida(s){ return !!s&&!!(s._cancelled||s._retirada); }
+
 export function effectiveWatched(){
   return vistasDe({watched, notWatched, savedAgenda});
 }
@@ -358,7 +363,7 @@ export function vistasDe(st,dates=FESTIVAL_DATES,tz=TZ_OFFSET){
   if(st.savedAgenda&&st.savedAgenda.schedule){
     const now=simNow();
     st.savedAgenda.schedule.forEach(s=>{
-      if(s._cancelled) return;   // nadie vio una función que no se hizo
+      if(caida(s)) return;   // nadie vio una función que no se hizo
       const end=screeningEndDate(s,dates,tz);
       if(end&&end<now&&s._title) out.add(s._title);
     });

@@ -40,7 +40,7 @@ function mkConflict() {
 function load(opts = {}) {
   const passed = opts.passed || new Set();
   return loadDomain({
-    functions: ['getSuggestions', 'toMin', 'parseDur', '_cutSalida', 'blockDuration'],
+    functions: ['getSuggestions', 'toMin', 'parseDur', '_cutSalida', 'blockDuration', 'sameEntry'],
     globals: {
       DEFAULT_DURATION_MIN: 90,
       FESTIVAL_BUFFER: opts.buffer != null ? opts.buffer : 10,
@@ -240,7 +240,7 @@ test('orden dentro del día: watchlist antes que descubrimiento, luego cronológ
 
 test('quitada recientemente con slot libre → "Restaurar" primero', () => {
   const { getSuggestions } = load({
-    FILMS: [film('Otra', 'D2', '09:00', '60 min')],
+    FILMS: [film('Otra', 'D2', '09:00', '60 min'), film('Quitada', 'D2', '19:00', '60 min')],
     savedAgenda: { schedule: [sched('X', 'D1', '10:00', '60 min')] },
     lastRemovedSlots: [sched('Quitada', 'D2', '19:00', '60 min')],
   });
@@ -248,6 +248,17 @@ test('quitada recientemente con slot libre → "Restaurar" primero', () => {
   assert.strictEqual(d2[0].title, 'Quitada');
   assert.strictEqual(d2[0]._isRestored, true);
   assert.strictEqual(d2[1].title, 'Otra');
+});
+
+test('quitada que se canceló, se movió o ya no está → no se ofrece Restaurar', () => {
+  const q = extra => film('Quitada', 'D2', '19:00', '60 min', extra);
+  for (const FILMS of [[q({ _cancelled: true })], [q({ time: '21:00', by_invitation: true })], []]) {
+    const { getSuggestions } = load({
+      FILMS, savedAgenda: { schedule: [sched('X', 'D1', '10:00', '60 min')] },
+      lastRemovedSlots: [sched('Quitada', 'D2', '19:00', '60 min')],
+    });
+    assert.ok(!Object.values(getSuggestions()).flat().some(f => f._isRestored || f._cancelled));
+  }
 });
 
 test('quitada con slot AHORA ocupado → no ofrece Restaurar en ese slot', () => {

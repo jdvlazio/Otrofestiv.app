@@ -8,7 +8,7 @@
 
 import { FESTIVAL_CONFIG } from '../config.js';
 import { _festDate, simNow, simTodayStr, toMin } from '../domain/time.js';
-import { syncScheduleWithCatalog, verifyPlan, clavesMovidas, funcionMovida } from '../domain/schedule.js';
+import { syncScheduleWithCatalog, verifyPlan, clavesMovidas, funcionMovida, obraRetirada } from '../domain/schedule.js';
 import { report } from '../telemetry.js';
 import { FESTIVAL_STATE, deriveHydrate, deriveCloudSave, deriveCloudApply, deriveCloudMerge, migrarTitulosAnteriores } from '../state/festival-context.js';
 import { closeAuthSheet, _esRevisionActiva } from '../view/sheets.js';
@@ -16,7 +16,7 @@ import { showToast } from '../view/feedback.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
-import { blockDuration, delayMinOf, screeningPassed } from '../domain/film.js';
+import { blockDuration, delayMinOf, screeningPassed, caida } from '../domain/film.js';
 import { mismaSede, otraCiudad } from '../domain/festival.js';
 import { equipoAlEntrar, olvidarEquipo } from './equipo.js';
 import { programarAvisoRecap } from './aviso-recap.js';
@@ -53,16 +53,25 @@ export function saveWatchedMeta(){ storage.setWatchedMeta(watchedMeta); _cloudSa
 // «Actualizar». Con la SEDE igual: sigue a la nueva y marca la vieja
 // (`_antesSede`), salvo que sea en otra ciudad. Los días que ya pasaron no se tocan: son lo que viviste.
 const _seguirMovida=(e,f)=>f.day===e.day&&(FESTIVAL_DATES[f.day]||'')>=simTodayStr()&&!otraCiudad(e.venue,f.venue);
-export function sincronizarPlan(films){
+export function sincronizarPlan(films, alDia){
   const antes=((state.get('savedAgenda')||{}).schedule)||[];
   if(!antes.length) return;
-  const despues=syncScheduleWithCatalog(antes, films, _seguirMovida, mismaSede);
+  // Obra retirada: se sella mientras la función no haya pasado (después pudo haberse
+  // visto) y el sello se queda; si la obra vuelve, se va. Se mira el catálogo ENTERO:
+  // con Prensa apagada una obra puede faltar en `films` y seguir en el festival.
+  // El sello NUEVO exige `alDia` (recién bajado): contra una copia vieja, una obra
+  // que el festival acaba de SUMAR —y agendaste en otro teléfono— parecería retirada.
+  const todas=(FESTIVAL_CONFIG[_activeFestId]||{})._todasLasFunciones||[];
+  const despues=syncScheduleWithCatalog(antes, films, _seguirMovida, mismaSede).map(e=>{
+    const {_retirada,...r}=e;
+    return obraRetirada(e, films)&&!(todas.length&&!obraRetirada(e, todas))&&(_retirada||(alDia&&!screeningPassed(e)))?{...r,_retirada:true}:_retirada?r:e;
+  });
   const mov=clavesMovidas(antes, despues);
   // clavesMovidas compara 1 a 1: el orden por hora se rehace DESPUÉS.
   const orden=mov.length?[...despues].sort((x,y)=>DAY_KEYS.indexOf(x.day)-DAY_KEYS.indexOf(y.day)||toMin(x.time)-toMin(y.time)):despues;
   state.update('savedAgenda', a=>({...a, schedule: orden}));
   // El recordatorio ya programado en el teléfono suena a la hora vieja: se rehace.
-  if(mov.length||despues.some((e,i)=>e._cancelled||e.venue!==antes[i].venue||funcionMovida(e, films))) setTimeout(_scheduleNotifications,0);
+  if(mov.length||despues.some((e,i)=>caida(e)||e.venue!==antes[i].venue||funcionMovida(e, films))) setTimeout(_scheduleNotifications,0);
   _avisarCanceladas();
   if(!mov.length) return;
   const {filmDelays, ticketed}=state.snapshot();
@@ -94,9 +103,9 @@ function _avisarCanceladas(){
   };
   _cancelTo=setTimeout(decir,600);
 }
-// _planVivo — el plan como ES hoy: sin las canceladas, y la movida que todavía
+// _planVivo — el plan como ES hoy: sin las caídas, y la movida que todavía
 // no se aceptó en su día, hora y sede nuevos. De acá salen avisos y tarjeta.
-const _planVivo=()=>((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled)
+const _planVivo=()=>((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s))
   .map(s=>{ const f=funcionMovida(s,FILMS); return f?{...s,day:f.day,time:f.time,venue:f.venue,salida:undefined}:s; });
 export function saveTicketed(){ storage.setTicketed(ticketed); _cloudSave('ticketed'); _scheduleNotifications(); }
 export function saveNotWatched(){ storage.setNotWatched(notWatched); _cloudSave('notWatched'); }
@@ -667,7 +676,7 @@ const _DIAS_BOLETA=12, _SLOT_BOLETA0=_SLOT_RECAP-_DIAS_BOLETA;
 // (faltaBoleta, el mismo dueño que la banda de Mi Plan). Se recalcula con cada
 // cambio: marcar la última retira el aviso. Copy aprobado por Juan (#1077).
 function _avisosBoleta(now){
-  const out=[], sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled);
+  const out=[], sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s));
   const dias=Object.keys(FESTIVAL_DATES||{}).filter(k=>FESTIVAL_DATES[k]).sort((a,b)=>FESTIVAL_DATES[a].localeCompare(FESTIVAL_DATES[b]));
   const films=(typeof FILMS!=='undefined'?FILMS:[]);
   dias.slice(0,_DIAS_BOLETA).forEach((k,idx)=>{
@@ -692,7 +701,7 @@ function _avisosBoleta(now){
 function _avisoRecap(now){
   const dias=Object.values(FESTIVAL_DATES||{}).filter(Boolean).sort();
   const ultimo=dias[dias.length-1]; if(!ultimo) return null;
-  const sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!s._cancelled);
+  const sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>!caida(s));
   const previstas=new Set([...watched, ...sch.map(s=>s._title).filter(Boolean)]);
   notWatched.forEach(x=>previstas.delete(x));
   if(!previstas.size) return null;

@@ -20,6 +20,7 @@ function load(opts = {}) {
       DAY_KEYS: opts.DAY_KEYS || [],
       FESTIVAL_DATES: opts.FESTIVAL_DATES || {},
       DEFAULT_DURATION_MIN: 90,
+      availability: {},
       TZ_OFFSET: opts.TZ_OFFSET || '-05:00',
       festivalEnded: opts.festivalEnded || (() => false),
       simNow: opts.simNow || (() => new Date()),

@@ -21,8 +21,8 @@
 import { FESTIVAL_CONFIG, DEFAULT_DURATION_MIN, FESTIVAL_BUFFER } from "../config.js";
 import { toMin, simNow, simTodayStr, festivalEnded, _festNowMin, parseDur, durEstimada } from "./time.js";
 import { blockDuration } from "./film.js";
-import { funcionMovida } from "./schedule.js";
-import { screeningPassed, _classifyTodayScreenings, _endedStats, effectiveWatched, seCalifica, obrasDe } from "./film.js";
+import { funcionMovida, screeningPlannable } from "./schedule.js";
+import { screeningPassed, _classifyTodayScreenings, _endedStats, effectiveWatched, seCalifica, obrasDe, caida } from "./film.js";
 export function _resolveVenue(name,venues){
   if(!name) return{short:''};
   if(!venues) return{short:name};
@@ -94,7 +94,7 @@ export function _gapSuggestion(todayDay,gapFromMin,gapToMin,lastDone,next){
     if(f.day!==todayDay) return false;
     if(watched.has(f.title)) return false;
     if(savedAgenda.schedule.some(s=>s._title===f.title)) return false;
-    if(screeningPassed(f)) return false;
+    if(!screeningPlannable(f)) return false;   // ni pasada, ni cancelada, ni solo con invitación
     const fStart=toMin(f.time);
     // blockDuration: una obra anclada OCUPA su función entera (un corto de 5 min
     // en un bloque de 111 no "cabe" en un hueco de 30). Antes: parseInt(duration).
@@ -120,8 +120,9 @@ export function _getFestivalPhase(){
   const todayDay=DAY_KEYS.find(d=>FESTIVAL_DATES[d]===todayStr);
   if(!todayDay) return null;
   const todayScreenings=savedAgenda.schedule
-    // Ni una abierta (no tiene hora a la que llegar) ni una que el festival pasó a OTRO día o a otra ciudad.
-    .filter(s=>{ if(s.day!==todayDay||s.info) return false; const m=funcionMovida(s,FILMS); return !m||(m.day===todayDay&&!otraCiudad(s.venue,m.venue)); })
+    // Ni una caída (cancelada o retirada: la próxima es la siguiente que sí va),
+    // ni una abierta (no tiene hora a la que llegar) ni una que el festival pasó a OTRO día o a otra ciudad.
+    .filter(s=>{ if(s.day!==todayDay||s.info||caida(s)) return false; const m=funcionMovida(s,FILMS); return !m||(m.day===todayDay&&!otraCiudad(s.venue,m.venue)); })
     .sort((a,b)=>toMin(a.time)-toMin(b.time));
   if(!todayScreenings.length) return null;
 
@@ -198,7 +199,7 @@ export function planRecap(){
   // Solo lo que FALTA (auditoría UX Writer, 10 oct): «Voy a ver» es futuro, y a
   // mitad del festival el Plan entero contaba también lo ya visto. Fuera las
   // funciones a las que ya no se llega (screeningPassed) y lo marcado como visto.
-  const sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>s&&s._title&&!s._cancelled&&!screeningPassed(s)&&!watched.has(s._title));
+  const sch=((savedAgenda&&savedAgenda.schedule)||[]).filter(s=>s&&s._title&&!caida(s)&&!screeningPassed(s)&&!watched.has(s._title));
   const _vs=(FESTIVAL_CONFIG[_activeFestId]||{}).venues||{};
   const dias=new Set(), sedes=new Set(), ciudades=new Set(), vistos=new Set();
   const obras=[], prios=[];
@@ -231,7 +232,7 @@ export function recuentoDe({films, vistas, schedule, meta, ratings, venues}){
   (films||[]).forEach(f=>{ if(!_byTitle.has(f.title)) _byTitle.set(f.title,[]); _byTitle.get(f.title).push(f); });
   // Función conocida por título: el Plan manda (es la elección), luego watchedMeta.
   const _fn=new Map();
-  (schedule||[]).forEach(s=>{ if(s&&s._title&&s.day&&!s._cancelled&&!_fn.has(s._title)) _fn.set(s._title,{day:s.day,time:s.time||'',venue:s.venue||''}); });
+  (schedule||[]).forEach(s=>{ if(s&&s._title&&s.day&&!caida(s)&&!_fn.has(s._title)) _fn.set(s._title,{day:s.day,time:s.time||'',venue:s.venue||''}); });
   Object.entries(meta||{}).forEach(([t,m])=>{ if(m&&m.day&&!_fn.has(t)) _fn.set(t,m); });
   const _vs=venues||{};
   const _city=v=>v?(_resolveVenue(v,_vs).city||''):'';
