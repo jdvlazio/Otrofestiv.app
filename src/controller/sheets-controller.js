@@ -1731,7 +1731,7 @@ function _avisosBand(f, opts){
   // programa: esa ficha no tiene film propio, solo las funciones que hereda.
   // Derivarlos de las funciones sirve a las dos fichas con un solo camino.
   // Solo de las que faltan: «Reservá tu lugar» en una función de ayer no se puede cumplir.
-  const _src=((opts&&opts.scrs&&opts.scrs.length)?opts.scrs:(f?[f]:[])).filter(x=>x&&!festivalEnded()&&!screeningPassed(x));
+  const _src=((opts&&opts.scrs&&opts.scrs.length)?opts.scrs:(f?[f]:[])).filter(x=>x&&!festivalEnded()&&(x._cancelled||!screeningPassed(x))); // las canceladas se quedan: _soloVivas las aparta
   const _con=k=>_src.filter(x=>x&&x[k]);
   // Si el rasgo está en ALGUNAS funciones y no en todas, el aviso nombra cuáles
   // —si no, mentiría sobre las otras—. FICDEH 2026 lo ejerce en 43 obras, y ahí
