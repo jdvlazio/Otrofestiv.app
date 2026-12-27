@@ -4649,6 +4649,26 @@ try:
 except Exception as _e:
     warn(check, f'no se pudo verificar dbg-ver-sin-literal: {_e}')
 
+# ── [hora-unica] la hora se compara en minutos y se guarda en 24h (27 dic 2026) ──
+# Tres listas ordenaban `time` como TEXTO y desordenaban a Tribeca («8:00 PM»).
+# La conversión vive en la entrada (hora24/horas24) y el orden en porHora.
+check = 'hora-unica'
+try:
+    import glob as _glob
+    _bad = []
+    for _p in sorted(_glob.glob('src/**/*.js', recursive=True)):
+        for _i, _l in enumerate(open(_p, encoding='utf-8'), 1):
+            if re.search(r"\.time\b[^;]{0,8}\.localeCompare\(|hour12|toLocaleTimeString", _l.split('//')[0]):
+                _bad.append(f'{_p}:{_i}')
+    if 'time:hora24(s.time)' not in open('src/domain/film.js', encoding='utf-8').read():
+        _bad.append('film.js: explodeScreenings ya no pasa la hora por hora24')
+    if _bad:
+        fail(check, 'la hora se ordena con porHora y se muestra tal cual (24h): ' + '; '.join(_bad[:6]))
+    else:
+        ok(check, 'hora de 24h, ordenada por minutos')
+except Exception as _e:
+    warn(check, f'no se pudo verificar hora-unica: {_e}')
+
 # ── [timezone-valid] todo festival tiene timezoneOffset válido (±HH:MM) ─────────
 # Toda la lógica de "ahora" (now-line, contador, en-curso, hoy, pasó/futuro) se ancla
 # a la zona del festival vía cfg.timezoneOffset (domain/time.js _festNow/_festDate).

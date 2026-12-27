@@ -14,7 +14,7 @@ import { FESTIVAL_CONFIG, SECTION_ORDER_LIST, _DEFAULT_FEST_ID } from '../config
 import { ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle } from './components.js';
 import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, dayLabel, ventanaDias, durFmt, emptyState, getFilmPoster, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
  abiertaLabel } from './helpers.js';
-import { festivalEnded, simTodayStr, toMin } from '../domain/time.js';
+import { festivalEnded, porHora, simTodayStr, toMin } from '../domain/time.js';
 import { screeningPassed } from '../domain/film.js';
 import { sameEntry } from '../domain/schedule.js';
 import { state } from '../state/state.js';
@@ -385,7 +385,7 @@ function _renderExploreListaHTML(state){
   entries.sort((a,b)=>{
     const do_diff=(a.film.day_order||0)-(b.film.day_order||0);
     if(do_diff!==0) return do_diff;
-    const td=(a.film.time||'').localeCompare(b.film.time||'');
+    const td=porHora(a.film,b.film);
     if(td!==0) return td;
     return _typeOrder(a.film)-_typeOrder(b.film);
   });

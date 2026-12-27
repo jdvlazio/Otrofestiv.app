@@ -54,6 +54,23 @@ export function minToStr(m){
   return`${String(h).padStart(2,'0')}:${String(mn).padStart(2,'0')}`;
 }
 
+// ── LA HORA, UNA SOLA (Juan, 27 dic 2026) ───────────────────────────────────
+// Dentro de la app la hora es SIEMPRE «HH:MM» de 24 horas, en todos los idiomas.
+// Se convierte al ENTRAR —catálogo (explodeScreenings) y lo guardado del usuario
+// (festival-context, recap)—, así que comparar o pintar `time` nunca mira formatos.
+export function hora24(h){ return /^\s*\d{1,2}:\d{2}\s*[AP]M\s*$/i.test(h||'')?minToStr(toMin(h.trim().replace(/\s*([AP]M)$/i,' $1'))):h; }
+// horas24 — lo mismo sobre lo guardado: horas sueltas, claves «título|día|hora»,
+// listas, Sets y objetos. Devuelve copia; lo que no es una hora queda igual.
+export function horas24(v){
+  if(typeof v==='string') return /\d\s*[AP]M$/i.test(v)?v.replace(/(^|\|)(\d{1,2}:\d{2}\s*[AP]M)$/i,(_,a,h)=>a+hora24(h)):v;
+  if(v instanceof Set) return new Set([...v].map(horas24));
+  if(Array.isArray(v)) return v.map(horas24);
+  if(v&&typeof v==='object') return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,horas24(x)]));
+  return v;
+}
+// porHora — el orden dentro de un día. Nunca `localeCompare` sobre la hora.
+export const porHora=(a,b)=>toMin(a.time)-toMin(b.time);
+
 export function _festDate(dateStr,time,tz=TZ_OFFSET){
   // Normaliza AM/PM→24h: Tribeca trae "8:00 PM" y la concatenación directa daría
   // Invalid Date (rompía screeningPassed/dayFullyPassed silenciosamente). Punto

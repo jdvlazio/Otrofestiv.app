@@ -619,7 +619,7 @@ export async function loadFestival(id){
   // Render — await dos rAFs: primero renderiza, segundo confirma el paint
   closeFestivalSheet();
   switchMainNav('mnav-cartelera');
-  await new Promise(resolve=>requestAnimationFrame(()=>{showDayView();requestAnimationFrame(resolve);}));
+  await new Promise(resolve=>requestAnimationFrame(()=>{ if(activeMNav==='mnav-cartelera') showDayView(); requestAnimationFrame(resolve); }));
   // Si otra carga arrancó durante el doble-rAF, abortar antes de disparar el trabajo
   // async de nube (_cloudLoad/subscribePlanCloud) — sería del festival equivocado.
   if(_gen!==_loadGen) return false;
@@ -634,7 +634,7 @@ export async function loadFestival(id){
   // nada; el programa sí. Cartelera queda inicializada debajo (showDayView arriba) para
   // que volver a ella sea instantáneo. El auto-salto de 30 min (main.js) sigue siendo
   // un caso más fuerte de esta misma regla.
-  if(_classifyFestival(cfg)==='ongoing' && savedAgenda&&savedAgenda.schedule&&savedAgenda.schedule.length){
+  if(activeMNav==='mnav-cartelera' && _classifyFestival(cfg)==='ongoing' && savedAgenda&&savedAgenda.schedule&&savedAgenda.schedule.length){
     switchMainNav('mnav-miplan');
     showAgView();
   }

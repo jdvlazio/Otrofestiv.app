@@ -24,7 +24,7 @@ import { runCalc } from './calc.js';
 import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
-import { dayFullyPassed, durEstimada, festivalEnded, toMin } from '../domain/time.js';
+import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin } from '../domain/time.js';
 import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
@@ -1109,7 +1109,7 @@ export function openPlanConfirm(schedule){
   // Ordenar por posición en DAY_KEYS (funciona para cualquier festival)
   const sorted=[...schedule].sort((a,b)=>{
     const ai=DAY_KEYS.indexOf(a.day),bi=DAY_KEYS.indexOf(b.day);
-    return (ai<0?999:ai)-(bi<0?999:bi)||a.time.localeCompare(b.time);
+    return (ai<0?999:ai)-(bi<0?999:bi)||porHora(a,b);
   });
   const total=sorted.length;
   // Dueño único del rango de días de un tramo del Plan: lo piden el subtítulo

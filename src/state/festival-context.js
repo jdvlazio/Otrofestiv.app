@@ -27,6 +27,7 @@
 import { state } from './state.js';
 import { storage } from '../storage/storage.js';
 import { normTitle } from '../domain/film.js';
+import { horas24 } from '../domain/time.js';
 import { renamesDe, migrarEstado } from '../domain/titulos.js';
 
 // Helpers de (de)serialización de nube compartidos entre entradas.
@@ -50,13 +51,13 @@ export const FESTIVAL_STATE = [
   // watchedMeta — la función en que se vio cada obra marcada fuera del Plan
   // (#1055). Objeto por título, como ratings: parcial MERGEA, wholesale reemplaza.
   { key:'watchedMeta', empty:()=>({}),      storage:'WatchedMeta', cloud:'watched_meta',
-    hydrate:()=>({...state.get('watchedMeta'), ...storage.getWatchedMeta()}),
+    hydrate:()=>({...state.get('watchedMeta'), ...horas24(storage.getWatchedMeta())}),
     toCloud:_id,
-    fromCloud:(d,whole,cur)=> (whole||(d&&Object.keys(d).length)) ? (whole?(d||{}):{...cur,...d}) : undefined },
+    fromCloud:(d,whole,cur)=> (whole||(d&&Object.keys(d).length)) ? (whole?(horas24(d)||{}):{...cur,...horas24(d)}) : undefined },
   // ticketed — funciones con boleta comprada (#1077), «título|día|hora».
   { key:'ticketed',    empty:()=>new Set(), storage:'Ticketed',    cloud:'ticketed',
-    hydrate:()=>storage.getTicketed(),
-    toCloud:_setToCloud, fromCloud:_setFromCloud },
+    hydrate:()=>horas24(storage.getTicketed()),
+    toCloud:_setToCloud, fromCloud:(d,whole)=>_setFromCloud(horas24(d),whole) },
   { key:'prioritized', empty:()=>new Set(), storage:'Prioritized', cloud:'prioritized',
     hydrate:()=>new Set([...storage.getPrioritized()].map(normTitle)),
     toCloud:_setToCloud, fromCloud:_setFromCloud },
@@ -72,10 +73,10 @@ export const FESTIVAL_STATE = [
         // Normalizar venues viejos (ej: 'CC Bocagrande' → 'Plaza Bocagrande')
         sa={...sa, schedule: sa.schedule.map(s => s.venue ? {...s, venue: s.venue.replace(/CC Bocagrande/g,'Plaza Bocagrande')} : s)};
       }
-      return sa;
+      return horas24(sa);
     },
     toCloud:_id,
-    fromCloud:(d,whole)=> (whole||d) ? (d||null) : undefined },
+    fromCloud:(d,whole)=> (whole||d) ? (horas24(d)||null) : undefined },
   { key:'availability', empty:(cfg)=>Object.fromEntries(((cfg&&cfg.dayKeys)||[]).map(d=>[d,{blocks:[]}])),
     storage:'Availability', cloud:'availability',
     hydrate:()=>{
@@ -93,7 +94,7 @@ export const FESTIVAL_STATE = [
   { key:'icsEntregados',     empty:()=>[], storage:'IcsEntregados',     cloud:null,
     hydrate:()=>storage.getIcsEntregados() },
   { key:'lastRemovedSlots',  empty:()=>[], storage:'LastRemovedSlots',  cloud:null,
-    hydrate:()=>storage.getLastRemovedSlots() },
+    hydrate:()=>horas24(storage.getLastRemovedSlots()) },
   { key:'filmDelays',        empty:()=>({}), storage:'FilmDelays',       cloud:null,
     hydrate:()=>storage.getFilmDelays() },
   { key:'filmDelaysHistory', empty:()=>({}), storage:'FilmDelaysHistory', cloud:null,

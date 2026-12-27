@@ -4,6 +4,7 @@
 import { FESTIVAL_CONFIG } from '../config.js';
 import {vcfg, icsUid, icsNuevas, icsFantasmas, icsCampos, icsHuella, icsSeq, _icsEntrega, _icsUtc} from '../view/helpers.js';
 import { parseProgramTitle } from '../view/components.js';
+import { porHora } from '../domain/time.js';
 import { planVivo } from '../domain/schedule.js';
 import { showToast, showActionModal } from '../view/feedback.js';
 import { _esRevisionActiva } from '../view/sheets.js';
@@ -122,7 +123,7 @@ function _buildAgendaCanvas(){
   const byDay={};
   DAYS.forEach(d=>{byDay[d]=[];});
   _vivas().forEach(s=>{if(byDay[s.day])byDay[s.day].push(s);});
-  DAYS.forEach(d=>{byDay[d].sort((a,b)=>a.time.localeCompare(b.time));});
+  DAYS.forEach(d=>{byDay[d].sort(porHora);});
   const active=DAYS; // Todos los días del festival — registro completo independiente del plan
   const nC=active.length||1;
   // DPR adaptativo: iOS limita canvas a ~4096px por dimensión — calcular tras conocer nC

@@ -19,7 +19,7 @@
 //   fn.toString() (calc.js, sin eval desde el 26 oct). [worker-overlap] valida.
 
 import { FESTIVAL_CONFIG, DEFAULT_DURATION_MIN, FESTIVAL_BUFFER } from "../config.js";
-import { toMin, simNow, simTodayStr, festivalEnded, _festNowMin, parseDur, durEstimada } from "./time.js";
+import { toMin, simNow, simTodayStr, festivalEnded, _festNowMin, parseDur, durEstimada, porHora } from "./time.js";
 import { blockDuration } from "./film.js";
 import { funcionMovida, loQueDesplaza, screeningPlannable } from "./schedule.js";
 import { screeningPassed, _classifyTodayScreenings, _endedStats, effectiveWatched, nowMinDe, screeningNow, seCalifica, obrasDe, caida } from "./film.js";
@@ -209,7 +209,7 @@ export function planRecap(){
   const _vs=(FESTIVAL_CONFIG[_activeFestId]||{}).venues||{};
   const dias=new Set(), sedes=new Set(), ciudades=new Set(), vistos=new Set();
   const obras=[], prios=[];
-  sch.slice().sort((a,b)=>(a.day+a.time).localeCompare(b.day+b.time)).forEach(s=>{
+  sch.slice().sort((a,b)=>a.day.localeCompare(b.day)||porHora(a,b)).forEach(s=>{
     dias.add(s.day);
     if(s.venue){ const r=_resolveVenue(s.venue,_vs); sedes.add(r.short||s.venue); if(r.city) ciudades.add(r.city); }
     if(vistos.has(s._title)) return; // un taller de dos sesiones es UNA entrada
