@@ -1358,7 +1358,9 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* ── Expansión inline de funciones ── */
 .pelicula-day{font-size:var(--t-label);font-weight:var(--w-bold);color:var(--amber);letter-spacing:.8px;text-transform:uppercase;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:opacity var(--tr-base);flex-shrink:0;width:48px}
 .pelicula-day:active{opacity:.6}
-.pelicula-ventana{display:flex;flex-direction:column;gap:var(--sp-1);flex-shrink:0}.pelicula-ventana .pelicula-day{width:auto;cursor:default}
+/* Abierta: día arriba, horario abajo, y la sede siempre en la misma columna, renglón con renglón. */
+.pelicula-ventana{flex-shrink:0;min-width:116px}.pelicula-ventana>span{display:block;line-height:20px}.pelicula-ventana .pelicula-day{width:auto;cursor:default}
+.pel-sheet-screening:has(.pelicula-ventana){align-items:flex-start}.pelicula-ventana+.pelicula-venue .venue-text{line-height:20px}.pelicula-ventana+.pelicula-venue>svg{margin-top:3px}
 .pelicula-time{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);flex-shrink:0;white-space:nowrap;min-width:58px}
 .pelicula-venue{font-size:var(--t-caption);color:rgba(240,237,232,.6);flex:1;min-width:0;cursor:pointer;transition:color var(--tr-base);display:flex;align-items:flex-start;gap:var(--sp-1);position:relative}
 .pelicula-venue::after{content:'';position:absolute;inset:-6px 0}

@@ -91,8 +91,10 @@ function _screeningRows(pairs, opts){
     const k=owner.title+'|'+s._ventana.desde+'|'+s.venue;
     if(_vVista.has(k)) return false; _vVista.add(k); return true;
   });
+  _vViva.hay=pairs.some(({s})=>s._ventana);
   return pairs.map(({s,owner})=>{
-    const dayAbb=s._ventana?ventanaDias(s):(dayLabel(s.day)||s.day);
+    // Con rangos en la lista, el día suelto se escribe igual: «8 dic», no «mar 8».
+    const dayAbb=s._ventana?ventanaDias(s):owner&&owner.info&&_vViva.hay?ventanaDias({_ventana:{desde:s.day,hasta:s.day}}):(dayLabel(s.day)||s.day);
     const vc=vcfg(s.venue),sl=sala(s);
     const _festCity=(FESTIVAL_CONFIG[_activeFestId]||{}).city||'';
     // sinCiudad: la ficha ya filtró por ciudad y la nombra arriba — acá sobra.
@@ -129,10 +131,10 @@ function _screeningRows(pairs, opts){
     const _compra=opts&&opts.compraPorFila&&_seCompra(s)?urlCompra(s):'';
     return`<div class="pel-sheet-screening${_planned?' in-plan':''}${s._cancelled?' scr-void':''}"${isPast?' style="opacity:.4"':''}>
       ${_planned?`<span class="sr-only">${t('plan_en_tu_plan')}</span>`:''}
-      ${s._ventana?`<span class="pelicula-ventana"><span class="pelicula-day">${dayAbb}</span><span class="pelicula-time">${abiertaRango(s)}</span></span>`
+      ${owner&&owner.info?`<span class="pelicula-ventana"><span class="pelicula-day" data-day="${s.day}">${dayAbb}</span><span class="pelicula-time">${abiertaRango(s)}</span></span>`
       :`<span class="pelicula-day" data-day="${s.day}">${dayAbb}</span>
-      <span class="pelicula-time">${owner&&owner.info?abiertaRango(s):s.time}</span>`}
-      ${_compra?'<span class="scr-lugar">':''}<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${vc.short}${sl?' · '+sl:''}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
+      <span class="pelicula-time">${s.time}</span>`}
+      ${_compra?'<span class="scr-lugar">':''}<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${vc.short}${sl?(owner&&owner.info?'<br>':' · ')+sl:''}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
       ${_addCtrl}
     </div>`;
   }).join('');

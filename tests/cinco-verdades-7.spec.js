@@ -39,3 +39,10 @@ test('CV7-5 — la estrella de un corto sin calificar va vacía y tiene nombre',
   const b = page.locator('.corto-rate-btn').first();
   await expect(b).toHaveAccessibleName('Calificar'); await expect(b.locator('svg')).toHaveAttribute('fill', 'none');
 });
+test('CV7-1b — en una abierta, día, horario y sede van en columnas', async ({ page }) => {
+  await enterFestival(page, 'bogoshorts2026', '2026-12-03T17:30:00-05:00');
+  await page.evaluate(t => openPelSheet(t), VR);
+  const f = await page.locator('#pel-sheet .pel-sheet-screening').evaluateAll(e => e.map(r => { const x = s => Math.round(r.querySelector(s).getBoundingClientRect().left);
+    const y = s => Math.round(r.querySelector(s).getBoundingClientRect().top); return { dia: x('.pelicula-day'), hora: x('.pelicula-time'), sede: x('.venue-text'), arriba: y('.pelicula-day') - y('.venue-text') }; }));
+  expect(f.length).toBe(3); for (const r of f) { expect(r.dia).toBe(r.hora); expect(r.sede).toBe(f[0].sede); expect(Math.abs(r.arriba)).toBeLessThanOrEqual(1); }
+});
