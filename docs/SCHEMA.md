@@ -43,15 +43,16 @@ si no lo trae, la app usa todavía `NOTICES` / `PALMARES` de `src/config.js`
 El banner de Programa lo muestra con «AVISO DEL FESTIVAL» y el texto según idioma,
 siempre (con cualquier filtro de lugar) hasta que se descarte. No sella funciones:
 ni la card ni la Ficha lo heredan. Primer uso: Festival de Cine Funza (ejemplo abajo).
-Opcional `hasta` (`AAAA-MM-DD`): último día en que se muestra. **Obligatorio si la nota dice
-«hoy», «mañana» o «esta noche»** (27 dic 2026). Terminado el festival, no se muestra ningún aviso.
+**`hasta`** (`AAAA-MM-DD`, obligatorio desde el 27 dic 2026): último día en que se muestra.
+De una función → el día de la función. De algo pendiente → hasta que se resuelva (ahí se borra) y,
+como máximo, el último día del festival. De todo el festival → su último día. Terminado el festival, no se muestra ningún aviso.
 
 ```json
 "avisos": [
   { "type": "cancelled", "title": "Obra", "date": "2026-10-20", "note": "…", "note_en": "…", "url": "…" },
   { "type": "rescheduled", "title": "Obra", "date": "2026-10-20", "newDay": "MAR 21", "newTime": "18:00", "newVenue": "…" },
   { "type": "cancelled", "cities": ["Cali"], "id": "fest-motivo", "note": "…" },
-  { "type": "info", "id": "funza-competencia",
+  { "type": "info", "id": "funza-competencia", "hasta": "2026-11-21",
     "note": "Las obras en competencia se suman cuando el festival las anuncie.",
     "note_en": "Competition titles will be added once the festival announces them." }
 ],
