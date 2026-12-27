@@ -8,7 +8,7 @@ import { FILM_CATEGORY_LABEL, FILM_CATEGORY_ORDER, SECTION_ORDER_LIST } from '..
 import { ICONS, _secLabelFull, parseProgramTitle, SEC_GRATIS, SEC_QA, SEC_FILTRO_EMOJI } from '../view/components.js';
 import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel } from '../view/helpers.js';
 import { storage } from '../storage/storage.js';
-import { _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
+import { _quitarVelo, _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
 import { t } from '../i18n/i18n.js';
 import { buscar, crearIndice, gentilicios } from '../domain/busqueda.js';
 import { isShortFilm, screeningPassed } from '../domain/film.js';
@@ -53,6 +53,16 @@ function _velaElCorte(drop){
     drop.scrollTop + drop.clientHeight < drop.scrollHeight - 2);
   drop.addEventListener('scroll', _sync, {passive:true});
   _sync();
+}
+
+// _ponerVelo — DUEÑO ÚNICO del fondo desenfocado de los dos paneles. Lo quitan
+// seccionClose y lugarClose (_quitarVelo, en programa.js).
+function _ponerVelo(btn){
+  _quitarVelo();
+  const velo=document.createElement('div');
+  velo.id='filter-velo'; velo.className='filter-velo';
+  velo.style.top=(btn.closest('.programa-mode-bar')||btn).getBoundingClientRect().bottom+'px';
+  document.body.appendChild(velo);
 }
 
 // _filasQueVeras — DUEÑO ÚNICO del número de una fila de filtro. El contrato lo
@@ -143,6 +153,7 @@ function seccionOpen(){
     seccionClose(); _updateProgramaActiveFilter();
     if(activeMNav==='mnav-cartelera') _renderProgramaContent(true); else render(); // selección sección → scroll al tope
   });
+  _ponerVelo(btn);
   document.body.appendChild(drop);
   // Recién acá el panel tiene ancho: se posiciona con el REAL, no con el tope.
   drop.style.right = _dropRight(r.right, drop.offsetWidth);
@@ -154,6 +165,7 @@ function seccionOpen(){
 export function seccionClose(){
   const drop = document.getElementById('seccion-drop');
   if(drop) drop.remove();
+  _quitarVelo();
   document.removeEventListener('click', seccionOutside);
   const btn = document.getElementById('seccion-btn');
   if(btn) btn.classList.toggle('on', activeSec!=='all');
@@ -575,6 +587,7 @@ export function lugarOpen(){
     if(activeMNav==='mnav-cartelera') _renderProgramaContent(true); else render(); // selección lugar → scroll al tope
   });
 
+  _ponerVelo(btn);
   document.body.appendChild(drop);
   drop.style.right = _dropRight(r.right, drop.offsetWidth);   // ancho real (ver _dropRight)
   _velaElCorte(drop);
