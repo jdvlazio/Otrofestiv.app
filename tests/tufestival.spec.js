@@ -135,8 +135,8 @@ test('TF4 — Mi plan: hoja Historia/Calendario, prioridades primero y voz en pr
     watched.add(suelta); const sinVista = F.planRecap().n; watched.delete(suelta);
     const S = await import('/src/controller/story.js');
     S.abrirCompartirPlan(); await w(400);
-    const titulo = (document.querySelector('.conflict-modal-hdr, .action-modal-title, [class*="modal"] [class*="hdr"], [class*="modal"] [class*="title"]') || {}).textContent?.trim();
-    const botones = [...document.querySelectorAll('button')].filter(b => b.offsetParent).map(b => b.textContent.trim());
+    const titulo = (document.querySelector('.opc-titulo, .conflict-modal-hdr, .action-modal-title, [class*="modal"] [class*="hdr"], [class*="modal"] [class*="title"]') || {}).textContent?.trim();
+    const botones = [...document.querySelectorAll('button')].filter(b => b.offsetParent).map(b => (b.querySelector('b') || b).textContent.trim()); // el nombre, sin su explicación
     const R = await import('/src/view/recap.js');
     const geo = [5, 14, 18, 22, 23, 24, 40].map(n => { const g = S.geometriaMosaico(n);
       return { n, cols: g.cols, filas: g.porFila, dos3: Math.abs(g.ch / g.cw - 1.5) < 1e-9, ancho: Math.round(g.x0 * 2 + g.cols * g.cw + (g.cols - 1) * g.gap), alto: Math.round(g.filas * g.ch + (g.filas - 1) * g.gap) }; });

@@ -17,7 +17,7 @@ import { recapTitular, recorridoPartes } from '../view/recap.js';
 import { parseProgramTitle, _sectionColor, makeProgramPoster } from '../view/components.js';
 import { starsText, posterModel, itemPosterParts, dayLabel, _langDates } from '../view/helpers.js';
 import { state } from '../state/state.js';
-import { showToast, showActionModal } from '../view/feedback.js';
+import { showToast, showOpciones } from '../view/feedback.js';
 import { _esRevisionActiva } from '../view/sheets.js';
 import { t } from '../i18n/i18n.js';
 import { storage } from '../storage/storage.js';
@@ -27,12 +27,16 @@ const W=1080, H=1920, M=92, MM=24, GM=10;
 const BG='#0B0A08', HUESO='#F0EDE8', AMBAR='#F59E0B', GRIS='#8A8A8A', GRIS2='#6A6A6A';
 const F="'Plus Jakarta Sans', system-ui, sans-serif";
 
+// La forma de cada pieza, dibujada: 9:16, láminas 4:5, y el calendario por horas.
+const _svg=d=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const _historia=(sub,cb)=>({ico:_svg('<rect x="6.5" y="2.5" width="11" height="19" rx="2"/>'),label:t('share_historia'),sub:t(sub),cb});
+
 // abrirCompartirFestival — la hoja «Historia / Grilla». La Grilla es el export
 // en carrusel 4:5 para el feed (shareGrilla); la Historia, la pieza para stories.
 export function abrirCompartirFestival(){
   if(_esRevisionActiva()){ showToast(t('review_no_compartir')); return; }
-  showActionModal(t('recap_compartir'),'',t('share_historia'),()=>shareStory(),undefined,
-    {altLabel:t('share_grilla'), altCb:()=>shareGrilla()});
+  showOpciones(t('recap_compartir'),[_historia('share_historia_sub',()=>shareStory()),
+    {ico:_svg('<rect x="3" y="4" width="13" height="16" rx="2"/><path d="M20 6.5v11"/>'),label:t('share_grilla'),sub:t('share_grilla_sub'),cb:()=>shareGrilla()}]);
 }
 
 // abrirCompartirPlan — la hoja «Historia / Calendario» de Mi Plan (#1064). El
@@ -40,8 +44,8 @@ export function abrirCompartirFestival(){
 export function abrirCompartirPlan(){
   if(_esRevisionActiva()){ showToast(t('review_no_compartir')); return; }
   if(!planRecap().n){ sharePlan(); return; } // sin obras (solo charlas): no hay historia que contar
-  showActionModal(t('plan_compartir_plan'),'',t('share_historia'),()=>shareStoryPlan(),undefined,
-    {altLabel:t('share_calendario'), altCb:()=>sharePlan()});
+  showOpciones(t('plan_compartir_plan'),[_historia('share_historia_plan',()=>shareStoryPlan()),
+    {ico:_svg('<path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/>'),label:t('share_calendario'),sub:t('share_calendario_sub'),cb:()=>sharePlan()}]);
 }
 
 export async function _fuentes(){
