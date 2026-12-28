@@ -1053,7 +1053,7 @@ export const _lblLocalized = lbl => {
 
 // tituloCortes — al partir un título en dos renglones, artículos y preposiciones bajan
 // con lo suyo, y un número final no queda solo («Animación / 2»).
-const _DEBILES=new Set('a al ante con de del e el en la las lo los o para por sin su un una y the of and an in on to for with'.split(' '));
+const _DEBILES=new Set('a al ante con de del e el en la las lo los o para por que sin su un una y the of and an in on to for with'.split(' '));
 export const tituloCortes=x=>String(x||'').split(' ').reduce((r,w,i,l)=>r+(i?(_DEBILES.has(l[i-1].toLowerCase())||(i===l.length-1&&/^\d{1,4}$/.test(w))?'\u00a0':' '):'')+w,'');
 export const durFmt    = d   => d ? (String(d).includes('min') ? String(d) : String(d)+' min').replace(/ /g,'\u00a0') : ''; // «109 min» no se parte
 // abiertaLabel — lo que se DICE de una actividad abierta donde las demás dicen su

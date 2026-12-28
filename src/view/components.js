@@ -1286,6 +1286,7 @@ export const datosFila=(xs,max=40)=>{
   if(d.some(x=>String(x).replace(/<[^>]+>/g,'').length>max)) return d.join('&nbsp;· ');
   return `<div class="datos">${d.map((x,i)=>`<span>${i?'<i class="datos-p"> · </i>':''}${x}</span>`).join('')}</div>`;
 };
+export const sedeFila=xs=>`<div class="sede-fila">${ICONS.pin}<div>${datosFila(xs)}</div></div>`;
 
 export function endedBannerHTML(cfg,{id=''}={}){
   if(!cfg) return '';
