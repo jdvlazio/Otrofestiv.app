@@ -1,6 +1,6 @@
 {
  "_provenance": {
-  "fuente": "src/config.js (PALMARES / NOTICES), movido al dato",
+  "fuente": "src/config.js (PALMARES / NOTICES), movido al dato | Premio del público de Nuevas Voces: https://cinemanciafestival.com/premios-y-jurados-2026/ (28 dic 2026).",
   "capturado": "2026-10-19"
  },
  "palmares": [
@@ -72,6 +72,14 @@
    "titulo": "Borrachos mientras escuchamos las gotas caer",
    "autoria": "Santiago Gómez Ramírez",
    "obra": "Borrachos mientras escuchamos las gotas caer"
+  },
+  {
+   "categoria": "Competencia Nuevas Voces",
+   "nivel": "ganadora",
+   "premio": "Premio del público",
+   "titulo": "Refracción",
+   "autoria": "Isabella Palacio",
+   "obra": "Refracción"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "_provenance": {
-  "fuente": "Instagram @mfantasmagoria (sin sesión, memoria del vigía), carrusel «Ganadores 2026 · Cortometrajes» https://www.instagram.com/p/De-f88xlKpl/ leído lámina por lámina (26 oct). Premio como en el encabezado de cada lámina; en Morana el encabezado dice «al Mejor Cortometraje» y el laurel «al mejor Cortometraje de ficción»: se toma el laurel. La lámina de «Que El Cielo Nos Perdone» con encabezado «Premio “Jose Mojica Marins”» y laurel «Premio del Público “Narciso Ibañez Menta”» — se contradicen; Juan decidió (27 oct) que manda el laurel: Premio del Público, categoría «cortometraje de Ficción». «Appol-o» no está en nuestra programación: obra null. | LARGOS: carrusel «Ganadores 2026 · Largometrajes» https://www.instagram.com/p/DfC_VNAlJpo/ (28 oct), 12 láminas leídas una por una sin sesión. Encabezado manda. Lámina 6 (Ghost in the Cell, grupo de actores): encabezado «Mención especial Mejor actor», laurel «Premio Tres Moiras al mejor actor»; se toma el encabezado (mención), igual que la lámina 5. El Premio del Público de largos es distinto del de cortos: los dos llevan el nombre Narciso Ibáñez Menta.",
+  "fuente": "Instagram @mfantasmagoria (sin sesión, memoria del vigía), carrusel «Ganadores 2026 · Cortometrajes» https://www.instagram.com/p/De-f88xlKpl/ leído lámina por lámina (26 oct). Premio como en el encabezado de cada lámina; en Morana el encabezado dice «al Mejor Cortometraje» y el laurel «al mejor Cortometraje de ficción»: se toma el laurel. La lámina de «Que El Cielo Nos Perdone» con encabezado «Premio “Jose Mojica Marins”» y laurel «Premio del Público “Narciso Ibañez Menta”» — se contradicen; Juan decidió (27 oct) que manda el laurel: Premio del Público, categoría «cortometraje de Ficción». «Appol-o» no está en nuestra programación: obra null. | LARGOS: carrusel «Ganadores 2026 · Largometrajes» https://www.instagram.com/p/DfC_VNAlJpo/ (28 oct), 12 láminas leídas una por una sin sesión. Encabezado manda. Lámina 6 (Ghost in the Cell, grupo de actores): encabezado «Mención especial Mejor actor», laurel «Premio Tres Moiras al mejor actor»; se toma el encabezado (mención), igual que la lámina 5. El Premio del Público de largos es distinto del de cortos: los dos llevan el nombre Narciso Ibáñez Menta. | Correcciones por la página oficial https://festivalfantasmagoriamedellin.com/ganadores-2026.html (posterior a los carruseles, leída el 28 dic 2026): el grupo de actores de Ghost in the Cell es GANADOR a mejor Actor; Kenji Tanigaki; la mención de No Vacancy es de Cortometraje Colombiano.",
   "capturado": "2026-10-26"
  },
  "palmares": [
@@ -21,20 +21,20 @@
    "obra": "Ubicua"
   },
   {
-   "categoria": "Cortometraje Latinoamericano",
-   "nivel": "mencion",
-   "premio": "Mención especial",
-   "titulo": "No Vacancy",
-   "autoria": "Miguel Rodrick",
-   "obra": "No Vacancy"
-  },
-  {
    "categoria": "Cortometraje Colombiano",
    "nivel": "ganadora",
    "premio": "Premio “Madremonte” al Mejor Cortometraje Colombiano",
    "titulo": "La Flor del Miedo",
    "autoria": "Jorge Flórez Arcila",
    "obra": "La Flor del Miedo"
+  },
+  {
+   "categoria": "Cortometraje Colombiano",
+   "nivel": "mencion",
+   "premio": "Mención especial",
+   "titulo": "No Vacancy",
+   "autoria": "Miguel Rodrick",
+   "obra": "No Vacancy"
   },
   {
    "categoria": "Cortometraje de Animación",
@@ -89,7 +89,7 @@
    "nivel": "ganadora",
    "premio": "Premio “Narciso Ibáñez Serrador” a Mejor Dirección",
    "titulo": "Huo zhe yan (The Furious)",
-   "autoria": "Kenki Tanigaki",
+   "autoria": "Kenji Tanigaki",
    "obra": "Huo zhe yan (The Furious)"
   },
   {
@@ -126,8 +126,8 @@
   },
   {
    "categoria": "Actor",
-   "nivel": "mencion",
-   "premio": "Mención especial Mejor actor",
+   "nivel": "ganadora",
+   "premio": "Premio “Tres Moiras” al mejor Actor en Largometraje de Ficción",
    "titulo": "Ghost in the Cell",
    "autoria": "Grupo de actores",
    "obra": "Ghost in the Cell"
