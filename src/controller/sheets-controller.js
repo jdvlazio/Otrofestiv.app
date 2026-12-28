@@ -575,7 +575,7 @@ export function closeVenueSheet(){
 // Se abre desde el chip "N vistas" del progreso de Mi Plan. El contenido lo arma
 // renderDiaryHTML (misma card del recap de Modo Recuerdo). z 8901: bajo pel-sheet,
 // así tocar una card abre la película ENCIMA del Diario.
-import { renderPalmaresHTML, palmaresDe } from '../view/programa.js';
+import { renderPalmaresHTML, palmaresDe, ganadorasDe } from '../view/programa.js';
 
 export function openPalmares(){
   // Espejo de openDiary: el sheet se llena al abrirlo, no al renderizar la banda.
@@ -592,7 +592,7 @@ export function openPalmares(){
   const subEl=document.getElementById('palm-sub');
   if(subEl){
     const cats=palmaresDe(_activeFestId)||[];
-    const gan=cats.reduce((n,c)=>n+c.ganadoras.length,0);
+    const gan=ganadorasDe(cats).length;
     subEl.textContent=t('palm_resumen').replace('{cats}',cats.length).replace('{n}',gan);
   }
   document.getElementById('palm-overlay')?.classList.add('open');

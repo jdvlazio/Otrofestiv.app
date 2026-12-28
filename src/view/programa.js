@@ -637,6 +637,8 @@ return`<div class="poster-card js-open-pel${f._cancelled?' is-cancelled':''}${in
 // catálogo NO se dibuja como una casilla vacía: nace con su afiche propio
 // (Forma A, POSTERS.md §6.0), que es la respuesta que la app ya da a cualquier
 // obra sin póster. Así el palmarés no hereda los huecos del catálogo.
+// Obras ganadoras, cada una una vez aunque sume varios premios: la tira y toda cuenta salen de acá.
+export const ganadorasDe=cats=>cats.flatMap(c=>c.ganadoras).filter((g,i,l)=>l.findIndex(x=>(x.obra||x.titulo)===(g.obra||g.titulo))===i);
 export function palmaresDe(festId){
   // cfg.palmares lo resuelve el loader (JSON del festival, o config.js en transición).
   const rows=(FESTIVAL_CONFIG[festId]||{}).palmares||[];
@@ -715,13 +717,13 @@ function renderPalmaresBandHTML(festId){
   // sheet, que es el patrón que la app ya enseñó con el Diario.
   const cats=palmaresDe(festId);
   if(!cats) return '';
-  const gan=cats.flatMap(c=>c.ganadoras);
-  const MAX=6, obras=[...new Map(gan.map(g=>[g.obra||g.titulo,g])).values()]; // una con varios premios, un solo afiche
-  const tira=obras.slice(0,MAX).map((g,i)=>{
+  const gan=ganadorasDe(cats);
+  const MAX=6;
+  const tira=gan.slice(0,MAX).map((g,i)=>{
     const acc=_sectionColor(g.categoria);
     return `<div class="palm-strip-p" style="${i?'margin-left:-20px;':''}z-index:${MAX-i}">${_palmPoster(g,acc,true)}</div>`;
   }).join('');
-  const resto=obras.length>MAX?`<span class="dw-strip-mas">+${obras.length-MAX}</span>`:'';
+  const resto=gan.length>MAX?`<span class="dw-strip-mas">+${gan.length-MAX}</span>`:'';
   return `<div class="palm-wrap">
     <div class="sec-hdr palm-band" data-action="openPalmares">${ICONS.award} <span>${t('palm_eyebrow')}</span> <span class="count-badge cb-neutral">${gan.length}</span><span class="hdr-end">${ICONS.chevronR}</span></div>
     <div class="palm-strip" data-action="openPalmares">${tira}${resto}</div>
@@ -732,7 +734,7 @@ export function renderPalmaresHTML(festId){
   const cats=palmaresDe(festId);
   if(!cats) return '';
   const {watched}=state.snapshot();
-  const gan=cats.flatMap(c=>c.ganadoras);
+  const gan=ganadorasDe(cats);
   const vistas=gan.filter(g=>g.obra&&watched.has(g.obra)).length;
   const cruce=vistas
     ? `<div class="palm-cruce dato-linea">${t('palm_viste').replace('{n}',`<b>${vistas}</b>`).replace('{tot}',`<b>${gan.length}</b>`)}</div>`

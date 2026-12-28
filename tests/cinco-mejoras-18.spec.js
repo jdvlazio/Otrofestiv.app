@@ -4,13 +4,13 @@
 const { test, expect } = require('@playwright/test');
 const { enterFestival } = require('./helpers');
 test.use({ viewport: { width: 390, height: 844 } });
-const buscar = async (page, q) => { await page.locator('[data-action=searchOpen]').first().click(); await page.keyboard.type(q); await expect(page.locator('.search-item-prox').first()).toBeVisible(); };
+const buscar = async (page, q) => { await page.locator('[data-action=searchOpen]').first().click(); await page.locator('#search-input').fill(q); await expect(page.locator('.search-item-prox').first()).toBeVisible(); };
 for (const f of ['olhar2026', 'tribeca2026', 'ficcali2026']) test(`CO1 — la tira del palmarés no repite obras (${f})`, async ({ page }) => {
   await enterFestival(page, f);
   await expect(page.locator('.palm-strip-p').first()).toBeVisible();
-  const r = await page.evaluate(() => { const o = new Set([...document.querySelectorAll('.palm-strip-p img')].map(i => /** @type {HTMLImageElement} */(i).src)); const cfg = FESTIVAL_CONFIG[_activeFestId].palmares.filter(x => x.nivel === 'ganadora'); const obras = new Set(cfg.map(x => x.obra || x.titulo)).size; const mas = document.querySelector('.palm-strip .dw-strip-mas')?.textContent || '+0'; return { unicos: o.size, vistos: document.querySelectorAll('.palm-strip-p').length, mas: +mas.slice(1), obras }; });
+  const r = await page.evaluate(() => { const o = new Set([...document.querySelectorAll('.palm-strip-p img')].map(i => /** @type {HTMLImageElement} */(i).src)); const cfg = FESTIVAL_CONFIG[_activeFestId].palmares.filter(x => x.nivel === 'ganadora'); const obras = new Set(cfg.map(x => x.obra || x.titulo)).size; const mas = document.querySelector('.palm-strip .dw-strip-mas')?.textContent || '+0'; return { unicos: o.size, vistos: document.querySelectorAll('.palm-strip-p').length, mas: +mas.slice(1), obras, globo: +document.querySelector('.palm-band .count-badge').textContent }; });
   expect(r.unicos).toBe(r.vistos);
-  expect(r.vistos + r.mas).toBe(r.obras);
+  expect(r.vistos + r.mas).toBe(r.obras); expect(r.globo).toBe(r.obras);
 });
 for (const w of [390, 360]) test(`CO2 — en el buscador los títulos salen enteros (${w})`, async ({ page }) => {
   await page.setViewportSize({ width: w, height: 800 });

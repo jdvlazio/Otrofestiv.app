@@ -6,7 +6,7 @@
 
 import { FILM_CATEGORY_LABEL, FILM_CATEGORY_ORDER, SECTION_ORDER_LIST } from '../config.js';
 import { ICONS, _secLabelFull, parseProgramTitle, SEC_GRATIS, SEC_QA, SEC_FILTRO_EMOJI } from '../view/components.js';
-import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel } from '../view/helpers.js';
+import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel, tituloCortes } from '../view/helpers.js';
 import { storage } from '../storage/storage.js';
 import { _quitarVelo, _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
 import { t } from '../i18n/i18n.js';
@@ -446,7 +446,7 @@ export function searchQuery(){
         +(poster?'<img class="search-item-poster" src="'+poster+'" data-err="quitar" alt="" loading="lazy">'
                 :'<div class="search-item-poster"></div>')
         +'<div class="search-item-info">'
-        +'<div class="search-item-title">'+displayTitle
+        +'<div class="search-item-title">'+tituloCortes(displayTitle)
         +(progSuffix?'<span class="txt-amber-sm"> '+progSuffix+'</span>':'')
         +'</div>'
         +'<div class="search-item-meta">'+meta+'</div>'
