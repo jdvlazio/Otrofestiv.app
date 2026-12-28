@@ -2,7 +2,7 @@
  "_etapa": "build generado por pipeline/ensamblar.py",
  "_provenance": {
   "fuente": "IG @festicinerio, carrusel de la programación (5 nov 2026)",
-  "capturado": "2026-11-10",
+  "capturado": "2026-12-28",
   "ensamblador": "pipeline/ensamblar.py"
  },
  "_por_que_sedes": "Todas las proyecciones son en el Teatro Cuesta.",
@@ -198,7 +198,8 @@
    "lng": -75.7035394,
    "address": "Cra. 7 #6-13 a 6-101, Riosucio, Caldas",
    "_prec": "manual",
-   "_match": "Google Maps: «Teatro Cuesta»"
+   "_match": "Google Maps: «Teatro Cuesta»",
+   "_matriz": "s_33ad881a"
   }
  },
  "_avisos_id": [],
@@ -364,7 +365,11 @@
      "year": 2025,
      "synopsis_lang": "es",
      "duration": "9 min",
-     "flags": "🇨🇴"
+     "flags": "🇨🇴",
+     "genre": "Animación",
+     "_conservado": [
+      "genre"
+     ]
     },
     {
      "title": "Boato",
@@ -407,7 +412,13 @@
      "country": "Colombia",
      "year": 2026,
      "synopsis_lang": "es",
-     "flags": "🇨🇴"
+     "flags": "🇨🇴",
+     "genre": "Animación",
+     "_conservado": [
+      "genre"
+     ],
+     "duration": "4 min",
+     "_duracion_corregida": "https://festicineantioquia.org/wp-content/uploads/2026/11/Festicine-2026-Programacion.web_.pdf"
     }
    ],
    "_fid": "f_861b934bda",
@@ -1255,7 +1266,11 @@
      "year": 2026,
      "synopsis_lang": "es",
      "duration": "15 min",
-     "flags": "🇨🇴"
+     "flags": "🇨🇴",
+     "genre": "Experimental",
+     "_conservado": [
+      "genre"
+     ]
     },
     {
      "title": "Todo lo que Pasará Mañana",
@@ -2527,7 +2542,7 @@
  ],
  "_corrido": {
   "por": "pipeline/correr.py",
-  "fecha": "2026-11-10T21:12:21",
+  "fecha": "2026-12-28T13:18:19",
   "plan_sha": "f3938e41f2e1a5f9",
   "paso": 7,
   "cmd": "python3 pipeline/festicinerio-2026-verificar.py"
