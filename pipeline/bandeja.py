@@ -22,7 +22,8 @@ Un cierre exige prueba (23 dic 2026: FICGO y Moravia se cerraron sin ella):
   - palmares_cargado → solo si el JSON del festival trae premios; el guardián
     lo vuelve a comprobar en cada corrida.
   - sin_palmares_publicado → solo con la ventana vencida y tras leer las TRES
-    fuentes (`--leido web=… redes=… prensa=…`); antes de SIGUE días exige además
+    fuentes (`--leido web=… "redes=@cuenta hasta AAAA-MM-DD, último post
+    AAAA-MM-DD" prensa=…`), las redes hasta el mismo día del cierre; antes de SIGUE días exige además
     la edición anterior en `palmares_anterior` de ig-vigia-cuentas.json.
   - una salvedad en la evidencia («ojo», «no descartado») no cierra.
 La ventana es por festival: lo que tardó la edición anterior en publicar
@@ -53,6 +54,9 @@ SIGUE = 45         # tope para lo que sale de la ventana sin cierre firme
 # Dónde se busca un palmarés: cuatro de los siete que faltaban salieron en la web
 # o la prensa y no en Instagram (28 dic).
 LEER = ('web', 'redes', 'prensa')
+# Desde este día un cierre dice hasta CUÁNDO se leyeron las redes: Festicinerio se
+# dio por no publicado con Instagram leído hasta el 16 nov y publicó el 23.
+CORTE_LECTURA = '2026-12-29'
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CUENTAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ig-vigia-cuentas.json')
 SALVEDAD = re.compile(r'\bojo\b|\bno\b[^.;]{0,25}\bdescart|\bsin descartar|\bsalvedad|\bquiz[aá]s?\b|\btal vez\b'
@@ -224,13 +228,40 @@ def _sin_prueba(motivo, evidencia, convocatoria):
     return None
 
 
-def lecturas(leido):
-    """['web=…', 'redes=…', 'prensa=…'] → dict; ValueError si falta una."""
+def _redes_al_dia(redes, dia):
+    """Por qué la lectura de redes no alcanza (None si alcanza): tiene que llegar
+    hasta el día en que se declara y decir la fecha del último post leído. Si no
+    hay red que leer: «ilegible: qué cuentas se probaron y qué respondieron»."""
+    if re.match(r'ilegible:\s*\S.{14,}', redes, re.I):
+        return None
+    hastas = re.findall(r'hasta (?:el )?(\d{4}-\d\d-\d\d)', redes)
+    posts = re.findall(r'[uú]ltimo post (?:del? )?(?:el )?(\d{4}-\d\d-\d\d)', redes)
+    if not hastas or len(hastas) != len(posts):
+        return ('redes exige, por cada cuenta, «@cuenta hasta AAAA-MM-DD, último post AAAA-MM-DD» '
+                '(o «ilegible: qué cuentas se probaron»)')
+    try:
+        pares = [(_dia(h), _dia(u)) for h, u in zip(hastas, posts)]
+    except ValueError:
+        return 'redes trae una fecha que no existe'
+    for h, u in pares:
+        if h != dia:
+            return f'las redes se leyeron hasta el {h} y la declaración es del {dia}: se leen hasta ese día antes de declararlo'
+        if u > h:
+            return f'el último post ({u}) es posterior a la lectura ({h})'
+    return None
+
+
+def lecturas(leido, ahora):
+    """['web=…', 'redes=…', 'prensa=…'] → dict; ValueError si falta una o si las
+    redes no se leyeron hasta hoy."""
     d = {k.strip().lower(): v.strip() for k, _, v in (x.partition('=') for x in leido or ())}
     faltan = [k for k in LEER if not d.get(k)]
     if faltan or set(d) - set(LEER):
         raise ValueError('--leido exige las tres fuentes, web=… redes=… prensa=…, con qué se leyó en cada una'
                          + (f' (falta {", ".join(faltan)})' if faltan else ''))
+    corta = _redes_al_dia(d['redes'], ahora.date())
+    if corta:
+        raise ValueError(corta)
     return d
 
 
@@ -239,7 +270,7 @@ def revisado(b, fid, leido, ahora):
     f = b['festivales'].get(fid)
     if not (f or {}).get('fin'):
         raise ValueError(f'{fid} no es un festival de la app ni de la bandeja')
-    f['revision'] = {'fecha': _iso(ahora), 'leido': lecturas(leido)}
+    f['revision'] = {'fecha': _iso(ahora), 'leido': lecturas(leido, ahora)}
     return f
 
 
@@ -272,7 +303,7 @@ def cierre(b, fid, motivo, evidencia, ahora, convocatoria=None, anteriores=None,
     if motivo == 'palmares_cargado' and not premios:
         raise ValueError(f'el JSON de {fid} no trae premios: primero se cargan')
     if motivo == 'sin_palmares_publicado':
-        leido = lecturas(leido)
+        leido = lecturas(leido, ahora)
         anteriores = ediciones() if anteriores is None else anteriores
         fin = (b['festivales'].get(fid) or {}).get('fin')
         # Juan, 28 dic 2026: quien no publica sus ganadores en su web o sus redes no
@@ -330,6 +361,10 @@ def problemas(b, ahora, anteriores=None, app=None):
                 out.append(f'CERRADO COMO CARGADO Y SIN PREMIOS: {fid} — el JSON del festival no trae palmarés')
             if c['motivo'] == 'sin_palmares_publicado' and set(c.get('leido') or ()) != set(LEER):
                 out.append(f'CIERRE SIN LEER TODO: {fid} — volver a cerrar con --leido web=… redes=… prensa=…')
+            elif c['motivo'] == 'sin_palmares_publicado' and (c.get('fecha') or '') >= CORTE_LECTURA:
+                corta = _redes_al_dia(c['leido']['redes'], _dia(c['fecha']))
+                if corta:
+                    out.append(f'CIERRE CON LECTURA CORTA: {fid} — {corta}')
             continue
         ult = vence(fid, fin, f, anteriores)
         rev = (f.get('revision') or {}).get('fecha')
