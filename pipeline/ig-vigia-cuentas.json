@@ -172,7 +172,7 @@
     }
   ],
   "palmares_anterior": {
-    "_nota": "Edición ANTERIOR de cada festival: día de cierre y día en que publicó ganadores. Da la ventana del vigía (pipeline/bandeja.py: lo que tardó + margen). ganadores null = se buscó y no se halló; decir dónde en `fuente`. Sin esta entrada no se puede cerrar como sin_palmares_publicado.",
+    "_nota": "Edición ANTERIOR de cada festival: día de cierre y día en que publicó ganadores. Da la ventana del vigía (pipeline/bandeja.py: lo que tardó + margen). ganadores null = se buscó y no se halló; decir dónde en `fuente`. Sin esta entrada no se puede cerrar como sin_palmares_publicado antes del día 45.",
     "ficcmoravia2026": {
       "cierre": "2025-12-05",
       "ganadores": "2025-12-23",

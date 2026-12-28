@@ -47,17 +47,8 @@ class Vigilados(unittest.TestCase):
         self.assertEqual(v.desde(['cuentames'], {}, AHORA, {'cuentames'})[:10], '2026-07-23')
         self.assertEqual(v.desde(['cuentames'], {}, AHORA)[:10], '2026-10-18')
 
-    def test_palmares_cerrado_deja_de_mirarse(self):
-        completo = {'categorias_anunciadas': ['Largo'], 'fuente_categorias': 'https://x.co', 'premios_publicados': 1}
-        self.assertNotIn('termino', self.ids(AHORA, {'termino': completo}))
-        self.assertIn('vivo1', self.ids(AHORA, {'termino': completo}))
-
-    def ids(self, ahora, cerrados=None, band=None, extra=None):
-        return {x['id'] for x in v.vigilados(v.festivales_config(CONFIG), {**CUENTAS, **(extra or {})}, ahora, cerrados, band)}
-
-    def test_cierre_sin_categorias_no_deja_de_mirarse(self):
-        for c in ({}, {'evidencia': 'sin jurado ni premios: no compite'}, {'categorias_anunciadas': [], 'fuente_categorias': 'x', 'premios_publicados': 0}):
-            self.assertIn('termino', self.ids(AHORA, {'termino': c}))
+    def ids(self, ahora, band=None, extra=None):
+        return {x['id'] for x in v.vigilados(v.festivales_config(CONFIG), {**CUENTAS, **(extra or {})}, ahora, band)}
 
     def test_la_ventana_es_la_de_cada_festival(self):
         ant = {'palmares_anterior': {'termino': {'cierre': '2025-10-15', 'ganadores': '2025-12-10', 'fuente': 'x'}}}
