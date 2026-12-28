@@ -1,4 +1,5 @@
 """pipeline/bandeja.py: ningún post leído por el vigía queda sin decidir ni aplicar."""
+import json
 import os
 import sys
 import tempfile
@@ -17,6 +18,7 @@ class Bandeja(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.ruta = os.path.join(self.dir.name, 'sub', 'bandeja.json')
+        self.app({})
         # la ficha tiene sus propias pruebas (test_fichas.py); aquí deja pasar
         self._imp, bj._impedimento = bj._impedimento, lambda sc, decision=None: None
 
@@ -24,8 +26,20 @@ class Bandeja(unittest.TestCase):
         bj._impedimento = self._imp
         self.dir.cleanup()
 
+    def app(self, fests):
+        """Copia mínima del repo: fests = id → (fin, premios)."""
+        fests = {'relleno2020': ('2020-01-02', 0), **fests}
+        os.makedirs(os.path.join(self.dir.name, 'src'), exist_ok=True)
+        os.makedirs(os.path.join(self.dir.name, 'festivals'), exist_ok=True)
+        with open(os.path.join(self.dir.name, 'src', 'config.js'), 'w') as f:
+            f.write('const F = {' + ''.join(
+                f"\n  '{k}': {{ festivalStartStr:'2020-01-01T00:00:00',festivalEndStr:'{fin}T23:59:00' }}," for k, (fin, _) in fests.items()) + '\n}')
+        for k, (_, n) in fests.items():
+            with open(os.path.join(self.dir.name, 'festivals', k[:-4] + '-' + k[-4:] + '.json'), 'w') as f:
+                json.dump({'palmares': [{}] * n}, f)
+
     def guardian(self, ahora):
-        return bj.main(['--bandeja', self.ruta, '--guardian', '--hoy', ahora.isoformat()])
+        return bj.main(['--bandeja', self.ruta, '--raiz', self.dir.name, '--guardian', '--hoy', ahora.isoformat()])
 
     def cli(self, *args, ahora=T0):
         return bj.main(['--bandeja', self.ruta, '--hoy', ahora.isoformat(), *args])
@@ -88,14 +102,45 @@ class Bandeja(unittest.TestCase):
     def test_cierre_obligatorio_al_salir_de_la_ventana(self):
         bj.ingresar(self.ruta, 'vdc', '2026-11-15', POST, T0)
         self.cli('--decidir', 'DfzcCpZm2Uq', 'sin_dato', '--evidencia', 'lámina 1: afiche', '--por-que', 'promo')
-        self.assertEqual(self.guardian(datetime(2026, 11, 23, 12)), 0)   # día 8: aún en ventana
-        self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 1)   # salió sin cierre
+        self.assertEqual(self.guardian(datetime(2026, 11, 30, 12)), 0)   # día 15: aún en ventana
+        self.assertEqual(self.guardian(datetime(2026, 12, 1, 12)), 1)   # salió sin cierre
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite'), 2)    # sin evidencia
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite', '--evidencia', 'sin jurado en 2025 ni 2026'), 2)   # FICGO
-        self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 1)
+        self.assertEqual(self.guardian(datetime(2026, 12, 1, 12)), 1)
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite', '--evidencia', 'las bases no dan premios',
                                   '--convocatoria', 'https://filmfreeway.com/vdc'), 0)
-        self.assertEqual(self.guardian(datetime(2026, 11, 24, 12)), 0)
+        self.assertEqual(self.guardian(datetime(2026, 12, 1, 12)), 0)
+
+    def test_festival_sin_posts_en_la_bandeja_tambien_exige_cierre(self):
+        # 28 dic: Cortos Cali terminó antes de que existiera la bandeja y nadie avisó
+        self.app({'cortoscali2026': ('2026-10-30', 0), 'viejo2026': ('2026-09-30', 0),
+                  'conpremios2026': ('2026-10-20', 6), 'parcial2026': ('2026-12-05', 1)})
+        self.assertEqual(self.guardian(datetime(2026, 11, 14, 12)), 0)   # día 15
+        self.assertEqual(self.guardian(datetime(2026, 11, 15, 12)), 1)
+        app = bj.en_app(self.dir.name)
+        mal = lambda d, **k: [x.split(':')[1].split()[0] for x in bj.problemas(bj.cargar(self.ruta), d, {}, app, **k)]
+        self.assertEqual(mal(datetime(2026, 11, 15, 12)), ['cortoscali2026'])
+        self.assertEqual(mal(datetime(2026, 12, 28, 12)), ['cortoscali2026', 'parcial2026'])
+        lleno = {'categorias_anunciadas': ['x'], 'fuente_categorias': 'x', 'premios_publicados': 1}
+        self.assertEqual(mal(datetime(2026, 12, 28, 12), cerrados={'parcial2026': lleno}), ['cortoscali2026'])
+
+    def test_cierre_sin_posts_revisa_la_ventana(self):
+        fid = next(iter(bj.ediciones()))
+        self.app({fid: ('2026-11-10', 0)})
+        a = ('--raiz', self.dir.name, '--cierre', fid, 'sin_palmares_publicado', '--evidencia', 'todo leído')
+        self.assertEqual(self.cli(*a), 2)                                      # T0: día 6
+        self.assertEqual(self.cli(*a, ahora=datetime(2027, 3, 1)), 0)
+
+    def test_se_mira_sin_estar_en_la_bandeja(self):
+        # Guatapé: terminó el 25 oct y publicó ganadores el 3 nov (día 9)
+        vacia = {'posts': {}, 'festivales': {}}
+        for dia, si in (((2026, 11, 3), True), ((2026, 12, 9), True), ((2026, 12, 10), False)):
+            self.assertEqual(bj.se_mira('guatape2026', '2026-10-25', datetime(*dia).date(), vacia, {}), si, dia)
+
+    def test_config_ilegible_no_pasa_por_verde(self):
+        with open(os.path.join(self.dir.name, 'src', 'config.js'), 'w') as f:
+            f.write('')
+        self.assertEqual(self.guardian(T0), 2)
 
     def test_no_compite_exige_la_convocatoria(self):
         def c(conv, ev='leído'):
