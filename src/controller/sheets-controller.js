@@ -555,8 +555,7 @@ export function openVenueSheet(venueName){
   inner.innerHTML=`
     <div class="venue-sheet-name">${name}</div>
     ${addr?`<div class="venue-sheet-addr">${addr}</div>`:''}
-    ${hasGeo?`<div class="venue-sheet-map">${ICONS.pin}</div>
-    <button class="venue-sheet-dir" data-action="venueDirections" data-lat="${v.lat}" data-lng="${v.lng}" data-q="${_dirQ.replace(/"/g,'&quot;')}">${ICONS.pin} ${t('venue_directions')}</button>`:''}
+    ${hasGeo?`<button class="venue-sheet-dir" data-action="venueDirections" data-lat="${v.lat}" data-lng="${v.lng}" data-q="${_dirQ.replace(/"/g,'&quot;')}">${ICONS.pin} ${t('venue_directions')}</button>`:''}
         <div class="sec-hdr sm">${ICONS.clock} <span>${t('label_funciones')}</span></div>
     ${rows}`;
   const vs=document.getElementById('venue-sheet');
@@ -1758,7 +1757,7 @@ function _avisosBand(f, opts){
   // solo si ESTA obra recorre ≥2 ciudades; si no, sería ruido en cada línea.
   const _ciudades=new Set(_src.map(x=>x&&venueCity(x.venue)).filter(Boolean));
   const _conCiudad=_ciudades.size>1;
-  const _cual=(h,_u)=>{const _n=(_u||_src).length;return (h.length&&h.length<_n)?' · '+h.map(x=>_coord(x,_conCiudad)).join(' / '):'';};
+  const _cual=(h,_u)=>{const _n=(_u||_src).length;return (h.length&&h.length<_n)?(h.length>1?'<br>':' · ')+h.map(x=>`<span class="aviso-cual">${_coord(x,_conCiudad)}</span>`).join(', '):'';}; // cada función entera: ni día ni hora se parten
   const _qa=_con('has_qa');
   if(_qa.length) rows.push(['Q&A', t(_qa[0].qa_type==='guests'?'aviso_qa_ref':'aviso_qa_equipo')+_cual(_qa)]);
   // Duración no publicada (auditoría 4 sep 2026). El festival no la dice, así que
