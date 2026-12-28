@@ -232,7 +232,6 @@ window.sentryOnLoad = function() {
   --event-blue-08: rgba(107,155,209,.08);
   --event-blue-15: rgba(107,155,209,.15);
   --event-blue-50: rgba(107,155,209,.5);
-  --event-blue-60: rgba(107,155,209,.6);
   --event-blue-70: rgba(107,155,209,.7);
   --event-blue-title: rgba(180,210,240,.9); /* título evento — más claro por legibilidad */
 
@@ -1939,7 +1938,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    pesos w-bold/w-display, 4 paddings, hover a veces). Ahora la anatomía vive
    AQUÍ; cada clase conserva solo su layout (width/margin/flex). Un botón
    primario nuevo se SUMA a este selector — guardián [button-canon]. */
-.auth-send-btn,.empty-state-cta,.venue-sheet-dir,.pv-btn-save,.conflict-btn-replace,.plan-confirm-cta,.av-calc-btn,.ag-save-btn,.splash-enter-btn,.ra-cta,.conflict-modal-btn.confirm,.rating-action-btn.save{
+.auth-send-btn,.empty-state-cta,.sheet-cta,.venue-sheet-dir,.pv-btn-save,.conflict-btn-replace,.plan-confirm-cta,.av-calc-btn,.ag-save-btn,.splash-enter-btn,.ra-cta,.conflict-modal-btn.confirm,.rating-action-btn.save{
   background:var(--amber-cta);color:var(--black);border:none;border-radius:var(--r-pill);
   padding:var(--sp-btn);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-bold);
   cursor:pointer;transition:opacity var(--tr-base);
@@ -1951,6 +1950,12 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    Plan». Superficie de CTA apagada, sin ámbar, texto atenuado (auditoría 18 ago). */
 .av-calc-btn.recalc{background:var(--surf-cta);color:rgba(255,255,255,.6);border:none;box-shadow:inset 0 0 0 1px var(--bdr)}
 .empty-state-cta{padding-left:var(--sp-6);padding-right:var(--sp-6)} /* pill inline: ancho por padding-x (post-dueña por cascada) */
+/* Con el resultado abajo, Recalcular va en el renglón de la cuenta, como «Marcar» (28 dic 2026) */
+.av-previa:has(>.av-calc-wrap>.recalc:first-child){display:flex;align-items:center;gap:var(--sp-3);padding-top:var(--sp-2)}
+.av-previa:has(>.av-calc-wrap>.recalc:first-child) .pre-resumen{flex:1;min-width:0;padding:0}
+.av-calc-wrap:has(>.recalc:first-child){flex:none;margin-left:auto;position:static;padding:var(--sp-2) 0}
+.av-calc-wrap>.recalc:first-child{width:auto;min-height:30px;position:relative;background:none;color:var(--gray);padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-thin)}
+.av-calc-wrap>.recalc:first-child::after{content:'';position:absolute;inset:-9px}
 .av-calc-wrap .empty-state-cta{width:100%;margin:0 0 var(--sp-3)}
 .av-calc-wrap{position:sticky;bottom:0;background:var(--bg);padding:var(--sp-3) 0 var(--sp-2);margin-top:0}
 
@@ -2218,7 +2223,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-rvenue .mp-late-orig{margin:0;font-size:inherit;color:var(--gray);font-weight:inherit}
 .cm-boleta{color:var(--white)}
 .cm-boleta.ambar{color:var(--amber)}
-.mplan-rvenue.mp-event-venue{color:var(--event-blue-60)}
 
 .mplan-warn-row{font-size:var(--t-xs);color:var(--amber-60);padding:4px var(--sp-3);border-bottom:1px solid var(--bdr-l);border-top:1px solid var(--amber-30);display:flex;align-items:center;gap:var(--sp-1)}
 
@@ -3572,7 +3576,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .sheet-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white);margin-bottom:6px}
 .sheet-subtitle{font-size:var(--t-sm);color:var(--gray);margin-bottom:var(--sp-4)}
 .sheet-input{width:100%;background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r-md);padding:12px 14px;font-size:16px;color:var(--white);outline:none;box-sizing:border-box;font-family:var(--font);margin-bottom:var(--sp-3)}
-.sheet-cta{width:100%;background:var(--amber-cta);border:none;border-radius:var(--r-md);padding:var(--sp-btn) 0;font-size:var(--t-base);font-weight:var(--w-bold);color:var(--black);cursor:pointer;font-family:var(--font)}
+.sheet-cta{width:100%} /* anatomía: regla dueña */
 .mt-4{margin-top:var(--sp-4)}
 
 .touch-44{width:44px;height:44px;display:flex;align-items:center;justify-content:center}

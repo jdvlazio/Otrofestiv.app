@@ -1588,11 +1588,11 @@ setPlanRerender(function(){
 // iOS/Android suspenden setInterval cuando la app va a background.
 // visibilitychange fuerza re-render inmediato al volver,
 // sin esperar al próximo tick del loop.
-// ── Back-to-top: solo visible cuando hay scroll ──────────────────
+// ── Back-to-top: solo al SUBIR — bajando tapaba corazones y estrellas (28 dic 2026) ──────────────────
 (function(){
   const btn=document.getElementById('back-top');
   if(!btn) return;
-  const onScroll=()=>{ btn.classList.toggle('visible', window.scrollY > 200); };
+  let y0=window.scrollY; const onScroll=()=>{ const y=Math.min(window.scrollY,document.documentElement.scrollHeight-window.innerHeight),d=y-y0; if(y>200&&Math.abs(d)<8) return; y0=y; btn.classList.toggle('visible', y>200&&d<0); };
   window.addEventListener('scroll',onScroll,{passive:true});
 })();
 document.addEventListener('visibilitychange', function(){
