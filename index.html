@@ -1734,7 +1734,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-boleta{display:flex;align-items:center;gap:var(--sp-4);margin-top:var(--sp-1)}
 .mplan-boleta .boleta-marcar{color:var(--gray);min-height:44px;margin-top:0}
 .boleta-comprar{font-size:var(--t-sm);color:var(--amber);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.boleta-falta{display:inline-flex;align-items:center;gap:var(--sp-1);margin-left:var(--sp-2);background:none;border:0;padding:0;min-height:44px;margin-block:-14px;color:var(--amber);font:inherit;font-size:var(--t-sm);cursor:pointer} /* 44px para el dedo sin agrandar la franja */
+.boleta-falta{display:inline-flex;align-items:center;gap:var(--sp-1);margin-left:var(--sp-2);background:none;border:0;padding:0;min-height:44px;margin-block:-16px;color:var(--amber);font:inherit;font-size:var(--t-sm);cursor:pointer} /* 44px para el dedo sin agrandar la franja */
 .boleta-falta.on{text-decoration:underline}
 /* Invitación a la cuenta (#invitar): UNA línea gris tocable dentro de una
    pantalla que ya está abierta — no es aviso ni ventana. Solo sin sesión. */
@@ -1928,7 +1928,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .av-calc-btn{width:100%} /* anatomía: regla dueña */
 /* Recalcular = secundario: con resultado en pantalla el primario es «Usar este
    Plan». Superficie de CTA apagada, sin ámbar, texto atenuado (auditoría 18 ago). */
-.av-calc-btn.recalc{background:var(--surf-cta);color:rgba(255,255,255,.6);border:1px solid var(--bdr)}
+.av-calc-btn.recalc{background:var(--surf-cta);color:rgba(255,255,255,.6);border:none;box-shadow:inset 0 0 0 1px var(--bdr)}
 .empty-state-cta{padding-left:var(--sp-6);padding-right:var(--sp-6)} /* pill inline: ancho por padding-x (post-dueña por cascada) */
 .av-calc-wrap .empty-state-cta{width:100%;margin:0 0 var(--sp-3)}
 .av-calc-wrap{position:sticky;bottom:0;background:var(--bg);padding:var(--sp-3) 0 var(--sp-2);margin-top:0}
