@@ -248,10 +248,13 @@ def cierre(b, fid, motivo, evidencia, ahora, convocatoria=None, anteriores=None)
         raise ValueError(falta)
     if motivo == 'sin_palmares_publicado':
         anteriores = ediciones() if anteriores is None else anteriores
-        if fid not in anteriores:
+        fin = (b['festivales'].get(fid) or {}).get('fin')
+        # Juan, 28 dic 2026: quien no publica sus ganadores en su web o sus redes no
+        # se carga y no se le escribe. Pasado SIGUE se cierra sin más averiguación.
+        agotado = fin and ahora.date() > _dia(fin) + timedelta(days=SIGUE)
+        if fid not in anteriores and not agotado:
             raise ValueError(f'falta la edición anterior de {fid} en palmares_anterior (ig-vigia-cuentas.json): '
                              'cuándo cerró y cuándo publicó ganadores, o null si se buscó y no se halló')
-        fin = (b['festivales'].get(fid) or {}).get('fin')
         if fin and ahora.date() <= vence(fid, fin, b['festivales'][fid], anteriores):
             raise ValueError(f'{fid} sigue en su ventana hasta el {vence(fid, fin, b["festivales"][fid], anteriores)}: todavía puede publicar')
     f = b['festivales'].setdefault(fid, {})
