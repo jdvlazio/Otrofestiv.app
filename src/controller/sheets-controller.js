@@ -357,7 +357,9 @@ export function openPelSheet(title, volver){
   if(volver!==true) _pushSheetState();
   // Metadata consolidada: director · género · año
   const {director:_dir,year:_yr}=creditoDe(f);const _gnYr=f.genre?_genreEN(f.genre)+(_yr?' · '+_yr:''):_yr;
-  const _metaLine=[_dir,_gnYr].filter(Boolean).join(' · ');
+  // El año solo no ocupa una línea: cierra la de países y duración.
+  const _soloYr=!!_yr&&!_dir&&!f.genre;
+  const _metaLine=_soloYr?'':[_dir,_gnYr].filter(Boolean).join(' · ');
 
   document.getElementById('pel-sheet-inner').innerHTML=`
     <div class="pel-sheet-header">
@@ -365,7 +367,7 @@ export function openPelSheet(title, volver){
       <div class="pel-sheet-meta">
         <div class="pel-sheet-title">${(()=>{const _dt=filmDisplayTitle(f);return _dt.original?`${_dt.main}<div class="pel-sheet-original">${_dt.original}</div>`:_dt.main;})()}</div>
         ${f.type!=='event'
-          ?`<div class="pel-sheet-flags-dur">${flagFmt(f.flags)||''}${f.duration?` · ${durFmt(f.duration)}`:''}</div>`
+          ?`<div class="pel-sheet-flags-dur">${[flagFmt(f.flags),f.duration&&durFmt(f.duration),_soloYr&&_yr].filter(Boolean).join(' · ')}</div>`
           :(f.info?`<div class="pel-sheet-flags-dur pel-sheet-abierta">${abiertaLabel(abiertaVigente(screenings,simNow()))}</div>`
             :f.duration?`<div class="pel-sheet-flags-dur">${durFmt(f.duration)}</div>`:'')}
         ${f.type!=='event'&&_metaLine?`<div class="pel-sheet-metaline">${_metaLine}</div>`:''}

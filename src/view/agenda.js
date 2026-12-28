@@ -277,8 +277,12 @@ export function renderAgenda(){
             // La regla no cambia —UN primario, y dos ámbar juntos no dicen cuál
             // es cuál—: cambia CUÁL es. Si «Usar este Plan» no se puede tocar,
             // el primario es Recalcular.
-            const _ya=!!cachedResult&&!_stale;
-            return`<button class="av-calc-btn${_ya?' recalc':''}" data-action="runCalc">
+            // Todo lo pendiente YA está en el Plan: el paso siguiente es verlo, no
+            // calcular. Ver opciones queda, secundario, para quien quiera rearmarlo.
+            const _enPlan=new Set((savedAgenda?.schedule||[]).filter(s=>!caida(s)).map(s=>s._title));
+            const _listo=!cachedResult&&pending.length>0&&pending.every(x=>_enPlan.has(x));
+            const _ya=(!!cachedResult&&!_stale)||_listo;
+            return`${_listo?`<button class="empty-state-cta" data-action="navTo" data-tab="mnav-miplan">${t('cta_mi_plan')}</button>`:''}<button class="av-calc-btn${_ya?' recalc':''}" data-action="runCalc">
               ${cachedResult?t('av_recalcular'):t('av_ver_opciones')}
             </button>`;
           })()}
@@ -1545,17 +1549,18 @@ function _renderSavedAgendaHTML(state, consensus){
       html+=suggsByDay[day].map(f=>{
         const vc2=vcfg(f.venue),sl=sala(f);
         const _sph=_posterThumb(f,'lb-poster');
+        // El botón va en la fila de la hora: al costado le quitaba ancho al título y lo cortaba.
+        const _btn=`<button class="suggestion-add" data-action="addSuggestion"${f._isRestored?' data-restaurar="1"':''} data-title="${f.title.replace(/"/g,'&quot;')}" data-day="${f.day}" data-time="${f.time}" data-stop="1" style="${f._isRestored?'border-color:var(--amber);color:var(--amber);background:var(--amber-10)':''}">
+            ${f._isRestored?`${ICONS.undo} ${t('misc_restaurar')}`:`${ICONS.plus} ${t('plan_agendar')}`}
+          </button>`;
         return`<div class="suggestion-item js-open-pel" data-title="${escXML(f.title)}">
           ${_sph}
           <div class="suggestion-info">
-            <div class="suggestion-time">${f.time}</div>
+            <div class="suggestion-top"><div class="suggestion-time">${f.time}</div>${_btn}</div>
             <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return _dt;})()}</div>
             <div class="suggestion-sec">${_secLabelFull(f.section||'')}</div>
-            <div class="suggestion-meta">${datosFila([f.info?abiertaLabel(f):durFmt(f.duration),vc2.short,vc2.short&&sl],28)}</div>
+            <div class="suggestion-meta">${datosFila([f.info?abiertaLabel(f):durFmt(f.duration),vc2.short,vc2.short&&sl])}</div>
           </div>
-          <button class="suggestion-add" data-action="addSuggestion"${f._isRestored?' data-restaurar="1"':''} data-title="${f.title.replace(/"/g,'&quot;')}" data-day="${f.day}" data-time="${f.time}" data-stop="1" style="${f._isRestored?'border-color:var(--amber);color:var(--amber);background:var(--amber-10)':''}">
-            ${f._isRestored?`${ICONS.undo} ${t('misc_restaurar')}`:`${ICONS.plus} ${t('plan_agendar')}`}
-          </button>
         </div>`;
       }).join('');
     });
@@ -1587,7 +1592,7 @@ function _renderSavedAgendaHTML(state, consensus){
 // de app. Un solo tamaño de póster (4 col), un solo label de día, estrellas
 // SIEMPRE bajo el afiche (Letterboxd), un solo ojo. Las 13 violaciones del
 // muro doble murieron aquí de raíz.
-function _dwCard(state,{title,duena=title,poster,posterSVG,rating,off,califica=true}){
+function _dwCard(state,{title,duena=title,poster,posterSVG,rating,off,califica=true},conFila=true){
   // `duena`: un corto no es entrada de FILMS; su ficha y su «vista» son las del programa.
   const safe=escXML(title||''), safeD=escXML(duena||'');
   // El AFICHE es solo afiche (Juan, 18 ago): nada encima, y su tap abre la
@@ -1614,7 +1619,7 @@ function _dwCard(state,{title,duena=title,poster,posterSVG,rating,off,califica=t
         ? `<div class="img-cover dw-svg">${posterSVG}</div>`
         : poster?`<img class="img-cover" src="${poster}" loading="lazy" data-err="quitar" alt="">`:''}
     </div>
-    <div class="dw-row">${ctrl}</div>
+    ${conFila?`<div class="dw-row">${ctrl}</div>`:''}
   </div>`;
 }
 
@@ -1661,7 +1666,9 @@ function renderDiaryWall(state){
   const nota=_deducidas&&!storage.getDiarioNotaVista()
     ?`<div class="dw-nota"><div><div class="dw-nota-1">${t('diary_nota_plan')}</div><div class="dw-nota-2">${t('diary_nota_ojo')}</div></div><button class="dw-nota-x" data-action="diaryNotaCerrar" aria-label="${t('misc_cerrar')}">${ICONS.x}</button></div>`
     :'';
-  return`${nota}<div class="dw-grid">${cards.map(c=>_dwCard(state,c)).join('')}</div>`;
+  // Una fila entera sin nada que calificar ni devolver no reserva el alto de control.
+  const _fila=i=>cards.slice(i-i%4,i-i%4+4).some(c=>c.off||c.califica!==false);
+  return`${nota}<div class="dw-grid">${cards.map((c,i)=>_dwCard(state,c,_fila(i))).join('')}</div>`;
 }
 
 function renderDiarioSection(state){
