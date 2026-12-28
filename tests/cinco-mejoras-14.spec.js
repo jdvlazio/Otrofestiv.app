@@ -8,6 +8,8 @@ const B = 'biff2026', D = '2026-10-10T11:00:00-05:00';
 test('CC1 — «volver arriba» no queda tapado por la barra', async ({ page }) => {
   await enterFestival(page, B, D);
   await page.evaluate(() => scrollTo(0, 1200));
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(300);
+  await page.evaluate(() => scrollBy(0, -60)); // sale solo al subir (tanda 17)
   await expect(page.locator('#back-top')).toHaveClass(/visible/);
   const aire = await page.evaluate(() => document.querySelector('.main-nav').getBoundingClientRect().top - document.getElementById('back-top').getBoundingClientRect().bottom);
   expect(aire).toBeGreaterThanOrEqual(4);

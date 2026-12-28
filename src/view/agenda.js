@@ -219,7 +219,7 @@ export function renderAgenda(){
              «¿Cuándo NO podés ir? · Marcar» encima de un bloque ya puesto—,
              porque invalidateCalcResult no repinta la fila. -->
         <div id="av-disponibilidad"></div>
-        ${(()=>{
+        <div class="av-previa">${(()=>{
           // Las líneas que faltaban (auditoría 18 ago): la pantalla pedía
           // calcular sin decir QUÉ iba a procesar. Insumo y pre-diagnóstico,
           // en texto — comunicar mejor sin agregar un solo control.
@@ -286,7 +286,7 @@ export function renderAgenda(){
               ${cachedResult?t('av_recalcular'):t('av_ver_opciones')}
             </button>`;
           })()}
-        </div>
+        </div></div>
       </div>
       <div class="ag-section${_stale?' stale':''}" id="ag-result-wrap"${cachedResult?'':' style="display:none"'}>
         <div id="ag-result">${resultContent}</div>
@@ -621,7 +621,7 @@ export function renderMiPlanCalendar(state){
           <div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
           <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:t('vas_cuando_quieras')}</div>
           <div class="mplan-rtitle mp-event-title"><span class="mplan-rtitle-txt">${tituloCortes(_dt)}</span></div>
-          <div class="mplan-rvenue mp-event-venue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
+          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
         </div>
         <div class="col-end">
           <button class="icon-btn-circle ag-fi-btn del" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="removeFromAgenda" data-stop="1" aria-label="${t('plan_sacar')}">${ICONS.x}</button>
@@ -739,7 +739,7 @@ export function renderMiPlanCalendar(state){
           })()}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div>
           <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<span class="meta-badge sm">Q&A</span>`:'';return`<div class="mplan-rtitle${_isEventRow?' mp-event-title':''}"><span class="mplan-rtitle-txt">${tituloCortes(_dt)}</span>${_qab}</div>${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
           ${_sedeVieja?`<div class="mplan-rvenue"><s class="mp-late-orig">${_lugar(_sedeVieja).short}</s></div>`:''}
-          <div class="mplan-rvenue${_isEventRow?' mp-event-venue':''}" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`,sala(_sv)])}</div>
+          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`,sala(_sv)])}</div>
           ${_voidFix}
           ${_sesionDeBloque(s)}
           ${_filaBoleta(s)}
