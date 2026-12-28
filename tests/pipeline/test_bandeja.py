@@ -14,7 +14,12 @@ POST = {'shortCode': 'DfzcCpZm2Uq', 'timestamp': '2026-11-16T08:00:00.000Z',
         'childPosts': [{}, {}, {}]}
 
 
-LEIDO = ['web=portada y noticias', 'redes=IG hasta hoy', 'prensa=«ganadores m 2026», nada']
+
+
+def leido(d):
+    """Las tres fuentes, con las redes leídas hasta el día `d`."""
+    return ['web=portada y noticias', f'redes=@m hasta {d:%Y-%m-%d}, último post 2026-11-01', 'prensa=«ganadores m 2026», nada']
+
 
 
 class Bandeja(unittest.TestCase):
@@ -136,31 +141,58 @@ class Bandeja(unittest.TestCase):
     def test_revisar_las_tres_fuentes_calla_hasta_el_dia_45(self):
         self.app({'m2026': ('2026-12-05', 0)})
         rev = lambda dia, *l: self.cli('--raiz', self.dir.name, '--revisado', 'm2026', '--leido', *l, ahora=datetime(2026, 12, dia, 9))
-        self.assertEqual(rev(21, *LEIDO[:2]), 2)
-        self.assertEqual(rev(21, *LEIDO[:2], 'prensa='), 2)
-        self.assertEqual(rev(15, *LEIDO), 0)                                    # dentro de la ventana: no cuenta
+        d = lambda dia: leido(datetime(2026, 12, dia))
+        self.assertEqual(rev(21, *d(21)[:2]), 2)
+        self.assertEqual(rev(21, *d(21)[:2], 'prensa='), 2)
+        self.assertEqual(rev(15, *d(15)), 0)                                    # dentro de la ventana: no cuenta
         self.assertEqual(self.guardian(datetime(2026, 12, 21, 12)), 1)
-        self.assertEqual(rev(21, *LEIDO), 0)
+        self.assertEqual(rev(21, *d(20)), 2)                                    # leído hasta ayer: no alcanza
+        self.assertEqual(rev(21, *d(21)), 0)
         self.assertEqual(self.guardian(datetime(2027, 1, 19, 12)), 0)
         self.assertEqual(self.guardian(datetime(2027, 1, 20, 12)), 1)
 
     def test_sin_palmares_exige_las_tres_fuentes(self):
         d = datetime(2027, 2, 1, 9)
-        for l in (None, LEIDO[:2], LEIDO + ['radio=x']):
+        for l in (None, leido(d)[:2], leido(d) + ['radio=x']):
             with self.assertRaisesRegex(ValueError, 'tres fuentes'):
                 bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'todo leído', d, anteriores={}, leido=l)
         b = self._f()
-        bj.cierre(b, 'm', 'sin_palmares_publicado', 'todo leído', d, anteriores={}, leido=LEIDO)
+        bj.cierre(b, 'm', 'sin_palmares_publicado', 'todo leído', d, anteriores={}, leido=leido(d))
         self.assertEqual(bj.problemas(b, d, {}), [])
         del b['festivales']['m']['cierre']['leido']
         self.assertIn('SIN LEER TODO', bj.problemas(b, d, {})[0])
 
+    def test_las_redes_se_leen_hasta_el_dia_del_cierre(self):
+        # Festicinerio: cerrado el 22 nov con Instagram leído hasta el 16; publicó el 23
+        d = datetime(2027, 2, 1, 9)
+        def c(redes, b=None):
+            return bj.cierre(b or self._f(), 'm', 'sin_palmares_publicado', 'todo leído', d, anteriores={},
+                             leido=['web=portada', 'redes=' + redes, 'prensa=nada'])
+        for malo, por in (('IG hasta hoy', 'exige'),
+                          ('@m hasta 2027-02-01', 'exige'),
+                          ('@m hasta 2027-01-26, último post 2027-01-20', 'se leyeron hasta'),
+                          ('@m hasta 2027-02-01, último post 2027-01-30; @m2 hasta 2027-01-02, último post 2027-01-01', 'se leyeron hasta'),
+                          ('@m hasta 2027-02-01, último post 2027-01-30; @m2 hasta 2027-02-01', 'exige'),
+                          ('@m hasta 2027-02-01, último post 2027-02-03', 'posterior'),
+                          ('@m hasta 2027-02-31, último post 2027-01-01', 'no existe'),
+                          ('ilegible: no', 'exige')):
+            with self.assertRaisesRegex(ValueError, por, msg=malo):
+                c(malo)
+        c('ilegible: @m responde 404 y Facebook pide sesión')
+        b = self._f()
+        c('@m hasta 2027-02-01, último post 2027-01-30', b)
+        self.assertEqual(bj.problemas(b, d, {}), [])
+        b['festivales']['m']['cierre']['leido']['redes'] = 'IG'                 # registro editado a mano
+        self.assertIn('LECTURA CORTA', bj.problemas(b, d, {})[0])
+        b['festivales']['m']['cierre']['fecha'] = '2026-12-28T10:00:00'         # anterior a la regla
+        self.assertEqual(bj.problemas(b, d, {}), [])
+
     def test_cierre_sin_posts_revisa_la_ventana(self):
         fid = next(iter(bj.ediciones()))
         self.app({fid: ('2026-11-10', 0)})
-        a = ('--raiz', self.dir.name, '--cierre', fid, 'sin_palmares_publicado', '--evidencia', 'todo leído', '--leido', *LEIDO)
-        self.assertEqual(self.cli(*a), 2)                                      # T0: día 6
-        self.assertEqual(self.cli(*a, ahora=datetime(2027, 3, 1)), 0)
+        a = ('--raiz', self.dir.name, '--cierre', fid, 'sin_palmares_publicado', '--evidencia', 'todo leído', '--leido')
+        self.assertEqual(self.cli(*a, *leido(T0)), 2)                                      # T0: día 6
+        self.assertEqual(self.cli(*a, *leido(datetime(2027, 3, 1)), ahora=datetime(2027, 3, 1)), 0)
 
     def test_se_mira_sin_estar_en_la_bandeja(self):
         # Guatapé: terminó el 25 oct y publicó ganadores el 3 nov (día 9)
@@ -186,7 +218,7 @@ class Bandeja(unittest.TestCase):
 
     def test_sin_palmares_espera_lo_que_tardo_la_edicion_anterior(self):
         ant = {'m': {'cierre': '2025-12-05', 'ganadores': '2025-12-23', 'fuente': 'x'}}
-        cerrar = lambda d, a: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'todo leído', datetime(2026, 12, d, 9), anteriores=a, leido=LEIDO)
+        cerrar = lambda d, a: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'todo leído', datetime(2026, 12, d, 9), anteriores=a, leido=leido(datetime(2026, 12, d)))
         with self.assertRaisesRegex(ValueError, 'edición anterior'):
             cerrar(31, {})
         with self.assertRaisesRegex(ValueError, '2026-12-30'):
@@ -196,7 +228,7 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(len(bj.problemas(self._f(), datetime(2026, 12, 31, 9), ant)), 1)
 
     def test_sin_publicar_en_45_dias_se_cierra_sin_edicion_anterior(self):
-        c = lambda d: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'web y redes leídas', d, anteriores={}, leido=LEIDO)
+        c = lambda d: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'web y redes leídas', d, anteriores={}, leido=leido(d))
         with self.assertRaisesRegex(ValueError, 'edición anterior'):
             c(datetime(2027, 1, 19, 9))                                        # día 45
         self.assertEqual(c(datetime(2027, 1, 20, 9))['cierre']['motivo'], 'sin_palmares_publicado')
