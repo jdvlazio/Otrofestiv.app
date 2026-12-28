@@ -6,7 +6,7 @@
   "pasado_2026": "no en la app y su edición 2026 ya pasó (vigilar 2027)",
   "descartado": "Juan decidió no montarlo; no se propone"
  },
- "_actualizado": "2026-12-24",
+ "_actualizado": "2026-12-28",
  "festivales": [
   {
    "clave": "fecisla",
@@ -10305,6 +10305,329 @@
    "origen": [
     "descubridor 24 dic",
     "Juan 24 dic"
+   ]
+  },
+  {
+   "clave": "fice-engativa",
+   "nombre": "Festival Internacional de Cine de Engativá",
+   "sigla": "FICE",
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 7,
+   "mes_texto": "julio",
+   "fechas_2026": "20–25 JUL 2027 (4ª; Festhome cierra el 26)",
+   "web": null,
+   "ig": "@engativafilmfestival",
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/EngativaInternationalFilmFestival",
+    "https://filmmakers.festhome.com/en/festival/8049"
+   ],
+   "nota": "3 sedes en la localidad de Engativá (FilmFreeway). 2026: 21–26 jul según su Facebook. Salas se anuncian en jun 2027.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "etreum",
+   "nombre": "ETREUM Horror Film Fest",
+   "sigla": null,
+   "ciudad": "Bogotá (y Buenos Aires)",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 6,
+   "mes_texto": "junio",
+   "fechas_2026": "24–27 JUN 2027 (7 años)",
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/ETREUMHorrorFilmfest"
+   ],
+   "nota": "FilmFreeway: sede Bogotá + 1 más; sin número de obras ni reparto Bogotá/Buenos Aires. Tamaño dudoso.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "muica",
+   "nombre": "MUICA - Muestra Itinerante de Cine Africano",
+   "sigla": "MUICA",
+   "ciudad": "Bogotá, Cartagena, Cali y otras",
+   "departamento": "varios",
+   "region": "varias",
+   "mes": 5,
+   "mes_texto": "mayo",
+   "fechas_2026": "3–31 MAY 2027 (bienal)",
+   "web": "https://www.otrosur.org/muica/",
+   "ig": null,
+   "estado": "descartado",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/MUICAAfricanFilmFestivalinColombiaMuestraItinerantedeCineAfricano",
+    "https://www.otrosur.org/muica/"
+   ],
+   "nota": "En FilmFreeway figura como «Film Festival»; en español se llama Muestra. Fundación Otro Sur.",
+   "discrepancias": null,
+   "motivo_descarte": "Juan, 28 dic 2026: descartado (muestra, no festival).",
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "mobile-film-festival",
+   "nombre": "Mobile Film Festival",
+   "sigla": null,
+   "ciudad": "Ibagué",
+   "departamento": "Tolima",
+   "region": "Andina",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": "23–26 OCT 2026 (8ª, según el descubridor; la ficha ya no muestra fechas)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/MobileFilm"
+   ],
+   "nota": "Cine con celular; Museo Panóptico. No se confirmó que se hiciera.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "pulsos-uninpahu",
+   "nombre": "PULSOS - Festival Internacional de Cine Universitario UNINPAHU",
+   "sigla": "PULSOS",
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 10,
+   "mes_texto": "octubre",
+   "fechas_2026": "26–31 OCT 2026 (realizado)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://uninpahu.edu.co/2026/10/28/pulsos-2026-convirtio-a-uninpahu-en-punto-de-encuentro-para-el-cine-universitario/"
+   ],
+   "nota": "Universitario, una sede.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "manilacort",
+   "nombre": "ManilaCort",
+   "sigla": null,
+   "ciudad": "Manizales",
+   "departamento": "Caldas",
+   "region": "Andina",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": "19–21 NOV 2026 (1ª, según el descubridor; la ficha ya no muestra fechas)",
+   "web": null,
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/ManilaCortinternacionalshortfilmfestival"
+   ],
+   "nota": "Sin prensa hallada.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "bogfff",
+   "nombre": "Bogotá Fashion Film Festival",
+   "sigla": "BOGFFF",
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 11,
+   "mes_texto": "noviembre",
+   "fechas_2026": "26 NOV 2026 (un día, 7ª)",
+   "web": "https://bogfff.com",
+   "ig": null,
+   "estado": "pasado_2026",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/BogotaFashionFilmFestival",
+    "https://bogfff.com"
+   ],
+   "nota": "Más gala que funciones.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "cartagena-planet-shorts",
+   "nombre": "Cartagena Planet Shorts",
+   "sigla": null,
+   "ciudad": "Cartagena",
+   "departamento": "Bolívar",
+   "region": "Caribe",
+   "mes": 1,
+   "mes_texto": "enero",
+   "fechas_2026": "4 ENE 2027 (1ª, un día, Masaya)",
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/PlanetShorts",
+    "https://planetshorts.wordpress.com"
+   ],
+   "nota": "De lado por chico, no descartado: no se monta.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "haunted-carnival",
+   "nombre": "Haunted Carnival International Fest",
+   "sigla": null,
+   "ciudad": "Manizales",
+   "departamento": "Caldas",
+   "region": "Andina",
+   "mes": 3,
+   "mes_texto": "marzo",
+   "fechas_2026": "13 MAR 2027 (un día, Universidad Nacional)",
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/HauntedCarnivalInternationalFest"
+   ],
+   "nota": "De lado por chico, no descartado: no se monta.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "lilith-film-festival",
+   "nombre": "Lilith Film Festival",
+   "sigla": null,
+   "ciudad": "Bogotá",
+   "departamento": "Bogotá D.C.",
+   "region": "Andina",
+   "mes": 5,
+   "mes_texto": "mayo",
+   "fechas_2026": "30 MAY 2027 (1ª, un día)",
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/LilithFilmFestival"
+   ],
+   "nota": "De lado por chico, no descartado: no se monta.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
+   ]
+  },
+  {
+   "clave": "infrarrojo-film-fest",
+   "nombre": "Infrarrojo Film Fest",
+   "sigla": null,
+   "ciudad": "Medellín",
+   "departamento": "Antioquia",
+   "region": "Andina",
+   "mes": 6,
+   "mes_texto": "junio",
+   "fechas_2026": "5 JUN 2027 (un día, La Pola Records)",
+   "web": null,
+   "ig": null,
+   "estado": "radar",
+   "id_config": null,
+   "issue": null,
+   "apoyo": null,
+   "fuente": [
+    "https://filmfreeway.com/InfrarrojoFilmFest"
+   ],
+   "nota": "De lado por chico, no descartado: no se monta.",
+   "discrepancias": null,
+   "motivo_descarte": null,
+   "importancia": null,
+   "verificado_el": "2026-12-28",
+   "origen": [
+    "descubridor 28 dic",
+    "Juan 28 dic"
    ]
   }
  ]
