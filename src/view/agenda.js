@@ -9,7 +9,7 @@
 import {
   FESTIVAL_BUFFER, FESTIVAL_QA_MIN, FESTIVAL_CONFIG,
 } from '../config.js';
-import {
+import { datosFila, 
   ICONS, _secLabel, _secLabelFull, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
 } from './components.js';
 import {
@@ -442,7 +442,11 @@ export function renderMiPlanCalendar(state){
   const SH=_horaInicial(_minStart);
   const EH=Math.min(26, Math.ceil((_maxEnd+30)/60));
 
-  const TOTAL=(EH-SH)*PPH;
+  // Ninguno de los dos días visibles tiene funciones con hora: la grilla no
+  // tendría nada que ubicar. Se pliega a la cabecera (más el carril, si hay).
+  const _sinHoras=window.innerWidth<=600&&!_visSched.some(s=>!s.info);
+  if(_sinHoras) PHDR=_visSched.length?26:0;
+  const TOTAL=_sinHoras?0:(EH-SH)*PPH;
   function toPx(min){return(min-SH*60)/60*PPH;}
 
   // ── Time axis labels (every hour, on the left) ──
@@ -612,7 +616,7 @@ export function renderMiPlanCalendar(state){
         <div class="mplan-ri">
           <div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
           <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:t('vas_cuando_quieras')}</div>
-          <div>${_dt}</div>
+          <div class="mplan-rtitle mp-event-title"><span class="mplan-rtitle-txt">${_dt}</span></div>
           <div class="mplan-rvenue mp-event-venue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
         </div>
         <div class="col-end">
@@ -756,7 +760,7 @@ export function renderMiPlanCalendar(state){
   // lee como control sin necesitar una frase que lo confiese.
   return `<div class="mplan-wrap">
     ${navHtml}
-    <div class="mplan-wk-outer" style="height:${PHDR+TOTAL}px">
+    <div class="mplan-wk-outer${_sinHoras?' mp-plegado':''}" style="height:${PHDR+TOTAL}px">
       <div class="mplan-wk-inner" style="height:${PHDR+TOTAL}px">
         <div class="mplan-wk-axis" style="height:${PHDR+TOTAL}px">${axisHtml}</div>
         <div class="mplan-wk-cols">${colsHtml}</div>
@@ -1547,7 +1551,7 @@ function _renderSavedAgendaHTML(state, consensus){
             <div class="suggestion-time">${f.time}</div>
             <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return _dt;})()}</div>
             <div class="suggestion-sec">${_secLabelFull(f.section||'')}</div>
-            <div class="suggestion-meta">${f.info?abiertaLabel(f):durFmt(f.duration)}${vc2.short?'&nbsp;· '+vc2.short+(sl?'&nbsp;· '+_junto(sl):''):''}</div>
+            <div class="suggestion-meta">${datosFila([f.info?abiertaLabel(f):durFmt(f.duration),vc2.short,vc2.short&&sl],28)}</div>
           </div>
           <button class="suggestion-add" data-action="addSuggestion"${f._isRestored?' data-restaurar="1"':''} data-title="${f.title.replace(/"/g,'&quot;')}" data-day="${f.day}" data-time="${f.time}" data-stop="1" style="${f._isRestored?'border-color:var(--amber);color:var(--amber);background:var(--amber-10)':''}">
             ${f._isRestored?`${ICONS.undo} ${t('misc_restaurar')}`:`${ICONS.plus} ${t('plan_agendar')}`}
