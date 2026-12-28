@@ -14,6 +14,9 @@ POST = {'shortCode': 'DfzcCpZm2Uq', 'timestamp': '2026-11-16T08:00:00.000Z',
         'childPosts': [{}, {}, {}]}
 
 
+LEIDO = ['web=portada y noticias', 'redes=IG hasta hoy', 'prensa=«ganadores m 2026», nada']
+
+
 class Bandeja(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
@@ -28,7 +31,7 @@ class Bandeja(unittest.TestCase):
 
     def app(self, fests):
         """Copia mínima del repo: fests = id → (fin, premios)."""
-        fests = {'relleno2020': ('2020-01-02', 0), **fests}
+        fests = {'relleno2099': ('2099-01-02', 0), **fests}
         os.makedirs(os.path.join(self.dir.name, 'src'), exist_ok=True)
         os.makedirs(os.path.join(self.dir.name, 'festivals'), exist_ok=True)
         with open(os.path.join(self.dir.name, 'src', 'config.js'), 'w') as f:
@@ -115,19 +118,47 @@ class Bandeja(unittest.TestCase):
         # 28 dic: Cortos Cali terminó antes de que existiera la bandeja y nadie avisó
         self.app({'cortoscali2026': ('2026-10-30', 0), 'viejo2026': ('2026-09-30', 0),
                   'conpremios2026': ('2026-10-20', 6), 'parcial2026': ('2026-12-05', 1)})
-        self.assertEqual(self.guardian(datetime(2026, 11, 14, 12)), 0)   # día 15
         self.assertEqual(self.guardian(datetime(2026, 11, 15, 12)), 1)
         app = bj.en_app(self.dir.name)
         mal = lambda d, **k: [x.split(':')[1].split()[0] for x in bj.problemas(bj.cargar(self.ruta), d, {}, app, **k)]
-        self.assertEqual(mal(datetime(2026, 11, 15, 12)), ['cortoscali2026'])
-        self.assertEqual(mal(datetime(2026, 12, 28, 12)), ['cortoscali2026', 'parcial2026'])
-        lleno = {'categorias_anunciadas': ['x'], 'fuente_categorias': 'x', 'premios_publicados': 1}
-        self.assertEqual(mal(datetime(2026, 12, 28, 12), cerrados={'parcial2026': lleno}), ['cortoscali2026'])
+        self.assertNotIn('cortoscali2026', mal(datetime(2026, 11, 14, 12)))     # día 15: aún en ventana
+        # sin fecha de corte: FICCI y Tribeca se escaparon por terminar antes de octubre
+        self.assertEqual(mal(datetime(2026, 11, 15, 12)), ['conpremios2026', 'cortoscali2026', 'viejo2026'])
+        self.assertEqual(mal(datetime(2026, 12, 28, 12)), ['conpremios2026', 'cortoscali2026', 'parcial2026', 'viejo2026'])
+
+    def test_cargado_solo_si_la_app_trae_premios(self):
+        self.app({'a2026': ('2026-10-01', 0), 'b2026': ('2026-10-01', 3)})
+        c = lambda f: self.cli('--raiz', self.dir.name, '--cierre', f, 'palmares_cargado', '--evidencia', 'web oficial')
+        self.assertEqual((c('a2026'), c('b2026')), (2, 0))
+        self.app({'b2026': ('2026-10-01', 0)})                                  # se perdió en un armado
+        self.assertIn('SIN PREMIOS: b2026', bj.problemas(bj.cargar(self.ruta), T0, {}, bj.en_app(self.dir.name))[0])
+
+    def test_revisar_las_tres_fuentes_calla_hasta_el_dia_45(self):
+        self.app({'m2026': ('2026-12-05', 0)})
+        rev = lambda dia, *l: self.cli('--raiz', self.dir.name, '--revisado', 'm2026', '--leido', *l, ahora=datetime(2026, 12, dia, 9))
+        self.assertEqual(rev(21, *LEIDO[:2]), 2)
+        self.assertEqual(rev(21, *LEIDO[:2], 'prensa='), 2)
+        self.assertEqual(rev(15, *LEIDO), 0)                                    # dentro de la ventana: no cuenta
+        self.assertEqual(self.guardian(datetime(2026, 12, 21, 12)), 1)
+        self.assertEqual(rev(21, *LEIDO), 0)
+        self.assertEqual(self.guardian(datetime(2027, 1, 19, 12)), 0)
+        self.assertEqual(self.guardian(datetime(2027, 1, 20, 12)), 1)
+
+    def test_sin_palmares_exige_las_tres_fuentes(self):
+        d = datetime(2027, 2, 1, 9)
+        for l in (None, LEIDO[:2], LEIDO + ['radio=x']):
+            with self.assertRaisesRegex(ValueError, 'tres fuentes'):
+                bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'todo leído', d, anteriores={}, leido=l)
+        b = self._f()
+        bj.cierre(b, 'm', 'sin_palmares_publicado', 'todo leído', d, anteriores={}, leido=LEIDO)
+        self.assertEqual(bj.problemas(b, d, {}), [])
+        del b['festivales']['m']['cierre']['leido']
+        self.assertIn('SIN LEER TODO', bj.problemas(b, d, {})[0])
 
     def test_cierre_sin_posts_revisa_la_ventana(self):
         fid = next(iter(bj.ediciones()))
         self.app({fid: ('2026-11-10', 0)})
-        a = ('--raiz', self.dir.name, '--cierre', fid, 'sin_palmares_publicado', '--evidencia', 'todo leído')
+        a = ('--raiz', self.dir.name, '--cierre', fid, 'sin_palmares_publicado', '--evidencia', 'todo leído', '--leido', *LEIDO)
         self.assertEqual(self.cli(*a), 2)                                      # T0: día 6
         self.assertEqual(self.cli(*a, ahora=datetime(2027, 3, 1)), 0)
 
@@ -155,7 +186,7 @@ class Bandeja(unittest.TestCase):
 
     def test_sin_palmares_espera_lo_que_tardo_la_edicion_anterior(self):
         ant = {'m': {'cierre': '2025-12-05', 'ganadores': '2025-12-23', 'fuente': 'x'}}
-        cerrar = lambda d, a: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'todo leído', datetime(2026, 12, d, 9), anteriores=a)
+        cerrar = lambda d, a: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'todo leído', datetime(2026, 12, d, 9), anteriores=a, leido=LEIDO)
         with self.assertRaisesRegex(ValueError, 'edición anterior'):
             cerrar(31, {})
         with self.assertRaisesRegex(ValueError, '2026-12-30'):
@@ -165,7 +196,7 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(len(bj.problemas(self._f(), datetime(2026, 12, 31, 9), ant)), 1)
 
     def test_sin_publicar_en_45_dias_se_cierra_sin_edicion_anterior(self):
-        c = lambda d: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'web y redes leídas', d, anteriores={})
+        c = lambda d: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'web y redes leídas', d, anteriores={}, leido=LEIDO)
         with self.assertRaisesRegex(ValueError, 'edición anterior'):
             c(datetime(2027, 1, 19, 9))                                        # día 45
         self.assertEqual(c(datetime(2027, 1, 20, 9))['cierre']['motivo'], 'sin_palmares_publicado')

@@ -19,14 +19,21 @@ Un cierre exige prueba (23 dic 2026: FICGO y Moravia se cerraron sin ella):
     encontrar «premio» o «jurado» en los posts no prueba nada. Si no hay
     convocatoria: `--convocatoria ninguna` y la evidencia dice que se buscó en
     la web, FilmFreeway y Festhome.
-  - sin_palmares_publicado → solo con la ventana vencida y con la edición
-    anterior anotada en `palmares_anterior` de ig-vigia-cuentas.json.
+  - palmares_cargado → solo si el JSON del festival trae premios; el guardián
+    lo vuelve a comprobar en cada corrida.
+  - sin_palmares_publicado → solo con la ventana vencida y tras leer las TRES
+    fuentes (`--leido web=… redes=… prensa=…`); antes de SIGUE días exige además
+    la edición anterior en `palmares_anterior` de ig-vigia-cuentas.json.
   - una salvedad en la evidencia («ojo», «no descartado») no cierra.
 La ventana es por festival: lo que tardó la edición anterior en publicar
 ganadores + MARGEN, y nunca menos de TERMINADO. Cuenta para TODO festival de la
 app, haya o no un post suyo en la bandeja (28 dic 2026: Guatapé publicó ganadores
 a los 9 días y Cortos Cali a los 10; el vigía miraba 8 y nadie avisó). Lo que sale de la ventana sin
-cierre firme se sigue mirando hasta SIGUE días. Un cierre equivocado se deshace
+cierre firme se sigue mirando hasta SIGUE días. El guardián reclama a TODO
+festival terminado de la app, sin fecha de corte (28 dic 2026: con corte en
+octubre y leyendo solo Instagram, siete palmarés publicados —FICCI, Tribeca,
+Olhar…— nunca se cargaron). Al salir de la ventana calla si hay
+`--revisado <fid> --leido web=… redes=… prensa=…`; a los SIGUE días exige el cierre. Un cierre equivocado se deshace
 con `--reabrir <fid> --hasta AAAA-MM-DD --evidencia …`.
 
 `--guardian` sale con código 1 si algo quedó colgado (ver `problemas`).
@@ -43,13 +50,10 @@ RUTA = os.environ.get('OTROFESTIV_BANDEJA') or os.path.expanduser('~/.otrofestiv
 TERMINADO = 15     # ventana mínima, en días después del fin (era 8: 28 dic)
 MARGEN = 7         # días que se suman a lo que tardó la edición anterior
 SIGUE = 45         # tope para lo que sale de la ventana sin cierre firme
-# El guardián exige cierre a todo festival de la app terminado desde VIGILA. Con
-# palmarés publicado y sin cierre solo pasa lo anterior a CIERRE_SIEMPRE: un
-# palmarés puede estar parcial (Villa del Cine, 21 oct).
-VIGILA = '2026-10-01'
-CIERRE_SIEMPRE = '2026-12-01'
+# Dónde se busca un palmarés: cuatro de los siete que faltaban salieron en la web
+# o la prensa y no en Instagram (28 dic).
+LEER = ('web', 'redes', 'prensa')
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CERRADOS = os.path.expanduser('~/.otrofestiv/palmares-cerrados.json')
 CUENTAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ig-vigia-cuentas.json')
 SALVEDAD = re.compile(r'\bojo\b|\bno\b[^.;]{0,25}\bdescart|\bsin descartar|\bsalvedad|\bquiz[aá]s?\b|\btal vez\b'
                       r'|\bpodr[ií]an?\b|\bpuede que\b|\b(falta|sin|por) confirmar|\bno (es|est[aá]) segur', re.I)
@@ -220,6 +224,25 @@ def _sin_prueba(motivo, evidencia, convocatoria):
     return None
 
 
+def lecturas(leido):
+    """['web=…', 'redes=…', 'prensa=…'] → dict; ValueError si falta una."""
+    d = {k.strip().lower(): v.strip() for k, _, v in (x.partition('=') for x in leido or ())}
+    faltan = [k for k in LEER if not d.get(k)]
+    if faltan or set(d) - set(LEER):
+        raise ValueError('--leido exige las tres fuentes, web=… redes=… prensa=…, con qué se leyó en cada una'
+                         + (f' (falta {", ".join(faltan)})' if faltan else ''))
+    return d
+
+
+def revisado(b, fid, leido, ahora):
+    """Se buscó en las tres fuentes y todavía no hay ganadores."""
+    f = b['festivales'].get(fid)
+    if not (f or {}).get('fin'):
+        raise ValueError(f'{fid} no es un festival de la app ni de la bandeja')
+    f['revision'] = {'fecha': _iso(ahora), 'leido': lecturas(leido)}
+    return f
+
+
 def reabrir(b, fid, hasta, evidencia, ahora):
     if not (evidencia or '').strip():
         raise ValueError('--evidencia es obligatoria: por qué el cierre estaba mal')
@@ -233,7 +256,7 @@ def reabrir(b, fid, hasta, evidencia, ahora):
     return f
 
 
-def cierre(b, fid, motivo, evidencia, ahora, convocatoria=None, anteriores=None):
+def cierre(b, fid, motivo, evidencia, ahora, convocatoria=None, anteriores=None, leido=None, premios=0):
     if motivo not in CIERRES:
         raise ValueError(f'cierre inválido: {motivo} (uno de {", ".join(CIERRES)})')
     if not (evidencia or '').strip():
@@ -246,7 +269,10 @@ def cierre(b, fid, motivo, evidencia, ahora, convocatoria=None, anteriores=None)
     falta = _sin_prueba(motivo, evidencia, convocatoria)
     if falta:
         raise ValueError(falta)
+    if motivo == 'palmares_cargado' and not premios:
+        raise ValueError(f'el JSON de {fid} no trae premios: primero se cargan')
     if motivo == 'sin_palmares_publicado':
+        leido = lecturas(leido)
         anteriores = ediciones() if anteriores is None else anteriores
         fin = (b['festivales'].get(fid) or {}).get('fin')
         # Juan, 28 dic 2026: quien no publica sus ganadores en su web o sus redes no
@@ -261,10 +287,12 @@ def cierre(b, fid, motivo, evidencia, ahora, convocatoria=None, anteriores=None)
     f['cierre'] = {'motivo': motivo, 'evidencia': evidencia.strip(), 'fecha': _iso(ahora)}
     if motivo == 'no_compite':
         f['cierre']['convocatoria'] = convocatoria.strip()
+    if motivo == 'sin_palmares_publicado':
+        f['cierre']['leido'] = leido
     return f
 
 
-def problemas(b, ahora, anteriores=None, app=None, cerrados=None):
+def problemas(b, ahora, anteriores=None, app=None):
     """Lista de textos: todo lo que deja al guardián en rojo. `app` (de `en_app`)
     suma los festivales que nunca metieron un post en la bandeja."""
     out = []
@@ -289,22 +317,29 @@ def problemas(b, ahora, anteriores=None, app=None, cerrados=None):
                 out.append(f'{p["estado"].upper()} QUE LA FICHA NO SOSTIENE: {tag} — {freno}')
     hoy = ahora.date()
     anteriores = ediciones() if anteriores is None else anteriores
-    import ig_vigia
     fests = {fid: dict(f) for fid, f in b['festivales'].items()}
     for fid, a in (app or {}).items():
-        if fid not in fests and (a['fin'] < VIGILA or a['premios'] and a['fin'] < CIERRE_SIEMPRE
-                                 or ig_vigia.palmares_completo(fid, cerrados)):
-            continue
         fests.setdefault(fid, {}).setdefault('fin', a['fin'])
     for fid, f in sorted(fests.items()):
         fin = f.get('fin')
-        if not fin or cierre_firme(f):
+        if not fin:
+            continue
+        if cierre_firme(f):
+            c = f['cierre']
+            if c['motivo'] == 'palmares_cargado' and app is not None and not (app.get(fid) or {}).get('premios'):
+                out.append(f'CERRADO COMO CARGADO Y SIN PREMIOS: {fid} — el JSON del festival no trae palmarés')
+            if c['motivo'] == 'sin_palmares_publicado' and set(c.get('leido') or ()) != set(LEER):
+                out.append(f'CIERRE SIN LEER TODO: {fid} — volver a cerrar con --leido web=… redes=… prensa=…')
             continue
         ult = vence(fid, fin, f, anteriores)
+        rev = (f.get('revision') or {}).get('fecha')
+        if rev and _dia(rev) > ult and se_mira(fid, fin, hoy, b, anteriores):
+            continue
         if hoy > ult:
             que = 'CIERRE CON SALVEDAD' if f.get('cierre') else 'SIN CIERRE'
             out.append(f'{que}: {fid} salió de la ventana (fin {fin}, se esperaba hasta el {ult}) — '
-                       f'--cierre {fid} {"|".join(CIERRES)} --evidencia …')
+                       f'--cierre {fid} {"|".join(CIERRES)} --evidencia …'
+                       + (f', o --revisado {fid} --leido …' if se_mira(fid, fin, hoy, b, anteriores) else ''))
     return out
 
 
@@ -319,8 +354,10 @@ def main(argv=None):
     g.add_argument('--aplicado', metavar='SHORTCODE')
     g.add_argument('--cierre', nargs=2, metavar=('FID', 'MOTIVO'))
     g.add_argument('--reabrir', metavar='FID')
+    g.add_argument('--revisado', metavar='FID')
     g.add_argument('--guardian', action='store_true')
     ap.add_argument('--evidencia')
+    ap.add_argument('--leido', nargs='+', metavar='FUENTE=QUÉ', help='web=… redes=… prensa=…')
     ap.add_argument('--por-que', dest='por_que')
     ap.add_argument('--pr')
     ap.add_argument('--convocatoria', help='URL donde se leyó la convocatoria, o «ninguna»')
@@ -334,11 +371,7 @@ def main(argv=None):
             print(json.dumps(res, ensure_ascii=False, indent=1))
             return 0
         if a.guardian:
-            cerrados = {}
-            if os.path.exists(CERRADOS):
-                with open(CERRADOS) as f:
-                    cerrados = json.load(f)
-            mal = problemas(b, ahora, app=en_app(a.raiz), cerrados=cerrados)
+            mal = problemas(b, ahora, app=en_app(a.raiz))
             for m in mal:
                 print('✗', m)
             if mal:
@@ -354,10 +387,14 @@ def main(argv=None):
             r = reabrir(b, a.reabrir, a.hasta, a.evidencia, ahora)
         else:
             # sin posts en la bandeja no había `fin` y la ventana no se revisaba
-            fin = en_app(a.raiz).get(a.cierre[0], {}).get('fin')
-            if fin and not (b['festivales'].get(a.cierre[0]) or {}).get('fin'):
-                b['festivales'].setdefault(a.cierre[0], {})['fin'] = fin
-            r = cierre(b, a.cierre[0], a.cierre[1], a.evidencia, ahora, a.convocatoria)
+            fid = a.revisado or a.cierre[0]
+            app = en_app(a.raiz).get(fid, {})
+            if app.get('fin') and not (b['festivales'].get(fid) or {}).get('fin'):
+                b['festivales'].setdefault(fid, {})['fin'] = app['fin']
+            if a.revisado:
+                r = revisado(b, fid, a.leido, ahora)
+            else:
+                r = cierre(b, fid, a.cierre[1], a.evidencia, ahora, a.convocatoria, leido=a.leido, premios=app.get('premios'))
     except ValueError as e:
         print(f'✗ {e}', file=sys.stderr)
         return 2

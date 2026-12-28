@@ -48,7 +48,6 @@ import bandeja  # noqa: E402
 CONFIG = os.path.join(RAIZ, 'src', 'config.js')
 CUENTAS = os.path.join(RAIZ, 'pipeline', 'ig-vigia-cuentas.json')
 ESTADO = os.path.expanduser('~/.otrofestiv/ig-vigia-estado.json')
-CERRADOS = os.path.expanduser('~/.otrofestiv/palmares-cerrados.json')
 SALIDA = os.path.join(RAIZ, 'fuentes', 'ig-vigia')
 
 CAMINO = 7        # días antes del inicio en que se empieza a mirar
@@ -110,14 +109,7 @@ def festivales_config(texto):
     return out
 
 
-def palmares_completo(fid, cerrados):
-    """palmares-cerrados.json solo cierra con la lista de categorías del festival
-    y premios publicados: «no compite» no va ahí, va en la bandeja con su convocatoria."""
-    c = (cerrados or {}).get(fid) or {}
-    return bool(c.get('categorias_anunciadas') and c.get('fuente_categorias') and c.get('premios_publicados'))
-
-
-def vigilados(config, cuentas, ahora, cerrados=None, band=None):
+def vigilados(config, cuentas, ahora, band=None):
     """Lista de {id, cuenta, tier} que tocan hoy. tier: 'vivo' (en curso o
     empieza mañana: cada corrida) | 'camino' | 'terminado' (una vez al día)."""
     fests = dict(config)
@@ -141,10 +133,8 @@ def vigilados(config, cuentas, ahora, cerrados=None, band=None):
             # posts nuevos (~US$0,003 por cuenta): mirar 3 veces al día una cuenta
             # que publica una selección por semana era casi todo el gasto (26 oct).
             out.append({'id': fid, 'cuenta': f['cuenta'], 'tier': 'camino', 'fin': f['fin'], 'pre': bool(f.get('pre'))})
-        elif fin < hoy and not palmares_completo(fid, cerrados) and bandeja.se_mira(fid, f['fin'], hoy, band, anteriores):
-            # Terminado: solo se mira por el palmarés. Si el vigía lo declaró
-            # COMPLETO (todas las categorías anunciadas tienen ganadora publicada,
-            # con evidencia en palmares-cerrados.json) deja de mirarse.
+        elif fin < hoy and bandeja.se_mira(fid, f['fin'], hoy, band, anteriores):
+            # Terminado: solo se mira por el palmarés, hasta su cierre en la bandeja.
             out.append({'id': fid, 'cuenta': f['cuenta'], 'tier': 'terminado', 'fin': f['fin'],
                         'tarde': hoy > bandeja.vence(fid, f['fin'], band['festivales'].get(fid), anteriores)})
     return out
@@ -762,9 +752,8 @@ def main():
     a = ap.parse_args()
     ahora = datetime.fromisoformat(a.hoy) if a.hoy else datetime.now()
     estado = json.load(open(ESTADO)) if os.path.exists(ESTADO) else {}
-    cerrados = json.load(open(CERRADOS)) if os.path.exists(CERRADOS) else {}
     band = bandeja.cargar(bandeja.RUTA)
-    vig = vigilados(festivales_config(open(CONFIG).read()), json.load(open(CUENTAS)), ahora, cerrados, band)
+    vig = vigilados(festivales_config(open(CONFIG).read()), json.load(open(CUENTAS)), ahora, band)
     ahora_toca = [v for v in vig if toca(v, estado, ahora)]
     HISTORIAL.update(v['cuenta'] for v in vig if v.get('pre'))
     faltan = sin_cuenta(festivales_config(open(CONFIG).read()), json.load(open(CUENTAS)), ahora, band=band)
