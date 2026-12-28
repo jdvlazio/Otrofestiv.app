@@ -392,11 +392,12 @@ export function searchQuery(){
     +'<div class="search-item-info"><div class="search-item-title">'+_q(label)+'</div>'
     +(meta?'<div class="search-item-meta">'+meta+'</div>':'')+'</div>'
     +'<div class="search-item-arrow">›</div></div>';
+  const _proba=()=>`<div class="search-section-hdr">${t('search_proba')}</div>`+_ejemplos().map(e=>_row(`data-action="searchUsar" data-texto="${_q(e.texto)}"`,e.icono,e.texto,e.meta)).join('');
   if(!q){
     const rec=storage.getBuscadas();
     results.innerHTML = rec.length?`<div class="search-section-hdr search-rec">${t('search_recientes')}<button data-action="searchBorrar">${t('search_borrar')}</button></div>`
       +rec.map(x=>_row(`data-action="searchUsar" data-texto="${_q(x)}"`,ICONS.history,x,'')).join('')
-      :`<div class="search-section-hdr">${t('search_proba')}</div>`+_ejemplos().map(e=>_row(`data-action="searchUsar" data-texto="${_q(e.texto)}"`,e.icono,e.texto,e.meta)).join('');
+      :_proba();
     return;
   }
 
@@ -421,7 +422,7 @@ export function searchQuery(){
   const _gruposAntes=!vistas.some(o=>o.titulo);
 
   if(!matches.length&&!g.personas.length&&!g.lugares.length&&!g.dias.length){
-    results.innerHTML = `<div class="search-empty">${emptyState(ICONS.search,t('search_sin_res_para')+' “'+_q(q)+'”')}</div>`;
+    results.innerHTML = `<div class="search-empty">${emptyState(ICONS.search,t('search_sin_res_para')+' “'+_q(q)+'”')}</div>`+_proba(); // sin salida no: lo que sí entiende el buscador
     return;
   }
 

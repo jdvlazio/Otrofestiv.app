@@ -103,7 +103,7 @@ export function toggleWL(title,e){
     const _antes={watchlist, watched, prioritized};
     state.batchUpdate(_quitarTodas(watchlist, watched, prioritized));
     savePrio();
-    showActionToast(t('toast_fuera_intereses'),t('cta_deshacer'),()=>{
+    showActionToast(_fuera('toast_fuera_intereses',title),t('cta_deshacer'),()=>{
       state.batchUpdate(_antes);
       saveState('wl','watched','prio');
       updateCardState(title);
@@ -344,6 +344,8 @@ export function clearDelay(title,day,time,venue){
 // usuario está actuando sobre algo que ya no existe, y preguntarle "¿seguro?"
 // sería pedirle que confirme la realidad.
 // Con día y hora sale SOLO esa función: la obra puede estar en otra más.
+// Qué salió, con nombre: deshacer a ciegas no sirve.
+const _fuera=(k,title)=>`${t(k)}: ${escXML(parseProgramTitle(title).displayTitle)}`;
 function _dropFromPlan(title,day,time){
   const _sale={title,day,time};
   const {savedAgenda} = state.snapshot();
@@ -360,7 +362,7 @@ function _dropFromPlan(title,day,time){
   // Deshacer en vez de «¿seguro?» (7 oct 2026, Juan): quitar es un toque y el aviso
   // da 6 s de vuelta atrás. Se repone el Plan TAL CUAL estaba (snapshot inmutable)
   // y se olvida el recuerdo de sugerencia que el quitar acaba de dejar.
-  showActionToast(t('toast_fuera_plan'),t('cta_deshacer'),()=>{
+  showActionToast(_fuera('toast_fuera_plan',title),t('cta_deshacer'),()=>{
     commitPlan(()=>savedAgenda);
     state.update('lastRemovedSlots', arr => arr.filter(r=>r._title!==title));
     saveLastSlot();saveSavedAgenda();
