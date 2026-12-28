@@ -46,7 +46,7 @@ class Huecos(Base):
         fechas = [f'2026-10-{d:02d}T10:00:00.000Z' for d in range(8, 12)]
         r = h.anotar('fest', '2026-09-26', '2026-10-12', 'brightdata', fechas, tope=4)
         self.assertTrue(r['cortada'])
-        self.assertEqual(self.tramos('2026-09-26', '2026-10-12'), [('2026-09-26T00:00', '2026-10-08T05:00')])
+        self.assertEqual(self.tramos('2026-09-26', '2026-10-12'), [('2026-09-26T00:00', '2026-10-11T05:00')])   # cualquiera de los 3 más viejos puede ser un fijado
         h.anotar('b', '2026-09-26', '2026-10-12', 'brightdata', fechas, tope=5)   # no topó: cubre todo
         self.assertEqual(self.tramos('2026-09-26', '2026-10-12', 'b'), [])
 
@@ -57,7 +57,36 @@ class Huecos(Base):
         self.assertEqual(self.tramos('2026-11-01', '2026-11-20'), [('2026-11-05T00:00', '2026-11-10T00:00')])
 
 
+def F(ps):
+    return [p['timestamp'] for p in ps]
+
+
 class Rellenar(Base):
+    def por_dia(self, todos, n=12):
+        """Bright Data: filtra por DÍA y devuelve solo los n más recientes, sin avisar."""
+        def leer(c, a, b, tope):
+            return sorted((p for p in todos if a.isoformat()[:10] <= p['timestamp'][:10] <= b.isoformat()[:10]), key=lambda p: p['timestamp'])[-n:]
+        return leer
+
+    def test_mas_de_una_pagina_en_un_dia_queda_como_hueco(self):
+        todos = [post(f'P{i}', f'2026-11-10T{i//2+6:02d}:{i%2*30:02d}:00') for i in range(20)]
+        n, e = h.rellenar('fest', D('2026-11-01'), D('2026-11-15'), [('bd', self.por_dia(todos))])
+        self.assertLess(len(n), 20)
+        self.assertIn('página llena', e[0])
+        self.assertTrue(self.tramos('2026-11-01', '2026-11-15'))
+
+    def test_un_fijado_dentro_del_rango_no_esconde_lo_del_medio(self):
+        fijo = post('FIJO', '2026-11-02T10:00:00')
+        todos = [post(f'P{i}', f'2026-11-{i+5:02d}T10:00:00') for i in range(19)]
+        n, e = h.rellenar('fest', D('2026-11-01'), D('2026-11-30'), [('bd', lambda *a: self.por_dia(todos, 11)(*a) + [fijo])])
+        self.assertEqual((len(n), e), (20, []))
+
+    def test_linea_rota_en_el_registro_no_tumba(self):
+        h.anotar('fest', '2026-11-01', '2026-11-10', 'x', [])
+        with open(h._consultas(), 'a') as f:
+            f.write('{"cuenta": "fe\n')
+        self.assertEqual(len(h.lecturas_de('fest')), 1)
+
     def test_solo_paga_el_hueco_y_despues_nada(self):
         h.anotar('fest', '2026-11-01', '2026-11-10', 'x', [])
         pedidos = []
@@ -135,6 +164,40 @@ class Rellenar(Base):
             self.assertEqual(len(h._brightdata('fest', D('2026-09-21'), D('2026-09-25'), 9)), posts)
             self.assertEqual(len(n), veces)
 
+    def test_si_falla_la_segunda_pregunta_no_se_pierde_el_lote(self):
+        self.addCleanup(setattr, v, '_brightdata', v._brightdata)
+        fila = {'shortcode': 'A', 'user_posted': 'a', 'date_posted': '2026-11-20T20:00:00.000Z', 'discovery_input': {'url': 'https://www.instagram.com/a/'}}
+
+        for segunda in (RuntimeError('502'), []):
+            cola = [[fila], segunda]
+
+            def bd(*a):
+                r = cola.pop(0)
+                if isinstance(r, Exception):
+                    raise r
+                return r
+            v._brightdata = bd
+            r = v.brightdata_por_cuentas(['a', 'b'], {}, D('2026-11-21T09:00'), 'k')
+            n, mal = v.clasificar(r, ['a', 'b'], {})
+            self.assertEqual((len(n['a']), list(mal)), (1, ['b']))
+
+    def test_lo_repetido_tambien_cuenta_para_el_tope(self):
+        est = {'fest': {'consultado': '2026-11-14T09:00:00', 'ultimo_post': '2026-11-14T10:00:00'}}
+        ps = [{**post(str(i), f'2026-11-15T1{i}:00:00', 'otra' if i == 3 else 'fest'), '_cuenta': 'fest'} for i in range(4)]
+        ps.append({**post('viejo', '2026-11-01T10:00:00'), '_cuenta': 'fest'})
+        n, _ = v.clasificar(ps, ['fest'], est)
+        self.assertEqual((len(n['fest']), len(v.CRUDAS['fest'])), (3, 5))
+        self.addCleanup(setattr, h, 'rellenar', h.rellenar)
+        pedidos = []
+        h.rellenar = lambda c, a, b, f: pedidos.append([x for x, _ in f]) or ([], [])
+        v.anotar_lectura('fest', n['fest'], 'brightdata', est, D('2026-11-15T17:00'), {})
+        self.assertEqual(pedidos, [['brightdata']])         # nunca Apify por su cuenta
+
+    def test_ni_el_post_conocido_volvio_no_se_anota(self):
+        est, inf = {'fest': {'consultado': '2026-11-14T09:00:00', 'ultimo_post': '2026-11-14T10:00:00'}}, {}
+        v.anotar_lectura('fest', [], 'brightdata', est, D('2026-11-15T17:00'), inf, [])
+        self.assertEqual((inf, h.lecturas_de('fest')), ({'SIN_CONFIRMAR': ['fest']}, []))
+
     def test_en_lote_solo_repite_la_vacia(self):
         self.addCleanup(setattr, v, '_brightdata', v._brightdata)
         pedidas, est = [], {'a': {'consultado': '2026-11-20T09:00:00', 'ultimo_post': '2026-11-10T15:00:00'},
@@ -171,11 +234,11 @@ class Vigia(Base):
         def bd(c, a, b, t):
             pedidos.append(c)
             return cinco + [viejo]
-        h.rellenar = lambda c, a, b: real(c, a, b, [('bd', bd)])
-        self.assertEqual(v.anotar_lectura('fest', cinco[:4], 'brightdata', est, D('2026-11-15T17:00'), inf), [])
+        h.rellenar = lambda c, a, b, f: real(c, a, b, [('bd', bd)])
+        self.assertEqual(v.anotar_lectura('fest', cinco[:4], 'brightdata', est, D('2026-11-15T17:00'), inf, F(cinco[:4])), [])
         self.assertEqual((pedidos, inf), ([], {}))
         os.remove(h._consultas())
-        mas = v.anotar_lectura('fest', cinco, 'brightdata', est, D('2026-11-15T17:00'), inf)
+        mas = v.anotar_lectura('fest', cinco, 'brightdata', est, D('2026-11-15T17:00'), inf, F(cinco))
         self.assertEqual([m['shortCode'] for m in mas], ['viejo'])
         self.assertEqual(self.tramos('2026-11-15T08:00', '2026-11-15T17:00'), [])
 
@@ -188,8 +251,8 @@ class Vigia(Base):
         cinco = [post(str(i), f'2026-11-15T1{i+5}:00:00') for i in range(5)]
         est, inf = {'fest': {'consultado': '2026-11-14T09:00:00'}}, {}
         self.addCleanup(setattr, h, 'rellenar', h.rellenar)
-        h.rellenar = lambda c, a, b: ([], ['bd: 502'])
-        v.anotar_lectura('fest', cinco, 'brightdata', est, D('2026-11-15T17:00'), inf)
+        h.rellenar = lambda c, a, b, f: ([], ['bd: 502'])
+        v.anotar_lectura('fest', cinco, 'brightdata', est, D('2026-11-15T17:00'), inf, [p['timestamp'] for p in cinco])
         self.assertIn('fest', inf['HUECOS'])
         self.assertTrue(self.tramos('2026-11-14T08:00', '2026-11-15T17:00'))
 
@@ -203,7 +266,7 @@ class Importar(Base):
         filas = [self.fila('A', '2026-10-08T00:00:00.000Z'), self.fila('B', '2026-10-09T00:00:00.000Z')]
         self.assertEqual(h.importar([['fest', '', filas], {'error': 'x'}]), {'posts': 2, 'nuevos': 2, 'lecturas': 1})
         self.assertEqual(h.importar(filas), {'posts': 2, 'nuevos': 0, 'lecturas': 0})
-        self.assertEqual(self.tramos('2026-09-26', '2026-10-12'), [('2026-09-26T00:00', '2026-10-07T19:00')])
+        self.assertEqual(self.tramos('2026-09-26', '2026-10-12'), [('2026-09-26T00:00', '2026-10-08T19:00'), ('2026-10-11T19:00', '2026-10-12T00:00')])
 
     def test_una_fila_suelta_entra_pero_no_prueba_lectura(self):
         self.assertEqual(h.importar(self.fila('A', '2026-10-08T00:00:00.000Z', tope=40)), {'posts': 1, 'nuevos': 1, 'lecturas': 0})

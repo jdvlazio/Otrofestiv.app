@@ -91,6 +91,20 @@ def sin_respuesta(reg):
     return [a['categoria'] for a in reg.get('anunciadas') or [] if historial._plano(a['categoria']) not in hay]
 
 
+def forma(reg):
+    """Qué está mal escrito en un almacén, o None."""
+    if not isinstance(reg, dict) or not isinstance(reg.get('_provenance') or {}, dict):
+        return 'el almacén debe ser un objeto con `_provenance` (objeto) y `palmares` (lista)'
+    for campo, pide in (('palmares', ('categoria', 'titulo')), ('anunciadas', ('categoria', 'fuente')), ('sin_publicar', ('categoria', 'por_que'))):
+        lista = reg.get(campo) or []
+        if not isinstance(lista, list):
+            return f'`{campo}` debe ser una lista'
+        for x in lista:
+            if not isinstance(x, dict) or not all(isinstance(x.get(k), str) for k in pide):
+                return f'en `{campo}` cada fila lleva {" y ".join(pide)} como texto: {json.dumps(x, ensure_ascii=False)[:120]}'
+    return None
+
+
 def problemas(alm, app, deuda=SIN_FUENTE, sin_almacen=SIN_ALMACEN, fines=None):
     out = []
     for fid, premios in app.items():
@@ -99,14 +113,20 @@ def problemas(alm, app, deuda=SIN_FUENTE, sin_almacen=SIN_ALMACEN, fines=None):
         if fid in sin_almacen and (fid in alm or not premios):
             out.append(f'{fid}: ya tiene almacén; sacarlo de SIN_ALMACEN')
     for fid, reg in alm.items():
+        mala = forma(reg)
+        if mala:
+            out.append(f'{fid}: {mala}')
+            continue
         premios = reg.get('palmares') or []
+        if fid not in app:
+            out.append(f'{fid}: hay almacén y ningún festival de la app se llama así')
         if fid in app and para_app(premios) != app[fid]:
             out.append(f'{fid}: el almacén tiene {len(premios)} premios y la app {len(app[fid])}, o no dicen lo mismo — republicar')
         if premios and 'anunciadas' not in reg and (fines or {}).get(fid, '') >= CORTE:
             out.append(f'{fid}: falta `anunciadas`: qué categorías dijo el festival que iba a premiar, para saber si están todas')
         vistos = set()
         for p in premios:
-            k = tuple(historial._plano(p.get(c)) for c in ('categoria', 'nivel', 'titulo', 'autoria', 'premio'))
+            k = tuple(str(p.get(c) or '').strip().casefold() for c in ('categoria', 'nivel', 'titulo', 'autoria', 'premio'))
             if k in vistos:
                 out.append(f'{fid}: premio repetido «{p["titulo"]}» en «{p["categoria"]}»')
             vistos.add(k)

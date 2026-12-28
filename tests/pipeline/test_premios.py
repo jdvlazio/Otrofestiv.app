@@ -56,7 +56,13 @@ class Almacen(unittest.TestCase):
         self.assertEqual(mal({'f': reg}, fines={'f': '2026-12-08'}), [])
         self.assertEqual(mal({'f': {**reg, 'anunciadas': []}}, fines={'f': '2027-02-01'}), [])
 
+    def test_mal_escrito_se_dice_y_no_revienta(self):
+        for reg in ([], {'_provenance': 'x'}, {'palmares': [{'categoria': 'x'}]}, {'anunciadas': [{'categoria': 'x', 'fuente': [U]}]}):
+            self.assertEqual(len(p.problemas({'f': reg}, {'f': []}, frozenset(), frozenset())), 1)
+        self.assertIn('ningún festival', mal({'mal-escrito': {'palmares': [premio(fuente=U)]}}, {})[0])
+
     def test_repetido(self):
+        self.assertEqual(mal({'f': {'palmares': [premio('東京', fuente=U), premio('Москва', fuente=U)]}}), [])
         self.assertIn('repetido', mal({'f': {'palmares': [premio(fuente=U), premio(fuente=U)]}})[0])
         self.assertEqual(mal({'f': {'palmares': [premio(fuente=U), premio(c='Mejor guion', fuente=U)]}}), [])
 

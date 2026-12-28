@@ -258,9 +258,13 @@ def apify_por_cuenta(cuentas, estado, ahora, token):
     return [it for lote in lotes for it in lote]
 
 
+CRUDAS = {}       # cuenta → fechas de TODO lo que devolvió la última lectura (también lo repetido)
+
+
 def clasificar(items, cuentas, estado):
     """Separa por cuenta los posts nuevos y detecta las cuentas que no se leyeron."""
     nuevos = {c: [] for c in cuentas}
+    CRUDAS.update({c: [] for c in cuentas})
     errores = {}
     for it in items:
         if it.get('error') == 'no_items':
@@ -270,6 +274,8 @@ def clasificar(items, cuentas, estado):
             errores[c] = it.get('errorDescription') or it.get('error')
             continue
         c = it.get('ownerUsername')
+        if it.get('_cuenta') in CRUDAS:
+            CRUDAS[it['_cuenta']].append(it.get('timestamp'))
         if c not in nuevos:
             # Post colaborativo: lo publica otra cuenta CON el festival como
             # coautor (25 oct: la cancelación de «Las pesadillas del siervo»
@@ -279,6 +285,8 @@ def clasificar(items, cuentas, estado):
             c = next((x for x in cuentas if x in coautores), None)
             if not c:
                 continue
+        if not it.get('_cuenta'):
+            CRUDAS[c].append(it.get('timestamp'))
         ult = estado.get(c, {}).get('ultimo_post')
         ts = (it.get('timestamp') or '').replace('Z', '').split('.')[0]
         if ult and ts <= ult:
@@ -548,7 +556,15 @@ def brightdata_confirmado(clave, entrada, espera=8, intentos=100):
     if not vacias:
         return res
     otra = {e['url'].rstrip('/').split('/')[-1] for e in vacias}
-    return [x for x in res if _cuenta_de(x) not in otra] + pedir(vacias)
+    try:
+        dos = pedir(vacias)
+    except Exception as ex:  # noqa: BLE001 — solo fallan las vacías, no el lote (se pagaría dos veces)
+        dos = [{'error': f'segunda pregunta: {ex}', 'input': {'url': e['url']}} for e in vacias]
+    # ni un post ni un «no hay posts»; una fila sin cuenta solo vale si se pidió una sola
+    mudas = set() if dos and len(vacias) == 1 else otra - {_cuenta_de(x) for x in dos}
+    dos += [{'error': 'respuesta vacía dos veces', 'input': {'url': e['url']}} for e in vacias
+            if e['url'].rstrip('/').split('/')[-1] in mudas]
+    return [x for x in res if _cuenta_de(x) not in otra] + dos
 
 
 def desde_dia(c, estado, ahora, nuevas=()):
@@ -569,14 +585,14 @@ def brightdata_por_cuentas(cuentas, estado, ahora, clave, espera=8, intentos=100
                     'start_date': desde_dia(c, estado, ahora, nuevas).strftime('%m-%d-%Y')}
                    for c in cuentas]
         res = brightdata_confirmado(clave, entrada, espera, intentos)
-        items = [brightdata_a_apify(x) for x in res if x.get('shortcode')]
+        items = [{**brightdata_a_apify(x), '_cuenta': _cuenta_de(x)} for x in res if x.get('shortcode')]
         # una fila sin post es un error de ESE perfil (privado, bloqueo…): no se leyó;
         # la que avisa que no hay posts en el rango es «sin novedades»
         malos = {}
         for x in res:
             if x.get('shortcode'):
                 continue
-            u = ((x.get('input') or {}).get('url') or '').rstrip('/').split('/')[-1]
+            u = _cuenta_de(x)
             txt = str(x.get('error') or x.get('warning') or '')
             if u and not es_sin_novedades(txt):
                 malos[u] = txt or 'fila sin post'
@@ -769,24 +785,30 @@ def vigilar_salas(salas, estado, ahora, fuentes, informe):
                                             'texto': it.get('caption') or ''})
 
 
-def anotar_lectura(c, nuevos, via, estado, ahora, informe):
+def anotar_lectura(c, nuevos, via, estado, ahora, informe, crudas=None):
     """Historial (28 dic 2026): deja escrito qué rango de la cuenta quedó leído. Si
-    la fuente topó su límite con todo nuevo, lo anterior no llegó: se pide ya, y si
-    no se puede queda como hueco (HUECOS) en vez de perderse callado."""
+    la respuesta vino llena, lo anterior pudo no llegar: se pide ya (solo a Bright
+    Data, gratis), y si no se puede queda como hueco (HUECOS), no callado."""
     import historial
-    antes = estado.get(c, {}).get('consultado')
-    d = datetime.fromisoformat(desde([c], estado, ahora, HISTORIAL if via == 'brightdata' else ()))
-    tope = LOBSTR_LIMITE if via == 'lobstr' else HISTORIAL_LIMITE if via == 'brightdata' and c in HISTORIAL and not antes else LIMITE
-    historial.anotar(c, d.isoformat(), ahora.isoformat(timespec='seconds'), via, [it.get('timestamp') for it in nuevos], tope, ahora)
-    mas = []
-    if len(nuevos) >= tope:
-        tengo = {it['shortCode'] for it in nuevos}
-        mas, errores = historial.rellenar(c, d, ahora)
-        mas = [it for it in mas if it['shortCode'] not in tengo]
-        if errores:
-            informe.setdefault('HUECOS', {})[c] = errores
-        else:
-            informe.setdefault('HUECOS_RELLENADOS', {})[c] = len(mas)
+    e = estado.get(c, {})
+    crudas = CRUDAS.get(c, []) if crudas is None else crudas
+    nueva = c in HISTORIAL and not e.get('consultado')
+    d = desde_dia(c, estado, ahora, HISTORIAL) if via == 'brightdata' else datetime.fromisoformat(desde([c], estado, ahora))
+    if via == 'brightdata' and not crudas and e.get('ultimo_post') and not nueva:
+        # se pidió desde un post conocido y ni ese volvió: no prueba nada. Mañana
+        # se pide otra vez desde el mismo post.
+        informe.setdefault('SIN_CONFIRMAR', []).append(c)
+        return []
+    tope = LOBSTR_LIMITE if via == 'lobstr' else HISTORIAL_LIMITE if via == 'brightdata' and nueva else LIMITE
+    if not historial.anotar(c, d.isoformat(), ahora.isoformat(timespec='seconds'), via, crudas, tope, ahora)['cortada']:
+        return []
+    tengo = {it['shortCode'] for it in nuevos}
+    mas, errores = historial.rellenar(c, d, ahora, (('brightdata', historial._brightdata),))
+    if errores:
+        informe.setdefault('HUECOS', {})[c] = errores
+    mas = [it for it in mas if it['shortCode'] not in tengo]
+    if not errores:
+        informe.setdefault('HUECOS_RELLENADOS', {})[c] = len(mas)
     return mas
 
 
@@ -846,7 +868,10 @@ def main():
                 informe['ALERTA_FALLOS_SEGUIDOS'][c] = e['fallos']
             continue
         e['fallos'] = 0
-        nuevos[c] += anotar_lectura(c, nuevos[c], informe['via'][c], estado, ahora, informe)
+        try:
+            nuevos[c] += anotar_lectura(c, nuevos[c], informe['via'][c], estado, ahora, informe)
+        except Exception as ex:  # noqa: BLE001 — sin registro queda como hueco; la corrida sigue
+            informe.setdefault('HUECOS', {})[c] = [f'no se pudo anotar la lectura: {ex}']
         e['consultado'] = ahora.isoformat(timespec='seconds')
         for it in sorted(nuevos[c], key=lambda x: x.get('timestamp', '')):
             ts = it['timestamp'].replace('Z', '').split('.')[0]

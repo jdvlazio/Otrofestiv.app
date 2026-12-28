@@ -42,6 +42,8 @@ TOPE = 100         # posts por hueco: llegar a él también se anota como corte
 PAGINA = 12        # Bright Data a veces trae solo la primera página del perfil y
                    # no avisa (@quibdoafricafilmfestival, 28 dic: pedido desde el
                    # 10 sep, 12 posts, el más viejo del 3 oct)
+FIJADOS = 3        # un perfil puede fijar hasta 3 posts viejos: en una página llena no
+                   # se sabe cuáles son, y el «más viejo» podría ser uno de ellos
 RONDAS = 8
 MARGEN = timedelta(minutes=1)   # más ancho escondía lo publicado en ráfaga entre dos lecturas
 ANTES = 7          # días antes del inicio desde los que se exige lectura
@@ -79,16 +81,27 @@ def _iso(d):
 
 # ── lecturas de una cuenta ───────────────────────────────────────────────────
 
+def _llena(n, tope):
+    return n >= min(tope or PAGINA, PAGINA)
+
+
+def _suelo(fechas):
+    """Hasta dónde prueba una página llena, descontando los posibles fijados."""
+    return sorted(fechas)[min(FIJADOS, len(fechas) - 1)]
+
+
 def anotar(cuenta, desde, hasta, via, traidos, tope=None, ahora=None):
     """Deja constancia de una lectura. `traidos`: fechas de TODOS los posts que
-    devolvió la fuente. Si llegó al tope o llenó una página, solo cuenta desde el
-    más viejo: por lo anterior hay que preguntar aparte (`_bajar_hasta`)."""
-    fechas = sorted(_local(f) for f in traidos if f)
-    cortada = len(fechas) >= min(tope or PAGINA, PAGINA)
-    if cortada:
-        desde = max(ts(desde), fechas[0])
-    r = {'cuenta': cuenta.lower(), 'desde': ts(desde), 'hasta': ts(hasta), 'via': via, 'posts': len(fechas),
-         'ultimo_post': fechas[-1] if fechas else None, 'cortada': cortada,
+    devolvió la fuente, no solo los nuevos. Si llegó al tope o llenó una página,
+    solo cuenta la parte reciente (`_suelo`): lo anterior se pregunta aparte."""
+    fechas = [_local(f) for f in traidos if f]
+    cortada = _llena(len(fechas), tope)
+    return _registrar(cuenta, max(ts(desde), _suelo(fechas)) if cortada else ts(desde), ts(hasta), via, fechas, cortada, ahora)
+
+
+def _registrar(cuenta, desde, hasta, via, fechas, cortada, ahora=None):
+    r = {'cuenta': cuenta.lower(), 'desde': desde, 'hasta': hasta, 'via': via, 'posts': len(fechas),
+         'ultimo_post': max(fechas, default=None), 'cortada': cortada,
          'cuando': _iso(ahora or datetime.now())}
     if r['desde'] > r['hasta']:
         raise ValueError(f'lectura al revés: {r["desde"]} → {r["hasta"]}')
@@ -103,8 +116,17 @@ def anotar(cuenta, desde, hasta, via, traidos, tope=None, ahora=None):
 def lecturas_de(cuenta):
     if not os.path.exists(_consultas()):
         return []
+    out = []
     with open(_consultas(), encoding='utf-8') as f:
-        return [r for r in map(json.loads, filter(str.strip, f)) if r['cuenta'] == cuenta.lower()]
+        for n, l in enumerate(f, 1):
+            try:
+                r = json.loads(l)
+            except ValueError:      # una línea rota no prueba nada, y no tumba al vigía
+                print(f'⚠ {_consultas()}:{n} rota', file=sys.stderr)
+                continue
+            if r['cuenta'] == cuenta.lower():
+                out.append(r)
+    return out
 
 
 def huecos(cuenta, desde, hasta):
@@ -195,11 +217,12 @@ def importar(datos, ahora=None):
             k = (d['url'].rstrip('/').split('/')[-1], d['start_date'], d.get('end_date') or '', int(d.get('num_of_posts') or 0))
             pedidos.setdefault(k, []).append(it.get('timestamp'))
     dia = lambda s: datetime.strptime(s, '%m-%d-%Y')
+    cierre = lambda s: dia(s) - timedelta(hours=5)      # la fuente corta en UTC
     hechas = 0
     for (cta, ini, fin, tope), fechas in pedidos.items():
         # sin fecha final no se sabe hasta cuándo se leyó: vale hasta el último post
         ultimo = max(map(_local, fechas))
-        hasta = max(ultimo, min(_iso(dia(fin)), _iso(ahora or datetime.now()))) if fin else ultimo
+        hasta = max(ultimo, min(_iso(cierre(fin)), _iso(ahora or datetime.now()))) if fin else ultimo
         r = {'desde': _iso(dia(ini)), 'hasta': hasta}
         previa = [l for l in lecturas_de(cta) if l['via'] == 'importada' and l['hasta'] == ts(hasta) and l['posts'] == len(fechas)]
         if previa or r['desde'] >= r['hasta']:
@@ -262,10 +285,10 @@ def _brightdata(cuenta, a, b, tope):
     clave = os.environ.get('BRIGHTDATA_API_KEY')
     if not clave:
         raise RuntimeError('falta BRIGHTDATA_API_KEY')
-    # `end_date` por día: se pide uno más para no perder el último
+    # `end_date` va por día y en UTC: se pasa a UTC y se pide un día más
     res = v.brightdata_confirmado(clave,
                         [{'url': f'https://www.instagram.com/{cuenta}/', 'num_of_posts': tope,
-                          'start_date': f'{a:%m-%d-%Y}', 'end_date': f'{b + timedelta(days=1):%m-%d-%Y}'}])
+                          'start_date': f'{a:%m-%d-%Y}', 'end_date': f'{b + timedelta(days=1, hours=5):%m-%d-%Y}'}])
     items = [normalizar(x) for x in res if x.get('shortcode')]
     if not items:
         malos = [str(x.get('error') or x.get('warning') or 'fila sin post') for x in res]
@@ -288,27 +311,27 @@ def _apify(cuenta, a, b, tope):
 
 
 def _bajar_hasta(cuenta, a, b, via, leer, tope, nuevos):
-    """Lee el hueco de lo reciente a lo viejo. Cada respuesta solo prueba hasta su
-    post más viejo; el tramo anterior se pregunta aparte, y esa pregunta tiene que
+    """Lee el hueco de lo reciente a lo viejo. Una página llena solo prueba hasta
+    `_suelo`; el tramo anterior se pregunta aparte, y esa pregunta tiene que
     devolver otra vez el post conocido: si no, la fuente no estaba mirando."""
-    fin, visto = b, None
+    ini, fin, visto = _iso(a), _iso(b), None
     for _ in range(RONDAS):
-        items = leer(cuenta, a, fin, tope)
+        items = leer(cuenta, a, datetime.fromisoformat(fin), tope)
         nuevos += [i for i in items if guardar_post(i)]
-        fechas = [i.get('timestamp') for i in items if i.get('timestamp')]
-        # un post fijado, mucho más viejo que lo pedido, no prueba nada
-        dentro = [f for f in fechas if _iso(a - timedelta(days=2)) <= _local(f) <= _iso(fin)]
-        if visto and not dentro:
+        fechas = [_local(i['timestamp']) for i in items if i.get('timestamp')]
+        if visto and visto not in fechas:
             raise RuntimeError(f'no devolvió ni el post ya conocido del {visto[:10]}: no es creíble')
-        viejo = min(map(_local, dentro), default=None)
-        if viejo and viejo > _iso(a) and viejo != visto:
-            anotar(cuenta, viejo, _iso(fin), via, dentro, tope)
-            fin, visto = datetime.fromisoformat(viejo), viejo
-            continue
-        if len(items) >= tope:
-            raise RuntimeError(f'{tope} posts y ninguno más viejo: el hueco sigue')
-        anotar(cuenta, _iso(a), _iso(fin), via, dentro, tope)
-        return
+        llena = _llena(len(items), tope)
+        # un post fijado, mucho más viejo que lo pedido, no prueba nada
+        dentro = [f for f in fechas if _iso(a - timedelta(days=2)) <= f <= fin]
+        suelo = _suelo(fechas) if llena and fechas else min(dentro, default=ini)
+        if llena and suelo >= fin:      # se pide por día: más de una página en un día repite la misma
+            raise RuntimeError(f'página llena sin bajar del {fin[:10]}: el hueco sigue')
+        if suelo <= ini or suelo == visto:
+            _registrar(cuenta, ini, fin, via, dentro, llena)
+            return
+        _registrar(cuenta, suelo, fin, via, dentro, llena)
+        fin = visto = suelo
     raise RuntimeError(f'{RONDAS} rondas y no se llegó al {a:%Y-%m-%d}')
 
 
