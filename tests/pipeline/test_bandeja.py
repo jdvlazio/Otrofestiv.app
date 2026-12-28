@@ -164,6 +164,12 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(bj.problemas(self._f(), datetime(2026, 12, 30, 9), ant), [])
         self.assertEqual(len(bj.problemas(self._f(), datetime(2026, 12, 31, 9), ant)), 1)
 
+    def test_sin_publicar_en_45_dias_se_cierra_sin_edicion_anterior(self):
+        c = lambda d: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'web y redes leídas', d, anteriores={})
+        with self.assertRaisesRegex(ValueError, 'edición anterior'):
+            c(datetime(2027, 1, 19, 9))                                        # día 45
+        self.assertEqual(c(datetime(2027, 1, 20, 9))['cierre']['motivo'], 'sin_palmares_publicado')
+
     def test_una_salvedad_no_cierra(self):
         for ev in ('un palmarés tardío no está descartado', 'Ojo: en 2025 tardaron 18 días', 'no se descarta', 'falta confirmar la gala', 'podrían publicarlo'):
             for motivo in ('sin_palmares_publicado', 'palmares_cargado'):
