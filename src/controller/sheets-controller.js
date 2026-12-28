@@ -389,15 +389,16 @@ export function openPelSheet(title, volver){
       // su checkout directo de tuboleta en el PDF oficial). Fallback: el del festival.
       const _fc=_porComprar[0]||f, _turl=urlCompra(_fc);
       if(!_turl||festivalEnded()||_compraPorFila) return '';
+      const _cualCompra=_porComprar.length===1&&allScr.some(s=>s.is_free===true&&!s._cancelled)?' · '+_coord(_porComprar[0]):''; // gratis + paga: cuál se compra
       if(_tk.ticketing_model==='paid')
-        return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid')}</a>`;
+        return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid').replace(/ →$/,_cualCompra+' →')}</a>`;
       if(_tk.ticketing_model==='mixed'){
         // Festival mixto: ocultar solo si TODAS las funciones del film son gratuitas.
         const _allFree=screenings.length>0&&screenings.every(s=>s.is_free===true);
         if(_allFree) return '';
         // Con link directo por film, CTA directo (sin banner genérico de mixto).
         if(_turl===_fc.ticket_url)
-          return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid')}</a>`;
+          return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid').replace(/ →$/,_cualCompra+' →')}</a>`;
         return `<div class="meta-banner"><div class="meta-banner-dot"></div><div><div class="meta-banner-text">${t('ticket_mixed_body')}</div><a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_mixed_link')}</a></div></div>`;
       }
       return '';
@@ -928,7 +929,9 @@ export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sa
     else _titleEl.textContent=t('conflict_titulo');
   }
 
-  // Botón de reemplazo con nombre exacto
+  // Cada botón nombra su obra: «Agendar» y «Conservar» a secas no decían cuál se queda
+  setEl('cs-replace-btn', `${t('conflict_anadir_btn')} ${_tituloCorto(incomingTitle)}`);
+  setEl('cs-keep-btn', _todas.length===1?`${t('misc_conservar')} ${_tituloCorto(existingEntry._title)}`:t('misc_conservar_plan'));
   // Guardar pendiente para ejecutar al confirmar
   _conflictPending={incomingTitle, incomingScreen, existingEntry, todas:_todas, sale};
 

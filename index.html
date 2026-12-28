@@ -1672,7 +1672,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-btn-replace{width:100%} /* anatomía: regla dueña */
 /* «Ir a las dos» (25 sep 2026): una decisión, no una acción cualquiera — filete ámbar. */
 .conflict-btn-both{width:100%;display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--surf-2);border:1px solid var(--amber-45,rgba(245,158,11,.45));border-radius:var(--r-pill);color:var(--white);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-bold,700);padding:var(--sp-btn);cursor:pointer}
-.conflict-btn-both small{font-size:var(--t-xs);font-weight:var(--w-medium,500);color:var(--gray)}
+.conflict-btn-both small{font-size:var(--t-sm);font-weight:var(--w-medium,500);color:var(--gray)}
 .salir-bar{display:flex;height:5px;border-radius:var(--r-pill);overflow:hidden;background:var(--surf-2);margin:var(--sp-2) 0}
 .salir-bar i{background:var(--white)}.salir-bar s{background:var(--red)}
 .mp-salida{display:inline-flex;align-items:center;margin-left:var(--sp-1);font-size:var(--t-xs);font-weight:var(--w-bold,700);color:var(--white);background:var(--surf-2);border:none;border-radius:var(--r-pill);padding:1px var(--sp-2);cursor:pointer;font-family:var(--font)}
@@ -1744,6 +1744,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    pantalla que ya está abierta — no es aviso ni ventana. Solo sin sesión. */
 /* Base = .link-gray-xs (el enlace gris canónico, regla 5); acá solo el
    acomodo: a la izquierda como la pantalla y 44pt de toque (regla 10). */
+.link-gray-xs.invitar-cuenta{font-size:var(--t-caption)}
 .invitar-cuenta{display:block;width:100%;min-height:44px;padding:0;text-align:left}
 /* Debajo de «Compartir mi festival»: la línea va pegada al botón y se lleva el
    margen que el botón reserva para no quedar bajo la barra de navegación. */
@@ -2923,6 +2924,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* El punto de «ahora» en las FILAS (18 ago 2026): el badge dice QUÉ, el punto
    dice CUÁNDO. Mismo token verde del splash; siempre FUERA del badge. */
 .row-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-left:var(--sp-1);vertical-align:1px;flex-shrink:0}
+.fs-sheet :is(.splash-info-tag,.splash-info-city,.splash-info-dates){font-size:var(--t-caption);color:var(--white-65)} /* como en la portada */
 .splash-info-dates{font-size:var(--t-sm);color:var(--gray2);text-transform:uppercase;letter-spacing:.4px;margin-top:var(--sp-1)}
 .splash-enter-btn{
   width:100%;max-width:300px;
@@ -3132,7 +3134,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 #back-top{
   display:none;
   position:fixed;
-  bottom:calc(52px + env(safe-area-inset-bottom) + 12px);
+  bottom:calc(56px + max(env(safe-area-inset-bottom),20px) + 12px); /* mismo piso que la barra: sin él, la barra lo cortaba */
   right:16px;
   width:44px;height:44px;
   border-radius:50%;
