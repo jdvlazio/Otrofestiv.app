@@ -819,16 +819,15 @@ export function renderFilmAlternatives(state,title,day,time){
   const optsHtml=opts.map(f=>{
     const vc2=vcfg(f.venue);
     const{displayTitle}=parseProgramTitle(f.title);
-    const short=displayTitle.length>28?displayTitle.slice(0,26)+'…':displayTitle;
     const safeTNew=f.title.replace(/"/g,'&quot;').replace(/'/g,"&#39;");
     return`<div class="checkin-opt">
       <div class="js-open-pel" data-title="${safeTNew}" data-stop="1" style="flex-shrink:0;cursor:pointer">${_posterThumb(f,'lb-poster')}</div>
       <div class="checkin-opt-info">
         <div class="checkin-opt-time">${f.time} · ${f.info?abiertaLabel(f):durFmt(f.duration)}</div>
-        <div class="checkin-opt-title">${short}</div>
-        <div class="checkin-opt-venue">${ICONS.pin} ${vc2.short}${sala(f)?' \u00b7 '+sala(f):''}</div>
+        <div class="checkin-opt-title">${tituloCortes(displayTitle)}</div>
+        <div class="checkin-opt-venue">${sedeFila([vc2.short,sala(f)])}</div>
       </div>
-      <div class="checkin-opt-add" data-action="confirmReplace" data-rmtitle="${safeT}" data-rmday="${day}" data-rmtime="${time}" data-newtitle="${safeTNew}" data-day="${f.day}" data-time="${f.time}">${ICONS.plus}</div>
+      <button class="suggestion-add checkin-opt-add" data-action="confirmReplace" data-rmtitle="${safeT}" data-rmday="${day}" data-rmtime="${time}" data-newtitle="${safeTNew}" data-day="${f.day}" data-time="${f.time}">${t('misc_cambiar')}</button>
     </div>`;
   }).join('');
 
@@ -1259,7 +1258,7 @@ export function renderFilmListHTML(state){
     // cae al nombre completo; estas dos —Mi Plan y esta— leían el campo crudo.
     const _sede=f=>vcfg(f.venue).short||f.venue;
     const _otras=new Set(future.map(_sede)).size-1;                          // varios días, varias sedes: se dice
-    const venueStr=next?_sede(next):'', masStr=_otras>0?`&nbsp;${t(_otras===1?'mas_sede':'mas_sedes',{n:_otras})}`:''; // la próxima + cuántas más
+    const venueStr=next?_sede(next):'', masStr=_otras>0?t(_otras===1?'mas_sede':'mas_sedes',{n:_otras}):''; // la próxima + cuántas más
     const durStr=f?.info?abiertaLabel(abiertaVigente(FILMS.filter(x=>x.title===title),simNow())):durFmt(f?.duration);                // abierta: la fase, no los minutos
     const conflictHtml=conflict
       ?`<div class="int-item-conflict">
@@ -1272,7 +1271,7 @@ export function renderFilmListHTML(state){
       <div class="int-item-info">
         <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
         ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
-        <div class="int-item-meta"><span>${venueStr}</span><span>${masStr}${venueStr&&durStr?'&nbsp;· ':''}${durStr}</span></div>
+        <div class="int-item-meta">${datosFila([venueStr,[masStr,durStr].filter(Boolean).join('&nbsp;· ')])}</div>
         <div class="int-item-sec">${_secLabelFull(f?.section||'')}</div>
         ${conflictHtml}
       </div>

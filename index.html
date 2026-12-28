@@ -792,6 +792,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
    (Juan, 31 jul 2026) */
 .avisos-body{display:grid;grid-template-columns:max-content 1fr;column-gap:var(--sp-2);row-gap:var(--sp-2);align-items:baseline;padding:var(--sp-2) var(--sp-4) var(--sp-2) 0}
 .aviso-pill{font-size:var(--t-badge);font-weight:var(--w-display);letter-spacing:.5px;text-transform:uppercase;background:var(--amber-12);color:var(--amber);border-radius:var(--r-md);padding:2px 7px;white-space:nowrap;justify-self:start;font-family:var(--font)}
+.aviso-cual{white-space:nowrap}
 .aviso-txt{font-size:var(--t-caption);color:var(--white);line-height:1.4}
 /* sev-red = el aviso INVALIDA la función (cancelada / movida). Segundo nivel de la
    escala de severidad de la banda: ámbar matiza, rojo invalida. El color no es la
@@ -1572,9 +1573,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .venue-sheet{z-index:9101}
 .venue-sheet-name{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white);line-height:1.25}
 .venue-sheet-addr{font-size:var(--t-caption);color:var(--gray);margin-top:var(--sp-1)}
-.venue-sheet-map{position:relative;height:150px;background:var(--surf-3);border-radius:var(--r);margin-top:var(--sp-4);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.venue-sheet-map svg{width:34px;height:34px;color:var(--amber)}
-.venue-sheet-dir{display:flex;align-items:center;justify-content:center;gap:var(--sp-2);width:100%;margin-top:var(--sp-3)} /* anatomía: regla dueña */
+.venue-sheet-dir{display:flex;align-items:center;justify-content:center;gap:var(--sp-2);width:100%;margin-top:var(--sp-4)} /* anatomía: regla dueña */
 .venue-sheet-dir:active{background:var(--amber-d)}
 .venue-sheet-dir svg{width:15px;height:15px}
 .venue-fn-row{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l);cursor:pointer}
@@ -2087,9 +2086,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .checkin-opt:active{background:var(--card-b)}
 .checkin-opt-info{flex:1;min-width:0}
 .checkin-opt-time{font-size:var(--t-sm);color:var(--amber);font-weight:var(--w-semi)}
-.checkin-opt-title{font-size:var(--t-base);color:var(--white);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.checkin-opt-title{font-size:var(--t-base);color:var(--white);margin-top:2px;line-height:1.3}
+.checkin-opt-add{position:relative;color:var(--amber);border-color:var(--amber-30)}
+.checkin-opt-add::after{content:'';position:absolute;inset:-12px -8px} /* 44px para el dedo sin agrandar la pastilla */
 .checkin-opt-venue{font-size:var(--t-sm);color:var(--gray);margin-top:1px}
-.checkin-opt-add{font-size:var(--t-lg);color:var(--amber);flex-shrink:0;padding:0 var(--sp-1)}
 .mplan-wk-hline{position:absolute;left:0;right:0;height:0.5px;background:var(--bdr-l);pointer-events:none}
 .mplan-wk-hline.mp-major{background:var(--bdr)}
 /* «Ahora» (Juan eligió esta, 28 dic 2026): un punto en el borde del día y la boleta en curso llena hasta la hora (--va). Sin línea: tachaba el título. */
@@ -2170,7 +2170,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-t1 svg{vertical-align:-1px;margin-left:1px;opacity:.7}
 .mplan-t1:active{opacity:.6}
 .mplan-t1.mp-past{color:var(--gray2);cursor:default}
-.mplan-t2{font-size:var(--t-xs);color:var(--gray2);margin-top:2px;display:flex;align-items:center;gap:3px;flex-wrap:wrap}
+.mplan-t2{font-size:var(--t-sm);color:var(--gray);margin:2px 0 3px;display:flex;align-items:center;gap:3px;flex-wrap:wrap}
 /* La línea lleva TRES cosas cuando la función se cayó: badge CANCELADA (77px),
    la hora tachada y «Buscar reemplazo» (111px). Sin flex-wrap iban a la fuerza
    en una sola línea de 230px y el que cedía era el texto: «hasta 17:05» quedaba
@@ -3474,8 +3474,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 .int-item-days{margin-bottom:2px;line-height:1.3}
 .int-item-days .pelicula-day{width:auto}
-.int-item-meta{display:flex;font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-bottom:var(--sp-1);white-space:nowrap}
-.int-item-meta span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis}.int-item-meta span:last-child{flex-shrink:0}
+.int-item-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-bottom:var(--sp-1);line-height:1.4}
 .int-item-gone{font-size:var(--t-xs);color:var(--gray2);font-style:italic}
 .int-item-conflict{display:inline-flex;align-items:center;gap:3px;font-size:var(--t-xs);font-weight:var(--w-semi);color:var(--red);background:var(--red-08);border:1px solid var(--red-20);border-radius:var(--r-pill);padding:1px 6px;margin-top:3px}
 .int-item-actions{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--sp-1);flex-shrink:0;align-self:center}
