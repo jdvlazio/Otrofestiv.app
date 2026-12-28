@@ -301,8 +301,8 @@ def apify(cuentas, desde_iso, token):
         return [{'error': 'http', 'errorDescription': f'Apify: {ex}', 'username': c} for c in cuentas]
 
 
-def _apify(cuentas, desde_iso, token):
-    cuerpo = json.dumps({'username': cuentas, 'resultsLimit': LIMITE,
+def _apify(cuentas, desde_iso, token, limite=LIMITE):
+    cuerpo = json.dumps({'username': cuentas, 'resultsLimit': limite,
                          'onlyPostsNewerThan': desde_iso, 'skipPinnedPosts': True}).encode()
     url = (f'https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items'
            f'?token={token}&timeout=280')
@@ -529,6 +529,35 @@ def _brightdata(clave, dataset, extra, entrada, espera=8, intentos=100):
     return res if isinstance(res, list) else [res]
 
 
+def _cuenta_de(x):
+    """La cuenta que se PIDIÓ en una fila de Bright Data (un colaborativo lo firma otra)."""
+    u = ((x.get('discovery_input') or x.get('input') or {}).get('url') or '').rstrip('/').split('/')[-1]
+    return u or x.get('user_posted') or ''
+
+
+def brightdata_confirmado(clave, entrada, espera=8, intentos=100):
+    """Un «no hay posts» se pregunta DOS veces. 28 dic 2026: la misma consulta de
+    @quibdoafricafilmfestival (21–26 sep, los días de sus ganadores) dio 0 posts y
+    minutos después 9; el vigía daba el 0 por bueno y no volvía sobre esos días."""
+    def pedir(e):
+        return _brightdata(clave, BRIGHTDATA_DATASET, '&type=discover_new&discover_by=url', e, espera, intentos)
+    res = pedir(entrada)
+    con = {_cuenta_de(x) for x in res if x.get('shortcode')}
+    malas = {_cuenta_de(x) for x in res if not x.get('shortcode') and not es_sin_novedades(x.get('error') or x.get('warning'))}
+    vacias = [e for e in entrada if e['url'].rstrip('/').split('/')[-1] not in con | malas]
+    if not vacias:
+        return res
+    otra = {e['url'].rstrip('/').split('/')[-1] for e in vacias}
+    return [x for x in res if _cuenta_de(x) not in otra] + pedir(vacias)
+
+
+def desde_dia(c, estado, ahora, nuevas=()):
+    """Desde qué día se le pide una cuenta a Bright Data: el de su último post
+    conocido. Volver a recibirlo (1 crédito) prueba que la fuente sí miró."""
+    d, u = desde([c], estado, ahora, nuevas), estado.get(c, {}).get('ultimo_post')
+    return datetime.fromisoformat(min(d, u) if u and c not in nuevas else d)
+
+
 def brightdata_por_cuentas(cuentas, estado, ahora, clave, espera=8, intentos=100):
     """Bright Data, «Instagram Posts – discover by url»: los posts de cada perfil
     desde su última consulta (`start_date`, por DÍA: lo repetido lo descarta
@@ -537,9 +566,9 @@ def brightdata_por_cuentas(cuentas, estado, ahora, clave, espera=8, intentos=100
     try:
         nuevas = {c for c in cuentas if c in HISTORIAL and not estado.get(c, {}).get('consultado')}
         entrada = [{'url': f'https://www.instagram.com/{c}/', 'num_of_posts': HISTORIAL_LIMITE if c in nuevas else LIMITE,
-                    'start_date': datetime.fromisoformat(desde([c], estado, ahora, nuevas)).strftime('%m-%d-%Y')}
+                    'start_date': desde_dia(c, estado, ahora, nuevas).strftime('%m-%d-%Y')}
                    for c in cuentas]
-        res = _brightdata(clave, BRIGHTDATA_DATASET, '&type=discover_new&discover_by=url', entrada, espera, intentos)
+        res = brightdata_confirmado(clave, entrada, espera, intentos)
         items = [brightdata_a_apify(x) for x in res if x.get('shortcode')]
         # una fila sin post es un error de ESE perfil (privado, bloqueo…): no se leyó;
         # la que avisa que no hay posts en el rango es «sin novedades»
@@ -740,6 +769,27 @@ def vigilar_salas(salas, estado, ahora, fuentes, informe):
                                             'texto': it.get('caption') or ''})
 
 
+def anotar_lectura(c, nuevos, via, estado, ahora, informe):
+    """Historial (28 dic 2026): deja escrito qué rango de la cuenta quedó leído. Si
+    la fuente topó su límite con todo nuevo, lo anterior no llegó: se pide ya, y si
+    no se puede queda como hueco (HUECOS) en vez de perderse callado."""
+    import historial
+    antes = estado.get(c, {}).get('consultado')
+    d = datetime.fromisoformat(desde([c], estado, ahora, HISTORIAL if via == 'brightdata' else ()))
+    tope = LOBSTR_LIMITE if via == 'lobstr' else HISTORIAL_LIMITE if via == 'brightdata' and c in HISTORIAL and not antes else LIMITE
+    historial.anotar(c, d.isoformat(), ahora.isoformat(timespec='seconds'), via, [it.get('timestamp') for it in nuevos], tope, ahora)
+    mas = []
+    if len(nuevos) >= tope:
+        tengo = {it['shortCode'] for it in nuevos}
+        mas, errores = historial.rellenar(c, d, ahora)
+        mas = [it for it in mas if it['shortCode'] not in tengo]
+        if errores:
+            informe.setdefault('HUECOS', {})[c] = errores
+        else:
+            informe.setdefault('HUECOS_RELLENADOS', {})[c] = len(mas)
+    return mas
+
+
 def guardar_estado(estado):
     os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
     json.dump(estado, open(ESTADO, 'w'), ensure_ascii=False, indent=1)
@@ -796,6 +846,7 @@ def main():
                 informe['ALERTA_FALLOS_SEGUIDOS'][c] = e['fallos']
             continue
         e['fallos'] = 0
+        nuevos[c] += anotar_lectura(c, nuevos[c], informe['via'][c], estado, ahora, informe)
         e['consultado'] = ahora.isoformat(timespec='seconds')
         for it in sorted(nuevos[c], key=lambda x: x.get('timestamp', '')):
             ts = it['timestamp'].replace('Z', '').split('.')[0]

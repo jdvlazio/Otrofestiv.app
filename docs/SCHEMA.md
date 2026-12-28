@@ -37,6 +37,9 @@ deploy. Misma forma que tenían en `src/config.js`, **sin** `festival` / `fest`
 (el loader lo pone). Si el JSON trae el campo —aunque sea `[]`— manda el JSON;
 si no lo trae, la app usa todavía `NOTICES` / `PALMARES` de `src/config.js`
 (transición). Guardián: `[avisos-palmares-forma]` en `validate-festivals.js`.
+El palmarés nace en `festivals/staging/<id>-palmares.json`, donde cada premio lleva
+además su `fuente` (URL), que no viaja a la app. Guardián: `[almacen-premios]`
+(`pipeline/premios.py`): app y almacén iguales, y todo premio con fuente.
 
 **`type: "info"`** (25 oct 2026) — aviso informativo del festival entero: `id`
 (clave de descarte) + `note` (+ `note_en`), **sin** `title` / `date` / `cities`.

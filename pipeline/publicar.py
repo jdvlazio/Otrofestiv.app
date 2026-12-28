@@ -317,6 +317,9 @@ def publicar(fid, forzar=False, ensayo=False):
         sp = f'{REPO}/festivals/staging/{fid}-{campo}.json'
         if os.path.exists(sp):
             out[campo] = json.load(open(sp, encoding='utf-8'))[campo]
+    if out.get('palmares'):   # la fuente de cada premio se queda en el almacén (premios.py)
+        import premios
+        out['palmares'] = premios.para_app(out['palmares'])
     # sinopsis de obra / descripción de programa o actividad (lib.separar_descripcion)
     for f in out['films']:
         lib.separar_descripcion(f)

@@ -58,12 +58,24 @@ las decisiones viven en el plan y no en la memoria de quien monta.
 
 ## 0·bis · Instagram se LEE, y la mitad del dato está dentro de la imagen
 
-**Qué publicó una cuenta: `python3 pipeline/ig_posts.py <cuenta>`. Nunca Apify
-directo.** El vigía ya guarda cada post en `fuentes/ig-vigia/` y ese comando lo
-lee gratis (colaborativos incluidos). `--traer` pide a Apify SOLO lo posterior a
-la última consulta y lo suma a la misma memoria. Llamar a Apify a mano vuelve a
-bajar lo ya guardado: del 21 al 25 oct 2026 eso se comió más de la mitad del plan
-gratis (US$5/mes). Las láminas se siguen leyendo con `ig-lecturas.py`.
+**Qué publicó una cuenta: `python3 pipeline/historial.py --cuenta <cuenta>`. Nunca
+Apify ni Bright Data directo.** Hay un solo historial (`fuentes/ig-vigia/`, gratis)
+y un registro de qué días de cada cuenta se leyeron (`fuentes/historial/consultas.jsonl`).
+`--rellenar <cuenta> --desde F` paga SOLO los días sin leer; `--buscar «texto»` busca en
+todos los posts y láminas; `--huecos` dice qué falta leer. Llamar a mano vuelve a bajar
+lo guardado: del 21 al 25 oct 2026 eso se comió más de la mitad del plan de Apify.
+
+**Un «no hay posts» no es prueba.** Medido el 28 dic 2026: Bright Data dio 0 posts de
+@quibdoafricafilmfestival en los días de sus ganadores y, minutos después, 9; otra vez
+trajo 12 y calló el resto. Por eso el vacío se pregunta dos veces, y cada respuesta solo
+cuenta como leída hasta su post más viejo. No se cierra un festival con días sin leer
+(`bandeja.py` lo rechaza), ni se le dice a Juan «no publicaron»: se dice hasta qué día
+se leyó y en qué fuentes.
+
+**Premios: `festivals/staging/<id>-palmares.json` es el almacén** (`pipeline/premios.py`
+lo muestra junto). Cada premio lleva `fuente`; `anunciadas` lista las categorías que el
+festival dijo que iba a premiar, y las que no aparezcan van a `sin_publicar` con el
+porqué. Se publica con `publicar.py`; nunca se edita el palmarés en el JSON de la app.
 
 Es la fuente donde más festivales publican antes que en su web, y la que peor se
 extrae si uno solo mira el pie. Tres hechos medidos en #NarrarElFuturo (16 sep

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Posts de Instagram de una cuenta, desde la memoria del vigía: Apify solo
-para lo que falta.
+"""Posts de Instagram de una cuenta, desde la memoria: se paga solo
+por lo que falta.
 
 Por qué existe: el vigía (ig_vigia.py) guarda cada post que lee en
 fuentes/ig-vigia/<shortCode>.json y nunca pide dos veces lo mismo. Pero los
@@ -11,10 +11,9 @@ de los US$5 del mes). Toda lectura de IG de un festival pasa por aquí.
 Uso:
   python3 pipeline/ig_posts.py <cuenta> [--desde 2026-10-01] [--traer]
     sin --traer: solo la memoria (gratis).
-    con --traer: si la cuenta no se consultó en las últimas 6 h, pide a Apify
-                 SOLO lo publicado desde la última consulta (o desde --desde si
-                 nunca se consultó), lo guarda en la memoria y actualiza el
-                 historial del vigía.
+    con --traer: mira en el historial (historial.py) qué rango de la cuenta ya
+                 está leído y pide SOLO los huecos desde --desde (sin él, los
+                 últimos 3 días). Bright Data primero; Apify si aquel falla.
 Imprime JSON: [{shortCode, fecha, url, laminas, texto, archivo}] del más viejo
 al más nuevo. Incluye los posts colaborativos (cuenta como coautora).
 """
@@ -26,6 +25,7 @@ import sys
 from datetime import datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import historial  # noqa: E402
 import ig_vigia as v  # noqa: E402
 
 FRESCO_H = 6
@@ -59,26 +59,13 @@ def en_memoria(cuenta, desde=None):
 
 
 def traer(cuenta, desde, ahora):
-    estado = json.load(open(v.ESTADO)) if os.path.exists(v.ESTADO) else {}
-    e = estado.get(cuenta, {})
-    if e.get('consultado') and ahora - datetime.fromisoformat(e['consultado']) < timedelta(hours=FRESCO_H):
-        return 'fresco'
-    token = os.environ.get('APIFY_TOKEN')
-    if not token:
-        sys.exit('Falta APIFY_TOKEN (hacer `source ~/.zshrc`).')
-    d = v.desde([cuenta], estado, ahora) if e.get('consultado') else (desde or v.desde([cuenta], estado, ahora))
-    nuevos, sin_leer = v.clasificar(v.apify([cuenta], d, token), [cuenta], estado)
-    if sin_leer:
-        return f'no pude leer: {sin_leer}'
-    os.makedirs(v.SALIDA, exist_ok=True)
-    e = estado.setdefault(cuenta, {})
-    for it in nuevos[cuenta]:
-        ts = it['timestamp'].replace('Z', '').split('.')[0]
-        json.dump(it, open(os.path.join(v.SALIDA, f"{it['shortCode']}.json"), 'w'), ensure_ascii=False)
-        e['ultimo_post'] = max(e.get('ultimo_post', ''), ts)
-    e['consultado'] = ahora.isoformat(timespec='seconds')
-    json.dump(estado, open(v.ESTADO, 'w'), ensure_ascii=False, indent=1)
-    return f'{len(nuevos[cuenta])} nuevos desde {d}'
+    """Lee solo los HUECOS del historial. No toca el estado del vigía: así el
+    vigía los sigue viendo como nuevos y entran a la bandeja."""
+    d = datetime.fromisoformat(desde) if desde else ahora - timedelta(days=v.PRIMERA_VEZ_D)
+    if not historial.huecos(cuenta, d, ahora - timedelta(hours=FRESCO_H)):
+        return 'ya estaba leído: no se gastó nada'
+    nuevos, errores = historial.rellenar(cuenta, d, ahora)
+    return f'{len(nuevos)} nuevos desde {d:%Y-%m-%d}' + (f' · NO PUDE LEER {errores}' if errores else '')
 
 
 def main():
@@ -89,7 +76,7 @@ def main():
     a = ap.parse_args()
     cuenta = a.cuenta.lstrip('@')
     if a.traer:
-        print('# apify:', traer(cuenta, a.desde, datetime.now()), file=sys.stderr)
+        print('# traer:', traer(cuenta, a.desde, datetime.now()), file=sys.stderr)
     print(json.dumps(en_memoria(cuenta, a.desde), ensure_ascii=False, indent=1))
 
 
