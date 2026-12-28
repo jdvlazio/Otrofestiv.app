@@ -637,6 +637,8 @@ return`<div class="poster-card js-open-pel${f._cancelled?' is-cancelled':''}${in
 // catálogo NO se dibuja como una casilla vacía: nace con su afiche propio
 // (Forma A, POSTERS.md §6.0), que es la respuesta que la app ya da a cualquier
 // obra sin póster. Así el palmarés no hereda los huecos del catálogo.
+// Obras ganadoras, cada una una vez aunque sume varios premios: la tira y toda cuenta salen de acá.
+export const ganadorasDe=cats=>cats.flatMap(c=>c.ganadoras).filter((g,i,l)=>l.findIndex(x=>(x.obra||x.titulo)===(g.obra||g.titulo))===i);
 export function palmaresDe(festId){
   // cfg.palmares lo resuelve el loader (JSON del festival, o config.js en transición).
   const rows=(FESTIVAL_CONFIG[festId]||{}).palmares||[];
@@ -715,7 +717,7 @@ function renderPalmaresBandHTML(festId){
   // sheet, que es el patrón que la app ya enseñó con el Diario.
   const cats=palmaresDe(festId);
   if(!cats) return '';
-  const gan=cats.flatMap(c=>c.ganadoras);
+  const gan=ganadorasDe(cats);
   const MAX=6;
   const tira=gan.slice(0,MAX).map((g,i)=>{
     const acc=_sectionColor(g.categoria);
@@ -732,7 +734,7 @@ export function renderPalmaresHTML(festId){
   const cats=palmaresDe(festId);
   if(!cats) return '';
   const {watched}=state.snapshot();
-  const gan=cats.flatMap(c=>c.ganadoras);
+  const gan=ganadorasDe(cats);
   const vistas=gan.filter(g=>g.obra&&watched.has(g.obra)).length;
   const cruce=vistas
     ? `<div class="palm-cruce dato-linea">${t('palm_viste').replace('{n}',`<b>${vistas}</b>`).replace('{tot}',`<b>${gan.length}</b>`)}</div>`
@@ -762,12 +764,12 @@ export function renderPalmaresHTML(festId){
         ${_palmPoster(x,acc)}
         <div class="palm-wtx">
           ${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}
-          <div class="palm-wt">${escXML(x.titulo)}</div>
+          <div class="palm-wt">${escXML(tituloCortes(x.titulo))}</div>
           <div class="palm-autoria dato-linea">${escXML(x.autoria||'')}</div></div>
       </div>`).join('');
     const m=c.menciones.map(x=>`
       <div class="palm-m${_clic(x)}">${_palmPoster(x,acc,true)}
-        <div class="palm-wtx">${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}<div class="palm-mt">${escXML(x.titulo)}</div>${x.autoria?`<div class="palm-autoria dato-linea">${escXML(x.autoria)}</div>`:''}</div></div>`).join('');
+        <div class="palm-wtx">${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}<div class="palm-mt">${escXML(tituloCortes(x.titulo))}</div>${x.autoria?`<div class="palm-autoria dato-linea">${escXML(x.autoria)}</div>`:''}</div></div>`).join('');
     return `<section class="palm-sec">
       <div class="palm-cat" style="--c:${acc}"><span></span>${escXML(c.categoria)}</div>
       ${g}${c.menciones.length?`<div class="palm-row palm-mrow2"><span class="splash-rail-div palm-div-v" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${t('palm_mencion_corto')}</span><span class="srd-bar"></span></span><div class="palm-ms">${m}</div></div>`:''}</section>`;

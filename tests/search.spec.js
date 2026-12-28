@@ -229,7 +229,7 @@ test('S11 — personas, lugares y días aparecen como grupos y llevan a algo', a
     const hdrPersona = await buscar(corto.director);
     const fila = [...document.querySelectorAll('[data-action="searchPersona"]')].find(e => e.dataset.name === corto.director);
     fila && fila.click(); await w(200);
-    const obrasDePersona = [...document.querySelectorAll('.search-item-title')].map(e => e.textContent.trim());
+    const obrasDePersona = [...document.querySelectorAll('.search-item-title')].map(e => e.textContent.trim().replace(/\u00a0/g, ' '));
     const hdrLugar = await buscar(venue.split(' - ')[0].split(' ')[0]);
     const hdrDia = await buscar('martes');
     const dia = document.querySelector('[data-action="searchDay"]');

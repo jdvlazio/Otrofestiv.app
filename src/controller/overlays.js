@@ -6,7 +6,7 @@
 
 import { FILM_CATEGORY_LABEL, FILM_CATEGORY_ORDER, SECTION_ORDER_LIST } from '../config.js';
 import { ICONS, _secLabelFull, parseProgramTitle, SEC_GRATIS, SEC_QA, SEC_FILTRO_EMOJI } from '../view/components.js';
-import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel } from '../view/helpers.js';
+import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel, tituloCortes } from '../view/helpers.js';
 import { storage } from '../storage/storage.js';
 import { _quitarVelo, _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
 import { t } from '../i18n/i18n.js';
@@ -254,7 +254,8 @@ export function searchPositionOverlay(){
   if(results){
     const vv = window.visualViewport;
     const kbH = vv ? Math.max(0, window.innerHeight - vv.height - (vv.offsetTop||0)) : 0;
-    results.style.paddingBottom = (kbH + 16) + 'px';
+    const nav = document.getElementById('main-nav')?.offsetHeight || 0; // la barra tapa el final de la lista
+    results.style.paddingBottom = (Math.max(kbH, nav) + 16) + 'px';
   }
 }
 
@@ -442,11 +443,11 @@ export function searchQuery(){
       const _siAttrs=f._isCortoItem
         ?`data-action="searchOpenCorto" data-title="${_q(f.title)}" data-country="${_q(f.country||'')}" data-dur="${_q(_dur)}" data-section="${_q(f.section||'')}" data-flags="${_q(f.flags||'🌍')}"`
         :`data-action="searchOpenFilm" data-title="${_q(f.title)}"`;
-      return '<div class="search-item" role="button" '+_siAttrs+'>'
+      return '<div class="search-item'+(_sig(o)==='paso'&&prox?' search-paso':'')+'" role="button" '+_siAttrs+'>'
         +(poster?'<img class="search-item-poster" src="'+poster+'" data-err="quitar" alt="" loading="lazy">'
                 :'<div class="search-item-poster"></div>')
         +'<div class="search-item-info">'
-        +'<div class="search-item-title">'+displayTitle
+        +'<div class="search-item-title">'+tituloCortes(displayTitle)
         +(progSuffix?'<span class="txt-amber-sm"> '+progSuffix+'</span>':'')
         +'</div>'
         +'<div class="search-item-meta">'+meta+'</div>'

@@ -1559,8 +1559,8 @@ function _renderSavedAgendaHTML(state, consensus){
           <div class="suggestion-info">
             <div class="suggestion-top"><div class="suggestion-time">${f.time}</div>${_btn}</div>
             <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return _dt;})()}</div>
+            <div class="suggestion-meta">${datosFila([vc2.short,vc2.short&&sl,f.info?abiertaLabel(f):durFmt(f.duration)])}</div>
             <div class="suggestion-sec">${_secLabelFull(f.section||'')}</div>
-            <div class="suggestion-meta">${datosFila([f.info?abiertaLabel(f):durFmt(f.duration),vc2.short,vc2.short&&sl])}</div>
           </div>
         </div>`;
       }).join('');
