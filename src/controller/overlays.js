@@ -10,9 +10,9 @@ import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCitie
 import { storage } from '../storage/storage.js';
 import { _quitarVelo, _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
 import { t } from '../i18n/i18n.js';
-import { buscar, crearIndice, gentilicios } from '../domain/busqueda.js';
+import { buscar, crearIndice, gentilicios, limpia } from '../domain/busqueda.js';
 import { isShortFilm, screeningPassed } from '../domain/film.js';
-import { festivalEnded } from '../domain/time.js';
+import { festivalEnded, simTodayStr } from '../domain/time.js';
 import { _updateProgramaActiveFilter } from './pipeline.js';
 import { countryToFlags, _genreEN } from './sheets-controller.js';
 import { paisesEn } from '../domain/banderas.js';
@@ -351,6 +351,22 @@ export function searchReciente(texto){
 export function searchUsar(texto){ const i=document.getElementById('search-input'); if(i) i.value=texto; searchQuery(); }
 export function searchBorrar(){ storage.setBuscadas([]); _pintado=null; searchQuery(); }
 
+// _ejemplos — el buscador sin nada escrito enseña qué entiende, con datos de ESTE
+// festival: quien más obras trae, el lugar con más funciones, el país que más se
+// repite (sin contar Colombia) y el próximo día. La cuenta es la del propio buscador.
+function _ejemplos(){
+  const ix=_searchIndex(), {personas,lugares,dias}=ix.grupos, max=l=>l.reduce((a,b)=>!a||b.x.n>a.x.n?b:a,null)?.x;
+  const p=max(personas), l=max(lugares), paises={};
+  FILMS.forEach(f=>String(f.country||'').split(/\s*,\s*/).forEach(c=>{ if(c&&limpia(c)!=='colombia') (paises[c]=paises[c]||new Set()).add(f.title); }));
+  const c=Object.entries(paises).sort((a,b)=>b[1].size-a[1].size)[0]?.[0];
+  const pais=c&&(_lang==='en'?paisesEn(c,_lang)||c:c), n=pais?buscar(ix,pais).obras.length:0;
+  const hoy=simTodayStr(), d=dias.map(o=>o.x).filter(o=>(FESTIVAL_DATES[o.key]||o.key)>hoy).sort((a,b)=>(FESTIVAL_DATES[a.key]||a.key).localeCompare(FESTIVAL_DATES[b.key]||b.key))[0];
+  return [p&&p.n>1&&{texto:p.name,icono:ICONS.user,meta:_cnt(p.n,'search_1_obra','search_n_obras')},
+    l&&{texto:l.label,icono:ICONS.pin,meta:_cnt(l.n,'search_1_funcion','search_n_funciones')},
+    n>1&&{texto:pais,icono:countryToFlags(c),meta:_cnt(n,'search_1_obra','search_n_obras')},
+    d&&{texto:d.label,icono:ICONS.calendar,meta:_cnt(d.n,'search_1_funcion','search_n_funciones')}].filter(Boolean);
+}
+
 // «Ver las N obras»: vale para lo que está escrito; al cambiarlo, vuelve el corte.
 let _searchTodas=null, _pintado=null;
 export function searchTodas(){
@@ -379,7 +395,8 @@ export function searchQuery(){
   if(!q){
     const rec=storage.getBuscadas();
     results.innerHTML = rec.length?`<div class="search-section-hdr search-rec">${t('search_recientes')}<button data-action="searchBorrar">${t('search_borrar')}</button></div>`
-      +rec.map(x=>_row(`data-action="searchUsar" data-texto="${_q(x)}"`,ICONS.history,x,'')).join(''):'';
+      +rec.map(x=>_row(`data-action="searchUsar" data-texto="${_q(x)}"`,ICONS.history,x,'')).join('')
+      :`<div class="search-section-hdr">${t('search_proba')}</div>`+_ejemplos().map(e=>_row(`data-action="searchUsar" data-texto="${_q(e.texto)}"`,e.icono,e.texto,e.meta)).join('');
     return;
   }
 

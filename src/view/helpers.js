@@ -1059,22 +1059,20 @@ export const durFmt    = d   => d ? (String(d).includes('min') ? String(d) : Str
 // abiertaLabel — lo que se DICE de una actividad abierta donde las demás dicen su
 // duración: por fase (abiertaFase, dominio) y con verbo, sin adjetivo — «Abierta»
 // concordaba con la maratón y fallaba con el recorrido y el taller (UX Writer,
-// 7 sep 2026). Antes de abrir: «Abre a las 8:00». Abierta: «Hasta 18:00» (la
+// 7 sep 2026). Antes de abrir: «Abre a las 08:00». Abierta: «Hasta 18:00» (la
 // misma voz que `plan_hasta` en Mi Plan). Después: «Ya pasó», la clave que ya
-// existe. La hora en prosa va sin cero a la izquierda; en columnas sigue «08:00».
+// existe. La hora, siempre «08:00», igual que en todas las funciones (28 dic 2026).
 export function abiertaLabel(f){
   const fase=abiertaFase(f,simNow());
   if(!fase) return '';
-  const _h=x=>String(x||'').replace(/^0/,'');
-  if(fase==='antes') return t('abre_a_las',{h:_h(f.time)});
-  if(fase==='abierta') return t('abierta_hasta',{h:_h(minToStr(screeningBlockEndMin(f)))});
+  if(fase==='antes') return t('abre_a_las',{h:f.time});
+  if(fase==='abierta') return t('abierta_hasta',{h:minToStr(screeningBlockEndMin(f))});
   return t('ya_paso');
 }
-// abiertaRango — «8:00 a 18:00», la ventana entera para la fila de horario de la ficha.
+// abiertaRango — «08:00 a 18:00», la ventana entera para la fila de horario de la ficha.
 export function abiertaRango(f){
   if(!f||!f.info||!f.time) return '';
-  const _h=x=>String(x||'').replace(/^0/,'');
-  return t('abierta_rango',{a:_h(f.time),b:_h(minToStr(screeningBlockEndMin(f)))});
+  return t('abierta_rango',{a:f.time,b:minToStr(screeningBlockEndMin(f))});
 }
 
 // ventanaDias — «22 oct – 13 nov»: los días de una actividad abierta de varios días

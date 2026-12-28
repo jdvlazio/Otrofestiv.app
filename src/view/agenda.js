@@ -86,7 +86,7 @@ export function renderAgenda(){
         const meta=_canc?`<span class="txt-amber-sm">${t('notice_cancelada')}</span>`
           :(stars||_secLabelFull((f&&f.section)||''));
         const poster=f?`<div class="js-open-pel" data-title="${title.replace(/"/g,'&quot;')}" style="cursor:pointer">${_posterThumb(f,'lb-poster')}</div>`:'';
-        return`<div class="saved-item${seen&&!_canc?' done':''}"${seen&&!_canc?'':' style="opacity:.65"'}>
+        return`<div class="saved-item${seen&&!_canc?' done':''}" style="opacity:${seen&&!_canc?1:'.65'}">
           ${poster}
           <div class="saved-info">
             <div class="saved-title">${tituloCortes(title)}</div>
