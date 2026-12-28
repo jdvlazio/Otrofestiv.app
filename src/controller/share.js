@@ -2,7 +2,7 @@
 // p8 Step 7e — Compartir plan (canvas/imagen) + export ICS.
 
 import { FESTIVAL_CONFIG } from '../config.js';
-import {dayLabel, vcfg, icsUid, icsNuevas, icsFantasmas, icsCampos, icsHuella, icsSeq, _icsEntrega, _icsUtc} from '../view/helpers.js';
+import {dayLabel, vcfg, mplanBlockType, icsUid, icsNuevas, icsFantasmas, icsCampos, icsHuella, icsSeq, _icsEntrega, _icsUtc} from '../view/helpers.js';
 import { parseProgramTitle } from '../view/components.js';
 import { porHora } from '../domain/time.js';
 import { planVivo } from '../domain/schedule.js';
@@ -138,7 +138,7 @@ function _buildAgendaCanvas(){
   const cHts={};
   active.forEach(day=>{
     cHts[day]=byDay[day].map(s=>{
-      const tl=_measureLines(c0,s._title||'',CW-CARD_PAD*2-6,MAX_TL);
+      const tl=_measureLines(c0,s._title||'',CW-CARD_PAD*2,MAX_TL);
       return Math.max(CARD_PAD+18+4+tl*LINE_T+4+14+CARD_PAD,CARD_MIN);
     });
   });
@@ -161,7 +161,7 @@ function _buildAgendaCanvas(){
   c.fillStyle='#FFFFFF';
   const otroW=c.measureText('Otro').width;
   c.fillText('Otro',PAD,HDR/2+4);
-  c.fillStyle='#D4900A';
+  c.fillStyle='#F59E0B';
   c.fillText('festiv',PAD+otroW,HDR/2+4);
   // Subtítulo: --gray (#888888)
   c.fillStyle='#888888';
@@ -183,9 +183,9 @@ function _buildAgendaCanvas(){
     const di=DAYS.indexOf(day);
     const films=byDay[day];
     const hy=HDR+PAD;
-    c.fillStyle='rgba(212,144,10,0.12)';_rr(c,x,hy,CW,COL_HDR,8);c.fill();
-    c.fillStyle='rgba(212,144,10,0.5)';c.fillRect(x,hy+COL_HDR-1,CW,1);
-    c.fillStyle='#D4900A';
+    c.fillStyle='rgba(245,158,11,0.12)';_rr(c,x,hy,CW,COL_HDR,8);c.fill();
+    c.fillStyle='rgba(245,158,11,0.5)';c.fillRect(x,hy+COL_HDR-1,CW,1);
+    c.fillStyle='#F59E0B';
     c.font='700 9px system-ui,-apple-system,sans-serif';
     c.textBaseline='top';c.fillText(DS[di],x+12,hy+9);
     c.fillStyle='#FFFFFF';
@@ -196,23 +196,23 @@ function _buildAgendaCanvas(){
       const ch=cHts[day][fi];
       const prio=prioritized&&prioritized.has&&prioritized.has(s._title);
       const dur=cleanDur(s);
-      c.fillStyle=prio?'rgba(212,144,10,0.18)':'rgba(255,255,255,0.06)';
-      _rr(c,x,cardY,CW,ch,CARD_R);c.fill();
-      c.fillStyle=prio?'#D4900A':'rgba(212,144,10,0.35)';
-      _rr(c,x,cardY,4,ch,CARD_R);c.fill();
-      const tx=x+CARD_PAD+6;let ty=cardY+CARD_PAD;
-      c.fillStyle='#D4900A';
+      const ev=mplanBlockType(s)==='mp-event';
+      // La misma boleta del calendario de Mi Plan: el estado lo dice el relleno.
+      c.fillStyle=ev?'rgba(107,155,209,0.15)':prio?'rgba(245,158,11,0.3)':'rgba(245,158,11,0.12)';
+      _boleta(c,x,cardY,CW,ch,CARD_R);c.fill();
+      const tx=x+CARD_PAD;let ty=cardY+CARD_PAD;
+      c.fillStyle=ev?'rgba(107,155,209,1)':'#F59E0B';
       c.font='700 14px system-ui,-apple-system,sans-serif';
       c.textBaseline='top';c.fillText(s.time,tx,ty);
-      if(dur){const hw=c.measureText(s.time).width;c.fillStyle='#666';c.font='400 10px system-ui,-apple-system,sans-serif';c.fillText(' · '+dur,tx+hw,ty+2);}
+      if(dur){const hw=c.measureText(s.time).width;c.fillStyle='rgba(240,237,232,.6)';c.font='400 10px system-ui,-apple-system,sans-serif';c.fillText(' · '+dur,tx+hw,ty+2);}
       ty+=22;
       c.fillStyle='#FFF';c.font=`600 ${FONT_T}px system-ui,-apple-system,sans-serif`;
-      ty=_drawWrapped(c,s._title||'',tx,ty,CW-CARD_PAD*2-6,LINE_T,MAX_TL);
-      if(s.venue){const _vc=vcfg(s.venue);const _vraw=_vc.short||s.venue;const v=_vraw.length>30?_vraw.slice(0,28)+'…':_vraw;c.fillStyle='#5A5A5A';c.font='400 10px system-ui,-apple-system,sans-serif';c.textBaseline='top';c.fillText(v,tx,cardY+ch-CARD_PAD-11);}
+      ty=_drawWrapped(c,s._title||'',tx,ty,CW-CARD_PAD*2,LINE_T,MAX_TL);
+      if(s.venue){const _vc=vcfg(s.venue);const _vraw=_vc.short||s.venue;const v=_vraw.length>30?_vraw.slice(0,28)+'…':_vraw;c.fillStyle='rgba(240,237,232,.6)';c.font='400 10px system-ui,-apple-system,sans-serif';c.textBaseline='top';c.fillText(v,tx,cardY+ch-CARD_PAD-11);}
       cardY+=ch+CARD_GAP;
     });
   });
-  c.fillStyle='rgba(212,144,10,0.2)';c.fillRect(0,H-1,W,1);
+  c.fillStyle='rgba(245,158,11,0.2)';c.fillRect(0,H-1,W,1);
   return cv;
 }
 
@@ -238,6 +238,13 @@ function _drawWrapped(c,text,x,y,maxW,lh,maxLines){
   }
   if(line)c.fillText(line,x,y+ln*lh);
   return y+ln*lh+lh;
+}
+
+// La boleta del calendario: esquinas mordidas hacia adentro (gemela de la máscara de .mplan-wk-block).
+function _boleta(c,x,y,w,h,r){
+  const P=Math.PI;c.beginPath();
+  c.arc(x,y,r,P/2,0,true);c.arc(x+w,y,r,P,P/2,true);c.arc(x+w,y+h,r,-P/2,P,true);c.arc(x,y+h,r,0,-P/2,true);
+  c.closePath();
 }
 
 function _rr(c,x,y,w,h,r){

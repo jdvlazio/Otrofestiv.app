@@ -553,7 +553,7 @@ test('T62 — con filtro de ciudad, la tripleta ambigua entra por TU sede', asyn
 //     anidadas diciendo lo mismo. Contra la regla del 29 jul («un aviso es una
 //     NOTA al margen, no una tarjeta»), de la que este selector se había
 //     escapado porque [aviso-sin-caja] vigila por NOMBRE de selector.
-// Queda el filete ámbar: no rodea nada, marca que el aviso es accionable.
+// Sin filete (27 dic 2026): lo accionable lo dice el título en ámbar.
 test('T116 — el aviso de día libre respira y no se encaja en otra caja', async ({ page }) => {
   await enterFestival(page, 'cinemancia2026', '2026-09-04T10:00');
   const r = await page.evaluate(() => {
@@ -584,7 +584,7 @@ test('T116 — el aviso de día libre respira y no se encaja en otra caja', asyn
     return {
       aire: Math.round(cta.getBoundingClientRect().top - nombre.getBoundingClientRect().bottom),
       fondo: cs.backgroundColor, bordeArriba: cs.borderTopWidth, radio: cs.borderTopLeftRadius,
-      fileteIzq: parseFloat(cs.borderLeftWidth), cajas
+      fileteIzq: parseFloat(cs.borderLeftWidth), titulo: getComputedStyle(cta.querySelector('.cta-ctx-title')).color, cajas
     };
   });
   expect(r.sinCaso).toBeFalsy();
@@ -593,7 +593,8 @@ test('T116 — el aviso de día libre respira y no se encaja en otra caja', asyn
   expect(r.fondo).toBe('rgba(0, 0, 0, 0)');        // sin fondo propio
   expect(parseFloat(r.bordeArriba)).toBe(0);       // sin recuadro
   expect(parseFloat(r.radio)).toBe(0);             // ni esquinas de tarjeta
-  expect(r.fileteIzq).toBeGreaterThan(0);          // pero SÍ la marca de accionable
+  expect(r.fileteIzq).toBe(0);                     // ni filete lateral (Juan, 27 dic 2026)
+  expect(r.titulo).toBe('rgb(245, 158, 11)');      // lo accionable lo dice el título ámbar
   expect(r.cajas).toBe(1);                         // solo .mplan-wrap, el contenedor real
 });
 

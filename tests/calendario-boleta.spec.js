@@ -37,3 +37,44 @@ test('CB — sin filete, con esquinas de boleta, y cada estado con su relleno', 
   const enElegido = r.find(x => x.t.includes('Animal Materno')).fondo, normal = r.find(x => x.t.includes('Papaya')).fondo;
   expect(new Set([de('mp-now'), de('mp-priority'), de('mp-event'), enElegido, normal]).size).toBe(5);
 });
+
+test('CB2 — la franja abierta y la marca de retraso también son boleta, y nada queda tapado', async ({ page }) => {
+  await enterFestival(page, 'siembrafest2026', '2026-09-13T11:00:00-05:00');
+  await page.evaluate(() => {
+    const f = FILMS.find(x => x.title === 'Maratón fotográfica SiembraFest');
+    state.set('savedAgenda', { scenarioIdx: 0, schedule: [{ ...f, _title: f.title }] });
+    switchMainNav('mnav-miplan'); showAgView();
+  });
+  await expect(page.locator('.mplan-col-mobile .mplan-wk-open').first()).toBeVisible();
+  await page.waitForTimeout(900); // el calendario se centra solo en la hora de ahora
+  const r = await page.evaluate(() => {
+    const o = document.querySelector('.mplan-wk-outer'), q = o.getBoundingClientRect(), e = document.querySelector('.mplan-col-mobile .mplan-wk-open');
+    const ult = [...document.querySelectorAll('.mplan-wk-htick')].pop().getBoundingClientRect();
+    const m = c => { const d = document.createElement('div'); d.className = c; o.appendChild(d); const s = getComputedStyle(d);
+      const n = ((s.maskImage || s.webkitMaskImage).match(/radial-gradient/g) || []).length, b = parseFloat(s.borderLeftWidth); d.remove(); return [n, b]; };
+    return { arriba: e.getBoundingClientRect().top - q.top, abajo: q.bottom - ult.bottom, open: m('mplan-wk-open'), ghost: m('mplan-wk-ghost'), tail: m('mplan-wk-tail') };
+  });
+  expect(r.arriba, 'la franja no queda bajo la cabecera').toBeGreaterThanOrEqual(0);
+  expect(r.abajo, 'la última hora entra entera').toBeGreaterThanOrEqual(0);
+  for (const k of ['open', 'ghost', 'tail']) expect(r[k], k).toEqual([4, 0]);
+});
+
+test('CB3 — la imagen de «Compartir» dibuja boletas, sin filete', async ({ page }) => {
+  await enterFestival(page, 'biff2026', '2026-10-09T15:40:00-05:00');
+  const r = await page.evaluate(async () => {
+    const f = FILMS.find(x => x.title === 'Papaya' && x.day === '2026-10-10');
+    state.set('savedAgenda', { scenarioIdx: 0, schedule: [{ ...f, _title: f.title }] });
+    navigator.canShare = () => true; navigator.share = async () => {};
+    let cv; const og = HTMLCanvasElement.prototype.toDataURL;
+    HTMLCanvasElement.prototype.toDataURL = function (...a) { cv = this; return og.apply(this, a); };
+    const C = await import('/src/controller/share.js'); await C.sharePlan(true);
+    HTMLCanvasElement.prototype.toDataURL = og;
+    // la boleta de Papaya: tercera columna (sáb 10), bajo la cabecera del día
+    const k = cv.width / (48 + 7 * 200 - 10), x = 24 + 2 * 200, y = 72 + 24 + 46 + 8;
+    const px = (a, b) => [...cv.getContext('2d').getImageData(Math.round(a * k), Math.round(b * k), 1, 1).data].slice(0, 3).join();
+    return { esquina: px(x + 2, y + 2), fondo: px(x - 5, y + 40), borde: px(x + 2, y + 45), centro: px(x + 180, y + 45) };
+  });
+  expect(r.esquina, 'esquina mordida').toBe(r.fondo);
+  expect(r.borde, 'el costado es el mismo relleno: sin filete').toBe(r.centro);
+  expect(r.centro).not.toBe(r.fondo);
+});

@@ -521,7 +521,7 @@ export function renderMiPlanCalendar(state){
     const blocksHtml=_bloques.map(_grp=>{
       const s=_grp.items[0];
       // Retraso v2: el bloque se CORRE a su inicio real; donde estaba programado
-      // queda un contorno punteado (se ve de dónde se movió).
+      // queda una boleta vacía, DETRÁS (se ve de dónde se movió).
       const _dly=delayMinOf(s);
       const fMin=toMin(s.time)+_dly,dur=blockDuration(s);
       const top=PHDR+toPx(fMin);
@@ -537,13 +537,13 @@ export function renderMiPlanCalendar(state){
       const isEvent=type==='mp-event';
       const showVenue=blockH>44;
       const vc2=vcfg(s.venue);
-      return`<div class="mplan-wk-block ${type}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
+      return`${_dly?`<div class="mplan-wk-ghost" style="top:${(PHDR+toPx(fMin-_dly)).toFixed(0)}px;height:${blockH.toFixed(0)}px"></div>`:''}<div class="mplan-wk-block ${type}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
         ${isPrio?`<div class="mplan-wk-badge">${ICONS.bookmarkFill}</div>`:''}
         <div class="mplan-wk-time${isEvent?' mp-event-time':''}${_cae?' mp-void-t':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}</div>
         ${_grp.items.map(it=>`<div class="mplan-wk-title${isEvent?' mp-event-title':''}${_grp.items.length>1?' mp-multi':''}">${parseProgramTitle(it._title||'').displayTitle}</div>`).join('')}
         ${showVenue?`<div class="mplan-wk-venue">${ICONS.pin} ${vc2.short}</div>`:''}
         ${_dly?`<span class="mplan-wk-late">${t('retraso_tag',{n:_dly})}</span>`:''}
-      </div>${_dly?`<div class="mplan-wk-ghost" style="top:${(PHDR+toPx(fMin-_dly)).toFixed(0)}px;height:${blockH.toFixed(0)}px"></div>`:''}${s.salida?(()=>{
+      </div>${s.salida?(()=>{
         // Lo que te perdés: contorno tenue y angosto bajo el bloque recortado.
         const _full=blockDuration({...s,salida:undefined});
         const _tailH=(_full-dur)/60*PPH;

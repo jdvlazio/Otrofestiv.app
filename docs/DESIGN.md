@@ -289,7 +289,7 @@ Bloque posicionado en absoluto sobre una timeline px-precisa, con fondo teñido.
 
 | Clase | Propiedades (excepción documentada) |
 |---|---|
-| `.mplan-wk-block` | `position:absolute; padding:5px 10px` (raw, ver §5); **boleta**: esquinas mordidas con `mask` (6px), sin filete ni radio; relleno `--tk` sobre `--bg` (`amber-12`, `amber-20` en el día elegido, `amber-30` prioridad, `event-blue-15`, `green-30` en curso, `amber-40` elegida) |
+| `.mplan-wk-block` | `position:absolute; padding:5px 10px` (raw, ver §5); **boleta**: esquinas mordidas con `mask` (6px), sin filete ni radio; relleno `--tk` sobre `--bg` (`amber-12`, `amber-20` en el día elegido, `amber-30` prioridad, `event-blue-15`, `green-30` en curso, `amber-40` elegida). **Es la forma de TODO el calendario** (Juan, 27 dic 2026): también `.mplan-wk-open` (abierta), `.mplan-wk-ghost` y `.mplan-wk-tail` (retraso, salida) y la imagen de «Compartir» (`_boleta()` en `share.js`). Ningún filete lateral |
 | `.mplan-wk-time` | `font-size:var(--t-xs); color:var(--white-60)` — neutro sobre fondo amber-tinted (EXCEPCIÓN) |
 | `.mplan-wk-title` | `font-size:var(--t-sm); font-weight:var(--w-semi); color:var(--white); line-height:1.3` |
 | `.mplan-wk-venue` | `font-size:var(--t-xs); color:var(--white-60); margin-top:3px` — `t-xs` (EXCEPCIÓN al `t-sm` canónico) |
