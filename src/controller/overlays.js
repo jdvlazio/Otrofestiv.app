@@ -254,7 +254,8 @@ export function searchPositionOverlay(){
   if(results){
     const vv = window.visualViewport;
     const kbH = vv ? Math.max(0, window.innerHeight - vv.height - (vv.offsetTop||0)) : 0;
-    results.style.paddingBottom = (kbH + 16) + 'px';
+    const nav = document.getElementById('main-nav')?.offsetHeight || 0; // la barra tapa el final de la lista
+    results.style.paddingBottom = (Math.max(kbH, nav) + 16) + 'px';
   }
 }
 

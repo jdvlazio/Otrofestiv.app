@@ -39,3 +39,9 @@ test('CO5 — Sugerencias: sede, sala y duración antes de la sección, como en 
   const r = await i.evaluate(e => ({ meta: e.querySelector('.suggestion-meta').textContent, antes: !!(e.querySelector('.suggestion-meta').compareDocumentPosition(e.querySelector('.suggestion-sec')) & 4) }));
   expect(r.antes).toBe(true); expect(r.meta.replace(/\u00a0/g, ' ')).toMatch(/^Cinemateca.*Sala 2.*75 min$/);
 });
+test('CO6 — el final de los resultados se puede subir por encima de la barra', async ({ page }) => {
+  await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
+  await buscar(page, 'colombia');
+  const r = await page.evaluate(() => { document.getElementById('search-results').scrollTop = 1e5; return { fin: [...document.querySelectorAll('#search-results .search-item')].pop().getBoundingClientRect().bottom, barra: document.getElementById('main-nav').getBoundingClientRect().top }; });
+  expect(r.fin).toBeLessThanOrEqual(r.barra);
+});
