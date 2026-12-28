@@ -77,6 +77,12 @@ lo muestra junto). Cada premio lleva `fuente`; `anunciadas` lista las categoría
 festival dijo que iba a premiar, y las que no aparezcan van a `sin_publicar` con el
 porqué. Se publica con `publicar.py`; nunca se edita el palmarés en el JSON de la app.
 
+**Triple lectura (festivales que cierran desde el 29 dic 2026).** Antes de publicar un
+palmarés: un subagente que NO ve el almacén mira las láminas y escribe su lista, y
+`python3 pipeline/premios.py --cotejar <id> --ojos lista.json` la compara con la nuestra
+y con el texto que lee la máquina. Si algo difiere no se publica: se mira la fuente. El
+formato y qué se puede declarar `--a-ojo` están en la cabecera de `premios.py`.
+
 Es la fuente donde más festivales publican antes que en su web, y la que peor se
 extrae si uno solo mira el pie. Tres hechos medidos en #NarrarElFuturo (16 sep
 2026), que valen para cualquier festival:

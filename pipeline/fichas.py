@@ -191,7 +191,7 @@ def app_de(fid):
     pal = f'{REPO}/festivals/staging/{fid_guion}-palmares.json'
     return {'fid': fid_guion, 'anio': int((d.get('festivalStartStr') or str(d.get('year') or datetime.now().year))[:4]),
             'funcs': funcs, 'titulos': titulos, 'sedes': sedes,
-            'palmares': plano(io.open(pal, encoding='utf-8').read()) if os.path.exists(pal) else ''}
+            'palmares': plano(json.dumps(json.load(io.open(pal, encoding='utf-8')).get('palmares') or [], ensure_ascii=False)) if os.path.exists(pal) else ''}
 
 
 # ── 1. leer todo ─────────────────────────────────────────────────────────────

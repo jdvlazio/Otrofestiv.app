@@ -33,8 +33,12 @@ a los 9 días y Cortos Cali a los 10; el vigía miraba 8 y nadie avisó). Lo que
 cierre firme se sigue mirando hasta SIGUE días. El guardián reclama a TODO
 festival terminado de la app, sin fecha de corte (28 dic 2026: con corte en
 octubre y leyendo solo Instagram, siete palmarés publicados —FICCI, Tribeca,
-Olhar…— nunca se cargaron). Al salir de la ventana calla si hay
-`--revisado <fid> --leido web=… redes=… prensa=…`; a los SIGUE días exige el cierre. Un cierre equivocado se deshace
+Olhar…— nunca se cargaron).
+Alarma por tiempo (28 dic 2026): desde el día siguiente al fin y hasta el cierre
+firme, todo festival sale en rojo CADA DÍA; se apaga por ese día con
+`--revisado <fid> --leido web=… redes=… prensa=…`. A los SIGUE días exige el cierre.
+Quien se cierra como sin_palmares_publicado tiene una última revisión a los
+ULTIMA días del cierre (también con --revisado); la suya es la última: no hay más. Un cierre equivocado se deshace
 con `--reabrir <fid> --hasta AAAA-MM-DD --evidencia …`.
 
 `--guardian` sale con código 1 si algo quedó colgado (ver `problemas`).
@@ -51,6 +55,8 @@ RUTA = os.environ.get('OTROFESTIV_BANDEJA') or os.path.expanduser('~/.otrofestiv
 TERMINADO = 15     # ventana mínima, en días después del fin (era 8: 28 dic)
 MARGEN = 7         # días que se suman a lo que tardó la edición anterior
 SIGUE = 45         # tope para lo que sale de la ventana sin cierre firme
+ULTIMA = 30        # días tras un cierre sin_palmares_publicado: se mira una vez más
+RECIENTE = 90      # solo si se cerró a tiempo; lo cerrado meses después ya se leyó entero
 # Dónde se busca un palmarés: cuatro de los siete que faltaban salieron en la web
 # o la prensa y no en Instagram (28 dic).
 LEER = ('web', 'redes', 'prensa')
@@ -363,7 +369,7 @@ def problemas(b, ahora, anteriores=None, app=None):
     anteriores = ediciones() if anteriores is None else anteriores
     fests = {fid: dict(f) for fid, f in b['festivales'].items()}
     for fid, a in (app or {}).items():
-        fests.setdefault(fid, {}).setdefault('fin', a['fin'])
+        fests.setdefault(fid, {})['fin'] = a['fin'] or fests[fid].get('fin')      # manda la app: el festival pudo correrse
     for fid, f in sorted(fests.items()):
         fin = f.get('fin')
         if not fin:
@@ -378,16 +384,26 @@ def problemas(b, ahora, anteriores=None, app=None):
                 corta = _redes_al_dia(c['leido']['redes'], _dia(c['fecha']))
                 if corta:
                     out.append(f'CIERRE CON LECTURA CORTA: {fid} — {corta}')
+            if c['motivo'] == 'sin_palmares_publicado' and c.get('fecha'):
+                toca = _dia(c['fecha']) + timedelta(days=ULTIMA)
+                rev = (f.get('revision') or {}).get('fecha')
+                if (_dia(c['fecha']) - _dia(fin)).days <= RECIENTE and hoy >= toca and not (rev and _dia(rev) >= toca):
+                    out.append(f'ÚLTIMA REVISIÓN: {fid} se cerró sin ganadores el {c["fecha"][:10]}; se mira una vez más — '
+                               f'--revisado {fid} --leido … (si aparecieron: cargarlos y --reabrir)')
             continue
         ult = vence(fid, fin, f, anteriores)
         rev = (f.get('revision') or {}).get('fecha')
-        if rev and _dia(rev) > ult and se_mira(fid, fin, hoy, b, anteriores):
+        if hoy <= _dia(fin):
             continue
-        if hoy > ult:
-            que = 'CIERRE CON SALVEDAD' if f.get('cierre') else 'SIN CIERRE'
-            out.append(f'{que}: {fid} salió de la ventana (fin {fin}, se esperaba hasta el {ult}) — '
-                       f'--cierre {fid} {"|".join(CIERRES)} --evidencia …'
-                       + (f', o --revisado {fid} --leido …' if se_mira(fid, fin, hoy, b, anteriores) else ''))
+        mira = se_mira(fid, fin, hoy, b, anteriores)
+        if mira and rev and _dia(rev) == hoy:
+            continue
+        que = ('CIERRE CON SALVEDAD' if f.get('cierre') else
+               'SIN CIERRE' if not mira else
+               'PALMARÉS SIN CONFIRMAR COMPLETO' if (app or {}).get(fid, {}).get('premios') else 'SIN GANADORES')
+        out.append(f'{que}: {fid} terminó hace {(hoy - _dia(fin)).days} días (fin {fin}, se esperaba hasta el {ult}) y hoy nadie lo ha mirado — '
+                   + (f'--revisado {fid} --leido …, o ' if mira else '')
+                   + f'--cierre {fid} {"|".join(CIERRES)} --evidencia …')
     return out
 
 
