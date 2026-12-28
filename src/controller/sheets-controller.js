@@ -134,7 +134,7 @@ function _screeningRows(pairs, opts){
       ${owner&&owner.info?`<span class="pelicula-ventana"><span class="pelicula-day" data-day="${s.day}">${dayAbb}</span><span class="pelicula-time">${abiertaRango(s)}</span></span>`
       :`<span class="pelicula-day" data-day="${s.day}">${dayAbb}</span>
       <span class="pelicula-time">${s.time}</span>`}
-      ${_compra?'<span class="scr-lugar">':''}<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${owner&&owner.info&&sl?vc.short+'<br>'+sl:datosFila([vc.short,sl],22)}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
+      ${_compra?'<span class="scr-lugar">':''}<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${owner&&owner.info&&sl?vc.short+'<br>'+sl:datosFila([vc.short,sl],isPast?40:22)}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
       ${_addCtrl}
     </div>`;
   }).join('');

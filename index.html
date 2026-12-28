@@ -687,8 +687,9 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 
 /* ── Toast ── */
 .prio-toast{position:fixed;bottom:calc(max(env(safe-area-inset-bottom),20px) + 52px + 10px);left:12px;right:12px;background:var(--surf-2);border:1px solid var(--bdr);color:var(--white);font-size:var(--t-base);padding:var(--sp-3) var(--sp-4);border-radius:var(--r-md);z-index:100001;transition:opacity var(--tr-smooth);text-align:left;pointer-events:none;line-height:1.5;display:flex;align-items:center;gap:var(--sp-3)}
+.prio-toast.action>span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.35}
 .prio-toast.warn{border-color:var(--yellow-12);color:var(--yellow)}
-.prio-toast.action{pointer-events:all;justify-content:space-between}
+.prio-toast.action{pointer-events:all;justify-content:space-between;gap:var(--sp-4)}
 /* Con una hoja abierta el toast se va ARRIBA: las hojas son bottom-anchored y
    el aviso caía sobre sus controles (medido: 38 de 84px del área de estrellas).
    Arriba no hay nada que tocar y el aviso sigue a la vista. */
@@ -732,6 +733,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .palm-row{display:flex;align-items:center;gap:var(--sp-3)}
 .palm-mrow2{margin-top:var(--sp-3);padding-left:var(--sp-1)}
 .palm-g{display:flex;gap:var(--sp-3);align-items:center;cursor:pointer}
+.palm-g+.palm-g{margin-top:var(--sp-3)}
 .palm-g .palm-wtx{flex:1;min-width:0}
 .palm-g .palm-po{width:76px;flex:0 0 76px}
 .palm-wtx{flex:1;min-width:0}
@@ -1562,7 +1564,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* sede + su enlace de compra; el enlace arranca donde arranca el nombre de la sede */
 .scr-lugar{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
 .scr-lugar .pelicula-venue{flex:none;max-width:100%}
-.scr-lugar .boleta-comprar{padding-left:calc(13px + var(--sp-1))}
+.scr-lugar .boleta-comprar{padding-left:calc(13px + var(--sp-1));margin-block:calc(-1*var(--sp-2))} /* 44px para el dedo sin alejarlo de su sede */
 .pel-sheet-screening.in-plan{position:relative;isolation:isolate}
 .pel-sheet-screening.in-plan::before{content:'';position:absolute;z-index:-1;inset:3px -10px;background:var(--amber-12)}
 /* Solo lectores de pantalla — la boleta comunica el estado visualmente. */
@@ -2220,8 +2222,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    de sus obras (crítica de Juan 17 jul: la vista es de películas y calificaciones). */
 /* Botones del header del Diario: tokens de la casa (icon-btn-circle base no define
    fondo → botón nativo blanco/azul iOS, fuera de marca). */
-.diary-hdr .icon-btn-circle{background:var(--surf-3);border:1px solid var(--bdr);color:var(--white-60);-webkit-tap-highlight-color:transparent}
-.diary-hdr .icon-btn-circle:active{opacity:.6}
+.diary-hdr .icon-btn-circle,.palm-hd .icon-btn-circle{background:var(--surf-3);border:1px solid var(--bdr);color:var(--white-60);-webkit-tap-highlight-color:transparent}
+.diary-hdr .icon-btn-circle:active,.palm-hd .icon-btn-circle:active{opacity:.6}
 /* F1 — estado Vista in-situ en la fila de Mi Plan */
 .mplan-row.mp-seen{opacity:.55}
 .mplan-row.mp-seen .lb-poster{filter:grayscale(.25)}
