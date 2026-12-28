@@ -692,7 +692,7 @@ test('T121 — el hero no anuncia una cancelada; la fila la marca', async ({ pag
     const tap = (a, ds) => { const b = document.createElement('button'); b.setAttribute('data-action', a);
       Object.keys(ds || {}).forEach(k => b.setAttribute('data-' + k, ds[k]));
       document.body.appendChild(b); b.click(); b.remove(); };
-    const f = FILMS.find(x => /verano de Jahia/i.test(x.title) && x.day === '2026-08-16');
+    const f = FILMS.find(x => /verano\s+de\s+Jahia/i.test(x.title) && x.day === '2026-08-16');
     if (!f) return { falta: true };
     tap('addSuggestion', { title: f.title, day: f.day, time: f.time });
     FILMS.forEach(x => { if (x.title === f.title && x.day === '2026-08-16') x._cancelled = true; });
@@ -700,7 +700,7 @@ test('T121 — el hero no anuncia una cancelada; la fila la marca', async ({ pag
     switchMainNav('mnav-miplan'); showAgView();
     await new Promise(r => setTimeout(r, 1100));
     const txt = (document.querySelector('.ctx-header')?.innerText || '').replace(/\s+/g, ' ').trim();
-    const fila = [...document.querySelectorAll('.mplan-row')].find(x => /verano de Jahia/i.test(x.textContent));
+    const fila = [...document.querySelectorAll('.mplan-row')].find(x => /verano\s+de\s+Jahia/i.test(x.textContent));
     return { hero: /Jahia/i.test(txt), marca: /cancelada/i.test(fila?.innerText || ''), countdown: /\bEn \d+\s*(min|h)\b/i.test(txt) };
   });
   expect(r.falta, 'el fixture trae la función cancelada que este test mira').toBeUndefined();
@@ -807,7 +807,7 @@ test('T124 — la fila de una reprogramada revela su destino', async ({ page }) 
     const tap = (a, ds) => { const b = document.createElement('button'); b.setAttribute('data-action', a);
       Object.keys(ds || {}).forEach(k => b.setAttribute('data-' + k, ds[k]));
       document.body.appendChild(b); b.click(); b.remove(); };
-    const f = FILMS.find(x => /verano de Jahia/i.test(x.title) && x.day === '2026-08-16');
+    const f = FILMS.find(x => /verano\s+de\s+Jahia/i.test(x.title) && x.day === '2026-08-16');
     if (!f) return { falta: true };
     tap('addSuggestion', { title: f.title, day: f.day, time: f.time });
     // el loader sella una reprogramación: _movedFrom + día/hora NUEVOS

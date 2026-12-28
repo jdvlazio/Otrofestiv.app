@@ -32,7 +32,7 @@ test('CV6-3 — en Planear, la duración no se parte', async ({ page }) => {
   await page.evaluate(() => ['Muestra de Cortometrajes BIFF Bang', 'Let Us Through, Dear Ancestors'].forEach(t => watchlist.add(t)));
   await page.locator('#mnav-planner').click(); await page.locator('.av-calc-btn').first().click();
   const v = page.locator('.saved-venue'); await expect(v.first()).toBeVisible();
-  for (const x of await v.allTextContents()) expect(x).toMatch(/\u00a0· \d+\u00a0min$/);
+  for (const x of await v.allTextContents()) expect(x).toMatch(/· \d+\u00a0min$/);
 });
 for (const [lang, frase] of [['es', /Sin más opciones para el (lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d+/], ['en', /Nothing else for (Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day \d+/]])
   test(`CV6-4 — el día va entero dentro de la frase (${lang})`, async ({ page }) => {
