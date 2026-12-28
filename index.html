@@ -518,8 +518,8 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .auth-sheet.open .auth-sheet-inner{transform:translateY(0);transition:var(--sheet-in)}
 .auth-sheet-inner{background:#1D1B18;border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom));width:100%;max-width:480px;transform:translateY(100%);transition:var(--sheet-out)}
 .auth-sheet-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white);margin-bottom:var(--sp-3);line-height:1.2}
-.auth-sheet-sub{font-size:var(--t-sm);color:var(--gray2);margin-bottom:var(--sp-5);line-height:1.6}
-.auth-email-inp{width:100%;background:var(--surf-2);border:1px solid var(--bdr);border-radius:var(--r);padding:12px 14px;font-size:16px;color:var(--white);outline:none;box-sizing:border-box;margin-bottom:var(--sp-3)}
+.auth-sheet-sub{font-size:var(--t-sm);color:var(--gray);margin-bottom:var(--sp-5);line-height:1.6}
+.auth-email-inp{font-family:var(--font);width:100%;background:var(--surf-2);border:1px solid var(--bdr);border-radius:var(--r);padding:12px 14px;font-size:16px;color:var(--white);outline:none;box-sizing:border-box;margin-bottom:var(--sp-3)}
 .auth-email-inp::placeholder{color:var(--gray3)}
 .auth-email-inp:focus{border-color:var(--amber)}
 .auth-send-btn{width:100%} /* anatomía: regla dueña BOTÓN PRIMARIO */
@@ -742,14 +742,16 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
    Premio, Premio Especial…). Va ENCIMA del título, en pequeño: el nombre del
    premio es del festival, el título es de la obra. Solo aparece si la entrada
    lo trae — la mayoría de categorías tienen una sola ganadora y no lo necesita. */
-.palm-premio{font-size:var(--t-caption);color:var(--txt-3);letter-spacing:.04em;margin-bottom:2px}
+.palm-premio{font-size:var(--t-caption);color:var(--gray);margin-bottom:2px}
 
 .palm-autoria{margin-top:2px}
-.palm-ms{display:flex;gap:6px;flex:0 0 auto}
+.palm-ms{display:flex;flex-direction:column;gap:var(--sp-2);flex:1;min-width:0}
+.palm-mt{font-size:var(--t-base);font-weight:var(--w-semi);line-height:1.2}
 /* 52px, el mismo ancho que los afiches del Diario (.dw-strip-p): es el tamaño
    más chico en el que un afiche de esta app sigue leyéndose como afiche. A 38px
    no distinguía nada, solo se veía pequeño (Juan, medido en el teléfono). */
-.palm-m{width:52px;flex:0 0 52px;cursor:pointer}
+.palm-m{display:flex;align-items:center;gap:var(--sp-3);cursor:pointer}
+.palm-m .palm-po{width:52px;flex:0 0 52px}
 .palm-m:active{opacity:.7}
 /* El divisor del splash, reusado: la barra vertical con el rótulo rotado que ya
    separa «vigentes» de «ANTERIORES» en el riel de festivales. Idea de Juan —
@@ -1189,6 +1191,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .sede-fila{line-height:1.4;display:flex;align-items:flex-start;gap:var(--sp-1)}
 .sede-fila>svg{flex-shrink:0;top:0;margin-top:2px}
 .datos>span{position:relative;padding-left:8px}
+.datos-txt{display:block}.datos-txt>span{-webkit-box-decoration-break:clone;box-decoration-break:clone}.datos-txt>span+span{display:inline-block}
 .datos-p{position:absolute;left:0;width:8px;text-align:center;font-style:normal}
 .plist-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-bottom:var(--sp-1)}
 /* plist-city — la CIUDAD en la card del modo por días (festivales multiciudad).
@@ -3557,7 +3560,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .sheet-input{width:100%;background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r-md);padding:12px 14px;font-size:16px;color:var(--white);outline:none;box-sizing:border-box;font-family:var(--font);margin-bottom:var(--sp-3)}
 .sheet-cta{width:100%;background:var(--amber-cta);border:none;border-radius:var(--r-md);padding:var(--sp-btn) 0;font-size:var(--t-base);font-weight:var(--w-bold);color:var(--black);cursor:pointer;font-family:var(--font)}
 .mt-4{margin-top:var(--sp-4)}
-.mr-1{margin-right:var(--sp-1)}
 
 .touch-44{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
 

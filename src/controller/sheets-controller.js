@@ -9,7 +9,7 @@
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { datosFila, DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
-import { _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
+import { hayEvento, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
 // literal escrito a mano y en pipeline/lib.py otro: divergieron en contenido y
@@ -1127,7 +1127,7 @@ export function openPlanConfirm(schedule){
 
   // Sub: N películas · DÍAS
   const sub=document.getElementById('plan-confirm-sub');
-  if(sub) sub.innerHTML=`<span class="mr-1 count-badge cb-neutral">${total}</span> · ${dayRange}`;
+  if(sub) sub.innerHTML=`${hayEvento(sorted,FILMS)?`${total} ${t(total===1?'misc_actividad':'misc_actividades')}`:t(total===1?'pre_obra':'pre_obras',{n:total})} · ${dayRange}`;
 
   // Lista — máx 3 + resumen del resto. Fila canónica (anatomía y porqué: el
   // comentario de .plan-confirm-film en index.html). El día no es un agregado:

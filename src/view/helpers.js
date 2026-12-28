@@ -1061,14 +1061,15 @@ export const durFmt    = d   => d ? (String(d).includes('min') ? String(d) : Str
 // abiertaLabel — lo que se DICE de una actividad abierta donde las demás dicen su
 // duración: por fase (abiertaFase, dominio) y con verbo, sin adjetivo — «Abierta»
 // concordaba con la maratón y fallaba con el recorrido y el taller (UX Writer,
-// 7 sep 2026). Antes de abrir: «Abre a las 08:00». Abierta: «Hasta 18:00» (la
+// 7 sep 2026). Antes de abrir: «Abre a las 08:00». Abierta: «Hasta las 18:00» (la
 // misma voz que `plan_hasta` en Mi Plan). Después: «Ya pasó», la clave que ya
 // existe. La hora, siempre «08:00», igual que en todas las funciones (28 dic 2026).
-export function abiertaLabel(f){
+// conHora: la hora de apertura ya está escrita al lado (franja «14:00»): se dice el cierre.
+export function abiertaLabel(f,conHora){
   const fase=abiertaFase(f,simNow());
   if(!fase) return '';
-  if(fase==='antes') return t('abre_a_las',{h:f.time});
-  if(fase==='abierta') return t('abierta_hasta',{h:minToStr(screeningBlockEndMin(f))});
+  if(fase==='antes'&&!conHora) return t('abre_a_las',{h:f.time});
+  if(fase!=='despues') return t('abierta_hasta',{h:minToStr(screeningBlockEndMin(f))});
   return t('ya_paso');
 }
 // abiertaRango — «08:00 a 18:00», la ventana entera para la fila de horario de la ficha.

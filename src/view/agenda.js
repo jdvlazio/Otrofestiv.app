@@ -604,7 +604,7 @@ export function renderMiPlanCalendar(state){
     }
   } else {
     // Las abiertas encabezan el día: donde las demás dicen su hora, ésta dice
-    // su fase («Hasta 18:00») y debajo «Vas cuando quieras». Sin botón de
+    // su fase («Hasta las 18:00») y debajo «Vas cuando quieras». Sin botón de
     // alternativas —no tiene otra función— y con el mismo botón de sacar.
     const dayTimed=dayFilms.filter(s=>!s.info);
     const dayAbiertas=dayFilms.filter(s=>s.info);
@@ -823,7 +823,7 @@ export function renderFilmAlternatives(state,title,day,time){
     return`<div class="checkin-opt">
       <div class="js-open-pel" data-title="${safeTNew}" data-stop="1" style="flex-shrink:0;cursor:pointer">${_posterThumb(f,'lb-poster')}</div>
       <div class="checkin-opt-info">
-        <div class="checkin-opt-time">${f.time} · ${f.info?abiertaLabel(f):durFmt(f.duration)}</div>
+        <div class="checkin-opt-time">${f.time} · ${f.info?abiertaLabel(f,true):durFmt(f.duration)}</div>
         <div class="checkin-opt-title">${tituloCortes(displayTitle)}</div>
         <div class="checkin-opt-venue">${sedeFila([vc2.short,sala(f)])}</div>
       </div>
