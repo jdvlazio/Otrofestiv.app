@@ -237,7 +237,7 @@ function renderProgramaListHTML(state){
         <div class="plist-info">
           <div class="plist-title">${noticeBadge}<span class="plist-title-txt">${tituloCortes(dt)}${nowDot?'&nbsp;'+nowDot:''}</span></div>
           ${(()=>{const _mb=_metaBadges(f);return _mb||qaDot?`<div class="plist-badges">${_mb}${qaDot}</div>`:'';})()}
-          <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${datosFila([vc.short,sala(f),venueCity(f.venue)&&`<span class="plist-city">${venueCity(f.venue)}</span>`,f.duration&&!f.info&&durFmt(f.duration),f.info&&`<span class="plist-abierta">${abiertaLabel(f)}</span>`])}</div>
+          <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${datosFila([vc.short,sala(f),venueCity(f.venue)&&`<span class="plist-city">${venueCity(f.venue)}</span>`,f.duration&&!f.info&&durFmt(f.duration),f.info&&`<span class="plist-abierta">${abiertaLabel(f,true)}</span>`])}</div>
           ${noticeNote||`<div class="plist-sec">${_secLabelFull(f.section||'')}</div>`}
         </div>
         <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>
@@ -766,7 +766,8 @@ export function renderPalmaresHTML(festId){
           <div class="palm-autoria dato-linea">${escXML(x.autoria||'')}</div></div>
       </div>`).join('');
     const m=c.menciones.map(x=>`
-      <div class="palm-m${_clic(x)}" title="${escXML((x.premio?x.premio+' · ':'')+x.titulo)}">${_palmPoster(x,acc,true)}</div>`).join('');
+      <div class="palm-m${_clic(x)}">${_palmPoster(x,acc,true)}
+        <div class="palm-wtx">${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}<div class="palm-mt">${escXML(x.titulo)}</div>${x.autoria?`<div class="palm-autoria dato-linea">${escXML(x.autoria)}</div>`:''}</div></div>`).join('');
     return `<section class="palm-sec">
       <div class="palm-cat" style="--c:${acc}"><span></span>${escXML(c.categoria)}</div>
       ${g}${c.menciones.length?`<div class="palm-row palm-mrow2"><span class="splash-rail-div palm-div-v" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${t('palm_mencion_corto')}</span><span class="srd-bar"></span></span><div class="palm-ms">${m}</div></div>`:''}</section>`;

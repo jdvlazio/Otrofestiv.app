@@ -2720,7 +2720,7 @@ test('T175 — tocar el póster en Mi Plan abre la ficha de esa obra', async ({ 
 // Una actividad abierta (info:true, drop-in con ventana) no se planifica: se
 // lleva. Marcarla como Interés la pone directo en Mi Plan; Planear no la cuenta
 // ni la explica como «ya pasó»; en Mi Plan va en el carril bajo la cabecera del
-// día y encabeza la lista con «Hasta 18:00 · Vas cuando quieras».
+// día y encabeza la lista con «Hasta las 18:00 · Vas cuando quieras».
 const MARATON_SF = 'Maratón fotográfica SiembraFest';
 async function cerrarHojaCiudad(page) {
   const todas = page.getByText(/ver todas las ciudades|see all cities/i).first();
@@ -2758,10 +2758,10 @@ test('T180 — abierta: Interés la lleva directo a Mi Plan, carril + fila; quit
   // la semana pinta columnas de escritorio (ocultas en móvil) y las dos móviles: se mira la visible
   const chip = page.locator('.mplan-col-mobile .mplan-wk-open').first();
   await expect(chip).toBeVisible();
-  await expect(chip).toContainText(/(hasta|until) 18:00/);
+  await expect(chip).toContainText(/(hasta las|until) 18:00/);
   await expect(chip).not.toContainText('min');
   const fila = page.locator('.mp-abierta-row').first();
-  await expect(fila.locator('.mplan-t1')).toHaveText(/(Hasta|Until) 18:00/);
+  await expect(fila.locator('.mplan-t1')).toHaveText(/(Hasta las|Until) 18:00/);
   await expect(fila.locator('.mplan-t2')).toHaveText(/(Vas cuando quieras|Go anytime)/);
   // y la grilla de horas NO creció hasta las 8 por su culpa (rango mínimo 9:00)
   const primeraHora = await page.locator('.mplan-wk-htick').first().textContent();

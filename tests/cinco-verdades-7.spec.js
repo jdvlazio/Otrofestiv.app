@@ -14,7 +14,7 @@ test('CV7-1 — cada día de una actividad abierta dice SU horario', async ({ pa
 test('CV7-2 — una actividad abierta ahora no dice «Ya pasó»', async ({ page }) => {
   await enterFestival(page, 'bogoshorts2026', '2026-12-03T17:30:00-05:00');
   await page.evaluate(t => openPelSheet(t), VR);
-  await expect(page.locator('.pel-sheet-abierta')).toHaveText('Hasta 18:00');
+  await expect(page.locator('.pel-sheet-abierta')).toHaveText('Hasta las 18:00');
 });
 test('CV7-2b — cuando se acaban sus días, sí', async ({ page }) => {
   await enterFestival(page, 'bogoshorts2026', '2026-12-08T19:00:00-05:00');

@@ -843,7 +843,7 @@ test('T176 — el precio se dice de las funciones vivas, no de las canceladas', 
 
 // ── Actividad ABIERTA (info:true, drop-in con ventana) — la maratón de SiembraFest
 // (7 sep 2026). Donde las demás dicen su duración, ésta dice su FASE, con verbo:
-// antes «Abre a las 08:00», abierta «Hasta 18:00», después «Ya pasó». Y no ofrece
+// antes «Abre a las 08:00», abierta «Hasta las 18:00», después «Ya pasó». Y no ofrece
 // «Priorizar»: el motor nunca la coloca. Tres relojes, misma ficha.
 const MARATON = 'Maratón fotográfica SiembraFest';
 async function abrirMaraton(page, simTime) {
@@ -855,7 +855,7 @@ async function abrirMaraton(page, simTime) {
 test('T178 — actividad abierta: la ficha dice la fase, no los minutos', async ({ page }) => {
   await abrirMaraton(page, '2026-09-13T11:00:00-05:00');
   const dur = page.locator('#pel-sheet.open .pel-sheet-flags-dur');
-  await expect(dur).toHaveText(/(Hasta|Until) 18:00/);
+  await expect(dur).toHaveText(/(Hasta las|Until) 18:00/);
   await expect(dur).not.toContainText('min');
   // la fila de horario muestra la ventana entera, no solo el inicio
   await expect(page.locator('#pel-sheet.open .pelicula-time').first()).toHaveText(/08:00 (a|to) 18:00/);
@@ -867,7 +867,7 @@ test('T178 — actividad abierta: la ficha dice la fase, no los minutos', async 
   // por otro camino que la ficha.
   await page.evaluate(() => closePelSheet && closePelSheet());
   const fila = page.locator('.plist-item', { hasText: MARATON }).first();
-  await expect(fila.locator('.plist-meta')).toContainText(/(Hasta|Until) 18:00/);
+  await expect(fila.locator('.plist-meta')).toContainText(/(Hasta las|Until) 18:00/);
   await expect(fila.locator('.plist-meta')).not.toContainText('min');
 });
 

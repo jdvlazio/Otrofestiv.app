@@ -1280,11 +1280,12 @@ export function postponedBannerHTML(cfg,{id=''}={}){
 // donde aterriza quien entra. El aviso solo vivía en Mi Plan.
 // Sin botón de cerrar, igual que la de aplazado: es un estado, no una novedad.
 // datosFila — «sede · sala · 83 min» sin puntos colgados al partirse (CSS .datos).
-// Un dato más largo que `max` no cabe en una línea: ahí corre como texto seguido.
+// Un dato más largo que `max` no cabe en una línea: corre como texto y lo que sigue
+// se le pega si cabe; si no, baja entero y sin punto.
 export const datosFila=(xs,max=40)=>{
   const d=xs.filter(Boolean);
-  if(d.some(x=>String(x).replace(/<[^>]+>/g,'').length>max)) return d.join('&nbsp;· ');
-  return `<div class="datos">${d.map((x,i)=>`<span>${i?'<i class="datos-p"> · </i>':''}${x}</span>`).join('')}</div>`;
+  const largo=d.some(x=>String(x).replace(/<[^>]+>/g,'').length>max)?' datos-txt':'';
+  return `<div class="datos${largo}">${d.map((x,i)=>`<span>${i?'<i class="datos-p"> · </i>':''}${x}</span>`).join('')}</div>`;
 };
 export const sedeFila=xs=>`<div class="sede-fila">${ICONS.pin}<div>${datosFila(xs)}</div></div>`;
 
