@@ -61,12 +61,12 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(p['festivales'], ['villadelcine2026', 'otro2026'])
 
     def test_pendiente_frena_despues_de_4h(self):
-        bj.ingresar(self.ruta, 'vdc', '2026-11-15', POST, T0)
+        bj.ingresar(self.ruta, 'vdc', '2026-11-20', POST, T0)
         self.assertEqual(self.guardian(T0 + timedelta(hours=3)), 0)
         self.assertEqual(self.guardian(T0 + timedelta(hours=5)), 1)
 
     def test_decidido_sin_aplicar_frena_y_aplicado_libera(self):
-        bj.ingresar(self.ruta, 'vdc', '2026-11-15', POST, T0)
+        bj.ingresar(self.ruta, 'vdc', '2026-11-20', POST, T0)
         self.assertEqual(self.cli('--decidir', 'DfzcCpZm2Uq', 'palmares', '--evidencia', 'lámina 2 dice Mejor corto: X'), 0)
         self.assertEqual(self.guardian(T0 + timedelta(hours=5)), 1)
         self.assertEqual(self.cli('--aplicado', 'DfzcCpZm2Uq', '--pr', '1520'), 0)
@@ -110,8 +110,8 @@ class Bandeja(unittest.TestCase):
     def test_cierre_obligatorio_al_salir_de_la_ventana(self):
         bj.ingresar(self.ruta, 'vdc', '2026-11-15', POST, T0)
         self.cli('--decidir', 'DfzcCpZm2Uq', 'sin_dato', '--evidencia', 'lámina 1: afiche', '--por-que', 'promo')
-        self.assertEqual(self.guardian(datetime(2026, 11, 30, 12)), 0)   # día 15: aún en ventana
-        self.assertEqual(self.guardian(datetime(2026, 12, 1, 12)), 1)   # salió sin cierre
+        self.assertEqual(self.guardian(datetime(2026, 11, 15, 23)), 0)   # último día: aún no reclama
+        self.assertEqual(self.guardian(datetime(2026, 11, 16, 12)), 1)   # día siguiente al cierre
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite'), 2)    # sin evidencia
         self.assertEqual(self.cli('--cierre', 'vdc', 'no_compite', '--evidencia', 'sin jurado en 2025 ni 2026'), 2)   # FICGO
         self.assertEqual(self.guardian(datetime(2026, 12, 1, 12)), 1)
@@ -126,7 +126,8 @@ class Bandeja(unittest.TestCase):
         self.assertEqual(self.guardian(datetime(2026, 11, 15, 12)), 1)
         app = bj.en_app(self.dir.name)
         mal = lambda d, **k: [x.split(':')[1].split()[0] for x in bj.problemas(bj.cargar(self.ruta), d, {}, app, **k)]
-        self.assertNotIn('cortoscali2026', mal(datetime(2026, 11, 14, 12)))     # día 15: aún en ventana
+        self.assertNotIn('cortoscali2026', mal(datetime(2026, 10, 30, 12)))
+        self.assertIn('cortoscali2026', mal(datetime(2026, 10, 31, 12)))        # alarma desde el día 1
         # sin fecha de corte: FICCI y Tribeca se escaparon por terminar antes de octubre
         self.assertEqual(mal(datetime(2026, 11, 15, 12)), ['conpremios2026', 'cortoscali2026', 'viejo2026'])
         self.assertEqual(mal(datetime(2026, 12, 28, 12)), ['conpremios2026', 'cortoscali2026', 'parcial2026', 'viejo2026'])
@@ -138,18 +139,44 @@ class Bandeja(unittest.TestCase):
         self.app({'b2026': ('2026-10-01', 0)})                                  # se perdió en un armado
         self.assertIn('SIN PREMIOS: b2026', bj.problemas(bj.cargar(self.ruta), T0, {}, bj.en_app(self.dir.name))[0])
 
-    def test_revisar_las_tres_fuentes_calla_hasta_el_dia_45(self):
+    def test_la_alarma_suena_cada_dia_y_revisar_la_apaga_solo_hoy(self):
         self.app({'m2026': ('2026-12-05', 0)})
         rev = lambda dia, *l: self.cli('--raiz', self.dir.name, '--revisado', 'm2026', '--leido', *l, ahora=datetime(2026, 12, dia, 9))
         d = lambda dia: leido(datetime(2026, 12, dia))
         self.assertEqual(rev(21, *d(21)[:2]), 2)
         self.assertEqual(rev(21, *d(21)[:2], 'prensa='), 2)
-        self.assertEqual(rev(15, *d(15)), 0)                                    # dentro de la ventana: no cuenta
-        self.assertEqual(self.guardian(datetime(2026, 12, 21, 12)), 1)
+        self.assertEqual(self.guardian(datetime(2026, 12, 6, 12)), 1)
+        self.assertEqual(rev(6, *d(6)), 0)
+        self.assertEqual(self.guardian(datetime(2026, 12, 6, 23)), 0)
+        self.assertEqual(self.guardian(datetime(2026, 12, 7, 0)), 1)
         self.assertEqual(rev(21, *d(20)), 2)                                    # leído hasta ayer: no alcanza
         self.assertEqual(rev(21, *d(21)), 0)
-        self.assertEqual(self.guardian(datetime(2027, 1, 19, 12)), 0)
-        self.assertEqual(self.guardian(datetime(2027, 1, 20, 12)), 1)
+        self.assertEqual(self.guardian(datetime(2026, 12, 21, 12)), 0)
+        self.assertEqual(self.guardian(datetime(2026, 12, 22, 12)), 1)
+        dice = lambda d, premios=0: bj.problemas(bj.cargar(self.ruta), d, {}, {'m2026': {'fin': '2026-12-05', 'premios': premios}})[0]
+        self.assertIn('terminó hace 3 días', dice(datetime(2026, 12, 8)))
+        self.assertIn('SIN GANADORES', dice(datetime(2026, 12, 8)))
+        self.assertIn('COMPLETO', dice(datetime(2026, 12, 8), 2))               # Villa del Cine: 1 de 6
+        self.assertIn('--revisado', dice(datetime(2027, 1, 19)))
+        self.assertNotIn('--revisado', dice(datetime(2027, 1, 20)))             # día 46: solo cerrar
+
+    def test_la_fecha_de_la_app_manda_sobre_la_de_la_bandeja(self):
+        b = {'posts': {}, 'festivales': {'m': {'fin': '2026-11-01'}, 'n': {'fin': '2027-01-20'}}}
+        app = {'m': {'fin': '2026-11-14', 'premios': 0}, 'n': {'fin': '2026-11-05', 'premios': 0}}
+        mal = bj.problemas(b, datetime(2026, 11, 10), {}, app)
+        self.assertEqual([x.split()[2] for x in mal], ['n'])
+
+    def test_ultima_revision_30_dias_despues_del_cierre(self):
+        def b(fin, rev=None, motivo='sin_palmares_publicado'):
+            f = {'fin': fin, 'cierre': {'motivo': motivo, 'evidencia': 'todo leído', 'fecha': '2026-12-28T10:00:00', 'leido': dict.fromkeys(bj.LEER, 'x')}}
+            return {'posts': {}, 'festivales': {'m': {**f, **({'revision': {'fecha': rev}} if rev else {})}}}
+        mal = lambda b, *d: bj.problemas(b, datetime(*d), {})
+        self.assertEqual(mal(b('2026-11-22'), 2027, 1, 26), [])
+        self.assertIn('ÚLTIMA REVISIÓN', mal(b('2026-11-22'), 2027, 1, 27)[0])
+        self.assertEqual(len(mal(b('2026-11-22', '2026-12-28T09:00:00'), 2027, 1, 27)), 1)    # la del cierre no vale
+        self.assertEqual(mal(b('2026-11-22', '2027-01-27T09:00:00'), 2027, 3, 1), [])         # una sola
+        self.assertEqual(mal(b('2026-05-17'), 2027, 1, 27), [])                               # cerrado meses después
+        self.assertEqual(mal(b('2026-11-22', motivo='descartado'), 2027, 1, 27), [])
 
     def test_sin_palmares_exige_las_tres_fuentes(self):
         d = datetime(2027, 2, 1, 9)
@@ -185,7 +212,7 @@ class Bandeja(unittest.TestCase):
         b['festivales']['m']['cierre']['leido']['redes'] = 'IG'                 # registro editado a mano
         self.assertIn('LECTURA CORTA', bj.problemas(b, d, {})[0])
         b['festivales']['m']['cierre']['fecha'] = '2026-12-28T10:00:00'         # anterior a la regla
-        self.assertEqual(bj.problemas(b, d, {}), [])
+        self.assertEqual(bj.problemas(b, datetime(2027, 1, 5), {}), [])
 
     def test_cierre_sin_posts_revisa_la_ventana(self):
         fid = next(iter(bj.ediciones()))
@@ -224,8 +251,7 @@ class Bandeja(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, '2026-12-30'):
             cerrar(14, ant)
         self.assertEqual(cerrar(31, ant)['cierre']['motivo'], 'sin_palmares_publicado')
-        self.assertEqual(bj.problemas(self._f(), datetime(2026, 12, 30, 9), ant), [])
-        self.assertEqual(len(bj.problemas(self._f(), datetime(2026, 12, 31, 9), ant)), 1)
+        self.assertIn('hasta el 2026-12-30', bj.problemas(self._f(), datetime(2026, 12, 7, 9), ant)[0])
 
     def test_sin_publicar_en_45_dias_se_cierra_sin_edicion_anterior(self):
         c = lambda d: bj.cierre(self._f(), 'm', 'sin_palmares_publicado', 'web y redes leídas', d, anteriores={}, leido=leido(d))
@@ -253,8 +279,7 @@ class Bandeja(unittest.TestCase):
         f = bj.reabrir(b, 'm', '2027-01-10', 'la convocatoria sí da premios', datetime(2026, 12, 24, 9))
         self.assertEqual(f['cierres_anulados'][0]['motivo'], 'no_compite')
         self.assertTrue(bj.se_mira('m', '2026-12-05', datetime(2027, 1, 10).date(), b, {}))
-        self.assertEqual(bj.problemas(b, datetime(2027, 1, 10, 9), {}), [])
-        self.assertEqual(len(bj.problemas(b, datetime(2027, 1, 11, 9), {})), 1)
+        self.assertEqual(len(bj.problemas(b, datetime(2026, 12, 25, 9), {})), 1)    # reabierto vuelve a la alarma
 
     def test_las_ediciones_anteriores_estan_bien_escritas(self):
         for fid, a in bj.ediciones().items():
