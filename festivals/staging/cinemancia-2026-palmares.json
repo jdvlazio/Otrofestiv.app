@@ -1,7 +1,8 @@
 {
  "_provenance": {
-  "fuente": "src/config.js (PALMARES / NOTICES), movido al dato | Premio del público de Nuevas Voces: https://cinemanciafestival.com/premios-y-jurados-2026/ (28 dic 2026).",
-  "capturado": "2026-10-19"
+  "fuente": "Instagram @cinemanciafestival, un post por premio (12 sep 2026), y https://cinemanciafestival.com/premios-y-jurados-2026/",
+  "capturado": "2026-10-19",
+  "fuente_verificada": "2026-12-28"
  },
  "palmares": [
   {
@@ -10,7 +11,8 @@
    "premio": "Premio Iris a Mejor Película",
    "titulo": "Así llegó la noche",
    "autoria": "Ángel Santos",
-   "obra": "Así llegó la noche"
+   "obra": "Así llegó la noche",
+   "fuente": "https://www.instagram.com/p/DdNW3ipDscU/"
   },
   {
    "categoria": "Competencia Central",
@@ -18,14 +20,16 @@
    "premio": "Premio Iris a Mejor Dirección",
    "titulo": "Las almas ni los ojos",
    "autoria": "Canela Reyes y César Jaimes",
-   "obra": "Las almas ni los ojos"
+   "obra": "Las almas ni los ojos",
+   "fuente": "https://www.instagram.com/p/DdNWkSxDuFH/"
   },
   {
    "categoria": "Competencia Central",
    "nivel": "mencion",
    "titulo": "Oublie pas le gruau",
    "autoria": "Olivier Godin",
-   "obra": "Oublie pas le gruau"
+   "obra": "Oublie pas le gruau",
+   "fuente": "https://www.instagram.com/p/DdNWgwLDlbr/"
   },
   {
    "categoria": "Competencia de Cortometrajes",
@@ -33,7 +37,8 @@
    "premio": "Premio Iris a Mejor Película",
    "titulo": "Bright Summer Days",
    "autoria": "Nevena Desivojevic",
-   "obra": "Bright Summer Days"
+   "obra": "Bright Summer Days",
+   "fuente": "https://www.instagram.com/p/DdNWSb8DhL4/"
   },
   {
    "categoria": "Competencia de Cortometrajes",
@@ -41,14 +46,16 @@
    "premio": "Premio Iris a Mejor Dirección",
    "titulo": "Henry Is a Girl Who Likes to Sleep",
    "autoria": "Marthe Peters",
-   "obra": "Henry Is a Girl Who Likes to Sleep"
+   "obra": "Henry Is a Girl Who Likes to Sleep",
+   "fuente": "https://www.instagram.com/p/DdNWL5qDgnE/"
   },
   {
    "categoria": "Competencia de Cortometrajes",
    "nivel": "mencion",
    "titulo": "Mirando al sur",
    "autoria": "Felipe López Gómez",
-   "obra": "Mirando al sur"
+   "obra": "Mirando al sur",
+   "fuente": "https://www.instagram.com/p/DdNWDLqDnWE/"
   },
   {
    "categoria": "Competencia Nuevas Voces",
@@ -56,7 +63,8 @@
    "premio": "Premio Iris a Mejor Película",
    "titulo": "Preguntas Frecuentes",
    "autoria": "Sofía Salinas Barrera",
-   "obra": "Preguntas Frecuentes"
+   "obra": "Preguntas Frecuentes",
+   "fuente": "https://www.instagram.com/p/DdNV5STDpDr/"
   },
   {
    "categoria": "Competencia Nuevas Voces",
@@ -64,14 +72,16 @@
    "premio": "Premio Iris a Mejor Dirección",
    "titulo": "El Salto",
    "autoria": "Jerónimo Rincón",
-   "obra": "El Salto"
+   "obra": "El Salto",
+   "fuente": "https://www.instagram.com/p/DdNVzH4joQK/"
   },
   {
    "categoria": "Competencia Nuevas Voces",
    "nivel": "mencion",
    "titulo": "Borrachos mientras escuchamos las gotas caer",
    "autoria": "Santiago Gómez Ramírez",
-   "obra": "Borrachos mientras escuchamos las gotas caer"
+   "obra": "Borrachos mientras escuchamos las gotas caer",
+   "fuente": "https://www.instagram.com/p/DdNYbOsDmik/"
   },
   {
    "categoria": "Competencia Nuevas Voces",
@@ -79,7 +89,8 @@
    "premio": "Premio del público",
    "titulo": "Refracción",
    "autoria": "Isabella Palacio",
-   "obra": "Refracción"
+   "obra": "Refracción",
+   "fuente": "https://www.instagram.com/p/DdNYC8ojh40/"
   }
  ]
 }

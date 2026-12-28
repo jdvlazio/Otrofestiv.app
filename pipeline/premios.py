@@ -39,9 +39,8 @@ CORTE = '2026-12-29'      # desde aquí el almacén también dice qué categorí
 INTERNOS = ('fuente',)    # claves del almacén que no viajan a la app
 # Deuda medida el 28 dic 2026: palmarés que entraron sin URL. Solo puede achicarse:
 # un festival que ya la tiene completa y sigue aquí también es un error.
-SIN_FUENTE = frozenset({'anibia-2026', 'cineautopsia-2026', 'filcmar-2026', 'girardota-2026',
-                        'jardin-2026', 'popayan-2026', 'qaff-2026'})
-SIN_ALMACEN = frozenset({'ficdeh-2026', 'finca-2026'})
+SIN_FUENTE = frozenset()        # saldada el 28 dic 2026
+SIN_ALMACEN = frozenset()
 
 
 def para_app(palmares):
