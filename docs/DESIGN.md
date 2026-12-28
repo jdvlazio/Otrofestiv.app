@@ -289,10 +289,10 @@ Bloque posicionado en absoluto sobre una timeline px-precisa, con fondo teñido.
 
 | Clase | Propiedades (excepción documentada) |
 |---|---|
-| `.mplan-wk-block` | `position:absolute; padding:5px 6px 5px 10px` (raw, ver §5); `border-left:3px solid; border-radius:var(--r-md)`; fondo vía modificadores (`amber-10/-20/-06`, `event-blue-08`) |
-| `.mplan-wk-time` | `font-size:var(--t-xs); color:var(--gray)` — gris sobre fondo amber-tinted (EXCEPCIÓN) |
+| `.mplan-wk-block` | `position:absolute; padding:5px 10px` (raw, ver §5); **boleta**: esquinas mordidas con `mask` (6px), sin filete ni radio; relleno `--tk` sobre `--bg` (`amber-12`, `amber-20` en el día elegido, `amber-30` prioridad, `event-blue-15`, `green-30` en curso, `amber-40` elegida) |
+| `.mplan-wk-time` | `font-size:var(--t-xs); color:var(--white-60)` — neutro sobre fondo amber-tinted (EXCEPCIÓN) |
 | `.mplan-wk-title` | `font-size:var(--t-sm); font-weight:var(--w-semi); color:var(--white); line-height:1.3` |
-| `.mplan-wk-venue` | `font-size:var(--t-xs); color:var(--gray); margin-top:3px` — `t-xs` (EXCEPCIÓN al `t-sm` canónico) |
+| `.mplan-wk-venue` | `font-size:var(--t-xs); color:var(--white-60); margin-top:3px` — `t-xs` (EXCEPCIÓN al `t-sm` canónico) |
 
 ---
 
@@ -1029,8 +1029,8 @@ Desviaciones **intencionales** del canónico, con razón explícita. Aprobadas p
 | Componente | Desviación | Razón |
 |---|---|---|
 | `.mplan-wk-venue` | `t-xs` (9px) en vez del `t-sm` (11px) canónico | Bloque de calendario semanal denso: múltiples eventos en columnas estrechas con altura px-precisa. 11px desbordaría. |
-| `.mplan-wk-time` | `color:var(--gray)` sobre fondo amber-tinted (no amber) | La hora ya está implícita en la posición vertical del bloque (timeline). El gris evita competir con el `border-left` de color de estado. |
-| `.mplan-wk-block` | `padding:5px 6px 5px 10px` (valores raw) | Layout px-preciso sobre timeline absoluta; los tokens base-2 (8/12/16) no encajan en la densidad del calendario. Única excepción raw aprobada en componentes de lista. |
+| `.mplan-wk-time` | `color:var(--white-60)` sobre fondo amber-tinted (no amber) | La hora ya está implícita en la posición vertical del bloque (timeline). El neutro evita competir con el relleno, que es el que dice el estado. |
+| `.mplan-wk-block` | `padding:5px 10px` (valores raw) | Layout px-preciso sobre timeline absoluta; los tokens base-2 (8/12/16) no encajan en la densidad del calendario. Única excepción raw aprobada en componentes de lista. |
 | `.plist-poster-stack .ps-back/.ps-front` | `background:var(--surf-3)` | Variante de póster apilado (programas con varios títulos); fondo del offset decorativo, **no** es el placeholder principal. **Pendiente de revisión del PO** si debe alinearse a `surf-2`. |
 
 ---
