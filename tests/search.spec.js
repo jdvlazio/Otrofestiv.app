@@ -318,7 +318,10 @@ test('S17 — cerrar la ficha te devuelve a tu búsqueda; otra pestaña la cierr
   await expect(page.locator('#search-input')).toHaveValue('Notre corps');
   await page.locator('#search-input').fill('');
   await page.locator('[data-action="searchBorrar"]').click();
-  await expect(page.locator('#search-results')).toBeEmpty();
+  // sin recientes, el buscador da ejemplos del festival: no queda rastro de lo buscado
+  await expect(page.locator('[data-action="searchBorrar"]')).toHaveCount(0);
+  await expect(page.locator('#search-results .search-section-hdr')).toHaveText('Probá con');
+  await expect(page.locator('#search-results')).not.toContainText('Notre corps');
 });
 test('S18 — lo escrito nunca entra como HTML', async ({ page }) => {
   await abrir(page, 'midbo2026', '2026-10-30T10:00:00-05:00');
