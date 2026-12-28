@@ -7342,6 +7342,19 @@ try:
 except Exception as _e:
     fail(check, f'el guardián no pudo correr: {_e}')
 
+# ── [almacen-premios] el palmarés de la app es el del almacén, y dice de dónde salió ──
+# 28 dic 2026: dos palmarés no tenían almacén y siete no guardaron la URL.
+check = 'almacen-premios'
+try:
+    import subprocess as _sp10
+    _r10 = _sp10.run([sys.executable, 'pipeline/premios.py', '--guardian'], capture_output=True, text=True)
+    if _r10.returncode:
+        fail(check, (_r10.stdout or _r10.stderr).strip()[:900])
+    else:
+        ok(check, _r10.stdout.strip().lstrip('✓ '))
+except Exception as _e:
+    fail(check, f'el guardián no pudo correr: {_e}')
+
 # ── [tmdb-ficha-ruidosa] una ficha pedida por id no vuelve vacía en silencio ──
 # 14 oct 2026: con la red cortando, tres fichas declaradas a mano de Ficcali
 # volvieron sin afiche, país ni sinopsis EN, sin aviso. lib.tmdb_ficha separa

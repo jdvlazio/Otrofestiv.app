@@ -211,7 +211,20 @@ def en_app(raiz=REPO):
         if n.endswith('.json') and fid in fests:
             with open(os.path.join(d, n), encoding='utf-8') as f:
                 premios[fid] = len(json.load(f).get('palmares') or [])
-    return {fid: {'fin': f['fin'], 'premios': premios.get(fid, 0)} for fid, f in fests.items()}
+    with open(CUENTAS, encoding='utf-8') as f:
+        aparte = json.load(f).get('festivales', {})
+    return {fid: {'fin': f['fin'], 'premios': premios.get(fid, 0), 'cuenta': f['cuenta'] or aparte.get(fid)}
+            for fid, f in fests.items()}
+
+
+def _registro_corto(fid, fin, cuenta, leido, ahora):
+    """La lectura de Instagram se comprueba contra el historial, no contra lo que
+    alguien escribió. «ilegible» (la cuenta no abre) no tiene qué comprobar."""
+    import historial
+    redes = next((x.partition('=')[2] for x in leido or () if x.lower().startswith('redes=')), '')
+    if not cuenta or not fin or redes.strip().lower().startswith('ilegible:'):
+        return None
+    return historial.falta_leer([cuenta], fin, ahora)
 
 
 def _sin_prueba(motivo, evidencia, convocatoria):
@@ -426,6 +439,11 @@ def main(argv=None):
             app = en_app(a.raiz).get(fid, {})
             if app.get('fin') and not (b['festivales'].get(fid) or {}).get('fin'):
                 b['festivales'].setdefault(fid, {})['fin'] = app['fin']
+            if a.revisado or a.cierre[1] == 'sin_palmares_publicado':
+                lecturas(a.leido, ahora)
+                corto = _registro_corto(fid, app.get('fin'), app.get('cuenta'), a.leido, ahora)
+                if corto:
+                    raise ValueError(corto)
             if a.revisado:
                 r = revisado(b, fid, a.leido, ahora)
             else:
