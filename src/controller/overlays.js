@@ -442,7 +442,7 @@ export function searchQuery(){
       const _siAttrs=f._isCortoItem
         ?`data-action="searchOpenCorto" data-title="${_q(f.title)}" data-country="${_q(f.country||'')}" data-dur="${_q(_dur)}" data-section="${_q(f.section||'')}" data-flags="${_q(f.flags||'🌍')}"`
         :`data-action="searchOpenFilm" data-title="${_q(f.title)}"`;
-      return '<div class="search-item" role="button" '+_siAttrs+'>'
+      return '<div class="search-item'+(_sig(o)==='paso'&&prox?' search-paso':'')+'" role="button" '+_siAttrs+'>'
         +(poster?'<img class="search-item-poster" src="'+poster+'" data-err="quitar" alt="" loading="lazy">'
                 :'<div class="search-item-poster"></div>')
         +'<div class="search-item-info">'

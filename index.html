@@ -928,7 +928,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .suggestion-top+.suggestion-title{text-wrap:balance}
 .suggestion-title{font-size:var(--t-base);color:var(--white);font-weight:var(--w-bold);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .suggestion-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-top:2px;line-height:1.35}
-.suggestion-sec{font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-bottom:2px;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.suggestion-sec{font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:3px;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .suggestion-add{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);cursor:pointer;font-family:var(--font);transition:background var(--tr-base),color var(--tr-base);white-space:nowrap;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:fit-content;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:3px}
 .suggestion-add:hover{border-color:var(--amber);color:var(--amber)}
 
@@ -3441,8 +3441,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .search-item-info{flex:1;min-width:0}
 .search-item-title{
   font-size:var(--t-base);font-weight:var(--w-semi);
-  color:var(--white);
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  color:var(--white);line-height:1.3;text-wrap:balance;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
 }
 .search-item-meta{
   font-size:var(--t-sm);color:var(--gray);
@@ -3450,6 +3450,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .search-item-prox{color:var(--white)}
+.search-paso :is(.search-item-title,.search-item-prox){color:var(--gray)}
+.search-paso .search-item-poster{opacity:.4} /* lo que ya pasó, apagado (Juan, 28 dic 2026) */
 .search-parecido{padding:var(--sp-3) var(--sp-4) 0;font-size:var(--t-sm);color:var(--gray)}
 .search-rec{display:flex;align-items:center;justify-content:space-between}
 .search-rec button{background:none;border:none;color:var(--gray);font:var(--w-semi) var(--t-sm) var(--font);padding:var(--sp-2) 0;cursor:pointer}

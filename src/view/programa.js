@@ -716,12 +716,12 @@ function renderPalmaresBandHTML(festId){
   const cats=palmaresDe(festId);
   if(!cats) return '';
   const gan=cats.flatMap(c=>c.ganadoras);
-  const MAX=6;
-  const tira=gan.slice(0,MAX).map((g,i)=>{
+  const MAX=6, obras=[...new Map(gan.map(g=>[g.obra||g.titulo,g])).values()]; // una con varios premios, un solo afiche
+  const tira=obras.slice(0,MAX).map((g,i)=>{
     const acc=_sectionColor(g.categoria);
     return `<div class="palm-strip-p" style="${i?'margin-left:-20px;':''}z-index:${MAX-i}">${_palmPoster(g,acc,true)}</div>`;
   }).join('');
-  const resto=gan.length>MAX?`<span class="dw-strip-mas">+${gan.length-MAX}</span>`:'';
+  const resto=obras.length>MAX?`<span class="dw-strip-mas">+${obras.length-MAX}</span>`:'';
   return `<div class="palm-wrap">
     <div class="sec-hdr palm-band" data-action="openPalmares">${ICONS.award} <span>${t('palm_eyebrow')}</span> <span class="count-badge cb-neutral">${gan.length}</span><span class="hdr-end">${ICONS.chevronR}</span></div>
     <div class="palm-strip" data-action="openPalmares">${tira}${resto}</div>
@@ -762,12 +762,12 @@ export function renderPalmaresHTML(festId){
         ${_palmPoster(x,acc)}
         <div class="palm-wtx">
           ${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}
-          <div class="palm-wt">${escXML(x.titulo)}</div>
+          <div class="palm-wt">${escXML(tituloCortes(x.titulo))}</div>
           <div class="palm-autoria dato-linea">${escXML(x.autoria||'')}</div></div>
       </div>`).join('');
     const m=c.menciones.map(x=>`
       <div class="palm-m${_clic(x)}">${_palmPoster(x,acc,true)}
-        <div class="palm-wtx">${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}<div class="palm-mt">${escXML(x.titulo)}</div>${x.autoria?`<div class="palm-autoria dato-linea">${escXML(x.autoria)}</div>`:''}</div></div>`).join('');
+        <div class="palm-wtx">${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}<div class="palm-mt">${escXML(tituloCortes(x.titulo))}</div>${x.autoria?`<div class="palm-autoria dato-linea">${escXML(x.autoria)}</div>`:''}</div></div>`).join('');
     return `<section class="palm-sec">
       <div class="palm-cat" style="--c:${acc}"><span></span>${escXML(c.categoria)}</div>
       ${g}${c.menciones.length?`<div class="palm-row palm-mrow2"><span class="splash-rail-div palm-div-v" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${t('palm_mencion_corto')}</span><span class="srd-bar"></span></span><div class="palm-ms">${m}</div></div>`:''}</section>`;
