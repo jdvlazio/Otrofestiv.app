@@ -440,13 +440,13 @@ export function renderMiPlanCalendar(state){
   const _minStart=Math.min(..._allMins);
   const _maxEnd=Math.max(..._allMins);
   const SH=_horaInicial(_minStart);
-  const EH=Math.min(26, Math.ceil((_maxEnd+30)/60));
-
   // Ninguno de los dos días visibles tiene funciones con hora: la grilla no
   // tendría nada que ubicar. Se pliega a la cabecera (más el carril, si hay).
   const _sinHoras=window.innerWidth<=600&&!_visSched.some(s=>!s.info);
   if(_sinHoras) PHDR=_visSched.length?26:0;
-  const TOTAL=_sinHoras?0:(EH-SH)*PPH;
+  const EH=_sinHoras?SH:Math.min(26, Math.ceil((_maxEnd+30)/60));
+
+  const TOTAL=(EH-SH)*PPH;
   function toPx(min){return(min-SH*60)/60*PPH;}
 
   // ── Time axis labels (every hour, on the left) ──

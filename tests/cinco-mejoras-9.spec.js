@@ -36,6 +36,8 @@ test('CM1b — solo actividades sin hora fija: queda su carril y nada más', asy
   await plan(page, [['Muestra de Cine Expandido']]);
   await expect(page.locator('.mplan-col-mobile .mplan-wk-open').first()).toBeVisible();
   expect(await page.locator('.mplan-wk-outer').evaluate(e => e.offsetHeight)).toBeLessThanOrEqual(30);
+  // y nada se desplaza al centrarse en la hora de ahora: la franja sigue a la vista
+  expect(await page.locator('.mplan-wk-outer').evaluate(e => e.scrollHeight - e.clientHeight)).toBe(0);
 });
 
 test('CM2 — al partirse los datos, ningún punto queda al final ni al comienzo de línea', async ({ page }) => {

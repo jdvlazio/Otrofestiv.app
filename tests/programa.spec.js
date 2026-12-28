@@ -979,7 +979,8 @@ test('T72 — el punto dice cuándo, el badge dice qué (y el póster conserva s
       qas: [...fila.querySelectorAll('.meta-badge, .film-check-badge')].filter(e => /Q&A/.test(e.textContent)).length,
       pildoraEstado: !!fila.querySelector('.film-check-badge'),
       dots: fila.querySelectorAll('.row-dot').length,
-      dotTras: fila.querySelector('.row-dot')?.previousElementSibling?.textContent.trim() || null,
+      // el del título va DENTRO del título, pegado a la última palabra (28 dic 2026)
+      dotTras: fila.querySelector('.plist-title-txt .row-dot')?.parentElement.textContent.trim() || fila.querySelector('.row-dot')?.previousElementSibling?.textContent.trim() || null,
       aria: fila.querySelector('.row-dot')?.getAttribute('aria-label') || null,
     };
     programaViewMode = 'grid'; setProgramaView ? setProgramaView('grid') : _renderProgramaContent();
