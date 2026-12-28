@@ -493,12 +493,8 @@ export function renderMiPlanCalendar(state){
       gridHtml+=`<div class="mplan-wk-hline" style="top:${(top+PPH/2).toFixed(0)}px"></div>`;
     }
 
-    // Now line
-    let nowHtml='';
-    if(isToday&&nowMin>=SH*60&&nowMin<EH*60){
-      const top=PHDR+toPx(nowMin);
-      nowHtml=`<div class="mplan-wk-nowline" style="top:${top.toFixed(0)}px"><div class="mplan-wk-nowdot"></div></div>`;
-    }
+    // «Ahora»: un punto en el borde del día. Sin línea: la boleta en curso ya se va llenando.
+    const nowHtml=isToday&&nowMin>=SH*60&&nowMin<EH*60?`<div class="mplan-wk-nowdot" style="top:${(PHDR+toPx(nowMin)).toFixed(0)}px"></div>`:'';
 
     // Film blocks
     // ANCLAJE: las obras del MISMO slot son UNA función → UN bloque. Antes se
@@ -537,7 +533,7 @@ export function renderMiPlanCalendar(state){
       const isEvent=type==='mp-event';
       const showVenue=blockH>44;
       const vc2=vcfg(s.venue);
-      return`${_dly?`<div class="mplan-wk-ghost" style="top:${(PHDR+toPx(fMin-_dly)).toFixed(0)}px;height:${blockH.toFixed(0)}px"></div>`:''}<div class="mplan-wk-block ${type}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
+      return`${_dly?`<div class="mplan-wk-ghost" style="top:${(PHDR+toPx(fMin-_dly)).toFixed(0)}px;height:${blockH.toFixed(0)}px"></div>`:''}<div class="mplan-wk-block ${type}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px${isNow&&!isPast?`;--va:${((nowMinDe(s)-fMin)/60*PPH).toFixed(0)}px`:''}" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
         ${isPrio?`<div class="mplan-wk-badge">${ICONS.bookmarkFill}</div>`:''}
         <div class="mplan-wk-time${isEvent?' mp-event-time':''}${_cae?' mp-void-t':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}</div>
         ${_grp.items.map(it=>`<div class="mplan-wk-title${isEvent?' mp-event-title':''}${_grp.items.length>1?' mp-multi':''}">${parseProgramTitle(it._title||'').displayTitle}</div>`).join('')}

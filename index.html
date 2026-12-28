@@ -2075,8 +2075,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .checkin-opt-add{font-size:var(--t-lg);color:var(--amber);flex-shrink:0;padding:0 var(--sp-1)}
 .mplan-wk-hline{position:absolute;left:0;right:0;height:0.5px;background:var(--bdr-l);pointer-events:none}
 .mplan-wk-hline.mp-major{background:var(--bdr)}
-.mplan-wk-nowline{position:absolute;left:0;right:0;height:2px;background:var(--green);pointer-events:none} /* pasa por DETRÁS de las boletas (van después en el DOM): antes tachaba el título de la que está en curso */
-.mplan-wk-nowdot{position:absolute;left:-4px;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--green)}
+/* «Ahora» (Juan eligió esta, 28 dic 2026): un punto en el borde del día y la boleta en curso llena hasta la hora (--va). Sin línea: tachaba el título. */
+.mplan-wk-nowdot{position:absolute;left:0;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--green);z-index:3;pointer-events:none}
 /* BOLETA (Juan, 27 dic 2026): la cajita tenue sin filete lateral. Las cuatro
    esquinas van mordidas hacia adentro, como una boleta de cine; el estado lo dice
    el relleno (ámbar obra, azul actividad, verde en curso), no una línea. El tinte
@@ -2090,10 +2090,11 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .wk-active .mplan-wk-block{--tk:var(--amber-20)} /* el día elegido ya trae fondo ámbar: sin este paso la boleta se pierde */
 .mplan-wk-block.mp-priority{--tk:var(--amber-30)}
 .mplan-wk-block.mp-event{--tk:var(--event-blue-15)}
-.mplan-wk-block.mp-past{filter:saturate(.2);opacity:.35}
+.mplan-wk-block.mp-past{--tk:var(--amber-12);filter:saturate(.2)} /* fondo macizo: se atenúa el texto, no la boleta, o la cuadrícula tacha el título */
+.mplan-wk-block.mp-past>*{opacity:.35}
 .mplan-wk-block.mp-active{--tk:var(--amber-40);opacity:1} /* elegida: relleno, porque la máscara de la boleta cortaría un contorno */
 .mplan-wk-block.mp-void,.mplan-wk-open.mp-void{opacity:.5} /* cancelada o retirada: sigue en su lugar, atenuada */
-.mplan-wk-block.mp-now{--tk:var(--green-30);opacity:1}
+.mplan-wk-block.mp-now{--tk:var(--green-15);opacity:1;background:linear-gradient(var(--green-35),var(--green-35)) 0 0/100% var(--va,100%) no-repeat,linear-gradient(var(--tk),var(--tk)) var(--bg)}
 .mplan-wk-badge{position:absolute;top:7px;right:10px;font-size:var(--t-xs);color:var(--amber);line-height:1}
 .mplan-wk-badge svg{width:9px;height:9px;display:block} /* bookmark de prioridad: tamaño micro-badge */
 .txt-amber60-xs svg{width:10px;height:10px;vertical-align:-1px} /* bookmark inline de prioridad en la fila */

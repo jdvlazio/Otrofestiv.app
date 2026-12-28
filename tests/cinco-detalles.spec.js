@@ -8,20 +8,34 @@ const planear = (page, title, day) => page.evaluate(([title, day]) => {
   state.set('savedAgenda', { scenarioIdx: 0, schedule: [{ ...f, _title: f.title }] });
 }, [title, day]);
 
-test('CD1 — la línea de «ahora» pasa por detrás de la boleta en curso', async ({ page }) => {
-  await enterFestival(page, 'biff2026', '2026-10-09T15:00:00-05:00');
-  await planear(page, 'Como Todo Mortal', '2026-10-09');
-  await page.evaluate(() => { switchMainNav('mnav-miplan'); showAgView(); });
-  await expect(page.locator('.mplan-col-mobile .mplan-wk-block.mp-now').first()).toBeVisible();
-  await page.waitForTimeout(900);
-  const r = await page.evaluate(() => {
-    const l = document.querySelector('.mplan-col-mobile .mplan-wk-nowline'), b = document.querySelector('.mplan-col-mobile .mplan-wk-block.mp-now');
-    const q = l.getBoundingClientRect(), k = b.getBoundingClientRect();
-    l.style.pointerEvents = 'auto';
-    const pila = document.elementsFromPoint(k.x + k.width / 2, q.y + 1);
-    return { cruza: q.y > k.top && q.y < k.bottom, orden: pila.findIndex(e => b.contains(e)) < pila.indexOf(l), macizo: getComputedStyle(b).backgroundColor, asoma: q.left < k.left && q.right > k.right };
+const calendario = async (page, hora) => {
+  await enterFestival(page, 'biff2026', `2026-10-09T${hora}:00-05:00`);
+  await page.evaluate(() => {
+    const s = [['14:30', 'Como Todo Mortal'], ['16:30', 'Siempre Soy Tu Animal Materno']].map(([h, n]) => FILMS.find(f => f.day === '2026-10-09' && f.time === h && f.title === n));
+    state.set('savedAgenda', { scenarioIdx: 0, schedule: s.map(f => ({ ...f, _title: f.title })) });
+    switchMainNav('mnav-miplan'); showAgView();
   });
-  expect(r).toEqual({ cruza: true, orden: true, macizo: 'rgb(11, 10, 8)', asoma: true });
+  await expect(page.locator('.mplan-col-mobile .mplan-wk-block').first()).toBeVisible();
+};
+for (const [hora, lleno] of [['14:40', 7], ['15:20', 33], ['16:14', null]])
+  test(`CD1 — «ahora» es un punto en el borde y la boleta se llena hasta ahí (${hora})`, async ({ page }) => {
+    await calendario(page, hora);
+    await expect(page.locator('.mplan-col-mobile .mplan-wk-nowdot')).toHaveCount(1);
+    await expect(page.locator('.mplan-wk-nowline')).toHaveCount(0);
+    const r = await page.evaluate(() => {
+      const c = document.querySelector('.mplan-col-mobile.wk-today'), d = c.querySelector('.mplan-wk-nowdot').getBoundingClientRect(), b = c.querySelector('.mplan-wk-block.mp-now');
+      const k = b && b.getBoundingClientRect(), va = b && parseFloat(getComputedStyle(b).getPropertyValue('--va'));
+      return { borde: Math.abs(d.x + d.width / 2 - c.getBoundingClientRect().x) <= 1, va, corte: b ? Math.abs(k.y + va - (d.y + d.height / 2)) <= 1 : null };
+    });
+    expect(r).toEqual({ borde: true, va: lleno, corte: lleno === null ? null : true });
+  });
+
+test('CD1b — la boleta pasada es maciza: la cuadrícula no tacha el título', async ({ page }) => {
+  await calendario(page, '16:14');
+  const b = page.locator('.mplan-col-mobile .mplan-wk-block.mp-past').first();
+  await expect(b).toHaveCSS('opacity', '1');
+  await expect(b).toHaveCSS('background-color', 'rgb(11, 10, 8)');
+  await expect(b.locator('.mplan-wk-title')).toHaveCSS('opacity', '0.35');
 });
 
 test('CD2 — la hora de una actividad abierta lleva cero', async ({ page }) => {
