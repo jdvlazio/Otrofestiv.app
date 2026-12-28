@@ -23,7 +23,9 @@ Un cierre exige prueba (23 dic 2026: FICGO y Moravia se cerraron sin ella):
     anterior anotada en `palmares_anterior` de ig-vigia-cuentas.json.
   - una salvedad en la evidencia («ojo», «no descartado») no cierra.
 La ventana es por festival: lo que tardó la edición anterior en publicar
-ganadores + MARGEN, y nunca menos de TERMINADO. Lo que sale de la ventana sin
+ganadores + MARGEN, y nunca menos de TERMINADO. Cuenta para TODO festival de la
+app, haya o no un post suyo en la bandeja (28 dic 2026: Guatapé publicó ganadores
+a los 9 días y Cortos Cali a los 10; el vigía miraba 8 y nadie avisó). Lo que sale de la ventana sin
 cierre firme se sigue mirando hasta SIGUE días. Un cierre equivocado se deshace
 con `--reabrir <fid> --hasta AAAA-MM-DD --evidencia …`.
 
@@ -38,9 +40,16 @@ import sys
 from datetime import datetime, timedelta
 
 RUTA = os.environ.get('OTROFESTIV_BANDEJA') or os.path.expanduser('~/.otrofestiv/bandeja.json')
-TERMINADO = 8      # ventana mínima, en días después del fin
+TERMINADO = 15     # ventana mínima, en días después del fin (era 8: 28 dic)
 MARGEN = 7         # días que se suman a lo que tardó la edición anterior
 SIGUE = 45         # tope para lo que sale de la ventana sin cierre firme
+# El guardián exige cierre a todo festival de la app terminado desde VIGILA. Con
+# palmarés publicado y sin cierre solo pasa lo anterior a CIERRE_SIEMPRE: un
+# palmarés puede estar parcial (Villa del Cine, 21 oct).
+VIGILA = '2026-10-01'
+CIERRE_SIEMPRE = '2026-12-01'
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CERRADOS = os.path.expanduser('~/.otrofestiv/palmares-cerrados.json')
 CUENTAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ig-vigia-cuentas.json')
 SALVEDAD = re.compile(r'\bojo\b|\bno\b[^.;]{0,25}\bdescart|\bsin descartar|\bsalvedad|\bquiz[aá]s?\b|\btal vez\b'
                       r'|\bpodr[ií]an?\b|\bpuede que\b|\b(falta|sin|por) confirmar|\bno (es|est[aá]) segur', re.I)
@@ -177,7 +186,24 @@ def se_mira(fid, fin, hoy, b, anteriores):
     f = b['festivales'].get(fid)
     if cierre_firme(f):
         return False
-    return hoy <= vence(fid, fin, f, anteriores) or bool(f) and hoy <= _dia(fin) + timedelta(days=SIGUE)
+    return hoy <= max(vence(fid, fin, f, anteriores), _dia(fin) + timedelta(days=SIGUE))
+
+
+def en_app(raiz=REPO):
+    """fid → {fin, premios} de todo festival de la app: la lista contra la que el
+    guardián reclama cierres. Sale de src/config.js, no de los posts leídos."""
+    import ig_vigia
+    with open(os.path.join(raiz, 'src', 'config.js'), encoding='utf-8') as f:
+        fests = ig_vigia.festivales_config(f.read())
+    if not fests:
+        raise ValueError(f'no leí ningún festival en {raiz}/src/config.js')
+    premios, d = {}, os.path.join(raiz, 'festivals')
+    for n in os.listdir(d) if os.path.isdir(d) else ():
+        fid = n[:-5].replace('-', '')
+        if n.endswith('.json') and fid in fests:
+            with open(os.path.join(d, n), encoding='utf-8') as f:
+                premios[fid] = len(json.load(f).get('palmares') or [])
+    return {fid: {'fin': f['fin'], 'premios': premios.get(fid, 0)} for fid, f in fests.items()}
 
 
 def _sin_prueba(motivo, evidencia, convocatoria):
@@ -235,8 +261,9 @@ def cierre(b, fid, motivo, evidencia, ahora, convocatoria=None, anteriores=None)
     return f
 
 
-def problemas(b, ahora, anteriores=None):
-    """Lista de textos: todo lo que deja al guardián en rojo."""
+def problemas(b, ahora, anteriores=None, app=None, cerrados=None):
+    """Lista de textos: todo lo que deja al guardián en rojo. `app` (de `en_app`)
+    suma los festivales que nunca metieron un post en la bandeja."""
     out = []
     limite = timedelta(hours=PLAZO_H)
     for sc, p in sorted(b['posts'].items()):
@@ -259,7 +286,14 @@ def problemas(b, ahora, anteriores=None):
                 out.append(f'{p["estado"].upper()} QUE LA FICHA NO SOSTIENE: {tag} — {freno}')
     hoy = ahora.date()
     anteriores = ediciones() if anteriores is None else anteriores
-    for fid, f in sorted(b['festivales'].items()):
+    import ig_vigia
+    fests = {fid: dict(f) for fid, f in b['festivales'].items()}
+    for fid, a in (app or {}).items():
+        if fid not in fests and (a['fin'] < VIGILA or a['premios'] and a['fin'] < CIERRE_SIEMPRE
+                                 or ig_vigia.palmares_completo(fid, cerrados)):
+            continue
+        fests.setdefault(fid, {}).setdefault('fin', a['fin'])
+    for fid, f in sorted(fests.items()):
         fin = f.get('fin')
         if not fin or cierre_firme(f):
             continue
@@ -274,6 +308,7 @@ def problemas(b, ahora, anteriores=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--bandeja', default=RUTA)
+    ap.add_argument('--raiz', default=REPO, help='copia del repo de donde sale la lista de festivales')
     ap.add_argument('--hoy', help='ISO, para pruebas')
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument('--pendientes', action='store_true')
@@ -296,7 +331,11 @@ def main(argv=None):
             print(json.dumps(res, ensure_ascii=False, indent=1))
             return 0
         if a.guardian:
-            mal = problemas(b, ahora)
+            cerrados = {}
+            if os.path.exists(CERRADOS):
+                with open(CERRADOS) as f:
+                    cerrados = json.load(f)
+            mal = problemas(b, ahora, app=en_app(a.raiz), cerrados=cerrados)
             for m in mal:
                 print('✗', m)
             if mal:
@@ -311,6 +350,10 @@ def main(argv=None):
         elif a.reabrir:
             r = reabrir(b, a.reabrir, a.hasta, a.evidencia, ahora)
         else:
+            # sin posts en la bandeja no había `fin` y la ventana no se revisaba
+            fin = en_app(a.raiz).get(a.cierre[0], {}).get('fin')
+            if fin and not (b['festivales'].get(a.cierre[0]) or {}).get('fin'):
+                b['festivales'].setdefault(a.cierre[0], {})['fin'] = fin
             r = cierre(b, a.cierre[0], a.cierre[1], a.evidencia, ahora, a.convocatoria)
     except ValueError as e:
         print(f'✗ {e}', file=sys.stderr)

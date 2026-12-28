@@ -60,11 +60,19 @@ class Vigilados(unittest.TestCase):
             self.assertIn('termino', self.ids(AHORA, {'termino': c}))
 
     def test_la_ventana_es_la_de_cada_festival(self):
-        ant = {'palmares_anterior': {'termino': {'cierre': '2025-10-15', 'ganadores': '2025-11-02', 'fuente': 'x'}}}
-        dia = lambda d, m=11: datetime(2026, m, d, 13)
-        self.assertNotIn('termino', self.ids(dia(24, 10)))               # sin dato: 8 días
-        self.assertIn('termino', self.ids(dia(9), extra=ant))            # 18 + 7 días: hasta el 9 nov
-        self.assertNotIn('termino', self.ids(dia(10), extra=ant))
+        ant = {'palmares_anterior': {'termino': {'cierre': '2025-10-15', 'ganadores': '2025-12-10', 'fuente': 'x'}}}
+        dia = lambda d, m: datetime(2026, m, d, 13)
+        self.assertIn('termino', self.ids(dia(29, 11)))                 # sin dato ni post leído: 45 días
+        self.assertNotIn('termino', self.ids(dia(30, 11)))
+        self.assertIn('termino', self.ids(dia(17, 12), extra=ant))       # 56 + 7 días
+        self.assertNotIn('termino', self.ids(dia(18, 12), extra=ant))
+
+    def test_fuera_de_su_ventana_se_lee_cada_tres_dias(self):
+        ayer = {'cuentaterm': {'consultado': '2026-10-20T13:00:00'}}
+        t = dict(self.vig['termino'], tarde=False)
+        self.assertTrue(v.toca(t, ayer, AHORA))
+        self.assertFalse(v.toca(dict(t, tarde=True), ayer, AHORA))
+        self.assertTrue(v.toca(dict(t, tarde=True), ayer, datetime(2026, 10, 23, 13)))
 
     def test_cierre_con_salvedad_se_sigue_mirando_y_el_firme_no(self):
         def b(ev):

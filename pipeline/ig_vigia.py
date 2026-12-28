@@ -53,6 +53,7 @@ SALIDA = os.path.join(RAIZ, 'fuentes', 'ig-vigia')
 
 CAMINO = 7        # días antes del inicio en que se empieza a mirar
 DIARIO_H = 20     # horas mínimas entre consultas de un festival terminado
+TARDE_H = 68      # terminado y fuera de su ventana, sin cierre: cada 3 días
 LIMITE = 5        # posts máximos por cuenta y corrida (26 oct: 10→5 para no pasar el plan gratis; 3 corridas al día bastan)
 PRIMERA_VEZ_D = 3  # sin historial: mirar solo los últimos N días
 # Pre-onboarding (24 nov 2026, Juan: los títulos se suman en cuanto salen, no al
@@ -144,7 +145,8 @@ def vigilados(config, cuentas, ahora, cerrados=None, band=None):
             # Terminado: solo se mira por el palmarés. Si el vigía lo declaró
             # COMPLETO (todas las categorías anunciadas tienen ganadora publicada,
             # con evidencia en palmares-cerrados.json) deja de mirarse.
-            out.append({'id': fid, 'cuenta': f['cuenta'], 'tier': 'terminado', 'fin': f['fin']})
+            out.append({'id': fid, 'cuenta': f['cuenta'], 'tier': 'terminado', 'fin': f['fin'],
+                        'tarde': hoy > bandeja.vence(fid, f['fin'], band['festivales'].get(fid), anteriores)})
     return out
 
 
@@ -237,7 +239,10 @@ def toca(v, estado, ahora):
     if v['tier'] == 'vivo':
         return True
     ult = estado.get(v['cuenta'], {}).get('consultado')
-    return not ult or ahora - datetime.fromisoformat(ult) >= timedelta(hours=DIARIO_H)
+    # Fuera de su ventana y sin cierre: cada 3 días. Se pide desde la última
+    # lectura, así que no se pierde ningún post y cuesta un tercio.
+    horas = TARDE_H if v.get('tarde') else DIARIO_H
+    return not ult or ahora - datetime.fromisoformat(ult) >= timedelta(hours=horas)
 
 
 def desde(cuentas, estado, ahora, historial=()):
