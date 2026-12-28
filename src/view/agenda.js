@@ -736,10 +736,11 @@ export function renderMiPlanCalendar(state){
               return `<span class="mp-void-t">${_fin}</span> <span class="txt-amber60-xs">→ ${_dest}</span>`;
             }
             return `<span class="mp-void-t">${_fin}</span>`;
-          })()}${_voidFix}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div>
+          })()}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div>
           <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<span class="meta-badge sm">Q&A</span>`:'';return`<div class="mplan-rtitle${_isEventRow?' mp-event-title':''}"><span class="mplan-rtitle-txt">${tituloCortes(_dt)}</span>${_qab}</div>${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
           ${_sedeVieja?`<div class="mplan-rvenue"><s class="mp-late-orig">${_lugar(_sedeVieja).short}</s></div>`:''}
           <div class="mplan-rvenue${_isEventRow?' mp-event-venue':''}" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`,sala(_sv)])}</div>
+          ${_voidFix}
           ${_sesionDeBloque(s)}
           ${_filaBoleta(s)}
           ${(()=>{const _mf=FILMS.find(fi=>sameEntry(fi,s));if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length) return'';return`<button class="row-xs mplan-prog-toggle" data-action="toggleMplanProg">${ICONS.chevronR} ${t('label_programa')}</button>`;})()}
@@ -1305,6 +1306,7 @@ export function renderFilmListHTML(state){
       const stars=rating>0?'★'.repeat(Math.floor(rating))+(rating%1?'½':''):'';
       ratingHtml=stars
         ?`<div class="int-item-rating">${stars}</div>`
+        :f&&!seCalifica(f)?'' // una charla no lleva estrellas: el enlace no abría nada
         :`<div class="int-item-rating-empty" data-title="${escXML(title)}" data-action="openRatingSheet" data-stop="1">${t('cta_calificar')} →</div>`;
     }
     return`<div class="int-item js-open-pel" data-title="${escXML(title)}">

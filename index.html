@@ -683,6 +683,17 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 /* .alt — la 2ª intención de un modal de tres acciones. NO es primario (la regla
    dueña admite uno solo) ni el cancelar pelado: es el mismo contorno que ya usa
    .conflict-btn-keep en el sheet de conflicto, que es la misma forma de decisión. */
+.conflict-modal.hoja{align-items:flex-end;padding:0}
+.hoja .conflict-modal-box{max-width:560px;border:none;border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:var(--sp-4) var(--sp-5) calc(var(--sp-5) + env(safe-area-inset-bottom))}
+.opc-titulo{font-size:var(--t-md);font-weight:var(--w-bold);color:var(--white);margin-bottom:var(--sp-2)}
+.opc{display:flex;align-items:center;gap:var(--sp-4);width:100%;padding:var(--sp-4) 0;background:none;border:none;border-bottom:1px solid var(--bdr);font-family:var(--font);text-align:left;cursor:pointer;touch-action:manipulation}
+.opc:has(+ .cancel){border-bottom:none}
+.opc:active{opacity:.6}
+.opc-ico{display:flex;color:var(--amber);flex-shrink:0}
+.opc-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.opc b{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
+.opc small{font-size:var(--t-sm);color:var(--gray)}
+.hoja .cancel{margin-top:var(--sp-2)}
 .conflict-modal-btn.alt{background:none;border:1px solid var(--bdr);color:var(--gray)}
 
 /* ── Toast ── */
@@ -817,7 +828,8 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
    regla en el contenedor quedaban tachados también el badge y el botón de salida.
    Verificado en captura antes de darlo por bueno. (30 jul 2026) */
 .mp-void-t{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1.5px}
-.mplan-fix{margin-left:var(--sp-2);vertical-align:middle}
+.mplan-fix{margin-top:var(--sp-2)}
+.mplan-t2 .mplan-fix{margin:0 0 0 var(--sp-2)}
 .pel-sheet-ticket-link{display:inline-flex;align-items:center;gap:var(--sp-1);margin-top:var(--sp-3);font-size:var(--t-sm);color:var(--amber);text-decoration:none;opacity:.9;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .pel-sheet-ticket-link:hover{opacity:1}
 .meta-banner .pel-sheet-ticket-link{margin-top:var(--sp-1)}
@@ -1589,6 +1601,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .venue-fn-row.scr-void .venue-fn-time{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1.5px;color:var(--gray)}
 .venue-fn-badge{flex-shrink:0;font-size:var(--t-xs);font-weight:var(--w-bold);color:var(--green)}
 .venue-day-hdr{font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white);margin:var(--sp-4) 0 var(--sp-1)}
+.venue-paso{margin-left:auto;color:var(--gray)}
+.venue-pasadas :is(.venue-day-hdr,.venue-fn-time,.venue-fn-title){color:var(--gray)}
 .venue-day-hdr:first-child{margin-top:var(--sp-1)}
 
 /* ── Rating sheet ── */
@@ -1758,7 +1772,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .saved-agenda .ag-save-btn[data-action="abrirCompartirFestival"]:has(+ .invitar-cuenta){margin-bottom:0}
 .saved-agenda .ag-save-btn + .invitar-cuenta:has(~ .ag-section){margin-bottom:var(--sp-2)}
 .rating-action-btn.skip{background:none;color:var(--gray)}
-.rating-action-btn.save{background:var(--amber-10);border:1px solid var(--amber-30);color:var(--amber)}
 
 .pel-sheet-action-btn{flex:1;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-bold);padding:11px 4px;cursor:pointer;white-space:nowrap;min-width:0;transition:all var(--tr-base);display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1);touch-action:manipulation;-webkit-tap-highlight-color:transparent;position:relative}
 .pel-sheet-action-btn::after{content:'';position:absolute;inset:-3px 0}
@@ -1926,7 +1939,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    pesos w-bold/w-display, 4 paddings, hover a veces). Ahora la anatomía vive
    AQUÍ; cada clase conserva solo su layout (width/margin/flex). Un botón
    primario nuevo se SUMA a este selector — guardián [button-canon]. */
-.auth-send-btn,.empty-state-cta,.venue-sheet-dir,.pv-btn-save,.conflict-btn-replace,.plan-confirm-cta,.av-calc-btn,.ag-save-btn,.splash-enter-btn,.ra-cta,.conflict-modal-btn.confirm{
+.auth-send-btn,.empty-state-cta,.venue-sheet-dir,.pv-btn-save,.conflict-btn-replace,.plan-confirm-cta,.av-calc-btn,.ag-save-btn,.splash-enter-btn,.ra-cta,.conflict-modal-btn.confirm,.rating-action-btn.save{
   background:var(--amber-cta);color:var(--black);border:none;border-radius:var(--r-pill);
   padding:var(--sp-btn);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-bold);
   cursor:pointer;transition:opacity var(--tr-base);
@@ -2405,13 +2418,13 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .recap-recorrido b{color:var(--white);font-weight:var(--w-bold)}
 .recap-sep{color:var(--gray2)}
 .recap-mejores{padding:0 2px var(--sp-3)}
-.recap-eyebrow{font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;color:var(--gray2);margin-bottom:var(--sp-2)}
-.recap-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-2)}
-.recap-top-item{display:flex;align-items:center;gap:var(--sp-2);min-width:0}
+.recap-eyebrow{font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;color:var(--gray);margin-bottom:var(--sp-2)}
+.recap-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3)}
+.recap-top-item{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:flex-end;gap:var(--sp-2);min-width:0}
 .recap-top-n{font-size:var(--t-md);font-weight:var(--w-display);color:var(--amber);flex-shrink:0}
 .recap-top-poster{width:32px;height:48px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-2);flex-shrink:0}
-.recap-top-txt{display:flex;flex-direction:column;min-width:0}
-.recap-top-title{font-size:var(--t-sm);font-weight:var(--w-bold);color:var(--white);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.2}
+.recap-top-txt{display:flex;flex-direction:column;gap:var(--sp-1);flex:0 0 100%;min-width:0}
+.recap-top-title{font-size:var(--t-sm);font-weight:var(--w-bold);color:var(--white);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;line-height:1.2}
 .recap-top-stars{font-size:var(--t-sm);color:var(--amber)}
 .ctx-next-row{display:flex;align-items:center;gap:var(--sp-3);margin-top:8px}
 .ctx-next-poster{width:36px;height:54px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
@@ -3459,7 +3472,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .int-item:last-child{border-bottom:none}
 .int-item.gone{opacity:.4}
 .int-item-rating{display:inline-flex;align-items:center;font-size:var(--t-xs);font-weight:var(--w-bold);color:var(--amber)}
-.int-item-rating-empty{font-size:var(--t-xs);color:var(--gray2);cursor:pointer}
+.int-item-rating-empty{position:relative;width:fit-content;font-size:var(--t-sm);color:var(--gray);cursor:pointer}
+.int-item-rating-empty::after{content:'';position:absolute;inset:-12px}
 .int-seen-btn.on{background:rgba(245,158,11,.1);color:var(--amber);border-color:rgba(245,158,11,.3)}
 .int-item:active{background:var(--surf-2)}
 .int-item-poster{width:56px;height:84px;border-radius:var(--r-poster);background:var(--surf-2);flex-shrink:0;overflow:hidden;object-fit:cover}

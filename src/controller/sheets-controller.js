@@ -9,7 +9,7 @@
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { datosFila, DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
-import { hayEvento, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
+import { hayEvento, tituloCortes, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
 // literal escrito a mano y en pipeline/lib.py otro: divergieron en contenido y
@@ -540,7 +540,7 @@ export function openVenueSheet(venueName){
     const _inPlan=savedAgenda&&savedAgenda.schedule.some(e=>sameEntry(e,f));
     return`<div class="venue-fn-row${f._cancelled?' scr-void':''}" data-action="openPelFromVenue" data-title="${f.title.replace(/"/g,'&quot;')}">
       <span class="venue-fn-time">${f.time}</span>
-      <span class="venue-fn-title">${filmDisplayTitle(f).main}${_sala(f)}</span>
+      <span class="venue-fn-title">${tituloCortes(filmDisplayTitle(f).main)}${_sala(f)}</span>
       ${f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:''}
     </div>`;
   };
@@ -557,8 +557,8 @@ export function openVenueSheet(venueName){
     <div class="venue-sheet-name">${name}</div>
     ${addr?`<div class="venue-sheet-addr">${addr}</div>`:''}
     ${hasGeo?`<button class="venue-sheet-dir" data-action="venueDirections" data-lat="${v.lat}" data-lng="${v.lng}" data-q="${_dirQ.replace(/"/g,'&quot;')}">${ICONS.pin} ${t('venue_directions')}</button>`:''}
-        <div class="sec-hdr sm">${ICONS.clock} <span>${t('label_funciones')}</span></div>
-    ${rows}`;
+        <div class="sec-hdr sm">${ICONS.clock} <span>${t('label_funciones')}</span>${_faltan.length||!fns.length?'':`<span class="venue-paso">${t('ya_pasaron')}</span>`}</div>
+    ${_faltan.length||festivalEnded()?rows:`<div class="venue-pasadas">${rows}</div>`}`;
   const vs=document.getElementById('venue-sheet');
   if(vs) vs.scrollTop=0;
   _pushSheetState();

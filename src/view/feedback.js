@@ -110,6 +110,21 @@ export function _showModal(title,body,label,cb,cls,cancelLabel,opts){
   m.addEventListener('click',e=>{if(e.target===m)m.remove();});
 }
 
+// showOpciones — una HOJA con caminos iguales (compartir): cada uno con su forma
+// y qué es, sin un ámbar que decida por la persona. ops: [{ico,label,sub,cb}].
+export function showOpciones(title,ops){
+  const p=document.getElementById('conflict-modal');if(p)p.remove();
+  const m=document.createElement('div');m.id='conflict-modal';m.className='conflict-modal hoja';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label',title);
+  m.innerHTML=`<div class="conflict-modal-box"><div class="rating-handle"></div>
+    <div class="opc-titulo">${title}</div>
+    ${ops.map(o=>`<button class="opc"><span class="opc-ico">${o.ico}</span><span class="opc-txt"><b>${o.label}</b><small>${o.sub}</small></span></button>`).join('')}
+    <button class="conflict-modal-btn cancel">${t('misc_cancelar')}</button></div>`;
+  document.body.appendChild(m);
+  m.querySelectorAll('.opc').forEach((b,i)=>{b.onclick=()=>{m.remove();ops[i].cb();};});
+  m.querySelector('.cancel').onclick=()=>m.remove();
+  m.addEventListener('click',e=>{if(e.target===m)m.remove();});
+}
+
 export function _simFestStart(){const k=DAY_KEYS[0];const d=FESTIVAL_DATES[k];return d?new Date(d+'T09:00:00'):new Date();}
 
 export function _simFestEnd(){return FESTIVAL_END||new Date();}
