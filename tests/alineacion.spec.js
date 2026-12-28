@@ -15,7 +15,7 @@ const tinta = (page, sel, texto) => page.evaluate(([sel, texto]) => {
   const r = document.createRange();
   const nodo = texto ? s.parentElement.querySelector(texto) : s.nextSibling;
   let centro = null;
-  if (nodo) { r.selectNodeContents(nodo); const c = r.getClientRects()[0]; if (c) centro = (c.top + c.bottom) / 2; }
+  if (nodo) { const tx = document.createTreeWalker(nodo, 4).nextNode() || nodo; r.selectNodeContents(tx); const c = r.getClientRects()[0]; if (c) centro = (c.top + c.bottom) / 2; }
   return { derecha: innerWidth - Math.max(...cajas.map(b => b.right)), dy: centro === null ? null : (arriba + abajo) / 2 - centro };
 }, [sel, texto]);
 

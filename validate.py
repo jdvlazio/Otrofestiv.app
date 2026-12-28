@@ -1820,8 +1820,8 @@ try:
             for _m in _re4.finditer(r'<span class="plist-city">', _txt):
                 # los ~14 chars previos deben traer un separador (· o -) o un <br>
                 _antes = _txt[max(0, _m.start() - 14):_m.start()]
-                # datosFila([...]) pone el « · » entre todos sus datos: la ciudad ya va separada
-                if 'datosFila([' in _txt[_txt.rfind('\n', 0, _m.start()):_m.start()]: continue
+                # datosFila([...]) (y sedeFila, que la envuelve) pone el « · » entre todos sus datos: la ciudad ya va separada
+                if _re4.search(r'(datosFila|sedeFila)\(\[', _txt[_txt.rfind('\n', 0, _m.start()):_m.start()]): continue
                 if ('\u00b7' not in _antes) and ('&middot;' not in _antes) and ('<br' not in _antes):
                     _ln = _txt[:_m.start()].count('\n') + 1
                     _malos.append(f'{_fp}:{_ln}')
