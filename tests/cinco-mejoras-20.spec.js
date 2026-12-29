@@ -5,11 +5,11 @@ const { test, expect } = require('@playwright/test');
 const { enterFestival } = require('./helpers');
 test.use({ viewport: { width: 390, height: 844 } });
 const B = 'biff2026', D = '2026-10-10T11:00:00-05:00', G = 'bogoshorts2026', DG = '2026-12-05T11:00:00-05:00';
-test('CV1 — en la ficha, género y año bajan juntos', async ({ page }) => {
+test('CV1 — en la ficha, el director y el género no se parten; el año va arriba', async ({ page }) => {
   await enterFestival(page, 'tiff2026', '2026-09-12T12:00:00-04:00');
   await page.evaluate(() => openPelSheet(FILMS.find(x => /All That She Wants/.test(x.title.replace(/\u00a0/g, ' '))).title));
   const s = page.locator('.pel-sheet-metaline .datos > span'); await expect(s).toHaveCount(2);
-  await expect(s.nth(1)).toContainText(/Comedia\u00a0·\u00a02026/);
+  await expect(s.nth(1)).toContainText('Comedia'); await expect(page.locator('.pel-sheet-flags-dur')).toContainText(/· 2026$/);
   const [a, b] = await s.evaluateAll(l => l.map(e => e.getClientRects().length)); expect([a, b]).toEqual([1, 1]);
 });
 test('CV2 — la sección del corto lleva a su lista', async ({ page }) => {

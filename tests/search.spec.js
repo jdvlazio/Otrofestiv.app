@@ -261,7 +261,7 @@ test('S12 — un programa doble sin director propio se encuentra por los de sus 
   await expect(page.locator('#search-results')).toContainText('Zulema Prueba', { timeout: 5000 });
   await page.evaluate(t => { searchClose(); openPelSheet(t); }, titulo);
   await expect(page.locator('#pel-sheet-inner .pel-sheet-metaline').first()).toContainText('Zulema Prueba, Wenceslao Prueba');
-  await expect(page.locator('#pel-sheet-inner .pel-sheet-metaline').first()).toContainText('2025');
+  await expect(page.locator('#pel-sheet-inner .pel-sheet-flags-dur').first()).toContainText('2025');
 });
 
 // ── S13–S18 · el buscador nuevo (27 dic 2026, aprobado por Juan) ─────────────
