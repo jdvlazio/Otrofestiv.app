@@ -12,7 +12,7 @@ test('CN1 — en la ficha de lo que ya pasó manda «Vista» y no se prioriza', 
   await abrir(page, 'paso');
   expect(await pie(page)).toEqual(['pel-vista-btn*', 'pel-wl-btn']);
   await page.locator('#pel-wl-btn').click(); // al sumarla sigue de segunda
-  await expect(page.locator('#pel-wl-btn')).toHaveClass(/act-on/);
+  await expect(page.locator('#pel-wl-btn')).toHaveClass(/act-prio/);
   expect(await pie(page)).toEqual(['pel-vista-btn*', 'pel-wl-btn']);
 });
 test('CN2 — en la ficha de lo que falta sigue mandando «Interés»', async ({ page }) => {
@@ -44,4 +44,21 @@ for (const w of [390, 360]) test(`CN5 — Planear vacío: cada frase en su rengl
   const s = page.locator('.empty-state-sub', { hasText: 'Agregá lo que' }); await expect(s).toBeVisible();
   const r = await s.evaluate(e => { const n = e.firstChild, i = n.textContent.indexOf('Cuando'), y = (a, b) => { const g = document.createRange(); g.setStart(n, a); g.setEnd(n, b); return g.getClientRects()[0].top; }; return { primera: y(0, 1), antes: y(i - 3, i - 2), cuando: y(i, i + 1), fin: y(n.textContent.length - 1, n.textContent.length) }; });
   expect(r.antes).toBe(r.primera); expect(r.cuando).toBeGreaterThan(r.primera); expect(r.fin).toBe(r.cuando);
+});
+test('CN6 — festival terminado: lo marcado sin interés previo aparece en Intereses', async ({ page }) => {
+  await enterFestival(page, 'olhar2026');
+  await page.evaluate(() => { const f = FILMS.find(x => /yellow cake/i.test(x.title)); openPelSheet(f.title); });
+  await page.locator('#pel-vista-btn').click(); await page.getByRole('button', { name: 'Sí, ya la vi' }).click();
+  await page.evaluate(() => { closePelSheet(); switchMainNav('mnav-seleccion'); showAgView(); });
+  await expect(page.locator('#ag-view .saved-title', { hasText: 'Yellow' })).toHaveCount(1);
+});
+test('CN7 — el corto que ya pasó: manda «Calificar» y no se prioriza; el que falta, «Interés»', async ({ page }) => {
+  await enterFestival(page, 'bogoshorts2026', '2026-12-05T11:00:00-05:00');
+  const pieDe = antes => page.evaluate(a => {
+    const veces = t => FILMS.filter(f => (f.film_list || []).some(x => x.title === t));
+    for (const f of FILMS) if (f.is_cortos && (a ? f.day_order < 3 : f.day_order > 6)) for (const x of f.film_list || []) if (veces(x.title).length === 1 && FILMS.filter(y => y.title === f.title).length === 1) {
+      openCortoSheet(x.title, x.country || '', x.duration || '', f.section || '', x.flags || ''); return [...document.querySelectorAll('.pel-sheet-foot .pel-sheet-action-btn')].map(b => (b.id || b.dataset.action) + (b.classList.contains('btn-primary') ? '*' : '')); }
+  }, antes);
+  expect(await pieDe(true)).toEqual(['closePelAndRate*', 'corto-wl-btn']);
+  expect(await pieDe(false)).toEqual(['corto-wl-btn*', 'corto-prio-btn', 'closePelAndRate']);
 });

@@ -18,7 +18,7 @@ import { cloudReportDelay, cloudClearDelay, cloudScreeningKey } from './delays-c
 import { _getProgramaPhase, _reRenderIntereses, _updateProgramaActiveFilter, initProgramaModeBar, showAgView, showDayView, switchMainNav, updateAgTab, _syncPmodeTabs, primerDiaVigente, _hoyManana, _syncVistaIconos } from './pipeline.js';
 import { searchReciente, seccionClose } from './overlays.js';
 import { dayFullyPassed, festivalEnded, simNow, toMin } from '../domain/time.js';
-import { scoreFilm, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase, caida } from '../domain/film.js';
+import { scoreFilm, yaFue, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase, caida } from '../domain/film.js';
 import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableScreens, screeningPlannable, sameEntry, funcionMovida, loQueDesplaza, esLaQueSale } from '../domain/schedule.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
@@ -231,6 +231,8 @@ export function toggleWatched(title,e){
   );
 }
 
+// El corazón de la ficha: principal en lo que falta, secundario en lo que ya pasó (data-fue).
+const _wlCls=(b,on)=>'pel-sheet-action-btn'+(b.dataset.fue?(on?' act-prio':' btn-secondary'):(on?' act-on btn-primary':' btn-primary'));
 export function togglePelPrio(title){
   title=normTitle(title);
   togglePriority(title);
@@ -239,17 +241,18 @@ export function togglePelPrio(title){
   const inPrio=prioritized.has(title);
   btn.innerHTML=(inPrio?ICONS.bookmarkFill:ICONS.bookmark)+' '+(inPrio?t('cta_priorizada'):t('cta_priorizar'));
   btn.className='pel-sheet-action-btn'+(inPrio?' act-prio':' btn-secondary');
+  if(!inPrio&&yaFue(title)) btn.remove(); // soltada, ya no hay qué priorizar
   // Priorizar auto-añade a watchlist — sincronizar el botón de Intereses
   const inWL=watchlist.has(title);
   const pelWlBtn=document.getElementById('pel-wl-btn');
   if(pelWlBtn){
     pelWlBtn.innerHTML=(inWL?ICONS.heartFill:ICONS.heart)+' '+(inWL?t('cta_en_intereses'):t('cta_intereses'));
-    pelWlBtn.classList.toggle('act-on',inWL);
+    pelWlBtn.className=_wlCls(pelWlBtn,inWL);
   }
   const cortoWlBtn=document.getElementById('corto-wl-btn');
   if(cortoWlBtn){
     cortoWlBtn.innerHTML=(inWL?ICONS.heartFill:ICONS.heart)+' '+(inWL?t('cta_en_intereses'):t('cta_intereses'));
-    cortoWlBtn.className='pel-sheet-action-btn'+(inWL?' act-on btn-primary':' btn-primary');
+    cortoWlBtn.className=_wlCls(cortoWlBtn,inWL);
   }
 }
 
@@ -262,7 +265,7 @@ export function togglePelWL(title,e){
   if(!btn) return;
   const inWL=watchlist.has(title);
   btn.innerHTML=(inWL?ICONS.heartFill:ICONS.heart)+' '+(inWL?t('cta_en_intereses'):t('cta_intereses'));
-  btn.classList.toggle('act-on',inWL); // principal o secundario lo decidió la ficha
+  btn.className=_wlCls(btn,inWL);
   if(wasInWL&&!inWL&&!_corto) closePelSheet(); // quitar de intereses → cerrar sheet
   // SIN toast propio: el dueño del mensaje es toggleWL, que ya distingue los
   // cuatro casos. Este envoltorio tiraba el suyo DESPUÉS y pisaba el verdadero:

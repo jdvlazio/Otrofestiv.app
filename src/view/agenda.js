@@ -59,7 +59,7 @@ export function renderAgenda(){
     if(festivalEnded()){
       requestAnimationFrame(_fixStickyOffset);
       const {filmRatings}=state.snapshot();
-      const _wl=[...watchlist];
+      const _wl=[...new Set([...watchlist,...effectiveWatched()])]; // lo marcado cuenta aunque nunca fuera interés
       if(!_wl.length){
         view.innerHTML=_vacioFin();
         return;
