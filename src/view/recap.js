@@ -8,7 +8,7 @@
 
 import { t } from '../i18n/i18n.js';
 import { _afiche, starsText, getFilmPoster, getCortoItemPoster } from './helpers.js';
-import { parseProgramTitle } from './components.js';
+import { parseProgramTitle, tituloCortes } from './components.js';
 
 // recapTitular(rec) → {verbo, n, unidad}. El titular cuenta SOLO lo visto
 // (Juan, 9 oct 2026: «se respeta lo visto de lo asistido»): «Viste 14 obras».
@@ -51,7 +51,7 @@ export function renderRecapExtraHTML(rec){
       <div class="recap-top">${rec.top.map((o,i)=>{
         const src=recapPoster(o)||'';
         const {displayTitle:dt}=parseProgramTitle(o.title);
-        const safe=dt.replace(/</g,'&lt;');
+        const safe=tituloCortes(dt).replace(/</g,'&lt;');
         return `<div class="recap-top-item">
           <span class="recap-top-n">${i+1}</span>
           ${_afiche(o.film,'recap-top-poster',src)}

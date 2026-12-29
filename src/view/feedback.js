@@ -7,7 +7,7 @@
 //   DAY_KEYS, FESTIVAL_DATES, FESTIVAL_END, _lang.
 
 import { t } from "../i18n/i18n.js";
-import { parseProgramTitle } from "./components.js";
+import { escXML, tituloFrase } from "./components.js";
 
 export const _SIM_TOTAL=()=>((_simFestEnd()-_simFestStart())/60000)||1;
 
@@ -44,8 +44,7 @@ export function showActionModal(title,body,label,cb,cancelLabel,opts){_showModal
 export function showConflictModal(conflicts, onConfirm){
   const existing=document.getElementById('conflict-modal');if(existing) existing.remove();
   const names=conflicts.map(s=>{
-    const{displayTitle}=parseProgramTitle(s._title||'');
-    return`<b>${s.time} ${displayTitle.length>30?displayTitle.slice(0,28)+'…':displayTitle}</b>`;
+    return`<b>${s.time} ${escXML(tituloFrase(s._title))}</b>`;
   }).join('<br>');
   // LA CONSECUENCIA, NO SOLO EL CONFLICTO (30 ago 2026). Con un taller el modal
   // decía la verdad a medias: nombraba la ÚNICA sesión que choca con la franja

@@ -14,7 +14,7 @@ import { datosFila, sedeFila,
 } from './components.js';
 import {
   DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
- tituloCortes, tituloHTML, tituloPartes, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
+ tituloCortes, tituloHTML, tituloPartes, tituloFrase, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
 } from '../domain/time.js';
@@ -1001,8 +1001,7 @@ export function renderContextualHeader(state, consensus){
           const effectiveEndMin=delayedEndMin(next,_tv);
           const travel=_tv;
           const margin=toMin(nextFilm.time)-(effectiveEndMin+FESTIVAL_BUFFER+travel);
-          const{displayTitle:nt}=parseProgramTitle(nextFilm._title||'');
-          const nShort=nt.length>26?nt.slice(0,24)+'…':nt;
+          const nShort=escXML(tituloFrase(nextFilm._title));
           if(margin<0){
             warnHtml=`<div class="delay-warn"><span class="delay-warn-ico">${ICONS.alert}</span><span>${t('plan_delay_warn_critico',{end:minToStr(effectiveEndMin),min:`<b>${toMin(nextFilm.time)-effectiveEndMin}</b>`,film:`<b>${nShort}</b>`,travel:travel>0?t('plan_delay_travel',{n:travel}):''})}</span></div>`;
           }else if(margin<15){
@@ -1152,8 +1151,8 @@ export function renderPrioStrip(state, opts={}){
     const f=FILMS.find(fi=>fi.title===title);
     const p=getFilmPoster(f);
     const img=p?_posterThumb(f,'prio-chip-poster'):`<div class="prio-chip-ph">${ICONS.bookmark}</div>`;
-    const{displayTitle,progSuffix}=parseProgramTitle(title);
-    const short=displayTitle.length>24?displayTitle.slice(0,22)+'…':displayTitle;
+    const{progSuffix}=parseProgramTitle(title);
+    const short=escXML(tituloCortes(tituloFrase(title,60)));
     const allPast=!festivalEnded()&&!FILMS.some(f=>f.title===title&&!screeningPassed(f));
     const safeT=title.replace(/"/g,'&quot;');
     const rmBtn=(rm&&!allPast)?`<button class="prio-chip-rm" data-title="${safeT}" data-action="togglePriority" data-stop="1" title="${t('aria_quitar_prio')}">${ICONS.x}</button>`:'';
@@ -2030,7 +2029,7 @@ export function buildResultHTML(scenarios){
     _selCiudad==='all'?'':t('res_en_ciudad',{c:_selCiudad.slice(5)}),
     _nFuera?(_nFuera===1?t('res_fuera_1'):t('res_fuera',{n:_nFuera})):'',
   ].filter(Boolean).join(' · ');
-  const _fuera=_cola?` <span class="dato-linea">· ${_cola}</span>`:'';
+  const _fuera=_cola?`<span class="dato-linea">${_cola[0].toUpperCase()+_cola.slice(1)}</span>`:'';
   // Cuántas prioridades entraron (#1060): «· 3 prioridades» o «· 2 de 3
   // prioridades». Las vistas no cuentan: el planificador tampoco las busca.
   const _vistas=yaVistas(), _prioVivas=[...prioritized].filter(x=>!_vistas.has(x)&&FILMS.some(fi=>fi.title===x&&!screeningPassed(fi)));

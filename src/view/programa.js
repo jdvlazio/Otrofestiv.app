@@ -11,7 +11,7 @@
 //   Los handlers _dismissNotice/setProgramaChip (data-action) viven en main.js.
 
 import { FESTIVAL_CONFIG, SECTION_ORDER_LIST, _DEFAULT_FEST_ID } from '../config.js';
-import { datosFila, seccionFila, ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle } from './components.js';
+import { datosFila, seccionFila, ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle, tituloFrase } from './components.js';
 import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, ventanaDias, durFmt, emptyState, getFilmPoster, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
  tituloCortes, tituloHTML, abiertaLabel } from './helpers.js';
 import { festivalEnded, porHora, simTodayStr, toMin, simNow } from '../domain/time.js';
@@ -117,7 +117,7 @@ export function renderNoticesBannerHTML(state){
     if(n.type!=='cancelled'&&n.type!=='rescheduled') return ''; const msgCancelled=`<span>${t('plan_fecha_pendiente')}</span>`;
     const msgRescheduled=n.newDay&&n.newTime?`${t('notice_nueva_funcion')} <span class="txt-white60">${n.newDay} · ${n.newTime}${n.newVenue?' · '+n.newVenue:''}</span>`:'';
     const msg=n.type==='cancelled'?msgCancelled:msgRescheduled;
-    const safeTitle=n.title.length>32?n.title.slice(0,30)+'…':n.title;
+    const safeTitle=escXML(tituloFrase(n.title));
     return`<div class="notice-banner">
       <div class="notice-banner-dot"></div>
       <div class="notice-banner-body">

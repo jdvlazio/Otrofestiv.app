@@ -236,6 +236,18 @@ export function tituloPartes(x){
 }
 // Cuántas obras más trae un compuesto: «+ B + C» son 2; «+ 6 Obras», 6.
 export const obrasDeMas=sub=>{ const n=/^\+ (\d+) obras?$/i.exec(sub||''); return n?+n[1]:/^\+ /.test(sub||'')?sub.split(/(?:^| )\+ /).length-1:0; };
+// tituloFrase — el título DENTRO de una frase (aviso, botón): entero si es corto; si no, su
+// nombre principal, cortado entre palabras y sin perder el número que lo distingue.
+export function tituloFrase(x,max=40){
+  const dt=parseProgramTitle(x||'').displayTitle.replace(/\u00a0/g,' ');
+  if(dt.length<=max) return dt;
+  // lo que lo distingue de su hermano se queda: «… Programa 2», «… Martes»
+  const p=tituloPartes(dt), c=p.main, h=p.sub&&p.sub.length<=12?' '+p.sub:'';
+  if(c.length+(h&&p.sep.length+p.sub.length)<=max) return h?c+p.sep+p.sub:c;
+  const n=h||/ \d{1,3}$/.exec(c)?.[0]||'', w=c.slice(0,max-n.length+1).split(' ').slice(0,-1);
+  while(w.length>1&&_DEBILES.has(w[w.length-1].toLowerCase())) w.pop();
+  return w.join(' ').replace(/[\s,;:–—-]+$/,'')+'…'+n;
+}
 export function tituloHTML(x,cola=''){
   const p=tituloPartes(x), cortes=s=>escXML(tituloCortes(s)), may=s=>cortes(s[0].toUpperCase()+s.slice(1)), corto=p.main.length<=36;
   const nivel=p.ante?(corto?'':' tt-extra'):(corto?' dos':'');
@@ -861,7 +873,15 @@ function _emparejar(U, W, boxW, n){
   rec(0,[]);
   return best&&best.ls;
 }
+// Si el título entero no entra, la boleta dice su nombre principal en vez de cortarlo con «…»
+// (la lista y la ficha llevan el resto al lado): primero sin lo genérico, después sin subtítulo.
 function _tituloFijo(str, boxW, maxLines){
+  const p=tituloPartes(str), may=x=>x[0].toUpperCase()+x.slice(1);
+  const op=[str]; if(p.ante) op.push(may(p.main)+(p.sub?p.sep+p.sub:'')); if(p.ante||p.sub) op.push(may(p.main));
+  let r; for(const o of op){ r=_acomoda(o, boxW, maxLines); if(!r.corta) break; }
+  return r;
+}
+function _acomoda(str, boxW, maxLines){
   const s=String(str||'').trim();
   if(!s) return {lines:[], fs:_TIT, lh:_TIT*1.18};
   let fs=_TIT, W=_medidor(fs);
@@ -880,7 +900,7 @@ function _tituloFijo(str, boxW, maxLines){
     while(u.length>1&&W(u.join(' ')+'…')>boxW) u.pop();
     L[maxLines-1]=u.join(' ').replace(/[\s.,;:–—-]+$/,'')+'…';
   }
-  return {lines:L, fs:+fs.toFixed(2), lh:+(fs*1.18).toFixed(2)};
+  return {lines:L, corta:lleno.length>maxLines, fs:+fs.toFixed(2), lh:+(fs*1.18).toFixed(2)};
 }
 // Las líneas del título para el marco HTML de la boleta con fotograma: mismo
 // corte «emparejar» que los SVG, y el tamaño como fracción del ancho (cqi),

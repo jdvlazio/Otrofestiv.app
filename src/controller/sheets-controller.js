@@ -9,7 +9,7 @@
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { datosFila, DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
-import { _afiche, ponAfiche, hayEvento, tituloCortes, tituloHTML, tituloPartes, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, dayLabelLong, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
+import { _afiche, ponAfiche, hayEvento, tituloCortes, tituloHTML, tituloFrase, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, dayLabelLong, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
 // literal escrito a mano y en pipeline/lib.py otro: divergieron en contenido y
@@ -904,7 +904,7 @@ export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sa
 
   // Nombres y horarios
   const setEl=(id,txt)=>{const el=document.getElementById(id);if(el)el.textContent=txt;};
-  setEl('cs-incoming-name', inDT);
+  document.getElementById('cs-incoming-name').innerHTML=tituloHTML(inDT);
   // El día va CON su número (2 sep 2026). `.split(' ')[0]` dejaba «JUE» a secas,
   // y 9 de los 15 festivales de la app repiten nombre de día —todos los de 8
   // días o más: Tribeca tiene 5 pares, TIFF 4, Cinemancia 3—, así que «JUE» no
@@ -912,13 +912,13 @@ export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sa
   // no cuesta nada —misma altura, misma caja, sin desbordar ni partir línea—
   // porque ninguna de estas clases lleva `nowrap` y la caja sobraba.
   setEl('cs-incoming-when', `${dayLabel(incomingScreen.day)||''} · ${incomingScreen.time} · ${inF?.duration||''}`);
-  setEl('cs-existing-name', exDT);
+  document.getElementById('cs-existing-name').innerHTML=tituloHTML(exDT);
   const _when=(e,f)=>e.day?`${dayLabel(e.day)||''} · ${e.time} · ${f?.duration||''}`:'';
   setEl('cs-existing-when', _when(existingEntry,exF));
   document.querySelectorAll('.conflict-card.extra').forEach(e=>e.remove());
   document.querySelector('.conflict-card.existing')?.insertAdjacentHTML('afterend', _todas.slice(1).map(e=>{
     const f=FILMS.find(x=>x.title===e._title);
-    return `<div class="conflict-card existing extra">${_afiche(f,'conflict-poster')}<div style="flex:1;min-width:0"><div class="conflict-role">${t('conflict_ya_plan')}</div><div class="conflict-name">${escXML(parseProgramTitle(e._title||'').displayTitle)}</div><div class="conflict-when">${_when(e,f)}</div></div></div>`;
+    return `<div class="conflict-card existing extra">${_afiche(f,'conflict-poster')}<div style="flex:1;min-width:0"><div class="conflict-role">${t('conflict_ya_plan')}</div><div class="conflict-name">${tituloHTML(parseProgramTitle(e._title||'').displayTitle)}</div><div class="conflict-when">${_when(e,f)}</div></div></div>`;
   }).join(''));
 
   // Título del sheet: si el conflicto es por margen (salas/viaje), el título
@@ -971,13 +971,7 @@ export function closeConflictSheet(){
   document.getElementById('conflict-sheet').classList.remove('open');
 }
 
-function _tituloCorto(tt){
-  // Dentro de una frase, el nombre principal; si se recorta, conserva su número
-  // («… 1» y «… 2» tienen que distinguirse).
-  const{displayTitle:dt}=parseProgramTitle(tt||'');
-  const c=tituloPartes(dt).main, n=/ \d+$/.exec(c)?.[0]||'';
-  return c.length>32?c.slice(0,30-n.length).trim()+'…'+n:c;
-}
+const _tituloCorto=tt=>tituloFrase(tt,36);
 
 function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale){
   const r=salidaParaAmbas(incomingScreen, existingEntry);
@@ -1015,9 +1009,8 @@ function confirmConflictBoth(r){
       ].sort((x,y)=>x.day_order!==y.day_order?x.day_order-y.day_order:toMin(x.time)-toMin(y.time))
     };});
     saveSavedAgenda();
-    const{displayTitle:dt}=parseProgramTitle(incomingTitle);
     closeConflictSheet();
-    showToast(`${ICONS.calendar} ${t('toast_en_tu_plan',{title:dt.length>22?dt.slice(0,20)+'…':dt})}`,'info');
+    showToast(`${ICONS.calendar} <span>${escXML(tituloFrase(incomingTitle))}<br>${t('plan_en_tu_plan')}</span>`,'info');
     renderAgenda();
   };
   // Segunda advertencia, solo si cuesta mucho: la mitad o más de la primera.
@@ -1026,7 +1019,7 @@ function confirmConflictBoth(r){
     const _vista=Math.round((r.total-r.pierde)/r.total*100);
     const body=`<div class="salir-bar"><i style="width:${_vista}%"></i><s style="width:${100-_vista}%"></s></div>`
       +(_esFilm?t('salir_pierde_final',{n:r.pierde,total:r.total})
-               :t('salir_pierde',{n:r.pierde,total:r.total,title:_tituloCorto(_primera._title)}));
+               :t('salir_pierde',{n:r.pierde,total:r.total,title:escXML(_tituloCorto(_primera._title))}));
     showActionModal(t('salir_mitad_titulo'),body,t('salir_ir_a_las_dos'),_hacer,t('salir_volver'));
     return;
   }
@@ -1060,9 +1053,8 @@ function confirmConflictReplace(){
   };});
   // 4. PERSIST + 5. RENDER + UI EFFECTS
   saveSavedAgenda();
-  const{displayTitle:dt}=parseProgramTitle(incomingTitle);
   closeConflictSheet();
-  showToast(`${ICONS.calendar} ${t('toast_en_tu_plan',{title:dt.length>22?dt.slice(0,20)+'…':dt})}`,'info');
+  showToast(`${ICONS.calendar} <span>${escXML(tituloFrase(incomingTitle))}<br>${t('plan_en_tu_plan')}</span>`,'info');
   renderAgenda();
 }
 
@@ -1083,7 +1075,7 @@ export function openPrioLimit(newTitle){
   // Título de la nueva película
   const{displayTitle}=parseProgramTitle(newTitle);
   const newTitleEl=document.getElementById('prio-limit-new-title');
-  if(newTitleEl) newTitleEl.textContent=displayTitle;
+  if(newTitleEl) newTitleEl.innerHTML=tituloHTML(displayTitle);
 
   // Lista de prioritarias actuales
   const list=document.getElementById('prio-limit-list');
@@ -1104,7 +1096,7 @@ export function openPrioLimit(newTitle){
       return`<div class="prio-limit-item">
         ${_afiche(f,'prio-limit-thumb')}
         <div class="prio-limit-info">
-          <div class="prio-limit-name">${dt}</div>
+          <div class="prio-limit-name">${tituloHTML(dt)}</div>
           <div class="prio-limit-when">${when}</div>
         </div>
         <button class="prio-limit-swap" data-action="swapPriority" data-rmtitle="${safeSwap}" data-addtitle="${safeNew}">${t('misc_cambiar')}</button>
@@ -1153,7 +1145,7 @@ export function openPlanConfirm(schedule){
       return`<div class="plan-confirm-film">
         ${_posterThumb(f,'lb-poster')}
         <div class="plan-confirm-info">
-          <div class="plan-confirm-name">${dt}</div>
+          <div class="plan-confirm-name">${tituloHTML(dt)}</div>
           <div class="plan-confirm-when">${dayLabel(s.day)||s.day} · ${s.time}</div>
         </div>
       </div>`;

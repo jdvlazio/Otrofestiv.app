@@ -6,7 +6,7 @@
 // bridge. _ctaRemovedTimer module-local;
 
 import { MAX_REMEMBERED_SLOTS } from '../config.js';
-import { ICONS, escXML, parseProgramTitle } from '../view/components.js';
+import { ICONS, escXML, parseProgramTitle, tituloFrase, tituloHTML } from '../view/components.js';
 import { closeAuthSheet, closeCitySheet, closePrioLimit } from '../view/sheets.js';
 import { showActionModal, showToast } from '../view/feedback.js';
 import { _renderProgramaContent, lugarClose, render, renderNoticesBanner, _noticeKey, scrollDtabsToActive } from '../view/programa.js';
@@ -79,7 +79,7 @@ export function toggleWL(title,e){
     }
     if(savedAgenda&&savedAgenda.schedule.some(s=>s._title===title)){
       showActionModal(t('plan_quitar_intereses'),
-        `<div><b>${title.length>36?title.slice(0,34)+'…':title}</b> ${t('plan_esta_en_tu_plan')}</div><div>${t('plan_quitar_tmb')}</div>`,
+        `<div><b>${escXML(tituloFrase(title))}</b> ${t('plan_esta_en_tu_plan')}</div><div>${t('plan_quitar_tmb')}</div>`,
         t('plan_quitar_confirm'),()=>{
           // Modal callback variant — transaction agrupa las 3 mutaciones (p7d)
           state.transaction(() => {
@@ -134,12 +134,10 @@ export function toggleWL(title,e){
             .sort((x,y)=>x.day_order!==y.day_order?x.day_order-y.day_order:toMin(x.time)-toMin(y.time))
         };});
         saveSavedAgenda();
-        const{displayTitle:_dtA}=parseProgramTitle(title);
-        showToast(`${ICONS.calendar} ${_dtA.length>20?_dtA.slice(0,18)+'…':_dtA} · ${t('plan_en_tu_plan')}`,'info');
+        showToast(`${ICONS.calendar} <span>${escXML(tituloFrase(title))}<br>${t('plan_en_tu_plan')}</span>`,'info');
       }
     } else if(_allBlocked){
-      const{displayTitle}=parseProgramTitle(title);
-      const _short=displayTitle.length>28?displayTitle.slice(0,26)+'…':displayTitle;
+      const _short=escXML(tituloFrase(title));
       setTimeout(()=>showToast(`"${_short}" ${t('plan_bloqueado_disp')}`,'warn',5000),300);
     } else if(_hermanas.length){
       // Desde la grilla no se ve el banner de la ficha: si sumamos obras que
@@ -205,7 +203,7 @@ export function toggleWatched(title,e){
     return;
   }
   // Branch B: marcar como vista — modal confirm (closure variant)
-  const _short=title.length>36?title.slice(0,34)+'…':title;
+  const _short=tituloHTML(parseProgramTitle(title).displayTitle);
   showActionModal(
     t('modal_ya_viste_titulo'),
     `<div class="cm-subject">${_short}</div><div>${t('modal_ya_viste_body')}</div>`,
@@ -378,7 +376,7 @@ export function removeFromAgenda(title,day,time){
   // 1. READ + 2. GUARD — el outer handler solo abre el modal de confirmación
   const {savedAgenda} = state.snapshot();
   if(!savedAgenda) return;
-  const _s=title.length>36?title.slice(0,34)+'…':title;
+  const _s=tituloHTML(parseProgramTitle(title).displayTitle);
   // Taller multi-día: el modal dice la CONSECUENCIA real —salen las N— y no la
   // promesa vieja. «Lo podés encontrar de nuevo en Sugerencias» dejó de ser cierto
   // para un taller: se quitaron de ahí justamente para que el bloque no se rompa.
@@ -471,8 +469,7 @@ export function addRecurringBlock(title){
       .sort((x,y)=>x.day_order!==y.day_order?x.day_order-y.day_order:toMin(x.time)-toMin(y.time))
   };});
   saveSavedAgenda();
-  const{displayTitle:dt}=parseProgramTitle(title);
-  showToast(`${ICONS.calendar} ${dt.length>20?dt.slice(0,18)+'…':dt} · ${t('bloque_anadido',{n:ses.length})}`,'info');
+  showToast(`${ICONS.calendar} <span>${escXML(tituloFrase(title))}<br>${t('bloque_anadido',{n:ses.length})}</span>`,'info');
   renderAgenda();
   if(document.getElementById('pel-sheet')?.classList.contains('open')) openPelSheet(title);
 }
@@ -482,8 +479,7 @@ export function addRecurringBlock(title){
 export function removeRecurringBlock(title){
   commitPlan(a=>{const b=a||{schedule:[]};return {...b, schedule:b.schedule.filter(e=>e._title!==title)};});
   saveSavedAgenda();
-  const{displayTitle:dt}=parseProgramTitle(title);
-  showToast(`${ICONS.undo} ${dt.length>20?dt.slice(0,18)+'…':dt} · ${t('bloque_quitado')}`,'info');
+  showToast(`${ICONS.undo} <span>${escXML(tituloFrase(title))}<br>${t('bloque_quitado')}</span>`,'info');
   renderAgenda();
   if(document.getElementById('pel-sheet')?.classList.contains('open')) openPelSheet(title);
 }
@@ -553,7 +549,7 @@ export function addSuggestion(title,day,time,opts){
         const{displayTitle:_dt}=parseProgramTitle(title);
         showActionModal(
           t('vov_titulo'),
-          `<div class="cm-subject">${_dt}</div><div>${t('vov_cuerpo',{cuando:_cuando})}</div>${_bol?`<div class="cm-boleta ambar">${t('vov_boleta',{cuando:_bol})}</div>`:''}`,
+          `<div class="cm-subject">${tituloHTML(_dt)}</div><div>${t('vov_cuerpo',{cuando:_cuando})}</div>${_bol?`<div class="cm-boleta ambar">${t('vov_boleta',{cuando:_bol})}</div>`:''}`,
           t('vov_repetir'), ()=>addSuggestion(title,day,time,{repetir:true}),
           t('misc_cancelar'),
           { altLabel:t('vov_mudar'), altCb:()=>addSuggestion(title,day,time,{mudar:true}) }
@@ -582,10 +578,9 @@ export function addSuggestion(title,day,time,opts){
       };});
       saveSavedAgenda();
       // 5. UI EFFECT: toast informativo con día y hora
-      const{displayTitle:dt}=parseProgramTitle(title);
-      const shortT=dt.length>20?dt.slice(0,18)+'…':dt;
+      const shortT=escXML(tituloFrase(title));
       const dayShort=dayLabel(day||'');
-      showToast(`${ICONS.calendar} ${shortT} · ${dayShort} · ${time}${_sumoInt?' · '+t('toast_tambien_int'):''}`,'info');
+      showToast(`${ICONS.calendar} <span>${shortT}<br>${dayShort} · ${time}${_sumoInt?' · '+t('toast_tambien_int'):''}</span>`,'info');
     }
   }
   _sumar();
@@ -678,8 +673,7 @@ export function swapPriority(removeTitle, addTitle){
   updateCardState(addTitle);
   updateAgTab();
   closePrioLimit();
-  const{displayTitle}=parseProgramTitle(addTitle);
-  showToast(`${ICONS.bookmarkFill} ${t('toast_priorizada',{title:displayTitle})}`,'info');
+  showToast(`${ICONS.bookmarkFill} ${t('toast_priorizada',{title:escXML(tituloFrase(addTitle))})}`,'info');
 }
 
 // ── Boleta, nivel 1 (#1077) ──
@@ -766,8 +760,7 @@ export function confirmReplace(removedTitle,newTitle,day,time,isScenario,rm){
   const _sale=removedTitle?{title:removedTitle,day:rm&&rm.day,time:rm&&rm.time}:null;
   // 1. READ — args + state (snapshot del state se hace dentro del closure
   // porque el handler se ejecuta tras el user click, no inmediato)
-  const{displayTitle:dt}=parseProgramTitle(newTitle);
-  const shortNew=dt.length>22?dt.slice(0,20)+'…':dt;
+  const shortNew=escXML(tituloFrase(newTitle));
   // En Planear el cambio saca TODO lo que choca: el aviso nombra eso mismo. En Mi
   // Plan solo sale la que se reemplaza; si choca con otras, pregunta la hoja.
   const _salen=[...new Set([removedTitle,...(isScenario?_salenDelEscenario(newTitle,day,time):[])].filter(Boolean))];
@@ -850,7 +843,7 @@ export function confirmReplace(removedTitle,newTitle,day,time,isScenario,rm){
 
 export function removeFilmFromScenario(title,e){
   if(e) e.stopPropagation();
-  const short=title.length>36?title.slice(0,34)+'…':title;
+  const short=tituloHTML(parseProgramTitle(title).displayTitle);
   showActionModal(
     t('plan_quitar_intereses'),
     `<div class="cm-subject">${short}</div><div>${t('plan_se_quitara')}.</div>`,
@@ -1132,8 +1125,8 @@ function _quedanFuera(){
   // Por OBRA: si entra en otro horario no queda fuera, y un taller se nombra una vez.
   const resto=plan.filter((s,i)=>!nuevas.some(x=>x._title===s._title)&&!conBoleta.some(x=>x._title===s._title)
     &&plan.findIndex(x=>x._title===s._title)===i);
-  const una=s=>{ const d=dayLabel(s.day||'').toLowerCase(), {displayTitle:x}=parseProgramTitle(s._title||'');
-    return `<b>${x.length>36?x.slice(0,34)+'…':x}</b> (${_lang==='en'?d.charAt(0).toUpperCase()+d.slice(1):d}, ${s.time})`; };
+  const una=s=>{ const d=dayLabel(s.day||'').toLowerCase();
+    return `<b>${escXML(tituloFrase(s._title))}</b> (${_lang==='en'?d.charAt(0).toUpperCase()+d.slice(1):d}, ${s.time})`; };
   const lista=fs=>{ const l=fs.length>3?[...fs.slice(0,2).map(una),t('aviso_boleta_mas',{k:fs.length-2})]:fs.map(una);
     if(l.length<2) return l[0];
     const u=l[l.length-1], y=_lang==='es'&&/^<b>[¡¿«"]*h?[ií](?![aeou])/i.test(u)?'e':t('misc_y');
