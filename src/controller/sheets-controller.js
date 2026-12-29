@@ -9,7 +9,7 @@
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { datosFila, DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
-import { _afiche, ponAfiche, hayEvento, tituloCortes, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, dayLabelLong, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
+import { _afiche, ponAfiche, hayEvento, tituloCortes, tituloHTML, tituloPartes, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, dayLabelLong, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
 // literal escrito a mano y en pipeline/lib.py otro: divergieron en contenido y
@@ -365,7 +365,7 @@ export function openPelSheet(title, volver){
     <div class="pel-sheet-header">
       ${posterHtml}
       <div class="pel-sheet-meta">
-        <div class="pel-sheet-title">${(()=>{const _dt=filmDisplayTitle(f);return _dt.original?`${tituloCortes(_dt.main)}<div class="pel-sheet-original">${tituloCortes(_dt.original)}</div>`:tituloCortes(_dt.main);})()}</div>
+        <div class="pel-sheet-title">${(()=>{const _dt=filmDisplayTitle(f);return _dt.original?`${tituloHTML(_dt.main)}<div class="pel-sheet-original">${tituloCortes(_dt.original)}</div>`:tituloHTML(_dt.main);})()}</div>
         ${f.type!=='event'
           ?`<div class="pel-sheet-flags-dur">${_lineaObra(flagFmt(f.flags),f.duration&&durFmt(f.duration),_yr)}</div>`
           :(f.info?`<div class="pel-sheet-flags-dur pel-sheet-abierta">${abiertaLabel(abiertaVigente(screenings,simNow()))}</div>`
@@ -545,7 +545,7 @@ export function openVenueSheet(venueName){
     const _inPlan=savedAgenda&&savedAgenda.schedule.some(e=>sameEntry(e,f));
     return`<div class="venue-fn-row${f._cancelled?' scr-void':''}" data-action="openPelFromVenue" data-title="${f.title.replace(/"/g,'&quot;')}">
       <span class="venue-fn-time">${f.time}</span>
-      <span class="venue-fn-title">${tituloCortes(filmDisplayTitle(f).main)}${_sala(f)}</span>
+      <span class="venue-fn-title">${tituloHTML(filmDisplayTitle(f).main)}${_sala(f)}</span>
       ${f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:_faltan.length&&watchlist.has(f.title)?`<span class="venue-fn-int" role="img" aria-label="${t('cta_en_intereses')}">${ICONS.heartFill}</span>`:''}
     </div>`;
   };
@@ -776,7 +776,7 @@ export function openCortoSheet(title, country, duration, section, flags, directo
     <div class="pel-sheet-header">
       ${posterHtml}
       <div class="pel-sheet-meta">
-        <div class="pel-sheet-title">${tituloCortes(title)}</div>
+        <div class="pel-sheet-title">${tituloHTML(title)}</div>
         <div class="pel-sheet-flags-dur">${_lineaObra(flgs,dur,yr)}</div>
         ${(dir||gnr)?`<div class="pel-sheet-metaline">${datosFila([dir,gnr])}</div>`:''}
         ${secLabel?_secLink(FILMS.some(f=>f.section===section)?section:(parent&&parent.section)||section,secLabel):''}
@@ -849,7 +849,7 @@ export function _openCombinedFilmSheet(filmData){
     <div class="pel-sheet-header">
       ${posterHtml}
       <div class="pel-sheet-meta">
-        <div class="pel-sheet-title">${tituloCortes(title)}</div>
+        <div class="pel-sheet-title">${tituloHTML(title)}</div>
         ${(flags||duration||year)?`<div class="pel-sheet-flags-dur">${_lineaObra(flags,duration,year)}</div>`:''}
         ${metaLine?`<div class="pel-sheet-metaline">${metaLine}</div>`:''}
         ${(()=>{const _parent=FILMS.find(f=>f.film_list&&f.film_list.some(c=>c.title===title));const _sec=_parent?.section;if(!_sec)return'';const _lbl=_secLabel(_sec);return`<div class="pel-sheet-metaline">${_lbl}</div>`;})()}
@@ -972,11 +972,11 @@ export function closeConflictSheet(){
 }
 
 function _tituloCorto(tt){
-  // Dentro de una frase: la parte antes de «:» («Presentación del libro») y sin
-  // puntos suspensivos a mitad de oración.
+  // Dentro de una frase, el nombre principal; si se recorta, conserva su número
+  // («… 1» y «… 2» tienen que distinguirse).
   const{displayTitle:dt}=parseProgramTitle(tt||'');
-  const c=dt.split(':')[0].trim();
-  return c.length>32?c.slice(0,30)+'…':c;
+  const c=tituloPartes(dt).main, n=/ \d+$/.exec(c)?.[0]||'';
+  return c.length>32?c.slice(0,30-n.length).trim()+'…'+n:c;
 }
 
 function _salidaOfrecible(incomingTitle, incomingScreen, existingEntry, sale){

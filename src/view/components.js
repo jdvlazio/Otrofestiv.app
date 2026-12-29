@@ -204,9 +204,43 @@ export function _secLabelFull(sec){
 }
 
 // tituloCortes — al partir un título en dos renglones, artículos y preposiciones bajan
-// con lo suyo, y un número final no queda solo («Animación / 2»).
+// con lo suyo, y un número final no queda solo («Animación / 2»). Un guion tampoco cuelga:
+// baja con lo que sigue, y si después va una sola palabra, con la de antes también.
 const _DEBILES=new Set('a al ante con de del e el en la las lo los o para por que sin su un una y sobre entre desde hasta hacia the of and an in on to for with'.split(' '));
-export const tituloCortes=x=>String(x||'').split(' ').reduce((r,w,i,l)=>r+(i?(_DEBILES.has(l[i-1].toLowerCase())||(i===l.length-1&&/^\d{1,4}$/.test(w))?'\u00a0':' '):'')+w,'');
+const _GUION=/^[—–-]$/;
+export const tituloCortes=x=>String(x||'').split(' ').reduce((r,w,i,l)=>r+(i?(l[i-1]==='+'||_DEBILES.has(l[i-1].toLowerCase())||(i===l.length-1&&/^\d{1,4}$/.test(w))||_GUION.test(l[i-1])||(i===l.length-2&&_GUION.test(w))?'\u00a0':' '):'')+w,'');
+// tituloHTML — el título en pantalla, con jerarquía (29 dic 2026). Un nombre largo entero en
+// negrita es un ladrillo, se corte o no. Si trae su propia pausa («… (Primer Bloque)»,
+// «A + B + C», «Venezuela: latidos…») lo que sigue baja como subtítulo, más suave; y si arranca
+// con lo que ES («Charla: …», «Programa 1: …»), eso sube como antetítulo y lo fuerte es el tema.
+// En listas cada nivel tiene su tope de renglones; en la ficha se lee completo.
+const _PAUSA=/: | [—–|-] | (?=[+/] )| (?=\([^)]*\)$)| (?="[^"]*"$)|\. /g;
+const _GENERICO=/^(clase maestra.*|m[aá]ster ?class|(micro)?taller|taller (central|nuestro talento)|charla( virtual)?|mesa redonda|conversatorio|di[aá]logo|panel|cine ?foro|conferencia|encuentro|lanzamiento|presentación( del libro)?|proyección|exposición|exhibición|laboratorio|caso de estudio|detrás de|premiación|clausura|performance|cortos|shorts|storytellers|tribeca now presents|opening night|closing night|programa \d+)$/i;
+// La primera pausa que no deje el nombre a medias («…y proyección de», «Vol», «Prog»).
+const _parte=(s,min)=>{
+  if(s.length>min) for(const m of s.matchAll(_PAUSA)){
+    const a=s.slice(0,m.index), b=s.slice(m.index+m[0].length), u=a.split(' ').pop();
+    if(a.length>2&&b.length>2&&(m[0]===': '||!_DEBILES.has(u.toLowerCase()))&&(m[0]!=='. '||(/\p{L}{4}$/u.test(u)&&u!=='Prog'))) return [a,m[0],b];
+  }
+  return [s,'',''];
+};
+const _sinMarco=s=>/^(\([^)]*\)|"[^"]*")$/.test(s)?s.slice(1,-1):s;
+export function tituloPartes(x){
+  const s=String(x||'').replace(/\u00a0/g,' ').trim(), [a,sep,b]=_parte(s,0);
+  if(b&&_GENERICO.test(a)&&!/^[+/(]/.test(b)){
+    const [c,sep2,d]=_parte(_sinMarco(b),30); return {ante:a,sepA:sep,main:c,sep:sep2,sub:_sinMarco(d)};
+  }
+  const mas=s.length>30?s.indexOf(' + '):-1; // un compuesto se parte en su primera obra
+  const [c,sep3,d]=mas>2?[s.slice(0,mas),' ',s.slice(mas+1)]:_parte(s,30);
+  return d?{main:c,sep:sep3,sub:_sinMarco(d)}:{main:s};
+}
+// Cuántas obras más trae un compuesto: «+ B + C» son 2; «+ 6 Obras», 6.
+export const obrasDeMas=sub=>{ const n=/^\+ (\d+) obras?$/i.exec(sub||''); return n?+n[1]:/^\+ /.test(sub||'')?sub.split(/(?:^| )\+ /).length-1:0; };
+export function tituloHTML(x,cola=''){
+  const p=tituloPartes(x), cortes=s=>escXML(tituloCortes(s)), may=s=>cortes(s[0].toUpperCase()+s.slice(1)), corto=p.main.length<=36;
+  const nivel=p.ante?(corto?'':' tt-extra'):(corto?' dos':'');
+  return `${p.ante?`<span class="tt-ante">${cortes(p.ante)}</span><span class="tt-sep">${p.sepA}</span>`:''}<span class="tt">${p.ante?may(p.main):cortes(p.main)}${cola}</span>${p.sub?`<span class="tt-sep">${p.sep}</span><span class="tt-sub${nivel}">${may(p.sub)}</span>`:''}`;
+}
 // seccionFila — la sección bajo el título en las listas. Si repite el título (un programa
 // que ES su sección: «Muestra de Cortometrajes BIFF Bang»), no se escribe dos veces.
 const _plano=x=>String(x||'').replace(/\u00a0/g,' ').trim().toLowerCase();

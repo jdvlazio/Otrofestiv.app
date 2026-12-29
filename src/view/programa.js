@@ -12,8 +12,8 @@
 
 import { FESTIVAL_CONFIG, SECTION_ORDER_LIST, _DEFAULT_FEST_ID } from '../config.js';
 import { datosFila, seccionFila, ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle } from './components.js';
-import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, dayLabel, ventanaDias, durFmt, emptyState, getFilmPoster, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
- tituloCortes, abiertaLabel } from './helpers.js';
+import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, ventanaDias, durFmt, emptyState, getFilmPoster, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
+ tituloCortes, tituloHTML, abiertaLabel } from './helpers.js';
 import { festivalEnded, porHora, simTodayStr, toMin, simNow } from '../domain/time.js';
 import { screeningPassed, abiertaVigente } from '../domain/film.js';
 import { sameEntry } from '../domain/schedule.js';
@@ -235,7 +235,7 @@ function renderProgramaListHTML(state){
         <span class="sr-only plist-enplan">${enPlan?t('plan_en_tu_plan'):''}</span>
         ${_stk||_plistPosterHtml(f,src)}
         <div class="plist-info">
-          <div class="plist-title"><span class="plist-title-txt">${tituloCortes(dt)}${nowDot?'&nbsp;'+nowDot:''}</span></div>
+          <div class="plist-title"><span class="plist-title-txt">${tituloHTML(dt,nowDot?'&nbsp;'+nowDot:'')}</span></div>
           ${(()=>{const _mb=noticeBadge+_metaBadges(f);return _mb||qaDot?`<div class="plist-badges">${_mb}${qaDot}</div>`:'';})()}
           <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${datosFila([vc.short,sala(f),venueCity(f.venue)&&`<span class="plist-city">${venueCity(f.venue)}</span>`,f.duration&&!f.info&&durFmt(f.duration),f.info&&`<span class="plist-abierta">${abiertaLabel(f,true)}</span>`])}</div>
           ${noticeNote||`<div class="plist-sec">${seccionFila(f)}</div>`}
@@ -405,13 +405,13 @@ function _renderExploreListaHTML(state){
     // como tarjeta ámbar teniendo su propia imagen en /assets (medido, 8 sep 2026).
     const src=getFilmPoster(f)||'';
     const allPast=screenings.every(s=>screeningPassed(s));
-    const days=[...new Set(screenings.map(s=>dayLabel(s.day)||s.day))].join(' · ');
-    const daysHtml=screenings[0]&&screenings[0]._ventana?ventanaDias(screenings[0]):_dayChips(allPast?screenings:screenings.filter(s=>!screeningPassed(s))); // los que faltan; abierta de varios días: el rango (21 oct 2026)
+    const cuanto=f.info?abiertaLabel(isEvent?abiertaVigente(screenings,simNow()):f):durFmt(f.duration);
+    const metaHtml=screenings[0]&&screenings[0]._ventana?datosFila([ventanaDias(screenings[0]),cuanto]):_dayChips(allPast?screenings:screenings.filter(s=>!screeningPassed(s)),[cuanto]); // los que faltan; abierta de varios días: el rango (21 oct 2026)
     if(isEvent) return`<div class="plist-item plist-event js-open-pel" style="${allPast?'opacity:.35':''}" data-title="${escXML(f.title)}">
       ${_programaStack(f)||`<img class="plist-poster" src="${src}" alt="${dt}" loading="lazy">`}
       <div class="plist-info">
-        <div class="plist-title">${tituloCortes(dt)}</div>${_metaBadges(f)?`<div class="plist-badges">${_metaBadges(f)}</div>`:''}
-        <div class="plist-meta">${days?`${daysHtml} · `:''}${f.info?abiertaLabel(abiertaVigente(screenings,simNow())):durFmt(f.duration)}</div>
+        <div class="plist-title">${tituloHTML(dt)}</div>${_metaBadges(f)?`<div class="plist-badges">${_metaBadges(f)}</div>`:''}
+        <div class="plist-meta">${metaHtml}</div>
         <div class="plist-sec">${seccionFila(f)}</div>
       </div>
       <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>
@@ -420,7 +420,7 @@ function _renderExploreListaHTML(state){
     return`<div class="plist-item js-open-pel${allPast?' past-card':''}" data-title="${escXML(f.title)}">
       ${_stk2||_plistPosterHtml(f,src)}
       <div class="plist-info">
-        ${(()=>{const nb=f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:f._movedFrom?`<span class="notice-badge">${t('notice_reprog_short')}</span>`:'';const nn=(f._cancelled&&!f._cancelExplained)?`<div class="notice-detail-amber">${t('plan_fecha_pendiente')}</div>`:'';const n=f._cancelled?{type:'cancelled'}:null;return`<div class="plist-title" style="${allPast?'opacity:.5':''}">${tituloCortes(dt)}</div>${nb||_metaBadges(f)?`<div class="plist-badges"${allPast?' style="opacity:.5"':''}>${nb}${_metaBadges(f)}</div>`:''}<div class="plist-meta" style="${n&&n.type==='cancelled'?'text-decoration:line-through':''}${allPast?';opacity:.5':''}">${daysHtml?`${daysHtml} · `:''}${f.info?abiertaLabel(f):durFmt(f.duration)}</div>${nn||`<div class="plist-sec">${seccionFila(f)}</div>`}`;})()}
+        ${(()=>{const nb=f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:f._movedFrom?`<span class="notice-badge">${t('notice_reprog_short')}</span>`:'';const nn=(f._cancelled&&!f._cancelExplained)?`<div class="notice-detail-amber">${t('plan_fecha_pendiente')}</div>`:'';const n=f._cancelled?{type:'cancelled'}:null;return`<div class="plist-title" style="${allPast?'opacity:.5':''}">${tituloCortes(dt)}</div>${nb||_metaBadges(f)?`<div class="plist-badges"${allPast?' style="opacity:.5"':''}>${nb}${_metaBadges(f)}</div>`:''}<div class="plist-meta" style="${n&&n.type==='cancelled'?'text-decoration:line-through':''}${allPast?';opacity:.5':''}">${metaHtml}</div>${nn||`<div class="plist-sec">${seccionFila(f)}</div>`}`;})()}
       </div>
       <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>
     </div>`;

@@ -644,7 +644,8 @@ test('AP02 — aplazado: Mi Plan avisa y no entra en Modo Recuerdo', async ({ pa
       // El plan sigue ahí: el dato no se toca. Se exige el título Y la ausencia de
       // la caja de error del render (renderSavedAgendaHTML atrapa sus fallos y
       // muestra .error-box en vez de reventar — un plan roto se vería «vacío»).
-      tituloEnPlan: (v.innerText || '').includes(f.title.slice(0, 18)),
+      // solo letras y números: un nombre con pausa se pinta en dos niveles (tituloHTML)
+      tituloEnPlan: (v.innerText || '').toLowerCase().replace(/[^\p{L}\d]/gu, '').includes(f.title.slice(0, 18).toLowerCase().replace(/[^\p{L}\d]/gu, '')),
       errorBox: !!v.querySelector('.error-box'),
     };
   });

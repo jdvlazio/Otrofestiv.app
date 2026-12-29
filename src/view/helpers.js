@@ -10,7 +10,7 @@ import {
   DAY_ABBR, DAY_NUM, ICONS, datosFila, tituloCortes, _buildPosterMini, _lineasTitulo, _posterForma, _datoCompuesto, _fitLines, _secLabel, _seccionPartes, _sectionColor,
   makeProgramPoster, makeEventPoster, makeSorpresaPoster, makeMesaDeLuzSVG, escXML, _langDates, parseProgramTitle,
 } from './components.js';
-export { tituloCortes } from './components.js';
+export { tituloCortes, tituloHTML, tituloPartes, obrasDeMas } from './components.js';
 // _langDates se REEXPORTA: el dueño vive en components.js (helpers importa
 // components — el ciclo decide dónde vive; ver el comentario del dueño).
 export { _langDates };
@@ -283,7 +283,9 @@ export function slotPosterParts(members, blockDur, semilla){
   // obra dice «función múltiple» mejor que el generativo (Juan, 31 oct 2026).
   if(!Array.isArray(members)||members.length<2) return null;
   const modules=members.map(f=>{
-    const src=getPosterSrc(f.title,true)||f.poster||null;
+    // Por el dueño de la URL: el dato guarda a veces solo la ruta de TMDB («/abc.jpg») y
+    // cruda daba imagen rota (los 12 programas de Olhar, 29 dic 2026).
+    const src=getPosterSrc(f.title,true)||getCortoItemPoster(f);
     if(src&&!_isEditorialPoster(f)) return {kind:'afiche', src, title:f.title};
     if(src) return {kind:'foto', src, title:f.title};
     return {kind:'nada', src:null, title:f.title};
@@ -1146,11 +1148,11 @@ export function starsText(r){
   return '★'.repeat(full)+(half?'½':'');
 }
 
-export function _dayChips(screenings){
+export function _dayChips(screenings,extra=[]){
   // En orden de calendario: el catálogo no siempre viene ordenado (TIFF, 27 dic 2026).
-  return [...new Set(screenings.map(s=>s.day))].sort((a,b)=>DAY_KEYS.indexOf(a)-DAY_KEYS.indexOf(b))
-    .map(d=>`<span class="pelicula-day" data-day="${d}">${dayLabel(d)}</span>`)
-    .join('<span style="color:var(--gray2)"> · </span>');
+  // `extra`: las horas, cuando todo queda en un solo día. Sin punto colgado al partirse.
+  return datosFila([...[...new Set(screenings.map(s=>s.day))].sort((a,b)=>DAY_KEYS.indexOf(a)-DAY_KEYS.indexOf(b))
+    .map(d=>`<span class="pelicula-day" data-day="${d}">${dayLabel(d)}</span>`),...extra]);
 }
 
 // ticketBadgeTarget() — QUÉ marca el badge de precio en este festival (dueño único).
