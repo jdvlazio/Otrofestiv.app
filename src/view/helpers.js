@@ -10,6 +10,7 @@ import {
   DAY_ABBR, DAY_NUM, ICONS, _buildPosterMini, _lineasTitulo, _posterForma, _datoCompuesto, _fitLines, _secLabel, _seccionPartes, _sectionColor,
   makeProgramPoster, makeEventPoster, makeSorpresaPoster, makeMesaDeLuzSVG, escXML, _langDates, parseProgramTitle,
 } from './components.js';
+export { tituloCortes } from './components.js';
 // _langDates se REEXPORTA: el dueño vive en components.js (helpers importa
 // components — el ciclo decide dónde vive; ver el comentario del dueño).
 export { _langDates };
@@ -1053,10 +1054,6 @@ export const _lblLocalized = lbl => {
   return key ? t(key) : lbl;
 };
 
-// tituloCortes — al partir un título en dos renglones, artículos y preposiciones bajan
-// con lo suyo, y un número final no queda solo («Animación / 2»).
-const _DEBILES=new Set('a al ante con de del e el en la las lo los o para por que sin su un una y the of and an in on to for with'.split(' '));
-export const tituloCortes=x=>String(x||'').split(' ').reduce((r,w,i,l)=>r+(i?(_DEBILES.has(l[i-1].toLowerCase())||(i===l.length-1&&/^\d{1,4}$/.test(w))?'\u00a0':' '):'')+w,'');
 export const durFmt    = d   => d ? (String(d).includes('min') ? String(d) : String(d)+' min').replace(/ /g,'\u00a0') : ''; // «109 min» no se parte
 // abiertaLabel — lo que se DICE de una actividad abierta donde las demás dicen su
 // duración: por fase (abiertaFase, dominio) y con verbo, sin adjetivo — «Abierta»

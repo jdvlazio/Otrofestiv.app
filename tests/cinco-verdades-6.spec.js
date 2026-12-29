@@ -17,7 +17,9 @@ test('CV6-1b — antes de la función, la ficha sí lo dice', async ({ page }) =
   await enterFestival(page, 'bogoshorts2026', '2026-12-01T08:00:00-05:00');
   const t = await enPlan(page, '¿Qué género es tu corto');
   await page.locator('#mnav-miplan').click(); await page.evaluate(t => openPelSheet(t), t);
-  await expect(page.locator('#pel-sheet')).toContainText('Reservá tu lugar');
+  // Desde la tanda 21 el aviso no repite el enlace: el enlace ES el texto del aviso.
+  const aviso = page.locator('#pel-sheet .aviso-txt a.pel-sheet-ticket-link');
+  await expect(aviso).toHaveCount(1); await expect(aviso).toContainText('Inscri'); await expect(aviso).toHaveAttribute('href', /^https:/);
   await expect(page.locator('.pel-sheet-remove-plan')).toHaveCount(1);
 });
 test('CV6-2 — Sugerencias muestra la sede y la sala enteras', async ({ page }) => {

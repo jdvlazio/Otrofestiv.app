@@ -203,10 +203,14 @@ export function _secLabelFull(sec){
   return isEmoji?`${first} ${label}`:label;
 }
 
+// tituloCortes — al partir un título en dos renglones, artículos y preposiciones bajan
+// con lo suyo, y un número final no queda solo («Animación / 2»).
+const _DEBILES=new Set('a al ante con de del e el en la las lo los o para por que sin su un una y sobre entre desde hasta hacia the of and an in on to for with'.split(' '));
+export const tituloCortes=x=>String(x||'').split(' ').reduce((r,w,i,l)=>r+(i?(_DEBILES.has(l[i-1].toLowerCase())||(i===l.length-1&&/^\d{1,4}$/.test(w))?'\u00a0':' '):'')+w,'');
 // seccionFila — la sección bajo el título en las listas. Si repite el título (un programa
 // que ES su sección: «Muestra de Cortometrajes BIFF Bang»), no se escribe dos veces.
 const _plano=x=>String(x||'').replace(/\u00a0/g,' ').trim().toLowerCase();
-export const seccionFila=f=>_plano(_secLabel((f&&f.section)||''))===_plano(f&&parseProgramTitle(f.title).displayTitle)?'':_secLabelFull((f&&f.section)||'');
+export const seccionFila=f=>_plano(_secLabel((f&&f.section)||''))===_plano(f&&parseProgramTitle(f.title).displayTitle)?'':tituloCortes(_secLabelFull((f&&f.section)||''));
 
 // Escape XML único para todo texto que va dentro de un <text> de SVG data-URI
 // (pósters generativos). Sin esto, un '&' (ej. "Apertura & Galas" / "Reunions &
