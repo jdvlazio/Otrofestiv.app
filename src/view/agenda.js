@@ -1256,6 +1256,8 @@ export function renderFilmListHTML(state){
     const future=_deTuLugar(_vigentes(title)); // días disponibles = futuras y sin cancelar
     const _canc=!next&&FILMS.some(fi=>fi.title===title&&fi._cancelled&&!screeningPassed(fi));
     const daysHtml=_dayChips(future);                                       // ámbar "THU 4 · FRI 5"
+    // Con una sola función, el día va con su hora: es toda la decisión.
+    const _hora=future.length===1&&!f?.info&&future[0].time?`<span style="color:var(--gray2)"> · </span><span class="int-item-hora">${future[0].time}</span>`:'';
     // `short||venue`: sin el respaldo, una sede sin `short` pintaba la palabra
     // «undefined» en la ficha. Toda otra superficie va por venueLabel(), que ya
     // cae al nombre completo; estas dos —Mi Plan y esta— leían el campo crudo.
@@ -1273,7 +1275,7 @@ export function renderFilmListHTML(state){
       ${posterHtml}
       <div class="int-item-info">
         <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
-        ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
+        ${next?`<div class="int-item-days">${daysHtml}${_hora}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
         <div class="int-item-meta">${datosFila([venueStr,[masStr,durStr].filter(Boolean).join('&nbsp;· ')])}</div>
         <div class="int-item-sec">${seccionFila(f)}</div>
         ${conflictHtml}

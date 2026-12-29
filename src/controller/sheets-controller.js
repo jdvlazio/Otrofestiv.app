@@ -290,7 +290,7 @@ export function openPelSheet(title, volver){
   // cada fila lleva su enlace; el único de abajo abría siempre la venta de la primera.
   // Un taller se toma entero: conserva el suyo.
   const _porComprar=allScr.filter(_seCompra), _enlaces=new Set(_porComprar.map(urlCompra));
-  const _compraPorFila=!f.is_recurring&&_enlaces.size>1;
+  const _compraPorFila=!f.is_recurring&&_enlaces.size>1, _todasCaidas=allScr.length>0&&allScr.every(s=>s._cancelled); // cancelada entera: nada que comprar
   const rows=_screeningRows(allScr.map(s=>({s,owner:f})), {sinCiudad:!!_ciudadSel, compraPorFila:_compraPorFila});
   // ── TALLER MULTI-DÍA (is_recurring): el control es del BLOQUE ─────────────
   // Un taller de varios días se toma entero: quien se inscribe va a todas las
@@ -385,13 +385,12 @@ export function openPelSheet(title, volver){
         en rojo: lo que invalida se lee antes de lo que matiza (DESIGN 8.4.6). La
         fila afectada lleva su propia marca (hora tachada / atenuada) — el aviso
         explica, la fila señala; ninguna de las dos hace el trabajo sola. */''}
-    ${_avisosBand(f, {prog:_anclada?'obras':null, progN:_ancladaN(), scrs:allScr})}
-    ${(()=>{
+    ${_unaVez(_avisosBand(f, {prog:_anclada?'obras':null, progN:_ancladaN(), scrs:allScr}), 'aviso_con_boleta', (()=>{
       const _tk=FESTIVAL_CONFIG[_activeFestId]||{};
       // ticket_url por FILM pisa al global (Tercer Tiempo 2026: cada sesión tiene
       // su checkout directo de tuboleta en el PDF oficial). Fallback: el del festival.
       const _fc=_porComprar[0]||f, _turl=urlCompra(_fc);
-      if(!_turl||festivalEnded()||_compraPorFila) return '';
+      if(!_turl||festivalEnded()||_compraPorFila||_todasCaidas) return '';
       const _cualCompra=_porComprar.length===1&&allScr.some(s=>s.is_free===true&&!s._cancelled)?' · '+_coord(_porComprar[0]):''; // gratis + paga: cuál se compra
       if(_tk.ticketing_model==='paid')
         return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid').replace(/ →$/,_cualCompra+' →')}</a>`;
@@ -405,8 +404,7 @@ export function openPelSheet(title, volver){
         return `<div class="meta-banner"><div class="meta-banner-dot"></div><div><div class="meta-banner-text">${t('ticket_mixed_body')}</div><a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_mixed_link')}</a></div></div>`;
       }
       return '';
-    })()}
-    ${(()=>{
+    })(), 'aviso_inscripcion', (()=>{
       // INSCRIPCIÓN — mismo patrón que el enlace de compra, tres decisiones heredadas:
       // por FUNCIÓN (no del festival: el formulario de la Master Class de FICDEH se
       // titula con el nombre de ESA actividad), validado https:// antes de pintarlo,
@@ -415,9 +413,9 @@ export function openPelSheet(title, volver){
       // formulario gratuito ahí haría que la ficha dijera «Comprá tu entrada» en una
       // actividad de entrada libre — lo contrario de lo que arregló el badge de precio.
       const _rurl=(f.registration_url&&/^https:\/\//.test(f.registration_url))?f.registration_url:'';
-      if(!_rurl||festivalEnded()) return '';
+      if(!_rurl||festivalEnded()||_todasCaidas) return '';
       return `<a class="pel-sheet-ticket-link" href="${_rurl}" target="_blank" rel="noopener">${ICONS.clipboardList} ${t('inscripcion_link')}</a>`;
-    })()}
+    })())}
     ${(()=>{
       // Programa o actividad → DESCRIPCIÓN; obra → SINOPSIS (lib.separar_descripcion).
       const _esDesc=f.type==='event'||!!f.event_kind||!!(f.film_list&&f.film_list.length)||!!f.is_programa;  // …o un programa que aún no lista sus obras (FICICA)
@@ -696,7 +694,7 @@ export function _closeTopSheet(){
 }
 
 // La sección en ámbar SIEMPRE lleva a su lista: la misma línea en la ficha de película y en la de corto.
-const _secLink=(sec,lbl)=>`<div class="pel-sheet-sec" data-section="${escXML(sec)}" data-action="filterBySection">${lbl}&nbsp;<span class="pel-sheet-sec-arrow">›</span></div>`;
+const _secLink=(sec,lbl)=>`<div class="pel-sheet-sec" data-section="${escXML(sec)}" data-action="filterBySection">${tituloCortes(lbl)}&nbsp;<span class="pel-sheet-sec-arrow">›</span></div>`;
 export function openCortoSheet(title, country, duration, section, flags, director, genre, synopsis, posterOverride){
   const inner=document.getElementById('pel-sheet-inner');
   if(!inner) return;
@@ -1746,6 +1744,18 @@ export function _genreEN(g) {
 //
 // `opts.prog`: 'cortos' (corto dentro de un bloque) | 'obras' (slot compartido) |
 // null. El texto cambia; la etiqueta es la misma.
+// _unaVez — «Necesitás comprar entrada» y debajo «Comprá tu entrada →» decían lo mismo dos
+// veces: si el aviso vale para toda la obra, el enlace va en su lugar. Si no, debajo.
+function _unaVez(banda, ...pares){
+  let sueltos='';
+  for(let i=0;i<pares.length;i+=2){
+    const fila=`<span class="aviso-txt">${t(pares[i])}</span>`, a=pares[i+1];
+    if(a.startsWith('<a ')&&banda.includes(fila)) banda=banda.replace(fila,()=>`<span class="aviso-txt">${a.replace(/<svg[\s\S]*?<\/svg> ?/,'')}</span>`);
+    else sueltos+=a;
+  }
+  return banda+sueltos;
+}
+
 function _avisosBand(f, opts){
   const rows=[];
   // ROJO primero: lo que INVALIDA se lee antes de lo que matiza (DESIGN 8.4.4).

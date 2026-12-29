@@ -3738,7 +3738,7 @@ test('T183 — evento con premium/boleta muestra su badge en la lista de todos l
     activeSec = ev.section || 'all';
     activeDay = 'all'; programaViewMode = 'list'; _renderProgramaContent(); await w(900);
     const fila = [...document.querySelectorAll('.plist-item')]
-      .find(e => e.textContent.includes(ev.title.slice(0, 20)));
+      .find(e => e.dataset.title === ev.title); // el texto lleva espacios duros
     return {
       titulo: ev.title,
       esRamaEvento: !!fila?.classList.contains('plist-event'),
