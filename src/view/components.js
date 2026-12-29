@@ -203,6 +203,11 @@ export function _secLabelFull(sec){
   return isEmoji?`${first} ${label}`:label;
 }
 
+// seccionFila — la sección bajo el título en las listas. Si repite el título (un programa
+// que ES su sección: «Muestra de Cortometrajes BIFF Bang»), no se escribe dos veces.
+const _plano=x=>String(x||'').replace(/\u00a0/g,' ').trim().toLowerCase();
+export const seccionFila=f=>_plano(_secLabel((f&&f.section)||''))===_plano(f&&parseProgramTitle(f.title).displayTitle)?'':_secLabelFull((f&&f.section)||'');
+
 // Escape XML único para todo texto que va dentro de un <text> de SVG data-URI
 // (pósters generativos). Sin esto, un '&' (ej. "Apertura & Galas" / "Reunions &
 // Retrospectives") o '<'/'>' rompe el XML y el SVG no decodifica (naturalWidth 0).

@@ -10,7 +10,7 @@ import {
   FESTIVAL_BUFFER, FESTIVAL_QA_MIN, FESTIVAL_CONFIG,
 } from '../config.js';
 import { datosFila, sedeFila, 
-  ICONS, _secLabel, _secLabelFull, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
+  ICONS, _secLabel, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
 } from './components.js';
 import {
   DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
@@ -84,7 +84,7 @@ export function renderAgenda(){
         // el dato que hay, en el lugar del dato. Las estrellas siguen ganando
         // cuando existen, así que la rama de `seen` sobraba.
         const meta=_canc?`<span class="txt-amber-sm">${t('notice_cancelada')}</span>`
-          :(stars||_secLabelFull((f&&f.section)||''));
+          :(stars||seccionFila(f));
         const poster=f?`<div class="js-open-pel" data-title="${title.replace(/"/g,'&quot;')}" style="cursor:pointer">${_posterThumb(f,'lb-poster')}</div>`:'';
         return`<div class="saved-item${seen&&!_canc?' done':''}" style="opacity:${seen&&!_canc?1:'.65'}">
           ${poster}
@@ -1275,7 +1275,7 @@ export function renderFilmListHTML(state){
         <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
         ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
         <div class="int-item-meta">${datosFila([venueStr,[masStr,durStr].filter(Boolean).join('&nbsp;· ')])}</div>
-        <div class="int-item-sec">${_secLabelFull(f?.section||'')}</div>
+        <div class="int-item-sec">${seccionFila(f)}</div>
         ${conflictHtml}
       </div>
       <div class="int-item-actions">
@@ -1315,7 +1315,7 @@ export function renderFilmListHTML(state){
       ${posterHtml}
       <div class="int-item-info">
         <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
-        <div class="int-item-sec">${_secLabelFull(f?.section||'')}</div>
+        <div class="int-item-sec">${seccionFila(f)}</div>
         ${ratingHtml}
       </div>
       <div class="int-item-actions">
@@ -1559,9 +1559,9 @@ function _renderSavedAgendaHTML(state, consensus){
           ${_sph}
           <div class="suggestion-info">
             <div class="suggestion-top"><div class="suggestion-time">${f.time}</div>${_btn}</div>
-            <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return _dt;})()}</div>
+            <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return tituloCortes(_dt);})()}</div>
             <div class="suggestion-meta">${datosFila([vc2.short,vc2.short&&sl,f.info?abiertaLabel(f):durFmt(f.duration)])}</div>
-            <div class="suggestion-sec">${_secLabelFull(f.section||'')}</div>
+            <div class="suggestion-sec">${seccionFila(f)}</div>
           </div>
         </div>`;
       }).join('');
