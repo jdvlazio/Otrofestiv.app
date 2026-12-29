@@ -244,7 +244,7 @@ export function togglePelPrio(title){
   const pelWlBtn=document.getElementById('pel-wl-btn');
   if(pelWlBtn){
     pelWlBtn.innerHTML=(inWL?ICONS.heartFill:ICONS.heart)+' '+(inWL?t('cta_en_intereses'):t('cta_intereses'));
-    pelWlBtn.className='pel-sheet-action-btn'+(inWL?' act-on btn-primary':' btn-primary');
+    pelWlBtn.classList.toggle('act-on',inWL);
   }
   const cortoWlBtn=document.getElementById('corto-wl-btn');
   if(cortoWlBtn){
@@ -262,7 +262,7 @@ export function togglePelWL(title,e){
   if(!btn) return;
   const inWL=watchlist.has(title);
   btn.innerHTML=(inWL?ICONS.heartFill:ICONS.heart)+' '+(inWL?t('cta_en_intereses'):t('cta_intereses'));
-  btn.className='pel-sheet-action-btn'+(inWL?' act-on btn-primary':' btn-primary');
+  btn.classList.toggle('act-on',inWL); // principal o secundario lo decidió la ficha
   if(wasInWL&&!inWL&&!_corto) closePelSheet(); // quitar de intereses → cerrar sheet
   // SIN toast propio: el dueño del mensaje es toggleWL, que ya distingue los
   // cuatro casos. Este envoltorio tiraba el suyo DESPUÉS y pisaba el verdadero:
