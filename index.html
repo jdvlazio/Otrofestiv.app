@@ -696,6 +696,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .conflict-modal-btn.alt{background:none;border:1px solid var(--bdr);color:var(--gray)}
 
 /* ── Toast ── */
+.prio-toast svg{flex:none}
 .prio-toast{position:fixed;bottom:calc(max(env(safe-area-inset-bottom),20px) + 52px + 10px);left:12px;right:12px;background:var(--surf-2);border:1px solid var(--bdr);color:var(--white);font-size:var(--t-base);padding:var(--sp-3) var(--sp-4);border-radius:var(--r-md);z-index:100001;transition:opacity var(--tr-smooth);text-align:left;pointer-events:none;line-height:1.5;display:flex;align-items:center;gap:var(--sp-3)}
 .prio-toast.action>span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.35}
 .prio-toast.warn{border-color:var(--yellow-12);color:var(--yellow)}
@@ -1030,7 +1031,8 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
    SALIÓ (blanco, abajo). El matiz secundario reusa .dato-linea tal cual — es
    una línea de dato, no la variante 90 de gris. */
 .dato-resultado{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;font-size:var(--t-md);line-height:1.3;font-weight:var(--w-semi);color:var(--white)}
-.dato-resultado .dato-linea{font-weight:var(--w-thin)}
+/* en su renglón, siempre: pegada al titular bajaba o no según el largo, y bajaba con un punto suelto */
+.dato-resultado .dato-linea{flex:0 0 100%;font-weight:var(--w-thin)}
 .dato-linea svg{width:12px;height:12px;flex-shrink:0}
 .dato-alerta{display:inline-flex;align-items:center;gap:4px;color:var(--amber)}
 .pre-resumen{padding:var(--sp-2) 0 0}
@@ -1683,10 +1685,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-poster{width:32px;height:48px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--white-05)}
 .conflict-card.incoming .conflict-poster{background:var(--amber-12)}
 .conflict-card.existing .conflict-poster{background:var(--white-05)}
-.conflict-role{font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;margin-bottom:3px}
+.conflict-role{font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;margin-bottom:var(--sp-1)}
 .conflict-card.incoming .conflict-role{color:var(--amber);opacity:.7}
 .conflict-card.existing .conflict-role{color:var(--gray)}
-.conflict-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.conflict-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
 .conflict-card.existing .conflict-name{opacity:1}
 .conflict-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
 .conflict-vs{display:flex;align-items:center;gap:10px}
@@ -1713,14 +1715,17 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white)}
 .prio-limit-sub{font-size:var(--t-base);color:var(--gray);margin-top:5px}
 .prio-limit-new{margin:14px 20px 4px;background:var(--amber-10);border:1px solid var(--amber-30);border-radius:var(--r);padding:var(--sp-btn) var(--sp-3);display:flex;align-items:center;gap:10px;color:var(--amber)}
-.prio-limit-new-lbl{font-size:var(--t-label);color:var(--amber-60);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;margin-bottom:2px}
-.prio-limit-new-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--amber);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prio-limit-new-lbl{font-size:var(--t-label);color:var(--amber-60);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;margin-bottom:var(--sp-1)}
+/* aquí se elige cuál sale: el nombre va entero */
+:is(.conflict-name,.prio-limit-name,.prio-limit-new-title) .tt{display:block;overflow:visible}
+.prio-limit-new-title .tt-sub{margin-bottom:0}
+.prio-limit-new-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--amber)}
 .prio-limit-list{padding:6px 0}
 .prio-limit-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-5);border-bottom:1px solid var(--bdr-l);cursor:pointer}
 .prio-limit-item:last-child{border-bottom:none}
 .prio-limit-thumb{width:32px;height:48px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
 .prio-limit-info{flex:1;min-width:0}
-.prio-limit-name{font-size:var(--t-base);font-weight:var(--w-semi);color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prio-limit-name{font-size:var(--t-base);font-weight:var(--w-semi);color:var(--white)}
 /* Un solo dueño para la línea «día · hora» de las dos hojas hermanas: si cambia
    el ritmo o el gris, cambia en las dos. Declararla otra vez con otro nombre
    habría sido la variante gris número 90 — que es justo lo que [dato-linea] frena. */
@@ -1751,7 +1756,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .plan-confirm-film{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l)}
 .plan-confirm-film:last-child{border-bottom:none}
 .plan-confirm-info{flex:1;min-width:0}
-.plan-confirm-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);overflow:hidden;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25}
+.plan-confirm-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);min-width:0}
 /* El aire vive en el CTA y no en la línea «+N más», que puede no existir:
    medido, el pie quedaba a 0px del botón primario y a 16px de la lista que
    resume — pegado a lo que no es suyo y suelto de lo que sí. */
@@ -3926,12 +3931,12 @@ setTimeout(function(){
 <div class="prio-limit-sheet" id="prio-limit-sheet">
   <div class="prio-limit-handle"></div>
   <div class="prio-limit-hdr">
-    <div class="ctx-eyebrow"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.75"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg><span id="prio-limit-eyebrow-txt"></span></div>
+    <div class="ctx-eyebrow"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg><span id="prio-limit-eyebrow-txt"></span></div>
     <div class="prio-limit-title" id="prio-limit-ya-tenes"><span id="prio-limit-ya-tenes-txt" data-i18n="plan_ya_tenes_prio">Ya tenés</span> <span id="prio-limit-count"></span> <span id="prio-limit-prio-word" data-i18n="misc_prioridades">prioridades</span></div>
     <div class="prio-limit-sub" data-i18n="conflict_cambiar">Cambiá una para priorizar esta ${t('misc_pelicula')}</div>
   </div>
   <div class="prio-limit-new" id="prio-limit-new-bar">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
     <div style="flex:1;min-width:0">
       <div class="prio-limit-new-lbl" id="prio-limit-quieres" data-i18n="plan_quieres_prio">Querés priorizar</div>
       <div class="prio-limit-new-title" id="prio-limit-new-title"></div>
