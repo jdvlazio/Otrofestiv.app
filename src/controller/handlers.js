@@ -23,7 +23,7 @@ import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableSc
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
-import { _refreshDiaryIfOpen, _removePlanItem, closePelSheet, openConflictSheet, openCortoSheet, openPelSheet, openPlanConfirm, openPostViewRating, openPrioLimit, openRatingSheet, repaintPelFoot, showActionToast } from './sheets-controller.js';
+import { _refreshDiaryIfOpen, _removePlanItem, cerrarFichas, closePelSheet, openConflictSheet, openCortoSheet, openPelSheet, openPlanConfirm, openPostViewRating, openPrioLimit, openRatingSheet, repaintPelFoot, showActionToast } from './sheets-controller.js';
 
 // ── module-local + const privado ─────────────────────────────────────────────
 let _ctaRemovedTimer=null;
@@ -953,7 +953,7 @@ export function _toggleEveningFilms(btn){
 }
 
 export function filterByVenue(venue){
-  closePelSheet();
+  cerrarFichas();
   activeVenue=venue;activeSec='all';selectedIdx=null;
   programaSubMode='hoy';
   programaChip='all';_programaChipMatchFn=null;
@@ -986,7 +986,7 @@ export function filterByDay(day){
 
 export function filterBySection(section){
   // Navegar a Programa · Explorar con esa sección activa
-  closePelSheet();
+  cerrarFichas();
   activeSec=section;activeVenue=keepCityOnly(activeVenue);selectedIdx=null;
   programaSubMode='hoy';
   programaChip='all';

@@ -11,7 +11,7 @@
 //   Los handlers _dismissNotice/setProgramaChip (data-action) viven en main.js.
 
 import { FESTIVAL_CONFIG, SECTION_ORDER_LIST, _DEFAULT_FEST_ID } from '../config.js';
-import { datosFila, ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle } from './components.js';
+import { datosFila, seccionFila, ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle } from './components.js';
 import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, dayLabel, ventanaDias, durFmt, emptyState, getFilmPoster, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
  tituloCortes, abiertaLabel } from './helpers.js';
 import { festivalEnded, porHora, simTodayStr, toMin, simNow } from '../domain/time.js';
@@ -238,7 +238,7 @@ function renderProgramaListHTML(state){
           <div class="plist-title">${noticeBadge}<span class="plist-title-txt">${tituloCortes(dt)}${nowDot?'&nbsp;'+nowDot:''}</span></div>
           ${(()=>{const _mb=_metaBadges(f);return _mb||qaDot?`<div class="plist-badges">${_mb}${qaDot}</div>`:'';})()}
           <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${datosFila([vc.short,sala(f),venueCity(f.venue)&&`<span class="plist-city">${venueCity(f.venue)}</span>`,f.duration&&!f.info&&durFmt(f.duration),f.info&&`<span class="plist-abierta">${abiertaLabel(f,true)}</span>`])}</div>
-          ${noticeNote||`<div class="plist-sec">${_secLabelFull(f.section||'')}</div>`}
+          ${noticeNote||`<div class="plist-sec">${seccionFila(f)}</div>`}
         </div>
         <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>
       </div>`;
@@ -412,7 +412,7 @@ function _renderExploreListaHTML(state){
       <div class="plist-info">
         <div class="plist-title">${tituloCortes(dt)}</div>
         <div class="plist-meta">${days?`${daysHtml} · `:''}${f.info?abiertaLabel(abiertaVigente(screenings,simNow())):durFmt(f.duration)}${_metaBadges(f)?` · ${_metaBadges(f)}`:''}</div>
-        <div class="plist-sec">${_secLabelFull(f.section||'')}</div>
+        <div class="plist-sec">${seccionFila(f)}</div>
       </div>
       <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>
     </div>`;
@@ -671,13 +671,15 @@ export function _palmBuscar(titulo){
   return null;
 }
 
+const _palmSrc=e=>{ const h=e.obra?_palmBuscar(e.obra):null; return (h?(h.tipo==='film'?getFilmPoster(h.film):_getItemPoster(h.corto)):null)||e.poster||null; };
+// La tira se monta y uno de texto, tapado, no se lee: van los afiches de verdad y el resto se cuenta.
+const _conAfiche=e=>/^(?!data:)./.test(_palmSrc(e)||'');
 function _palmPoster(entry, accent, _tira){
   const {watched, filmRatings}=state.snapshot();
-  const _h=entry.obra?_palmBuscar(entry.obra):null;
   // Prioridad: afiche de la obra en el catálogo → afiche propio de la entrada del
   // palmarés (una premiada que no tenemos pero cuyo póster oficial sí existe) →
   // Forma A. La Forma A es el último recurso, no el primero.
-  const src=(_h?(_h.tipo==='film'?getFilmPoster(_h.film):_getItemPoster(_h.corto)):null)||entry.poster||null;
+  const src=_palmSrc(entry);
   // Sin obra en el catálogo → afiche propio. El rótulo dice QUÉ es, no de qué
   // sección: «PROYECTO» para lo de ImpulsoLab, la categoría para una obra.
   const inner=src
@@ -719,11 +721,12 @@ function renderPalmaresBandHTML(festId){
   if(!cats) return '';
   const gan=ganadorasDe(cats);
   const MAX=6;
-  const tira=gan.slice(0,MAX).map((g,i)=>{
+  const reales=gan.filter(_conAfiche), caras=(reales.length?reales:gan).slice(0,MAX);
+  const tira=caras.map((g,i)=>{
     const acc=_sectionColor(g.categoria);
     return `<div class="palm-strip-p" style="${i?'margin-left:-20px;':''}z-index:${MAX-i}">${_palmPoster(g,acc,true)}</div>`;
   }).join('');
-  const resto=gan.length>MAX?`<span class="dw-strip-mas">+${gan.length-MAX}</span>`:'';
+  const resto=gan.length>caras.length?`<span class="dw-strip-mas">+${gan.length-caras.length}</span>`:'';
   return `<div class="palm-wrap">
     <div class="sec-hdr palm-band" data-action="openPalmares">${ICONS.award} <span>${t('palm_eyebrow')}</span> <span class="count-badge cb-neutral">${gan.length}</span><span class="hdr-end">${ICONS.chevronR}</span></div>
     <div class="palm-strip" data-action="openPalmares">${tira}${resto}</div>

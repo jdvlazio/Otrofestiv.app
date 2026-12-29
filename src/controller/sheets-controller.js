@@ -359,22 +359,22 @@ export function openPelSheet(title, volver){
   if(_ps) _ps.scrollTop=0;
   if(volver!==true) _pushSheetState();
   // Metadata consolidada: director · género · año
-  const {director:_dir,year:_yr}=creditoDe(f);const _gnYr=f.genre?_genreEN(f.genre)+(_yr?' · '+_yr:''):_yr;
+  const {director:_dir,year:_yr}=creditoDe(f);const _gnYr=f.genre?_genreEN(f.genre)+(_yr?'\u00a0·\u00a0'+_yr:''):_yr;
   // El año solo no ocupa una línea: cierra la de países y duración.
   const _soloYr=!!_yr&&!_dir&&!f.genre;
-  const _metaLine=_soloYr?'':[_dir,_gnYr].filter(Boolean).join(' · ');
+  const _metaLine=_soloYr?'':datosFila([_dir,_gnYr]);
 
   document.getElementById('pel-sheet-inner').innerHTML=`
     <div class="pel-sheet-header">
       ${posterHtml}
       <div class="pel-sheet-meta">
-        <div class="pel-sheet-title">${(()=>{const _dt=filmDisplayTitle(f);return _dt.original?`${_dt.main}<div class="pel-sheet-original">${_dt.original}</div>`:_dt.main;})()}</div>
+        <div class="pel-sheet-title">${(()=>{const _dt=filmDisplayTitle(f);return _dt.original?`${tituloCortes(_dt.main)}<div class="pel-sheet-original">${tituloCortes(_dt.original)}</div>`:tituloCortes(_dt.main);})()}</div>
         ${f.type!=='event'
           ?`<div class="pel-sheet-flags-dur">${[flagFmt(f.flags),f.duration&&durFmt(f.duration),_soloYr&&_yr].filter(Boolean).join(' · ')}</div>`
           :(f.info?`<div class="pel-sheet-flags-dur pel-sheet-abierta">${abiertaLabel(abiertaVigente(screenings,simNow()))}</div>`
             :f.duration?`<div class="pel-sheet-flags-dur">${durFmt(f.duration)}</div>`:'')}
         ${f.type!=='event'&&_metaLine?`<div class="pel-sheet-metaline">${_metaLine}</div>`:''}
-        ${f.section?`<div class="pel-sheet-sec" data-section="${f.section.replace(/"/g,'&quot;')}" data-action="filterBySection">${secLabel}&nbsp;<span class="pel-sheet-sec-arrow">›</span></div>`:''}
+        ${f.section?_secLink(f.section,secLabel):''}
         ${(!f.is_cortos&&!f.is_programa&&f.type!=='event')?lbLink(f.title,f):''}
       </div>
     </div>
@@ -480,6 +480,13 @@ export function closePelSheet(){
   _cortoParentHtml=null;
   document.getElementById('pel-overlay').classList.remove('open');
   document.getElementById('pel-sheet').classList.remove('open');
+}
+
+// cerrarFichas — irse a una lista (sección, sede) cierra TODO lo que la tape: la ficha sin
+// volver a su programa, y la hoja de donde salió.
+export function cerrarFichas(){
+  _cortoParentHtml=_cortoParentTit=null;
+  closePelSheet(); closePalmares(); closeDiary();
 }
 
 function _pspAttach(){
@@ -688,6 +695,8 @@ export function _closeTopSheet(){
   return false;
 }
 
+// La sección en ámbar SIEMPRE lleva a su lista: la misma línea en la ficha de película y en la de corto.
+const _secLink=(sec,lbl)=>`<div class="pel-sheet-sec" data-section="${escXML(sec)}" data-action="filterBySection">${lbl}&nbsp;<span class="pel-sheet-sec-arrow">›</span></div>`;
 export function openCortoSheet(title, country, duration, section, flags, director, genre, synopsis, posterOverride){
   const inner=document.getElementById('pel-sheet-inner');
   if(!inner) return;
@@ -771,10 +780,10 @@ export function openCortoSheet(title, country, duration, section, flags, directo
     <div class="pel-sheet-header">
       ${posterHtml}
       <div class="pel-sheet-meta">
-        <div class="pel-sheet-title">${title}</div>
+        <div class="pel-sheet-title">${tituloCortes(title)}</div>
         <div class="pel-sheet-flags-dur">${flgs}${dur?` · ${dur}`:''}</div>
-        ${(dir||gnr||yr)?`<div class="pel-sheet-metaline">${[dir,gnr,yr].filter(Boolean).join(' · ')}</div>`:''}
-        ${secLabel?`<div class="pel-sheet-sec">${secLabel}</div>`:''}
+        ${(dir||gnr||yr)?`<div class="pel-sheet-metaline">${datosFila([dir,[gnr,yr].filter(Boolean).join('\u00a0·\u00a0')])}</div>`:''}
+        ${secLabel?_secLink(FILMS.some(f=>f.section===section)?section:(parent&&parent.section)||section,secLabel):''}
         <a class="c-lb pel-sheet-lb" href="${lbHref||'#'}" target="_blank" rel="noopener"${!lbHref?' style="display:none"':''}>${LB_SVG}<span class="c-lb-text pel-sheet-lb-text">Letterboxd</span></a>
       </div>
     </div>
@@ -835,7 +844,7 @@ export function _openCombinedFilmSheet(filmData){
     :posterUrl
       ?`<img class="pel-sheet-poster" src="${posterUrl}" data-title="${(title||"").replace(/"/g,'&quot;')}" loading="lazy" data-err="corto" alt="">`
       :`<div class="pel-sheet-poster-ph" aria-hidden="true">🎬</div>`;
-  const metaLine=[director,year].filter(Boolean).join(' · ');
+  const metaLine=datosFila([director,year]);
   const lbHref=lbUrlForFilm({title,lbSlug}); // guard de slugs incluido (marcador ⚠ jamás llega al href)
   const ps=document.getElementById('pel-sheet');
   if(ps) ps.scrollTop=0;
@@ -844,10 +853,10 @@ export function _openCombinedFilmSheet(filmData){
     <div class="pel-sheet-header">
       ${posterHtml}
       <div class="pel-sheet-meta">
-        <div class="pel-sheet-title">${title}</div>
+        <div class="pel-sheet-title">${tituloCortes(title)}</div>
         ${(flags||duration)?`<div class="pel-sheet-flags-dur">${flags||''}${flags&&duration?' · ':''}${duration||''}</div>`:''}
         ${metaLine?`<div class="pel-sheet-metaline">${metaLine}</div>`:''}
-        ${(()=>{const _parent=FILMS.find(f=>f.film_list&&f.film_list.some(c=>c.title===title));const _sec=_parent?.section;if(!_sec)return'';const _lbl=_secLabel(_sec);return`<div class="pel-sheet-sec" style="cursor:default">${_lbl}</div>`;})()}
+        ${(()=>{const _parent=FILMS.find(f=>f.film_list&&f.film_list.some(c=>c.title===title));const _sec=_parent?.section;if(!_sec)return'';const _lbl=_secLabel(_sec);return`<div class="pel-sheet-metaline">${_lbl}</div>`;})()}
       </div>
     </div>
         <div class="sec-hdr sm">${ICONS.text} <span>${t('label_sinopsis')}</span></div>

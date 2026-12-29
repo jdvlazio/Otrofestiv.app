@@ -2684,7 +2684,7 @@ test('T175 — tocar el póster en Mi Plan abre la ficha de esa obra', async ({ 
     await page.waitForTimeout(900);
     const r = await page.evaluate(() => ({
       abierta: !!document.querySelector('#pel-sheet.open'),
-      titulo: document.querySelector('#pel-sheet .pel-sheet-title')?.textContent?.trim() || null }));
+      titulo: document.querySelector('#pel-sheet .pel-sheet-title')?.textContent?.replace(/\u00a0/g, ' ').trim() || null }));
     if (!r.abierta) fallidas.push(`${i}: «${(titulo || '').slice(0, 30)}» no abrió`);
     else if (titulo && r.titulo && !titulo.startsWith(r.titulo.slice(0, 12)))
       fallidas.push(`${i}: abrió «${r.titulo.slice(0, 24)}» y se tocó «${titulo.slice(0, 24)}»`);
