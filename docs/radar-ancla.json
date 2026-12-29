@@ -239,6 +239,24 @@
      ],
      "notas": ""
     }
+   },
+   "fuentes_miradas": {
+    "web": [
+     {
+      "url": "https://www.sanfici.com/",
+      "fecha": "2026-12-29",
+      "resultado": "nada",
+      "nota": "portada, Festival y Noticias: sin fechas ni selección de 2027; solo el enlace «FilmFreeway - 2027 edición [11]»"
+     }
+    ],
+    "convocatoria": [
+     {
+      "url": "https://filmmakers.festhome.com/festival/4227",
+      "fecha": "2026-12-29",
+      "resultado": "encontro",
+      "nota": "22–26 FEB 2027; cerró el 15 DIC; notificación el 10 ENE"
+     }
+    ]
    }
   },
   {
@@ -342,6 +360,16 @@
      }
     ],
     "fuentes_lista_2026-10-20": null
+   },
+   "fuentes_miradas": {
+    "convocatoria": [
+     {
+      "url": "https://www.comfama.com/festivales/animacion/cortometrajes/",
+      "fecha": "2026-12-29",
+      "resultado": "encontro",
+      "nota": "11–14 MAR 2027, El Retiro; obras seleccionadas el 28 ENE; sin obras publicadas"
+     }
+    ]
    }
   },
   {
@@ -9723,6 +9751,16 @@
    "copias": {
     "ancla_2026-10-11": null,
     "fuentes_lista_2026-10-20": null
+   },
+   "fuentes_miradas": {
+    "web": [
+     {
+      "url": "https://2490fc.com",
+      "fecha": "2026-12-29",
+      "resultado": "encontro",
+      "nota": "4–7 MAR 2027, Medellín; convocatoria hasta el 30 DIC; Selección Oficial el 25 ENE; sin obras publicadas"
+     }
+    ]
    }
   },
   {
@@ -10541,7 +10579,41 @@
    "origen": [
     "descubridor 28 dic",
     "Juan 28 dic"
-   ]
+   ],
+   "fuentes_miradas": {
+    "web": [
+     {
+      "url": "https://planetshorts.wordpress.com",
+      "fecha": "2026-12-29",
+      "resultado": "encontro",
+      "nota": "se llama a sí misma «Muestra internacional de cortometrajes»; primera edición, entrada libre; sin día, hora ni obras. Enlaza @cartagenaplanetshorts"
+     }
+    ],
+    "redes": [
+     {
+      "url": "https://www.instagram.com/cartagenaplanetshorts/",
+      "fecha": "2026-12-29",
+      "resultado": "encontro",
+      "nota": "lectura parcial, sin sesión: un aviso de registro tapa la página. En el afiche se alcanza a leer enero, Masaya Cartagena (Getsemaní), 7:00 p. m. y entrada libre; el día no se lee entero y no se ven obras"
+     }
+    ],
+    "prensa": [
+     {
+      "url": "búsqueda: \"Planet Shorts\" Cartagena festival cortometrajes enero 2027 Masaya",
+      "fecha": "2026-12-29",
+      "resultado": "nada",
+      "nota": "ninguna nota de prensa"
+     }
+    ],
+    "convocatoria": [
+     {
+      "url": "https://filmfreeway.com/PlanetShorts",
+      "fecha": "2026-12-29",
+      "resultado": "ilegible",
+      "nota": "403, desafío anti-bot"
+     }
+    ]
+   }
   },
   {
    "clave": "haunted-carnival",
