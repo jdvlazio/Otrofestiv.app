@@ -814,7 +814,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .aviso-pill.sev-red{background:var(--red-12);color:var(--red)}
 .aviso-txt s{text-decoration-color:var(--red);text-decoration-thickness:1.5px;color:var(--gray)}
 /* el link de un aviso (el canal de una función EN LÍNEA): ámbar y sin subrayar, como los demás links de la ficha */
-.aviso-txt .pel-sheet-ticket-link{margin-top:0;font-size:inherit;opacity:1;position:relative}.aviso-txt .pel-sheet-ticket-link::after{content:'';position:absolute;inset:-4px 0}
+.aviso-txt .pel-sheet-ticket-link{margin-top:0;font-size:inherit;opacity:1;position:relative}.aviso-txt [data-action="openProgramaDe"]{position:relative}.aviso-txt .pel-sheet-ticket-link::after,.aviso-txt [data-action="openProgramaDe"]::after{content:'';position:absolute;inset:-4px 0}
 .aviso-txt a{color:var(--amber);text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 /* La fila afectada se marca en su propia forma: la hora tachada en rojo. NO se
    atenúa: opacity .4 ya significa "función que pasó" y confundir las dos señales
@@ -929,7 +929,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .suggestion-top+.suggestion-title{text-wrap:balance}
 .suggestion-title{font-size:var(--t-base);color:var(--white);font-weight:var(--w-bold);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .suggestion-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-top:2px;line-height:1.35}
-.suggestion-sec{font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:var(--sp-1);letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.suggestion-sec{font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:var(--sp-1);letter-spacing:.2px;text-wrap:balance}
 .suggestion-add{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);cursor:pointer;font-family:var(--font);transition:background var(--tr-base),color var(--tr-base);white-space:nowrap;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:fit-content;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:3px}
 .suggestion-add:hover{border-color:var(--amber);color:var(--amber)}
 
@@ -1216,6 +1216,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
    huérfano abriendo línea. Y en ámbar era un segundo acento peleando con la hora,
    que es el acento real de la fila. */
 .plist-city{font-size:inherit;color:var(--gray)}
+.sec-fila{display:flex;gap:var(--sp-1)}
 .plist-sec{text-wrap:balance;font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:2px;letter-spacing:.2px}
 .plist-heart{font-size:var(--t-icon);color:var(--amber);flex-shrink:0;cursor:pointer;padding:6px;border-radius:50%;transition:background var(--tr-base),transform 200ms cubic-bezier(.34,1.56,.64,1)/* bounce intencional */;display:flex;align-items:center;justify-content:center;align-self:center}
 /* Mi Plan — modo lista compacta */
@@ -3496,7 +3497,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .int-item-title{display:flex;align-items:baseline;gap:4px;font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);margin-bottom:2px;min-width:0}
 .int-item-name{overflow:hidden;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25;text-wrap:balance}
 .int-item-title>:not(.int-item-name){flex-shrink:0}
-.int-item-sec{font-size:var(--t-label);font-weight:var(--w-semi);color:var(--white-60);margin-bottom:var(--sp-1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.int-item-sec{font-size:var(--t-label);font-weight:var(--w-semi);color:var(--white-60);margin-bottom:var(--sp-1);text-wrap:balance}
 /* La función propia de una obra excluida: fecha y hora en el sitio de siempre
    (la razón de abajo ya no las repite). */
 .int-item-when{font-size:var(--t-sm);font-weight:var(--w-semi);color:var(--amber);margin-bottom:var(--sp-1);letter-spacing:.2px}

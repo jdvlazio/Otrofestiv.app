@@ -290,7 +290,7 @@ export function openPelSheet(title, volver){
   // cada fila lleva su enlace; el único de abajo abría siempre la venta de la primera.
   // Un taller se toma entero: conserva el suyo.
   const _porComprar=allScr.filter(_seCompra), _enlaces=new Set(_porComprar.map(urlCompra));
-  const _compraPorFila=!f.is_recurring&&_enlaces.size>1, _todasCaidas=allScr.length>0&&allScr.every(s=>s._cancelled); // cancelada entera: nada que comprar
+  const _compraPorFila=!f.is_recurring&&_enlaces.size>1, _nadaQueda=allScr.length>0&&allScr.every(s=>s._cancelled||screeningPassed(s)); // cancelada o pasada entera: ni compra ni inscripción
   const rows=_screeningRows(allScr.map(s=>({s,owner:f})), {sinCiudad:!!_ciudadSel, compraPorFila:_compraPorFila});
   // ── TALLER MULTI-DÍA (is_recurring): el control es del BLOQUE ─────────────
   // Un taller de varios días se toma entero: quien se inscribe va a todas las
@@ -358,11 +358,8 @@ export function openPelSheet(title, volver){
   const _ps=document.getElementById('pel-sheet');
   if(_ps) _ps.scrollTop=0;
   if(volver!==true) _pushSheetState();
-  // Metadata consolidada: director · género · año
-  const {director:_dir,year:_yr}=creditoDe(f);const _gnYr=f.genre?_genreEN(f.genre)+(_yr?'\u00a0·\u00a0'+_yr:''):_yr;
-  // El año solo no ocupa una línea: cierra la de países y duración.
-  const _soloYr=!!_yr&&!_dir&&!f.genre;
-  const _metaLine=_soloYr?'':datosFila([_dir,_gnYr]);
+  // Un solo orden para toda ficha (Juan, 29 dic): país · duración · año / director · género.
+  const {director:_dir,year:_yr}=creditoDe(f), _metaLine=_dir||f.genre?datosFila([_dir,f.genre&&_genreEN(f.genre)]):'';
 
   document.getElementById('pel-sheet-inner').innerHTML=`
     <div class="pel-sheet-header">
@@ -370,7 +367,7 @@ export function openPelSheet(title, volver){
       <div class="pel-sheet-meta">
         <div class="pel-sheet-title">${(()=>{const _dt=filmDisplayTitle(f);return _dt.original?`${tituloCortes(_dt.main)}<div class="pel-sheet-original">${tituloCortes(_dt.original)}</div>`:tituloCortes(_dt.main);})()}</div>
         ${f.type!=='event'
-          ?`<div class="pel-sheet-flags-dur">${[flagFmt(f.flags),f.duration&&durFmt(f.duration),_soloYr&&_yr].filter(Boolean).join(' · ')}</div>`
+          ?`<div class="pel-sheet-flags-dur">${_lineaObra(flagFmt(f.flags),f.duration&&durFmt(f.duration),_yr)}</div>`
           :(f.info?`<div class="pel-sheet-flags-dur pel-sheet-abierta">${abiertaLabel(abiertaVigente(screenings,simNow()))}</div>`
             :f.duration?`<div class="pel-sheet-flags-dur">${durFmt(f.duration)}</div>`:'')}
         ${f.type!=='event'&&_metaLine?`<div class="pel-sheet-metaline">${_metaLine}</div>`:''}
@@ -390,7 +387,7 @@ export function openPelSheet(title, volver){
       // ticket_url por FILM pisa al global (Tercer Tiempo 2026: cada sesión tiene
       // su checkout directo de tuboleta en el PDF oficial). Fallback: el del festival.
       const _fc=_porComprar[0]||f, _turl=urlCompra(_fc);
-      if(!_turl||festivalEnded()||_compraPorFila||_todasCaidas) return '';
+      if(!_turl||festivalEnded()||_compraPorFila||_nadaQueda) return '';
       const _cualCompra=_porComprar.length===1&&allScr.some(s=>s.is_free===true&&!s._cancelled)?' · '+_coord(_porComprar[0]):''; // gratis + paga: cuál se compra
       if(_tk.ticketing_model==='paid')
         return `<a class="pel-sheet-ticket-link" href="${_turl}" target="_blank" rel="noopener">${ICONS.ticket} ${t('ticket_comprar_paid').replace(/ →$/,_cualCompra+' →')}</a>`;
@@ -413,7 +410,7 @@ export function openPelSheet(title, volver){
       // formulario gratuito ahí haría que la ficha dijera «Comprá tu entrada» en una
       // actividad de entrada libre — lo contrario de lo que arregló el badge de precio.
       const _rurl=(f.registration_url&&/^https:\/\//.test(f.registration_url))?f.registration_url:'';
-      if(!_rurl||festivalEnded()||_todasCaidas) return '';
+      if(!_rurl||festivalEnded()||_nadaQueda) return '';
       return `<a class="pel-sheet-ticket-link" href="${_rurl}" target="_blank" rel="noopener">${ICONS.clipboardList} ${t('inscripcion_link')}</a>`;
     })())}
     ${(()=>{
@@ -694,6 +691,7 @@ export function _closeTopSheet(){
 }
 
 // La sección en ámbar SIEMPRE lleva a su lista: la misma línea en la ficha de película y en la de corto.
+const _lineaObra=(...d)=>d.filter(Boolean).join(' · ');
 const _secLink=(sec,lbl)=>`<div class="pel-sheet-sec" data-section="${escXML(sec)}" data-action="filterBySection">${tituloCortes(lbl)}&nbsp;<span class="pel-sheet-sec-arrow">›</span></div>`;
 export function openCortoSheet(title, country, duration, section, flags, director, genre, synopsis, posterOverride){
   const inner=document.getElementById('pel-sheet-inner');
@@ -779,14 +777,14 @@ export function openCortoSheet(title, country, duration, section, flags, directo
       ${posterHtml}
       <div class="pel-sheet-meta">
         <div class="pel-sheet-title">${tituloCortes(title)}</div>
-        <div class="pel-sheet-flags-dur">${flgs}${dur?` · ${dur}`:''}</div>
-        ${(dir||gnr||yr)?`<div class="pel-sheet-metaline">${datosFila([dir,[gnr,yr].filter(Boolean).join('\u00a0·\u00a0')])}</div>`:''}
+        <div class="pel-sheet-flags-dur">${_lineaObra(flgs,dur,yr)}</div>
+        ${(dir||gnr)?`<div class="pel-sheet-metaline">${datosFila([dir,gnr])}</div>`:''}
         ${secLabel?_secLink(FILMS.some(f=>f.section===section)?section:(parent&&parent.section)||section,secLabel):''}
         <a class="c-lb pel-sheet-lb" href="${lbHref||'#'}" target="_blank" rel="noopener"${!lbHref?' style="display:none"':''}>${LB_SVG}<span class="c-lb-text pel-sheet-lb-text">Letterboxd</span></a>
       </div>
     </div>
         ${_cortoScrHdr}${_cortoScrBody}
-        ${_avisosBand(null, {prog:_cortoShared?'cortos':null, progN:_cortoSharedN, scrs:_cortoPairs.map(p=>p.s)})}
+        ${_avisosBand(null, {prog:_cortoShared?'cortos':null, pares:_cortoPairs, secLabel, progN:_cortoSharedN, scrs:_cortoPairs.map(p=>p.s)})}
         ${syn?`<div class="sec-hdr sm">${ICONS.text} <span>${t('label_sinopsis')}</span></div><div class="pel-sheet-synopsis">${syn}</div>`:''}
     <div class="pel-sheet-foot">
     <div class="pel-sheet-ctas">
@@ -842,7 +840,7 @@ export function _openCombinedFilmSheet(filmData){
     :posterUrl
       ?`<img class="pel-sheet-poster" src="${posterUrl}" data-title="${(title||"").replace(/"/g,'&quot;')}" loading="lazy" data-err="corto" alt="">`
       :`<div class="pel-sheet-poster-ph" aria-hidden="true">🎬</div>`;
-  const metaLine=datosFila([director,year]);
+  const metaLine=director?datosFila([director]):'';
   const lbHref=lbUrlForFilm({title,lbSlug}); // guard de slugs incluido (marcador ⚠ jamás llega al href)
   const ps=document.getElementById('pel-sheet');
   if(ps) ps.scrollTop=0;
@@ -852,7 +850,7 @@ export function _openCombinedFilmSheet(filmData){
       ${posterHtml}
       <div class="pel-sheet-meta">
         <div class="pel-sheet-title">${tituloCortes(title)}</div>
-        ${(flags||duration)?`<div class="pel-sheet-flags-dur">${flags||''}${flags&&duration?' · ':''}${duration||''}</div>`:''}
+        ${(flags||duration||year)?`<div class="pel-sheet-flags-dur">${_lineaObra(flags,duration,year)}</div>`:''}
         ${metaLine?`<div class="pel-sheet-metaline">${metaLine}</div>`:''}
         ${(()=>{const _parent=FILMS.find(f=>f.film_list&&f.film_list.some(c=>c.title===title));const _sec=_parent?.section;if(!_sec)return'';const _lbl=_secLabel(_sec);return`<div class="pel-sheet-metaline">${_lbl}</div>`;})()}
       </div>
@@ -1745,13 +1743,17 @@ export function _genreEN(g) {
 // `opts.prog`: 'cortos' (corto dentro de un bloque) | 'obras' (slot compartido) |
 // null. El texto cambia; la etiqueta es la misma.
 // _unaVez — «Necesitás comprar entrada» y debajo «Comprá tu entrada →» decían lo mismo dos
-// veces: si el aviso vale para toda la obra, el enlace va en su lugar. Si no, debajo.
+// veces: si el aviso vale para toda la obra, el enlace va en su lugar. Si no hay aviso, el
+// enlace trae su fila: comprar se ve igual en todo festival. Si vale para algunas, el aviso
+// sigue diciendo cuáles (y el enlace no lo repite).
 function _unaVez(banda, ...pares){
   let sueltos='';
+  const badge={aviso_con_boleta:'badge_con_boleta',aviso_inscripcion:'badge_inscripcion'};
   for(let i=0;i<pares.length;i+=2){
-    const fila=`<span class="aviso-txt">${t(pares[i])}</span>`, a=pares[i+1];
-    if(a.startsWith('<a ')&&banda.includes(fila)) banda=banda.replace(fila,()=>`<span class="aviso-txt">${a.replace(/<svg[\s\S]*?<\/svg> ?/,'')}</span>`);
-    else sueltos+=a;
+    const txt=`<span class="aviso-txt">${t(pares[i])}`, a=pares[i+1].replace(/^(<a [^>]*>)<svg[\s\S]*?<\/svg> ?/,'$1');
+    if(!a.startsWith('<a ')) sueltos+=a;
+    else if(banda.includes(txt)) banda=banda.replace(txt,()=>`<span class="aviso-txt">${banda.includes(txt+'</span>')?a:a.replace(/ · [^<]*→<\/a>$/,' →</a>')}`);
+    else banda=_bandaCon(banda,`<span class="aviso-pill">${t(badge[pares[i]])}</span><span class="aviso-txt">${a}</span>`);
   }
   return banda+sueltos;
 }
@@ -1811,7 +1813,11 @@ function _avisosBand(f, opts){
     const _n=opts.progN||0;
     const _k=opts.prog==='cortos'?'aviso_prog_cortos':'aviso_prog_obras';
     // 0 = las funciones no coinciden en cuántas compañeras hay → sin número.
-    rows.push([t('badge_programa'), _n===0?t(_k+'_s'):_n===1?t(_k+'_1'):t(_k,{n:_n})]);
+    // En la ficha de un corto, su programa tiene nombre y se abre. Con varios, cada uno dice su
+    // función, y lo pasado sale si queda algo. Si se llama como la sección, ya está arriba.
+    const _q=(opts.pares||[]).filter(p=>!screeningPassed(p.s)&&!p.s._cancelled), _pp=_q.length?_q:(opts.pares||[]), _ow=[...new Set(_pp.map(p=>p.owner))];
+    const _ps=_ow.length===1&&filmDisplayTitle(_ow[0]).main===opts.secLabel?'':_ow.map(o=>`<a role="button" tabindex="0" data-title="${escXML(o.title)}" data-action="openProgramaDe">${tituloCortes(filmDisplayTitle(o).main)}&nbsp;→</a>${_ow.length>1?'<br>'+_pp.filter(p=>p.owner===o).map(p=>`<span class="aviso-cual">${_coord(p.s)}</span>`).join(', '):''}<br>`).join('');
+    rows.push([t('badge_programa'), _ps+(_n===0?t(_k+'_s'):_n===1?t(_k+'_1'):t(_k,{n:_n}))]);
   }
   // EL DISTINTIVO: misma píldora corta que la tarjeta + lo que escribió el
   // festival, entero. La palabra abre, la frase explica (ver premiereBadgeKey).
@@ -1854,10 +1860,11 @@ function _avisosBand(f, opts){
     if(_p.length) rows.push([t('badge_con_boleta'), t('aviso_con_boleta')+_cual(_soloVivas(_p),_vivas)]);
   }
   if(!rows.length) return '';
-  return `<div class="sec-hdr sm">${ICONS.alert} <span>${t('label_avisos')}</span></div>`
-    +`<div class="avisos-body">`
-    +rows.map(([b,tx,sev])=>`<span class="aviso-pill${sev==='red'?' sev-red':''}">${b}</span><span class="aviso-txt">${tx}</span>`).join('')
-    +`</div>`;
+  return _bandaCon('',rows.map(([b,tx,sev])=>`<span class="aviso-pill${sev==='red'?' sev-red':''}">${b}</span><span class="aviso-txt">${tx}</span>`).join(''));
+}
+function _bandaCon(banda, filas){ // suma filas a la banda; si no hay, la abre
+  return banda?banda.replace(/<\/div>$/,()=>filas+'</div>')
+    :`<div class="sec-hdr sm">${ICONS.alert} <span>${t('label_avisos')}</span></div><div class="avisos-body">${filas}</div>`;
 }
 
 // _coord — "jue 13 · 19:00": cómo la app nombra una función dentro de una FRASE.

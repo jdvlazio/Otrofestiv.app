@@ -1256,8 +1256,8 @@ export function renderFilmListHTML(state){
     const future=_deTuLugar(_vigentes(title)); // días disponibles = futuras y sin cancelar
     const _canc=!next&&FILMS.some(fi=>fi.title===title&&fi._cancelled&&!screeningPassed(fi));
     const daysHtml=_dayChips(future);                                       // ámbar "THU 4 · FRI 5"
-    // Con una sola función, el día va con su hora: es toda la decisión.
-    const _hora=future.length===1&&!f?.info&&future[0].time?`<span style="color:var(--gray2)"> · </span><span class="int-item-hora">${future[0].time}</span>`:'';
+    // Si todo queda en un solo día, va con su hora (o sus horas): es toda la decisión.
+    const _hora=!f?.info&&new Set(future.map(s=>s.day)).size===1?[...new Set(future.map(s=>s.time))].filter(Boolean).sort().map(h=>`<span style="color:var(--gray2)"> · </span><span class="int-item-hora">${h}</span>`).join(''):'';
     // `short||venue`: sin el respaldo, una sede sin `short` pintaba la palabra
     // «undefined» en la ficha. Toda otra superficie va por venueLabel(), que ya
     // cae al nombre completo; estas dos —Mi Plan y esta— leían el campo crudo.

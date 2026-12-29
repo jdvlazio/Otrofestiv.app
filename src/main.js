@@ -284,6 +284,7 @@ const ACTION_REGISTRY = {
   filterByVenue:       (el)    => filterByVenue(el.dataset.venue),
   openVenueSheet:      (el)    => openVenueSheet(el.dataset.venue),
   closeVenueSheet:     ()      => closeVenueSheet(),
+  openProgramaDe:   (el)    => openPelSheet(el.dataset.title), // de un corto a su programa
   openPelFromVenue:    (el)    => { closeVenueSheet(); openPelSheet(el.dataset.title); },
   // «Cómo llegar» con el mapa de cada plataforma (28 sep 2026): en Android abría
   // Apple Maps en el navegador; ahora Google Maps (la app si está, que atrapa el
