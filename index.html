@@ -927,8 +927,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .suggestion-info{flex:1;min-width:0}
 .suggestion-top{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-2);margin-bottom:var(--sp-1)}
 .suggestion-top .suggestion-time{margin-bottom:0}
-.suggestion-top+.suggestion-title{text-wrap:balance}
-.suggestion-title{font-size:var(--t-base);color:var(--white);font-weight:var(--w-bold);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.suggestion-title{font-size:var(--t-base);color:var(--white);font-weight:var(--w-bold)}
 .suggestion-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-top:2px;line-height:1.35}
 .suggestion-sec{font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:var(--sp-1);letter-spacing:.2px;text-wrap:balance}
 .suggestion-add{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);cursor:pointer;font-family:var(--font);transition:background var(--tr-base),color var(--tr-base);white-space:nowrap;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:fit-content;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:3px}
@@ -1184,13 +1183,16 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .plist-poster-stack .ps-back{position:absolute;top:0;right:0;width:46px;height:72px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3);opacity:.6;border:1px solid var(--bdr)}
 .plist-poster-stack .ps-front{position:absolute;bottom:0;left:0;width:46px;height:72px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3);box-shadow:2px -2px 0 rgba(0,0,0,.5)}
 .plist-info{flex:1;min-width:0}
-.plist-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);margin-bottom:2px;display:flex;align-items:flex-start;gap:var(--sp-1);min-width:0}
-/* Título de card a 2 líneas: los títulos de evento son largos y descriptivos
-   ("Presentación y saludo virtual · Stephania Piñeros") y con 1 línea + elipsis se
-   perdía info. line-clamp:2 recupera la 2ª línea; el 3er+ overflow sigue con elipsis.
-   align-items:flex-start alinea los badges (NOW/Q&A) a la 1ª línea (1 línea = igual
-   que center). line-height ajustado para 2 líneas legibles. */
-.plist-title-txt{flex:1;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25;text-wrap:balance}
+.plist-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);margin-bottom:var(--sp-1);min-width:0}
+/* EL TÍTULO CON JERARQUÍA (29 dic 2026) — dueño único: tituloHTML(). El nombre, fuerte; lo
+   que viene tras su pausa, suave y debajo; lo genérico («Charla»), suave y encima.
+   En listas, nunca más de tres renglones en total. La ficha no recorta nada. */
+.tt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;text-wrap:balance}
+.tt-ante{display:block;margin-bottom:2px}
+.tt-sub{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin-block:2px 6px}
+.tt-ante,.tt-sub{font-size:var(--t-caption);font-weight:var(--w-regular);line-height:1.35;letter-spacing:0;color:var(--white-60)}
+.tt-sub.dos{-webkit-line-clamp:2}
+.tt-sep,.tt-extra{display:none}
 /* Los badges de la tarjeta van en SU PROPIA FILA, bajo el título (Juan, 1 oct
    2026). Eran hermanos flex del título y cada uno le quitaba ancho: con tres
    (ESTRENO · Q&A · CON BOLETA) a «Familia Teme Enfrentar Una Nueva Noche de
@@ -1560,6 +1562,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    reserva SOLO la esquina superior derecha → un título largo envuelve alrededor
    de la X en la 1ª línea y recupera el ancho completo abajo. Cero costo en
    títulos normales. Guardián [sheet-close-clear]. */
+.pel-sheet-title :is(.tt,.tt-sub){display:block;overflow:visible}
+.pel-sheet-title :is(.tt-sub,.tt-ante){margin-block:var(--sp-1);font-size:var(--t-base);line-height:1.45}
 .pel-sheet-title::before{content:'';float:right;width:48px;height:16px}
 .pel-sheet-original{font-size:var(--t-caption);font-weight:var(--w-regular);color:var(--gray);margin-top:2px;line-height:1.4}
 /* Metadata INFORMATIVA (duración/director/año — se lee para decidir) va en
@@ -1601,7 +1605,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .venue-fn-title{flex:1;min-width:0;color:var(--white);font-size:var(--t-base);line-height:1.35}
 .venue-fn-sala{display:block;color:var(--gray);font-size:var(--t-sm)}
 .venue-fn-row.scr-void .venue-fn-time{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1.5px;color:var(--gray)}
-.venue-fn-badge{flex-shrink:0;font-size:var(--t-xs);font-weight:var(--w-bold);color:var(--green)}
+.venue-fn-badge{display:flex;align-items:center;gap:var(--sp-1);flex-shrink:0;font-size:var(--t-xs);font-weight:var(--w-bold);color:var(--green)}
 .venue-day-hdr{font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white);margin:var(--sp-4) 0 var(--sp-1)}
 .venue-fn-int{flex-shrink:0;display:flex;color:var(--amber)}
 .venue-paso{margin-left:auto;color:var(--gray)}
@@ -2143,10 +2147,11 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-wk-badge{position:absolute;top:7px;right:10px;font-size:var(--t-xs);color:var(--amber);line-height:1}
 .mplan-wk-badge svg{width:9px;height:9px;display:block} /* bookmark de prioridad: tamaño micro-badge */
 .txt-amber60-xs svg{width:10px;height:10px;vertical-align:-1px} /* bookmark inline de prioridad en la fila */
-.mplan-wk-time{font-size:var(--t-xs);color:var(--white-60);line-height:1;margin-bottom:3px}
+.mplan-wk-time{font-size:var(--t-xs);color:var(--white-60);line-height:1;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mplan-wk-time.mp-event-time{color:var(--event-blue-70)}
 .mplan-wk-title{font-size:var(--t-sm);font-weight:var(--w-semi);color:var(--white);line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .mplan-wk-title.mp-event-title{color:var(--event-blue-title)}
+.mplan-wk-sub::first-letter{text-transform:uppercase}
 /* mp-multi = una obra dentro de un bloque que contiene VARIAS (función
    compartida). Se clampan a 1 línea para que entren todas: lo que importa es
    saber qué obras hay, no leer el título completo de cada una. */
@@ -2160,12 +2165,13 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mp-linea .mplan-wk-venue{flex-basis:100%}
 .mp-linea-corta{padding-top:2px;padding-bottom:2px}
 .mp-linea-corta .mplan-wk-title,.mp-linea-corta .mplan-wk-time{line-height:1.1}
+.mp-uno .mplan-wk-title{display:block;white-space:nowrap;text-overflow:ellipsis}
 /* «+N» — lo que no cupo (ver _fitMiPlanBlocks): la última obra visible cede
    con elipsis y el contador queda a su derecha, en la misma línea. */
 .mplan-wk-title.mp-mas{display:flex;align-items:baseline}
 .mp-mas .mplan-wk-title-txt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap} /* sin min-width:0: con overflow≠visible el mínimo automático ya es 0 — medido, la línea no movía nada */
 .mplan-wk-block .dw-strip-mas{font-size:var(--t-xs);margin-left:var(--sp-1)} /* el mismo contador de las tiras de pósters, a la escala del bloque */
-.mplan-wk-venue{font-size:var(--t-xs);color:var(--white-60);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mplan-wk-venue,.mplan-wk-sub{font-size:var(--t-xs);color:var(--white-60);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 /* Lista de detalle */
 .mplan-list{padding:0 var(--sp-2)}
@@ -2198,7 +2204,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-t1 svg{vertical-align:-1px;margin-left:1px;opacity:.7}
 .mplan-t1:active{opacity:.6}
 .mplan-t1.mp-past{color:var(--gray2);cursor:default}
-.mplan-t2{font-size:var(--t-sm);color:var(--gray);margin:2px 0 3px;display:flex;align-items:center;gap:3px;flex-wrap:wrap}
+.mplan-hora{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:var(--sp-2);margin-bottom:var(--sp-1)} /* «17:00 hasta 18:06»: una sola línea */
+.mplan-t2{font-size:var(--t-sm);color:var(--gray);margin:0;display:flex;align-items:center;gap:3px;flex-wrap:wrap}
 /* La línea lleva TRES cosas cuando la función se cayó: badge CANCELADA (77px),
    la hora tachada y «Buscar reemplazo» (111px). Sin flex-wrap iban a la fuerza
    en una sola línea de 230px y el que cedía era el texto: «hasta 17:05» quedaba
@@ -2208,22 +2215,14 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    que sí tiene que envolver. */
 .mplan-t2 .mp-void-t{white-space:nowrap}
 .mplan-ri{flex:1;min-width:0}
-/* El título cede, el distintivo no (auditoría A-5, 2 sep 2026): el badge Q&A
-   vivía DENTRO de este mismo nodo, que es `nowrap + overflow:hidden`, así que
-   se recortaba junto con el título. Medido en Mi Plan: el renglón terminaba en
-   x=323 y el badge arrancaba en x=587 — no se dibujaba NUNCA. La ficha y
-   Planear sí avisan «Q&A · +30 min estimados»; en el Plan —el único lugar
-   donde el dato cambia a qué hora salís del cine— desaparecía.
-   Fila flex: la elipsis se muda al span del texto, que es quien cede.
-   Sin `flex-shrink:0` en el badge ni `min-width:0` en el span: medidos, los
-   dos son no-op acá —el texto puede encoger hasta 0 por su overflow:hidden,
-   así que el badge nunca necesita ceder— y una línea que ninguna mutación
-   mueve es una línea que el test no protege. */
+/* El distintivo (Q&A) va en su propia fila bajo el título, como en el Programa (Juan,
+   1 oct 2026): en la misma le quitaba ancho y el título salía cortado. T163 cuida que
+   el distintivo se DIBUJE entero: ahí dice que salís más tarde. */
 .mplan-rtitle{display:flex;align-items:baseline;min-width:0;font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
-.mplan-rtitle-txt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mplan-rtitle:not(:has(.meta-badge)) .mplan-rtitle-txt,.ctx-funcion .ctx-next-title{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3;text-wrap:pretty}
+.ctx-sigue{white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3;text-wrap:pretty}
 .mplan-rtitle.mp-event-title{color:var(--event-blue-title)}
-.mplan-rvenue{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
+.mplan-rvenue{font-size:var(--t-sm);color:var(--gray);margin-top:var(--sp-1)}
+.mplan-ri .plist-badges{margin:6px 0 0}
 .mplan-rvenue .mp-late-orig{margin:0;font-size:inherit;color:var(--gray);font-weight:inherit}
 .cm-boleta{color:var(--white)}
 .cm-boleta.ambar{color:var(--amber)}
@@ -2436,7 +2435,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .recap-top-stars{font-size:var(--t-sm);color:var(--amber)}
 .ctx-next-row{display:flex;align-items:center;gap:var(--sp-3);margin-top:8px}
 .ctx-next-poster{width:36px;height:54px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
-.ctx-next-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);letter-spacing:-.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.ctx-next-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);letter-spacing:-.1px;flex:1;min-width:0}
 .ctx-next-title-row{display:flex;align-items:center;gap:var(--sp-2);margin-bottom:3px}
 .ctx-next-detail{font-size:var(--t-sm);color:var(--gray)}
 .ctx-next-badge{display:inline-flex;align-items:center;gap:var(--sp-1);background:var(--amber);color:var(--black);border-radius:var(--r-pill);padding:3px 10px;font-size:var(--t-sm);font-weight:var(--w-bold)}
@@ -2461,7 +2460,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 .ctx-suggest-card{display:flex;align-items:center;gap:var(--sp-3);background:var(--surf-2);border:1px solid var(--green-30);border-radius:var(--r);padding:var(--sp-3)}
 .ctx-suggest-badge{background:var(--green-10);border:1px solid var(--green-30);border-radius:var(--r-md);padding:var(--sp-1) var(--sp-2);font-size:var(--t-sm);font-weight:var(--w-display);color:var(--green);flex-shrink:0;text-align:center;line-height:1.3;min-width:46px}
-.ctx-suggest-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctx-suggest-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);margin-bottom:2px}
 .ctx-suggest-venue{font-size:var(--t-sm);color:var(--gray)}
 .ctx-suggest-info{flex:1;min-width:0}
 
@@ -3497,7 +3496,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    pantalla donde el usuario revisa lo que eligió. El sufijo ya viajaba en su
    propio span (parseProgramTitle lo separa); solo faltaba blindarlo. */
 .int-item-title{display:flex;align-items:baseline;gap:4px;font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);margin-bottom:2px;min-width:0}
-.int-item-name{overflow:hidden;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25;text-wrap:balance}
+.int-item-name{min-width:0}
 .int-item-title>:not(.int-item-name){flex-shrink:0}
 .int-item-sec{font-size:var(--t-label);font-weight:var(--w-semi);color:var(--white-60);margin-bottom:var(--sp-1);text-wrap:balance}
 /* La función propia de una obra excluida: fecha y hora en el sitio de siempre
@@ -3506,6 +3505,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 .int-item-days{margin-bottom:2px;line-height:1.3}
 .int-item-days .pelicula-day{width:auto}
+.int-item-days .datos-p{color:var(--gray2)}
 .int-item-hora{font-size:var(--t-label);font-weight:var(--w-bold);color:var(--white);letter-spacing:.8px}
 .int-item-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-bottom:var(--sp-1);line-height:1.4}
 .int-item-gone{font-size:var(--t-xs);color:var(--gray2);font-style:italic}

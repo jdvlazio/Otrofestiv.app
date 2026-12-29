@@ -14,7 +14,7 @@ import { datosFila, sedeFila,
 } from './components.js';
 import {
   DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
- tituloCortes, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
+ tituloCortes, tituloHTML, tituloPartes, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
 } from '../domain/time.js';
@@ -89,7 +89,7 @@ export function renderAgenda(){
         return`<div class="saved-item${seen&&!_canc?' done':''}" style="opacity:${seen&&!_canc?1:'.65'}">
           ${poster}
           <div class="saved-info">
-            <div class="saved-title">${tituloCortes(title)}</div>
+            <div class="saved-title">${tituloHTML(title)}</div>
             <div class="saved-venue">${meta}</div>
           </div>
           ${_canc?'':`<button class="saved-check${seen?' done':''}" data-title="${title.replace(/"/g,'&quot;')}" data-action="toggleWatched">${seen?ICONS.check+' '+t('cta_vista'):t('cta_vista')}</button>`}
@@ -409,7 +409,7 @@ export function renderMiPlanCalendar(state){
 
   // ── Layout constants ──
   let PHDR=44;     // px for sticky day header (+26 si hay carril de actividades abiertas, abajo)
-  const PPH=window.innerWidth<=600?40:64; // mobile: 40px/hr, desktop: 64px/hr
+  const PPH=window.innerWidth<=600?48:64; // celular: en una función de una hora respiran la hora y el nombre (29 dic 2026)
 
   // REGLA: rango dinámico — calcular desde los días visibles solamente.
   // Si los días visibles están vacíos, fallback al plan completo.
@@ -541,10 +541,13 @@ export function renderMiPlanCalendar(state){
       const isEvent=type==='mp-event';
       const showVenue=blockH>44;
       const vc2=vcfg(s.venue);
+      // Dos funciones con el mismo nombre en el Plan: lo que las distingue va junto a la hora.
+      const _yo=_nombreEn(s), cual=_grp.items.length===1&&_yo.sub&&!obrasDeMas(_yo.sub)&&savedAgenda.schedule.some(o=>{ const n=_nombreEn(o); return n.main===_yo.main&&n.sub!==_yo.sub; })?_yo.sub:'';
       return`${_dly?`<div class="mplan-wk-ghost" style="top:${(PHDR+toPx(fMin-_dly)).toFixed(0)}px;height:${blockH.toFixed(0)}px"></div>`:''}<div class="mplan-wk-block ${type}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px${isNow&&!isPast?`;--va:${((nowMinDe(s)-fMin)/60*PPH).toFixed(0)}px`:''}" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
         ${isPrio?`<div class="mplan-wk-badge">${ICONS.bookmarkFill}</div>`:''}
-        <div class="mplan-wk-time${isEvent?' mp-event-time':''}${_cae?' mp-void-t':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}</div>
-        ${_grp.items.map(it=>`<div class="mplan-wk-title${isEvent?' mp-event-title':''}${_grp.items.length>1?' mp-multi':''}">${parseProgramTitle(it._title||'').displayTitle}</div>`).join('')}
+        <div class="mplan-wk-time${isEvent?' mp-event-time':''}${_cae?' mp-void-t':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${cual?` · ${escXML(cual)}`:''}</div>
+        ${_grp.items.map(it=>{ const p=_nombreEn(it), mas=obrasDeMas(p.sub); // un compuesto cuenta lo que trae
+          return `<div class="mplan-wk-title${isEvent?' mp-event-title':''}${_grp.items.length>1?' mp-multi':''}">${escXML(tituloCortes(p.main))}${mas?`&nbsp;<span class="dw-strip-mas">+${mas}</span>`:''}</div>${p.sub&&!mas&&!cual&&_grp.items.length===1?`<div class="mplan-wk-sub">${escXML(p.sub)}</div>`:''}`; }).join('')}
         ${showVenue?`<div class="mplan-wk-venue">${ICONS.pin} ${vc2.short}</div>`:''}
         ${_dly?`<span class="mplan-wk-late">${t('retraso_tag',{n:_dly})}</span>`:''}
       </div>${s.salida?(()=>{
@@ -618,9 +621,9 @@ export function renderMiPlanCalendar(state){
       listHtml+=`<div class="mplan-row mp-abierta-row${_isPastRow?' mp-seen':''}" data-rkey="${safeT}">
         <div class="js-open-pel" data-title="${escXML(s._title||'')}" style="flex-shrink:0;cursor:pointer" data-stop="1">${_posterThumb(_mf||s,'lb-poster')}</div>
         <div class="mplan-ri">
-          <div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
-          <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:t('vas_cuando_quieras')}</div>
-          <div class="mplan-rtitle mp-event-title"><span class="mplan-rtitle-txt">${tituloCortes(_dt)}</span></div>
+          <div class="mplan-hora"><div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
+          <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:t('vas_cuando_quieras')}</div></div>
+          <div class="mplan-rtitle mp-event-title"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>
           <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
         </div>
         <div class="col-end">
@@ -705,7 +708,7 @@ export function renderMiPlanCalendar(state){
       listHtml+=`<div class="mplan-row${_rowKey===_activeMiPlanFilm?' active':''}${isSeen?' mp-seen':''}" style="cursor:pointer" data-rkey="${_safeRowKey}" data-action="selectFromDetail">
         ${_mph}
         <div class="mplan-ri">
-          <div class="mplan-t1${isPast?' mp-past':''}${_tacha?' mp-void-t':''}" ${!isPast?`data-action="toggleFilmAlternatives" data-key="${(s._title||'')+(s.day||'')+(s.time||'')}" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-stop="1"`:''} title="${!isPast?t('tooltip_cambiar_horario'):''}">${delayMinOf(s)?`<s class="mp-late-orig">${s.time}</s>${minToStr(toMin(s.time)+delayMinOf(s))}`:(_reprog?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${!isPast?ICONS.chevronD:''}</div>
+          <div class="mplan-hora"><div class="mplan-t1${isPast?' mp-past':''}${_tacha?' mp-void-t':''}" ${!isPast?`data-action="toggleFilmAlternatives" data-key="${(s._title||'')+(s.day||'')+(s.time||'')}" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-stop="1"`:''} title="${!isPast?t('tooltip_cambiar_horario'):''}">${delayMinOf(s)?`<s class="mp-late-orig">${s.time}</s>${minToStr(toMin(s.time)+delayMinOf(s))}`:(_reprog?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${!isPast?ICONS.chevronD:''}</div>
           <div class="mplan-t2">${_voidBadge}${(()=>{
             // «hasta 16:00» y no un «16:00» suelto (revisión de UX Writer, 16 ago):
             // la fila muestra dos horas y no decía cuál era cuál — y la duración,
@@ -736,8 +739,8 @@ export function renderMiPlanCalendar(state){
               return `<span class="mp-void-t">${_fin}</span> <span class="txt-amber60-xs">→ ${_dest}</span>`;
             }
             return `<span class="mp-void-t">${_fin}</span>`;
-          })()}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div>
-          <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<span class="meta-badge sm">Q&A</span>`:'';return`<div class="mplan-rtitle${_isEventRow?' mp-event-title':''}"><span class="mplan-rtitle-txt">${tituloCortes(_dt)}</span>${_qab}</div>${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
+          })()}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div></div>
+          <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<div class="plist-badges"><span class="meta-badge sm">Q&A</span></div>`:'';return`<div class="mplan-rtitle${_isEventRow?' mp-event-title':''}"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>${_qab}${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
           ${_sedeVieja?`<div class="mplan-rvenue"><s class="mp-late-orig">${_lugar(_sedeVieja).short}</s></div>`:''}
           <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`,sala(_sv)])}</div>
           ${_voidFix}
@@ -825,7 +828,7 @@ export function renderFilmAlternatives(state,title,day,time){
       <div class="js-open-pel" data-title="${safeTNew}" data-stop="1" style="flex-shrink:0;cursor:pointer">${_posterThumb(f,'lb-poster')}</div>
       <div class="checkin-opt-info">
         <div class="checkin-opt-time">${f.time} · ${f.info?abiertaLabel(f,true):durFmt(f.duration)}</div>
-        <div class="checkin-opt-title">${tituloCortes(displayTitle)}</div>
+        <div class="checkin-opt-title">${tituloHTML(displayTitle)}</div>
         <div class="checkin-opt-venue">${sedeFila([vc2.short,sala(f)])}</div>
       </div>
       <button class="suggestion-add checkin-opt-add" data-action="confirmReplace" data-rmtitle="${safeT}" data-rmday="${day}" data-rmtime="${time}" data-newtitle="${safeTNew}" data-day="${f.day}" data-time="${f.time}">${t('misc_cambiar')}</button>
@@ -1023,7 +1026,7 @@ export function renderContextualHeader(state, consensus){
             :`<div class="ctx-next-poster"></div>`}
         <div style="flex:1;min-width:0">
           <div class="ctx-next-title-row">
-            <div class="ctx-next-title">${tituloCortes(dt)}</div>
+            <div class="ctx-next-title">${tituloHTML(dt)}</div>
             ${badge}
           </div>
           <div class="ctx-next-detail">${next._antes&&!isNow?`<s class="mp-late-orig">${next._antes}</s>`:''}${next.time} · ${vc.short}${sala(next)?' \u00b7 '+sala(next):''}</div>
@@ -1055,7 +1058,7 @@ export function renderContextualHeader(state, consensus){
         <div class="ctx-suggest-card js-open-pel" data-title="${gapSuggestion.title.replace(/"/g,'&quot;')}" style="cursor:pointer">
           <div class="ctx-suggest-badge">${gapSuggestion.time}</div>
           <div class="ctx-suggest-info">
-            <div class="ctx-suggest-title">${dt.length>26?dt.slice(0,24)+'…':dt}</div>
+            <div class="ctx-suggest-title">${tituloHTML(dt)}</div>
             <div class="ctx-suggest-venue">${vc2.short}${sala(gapSuggestion)?' \u00b7 '+sala(gapSuggestion):''}</div>
           </div>
         </div>`;
@@ -1066,7 +1069,7 @@ export function renderContextualHeader(state, consensus){
         <span>${t('misc_tiempo_libre')}</span>
       </div>
       <div class="ctx-main-title">${gapLabel} ${t('misc_hasta_sig')}</div>
-      <div class="txt-gray-sm-vm">${next._antes?`<s class="mp-late-orig">${next._antes}</s>`:''}${next.time} · ${(()=>{const{displayTitle:dt}=parseProgramTitle(next._title||'');return dt.length>28?dt.slice(0,26)+'…':dt;})()}</div>
+      <div class="txt-gray-sm-vm ctx-sigue">${next._antes?`<s class="mp-late-orig">${next._antes}</s>`:''}${next.time} · ${tituloCortes(parseProgramTitle(next._title||'').displayTitle)}</div>
       ${suggest?`<div class="mt-3">${suggest}</div>`:''}
     </div>`;
   }
@@ -1255,9 +1258,9 @@ export function renderFilmListHTML(state){
     // plannable-ok: días del CATÁLOGO para los chips de la obra (informativo).
     const future=_deTuLugar(_vigentes(title)); // días disponibles = futuras y sin cancelar
     const _canc=!next&&FILMS.some(fi=>fi.title===title&&fi._cancelled&&!screeningPassed(fi));
-    const daysHtml=_dayChips(future);                                       // ámbar "THU 4 · FRI 5"
     // Si todo queda en un solo día, va con su hora (o sus horas): es toda la decisión.
-    const _hora=!f?.info&&new Set(future.map(s=>s.day)).size===1?[...new Set(future.map(s=>s.time))].filter(Boolean).sort().map(h=>`<span style="color:var(--gray2)"> · </span><span class="int-item-hora">${h}</span>`).join(''):'';
+    const _hora=!f?.info&&new Set(future.map(s=>s.day)).size===1?[...new Set(future.map(s=>s.time))].filter(Boolean).sort().map(h=>`<span class="int-item-hora">${h}</span>`):[];
+    const daysHtml=_dayChips(future,_hora);                                 // ámbar "THU 4 · FRI 5"
     // `short||venue`: sin el respaldo, una sede sin `short` pintaba la palabra
     // «undefined» en la ficha. Toda otra superficie va por venueLabel(), que ya
     // cae al nombre completo; estas dos —Mi Plan y esta— leían el campo crudo.
@@ -1274,8 +1277,8 @@ export function renderFilmListHTML(state){
     return`<div class="int-item js-open-pel${!next&&!_canc?' gone':''}" style="${!next&&!_canc&&!festivalEnded()?'opacity:.35':''}" data-title="${escXML(title)}">
       ${posterHtml}
       <div class="int-item-info">
-        <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
-        ${next?`<div class="int-item-days">${daysHtml}${_hora}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
+        <div class="int-item-title"><span class="int-item-name">${tituloHTML(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
+        ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
         <div class="int-item-meta">${datosFila([venueStr,[masStr,durStr].filter(Boolean).join('&nbsp;· ')])}</div>
         <div class="int-item-sec">${seccionFila(f)}</div>
         ${conflictHtml}
@@ -1316,7 +1319,7 @@ export function renderFilmListHTML(state){
     return`<div class="int-item js-open-pel" data-title="${escXML(title)}">
       ${posterHtml}
       <div class="int-item-info">
-        <div class="int-item-title"><span class="int-item-name">${tituloCortes(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
+        <div class="int-item-title"><span class="int-item-name">${tituloHTML(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
         <div class="int-item-sec">${seccionFila(f)}</div>
         ${ratingHtml}
       </div>
@@ -1561,7 +1564,7 @@ function _renderSavedAgendaHTML(state, consensus){
           ${_sph}
           <div class="suggestion-info">
             <div class="suggestion-top"><div class="suggestion-time">${f.time}</div>${_btn}</div>
-            <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return tituloCortes(_dt);})()}</div>
+            <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return tituloHTML(_dt);})()}</div>
             <div class="suggestion-meta">${datosFila([vc2.short,vc2.short&&sl,f.info?abiertaLabel(f):durFmt(f.duration)])}</div>
             <div class="suggestion-sec">${seccionFila(f)}</div>
           </div>
@@ -1964,7 +1967,7 @@ export function buildResultHTML(scenarios){
       return{k:_kind,ciudad:_ciudadPlan,prio:prioritized.has(excTitle)?1:0,html:`<div class="int-item js-open-pel" style="${opacity}" data-title="${escXML(f.title)}">
         ${posterHtml}
         <div class="int-item-info">
-          <div class="int-item-title"><span class="int-item-name">${tituloCortes(dt)}</span>${prioritized.has(excTitle)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_excCanc?`<span class="notice-badge">${t('notice_cancelada')}</span>`:''}</div>
+          <div class="int-item-title"><span class="int-item-name">${tituloHTML(dt)}</span>${prioritized.has(excTitle)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_excCanc?`<span class="notice-badge">${t('notice_cancelada')}</span>`:''}</div>
           <div class="int-item-sec">${flagFmt(f?.flags)||''}${flagFmt(f?.flags)?' ':''} ${secLabel}</div>
           ${_when?`<div class="int-item-when">${_when}</div>`:''}
           ${_esCiudad?'':reason}
@@ -2132,7 +2135,7 @@ export function mkAgendaRow(s, mode='saved'){
     ${mode==='saved'?_timeHTML:''}
     <div class="saved-info">
       ${mode==='scenario'?_timeHTML:''}
-      <div class="saved-title">${tituloCortes(displayTitle)}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
+      <div class="saved-title">${tituloHTML(displayTitle)}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
       <div class="saved-venue">${sedeFila([vc2.short,venueCity(s.venue)&&`<span class="plist-city">${venueCity(s.venue)}</span>`,sl,s.duration&&durFmt(s.duration)])}</div>
       ${_sesionDeBloque(s)}
       ${_progBtn}
@@ -2357,6 +2360,7 @@ export function _fixStickyOffset(){
 // «+N» (el mismo contador que usan las tiras de pósters). Si no entra ni una,
 // el «+N» va junto a la hora. La sede corre la misma suerte: si no cabe, no
 // queda escondida debajo del borde.
+const _nombreEn=s=>tituloPartes(parseProgramTitle(s._title||'').displayTitle);
 function _fitMiPlanBlocks(view){
   view.querySelectorAll('.mplan-wk-block').forEach(b=>{
     if(!b.offsetParent) return;                       // columna no visible en este ancho
@@ -2377,9 +2381,18 @@ function _fitMiPlanBlocks(view){
     // Salida: hora y título comparten UNA línea, con elipsis. Solo donde hace
     // falta —un bloque alto conserva sus dos líneas y su sede— y en dos escalones,
     // porque el piso de 20px del bloque no admite el interlineado normal.
-    if(titles.length===1&&!entra(titles[0])){
-      b.classList.add('mp-linea');
-      if(!entra(titles[0])) b.classList.add('mp-linea-corta');
+    // Orden en que se cede, midiendo cada vez: la sede, el subtítulo, el segundo renglón
+    // del nombre y al final la línea única. El aviso de retraso no se sacrifica.
+    const tarde=b.querySelector('.mplan-wk-late'), falta=()=>!entra(titles[0])||(tarde&&!entra(tarde));
+    const sub=b.querySelector('.mplan-wk-sub');
+    if(tarde&&!entra(tarde)) b.querySelector('.mplan-wk-venue')?.remove();
+    if(sub&&(!entra(sub)||falta())) sub.remove();
+    if(titles.length===1&&falta()){
+      b.classList.add('mp-uno');
+      if(falta()){
+        b.classList.replace('mp-uno','mp-linea');
+        if(!entra(titles[0])) b.classList.add('mp-linea-corta');
+      }
     }
     if(titles.length>1){
       const fits=titles.filter(entra).length;
@@ -2409,7 +2422,7 @@ export function _scrollMiPlanToNow(){
     if(!outer) return;
     // Replicar constantes de renderMiPlanCalendar
     const PHDR = 44;
-    const PPH  = window.innerWidth <= 600 ? 40 : 64;
+    const PPH  = window.innerWidth <= 600 ? 48 : 64;
     const todayStr = simTodayStr();
     const nowDayIdx = DAY_KEYS.findIndex(d => FESTIVAL_DATES[d] === todayStr);
     if(nowDayIdx < 0) return; // festival no en curso — no scrollear

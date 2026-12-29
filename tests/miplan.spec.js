@@ -2153,20 +2153,16 @@ test('T163 — con Q&A el distintivo entra en la fila, y sin Q&A no aparece', as
     document.body.appendChild(b); b.click(); b.remove();
     await w(1200);
     const filas = [...document.querySelectorAll('.mplan-rtitle')].map(rt => {
-      const bd = rt.querySelector('.meta-badge'), tx = rt.querySelector('.mplan-rtitle-txt');
+      const bd = rt.parentElement.querySelector('.meta-badge'), tx = rt.querySelector('.mplan-rtitle-txt');
       const rr = rt.getBoundingClientRect();
       const br = bd ? bd.getBoundingClientRect() : null;
       const tr = tx ? tx.getBoundingClientRect() : null;
-      const cs = getComputedStyle(rt);
-      const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.2;
       return { texto: rt.textContent.trim().slice(0, 30), hayBadge: !!bd,
         dentroDeLaFila: br ? (br.width > 0 && br.right <= rr.right + 0.5) : null,
         tituloCede: tx ? tx.scrollWidth > tx.clientWidth + 1 : null,
         badgeRight: br ? Math.round(br.right) : null, filaRight: Math.round(rr.right),
-        // el renglón es UNO: sin esto, un `display:block` deja el badge «dentro»
-        // de la caja pero en una segunda línea, con el título desbordando
-        lineas: Math.round(rr.height / lh),
-        mismaLinea: (br && tr) ? Math.abs(br.top - tr.top) < lh * 0.6 : null,
+        // en su propia fila, bajo el título, como en el Programa (29 dic 2026)
+        debajo: (br && tr) ? br.top >= tr.bottom - 1 : null,
         tituloDesborda: tr ? tr.right > rr.right + 0.5 : null };
     });
     return { dia: conQA.day, filas };
@@ -2180,8 +2176,7 @@ test('T163 — con Q&A el distintivo entra en la fila, y sin Q&A no aparece', as
     expect(f.dentroDeLaFila,
       `«${f.texto}»: el distintivo termina en x=${f.badgeRight} y la fila en x=${f.filaRight} — tiene que ENTRAR, no solo existir en el DOM`)
       .toBe(true);
-    expect(f.lineas, `«${f.texto}»: el renglón sigue siendo UNO — el distintivo no baja a una segunda línea`).toBe(1);
-    expect(f.mismaLinea, 'y va en la misma línea que el título').toBe(true);
+    expect(f.debajo, 'y va en su fila, bajo el título, sin quitarle ancho').toBe(true);
     expect(f.tituloDesborda, 'con el título recortado dentro de la fila, no desbordándola').toBe(false);
   }
   // el que cede es el título, no el distintivo (si el título entra entero, nada que afirmar)
@@ -2315,7 +2310,7 @@ test('T168 — el bloque de una obra corta dice su título en una línea', async
         : solas.filter(x => (parseInt(x.duration) || 0) >= 95)
                .sort((a, b) => parseInt(b.duration) - parseInt(a.duration))[0];
       if (!f) return null;
-      const alto = Math.max(parseInt(f.duration) / 60 * 40 - 4, 20);   // lo que DEBE medir
+      const alto = Math.max(parseInt(f.duration) / 60 * 48 - 4, 20);   // lo que DEBE medir
       state.set('savedAgenda', { schedule: [{ ...f, _title: f.title }], scenarioIdx: 0 });
       switchMainNav('mnav-miplan'); showAgView();
       await new Promise(r => setTimeout(r, 900));

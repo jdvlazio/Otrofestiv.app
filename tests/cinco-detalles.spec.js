@@ -17,7 +17,7 @@ const calendario = async (page, hora) => {
   });
   await expect(page.locator('.mplan-col-mobile .mplan-wk-block').first()).toBeVisible();
 };
-for (const [hora, lleno] of [['14:40', 7], ['15:20', 33], ['16:14', null]])
+for (const [hora, lleno] of [['14:40', 8], ['15:20', 40], ['16:14', null]])
   test(`CD1 — «ahora» es un punto en el borde y la boleta se llena hasta ahí (${hora})`, async ({ page }) => {
     await calendario(page, hora);
     await expect(page.locator('.mplan-col-mobile .mplan-wk-nowdot')).toHaveCount(1);
