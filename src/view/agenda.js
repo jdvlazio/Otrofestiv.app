@@ -59,9 +59,9 @@ export function renderAgenda(){
     if(festivalEnded()){
       requestAnimationFrame(_fixStickyOffset);
       const {filmRatings}=state.snapshot();
-      const _wl=[...watchlist];
+      const _wl=[...new Set([...watchlist,...effectiveWatched()])]; // lo marcado cuenta aunque nunca fuera interés
       if(!_wl.length){
-        view.innerHTML=emptyStateHero(ICONS.heart,t('empty_lo_que_agg'),t('empty_intereses_2'),t('plan_ir_programa'),'mnav-cartelera');
+        view.innerHTML=_vacioFin();
         return;
       }
       const _row=(title,seen)=>{
@@ -1188,6 +1188,8 @@ export function renderPrioStrip(state, opts={}){
   </div>`;
 }
 
+// Festival terminado y nada marcado: ya no hay Plan que armar, queda el Diario (Intereses y Mi Plan).
+const _vacioFin=()=>emptyStateHero(ICONS.eye,t('empty_fin'),t('empty_fin_sub'),t('plan_ir_programa'),'mnav-cartelera');
 export function renderFilmListHTML(state){
   const {FILMS, filmRatings, PRIO_LIMIT, prioritized, savedAgenda, watchlist} = state.snapshot();
   const vistas=yaVistas(); // también lo de tu Plan que ya terminó, como la ficha
@@ -1417,7 +1419,7 @@ export function renderSavedAgendaHTML(state, consensus){
 }
 
 function _renderSavedAgendaHTML(state, consensus){
-  const {savedAgenda, watched, watchlist, _activeFestId, FESTIVAL_DATES, lastRemovedSlots} = state.snapshot();
+  const {savedAgenda, watched, watchlist, FESTIVAL_DATES, lastRemovedSlots} = state.snapshot();
   if(festivalEnded()){
     // ── Modo Recuerdo (RFC docs/RFC-modo-recuerdo.md) ──
     // El plan vivido NO desaparece: recap (si hay vistas) + calendario read-only
@@ -1450,8 +1452,7 @@ function _renderSavedAgendaHTML(state, consensus){
     // «Tu festival» (#1055): compartir sube debajo del recorrido, antes del Diario.
     if(_recap||_vivido) return`<div class="saved-agenda">${_recap}${_shareBtn}${_invita}${_hero}${_vivido}</div>`;
     // Sin vistas NI plan: empty state canónico
-    const _festNameMp=(FESTIVAL_CONFIG[_activeFestId]||{}).name||t('misc_festival_default');
-    return emptyStateHero(ICONS.sparkles,`${_festNameMp} ${t('plan_fest_terminado')}`,t('empty_vistas'),t('plan_ir_programa'),'mnav-cartelera');
+    return _vacioFin();
   }
   // El vacío manda al primer lugar donde SE PUEDE hacer algo, no al siguiente
   // nodo del grafo (2 sep 2026). Sin intereses, Planear también está vacío y su

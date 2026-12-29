@@ -25,7 +25,7 @@ import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin, simNow, _festNowMin } from '../domain/time.js';
-import { creditoDe, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida, abiertaVigente } from '../domain/film.js';
+import { creditoDe, yaFue, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida, abiertaVigente } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
 // Vivía acá un driver rAF que pisaba radio+opacidad por frame. Medido en device
@@ -164,15 +164,18 @@ function _cortoScreeningPairs(cortoTitle){
 function pelFootHTML(f){
   const inWL=watchlist.has(f.title),inW=effectiveWatched().has(f.title),inPrio=prioritized.has(f.title);
   const _inPlan=savedAgenda&&savedAgenda.schedule.some(s=>s._title===f.title);
+  const _fue=yaFue(f.title); // lo que ya pasó se marca, no se planea: «Vista» manda y no hay qué priorizar
+  const _vista=`<button id="pel-vista-btn" class="row-center-xs pel-sheet-action-btn ${_fue?'btn-primary':'btn-secondary'}" data-title="${escXML(f.title)}" data-action="toggleWatched">${ICONS.eye} ${t('cta_vista')}</button>`;
   return `<div class="pel-sheet-foot">
         ${inW?`<div class="pel-sheet-ctas-watched">
         <button data-title="${escXML(f.title)}" data-action="toggleWatchedAndClose" class="pel-sheet-action-btn act-on">${ICONS.eye} ${t('cta_vista')}</button>
         ${!f.is_cortos&&seCalifica(f)?`<button data-title="${escXML(f.title)}" data-action="closePelAndRate" class="pel-sheet-action-btn btn-secondary">${ICONS.star} ${filmRatings[f.title]?t('misc_cambiar'):t('cta_calificar')}</button>`:``}
       </div>`
     :`<div class="pel-sheet-ctas">
-        <button id="pel-wl-btn" class="row-center-xs pel-sheet-action-btn${inWL?' act-on btn-primary':' btn-primary'}" data-title="${escXML(f.title)}" data-action="togglePelWL">${inWL?ICONS.heartFill:ICONS.heart} ${inWL?t('cta_en_intereses'):t('cta_intereses')}</button>
-        ${festivalEnded()||f.info?'':`<button id="pel-prio-btn" class="row-center-xs pel-sheet-action-btn${inPrio?' act-prio':' btn-secondary'}" data-title="${escXML(f.title)}" data-action="togglePelPrio">${inPrio?ICONS.bookmarkFill:ICONS.bookmark} ${inPrio?t('cta_priorizada'):t('cta_priorizar')}</button>`}
-        <button id="pel-vista-btn" class="row-center-xs pel-sheet-action-btn btn-secondary" data-title="${escXML(f.title)}" data-action="toggleWatched">${ICONS.eye} ${t('cta_vista')}</button>
+        ${_fue?_vista:''}
+        <button id="pel-wl-btn" class="row-center-xs pel-sheet-action-btn${_fue?(inWL?' act-prio':' btn-secondary'):(inWL?' act-on btn-primary':' btn-primary')}"${_fue?' data-fue="1"':''} data-title="${escXML(f.title)}" data-action="togglePelWL">${inWL?ICONS.heartFill:ICONS.heart} ${inWL?t('cta_en_intereses'):t('cta_intereses')}</button>
+        ${festivalEnded()||f.info||(_fue&&!inPrio)?'':`<button id="pel-prio-btn" class="row-center-xs pel-sheet-action-btn${inPrio?' act-prio':' btn-secondary'}" data-title="${escXML(f.title)}" data-action="togglePelPrio">${inPrio?ICONS.bookmarkFill:ICONS.bookmark} ${inPrio?t('cta_priorizada'):t('cta_priorizar')}</button>`}
+        ${_fue?'':_vista}
       </div>`}
     ${_inPlan&&activeView==='agenda'&&!festivalEnded()?`<button data-title="${escXML(f.title)}" data-action="closePelAndRemove" class="pel-sheet-remove-plan">${ICONS.x} ${t('plan_quitar_plan')}</button>`:''}
         </div>`;
@@ -750,6 +753,8 @@ export function openCortoSheet(title, country, duration, section, flags, directo
   // inscripción previa: mismo componente, punto ámbar y rótulo. El rótulo dice
   // "Compartida" a secas, sin repetir el sustantivo del bloque.
   const _cortoShared=_cortoPairs.length>0;
+  const _fueC=yaFue('',_cortoPairs.map(p=>p.s)); // como pelFootHTML: lo que ya pasó se califica
+  const _calif=`<button class="row-center-xs pel-sheet-action-btn${filmRatings[title]?' act-on':_fueC?' btn-primary':' btn-secondary'}" data-title="${escXML(title)}" data-action="closePelAndRate">${ICONS.star} ${filmRatings[title]?t('misc_cambiar'):t('cta_calificar')}</button>`;
   // las OTRAS obras de su(s) programa(s), sin contarse a sí mismo.
   // Mismo criterio: si sus programas tienen distinto tamaño, no se afirma un número.
   const _cortoSharedN=(()=>{
@@ -778,9 +783,10 @@ export function openCortoSheet(title, country, duration, section, flags, directo
         ${syn?`<div class="sec-hdr sm">${ICONS.text} <span>${t('label_sinopsis')}</span></div><div class="pel-sheet-synopsis">${syn}</div>`:''}
     <div class="pel-sheet-foot">
     <div class="pel-sheet-ctas">
-      <button id="corto-wl-btn" class="row-center-xs pel-sheet-action-btn${inWL?' act-on btn-primary':' btn-primary'}" data-title="${escXML(parentTitle||title)}" data-action="togglePelWL">${inWL?ICONS.heartFill:ICONS.heart} ${inWL?t('cta_en_intereses'):t('cta_intereses')}</button>
-      ${festivalEnded()?'':`<button id="corto-prio-btn" class="row-center-xs pel-sheet-action-btn${inPrio?' act-prio':' btn-secondary'}" data-title="${escXML(parentTitle||title)}" data-action="togglePelPrio">${inPrio?ICONS.bookmarkFill:ICONS.bookmark} ${inPrio?t('cta_priorizada'):t('cta_priorizar')}</button>`}
-      <button class="row-center-xs pel-sheet-action-btn${filmRatings[title]?' act-on':' btn-secondary'}" data-title="${escXML(title)}" data-action="closePelAndRate">${ICONS.star} ${filmRatings[title]?t('misc_cambiar'):t('cta_calificar')}</button>
+      ${_fueC?_calif:''}
+      <button id="corto-wl-btn" class="row-center-xs pel-sheet-action-btn${_fueC?(inWL?' act-prio':' btn-secondary'):(inWL?' act-on btn-primary':' btn-primary')}"${_fueC?' data-fue="1"':''} data-title="${escXML(parentTitle||title)}" data-action="togglePelWL">${inWL?ICONS.heartFill:ICONS.heart} ${inWL?t('cta_en_intereses'):t('cta_intereses')}</button>
+      ${festivalEnded()||(_fueC&&!inPrio)?'':`<button id="corto-prio-btn" class="row-center-xs pel-sheet-action-btn${inPrio?' act-prio':' btn-secondary'}" data-title="${escXML(parentTitle||title)}" data-action="togglePelPrio">${inPrio?ICONS.bookmarkFill:ICONS.bookmark} ${inPrio?t('cta_priorizada'):t('cta_priorizar')}</button>`}
+      ${_fueC?'':_calif}
     </div>
     </div>
   `;

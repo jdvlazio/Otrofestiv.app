@@ -261,6 +261,11 @@ export function screeningEndDate(s,dates=FESTIVAL_DATES,tz=TZ_OFFSET){
   end.setMinutes(end.getMinutes()+effectiveDuration(s));
   return end;
 }
+// yaFue — la obra tuvo función y ya no le queda ninguna por terminar: se marca, no se planea.
+export function yaFue(title,funciones=FILMS.filter(f=>f.title===title)){
+  const fs=funciones.filter(f=>!f._cancelled&&f.time);
+  return fs.length>0&&(festivalEnded()||fs.every(f=>{ const fin=screeningEndDate(f); return !!fin&&fin<=simNow(); }));
+}
 // isShortFilm — «es un corto» como predicado de DOMINIO (≤40 min con duración
 // conocida). Nació del toast del programa (15 ago 2026): la vista decidía
 // cortos/obras parseando duraciones a mano, que es cómo divergen los criterios.
