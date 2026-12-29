@@ -9,7 +9,7 @@
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
 import { datosFila, DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
-import { hayEvento, tituloCortes, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
+import { _afiche, ponAfiche, hayEvento, tituloCortes, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, dayLabelLong, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
 // literal escrito a mano y en pipeline/lib.py otro: divergieron en contenido y
@@ -546,7 +546,7 @@ export function openVenueSheet(venueName){
     return`<div class="venue-fn-row${f._cancelled?' scr-void':''}" data-action="openPelFromVenue" data-title="${f.title.replace(/"/g,'&quot;')}">
       <span class="venue-fn-time">${f.time}</span>
       <span class="venue-fn-title">${tituloCortes(filmDisplayTitle(f).main)}${_sala(f)}</span>
-      ${f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:''}
+      ${f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:_faltan.length&&watchlist.has(f.title)?`<span class="venue-fn-int" role="img" aria-label="${t('cta_en_intereses')}">${ICONS.heartFill}</span>`:''}
     </div>`;
   };
   // Agrupado por día (discrimina días: misma hora en días distintos ya no se
@@ -554,7 +554,7 @@ export function openVenueSheet(venueName){
   const _byDay=[];
   fns.forEach(f=>{ let g=_byDay.find(x=>x.day===f.day); if(!g){g={day:f.day,items:[]};_byDay.push(g);} g.items.push(f); });
   const rows=fns.length
-    ? _byDay.map(g=>`<div class="venue-day-hdr">${dayLabel(g.day)||g.day}</div>${g.items.map(_fnRow).join('')}`).join('')
+    ? _byDay.map(g=>`<div class="venue-day-hdr">${dayLabelLong(g.day)}</div>${g.items.map(_fnRow).join('')}`).join('')
     : emptyState(ICONS.pin, t('venue_sin_funciones'));
   const inner=document.getElementById('venue-sheet-inner');
   if(!inner) return;
@@ -899,13 +899,8 @@ export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sa
   // Pósters
   const inF=FILMS.find(f=>f.title===incomingTitle&&f.day===incomingScreen.day&&f.time===incomingScreen.time);
   const exF=FILMS.find(f=>f.title===(existingEntry._title||''));
-  const inPoster=getFilmPoster(inF)||'';
-  const exPoster=getFilmPoster(exF)||'';
-
-  const ip=document.getElementById('cs-incoming-poster');
-  const ep=document.getElementById('cs-existing-poster');
-  if(ip){ip.src=inPoster;ip.onerror=()=>{ip.style.opacity='0';};}
-  if(ep){ep.src=exPoster;ep.onerror=()=>{ep.style.opacity='0';};}
+  ponAfiche('cs-incoming-poster',inF);
+  ponAfiche('cs-existing-poster',exF);
 
   // Nombres y horarios
   const setEl=(id,txt)=>{const el=document.getElementById(id);if(el)el.textContent=txt;};
@@ -923,7 +918,7 @@ export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sa
   document.querySelectorAll('.conflict-card.extra').forEach(e=>e.remove());
   document.querySelector('.conflict-card.existing')?.insertAdjacentHTML('afterend', _todas.slice(1).map(e=>{
     const f=FILMS.find(x=>x.title===e._title);
-    return `<div class="conflict-card existing extra"><img class="conflict-poster" src="${getFilmPoster(f)||''}" alt="" data-err="quitar"><div style="flex:1;min-width:0"><div class="conflict-role">${t('conflict_ya_plan')}</div><div class="conflict-name">${escXML(parseProgramTitle(e._title||'').displayTitle)}</div><div class="conflict-when">${_when(e,f)}</div></div></div>`;
+    return `<div class="conflict-card existing extra">${_afiche(f,'conflict-poster')}<div style="flex:1;min-width:0"><div class="conflict-role">${t('conflict_ya_plan')}</div><div class="conflict-name">${escXML(parseProgramTitle(e._title||'').displayTitle)}</div><div class="conflict-when">${_when(e,f)}</div></div></div>`;
   }).join(''));
 
   // Título del sheet: si el conflicto es por margen (salas/viaje), el título
@@ -1104,11 +1099,10 @@ export function openPrioLimit(newTitle){
       // Día con número (ver cs-incoming-when): esta lista muestra hasta PRIO_LIMIT
       // obras de días distintos, y es donde dos «JUE» a secas más engañan.
       const when=f?`${dayLabel(f.day)||f.day} · ${f.time}`:'';
-      const poster=getFilmPoster(f)||'';
       const safeSwap=_ttl.replace(/"/g,'&quot;').replace(/'/g,"&#39;");
       const safeNew=newTitle.replace(/"/g,'&quot;').replace(/'/g,"&#39;");
       return`<div class="prio-limit-item">
-        ${poster?`<img class="prio-limit-thumb" src="${poster}" data-err="quitar" alt="" loading="lazy">`:'<div class="prio-limit-thumb"></div>'}
+        ${_afiche(f,'prio-limit-thumb')}
         <div class="prio-limit-info">
           <div class="prio-limit-name">${dt}</div>
           <div class="prio-limit-when">${when}</div>
@@ -1222,12 +1216,7 @@ export function openPostViewRating(title, day, time, venue, duration){
   const{displayTitle}=parseProgramTitle(title);
 
   // Poster
-  const poster=document.getElementById('pv-poster');
-  if(poster){
-    const src=getFilmPoster(f)||'';
-    poster.src=src;
-    poster.onerror=()=>{poster.style.opacity='0';};
-  }
+  ponAfiche('pv-poster',f);
 
   // Título
   const titleEl=document.getElementById('pv-film-title');
@@ -1252,12 +1241,7 @@ function _pvShowCurrent(){
   const item=_pvQueue[_pvQueueIdx], total=_pvQueue.length;
   _pvTitle=item.title;
   _pvRating=filmRatings[item.title]||0;
-  const poster=document.getElementById('pv-poster');
-  if(poster){
-    poster.style.opacity='';
-    poster.src=getCortoItemPoster(item)||_posterForma({forma:'boleta', accent:_sectionColor(_pvSection||''), title:'', dato:''});
-    poster.onerror=()=>{poster.style.opacity='0';};
-  }
+  ponAfiche('pv-poster',null,getCortoItemPoster(item)||_posterForma({forma:'boleta', accent:_sectionColor(_pvSection||''), title:'', dato:''}));
   const titleEl=document.getElementById('pv-film-title');
   if(titleEl) titleEl.textContent=item.title;
   const ctx=document.getElementById('pv-context');

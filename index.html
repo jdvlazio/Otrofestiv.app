@@ -881,6 +881,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
   color:var(--amber);text-decoration:none;font-weight:var(--w-semi);letter-spacing:.3px}
 
 /* ── Poster ── */
+.mesa-thumb{overflow:hidden}.mesa-thumb svg{width:100%;height:100%;display:block}
 .lb-poster{width:var(--poster-xs-w);height:var(--poster-xs-h);object-fit:cover;border-radius:var(--r-poster);flex-shrink:0;display:block;background:var(--surf-2)}
 
 /* Editorial en thumbs (_posterThumb): el contenedor lleva su clase de tamaño +
@@ -1602,6 +1603,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .venue-fn-row.scr-void .venue-fn-time{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1.5px;color:var(--gray)}
 .venue-fn-badge{flex-shrink:0;font-size:var(--t-xs);font-weight:var(--w-bold);color:var(--green)}
 .venue-day-hdr{font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white);margin:var(--sp-4) 0 var(--sp-1)}
+.venue-fn-int{flex-shrink:0;display:flex;color:var(--amber)}
 .venue-paso{margin-left:auto;color:var(--gray)}
 .venue-pasadas :is(.venue-day-hdr,.venue-fn-time,.venue-fn-title){color:var(--gray)}
 .venue-day-hdr:first-child{margin-top:var(--sp-1)}
@@ -2185,7 +2187,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-prog-item{display:flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l);cursor:pointer;transition:background var(--tr-fast)}.mplan-prog-item:active{background:var(--surf-2)}
 .mplan-prog-item:last-child{border-bottom:none}
 .mplan-prog-num{font-size:var(--t-sm);color:var(--gray2);min-width:16px;text-align:right;flex-shrink:0;font-variant-numeric:tabular-nums}
-.mplan-prog-title{font-size:var(--t-sm);color:var(--white);flex:1;min-width:0;line-height:1.35}
+.mplan-prog-title{text-wrap:balance;font-size:var(--t-sm);color:var(--white);flex:1;min-width:0;line-height:1.35}
 .mplan-prog-dur{font-size:var(--t-sm);color:var(--gray);flex-shrink:0}
 .mplan-prog-toggle{background:none;border:none;color:var(--amber);font-size:var(--t-sm);font-weight:var(--w-semi);cursor:pointer;font-family:var(--font);padding:0;margin-top:var(--sp-1);display:inline-flex;align-items:center;gap:var(--sp-1);touch-action:manipulation;line-height:1}
 .mplan-prog-toggle:active{color:var(--amber)}

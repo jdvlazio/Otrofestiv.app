@@ -13,7 +13,7 @@ import { datosFila, sedeFila,
   ICONS, _secLabel, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
 } from './components.js';
 import {
-  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
+  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
  tituloCortes, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
@@ -1017,7 +1017,7 @@ export function renderContextualHeader(state, consensus){
       </div>
       <div class="ctx-next-row js-open-pel" data-title="${escXML(next._title||'')}" style="cursor:pointer">
         ${src
-          ?`<img class="ctx-next-poster" src="${src}" data-title="${(next._title||'').replace(/"/g,'&quot;')}" data-err="poster" alt="" loading="lazy">`
+          ?programParts(_filmObj)?_posterThumb(_filmObj,'ctx-next-poster'):`<img class="ctx-next-poster" src="${src}" data-title="${(next._title||'').replace(/"/g,'&quot;')}" data-err="poster" alt="" loading="lazy">`
           :_isEvent
             ?makeEventPoster(state,next._title,next.duration,_filmObj?.event_kind).replace('<svg','<svg class="bg-surf-3 poster-sm ctx-next-poster"')
             :`<div class="ctx-next-poster"></div>`}
@@ -1689,17 +1689,15 @@ function renderDiarioSection(state){
       if(sc.day!==day||_seen.has(sc._title)||!eff.has(sc._title)) return;
       _seen.add(sc._title);
       const f=FILMS.find(fi=>fi.title===sc._title);
-      if(f) posters.push(getFilmPoster(f)||'');
+      if(f) posters.push(f);
     });
   });
   [...eff].filter(tt=>!_seen.has(tt)).forEach(tt=>{
-    const f=FILMS.find(fi=>fi.title===tt); if(f) posters.push(getFilmPoster(f)||'');
+    const f=FILMS.find(fi=>fi.title===tt); if(f) posters.push(f);
   });
   if(!posters.length) return '';
   const MAX=6;
-  const tira=posters.slice(0,MAX).map((p,i)=>p
-    ?`<img class="dw-strip-p" src="${p}" loading="lazy" data-err="quitar" alt="" style="${i?'margin-left:-20px;':''}z-index:${MAX-i}">`
-    :'').join('');
+  const tira=posters.slice(0,MAX).map((f,i)=>_afiche(f,'dw-strip-p').replace(' ',` style="${i?'margin-left:-20px;':''}z-index:${MAX-i}" `)).join('');
   const resto=posters.length>MAX?`<span class="dw-strip-mas">+${posters.length-MAX}</span>`:'';
   return`<div class="diario-wrap">
     <div class="sec-hdr dw-band" data-action="openDiary">${ICONS.bookOpen} <span>${t('diary_eyebrow')}</span> <span class="count-badge cb-neutral">${_endedStats().totalWatched}</span><span class="hdr-end">${ICONS.chevronR}</span></div>

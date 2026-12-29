@@ -7,7 +7,7 @@
 // recorrido se omite sola; si no queda ninguna, no hay línea.
 
 import { t } from '../i18n/i18n.js';
-import { starsText, getFilmPoster, getCortoItemPoster } from './helpers.js';
+import { _afiche, starsText, getFilmPoster, getCortoItemPoster } from './helpers.js';
 import { parseProgramTitle } from './components.js';
 
 // recapTitular(rec) → {verbo, n, unidad}. El titular cuenta SOLO lo visto
@@ -54,7 +54,7 @@ export function renderRecapExtraHTML(rec){
         const safe=dt.replace(/</g,'&lt;');
         return `<div class="recap-top-item">
           <span class="recap-top-n">${i+1}</span>
-          ${src?`<img class="recap-top-poster" src="${src}" alt="" loading="lazy" data-err="quitar">`:'<span class="recap-top-poster"></span>'}
+          ${_afiche(o.film,'recap-top-poster',src)}
           <span class="recap-top-txt"><span class="recap-top-title">${safe}</span><span class="recap-top-stars">${starsText(o.rating)}</span></span>
         </div>`;}).join('')}</div>
     </div>`:'';
