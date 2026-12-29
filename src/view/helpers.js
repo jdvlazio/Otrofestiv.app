@@ -7,7 +7,7 @@
 
 import { FESTIVAL_BUFFER, FESTIVAL_QA_MIN, FESTIVAL_CONFIG, TMDB_IMG } from '../config.js';
 import {
-  DAY_ABBR, DAY_NUM, ICONS, _buildPosterMini, _lineasTitulo, _posterForma, _datoCompuesto, _fitLines, _secLabel, _seccionPartes, _sectionColor,
+  DAY_ABBR, DAY_NUM, ICONS, datosFila, tituloCortes, _buildPosterMini, _lineasTitulo, _posterForma, _datoCompuesto, _fitLines, _secLabel, _seccionPartes, _sectionColor,
   makeProgramPoster, makeEventPoster, makeSorpresaPoster, makeMesaDeLuzSVG, escXML, _langDates, parseProgramTitle,
 } from './components.js';
 export { tituloCortes } from './components.js';
@@ -383,7 +383,9 @@ export function hayEvento(entradas, films){
 
 export function _posterThumb(f, cssClass, loading){
   const p = f ? getFilmPoster(f) : null;
-  const _load = loading || 'lazy';
+  const _load = loading || 'lazy', _mesa=programParts(f);
+  // Un programa se ve igual en TODA lista que en el Programa y en su ficha: la mesa.
+  if(_mesa) return `<div class="${cssClass} mesa-thumb">${_mesa.svg}</div>`;
 
   if(!p){
     return `<div class="${cssClass}"></div>`;
@@ -397,6 +399,16 @@ export function _posterThumb(f, cssClass, loading){
 
   const _posStyle = _posterStyle(f);
   return `<img class="${cssClass}" src="${p}" loading="${_load}"${_posStyle} data-err="quitar" alt="">`;
+}
+
+// _afiche — el <img> de las tarjetas chicas (buscador, choque, tope de prioridades);
+// un programa trae su mesa. ponAfiche lo pone en el lugar de un elemento con id.
+export const _afiche=(f,cls,src=f?getFilmPoster(f):'')=>{
+  return programParts(f)?_posterThumb(f,cls):src?`<img class="${cls}" src="${src}" data-err="quitar" alt="" loading="lazy">`:`<div class="${cls}"></div>`; };
+export function ponAfiche(id,f,src){
+  const e=document.getElementById(id); if(!e) return;
+  const cls=e.classList[0]; e.insertAdjacentHTML('afterend',_afiche(f,cls,src).replace('"quitar"','"ocultar"')); // conserva el lugar y el id
+  const n=e.nextElementSibling; e.remove(); n.id=id;
 }
 
 // ── Modelo único de póster (unión discriminada) ───────────────────────────────
@@ -1119,9 +1131,9 @@ export function _mkCortoItemHtml(item, n, {cls='mplan-prog-item', section='', ra
     <div style="flex:1;min-width:0">
       <div class="row-baseline">
         <span class="mplan-prog-num">${n+1}</span>
-        <span class="mplan-prog-title">${item.title}</span>
+        <span class="mplan-prog-title">${tituloCortes(item.title)}</span>
       </div>
-      <div class="indent-nested mplan-prog-dur">${item.country?paisesEn(item.country,_lang)+' · ':''}${durFmt(item.duration)}</div>
+      <div class="indent-nested mplan-prog-dur">${datosFila([item.country&&paisesEn(item.country,_lang),durFmt(item.duration)])}</div>
     </div>
     ${ratingEl}
   </div>`;

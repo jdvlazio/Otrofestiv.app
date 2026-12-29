@@ -9,6 +9,8 @@ test('CC1 — «volver arriba» no queda tapado por la barra', async ({ page }) 
   await enterFestival(page, B, D);
   await page.evaluate(() => scrollTo(0, 1200));
   await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(300);
+  // La página tiene que haber registrado la bajada antes de subir (si no, ve un solo salto hacia abajo).
+  await page.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 50)))));
   await page.evaluate(() => scrollBy(0, -60)); // sale solo al subir (tanda 17)
   await expect(page.locator('#back-top')).toHaveClass(/visible/);
   const aire = await page.evaluate(() => document.querySelector('.main-nav').getBoundingClientRect().top - document.getElementById('back-top').getBoundingClientRect().bottom);

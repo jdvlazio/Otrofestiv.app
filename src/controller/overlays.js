@@ -6,7 +6,7 @@
 
 import { FILM_CATEGORY_LABEL, FILM_CATEGORY_ORDER, SECTION_ORDER_LIST } from '../config.js';
 import { ICONS, _secLabelFull, parseProgramTitle, SEC_GRATIS, SEC_QA, SEC_FILTRO_EMOJI } from '../view/components.js';
-import { emptyState, getFilmPoster, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel, tituloCortes } from '../view/helpers.js';
+import { _afiche, emptyState, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel, tituloCortes } from '../view/helpers.js';
 import { storage } from '../storage/storage.js';
 import { _quitarVelo, _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
 import { t } from '../i18n/i18n.js';
@@ -427,14 +427,15 @@ export function searchQuery(){
     return;
   }
 
-  const hasCortos=matches.some(f=>f._isCortoItem);
-  const hasFilms=matches.some(f=>!f._isCortoItem);
-  const hdr=hasFilms&&hasCortos?t('search_resultados')||'Resultados':hasCortos?t('label_cortos')||'Cortometrajes':t('planear_peliculas');
+  // Una charla no es una obra: el rótulo dice lo que trae la lista ENTERA (no solo lo
+  // que se ve antes de «Ver las…»). Un programa de cortos, aunque sea evento, trae obras.
+  const _tipo=f=>f._isCortoItem?'label_cortos':f.type==='event'&&!f.film_list?.length?'':'planear_peliculas';
+  const _tipos=new Set(r.obras.map(o=>_tipo(o.x))), _solo=_tipos.size===1&&[..._tipos][0];
+  const hdr=t(_solo||'search_resultados');
   const obras = !matches.length ? '' : `<div class="search-section-hdr">${hdr}</div>`
     + vistas.map(o=>{
       const f=o.x;
       const{displayTitle,progSuffix}=parseProgramTitle(f.title);
-      const poster=getFilmPoster(f)||'';
       const _dur=f.duration!=null?String(f.duration):'';
       const meta=f._isCortoItem
         ?t('label_cortometraje')+(f._prog?' · '+parseProgramTitle(f._prog.title).displayTitle:'')
@@ -444,8 +445,7 @@ export function searchQuery(){
         ?`data-action="searchOpenCorto" data-title="${_q(f.title)}" data-country="${_q(f.country||'')}" data-dur="${_q(_dur)}" data-section="${_q(f.section||'')}" data-flags="${_q(f.flags||'🌍')}"`
         :`data-action="searchOpenFilm" data-title="${_q(f.title)}"`;
       return '<div class="search-item'+(_sig(o)==='paso'&&prox?' search-paso':'')+'" role="button" '+_siAttrs+'>'
-        +(poster?'<img class="search-item-poster" src="'+poster+'" data-err="quitar" alt="" loading="lazy">'
-                :'<div class="search-item-poster"></div>')
+        +_afiche(f,'search-item-poster')
         +'<div class="search-item-info">'
         +'<div class="search-item-title">'+tituloCortes(displayTitle)
         +(progSuffix?'<span class="txt-amber-sm"> '+progSuffix+'</span>':'')
@@ -457,7 +457,7 @@ export function searchQuery(){
         +'</div>';
     }).join('');
   const _grp=(key,items)=>items.length?`<div class="search-section-hdr">${t(key)}</div>`+items.join(''):'';
-  const _mas=_corta?`<div class="search-item search-todas" role="button" data-action="searchTodas"><div class="search-item-info"><div class="search-item-title">${t('search_ver_todas',{n:_total})}</div></div><div class="search-item-arrow">${ICONS.chevronD}</div></div>`:'';
+  const _mas=_corta?`<div class="search-item search-todas" role="button" data-action="searchTodas"><div class="search-item-info"><div class="search-item-title">${t(_tipos.has('')?'search_ver_res':'search_ver_todas',{n:_total})}</div></div><div class="search-item-arrow">${ICONS.chevronD}</div></div>`:'';
   const _bloqueObras=obras+_mas;
   const _bloqueGrupos=_grp('search_grp_personas', g.personas.map(p=>_row(`data-action="searchPersona" data-name="${_q(p.name)}"`,ICONS.user,p.name,_cnt(p.n,'search_1_obra','search_n_obras'))))
     + _grp('search_grp_lugares', g.lugares.map(l=>_row(`data-action="searchVenue" data-venue="${_q(l.key)}"`,ICONS.pin,l.label,(l.city&&festivalCities(FILMS).length>1?_q(l.city)+' · ':'')+_cnt(l.n,'search_1_funcion','search_n_funciones'))))

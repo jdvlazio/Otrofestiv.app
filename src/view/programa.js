@@ -408,7 +408,7 @@ function _renderExploreListaHTML(state){
     const days=[...new Set(screenings.map(s=>dayLabel(s.day)||s.day))].join(' · ');
     const daysHtml=screenings[0]&&screenings[0]._ventana?ventanaDias(screenings[0]):_dayChips(allPast?screenings:screenings.filter(s=>!screeningPassed(s))); // los que faltan; abierta de varios días: el rango (21 oct 2026)
     if(isEvent) return`<div class="plist-item plist-event js-open-pel" style="${allPast?'opacity:.35':''}" data-title="${escXML(f.title)}">
-      <img class="plist-poster" src="${src}" alt="${dt}" loading="lazy">
+      ${_programaStack(f)||`<img class="plist-poster" src="${src}" alt="${dt}" loading="lazy">`}
       <div class="plist-info">
         <div class="plist-title">${tituloCortes(dt)}</div>${_metaBadges(f)?`<div class="plist-badges">${_metaBadges(f)}</div>`:''}
         <div class="plist-meta">${days?`${daysHtml} · `:''}${f.info?abiertaLabel(abiertaVigente(screenings,simNow())):durFmt(f.duration)}</div>
