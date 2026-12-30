@@ -8,7 +8,7 @@ import { cajasDe } from '../view/recap-anual.js';
 import { t } from '../i18n/i18n.js';
 
 const W=1080, H=1920, M=92, Y_MOS=760, ALTO=345;
-const HUESO='#F0EDE8', AMBAR='#F59E0B', GRIS='#8A8A8A';
+const HUESO='#F3F3F4', AMBAR='#F59E0B', GRIS='#8E9196';
 const F="'Plus Jakarta Sans', system-ui, sans-serif";
 
 // franjaDe(n) — columnas de la franja a sangre: la menor cantidad que entra en el

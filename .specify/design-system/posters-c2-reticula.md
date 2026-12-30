@@ -111,7 +111,7 @@ los posts sean la misma marca:
 ```
 fondo    #0A0A0A      (el negro de los slides, NO #141414 — ver el incidente
                        de color de los posts 10–27)
-blanco   #F0EDE8
+blanco   #F3F3F4
 ámbar    #F59E0B
 gris     #888888
 fuente   Plus Jakarta Sans 800

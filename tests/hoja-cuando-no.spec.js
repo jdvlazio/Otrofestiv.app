@@ -17,7 +17,7 @@ test('HC1 — la flecha es de la app, con el mismo aire que la hora, y no tapa e
   for (const x of m) {
     expect(x.apariencia).toBe('none');
     expect(x.der).toBeGreaterThan(11); expect(x.der).toBeLessThan(15);
-    expect(x.alto).toBe(44); expect(x.toca).toBe(true); expect(x.color).toBe('rgb(136, 136, 136)');
+    expect(x.alto).toBe(44); expect(x.toca).toBe(true); expect(x.color).toBe('rgb(142, 145, 150)');
   }
   expect([m[0].izq, m[1].fin]).toEqual([20, 370]);
 });
@@ -28,8 +28,8 @@ test('HC2 — días y Tipo: se leen, tienen alto para el dedo y no se salen', as
   const m = await page.evaluate(() => ['.av-day-chip:not(.on)', '.av-type-btn:not(.on)'].map(q => [...document.querySelectorAll(q)].map(e => {
     const b = e.getBoundingClientRect(); return [b.height, getComputedStyle(e).color, b.right <= 370.5]; })));
   expect(m[0].length).toBe(10);
-  for (const x of m[0]) expect(x).toEqual([36, 'rgba(240, 237, 232, 0.6)', true]);
-  for (const x of m[1]) expect(x).toEqual([44, 'rgba(240, 237, 232, 0.6)', true]);
+  for (const x of m[0]) expect(x).toEqual([36, 'rgba(243, 243, 244, 0.6)', true]);
+  for (const x of m[1]) expect(x).toEqual([44, 'rgba(243, 243, 244, 0.6)', true]);
 });
 
 test('HC3 — en inglés los días van en inglés, en la hoja y en la lista de Planear', async ({ page }) => {

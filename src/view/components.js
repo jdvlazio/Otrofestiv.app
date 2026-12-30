@@ -443,13 +443,13 @@ export function _buildPosterMini({accent, title, esPrograma}){
     +`<stop offset="0" stop-color="${_acc}" stop-opacity=".28"/>`
     +`<stop offset="1" stop-color="${_acc}" stop-opacity="0"/>`
     +`</radialGradient></defs>`
-    +`<rect width="${VW}" height="${VH}" fill="#0B0A08"/>`
+    +`<rect width="${VW}" height="${VH}" fill="#000000"/>`
     +`<rect width="${VW}" height="${VH}" fill="url(#lz)"/>`
     +`<rect width="${VW}" height="${0.25*U}" fill="${_acc}"/>`;
   let cuerpo='';
   const _m=esPrograma&&String(title||'').match(/(?:programa|program|programme|prog\.?|pgm)\s*0?(\d+)/i);
   if(_m){
-    cuerpo=`<text x="${M}" y="${VH-M}" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="${5*U}" font-weight="800" fill="#F0EDE8">${escXML(_m[1])}</text>`;
+    cuerpo=`<text x="${M}" y="${VH-M}" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="${5*U}" font-weight="800" fill="#F3F3F4">${escXML(_m[1])}</text>`;
   } else {
     // Sin ordinal: la boleta vacía, la misma de la ficha (Juan, 31 oct 2026:
     // las figuras geométricas al azar se eliminan por completo).
@@ -565,7 +565,7 @@ export function _buildPosterV16({accent, headerLabel, title, num, dato, firma, k
   // justo en 11,25u metía las colas de la «g» y la «p» fuera de la retícula.
   const datoY=VH-M-datoFS*0.30;
   const datoText=datoStr
-    ? _lineaSVG(datoStr, {x:M, y:datoY, fs:datoFS, ls:datoFS*0.02, fill:'#888', boxW:CW, upper:false})
+    ? _lineaSVG(datoStr, {x:M, y:datoY, fs:datoFS, ls:datoFS*0.02, fill:'#8E9196', boxW:CW, upper:false})
     : '';
   // FIRMA de curaduría — línea propia en itálica sobre el dato, a 1,5·fs. Solo
   // llega cuando el llamador la permite (título simple: la regla de carga manda
@@ -573,7 +573,7 @@ export function _buildPosterV16({accent, headerLabel, title, num, dato, firma, k
   const _firmaStr=String(firma||'').trim();
   const firmaY=_firmaStr?(datoStr?datoY-datoFS*1.5:datoY):null;
   const firmaText=_firmaStr
-    ? `<text x="${M}" y="${round(firmaY)}" font-family="${FONT}" font-size="${datoFS}" font-style="italic" font-weight="600" fill="#888">${escXML(_firmaStr)}</text>`
+    ? `<text x="${M}" y="${round(firmaY)}" font-family="${FONT}" font-size="${datoFS}" font-style="italic" font-weight="600" fill="#8E9196">${escXML(_firmaStr)}</text>`
     : '';
 
   // Título — anclado abajo, sobre el dato (y sobre la firma si la hay)
@@ -637,7 +637,7 @@ export function _buildPosterV16({accent, headerLabel, title, num, dato, firma, k
     const _partes=[];
     _re.forEach((f,i)=>{
       f.lines.forEach(l=>{ _y+=_lh;
-        _partes.push(_lineaSVG(l,{x:M, y:_y, fs:_fs, ls:_fs*-0.02, fill:'#F0EDE8', boxW:CW, upper:false})); });
+        _partes.push(_lineaSVG(l,{x:M, y:_y, fs:_fs, ls:_fs*-0.02, fill:'#F3F3F4', boxW:CW, upper:false})); });
       if(i<_re.length-1){
         // el «+» centrado en el gap: 0,6u, apoyado en su tercio para ópticamente
         // caer en el medio del aire, no en su borde superior. Subió de 0,5u a
@@ -658,7 +658,7 @@ export function _buildPosterV16({accent, headerLabel, title, num, dato, firma, k
     // bajo a propósito — recortar el nombre del festival está prohibido.
     const tStartY=tTop-(ttl.lines.length-1)*ttl.lh;
     ttlText=ttl.lines.map((l,i)=>_lineaSVG(l,
-      {x:M, y:tStartY+i*ttl.lh, fs:ttl.fs, ls:ttl.fs*-0.02, fill:'#F0EDE8', boxW:CW, upper:false})).join('');
+      {x:M, y:tStartY+i*ttl.lh, fs:ttl.fs, ls:ttl.fs*-0.02, fill:'#F3F3F4', boxW:CW, upper:false})).join('');
   }
 
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${VW} ${VH}">
@@ -666,7 +666,7 @@ export function _buildPosterV16({accent, headerLabel, title, num, dato, firma, k
       <stop offset="0" stop-color="${accent}" stop-opacity=".28"/>
       <stop offset="1" stop-color="${accent}" stop-opacity="0"/>
     </radialGradient></defs>
-    <rect width="${VW}" height="${VH}" fill="#0B0A08"/>
+    <rect width="${VW}" height="${VH}" fill="#000000"/>
     <rect x="${round(VW*0.45)}" y="${round(VH*0.55)}" width="${round(VW*0.55)}" height="${round(VH*0.45)}" fill="url(#lz)"/>
     <rect width="${VW}" height="${round(0.25*U)}" fill="${accent}"/>
     ${secText}
@@ -692,7 +692,7 @@ export function _buildPosterV16({accent, headerLabel, title, num, dato, firma, k
 // muchas mesas en el mismo documento y `url(#id)` resuelve al primero.
 let _mesaN=0;
 export function makeMesaDeLuzSVG({modules, accent, dato, semilla}){
-  const VW=120, VH=180, MESA='#100E0C', FILO='#2A2622';
+  const VW=120, VH=180, MESA='#0C0D0F', FILO='#232427';
   const r=n=>+(+n).toFixed(2);
   const n=modules.length;
   // UID por DIBUJO, no por contenido: la misma mesa se pinta en la grilla y en
@@ -767,12 +767,12 @@ export function makeMesaDeLuzSVG({modules, accent, dato, semilla}){
       if(m.title){
         const fs=tw/9, bw=tw-2*pad, W=_medidor(fs), L=_fitLines(String(m.title),{boxW:bw, boxH:1e4, maxLines:3, fsMax:fs, fsMin:fs, lhRatio:1.12});
         L.lines=L.lines.map(l=>{ if(W(l)<=bw) return l; let c=l; while(c.length>1&&W(c+'…')>bw) c=c.slice(0,-1); return c.trimEnd()+'…'; });
-        ttl=L.lines.map((l,j)=>`<text x="${r(x+pad)}" y="${r(tTop+fs*0.9+j*L.lh)}" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="${r(fs)}" font-weight="800" fill="#F0EDE8">${escXML(l)}</text>`).join('');
+        ttl=L.lines.map((l,j)=>`<text x="${r(x+pad)}" y="${r(tTop+fs*0.9+j*L.lh)}" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="${r(fs)}" font-weight="800" fill="#F3F3F4">${escXML(l)}</text>`).join('');
       }
       const mu=tw*0.05;
-      cuerpo=`<g clip-path="url(#${id})"><rect x="${r(x)}" y="${r(y)}" width="${r(tw)}" height="${r(th)}" fill="#100E0C"/>`
+      cuerpo=`<g clip-path="url(#${id})"><rect x="${r(x)}" y="${r(y)}" width="${r(tw)}" height="${r(th)}" fill="#0C0D0F"/>`
         +`<rect x="${r(x)}" y="${r(y)}" width="${r(tw)}" height="${r(th)}" fill="url(#${UID}-bl)"/>`+foto+ttl
-        +`<line x1="${r(x+pad*0.8)}" y1="${r(trY)}" x2="${r(x+tw-pad*0.8)}" y2="${r(trY)}" stroke="#F0EDE8" stroke-opacity=".22" stroke-width="${r(tw*0.012)}" stroke-dasharray="${r(tw*0.03)} ${r(tw*0.03)}"/>`
+        +`<line x1="${r(x+pad*0.8)}" y1="${r(trY)}" x2="${r(x+tw-pad*0.8)}" y2="${r(trY)}" stroke="#F3F3F4" stroke-opacity=".22" stroke-width="${r(tw*0.012)}" stroke-dasharray="${r(tw*0.03)} ${r(tw*0.03)}"/>`
         +`<circle cx="${r(x)}" cy="${r(trY)}" r="${r(mu)}" fill="${MESA}"/><circle cx="${r(x+tw)}" cy="${r(trY)}" r="${r(mu)}" fill="${MESA}"/>`
         +`<rect x="${r(x)}" y="${r(y+th*0.955)}" width="${r(tw)}" height="${r(th*0.045)}" fill="${accent}"/></g>`;
     }
@@ -789,7 +789,7 @@ export function makeMesaDeLuzSVG({modules, accent, dato, semilla}){
       svg:`<g transform="rotate(${r(rot)} ${r(cx)} ${r(cy)})">${halo}<g filter="url(#${UID}-s${nivel})">${cuerpo}</g></g>`};
   }).sort((a,b)=>a.z-b.z).map(p=>p.svg).join('');
   const datoFS=VW*0.05;
-  const datoTxt=dato?_lineaSVG(dato,{x:7.5, y:VH-6.5, fs:datoFS, ls:datoFS*0.02, fill:'#8A847B', boxW:VW-15, upper:false}):'';
+  const datoTxt=dato?_lineaSVG(dato,{x:7.5, y:VH-6.5, fs:datoFS, ls:datoFS*0.02, fill:'#8E9196', boxW:VW-15, upper:false}):'';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${VW} ${VH}"><defs>${defs}</defs>`
     +`<rect width="${VW}" height="${VH}" fill="${MESA}"/>`
     +`<rect width="${VW}" height="${VH}" filter="url(#${UID}-gr)"/>`
@@ -923,7 +923,7 @@ function _tipoDelTitulo(title, label){
   return resto?{label:m[1].toUpperCase(), title:resto[0].toUpperCase()+resto.slice(1)}:{label, title};
 }
 export function _posterForma({forma, accent, label, title, dato}){
-  const VW=120, VH=180, CW=VW-2*_PAD, FONDO='#100E0C', NEGRO='#0B0A08';
+  const VW=120, VH=180, CW=VW-2*_PAD, FONDO='#0C0D0F', NEGRO='#000000';
   const r=n=>+n.toFixed(2);
   const acc=accent||'#F59E0B';
   const _dato=String(dato||'').trim();
@@ -940,27 +940,27 @@ export function _posterForma({forma, accent, label, title, dato}){
       +rot.lines.map((l,i)=>_txt(l,_PAD,bandH-6*_PX-(rot.lines.length-1-i)*rot.lh-rot.fs*0.2,rot.fs,NEGRO,{ls:rot.fs*0.16})).join('');
     const ttl=_tituloFijo(title, CW*0.97, 6);
     const ultima=(_dato?datoY-_DAT-4*_PX:datoY)-ttl.fs*0.05;
-    cuerpo+=ttl.lines.map((l,i)=>_txt(l,_PAD,ultima-(ttl.lines.length-1-i)*ttl.lh,ttl.fs,'#F0EDE8')).join('');
+    cuerpo+=ttl.lines.map((l,i)=>_txt(l,_PAD,ultima-(ttl.lines.length-1-i)*ttl.lh,ttl.fs,'#F3F3F4')).join('');
   } else {
     const talon=VH*0.09, trY=VH-talon;
     const ttl=_tituloFijo(title, CW*0.97, 6);
     const y0=13*_PX+ttl.fs*0.9;
-    cuerpo+=ttl.lines.map((l,i)=>_txt(l,_PAD,y0+i*ttl.lh,ttl.fs,'#F0EDE8')).join('');
+    cuerpo+=ttl.lines.map((l,i)=>_txt(l,_PAD,y0+i*ttl.lh,ttl.fs,'#F3F3F4')).join('');
     const dY=trY-8*_PX;
-    if(_dato) cuerpo+=_txt(_dato,_PAD,dY,_DAT,'#8A847B',{w:500});
+    if(_dato) cuerpo+=_txt(_dato,_PAD,dY,_DAT,'#8E9196',{w:500});
     // La marca (Juan, 31 oct 2026, opción B): el anillo de Otrofestiv abajo a la
     // derecha, a la altura de la duración. En la ficha la boleta va sin título
     // y sin ella quedaba vacía. Hueso atenuado: el ámbar es del talón.
     const mk=13*_PX, mx=VW-8*_PX-mk, my=trY-6*_PX-mk, u=mk/24;
-    cuerpo+=`<g transform="translate(${r(mx)} ${r(my)}) scale(${r(u)})" fill="#F0EDE8" fill-opacity=".55">`
-      +`<circle cx="12" cy="12" r="9.5" fill="none" stroke="#F0EDE8" stroke-opacity=".55" stroke-width="3.4"/>`
+    cuerpo+=`<g transform="translate(${r(mx)} ${r(my)}) scale(${r(u)})" fill="#F3F3F4" fill-opacity=".55">`
+      +`<circle cx="12" cy="12" r="9.5" fill="none" stroke="#F3F3F4" stroke-opacity=".55" stroke-width="3.4"/>`
       +[[8.6,7.6],[10.9,7.6],[13.2,7.6],[8.6,9.9],[10.9,9.9],[13.2,9.9],[8.6,12.2],[10.9,12.2],[8.6,14.5]]
         .map(([x,y])=>`<rect x="${x}" y="${y}" width="1.9" height="1.9" rx=".3"/>`).join('')+`</g>`;
-    cuerpo+=`<line x1="${r(9*_PX)}" y1="${r(trY)}" x2="${r(VW-9*_PX)}" y2="${r(trY)}" stroke="#F0EDE8" stroke-opacity=".22" stroke-width="${r(_PX)}" stroke-dasharray="3 3"/>`
+    cuerpo+=`<line x1="${r(9*_PX)}" y1="${r(trY)}" x2="${r(VW-9*_PX)}" y2="${r(trY)}" stroke="#F3F3F4" stroke-opacity=".22" stroke-width="${r(_PX)}" stroke-dasharray="3 3"/>`
       +`<circle cx="0" cy="${r(trY)}" r="${r(6*_PX)}" fill="${NEGRO}"/><circle cx="${VW}" cy="${r(trY)}" r="${r(6*_PX)}" fill="${NEGRO}"/>`
       +`<rect y="${r(VH-3*_PX)}" width="${VW}" height="${r(3*_PX)}" fill="${acc}"/>`;
   }
-  const datoEsc=(forma==='escarapela'&&_dato)?_txt(_dato,_PAD,datoY,_DAT,'#8A847B',{w:500}):'';
+  const datoEsc=(forma==='escarapela'&&_dato)?_txt(_dato,_PAD,datoY,_DAT,'#8E9196',{w:500}):'';
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${VW} ${VH}">`
     +`<defs><radialGradient id="lz" cx="1" cy="1" r="1"><stop offset="0" stop-color="${acc}" stop-opacity=".38"/><stop offset="1" stop-color="${acc}" stop-opacity="0"/></radialGradient>`
     +`<filter id="gr"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0"/></filter></defs>`

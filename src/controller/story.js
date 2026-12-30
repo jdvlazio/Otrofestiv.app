@@ -24,7 +24,7 @@ import { storage } from '../storage/storage.js';
 import { cargarAfiche, sharePlan, _shareNativeImage, _shareNativeImages, _dlDirect } from './share.js';
 
 const W=1080, H=1920, M=92, MM=24, GM=10;
-const BG='#0B0A08', HUESO='#F0EDE8', AMBAR='#F59E0B', GRIS='#8A8A8A', GRIS2='#6A6A6A';
+const BG='#000000', HUESO='#F3F3F4', AMBAR='#F59E0B', GRIS='#8E9196', GRIS2='#676A70';
 const F="'Plus Jakarta Sans', system-ui, sans-serif";
 
 // La forma de cada pieza, dibujada: 9:16, láminas 4:5, y el calendario por horas.
@@ -221,7 +221,7 @@ export function credito(cfg){
 }
 
 // _fondo — el mismo fondo para la historia y la Grilla (Juan, 10 oct: «mejor
-// balance e identidad entre ellos»): negro cálido, resplandor ámbar arriba a la
+// balance e identidad entre ellos»): negro, resplandor ámbar arriba a la
 // derecha y grano fino. El grano sale de una semilla fija: la misma imagen cada vez.
 export function _fondo(x,w,h){
   x.fillStyle=BG; x.fillRect(0,0,w,h);
@@ -244,7 +244,7 @@ export function _fondo(x,w,h){
 function _marca(x,px,py,w){
   const h=w*1.3;
   x.save();
-  x.fillStyle='rgba(11,10,8,.55)'; _rr(x,px-w*0.25,py-w*0.2,w*1.5,h+w*0.4,w*0.3); x.fill();
+  x.fillStyle='rgba(0,0,0,.55)'; _rr(x,px-w*0.25,py-w*0.2,w*1.5,h+w*0.4,w*0.3); x.fill();
   x.fillStyle=AMBAR; x.beginPath(); x.moveTo(px,py); x.lineTo(px+w,py); x.lineTo(px+w,py+h);
   x.lineTo(px+w/2,py+h-w*0.4); x.lineTo(px,py+h); x.closePath(); x.fill();
   x.restore();
@@ -310,7 +310,7 @@ function _cover(x,im,cx,cy,cw,ch,title){
     const s=Math.max(cw/im.width,ch/im.height), dw=im.width*s, dh=im.height*s;
     x.drawImage(im,cx+(cw-dw)/2,cy+(ch-dh)/2,dw,dh);
   } else {
-    x.fillStyle='#1B1917'; x.fillRect(cx,cy,cw,ch);
+    x.fillStyle='#0F1012'; x.fillRect(cx,cy,cw,ch);
     if(cw>50){
       const {displayTitle:dt}=parseProgramTitle(title||'');
       const sz=Math.max(11,Math.round(cw/7));
@@ -347,7 +347,7 @@ export function _modeloAfiche(o){
 export function _afiche(x,a,im,cx,cy,cw,ch){
   if(a&&a.kind==='editorial'&&im&&im.width){
     x.save(); x.beginPath(); x.rect(cx,cy,cw,ch); x.clip();
-    x.fillStyle='#1B1917'; x.fillRect(cx,cy,cw,ch);
+    x.fillStyle='#0F1012'; x.fillRect(cx,cy,cw,ch);
     // El fotograma ENTERO (regla «16:9 intacto») y centrado en la tarjeta, sin
     // la línea de color: en tamaño chico la línea lo hacía ver roto (Juan, 10 oct).
     const sh=cw*9/16, sy=cy+(ch-sh)/2;

@@ -6,7 +6,7 @@ const { enterFestival } = require('./helpers');
 test.use({ viewport: { width: 390, height: 844 } });
 const B = 'biff2026', D = '2026-10-10T11:00:00-05:00';
 const pulsar = (page, a) => page.evaluate(a => { const b = document.createElement('button'); b.dataset.action = a; document.body.append(b); b.click(); b.remove(); }, a);
-const gris = 'rgb(136, 136, 136)';
+const gris = 'rgb(142, 145, 150)';
 test('CS1 — la flecha no sale bajando; sale al subir y se va arriba del todo', async ({ page }) => {
   await enterFestival(page, B, D);
   const f = page.locator('#back-top');

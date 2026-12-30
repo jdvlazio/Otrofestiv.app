@@ -91,7 +91,7 @@ Los datos de cada festival viven en su propio JSON, **no** en `index.html`. Se c
 | `--green` | `#3AAA6E` | Confirmación, "en curso", nueva fecha |
 | `--red` | `#E05252` | Error, conflicto |
 | `--yellow` | `#E5A020` | Advertencia |
-| `--white` | `#F0EDE8` | Texto principal |
+| `--white` | `#F3F3F4` | Texto principal |
 | `--gray` | `#888888` | Texto secundario |
 | `--gray2` | `#555555` | Texto terciario / deshabilitado |
 | `--black` | `#000000` | Texto sobre fondo amber |

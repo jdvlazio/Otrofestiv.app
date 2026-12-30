@@ -24,7 +24,7 @@ test('CO3 — en el buscador, lo que ya pasó va apagado y lo que sigue no', asy
   await buscar(page, 'cine');
   const r = await page.evaluate(() => [...document.querySelectorAll('.search-item')].filter(e => e.querySelector('.search-item-prox')).map(e => ({ paso: e.querySelector('.search-item-prox').textContent === 'Ya pasó', color: getComputedStyle(e.querySelector('.search-item-title')).color })));
   expect(r.some(x => x.paso) && r.some(x => !x.paso)).toBe(true);
-  for (const x of r) expect(x.color === 'rgb(136, 136, 136)').toBe(x.paso);
+  for (const x of r) expect(x.color === 'rgb(142, 145, 150)').toBe(x.paso);
 });
 test('CO4 — en el palmarés el título baja con su preposición', async ({ page }) => {
   await enterFestival(page, 'ficcali2026');

@@ -28,7 +28,7 @@ test('CB — sin filete, con esquinas de boleta, y cada estado con su relleno', 
     expect(x.filete, x.t).toBe(0);
     expect(x.mordidas, x.t).toBe(4);
     expect(x.izq, x.t).toBe(x.der);
-    expect(x.base, 'macizo: las líneas de la hora no cruzan el texto').toBe('rgb(11, 10, 8)');
+    expect(x.base, 'macizo: las líneas de la hora no cruzan el texto').toBe('rgb(0, 0, 0)');
     expect(x.seSale, x.t).toBe(false);
   }
   // la sede entra en 108 min, como antes de la boleta (con 1px más de aire se perdía)

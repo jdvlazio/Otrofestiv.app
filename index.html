@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" style="background:#0B0A08">
+<html lang="es" style="background:#000000">
 <head>
 <meta charset="UTF-8"><!-- PRIMERO (en los 1024 bytes iniciales): los hashes de la CSP se calculan sobre UTF-8; otra codificación = otro hash = app en blanco -->
 <!-- Content-Security-Policy — debe ir ANTES de cualquier <script> para aplicar.
@@ -11,7 +11,7 @@
      ([sin-eval]). style-src conserva 'unsafe-inline' (atributos style=).
      worker-src blob: para el worker del Planner. frame-ancestors/report-* se
      ignoran en <meta> (requieren header). -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-E9KLqj/d+lR4SmCA/13sQPiJWXxFRx63fuEFO4TYyLg=' 'sha256-NPxAMS+ft8n+gJfQN95z0emDLVAg6egK7FVjpe3xEm0=' 'sha256-ip/SWKhYrDHjDplX7eMAeo75Sfr3m2kR875XPpLtSDU=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/ https://js.sentry-cdn.com/f9a3edecb09ba965c5426d617e1cf7de.min.js https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://isyvfjjnlgyewkpufcjs.supabase.co https://eytxrvbnwzxuedbmnnqr.supabase.co wss://eytxrvbnwzxuedbmnnqr.supabase.co https://*.ingest.sentry.io https://api.themoviedb.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-E9KLqj/d+lR4SmCA/13sQPiJWXxFRx63fuEFO4TYyLg=' 'sha256-NPxAMS+ft8n+gJfQN95z0emDLVAg6egK7FVjpe3xEm0=' 'sha256-bEq/aZO+nr86RVo6+G6qerXLAiU2Z3qLuwo5Kh9qEMQ=' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/ https://js.sentry-cdn.com/f9a3edecb09ba965c5426d617e1cf7de.min.js https://browser.sentry-cdn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://isyvfjjnlgyewkpufcjs.supabase.co https://eytxrvbnwzxuedbmnnqr.supabase.co wss://eytxrvbnwzxuedbmnnqr.supabase.co https://*.ingest.sentry.io https://api.themoviedb.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <!-- Sentry error monitoring — captura errores JS en producción en tiempo real -->
 <script>
 // CSP estricta (26 oct 2026): todo lo que el navegador bloquee en un teléfono
@@ -66,7 +66,7 @@ window.sentryOnLoad = function() {
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="0">
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0B0A08">
+<meta name="theme-color" content="#000000">
 <!-- Smart App Banner (Safari iOS): banner nativo de Apple hacia la app en App Store.
      Solo lo interpreta Safari en navegación normal — el WKWebView de la app lo ignora. -->
 <meta name="apple-itunes-app" content="app-id=6769367002">
@@ -162,22 +162,24 @@ window.sentryOnLoad = function() {
    Para auditar: ./tools/audit.sh desde la raíz del repo.
 ─────────────────────────────────────────────────────────────────────────── */
 
-  /* ── Superficies — negros CÁLIDOS (decisión Juan 18 jul 2026): sesgo ~1.5%
-     hacia el ámbar (R>G>B), misma luminancia. Gris neutro puro prohibido en
-     superficies — guardián [warm-neutrals] en validate.py. ── */
-  --bg: #0B0A08;
-  --surf: #151311;
-  --surf-2: #1B1917;
-  --surf-3: #201E1B;   /* placeholder de pósters: entre surf-2 y card-a */
-  --card-a: #1F1D1A;
-  --card-b: #24211E;
-  --card-p: #151311;
+  /* ── Superficies — NEGRO TOTAL (decisión Juan 30 dic 2026; reemplaza los negros
+     cálidos del 18 jul): fondo #000 y grises con un azul que apenas se intuye
+     (B≥G≥R). Un tono cálido en superficies está prohibido — guardián
+     [cool-neutrals] en validate.py. La hoja (#070809) está en el LÍMITE de lo que
+     se distingue del fondo: no bajarla más. ── */
+  --bg: #000000;
+  --surf: #040405;
+  --surf-2: #070809;
+  --surf-3: #0F1012;   /* placeholder de pósters: entre card-a y card-b */
+  --card-a: #0C0D0F;
+  --card-b: #121315;
+  --card-p: #040405;
   /* ── Bordes — dos niveles semánticos ──
-     --bdr:   #2B2825  chrome estructural: nav, headers, UI interactiva
-     --bdr-l: #1F1D1A  separación de contenido: ítems de lista, filas internas */
-  --bdr: #2B2825;
-  --bdr-btn: #37332E;
-  --bdr-l: #1F1D1A;
+     --bdr:   #1C1D20  chrome estructural: nav, headers, UI interactiva
+     --bdr-l: #111214  separación de contenido: ítems de lista, filas internas */
+  --bdr: #1C1D20;
+  --bdr-btn: #323438;
+  --bdr-l: #111214;
 
   /* ── Amber ── */
   --amber: #F59E0B;
@@ -194,11 +196,11 @@ window.sentryOnLoad = function() {
      --surf-cta = Priorizar en reposo; --amber-cta-soft = Priorizar activo.
      (Juan, 29 jul 2026: "ganando volumen", igual que Interés.) */
   /* OJO con la parada final: NUNCA más oscura que el fondo del sheet (--surf-2,
-     #1B1917). Un cierre en #1A1816 pintaba el borde inferior de la pastilla más
+     #070809). Un cierre más oscuro pintaba el borde inferior de la pastilla más
      oscuro que la superficie de atrás y se leía como una LÍNEA bajo el botón, no
      como volumen. El degradado aclara desde arriba y cierra en el color plano
-     original (#201E1B), que sigue por encima del fondo. */
-  --surf-cta: linear-gradient(180deg, #2E2B27 0%, #262320 58%, #201E1B 100%);
+     original (#0E0F11), que sigue por encima del fondo. */
+  --surf-cta: linear-gradient(180deg, #1D1E21 0%, #161719 58%, #0E0F11 100%);
   --amber-cta-soft: linear-gradient(180deg, rgba(245,158,11,.16) 0%, rgba(245,158,11,.10) 58%, rgba(245,158,11,.07) 100%);
   --amber-06: rgba(245,158,11,.06);
   --amber-08: rgba(245,158,11,.08);
@@ -210,13 +212,13 @@ window.sentryOnLoad = function() {
   /* --orange eliminado — alias de --amber, usar --amber directamente */
 
   /* ── Texto ── */
-  --white: #F0EDE8;
-  --white-30: rgba(240,237,232,.3);
-  --white-45: rgba(240,237,232,.45);
-  --white-60: rgba(240,237,232,.6);
-  --white-65: rgba(240,237,232,.65);
-  --gray: #888888;
-  --gray2: #555555;
+  --white: #F3F3F4;
+  --white-30: rgba(243,243,244,.3);
+  --white-45: rgba(243,243,244,.45);
+  --white-60: rgba(243,243,244,.6);
+  --white-65: rgba(243,243,244,.65);
+  --gray: #8E9196;
+  --gray2: #54575C;
 
   /* ── Verde ── */
   --green: #3AAA6E;
@@ -429,7 +431,7 @@ window.sentryOnLoad = function() {
   --t-hero:           clamp(36px,11.8vw,46px); /* titulares del recap del año: una pantalla = una frase */
   --black:            #000;
   --opacity-conflict: .22;
-  --gray3:            #444444;
+  --gray3:            #45484D;
   --white-05:         rgba(255,255,255,.05);
   --white-15:         rgba(255,255,255,.15);
   --yellow-25:        rgba(229,160,32,.25);
@@ -517,7 +519,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 /* Auth sheet */
 .auth-sheet{display:none;position:fixed;inset:0;z-index:9999;background:var(--overlay-60);align-items:flex-end;justify-content:center}
 .auth-sheet.open .auth-sheet-inner{transform:translateY(0);transition:var(--sheet-in)}
-.auth-sheet-inner{background:#1D1B18;border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom));width:100%;max-width:480px;transform:translateY(100%);transition:var(--sheet-out)}
+.auth-sheet-inner{background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom));width:100%;max-width:480px;transform:translateY(100%);transition:var(--sheet-out)}
 .auth-sheet-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white);margin-bottom:var(--sp-3);line-height:1.2}
 .auth-sheet-sub{font-size:var(--t-sm);color:var(--gray);margin-bottom:var(--sp-5);line-height:1.6}
 .auth-email-inp{font-family:var(--font);width:100%;background:var(--surf-2);border:1px solid var(--bdr);border-radius:var(--r);padding:12px 14px;font-size:16px;color:var(--white);outline:none;box-sizing:border-box;margin-bottom:var(--sp-3)}
@@ -1264,8 +1266,8 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
    SUELO —es el póster, no un contenedor de <img>—, pero la card del grid llega
    con `bg-surf-2 poster-card … poster-ed` (programa.js) y `.bg-surf-2` gana por
    orden: misma especificidad, definida ~1950 líneas más abajo. Resultado medido
-   en Cinemancia: la Forma B se pintaba sobre #1B1917 mientras sus hermanas
-   generativas usan el negro de marca #0B0A08 → al lado se veía más clara y
+   en Cinemancia: la Forma B se pintaba sobre el gris de la hoja mientras sus hermanas
+   generativas usan el negro de marca #000000 → al lado se veía más clara y
    plana, otra familia. Duplicar la clase la sube a (0,2,0) sin suponer qué otras
    clases trae el contenedor: sirve para el grid y para cualquier sizer futuro.
    Es la misma lección de siempre: el CSS por-contenedor puede pisar al builder. */
@@ -1325,9 +1327,9 @@ mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.35) 70%,transparent 100
 /* ── Boleta con fotograma (Juan, 31 oct 2026 — spec mesa-de-luz, C3) ─────────
    Medidas del prototipo aprobado (tarjeta de 112): margen 10, fotograma 16:9
    con radio 4, título 11 debajo, duración 8, troquel al 91% y talón de 3.
-   Fondo #100E0C y no el negro de página: las muescas del troquel son del
+   Fondo #0C0D0F y no el negro de página: las muescas del troquel son del
    color de la página y sobre el mismo negro no se verían. */
-.poster-ed .edb{position:absolute;inset:0;background:#100E0C;overflow:hidden}
+.poster-ed .edb{position:absolute;inset:0;background:#0C0D0F;overflow:hidden}
 .poster-ed .edb::before{content:'';position:absolute;inset:0;pointer-events:none;
 background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--ed-accent) 38%,transparent),transparent 70%)}
 .poster-ed .edb-luz{position:absolute;left:-9%;right:-9%;top:-7%;height:66%;pointer-events:none}
@@ -1335,8 +1337,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .poster-ed .edb-foto{position:absolute;left:8.93%;right:8.93%;top:5.95%;aspect-ratio:16/9;border-radius:3.6cqi;overflow:hidden;background:#000;box-shadow:0 1cqi 4cqi rgba(0,0,0,.55)}
 .poster-ed .edb-foto .ed-still{width:100%;height:100%;object-fit:cover}
 .poster-ed .edb-ttl{position:absolute;left:8.93%;right:6%;top:41.6%;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-weight:800;line-height:1.18;color:var(--white);white-space:nowrap}
-.poster-ed .edb-dato{position:absolute;left:8.93%;bottom:13.8%;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:7.14cqi;font-weight:500;color:#8A847B}
-.poster-ed .edb-troquel{position:absolute;left:8%;right:8%;top:91%;border-top:max(1px,.9cqi) dashed rgba(240,237,232,.22)}
+.poster-ed .edb-dato{position:absolute;left:8.93%;bottom:13.8%;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:7.14cqi;font-weight:500;color:#8E9196}
+.poster-ed .edb-troquel{position:absolute;left:8%;right:8%;top:91%;border-top:max(1px,.9cqi) dashed rgba(243,243,244,.22)}
 .poster-ed .edb-muesca{position:absolute;top:calc(91% - 5.36cqi);width:10.7cqi;height:10.7cqi;border-radius:50%;background:var(--bg)}
 .poster-ed .edb-muesca.i{left:-5.36cqi}.poster-ed .edb-muesca.d{right:-5.36cqi}
 .poster-ed .edb-talon{position:absolute;left:0;right:0;bottom:0;height:1.79%;background:var(--ed-accent)}
@@ -1407,7 +1409,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pelicula-ventana{flex-shrink:0;min-width:102px}.pelicula-ventana>span{display:block;line-height:20px}.pelicula-ventana .pelicula-day{width:auto;cursor:default}
 .pel-sheet-screening:has(.pelicula-ventana){align-items:flex-start}.pelicula-ventana+.pelicula-venue .venue-text{line-height:20px}.pelicula-ventana+.pelicula-venue>svg{margin-top:3px}
 .pelicula-time{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);flex-shrink:0;white-space:nowrap;min-width:44px}
-.pelicula-venue{font-size:var(--t-caption);color:rgba(240,237,232,.6);flex:1;min-width:0;cursor:pointer;transition:color var(--tr-base);display:flex;align-items:flex-start;gap:var(--sp-1);position:relative}
+.pelicula-venue{font-size:var(--t-caption);color:rgba(243,243,244,.6);flex:1;min-width:0;cursor:pointer;transition:color var(--tr-base);display:flex;align-items:flex-start;gap:var(--sp-1);position:relative}
 .pelicula-venue::after{content:'';position:absolute;inset:-6px 0}
 .pelicula-venue:active{color:var(--amber)}
 /* flex-shrink:0 — el pin NO cede ancho. `.pelicula-venue` es flex y el <svg> es un
@@ -2028,7 +2030,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    (2 sep 2026). Los bloques solo saben de pasado/futuro —.mp-past va a
    opacity .35— así que toda la emphasis de la selección vivía en la
    cabecera y en este tinte, que medido en píxeles pintados es
-   rgb(24,18,8) contra rgb(11,10,8): Δ(13,8,0) sobre 255, un 5%. Con hoy
+   rgb(24,18,8) contra el fondo de entonces: Δ(13,8,0) sobre 255, un 5%. Con hoy
    ya empezado, la columna activa quedaba en fantasmas y la de mañana,
    entera en futuro, se llevaba la mirada. Pasa todos los días desde el
    mediodía.
@@ -2267,7 +2269,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* ── Retraso en función en curso ── */
 /* Retraso v2 (25 sep 2026): barra en el tiempo + horas reales + control − / + */
 .ctx-live{padding:var(--sp-2) var(--sp-3) 0}
-.ctx-bar{display:flex;height:6px;border-radius:var(--r-pill);background:var(--white-10,rgba(240,237,232,.12));overflow:hidden}
+.ctx-bar{display:flex;height:6px;border-radius:var(--r-pill);background:var(--white-10,rgba(243,243,244,.12));overflow:hidden}
 .ctx-bar .w{background:repeating-linear-gradient(135deg,rgba(245,158,11,.75) 0 5px,rgba(245,158,11,.3) 5px 10px)}
 .ctx-bar .p{background:var(--white)}
 .ctx-ticks{display:flex;justify-content:space-between;margin-top:var(--sp-1);font-size:var(--t-xs);color:var(--gray);font-variant-numeric:tabular-nums}
@@ -2497,7 +2499,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 @media(max-width:768px){
   .mplan-nav{display:flex}
   
-  .main-nav{position:fixed;bottom:0;left:0;right:0;top:auto;border-top:none;border-bottom:none;z-index:1000;padding-bottom:max(env(safe-area-inset-bottom),20px);background:rgba(14,13,12,0.55);backdrop-filter:blur(28px) saturate(200%);-webkit-backdrop-filter:blur(28px) saturate(200%);will-change:transform}
+  .main-nav{position:fixed;bottom:0;left:0;right:0;top:auto;border-top:none;border-bottom:none;z-index:1000;padding-bottom:max(env(safe-area-inset-bottom),20px);background:rgba(6,7,8,0.55);backdrop-filter:blur(28px) saturate(200%);-webkit-backdrop-filter:blur(28px) saturate(200%);will-change:transform}
   .main-nav-tab{border-bottom:none;border-top:none;margin-bottom:0;margin-top:0;padding:var(--sp-2) var(--sp-1);height:52px}
   .main-nav-tab.on{background:none}
 
@@ -2529,7 +2531,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
      pase como color difuminado bajo el chrome. No subir de 0.6 sin decisión
      consciente — guardián [chrome-glass] en validate.py. */
   .topbar::before{content:'';position:absolute;inset:0;z-index:-1;
-    background:rgba(14,13,12,0.5);
+    background:rgba(6,7,8,0.5);
     backdrop-filter:blur(28px) saturate(200%);
     -webkit-backdrop-filter:blur(28px) saturate(200%)}
 
@@ -2930,7 +2932,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .splash-card-badge{position:absolute;left:50%;bottom:5.5%;transform:translateX(-50%);
   min-width:62%;text-align:center;
   font-size:var(--t-badge);letter-spacing:.6px;font-weight:var(--w-display);color:var(--amber);
-  background:rgba(11,10,8,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  background:rgba(0,0,0,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
   padding:4px 9px;border-radius:var(--r-sm);border:1px solid var(--amber-30);
   text-transform:uppercase;white-space:nowrap;pointer-events:none}
 /* 3 clases a propósito: `.splash-info-city .live-dot` (línea del verde) empata a 2
@@ -3303,7 +3305,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prensa-btn.on{color:var(--amber)}
 /* El eco del interruptor dentro de la fila de función: mismo icono, atenuado,
    inline tras la sede — sin flex-shrink, no puede robarle ancho. */
-.scr-press{display:inline-flex;margin-left:var(--sp-1);color:rgba(240,237,232,.35);flex:none;align-self:center}
+.scr-press{display:inline-flex;margin-left:var(--sp-1);color:rgba(243,243,244,.35);flex:none;align-self:center}
 
 .lugar-btn::after{content:'';position:absolute;inset:-12px -8px}
 .lugar-btn.on{color:var(--amber)}
@@ -4143,10 +4145,10 @@ setTimeout(function(){
     var badgeG = sgBtn(PLAY, playIco, es ? 'DISPONIBLE EN' : 'GET IT ON', 'Google Play', true);
     document.body.innerHTML =
       '<style>' +
-        '.sg-wrap{min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:24px;box-sizing:border-box;text-align:center;background:var(--bg,#0B0A08);font-family:var(--font,sans-serif)}' +
+        '.sg-wrap{min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:24px;box-sizing:border-box;text-align:center;background:var(--bg,#000000);font-family:var(--font,sans-serif)}' +
         '.sg-hero{margin-top:22dvh}' +
         '.sg-wm{font-size:44px;font-weight:800;letter-spacing:-1px;line-height:1}' +
-        '.sg-sub{color:var(--gray,#888);font-size:16px;max-width:320px;line-height:1.5;margin:16px auto 0}' +
+        '.sg-sub{color:var(--gray,#8E9196);font-size:16px;max-width:320px;line-height:1.5;margin:16px auto 0}' +
         '.sg-badges{display:flex;align-items:center;justify-content:center;margin-top:72px}' +
         '.sg-btn{width:216px;height:64px;box-sizing:border-box;display:flex;align-items:center;justify-content:flex-start;gap:14px;padding:0 0 0 20px;border:1px solid #A6A6A6;border-radius:10px;background:#000;text-decoration:none;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;transition:opacity .15s}' +
         '.sg-btn:hover{opacity:.85}' +
@@ -4155,17 +4157,17 @@ setTimeout(function(){
         '.sg-kick{font-size:11px;font-weight:400;color:#fff;letter-spacing:.02em}' +
         '.sg-kick-caps{font-size:10px;letter-spacing:.09em}' +
         '.sg-name{font-size:22px;font-weight:600;color:#fff;margin-top:4px;letter-spacing:-.2px}' +
-        '.sg-sep{background:var(--bdr,#2B2825);flex-shrink:0}' +
+        '.sg-sep{background:var(--bdr,#1C1D20);flex-shrink:0}' +
         '@media(min-width:560px){.sg-badges{flex-direction:row;gap:24px}.sg-sep{width:1px;height:32px}}' +
         '@media(max-width:559px){.sg-badges{flex-direction:column;gap:16px}.sg-sep{width:32px;height:1px}}' +
         '.sg-qr{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:80px}' +
-        '.sg-qr-card{background:var(--white,#F0EDE8);border-radius:12px;padding:10px;line-height:0}' +
+        '.sg-qr-card{background:var(--white,#F3F3F4);border-radius:12px;padding:10px;line-height:0}' +
         '.sg-qr-card img{width:128px;height:128px}' +
-        '.sg-scan{color:var(--gray2,#555);font-size:13px}' +
+        '.sg-scan{color:var(--gray2,#54575C);font-size:13px}' +
       '</style>' +
       '<div class="sg-wrap">' +
         '<div class="sg-hero">' +
-          '<div class="sg-wm"><span style="color:var(--white,#F0EDE8)">Otro</span><span style="color:var(--amber,#F59E0B)">festiv</span></div>' +
+          '<div class="sg-wm"><span style="color:var(--white,#F3F3F4)">Otro</span><span style="color:var(--amber,#F59E0B)">festiv</span></div>' +
           '<div class="sg-sub">' + sub + '</div>' +
         '</div>' +
         '<div class="sg-badges">' + badgeA + '<div class="sg-sep"></div>' + badgeG + '</div>' +
@@ -4173,12 +4175,12 @@ setTimeout(function(){
           '<div class="sg-qr-card"><img src="/assets/store/qr-get.svg" alt="QR"></div>' +
           '<div class="sg-scan">' + scan + '</div></div>' : '') +
       '</div>';
-    document.body.style.background = '#0B0A08';
+    document.body.style.background = '#000000';
     // Landing limpia: neutralizar el marco 960px del layout desktop de la app
     // (bordes laterales + max-width del body) que la landing heredaría.
     document.body.style.border = 'none';
     document.body.style.maxWidth = 'none';
-    document.documentElement.style.background = '#0B0A08';
+    document.documentElement.style.background = '#000000';
   }
   // v2: la landing exige confirmación positiva DOBLE (navegador confirmado arriba
   // + flag storeGate===true legible). Fetch fallido o flag ausente → APP.
