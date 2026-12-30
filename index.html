@@ -126,6 +126,7 @@ window.sentryOnLoad = function() {
 .ag-excl-city[open] .excl-city-chev{transform:rotate(90deg)}
 .excl-city-sub{padding:var(--sp-2) 0 var(--sp-1)}
 /* Lo que no se puede agendar no grita: las filas van atenuadas. */
+.ag-excl-block .int-item{border-bottom:none}
 .ag-excl-city .int-item{opacity:.7}
 
 
@@ -692,7 +693,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .opc b{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
 .opc small{font-size:var(--t-sm);color:var(--gray)}
 .hoja .cancel{margin-top:var(--sp-2)}
-.conflict-modal-btn.alt{background:none;border:1px solid var(--bdr);color:var(--gray)}
+.conflict-modal-btn.alt{background:var(--bdr);border:1px solid transparent;color:var(--white-60)}
 
 /* ── Toast ── */
 .prio-toast svg{flex:none}
@@ -926,7 +927,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .suggestion-title{font-size:var(--t-base);color:var(--white);font-weight:var(--w-bold)}
 .suggestion-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-top:2px;line-height:1.35}
 .suggestion-sec{font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:var(--sp-1);letter-spacing:.2px;text-wrap:balance}
-.suggestion-add{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);cursor:pointer;font-family:var(--font);transition:background var(--tr-base),color var(--tr-base);white-space:nowrap;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:fit-content;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:3px}
+.suggestion-add{background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);cursor:pointer;font-family:var(--font);transition:background var(--tr-base),color var(--tr-base);white-space:nowrap;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:fit-content;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:3px}
 .suggestion-add:hover{border-color:var(--amber);color:var(--amber)}
 
 /* ── Strip de prioridades ── */
@@ -1362,7 +1363,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .excl-reason{font-size:var(--t-sm);color:var(--gray)}
 .excl-reason.conflict{display:flex;gap:var(--sp-1);margin-bottom:var(--sp-2);line-height:1.4;text-wrap:pretty}
 .excl-reason.conflict svg{flex:none;width:12px;height:12px;margin-top:2px;color:var(--amber)}
-.excl-include-btn{flex-shrink:0;height:28px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:var(--r-pill);border:1px solid var(--bdr);background:none;color:var(--gray);font-size:var(--t-xs);font-weight:var(--w-bold);font-family:var(--font);cursor:pointer;white-space:nowrap;transition:border-color var(--tr-base),color var(--tr-base);-webkit-tap-highlight-color:transparent}
+.excl-include-btn{flex-shrink:0;height:28px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:var(--r-pill);border:1px solid transparent;background:var(--bdr);color:var(--white-60);font-size:var(--t-xs);font-weight:var(--w-bold);font-family:var(--font);cursor:pointer;white-space:nowrap;transition:border-color var(--tr-base),color var(--tr-base);-webkit-tap-highlight-color:transparent}
 .poster-card:active{opacity:.85}
 /* Overlay de hora (Por Horario) */
 .poster-time{position:absolute;bottom:0;left:0;right:0;padding:20px 7px 6px;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,0) 100%);font-size:var(--t-icon);font-weight:var(--w-display);color:var(--amber);line-height:1;letter-spacing:-.3px}
@@ -1661,13 +1662,13 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pv-range::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;background:transparent}
 .pv-actions{padding:0 20px 44px;display:flex;gap:var(--sp-2)}
 .pv-btn-save{flex:2} /* anatomía: regla dueña */
-.pv-btn-later{flex:1;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer;white-space:nowrap}
+.pv-btn-later{flex:1;background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer;white-space:nowrap}
 .conflict-sheet-overlay{position:fixed;inset:0;background:var(--overlay-blur-72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:9180;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .conflict-sheet-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
 .conflict-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9181;transform:translateY(100%);transition:var(--sheet-out)}
 .conflict-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .conflict-handle{width:36px;height:4px;background:rgba(255,255,255,.1);border-radius:var(--r-handle);margin:12px auto 0}
-.conflict-hdr{padding:14px 20px 12px;border-bottom:1px solid var(--bdr-l)}
+.conflict-hdr{padding:14px 20px 0}
 .conflict-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white)}
 /* .cuenta — cuando el título ES la aritmética del veredicto (conflictAccount):
    frase de 2 líneas, tamaño de cuerpo; los <b> llevan el énfasis de los números. */
@@ -1676,9 +1677,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-title.cuenta i{font-style:italic}
 .conflict-sub{font-size:var(--t-base);color:var(--gray);margin-top:var(--sp-1)}
 .conflict-arena{max-height:56vh;overflow-y:auto;padding:var(--sp-4) var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-3)}
-.conflict-card{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-radius:var(--r);border:1px solid var(--bdr);background:var(--surf-3)}
-.conflict-card.incoming{border-color:var(--amber-30);background:var(--amber-10)}
-.conflict-card.existing{border-color:var(--bdr);background:var(--surf-3)}
+.conflict-card{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-radius:var(--r);background:var(--card-b)}
+.conflict-card.incoming{background:var(--amber-12)}
 .conflict-poster{width:32px;height:48px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--white-05)}
 .conflict-card.incoming .conflict-poster{background:var(--amber-12)}
 .conflict-card.existing .conflict-poster{background:var(--white-05)}
@@ -1688,9 +1688,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
 .conflict-card.existing .conflict-name{opacity:1}
 .conflict-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
-.conflict-vs{display:flex;align-items:center;gap:10px}
-.conflict-vs-line{flex:1;height:1px;background:var(--bdr-l)}
-.conflict-vs-lbl{font-size:var(--t-label);font-weight:var(--w-display);color:var(--gray);letter-spacing:2px}
 .conflict-actions{padding:4px 20px 44px;display:flex;flex-direction:column;gap:var(--sp-2)}
 .conflict-btn-replace{width:100%} /* anatomía: regla dueña */
 /* «Ir a las dos» (25 sep 2026): una decisión, no una acción cualquiera — filete ámbar. */
@@ -1700,7 +1697,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .salir-bar i{background:var(--white)}.salir-bar s{background:var(--red)}
 .mp-salida{display:inline-flex;align-items:center;margin-left:var(--sp-1);font-size:var(--t-xs);font-weight:var(--w-bold,700);color:var(--white);background:var(--surf-2);border:none;border-radius:var(--r-pill);padding:1px var(--sp-2);cursor:pointer;font-family:var(--font)}
 .mplan-wk-tail{position:absolute;left:5px;width:40%;background:var(--surf-2);pointer-events:none}
-.conflict-btn-keep{width:100%;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer} /* color unificado al secundario (--gray) */
+.conflict-btn-keep{width:100%;background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer} /* color unificado al secundario (--gray) */
 .conflict-btn-cancel{width:100%} /* anatomía: regla CANCEL canónica */
 
 .prio-limit-overlay{position:fixed;inset:0;background:var(--overlay-blur-75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
@@ -1725,7 +1722,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    el ritmo o el gris, cambia en las dos. Declararla otra vez con otro nombre
    habría sido la variante gris número 90 — que es justo lo que [dato-linea] frena. */
 .prio-limit-when,.plan-confirm-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
-.prio-limit-swap{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:5px 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;transition:all var(--tr-base)}
+.prio-limit-swap{background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:5px 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;transition:all var(--tr-base)}
 .prio-limit-swap:active{border-color:var(--amber-30);color:var(--amber);background:var(--amber-10)}
 .prio-limit-cancel{width:calc(100% - 40px);margin:8px 20px 44px;display:block;text-align:center} /* anatomía: regla CANCEL canónica */
 .plan-confirm-overlay{position:fixed;inset:0;background:var(--overlay-55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
@@ -1733,8 +1730,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .plan-confirm-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9201;padding:8px 20px 44px;display:none;transition:var(--sheet-out)}
 .plan-confirm-sheet.open{display:block;transform:translateY(0);transition:var(--sheet-in)}
 .plan-confirm-handle{width:36px;height:4px;background:rgba(255,255,255,.12);border-radius:var(--r-handle);margin:12px auto 20px}
-.plan-confirm-row{display:flex;align-items:center;gap:var(--sp-btn);margin-bottom:18px}
-.plan-confirm-ico{width:48px;height:48px;background:var(--green-10);border:1px solid var(--green-30);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.plan-confirm-row{display:flex;align-items:center;gap:var(--sp-3);margin-bottom:18px}
+.plan-confirm-ico{width:56px;height:48px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .plan-confirm-title{font-size:var(--t-md);font-weight:var(--w-display);color:var(--white);letter-spacing:-.02em}
 .plan-confirm-sub{font-size:var(--t-base);color:var(--gray);margin-top:3px}
 /* Anatomía canónica de fila de obra (2 sep 2026). Auditado: de las SEIS listas
@@ -1849,7 +1846,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 .pel-sheet-lb{display:inline-flex;align-items:center;gap:6px;margin-top:var(--sp-4);text-decoration:none}
 .pel-sheet-lb-text{font-size:var(--t-sm)}
-.pel-sheet-remove-plan{width:100%;margin-top:var(--sp-2);background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1)}
+.pel-sheet-remove-plan{width:100%;margin-top:var(--sp-2);background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1)}
 .pel-sheet-corto-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-2) 0;border-bottom:1px solid var(--bdr-l);cursor:pointer;transition:background var(--tr-base);border-radius:var(--r-sm);margin:0 -6px;padding-left:6px;padding-right:6px}
 .pel-sheet-corto-item:last-child{border-bottom:none}
 
@@ -1920,7 +1917,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .av-sep{font-size:var(--t-sm);color:var(--gray2)}
 .av-add-btn{background:var(--amber-10);border:1px solid var(--amber-30);border-radius:var(--r-pill);color:var(--amber);font-size:var(--t-sm);font-weight:var(--w-semi);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:background var(--tr-base)}
 .av-add-btn:hover{background:var(--amber-20)}
-.av-plus-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap}
+.av-plus-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-size:var(--t-sm);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap}
 .av-plus-btn:hover{border-color:var(--amber);color:var(--amber)}
 .av-full-btn{background:none;border:1px solid var(--red-12);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap}
 .av-full-btn:not(.on)::first-letter{color:var(--red);opacity:.6}
@@ -1932,10 +1929,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    ─────────────────────────────────────────────────────
    PRIMARIO   regla dueña única (abajo): amber sólido, negro, pill,
               --sp-btn, t-base w-bold, hover .88 — 9 clases suscritas
-   SECUNDARIO outline pill 1px --bdr, texto --gray w-semi
+   SECUNDARIO pill relleno --bdr sin contorno, texto --white-60 w-semi
               (.checkin-btn, .pv-btn-later, .conflict-btn-keep…)
               variante amber-soft: --amber-10 + --amber-30 (.av-add-btn)
-   TERCIARIO  outline pill compacto, --gray, t-sm/t-xs
+   TERCIARIO  el mismo relleno, compacto, t-sm/t-xs
               (.suggestion-add, .mplan-bottom-btn, .av-plus-btn…)
    CANCEL     regla dueña única: texto --gray t-sm w-semi, sin caja
    ESTADO     activo = clase .on ÚNICA (nunca .active/.selected)
@@ -1960,7 +1957,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .empty-state-cta{padding-left:var(--sp-6);padding-right:var(--sp-6)} /* pill inline: ancho por padding-x (post-dueña por cascada) */
 /* «Ver Mi Plan» ya es el primario: «Ver opciones» queda de secundario. Con resultado, Recalcular va en el titular */
 .res-titular{flex:1 1 0;min-width:0;text-wrap:balance}
-.dato-resultado .recalc{width:auto;margin-left:auto;position:relative;background:none;color:var(--gray);min-height:30px;padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-thin)}
+.dato-resultado .recalc{width:auto;margin-left:auto;position:relative;background:var(--bdr);box-shadow:none;color:var(--white-60);min-height:30px;padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-thin)}
 .dato-resultado .recalc::after{content:'';position:absolute;inset:-9px}
 .av-calc-wrap .empty-state-cta{width:100%;margin:0 0 var(--sp-3)}
 .av-calc-wrap{position:sticky;bottom:0;background:var(--bg);padding:var(--sp-3) 0 var(--sp-2);margin-top:0}
@@ -2054,7 +2051,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-div{height:1px;background:var(--bdr)}
 .mplan-foot{display:flex;border-top:1px solid var(--bdr);margin-top:var(--sp-3)}
 .mplan-foot-btn{flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:5px;height:44px;background:none;border:none;color:var(--gray);font-size:var(--t-caption);font-weight:var(--w-semi);font-family:var(--font);cursor:pointer;transition:color var(--tr-base);white-space:nowrap;letter-spacing:.2px}
-.mplan-foot-btn+.mplan-foot-btn{border-left:1px solid var(--bdr)}
 /* Diario — anatomía ÚNICA del muro (revisión depto. de diseño, 18 ago):
    sección y overlay comparten póster (4 col), label de día, estrellas bajo el
    afiche y el ojo. La sección recorta (cap 8); el overlay completa. */
@@ -2117,7 +2113,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .checkin-opt-info{flex:1;min-width:0}
 .checkin-opt-time{font-size:var(--t-sm);color:var(--amber);font-weight:var(--w-semi)}
 .checkin-opt-title{font-size:var(--t-base);color:var(--white);margin-top:2px;line-height:1.3}
-.checkin-opt-add{position:relative;color:var(--amber);border-color:var(--amber-30)}
+.checkin-opt-add{position:relative;color:var(--amber)}
 .checkin-opt-add::after{content:'';position:absolute;inset:-12px -8px} /* 44px para el dedo sin agrandar la pastilla */
 .checkin-opt-venue{font-size:var(--t-sm);color:var(--gray);margin-top:1px}
 .mplan-wk-hline{position:absolute;left:0;right:0;height:0.5px;background:var(--bdr-l);pointer-events:none}
@@ -3894,7 +3890,6 @@ setTimeout(function(){
         <div class="conflict-when" id="cs-incoming-when"></div>
       </div>
     </div>
-    <div class="conflict-vs"><div class="conflict-vs-line"></div><div class="conflict-vs-lbl">vs</div><div class="conflict-vs-line"></div></div>
     <div class="conflict-card existing">
       <img class="conflict-poster" id="cs-existing-poster" src="" alt="" loading="lazy">
       <div style="flex:1;min-width:0">
@@ -3929,7 +3924,7 @@ setTimeout(function(){
   <div class="plan-confirm-handle"></div>
   <div class="plan-confirm-row">
     <div class="plan-confirm-ico">
-      <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+      <svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
     </div>
     <div>
       <div class="plan-confirm-title" id="plan-confirm-title" data-i18n="plan_listo">¡Tu Plan está listo!</div>
