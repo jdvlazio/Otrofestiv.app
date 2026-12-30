@@ -258,7 +258,7 @@ export function tituloHTML(x,cola=''){
 const _plano=x=>String(x||'').replace(/\u00a0/g,' ').trim().toLowerCase();
 export const seccionFila=f=>_plano(_secLabel((f&&f.section)||''))===_plano(f&&parseProgramTitle(f.title).displayTitle)?'':_secDosCol(_secLabelFull((f&&f.section)||''));
 // El emoji va en su columna: el segundo renglón arranca bajo el texto, no bajo el emoji.
-const _secDosCol=s=>{ const m=s.match(/^(\S*\p{Extended_Pictographic}\S*|\p{RI}{2}) (.+)$/u); return m?`<span class="sec-fila"><span>${m[1]}</span> <span>${tituloCortes(m[2])}</span></span>`:tituloCortes(s); };
+export const _secDosCol=s=>{ const m=s.match(/^(\S*\p{Extended_Pictographic}\S*|\p{RI}{2}) (.+)$/u); return m?`<span class="sec-fila"><span class="sec-emo">${m[1]}</span> <span>${tituloCortes(m[2])}</span></span>`:tituloCortes(s); };
 
 // Escape XML único para todo texto que va dentro de un <text> de SVG data-URI
 // (pósters generativos). Sin esto, un '&' (ej. "Apertura & Galas" / "Reunions &
