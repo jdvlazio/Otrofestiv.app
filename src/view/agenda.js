@@ -1,6 +1,6 @@
 // ── src/view/agenda.js ────────────────────────────────────────────────────────
 // p8 Step 6f — Render de agenda + miplan (selección/planner/Mi Plan).
-// 18 fns. Closure AST = 20 (incl. emptyState/emptyStateHero/DAYS → helpers.js).
+// 18 fns. Closure AST = 20 (incl. emptyState/DAYS → helpers.js).
 // View-state lets (_activeMiPlanFilm/_expandedFilm/activeMiPlanDay/miPlanViewStart/
 // _ctaRemovedVisible) viven en main.js, leídos/escritos vía STATE
 // BRIDGE (globalThis) — patrón 6c (D-6F-1). Roster (FILMS/watchlist/...) idem.
@@ -13,8 +13,9 @@ import { datosFila, sedeFila,
   ICONS, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress
 } from './components.js';
 import { familiaActividad, CLASE_BOLETA } from './actividades.js';
+import { emptyStateHero, asentarVacio } from './vacios.js';
 import {
-  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, getFilmPoster, getFilmPosterUntitled, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
+  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, getFilmPoster, getFilmPosterUntitled, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
  tituloCortes, tituloHTML, tituloPartes, tituloFrase, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
@@ -62,7 +63,7 @@ export function renderAgenda(){
       const {filmRatings}=state.snapshot();
       const _wl=[...new Set([...watchlist,...effectiveWatched()])]; // lo marcado cuenta aunque nunca fuera interés
       if(!_wl.length){
-        view.innerHTML=_vacioFin();
+        view.innerHTML=emptyStateHero(ICONS.eye,t('empty_fin'),t('empty_fin_sub'),t('plan_ir_programa'),'mnav-cartelera');
         return;
       }
       const _row=(title,seen)=>{
@@ -132,12 +133,13 @@ export function renderAgenda(){
   } else {
     // ── Planear: stepper de progreso + prio strip + disponibilidad + opciones ──
     if(festivalEnded()){
-      // Post-festival: Planear no tiene función — redirigir a Mi Plan
-      const _festNamePl=(FESTIVAL_CONFIG[_activeFestId]||{}).name||t('misc_festival_default');
+      // Post-festival: Planear no tiene función. Con algo vivido manda a Mi Plan; sin
+      // nada, Mi Plan también está vacía: la salida es otro festival. Que terminó lo dice la banda.
       requestAnimationFrame(_fixStickyOffset);
       // Modo Recuerdo (RFC docs/RFC-modo-recuerdo.md): el planeador se retira
       // con gracia — copy de cierre con la voz del splash.
-      view.innerHTML=emptyStateHero(ICONS.sparkles,`${_festNamePl} ${t('plan_fest_terminado')}`,t('planear_descansa'),t('cta_mi_plan'),'mnav-miplan');
+      const _hay=effectiveWatched().size||savedAgenda?.schedule?.length;
+      view.innerHTML=emptyStateHero(ICONS.sliders,t('vacio_planear_fin'),t('vacio_planear_fin_sub'),..._hay?[t('cta_mi_plan'),'mnav-miplan']:[t('cta_otro_festival'),'festivales']);
       return;
     }
     const _progressHtml=(!savedAgenda||!savedAgenda.schedule||!savedAgenda.schedule.length)?renderFlowProgress(state,'planner'):'';
@@ -165,7 +167,7 @@ export function renderAgenda(){
     if(!pending.length&&!FILMS.some(f=>!screeningPassed(f))){
       const _fName=(FESTIVAL_CONFIG[_activeFestId]||{}).name||t('misc_festival_default');
       requestAnimationFrame(_fixStickyOffset);
-      view.innerHTML=emptyStateHero(ICONS.sparkles,`${_fName} ${t('plan_fest_terminado')}`,
+      view.innerHTML=emptyStateHero(ICONS.sliders,`${_fName} ${t('plan_fest_terminado')}`,
         t('planear_descansa'),t('cta_mi_plan'),'mnav-miplan');
       return;
     }
@@ -1194,8 +1196,6 @@ export function renderPrioStrip(state, opts={}){
   </div>`;
 }
 
-// Festival terminado y nada marcado: ya no hay Plan que armar, queda el Diario (Intereses y Mi Plan).
-const _vacioFin=()=>emptyStateHero(ICONS.eye,t('empty_fin'),t('empty_fin_sub'),t('plan_ir_programa'),'mnav-cartelera');
 export function renderFilmListHTML(state){
   const {FILMS, filmRatings, PRIO_LIMIT, prioritized, savedAgenda, watchlist} = state.snapshot();
   const vistas=yaVistas(); // también lo de tu Plan que ya terminó, como la ficha
@@ -1460,7 +1460,7 @@ function _renderSavedAgendaHTML(state, consensus){
     // «Tu festival» (#1055): compartir sube debajo del recorrido, antes del Diario.
     if(_recap||_vivido) return`<div class="saved-agenda">${_recap}${_shareBtn}${_invita}${_hero}${_vivido}</div>`;
     // Sin vistas NI plan: empty state canónico
-    return _vacioFin();
+    return emptyStateHero(ICONS.bookOpen,t('vacio_diario'),t('vacio_diario_sub'),t('plan_ir_programa'),'mnav-cartelera');
   }
   // El vacío manda al primer lugar donde SE PUEDE hacer algo, no al siguiente
   // nodo del grafo (2 sep 2026). Sin intereses, Planear también está vacío y su
@@ -2323,6 +2323,7 @@ export function getSuggestions(){
 
 
 export function _fixStickyOffset(){
+  asentarVacio();
   const tb=document.querySelector('.topbar');
   if(!tb) return;
   const isMobile=window.innerWidth<768;

@@ -22,12 +22,14 @@ test('CN2 — en la ficha de lo que falta sigue mandando «Interés»', async ({
   await page.locator('#pel-prio-btn').click();
   await expect(page.locator('#pel-wl-btn')).toHaveClass(/btn-primary/);
 });
-test('CN3 — festival terminado y sin marcas: Intereses y Mi Plan invitan a marcar, no a planear', async ({ page }) => {
+test('CN3 — festival terminado y sin marcas: cada pestaña dice lo suyo, sin invitar a planear', async ({ page }) => {
   await enterFestival(page, 'olhar2026');
-  for (const tab of ['mnav-seleccion', 'mnav-miplan']) {
+  for (const [tab, titulo, sub] of [['mnav-seleccion', 'Marcá lo que viste.', 'Con eso se arma tu Diario.'],
+    ['mnav-planner', 'El planeador descansa.', 'Se activa con tu próximo festival.'],
+    ['mnav-miplan', 'Tu Diario aparece aquí.', 'Marcá lo que viste para armarlo.']]) {
     await page.locator('#' + tab).click();
-    await expect(page.locator('#ag-view .empty-state-title')).toHaveText('Marcá lo que viste.');
-    await expect(page.locator('#ag-view .empty-state-sub')).toHaveText('Con eso se arma tu Diario.');
+    await expect(page.locator('#ag-view .empty-state-title')).toHaveText(titulo);
+    await expect(page.locator('#ag-view .empty-state-sub')).toHaveText(sub);
   }
 });
 for (const w of [390, 360]) test(`CN4 — en el buscador la sección sale entera (${w})`, async ({ page }) => {
@@ -37,13 +39,12 @@ for (const w of [390, 360]) test(`CN4 — en el buscador la sección sale entera
   await expect(page.locator('.search-item-meta', { hasText: 'Documental' }).first()).toBeVisible();
   expect(await page.evaluate(() => [...document.querySelectorAll('.search-item[data-title] .search-item-meta')].filter(e => e.scrollWidth > e.clientWidth + 1).length)).toBe(0);
 });
-for (const w of [390, 360]) test(`CN5 — Planear vacío: cada frase en su renglón (${w})`, async ({ page }) => {
+for (const w of [390, 360]) test(`CN5 — Planear vacío: el texto cabe en un renglón (${w})`, async ({ page }) => {
   await page.setViewportSize({ width: w, height: 800 });
   await enterFestival(page, 'biff2026', BIFF);
   await page.locator('#mnav-planner').click();
-  const s = page.locator('.empty-state-sub', { hasText: 'Agregá lo que' }); await expect(s).toBeVisible();
-  const r = await s.evaluate(e => { const n = e.firstChild, i = n.textContent.indexOf('Cuando'), y = (a, b) => { const g = document.createRange(); g.setStart(n, a); g.setEnd(n, b); return g.getClientRects()[0].top; }; return { primera: y(0, 1), antes: y(i - 3, i - 2), cuando: y(i, i + 1), fin: y(n.textContent.length - 1, n.textContent.length) }; });
-  expect(r.antes).toBe(r.primera); expect(r.cuando).toBeGreaterThan(r.primera); expect(r.fin).toBe(r.cuando);
+  const s = page.locator('.empty-state-sub', { hasText: 'Cuando tengas' }); await expect(s).toBeVisible();
+  expect(await s.evaluate(e => { const g = document.createRange(); g.selectNodeContents(e); return g.getClientRects().length; })).toBe(1);
 });
 test('CN6 — festival terminado: lo marcado sin interés previo aparece en Intereses', async ({ page }) => {
   await enterFestival(page, 'olhar2026');

@@ -883,7 +883,6 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .fest-postponed-banner{display:flex;align-items:flex-start;gap:var(--sp-2);
   padding:var(--sp-3) var(--sp-4);background:var(--surf-2);border-bottom:1px solid var(--bdr-l)}
 #fest-ended-banner .notice-banner-text{margin-top:0}
-body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .fest-postponed-banner .notice-banner-label{color:var(--amber)}
 .fest-postponed-link{display:inline-block;margin-top:4px;font-size:var(--t-xs);
   color:var(--amber);text-decoration:none;font-weight:var(--w-semi);letter-spacing:.3px}
@@ -1066,13 +1065,9 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .av-fila.vacia .av-fila-valor svg{width:13px;height:13px}
 .av-fila.vacia .av-plus-btn{padding-top:var(--sp-2);padding-bottom:var(--sp-2);position:relative}
 .av-fila.vacia .av-plus-btn::after{content:'';position:absolute;inset:-9px}
-/* min-height: llena la banda visible (100dvh − chrome ~128px − nav ~72px) para que
-   justify-content:center centre el contenido verticalmente en vistas 100%-vacías
-   (Intereses/Planear/Mi Plan) en vez de pegarlo arriba con la mitad inferior muerta.
-   dvh (no vh) por el contrato responsive. En pantallas cortas el contenido excede el
-   floor y degrada a alto natural sin overflow. Solo aplica a -hero (empties de vista
-   completa); .empty-state inline —búsqueda, "plan cubierto"— queda intacto. */
-.empty-state-hero{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:var(--sp-7) var(--sp-5);gap:var(--sp-2);min-height:calc(100dvh - 200px)}
+/* Pantalla completa vacía: la ALTURA la pone asentarVacio() (src/view/vacios.js), igual en
+   las tres pestañas y en todos los momentos del festival. El padding de aquí es el piso. */
+.empty-state-hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:var(--sp-7) var(--sp-5) 0;gap:var(--sp-2)}
 .empty-state-icon{color:var(--amber-60);display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-1)}
 .empty-state-icon svg{width:20px;height:20px}
 .empty-state-hero .empty-state-icon svg{width:24px;height:24px}

@@ -92,7 +92,7 @@ import {
 import {
   _posterStyle, getPosterSrc, getFilmPoster, getCortoItemPoster, _getItemPoster, _isEditorialPoster, _posterThumb, isNowShowing, isToday, vcfg, sala, travelWarn, mplanEndStr, mplanBlockType, dayChip, dayLabel, _lblLocalized, durFmt, flagFmt, _langDates, _mkCortoItemHtml, starsText, _dayChips, _metaBadges, _programaStack, _plistPosterHtml, DAY_SHORT_EN,
   setDayShort, setDayShortEn, setPosters, setCustomPosters,
-  emptyState, emptyStateHero, DAYS, venueLabel, ticketBadgeTarget,
+  emptyState, DAYS, venueLabel, ticketBadgeTarget,
 } from './view/helpers.js';
 
 // ── Step 6f: view/agenda.js — render de agenda+miplan (18 fns). ───────────────
@@ -651,7 +651,7 @@ const _isoToFlag = c  => c&&c.length===2 ? String.fromCodePoint(0x1F1E6+c.toUppe
    Usa siempre este helper para estados vacíos — nunca inline styles ni emojis
    icon: ICONS.* | title: string | sub: string (opcional)
 ══════════════════════════════════════════════════════ */
-// emptyState, emptyStateHero → src/view/helpers.js (Step 6f). Importados.
+// emptyState → src/view/helpers.js (Step 6f). Importados.
 
 /* ── Sistema de modales de confirmación ── */
 // showActionModal → src/view/feedback.js (Step 6b). Importado.
