@@ -804,6 +804,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
    con el aire caído abajo, que además engordaba el salto entre cabeceras.
    (Juan, 31 jul 2026) */
 .avisos-body{display:grid;grid-template-columns:max-content 1fr;column-gap:var(--sp-2);row-gap:var(--sp-2);align-items:baseline;padding:var(--sp-2) var(--sp-4) var(--sp-2) 0}
+.pel-sheet-inner .avisos-body{padding-block:var(--sp-4)} /* un aviso mide lo que una fila de función: 48 */
 .aviso-pill{font-size:var(--t-badge);font-weight:var(--w-display);letter-spacing:.5px;text-transform:uppercase;background:var(--amber-12);color:var(--amber);border-radius:var(--r-md);padding:2px 7px;white-space:nowrap;justify-self:start;font-family:var(--font)}
 .aviso-cual{white-space:nowrap}
 .aviso-txt{font-size:var(--t-caption);color:var(--white);line-height:1.4}
@@ -1587,6 +1588,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pel-sheet-screening>.pelicula-time{width:48px}
 .pel-sheet-screening .pelicula-ventana{margin-right:10px;padding:6px 0}
 .pel-sheet-screening .pelicula-venue{gap:var(--sp-2);padding:6px var(--sp-2) 6px 0}
+.blq-filas .pelicula-venue{padding-right:0} /* el corchete ya trae su aire */
 /* "En tu plan" — la fila es una boleta tenue, como en Mi Plan (28 dic 2026; antes una
    barra ámbar a la izquierda). Es un fondo que se sale 10px a los lados: no consume
    ancho, así que día, hora y sede siguen alineados con las demás filas. */

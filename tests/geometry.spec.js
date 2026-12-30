@@ -137,13 +137,15 @@ test('G02 — el grupo de sesiones comparte eje y no le roba ancho a la sede', a
     const g = document.querySelector('.blq');
     if (!g) return { err: 'no se dibujó el grupo' };
     const ctr = el => { const r = el.getBoundingClientRect(); return +(r.top + r.height / 2).toFixed(1); };
+    // ancho ÚTIL de la sede: sin el aire propio, que en el grupo lo pone el corchete
+    const util = el => +(el.getBoundingClientRect().width - parseFloat(getComputedStyle(el).paddingRight)).toFixed(1);
     const out = {
       filas: [...document.querySelectorAll('.blq .pel-sheet-screening')].map(e => +e.getBoundingClientRect().height.toFixed(1)),
       corchete: +document.querySelector('.blq-corchete').getBoundingClientRect().height.toFixed(1),
       ejeGrupo: ctr(g),
       ejeLink: ctr(document.querySelector('.blq-link')),
       ejeBtn: ctr(document.querySelector('.blk-add, .blk-quitar')),
-      sedeGrupo: +document.querySelector('.blq .pelicula-venue').getBoundingClientRect().width.toFixed(1),
+      sedeGrupo: util(document.querySelector('.blq .pelicula-venue')),
       // El RITMO se mide en padding, no en alto: el alto depende del contenido
       // (una sede con municipio ocupa dos líneas) y compararlo entre filas
       // distintas mide el texto, no el diseño. Primer borrador de este test:
@@ -155,7 +157,7 @@ test('G02 — el grupo de sesiones comparte eje y no le roba ancho a la sede', a
     openPelSheet(suelta.title, suelta);
     const fila = document.querySelector('.pel-sheet-screening');
     out.padNormal = getComputedStyle(fila).paddingTop;
-    out.sedeNormal = +fila.querySelector('.pelicula-venue').getBoundingClientRect().width.toFixed(1);
+    out.sedeNormal = util(fila.querySelector('.pelicula-venue'));
     out.normalTieneBoton = !!fila.querySelector('.suggestion-add');
     return out;
   });
