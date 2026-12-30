@@ -65,5 +65,5 @@ test('CA4 · Avisos: el nombre se corta entre palabras y conserva su número', a
 test('CA5 · Prioridades: la hoja usa el marcador, no la estrella de calificar', async ({ page }) => {
   await enterFestival(page, F, T);
   expect(await page.locator('#prio-limit-sheet svg polygon').count()).toBe(0);
-  expect(await page.locator('#prio-limit-sheet svg path[d^="m19 21"]').count()).toBe(2);
+  expect(await page.locator('#prio-limit-sheet svg path[d^="m19 21"]').count()).toBe(0);
 });

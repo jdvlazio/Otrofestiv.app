@@ -17,9 +17,8 @@ function hoja(d, cerrar) {
   // ocupa todo el ancho y, tocándolo, la quinta estrella daba 4.
   const tocar = e => { if (rango.disabled) return; const r = estrellas.getBoundingClientRect(); elegido = Math.min(5, Math.max(1, Math.ceil((e.clientX - r.left) / (r.width / 5)))); rango.value = elegido; marcar(); };
   const zona = el('div', { className: 'pv-stars-area', onpointerdown: e => { if (e.button) return; zona.setPointerCapture(e.pointerId); tocar(e); }, onpointermove: e => zona.hasPointerCapture(e.pointerId) && tocar(e) }, estrellas, rango);
-  const ojo = icono('check', 'pv-poster-check'); ojo.firstElementChild.setAttribute('width', 9); ojo.firstElementChild.setAttribute('height', 9); ojo.firstElementChild.setAttribute('stroke', 'var(--white)');
   return [el('div', { className: 'pv-rating-overlay open', onclick: cerrar }), el('div', { className: 'pv-rating-sheet open', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Votar', tabIndex: -1, onkeydown: e => { if (e.key === 'Escape' && !guardar.textContent.endsWith('…')) cerrar(); } }, el('div', { className: 'pv-handle' }),
-    el('div', { className: 'pv-header' }, el('div', { className: 'pv-poster-wrap' }, cara(d, 'pv-poster-img'), ojo),
+    el('div', { className: 'pv-header' }, el('div', { className: 'pv-poster-wrap' }, cara(d, 'pv-poster-img')),
       el('div', { className: 'mplan-ri' }, el('div', { className: 'ctx-eyebrow' }, icono('eye'), 'Vista'), el('h1', { className: 'pv-film-title' }, d.titulo),
         el('div', { className: 'pv-context' }, d.direccion), el('div', { className: 'pv-context' }, d.correo))),
     el('div', { className: 'pv-question' }, el('div', { className: 'pv-question-text' }, '¿Cuánto te gustó?'), pista),

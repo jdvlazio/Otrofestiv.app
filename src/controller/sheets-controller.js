@@ -25,7 +25,7 @@ import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
 import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin, simNow, _festNowMin } from '../domain/time.js';
-import { creditoDe, yaFue, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida, abiertaVigente } from '../domain/film.js';
+import { prioLiveCount, creditoDe, yaFue, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida, abiertaVigente } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
 // ── Velo del sheet: SIN driver JS (29 jul 2026 — DESIGN.md §8.4.1) ───────────
 // Vivía acá un driver rAF que pisaba radio+opacidad por frame. Medido en device
@@ -1059,18 +1059,13 @@ function confirmConflictReplace(){
 }
 
 export function openPrioLimit(newTitle){
-  // Eyebrow con contador
-  const eyebrow=document.getElementById('prio-limit-eyebrow-txt');
   const count=document.getElementById('prio-limit-count');
-  if(eyebrow) eyebrow.textContent=`${t('lbl_prioridades')} · ${PRIO_LIMIT}/${PRIO_LIMIT}`;
-  if(count) count.textContent=PRIO_LIMIT;
+  if(count) count.textContent=prioLiveCount();
   // i18n patches for static prio-limit elements
   const _yaTenes=document.getElementById('prio-limit-ya-tenes-txt');
   const _prioWord=document.getElementById('prio-limit-prio-word');
-  const _quieres=document.getElementById('prio-limit-quieres');
   if(_yaTenes) _yaTenes.textContent=t('plan_ya_tenes_prio');
   if(_prioWord) _prioWord.textContent=t('misc_prioridades');
-  if(_quieres)  _quieres.textContent=t('plan_quieres_prio');
 
   // Título de la nueva película
   const{displayTitle}=parseProgramTitle(newTitle);
@@ -1085,7 +1080,8 @@ export function openPrioLimit(newTitle){
     // function». La hoja del tope de prioridades no abría NUNCA —en todos los
     // festivales— y el usuario se pasaba del tope justo porque lo que debía
     // frenarlo se caía antes del classList.add('open'). Cubierto por [shadow-t].
-    const items=[...prioritized].map(_ttl=>{
+    // Solo las VIVAS: el cupo se cuenta sobre ellas (prioLiveCount) y cambiar una pasada no libera nada.
+    const items=[...prioritized].filter(x=>FILMS.some(fi=>fi.title===x&&!screeningPassed(fi))).map(_ttl=>{
       const{displayTitle:dt}=parseProgramTitle(_ttl);
       const f=FILMS.find(fi=>fi.title===_ttl&&!screeningPassed(fi));
       // Día con número (ver cs-incoming-when): esta lista muestra hasta PRIO_LIMIT

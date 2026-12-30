@@ -222,7 +222,7 @@ export function renderFestBar(cfg){
   // dejaba «3–12 2026», dos cifras pegadas. En español la fecha termina en mes
   // («3–12 SEP 2026») y se lee bien — no se toca una superficie ya aprobada.
   const _sep=(state.snapshot()._lang==='en')?' · ':' ';
-  if(_fd) _fd.textContent=' · '+_langDates(cfg)+(cfg.year&&!_postponed?_sep+cfg.year:'');
+  if(_fd) _fd.textContent=_langDates(cfg)+(cfg.year&&!_postponed?_sep+cfg.year:'');
 }
 
 export function renderPostponedBanner(cfg){

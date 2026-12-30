@@ -23,7 +23,7 @@ const botonCuenta = () => cuenta && el('button', { className: 'auth-btn signed-i
 export const encabezado = (festival, fechas) => el('header', { className: 'topbar' }, el('div', { className: 'hdr' },
   el('div', { className: 'hdr-top' }, el('div', { className: 'hdr-wordmark' }, 'Otro', el('span', {}, 'festiv')), botonCuenta()),
   festival && el('div', { className: 'hdr-fest-bar' }, el('div', { className: 'hdr-fest-selector' }, el('div', { className: 'hdr-fest-left' },
-    el('div', { className: 'hdr-fest-dot' }), el('div', { className: 'hdr-fest-namedate' }, el('span', { className: 'hdr-fest-name' }, festival)),
+    el('div', { className: 'hdr-fest-namedate' }, el('span', { className: 'hdr-fest-name' }, festival)),
     fechas && el('span', { className: 'hdr-fest-dates' }, fechas))))));
 export const vista = (...n) => el('div', { className: 'ag-view visible' }, ...n);
 export const seccion = (nombre, titulo, ...fin) => el('h2', { className: 'sec-hdr' }, dibujo(nombre), titulo, ...fin);

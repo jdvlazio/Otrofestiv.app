@@ -273,7 +273,7 @@ Dos componentes canónicos reemplazan las ~20 clases ad-hoc de encabezados
 | Clase | Rol | Anatomía |
 |---|---|---|
 | `.sec-hdr` | **Encabezado de sección** — abre una lista de ítems | **Estilo C (17 jul 2026)**: BANDA sólida full-bleed (surf-2 sobre página; card-b dentro de sheets/cards) + icono Lucide ámbar + label + badge opcional. Variante `.sm`: uppercase `--t-xs`. Slot `.hdr-end` (margin-left:auto) para controles. Los DÍAS y HORAS (saved-day-lbl, bandas de horario) van sin banda de sec-hdr: jerarquía posicional propia. |
-| `.ctx-eyebrow` | **Ceja** — corona un bloque/sheet con contexto | Icono pequeño + label uppercase, sin barra. Color por contexto vía scope del padre (`.pv-header`, `.conflict-hdr`, `.prio-limit-hdr`). |
+| `.ctx-eyebrow` | **Ceja** — corona un bloque/sheet con contexto | Icono pequeño + label uppercase, sin barra. Color por contexto vía scope del padre (`.pv-header`, `.conflict-hdr`). |
 
 **Regla de uso:** ¿abre una lista? → `sec-hdr`. ¿Corona un bloque/sheet? → `ctx-eyebrow`.
 
@@ -1090,7 +1090,7 @@ guardián que nadie sabe qué protege es uno que el próximo que toque
 | `[sheet-meta-legible]` | Lo que se lee para decidir o actuar (`.pel-sheet-flags-dur`, `.pel-sheet-metaline`, `.rating-title`, `.lugar-opt.escape`, `.c-lb-text`) nunca va en `--gray2`. El contraste pintado lo mide T166. |
 | `[aviso-antes-sinopsis]` | En `sheets-controller.js` y `agenda.js` el último `meta-banner` de cada bloque va ANTES de `pel-sheet-synopsis` (§8.4.4). |
 | `[poster-editorial-parity]` | El markup `c-film-thumb` nace solo en `view/helpers.js` (`itemPosterParts`/`_mkCortoItemHtml`): un solo póster propio en todas las superficies. |
-| `[poster-radio-unico]` | Todo selector con `poster`/`thumb` usa `var(--r-poster)`; los overlays encima del póster (`.poster-now`, `.poster-past-badge`, `.pv-poster-check`) llevan el suyo por nombre. |
+| `[poster-radio-unico]` | Todo selector con `poster`/`thumb` usa `var(--r-poster)`; los overlays encima del póster (`.poster-now`, `.poster-past-badge`) llevan el suyo por nombre. |
 | `[diary-poster-grid]` | `shareDiary` dibuja un muro de afiches: resuelve por obra y film, `drawImage`, tile de fallback `_sectionColor`, orden por calificación. |
 | `[responsive-contract]` | `backdrop-filter` pareado con `-webkit-`, cero `100vh` (usar `dvh`), y todo `.woff2` de `@font-face` existe en disco: el 404 hacía caer la fuente al fallback y divergían iOS/Android. |
 | `[keyart-write-once]` | Un `keyArt` publicado nunca se sobreescribe in-place (huellas en `assets/keyart/HUELLAS.txt`): el SW lo cachea para siempre; el de FICDEH se pisó cuatro veces con el mismo nombre. |

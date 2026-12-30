@@ -3330,7 +3330,7 @@ try:
     # Encima del póster, no el póster: conservan su radio propio.
     # La boleta con fotograma (31 oct) lleva DENTRO un marco de foto y las
     # muescas del troquel: son piezas del dibujo, no la superficie del póster.
-    _ENCIMA = {'.poster-now', '.poster-past-badge', '.pv-poster-check',
+    _ENCIMA = {'.poster-now', '.poster-past-badge',
                '.poster-ed .edb-foto', '.poster-ed .edb-muesca'}
     _malos = []
     # Hueco cazado el 18 ago: la regex exigía que el selector EMPEZARA con
