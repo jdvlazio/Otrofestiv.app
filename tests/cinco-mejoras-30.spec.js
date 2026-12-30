@@ -55,4 +55,6 @@ test('MT5 — «¿Cuándo NO podés ir?»: solo lo elegido lleva contorno', asyn
   const r = await page.evaluate(() => [...document.querySelectorAll('.av-day-chip,.av-type-btn')].map(e => ({ on: e.matches('.on'), sin: getComputedStyle(e).borderTopColor === 'rgba(0, 0, 0, 0)' })));
   expect(r.length).toBeGreaterThan(5); expect(r.some(x => x.on)).toBe(true);
   for (const x of r) expect(x.sin).toBe(!x.on);
+  // Sin contorno, pero con relleno: siguen siendo botones, no texto suelto.
+  expect(await page.locator('.av-type-btn:not(.on)').evaluate(e => getComputedStyle(e).backgroundImage)).toContain('gradient');
 });
