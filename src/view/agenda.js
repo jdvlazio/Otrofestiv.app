@@ -748,7 +748,7 @@ export function renderMiPlanCalendar(state){
           ${_voidFix}
           ${_sesionDeBloque(s)}
           ${_filaBoleta(s)}
-          ${(()=>{const _mf=FILMS.find(fi=>sameEntry(fi,s));if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length) return'';return`<button class="row-xs mplan-prog-toggle" data-action="toggleMplanProg">${t('label_programa')} ${ICONS.chevronR}</button>`;})()}
+          ${(()=>{const _mf=FILMS.find(fi=>sameEntry(fi,s));if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length) return'';return`<button class="row-xs mplan-prog-toggle" data-action="toggleMplanProg">${t('label_programa')} ${ICONS.chevronD}</button>`;})()}
         </div>
         <div class="col-end">
           ${isSeen
@@ -2107,7 +2107,7 @@ export function mkAgendaRow(s, mode='saved'){
   // Programa expandible (cortos con film_list): se renderiza en ambos modos
   // (saved Y scenario). El handler toggleMplanProg opera por DOM sibling
   // (.saved-item → .mplan-prog-list) y no depende del contexto Mi Plan.
-  const _progBtn=(()=>{const _mf=f;if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length)return'';return`<button class="row-xs mplan-prog-toggle" data-action="toggleMplanProg">${t('label_programa')} ${ICONS.chevronR}</button>`;})();
+  const _progBtn=(()=>{const _mf=f;if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length)return'';return`<button class="row-xs mplan-prog-toggle" data-action="toggleMplanProg">${t('label_programa')} ${ICONS.chevronD}</button>`;})();
   const _progList=(()=>{const _mf=f;if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length)return'';return`<div class="mplan-prog-list">${_mf.film_list.map((item,n)=>_mkCortoItemHtml(item,n,{section:_mf.section||''})).join('')}</div>`;})();
   // Layout: en Planear (scenario) la hora vive ARRIBA del título dentro de .saved-info
   // (jerarquía vertical: hora → título → venue). En Mi Plan (saved) la hora sigue como
