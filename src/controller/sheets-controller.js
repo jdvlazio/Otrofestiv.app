@@ -1893,12 +1893,9 @@ function checkPlanConflictsWithBlock(day, fromStr, toStr){
 }
 
 function invalidateCalcResult(){
-  // Called when availability changes — resets result prompt
-  const _wrap=document.getElementById('ag-result-wrap');
-  if(_wrap) _wrap.style.display='none';
-  const res=document.getElementById('ag-result');
-  if(!res){showAgView();return;}
-  res.innerHTML='';
+  // Cambió la disponibilidad: sin resultado, Planear se repinta entero, porque «Recalcular»
+  // vive en su titular y vaciar solo el resultado dejaba la pantalla sin botón (30 dic 2026).
+  showAgView();
 }
 
 export function savePVRating(){

@@ -20,6 +20,7 @@ import { _cutSalida, blockDuration, effectiveDuration, durationForTravel, screen
 import { screensConflict, isScreeningBlocked, screeningPlannable, plannableScreens, sortScreensByStrategy, computeScenarios } from '../domain/schedule.js';
 import { renderAgenda } from '../view/agenda.js';
 import {planCityVenues, planInputSignature} from '../view/helpers.js';
+import { escXML } from '../view/components.js';
 import { showToast } from '../view/feedback.js';
 import { t } from '../i18n/i18n.js';
 import { state } from '../state/state.js';
@@ -122,10 +123,17 @@ document.addEventListener('visibilitychange',function(){
   if(document.hidden&&_activeCalcWorker){
     _activeCalcWorker.terminate();
     _activeCalcWorker=null;
-    const btn=document.querySelector('.av-calc-btn');
-    if(btn){btn.disabled=false;btn.textContent=t('av_ver_opciones');}
+    renderAgenda(); // sin resultado: vuelve el botón de calcular
   }
 });
+
+// _errorCalc — el cálculo falló: se repinta (el botón vivía en el titular del resultado) y se dice por qué.
+function _errorCalc(msg){
+  renderAgenda();
+  const w=document.getElementById('ag-result-wrap'), r=document.getElementById('ag-result');
+  if(w) w.style.display='';
+  if(r) r.innerHTML=`<div class="ag-calc-prompt" style="color:var(--red)"><strong>${t('error_calcular')}</strong><br><code class="txt-xs">${escXML(msg)}</code></div>`;
+}
 
 // _planCityVenues — el set de sedes que el plan puede usar, derivado del filtro
 // de lugar ACTIVO reducido a ciudad (keepCityOnly: una sede concreta no restringe
@@ -155,7 +163,8 @@ export function runCalc(){
   const btn=document.querySelector('.av-calc-btn');
   const res=document.getElementById('ag-result');
   if(btn){btn.disabled=true;btn.textContent=t('plan_calculando');}
-  if(res) res.innerHTML=`<div class="ag-calc-prompt" style="opacity:.6">${t('plan_calculando_ops')}</div>`;
+  // Al recalcular, el resultado anterior queda en pantalla con el botón en «Calculando…»: sin salto.
+  if(res&&!res.contains(btn)) res.innerHTML=`<div class="ag-calc-prompt" style="opacity:.6">${t('plan_calculando_ops')}</div>`;
 
   // Build venue coords for Worker
   const _vcoords={};
@@ -174,7 +183,7 @@ export function runCalc(){
         worker.terminate();
         _activeCalcWorker=null;
         console.warn('[Worker] timeout — falling back to main thread');
-        _runCalcSync(btn,res);
+        _runCalcSync(btn);
       }
     },15000);
     // Web Worker path — non-blocking
@@ -188,7 +197,7 @@ export function runCalc(){
         cachedResult={scenarios,currentIdx:0,_algorithmCount:scenarios.length,_inputSnapshot:_snap};
         renderAgenda(); // re-render Planear → Estado 2 (corpus muta + strip resuelto + resultado)
       }else{
-        if(res) res.innerHTML=`<div class="ag-calc-prompt" style="color:var(--red)"><strong>${t('error_calcular')}</strong><br><code class="txt-xs">${e.data.error}</code></div>`;
+        _errorCalc(e.data.error);
       }
     };
     worker.onerror=function(err){
@@ -196,7 +205,7 @@ export function runCalc(){
       _activeCalcWorker=null;
       worker.terminate();
       console.warn('[Worker] error, falling back to main thread',err);
-      _runCalcSync(btn,res);
+      _runCalcSync(btn);
     };
     worker.postMessage({
       titles:_porPlanear(),
@@ -214,17 +223,17 @@ export function runCalc(){
     });
   }else{
     // Fallback: main thread con setTimeout
-    setTimeout(()=>_runCalcSync(btn,res),80);
+    setTimeout(()=>_runCalcSync(btn),80);
   }
 }
 
-function _runCalcSync(btn,res){
+function _runCalcSync(btn){
   try{
     const scenarios=computeScenarios(_porPlanear());
     cachedResult={scenarios,currentIdx:0,_algorithmCount:scenarios.length,_inputSnapshot:planInputSignature()};
     renderAgenda(); // re-render Planear → Estado 2 (corpus muta + strip resuelto + resultado)
   }catch(err){
-    if(res) res.innerHTML=`<div class="ag-calc-prompt" style="color:var(--red)"><strong>${t('error_calcular')}</strong><br><code class="txt-xs">${err.message}</code></div>`;
+    _errorCalc(err.message);
   }finally{
     if(btn){btn.disabled=false;btn.textContent=t('av_ver_opciones');}
   }

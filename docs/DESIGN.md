@@ -254,7 +254,7 @@ Valores **canónicos aprobados** por contexto:
 | `.saved-title` | **`font-size:var(--t-base); font-weight:var(--w-bold); color:var(--white)`** |
 | `.saved-venue` | **`font-size:var(--t-sm); font-weight:var(--w-thin); color:var(--gray)`**; `margin-top:2px` |
 | `.lb-poster`/`-ph` | `56×84; border-radius:var(--r-sm)` |
-| `.col-end` acciones | Cambiar (`.ag-fi-btn`, switch, gris) + **Intereses** (`.ag-fi-btn.wl`, corazón lleno, `color:var(--amber)`) |
+| `.col-end` acciones | Cambiar (`.ag-fi-btn`, switch, gris) + **Intereses** (`.ag-fi-btn.wl`, corazón lleno, `color:var(--amber)`). En las cards el ícono va **sin disco** (30 dic 2026); el toque sigue en 44 px |
 | `.ag-day-band` (day landmark) | Banda sólida `surf-2` a sangre, igual que el separador de horas de Programa (`.plist-time-hdr`): día en `t-label`/`w-bold`/ámbar con tracking `.1em`, `count-badge` a la derecha, y **`position:sticky`** — sin el sticky no ancla nada. `.first` con `margin-top:sp-3`. |
 | ~~`.ag-day-label`~~ | **Retirada el 18 ago 2026.** La reemplazó `.ag-day-band`; sus reglas quedaron huérfanas en el CSS (cero usos en `src/`) y esta tabla siguió documentándolas medio día — el doc describía una pantalla que ya no existía. |
 
@@ -274,6 +274,7 @@ Valores **canónicos aprobados** por contexto:
 | `.mplan-rvenue` | **`font-size:var(--t-sm); color:var(--gray)`** |
 | `.col-end` acción | Quitar (`.ag-fi-btn.del`, X) |
 | `.mplan-list-hdr` (day landmark) | `align-items:baseline; justify-content:space-between; padding:var(--sp-2) 0`; sin borde (Mi Plan muestra un solo día); nombre `t-md`/`w-semi`/`white` (`.mplan-day-name`) + `count-badge` |
+| `.count-badge.cb-neutral` | El número solo, en gris, sin anillo ni fondo (30 dic 2026). `cb-amber`/`cb-green` conservan su píldora: son estados |
 
 ### 2.6 · Mecánica del offset de 16px
 

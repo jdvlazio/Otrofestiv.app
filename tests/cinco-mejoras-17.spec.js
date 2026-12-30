@@ -23,9 +23,9 @@ for (const w of [390, 360]) test(`CS2 — con el resultado, Recalcular comparte 
   await page.evaluate(() => { ['Gabin', 'Cobarde', 'Papaya'].forEach(t => watchlist.add(t)); switchMainNav('mnav-planner'); showAgView(); });
   await pulsar(page, 'runCalc');
   const r = page.locator('.av-calc-btn.recalc'); await expect(r).toBeVisible();
-  const m = await page.evaluate(() => { const q = s => document.querySelector(s).getBoundingClientRect(); const a = q('.pre-resumen .dato-linea'), b = q('.av-calc-btn.recalc'), c = q('.av-plus-btn'); return { dy: Math.abs((a.top + a.bottom) / 2 - (b.top + b.bottom) / 2), pisa: a.right > b.left, der: Math.abs(b.right - c.right) }; });
+  const m = await page.evaluate(() => { const q = s => document.querySelector(s).getBoundingClientRect(); const a = q('.dato-resultado .res-titular'), b = q('.av-calc-btn.recalc'), c = q('.av-plus-btn'); return { dy: Math.abs((a.top + a.bottom) / 2 - (b.top + b.bottom) / 2), pisa: a.right > b.left, der: Math.abs(b.right - c.right) }; });
   // Con la cuenta larga, la cuenta parte renglón y el botón no se mueve de su lado.
-  const l = await page.evaluate(() => { const d = document.querySelector('.pre-resumen .dato-linea span'); d.textContent = '10 actividades por planear · 3 con prioridad · +2 sin hora fija'; const q = s => document.querySelector(s).getBoundingClientRect(); const a = q('.pre-resumen'), b = q('.av-calc-btn.recalc'); return { dy: Math.abs((a.top + a.bottom) / 2 - (b.top + b.bottom) / 2), pisa: a.right > b.left }; });
+  const l = await page.evaluate(() => { const d = document.querySelector('.dato-resultado .res-titular'); d.textContent = '10 actividades · 5 días · 2 de 3 prioridades'; const q = s => document.querySelector(s).getBoundingClientRect(); const a = q('.dato-resultado .res-titular'), b = q('.av-calc-btn.recalc'); return { dy: Math.abs((a.top + a.bottom) / 2 - (b.top + b.bottom) / 2), pisa: a.right > b.left }; });
   expect(l.dy).toBeLessThan(2); expect(l.pisa).toBe(false);
   expect(m.dy).toBeLessThan(2); expect(m.pisa).toBe(false); expect(m.der).toBeLessThan(1);
 });

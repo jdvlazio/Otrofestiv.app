@@ -17,7 +17,7 @@ const dia = async (page, d) => { await page.locator(`.dtab[data-day="${d}"]`).cl
 const arriba = page => page.evaluate(() => {
   const tope = document.querySelector('.topbar').getBoundingClientRect().bottom + document.getElementById('notices-banner').getBoundingClientRect().height;
   const h = document.elementFromPoint(40, tope + 6)?.closest('.plist-time-hdr');
-  return { hora: h?.textContent, hueco: h && Math.abs(Math.round(h.getBoundingClientRect().top - tope)), y: scrollY };
+  return { hora: h?.firstChild?.textContent, hueco: h && Math.abs(Math.round(h.getBoundingClientRect().top - tope)), y: scrollY };
 });
 
 test('HO1 — hoy a las 15:20 abre en las 16:00, y lo de antes sigue arriba', async ({ page }) => {
@@ -56,6 +56,6 @@ test('HO4 — cuando queda poco día, todo lo que falta se ve sin mover la lista
   await page.evaluate(d => { _simTime = d + 'T17:20:00-05:00'; }, HOY);
   await dia(page, HOY);
   const y = await page.locator('.plist-time-hdr:not([data-paso])').first().boundingBox();
-  expect(await page.locator('.plist-time-hdr:not([data-paso])').first().textContent()).toBe('18:00');
+  expect(await page.locator('.plist-time-hdr:not([data-paso])').first().textContent()).toMatch(/^18:00/);
   expect(y && y.y).toBeLessThan(500);
 });

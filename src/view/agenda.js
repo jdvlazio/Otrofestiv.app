@@ -13,7 +13,7 @@ import { datosFila, sedeFila,
   ICONS, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
 } from './components.js';
 import {
-  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
+  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, getFilmPoster, getFilmPosterUntitled, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
  tituloCortes, tituloHTML, tituloPartes, tituloFrase, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
@@ -27,7 +27,7 @@ import { storage } from '../storage/storage.js';
 // Es la ÚNICA dependencia view→controller permitida (fijada en validate.py [view-purity]).
 import { getConsensusMap } from '../controller/delays-cloud.js';
 import {
-  screeningPassed, screeningEnded, screeningNow, screeningQaOnly, blockDuration, delayedEndMin, _delayKey, delayMinOf, seCalifica, _endedStats, prioLiveCount, effectiveWatched, abiertaFase, abiertaVigente,
+  screeningPassed, screeningEnded, screeningNow, screeningQaOnly, blockDuration, delayedEndMin, _delayKey, delayMinOf, seCalifica, _endedStats, prioLiveCount, effectiveWatched, screeningBlockEndMin, abiertaFase, abiertaVigente,
   screeningEndDate, caida, nowMinDe, yaVistas,
 } from '../domain/film.js';
 import { sameEntry, funcionMovida,
@@ -202,6 +202,7 @@ export function renderAgenda(){
     // Pre-cálculo limpio: solo stepper + Disponibilidad + botón Calcular.
     // Stale + resumen post-cálculo viven en buildResultHTML.
     const _stale=!!cachedResult&&cachedResult._inputSnapshot!==planInputSignature();
+    const _conTitular=!!cachedResult&&!_stale&&!!(cachedResult.scenarios||[]).length; // ahí va «Recalcular»
     const resultContent=cachedResult
       ?buildResultHTML(cachedResult.scenarios)
       :'';
@@ -224,6 +225,7 @@ export function renderAgenda(){
           // calcular sin decir QUÉ iba a procesar. Insumo y pre-diagnóstico,
           // en texto — comunicar mejor sin agregar un solo control.
           if(!pending.length) return '';
+          const _fresco=_conTitular; // el titular del resultado ya cuenta lo que entró y lo que no
           // Lo que ya está en tu Plan no está «por planear»: se cuenta aparte.
           const _plan=new Set((savedAgenda?.schedule||[]).filter(s=>!caida(s)).map(s=>s._title));
           const _nP=pending.filter(x=>!_plan.has(x)).length, _ya=pending.length-_nP;
@@ -245,7 +247,7 @@ export function renderAgenda(){
             ?(_ev?'pre_actividad_planear':'pre_obra_planear')
             :(_ev?'pre_actividades_planear':'pre_obras_planear');
           const _yaTxt=_ya?t(_nP?'pre_ya_en_plan':_ev?(_ya===1?'pre_actividad_ya':'pre_actividades_ya'):_ya===1?'pre_obra_ya':'pre_obras_ya',{n:_ya}):'';
-          const _obras=`${[_nP?t(_clave,{n:_nP}):'',_yaTxt].filter(Boolean).join(' · ')}${_prio?t('pre_con_prio',{m:_prio}):''}${abiertas.length?` · ${t('pre_sin_hora_fija',{n:abiertas.length})}`:''}`;
+          const _obras=[_nP&&!_fresco?t(_clave,{n:_nP}):'',_yaTxt].filter(Boolean).join(' · ')+(_prio&&!_fresco?t('pre_con_prio',{m:_prio}):'')+(abiertas.length?` · ${t('pre_sin_hora_fija',{n:abiertas.length})}`:'');
           // La alerta vive SOLO antes de calcular (auditoría 18 ago): es un
           // PRE-diagnóstico —«esto va a costar»— y sobrevivía al cálculo, en
           // ámbar y con ícono, justo encima del resultado. Ahí se leía como «tu
@@ -255,11 +257,12 @@ export function renderAgenda(){
           // resultado en pantalla la explicación ya no es agregada: cada fila de
           // «No incluidas» dice la suya.
           const _aviso=(_cr&&!cachedResult)?`<span class="dato-alerta">${ICONS.alert} ${_cr===1?t('pre_cruce'):t('pre_cruces',{n:_cr})}</span>`:'';
+          if(_fresco&&!_obras) return '';
           return`<div class="pre-resumen">
-            <div class="dato-linea"><span>${_obras}</span>${_aviso}</div>
+            <div class="dato-linea"><span>${_obras.replace(/^ · /,'')}</span>${_aviso}</div>
           </div>`;
         })()}
-        <div class="av-calc-wrap">
+        ${_conTitular?'':`<div class="av-calc-wrap">
           ${(()=>{
             // Con un resultado en pantalla este botón deja de ser el paso
             // siguiente: el paso siguiente es confirmarlo («Usar este Plan»), y
@@ -281,12 +284,11 @@ export function renderAgenda(){
             // calcular. Ver opciones queda, secundario, para quien quiera rearmarlo.
             const _enPlan=new Set((savedAgenda?.schedule||[]).filter(s=>!caida(s)).map(s=>s._title));
             const _listo=!cachedResult&&pending.length>0&&pending.every(x=>_enPlan.has(x));
-            const _ya=(!!cachedResult&&!_stale)||_listo;
-            return`${_listo?`<button class="empty-state-cta" data-action="navTo" data-tab="mnav-miplan">${t('cta_mi_plan')}</button>`:''}<button class="av-calc-btn${_ya?' recalc':''}" data-action="runCalc">
+            return`${_listo?`<button class="empty-state-cta" data-action="navTo" data-tab="mnav-miplan">${t('cta_mi_plan')}</button>`:''}<button class="av-calc-btn${_listo||cachedResult&&!_stale?' recalc':''}" data-action="runCalc">
               ${cachedResult?t('av_recalcular'):t('av_ver_opciones')}
             </button>`;
           })()}
-        </div></div>
+        </div>`}</div>
       </div>
       <div class="ag-section${_stale?' stale':''}" id="ag-result-wrap"${cachedResult?'':' style="display:none"'}>
         <div id="ag-result">${resultContent}</div>
@@ -622,7 +624,7 @@ export function renderMiPlanCalendar(state){
         <div class="js-open-pel" data-title="${escXML(s._title||'')}" style="flex-shrink:0;cursor:pointer" data-stop="1">${_posterThumb(_mf||s,'lb-poster')}</div>
         <div class="mplan-ri">
           <div class="mplan-hora"><div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
-          <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:t('vas_cuando_quieras')}</div></div>
+          <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:(!_isPastRow&&abiertaFase(s,simNow())==='antes'?t('plan_hasta',{h:minToStr(screeningBlockEndMin(s))})+' · ':'')+t('vas_cuando_quieras')}</div></div>
           <div class="mplan-rtitle mp-event-title"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>
           <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
         </div>
@@ -909,7 +911,7 @@ export function renderContextualHeader(state, consensus){
     // que sí va (Juan, 26 dic 2026). La marca la lleva su fila.
     const{displayTitle:dt}=parseProgramTitle(next._title||'');
     const vc=vcfg(next.venue);
-    const src=getFilmPoster(next)||'';
+    const src=getFilmPosterUntitled(FILMS.find(f=>f.title===next._title)||next)||'';
     // REGLA — badge ctx-header: solo cuando aporta info específica que el eyebrow no tiene.
     //   ✅ "En X min"        — tiempo hasta inicio; eyebrow solo dice "Próxima función"
     //   ❌ "Ahora"           — redundante con eyebrow
@@ -1104,7 +1106,7 @@ export function renderContextualHeader(state, consensus){
       const safeT=(s._title||'').replace(/"/g,'&quot;').replace(/'/g,"&#39;");
       const stars=r?starsText(r):'';
       return`<div class="prio-chip-wrap js-open-pel" data-title="${escXML(f.title)}">
-        ${getFilmPoster(f)?_posterThumb(f,'prio-chip-poster'):`<div class="prio-chip-ph" aria-hidden="true">🎬</div>`}
+        ${getFilmPoster(f)?_posterThumb(f,'prio-chip-poster','lazy',true):`<div class="prio-chip-ph" aria-hidden="true">🎬</div>`}
         ${r?`<div class="prio-overlay-label">${stars}</div>`:''}
         ${!r?`<div class="prio-overlay-center">
           <button class="prio-star-pill" data-action="openPostViewRating" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-venue="${(s.venue||'').replace(/"/g,'&quot;')}" data-duration="${s.duration||''}" data-stop="1">★</button>
@@ -1699,7 +1701,7 @@ function renderDiarioSection(state){
   });
   if(!posters.length) return '';
   const MAX=6;
-  const tira=posters.slice(0,MAX).map((f,i)=>_afiche(f,'dw-strip-p').replace(' ',` style="${i?'margin-left:-20px;':''}z-index:${MAX-i}" `)).join('');
+  const tira=posters.slice(0,MAX).map((f,i)=>_afiche(f,'dw-strip-p',getFilmPoster(f)).replace(' ',` style="${i?'margin-left:-20px;':''}z-index:${MAX-i}" `)).join('');
   const resto=posters.length>MAX?`<span class="dw-strip-mas">+${posters.length-MAX}</span>`:'';
   return`<div class="diario-wrap">
     <div class="sec-hdr dw-band" data-action="openDiary">${ICONS.bookOpen} <span>${t('diary_eyebrow')}</span> <span class="count-badge cb-neutral">${_endedStats().totalWatched}</span><span class="hdr-end">${ICONS.chevronR}</span></div>
@@ -2035,12 +2037,12 @@ export function buildResultHTML(scenarios){
   const _prioDentro=_prioVivas.filter(x=>sc.schedule.some(s=>s._title===x)).length;
   const _prioTxt=!_prioVivas.length?''
     :_prioDentro===_prioVivas.length
-      ?` · ${t(_prioDentro===1?'res_prio_1':'res_prio',{n:_prioDentro})}`
-      :` · ${t('res_prio_de',{n:_prioDentro,tot:_prioVivas.length})}`;
+      ?t(_prioDentro===1?'res_prio_1':'res_prio',{n:_prioDentro})
+      :t('res_prio_de',{n:_prioDentro,tot:_prioVivas.length});
   let html=`${_staleBanner}<div class="ag-summary ag-summary-res">
-    <div class="dato-resultado">${hayEvento(sc.schedule,FILMS)
+    <div class="dato-resultado"><div class="res-titular">${datosFila([hayEvento(sc.schedule,FILMS)
       ?`${ok} ${ok!==1?t('misc_actividades'):t('misc_actividad')}`
-      :t(ok===1?'pre_obra':'pre_obras',{n:ok})} · ${_nDias===1?t('res_dia'):t('res_dias',{n:_nDias})}${_prioTxt}${_fuera}</div>
+      :t(ok===1?'pre_obra':'pre_obras',{n:ok}), _nDias===1?t('res_dia'):t('res_dias',{n:_nDias}), _prioTxt])}</div>${_stale?'':`<button class="av-calc-btn recalc" data-action="runCalc">${t('av_recalcular')}</button>`}${_fuera}</div>
     ${sc.incompatiblePriorities?(()=>{
       const pairs=sc.conflictingPriorityPairs||[];
       const pairMsg=pairs.length
@@ -2134,7 +2136,7 @@ export function mkAgendaRow(s, mode='saved'){
     <div class="saved-info">
       ${mode==='scenario'?_timeHTML:''}
       <div class="saved-title">${tituloHTML(displayTitle)}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
-      <div class="saved-venue">${sedeFila([vc2.short,sl,venueCity(s.venue)&&`<span class="plist-city">${venueCity(s.venue)}</span>`])}</div>
+      <div class="saved-venue">${datosFila([vc2.short,sl,venueCity(s.venue)&&`<span class="plist-city">${venueCity(s.venue)}</span>`])}</div>
       ${_sesionDeBloque(s)}
       ${_progBtn}
     </div>
