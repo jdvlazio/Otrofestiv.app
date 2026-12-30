@@ -774,7 +774,7 @@ export function renderPalmaresHTML(festId){
       <div class="palm-m${_clic(x)}">${_palmPoster(x,acc,true)}
         <div class="palm-wtx">${x.premio?`<div class="palm-premio">${escXML(x.premio)}</div>`:''}<div class="palm-mt">${escXML(tituloCortes(x.titulo))}</div>${x.autoria?`<div class="palm-autoria dato-linea">${escXML(x.autoria)}</div>`:''}</div></div>`).join('');
     return `<section class="palm-sec">
-      <div class="palm-cat" style="--c:${acc}"><span></span>${escXML(c.categoria)}</div>
+      <div class="palm-cat">${escXML(c.categoria)}</div>
       ${g}${c.menciones.length?`<div class="palm-row palm-mrow2"><span class="splash-rail-div palm-div-v" aria-hidden="true"><span class="srd-bar"></span><span class="srd-lbl">${t('palm_mencion_corto')}</span><span class="srd-bar"></span></span><div class="palm-ms">${m}</div></div>`:''}</section>`;
   }).join('');
   return cruce+secs;
