@@ -391,8 +391,7 @@ export function searchQuery(){
   const _row=(attrs,icon,label,meta)=>'<div class="search-item" role="button" '+attrs+'>'
     +'<div class="search-item-icon">'+icon+'</div>'
     +'<div class="search-item-info"><div class="search-item-title">'+_q(label)+'</div>'
-    +(meta?'<div class="search-item-meta">'+meta+'</div>':'')+'</div>'
-    +'<div class="search-item-arrow">›</div></div>';
+    +(meta?'<div class="search-item-meta">'+meta+'</div>':'')+'</div></div>';
   const _proba=()=>`<div class="search-section-hdr">${t('search_proba')}</div>`+_ejemplos().map(e=>_row(`data-action="searchUsar" data-texto="${_q(e.texto)}"`,e.icono,e.texto,e.meta)).join('');
   if(!q){
     const rec=storage.getBuscadas();
@@ -453,7 +452,6 @@ export function searchQuery(){
         +'<div class="search-item-meta">'+meta+'</div>'
         +(prox?'<div class="search-item-meta search-item-prox">'+_q(prox)+'</div>':'')
         +'</div>'
-        +'<div class="search-item-arrow">›</div>'
         +'</div>';
     }).join('');
   const _grp=(key,items)=>items.length?`<div class="search-section-hdr">${t(key)}</div>`+items.join(''):'';
