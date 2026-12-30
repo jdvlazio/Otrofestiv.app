@@ -28,6 +28,7 @@ import './state/viewstate.js';
 import { storage } from './storage/storage.js';
 import { onDomReady } from './util/ready.js';
 import { instalarSinInline } from './controller/sin-inline.js';
+import { instalarMesas } from './view/mesa-perezosa.js';
 import { report } from './telemetry.js';
 
 // ── Step 4: i18n.js (import — _I18N + t + _applyI18nDOM). _lang vive en state
@@ -393,7 +394,7 @@ document.addEventListener('click', function(e) {
     if (closeFn) closeFn();
   }
 });
-instalarSinInline(ACTION_REGISTRY, searchQuery);   // 3b. sin on*= en el HTML (CSP) — controller/sin-inline.js
+instalarSinInline(ACTION_REGISTRY, searchQuery); instalarMesas();   // 3b. sin on*= en el HTML (CSP) — controller/sin-inline.js
 // ── CONTROLLER LAYER END (p7c-1) ──────────────────────────────────────
 
 // ── i18n — sistema de traducción ─────────────────────────────────────────
