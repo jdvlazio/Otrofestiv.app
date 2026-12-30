@@ -16,7 +16,7 @@ export { tituloCortes, tituloHTML, tituloPartes, tituloFrase, obrasDeMas } from 
 export { _langDates };
 import { toMin, minToStr, durEstimada, simNow, simTodayStr, _festDate, _festNowMin } from '../domain/time.js';
 import { blockDuration, effectiveDuration, screeningBlockEndMin, screeningQaOnly , abiertaFase, _djb2, premiereBadgeKey, screeningPassed} from '../domain/film.js';
-import { _resolveVenue, travelMins } from '../domain/festival.js';
+import { _resolveVenue, travelMins } from '../domain/festival.js'; import { screensConflictReason } from '../domain/schedule.js';
 import { paisesEn } from '../domain/banderas.js'; import { state } from '../state/state.js';
 import { t } from '../i18n/i18n.js';
 
@@ -952,6 +952,7 @@ export function travelWarn(s1,s2){
   // effectiveDuration (incluye Q&A +30) — MISMO fin de función que screensConflict.
   const gap=toMin(s2.time)-(toMin(s1.time)+effectiveDuration(s1));
   if(gap<travel+10){
+    const r=screensConflictReason(s1,s2); if(r&&r.kind==='ciudad') return`${ICONS.alert}<span>${t('conflict_ciudad_plan',{cityPlan:r.cityFrom,time:minToStr(screeningBlockEndMin(s1)),cityFn:r.city})}</span>`;
     const _modo=FESTIVAL_TRANSPORT==='walking'?t('warn_a_pie'):FESTIVAL_TRANSPORT==='transit'?null:t('warn_en_carro');
     return`${ICONS.alert} ~${travel} min${_modo?' '+_modo:''} ${t('warn_entre_sedes')}`;
   }

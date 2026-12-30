@@ -1222,6 +1222,9 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
    que es el acento real de la fila. */
 .plist-city{font-size:inherit;color:var(--gray)}
 .sec-fila{display:flex;gap:var(--sp-1)}
+/* El emoji a plena luz y centrado con el primer renglón de su sección (29 dic). */
+.sec-emo{flex:none;color:var(--white);height:1lh;display:flex;align-items:center}
+.hora-fin{margin-left:var(--sp-2);font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray)}
 .plist-sec{text-wrap:balance;font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:2px;letter-spacing:.2px}
 .plist-heart{font-size:var(--t-icon);color:var(--amber);flex-shrink:0;cursor:pointer;padding:6px;border-radius:50%;transition:background var(--tr-base),transform 200ms cubic-bezier(.34,1.56,.64,1)/* bounce intencional */;display:flex;align-items:center;justify-content:center;align-self:center}
 /* Mi Plan — modo lista compacta */
@@ -1363,7 +1366,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    renglones y cada fila crecía ~20px — en una sección de 8, eso es scroll. 11px
    es el salto que se lee sin pagar la densidad. */
 .excl-reason{font-size:var(--t-sm);color:var(--gray)}
-.excl-reason.conflict{color:var(--amber-60);font-weight:var(--w-semi)}
+.excl-reason.conflict{display:flex;gap:var(--sp-1);margin-bottom:var(--sp-2);line-height:1.4;text-wrap:pretty}
+.excl-reason.conflict svg{flex:none;width:12px;height:12px;margin-top:2px;color:var(--amber)}
 .excl-include-btn{flex-shrink:0;height:28px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:var(--r-pill);border:1px solid var(--bdr);background:none;color:var(--gray);font-size:var(--t-xs);font-weight:var(--w-bold);font-family:var(--font);cursor:pointer;white-space:nowrap;transition:border-color var(--tr-base),color var(--tr-base);-webkit-tap-highlight-color:transparent}
 .poster-card:active{opacity:.85}
 /* Overlay de hora (Por Horario) */
@@ -2411,6 +2415,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    t-xs) se bajan a 11 para no quedar desproporcionados (antes 1.3–1.44× el
    texto). Los micro-arrows de navegación a 9. Guardián [icon-canon]. */
 .ctx-eyebrow svg{width:11px;height:11px;flex-shrink:0}
+.mplan-warn-row>span{color:var(--amber)}
 .mplan-warn-row svg{width:11px;height:11px;flex-shrink:0}
 .mplan-nav-day-arrow svg,.mplan-wk-col-arrow svg{width:9px;height:9px}
 .ctx-main-title{font-size:var(--t-md);font-weight:var(--w-display);color:var(--white);letter-spacing:-.2px;line-height:1.2;margin-bottom:3px}
@@ -3300,7 +3305,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .lugar-btn::after{content:'';position:absolute;inset:-12px -8px}
 .lugar-btn.on{color:var(--amber)}
 .sec-drop-hdr{padding:10px var(--sp-4) 4px;font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.8px;color:var(--gray2);text-transform:uppercase;pointer-events:none;user-select:none}
-.lugar-opt{display:flex;align-items:center;gap:var(--sp-2);padding:10px var(--sp-4);min-height:44px;box-sizing:border-box;cursor:pointer;font-size:var(--t-base);color:var(--gray);border-bottom:1px solid var(--bdr-l);transition:background var(--tr-base);white-space:nowrap}
+.lugar-opt{display:flex;align-items:center;gap:var(--sp-2);padding:10px var(--sp-4);min-height:44px;box-sizing:border-box;cursor:pointer;font-size:var(--t-base);color:var(--gray);border-bottom:1px solid var(--bdr-l);transition:background var(--tr-base);line-height:1.3}
 /* Hueco del ancho del pin para la fila que filtra la ciudad entera: es la única
    sin icono y su texto colgaba 21px a la izquierda de sus hermanas, así que se
    leía como el título de la lista y no como la opción que es. */
@@ -3312,6 +3317,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    "Fundación Gilberto Alzate Avendaño - Biblioteca" y con nowrap sin overflow
    empujaban el pin fuera de la caja y pegaban el conteo al borde. */
 .lugar-opt span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.lugar-opt .sec-fila>span{text-wrap:balance}
+.lugar-opt span.sec-emo{flex:none;overflow:visible}
 .lugar-cnt{font-size:var(--t-sm);color:var(--gray2);flex:none!important}
 /* Marca de ciudad caída: mismo `flex:none!important` que el conteo — sin él,
    `.lugar-opt span{flex:1}` la estira y le come el nombre a la ciudad. */
@@ -3347,7 +3354,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    la barra de los botones (top lo pone el build): tocar el otro botón sigue siendo un toque. */
 .filter-velo{position:fixed;left:0;right:0;bottom:0;background:var(--overlay-50);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9998;animation:filterVeloIn .12s ease}
 @keyframes filterVeloIn{from{opacity:0}to{opacity:1}}
-.filter-drop{position:fixed;min-width:200px;max-width:calc(100vw - 16px);max-height:55vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r);box-shadow:0 8px 24px var(--overlay-55);z-index:9999;animation:lugarFadeIn .12s ease}
+.filter-drop{position:fixed;width:max-content;min-width:200px;max-width:calc(100vw - 16px);max-height:55vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r);box-shadow:0 8px 24px var(--overlay-55);z-index:9999;animation:lugarFadeIn .12s ease}
 /* El pie se desvanece SOLO mientras queda lista por debajo (clase puesta por
    _velaElCorte). Fija, la máscara se comía la última opción al llegar al final:
    el corte a media letra que viene a arreglar es menos grave que eso. */

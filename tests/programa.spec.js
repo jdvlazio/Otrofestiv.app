@@ -3531,7 +3531,8 @@ test('T164 — el panel usa el ancho que necesita, y no más', async ({ page }) 
       const spans = [...d.querySelectorAll('.lugar-opt span')];
       return { left: Math.round(dr.left), right: Math.round(dr.right), width: Math.round(dr.width),
         vp: innerWidth, btnRight: Math.round(btn.right),
-        filas: spans.length, cortadas: spans.filter(s => s.scrollWidth > s.clientWidth + 1).length };
+        filas: spans.length, cortadas: spans.filter(s => s.scrollWidth > s.clientWidth + 1).length,
+        partidas: [...d.querySelectorAll('.lugar-opt')].filter(o => o.offsetHeight > 48).length };  // 29 dic: el largo va en dos renglones
     });
   };
   await page.setViewportSize({ width: 390, height: 844 });
@@ -3552,7 +3553,7 @@ test('T164 — el panel usa el ancho que necesita, y no más', async ({ page }) 
 
   // 2 · y con pocas secciones (el día de hoy) NO se estira: queda anclado al botón
   const hoy = await abrir(false);
-  if (hoy && hoy.cortadas === 0 && hoy.width < todo.vp - 40) {
+  if (hoy && hoy.cortadas === 0 && hoy.partidas === 0 && hoy.width < todo.vp - 40) {
     expect(Math.abs(hoy.right - hoy.btnRight),
       `sin nada que cortar, el panel se ancla al borde del botón (panel ${hoy.right}, botón ${hoy.btnRight})`)
       .toBeLessThanOrEqual(2);

@@ -10,10 +10,10 @@ import {
   FESTIVAL_BUFFER, FESTIVAL_QA_MIN, FESTIVAL_CONFIG,
 } from '../config.js';
 import { datosFila, sedeFila, 
-  ICONS, _secLabel, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
+  ICONS, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
 } from './components.js';
 import {
-  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, flagFmt, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
+  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, getFilmPoster, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
  tituloCortes, tituloHTML, tituloPartes, tituloFrase, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
@@ -742,7 +742,7 @@ export function renderMiPlanCalendar(state){
           })()}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div></div>
           <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<div class="plist-badges"><span class="meta-badge sm">Q&A</span></div>`:'';return`<div class="mplan-rtitle${_isEventRow?' mp-event-title':''}"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>${_qab}${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
           ${_sedeVieja?`<div class="mplan-rvenue"><s class="mp-late-orig">${_lugar(_sedeVieja).short}</s></div>`:''}
-          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`,sala(_sv)])}</div>
+          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,sala(_sv),venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`])}</div>
           ${_voidFix}
           ${_sesionDeBloque(s)}
           ${_filaBoleta(s)}
@@ -1278,7 +1278,7 @@ export function renderFilmListHTML(state){
       <div class="int-item-info">
         <div class="int-item-title"><span class="int-item-name">${tituloHTML(displayTitle)}</span>${progSuffix?`<span class="txt-amber-xs">${progSuffix}</span>`:''}</div>
         ${next?`<div class="int-item-days">${daysHtml}</div>`:_canc?`<div class="int-item-days"><span class="notice-badge">${t('notice_cancelada')}</span></div>`:`<div class="int-item-gone">${t(FILMS.some(fi=>fi.title===title)?'ya_paso':'empty_sin_funciones')}</div>`}
-        <div class="int-item-meta">${datosFila([venueStr,[masStr,durStr].filter(Boolean).join('&nbsp;· ')])}</div>
+        <div class="int-item-meta">${datosFila([durStr,venueStr,masStr])}</div>
         <div class="int-item-sec">${seccionFila(f)}</div>
         ${conflictHtml}
       </div>
@@ -1562,9 +1562,9 @@ function _renderSavedAgendaHTML(state, consensus){
         return`<div class="suggestion-item js-open-pel" data-title="${escXML(f.title)}">
           ${_sph}
           <div class="suggestion-info">
-            <div class="suggestion-top"><div class="suggestion-time">${f.time}</div>${_btn}</div>
+            <div class="suggestion-top"><div class="suggestion-time">${f.time}${_hasta(f)}</div>${_btn}</div>
             <div class="suggestion-title">${(()=>{const{displayTitle:_dt}=parseProgramTitle(f.title);return tituloHTML(_dt);})()}</div>
-            <div class="suggestion-meta">${datosFila([vc2.short,vc2.short&&sl,f.info?abiertaLabel(f):durFmt(f.duration)])}</div>
+            <div class="suggestion-meta">${datosFila([f.info&&abiertaLabel(f),vc2.short,vc2.short&&sl])}</div>
             <div class="suggestion-sec">${seccionFila(f)}</div>
           </div>
         </div>`;
@@ -1811,7 +1811,6 @@ export function buildResultHTML(scenarios){
       let _kind='otro', _ciudadFn='', _ciudadPlan='';
       const{displayTitle:dt}=parseProgramTitle(excTitle);
       const f=FILMS.find(fi=>fi.title===excTitle);
-      const secLabel=f?_secLabel(f.section||''):'';
       const safeT=excTitle.replace(/"/g,'&quot;').replace(/'/g,"&#39;");
       const posterHtml=_posterThumb(f,'int-item-poster');
       // _cancelled entra al filtro (30 ago 2026): esta lista ofrecía como
@@ -1870,7 +1869,7 @@ export function buildResultHTML(scenarios){
               const _ds=dayLabel(c.day)||c.day||'';
               // 'solape' lleva día+hora; las frases con cuenta ya dicen las
               // horas → solo el día, para no repetir.
-              conflictWhen=_r.kind==='solape'?_ds+(c.time?' '+c.time:''):_ds;
+              conflictWhen=_r.kind==='solape'?(c.day===s.day?'':_ds+' ')+(c.time||''):_ds;  // el día ya está arriba: solo si es otro
               break;
             }
           }
@@ -1896,14 +1895,14 @@ export function buildResultHTML(scenarios){
           const _msg=_k==='ciudad'
             ? t('conflict_ciudad_plan',{cityPlan:conflictReason.city,time:conflictPair.c.time||'',cityFn:conflictReason.cityFrom,timeFn:conflictPair.s.time||''})
             : _k==='solape'
-            ? t('conflict_solapa',{title:conflictWith})
+            ? t('conflict_solapa',{title:escXML(tituloFrase(conflictWith)).replace(/ (\d+)$/,'\u00a0$1')})
             : conflictAccount(conflictPair.s,conflictPair.c,conflictReason);
           // La cola con el día ajeno muere: el día propio ya vive arriba, en la
           // línea de la función. 'solape' conserva la hora del choque DENTRO de
           // su frase («Se solapa con Yintah · MAR 18 18:30» → esa hora es de
           // Yintah y es el dato que explica el solape).
-          const _cola=_k==='solape'&&conflictWhen?' · '+conflictWhen:'';
-          reason=`<div class="excl-reason conflict">${_ico} ${_msg}${_cola}</div>`;
+          const _cola=_k==='solape'&&conflictWhen?'&nbsp;· '+conflictWhen:'';
+          reason=`<div class="excl-reason conflict">${_ico}<span>${_msg}${_cola}</span></div>`;
           // 'ciudad' NO ofrece «+ Incluir»: el plan por ciudad (#594) prohíbe
           // exactamente eso, así que el botón prometía algo que el motor iba a
           // rechazar. La fila igual explica el motivo — informar sí, ofrecer no.
@@ -1967,9 +1966,9 @@ export function buildResultHTML(scenarios){
         ${posterHtml}
         <div class="int-item-info">
           <div class="int-item-title"><span class="int-item-name">${tituloHTML(dt)}</span>${prioritized.has(excTitle)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_excCanc?`<span class="notice-badge">${t('notice_cancelada')}</span>`:''}</div>
-          <div class="int-item-sec">${flagFmt(f?.flags)||''}${flagFmt(f?.flags)?' ':''} ${secLabel}</div>
-          ${_when?`<div class="int-item-when">${_when}</div>`:''}
+          ${_when?`<div class="int-item-when">${_when.replace(/ (\d\d:\d\d)/,' · <span class="int-item-hora">$1</span>')}</div>`:''}
           ${_esCiudad?'':reason}
+          <div class="int-item-sec">${seccionFila(f)}</div>
         </div>
         ${includeBtn}
       </div>`};
@@ -2114,7 +2113,7 @@ export function mkAgendaRow(s, mode='saved'){
   // La prioridad se ve en el plan (#1060): la misma marca que ya llevan la fila
   // y el bloque de Mi Plan, junto a la hora. Faltaba solo acá, en Planear.
   const _prioMark=prioritized.has(title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:'';
-  const _timeHTML=`<div class="saved-time">${s.time}${_prioMark}</div>`;
+  const _timeHTML=`<div class="saved-time">${s.time}${mode==='scenario'?_hasta(s):''}${_prioMark}</div>`;
   // Affordances de la fila de Planear: Cambiar (switch) + el CORAZÓN.
   // El corazón y no una ✕ (revisión de UX Writer, 16 ago 2026): este control
   // saca de Intereses, prioridades y vistas —no del plan—, y con la ✕ era
@@ -2135,7 +2134,7 @@ export function mkAgendaRow(s, mode='saved'){
     <div class="saved-info">
       ${mode==='scenario'?_timeHTML:''}
       <div class="saved-title">${tituloHTML(displayTitle)}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
-      <div class="saved-venue">${sedeFila([vc2.short,venueCity(s.venue)&&`<span class="plist-city">${venueCity(s.venue)}</span>`,sl,s.duration&&durFmt(s.duration)])}</div>
+      <div class="saved-venue">${sedeFila([vc2.short,sl,venueCity(s.venue)&&`<span class="plist-city">${venueCity(s.venue)}</span>`])}</div>
       ${_sesionDeBloque(s)}
       ${_progBtn}
     </div>
@@ -2143,6 +2142,9 @@ export function mkAgendaRow(s, mode='saved'){
     ${_scenarioActions}
   </div>${_progList}${altsHtml?`<div class="film-alts">${altsHtml}</div>`:''}`;
 }
+
+// «hasta 18:18» junto a la hora, como en Mi Plan: la duración nunca queda suelta en un renglón.
+const _hasta=f=>f.info||!f.duration?'':`<span class="hora-fin">${t('plan_hasta',{h:(durEstimada(f.duration)?'~':'')+mplanEndStr(f.time,blockDuration(f))})}</span>`;
 
 export function updateCardState(title){
   const inWL=watchlist.has(title),inW=watched.has(title),inPrio=prioritized.has(title);

@@ -32,12 +32,12 @@ test('CO4 — en el palmarés el título baja con su preposición', async ({ pag
   const t = page.locator('.palm-wt', { hasText: 'Seis meses' }).first(); await expect(t).toBeVisible();
   expect(await t.textContent()).toContain('con\u00a0azul');
 });
-test('CO5 — Sugerencias: sede, sala y duración antes de la sección, como en Programa', async ({ page }) => {
+test('CO5 — Sugerencias: sede y sala antes de la sección (la duración es «hasta», 29 dic), como en Programa', async ({ page }) => {
   await enterFestival(page, 'biff2026', '2026-10-10T11:00:00-05:00');
   await page.evaluate(() => { const f = FILMS.find(x => x.title === 'Gabin' && x.day_order > 2); state.set('savedAgenda', { scenarioIdx: 0, schedule: [{ ...f, _title: f.title }] }); switchMainNav('mnav-miplan'); showAgView(); });
   const i = page.locator('.suggestion-item', { hasText: 'Papaya' }).first(); await expect(i).toBeVisible();
   const r = await i.evaluate(e => ({ meta: e.querySelector('.suggestion-meta').textContent, antes: !!(e.querySelector('.suggestion-meta').compareDocumentPosition(e.querySelector('.suggestion-sec')) & 4) }));
-  expect(r.antes).toBe(true); expect(r.meta.replace(/\u00a0/g, ' ')).toMatch(/^Cinemateca.*Sala 2.*75 min$/);
+  expect(r.antes).toBe(true); expect(r.meta.replace(/\u00a0/g, ' ')).toMatch(/^Cinemateca.*Sala 2$/);
 });
 test('CO6 — el final de los resultados se puede subir por encima de la barra', async ({ page }) => {
   await enterFestival(page, 'midbo2026', '2026-10-30T09:00:00-05:00');
