@@ -28,8 +28,8 @@ test('HC2 — días y Tipo: se leen, tienen alto para el dedo y no se salen', as
   const m = await page.evaluate(() => ['.av-day-chip:not(.on)', '.av-type-btn:not(.on)'].map(q => [...document.querySelectorAll(q)].map(e => {
     const b = e.getBoundingClientRect(); return [b.height, getComputedStyle(e).color, b.right <= 370.5]; })));
   expect(m[0].length).toBe(10);
-  for (const x of m[0]) expect(x).toEqual([36, 'rgb(136, 136, 136)', true]);
-  for (const x of m[1]) expect(x).toEqual([44, 'rgb(136, 136, 136)', true]);
+  for (const x of m[0]) expect(x).toEqual([36, 'rgba(240, 237, 232, 0.6)', true]);
+  for (const x of m[1]) expect(x).toEqual([44, 'rgba(240, 237, 232, 0.6)', true]);
 });
 
 test('HC3 — en inglés los días van en inglés, en la hoja y en la lista de Planear', async ({ page }) => {

@@ -2965,8 +2965,8 @@ test('T140 — las etiquetas van debajo del título y no le quitan ancho', async
 
 // ── T141 — la fila que filtra la ciudad entera está en la columna, no fuera ──
 // En el nivel 2 del filtro de Lugar («‹ Ciudades / Medellín 60 / 📍 sede / …»)
-// la fila de la CIUDAD es la única sin icono: el pin es de las SEDES, y esa
-// regla se queda. Pero sin nada en su lugar, su texto arrancaba 21px a la
+// la fila de la CIUDAD era la única sin icono: el pin era de las SEDES (hasta el
+// 30 dic 2026; hoy ninguna fila lo lleva). Sin nada en su lugar, su texto arrancaba 21px a la
 // izquierda de todas las demás (63 contra 84) y colgaba fuera de la columna, así
 // que se leía como el TÍTULO de la lista y no como la opción que es — y es la
 // única forma de pedir «todo Medellín», el caso más común en un festival de área
@@ -3022,11 +3022,10 @@ test('T141 — el rótulo de la ciudad se alinea con el de sus sedes', async ({ 
   expect(r.xSedes.length, 'las sedes comparten una sola columna').toBe(1);
   expect(Math.abs(r.xCiudad - r.xSedes[0]), 'la ciudad está en esa misma columna')
     .toBeLessThanOrEqual(2);
-  // Las dos mitades de la regla que se conserva: la ciudad NO lleva pin (es de
-  // las sedes) y tampoco está más apagada — si alguien "arregla" la alineación
-  // dándole un pin, esto lo caza.
-  expect(r.pinSede, 'la sede sí lleva pin').toBeGreaterThan(0);
-  expect(r.pinCiudad, 'y la ciudad no — el pin es de las sedes').toBe(0);
+  // Desde el 30 dic 2026 ninguna fila lleva pin: ya lo lleva el botón «Lugar».
+  // Tampoco la ciudad, y no está más apagada que sus sedes.
+  expect(r.pinSede, 'la sede ya no repite el pin del botón').toBe(0);
+  expect(r.pinCiudad, 'y la ciudad tampoco lo lleva').toBe(0);
   expect(r.colorCiudad, 'ni está más apagada que ellas').toBe(r.colorSede);
 });
 

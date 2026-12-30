@@ -514,10 +514,7 @@ export async function loadFestival(id){
         _updateProgramaActiveFilter();
         if(activeMNav!=='mnav-cartelera') switchMainNav('mnav-cartelera');
       };
-      // Separador visual entre TODO y días de fecha
-      const todoSep=document.createElement('div');
-      todoSep.style.cssText='width:1px;background:var(--bdr);margin:6px 0;flex-shrink:0';
-      _dt.appendChild(todoBtn);_dt.appendChild(todoSep);
+      _dt.appendChild(todoBtn);
 
       cfg.days.forEach(day=>{
       const btn=document.createElement('button');

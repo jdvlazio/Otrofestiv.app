@@ -540,7 +540,6 @@ export function lugarOpen(){
   function _row(dataV,label,count,opts={}){
     const isActive=(dataV==='all'&&activeVenue==='all')||(activeVenue===dataV);
     return '<div class="lugar-opt'+(isActive?' on':'')+(opts.cls?' '+opts.cls:'')+'" data-v="'+dataV.replace(/"/g,'&quot;')+'">'
-      +(opts.icon||'')
       +'<span>'+label+'</span>'
       // "todos los lugares" sin conteo (total general sin referencia confunde);
       // ciudades y sedes sí muestran su número.
@@ -560,7 +559,7 @@ export function lugarOpen(){
       // Camino de UNA ciudad: el short pelado, sin centinela. Es el que no puede
       // cambiar (FICMA es la regresión a vigilar) y por eso se deja intacto.
       drop.innerHTML=_row('all', t('filter_todos_lugares'), null)
-        +venues.map(v=>_row(v.label, v.label, v.count, {icon:ICONS.pin})).join('');
+        +venues.map(v=>_row(v.label, v.label, v.count)).join('');
       return;
     }
     if(!drillCity){
@@ -569,18 +568,11 @@ export function lugarOpen(){
     } else {
       const cv=venues.filter(v=>v.city===drillCity);
       const ccount=_cuentaCiudad(drillCity);
-      // La fila que filtra la CIUDAD entera es la única sin icono —el pin es de
-      // las SEDES ([filtro-lugar-multiciudad]: la ciudad no lo lleva)— así que su
-      // texto arrancaba 21px a la izquierda de todas las demás (63 contra 84).
-      // En una lista, el ítem que cuelga fuera de la columna se lee como TÍTULO
-      // de los de abajo, y esta es la única forma de pedir «todo Medellín». Un
-      // hueco del ancho del pin la mete en la columna sin darle un pin que no le
-      // toca. No es color —las tres filas miden el mismo rgb(136,136,136)—: es
-      // la sangría.
-      const _hueco='<span class="lugar-gutter" aria-hidden="true"></span>';
+      // Ninguna fila lleva pin (el botón «Lugar» ya lo dice): la ciudad entera y
+      // sus sedes arrancan en la misma columna sin necesidad de un hueco.
       drop.innerHTML='<div class="lugar-opt lugar-back" data-v="back">'+ICONS.chevronL+'<span>'+t('filter_ciudades')+'</span></div>'
-        +_row('city:'+drillCity, drillCity, ccount, {icon:_hueco, canc:!!(cities.find(c=>c.name===drillCity)||{}).cancelled})
-        +cv.map(v=>_row('sede:'+v.key, v.label, v.count, {icon:ICONS.pin})).join('');
+        +_row('city:'+drillCity, drillCity, ccount, {canc:!!(cities.find(c=>c.name===drillCity)||{}).cancelled})
+        +cv.map(v=>_row('sede:'+v.key, v.label, v.count)).join('');
     }
   }
   _paint();
