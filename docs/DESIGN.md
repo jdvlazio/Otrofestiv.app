@@ -479,8 +479,13 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
   El guardián parsea propiedades: fondo ámbar + texto negro en un botón = CTA
   primario, y debe usar el token.
 - **CANCEL**: una regla dueña (texto `--gray` `t-sm` `w-semi`, sin caja).
-- **Secundario/terciario** (30 dic 2026): pastilla con relleno `--bdr` y SIN
-  contorno, texto `--white-60`, radio pill. El contorno queda para lo ELEGIDO.
+- **Secundario/terciario**: outline pill 1px `--bdr`, texto informativo SIEMPRE
+  `--gray` (nunca `gray2`), radio pill.
+- **«Agendar»** (30 dic 2026, elegido por Juan): `.suggestion-add` y `.excl-include-btn`
+  son UN botón: pastilla de 26, contorno `--bdr-btn`, texto `--white-65` `t-sm`
+  `w-regular`, solo la palabra, SIN «+». Descartados y no se reproponen: relleno, ámbar,
+  boleta, calendario, vidrio. En la ficha las funciones van sin rayas: día 52, hora 48,
+  pin + 8, botón al margen, filas de 48 sobre un solo eje.
 - **ESTADO ACTIVO**: clase `.on` ÚNICA — `.active`/`.selected` prohibidos.
 
 ### 8.4.1 · Velo de los sheets — escalera CSS en el compositor

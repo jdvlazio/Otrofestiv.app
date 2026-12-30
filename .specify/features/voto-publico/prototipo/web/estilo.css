@@ -116,7 +116,7 @@ html:has(.con-barra){scroll-padding:180px 0 100px}
 .paf-pill::after{inset:-13px -4px}.av-day-chip::after{inset:-11px -2px}
 .lugar-btn svg{width:11px;height:11px}
 .suggestion-add,.av-day-chip,.auth-sheet-body .auth-cancel{position:relative}
-.suggestion-add.pide{color:var(--amber)}
+.suggestion-add.pide{color:var(--amber);border-color:var(--amber-30)}
 .con-barra .main-nav-ico svg{width:20px;height:20px}
 .main-nav-tab .row-dot{position:absolute;top:var(--sp-2);left:calc(50% + var(--sp-3))}
 .dtab:focus-visible{outline-offset:-2px}

@@ -1,12 +1,11 @@
 // @ts-check
-// Tanda 31 — cinco simplificaciones: botones chicos con relleno, choque sin cajas ni «VS»,
-// pie de Mi Plan sin raya, «¡Tu Plan está listo!» sin círculo y «No incluidas» sin rayas.
+// Tanda 31 — cuatro simplificaciones: «Agendar» sin «+» y sobre una retícula, pie de Mi Plan sin raya, «¡Tu Plan está listo!» sin círculo y «No incluidas» sin rayas.
 const { test, expect } = require('@playwright/test');
 const { enterFestival } = require('./helpers');
 test.use({ viewport: { width: 390, height: 844 } });
 
 const MI = 'miradas2026', T = '2026-11-04T10:00:00-05:00', B = 'biff2026', D = '2026-10-10T11:00:00-05:00';
-const RELLENO = 'rgb(43, 40, 37)', NADA = 'rgba(0, 0, 0, 0)';
+const NADA = 'rgba(0, 0, 0, 0)';
 const css = (l) => l.evaluate(e => { const c = getComputedStyle(e);
   return { fondo: c.backgroundColor, borde: parseFloat(c.borderTopWidth) ? c.borderTopColor : 'rgba(0, 0, 0, 0)', izq: parseFloat(c.borderLeftWidth), abajo: parseFloat(c.borderBottomWidth) }; });
 const plan = (page) => page.evaluate(() => {
@@ -22,26 +21,33 @@ const planear = async (page) => {
   await page.locator('.ag-excl-block .int-item').first().waitFor();
 };
 
-test('MU1 — botones chicos: relleno parejo y sin contorno en ficha, Planear y límite de prioridades', async ({ page }) => {
+const abrirFicha = (page) => page.evaluate(() => { const c = {}; FILMS.forEach(f => c[f.title] = (c[f.title] || 0) + 1);
+  openPelSheet(Object.keys(c).sort((a, b) => c[b] - c[a])[0]); });
+
+test('MU1 — «Agendar» es el mismo botón en la ficha y en Planear: solo la palabra, misma letra y alto', async ({ page }) => {
   await enterFestival(page, B, D);
   await planear(page);
-  for (const s of ['.av-plus-btn', '.dato-resultado .recalc', '.excl-include-btn'])
-    expect(await css(page.locator(s).first()), s).toMatchObject({ fondo: RELLENO, borde: NADA });
-  await page.evaluate(() => { const c = {}; FILMS.forEach(f => c[f.title] = (c[f.title] || 0) + 1);
-    openPelSheet(Object.keys(c).sort((a, b) => c[b] - c[a])[0]); });
-  expect(await css(page.locator('#pel-sheet .suggestion-add').first())).toMatchObject({ fondo: RELLENO, borde: NADA });
+  const ver = (l) => l.evaluate(e => { const c = getComputedStyle(e);
+    return [e.textContent.trim(), e.querySelectorAll('svg').length, c.fontSize, c.fontWeight, c.color, c.borderTopColor, c.backgroundColor, e.offsetHeight, e.offsetWidth]; });
+  const x = await ver(page.locator('.excl-include-btn').first());
+  await abrirFicha(page);
+  expect(await ver(page.locator('#pel-sheet .suggestion-add').first())).toEqual(x);
+  expect(x.slice(0, 2)).toEqual(['Agendar', 0]);
 });
 
-test('MU2 — choque de horario: dos tarjetas sin contorno ni «vs», y los dos botones siguen', async ({ page }) => {
-  await enterFestival(page, MI, T);
-  const L = await plan(page);
-  await hoja(page, 'openConflictSheet', [L[1]._title, L[1], [L[0]]]);
-  const c = page.locator('.conflict-card'); await expect(c).toHaveCount(2);
-  for (const i of [0, 1]) { const x = await css(c.nth(i)); expect(x.borde).toBe(NADA); expect(x.fondo).not.toBe(NADA); }
-  await expect(page.locator('#conflict-sheet')).not.toContainText(/\bvs\b/i);
-  await expect(page.locator('#conflict-sheet')).toContainText('Ya en tu Plan');
-  await page.locator('#cs-keep-btn').click();
-  await expect(page.locator('#conflict-sheet')).not.toHaveClass(/open/);
+for (const w of [390, 360]) test(`MU2 — funciones de la ficha a ${w}: columnas parejas, un solo eje y 44 px para el dedo`, async ({ page }) => {
+  await page.setViewportSize({ width: w, height: 844 });
+  await enterFestival(page, B, D);
+  await abrirFicha(page);
+  const r = await page.locator('#pel-sheet .pel-sheet-screening:has(.suggestion-add)').evaluateAll(l => l.map(f => {
+    const [d, h, v, b] = ['.pelicula-day', '.pelicula-time', '.pelicula-venue', '.suggestion-add'].map(s => f.querySelector(s).getBoundingClientRect());
+    const eje = (c) => c.top + c.height / 2;
+    return { x: [d.left, h.left, v.left, b.right].map(Math.round).join(), ejes: Math.max(...[h, v, b].map(c => Math.abs(eje(c) - eje(d)))),
+      sobra: f.scrollWidth - f.clientWidth, raya: parseFloat(getComputedStyle(f).borderBottomWidth),
+      dedo: b.height - 2 * parseFloat(getComputedStyle(f.querySelector('.suggestion-add'), '::after').top) }; }));
+  expect(r.length).toBeGreaterThan(2);
+  expect(new Set(r.map(f => f.x)).size).toBe(1);
+  for (const f of r) { expect(f.ejes).toBeLessThanOrEqual(1); expect(f.sobra).toBeLessThanOrEqual(8); expect(f.raya).toBe(0); expect(f.dedo).toBeGreaterThanOrEqual(44); }
 });
 
 test('MU3 — pie de Mi Plan: sin raya entre Compartir y Exportar', async ({ page }) => {

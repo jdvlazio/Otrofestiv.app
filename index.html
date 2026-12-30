@@ -126,8 +126,8 @@ window.sentryOnLoad = function() {
 .ag-excl-city[open] .excl-city-chev{transform:rotate(90deg)}
 .excl-city-sub{padding:var(--sp-2) 0 var(--sp-1)}
 /* Lo que no se puede agendar no grita: las filas van atenuadas. */
-.ag-excl-block .int-item{border-bottom:none;padding:var(--sp-3) 0}
 .ag-excl-city .int-item{opacity:.7}
+.ag-excl-block .int-item{border-bottom:none;padding:var(--sp-3) 0}
 
 
 </style>
@@ -176,6 +176,7 @@ window.sentryOnLoad = function() {
      --bdr:   #2B2825  chrome estructural: nav, headers, UI interactiva
      --bdr-l: #1F1D1A  separación de contenido: ítems de lista, filas internas */
   --bdr: #2B2825;
+  --bdr-btn: #37332E;
   --bdr-l: #1F1D1A;
 
   /* ── Amber ── */
@@ -552,7 +553,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .modo .modo-si{margin-left:auto}
 .modo:focus-visible{outline-offset:-2px}
 .modos[hidden]{display:none}
-.auth-signout-btn{width:100%;padding:var(--sp-btn);background:var(--bdr);color:var(--white-60);border:none;border-radius:var(--r-pill);font-size:var(--t-base);cursor:pointer;margin-top:var(--sp-3)}
+.auth-signout-btn{width:100%;padding:var(--sp-btn);background:var(--surf-2);color:var(--white-60);border:1px solid var(--bdr);border-radius:var(--r);font-size:var(--t-base);cursor:pointer;margin-top:var(--sp-3)}
 /* Barra de contexto — Opción C
    Vive dentro de .hdr (padding:var(--sp-5)).
    margin negativo cancela ese padding → barra full-width.
@@ -693,7 +694,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .opc b{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
 .opc small{font-size:var(--t-sm);color:var(--gray)}
 .hoja .cancel{margin-top:var(--sp-2)}
-.conflict-modal-btn.alt{background:var(--bdr);border:1px solid transparent;color:var(--white-60)}
+.conflict-modal-btn.alt{background:none;border:1px solid var(--bdr);color:var(--gray)}
 
 /* ── Toast ── */
 .prio-toast svg{flex:none}
@@ -927,9 +928,12 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .suggestion-title{font-size:var(--t-base);color:var(--white);font-weight:var(--w-bold)}
 .suggestion-meta{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-top:2px;line-height:1.35}
 .suggestion-sec{font-size:var(--t-label);color:var(--white-60);font-weight:var(--w-semi);margin-top:var(--sp-1);letter-spacing:.2px;text-wrap:balance}
-.suggestion-add{background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);cursor:pointer;font-family:var(--font);transition:background var(--tr-base),color var(--tr-base);white-space:nowrap;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:fit-content;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:3px}
-@media(hover:hover){.suggestion-add:hover,.av-plus-btn:hover{color:var(--amber)}}
-.suggestion-add:active{opacity:.6;transform:scale(.96)}
+.suggestion-add,.excl-include-btn{background:none;border:1px solid var(--bdr-btn);border-radius:var(--r-pill);color:var(--white-65);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-regular);line-height:12px;height:26px;padding:0 10px;cursor:pointer;transition:background var(--tr-base),color var(--tr-base);white-space:nowrap;flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:fit-content;display:inline-flex;align-items:center;justify-content:center;gap:3px}
+@media(hover:hover){.suggestion-add:hover,.excl-include-btn:hover{border-color:var(--amber);color:var(--amber)}}
+.suggestion-add:active{opacity:.6}
+/* 44px para el dedo sin agrandar la pastilla */
+.pel-sheet-screening .suggestion-add,.excl-include-btn{position:relative}
+.pel-sheet-screening .suggestion-add::after,.excl-include-btn::after{content:'';position:absolute;inset:-10px -8px}
 
 /* ── Strip de prioridades ── */
 .prio-strip{margin-bottom:var(--sp-4)}
@@ -1364,7 +1368,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .excl-reason{font-size:var(--t-sm);color:var(--gray)}
 .excl-reason.conflict{display:flex;gap:var(--sp-1);margin-bottom:var(--sp-2);line-height:1.4;text-wrap:pretty}
 .excl-reason.conflict svg{flex:none;width:12px;height:12px;margin-top:2px;color:var(--amber)}
-.excl-include-btn{flex-shrink:0;height:28px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:var(--r-pill);border:1px solid transparent;background:var(--bdr);color:var(--white-60);font-size:var(--t-xs);font-weight:var(--w-bold);font-family:var(--font);cursor:pointer;white-space:nowrap;transition:border-color var(--tr-base),color var(--tr-base);-webkit-tap-highlight-color:transparent}
+.excl-include-btn{margin-top:29px} /* centrada con el afiche de 84 */
 .poster-card:active{opacity:.85}
 /* Overlay de hora (Por Horario) */
 .poster-time{position:absolute;bottom:0;left:0;right:0;padding:20px 7px 6px;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,0) 100%);font-size:var(--t-icon);font-weight:var(--w-display);color:var(--amber);line-height:1;letter-spacing:-.3px}
@@ -1448,9 +1452,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .blq-filas{flex:1;min-width:0}
 /* Las filas del grupo conservan EXACTAMENTE el alto de una fila suelta: el ritmo
    vertical de la lista es el mismo en toda la app y agrupar no es motivo para
-   romperlo. Lo único que se les quita es la divisoria — una línea entre filas dice
-   «son ítems distintos», justo lo contrario de lo que el corchete afirma. */
-.blq-filas .pel-sheet-screening{border-bottom:none}
+   romperlo. */
 /* El brazo del corchete YA es el aire entre la sede y la línea: sumarle padding
    acá le robaba ancho a la sede sin separar más. Medido: con brazo 12 + padding 8
    + 12 del CTA, la columna de sede quedaba en 129px contra los 151px de una fila
@@ -1469,6 +1471,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* Medio brazo hacia afuera = el eslabón queda centrado SOBRE la línea vertical. */
 .blq-link{display:flex;color:var(--gray2);margin-right:calc(var(--blq-arm) / -2);padding:var(--sp-1) 0}
 .blq-cta{display:flex;align-items:center;flex-shrink:0;padding-left:var(--sp-2)}
+.blq-cta .blk-quitar{color:var(--gray2)}
 /* ── Bottom Sheet ── */
 /* El velo NO transiciona en CSS: lo conduce initVeil() por rAF (auditoría
    28 jul 2026, DESIGN.md §8.4.1 — la opacidad CSS funde el tinte pero no
@@ -1578,17 +1581,21 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pel-sheet-sec::after{content:'';position:absolute;inset:-8px -4px}
 .pel-sheet-sec:active{opacity:.6}
 .pel-sheet-sec-arrow{opacity:.5;font-size:var(--t-label)}
-.pel-sheet-screening{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--bdr-l)}
-.pel-sheet-screenings .pel-sheet-screening:last-child{border-bottom:none}
+/* Retícula (30 dic 2026): día 52, hora 48, pin + 8, botón al margen; filas de 48 sobre un solo eje, sin rayas. */
+.pel-sheet-screening{display:flex;align-items:center;min-height:48px}
+.pel-sheet-screening>.pelicula-day{width:52px}
+.pel-sheet-screening>.pelicula-time{width:48px}
+.pel-sheet-screening .pelicula-ventana{margin-right:10px;padding:6px 0}
+.pel-sheet-screening .pelicula-venue{gap:var(--sp-2);padding:6px var(--sp-2) 6px 0}
 /* "En tu plan" — la fila es una boleta tenue, como en Mi Plan (28 dic 2026; antes una
    barra ámbar a la izquierda). Es un fondo que se sale 10px a los lados: no consume
    ancho, así que día, hora y sede siguen alineados con las demás filas. */
 /* sede + su enlace de compra; el enlace arranca donde arranca el nombre de la sede */
 .scr-lugar{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
 .scr-lugar .pelicula-venue{flex:none;max-width:100%}
-.scr-lugar .boleta-comprar{padding-left:calc(13px + var(--sp-1));margin-block:calc(-1*var(--sp-2))} /* 44px para el dedo sin alejarlo de su sede */
+.scr-lugar .boleta-comprar{padding-left:calc(13px + var(--sp-2));margin-block:calc(-1*var(--sp-2))} /* 44px para el dedo sin alejarlo de su sede */
 .pel-sheet-screening.in-plan{position:relative;isolation:isolate}
-.pel-sheet-screening.in-plan::before{content:'';position:absolute;z-index:-1;inset:3px -10px;background:var(--amber-12)}
+.pel-sheet-screening.in-plan::before{content:'';position:absolute;z-index:-1;inset:4px -10px;background:var(--amber-12)}
 /* Solo lectores de pantalla — la boleta comunica el estado visualmente. */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .pel-sheet-synopsis{font-size:var(--t-base);color:var(--white-65);line-height:1.6}
@@ -1662,13 +1669,13 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pv-range::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;background:transparent}
 .pv-actions{padding:0 20px 44px;display:flex;gap:var(--sp-2)}
 .pv-btn-save{flex:2} /* anatomía: regla dueña */
-.pv-btn-later{flex:1;background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer;white-space:nowrap}
+.pv-btn-later{flex:1;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer;white-space:nowrap}
 .conflict-sheet-overlay{position:fixed;inset:0;background:var(--overlay-blur-72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:9180;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .conflict-sheet-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
 .conflict-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9181;transform:translateY(100%);transition:var(--sheet-out)}
 .conflict-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .conflict-handle{width:36px;height:4px;background:rgba(255,255,255,.1);border-radius:var(--r-handle);margin:12px auto 0}
-.conflict-hdr{padding:14px 20px 0}
+.conflict-hdr{padding:14px 20px 12px;border-bottom:1px solid var(--bdr-l)}
 .conflict-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white)}
 /* .cuenta — cuando el título ES la aritmética del veredicto (conflictAccount):
    frase de 2 líneas, tamaño de cuerpo; los <b> llevan el énfasis de los números. */
@@ -1676,18 +1683,22 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-title.cuenta b{color:var(--white);font-weight:var(--w-semi)}
 .conflict-title.cuenta i{font-style:italic}
 .conflict-sub{font-size:var(--t-base);color:var(--gray);margin-top:var(--sp-1)}
-.conflict-arena{max-height:56vh;overflow-y:auto;padding:var(--sp-4) 20px;display:flex;flex-direction:column;gap:var(--sp-3)}
-.conflict-card{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-radius:var(--r);background:var(--card-b)}
-.conflict-card.incoming{background:var(--amber-12)}
+.conflict-arena{max-height:56vh;overflow-y:auto;padding:var(--sp-4) var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-3)}
+.conflict-card{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-radius:var(--r);border:1px solid var(--bdr);background:var(--surf-3)}
+.conflict-card.incoming{border-color:var(--amber-30);background:var(--amber-10)}
+.conflict-card.existing{border-color:var(--bdr);background:var(--surf-3)}
 .conflict-poster{width:32px;height:48px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--white-05)}
 .conflict-card.incoming .conflict-poster{background:var(--amber-12)}
 .conflict-card.existing .conflict-poster{background:var(--white-05)}
 .conflict-role{font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;margin-bottom:var(--sp-1)}
-.conflict-card.incoming .conflict-role{color:var(--amber)}
+.conflict-card.incoming .conflict-role{color:var(--amber);opacity:.7}
 .conflict-card.existing .conflict-role{color:var(--gray)}
 .conflict-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
 .conflict-card.existing .conflict-name{opacity:1}
 .conflict-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
+.conflict-vs{display:flex;align-items:center;gap:10px}
+.conflict-vs-line{flex:1;height:1px;background:var(--bdr-l)}
+.conflict-vs-lbl{font-size:var(--t-label);font-weight:var(--w-display);color:var(--gray);letter-spacing:2px}
 .conflict-actions{padding:4px 20px 44px;display:flex;flex-direction:column;gap:var(--sp-2)}
 .conflict-btn-replace{width:100%} /* anatomía: regla dueña */
 /* «Ir a las dos» (25 sep 2026): una decisión, no una acción cualquiera — filete ámbar. */
@@ -1697,7 +1708,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .salir-bar i{background:var(--white)}.salir-bar s{background:var(--red)}
 .mp-salida{display:inline-flex;align-items:center;margin-left:var(--sp-1);font-size:var(--t-xs);font-weight:var(--w-bold,700);color:var(--white);background:var(--surf-2);border:none;border-radius:var(--r-pill);padding:1px var(--sp-2);cursor:pointer;font-family:var(--font)}
 .mplan-wk-tail{position:absolute;left:5px;width:40%;background:var(--surf-2);pointer-events:none}
-.conflict-btn-keep{width:100%;background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer} /* color unificado al secundario (--gray) */
+.conflict-btn-keep{width:100%;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:var(--sp-btn);cursor:pointer} /* color unificado al secundario (--gray) */
 .conflict-btn-cancel{width:100%} /* anatomía: regla CANCEL canónica */
 
 .prio-limit-overlay{position:fixed;inset:0;background:var(--overlay-blur-75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
@@ -1722,7 +1733,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    el ritmo o el gris, cambia en las dos. Declararla otra vez con otro nombre
    habría sido la variante gris número 90 — que es justo lo que [dato-linea] frena. */
 .prio-limit-when,.plan-confirm-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
-.prio-limit-swap{background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:5px 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;transition:all var(--tr-base)}
+.prio-limit-swap{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:5px 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;transition:all var(--tr-base)}
 .prio-limit-swap:active{border-color:var(--amber-30);color:var(--amber);background:var(--amber-10)}
 .prio-limit-cancel{width:calc(100% - 40px);margin:8px 20px 44px;display:block;text-align:center} /* anatomía: regla CANCEL canónica */
 .plan-confirm-overlay{position:fixed;inset:0;background:var(--overlay-55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
@@ -1846,7 +1857,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 .pel-sheet-lb{display:inline-flex;align-items:center;gap:6px;margin-top:var(--sp-4);text-decoration:none}
 .pel-sheet-lb-text{font-size:var(--t-sm)}
-.pel-sheet-remove-plan{width:100%;margin-top:var(--sp-2);background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1)}
+.pel-sheet-remove-plan{width:100%;margin-top:var(--sp-2);background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1)}
 .pel-sheet-corto-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-2) 0;border-bottom:1px solid var(--bdr-l);cursor:pointer;transition:background var(--tr-base);border-radius:var(--r-sm);margin:0 -6px;padding-left:6px;padding-right:6px}
 .pel-sheet-corto-item:last-child{border-bottom:none}
 
@@ -1917,8 +1928,9 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .av-sep{font-size:var(--t-sm);color:var(--gray2)}
 .av-add-btn{background:var(--amber-10);border:1px solid var(--amber-30);border-radius:var(--r-pill);color:var(--amber);font-size:var(--t-sm);font-weight:var(--w-semi);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:background var(--tr-base)}
 .av-add-btn:hover{background:var(--amber-20)}
-.av-plus-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-size:var(--t-sm);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap}
-.av-full-btn{background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);color:var(--white-60);font-size:var(--t-sm);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap}
+.av-plus-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap}
+.av-plus-btn:hover{border-color:var(--amber);color:var(--amber)}
+.av-full-btn{background:none;border:1px solid var(--red-12);border-radius:var(--r-pill);color:var(--gray);font-size:var(--t-sm);padding:var(--sp-2) var(--sp-3);cursor:pointer;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap}
 .av-full-btn:not(.on)::first-letter{color:var(--red);opacity:.6}
 .av-full-btn:hover{border-color:var(--red);color:var(--red)}
 .av-full-btn.on{border-color:var(--red-08);color:var(--red);background:var(--red-06)}
@@ -1928,10 +1940,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    ─────────────────────────────────────────────────────
    PRIMARIO   regla dueña única (abajo): amber sólido, negro, pill,
               --sp-btn, t-base w-bold, hover .88 — 9 clases suscritas
-   SECUNDARIO pill relleno --bdr sin contorno, texto --white-60 w-semi
+   SECUNDARIO outline pill 1px --bdr, texto --gray w-semi
               (.checkin-btn, .pv-btn-later, .conflict-btn-keep…)
               variante amber-soft: --amber-10 + --amber-30 (.av-add-btn)
-   TERCIARIO  el mismo relleno, compacto, t-sm/t-xs
+   TERCIARIO  outline pill compacto, --gray, t-sm/t-xs
               (.suggestion-add, .mplan-bottom-btn, .av-plus-btn…)
    CANCEL     regla dueña única: texto --gray t-sm w-semi, sin caja
    ESTADO     activo = clase .on ÚNICA (nunca .active/.selected)
@@ -1956,7 +1968,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .empty-state-cta{padding-left:var(--sp-6);padding-right:var(--sp-6)} /* pill inline: ancho por padding-x (post-dueña por cascada) */
 /* «Ver Mi Plan» ya es el primario: «Ver opciones» queda de secundario. Con resultado, Recalcular va en el titular */
 .res-titular{flex:1 1 0;min-width:0;text-wrap:balance}
-.dato-resultado .recalc{width:auto;margin-left:auto;position:relative;background:var(--bdr);box-shadow:none;color:var(--white-60);min-height:30px;padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-thin)}
+.dato-resultado .recalc{width:auto;margin-left:auto;position:relative;background:none;color:var(--gray);min-height:30px;padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-thin)}
 .dato-resultado .recalc::after{content:'';position:absolute;inset:-9px}
 .av-calc-wrap .empty-state-cta{width:100%;margin:0 0 var(--sp-3)}
 .av-calc-wrap{position:sticky;bottom:0;background:var(--bg);padding:var(--sp-3) 0 var(--sp-2);margin-top:0}
@@ -2112,7 +2124,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .checkin-opt-info{flex:1;min-width:0}
 .checkin-opt-time{font-size:var(--t-sm);color:var(--amber);font-weight:var(--w-semi)}
 .checkin-opt-title{font-size:var(--t-base);color:var(--white);margin-top:2px;line-height:1.3}
-.checkin-opt-add{position:relative;color:var(--amber)}
+.checkin-opt-add{position:relative;color:var(--amber);border-color:var(--amber-30)}
 .checkin-opt-add::after{content:'';position:absolute;inset:-12px -8px} /* 44px para el dedo sin agrandar la pastilla */
 .checkin-opt-venue{font-size:var(--t-sm);color:var(--gray);margin-top:1px}
 .mplan-wk-hline{position:absolute;left:0;right:0;height:0.5px;background:var(--bdr-l);pointer-events:none}
@@ -2314,8 +2326,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .saved-info{flex:1;min-width:0}
 .saved-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);line-height:1.3;text-wrap:balance}
 .saved-venue{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-top:1px}
-.saved-check{background:var(--bdr);border:1px solid transparent;border-radius:var(--r-pill);cursor:pointer;font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);color:var(--white-60);transition:color var(--tr-base),border-color var(--tr-base);flex-shrink:0;font-family:var(--font);display:inline-flex;align-items:center;gap:var(--sp-1);line-height:1}
+.saved-check{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);cursor:pointer;font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);color:var(--gray2);transition:color var(--tr-base),border-color var(--tr-base);flex-shrink:0;font-family:var(--font);display:inline-flex;align-items:center;gap:var(--sp-1);line-height:1}
 .saved-check.done{color:var(--green);border-color:var(--green-20)}
+.saved-check:hover{border-color:var(--bdr);color:var(--gray)}
+.saved-check.done:hover{border-color:var(--bdr);color:var(--gray2)}
 
 /* ── Plan en Planear (#ag-result): rediseño visual ──
    Override scoped al contexto del plan calculado, sin afectar Mi Plan.
@@ -3887,6 +3901,7 @@ setTimeout(function(){
         <div class="conflict-when" id="cs-incoming-when"></div>
       </div>
     </div>
+    <div class="conflict-vs"><div class="conflict-vs-line"></div><div class="conflict-vs-lbl">vs</div><div class="conflict-vs-line"></div></div>
     <div class="conflict-card existing">
       <img class="conflict-poster" id="cs-existing-poster" src="" alt="" loading="lazy">
       <div style="flex:1;min-width:0">
