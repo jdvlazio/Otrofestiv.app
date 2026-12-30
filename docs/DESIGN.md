@@ -433,6 +433,13 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
   de golpe, pero impide sumar la 90 sin decidirlo, y verifica que el canon siga
   vivo con su `t-base` y su ritmo.
 
+### 8.3d · Pantalla completa vacía — una sola altura (30 dic 2026)
+- Dueño: `src/view/vacios.js`. El icono va a 286px bajo la barra del festival (373 a
+  390×844) en Intereses, Planear y Mi Plan, antes, durante y después del festival. Si lo
+  de encima fuera más alto, quedan 32px de aire. Nunca se centra en un alto fijo.
+- Cada pestaña dice lo suyo y el texto cabe en un renglón. «Ha terminado» lo dice la
+  banda, en todas las pestañas. Prueba viva: `tests/vacios-altura.spec.js`.
+
 ### 8.6 · Color de un aviso — qué significa (`[aviso-color]`)
 - **Ámbar = te pide algo ahora.** El cruce de horarios en la línea de insumo
   (`.dato-alerta`), la próxima función (`.ctx-aviso.amb`), el Plan desactualizado

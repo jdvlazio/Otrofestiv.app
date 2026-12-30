@@ -81,12 +81,12 @@ test('CM4 — el título sin hora fija mide y pesa igual que los demás del Plan
   expect(new Set(e).size).toBe(1);
 });
 
-test('CM5 — el cierre se dice una vez: en la banda, y en Planear solo en el mensaje', async ({ page }) => {
+test('CM5 — el cierre se dice una vez, en la banda, en todas las pestañas', async ({ page }) => {
   await ir(page, 'bogoshorts2026', '2026-12-28T11:00:00-05:00');
   const b = page.locator('#fest-ended-banner');
   await expect(b).toHaveText(/^\s*BOGOSHORTS ha terminado\s*$/);
   await page.evaluate(() => { switchMainNav('mnav-planner'); showAgView(); });
-  await expect(b).toBeHidden();
+  await expect(b).toBeVisible();
   await expect(page.getByText('BOGOSHORTS ha terminado').filter({ visible: true })).toHaveCount(1);
   await page.evaluate(() => { switchMainNav('mnav-miplan'); showAgView(); });
   await expect(b).toBeVisible();
