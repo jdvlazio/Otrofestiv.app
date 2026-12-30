@@ -350,7 +350,7 @@ test('AF13 — la ficha muestra GRATIS en un festival de ticketing mixto', async
 
 // AF14 — la banda AVISOS respira igual arriba y abajo, al ritmo de FUNCIÓN
 // Nació con 2px arriba y 12px abajo: el bloque quedaba pegado al encabezado y
-// con el aire caído. La referencia es la fila de función (padding 8px 0) — misma
+// con el aire caído. La referencia es la fila de función (48 de alto) — misma
 // respiración vertical en las dos superficies de la ficha. (Juan, 31 jul 2026)
 test('AF14 — la banda AVISOS usa el ritmo vertical de la fila de función', async ({ page }) => {
   await enterFestival(page, 'finca2026', FINCA_SIMTIME);
@@ -359,10 +359,12 @@ test('AF14 — la banda AVISOS usa el ritmo vertical de la fila de función', as
   const m = await page.evaluate(() => {
     const cs = s => getComputedStyle(document.querySelector(s));
     const a = cs('.avisos-body'), f = cs('#pel-sheet-inner .pel-sheet-screening');
-    return { arriba: a.paddingTop, abajo: a.paddingBottom, fila: f.paddingTop };
+    const y = s => { const e = document.querySelector(s), r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect(); };
+    const b = document.querySelector('.avisos-body').getBoundingClientRect(), w = document.querySelector('#pel-sheet-inner .pel-sheet-screening').getBoundingClientRect();
+    return { arriba: a.paddingTop, abajo: a.paddingBottom, av: y('.avisos-body').top - b.top, dia: y('#pel-sheet-inner .pel-sheet-screening .pelicula-day').top - w.top, altoFila: w.height };
   });
   expect(m.arriba).toBe(m.abajo);   // mismo aire arriba y abajo
-  expect(m.arriba).toBe(m.fila);    // y el mismo que la fila de función
+  expect(Math.abs(m.av - m.dia), `el texto de Avisos arranca a ${m.av} y el de la función a ${m.dia}`).toBeLessThanOrEqual(3); // y el mismo que la fila de función
 });
 
 // ── T115 — la FICHA pregunta al mismo dueño que la grilla y la lista ──────────

@@ -1559,7 +1559,7 @@ function _renderSavedAgendaHTML(state, consensus){
         const _sph=_posterThumb(f,'lb-poster');
         // El botón va en la fila de la hora: al costado le quitaba ancho al título y lo cortaba.
         const _btn=`<button class="suggestion-add" data-action="addSuggestion"${f._isRestored?' data-restaurar="1"':''} data-title="${f.title.replace(/"/g,'&quot;')}" data-day="${f.day}" data-time="${f.time}" data-stop="1" style="${f._isRestored?'border-color:var(--amber);color:var(--amber);background:var(--amber-10)':''}">
-            ${f._isRestored?`${ICONS.undo} ${t('misc_restaurar')}`:`${ICONS.plus} ${t('plan_agendar')}`}
+            ${f._isRestored?`${ICONS.undo} ${t('misc_restaurar')}`:`${t('plan_agendar')}`}
           </button>`;
         return`<div class="suggestion-item js-open-pel" data-title="${escXML(f.title)}">
           ${_sph}
@@ -1953,8 +1953,8 @@ export function buildResultHTML(scenarios){
       }
       const includeBtn=canInclude
         ?(_qaOnlySlot
-          ?`<button class="excl-include-btn" data-action="includeAnyway" data-title="${safeT}" data-day="${_qaOnlySlot.day}" data-time="${_qaOnlySlot.time}" data-stop="1">${ICONS.plus} ${t('plan_agendar')}</button>`
-          :`<button class="excl-include-btn" data-action="forceInclude" data-title="${safeT}" data-stop="1">${ICONS.plus} ${t('plan_agendar')}</button>`)
+          ?`<button class="excl-include-btn" data-action="includeAnyway" data-title="${safeT}" data-day="${_qaOnlySlot.day}" data-time="${_qaOnlySlot.time}" data-stop="1">${t('plan_agendar')}</button>`
+          :`<button class="excl-include-btn" data-action="forceInclude" data-title="${safeT}" data-stop="1">${t('plan_agendar')}</button>`)
         :'';
       const opacity=!screens.length&&!_bloq.length?'opacity:.45;':'';
       // En «En otra ciudad» la razón se dice UNA vez, en el encabezado de la
