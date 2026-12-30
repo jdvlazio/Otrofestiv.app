@@ -915,7 +915,7 @@ export function toggleMplanProg(btn,e){
   const list=row?.nextElementSibling;
   if(!list||!list.classList.contains('mplan-prog-list')) return;
   const open=list.classList.toggle('open');
-  btn.innerHTML=(open?ICONS.chevronD:ICONS.chevronR)+' '+t('label_programa');
+  btn.innerHTML=t('label_programa')+' '+(open?ICONS.chevronD:ICONS.chevronR);
 }
 
 export function setActivePlanFilm(el){_activeMiPlanFilm=el.dataset.fkey||'';}
