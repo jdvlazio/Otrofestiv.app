@@ -66,6 +66,9 @@ test('MV5 — Diario y Palmarés: compartir y cerrar sin aro, la ✕ en el marge
     await page.waitForTimeout(600);
     expect(await sinDisco(page, `${hdr} .icon-btn-circle`), abre).toEqual(LIMPIO);
     expect(Math.abs(await tinta(page, `${hdr} .icon-btn-circle:last-child svg`) - 16), abre).toBeLessThanOrEqual(1);
+    // La ✕ y el logo comparten el centro.
+    expect(Math.abs(await page.evaluate(h => { const c = s => { const b = document.querySelector(s).getBoundingClientRect(); return (b.top + b.bottom) / 2; };
+      return c(`${h} .icon-btn-circle:last-child svg`) - c(`${h} .hdr-wordmark`); }, hdr)), abre).toBeLessThanOrEqual(1.5);
     await page.locator(`${hdr} .icon-btn-circle:last-child`).click();
     await expect(page.locator(hoja)).not.toHaveClass(/open/);
   }
