@@ -84,37 +84,39 @@ Valores resueltos, extraídos de `:root` en `index.html`.
 | `--r-handle` | 2px |
 | `--r-pill` | 999px |
 
-### Color — superficies (negros CÁLIDOS, 18 jul 2026)
-Sesgo ~1.5% hacia el ámbar (R≥G≥B), misma luminancia que la paleta neutra
-anterior — la app deja de compartir fondo con cualquier dark mode genérico.
-Gris neutro puro PROHIBIDO en superficies (guardián `[warm-neutrals]`).
+### Color — superficies (NEGRO TOTAL, Juan 30 dic 2026)
+Fondo negro absoluto y grises con un azul que apenas se intuye (B≥G≥R). Reemplaza
+los negros cálidos del 18 jul: en las fichas abiertas se leían café. Los únicos
+colores de la app son el ámbar, los semánticos y el tinte del afiche. Tono cálido
+PROHIBIDO en superficies y textos (guardián `[cool-neutrals]`). La hoja está en el
+límite de lo que se separa del fondo: no oscurecerla más.
 | Token | Valor |
 |---|---|
-| `--bg` | #0B0A08 |
-| `--surf` | #151311 |
-| `--surf-2` | #1B1917 |
-| `--surf-3` | #201E1B |
-| `--card-a` | #1F1D1A |
-| `--card-b` | #24211E |
-| `--card-p` | #151311 |
+| `--bg` | #000000 |
+| `--surf` | #040405 |
+| `--surf-2` | #070809 |
+| `--surf-3` | #0F1012 |
+| `--card-a` | #0C0D0F |
+| `--card-b` | #121315 |
+| `--card-p` | #040405 |
 
 ### Color — bordes (dos niveles semánticos)
 | Token | Valor | Uso |
 |---|---|---|
-| `--bdr` | #2B2825 | chrome estructural: nav, headers, separadores fuertes |
-| `--bdr-l` | #1F1D1A | separación de contenido: filas de lista (el tono de TODA divisoria de lista) |
+| `--bdr` | #1C1D20 | chrome estructural: nav, headers, separadores fuertes |
+| `--bdr-l` | #111214 | separación de contenido: filas de lista (el tono de TODA divisoria de lista) |
 
 ### Color — texto
 | Token | Valor | Contraste sobre `--bg` | Rol |
 |---|---|---|---|
-| `--white` | #F0EDE8 | ~16:1 | **primario** (título) |
-| `--white-60` | rgba(240,237,232,.6) | ~9:1 | **terciario** (sección) |
-| `--white-65` | rgba(240,237,232,.65) | — | variantes |
-| `--white-45` | rgba(240,237,232,.45) | — | deshabilitado |
-| `--white-30` | rgba(240,237,232,.3) | — | muy tenue |
-| `--gray` | #888888 | **~5.6:1 (pasa WCAG AA)** | **secundario** (venue/meta) |
-| `--gray2` | #555555 | **~2.7:1 (falla AA)** | de-énfasis fuerte / íconos no críticos |
-| `--gray3` | #444444 | — | placeholders de input |
+| `--white` | #F3F3F4 | ~19:1 | **primario** (título) |
+| `--white-60` | rgba(243,243,244,.6) | ~9:1 | **terciario** (sección) |
+| `--white-65` | rgba(243,243,244,.65) | — | variantes |
+| `--white-45` | rgba(243,243,244,.45) | — | deshabilitado |
+| `--white-30` | rgba(243,243,244,.3) | — | muy tenue |
+| `--gray` | #8E9196 | **~6.6:1 (pasa WCAG AA)** | **secundario** (venue/meta) |
+| `--gray2` | #54575C | **~2.9:1 (falla AA)** | de-énfasis fuerte / íconos no críticos |
+| `--gray3` | #45484D | — | placeholders de input |
 
 ### Color — acentos
 | Token | Valor | Uso |
@@ -1010,7 +1012,7 @@ Jerarquía tipográfica para **listas planas** (plist / int / saved):
 
 | Rol | Color | Peso | Tamaño |
 |---|---|---|---|
-| **Primario** (título) | `--white` (#F0EDE8) | `--w-bold` (700) | `--t-base` (13px) |
+| **Primario** (título) | `--white` (#F3F3F4) | `--w-bold` (700) | `--t-base` (13px) |
 | **Secundario** (venue/meta) | `--gray` (#888) | `--w-thin` (400) | `--t-sm` (11px) |
 | **Terciario** (sección) | `--white-60` | `--w-semi` (600) | `--t-label` (10px) |
 

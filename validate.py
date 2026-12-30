@@ -2254,37 +2254,34 @@ try:
 except Exception as _e:
     warn(check, f'no se pudo verificar sheet-spring: {_e}')
 
-# ── [warm-neutrals] superficies con temperatura — gris neutro puro prohibido ──
-# Decisión Juan 18 jul 2026: los tokens de superficie/borde llevan sesgo cálido
-# (~1.5% hacia el ámbar, R>G>B). Un hex neutro de la paleta VIEJA reintroducido
-# = isla fría (pasó con #1C1C1C del auth sheet y los canvas de compartir).
-check = 'warm-neutrals'
+# ── [cool-neutrals] Negro total: ningún tono cálido en superficies ──
+# Decisión Juan 30 dic 2026 (reemplaza [warm-neutrals], 18 jul): fondo negro y
+# grises con sesgo azul mínimo (B≥G≥R). Un café de la paleta vieja = mancha tierra.
+check = 'cool-neutrals'
 try:
-    import glob as _glob
-    _OLD = ['#0A0A0A', '#141414', '#1A1A1A', '#1C1C1C', '#1E1E1E', '#1F1F1F',
-            '#232323', '#2A2A2A', 'rgba(20,20,20', 'rgba(20, 20, 20']
+    import glob as _glob, re as _re
+    _OLD = ['#0B0A08', '#151311', '#1B1917', '#1D1B18', '#1F1D1A', '#201E1B', '#24211E',
+            '#2B2825', '#37332E', '#100E0C', '#2A2622', '#8A847B', '#F0EDE8',
+            '240,237,232', '11,10,8', '14,13,12', '#1A1A1A', '#1C1C1C', '#2A2A2A']
     _hits = []
-    _files = ['index.html'] + _glob.glob('src/**/*.js', recursive=True)
-    for _sf in _files:
-        _c = open(_sf, encoding='utf-8').read()
-        for _i, _ln in enumerate(_c.splitlines(), 1):
-            for _h in _OLD:
-                if _h.lower() in _ln.lower():
-                    _hits.append(f'{_sf}:{_i} {_h}')
+    for _sf in ['index.html', 'manifest.json', 'sw.js'] + _glob.glob('src/**/*.js', recursive=True):
+        for _i, _ln in enumerate(open(_sf, encoding='utf-8').read().splitlines(), 1):
+            _c = _ln.lower().replace(', ', ',')
+            _hits += [f'{_sf}:{_i} {_h}' for _h in _OLD
+                      if _re.search(r'(?<![\d.])' + _re.escape(_h.lower()) + r'(?!\d)', _c)]
+    _html = open('index.html', encoding='utf-8').read()
+    for _t in ['bg', 'surf', 'surf-2', 'surf-3', 'card-a', 'card-b', 'card-p',
+               'bdr', 'bdr-btn', 'bdr-l', 'white', 'gray', 'gray2', 'gray3']:
+        _m = _re.search(r'--' + _t + r':\s*#([0-9A-Fa-f]{6});', _html)
+        _v = [int(_m.group(1)[k:k+2], 16) for k in (0, 2, 4)] if _m else None
+        if not _v or not _v[0] <= _v[1] <= _v[2]:
+            _hits.append(f'--{_t} cálido o ausente')
     if _hits:
-        fail(check, 'gris neutro de la paleta vieja reintroducido (usar el token cálido): ' + '; '.join(_hits[:5]))
+        fail(check, 'tono cálido o de la paleta vieja (usar el token): ' + '; '.join(_hits[:5]))
     else:
-        # sanity: los tokens deben seguir cálidos (R>G>B en --bg)
-        import re as _re
-        _html = open('index.html', encoding='utf-8').read()
-        _m = _re.search(r'--bg:\s*#([0-9A-Fa-f]{6})', _html)
-        _r, _g, _b = (int(_m.group(1)[i:i+2], 16) for i in (0, 2, 4)) if _m else (0, 0, 0)
-        if not (_m and _r >= _g >= _b and _r > _b):
-            fail(check, f'--bg perdió el sesgo cálido (R≥G≥B): {_m.group(1) if _m else "no encontrado"}')
-        else:
-            ok(check, 'paleta vieja fuera y tokens de superficie cálidos (R≥G≥B)')
+        ok(check, 'paleta Negro total: superficies y textos sin sesgo cálido (B≥G≥R)')
 except Exception as _e:
-    warn(check, f'no se pudo verificar warm-neutrals: {_e}')
+    warn(check, f'no se pudo verificar cool-neutrals: {_e}')
 
 # ── [poster-ambient] el color ambiental sale SOLO del sampler único ────────────
 # posterAmbient (view/helpers.js) es el único que muestrea color (getImageData)

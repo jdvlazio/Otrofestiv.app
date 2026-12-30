@@ -325,9 +325,8 @@ La anatomía se implementó tal cual, con cuatro ajustes que salieron de MEDIR e
 texto ya renderizado (`getBBox`) en la tarjeta real. Se documentan acá porque
 esta sección es la fuente única y las cifras de arriba salían de un mockup:
 
-- **El negro es `#0B0A08`, no `#0A0A0A`.** El guardián `[warm-neutrals]` marca
-  `#0A0A0A` como paleta fría vieja: la app migró a negros cálidos. A la vista son
-  el mismo negro; la regla del design system manda.
+- **El negro es `#000000`** desde el 30 dic 2026 (paleta Negro total, guardián
+  `[cool-neutrals]`). Antes fue un negro cálido, del 18 jul.
 - **La sección admite 4 líneas, no 3** (decisión de Juan). Con 3 líneas, el caso
   de esfuerzo daba **6,4 px**; con 4 da **7,7 px**, un 20% más.
 - **Los 9,2 px del caso de esfuerzo NO son alcanzables.** «Retrospectiva 10 Años

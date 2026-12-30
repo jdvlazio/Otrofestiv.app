@@ -128,9 +128,9 @@ test('regresión: el ampersand de "Opening & Galas" queda como &amp;', () => {
 function bodyLines(dataUri) {
   // Selección por COLOR DE RELLENO, no por geometría: la anatomía §6.0 movió el
   // título al pie y el `y>52` de antes (alto de la banda muerta) empezó a contar
-  // líneas de sección. El título es el único texto en #F0EDE8.
+  // líneas de sección. El título es el único texto en #F3F3F4.
   const svg = decodeURIComponent(String(dataUri).replace('data:image/svg+xml,', ''));
-  return [...svg.matchAll(/<text[^>]*fill="#F0EDE8"[^>]*>([^<]*)<\/text>/g)].map(m => m[1]);
+  return [...svg.matchAll(/<text[^>]*fill="#F3F3F4"[^>]*>([^<]*)<\/text>/g)].map(m => m[1]);
 }test('_buildPosterV16: título largo se clampa a ≤4 líneas + "…"', () => {
   const long = 'Tribeca at 25: A Conversation With Co-Founders Jane Rosenthal and Robert De Niro';
   const lines = bodyLines(C._buildPosterV16({ accent: '#EF9F27', headerLabel: 'Gala', title: long, num: null }));
@@ -406,11 +406,11 @@ test('Forma A — el título no repite la sección: el prefijo exacto se recorta
   const svg = decodeURIComponent(C._buildPosterV16({
     accent: '#E5A020', headerLabel: 'Competencia de cortometrajes',
     title: 'Competencia de cortometrajes Programa 1', num: null, dato: '71 min' }));
-  // SOLO los textos del TÍTULO (fill #F0EDE8) — mirar todos los <text> era
+  // SOLO los textos del TÍTULO (fill #F3F3F4) — mirar todos los <text> era
   // decorativo: el quiebre de línea del título SIN recortar también produce una
   // línea final «Programa 1», y la aserción pasaba con la regla muerta. Cazado
   // mutando (if(false) sobrevivía).
-  const titulo = [...svg.matchAll(/fill="#F0EDE8"[^>]*>([^<]+)<\/text>|<text(?=[^>]*fill="#F0EDE8")[^>]*>([^<]+)<\/text>/g)]
+  const titulo = [...svg.matchAll(/fill="#F3F3F4"[^>]*>([^<]+)<\/text>|<text(?=[^>]*fill="#F3F3F4")[^>]*>([^<]+)<\/text>/g)]
     .map(m => m[1] || m[2]);
   assert.deepStrictEqual(titulo.join(' ').trim(), 'Programa 1',
     'el título ES «Programa 1» y nada más — la sección ya lo dijo arriba: ' + JSON.stringify(titulo));
@@ -541,7 +541,7 @@ function _textos(svg){
 const ACC = '#3AAA6E';
 const _pila = (title, dato) => _textos(C._buildPosterV16(
   { accent:ACC, headerLabel:'Iluminaciones', title, num:null, dato }));
-const _cuerpo = rows => rows.filter(r => r.fill === '#F0EDE8');   // el título
+const _cuerpo = rows => rows.filter(r => r.fill === '#F3F3F4');   // el título
 const _mas    = rows => rows.filter(r => r.txt === '+');
 
 test('la pila — cada obra es su propio bloque, ninguna línea mezcla dos obras', () => {
@@ -705,7 +705,7 @@ test('Forma A — si el número es OTRO, se conserva: ahí el número sí inform
 // títulos son largos y la card trunca con «…» a 4 líneas. Fijar el render
 // completo ataría el test al motor de quiebre, que no es lo que se arregló.
 const _tituloDe = (svg) => [...decodeURIComponent(svg)
-  .matchAll(/<text(?=[^>]*fill="#F0EDE8")[^>]*>([^<]+)<\/text>/g)].map(m => m[1]).join(' ').trim();
+  .matchAll(/<text(?=[^>]*fill="#F3F3F4")[^>]*>([^<]+)<\/text>/g)].map(m => m[1]).join(' ').trim();
 const _evento = (headerLabel, title) =>
   _tituloDe(C._buildPosterV16({ accent: '#F59E0B', headerLabel, title, num: null, kindLabel: true }));
 

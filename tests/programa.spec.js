@@ -2068,7 +2068,7 @@ test('T93 — el resultado se distingue del insumo, y «sin cupo» no se inventa
   });
   expect(r.resPx, 'el resultado es más grande que el insumo').toBeGreaterThan(r.insumoPx);
   expect(r.resPeso, 'y más pesado').toBeGreaterThan(r.insumoPeso);
-  expect(r.resColor, 'el resultado va en blanco — es la respuesta').toBe('rgb(240, 237, 232)');
+  expect(r.resColor, 'el resultado va en blanco — es la respuesta').toBe('rgb(243, 243, 244)');
   if (r.nFilas > 0) {
     expect(r.nExcluidasCrudas, 'el escenario distingue: hay excluidas que el festival ya se llevó')
       .toBeGreaterThan(r.nFilas);
@@ -2076,7 +2076,7 @@ test('T93 — el resultado se distingue del insumo, y «sin cupo» no se inventa
     expect(parseInt(r.cupoTxt.match(/\d+/)[0]), 'y ese número es el de la lista que se ve')
       .toBe(r.nFilas);
     expect(r.cupoPx, 'el matiz es más chico que la afirmación').toBeLessThan(r.resPx);
-    expect(r.cupoColor, 'y sigue siendo gris').toBe('rgb(136, 136, 136)');
+    expect(r.cupoColor, 'y sigue siendo gris').toBe('rgb(142, 145, 150)');
   }
   expect(r.huecoAbajo, 'el resultado queda pegado a la banda que describe').toBeLessThanOrEqual(16);
 });

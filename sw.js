@@ -53,7 +53,7 @@ const OFFLINE_HTML = `<!DOCTYPE html>
 <html lang="es">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Otrofestiv — Sin conexión</title>
-<style>body{margin:0;background:#0A0A0A;color:#F0EDE8;font-family:system-ui;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}h1{color:#D4900A;font-size:20px;margin-bottom:12px}p{color:#888;font-size:14px;line-height:1.6;max-width:280px}button{margin-top:24px;padding:12px 24px;background:#D4900A;color:#000;border:none;border-radius:8px;font-size:14px;font-weight:700;cursor:pointer}</style>
+<style>body{margin:0;background:#000000;color:#F3F3F4;font-family:system-ui;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}h1{color:#D4900A;font-size:20px;margin-bottom:12px}p{color:#888;font-size:14px;line-height:1.6;max-width:280px}button{margin-top:24px;padding:12px 24px;background:#D4900A;color:#000;border:none;border-radius:8px;font-size:14px;font-weight:700;cursor:pointer}</style>
 </head><body><div><h1>Sin conexión</h1><p>Necesitas conexión la primera vez.</p><button onclick="location.reload()">Reintentar</button></div></body></html>`;
 
 self.addEventListener('fetch', event => {

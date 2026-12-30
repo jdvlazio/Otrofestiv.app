@@ -152,9 +152,9 @@ function _buildAgendaCanvas(){
   cv.width=W*DPR;cv.height=H*DPR;
   const c=cv.getContext('2d');
   c.scale(DPR,DPR);
-  c.fillStyle='#0B0A08';c.fillRect(0,0,W,H);
-  // Banner: --surf-2 (#1B1917) — gris cálido de la paleta
-  c.fillStyle='#1B1917';c.fillRect(0,0,W,HDR);
+  c.fillStyle='#000000';c.fillRect(0,0,W,H);
+  // Banner: --card-b (#121315): la banda se separa del fondo negro
+  c.fillStyle='#121315';c.fillRect(0,0,W,HDR);
   // Wordmark: "Otro" blanco + "festiv" ámbar — igual que en la app
   c.font='800 22px system-ui,-apple-system,sans-serif';
   c.textBaseline='alphabetic';
@@ -163,8 +163,8 @@ function _buildAgendaCanvas(){
   c.fillText('Otro',PAD,HDR/2+4);
   c.fillStyle='#F59E0B';
   c.fillText('festiv',PAD+otroW,HDR/2+4);
-  // Subtítulo: --gray (#888888)
-  c.fillStyle='#888888';
+  // Subtítulo: --gray (#8E9196)
+  c.fillStyle='#8E9196';
   c.font='500 11px system-ui,-apple-system,sans-serif';
   const _dn=_getDisplayName();
   // Los días del PLAN, no los del festival (2 sep 2026). El subtítulo reusaba
@@ -204,11 +204,11 @@ function _buildAgendaCanvas(){
       c.fillStyle=ev?'rgba(107,155,209,1)':'#F59E0B';
       c.font='700 14px system-ui,-apple-system,sans-serif';
       c.textBaseline='top';c.fillText(s.time,tx,ty);
-      if(dur){const hw=c.measureText(s.time).width;c.fillStyle='rgba(240,237,232,.6)';c.font='400 10px system-ui,-apple-system,sans-serif';c.fillText(' · '+dur,tx+hw,ty+2);}
+      if(dur){const hw=c.measureText(s.time).width;c.fillStyle='rgba(243,243,244,.6)';c.font='400 10px system-ui,-apple-system,sans-serif';c.fillText(' · '+dur,tx+hw,ty+2);}
       ty+=22;
       c.fillStyle='#FFF';c.font=`600 ${FONT_T}px system-ui,-apple-system,sans-serif`;
       ty=_drawWrapped(c,s._title||'',tx,ty,CW-CARD_PAD*2,LINE_T,MAX_TL);
-      if(s.venue){const _vc=vcfg(s.venue);const _vraw=_vc.short||s.venue;const v=_vraw.length>30?_vraw.slice(0,28)+'…':_vraw;c.fillStyle='rgba(240,237,232,.6)';c.font='400 10px system-ui,-apple-system,sans-serif';c.textBaseline='top';c.fillText(v,tx,cardY+ch-CARD_PAD-11);}
+      if(s.venue){const _vc=vcfg(s.venue);const _vraw=_vc.short||s.venue;const v=_vraw.length>30?_vraw.slice(0,28)+'…':_vraw;c.fillStyle='rgba(243,243,244,.6)';c.font='400 10px system-ui,-apple-system,sans-serif';c.textBaseline='top';c.fillText(v,tx,cardY+ch-CARD_PAD-11);}
       cardY+=ch+CARD_GAP;
     });
   });
