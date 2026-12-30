@@ -15,6 +15,7 @@ import { toMin } from "../domain/time.js";
 import { _djb2, _mulberry32 } from "../domain/film.js";
 import { t } from "../i18n/i18n.js";
 import { state } from "../state/state.js";
+import { hrefMesa } from "./mesa-perezosa.js";
 
 export function makeProgramPoster(state, title, duration, section, opts){
   const {FILMS, _lang} = state.snapshot();
@@ -746,7 +747,7 @@ export function makeMesaDeLuzSVG({modules, accent, dato, semilla}){
     let cuerpo;
     if(m.kind==='afiche'){
       cuerpo=`<rect x="${r(x)}" y="${r(y)}" width="${r(tw)}" height="${r(th)}" rx="${r(rad)}" fill="${FILO}"/>`
-        +`<image href="${escXML(m.src)}" x="${r(x+filo)}" y="${r(y+filo)}" width="${r(tw-2*filo)}" height="${r(th-2*filo)}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`;
+        +`<image ${hrefMesa(m.src,escXML(m.src))} x="${r(x+filo)}" y="${r(y+filo)}" width="${r(tw-2*filo)}" height="${r(th-2*filo)}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`;
     } else {
       // La boleta, como afuera de la mesa (Juan, 31 oct: el hueso «se sale de
       // la identidad»): negro con la luz de sección, (fotograma), título si hay
@@ -755,7 +756,7 @@ export function makeMesaDeLuzSVG({modules, accent, dato, semilla}){
       let foto='', tTop=y+pad;
       if(m.kind==='foto'&&m.src){
         const fw=tw-2*pad, fh=fw*9/16;
-        foto=`<image href="${escXML(m.src)}" x="${r(x+pad)}" y="${r(y+pad)}" width="${r(fw)}" height="${r(fh)}" preserveAspectRatio="xMidYMid slice"/>`;
+        foto=`<image ${hrefMesa(m.src,escXML(m.src))} x="${r(x+pad)}" y="${r(y+pad)}" width="${r(fw)}" height="${r(fh)}" preserveAspectRatio="xMidYMid slice"/>`;
         tTop+=fh+pad*0.6;
       }
       let ttl='';

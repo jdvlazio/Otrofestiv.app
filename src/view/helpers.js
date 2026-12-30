@@ -1119,7 +1119,7 @@ export function _mkCortoItemHtml(item, n, {cls='mplan-prog-item', section='', ra
   const thumb=_pp.src;
   const thumbHtml=_pp.ed
     ? `<div class="c-film-thumb poster-ed" style="--ed-accent:${_pp.accent}">${_pp.inner}</div>`
-    : `<img src="${thumb}" class="c-film-thumb" loading="lazy" data-err="quitar" alt="">`;
+    : `<img src="${thumb}" class="c-film-thumb" loading="lazy" fetchpriority="high" data-err="quitar" alt="">`;
   // data-* attrs — nunca interpolar strings con contenido variable en onclick
   const _dt=encodeURIComponent(item.title||'');
   const _dc=encodeURIComponent(item.country||'');
