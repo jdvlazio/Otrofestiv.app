@@ -2159,7 +2159,8 @@ test('T95 — la alerta de cruces es un pre-diagnóstico: no sobrevive al result
     return {
       antes,
       despuesAlerta: !!document.querySelector('.pre-resumen .dato-alerta'),
-      despuesLinea: document.querySelector('.pre-resumen .dato-linea')?.textContent.replace(/\s+/g, ' ').trim(),
+      despuesLinea: document.querySelector('.dato-resultado')?. // la cuenta pasó al titular (tanda 27)
+        textContent.replace(/\s+/g, ' ').trim(),
       banner: banner ? banner.textContent.replace(/\s+/g, ' ').trim() : null,
     };
   });
@@ -2167,9 +2168,9 @@ test('T95 — la alerta de cruces es un pre-diagnóstico: no sobrevive al result
   expect(r.despuesAlerta, 'con el resultado en pantalla la alerta se retira').toBe(false);
     // Sustantivo agnóstico por la misma razón que T92: acá se afirma que el dato
     // SIGUE, no con qué palabra se nombra (eso lo vigila T153).
-  expect(r.despuesLinea, 'el insumo SIGUE en pantalla tras calcular — si desaparece, se fue el dato con la alerta')
+  expect(r.despuesLinea, 'la cuenta SIGUE en pantalla tras calcular, en el titular')
     .toBeTruthy();
-  expect(r.despuesLinea, 'el insumo se conserva: se va la alerta, no el dato')
+  expect(r.despuesLinea, 'se va la alerta, no el dato')
     .toMatch(/\d+ (?:obras?|actividades?)/);
   if (r.banner) {
     expect(r.banner, 'punto seguido de raya no es puntuación española').not.toMatch(/\.\s*—/);
@@ -3328,7 +3329,10 @@ test('T153 — el sustantivo de Planear sigue al contenido, no a la pantalla', a
       const vis = e => { const b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0; };
       const uno = sel => [...document.querySelectorAll(sel)].filter(vis)
         .map(e => e.innerText.replace(/\s+/g, ' ').trim())[0] || '';
-      return { insumo: uno('#ag-view .dato-linea'), resultado: uno('#ag-view .dato-resultado') };
+      // Con el resultado queda un solo titular (tanda 27): el insumo se lee sin él.
+      const resultado = uno('#ag-view .dato-resultado');
+      cachedResult = null; showAgView();
+      return { insumo: uno('#ag-view .dato-linea'), resultado };
     });
   };
 

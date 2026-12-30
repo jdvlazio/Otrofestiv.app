@@ -784,7 +784,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .notice-badge{display:inline-block;font-size:var(--t-xs);font-weight:var(--w-display);letter-spacing:.5px;padding:2px var(--sp-2);border-radius:var(--r-md);font-family:var(--font);margin-right:var(--sp-2);vertical-align:middle;flex-shrink:0;background:var(--amber);color:var(--bg)}
 /* count-badge — círculo/píldora para conteos numéricos — regla global */
 .count-badge{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 5px;border-radius:var(--r-pill);font-size:var(--t-label);font-weight:var(--w-bold);font-family:var(--font);line-height:1;vertical-align:middle;flex-shrink:0}
-.count-badge.cb-neutral{background:var(--surf-2);color:var(--gray);border:1px solid var(--bdr)}
+.count-badge.cb-neutral{min-width:0;padding:0 2px;color:var(--gray)} /* el número solo, sin anillo */
 .count-badge.cb-amber{background:var(--amber-10);color:var(--amber);border:1px solid var(--amber-30)}
 /* Sin caja: el aviso es una NOTA al margen, no una tarjeta. El recuadro competía
    con las superficies reales (sec-hdr, filas de función) y pesaba más que su
@@ -1030,7 +1030,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
    ojo distinga de un vistazo lo que ENTRA (gris, arriba del CTA) de lo que
    SALIÓ (blanco, abajo). El matiz secundario reusa .dato-linea tal cual — es
    una línea de dato, no la variante 90 de gris. */
-.dato-resultado{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;font-size:var(--t-md);line-height:1.3;font-weight:var(--w-semi);color:var(--white)}
+.dato-resultado{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:var(--t-md);line-height:1.3;font-weight:var(--w-semi);color:var(--white)}
 /* en su renglón, siempre: pegada al titular bajaba o no según el largo, y bajaba con un punto suelto */
 .dato-resultado .dato-linea{flex:0 0 100%;font-weight:var(--w-thin)}
 .dato-linea svg{width:12px;height:12px;flex-shrink:0}
@@ -1175,6 +1175,7 @@ body:has(#mnav-planner.on) #fest-ended-banner{display:none}
 .programa-list.visible{display:flex}
 /* Banda de HORA — misma anatomía que la banda del sec-hdr (tono surf-2, ritmo sp-2/sp-4, tracking .1em; border-top retirado: cero divisores sueltos). La hora se queda ÁMBAR: es dato temporal — las horas son ámbar en toda la app. Sticky funcional intacto. */
 .plist-time-hdr{padding:var(--sp-2) var(--sp-4);font-size:var(--t-label);font-weight:var(--w-bold);color:var(--amber);letter-spacing:.1em;background:var(--surf-2);position:sticky;top:var(--sticky-top-lista,0px);z-index:2;flex-shrink:0}
+.plist-hdr-city{float:right;color:var(--gray);font-weight:var(--w-semi);letter-spacing:.2px}
 .plist-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-2) var(--sp-4);border-bottom:1px solid var(--bdr-l);cursor:pointer}
 .plist-item:active{background:var(--surf-2)}
 .plist-item{position:relative}
@@ -1967,12 +1968,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    Plan». Superficie de CTA apagada, sin ámbar, texto atenuado (auditoría 18 ago). */
 .av-calc-btn.recalc{background:var(--surf-cta);color:rgba(255,255,255,.6);border:none;box-shadow:inset 0 0 0 1px var(--bdr)}
 .empty-state-cta{padding-left:var(--sp-6);padding-right:var(--sp-6)} /* pill inline: ancho por padding-x (post-dueña por cascada) */
-/* Con el resultado abajo, Recalcular va en el renglón de la cuenta, como «Marcar» (28 dic 2026) */
-.av-previa:has(>.av-calc-wrap>.recalc:first-child){display:flex;align-items:center;gap:var(--sp-3);padding-top:var(--sp-2)}
-.av-previa:has(>.av-calc-wrap>.recalc:first-child) .pre-resumen{flex:1;min-width:0;padding:0}
-.av-calc-wrap:has(>.recalc:first-child){flex:none;margin-left:auto;position:static;padding:var(--sp-2) 0}
-.av-calc-wrap>.recalc:first-child{width:auto;min-height:30px;position:relative;background:none;color:var(--gray);padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-thin)}
-.av-calc-wrap>.recalc:first-child::after{content:'';position:absolute;inset:-9px}
+/* «Ver Mi Plan» ya es el primario: «Ver opciones» queda de secundario. Con resultado, Recalcular va en el titular */
+.res-titular{flex:1 1 0;min-width:0;text-wrap:balance}
+.dato-resultado .recalc{width:auto;margin-left:auto;position:relative;background:none;color:var(--gray);min-height:30px;padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-thin)}
+.dato-resultado .recalc::after{content:'';position:absolute;inset:-9px}
 .av-calc-wrap .empty-state-cta{width:100%;margin:0 0 var(--sp-3)}
 .av-calc-wrap{position:sticky;bottom:0;background:var(--bg);padding:var(--sp-3) 0 var(--sp-2);margin-top:0}
 
@@ -2386,6 +2385,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* .wl — el control de Intereses en la fila de Planear: ámbar como el corazón de
    Programa y la ficha, NO rojo: no destruye el plan, saca de tu lista. */
 .ag-fi-btn.wl{color:var(--amber)}
+/* En las cards el ícono va solo, sin disco, y su borde cae en el margen */
+.col-end>.ag-fi-btn{background:none;border:none;-webkit-backdrop-filter:none;backdrop-filter:none;margin-right:-8px}
 
 /* Progress festival */
 /* .festival-progress retirado (18 ago 2026): la fila con subrayado ámbar de 3px

@@ -106,7 +106,7 @@ export function getFilmPoster(f){
 export function getFilmPosterMini(f){
   const src=getFilmPoster(f);
   if(!src||!String(src).startsWith('data:image/svg')) return src;   // póster real
-  if(f&&f.type==='event') return src;                                // evento: ámbar propio
+  if(f&&f.type==='event') return getFilmPosterUntitled(f);           // evento: su banda, sin repetir el título
   if(f&&f.title&&f.title.toLowerCase().includes('sorpresa')) return src; // la «?» es marca
   return _buildPosterMini({
     accent:_sectionColor(f&&f.section||''),
@@ -383,10 +383,10 @@ export function hayEvento(entradas, films){
   });
 }
 
-export function _posterThumb(f, cssClass, loading){
-  const p = f ? getFilmPoster(f) : null;
+// El título va al lado en toda lista: el generativo no lo repite. conTitulo=true donde el afiche va solo (Diario).
+export function _posterThumb(f, cssClass, loading, conTitulo){
+  const p = f ? (conTitulo?getFilmPoster:getFilmPosterUntitled)(f) : null;
   const _load = loading || 'lazy', _mesa=programParts(f);
-  // Un programa se ve igual en TODA lista que en el Programa y en su ficha: la mesa.
   if(_mesa) return `<div class="${cssClass} mesa-thumb">${_mesa.svg}</div>`;
 
   if(!p){
@@ -405,7 +405,7 @@ export function _posterThumb(f, cssClass, loading){
 
 // _afiche — el <img> de las tarjetas chicas (buscador, choque, tope de prioridades);
 // un programa trae su mesa. ponAfiche lo pone en el lugar de un elemento con id.
-export const _afiche=(f,cls,src=f?getFilmPoster(f):'')=>{
+export const _afiche=(f,cls,src=f?getFilmPosterUntitled(f):'')=>{
   return programParts(f)?_posterThumb(f,cls):src?`<img class="${cls}" src="${src}" data-err="quitar" alt="" loading="lazy">`:`<div class="${cls}"></div>`; };
 export function ponAfiche(id,f,src){
   const e=document.getElementById(id); if(!e) return;

@@ -1236,15 +1236,14 @@ test('T139 — la cifra de «por planear» no se confunde con la del resultado',
   await page.waitForTimeout(1200);
   const r = await page.evaluate(() => {
     const txt = el => el ? el.innerText.replace(/\s+/g, ' ').trim() : null;
-    const pre = document.querySelector('.pre-resumen .dato-linea');
-    const res = document.querySelector('.dato-resultado');
-    return { pre: txt(pre), res: txt(res),
-      separacion: (pre && res)
-        ? Math.round(res.getBoundingClientRect().top - pre.getBoundingClientRect().top) : null };
+    // Desde la tanda 27 no conviven: con el resultado, su titular reemplaza a la cuenta.
+    const res = txt(document.querySelector('.dato-resultado')), juntas = !!document.querySelector('.pre-resumen');
+    cachedResult = null; showAgView();
+    return { pre: txt(document.querySelector('.pre-resumen .dato-linea')), res, juntas };
   });
   expect(r.pre, 'la cifra de «por planear» está en pantalla').toBeTruthy();
   expect(r.res, 'y la del resultado también: son las dos que no deben confundirse').toBeTruthy();
-  expect(r.separacion, 'las dos cifras conviven en la misma pantalla').toBeLessThan(400);
+  expect(r.juntas, 'con el resultado queda una sola cifra').toBe(false);
   expect(r.pre, 'la de arriba dice de qué conjunto habla').toMatch(/planear|schedule|planejar/i);
   expect(r.pre, 'y no es el mismo texto que la de abajo').not.toBe(r.res);
   // El hallazgo era que ambas ARRANCABAN igual («5 obras…»): comparar los textos

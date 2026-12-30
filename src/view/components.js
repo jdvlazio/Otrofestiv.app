@@ -1092,16 +1092,16 @@ export function makeEventPoster(state,title,duration,eventKind,section,opts){
   };
   const _kindMap=_lang==='es'?_kindMapES:_kindMapEN; // PT reutiliza EN (términos internacionales)
   // opts.untitled (regla anti-repetición del sheet): cuerpo vacío — el título ya
-  // está en la cabecera del sheet. La banda de kind/sección se conserva.
-  const _bodyTitle=(opts&&opts.untitled)?'':title;
+  // está en la cabecera del sheet o al lado, en una lista. La banda de kind/sección se conserva.
+  const _cuerpo=l=>{const x=_tipoDelTitulo(title,l);return opts&&opts.untitled?{label:x.label,title:'',dato:''}:{...x,dato:duration};};
   const kind=_kindMap[eventKind];
-  if(kind) return _posterForma({forma:'escarapela', accent:_sala(kind.accent), ..._tipoDelTitulo(_bodyTitle,kind.headerLabel), dato:duration});
+  if(kind) return _posterForma({forma:'escarapela', accent:_sala(kind.accent), ..._cuerpo(kind.headerLabel)});
   // Fallback — usa la sección del film si existe, sino eventPosterLabel del config
   const _secFallback=section?_secLabel(section):'';
   const lbl=_secFallback?[_secFallback]:((festCfg.eventPosterLabel)||[t('poster_evento'),'']);
   const headerLabel=lbl.filter(Boolean).join(' ');
   const _sectionAccent=section?_sectionColor(section):'#6B9BD1';
-  return _posterForma({forma:'escarapela', accent:_sectionAccent||_sala('#6B9BD1'), ..._tipoDelTitulo(_bodyTitle,headerLabel), dato:duration});
+  return _posterForma({forma:'escarapela', accent:_sectionAccent||_sala('#6B9BD1'), ..._cuerpo(headerLabel)});
 }
 
 export const ICONS={

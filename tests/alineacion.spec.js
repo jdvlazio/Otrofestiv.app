@@ -45,7 +45,7 @@ test('AL2 — ficha: el pin va con su renglón y la flecha sigue al nombre de la
   expect(hueco.y).toBeLessThan(6);
 });
 
-test('AL3 — Planear: sin punto suelto, y el pin de los resultados va con su renglón', async ({ page }) => {
+test('AL3 — Planear: sin punto suelto, y la sede de los resultados arranca con el título', async ({ page }) => {
   await entrar(page, '2026-10-29T18:00:00-05:00');
   await page.evaluate(() => {
     [...new Set(FILMS.filter(f => f.day >= '2026-10-30' && !f._cancelled && f.time).map(f => f.title))].slice(0, 14)
@@ -62,9 +62,10 @@ test('AL3 — Planear: sin punto suelto, y el pin de los resultados va con su re
   });
   expect(m).toEqual({ baja: true, puntoOculto: true });
   await page.locator('.av-calc-btn').first().click();
-  await page.locator('#ag-result .saved-venue svg').first().waitFor();
-  await page.waitForTimeout(600);
-  expect(Math.abs((await tinta(page, '#ag-result .saved-venue svg')).dy)).toBeLessThanOrEqual(1);
+  await page.locator('#ag-result .saved-venue').first().waitFor();
+  // Sin pin desde la tanda 27: el texto cae en la misma columna que el título.
+  const dx = await page.evaluate(() => { const x = s => { const r = document.createRange(); r.selectNodeContents(document.querySelector(s)); return r.getBoundingClientRect().left; }; return x('#ag-result .saved-venue .datos > span') - x('#ag-result .saved-title'); });
+  expect(Math.abs(dx)).toBeLessThanOrEqual(1);
 });
 
 test('AL4 — una función cancelada nunca se anuncia «en curso»', async ({ page }) => {
