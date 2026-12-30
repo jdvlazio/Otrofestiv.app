@@ -21,21 +21,22 @@ test('CB — sin filete, con esquinas de boleta, y cada estado con su relleno', 
   const r = await b.evaluateAll(bs => bs.map(e => {
     const c = getComputedStyle(e), q = e.getBoundingClientRect();
     return { t: e.textContent, cls: e.className, filete: parseFloat(c.borderLeftWidth), izq: c.paddingLeft, der: c.paddingRight,
-      mordidas: ((c.maskImage || c.webkitMaskImage).match(/radial-gradient/g) || []).length, fondo: c.backgroundImage, base: c.backgroundColor,
+      mordidas: ((c.maskImage || c.webkitMaskImage).match(/radial-gradient/g) || []).length, fondo: c.backgroundImage + c.backgroundColor, base: c.backgroundColor,
       seSale: [...e.children].some(k => k.getBoundingClientRect().bottom > q.bottom + 0.5) };
   }));
   for (const x of r) {
     expect(x.filete, x.t).toBe(0);
     expect(x.mordidas, x.t).toBe(4);
     expect(x.izq, x.t).toBe(x.der);
-    expect(x.base, 'macizo: las líneas de la hora no cruzan el texto').toBe('rgb(0, 0, 0)');
+    expect(x.base, 'macizo: las líneas de la hora no cruzan el texto').toMatch(/^rgb\(/);
     expect(x.seSale, x.t).toBe(false);
   }
   // la sede entra en 108 min, como antes de la boleta (con 1px más de aire se perdía)
   expect(r.find(x => x.t.includes('Animal Materno')).t).toContain('Cine Colombia');
   const de = c => r.find(x => x.cls.includes(c)).fondo;
   const enElegido = r.find(x => x.t.includes('Animal Materno')).fondo, normal = r.find(x => x.t.includes('Papaya')).fondo;
-  expect(new Set([de('mp-now'), de('mp-priority'), de('mp-event'), enElegido, normal]).size).toBe(5);
+  expect(new Set([de('mp-now'), de('mp-priority'), de('mp-event'), normal]).size).toBe(4);
+  expect(enElegido, 'una obra tiene el mismo papel en cualquier día').toBe(normal);
 });
 
 test('CB2 — la franja abierta y la marca de retraso también son boleta, y nada queda tapado', async ({ page }) => {

@@ -34,7 +34,7 @@ test('CD1b — la boleta pasada es maciza: la cuadrícula no tacha el título', 
   await calendario(page, '16:14');
   const b = page.locator('.mplan-col-mobile .mplan-wk-block.mp-past').first();
   await expect(b).toHaveCSS('opacity', '1');
-  await expect(b).toHaveCSS('background-color', 'rgb(0, 0, 0)');
+  await expect(b).toHaveCSS('background-color', /^rgb\(/);
   await expect(b.locator('.mplan-wk-title')).toHaveCSS('opacity', '0.35');
 });
 

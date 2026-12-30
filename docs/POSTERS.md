@@ -757,6 +757,11 @@ imagen en ninguna fuente**. Último recurso, nunca el segundo.
 
 ## 8b. Color de sección — paleta por arquetipo (unificada)
 
+> **Actividades (Juan, 30 dic 2026):** la tapa de una actividad no usa el color de su
+> sección sino el de su familia: charla morado, taller jade, encuentro plata
+> (`src/view/actividades.js`). El azul no existe: `_sala()` gira al morado las secciones azules.
+
+
 El color de la banda editorial **significa**: las 78 secciones de los 7 festivales
 colapsan en **9 arquetipos** (Gala, Competencia, Clausura, Especiales, Retrospectiva,
 Muestra/País, Perspectivas, Cortos, Charlas), cada uno con **un** color de marca

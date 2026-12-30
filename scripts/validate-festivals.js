@@ -81,7 +81,7 @@ try {
   const _cmp = fs.readFileSync(path.join(__dirname, '..', 'src', 'view', 'components.js'), 'utf8');
   for (const lang of ['ES', 'EN']) {
     const m = _cmp.match(new RegExp('const _kindMap' + lang + '\\s*=\\s*\\{([\\s\\S]*?)\\n  \\};'));
-    if (m) for (const km of m[1].matchAll(/'([^']+)'\s*:\s*\{\s*accent/g)) KIND_KEYS[lang.toLowerCase()].add(km[1]);
+    if (m) for (const km of m[1].matchAll(/'([^']+)'\s*:\s*\{\s*headerLabel/g)) KIND_KEYS[lang.toLowerCase()].add(km[1]);
   }
   KIND_MAPS_OK = KIND_KEYS.es.size > 0 && KIND_KEYS.en.size > 0;
 } catch (e) { /* KIND_MAPS_OK queda false → el check se declara ciego */ }
