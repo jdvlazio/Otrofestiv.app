@@ -10560,47 +10560,49 @@
    "region": "Caribe",
    "mes": 1,
    "mes_texto": "enero",
-   "fechas_2026": "4 ENE 2027 (1ª, un día, Masaya)",
-   "web": null,
-   "ig": null,
+   "fechas_2026": "4 ENE 2027 (1ª, un día, 7:00 p. m., Masaya)",
+   "web": "https://planetshorts.wordpress.com",
+   "ig": "@cartagenaplanetshorts",
    "estado": "radar",
    "id_config": null,
    "issue": null,
    "apoyo": null,
    "fuente": [
     "https://filmfreeway.com/PlanetShorts",
-    "https://planetshorts.wordpress.com"
+    "https://planetshorts.wordpress.com",
+    "https://www.instagram.com/p/Dgz_7QvM5Ze/"
    ],
-   "nota": "De lado por chico, no descartado: no se monta.",
+   "nota": "Juan, 30 dic 2026: un solo día no cabe en la app; queda como muestra. No descartado: se sigue revisando, y se mira si la edición de 2028 crece. No se monta. FilmFreeway anuncia la selección para el 31 dic 2026.",
    "discrepancias": null,
    "motivo_descarte": null,
    "importancia": null,
-   "verificado_el": "2026-12-28",
+   "verificado_el": "2026-12-30",
    "origen": [
     "descubridor 28 dic",
-    "Juan 28 dic"
+    "Juan 28 dic",
+    "Juan 30 dic"
    ],
    "fuentes_miradas": {
     "web": [
      {
       "url": "https://planetshorts.wordpress.com",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "resultado": "encontro",
-      "nota": "se llama a sí misma «Muestra internacional de cortometrajes»; primera edición, entrada libre; sin día, hora ni obras. Enlaza @cartagenaplanetshorts"
+      "nota": "primera edición, entrada libre; una sola entrada, de junio; sin día ni obras"
      }
     ],
     "redes": [
      {
       "url": "https://www.instagram.com/cartagenaplanetshorts/",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "resultado": "encontro",
-      "nota": "lectura parcial, sin sesión: un aviso de registro tapa la página. En el afiche se alcanza a leer enero, Masaya Cartagena (Getsemaní), 7:00 p. m. y entrada libre; el día no se lee entero y no se ven obras"
+      "nota": "leída entera desde el 1 jun; post del 11 dic: lunes 4 ene, 7:00 p. m., Masaya Cartagena, Calle 30 #10-46, entrada gratuita. Sin obras. Es su último post"
      }
     ],
     "prensa": [
      {
-      "url": "búsqueda: \"Planet Shorts\" Cartagena festival cortometrajes enero 2027 Masaya",
-      "fecha": "2026-12-29",
+      "url": "búsqueda: \"Planet Shorts\" Cartagena Masaya 4 de enero agenda cultural",
+      "fecha": "2026-12-30",
       "resultado": "nada",
       "nota": "ninguna nota de prensa"
      }
@@ -10608,12 +10610,46 @@
     "convocatoria": [
      {
       "url": "https://filmfreeway.com/PlanetShorts",
-      "fecha": "2026-12-29",
-      "resultado": "ilegible",
-      "nota": "403, desafío anti-bot"
+      "fecha": "2026-12-30",
+      "resultado": "encontro",
+      "nota": "abre en el navegador: 4 ene 2027, Masaya; cierra 30 dic, avisa la selección 31 dic; nueve categorías de premio y distinciones de 1.º a 3.er lugar"
+     }
+    ],
+    "sede": [
+     {
+      "url": "https://www.instagram.com/masaya.rooftop/",
+      "fecha": "2026-12-30",
+      "resultado": "nada",
+      "nota": "pies de sus posts del 8 al 29 dic, y los de @masayaexperience: ninguno habla del evento; la terraza es coautora del post del 11 dic"
+     }
+    ],
+    "boleteria": [
+     {
+      "url": "https://cartagena.events/evento/2802/que-hacer-en-cartagena-cartagena-planet-shorts-muestra-nacional-e-internacional-de-cortometrajes-ambientales-proyeccion-cine-2027-01-eventos-cartagena",
+      "fecha": "2026-12-30",
+      "resultado": "encontro",
+      "nota": "agenda local: mismo día, hora y sede; entrada libre; sin obras"
+     }
+    ],
+    "obras": [
+     {
+      "url": "búsqueda: \"Planet Shorts\" selección oficial cortometraje Cartagena 2027",
+      "fecha": "2026-12-30",
+      "resultado": "nada",
+      "nota": "ningún título ni director anunciado"
+     }
+    ],
+    "anfitrion": [
+     {
+      "url": "https://www.instagram.com/masaya.rooftop/",
+      "fecha": "2026-12-30",
+      "resultado": "no_aplica",
+      "nota": "no hay evento anfitrión: la sede, Masaya, figura como aliada en el afiche y ya está leída en «sede»"
      }
     ]
-   }
+   },
+   "inicio": "2027-01-04",
+   "conclusion": "esperando"
   },
   {
    "clave": "haunted-carnival",
