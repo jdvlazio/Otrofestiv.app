@@ -88,8 +88,8 @@ Los datos de cada festival viven en su propio JSON, **no** en `index.html`. Se c
 |---|---|---|
 | `--amber` | `#F59E0B` | CTA primario, badges, acentos |
 | `--amber-d` | `#D97706` | Hover de amber |
-| `--green` | `#3AAA6E` | Confirmación, "en curso", nueva fecha |
-| `--red` | `#E05252` | Error, conflicto |
+| `--green` | `#15915C` | Confirmación, "en curso", nueva fecha |
+| `--red` | `#E6383C` | Error, conflicto |
 | `--yellow` | `#E5A020` | Advertencia |
 | `--white` | `#F3F3F4` | Texto principal |
 | `--gray` | `#888888` | Texto secundario |

@@ -10,6 +10,7 @@
 //   savedAgenda,DAY_KEYS). DAY_ABBR/DAY_NUM: objetos mutados por loadFestival via
 //   el binding importado (mutacion de objeto, OK en ESM).
 
+import { FAMILIA, familiaActividad } from './actividades.js';
 import { FESTIVAL_CONFIG, SECTION_COLORS, SECTION_EN, ARCHETYPE_COLORS, SECTION_ARCHETYPES } from "../config.js";
 import { toMin } from "../domain/time.js";
 import { _djb2, _mulberry32 } from "../domain/film.js";
@@ -151,7 +152,8 @@ export function _sala(hex){
   const q=Math.cbrt(0.0883024619*r+0.2817188376*g+0.6299787005*b);
   const A=1.9779984951*l-2.4285922050*m+0.4505937099*q;
   const B=0.0259040371*l+0.7827717662*m-0.8086757660*q;
-  const hue=Math.atan2(B,A), L=0.66, C=0.075;
+  let hue=Math.atan2(B,A); const L=0.66, C=0.075;
+  if(hue>-2.36&&hue<-1.48) hue=-0.8; // los azules giran al morado (Juan, 30 dic 2026: «el azul lo quiero erradicar»)
   const a2=C*Math.cos(hue), b2=C*Math.sin(hue);
   const l3=Math.pow(L+0.3963377774*a2+0.2158037573*b2,3);
   const m3=Math.pow(L-0.1055613458*a2-0.0638541728*b2,3);
@@ -985,124 +987,118 @@ export function makeEventPoster(state,title,duration,eventKind,section,opts){
   // lo llaman SIN sección, así que un 'charla' sin entrada caería al genérico
   // EVENTO en Mi Plan y en la agenda — peor que el PONENCIA de hoy.
   const _kindMapES={
-    'ponencia':     {accent:'#F59E0B', headerLabel:'PONENCIA'},
-    'charla':       {accent:'#F59E0B', headerLabel:'CHARLA'},
+    'ponencia':     {headerLabel:'PONENCIA'},
+    'charla':       {headerLabel:'CHARLA'},
     // 'taller' ya estaba EN EL DATO (FICMA, 8 actividades) sin entrada en el mapa:
     // esas cards mostraban el genérico EVENTO. Es la otra mitad del vocabulario de
     // la Franja Académica —«TALLERES y CHARLAS»— y no necesita migración.
-    // Accent ámbar como charla/ponencia: las tres son la franja académica. Si Juan
-    // prefiere distinguirlas, es cambiar este color y nada más.
-    'taller':       {accent:'#F59E0B', headerLabel:'TALLER'},
+    'taller':       {headerLabel:'TALLER'},
     // «seminario» llegó con VARTEX 14: es la misma franja académica que taller
     // y charla, y sin entrada aquí su card mostraba el genérico EVENTO.
-    'seminario':    {accent:'#F59E0B', headerLabel:'SEMINARIO'},
+    'seminario':    {headerLabel:'SEMINARIO'},
     // «foro» y «debate» llegaron con Cinemancia 2026: su Foro de la Crítica son
     // cuatro sesiones y el debate «Todos los planos del mundo» una. Mismo ámbar
     // de la franja académica; sin entrada aquí su card mostraba EVENTO genérico.
-    'foro':         {accent:'#F59E0B', headerLabel:'FORO'},
+    'foro':         {headerLabel:'FORO'},
     // «conversatorio», «torneo», «visita guiada» y «evento» llegaron con Itagüí
     // 9: son las palabras que su lámina imprime. Sin entrada acá sus cards
-    // decían el genérico EVENTO, que es justo lo que [event-kind-conocido]
-    // existe para impedir. Conversatorio va con el ámbar de la franja
-    // académica; el torneo y la visita guiada NO son academia, son actividades
-    // de la ciudad, así que comparten el tono de «convite».
-    'conversatorio':{accent:'#F59E0B', headerLabel:'CONVERSATORIO'},
-    'torneo':       {accent:'#22C55E', headerLabel:'TORNEO'},
-    'visita guiada':{accent:'#22C55E', headerLabel:'VISITA GUIADA'},
-    'evento':       {accent:'#22C55E', headerLabel:'EVENTO'},
-    'debate':       {accent:'#F59E0B', headerLabel:'DEBATE'},
+    // decían el genérico EVENTO, que es justo lo que [event-kind-conocido] impide.
+    'conversatorio':{headerLabel:'CONVERSATORIO'},
+    'torneo':       {headerLabel:'TORNEO'},
+    'visita guiada':{headerLabel:'VISITA GUIADA'},
+    'evento':       {headerLabel:'EVENTO'},
+    'debate':       {headerLabel:'DEBATE'},
     // «diálogo» llegó con QAFF Bogotá: sus «Diálogos Improbables» son once mesas
     // con moderador y panelistas —la mitad del programa de las universidades—.
     // Mismo ámbar de la franja de conversación; sin entrada aquí, once cards
     // mostraban EVENTO genérico. Se conserva la palabra del festival.
-    'dialogo':      {accent:'#F59E0B', headerLabel:'DIÁLOGO'},
+    'dialogo':      {headerLabel:'DIÁLOGO'},
     // «vernissage» no es franja académica: es la apertura de una exposición, con
     // entrada libre. Azul de «encuentro». La palabra es la misma en español,
     // inglés y francés, y es la que usa la Alianza Francesa: no se traduce.
-    'vernissage':   {accent:'#378ADD', headerLabel:'VERNISSAGE'},
-    'masterclass':  {accent:'#7F77DD', headerLabel:'MASTERCLASS'},
-    'encuentro':    {accent:'#378ADD', headerLabel:'ENCUENTRO'},
-    'cineconcierto':{accent:'#D85A30', headerLabel:'CINECONCIERTO'},
+    'vernissage':   {headerLabel:'VERNISSAGE'},
+    'masterclass':  {headerLabel:'MASTERCLASS'},
+    'encuentro':    {headerLabel:'ENCUENTRO'},
+    'cineconcierto':{headerLabel:'CINECONCIERTO'},
     // «live cinema» llegó con VARTEX 14: actuación audiovisual en vivo, prima
     // del cineconcierto. Se conserva la palabra del festival, no se traduce a
     // «cineconcierto», que es de otros festivales.
-    'live cinema':  {accent:'#D85A30', headerLabel:'LIVE CINEMA'},
+    'live cinema':  {headerLabel:'LIVE CINEMA'},
         // SiembraFest 11 nombra tres bandas más, y sin entrada aquí sus cards
     // mostraban EVENTO genérico. «Convite» es la palabra del festival para la
     // conversación con la comunidad —no es un foro ni una charla, y no se
     // traduce: es cine al campo—. «Apertura» hereda el ámbar oscuro de la gala.
     // «Experiencia» es la maratón fotográfica: se recorre, no se asiste.
-    'apertura':     {accent:'#BA7517', headerLabel:'APERTURA'},
-    'convite':      {accent:'#F59E0B', headerLabel:'CONVITE'},
-    'experiencia':  {accent:'#378ADD', headerLabel:'EXPERIENCIA'},
-    'awards':       {accent:'#BA7517', headerLabel:'AWARDS SCREENINGS'},
+    'apertura':     {headerLabel:'APERTURA'},
+    'convite':      {headerLabel:'CONVITE'},
+    'experiencia':  {headerLabel:'EXPERIENCIA'},
+    'awards':       {headerLabel:'AWARDS SCREENINGS'},
     // «clausura», la gala de cierre, simétrica con «apertura» y con su ámbar.
     // NO es 'awards': ese rótulo llegó con los Award Screenings de TIFF, que son
     // REPROYECCIONES de premiadas, y su etiqueta está en inglés también en el
     // mapa ES — la «Premiación y clausura» de Villa del Cine se anunciaba
     // «AWARDS SCREENINGS» en la vista en español.
-    'clausura':     {accent:'#BA7517', headerLabel:'CLAUSURA'},
+    'clausura':     {headerLabel:'CLAUSURA'},
     // Las palabras del 9° Festival Audiovisual de Girardota (27 sep 2026), tal
     // cual las rotula su lámina. El lanzamiento es academia (ámbar); la danza,
     // la rumba y la clase de salsa son del parque (el verde del convite); el
     // acto de premiación va con apertura/clausura.
-    'lanzamiento de libro':{accent:'#F59E0B', headerLabel:'LANZAMIENTO DE LIBRO'},
-    'show de danza':{accent:'#22C55E', headerLabel:'SHOW DE DANZA'},
-    'acto':         {accent:'#BA7517', headerLabel:'ACTO'},
-    'fiesta':       {accent:'#22C55E', headerLabel:'FIESTA'},
-    'social al parque':{accent:'#22C55E', headerLabel:'SOCIAL AL PARQUE'},
+    'lanzamiento de libro':{headerLabel:'LANZAMIENTO DE LIBRO'},
+    'show de danza':{headerLabel:'SHOW DE DANZA'},
+    'acto':         {headerLabel:'ACTO'},
+    'fiesta':       {headerLabel:'FIESTA'},
+    'social al parque':{headerLabel:'SOCIAL AL PARQUE'},
     // Guatapé Film Fest 2026 (18 oct): las palabras de su lámina. Concierto y
     // títeres son del parque (verde); la premiación va con apertura/clausura;
     // la entrega de la maleta audiovisual a la biblioteca, también.
-    'concierto':    {accent:'#22C55E', headerLabel:'CONCIERTO'},
-    'obra de títeres':{accent:'#22C55E', headerLabel:'OBRA DE TÍTERES'},
-    'premiación':   {accent:'#BA7517', headerLabel:'PREMIACIÓN'},
-    'entrega':      {accent:'#BA7517', headerLabel:'ENTREGA'},
+    'concierto':    {headerLabel:'CONCIERTO'},
+    'obra de títeres':{headerLabel:'OBRA DE TÍTERES'},
+    'premiación':   {headerLabel:'PREMIACIÓN'},
+    'entrega':      {headerLabel:'ENTREGA'},
   };
   const _kindMapEN={
-    'conversatorio':{accent:'#F59E0B', headerLabel:'TALK'},
-    'torneo':       {accent:'#22C55E', headerLabel:'TOURNAMENT'},
-    'visita guiada':{accent:'#22C55E', headerLabel:'GUIDED TOUR'},
-    'evento':       {accent:'#22C55E', headerLabel:'EVENT'},
-    'ponencia':     {accent:'#F59E0B', headerLabel:'TALK'},
-    'charla':       {accent:'#F59E0B', headerLabel:'TALK'},
-    'taller':       {accent:'#F59E0B', headerLabel:'WORKSHOP'},
-    'seminario':    {accent:'#F59E0B', headerLabel:'SEMINAR'},
-    'foro':         {accent:'#F59E0B', headerLabel:'FORUM'},
-    'debate':       {accent:'#F59E0B', headerLabel:'DEBATE'},
-    'dialogo':      {accent:'#F59E0B', headerLabel:'DIALOGUE'},
-    'vernissage':   {accent:'#378ADD', headerLabel:'VERNISSAGE'},
-    'masterclass':  {accent:'#7F77DD', headerLabel:'MASTERCLASS'},
-    'encuentro':    {accent:'#378ADD', headerLabel:'MEETING'},
-    'cineconcierto':{accent:'#D85A30', headerLabel:'FILM CONCERT'},
-    'live cinema':  {accent:'#D85A30', headerLabel:'LIVE CINEMA'},
-        'apertura':     {accent:'#BA7517', headerLabel:'OPENING'},
-    'convite':      {accent:'#F59E0B', headerLabel:'CONVITE'},
-    'experiencia':  {accent:'#378ADD', headerLabel:'EXPERIENCE'},
-    'awards':       {accent:'#BA7517', headerLabel:'AWARDS SCREENINGS'},
-    'clausura':     {accent:'#BA7517', headerLabel:'CLOSING'},
-    'lanzamiento de libro':{accent:'#F59E0B', headerLabel:'BOOK LAUNCH'},
-    'show de danza':{accent:'#22C55E', headerLabel:'DANCE SHOW'},
-    'acto':         {accent:'#BA7517', headerLabel:'CEREMONY'},
-    'fiesta':       {accent:'#22C55E', headerLabel:'PARTY'},
-    'social al parque':{accent:'#22C55E', headerLabel:'SOCIAL IN THE PARK'},
-    'concierto':    {accent:'#22C55E', headerLabel:'CONCERT'},
-    'obra de títeres':{accent:'#22C55E', headerLabel:'PUPPET SHOW'},
-    'premiación':   {accent:'#BA7517', headerLabel:'AWARDS CEREMONY'},
-    'entrega':      {accent:'#BA7517', headerLabel:'HANDOVER'},
+    'conversatorio':{headerLabel:'TALK'},
+    'torneo':       {headerLabel:'TOURNAMENT'},
+    'visita guiada':{headerLabel:'GUIDED TOUR'},
+    'evento':       {headerLabel:'EVENT'},
+    'ponencia':     {headerLabel:'TALK'},
+    'charla':       {headerLabel:'TALK'},
+    'taller':       {headerLabel:'WORKSHOP'},
+    'seminario':    {headerLabel:'SEMINAR'},
+    'foro':         {headerLabel:'FORUM'},
+    'debate':       {headerLabel:'DEBATE'},
+    'dialogo':      {headerLabel:'DIALOGUE'},
+    'vernissage':   {headerLabel:'VERNISSAGE'},
+    'masterclass':  {headerLabel:'MASTERCLASS'},
+    'encuentro':    {headerLabel:'MEETING'},
+    'cineconcierto':{headerLabel:'FILM CONCERT'},
+    'live cinema':  {headerLabel:'LIVE CINEMA'},
+        'apertura':     {headerLabel:'OPENING'},
+    'convite':      {headerLabel:'CONVITE'},
+    'experiencia':  {headerLabel:'EXPERIENCE'},
+    'awards':       {headerLabel:'AWARDS SCREENINGS'},
+    'clausura':     {headerLabel:'CLOSING'},
+    'lanzamiento de libro':{headerLabel:'BOOK LAUNCH'},
+    'show de danza':{headerLabel:'DANCE SHOW'},
+    'acto':         {headerLabel:'CEREMONY'},
+    'fiesta':       {headerLabel:'PARTY'},
+    'social al parque':{headerLabel:'SOCIAL IN THE PARK'},
+    'concierto':    {headerLabel:'CONCERT'},
+    'obra de títeres':{headerLabel:'PUPPET SHOW'},
+    'premiación':   {headerLabel:'AWARDS CEREMONY'},
+    'entrega':      {headerLabel:'HANDOVER'},
   };
   const _kindMap=_lang==='es'?_kindMapES:_kindMapEN; // PT reutiliza EN (términos internacionales)
   // opts.untitled (regla anti-repetición del sheet): cuerpo vacío — el título ya
   // está en la cabecera del sheet o al lado, en una lista. La banda de kind/sección se conserva.
   const _cuerpo=l=>{const x=_tipoDelTitulo(title,l);return opts&&opts.untitled?{label:x.label,title:'',dato:''}:{...x,dato:duration};};
-  const kind=_kindMap[eventKind];
-  if(kind) return _posterForma({forma:'escarapela', accent:_sala(kind.accent), ..._cuerpo(kind.headerLabel)});
+  const _acento=FAMILIA[familiaActividad(eventKind,title,section)], kind=_kindMap[eventKind];
+  if(kind) return _posterForma({forma:'escarapela', accent:_acento, ..._cuerpo(kind.headerLabel)});
   // Fallback — usa la sección del film si existe, sino eventPosterLabel del config
   const _secFallback=section?_secLabel(section):'';
   const lbl=_secFallback?[_secFallback]:((festCfg.eventPosterLabel)||[t('poster_evento'),'']);
   const headerLabel=lbl.filter(Boolean).join(' ');
-  const _sectionAccent=section?_sectionColor(section):'#6B9BD1';
-  return _posterForma({forma:'escarapela', accent:_sectionAccent||_sala('#6B9BD1'), ..._cuerpo(headerLabel)});
+  return _posterForma({forma:'escarapela', accent:_acento, ..._cuerpo(headerLabel)});
 }
 
 export const ICONS={

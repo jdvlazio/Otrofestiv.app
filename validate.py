@@ -2254,6 +2254,31 @@ try:
 except Exception as _e:
     warn(check, f'no se pudo verificar sheet-spring: {_e}')
 
+# ── [sin-azul] Actividades: morado, jade y plata; el azul no vuelve ──
+# Decisión Juan 30 dic 2026. Un solo dueño del color por actividad
+# (src/view/actividades.js) y el mismo hex en los tokens del calendario.
+check = 'sin-azul'
+try:
+    import glob as _glob, re as _re
+    _hits = []
+    for _sf in ['index.html'] + _glob.glob('src/view/*.js') + _glob.glob('src/controller/*.js'):
+        _c = open(_sf, encoding='utf-8').read().lower().replace(', ', ',')
+        _hits += [f'{_sf} {_h}' for _h in ('107,155,209', '#6b9bd1', '--event-blue') if _h in _c]
+    _act = open('src/view/actividades.js', encoding='utf-8').read()
+    _html = open('index.html', encoding='utf-8').read()
+    _fam = dict(_re.findall(r"(\w+):'(#[0-9A-F]{6})'", _act.split('FAMILIA={')[1].split('}')[0]))
+    _pap = dict(_re.findall(r"(\w+):'(#[0-9A-F]{6})'", _act.split('PAPEL={')[1].split('}')[0]))
+    for _k in ('charla', 'taller', 'encuentro'):
+        if f'--{_k}: {_fam.get(_k)};' not in _html: _hits.append(f'--{_k} ≠ FAMILIA')
+    for _k in ('obra', 'prio', 'charla', 'taller', 'encuentro'):
+        if f'--bol-{_k}: {_pap.get(_k)};' not in _html: _hits.append(f'--bol-{_k} ≠ PAPEL')
+    if _hits:
+        fail(check, 'azul de vuelta o color de actividad con dos dueños: ' + '; '.join(_hits[:5]))
+    else:
+        ok(check, 'actividades en morado, jade y plata, con un solo dueño y sin azul')
+except Exception as _e:
+    fail(check, f'no se pudo verificar sin-azul: {_e}')
+
 # ── [cool-neutrals] Negro total: ningún tono cálido en superficies ──
 # Decisión Juan 30 dic 2026 (reemplaza [warm-neutrals], 18 jul): fondo negro y
 # grises con sesgo azul mínimo (B≥G≥R). Un café de la paleta vieja = mancha tierra.

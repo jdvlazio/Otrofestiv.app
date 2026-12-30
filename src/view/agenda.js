@@ -10,8 +10,9 @@ import {
   FESTIVAL_BUFFER, FESTIVAL_QA_MIN, FESTIVAL_CONFIG,
 } from '../config.js';
 import { datosFila, sedeFila, 
-  ICONS, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress,
+  ICONS, seccionFila, escXML, hayBloqueos, makeEventPoster, parseProgramTitle, renderAvBlocksHTML, renderAvFilaHTML, renderFlowProgress
 } from './components.js';
+import { familiaActividad, CLASE_BOLETA } from './actividades.js';
 import {
   DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, emptyStateHero, getFilmPoster, getFilmPosterUntitled, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
  tituloCortes, tituloHTML, tituloPartes, tituloFrase, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
@@ -374,6 +375,7 @@ export function toggleAjusteHora(btn){
 export const soloSinBoleta=()=>_soloSinBoleta;
 export function setSoloSinBoleta(v){ _soloSinBoleta=!!v; }
 const _filmDe=s=>FILMS.find(fi=>sameEntry(fi,s));
+const _familiaDe=s=>{ const f=_filmDe(s)||s; return familiaActividad(f.event_kind,f.title||s._title,f.section); };
 // funcionesSinBoleta(schedule) — las entradas del Plan que faltan, una vez cada una.
 export function funcionesSinBoleta(schedule){
   const vistas=new Set();
@@ -545,11 +547,11 @@ export function renderMiPlanCalendar(state){
       const vc2=vcfg(s.venue);
       // Dos funciones con el mismo nombre en el Plan: lo que las distingue va junto a la hora.
       const _yo=_nombreEn(s), cual=_grp.items.length===1&&_yo.sub&&!obrasDeMas(_yo.sub)&&savedAgenda.schedule.some(o=>{ const n=_nombreEn(o); return n.main===_yo.main&&n.sub!==_yo.sub; })?_yo.sub:'';
-      return`${_dly?`<div class="mplan-wk-ghost" style="top:${(PHDR+toPx(fMin-_dly)).toFixed(0)}px;height:${blockH.toFixed(0)}px"></div>`:''}<div class="mplan-wk-block ${type}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px${isNow&&!isPast?`;--va:${((nowMinDe(s)-fMin)/60*PPH).toFixed(0)}px`:''}" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
+      return`${_dly?`<div class="mplan-wk-ghost" style="top:${(PHDR+toPx(fMin-_dly)).toFixed(0)}px;height:${blockH.toFixed(0)}px"></div>`:''}<div class="mplan-wk-block ${type}${isEvent?CLASE_BOLETA[_familiaDe(s)]:''}${stateClass}${_cae&&!isPast?' mp-void':''}" style="top:${top.toFixed(0)}px;height:${blockH.toFixed(0)}px${isNow&&!isPast?`;--va:${((nowMinDe(s)-fMin)/60*PPH).toFixed(0)}px`:''}" data-fkey="${(s._title||'')}${s.time}" data-action="activatePlanFilm" data-day-index="${i}" data-stop="1" title="${(s._title||'').replace(/"/g,'&quot;')}">
         ${isPrio?`<div class="mplan-wk-badge">${ICONS.bookmarkFill}</div>`:''}
-        <div class="mplan-wk-time${isEvent?' mp-event-time':''}${_cae?' mp-void-t':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${cual?` · ${escXML(cual)}`:''}</div>
+        <div class="mplan-wk-time${_cae?' mp-void-t':''}">${_dly?minToStr(fMin):(s._antes&&!isPast?`<s class="mp-late-orig">${s._antes}</s>`:'')+s.time}${cual?` · ${escXML(cual)}`:''}</div>
         ${_grp.items.map(it=>{ const p=_nombreEn(it), mas=obrasDeMas(p.sub); // un compuesto cuenta lo que trae
-          return `<div class="mplan-wk-title${isEvent?' mp-event-title':''}${_grp.items.length>1?' mp-multi':''}">${escXML(tituloCortes(p.main))}${mas?`&nbsp;<span class="dw-strip-mas">+${mas}</span>`:''}</div>${p.sub&&!mas&&!cual&&_grp.items.length===1?`<div class="mplan-wk-sub">${escXML(p.sub)}</div>`:''}`; }).join('')}
+          return `<div class="mplan-wk-title${_grp.items.length>1?' mp-multi':''}">${escXML(tituloCortes(p.main))}${mas?`&nbsp;<span class="dw-strip-mas">+${mas}</span>`:''}</div>${p.sub&&!mas&&!cual&&_grp.items.length===1?`<div class="mplan-wk-sub">${escXML(p.sub)}</div>`:''}`; }).join('')}
         ${showVenue?`<div class="mplan-wk-venue">${ICONS.pin} ${vc2.short}</div>`:''}
         ${_dly?`<span class="mplan-wk-late">${t('retraso_tag',{n:_dly})}</span>`:''}
       </div>${s.salida?(()=>{
@@ -625,7 +627,7 @@ export function renderMiPlanCalendar(state){
         <div class="mplan-ri">
           <div class="mplan-hora"><div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
           <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:(!_isPastRow&&abiertaFase(s,simNow())==='antes'?t('plan_hasta',{h:minToStr(screeningBlockEndMin(s))})+' · ':'')+t('vas_cuando_quieras')}</div></div>
-          <div class="mplan-rtitle mp-event-title"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>
+          <div class="mplan-rtitle"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>
           <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
         </div>
         <div class="col-end">
@@ -703,7 +705,7 @@ export function renderMiPlanCalendar(state){
       const _mphInner=_mp
           ?_posterThumb(_mf,'lb-poster')
           :_isEventRow
-            ?`<img class="lb-poster" src="${makeEventPoster(state,_mf.title,_mf.duration,_mf.event_kind)}" alt="" loading="lazy" data-err="quitar">`
+            ?`<img class="lb-poster" src="${makeEventPoster(state,_mf.title,_mf.duration,_mf.event_kind,_mf.section)}" alt="" loading="lazy" data-err="quitar">`
             :_posterThumb(_mf,'lb-poster');
       // Retirada: ya no hay ficha que abrir; el toque queda para la fila.
       const _mph=`<div class="${s._retirada?'':'js-open-pel'}" data-title="${escXML(s._title||'')}" style="flex-shrink:0;cursor:pointer" data-stop="1">${_mphInner}</div>`
@@ -742,7 +744,7 @@ export function renderMiPlanCalendar(state){
             }
             return `<span class="mp-void-t">${_fin}</span>`;
           })()}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div></div>
-          <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<div class="plist-badges"><span class="meta-badge sm">Q&A</span></div>`:'';return`<div class="mplan-rtitle${_isEventRow?' mp-event-title':''}"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>${_qab}${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
+          <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<div class="plist-badges"><span class="meta-badge sm">Q&A</span></div>`:'';return`<div class="mplan-rtitle"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>${_qab}${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
           ${_sedeVieja?`<div class="mplan-rvenue"><s class="mp-late-orig">${_lugar(_sedeVieja).short}</s></div>`:''}
           <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,sala(_sv),venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`])}</div>
           ${_voidFix}
@@ -1023,7 +1025,7 @@ export function renderContextualHeader(state, consensus){
         ${src
           ?programParts(_filmObj)?_posterThumb(_filmObj,'ctx-next-poster'):`<img class="ctx-next-poster" src="${src}" data-title="${(next._title||'').replace(/"/g,'&quot;')}" data-err="poster" alt="" loading="lazy">`
           :_isEvent
-            ?makeEventPoster(state,next._title,next.duration,_filmObj?.event_kind).replace('<svg','<svg class="bg-surf-3 poster-sm ctx-next-poster"')
+            ?makeEventPoster(state,next._title,next.duration,_filmObj?.event_kind,_filmObj?.section).replace('<svg','<svg class="bg-surf-3 poster-sm ctx-next-poster"')
             :`<div class="ctx-next-poster"></div>`}
         <div style="flex:1;min-width:0">
           <div class="ctx-next-title-row">

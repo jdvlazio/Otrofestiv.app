@@ -4,6 +4,7 @@
 import { FESTIVAL_CONFIG } from '../config.js';
 import {dayLabel, vcfg, mplanBlockType, icsUid, icsNuevas, icsFantasmas, icsCampos, icsHuella, icsSeq, _icsEntrega, _icsUtc} from '../view/helpers.js';
 import { parseProgramTitle } from '../view/components.js';
+import { familiaActividad, FAMILIA, PAPEL } from '../view/actividades.js';
 import { porHora } from '../domain/time.js';
 import { planVivo } from '../domain/schedule.js';
 import { showToast, showActionModal } from '../view/feedback.js';
@@ -196,12 +197,12 @@ function _buildAgendaCanvas(){
       const ch=cHts[day][fi];
       const prio=prioritized&&prioritized.has&&prioritized.has(s._title);
       const dur=cleanDur(s);
-      const ev=mplanBlockType(s)==='mp-event';
+      const _f=FILMS.find(f=>f.title===s._title)||s, fam=mplanBlockType(s)==='mp-event'?familiaActividad(_f.event_kind,_f.title,_f.section):'obra';
       // La misma boleta del calendario de Mi Plan: el estado lo dice el relleno.
-      c.fillStyle=ev?'rgba(107,155,209,0.15)':prio?'rgba(245,158,11,0.3)':'rgba(245,158,11,0.12)';
+      c.fillStyle=PAPEL[fam==='obra'&&prio?'prio':fam];
       _boleta(c,x,cardY,CW,ch,CARD_R);c.fill();
       const tx=x+CARD_PAD;let ty=cardY+CARD_PAD;
-      c.fillStyle=ev?'rgba(107,155,209,1)':'#F59E0B';
+      c.fillStyle=FAMILIA[fam];
       c.font='700 14px system-ui,-apple-system,sans-serif';
       c.textBaseline='top';c.fillText(s.time,tx,ty);
       if(dur){const hw=c.measureText(s.time).width;c.fillStyle='rgba(243,243,244,.6)';c.font='400 10px system-ui,-apple-system,sans-serif';c.fillText(' · '+dur,tx+hw,ty+2);}
