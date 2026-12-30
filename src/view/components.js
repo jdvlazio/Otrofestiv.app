@@ -1358,7 +1358,6 @@ export const sedeFila=xs=>`<div class="sede-fila">${ICONS.pin}<div>${datosFila(x
 export function endedBannerHTML(cfg,{id=''}={}){
   if(!cfg) return '';
   return`<div class="fest-postponed-banner"${id?` id="${id}"`:''}>
-    <div class="notice-banner-dot"></div>
     <div class="notice-banner-body">
       <div class="notice-banner-text">${cfg.name||t('misc_festival_default')} ${t('plan_fest_terminado')}</div>
     </div>
