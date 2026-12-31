@@ -226,6 +226,13 @@ function estados(m) {
   return js(m).flatMap(([f, t]) => [...sinComentarios(t).matchAll(/([a-z][\w-]*)\$\{[^{}]*?' ([a-z][\w-]*)'/g)].filter(([, a, b]) => !css.includes(`.${a}.${b}`) && !css.includes(`.${b}.${a}`) && !new RegExp(`\\.${b}(?![\\w-])`).test(m.get('web/estilo.css'))).map(([, a, b]) => `${f}: «${a}» pasa a «${b}» y eso no se dibuja distinto en ningún lado`));
 }
 GUARDIANES.push(['voto-estados', 'cada estado que se marca se ve', estados, sumar('web/vista/obra.js', "const e = si => `dw-star${si ? ' on' : ''}`;")]);
+// Lo que se dibuja fuera de las páginas (correo y tarjetas) no hereda los colores de la app: van escritos. Cada uno tiene que ser uno de los suyos.
+const SUELTOS = ['correo.mjs', 'billetera.mjs', 'pruebas/wallet-marca.mjs'], hexa = c => { const h = c.startsWith('rgb') ? c.match(/\d+/g).map(n => (+n).toString(16).padStart(2, '0')).join('') : c.slice(1); return (h.length === 3 ? [...h].map(x => x + x).join('') : h).toUpperCase(); };
+function tinta(m) {
+  const suyos = new Set(['000000', 'FFFFFF', ...[...m.get('app:index').matchAll(/--[\w-]+:\s*(#[0-9a-f]{6}|#[0-9a-f]{3})\b/gi)].map(x => hexa(x[1]))]);
+  return SUELTOS.flatMap(f => { const t = m.get(f) ?? fs.readFileSync(path.join(RAIZ, f), 'utf8'); return [...new Set([...t.matchAll(/#(?:[0-9a-f]{6}|[0-9a-f]{3})\b|rgb\([\d, ]+\)/gi)].map(x => x[0]))].filter(c => !suyos.has(hexa(c))).map(c => `${f}: ${c} no es un color de la app`); });
+}
+GUARDIANES.push(['voto-tinta', 'el correo y las tarjetas usan los colores de la app', tinta, m => m.set('app:index', m.get('app:index').replaceAll('#F3F3F4', '#F0EDE8'))]);
 export async function revisar() {
   const m = mundo(), r = [];
   for (const [nombre, cuida, guardian, cebo, conCebo] of GUARDIANES) {

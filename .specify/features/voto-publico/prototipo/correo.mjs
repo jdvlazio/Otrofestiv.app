@@ -11,7 +11,7 @@ export const inventado = correo => /(@|\.)(test|example|invalid|localhost)$/i.te
 // «u + .body» solo existe dentro de Gmail; los demás leen los colores de siempre. Si Gmail no lee la hoja de estilos, queda como antes: claro y legible.
 // Técnica: hteumeuleu.com/2021/fixing-gmail-dark-mode-css-blend-modes (blanco). El teñido es nuestro.
 const LOGO = 'https://voto.otrofestiv.app/logo-correo.png', LETRA = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
-const FONDO = '#0B0A08', CAJA = '#1B1917', TINTAS = { t: '#F0EDE8', c: '#F59E0B', s: '#A8A29A' };
+const FONDO = '#000000', CAJA = '#121315', TINTAS = { t: '#F3F3F4', c: '#F59E0B', s: '#8E9196' };
 const liso = c => `background-image:linear-gradient(${c},${c})`, G = 'u + .body ';
 const GMAIL = `${G}.f{${liso(FONDO)}}${G}.k{${liso(CAJA)};border:0!important}${G}.a{mix-blend-mode:screen}${G}.m{background:#000;mix-blend-mode:multiply}${G}.d{background:#000;mix-blend-mode:difference;color:#fff!important}`
   + Object.entries(TINTAS).map(([n, c]) => `${G}.${n}{${liso(c)}}`).join('')
@@ -25,7 +25,7 @@ const hoja = (titulo, filas) => `<!DOCTYPE html><html lang="es"><head><meta char
   + fila(`<img src="${LOGO}" width="160" height="48" alt="Otrofestiv" style="display:block;border:0;${LETRA};color:#F59E0B;font-size:24px;line-height:32px;font-weight:800">`, 'padding:0 0 40px')
   + fila(letra(titulo, 't', 'font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.5px', 'h1'), 'padding:0 12px 24px')
   + `${filas}</table></td></tr></table></body></html>`;
-const caja = (t, e, celda = '') => '<tr><td style="padding:0 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate">' + fila(t, `${e};background-color:${CAJA};border:1px solid #2B2825;border-radius:12px`, `class="k" ${celda}bgcolor="${CAJA}"`) + '</table></td></tr>';
+const caja = (t, e, celda = '') => '<tr><td style="padding:0 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate">' + fila(t, `${e};background-color:${CAJA};border:1px solid #1C1D20;border-radius:12px`, `class="k" ${celda}bgcolor="${CAJA}"`) + '</table></td></tr>';
 export function carta(codigo) {
   const titulo = 'Tu código para votar', uso = 'Ingresalo en la página donde lo pediste.\nVence en 10 minutos.', ajeno = 'Si no lo pediste, ignorá este correo.';
   return { subject: `${codigo} es tu código para votar`, text: `Otrofestiv\n\n${titulo}\n\n${codigo}\n\n${uso}\n\n${ajeno}\n`,

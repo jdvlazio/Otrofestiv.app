@@ -7,7 +7,7 @@ export const contenido = ({ pase, qr, correo }) => ({
   formatVersion: 1, passTypeIdentifier: 'pass.app.otrofestiv.voto', teamIdentifier: 'SA6AP6G8L7', organizationName: 'Otrofestiv', description: 'Voto del público',
   // El identificador interno nunca va en claro.
   serialNumber: crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32), sharingProhibited: true,
-  backgroundColor: 'rgb(11,10,8)', foregroundColor: 'rgb(240,237,232)', labelColor: 'rgb(245,158,11)',
+  backgroundColor: 'rgb(0,0,0)', foregroundColor: 'rgb(243,243,244)', labelColor: 'rgb(245,158,11)',
   barcodes: [{ format: 'PKBarcodeFormatQR', message: qr, messageEncoding: 'iso-8859-1' }],
   storeCard: { secondaryFields: [{ key: 'voto', value: 'Voto del público' }],
     backFields: [{ key: 'despues', label: 'Tu QR', value: 'Mostralo en la entrada. Al terminar la función, votá en la web.' }, { key: 'email', label: 'Email', value: correo }] } });
@@ -54,7 +54,7 @@ export const clase = emisor => ({ id: `${emisor}.voto`, textModulesData: [{ id: 
 // El email no va: estos datos viajan dentro de la dirección del enlace.
 export const objeto = (emisor, { pase, qr }) => ({
   id: `${emisor}.${crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32)}`, classId: `${emisor}.voto`, genericType: 'GENERIC_ENTRY_TICKET', state: 'ACTIVE',
-  hexBackgroundColor: '#0B0A08', logo: { sourceUri: { uri: 'https://otrofestiv.app/icon-512.png' }, contentDescription: texto('Otrofestiv') },
+  hexBackgroundColor: '#000000', logo: { sourceUri: { uri: 'https://otrofestiv.app/icon-512.png' }, contentDescription: texto('Otrofestiv') },
   cardTitle: texto('Otrofestiv'), header: texto('Voto del público'), barcode: { type: 'QR_CODE', value: qr, alternateText: '\u00a0' } }); // sin él, Google escribe el código entero bajo el QR
 
 export const firmar = (datos, llave) => { const c = `${b64({ alg: 'RS256', typ: 'JWT' })}.${b64(datos)}`; return `${c}.${crypto.sign('RSA-SHA256', Buffer.from(c), llave).toString('base64url')}`; };
