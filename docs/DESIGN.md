@@ -425,7 +425,8 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
   está en el encabezado. La pregunta de disponibilidad va sin icono.
 
 - **El choque de horario pone las dos obras frente a frente** (Juan, 31 dic 2026):
-  `.conflict-arena.duelo`, afiche de 112 px y el dato debajo, sin cajas ni «vs». Con
+  `.conflict-arena.duelo`, los afiches de margen a margen, en la línea de los
+  botones (16 px entre ellos, 24 arriba y abajo), y el dato debajo, sin cajas ni «vs». Con
   más de una obra enfrente no caben: van en lista, con el afiche de 56 px.
 
 ### 8.3b · Línea de dato — el canon (`[dato-linea]`)
