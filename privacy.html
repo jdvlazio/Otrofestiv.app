@@ -3,31 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
 <title>Política de Privacidad — Otrofestiv</title>
 <style>
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/plus-jakarta-sans-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/plus-jakarta-sans-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/plus-jakarta-sans-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url('/fonts/plus-jakarta-sans-latin-800-normal.woff2') format('woff2')}
+/* Los mismos valores que index.html: si cambia la paleta de la app, cambia acá. */
+:root{color-scheme:dark;--bg:#000000;--white:#F3F3F4;--gray:#8E9196;--amber:#F59E0B;--bdr:#1C1D20}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#0A0A0A;color:#C8C0B4;font-family:-apple-system,BlinkMacSystemFont,'Plus Jakarta Sans',sans-serif;padding:40px 24px;max-width:680px;margin:0 auto;line-height:1.7}
-h1{color:#F0EBE0;font-size:24px;font-weight:700;margin-bottom:8px;letter-spacing:-.02em}
-.wordmark{color:#D4900A;font-weight:800;letter-spacing:-.03em}
-.date{font-size:12px;color:#555;margin-bottom:40px}
-h2{color:#F0EBE0;font-size:15px;font-weight:600;margin:32px 0 10px;letter-spacing:-.01em}
-p{font-size:14px;color:#888;margin-bottom:12px}
-ul{font-size:14px;color:#888;padding-left:20px;margin-bottom:12px}
-li{margin-bottom:6px}
-a{color:#D4900A;text-decoration:none}
+body{background:var(--bg);color:var(--gray);font:400 16px/24px 'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;padding:32px 24px 48px;max-width:680px;margin:0 auto;-webkit-text-size-adjust:100%}
+h1{color:var(--white);font-size:20px;line-height:24px;font-weight:800;letter-spacing:-.03em;margin-bottom:24px}
+h1 span{color:var(--amber)}
+.titulo{color:var(--white);font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.02em;margin-bottom:4px}
+.date{font-size:12px;line-height:16px;margin-bottom:24px}
+h2{color:var(--white);font-size:16px;line-height:24px;font-weight:700;margin:32px 0 8px}
+p,ul{margin-bottom:12px}
+ul{padding-left:20px}
+li{margin-bottom:8px}
+strong{color:var(--white);font-weight:600}
+a{color:var(--amber);text-decoration:none}
 a:hover{text-decoration:underline}
-.divider{height:1px;background:#1E1E1E;margin:32px 0}
-footer{font-size:12px;color:#444;margin-top:48px}
+footer{font-size:12px;line-height:16px;margin-top:48px;padding-top:24px;border-top:1px solid var(--bdr)}
 </style>
 </head>
 <body>
 
-<h1><span class="wordmark">Otrofestiv</span></h1>
-<p class="date">Política de Privacidad · Última actualización: diciembre 2026</p>
+<h1>Otro<span>festiv</span></h1>
+<p class="titulo">Política de Privacidad</p>
+<p class="date">Última actualización: diciembre 2026</p>
 
 <p>Otrofestiv es una aplicación para explorar y planear la agenda de festivales de cine. Esta política describe qué información recopilamos, cómo la usamos y cómo la protegemos.</p>
-
-<div class="divider"></div>
 
 <h2>1. Información que recopilamos</h2>
 <p>Otrofestiv recopila únicamente la información necesaria para ofrecerte la experiencia de la app:</p>
@@ -51,7 +58,7 @@ footer{font-size:12px;color:#444;margin-top:48px}
 
 <h2>3. Almacenamiento y seguridad</h2>
 <p>Los datos de cuenta se almacenan en Supabase, una plataforma de base de datos segura con cifrado en tránsito y en reposo. Tu correo electrónico nunca es visible para otros usuarios, salvo que hagas parte del equipo de un festival: ahí lo ve quien coordina.</p>
-<p>También usamos Resend para enviar los códigos por correo, Sentry para los informes de errores y Cloudflare para evitar votos automáticos. Si guardas tu pase en la billetera del teléfono, esta recibe tu código QR.</p>
+<p>También usamos Resend y Brevo para enviar los códigos por correo, Sentry para los informes de errores y Cloudflare para evitar votos automáticos. Si guardas tu pase en la billetera del teléfono, esta recibe tu código QR.</p>
 
 <h2>4. Cuenta y eliminación de datos</h2>
 <p>Puedes usar Otrofestiv sin crear una cuenta. Si tienes cuenta, puedes eliminarla en la app: Cuenta → Eliminar cuenta. Para eliminar también tus datos de la votación, o si prefieres que lo hagamos nosotros, escríbenos a <a href="mailto:hola@otrofestiv.app">hola@otrofestiv.app</a> y eliminaremos tu información en un plazo de 30 días.</p>
@@ -65,7 +72,6 @@ footer{font-size:12px;color:#444;margin-top:48px}
 <h2>7. Contacto</h2>
 <p>Si tienes preguntas sobre esta política de privacidad, escríbenos a <a href="mailto:hola@otrofestiv.app">hola@otrofestiv.app</a>.</p>
 
-<div class="divider"></div>
 <footer>© 2026 Otrofestiv · <a href="https://otrofestiv.app">otrofestiv.app</a></footer>
 
 </body>
