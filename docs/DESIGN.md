@@ -424,6 +424,10 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
 - **Las obras de un programa van sin número**: el orden es el de la lista y el total
   está en el encabezado. La pregunta de disponibilidad va sin icono.
 
+- **El choque de horario pone las dos obras frente a frente** (Juan, 31 dic 2026):
+  `.conflict-arena.duelo`, afiche de 112 px y el dato debajo, sin cajas ni «vs». Con
+  más de una obra enfrente no caben: van en lista, con el afiche de 56 px.
+
 ### 8.3b · Línea de dato — el canon (`[dato-linea]`)
 - **`.dato-linea`** es la línea que informa sin ser sección ni banda: el insumo
   de Planear, un vacío colapsado, una cifra al pie de un bloque. Anatomía única:
