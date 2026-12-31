@@ -180,17 +180,17 @@ controladas por contexto**.
 
 | Variante | Hora | Acciones | Divisor |
 |---|---|---|---|
-| **`--program`** (`.plist-item`) | header sticky agrupador (`.plist-time-hdr`, `t-label`/`w-bold`/`amber`) — agrupa funciones del mismo slot | ♥ corazón (toggle watchlist) | `border-bottom` por item |
-| **`--interests`** (`.int-item`) | — (no aplica; muestra días/próxima) | 🔖 priorizar + ♥ Intereses | `border-bottom` por item |
+| **`--program`** (`.plist-item`) | header sticky agrupador (`.plist-time-hdr`, `t-label`/`w-bold`/`amber`) — agrupa funciones del mismo slot | ♥ corazón (toggle watchlist) | **sin divisor por item** |
+| **`--interests`** (`.int-item`) | — (no aplica; muestra días/próxima) | 🔖 priorizar + ♥ Intereses | **sin divisor por item** |
 | **`--plan-edit`** (`#ag-result .saved-item`, Planear) | **protagonista en info**: `t-md`/`w-bold`/`amber`, dentro de `.saved-info` arriba del título | Cambiar (switch, gris) + Quitar (X, rojo) | **sin divisor por item** — agrupa por día (border-top en day landmark) |
 | **`--plan-saved`** (`.mplan-row`, Mi Plan) | **protagonista en info**: `t-md`/`w-bold`/`amber`, dentro de `.mplan-ri` arriba del título (tappable, sin subrayado) | Quitar (X, rojo) | **sin divisor por item** — agrupa por día |
-| **`--plan-saved`** (`.suggestion-item`, Sugerencias en Mi Plan) | **protagonista en info**: `t-md`/`w-bold`/`amber`, dentro de `.suggestion-info` arriba del título | + Añadir / ↩ Restaurar (`.suggestion-add`, pill) | `border-bottom` por item (sub-lista corta, no agrupa por día) |
+| **`--plan-saved`** (`.suggestion-item`, Sugerencias en Mi Plan) | **protagonista en info**: `t-md`/`w-bold`/`amber`, dentro de `.suggestion-info` arriba del título | + Añadir / ↩ Restaurar (`.suggestion-add`, pill) | **sin divisor por item** |
 
 > **Decisiones A–D (PR sistema unificado, aprobadas por el PO):**
 > - **A — Hora:** Planear y Mi Plan unifican a `t-md`/`w-bold`/`amber` dentro de info, arriba del título. Mi Plan pierde el subrayado punteado de la hora — sigue tappable (`toggleFilmAlternatives`); el affordance es el contexto, no el subrayado.
 > - **B — Offset horizontal:** **16px** en los 4. Programa y Planear ya estaban; Intereses bajó 32→16 (item flush, `.ag-view` aporta los 16) y Mi Plan 29→16 (la lista del día salió del card `.mplan-wrap`).
 > - **C — align-items:** `flex-start` en los 4 (Mi Plan dejó de ser `center`).
-> - **D — Divisor:** Planear y Mi Plan **agrupan por día sin divisor por item**. Programa e Intereses mantienen `border-bottom` por item (no agrupan).
+> - **D — Divisor:** Planear y Mi Plan **agrupan por día sin divisor por item**. Programa e Intereses mantenían la raya; **se retiró el 30 dic 2026** (Juan): ninguna lista de obras la lleva. Separa el aire: 24 px entre pósters (`padding-block: sp-3`) en las cinco.
 
 ### 2.1–2.5 · Anatomía por contexto
 
@@ -200,7 +200,7 @@ Valores **canónicos aprobados** por contexto:
 
 | Clase | Propiedades canónicas |
 |---|---|
-| `.plist-item` | `display:flex; align-items:flex-start; gap:var(--sp-3); padding:var(--sp-2) var(--sp-4); border-bottom:1px solid var(--bdr-l)` |
+| `.plist-item` | `display:flex; align-items:flex-start; gap:var(--sp-3); padding:var(--sp-3) var(--sp-4)` |
 | `.plist-poster` | `56×84; border-radius:var(--r-sm); background:var(--surf-2); object-fit:cover; flex-shrink:0` |
 | `.plist-info` | `flex:1; min-width:0` |
 | `.plist-title` | **`font-size:var(--t-base); font-weight:var(--w-bold); color:var(--white)`**; `margin-bottom:2px; display:flex; align-items:center; gap:var(--sp-1)` |
@@ -234,7 +234,7 @@ Valores **canónicos aprobados** por contexto:
 
 | Clase | Propiedades canónicas |
 |---|---|
-| `.int-item` | `display:flex; align-items:flex-start; gap:var(--sp-3); padding:var(--sp-2) var(--sp-4); border-bottom:1px solid var(--bdr-l)` |
+| `.int-item` | `display:flex; align-items:flex-start; gap:var(--sp-3); padding:var(--sp-3) var(--sp-4)` |
 | `.int-item-poster` | `56×84; border-radius:var(--r-sm); background:var(--surf-2); flex-shrink:0` |
 | `.int-item-info` | `flex:1; min-width:0` |
 | `.int-item-title` | **`font-size:var(--t-base); font-weight:var(--w-bold); color:var(--white)`**; `margin-bottom:2px` |
@@ -903,8 +903,10 @@ texto (11 en t-label/t-xs, 13 base, 14–16 icon-only); stroke 1.75 universal;
 ### 8.6 · Divisorias — líneas solo funcionales
 Divisoria decorativa (coronar sheets, separar zonas del chrome) = PROHIBIDA. Solo
 sobreviven las **funcionales de lista** (`--bdr-l` entre ítems, con `:last-child`
-sin borde): entre películas de un programa, opciones de menú, funciones sin
+sin borde): entre obras DENTRO de un programa (ficha), opciones de menú, funciones sin
 confirmar. Toda divisoria de lista usa `--bdr-l` (el tenue), nunca `--bdr`.
+Las listas de obras con póster (Programa, Intereses, «Lo que viste», Sugerencias,
+buscador) **no llevan raya** desde el 30 dic 2026: el póster ya marca cada fila.
 
 ### 8.7 · Banderas de país (`[country-flags]`, `[paises-generados]`, `[banderas-paridad]`)
 Un país **siempre** produce bandera. Nunca globo 🌍.
