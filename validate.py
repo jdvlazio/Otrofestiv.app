@@ -2628,6 +2628,39 @@ try:
 except Exception as _e:
     warn(check, f'no se pudo verificar button-canon: {_e}')
 
+# ── [boton-alto] dos medidas de botón: 44 y 26 ───────────────────────────────
+# Juan, 31 dic 2026: «Ir a las dos» medía 58 al lado de un «Agendar» de 44, y
+# [button-canon] no lo vio porque mira color, no tamaño. Acá se frena la pastilla
+# nueva que se arma su propio alto; lo DIBUJADO lo mide tests/boton-alto.spec.js.
+check = 'boton-alto'
+try:
+    import re as _re
+    _html = _re.sub(r'/\*.*?\*/', '', open('index.html', encoding='utf-8').read(), flags=_re.S)
+    _reglas = [([_s.strip() for _s in _m.group(1).split(',')], _m.group(2)) for _m in _re.finditer(r'([^{}]+)\{([^{}]*)\}', _html)]
+    _con_alto = {_s for _ss, _b in _reglas for _s in _ss
+                 if _re.search(r'height:var\(--btn-h(-sm)?\)', _b) or 'padding:var(--sp-btn)' in _b}
+    _errs = []
+    if not (_re.search(r'--btn-h:44px', _html) and _re.search(r'--btn-h-sm:26px', _html)):
+        _errs.append('--btn-h / --btn-h-sm cambiaron de 44 / 26')
+    _n = 0
+    for _ss, _b in _reglas:
+        for _s in _ss:
+            if not _re.fullmatch(r'\.[\w-]*(btn|cta|swap)[\w-]*', _s) or 'border-radius:var(--r-pill)' not in _b:
+                continue
+            if _s == '.ag-fi-btn':  # solo icono: es el círculo de 30 (.icon-btn-circle)
+                continue
+            _n += 1
+            if _s not in _con_alto and 'height:44px' not in _b:
+                _errs.append(f'{_s}: pastilla con alto propio (usar --btn-h o --btn-h-sm)')
+    if _n < 8:
+        _errs.append(f'solo encontró {_n} botones: el guardián se quedó ciego')
+    if _errs:
+        fail(check, '; '.join(_errs[:6]))
+    else:
+        ok(check, f'{_n} botones en pastilla, todos de 44 o 26')
+except Exception as _e:
+    fail(check, f'no se pudo verificar: {_e}')
+
 # ── [reload-sin-reloj] recargar borra la fecha congelada ─────────────────────
 # El 20 ago 2026 main amaneció rojo por dos tests que hacían page.reload(): la
 # recarga borra `_simTime` (vive en memoria), la app pasa a usar la fecha REAL y

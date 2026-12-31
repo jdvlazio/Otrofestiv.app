@@ -502,6 +502,9 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
   (`.pel-sheet-action-btn.btn-primary`, `.av-sheet-confirm`, `.sheet-cta`).
   El guardián parsea propiedades: fondo ámbar + texto negro en un botón = CTA
   primario, y debe usar el token.
+- **ALTO** (31 dic 2026, `[boton-alto]`): dos medidas. **44** (`--btn-h`) toda acción grande;
+  **26** (`--btn-h-sm`) el botón que va dentro de una fila, como «Agendar», con área de toque
+  de 44. Ni 41 ni 46 ni 58: `tests/boton-alto.spec.js` abre las hojas y mide lo dibujado.
 - **CANCEL**: una regla dueña (texto `--gray` `t-sm` `w-semi`, sin caja).
 - **Secundario/terciario**: outline pill 1px `--bdr`, texto informativo SIEMPRE
   `--gray` (nunca `gray2`), radio pill.

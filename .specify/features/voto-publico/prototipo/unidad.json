@@ -167,7 +167,7 @@
   ".pv-btn-later { color:var(--gray) }"
  ],
  ".pv-btn-later padding": [
-  ".pv-btn-later { padding:var(--sp-btn) }"
+  ".pv-btn-later { padding:0 var(--sp-btn) }"
  ],
  ".pv-context color": [
   ".pv-context { color:var(--gray) }"
