@@ -10,7 +10,7 @@ const NO_ACCION = '.av-day-chip,.pchip,.prio-chip,.lugar-opt,.fdr-opt,.fest-pill
 const medir = page => page.evaluate(([chicos, no]) => [...document.querySelectorAll('button')].filter(b => {
   const r = b.getBoundingClientRect(), c = getComputedStyle(b);
   const pastilla = parseFloat(c.borderRadius) > 100 && (c.borderTopWidth !== '0px' || c.backgroundImage !== 'none' || c.backgroundColor !== 'rgba(0, 0, 0, 0)');
-  return r.height && b.checkVisibility({ visibilityProperty: true }) && b.innerText.trim() && (pastilla || b.matches(chicos)) && !b.matches(no);
+  return r.height && b.checkVisibility({ visibilityProperty: true }) && b.innerText.trim() && (pastilla || b.matches(chicos) || b.matches('.checkin-result-btn')) && !b.matches(no);
 }).map(b => {
   const chico = b.matches(chicos), toca = parseFloat(getComputedStyle(b, '::after').height) || 0;
   return { que: `${b.className} «${b.innerText.trim().slice(0, 24)}»`, alto: b.offsetHeight, debe: chico ? 26 : 44, toca: chico ? toca : 44 };
@@ -25,12 +25,13 @@ const abrir = (page, k) => page.evaluate(async k => {
   if (k === 'calificar') m.openPostViewRating(b.title, b.day, b.time, b.venue, '119 min');
   if (k === 'ficha') openPelSheet(a.title);
   if (k === 'ficha en el Plan') { plan(); switchMainNav('mnav-miplan'); showAgView(); openPelSheet(b.title); }
+  if (k === 'cambiar función') { plan(); switchMainNav('mnav-miplan'); showAgView(); document.querySelector('[data-action="toggleFilmAlternatives"]').click(); }
   if (k === 'plan listo') { plan(); m.openPlanConfirm([{ ...b, _title: b.title }]); }
   if (k === 'prioridades') { varias.slice(3, 10).forEach((t, i) => { watchlist.add(t); if (i < 3) prioritized.add(t); }); m.openPrioLimit(varias[8]); }
   if (k === 'disponibilidad') m.openAvSheet();
   if (k === 'planear' || k === 'opciones') { varias.slice(0, 30).forEach(t => watchlist.add(t)); switchMainNav('mnav-planner'); showAgView(); }
 }, k);
-const DEBE = { choque: 3, calificar: 2, ficha: 3, 'ficha en el Plan': 1, 'plan listo': 1, prioridades: 3, disponibilidad: 3, planear: 2, opciones: 3 };
+const DEBE = { choque: 3, calificar: 2, ficha: 3, 'ficha en el Plan': 1, 'plan listo': 1, 'cambiar función': 4, prioridades: 3, disponibilidad: 3, planear: 2, opciones: 3 };
 for (const [k, n] of Object.entries(DEBE)) test(`BA — ${k}: todo botón mide 44, o 26 si va en una fila`, async ({ page }) => {
   await enterFestival(page, 'biff2026', '2026-10-12T09:00:00-05:00');
   await abrir(page, k);

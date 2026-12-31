@@ -1974,7 +1974,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* ── ALTO DE LOS BOTONES — dos medidas y ninguna más (31 dic 2026, [boton-alto]) ──
    Grande 44: acción a todo el ancho o en fila de pie. Chico 26: va dentro de una fila,
    como «Agendar»; lo que se toca sigue midiendo 44. */
-.conflict-btn-both,.conflict-btn-keep,.pv-btn-later,.pel-sheet-action-btn,.pel-sheet-remove-plan{min-height:var(--btn-h);box-sizing:border-box}
+.conflict-btn-both,.conflict-btn-keep,.pv-btn-later,.pel-sheet-action-btn,.pel-sheet-remove-plan,.checkin-result-btn{min-height:var(--btn-h);box-sizing:border-box}
 .prio-limit-swap,.av-add-btn,.av-plus-btn,.av-full-btn,.dato-resultado .recalc{height:var(--btn-h-sm);box-sizing:border-box;position:relative}
 .prio-limit-swap::after,.av-add-btn::after,.av-plus-btn::after,.av-full-btn::after,.dato-resultado .recalc::after{content:'';position:absolute;inset:-11px 0}
 /* «Ver Mi Plan» ya es el primario: «Ver opciones» queda de secundario. Con resultado, Recalcular va en el titular */
@@ -3573,7 +3573,7 @@ body.buscando .hdr-search-icon{visibility:hidden} /* la lupa ya está en el camp
 .sim-hdr-pad{padding:var(--sp-1) var(--sp-btn) var(--sp-2)}
 .link-gray-xs{background:none;border:none;color:var(--gray);font-size:var(--t-xs);cursor:pointer;font-family:var(--font)}
 .scenario-label{padding:var(--sp-btn) var(--sp-3);font-size:var(--t-sm);color:var(--gray)}
-.scenario-footer{padding:var(--sp-1) var(--sp-btn) 10px}
+.scenario-footer{padding:0 var(--sp-btn)} /* el aire es del botón: se toca en 44 */
 .w-full-sm{width:100%;font-size:var(--t-sm)}
 .poster-sm{width:36px;height:54px;border-radius:var(--r-poster);flex-shrink:0}
 .bg-surf-3{background:var(--surf-3)}
