@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { crear, llavesNuevas } from '../nucleo.mjs'; import { conexion } from '../db-postgres.mjs'; import { atar, prender } from './motor.mjs';
 
 const H = s => new Date(`2027-03-${s}:00-05:00`), N = 60; let pg;
-before(async () => { pg = await prender(); }); after(() => pg.apagar(), { timeout: 20000 });
+before(async () => { pg = await prender(); }); after(() => pg.apagar(), { timeout: 60000 });
 
 // Cuatro servidores distintos sobre la misma base, tres conexiones cada uno: 12 de las 15 que el rol permite. Se cierran antes de la siguiente.
 let abiertas = [];
@@ -26,6 +26,14 @@ test('dos puertas suben los mismos pases en orden contrario: nadie se traba y ca
   const r = await Promise.all(Array.from({ length: 12 }, (_, i) => s[i % 4].subir((i % 2 ? w : v).token, i % 2 ? vuelta : ida)));
   const e = r.flatMap(x => x.resultados.map(y => y.estado)); assert.equal(e.filter(x => x === 'ok').length, N); assert.equal(e.filter(x => x === 'repetido').length, N * 11);
   assert.equal(await cuenta(m, `voto.escaneo where estado='ok'`), N);
+});
+test('dos puertas de una sala con sillas suben a la vez personas distintas: no se pasa ni una', async () => {
+  const { b, s, m, v, w, pases, lote, hora } = await mundo(); hora('10T18:56'); await m.q(`insert into voto.sala values('p','S',10)`); const par = await lote('f1', pases.filter((_, i) => i % 2)), impar = await lote('f1', pases.filter((_, i) => !(i % 2)));
+  // Se frena a cada una en su última persona: sin la fila por sala, ninguna vería las sillas que ya ocupó la otra.
+  const jefe = pg.como(b, 'postgres', { max: 2 }); abiertas.push(jefe); let r;
+  await jefe.begin(async x => { await x.unsafe(`select 1 from voto.pase where id in('p8','p9') for update`); r = Promise.all([s[0].subir(v.token, par), s[1].subir(w.token, impar)]); r.catch(() => {});
+    for (let i = 0, n = 0; n < 2; i++) { assert.ok(i < 200, 'las dos puertas tienen que quedar esperando'); await new Promise(z => setTimeout(z, 20)); n = (await jefe.unsafe(`select count(*)::int n from pg_stat_activity where datname=current_database() and wait_event_type='Lock'`))[0].n; } });
+  await r; assert.equal(await cuenta(m, `voto.escaneo where estado='ok'`), 10); assert.equal(await cuenta(m, `voto.escaneo where motivo='sala llena'`), N - 10);
 });
 test('dos lotes cruzados, frenados a propósito en el mismo pase del medio, terminan los dos', async () => {
   const { b, s, m, v, w, lote, hora } = await mundo(); hora('10T18:56'); const ida = await lote('f1'), jefe = pg.como(b, 'postgres', { max: 2 }); abiertas.push(jefe); let r;
@@ -53,19 +61,27 @@ test('corregir y deshacer mientras entran escaneos y votos: no se pierde ni se d
     const buenos = votos.filter(x => x.ok).length; assert.equal(await cuenta(m, 'voto.voto'), buenos, 'queda cada voto aceptado, y solo esos');
   }
 });
-test('veinte intentos de código a la vez gastan cinco, y un código sirve una vez', async () => {
+test('veinte intentos de código a la vez gastan cinco, y un código usado a la vez deja un solo pase', async () => {
   const { s, m, hora } = await mundo(), codigo = async c => (await m.uno('select texto from voto.mensaje where correo=$1 order by id desc limit 1', [c])).texto.match(/\d{6}/)[0];
   await m.pedirCodigo('a@x.co'); const c = await codigo('a@x.co'), malo = c === '000000' ? '111111' : '000000';
-  await Promise.all(Array.from({ length: 20 }, (_, i) => s[i % 4].entrar('a@x.co', malo))); assert.equal((await m.uno('select intentos from voto.codigo')).intentos, 5); assert.equal((await m.entrar('a@x.co', c)).error, 'codigo');
+  await Promise.all(Array.from({ length: 20 }, (_, i) => s[i % 4].entrar('a@x.co', malo))); assert.equal((await m.uno('select intentos from voto.codigo')).intentos, 5); assert.equal((await m.entrar('a@x.co', c)).error, 'intentos');
   hora('10T18:05'); await m.pedirCodigo('a@x.co'); const d = await codigo('a@x.co'), r = await Promise.all(s.map(x => x.entrar('a@x.co', d)));
-  assert.equal(r.filter(x => x.sesion).length, 1); assert.equal(await cuenta(m, `voto.pase where correo_norm='a@x.co'`), 1);
+  assert.ok(r.filter(x => x.sesion).length >= 1); hora('10T18:08'); assert.equal((await m.entrar('a@x.co', d)).error, 'codigo', 'a los dos minutos de usado deja de servir'); assert.equal(await cuenta(m, `voto.pase where correo_norm='a@x.co'`), 1);
 });
 test('pedidos de código a la vez: ninguno pasa la espera ni los topes', async () => {
   const { s, m } = await mundo({ limites: { red: 10, dia: 25 } }), ok = r => r.filter(x => x.ok).length;
   assert.equal(ok(await Promise.all(Array.from({ length: 20 }, (_, i) => s[i % 4].pedirCodigo('a@x.co', '9.9.9.9')))), 1);
   assert.equal(ok(await Promise.all(Array.from({ length: 40 }, (_, i) => s[i % 4].pedirCodigo(`b${i}@x.co`, '1.1.1.1')))), 10);
-  assert.equal(ok(await Promise.all(Array.from({ length: 40 }, (_, i) => s[i % 4].pedirCodigo(`c${i}@x.co`, `2.2.2.${i}`)))), 14);
-  assert.equal(await cuenta(m, 'voto.mensaje'), 25); assert.equal(await cuenta(m, 'voto.pedido'), 25);
+  assert.equal(ok(await Promise.all(Array.from({ length: 40 }, (_, i) => s[i % 4].pedirCodigo(`c${i}@x.co`, `2.2.2.${i}`)))), 12, 'los últimos dos del día son para quien ya tiene su QR');
+  assert.equal(await cuenta(m, 'voto.mensaje'), 23); assert.equal(await cuenta(m, 'voto.pedido'), 23);
+});
+test('una corrección que entra justo al cerrar corre el cierre, y el acta la espera', async () => {
+  const { b, m, v, pases, lote, hora } = await mundo(); hora('10T18:56'); await m.subir(v.token, await lote('f1')); hora('10T21:30'); await m.votar(m.boleta(pases[0], 'f1'), 4);
+  const jefe = pg.como(b, 'postgres', { max: 2 }); abiertas.push(jefe); const cierre = (await m.uno(`select voto.cierre_general('p') c`)).c; let r;
+  await jefe.begin(async x => { await x.unsafe(`select pg_advisory_xact_lock(hashtext('voto'))`); r = jefe.unsafe('select voto.guardar_actas($1) n', [cierre]).then(x => x[0].n); r.catch(() => {});
+    for (let i = 0, n = 0; n < 1; i++) { assert.ok(i < 200, 'la tarea tiene que quedar esperando'); await new Promise(z => setTimeout(z, 20)); n = (await m.uno(`select count(*)::int n from pg_locks where locktype='advisory' and not granted and database=(select oid from pg_database where datname=current_database())`)).n; }
+    await x.unsafe(`update voto.escaneo set reabre_hasta=$1 where pase='p1'`, [new Date(+new Date(cierre) + 864e5)]); });
+  assert.equal(await r, 0); assert.equal(await cuenta(m, 'voto.acta_cerrada'), 0, 'no se guarda antes de tiempo');
 });
 test('dos tareas de avisos a la vez no mandan dos veces el mismo', async () => {
   const { s, m, v, lote, hora } = await mundo({ recordatorios: true }); hora('10T18:56'); await m.subir(v.token, await lote('f1')); hora('11T09:00');

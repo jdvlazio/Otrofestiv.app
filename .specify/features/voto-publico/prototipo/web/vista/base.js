@@ -19,12 +19,13 @@ export const dibujo = (nombre, clase) => { const n = icono(nombre).firstElementC
 // La inicial de la cuenta, arriba a la derecha como en la app. Solo en las páginas que se abren con cuenta.
 let cuenta = null;
 export const conCuenta = (correo, nombre, abrir) => { cuenta = { correo, nombre, abrir }; };
-const botonCuenta = () => cuenta && el('button', { className: 'auth-btn signed-in', 'aria-label': cuenta.nombre, onclick: cuenta.abrir }, el('span', { className: 'auth-avatar' }, cuenta.correo[0].toUpperCase()));
+const botonCuenta = () => cuenta?.correo && el('button', { className: 'auth-btn signed-in', 'aria-label': cuenta.nombre, onclick: cuenta.abrir }, el('span', { className: 'auth-avatar' }, cuenta.correo[0].toUpperCase()));
 export const encabezado = (festival, fechas) => el('header', { className: 'topbar' }, el('div', { className: 'hdr' },
   el('div', { className: 'hdr-top' }, el('div', { className: 'hdr-wordmark' }, 'Otro', el('span', {}, 'festiv')), botonCuenta()),
   festival && el('div', { className: 'hdr-fest-bar' }, el('div', { className: 'hdr-fest-selector' }, el('div', { className: 'hdr-fest-left' },
     el('div', { className: 'hdr-fest-namedate' }, el('span', { className: 'hdr-fest-name' }, festival)),
     fechas && el('span', { className: 'hdr-fest-dates' }, fechas))))));
+export const franja = (ic, titulo, sub, tono = '') => el('div', { className: `franja ${tono}`, role: 'status' }, icono(ic), el('div', {}, el('strong', {}, titulo), sub && el('span', {}, sub)));
 export const vista = (...n) => el('div', { className: 'ag-view visible' }, ...n);
 export const seccion = (nombre, titulo, ...fin) => el('h2', { className: 'sec-hdr' }, dibujo(nombre), titulo, ...fin);
 export const vacio = (arriba, titulo, sub, ...fin) => el('div', { className: 'empty-state-hero' }, typeof arriba === 'string' ? icono(arriba, 'empty-state-icon') : arriba,

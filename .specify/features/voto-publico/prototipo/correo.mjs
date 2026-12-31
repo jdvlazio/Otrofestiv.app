@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 // Los correos del voto: el código para entrar y, si se encienden, el recordatorio para votar. Salen por Resend desde el mismo dominio que los códigos de la app.
 // El del código no lleva ningún link: se escribe en la página donde se pidió. En el recordatorio el link va dentro del botón «Votar», nunca escrito.
 const URL_RESEND = 'https://api.resend.com/emails', DE = 'Otrofestiv <codigo@send.otrofestiv.app>';
@@ -44,23 +45,76 @@ export function cartaRecordatorio(obras, hasta) {
       + fila(letra(ajeno.replace('\n', '<br>'), 's', 'font-size:14px;line-height:24px'), 'padding:24px 12px 0')) };
 }
 
-// Sin clave devuelve null: no sale ningún correo. Con clave, true solo si Resend lo aceptó (no prueba que haya llegado a la bandeja).
+// Cada servicio: a dónde se pide, con qué cabeceras y con qué forma. Todos reciben lo mismo: para, asunto, texto y html.
+const json = x => JSON.stringify(x), partes = de => { const [, name, email] = /^(.*) <(.+)>$/.exec(de); return { name, email }; };
+const sha = x => crypto.createHash('sha256').update(x).digest('hex'), hmac = (k, x) => crypto.createHmac('sha256', k).update(x).digest();
+// La firma de Amazon (SigV4), para no sumar un paquete entero.
+export function firmar({ id, secreto, region, servicio, url, metodo = 'POST', cuerpo = '', ahora = new Date() }) {
+  const u = new URL(url), t = ahora.toISOString().replace(/[-:]|\.\d+/g, ''), dia = t.slice(0, 8), alcance = `${dia}/${region}/${servicio}/aws4_request`;
+  const pedido = [metodo, u.pathname, '', `host:${u.host}`, `x-amz-date:${t}`, '', 'host;x-amz-date', sha(cuerpo)].join('\n');
+  const llave = [dia, region, servicio, 'aws4_request'].reduce(hmac, `AWS4${secreto}`), firma = hmac(llave, ['AWS4-HMAC-SHA256', t, alcance, sha(pedido)].join('\n')).toString('hex');
+  return { 'x-amz-date': t, authorization: `AWS4-HMAC-SHA256 Credential=${id}/${alcance}, SignedHeaders=host;x-amz-date, Signature=${firma}` };
+}
+const SERVICIOS = {
+  resend: ({ clave, url = URL_RESEND }, { de, para, marca, ...c }) => ({ url, cabeceras: { authorization: `Bearer ${clave}`, 'idempotency-key': marca }, body: json({ from: de, to: [para], ...c }) }),
+  brevo: ({ clave, url = 'https://api.brevo.com/v3/smtp/email' }, { de, para, subject, html, text }) => ({ url, cabeceras: { 'api-key': clave }, body: json({ sender: partes(de), to: [{ email: para }], subject, htmlContent: html, textContent: text }) }),
+  zepto: ({ clave, url = 'https://cpaas.zoho.com/v1.1/email' }, { de, para, subject, html, text }) => ({ url, cabeceras: { authorization: `Zoho-enczapikey ${clave}` },
+    body: json({ from: { address: partes(de).email, name: partes(de).name }, to: [{ email_address: { address: para } }], subject, htmlbody: html, textbody: text }) }),
+  // clave: «id:secreto».
+  amazon: ({ clave, region = 'us-east-1', url = `https://email.${region}.amazonaws.com/v2/email/outbound-emails` }, { de, para, subject, html, text }) => {
+    const [id, secreto] = clave.split(':'), body = json({ FromEmailAddress: de, Destination: { ToAddresses: [para] }, Content: { Simple: { Subject: { Data: subject }, Body: { Html: { Data: html }, Text: { Data: text } } } } });
+    return { url, cabeceras: firmar({ id, secreto, region, servicio: 'ses', url, cuerpo: body }), body }; },
+};
+// Los servicios, en orden de preferencia: [{ tipo, clave, dia }]. «dia» es lo más que se manda por ahí en un día. Uno mal escrito frena el arranque: mejor eso que descubrirlo en la puerta.
+export function servicios(lista) {
+  const via = lista.map(s => s.via ?? s.tipo);
+  if (!lista.length) throw new Error('VOTO_CORREOS sin ningún servicio');
+  for (const s of lista) if (!Object.hasOwn(SERVICIOS, s.tipo) || !s.clave || !Number.isInteger(s.dia) || s.dia < 1 || (s.tipo === 'amazon' && !/^[^:]+:[^:]+$/.test(s.clave))) throw new Error(`Servicio de correo mal escrito: ${s.tipo}`);
+  if (new Set(via).size !== via.length) throw new Error('Dos servicios de correo con el mismo nombre');
+  return lista.map((s, i) => ({ ...s, via: via[i] }));
+}
+
+// Sin clave ni servicios devuelve null: no sale ningún correo. True solo si un servicio lo aceptó (no prueba que haya llegado a la bandeja).
+// Con varios, «elegir» dice cuál tiene lugar hoy; si uno falla se pasa al siguiente, y el que falló descansa cinco minutos para no demorar a los demás.
 // El registro nunca lleva el email, el código ni la clave.
-const cartero = arma => ({ clave, url = URL_RESEND, pedir = fetch, plazo = 4000, pausa = 700 } = {}) => {
-  if (!clave) return null;
-  return async (para, ...x) => {
+const cartero = arma => ({ clave, url, lista = clave ? [{ via: 'resend', tipo: 'resend', clave, url }] : [], pedir = fetch, plazo = 4000, pausa = 700, descanso = 3e5, reloj = Date.now } = {}) => {
+  if (!lista.length) return null;
+  const caidos = new Map();
+  async function por(s, para, carta, espera = plazo) {
     // Un solo plazo para los dos intentos, y la misma marca: si el primero sí entró, Resend no lo manda dos veces.
-    const signal = AbortSignal.timeout(plazo), { marca = crypto.randomUUID(), ...cuerpo } = arma(...x), body = JSON.stringify({ from: DE, to: [para], ...cuerpo });
+    const signal = AbortSignal.timeout(espera), limite = Date.now() + espera;
     try {
       for (let i = 0; ; i++) {
-        const r = await pedir(url, { method: 'POST', signal, body, headers: { authorization: `Bearer ${clave}`, 'content-type': 'application/json', 'user-agent': 'otrofestiv-voto/1.0', 'idempotency-key': marca } });
-        if (r.ok) return true;
-        const { name } = await r.json().catch(() => ({}));
-        // Solo se reintenta lo que pasa solo: muchos por segundo, o una falla de Resend. Una cuota llena, no.
-        if (i || !(r.status >= 500 || name === 'rate_limit_exceeded')) { console.error(`Correo sin enviar: ${r.status} ${/^[a-z_]{1,60}$/.test(name) ? name : ''}`); return false; }
+        const { url: a, cabeceras, body } = SERVICIOS[s.tipo](s, { de: s.de ?? DE, para, ...carta });
+        const r = await pedir(a, { method: 'POST', signal, body, headers: { 'content-type': 'application/json', 'user-agent': 'otrofestiv-voto/1.0', ...cabeceras } });
+        if (r.ok) return { ok: true };
+        const e = await r.json().catch(() => ({})), name = [e?.name, e?.code, e?.error?.code, e?.data?.error_code].find(x => typeof x === 'string') ?? '';
+        // Solo se reintenta lo que pasa solo: muchos por segundo, o una falla del servicio. Una cuota llena, no.
+        if (i || Date.now() + pausa >= limite || !(r.status >= 500 || name === 'rate_limit_exceeded' || (r.status === 429 && s.tipo !== 'resend'))) { console.error(`Correo sin enviar por ${s.via}: ${r.status} ${/^[\w ]{1,60}$/.test(name) ? name : ''}`);
+          // Un 400 suele ser por esa dirección, no por el servicio: descansa solo si está caído, sin permiso o sin cupo.
+          return { ok: false, cansa: ![400, 422].includes(r.status) || /credit|quota|limit|SMI_115|LE_102|TM_5001/i.test(name) }; }
         await new Promise(x => setTimeout(x, pausa));
       }
-    } catch (e) { console.error(`Correo sin respuesta: ${e.name}`); return false; }
+    } catch (e) { console.error(`Correo sin respuesta de ${s.via}: ${e.name}`); return { ok: false, cansa: true }; }
+  }
+  return async (para, ...x) => {
+    const elegir = typeof x.at(-1) === 'function' ? x.pop() : null, { marca = crypto.randomUUID(), ...cuerpo } = arma(...x), carta = { marca, ...cuerpo };
+    if (!elegir) return (await por(lista[0], para, carta)).ok;
+    const probados = [], descansan = lista.map(s => s.via).filter(v => reloj() < (caidos.get(v) ?? 0));
+    // Dos servicios como mucho, dos segundos y medio cada uno: la página deja de esperar a los ocho.
+    while (probados.length < 2) {
+      // Si solo quedan los que descansan, se prueban igual.
+      let v = null;
+      // Si la base falla acá no salió nada: se contesta que no, y el código se borra.
+      try { v = await elegir([...probados, ...descansan]) ?? (descansan.length ? await elegir(probados) : null); } catch (e) { console.error(`Correo sin servicio: ${e.name}`); return false; }
+      const s = lista.find(z => z.via === v);
+      if (!s) break;
+      const r = await por(s, para, carta, Math.min(plazo, 2500));
+      if (r.ok) { caidos.delete(v); return true; }
+      probados.push(v); if (r.cansa) caidos.set(v, reloj() + descanso);
+    }
+    if (!probados.length) console.error('Correo sin enviar: ningún servicio con lugar hoy');
+    return false;
   };
 };
 export const correo = cartero(codigo => carta(codigo));

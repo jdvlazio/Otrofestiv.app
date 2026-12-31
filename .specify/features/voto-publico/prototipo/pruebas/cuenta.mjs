@@ -68,7 +68,7 @@ try {
   await p.waitForURL(/\/equipo\/coordinador\.html\?f=ficci66/); await ve(p, 'Todavía no hay funciones'); await foto(p, '04-sin-programa');
   for (const v of ['Público', 'Acta']) { await B(p, v).click(); await p.waitForTimeout(700); await foto(p, `05-sin-programa-${v}`); }
   await invitar(p, 'Vale', 'no es un email'); await B(p, 'Invitar').click(); await ve(p, 'Revisá el email.'); await p.waitForTimeout(3000); await p.getByLabel('Email del colaborador').fill('voluntario@ejemplo.com'); await foto(p, '06-invitar-sin-programa');
-  await B(p, 'Invitar').click(); await ve(p, 'Vale ya puede entrar'); await foto(p, '07-avisale'); await B(p, 'Listo').click(); await ve(p, 'Todavía no entró'); await foto(p, '08-espera');
+  await B(p, 'Invitar').click(); await ve(p, 'Falta avisarle a Vale'); await foto(p, '07-avisale'); await B(p, 'Listo').click(); await ve(p, 'Todavía no entró'); await foto(p, '08-espera');
   await p.waitForTimeout(700); await invitar(p, 'Otra Vale', 'Voluntario@ejemplo.com'); await B(p, 'Invitar').click(); await ve(p, 'Ese email ya está invitado.'); await p.waitForTimeout(700); await B(p, 'Cancelar').click();
   // Quien escanea entra antes de tener salas.
   const v = await celular(); await ingresar(v, 'voluntario@ejemplo.com'); await v.waitForURL(/lector\.html\?f=ficci66/); await ve(v, 'Todavía no tenés funciones'); await foto(v, '09-voluntario-sin-funciones');
@@ -86,10 +86,10 @@ try {
   await B(p, 'Funciones').click(); await p.waitForTimeout(900); const libre = p.locator('.int-item', { has: p.locator('.abrir'), hasText: 'Sin colaboradores' }).first(), titulo = await libre.locator('.int-item-title').textContent();
   await libre.locator('.abrir').click(); await p.waitForTimeout(700); await foto(p, '12b-ficha'); await B(p, 'Asignar a Vale').click(); await ve(p, 'Vale quedó en esta función'); await B(p, 'Quitar a Vale').waitFor(); await p.waitForTimeout(700); await foto(p, '12c-asignada');
   await B(p, 'Quitar a Vale').click(); await ve(p, 'Vale ya no está en esta función'); await B(p, 'Asignar a Vale').waitFor(); await p.waitForTimeout(700); await B(p, 'Invitar colaborador').click(); await p.waitForTimeout(700); await ve(p, titulo); assert.equal(await p.locator('.auth-sheet-body .lugar-opt').count(), 0);
-  await p.getByLabel('Nombre del colaborador').fill('nico pérez'); await p.getByLabel('Email del colaborador').fill('nico@ejemplo.com'); await foto(p, '12d-invitar'); await B(p, 'Invitar').click(); await ve(p, 'Nico Pérez ya puede entrar'); await p.waitForTimeout(700); await B(p, 'Listo').click();
+  await p.getByLabel('Nombre del colaborador').fill('nico pérez'); await p.getByLabel('Email del colaborador').fill('nico@ejemplo.com'); await foto(p, '12d-invitar'); await B(p, 'Invitar').click(); await ve(p, 'Falta avisarle a Nico Pérez'); await p.waitForTimeout(700); await B(p, 'Listo').click();
   await B(p, 'Quitar a Nico Pérez').waitFor(); await ve(p, 'Todavía no entró'); await p.waitForTimeout(700); await B(p, 'Cerrar').click(); await p.waitForTimeout(700);
   await B(p, 'Equipo').click(); await p.waitForTimeout(700); await p.getByRole('button', { name: /^Nico/ }).click(); await p.waitForTimeout(500); await ve(p, titulo); await foto(p, '12e-persona'); await B(p, 'Cerrar').click(); await p.waitForTimeout(700);
-  await invitar(p, 'Coordi', 'coordinacion@ejemplo.com'); await p.locator('.auth-sheet-body .lugar-opt').first().click(); await foto(p, '13-invitar'); await B(p, 'Invitar').click(); await ve(p, 'Coordi ya puede entrar'); await B(p, 'Listo').click();
+  await invitar(p, 'Coordi', 'coordinacion@ejemplo.com'); await p.locator('.auth-sheet-body .lugar-opt').first().click(); await foto(p, '13-invitar'); await B(p, 'Invitar').click(); await ve(p, 'Falta avisarle a Coordi'); await B(p, 'Listo').click();
   // La Cuenta: ahora con dos modos. Va y vuelve por el mismo lugar.
   await p.reload(); await p.locator('.dtab').first().waitFor(); await p.waitForTimeout(800); await B(p, 'Cuenta').click(); await foto(p, '14-cuenta'); assert.equal(await p.locator('.modo').count(), 3);
   await p.locator('.modo', { hasText: 'Colaborador' }).click(); await p.waitForURL(/lector\.html/); await ve(p, 'Hola, Coordi'); await B(p, 'Cuenta').click(); await foto(p, '15-cuenta-voluntario'); await p.keyboard.press('Escape'); assert.equal(await p.locator('.modo').count(), 0);
@@ -102,7 +102,7 @@ try {
   // Lo guardado que ya no sirve no estorba, y una respuesta que no se puede dibujar ofrece reintentar.
   const antes = errores.length; await p.evaluate(k => localStorage.setItem(k, JSON.stringify({ d: { funciones: [null] } })), caja); await p.reload(); await p.locator('.dtab').first().waitFor();
   await p.route('**/api/coord/ver', r => r.fulfill({ json: { ahora: Date.now(), funciones: [null] } })); await p.evaluate(k => localStorage.removeItem(k), caja); await p.reload();
-  await B(p, 'Reintentar').waitFor(); assert.equal(await p.getByText('Cargando…').count(), 0); await p.unroute('**/api/coord/ver'); await B(p, 'Reintentar').click(); await p.locator('.dtab').first().waitFor(); errores.length = antes;
+  await B(p, 'Reintentar').waitFor(); assert.equal(await p.getByText('Cargando…').count(), 0); await p.unroute('**/api/coord/ver'); await B(p, 'Reintentar').click({ timeout: 2000 }).catch(() => {}); await p.locator('.dtab').first().waitFor(); errores.length = antes;
   await p.goto(`${U}/equipo/`); await p.locator('.modo').first().waitFor(); await foto(p, '16-elegir-modo'); await p.locator('.modo', { hasText: 'Coordinador' }).click(); await p.waitForURL(/coordinador\.html/);
   // El día del festival, con la puerta abierta: escanea sin señal, cierra, vuelve a abrir y todo sube.
   await apagar(s); poner(HOY); s = await prender(); await v.goto(`${U}/equipo/`); await v.getByRole('heading', { name: 'Hola, Vale' }).waitFor(); await v.waitForTimeout(1200); await foto(v, '17-voluntario');

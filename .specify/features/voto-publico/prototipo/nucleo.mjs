@@ -14,6 +14,8 @@ const b64 = b => Buffer.from(b).toString('base64url');
 const azar = (n = 16) => b64(crypto.randomBytes(n));
 // Ya calificó esta obra en otra función a la que sí entró: ahí queda su voto (la misma regla que voto.votar).
 const EN_OTRA = `coalesce(v.funcion<>f.id and exists(select 1 from voto.escaneo z where z.pase=v.pase and z.funcion=v.funcion and z.estado='ok'),false) en_otra`;
+// El voto que se muestra en una función es el de esa función, o el que ya cuenta en otra. El que quedó donde no hubo entrada no se muestra acá: votando de nuevo se mueve.
+const PUNTAJE = `case when v.funcion=f.id or exists(select 1 from voto.escaneo z where z.pase=v.pase and z.funcion=v.funcion and z.estado='ok') then v.puntaje end puntaje`;
 // El dibujo de cada obra: su afiche, un fotograma, o las obras de un programa de cortos.
 const CARA = `o.afiche,o.foto,o.piezas,o.seccion`, CARAS = `json_build_object('afiche',o.afiche,'foto',o.foto,'piezas',o.piezas,'seccion',o.seccion,'datos',o.datos,'propio',o.titulo)`;
 // Una función con dos obras se nombra con las dos.
@@ -22,7 +24,7 @@ const DURA = `(o.datos->>'duracion')::int+(select case when count(*)=0 then 0 wh
   from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and x.programa is null and not x.cancelada)::int dura`;
 const JUNTAS = `o.titulo||coalesce((select string_agg(' + '||y.titulo,'' order by x.duracion) from voto.funcion x join voto.obra y on y.id=x.obra where x.con=f.id and x.programa is null and not x.cancelada),'')`;
 // De un programa: cuántas obras tiene, cuántas votó esta persona y cuántas de esas en otra función. Null si no es un programa.
-const PARTES = `(select case when count(*)>0 then json_build_object('obras',count(*),'votadas',count(w.puntaje),'en_otra',count(*) filter(where w.funcion<>x.id and exists(select 1 from voto.escaneo z where z.pase=w.pase and z.funcion=w.funcion and z.estado='ok'))) end
+const PARTES = `(select case when count(*)>0 then json_build_object('obras',count(*),'votadas',count(w.puntaje) filter(where w.funcion=x.id or exists(select 1 from voto.escaneo z where z.pase=w.pase and z.funcion=w.funcion and z.estado='ok')),'en_otra',count(*) filter(where w.funcion<>x.id and exists(select 1 from voto.escaneo z where z.pase=w.pase and z.funcion=w.funcion and z.estado='ok'))) end
   from voto.funcion x left join voto.voto w on w.pase=e.pase and w.obra=x.obra where x.programa=f.id and not x.cancelada) programa`;
 const REVISION = 120, ANIO = 366 * 864e5, POR_LOTE = 100;
 
@@ -38,14 +40,15 @@ export function normalizar(correo) {
 
 // Códigos por hora, y `dia` por día: Resend gratis envía 100 correos diarios y los códigos de la app salen de la misma cuenta.
 // El de la red es amplio a propósito: en un festival mucha gente sale a internet por la misma dirección.
+// `redDia`: lo más que gasta una sola red de esos `dia`; alcanza para una sala y deja lugar para el resto.
 // `recordatorios` también es por día y sale de esos mismos `dia`: por más que falte gente por votar, queda lugar para los códigos.
-export const LIMITES = { correo: 20, correoRed: 5, red: 300, dia: 80, recordatorios: 40 };
-// IPv4 entera; en IPv6, la red de la casa o del operador (/64), porque cada aparato puede cambiar el resto cuando quiera.
+export const LIMITES = { correo: 20, correoRed: 5, red: 300, dia: 80, redDia: 60, inventados: 100, recordatorios: 40, qrRed: 1000, qrRedDia: 4000, qrDia: 20000 };
+// IPv4 entera; en IPv6, la red de la casa o del operador (/56: muchas casas reciben 256 redes /64), porque cada aparato puede cambiar el resto cuando quiera.
 export function red(ip) {
   const x = String(ip ?? '').trim().split('%')[0].replace(/^::ffff:(?=\d+\.)/i, '');
   if (isIP(x) !== 6) return isIP(x) ? x : null;
   const [a, b] = new URL(`http://[${x}]`).hostname.slice(1, -1).split('::').map(y => y ? y.split(':') : []);
-  return (b ? [...a, ...Array(8 - a.length - b.length).fill('0'), ...b] : a).slice(0, 4).join(':');
+  const g = (b ? [...a, ...Array(8 - a.length - b.length).fill('0'), ...b] : a).slice(0, 4); g[3] = (parseInt(g[3], 16) >> 8).toString(16); return g.join(':');
 }
 
 // Hasta cuándo se vota, en hora de Colombia: «hoy al mediodía», «mañana a las 9:15 p. m.».
@@ -55,7 +58,7 @@ export function plazo(hasta, ahora) {
   return `${cuando} ${/^12:00\sp/.test(hora) ? 'al mediodía' : `a la${/^1:/.test(hora) ? '' : 's'} ${hora}`}`;
 }
 
-export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null, recordar = null, pausa = 600, almacen = elAlmacen(), identidad = null } = {}) {
+export async function crear({ db, llaves, ahora = () => new Date(), url = '', limites = LIMITES, recordatorios = false, enviar = null, recordar = null, cupos = null, pausa = 600, almacen = elAlmacen(), identidad = null } = {}) {
   const q = async (s, p = []) => (await db.query(s, p)).rows;
   const uno = async (s, p) => (await q(s, p))[0];
   const { privada, publica, secreto } = llaves;
@@ -81,15 +84,31 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
   async function leerQr(txt) {
     await mismaLlave();
     const x = leer(txt); if (!x || !crypto.verify(null, Buffer.from(x.base), publica, Buffer.from(x.firma, 'base64url'))) return null;
-    return (await uno('select id from voto.pase where qr=$1', [x.codigo]))?.id ?? null;
+    return (await uno('select coalesce(va_a,id) id from voto.pase where qr=$1', [x.codigo]))?.id ?? null;
   }
-  const boleta = (pase, funcion) => `${pase}.${funcion}.${hash(`votar|${pase}|${funcion}`)}`;
+  // «suya»: la que sale del QR en la página solo abre en el teléfono de esa persona; copiada y enviada, nadie más vota por ella.
+  // La abierta va en el recordatorio, que ya llegó a su email, y donde el teléfono no deja guardar la sesión.
+  const firmar = (pase, funcion, suya) => hash(`${suya ? 'suya' : 'votar'}|${pase}|${funcion}`), boleta = (pase, funcion, suya = false) => `${pase}.${funcion}.${firmar(pase, funcion, suya)}`;
   function leerBoleta(t) {
     const [pase, funcion, firma] = String(t ?? '').split('.');
-    const buena = hash(`votar|${pase}|${funcion}`);
-    return firma?.length === buena.length && crypto.timingSafeEqual(Buffer.from(firma), Buffer.from(buena)) ? { pase, funcion } : null;
+    const es = suya => { const buena = firmar(pase, funcion, suya); return firma?.length === buena.length && crypto.timingSafeEqual(Buffer.from(firma), Buffer.from(buena)); };
+    return es(false) ? { pase, funcion, suya: false } : es(true) ? { pase, funcion, suya: true } : null;
   }
-  const tope = { ...LIMITES, ...limites };
+  // La boleta, si quien la trae puede usarla.
+  async function abrir(t, sesion) {
+    const b = leerBoleta(t); if (!b) return { error: 'enlace' };
+    // Este QR pudo juntarse con otro de la misma persona: el enlace sigue siendo suyo.
+    b.pase = (await uno('select va_a from voto.pase where id=$1', [b.pase]))?.va_a ?? b.pase;
+    if (b.suya && await api.deSesion(sesion) !== b.pase) return { error: 'sesion' };
+    // Quien eliminó sus datos tampoco vota más con un enlace que haya quedado abierto.
+    return await uno(`select 1 si from voto.pase where id=$1 and correo='-'`, [b.pase]) ? { error: 'enlace' } : b;
+  }
+  // Con varios servicios de correo, el tope del día es la suma de los suyos, y la parte de cada red crece igual.
+  const suma = cupos?.reduce((n, c) => n + c.dia, 0), tope = { ...LIMITES, ...(suma && { dia: suma, redDia: Math.floor(suma * LIMITES.redDia / LIMITES.dia) }), ...limites };
+  const via = (pedido, sin) => uno('select voto.elegir_via($1,$2::text::jsonb,$3::text[],$4) v', [pedido, JSON.stringify(cupos), sin, ahora()]).then(x => x.v);
+  const elegir = pedido => cupos ? sin => via(pedido, sin) : undefined;
+  // El acta de cada festival que ya terminó queda guardada, aunque nadie la abra.
+  const guardarActas = (fest = null) => q(`select voto.acta(id,$1)->>'huella' huella from voto.festival where ($2::text is null or id=$2) and id<>'muestra' and $1>=voto.cierre_general(id) and not voto.sellada(id) and voto.con_votos(id)`, [ahora(), fest]);
   const api = {
     db, q, uno, qrDe, leerQr, boleta, leerBoleta, ahora,
 
@@ -100,57 +119,72 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       const codigo = String(crypto.randomInt(0, 1e6)).padStart(6, '0'), para = String(correo).trim(), h = hash(`${n}|${codigo}`);
       // Si sale por correo, el código no queda escrito en la base. Los emails inventados nunca salen: se leen en el coordinador.
       const sale = enviar && !inventado(para);
-      const r1 = (await uno('select voto.pedir_codigo($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) r', [n, para, h, sale ? 'Código por correo' : `Tu código es ${codigo}`,
-        r && hash(`red|${r}`), ahora(), tope.correo, tope.correoRed, tope.red, tope.dia])).r;
-      if (!r1.ok || !sale || await enviar(para, codigo)) return r1;
+      const r1 = (await uno('select voto.pedir_codigo($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13) r', [n, para, h, sale ? 'Código por correo' : `Tu código es ${codigo}`,
+        r && hash(`red|${r}`), ahora(), tope.correo, tope.correoRed, tope.red, tope.dia, tope.redDia, !inventado(para), enviar ? tope.inventados : null])).r;
+      const { pedido, ...r2 } = r1;
+      if (!r2.ok || !sale || await enviar(para, codigo, elegir(pedido))) return r2;
       // No salió: se borra ese código, para que volver a intentar no responda «Ya te enviamos». El pedido sí cuenta para los topes.
       await q('delete from voto.codigo where correo_norm=$1 and hash=$2', [n, h]);
       return { error: 'envio' };
     },
-    async entrar(correo, codigo) {
+    // Al abrir la página: un QR sin pedir nada. El email se confirma al votar.
+    async nuevo(ip) {
+      const sesion = azar(24), r = red(ip);
+      return (await uno('select voto.nuevo_pase($1,$2,$3,$4,$5,$6,$7) r', [azar(9), hash(sesion), r && hash(`red|${r}`), ahora(), tope.qrRed, tope.qrRedDia, tope.qrDia])).r ? { sesion } : { error: 'limite' };
+    },
+    // mia: la sesión de este teléfono. Si su QR todavía no tiene email, pasa a tener este. Siempre sale una sesión nueva:
+    // la propone el teléfono y la guarda antes de pedir, para no quedarse afuera si la respuesta se pierde.
+    async entrar(correo, codigo, mia, nueva) {
       const n = normalizar(correo), t = ahora();
       // El intento se gasta ANTES de comparar: dos pedidos a la vez no regalan intentos.
       const c = n && await uno('update voto.codigo set intentos=intentos+1 where correo_norm=$1 and vence>$2 and intentos<5 returning hash', [n, t]);
+      if (!c && n && await uno('select 1 x from voto.codigo where correo_norm=$1 and vence>$2 and intentos>=5', [n, t])) return { error: 'intentos' };
       if (!c || c.hash !== hash(`${n}|${String(codigo).trim()}`)) return { error: 'codigo' };
-      const usado = await uno('delete from voto.codigo where correo_norm=$1 and hash=$2 returning 1 as x', [n, c.hash]);
+      // Sirve dos minutos más: si la respuesta se perdió con la mala señal, el mismo código vuelve a entrar.
+      const usado = await uno('update voto.codigo set vence=least(vence,$3) where correo_norm=$1 and hash=$2 returning 1 as x', [n, c.hash, new Date(+t + 12e4)]);
       if (!usado) return { error: 'codigo' };
-      await q('insert into voto.pase values($1,$2,$3,$4) on conflict(correo_norm) do nothing', [azar(9), String(correo).trim(), n, t]);
-      const { id } = await uno('select id from voto.pase where correo_norm=$1', [n]);
-      const sesion = azar(24);
-      await q('insert into voto.sesion values($1,$2)', [hash(sesion), id]);
+      const sesion = /^[\w-]{32}$/.test(nueva ?? '') && nueva !== mia ? nueva : azar(24);
+      await q('select voto.entrar($1,$2,$3,$4,$5,$6,$7)', [mia ? hash(mia) : null, hash(sesion), azar(9), String(correo).trim(), n, hash(`borrado|${n}`), t]);
       return { sesion };
     },
     async deSesion(s) { return (await uno('select pase from voto.sesion where hash=$1', [hash(s ?? '')]))?.pase ?? null; },
     // Solo olvida este teléfono: el pase y los votos quedan, y con el mismo email se vuelve a entrar.
     async salir(s) { await q('delete from voto.sesion where hash=$1', [hash(s ?? '')]); return { ok: true }; },
 
-    async verPase(pase) {
+    // «Eliminar mis datos»: el email se borra de todas partes. Los votos quedan, sin decir de quién fueron.
+    async olvidar(s) { const p = await api.deSesion(s); if (!p) return { error: 'sesion' }; const { correo_norm: n } = await uno('select correo_norm from voto.pase where id=$1', [p]); await q('select voto.olvidar($1,$2)', [p, hash(`borrado|${n}`)]); return { ok: true }; },
+
+    // abiertas: para el teléfono que no deja guardar la sesión.
+    async verPase(pase, { abiertas = false } = {}) {
       const p = await uno('select id,correo from voto.pase where id=$1', [pase]);
       const t = ahora();
       const funciones = await q(`select f.id,o.titulo,o.direccion,f.sala,f.inicio,voto.abre(f.id) abre,voto.cierra_para(e.pase,f.id) cierra,
-          v.puntaje,${EN_OTRA},e.estado entrada,t.nombre festival,${CARA},${PARTES} from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra join voto.festival t on t.id=o.festival
+          ${PUNTAJE},${EN_OTRA},e.estado entrada,f.cancelada,voto.sellada(t.id) acta,e.estado<>'no' and exists(select 1 from voto.correccion c where not c.deshecha and c.a=voto.principal(f.id) and c.votos @> jsonb_build_array(jsonb_build_object('pase',e.pase))) corregida,t.nombre festival,${CARA},${PARTES} from voto.escaneo e join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra join voto.festival t on t.id=o.festival
           left join voto.voto v on v.pase=e.pase and v.obra=f.obra
         -- La dudosa también se ve, y la que rechazó la coordinación: si no, la persona no sabría qué pasó.
-        where e.pase=$1 and (e.estado in('ok','revisar') or (e.estado='no' and e.decidido)) and not f.cancelada and f.programa is null order by f.inicio,f.duracion`, [pase]);
+        where e.pase=$1 and (e.estado in('ok','revisar') or (e.estado='no' and e.decidido and not f.cancelada) or (e.motivo='función cancelada' and f.cancelada)) and f.programa is null order by f.inicio,f.duracion`, [pase]);
       // El nombre va arriba solo si todo es de un mismo festival; con varios, cada obra dice el suyo.
       const suyos = new Set(funciones.map(f => f.festival));
       return { correo: p.correo, qr: await qrDe(pase), festival: suyos.size === 1 ? [...suyos][0] : null,
-        funciones: funciones.map(f => ({ ...f, en_otra: f.programa ? f.programa.en_otra === f.programa.obras : f.en_otra, estado: t < f.abre ? 'espera' : t < f.cierra ? 'abierta' : 'cerrada', boleta: boleta(pase, f.id) })) };
+        funciones: funciones.map(f => ({ ...f, en_otra: f.programa ? f.programa.en_otra === f.programa.obras : f.en_otra, estado: f.cancelada ? 'cancelada' : t < f.abre ? 'espera' : t < f.cierra ? 'abierta' : 'cerrada', boleta: boleta(pase, f.id, !abiertas) })) };
     },
-    async verBoleta(t) {
-      const b = leerBoleta(t); if (!b) return { error: 'enlace' };
-      const x = await uno(`select p.correo,o.titulo,o.direccion,f.sala,f.inicio,f.cancelada,voto.abre(f.id) abre,voto.cierra_para(p.id,f.id) cierra,v.puntaje,${EN_OTRA},${CARA},
-          (select estado from voto.escaneo where pase=p.id and funcion=f.id) entrada
+    async verBoleta(t, sesion) {
+      const b = await abrir(t, sesion); if (b.error) return b;
+      const x = await uno(`select p.correo,o.titulo,o.direccion,f.sala,f.inicio,f.cancelada,voto.abre(f.id) abre,voto.cierra_para(p.id,f.id) cierra,${PUNTAJE},${EN_OTRA},voto.sellada(o.festival) acta,${CARA},
+          (select estado from voto.escaneo where pase=p.id and funcion=f.id) entrada,
+          exists(select 1 from voto.correccion c where voto.principal(f.id) in(c.de,c.a) and c.escaneos @> jsonb_build_array(jsonb_build_object('pase',p.id))) movida
         from voto.pase p, voto.funcion f join voto.obra o on o.id=f.obra left join voto.voto v on v.obra=f.obra and v.pase=$1
         where p.id=$1 and f.id=$2`, [b.pase, b.funcion]);
       if (!x) return { error: 'enlace' };
+      // Una corrección movió su entrada a otra función: este enlace es de la obra que no vio.
+      if (x.movida && !x.entrada) return { error: 'corregida' };
       // Un programa se abre con sus obras: se vota cada una con su propia boleta.
-      const partes = await q(`select f.id,o.titulo,o.direccion,${CARA},v.puntaje,${EN_OTRA} from voto.funcion f join voto.obra o on o.id=f.obra left join voto.voto v on v.obra=f.obra and v.pase=$1
-        where f.programa=$2 and not f.cancelada order by f.orden,f.id`, [b.pase, b.funcion]), obras = partes.length ? partes.map(o => ({ ...o, boleta: boleta(b.pase, o.id) })) : null;
+      const partes = await q(`select f.id,o.titulo,o.direccion,${CARA},${PUNTAJE},${EN_OTRA} from voto.funcion f join voto.obra o on o.id=f.obra left join voto.voto v on v.obra=f.obra and v.pase=$1
+        where f.programa=$2 and not f.cancelada order by f.orden,f.id`, [b.pase, b.funcion]), obras = partes.length ? partes.map(o => ({ ...o, boleta: boleta(b.pase, o.id, b.suya) })) : null;
       return { ...x, obras, estado: x.cancelada ? 'cancelada' : ahora() < x.abre ? 'espera' : ahora() < x.cierra ? 'abierta' : 'cerrada' };
     },
-    async votar(t, puntaje) {
-      const b = leerBoleta(t); if (!b) return { error: 'enlace' };
+    async votar(t, puntaje, sesion) {
+      const b = await abrir(t, sesion); if (b.error) return b;
       if (!Number.isInteger(puntaje)) return { error: 'puntaje' };
       return (await uno('select voto.votar($1,$2,$3,$4) r', [b.pase, b.funcion, puntaje, ahora()])).r;
     },
@@ -198,17 +232,25 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       if (!x) return { igual: true };
       try {
         const entrada = (await almacen.indice(ya || forzar))?.[x.fuente.festival];
-        if (!entrada || entrada.archivo === x.fuente.archivo || (!forzar && x.pendiente?.archivo === entrada.archivo)) return { igual: true };
+        // Volvió el archivo que ya estaba puesto: lo que falló con otro ya no importa.
+        if (entrada && entrada.archivo === x.fuente.archivo && !forzar) { await api.programaBien(fest, entrada.archivo); return { igual: true }; }
+        if (!entrada || (!forzar && x.pendiente?.archivo === entrada.archivo)) return { igual: true };
         const { festival: f, avisos, error } = convertir(await almacen.version(entrada), { id: fest, nombre: x.nombre, dias: x.fuente.dias }), mal = error ?? revisarFestival(f);
         if (mal) return await api.anotarPrograma(fest, { archivo: entrada.archivo, falla: mal }), { error: 'datos', detalle: mal };
         const r = (await uno('select voto.sincronizar($1,$2::text::jsonb,$3::text::jsonb,$4,$5) r', [fest, JSON.stringify(f), JSON.stringify({ ...x.fuente, archivo: entrada.archivo }), forzar, t])).r;
-        await api.anotarPrograma(fest, { archivo: entrada.archivo, avisos, ...(r.error && { falla: r.error }) }); return r;
+        if (r.error === 'acta cerrada') return r; // terminó: un cambio en su programa ya no es una falla
+        await api.anotarPrograma(fest, { archivo: entrada.archivo, avisos, ...(r.error && { falla: r.error }), ...(r.ignoradas && { ignoradas: r.ignoradas, cuales: r.cuales }) }); return r;
       } catch (e) { await api.anotarPrograma(fest, { falla: `almacén: ${e.message}`.slice(0, 300) }); return { error: 'almacén' }; }
     },
     // Cómo le fue a la última lectura del programa: lo ve Otrofestiv. Solo se anota si cambió, para no llenar el registro cada dos minutos.
     async anotarPrograma(fest, detalle) {
       await q(`insert into voto.auditoria(hora,accion,detalle) select $1,'programa',$2::text::jsonb
         where (select detalle from voto.auditoria where accion='programa' and detalle->>'festival'=$3 order by hora desc,id desc limit 1) is distinct from $2::text::jsonb`, [ahora(), JSON.stringify({ festival: fest, ...detalle }), fest]);
+    },
+    async programaBien(fest, archivo) {
+      await q('update voto.festival set pendiente=null where id=$1 and pendiente is not null', [fest]);
+      const ultimas = (await q(`select detalle d from voto.auditoria where accion='programa' and detalle->>'festival'=$1 order by hora desc,id desc limit 60`, [fest])).map(x => x.d);
+      if (ultimas[0]?.falla) { const { festival: _, ...antes } = ultimas.find(d => d.archivo === archivo && !d.falla) ?? { archivo }; await api.anotarPrograma(fest, antes); }
     },
     async afiches(fest) { return { obras: Object.fromEntries((await q(`select o.id,${CARAS} cara from voto.obra o where o.festival=$1`, [fest])).map(o => [o.id, o.cara])) }; },
 
@@ -225,14 +267,21 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
       await q('insert into voto.asignacion select $1,x from unnest($2::text[]) x', [id, suyas]);
       return { id, token };
     },
-    // Otro teléfono, o un QR perdido: el enlace anterior deja de abrir.
+    // Otro teléfono, o un QR perdido: el enlace anterior deja de abrir. Lo que ese teléfono escaneó antes todavía puede subir.
     async renovar(fest, id) {
       const token = azar(18);
-      return await uno('update voto.voluntario set token_hash=$3 where id=$1 and festival=$2 and activo and token_hash is not null returning id', [id, fest, hash(token)]) ? { token } : { error: 'voluntario' };
+      return await uno(`update voto.voluntario set antes=antes||jsonb_build_array(jsonb_build_object('enlace',token_hash,'hasta',$4::timestamptz)),token_hash=$3 where id=$1 and festival=$2 and activo and token_hash is not null returning id`, [id, fest, hash(token), ahora()]) ? { token } : { error: 'voluntario' };
     },
     async baja(fest, id) { return await uno('with v as (update voto.voluntario set activo=false where id=$1 and festival=$2 returning id), e as (update voto.equipo set activo=false where voluntario in(select id from v)) select id from v', [id, fest]) ? { ok: true } : { error: 'voluntario' }; },
-    async verLector(token) {
+    // El panel dice qué teléfono tiene entradas sin subir. No se anota en cada pedido: solo si cambió la cuenta, o cada minuto.
+    async seVio(id, quedan) {
+      // Una página de antes no dice cuántas le quedan: solo se anota que se conectó.
+      const n = Number.isInteger(quedan) && quedan >= 0 ? Math.min(quedan, 1e5) : null;
+      await q(`update voto.voluntario set visto=$2,sin_subir=coalesce($3::int,sin_subir) where id=$1 and (visto is null or sin_subir<>$3::int or $2>=visto+interval '1 min' or $2<visto)`, [id, ahora(), n]);
+    },
+    async verLector(token, quedan) {
       const v = await api.voluntario(token); if (!v?.activo) return { error: 'invitación' };
+      await api.seVio(v.id, quedan);
       await api.ponerAlDia(v.festival); await mismaLlave();
       return { nombre: v.nombre, publica: publica.export({ format: 'der', type: 'spki' }).toString('base64'),
         hora: +ahora(), funciones: await q(`select f.id,${JUNTAS} titulo,f.sala,f.inicio,f.antes,${CARA},o.direccion,o.datos,o.titulo propio,${DURA} from voto.asignacion a join voto.funcion f on f.id=a.funcion
@@ -240,18 +289,21 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
           // El teléfono guarda esta lista para cuando no hay señal: un afiche pegado adentro del dato le ocuparía el lugar de los escaneos.
           .then(l => l.map(f => f.afiche?.startsWith('data:') ? { ...f, afiche: null } : f)) };
     },
-    async subir(token, lista) {
-      const v = await api.voluntario(token); if (!v) return { error: 'invitación' };
+    async subir(token, lista, quedan) {
+      let v = await api.voluntario(token), viejo = null;
+      if (!v && typeof token === 'string') { const h = hash(token);
+        v = await uno('select id,festival,antes from voto.voluntario where antes @> $1::text::jsonb', [JSON.stringify([{ enlace: h }])]); viejo = v && new Date(v.antes.find(x => x.enlace === h).hasta); }
+      if (!v) return { error: 'invitación' };
       if (lista.length > POR_LOTE) return { error: 'lista' };
       const t = ahora(), buenos = [], r = lista.map(() => ({ estado: 'no', motivo: 'código inválido' }));
       for (const [i, e] of lista.entries()) {
         const pase = await leerQr(e?.qr), h = new Date(e?.hora);
-        if (pase && deAca(pase, v.festival) && Math.abs(h - t) < ANIO && /^[\w-]{1,80}$/.test(e.funcion)) buenos.push({ i, pase, funcion: e.funcion, hora: h });
+        // Con el enlace reemplazado, lo escaneado antes del cambio vale. Lo de después lo mira la coordinación: a esa persona el teléfono ya le dijo «Registrado».
+        const duda = viejo && !(h <= viejo) ? 'enlace viejo' : null;
+        if (pase && deAca(pase, v.festival) && Math.abs(h - t) < ANIO && /^[\w-]{1,80}$/.test(e.funcion)) buenos.push({ n: i, pase, funcion: e.funcion, hora: h, demora: e.demora === true, duda });
       }
-      // Todo el lote en una consulta. Siempre en orden de pase: dos lotes con los mismos pases no se traban entre sí.
-      if (buenos.length) for (const x of await q(`select x.i,voto.escanear($1,x.funcion,x.pase,x.hora,$2) r from
-        (select * from jsonb_to_recordset($3::text::jsonb) as y(i int,funcion text,pase text,hora timestamptz) order by y.pase,y.i) x`,
-      [v.id, t, JSON.stringify(buenos)])) r[x.i] = x.r;
+      if (buenos.length) for (const x of await q('select i,r from voto.escanear_lote($1,$2::text::jsonb,$3)', [v.id, JSON.stringify(buenos), t])) r[x.i] = x.r;
+      if (!viejo) await api.seVio(v.id, quedan);
       return { resultados: r };
     },
 
@@ -259,6 +311,8 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     async avisar() {
       const t = ahora();
       await q('delete from voto.pedido where hora<=$1 and hora<date_trunc(\'day\',$2::timestamptz,\'UTC\')', [new Date(+t - 36e5), t]);
+      await q('select voto.limpiar($1)', [t]);
+      await guardarActas();
       if (!recordatorios) return 0;
       const lista = await q('select * from voto.recordar($1,$2,$3)', [t, tope.dia, tope.recordatorios]), fallas = [];
       const soltar = async l => { await q('delete from voto.mensaje where tipo=$1 and creado=$2 and pase=any($3::text[])', ['recordatorio', t, l.map(x => x.pase)]); await q('delete from voto.pedido where id=any($1::bigint[])', [l.map(x => x.pedido)]); };
@@ -271,7 +325,7 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
           salieron++; continue;
         }
         // La marca es la misma si hay que repetir: Resend no manda dos veces el mismo.
-        if (await recordar(x.correo, obras, plazo(x.hasta, t), hash(`recordar|${x.pase}|${x.obras.map(o => o.funcion)}`))) { salieron++; fallas.length = 0; }
+        if (await recordar(x.correo, obras, plazo(x.hasta, t), hash(`recordar|${x.pase}|${x.obras.map(o => o.funcion)}`), elegir(x.pedido))) { salieron++; fallas.length = 0; }
         // Una dirección que falla no se repite. Tres seguidas es que el envío está caído: esas y las que faltan quedan para la próxima.
         else if (fallas.push(x) === 3) { await soltar([...fallas, ...lista.slice(i + 1)]); break; }
         // Resend acepta pocos por segundo, y los códigos usan el mismo cupo.
@@ -283,15 +337,18 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
     // los controles (reloj, relleno, borrar) solo existen en el computador.
     async coordinador(fest, { prueba = false, controles = false, vol = null, de = null } = {}) {
       const festival = await uno('select id,nombre,prueba,pendiente from voto.festival where id=$1', [fest]);
+      const programa = (await uno(`select detalle from voto.auditoria where accion='programa' and detalle->>'festival'=$1 and jsonb_exists(detalle,'archivo') order by hora desc,id desc limit 1`, [fest]))?.detalle;
+      // Al cerrar, el acta queda guardada aunque nadie la abra.
+      await guardarActas(fest); const cierre = (await uno('select voto.cierre_general($1) c', [fest])).c;
       prueba &&= festival.prueba; controles &&= festival.prueba;
-      return { ahora: +ahora(), prueba, controles, festival: { id: festival.id, nombre: festival.nombre }, pendiente: !!festival.pendiente, cierre: (await uno('select voto.cierre_general($1) c', [fest])).c,
-        funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.escaneos,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,${DURA},q.motivo,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
+      return { ahora: +ahora(), prueba, controles, festival: { id: festival.id, nombre: festival.nombre }, pendiente: !!festival.pendiente || !!programa?.falla, ignoradas: programa?.ignoradas ?? 0, cierre,
+        funciones: await q(`select f.id,f.obra,f.sala,f.inicio,f.duracion,f.cancelada,f.escaneos,f.confirmados,f.por_revisar,f.antes,${JUNTAS} titulo,o.direccion,${DURA},q.motivo,(select z.sillas from voto.sala z where z.festival=$1 and z.sala=f.sala) sillas,voto.abre(f.id) abre,voto.cierra(f.id) cierra from voto.estado_funcion f
           join voto.obra o on o.id=f.obra join voto.por_que_no_suma q on q.id=f.id where f.festival=$1 and f.con is null order by f.inicio,f.sala,f.id`, [fest]),
-        voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,v.cambios,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones,
+        voluntarios: await q(`select v.id,v.nombre,v.activo,v.cubre,v.cambios,v.sin_subir,case when v.visto<$2::timestamptz-interval '10 min' then v.visto end visto,count(a.funcion)::int total,case when v.cubre is null then coalesce(json_agg(a.funcion) filter(where a.funcion is not null),'[]') end funciones,
           e.correo,case when e.id is not null and v.activo then case when e.entro is not null then 'entró' when voto.vigente(e,$2) then 'espera' else 'venció' end end ingreso
           from voto.voluntario v left join voto.asignacion a on a.voluntario=v.id left join voto.equipo e on e.voluntario=v.id where v.festival=$1 group by v.id,e.id order by v.nombre`, [fest, ahora()]),
         revisar: await q(`select e.pase,e.funcion,e.hora,e.motivo,v.nombre,o.titulo from voto.escaneo e join voto.voluntario v on v.id=e.voluntario
-          join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra where e.estado='revisar' and f.con is null and o.festival=$1 order by e.hora`, [fest]),
+          join voto.funcion f on f.id=e.funcion join voto.obra o on o.id=f.obra where e.estado='revisar' and f.con is null and not f.cancelada and o.festival=$1 order by e.hora`, [fest]),
         // Función equivocada: qué escaneó cada quien. A dónde pasaría cada pase, solo de lo elegido: de todos a la vez, un festival grande tumbaba el panel.
         corregibles: await q(`select x.voluntario,x.de,x.total,f.id a,y.pases,y.horas,y.dudoso
           from (select voluntario,funcion de,count(*)::int total from voto.escaneo where estado in('ok','revisar') and voluntario in(select id from voto.voluntario where festival=$1)
@@ -303,15 +360,19 @@ export async function crear({ db, llaves, ahora = () => new Date(), url = '', li
           where not c.deshecha and v.festival=$1 order by c.id desc limit 1`, [fest])) ?? null,
         // Los emails son de todos los festivales: solo se ven los inventados; todos, únicamente en el computador.
         mensajes: !prueba ? [] : await q(`select id::int,correo,tipo,texto,enlace,creado from voto.mensaje where correo not like '%@relleno.test'
-          and ($1 or correo ~* '(@|\\.)(test|example|invalid|localhost)$' or correo ~* '[@.]example\\.(com|net|org)$') order by id desc limit 40`, [controles]) };
+          and ($1 or voto.inventado(correo)) order by id desc limit 40`, [controles]) };
     },
     async reasignar(fest, v, de, a, desde, hasta) {
       const t = x => Number.isFinite(x) ? new Date(x) : null;
       return (await uno('select voto.reasignar($1,$2,$3,$4,$5,$6,$7) r', [fest, v, de, a, ahora(), t(desde), t(hasta)])).r;
     },
     async deshacer(fest, id) { return Number.isInteger(id) ? (await uno('select voto.deshacer($1,$2,$3) r', [fest, id, ahora()])).r : { error: 'ya cambió' }; },
-    async resolver(fest, p, f, si) { return (await uno('select voto.resolver($1,$2,$3,$4,$5) r', [fest, p, f, si, ahora()])).r; },
-    async acta(fest) { return (await uno('select voto.acta($1,$2) r', [fest, ahora()])).r; },
+    async resolver(fest, p, f, si, quien = null) { return (await uno('select voto.resolver($1,$2,$3,$4,$5,$6) r', [fest, p, f, si, ahora(), quien])).r; },
+    // vistas: los pases que mostraba el panel. Lo que llegó después no se acepta sin que nadie lo vea.
+    async aceptarTodas(fest, f, vistas, quien = null) { return Array.isArray(vistas) && vistas.every(x => typeof x === 'string') ? (await uno('select voto.aceptar_todas($1,$2,$3,$4,$5) r', [fest, f, vistas, ahora(), quien])).r : { error: 'no hay nada por revisar' }; },
+    async ponerSillas(fest, sala, n) { return n === null || Number.isInteger(n) && n >= 1 && n <= 20000 ? (await uno('select voto.poner_sillas($1,$2,$3,$4) r', [fest, String(sala ?? ''), n, ahora()])).r : { error: 'sala' }; },
+    // `intacta`: lo que hay hoy en la base sigue dando el acta que se guardó.
+    async acta(fest) { const { r } = await uno('select voto.acta($1,$2) r', [fest, ahora()]); if (r.huella) r.intacta = (await uno('select voto.acta_intacta($1) r', [fest])).r; return r; },
   };
   return api;
 }

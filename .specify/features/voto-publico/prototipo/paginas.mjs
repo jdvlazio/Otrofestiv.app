@@ -28,7 +28,7 @@ export function cssDeLaApp(html) {
 }
 
 // Las páginas del equipo van dentro de la app, en otrofestiv.app/equipo/; las del público, aparte. Cada juego lleva solo lo suyo.
-const SOLO_PUBLICO = /^(index|votar)\.html$|^(pase|votar|robots)\.js$|\.(svg|png)$/, SOLO_EQUIPO = /^equipo\.(html|js)$/, EQUIPO = '/equipo';
+const SOLO_PUBLICO = /^(index|votar)\.html$|^(pase|votar|robots|email)\.js$|\.(svg|png)$/, SOLO_EQUIPO = /^equipo\.(html|js)$/, EQUIPO = '/equipo';
 // Dónde se inicia sesión: la dirección y la clave pública son las de la app, leídas de su código.
 function cuentasDeLaApp() {
   const t = fs.readFileSync(aca(`${raizRepo}src/controller/auth.js`), 'utf8'), de = n => new RegExp(`${n}='([^']+)'`).exec(t)?.[1], url = de('_SB_URL'), clave = de('_SB_KEY');

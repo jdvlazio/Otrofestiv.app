@@ -19,7 +19,7 @@
 2. **Enlace del voto.** Sirve hasta el cierre, no una sola vez. Abrirlo no vota; solo el toque. Muestra de quién es el pase.
 3. **Cuándo se abre.** 10 min antes del fin programado; en obras muy cortas, cuando cierra la entrada (Juan, 23 dic. Antes: 30 min después del fin estimado).
 4. **Recordatorio.** Uno, a las 9 a. m., solo a quien fue escaneado y no ha votado. (Apagado desde el 16 dic: un solo correo por persona, el código.)
-5. **Valen los QR escaneados.** Nadie cuenta gente a mano (Juan, 23 dic). Una función no suma solo si está cancelada, no tiene escaneos o tiene entradas por revisar.
+5. **Valen los QR escaneados.** Nadie cuenta gente a mano (Juan, 23 dic). Una función no suma solo si está cancelada, no tiene escaneos o los que tiene están todos por revisar. Una entrada por revisar deja afuera solo ese voto (Juan, 24 dic).
 6. **Escaneo sin señal.** La ventana usa la hora del celular corregida con la del servidor; votos y cierre usan la del servidor.
 7. **A quién se le escribe.** Solo a pases escaneados. Si el escaneo no ha subido, la persona puede votar desde su pase y queda pendiente.
 8. **Error de función.** Misma obra: el voto se conserva. Otra obra: se anula y se reabre 24 h con aviso, antes del cierre general.

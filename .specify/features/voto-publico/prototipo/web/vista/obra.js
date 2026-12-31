@@ -1,4 +1,4 @@
-import { editorialFrame } from '/src/view/helpers.js';
+import { editorialFrame, posterAmbient } from '/src/view/helpers.js';
 import { _posterForma, _sectionColor, makeMesaDeLuzSVG } from '/src/view/components.js';
 import { el, icono, svg } from './base.js';
 import { dia, hora } from '../dominio/tiempo.js';
@@ -24,8 +24,12 @@ export const estrella = llena => svg('pv-star', `<svg width="34" height="34" vie
 // La calificación ya dada, siempre en estrellas: grandes en la hoja, chicas (las del Diario) en una lista.
 const CINCO = [1, 2, 3, 4, 5], leida = (clase, n, hijos) => el('div', { className: clase, role: 'img', 'aria-label': n ? `Tu voto: ${n} de 5` : 'Sin votar' }, hijos);
 export const nota = n => leida('pv-stars-row nota', n, CINCO.map(i => estrella(i <= n)));
-export const notaChica = n => leida('dw-stars', n, CINCO.map(i => icono('starFill', `dw-star${i <= n ? ' on' : ''}`)));
+// Como en la app: solo las estrellas dadas; sin votar, una en contorno que invita.
+export const notaChica = n => leida('dw-stars', n, n ? CINCO.slice(0, n).map(() => icono('starFill', 'dw-star')) : icono('star', 'dw-star'));
 // La obra con el orden de la ficha de la app (pel-sheet): qué vi, de quién, cuándo, dónde y en qué va; debajo, a todo el ancho, solo la acción.
+// La luz sale del afiche, con el mismo muestreo de la ficha de la app.
+const luz = c => `linear-gradient(180deg,rgba(${c},.34) 0,rgba(${c},.12) 160px,transparent 320px)`;
+export const ambiente = (n, f) => { if (f.afiche) posterAmbient(f.afiche, _sectionColor(f.seccion), c => c && n.style.setProperty('--luz', luz(c))); return n; };
 // Dónde y cuándo era una función movida: solo lo que cambió.
 export const antesEra = f => [cambioHora(f) && `${cambioDia(f) ? `${dia(f.antes.inicio)}, ` : ''}${hora(f.antes.inicio)}`, cambioSala(f) && f.antes.sala].filter(Boolean).join(' · ');
 // Lo que la app dice de la obra, para quien coordina y quien está en la puerta. En una función doble solo va lo que es de las dos: cuánto dura todo.
@@ -39,9 +43,8 @@ export const ficha = (f, grande, estado, accion) => el('article', { className: `
   el('div', { className: 'pel-sheet-meta' }, el('h3', { className: 'pel-sheet-title' }, f.titulo),
     lineas(f).map(([className, t]) => t && el('div', { className }, t)),
     el('div', { className: 'ficha-funcion' }, el('div', { className: 'ficha-hora' }, `${mayus(dia(f.inicio))} · ${hora(f.inicio)}`), el('div', { className: 'ficha-sala' }, icono('pin'), pegar(f.sala)),
-      f.antes && el('p', { className: 'texto' }, `Antes: ${antesEra(f)}`)), estado && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
+      f.antes && el('p', { className: 'texto' }, `Antes: ${antesEra(f)}`)), [estado].flat().some(Boolean) && el('div', { className: 'ficha-estado' }, estado), !grande && accion),
   grande && accion && el('div', { className: 'ficha-accion' }, accion));
 // Dicho igual en el QR y en la hoja de votar. El corte va antes del verbo.
 export const SIN_CONFIRMAR = 'Tu voto cuenta cuando\nconfirmemos tu entrada.';
-export const porConfirmar = () => el('div', { className: 'confirmado por-confirmar' }, icono('clock'), 'Entrada por confirmar');
 export const confirmado = t => el('div', { className: 'confirmado' }, icono('check'), t);

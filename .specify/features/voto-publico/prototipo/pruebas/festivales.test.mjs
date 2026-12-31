@@ -39,7 +39,7 @@ test('la clave de un festival no ve ni toca nada del otro', async () => {
   const m = await mundo({}, '10'), p = await m.sacar('a@x.co'), s = await m.sacar('b@x.co'), b = await m.puerta(m.dos_, 'Vera', ['dos-f1']); m.hora('10T19:50');
   await m.escanear(b, 'dos-f1', p, '10T19:00'); await m.escanear(b, 'dos-f1', s, '10T19:45');
   const foto = () => Promise.all(['escaneo', 'voluntario', 'funcion', 'correccion'].map(t => m.q(`select * from voto.${t} order by 1,2`))), antes = await foto(), vera = antes[1][0].id;
-  const ve = await m.pedir('coord/ver', { clave: m.uno_ }); assert.ok(!/dos|Dos|Vera|x\.co/.test(JSON.stringify(ve)), JSON.stringify(ve)); assert.deepEqual([ve.revisar, ve.corregibles, ve.voluntarios], [[], [], []]);
+  const ve = await m.pedir('coord/ver', { clave: m.uno_ }); assert.ok(!/\bdos|Dos|Vera|x\.co/.test(JSON.stringify(ve)), JSON.stringify(ve)); assert.deepEqual([ve.revisar, ve.corregibles, ve.voluntarios], [[], [], []]);
   const suyo = await m.pedir('coord/ver', { clave: m.dos_ }); assert.deepEqual([suyo.revisar.length, suyo.voluntarios.length, suyo.corregibles.length], [1, 1, 1]); assert.ok(!/uno-/.test(JSON.stringify(suyo)));
   const con = (r, x) => m.pedir(`coord/${r}`, { clave: m.uno_, ...x });
   assert.deepEqual(await con('resolver', { pase: s, funcion: 'dos-f1', acepta: true }), { error: 'no hay nada por revisar' }); assert.deepEqual(await con('baja', { id: vera }), { error: 'voluntario' });
@@ -98,4 +98,16 @@ test('ni un arreglo a mano en la base une a dos festivales', async () => {
   for (const [sql, d] of [['insert into voto.asignacion values($1,$2)', [ana, 'dos-f1']], [`insert into voto.escaneo values($1,'dos-f1',$2,$3,$3,'ok')`, [p, ana, t]], [`insert into voto.voto values($1,'uno-A','dos-f1',5,$2)`, [p, t]], [`insert into voto.voto values($1,'uno-B','uno-f1',5,$2)`, [p, t]],
     [`insert into voto.correccion(hora,voluntario,de,a,pases,escaneos,votos) values($1,$2,'uno-f1','dos-f1',0,'[]','[]')`, [t, ana]], [`update voto.obra set festival='dos' where id='uno-A'`, []], [`update voto.funcion set obra='dos-A' where id='uno-f1'`, []], [`update voto.voluntario set festival='dos'`, []]])
     await assert.rejects(m.q(sql, d), /festival|voto_funcion_obra/, sql);
+});
+test('un festival aplazado entero recibe sus fechas nuevas, aunque hayan pasado las viejas', async () => {
+  const m = await mundo({}, '10'), f = (id, d) => ({ id, obra: 'A9', sala: 'S', inicio: H(d), duracion: 90 }), obras = [{ id: 'A9', titulo: 'Obra', direccion: 'x' }];
+  await m.q(`insert into voto.festival(id,nombre,tz,m,minimo,fuente) values('z','Z','America/Bogota',10,1,'{"festival":"z","archivo":"1","dias":0}')`);
+  const sinc = async funciones => (await m.uno(`select voto.sincronizar('z',$1::text::jsonb,'{"festival":"z","archivo":"2"}',true,$2) r`, [JSON.stringify({ obras, funciones }), m.ahora()])).r;
+  assert.ok((await sinc([f('z1', '12T19:00')])).ok); assert.ok((await sinc([])).ok); m.hora('20T10:00'); await m.avisar(); assert.equal((await m.q('select 1 from voto.acta_cerrada where festival=$1', ['z'])).length, 0);
+  const r = await sinc([f('z2', '25T19:00')]); assert.equal(r.ok, true, JSON.stringify(r));
+});
+test('una fecha mal cargada y corregida no deja el acta esperando', async () => {
+  const m = await mundo({}, '10'); await m.q(`insert into voto.festival(id,nombre,tz,m,minimo) values('z','Z','America/Bogota',10,1)`); await m.q(`insert into voto.obra(id,titulo,direccion,festival) values('zo','O','D','z')`);
+  await m.q(`insert into voto.funcion(id,obra,sala,inicio,duracion,cancelada) values('z1','zo','S',$1,90,false),('z2','zo','S',$1::timestamptz+interval '1 year',90,true)`, [H('12T19:00')]);
+  assert.equal(+(await m.uno(`select voto.cierre_general('z') c`)).c - +(await m.uno(`select voto.cierra('z1') c`)).c, (15 * 24 + 7) * 3600e3);
 });

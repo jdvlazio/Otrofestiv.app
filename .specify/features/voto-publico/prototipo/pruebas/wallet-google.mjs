@@ -19,8 +19,8 @@ try {
     assert.equal(await p.getByRole('button', boton).count(), hay); assert.equal(await p.locator('.insignia').count(), hay); if (!hay) continue;
     for (const width of [390, 375, 360]) { // reglas de Google: 48 de alto, 8 de aire, sin deformar
       await p.setViewportSize({ width, height: 844 }); await p.waitForFunction(() => document.querySelector('.insignia img').naturalWidth);
-      const m = await p.evaluate(() => { const c = s => document.querySelector(s).getBoundingClientRect(), i = c('.insignia img'), q = c('.qr'), t = document.querySelector('.insignia').previousElementSibling.getBoundingClientRect(); return { ancho: i.width, alto: i.height, corrido: i.x + i.width / 2 - q.x - q.width / 2, aire: i.y - t.bottom, izquierda: i.x, sobra: document.documentElement.scrollWidth - innerWidth }; });
-      console.log(width, JSON.stringify(m)); assert.ok(m.alto >= 48 && Math.abs(m.ancho / m.alto - 239 / 55) < .02 && Math.abs(m.corrido) < 1 && m.aire >= 8 && m.izquierda >= 8 && m.sobra <= 0);
+      const m = await p.evaluate(() => { const c = s => document.querySelector(s).getBoundingClientRect(), i = c('.insignia img'), q = c('.qr'), t = c('.guia'); return { ancho: i.width, alto: i.height, corrido: i.x + i.width / 2 - q.x - q.width / 2, aire: i.y - t.bottom, izquierda: i.x, sobra: document.documentElement.scrollWidth - innerWidth }; });
+      console.log(width, JSON.stringify(m)); assert.ok(m.alto >= 48 && Math.abs(m.ancho / m.alto - 239 / 55) < .02 && Math.abs(m.corrido) < 1 && m.aire >= 40 && m.izquierda >= 8 && m.sobra <= 0);
     }
     await p.setViewportSize({ width: 390, height: 844 }); if (process.env.FOTOS) await p.screenshot({ path: `${process.env.FOTOS}/pase-con-google.png` });
     await p.getByRole('button', boton).click(); await p.waitForURL('https://pay.google.com/**');

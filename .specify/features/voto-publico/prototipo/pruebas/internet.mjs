@@ -1,6 +1,6 @@
 // Como quedaría en internet, pero en este computador: páginas compiladas en una dirección, la función (Deno) en otra y un Postgres real.
 // No cubre lo que solo existe en Supabase: el pooler, el certificado de la base y la puerta de entrada de las funciones.
-import { coordina } from './ayuda.mjs'; import { chromium } from 'playwright'; import http from 'node:http'; import { spawn, execFileSync } from 'node:child_process';
+import { coordina, yaTengo } from './ayuda.mjs'; import { chromium } from 'playwright'; import http from 'node:http'; import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import crypto from 'node:crypto'; import assert from 'node:assert/strict';
 import { crear, llavesNuevas, sembrar } from '../nucleo.mjs'; import { conexion } from '../db-postgres.mjs'; import { prender } from './motor.mjs';
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-')), raiz = new URL('..', import.meta.url), WEB = 'http://127.0.0.1:8561', API = 'http://127.0.0.1:8562/voto', COORD = crypto.randomBytes(12).toString('hex'), AVISOS = crypto.randomBytes(12).toString('hex');
@@ -13,7 +13,7 @@ try {
   // Como GitHub Pages: archivos tal cual, sin cabeceras de protección propias.
   sitio = http.createServer((q, r) => { const a = path.join(`${T}/sitio`, q.url.split('?')[0].replace(/\/$/, '/index.html')); fs.existsSync(a) ? r.writeHead(200, { 'content-type': MIME[a.split('.').pop()] ?? 'text/plain' }).end(fs.readFileSync(a)) : r.writeHead(404).end(); }).listen(8561, '127.0.0.1');
   // Resend simulado: ningún correo sale de este computador.
-  const cartas = []; let resend = 200; buzon = http.createServer((q, r) => { let t = ''; q.on('data', d => { t += d; }).on('end', () => { cartas.push({ ...JSON.parse(t), clave: q.headers.authorization }); r.writeHead(resend, { 'content-type': 'application/json' }).end(JSON.stringify(resend === 200 ? { id: 'x' } : { name: 'daily_quota_exceeded' })); }); }).listen(8563, '127.0.0.1');
+  const cartas = []; let resend = 200; buzon = http.createServer((q, r) => { let t = ''; q.on('data', d => { t += d; }).on('end', () => { cartas.push({ ...JSON.parse(t), clave: q.headers.authorization }); if (q.url === '/no') return r.writeHead(400).end('{"code":"not_enough_credits"}'); r.writeHead(resend, { 'content-type': 'application/json' }).end(JSON.stringify(resend === 200 ? { id: 'x' } : { name: 'daily_quota_exceeded' })); }); }).listen(8563, '127.0.0.1');
   // Tarjetas con llaves inventadas: que Apple reconozca las de verdad se comprueba en wallet.mjs.
   execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', `${T}/k.pem`, '-out', `${T}/c.pem`, '-days', '2', '-subj', '/CN=Prueba/O=Otrofestiv'], { stdio: 'ignore' }); const lee = n => fs.readFileSync(`${T}/${n}.pem`, 'utf8');
   const VOTO_WALLET = btoa(JSON.stringify({ apple: { cert: lee('c'), llave: lee('k'), intermedio: lee('c') }, google: { iss: 'prueba@ejemplo.test', llave: lee('k'), emisor: '33880000' } }));
@@ -60,7 +60,7 @@ await import(${JSON.stringify(new URL('funcion/index.ts', raiz).href)});`);
   b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] }); const errores = [];
   const movil = async () => { const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'es-CO', permissions: ['camera'] }), p = await c.newPage(); p.on('pageerror', e => errores.push(e.message)); p.on('console', m => m.type() === 'error' && errores.push(m.text())); return p; };
   const alDia = p => p.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); });
-  const a = await movil(), c = await movil(), l = await movil(); await c.goto(`${WEB}/coordinador.html#${CLAVE}`); await a.goto(`${WEB}/`);
+  const a = await movil(), c = await movil(), l = await movil(); await c.goto(`${WEB}/coordinador.html#${CLAVE}`); await a.goto(`${WEB}/`); await yaTengo(a);
   await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click(); await a.getByLabel('Código').waitFor();
   const k = coordina(c); await k.ir('Público'); const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 15000 })).match(/\b\d{6}\b/)[0]; await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Entrar' }).click(); await a.locator('.qr svg').waitFor();
   for (const t of ['Abrir votación', 'Sumar 12 de prueba', 'Borrar y empezar de nuevo']) assert.equal(await c.getByRole('button', { name: t }).count(), 0, t);
@@ -86,12 +86,18 @@ await import(${JSON.stringify(new URL('funcion/index.ts', raiz).href)});`);
   await alDia(a); await a.getByRole('button', { name: 'Votar', exact: true }).click(); await a.getByRole('slider', { name: 'Tu voto' }).fill('4'); await a.getByRole('button', { name: 'Guardar', exact: true }).click(); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor();
   assert.deepEqual((await sql.unsafe('select puntaje,funcion from voto.voto')).map(x => ({ ...x })), [{ puntaje: 4, funcion: 'f1' }]);
   // Los emails inventados no salen. Uno que podría ser real sí, una vez, y su código no queda en la base; con él se entra.
-  assert.equal(cartas.length, 0); const e = await movil(); await e.goto(`${WEB}/`); const pide = async () => { await e.getByLabel('Tu email').fill('ana@voto.co'); await e.getByRole('button', { name: 'Enviar código' }).click(); };
+  assert.equal(cartas.length, 0); const e = await movil(); await e.goto(`${WEB}/`); await yaTengo(e); const pide = async () => { await e.getByLabel('Tu email').fill('ana@voto.co'); await e.getByRole('button', { name: 'Enviar código' }).click(); };
   // Resend lo rechaza: avisa, y se puede reintentar enseguida.
   resend = 429; await pide(); await e.getByText('No se pudo. Intentá de nuevo.').waitFor(); assert.equal(cartas.length, 1);
   resend = 200; await pide(); await e.getByLabel('Código').waitFor(); assert.equal(cartas.length, 2); assert.deepEqual(cartas[1].to, ['ana@voto.co']); assert.equal(cartas[1].clave, 'Bearer re_inventada');
   const suyo = cartas[1].subject.match(/^\d{6}/)[0]; assert.deepEqual((await sql.unsafe(`select distinct texto from voto.mensaje where correo='ana@voto.co'`)).map(x => x.texto), ['Código por correo']);
-  await e.getByLabel('Código').fill(suyo); await e.getByRole('button', { name: 'Entrar' }).click(); await e.locator('.qr svg').waitFor(); assert.ok(!registro.includes('ana@voto.co') && !registro.includes(suyo) && !registro.includes('re_inventada')); assert.match(registro, /Correo sin enviar: 429 daily_quota_exceeded/);
+  // Con varios servicios: el primero no puede, y el código sale por el segundo. Otra función, con la misma base.
+  const dos = deno({ ...env, PORT: '8564', VOTO_BREVO_CLAVE: 'kb', VOTO_CORREOS: JSON.stringify([{ tipo: 'brevo', dia: 50, url: 'http://127.0.0.1:8563/no' }, { tipo: 'amazon', clave: 'AK:sk', dia: 50, url: 'http://127.0.0.1:8563/v2' }]) });
+  try { await new Promise((r, x) => { let s2 = ''; for (const s of [dos.stdout, dos.stderr]) s.on('data', d => { s2 += d; if (/Listening/.test(s2)) r(); }); dos.on('exit', () => x(new Error(s2))); }); const n = cartas.length;
+    const r = await (await fetch('http://127.0.0.1:8564/voto/codigo', { method: 'POST', headers: { origin: WEB }, body: JSON.stringify({ correo: 'eva@voto.co', robots: 'x' }) })).json(); assert.ok(r.ok, JSON.stringify(r)); assert.ok(!('pedido' in r));
+    assert.equal(cartas.length, n + 2); assert.equal(cartas[n].sender.email, 'codigo@send.otrofestiv.app'); assert.match(cartas[n + 1].clave, /^AWS4-HMAC-SHA256/); assert.deepEqual(cartas[n + 1].Destination.ToAddresses, ['eva@voto.co']); cartas.length = n;
+    assert.equal((await sql.unsafe(`select via from voto.pedido where correo_norm='eva@voto.co'`))[0].via.join(), 'brevo,amazon'); } finally { dos.kill(); }
+  await e.getByLabel('Código').fill(suyo); await e.getByRole('button', { name: 'Entrar' }).click(); await e.locator('.qr svg').waitFor(); assert.ok(!registro.includes('ana@voto.co') && !registro.includes(suyo) && !registro.includes('re_inventada')); assert.match(registro, /Correo sin enviar por resend: 429 daily_quota_exceeded/);
   // Sin internet vuelve a abrir con lo guardado.
   await a.goto(`${WEB}/`); await a.locator('.qr svg').waitFor(); await a.waitForFunction(() => navigator.serviceWorker.controller); assert.deepEqual(errores, []);
   await a.context().setOffline(true); await a.reload(); await a.locator('.qr svg').waitFor();

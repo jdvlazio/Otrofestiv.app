@@ -29,7 +29,7 @@ function pintar(d) {
   const partes = E.donde === 'acta' && E.acta ? contar(E.acta.obras.filter(o => sinEmoji(o.seccion)), o => sinEmoji(o.seccion)) : [];
   if (E.acta && !partes.some(x => x[0] === E.apartado)) E.apartado = '';
   if (E.donde === 'acta' && j.cerrada && !E.acta) traerActa(() => E.donde === 'acta' && redibujar());
-  const m = { ...E, d, j, partes }, barra = barraDeVistas(E.donde, d.revisar.length, a), tenia = conFoco(app), corrida = app.querySelector('.nav-tabs')?.scrollLeft;
+  const m = { ...E, d, j, partes }, barra = barraDeVistas(E.donde, j.cerrada ? 0 : d.revisar.length, a), tenia = conFoco(app), corrida = app.querySelector('.nav-tabs')?.scrollLeft;
   document.body.classList.add('con-barra');
   app.replaceChildren(cabeza(m, a, ancha.matches && barra), vista(...VISTAS[E.donde](m, a).filter(Boolean)), ...(ancha.matches ? [] : [barra]));
   enfocar(app, tenia); diaALaVista(corrida); if (E.hoja) ponerLaHoja(m, a);

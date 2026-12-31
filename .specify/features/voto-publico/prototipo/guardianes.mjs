@@ -14,7 +14,7 @@ const RAIZ = new URL('.', import.meta.url).pathname, REPO = path.join(RAIZ, '../
 const leer = f => fs.readFileSync(path.join(REPO, f), 'utf8');
 function mundo() {
   const m = new Map(), sumar = (d, si) => { for (const f of fs.readdirSync(path.join(RAIZ, d), { recursive: d !== '' })) if (si.test(f)) m.set(path.join(d, f), fs.readFileSync(path.join(RAIZ, d, f), 'utf8')); };
-  sumar('web', /\.(js|css|html)$/); sumar('programa', /\.mjs$/); sumar('', /\.(mjs|sql)$/); m.set('app:loader', leer('src/controller/loader.js')); m.set('app:index', leer('index.html')); return m;
+  sumar('web', /\.(js|css|html)$/); sumar('programa', /\.mjs$/); sumar('', /^unidad\.json$|\.(mjs|sql)$/); m.set('app:loader', leer('src/controller/loader.js')); m.set('app:index', leer('index.html')); return m;
 }
 
 const sinComentarios = t => t.replace(/(^|\s)\/\/.*$/gm, '$1').replace(/\/\*[\s\S]*?\*\//g, ''), js = m => [...m].filter(([f]) => f.startsWith('web/') && f.endsWith('.js'));
@@ -85,7 +85,7 @@ const TECNICOS = /^(Escape|Enter|Arrow(Down|Up)|INPUT|Content-Type)$/;
 const textosAparte = m => js(m).filter(([f]) => ['web/coordinador.js', 'web/cuenta.js', 'web/equipo.js', 'web/vista/cuenta.js'].includes(f) || /^web\/(panel|vista\/(panel|capas|piezas))/.test(f)).flatMap(([f, t]) =>
   textos(t).filter(x => /(^|\s|[¿¡>])[A-ZÁÉÍÓÚ][a-záéíóúñ]{2,}|[áéíóúñ¿¡]/.test(x) && !TECNICOS.test(x.trim())).map(x => `${f}: «${x.trim().slice(0, 50)}» va en textos/coordinador.js`));
 // Códigos que nunca le llegan a quien coordina, y por qué.
-const NO_LE_LLEGAN = new Set(['zona horaria', 'datos', 'festival', 'lista', 'ya existe', 'almacén', 'cambio muy grande', // solo Otrofestiv
+const NO_LE_LLEGAN = new Set(['zona horaria', 'datos', 'festival', 'lista', 'ya existe', 'almacén', 'cambio muy grande', 'corregida', 'intentos', 'confirmar', // solo Otrofestiv, y las dos últimas solo el público
   'clave', 'ruta', 'hora', // la página los resuelve sola, o no pasan
   'robot', 'sesion', 'wallet', 'codigo', 'envio', 'enlace', 'limite', 'invitación', 'desconocido', 'puntaje', 'cerrado', 'cerrado_aun', 'espera', 'sin_entrada', 'ya_voto_obra', // público y voluntarios
   'voluntario', 'reasignado']);
@@ -131,7 +131,7 @@ function programaCompleto(m, pasar = convertir) {
   }
   if (bien < 40) mal.push(`solo ${bien} festivales se pueden cargar`); return mal;
 }
-const MIGRACIONES = { 'migracion-qr-fijo.sql': 'qr-fijo' };
+const MIGRACIONES = { 'migracion-escenarios.sql': 'escenarios' };
 const migraciones = m => Object.entries(MIGRACIONES).filter(([f, modo]) => execFileSync(process.execPath, [path.join(RAIZ, 'migracion.mjs'), modo], { encoding: 'utf8' }) !== m.get(f)).map(([f, modo]) => `${f} está vieja: node migracion.mjs ${modo} > ${f}`);
 
 // ── ESLint, con las mismas reglas de la app ──
@@ -160,7 +160,7 @@ export const GUARDIANES = [
   ['voto-puerta-unica', 'la hora de entrada es una sola', puertaUnica, poner('web/dominio/puerta.js', 'DESPUES = 20', 'DESPUES = 25')],
   ['voto-paridad-app', 'el programa se lee como en la app', paridadApp, poner('app:loader', 'x.date===f.day', 'x.date===f.date')],
   ['voto-programa-completo', 'todos los festivales entran enteros', programaCompleto, null, () => programaCompleto(null, (d, o) => { const r = convertir(d, o); r.festival?.funciones.pop(); return r; })],
-  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-qr-fijo.sql', '-- a mano')],
+  ['voto-migraciones', 'lo que se instala es lo que se probó', migraciones, sumar('migracion-escenarios.sql', '-- a mano')],
   ['voto-eslint', 'sin nombres sueltos ni sobras', eslint, sumar('web/panel/acciones.js', 'const sobra = noExiste;')],
 ];
 
@@ -196,6 +196,36 @@ GUARDIANES.push(['voto-escribir', 'se escribe siempre dentro de la caja', escrib
 // Una prueba que rompe un texto que ya no existe no prueba nada: así quedó sin vigilancia la firma del QR (24 dic 2026).
 const roturasVivas = m => roturas.filter(([, f, hoy]) => (m.get(f) ?? '').split(hoy).length !== 2).map(([n, f]) => `«${n}»: lo que rompe no está una sola vez en ${f}`);
 GUARDIANES.push(['voto-roturas-vivas', 'cada prueba de rotura apunta a algo que existe', roturasVivas, poner('nucleo.mjs', '!crypto.verify(', '!verificar(')]);
+// ── Unidad con la app ──
+// Las listas de la app van sin rayas (docs/DESIGN.md 2.2); solo las opciones de un menú llevan una (8.6). El 30 dic 2026 el voto seguía con las suyas.
+const reglasCss = t => [...t.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{};]+)\{([^{}]*)\}/g)].map(x => [x[1].trim(), x[2]]).filter(([s]) => !/^(@|from|to|\d)/.test(s));
+const sinRayas = m => reglasCss(m.get('web/estilo.css')).filter(([s, d]) => /border-(top|bottom)\s*:\s*[1-9]/.test(d) && !/^button\.lugar-opt$/.test(s)).map(([s]) => `estilo.css: «${s}» pone una raya; las listas de la app van sin rayas`);
+GUARDIANES.push(['voto-sin-rayas', 'las listas van sin rayas, como en la app', sinRayas, sumar('web/estilo.css', '.ficha{border-top:1px solid var(--bdr-l)}')]);
+// Lo que el voto cambia de una pieza de la app tapa lo que la app cambie después. Acá queda anotado qué tapaba el día en que se revisó:
+// si la app cambia justo eso, frena, para decidir con las dos pantallas a la vista. Ya decidido: node guardianes.mjs --revisado
+const TAPADO = 'unidad.json', ultimas = s => s.replace(/:(?:not|has|is|where)\([^()]*(?:\([^()]*\)[^()]*)*\)/g, x => x.startsWith(':is') ? x.slice(4, -1).replace(/,/g, ' ') : '').split(',').flatMap(x => /::/.test(x) ? [] : [...x.trim().split(/[\s>+~]+/).pop().matchAll(/\.([a-z][\w-]*)/gi)].map(y => y[1]));
+const familia = p => /^(?:-webkit-)?(border-(?:radius|top|bottom)|border|padding|margin|background|font-size|font-weight|color|gap|line-height|letter-spacing)/.exec(p)?.[1], GRUPO = { 'border-top': 'border', 'border-bottom': 'border' };
+function piezas(css) { // clase → propiedad → lo que dice, en orden
+  const r = {}; for (const [s, d] of reglasCss(css)) for (const c of new Set(ultimas(s))) for (const x of d.split(';')) { const i = x.indexOf(':'), f = i > 0 && familia(x.slice(0, i).trim()); if (f) ((r[c] ??= {})[GRUPO[f] ?? f] ??= []).push(`${s.replace(/\s+/g, ' ')} { ${x.trim()} }`); }
+  return r;
+}
+function tapado(m) {
+  const app = piezas(cssDeLaApp(m.get('app:index'))), voto = piezas(m.get('web/estilo.css')), r = {};
+  for (const c of Object.keys(voto).sort()) for (const p of Object.keys(voto[c]).sort()) if (app[c]?.[p]) r[`.${c} ${p}`] = app[c][p];
+  return r;
+}
+function unidad(m) {
+  const hoy = tapado(m), antes = JSON.parse(m.get(TAPADO) ?? '{}'), dice = x => JSON.stringify(x ?? null);
+  return [...new Set([...Object.keys(hoy), ...Object.keys(antes)])].filter(k => dice(hoy[k]) !== dice(antes[k]))
+    .map(k => !antes[k] ? `${k}: el voto la cambia y no está revisado` : !hoy[k] ? `${k}: ya no hace falta anotarla` : `${k}: la app la cambió y el voto la tapa con lo suyo; mirar las dos pantallas`);
+}
+GUARDIANES.push(['voto-unidad', 'un cambio de diseño de la app no queda tapado en el voto', unidad, m => m.set('app:index', m.get('app:index').replace('.int-item{display:flex;', '.int-item{padding:1px;display:flex;'))]);
+// Un estado que la app dejó de usar (la estrella «on», 30 dic 2026) no falla: se ve mal. Tres estrellas se veían como cinco.
+function estados(m) {
+  const css = `${cssDeLaApp(m.get('app:index'))}${m.get('web/estilo.css')}`;
+  return js(m).flatMap(([f, t]) => [...sinComentarios(t).matchAll(/([a-z][\w-]*)\$\{[^{}]*?' ([a-z][\w-]*)'/g)].filter(([, a, b]) => !css.includes(`.${a}.${b}`) && !css.includes(`.${b}.${a}`) && !new RegExp(`\\.${b}(?![\\w-])`).test(m.get('web/estilo.css'))).map(([, a, b]) => `${f}: «${a}» pasa a «${b}» y eso no se dibuja distinto en ningún lado`));
+}
+GUARDIANES.push(['voto-estados', 'cada estado que se marca se ve', estados, sumar('web/vista/obra.js', "const e = si => `dw-star${si ? ' on' : ''}`;")]);
 export async function revisar() {
   const m = mundo(), r = [];
   for (const [nombre, cuida, guardian, cebo, conCebo] of GUARDIANES) {
@@ -205,6 +235,7 @@ export async function revisar() {
   return r;
 }
 if (process.argv[1] && import.meta.url === new URL(`file://${fs.realpathSync(process.argv[1])}`).href) {
+  if (process.argv.includes('--revisado')) fs.writeFileSync(path.join(RAIZ, TAPADO), `${JSON.stringify(tapado(mundo()), null, 1)}\n`);
   const r = await revisar(); let n = 0;
   for (const { nombre, cuida, mal } of r) { console.log(`${mal.length ? 'MAL  ' : 'bien '} [${nombre}] ${cuida}`); for (const x of mal) { n++; console.log(`        ${x}`); } }
   console.log(n ? `\n${n} cosas por arreglar` : `\nGUARDIANES OK (${r.length})`); process.exitCode = n ? 1 : 0;

@@ -51,7 +51,9 @@ if (!(await api.q('select 1 from voto.festival')).length) claveDe(await sembrar(
 await api.q(`update voto.festival set prueba=true where id='prueba'`); // bases locales de antes
 if (await api.festivalDe(g.coord) !== 'prueba') claveDe((await api.nuevaClave('prueba')).clave);
 
-const vaciar = () => api.db.exec('truncate voto.festival,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.codigo,voto.pedido,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.correccion,voto.mensaje,voto.auditoria,voto.equipo,voto.equipo_sesion');
+// Solo para la prueba en este computador: se saltea el cuidado que impide vaciar el historial.
+const limpiar = que => api.db.exec(`set session_replication_role=replica; truncate ${que}; reset session_replication_role`);
+const vaciar = () => limpiar('voto.festival,voto.sala,voto.obra,voto.funcion,voto.voluntario,voto.asignacion,voto.pase,voto.entrega,voto.borrado,voto.codigo,voto.pedido,voto.sesion,voto.escaneo,voto.voto,voto.voto_anulado,voto.acta_cerrada,voto.acta_reabierta,voto.historial,voto.correccion,voto.mensaje,voto.auditoria,voto.equipo,voto.equipo_sesion');
 async function reiniciar() {
   // La misma clave de antes: la página del coordinador queda abierta.
   const { clave_hash: antes } = await api.uno(`select clave_hash from voto.festival where id='prueba'`);
@@ -69,7 +71,7 @@ async function relleno(f) {
     await api.q(`insert into voto.escaneo values($1,$2,$3,$4,$5,'ok',null,null) on conflict do nothing`, [`r-${f}-${i}`, f, v.id, x.inicio, api.ahora()]);
     await api.q(`insert into voto.voto values($1,$2,$3,$4,$5) on conflict do nothing`, [`r-${f}-${i}`, x.obra, f, 2 + crypto.randomInt(4), api.ahora()]);
   }
-  return { ok: true };
+  await limpiar('voto.acta_cerrada,voto.acta_reabierta'); return { ok: true };
 }
 // Apple y Google Wallet, con las llaves de este computador si están.
 const tarjetas = billetera({ api, secreto: g.secreto, apple: pasarela(), google: pasarelaGoogle(URL_BASE) });
@@ -81,7 +83,7 @@ const coord = coordinacion(api, { prueba: PRUEBA, controles: PRUEBA, url: URL_BA
 // Reloj, relleno y borrar tocan toda la base: solo desde el festival de prueba.
 if (PRUEBA) Object.assign(coord, Object.fromEntries(Object.entries({
   reiniciar, relleno: b => relleno(b.funcion),
-  reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await api.avisar(); return { ok: true }; },
+  reloj: async b => { const t = new Date(b.hora); if (isNaN(t)) return { error: 'hora' }; reloj(+t - Date.now()); await limpiar('voto.acta_cerrada,voto.acta_reabierta'); await api.avisar(); return { ok: true }; },
 }).map(([n, hacer]) => [n, (b, f) => f === 'prueba' ? hacer(b) : { error: 'clave' }])));
 const responder = atender({ rutas, coord, general: generales(api, { url: URL_BASE }), clave: g.general, festivalDe: api.festivalDe, coordina: api.coordina, cuentas: cuentas(api) }), sitio = { ...paginas({ robots: robotsSitio }), ...paginas({ equipo: true }) };
 // La cuenta de Otrofestiv, de mentira y solo en modo prueba: cualquier email entra con el código 12345678.

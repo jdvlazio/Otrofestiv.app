@@ -9,3 +9,5 @@ export const coordina = p => {
   const corregir = async (quien, de, a) => { await ir('Equipo'); await p.getByRole('button', { name: /^Corregir una función/ }).click(); await elegir('¿Quién escaneó?', quien); await elegir('¿Qué función tenía abierta?', de); await elegir('¿A qué función entró la gente?', a); };
   return { B, calma, ir, llenar, invitar, elegir, corregir };
 };
+// La página abre con su QR: a la pantalla del email se llega con «Ya tengo un QR».
+export const yaTengo = async p => { await p.locator('.qr svg').waitFor(); await p.getByRole('button', { name: 'Ya tengo un QR' }).click(); await p.getByLabel('Tu email').waitFor(); };

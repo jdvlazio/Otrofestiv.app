@@ -10,7 +10,7 @@ async function armar(datos = FICCI, ahora = '2026-04-10T12:00:00Z') {
   return { api, hora: h => { t = +new Date(h); }, mas: m => { t += m * MIN; }, publicar: d => { v = version(d); }, romper: si => { roto = si; }, bajadas: () => bajadas,
     coord: coordinacion(api, { prueba: false, controles: false, url: 'https://x.test' }), fun: id => api.uno('select * from voto.funcion where id=$1', [`${F}-${id}`]) };
 }
-const persona = async (api, n, hora) => { await api.q('insert into voto.pase values($1,$2,$2,$3)', [n, `${n}@x.test`, hora]); return n; };
+const persona = async (api, n, hora) => { await api.q('insert into voto.pase values($1,$2,$2,$3)', [n, `${n}@x.co`, hora]); return n; };
 const escanear = async (s, vol, f, pase, hora) => (await s.api.uno('select voto.escanear($1,$2,$3,$4,$4) r', [vol, `${F}-${f}`, pase, hora])).r;
 const uno = FICCI.films.find(f => f.title === 'Feito Pipa'), doble = FICCI.films.filter(f => ['Planas, testimonio de un etnocidio', 'Campesinos'].includes(f.title) && f.day === 'Viernes');
 
@@ -54,13 +54,17 @@ test('Una función que desaparece queda cancelada, y si vuelve, vuelve con sus e
 test('Un aviso de cancelación del festival también cancela', async () => {
   const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const d = copia(FICCI); d.avisos = [{ type: 'cancelled', title: uno.title, date: uno.day }]; s.publicar(d); s.mas(3); await s.coord.ver({}, F); assert.equal((await s.fun(uno.id)).cancelada, true);
 });
-test('Lo que ya abrió su votación no se toca', async () => {
-  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const x = await s.fun(uno.id); s.hora(+x.inicio + 90 * MIN); const d = copia(FICCI), f = d.films.find(y => y.id === uno.id); f.time = '21:00'; f.venue = 'aecid'; f.duration = '10 min'; s.publicar(d); s.mas(3); await s.coord.ver({}, F);
-  const y = await s.fun(uno.id); assert.deepEqual([+y.inicio, y.sala, y.duracion], [+x.inicio, x.sala, x.duracion]); d.films = d.films.filter(z => z.id !== uno.id); s.publicar(d); s.mas(3); await s.coord.ver({}, F); assert.equal((await s.fun(uno.id)).cancelada, false);
+test('Lo que ya tuvo gente y abrió su votación no se toca, y se dice', async () => {
+  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const x = await s.fun(uno.id), v = await s.api.invitar(F, 'Ana', { salas: [uno.venue] }); await persona(s.api, 'p1', new Date(+x.inicio - 60 * MIN)); s.hora(+x.inicio); await escanear(s, v.id, uno.id, 'p1', x.inicio); s.hora(+x.inicio + 90 * MIN); const d = copia(FICCI), f = d.films.find(y => y.id === uno.id); f.time = '21:00'; f.venue = 'aecid'; f.duration = '10 min'; s.publicar(d); s.mas(3); await s.coord.ver({}, F);
+  const y = await s.fun(uno.id); assert.deepEqual([+y.inicio, y.sala, y.duracion], [+x.inicio, x.sala, x.duracion]); assert.equal((await s.coord.ver({}, F)).ignoradas, 1); d.films = d.films.filter(z => z.id !== uno.id); s.publicar(d); s.mas(3); await s.coord.ver({}, F); assert.equal((await s.fun(uno.id)).cancelada, false);
 });
-test('Con gente adentro se acepta un atraso, no otro día', async () => {
+test('Sin gente, una función que se corre a más tarde se mueve aunque ya fuera su hora', async () => {
+  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const x = await s.fun(uno.id); s.hora(+x.inicio + 90 * MIN); const d = copia(FICCI); d.films.find(y => y.id === uno.id).time = '21:00'; s.publicar(d); s.mas(3); await s.coord.ver({}, F);
+  assert.equal(+(await s.fun(uno.id)).inicio, +x.inicio + 120 * MIN); assert.equal((await s.coord.ver({}, F)).ignoradas, 0);
+});
+test('Con gente adentro se acepta un atraso; a otro día, esas entradas quedan por revisar', async () => {
   const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const v = await s.api.invitar(F, 'Ana', { salas: [uno.venue] }), x = await s.fun(uno.id); await persona(s.api, 'p1', new Date(+x.inicio - 60 * MIN)); s.hora(+x.inicio - 5 * MIN); await escanear(s, v.id, uno.id, 'p1', new Date(+x.inicio - 5 * MIN));
-  const d = copia(FICCI), f = d.films.find(y => y.id === uno.id); f.day = 'Jueves'; s.publicar(d); s.mas(3); await s.coord.ver({}, F); assert.equal(+(await s.fun(uno.id)).inicio, +x.inicio); f.day = 'Martes'; f.time = '19:40'; s.publicar(d); s.mas(3); await s.coord.ver({}, F); assert.equal(+(await s.fun(uno.id)).inicio, +x.inicio + 40 * MIN);
+  const d = copia(FICCI), f = d.films.find(y => y.id === uno.id); f.day = 'Jueves'; s.publicar(d); s.mas(3); await s.coord.ver({}, F); assert.equal(+(await s.fun(uno.id)).inicio, +x.inicio + 48 * 60 * MIN); assert.equal((await s.coord.ver({}, F)).revisar.length, 1); f.day = 'Martes'; f.time = '19:20'; s.publicar(d); s.mas(3); await s.coord.ver({}, F); assert.equal(+(await s.fun(uno.id)).inicio, +x.inicio + 20 * MIN); assert.equal((await s.coord.ver({}, F)).revisar.length, 0, 'al volver a su día, valen de nuevo');
 });
 test('Si falta medio programa no cambia nada, se avisa, y Otrofestiv puede aceptarlo', async () => {
   const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const d = copia(FICCI); d.films = d.films.slice(0, 60); s.publicar(d); s.mas(3); let r = await s.coord.ver({}, F); assert.equal(r.pendiente, true); assert.equal((await s.api.uno('select count(*)::int n from voto.funcion where cancelada')).n, 0);
@@ -82,7 +86,7 @@ test('Función doble: una entrada, dos votos, y una corrección mueve las dos', 
   const s = await armar(), [p, c] = doble; await s.api.crearDelAlmacen('ficci-65'); const con = (await s.fun(c.id)).con; assert.equal(con, `${F}-${p.id}`);
   const v = await s.api.invitar(F, 'Ana', { salas: [p.venue] }), ini = +(await s.fun(p.id)).inicio; for (let i = 0; i < 6; i++) await persona(s.api, `p${i}`, new Date(ini - 60 * MIN)); s.hora(ini);
   for (let i = 0; i < 6; i++) assert.equal((await escanear(s, v.id, i % 2 ? c.id : p.id, `p${i}`, new Date(ini))).estado, 'ok'); assert.equal((await escanear(s, v.id, c.id, 'p0', new Date(ini))).estado, 'repetido');
-  let y = await s.api.verPase('p0'); assert.equal(y.funciones.length, 2); assert.equal(+y.funciones[0].abre, ini + 27 * MIN); assert.equal(+y.funciones[1].abre, ini + 78 * MIN); s.hora(ini + 90 * MIN); for (let i = 0; i < 6; i++) for (const x of (await s.api.verPase(`p${i}`)).funciones) assert.ok((await s.api.votar(x.boleta, 4)).ok);
+  let y = await s.api.verPase('p0'); assert.equal(y.funciones.length, 2); assert.equal(+y.funciones[0].abre, ini + 27 * MIN); assert.equal(+y.funciones[1].abre, ini + 78 * MIN); s.hora(ini + 90 * MIN); for (let i = 0; i < 6; i++) for (const x of (await s.api.verPase(`p${i}`, { abiertas: true })).funciones) assert.ok((await s.api.votar(x.boleta, 4)).ok);
   const m = await s.api.q('select motivo from voto.por_que_no_suma where id=any($1::text[])', [[`${F}-${p.id}`, `${F}-${c.id}`]]); assert.deepEqual(m.map(x => x.motivo), [null, null]);
   const otra = (await s.coord.ver({}, F)).funciones.find(f => f.sala === p.venue && +new Date(f.inicio) > ini + 60 * MIN), r = await s.api.reasignar(F, v.id, `${F}-${c.id}`, otra.id); assert.equal(r.escaneos, 6); y = await s.api.verPase('p0'); assert.deepEqual(y.funciones.map(f => f.id), [otra.id]);
   const k = (await s.coord.ver({}, F)).correccion; assert.ok((await s.api.deshacer(F, k.id)).ok); assert.equal((await s.api.verPase('p0')).funciones.length, 2); assert.deepEqual((await s.api.verPase('p0')).funciones.map(f => f.puntaje), [4, 4]);
@@ -93,18 +97,18 @@ test('Programa de cortos: un escaneo, un voto por obra, y el programa no se cali
   const s = await armar(), pr = conPartes[0], n = pr.film_list.length, h = +new Date(`${FICCI.festivalDates[pr.day]}T${pr.time}:00-05:00`); await s.api.crearDelAlmacen('ficci-65'); const fin = h + pr.duration.match(/\d+/)[0] * MIN;
   s.hora(new Date(h - 3 * 864e5)); const v = await s.api.invitar(F, 'Ana', { salas: [pr.venue] }), gente = await Promise.all(Array.from({ length: 6 }, (_, i) => persona(s.api, `c${i}`, new Date(h - 864e5)))); s.hora(new Date(h));
   assert.ok((await s.api.verLector(v.token)).funciones.every(f => !f.programa), 'quien escanea ve el programa, no sus obras'); for (const p of gente) assert.equal((await escanear(s, v.id, pr.id, p, new Date(h))).estado, 'ok');
-  s.hora(new Date(h + 25 * MIN)); const pase = () => s.api.verPase('c0').then(x => x.funciones); let [f, ...otras] = await pase(); assert.equal(otras.length, 0, 'en el pase va una sola vez'); assert.deepEqual(f.programa, { obras: n, votadas: 0, en_otra: 0 }); assert.equal(f.estado, 'espera');
+  s.hora(new Date(h + 25 * MIN)); const pase = () => s.api.verPase('c0', { abiertas: true }).then(x => x.funciones); let [f, ...otras] = await pase(); assert.equal(otras.length, 0, 'en el pase va una sola vez'); assert.deepEqual(f.programa, { obras: n, votadas: 0, en_otra: 0 }); assert.equal(f.estado, 'espera');
   let b = await s.api.verBoleta(f.boleta); assert.deepEqual(b.obras.map(o => o.titulo), pr.film_list.map(x => x.title), 'en el orden del programa'); assert.equal((await s.api.votar(b.obras[0].boleta, 5)).error, 'cerrado_aun'); s.hora(new Date(fin - 9 * MIN));
   assert.equal((await s.api.votar(f.boleta, 5)).error, 'desconocido', 'el programa no se vota'); assert.deepEqual(await s.api.votar(b.obras[0].boleta, 5), { ok: true, pendiente: false }); assert.ok((await s.api.votar(b.obras[1].boleta, 2)).ok);
   b = await s.api.verBoleta(f.boleta); assert.deepEqual(b.obras.slice(0, 3).map(o => o.puntaje), [5, 2, null], 'cada una con su voto, y opcional'); assert.equal((await pase())[0].programa.votadas, 2);
-  for (const p of gente.slice(1)) { const x = await s.api.verBoleta((await s.api.verPase(p)).funciones[0].boleta); assert.ok((await s.api.votar(x.obras[0].boleta, 4)).ok); }
+  for (const p of gente.slice(1)) { const x = await s.api.verBoleta((await s.api.verPase(p, { abiertas: true })).funciones[0].boleta); assert.ok((await s.api.votar(x.obras[0].boleta, 4)).ok); }
   s.hora((await s.api.uno('select voto.cierre_general($1) x', [F])).x); const a = await s.api.acta(F), titulos = a.obras.map(o => o.obra); assert.ok(!titulos.includes(pr.title)); for (const x of pr.film_list) assert.ok(titulos.includes(x.title), x.title);
   const programas = new Set(FICCI.films.filter(x => x.film_list?.length).map(x => x.title)); assert.ok(!titulos.some(x => programas.has(x)), 'ningún programa en el acta'); const con = a.obras.filter(o => o.puesto); assert.equal(con.length, 1); assert.equal(con[0].obra, pr.film_list[0].title); assert.equal(con[0].votos, 6);
 });
 test('Programa: corregir la función lleva los votos si la obra también está ahí, y deshacer los devuelve', async () => {
   const datos = copia(FICCI), pr = datos.films.find(f => f.id === conPartes[0].id), otra = datos.films.find(f => f.film_list?.length > 2 && f.title !== pr.title); const dos = { ...copia(pr), id: 'repetida', time: pr.time === '23:00' ? '22:00' : '23:00' }; dos.film_list = pr.film_list.slice(0, 2); datos.films.push(dos);
   const s = await armar(datos), h = +new Date(`${FICCI.festivalDates[pr.day]}T${pr.time}:00-05:00`); assert.ok(!(await s.api.crearDelAlmacen('ficci-65')).error); s.hora(new Date(h - 3 * 864e5)); const v = await s.api.invitar(F, 'Ana', { salas: [...new Set(datos.films.map(f => f.venue))] }), p = await persona(s.api, 'k', new Date(h - 864e5)); s.hora(new Date(h)); await escanear(s, v.id, pr.id, p, new Date(h));
-  s.hora(new Date(h + 200 * MIN)); const b = await s.api.verBoleta((await s.api.verPase(p)).funciones[0].boleta); for (const [i, o] of b.obras.slice(0, 3).entries()) assert.ok((await s.api.votar(o.boleta, i + 1)).ok);
+  s.hora(new Date(h + 200 * MIN)); const b = await s.api.verBoleta((await s.api.verPase(p, { abiertas: true })).funciones[0].boleta); for (const [i, o] of b.obras.slice(0, 3).entries()) assert.ok((await s.api.votar(o.boleta, i + 1)).ok);
   const donde = async () => Object.fromEntries((await s.api.q('select o.titulo,f.programa,v.puntaje from voto.voto v join voto.funcion f on f.id=v.funcion join voto.obra o on o.id=v.obra')).map(x => [x.titulo, [x.programa, x.puntaje]])), T3 = pr.film_list.slice(0, 3).map(x => x.title), A = `${F}-${pr.id}`, B = `${F}-repetida`, inicio = await donde();
   const r = await s.api.reasignar(F, v.id, A, B); assert.deepEqual([r.ok, r.escaneos, r.votos_anulados], [true, 1, 1], JSON.stringify(r)); let d = await donde(); assert.deepEqual([d[T3[0]], d[T3[1]], d[T3[2]]], [[B, 1], [B, 2], [A, 3]]);
   const c = (await s.api.uno('select max(id)::int id from voto.correccion')).id; assert.ok((await s.api.deshacer(F, c)).ok); assert.deepEqual(await donde(), inicio, 'todo vuelve a como estaba');
@@ -112,7 +116,7 @@ test('Programa: corregir la función lleva los votos si la obra también está a
 });
 test('Programa: el recordatorio es uno solo, y calla con un voto', async () => {
   const s = await armar(), pr = conPartes[0], h = +new Date(`${FICCI.festivalDates[pr.day]}T${pr.time}:00-05:00`); await s.api.crearDelAlmacen('ficci-65'); s.hora(new Date(h - 3 * 864e5)); const v = await s.api.invitar(F, 'Ana', { salas: [pr.venue] }); for (const n of ['r1', 'r2']) { await persona(s.api, n, new Date(h - 864e5)); s.hora(new Date(h)); await escanear(s, v.id, pr.id, n, new Date(h)); }
-  const cierra = (await s.api.uno('select voto.cierra($1) x', [`${F}-${pr.id}`])).x; s.hora(new Date(+cierra - 60 * MIN)); const b = await s.api.verBoleta((await s.api.verPase('r1')).funciones[0].boleta); await s.api.votar(b.obras[1].boleta, 3);
+  const cierra = (await s.api.uno('select voto.cierra($1) x', [`${F}-${pr.id}`])).x; s.hora(new Date(+cierra - 60 * MIN)); const b = await s.api.verBoleta((await s.api.verPase('r1', { abiertas: true })).funciones[0].boleta); await s.api.votar(b.obras[1].boleta, 3);
   const l = await s.api.q('select * from voto.recordar($1,80,40)', [new Date(+cierra - 60 * MIN)]); assert.deepEqual(l.map(x => [x.pase, x.obras.map(o => o.titulo)]), [['r2', [pr.title]]]);
 });
 test('Un festival ya cargado recibe las obras de sus programas, y una que se suma o se va', async () => {
@@ -125,7 +129,7 @@ test('Ensayo: las fechas se corren y queda marcado como prueba', async () => {
 });
 test('Lo que viaja cada 10 segundos es poco', async () => {
   const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); const v = await s.api.invitar(F, 'Ana', { salas: [uno.venue] }), id = `${F}-${uno.id}`, ini = (await s.fun(uno.id)).inicio; await persona(s.api, 'p', new Date(+ini - 60 * MIN)); s.hora(ini); const a = await s.coord.ver({}, F), igual = await s.coord.ver({ huella: a.huella }, F); assert.equal(igual.igual, true); assert.equal((await escanear(s, v.id, uno.id, 'p', ini)).estado, 'ok');
-  const b = await s.coord.ver({ huella: a.huella, programa: a.programa }, F); assert.equal(b.funciones, undefined); assert.deepEqual(b.cuentas[id], [1, 0, null]); assert.ok(JSON.stringify(b).length < 1500); assert.ok(JSON.stringify(a).length < 90e3, `${JSON.stringify(a).length}`);
+  const b = await s.coord.ver({ huella: a.huella, programa: a.programa }, F); assert.equal(b.funciones, undefined); assert.deepEqual(b.cuentas[id], [1, 0, null, 1]); assert.ok(JSON.stringify(b).length < 1500); assert.ok(JSON.stringify(a).length < 90e3, `${JSON.stringify(a).length}`);
 });
 
 test('Los avisos se leen como en la app: el primero que coincide, por ciudad o por título y fecha', () => {
@@ -144,4 +148,8 @@ test('Si el programa nuevo no se puede leer, Otrofestiv lo ve y no se repite', a
   s.publicar({ ...copia(FICCI), timezoneOffset: '-03:00' }); for (let i = 0; i < 3; i++) { s.mas(3); await s.coord.ver({}, F); } assert.equal((await como()).falla, 'zona horaria');
   assert.equal((await s.api.uno(`select count(*)::int n from voto.auditoria where accion='programa'`)).n, 2, 'una falla igual se anota una vez'); s.romper(true); s.mas(3); await s.coord.ver({}, F); assert.match((await como()).falla, /almacén/);
   s.romper(false); s.publicar({ ...copia(FICCI), nota: 'otra' }); s.mas(3); await s.coord.ver({}, F); assert.ok(!(await como()).falla, 'cuando se arregla, deja de avisar');
+});
+test('Si el programa malo se corrige volviendo al de antes, el aviso se va solo', async () => {
+  const s = await armar(); await s.api.crearDelAlmacen('ficci-65'); s.publicar({ ...copia(FICCI), films: copia(FICCI).films.slice(0, 60) }); s.mas(3); assert.equal((await s.coord.ver({}, F)).pendiente, true);
+  s.publicar(FICCI); s.mas(3); assert.equal((await s.coord.ver({}, F)).pendiente, false); s.publicar({ ...copia(FICCI), films: [] }); s.mas(3); await s.coord.ver({}, F); s.publicar(FICCI); s.mas(3); assert.equal((await s.coord.ver({}, F)).pendiente, false);
 });
