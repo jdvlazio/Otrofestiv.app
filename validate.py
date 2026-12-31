@@ -2652,6 +2652,8 @@ try:
             _n += 1
             if _s not in _con_alto and 'height:44px' not in _b:
                 _errs.append(f'{_s}: pastilla con alto propio (usar --btn-h o --btn-h-sm)')
+    if '.checkin-result-btn' not in _con_alto:  # solo texto, sin pastilla: el patrón de arriba no lo ve
+        _errs.append('.checkin-result-btn: «Cerrar» sin --btn-h')
     if _n < 8:
         _errs.append(f'solo encontró {_n} botones: el guardián se quedó ciego')
     if _errs:
