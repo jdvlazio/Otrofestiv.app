@@ -932,6 +932,7 @@ export function openConflictSheet(incomingTitle, incomingScreen, existentes, {sa
   const _when=(e,f)=>e.day?`${dayLabel(e.day)||''} · ${e.time} · ${f?.duration||''}`:'';
   setEl('cs-existing-when', _when(existingEntry,exF));
   document.querySelectorAll('.conflict-card.extra').forEach(e=>e.remove());
+  document.querySelector('.conflict-arena')?.classList.toggle('duelo',_todas.length===1);
   document.querySelector('.conflict-card.existing')?.insertAdjacentHTML('afterend', _todas.slice(1).map(e=>{
     const f=FILMS.find(x=>x.title===e._title);
     return `<div class="conflict-card existing extra">${_afiche(f,'conflict-poster')}<div style="flex:1;min-width:0"><div class="conflict-role">${t('conflict_ya_plan')}</div><div class="conflict-name">${tituloHTML(parseProgramTitle(e._title||'').displayTitle)}</div><div class="conflict-when">${_when(e,f)}</div></div></div>`;

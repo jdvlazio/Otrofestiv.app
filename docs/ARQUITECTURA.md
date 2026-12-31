@@ -305,7 +305,7 @@ viewport, el icono queda a 16px del borde, y `scrollWidth` no crece.
 la hace la BANDA del `sec-hdr` (estilo C — reemplazó a la línea del estilo A ese
 mismo día, prototipo A/B/C con datos reales). Prohibidos los divisores huérfanos
 (`hr-bdr`, `fs-divider`, `pel-sheet-divider` — retirados). Excepción: divisores
-CON palabra (`.splash-rail-div` "ANTERIORES", `.conflict-vs-line` "VS").
+CON palabra (`.splash-rail-div` "ANTERIORES").
 
 ### Badges (inline en texto o título)
 | Clase | Descripción | Estilo |
