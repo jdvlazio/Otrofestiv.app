@@ -34,7 +34,7 @@ struct SinConexionView: View {
     @ObservedObject var conexion: Conexion
 
     // Mismos valores que la web (index.html): --bg, --white, --amber, --amber-cta.
-    private static let blanco = Color(red: 0.941, green: 0.929, blue: 0.910)
+    private static let blanco = Color(red: 0.953, green: 0.953, blue: 0.957)
     private static let ambar = Color(red: 0.961, green: 0.620, blue: 0.043)
     private static let cta = LinearGradient(stops: [
         .init(color: Color(red: 0.984, green: 0.749, blue: 0.141), location: 0),
@@ -72,6 +72,6 @@ struct SinConexionView: View {
         .multilineTextAlignment(.center)
         .padding(.horizontal, 32)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color(red: 0.039, green: 0.039, blue: 0.039).ignoresSafeArea())
+        .background(Color(red: 0, green: 0, blue: 0).ignoresSafeArea())
     }
 }

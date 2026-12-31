@@ -72,7 +72,7 @@ struct NextUpEntry: TimelineEntry {
 // OTStyle vive solo en el target de la app; la complication lleva sus dos colores.
 enum BrandColor {
     static let amber = Color(red: 0.961, green: 0.620, blue: 0.043)   // #F59E0B
-    static let warm  = Color(red: 0.941, green: 0.929, blue: 0.910)   // #F0EDE8
+    static let warm  = Color(red: 0.953, green: 0.953, blue: 0.957)   // #F3F3F4
 }
 struct BrandF: Shape {
     func path(in r: CGRect) -> Path {
