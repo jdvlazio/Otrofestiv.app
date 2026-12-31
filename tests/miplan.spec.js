@@ -1239,7 +1239,7 @@ test('T139 — la cifra de «por planear» no se confunde con la del resultado',
     // Desde la tanda 27 no conviven: con el resultado, su titular reemplaza a la cuenta.
     const res = txt(document.querySelector('.dato-resultado')), juntas = !!document.querySelector('.pre-resumen');
     cachedResult = null; showAgView();
-    return { pre: txt(document.querySelector('.pre-resumen .dato-linea')), res, juntas };
+    return { pre: txt(document.querySelector('.pre-titular')), res, juntas };
   });
   expect(r.pre, 'la cifra de «por planear» está en pantalla').toBeTruthy();
   expect(r.res, 'y la del resultado también: son las dos que no deben confundirse').toBeTruthy();

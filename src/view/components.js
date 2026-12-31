@@ -1207,7 +1207,7 @@ export function hayBloqueos(){
 export function renderAvFilaHTML(){
   const _vacia=!hayBloqueos();
   return`<div class="av-fila${_vacia?' vacia':''}">
-    <span class="av-fila-valor">${ICONS.clock} ${_vacia?t('av_no_disponible'):t('av_disponibilidad')}</span>
+    <span class="av-fila-valor">${_vacia?t('av_no_disponible'):t('av_disponibilidad')}</span>
     ${_vacia
       ?`<button class="av-plus-btn" data-action="openAvSheet">${ICONS.plus} ${t('av_marcar')}</button>`
       :`<button class="av-editar" data-action="openAvSheet">${t('av_editar')} ${ICONS.chevronR}</button>`}

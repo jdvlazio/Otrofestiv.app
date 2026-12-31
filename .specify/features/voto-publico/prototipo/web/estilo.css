@@ -111,7 +111,8 @@ button.int-item{cursor:pointer;width:100%;background:none;border:0;text-align:le
 .int-item .ctx-aviso{margin-top:var(--sp-1)}
 .int-item .notice-badge{margin-right:0}
 .is-cancelled :is(img,svg){filter:grayscale(1)}.is-cancelled .int-item-meta{text-decoration:line-through}
-.acta .mplan-prog-num{align-self:center;min-width:20px}
+/* El puesto de cada obra. La app ya no numera sus listas (31 dic 2026): acá el número es el resultado, y el estilo es propio. */
+.acta .mplan-prog-num{align-self:center;min-width:20px;flex-shrink:0;text-align:right;font-size:var(--t-sm);color:var(--gray);font-variant-numeric:tabular-nums}
 .puntaje{align-self:center;flex:none;font-size:var(--t-lg);font-weight:var(--w-bold);color:var(--white);font-variant-numeric:tabular-nums}
 .centro{justify-items:center;text-align:center}.centro .texto{max-width:300px;white-space:pre-line}
 /* Las opciones de la app son div; acá son botones, para que se usen también con teclado y lector de pantalla. */
@@ -252,7 +253,6 @@ main:has(>.puerta){position:fixed;inset:0;max-width:560px;display:flex;flex-dire
 .con-barra .ag-view:has(.al-pie){padding-bottom:176px}
 .pv-question-text{line-height:24px}.pv-question-hint{margin-top:0}.hecho .pv-film-title,.pv-rating-sheet .pv-film-title{line-height:24px}
 .heroe :is(.pel-sheet-metaline,.ficha-sala,.ficha-accion .texto),.mi-qr span span{color:var(--white-60)}
-.acta .mplan-prog-num{color:var(--gray)}
 .con-barra .seccion-btn{position:relative}.con-barra .seccion-btn::after{content:'';position:absolute;inset:-12px -4px}
 @media(min-width:768px){.primera{margin-left:calc(-1*var(--content-pad));margin-right:calc(-1*var(--content-pad));padding-left:var(--content-pad);padding-right:var(--content-pad)}.con-barra .accion.al-pie{position:sticky;bottom:0;padding:var(--sp-5) 0 var(--sp-4)}.con-barra .ag-view:has(.al-pie){padding-bottom:var(--sp-6)}}
 /* Teléfono bajo: se aprieta lo demás, y el botón y el resultado quedan siempre a la vista. */

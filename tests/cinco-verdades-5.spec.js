@@ -26,7 +26,8 @@ test('CV5-4 — lo que ya está en tu Plan no se cuenta «por planear»', async 
   await pon(2); await page.locator('#mnav-planner').click();
   await expect(page.locator('.pre-resumen')).toHaveText('2 obras, ya en tu Plan');
   await page.locator('#mnav-miplan').click(); await pon(1); await page.locator('#mnav-planner').click();
-  await expect(page.locator('.pre-resumen')).toHaveText('1 obra por planear · 1 ya en tu Plan');
+  await expect(page.locator('.pre-titular')).toHaveText('1 obra por planear');
+  await expect(page.locator('.pre-resumen .dato-linea')).toHaveText('1 ya en tu Plan');
 });
 test('CV5-5 — con varios avisos se ve uno y el resto a un toque', async ({ page }) => {
   await enterFestival(page, 'midbo2026', '2026-10-29T15:00:00-05:00');

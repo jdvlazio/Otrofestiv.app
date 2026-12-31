@@ -82,6 +82,23 @@ const _PRESS_ICO=`<svg width="12" height="12" viewBox="0 0 24 24" fill="none" st
 
 // _seCompra — a esta función todavía se le puede comprar boleta.
 const _seCompra=s=>funcionPaga(s)&&!screeningPassed(s)&&!festivalEnded();
+// _sedeFuncion — la sede de una función: pin, nombre, sala y, si es otra, la ciudad.
+function _sedeFuncion(s,owner,opts,max){
+  const vc=vcfg(s.venue),sl=sala(s),_festCity=(FESTIVAL_CONFIG[_activeFestId]||{}).city||'';
+  // sinCiudad: la ficha ya filtró por ciudad y la nombra arriba — acá sobra.
+  const _city=(opts&&opts.sinCiudad)?'':(_festCity&&vc.city&&vc.city!==_festCity?vc.city:'');
+  return `<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${owner&&owner.info&&sl?vc.short+'<br>'+sl:datosFila([vc.short,sl].map(tituloCortes),max)}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>`;
+}
+// _sesionesPorDia — un taller entero en UNA sede: la sede se dice una vez y cada día
+// lleva sus horas juntas (31 dic 2026). Con sedes distintas, canceladas o rangos de
+// días no hay nada que juntar: null, y cada sesión conserva su fila.
+function _sesionesPorDia(ses){
+  const k=s=>[s.venue,sala(s)||'',s.audience||''].join('|');
+  if(ses.length<2||ses.some(s=>s._cancelled||s._ventana||k(s)!==k(ses[0]))) return null;
+  const dias=new Map();
+  [...ses].sort((a,b)=>toMin(a.time)-toMin(b.time)).forEach(s=>dias.set(s.day,[...(dias.get(s.day)||[]),s]));
+  return [...new Set(ses.map(s=>s.day))].map(d=>dias.get(d));
+}
 function _screeningRows(pairs, opts){
   // Una abierta de VARIOS días es UNA fila: «22 oct – 13 nov · 8:00 a 17:00»
   // (Juan, 21 oct 2026). Sus copias por día (expandVentanas) se cuentan una vez.
@@ -95,10 +112,6 @@ function _screeningRows(pairs, opts){
   return pairs.map(({s,owner})=>{
     // Con rangos en la lista, el día suelto se escribe igual: «8 dic», no «mar 8».
     const dayAbb=s._ventana?ventanaDias(s):owner&&owner.info&&_vViva.hay?ventanaDias({_ventana:{desde:s.day,hasta:s.day}}):(dayLabel(s.day)||s.day);
-    const vc=vcfg(s.venue),sl=sala(s);
-    const _festCity=(FESTIVAL_CONFIG[_activeFestId]||{}).city||'';
-    // sinCiudad: la ficha ya filtró por ciudad y la nombra arriba — acá sobra.
-    const _city=(opts&&opts.sinCiudad)?'':(_festCity&&vc.city&&vc.city!==_festCity?vc.city:'');
     const isPast=screeningPassed(s)&&!_vViva.has(s._ventana)&&!festivalEnded();
     // Mitad B (pin-funcion): control "Añadir esta función al Plan" por fila.
     // Recurrentes: sin control (informativo). Si esta función ya está en el
@@ -133,8 +146,8 @@ function _screeningRows(pairs, opts){
       ${_planned?`<span class="sr-only">${t('plan_en_tu_plan')}</span>`:''}
       ${owner&&owner.info?`<span class="pelicula-ventana"><span class="pelicula-day" data-day="${s.day}">${dayAbb}</span><span class="pelicula-time">${abiertaRango(s)}</span></span>`
       :`<span class="pelicula-day" data-day="${s.day}">${dayAbb}</span>
-      <span class="pelicula-time">${s.time}</span>`}
-      ${_compra?'<span class="scr-lugar">':''}<span class="pelicula-venue" data-venue="${s.venue.replace(/"/g,'&quot;')}" data-action="openVenueSheet">${ICONS.pin} <span class="venue-text">${owner&&owner.info&&sl?vc.short+'<br>'+sl:datosFila([vc.short,sl].map(tituloCortes),isPast?40:22)}${_city?`<span class="venue-municipio">${_city}</span>`:''}</span>${s.audience==='press'?`<span class="scr-press" aria-hidden="true">${_PRESS_ICO}</span><span class="sr-only">${t('press_badge')}</span>`:''}</span>${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
+      <span class="pelicula-time">${opts&&opts.horas?opts.horas(s):s.time}</span>`}
+      ${_compra?'<span class="scr-lugar">':''}${opts&&opts.horas?'':_sedeFuncion(s,owner,opts,isPast?40:22)}${_compra?`<a class="boleta-comprar" href="${escXML(_compra)}" target="_blank" rel="noopener" data-stop="1">${t('boleta_comprar')}</a></span>`:''}
       ${_addCtrl}
     </div>`;
   }).join('');
@@ -291,7 +304,10 @@ export function openPelSheet(title, volver){
   // Un taller se toma entero: conserva el suyo.
   const _porComprar=allScr.filter(_seCompra), _enlaces=new Set(_porComprar.map(urlCompra));
   const _compraPorFila=!f.is_recurring&&_enlaces.size>1, _nadaQueda=allScr.length>0&&allScr.every(s=>s._cancelled||screeningPassed(s)); // cancelada o pasada entera: ni compra ni inscripción
-  const rows=_screeningRows(allScr.map(s=>({s,owner:f})), {sinCiudad:!!_ciudadSel, compraPorFila:_compraPorFila});
+  // Juntas por día, la fila la representa la ÚLTIMA sesión: se apaga cuando pasó el día entero.
+  const _dias=f.is_recurring&&!f.info?_sesionesPorDia(allScr):null;
+  const rows=_screeningRows((_dias?_dias.map(d=>d[d.length-1]):allScr).map(s=>({s,owner:f})), {sinCiudad:!!_ciudadSel, compraPorFila:_compraPorFila,
+    horas:_dias&&(s=>_dias.find(d=>d.includes(s)).map(x=>screeningPassed(x)&&!screeningPassed(s)?`<span class="hora-ida">${x.time}</span>`:x.time).join('<i> · </i>'))});
   // ── TALLER MULTI-DÍA (is_recurring): el control es del BLOQUE ─────────────
   // Un taller de varios días se toma entero: quien se inscribe va a todas las
   // sesiones. Por eso las filas quedan informativas (sin botón propio, ver
@@ -328,7 +344,7 @@ export function openPelSheet(title, volver){
   // TODAS las filas de la app. Con una sola sesión no hay nada que unir.
   const _esGrupo=f.is_recurring&&allScr.length>1;
   const _cuerpoFn=f.is_recurring
-    ?`<div class="blq${_esGrupo?' blq-multi':''}">
+    ?`${_dias?`<div class="blq-sede">${_sedeFuncion(allScr[0],f,{sinCiudad:!!_ciudadSel},40)}</div>`:''}<div class="blq${_esGrupo?' blq-multi':''}">
         <div class="blq-filas">${rows}</div>
         ${_esGrupo?`<div class="blq-corchete" aria-hidden="true"><span class="blq-c-seg"></span><span class="blq-link">${ICONS.link}</span><span class="blq-c-seg"></span></div>`:''}
         ${_bloqueCtrl?`<div class="blq-cta">${_bloqueCtrl}</div>`:''}
@@ -340,12 +356,12 @@ export function openPelSheet(title, volver){
   // los afiches TOCABLES del stack. Al pasar esos a la Escalera —una sola
   // imagen— ese acceso desaparecía: la lista lo repone para todo compuesto.
   if(f.film_list?.length>=2){
-    const cortoItems=f.film_list.map((item,n)=>{
+    const cortoItems=f.film_list.map(item=>{
       const r=filmRatings[item.title]||0;
       const ratingEl=r
         ?`<span class="corto-rating-stars">${starsText(r)}</span>`
 :`<button class="corto-rate-btn" data-title="${escXML(item.title||'')}" data-action="closePelAndRate" data-stop="1" aria-label="${t('aria_calificar')}">${ICONS.star}</button>`;
-      return _mkCortoItemHtml(item,n,{
+      return _mkCortoItemHtml(item,{
         cls:'pel-sheet-corto-item',
         section:f.section||'',
         ratingEl

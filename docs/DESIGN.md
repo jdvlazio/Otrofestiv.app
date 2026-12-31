@@ -415,6 +415,15 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
   alimenta el badge de «No incluidas». Guardián vivo: **T93** compara ese N con
   las filas realmente pintadas, y falla si alguien lo saca de otro conteo.
 
+- **Antes de calcular manda el insumo** (Juan, 31 dic 2026): «8 actividades por
+  planear» es `.pre-titular`, con el mismo cuerpo que `.dato-resultado`, y el resto
+  («4 ya en tu Plan · +1 sin hora fija · ⚠ cruce») va debajo en `.dato-linea`. En
+  cuanto hay resultado en pantalla el titular es él: nunca dos blancos a la vez.
+- **Un taller en una sola sede la dice una vez** (`.blq-sede`), y cada día junta sus
+  horas. Con sedes distintas o una sesión cancelada, cada sesión conserva su fila.
+- **Las obras de un programa van sin número**: el orden es el de la lista y el total
+  está en el encabezado. La pregunta de disponibilidad va sin icono.
+
 ### 8.3b · Línea de dato — el canon (`[dato-linea]`)
 - **`.dato-linea`** es la línea que informa sin ser sección ni banda: el insumo
   de Planear, un vacío colapsado, una cifra al pie de un bloque. Anatomía única:

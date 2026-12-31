@@ -1862,7 +1862,8 @@ test('T90 — Planear dice qué va a procesar antes de que lo pidas', async ({ p
     // Planear hubiera cambiado — medía la app entera creyendo medir una vista.
     const _plan = document.getElementById('ag-view');
     const linea = _plan.querySelector('.dato-linea');
-    const _insumo = linea?.textContent.replace(/\s+/g, ' ').trim();
+    // Desde la tanda 32 cuántas faltan es el titular, y la línea trae el resto.
+    const _insumo = [_plan.querySelector('.pre-titular'), linea].map(e => e?.textContent.replace(/\s+/g, ' ').trim()).join(' · ');
     const _cr = linea?.querySelector('.dato-alerta');
     const _crTxt = _cr?.textContent.trim() || null;
     const _crColor = _cr && getComputedStyle(_cr).color;
@@ -3331,7 +3332,7 @@ test('T153 — el sustantivo de Planear sigue al contenido, no a la pantalla', a
       // Con el resultado queda un solo titular (tanda 27): el insumo se lee sin él.
       const resultado = uno('#ag-view .dato-resultado');
       cachedResult = null; showAgView();
-      return { insumo: uno('#ag-view .dato-linea'), resultado };
+      return { insumo: uno('#ag-view .pre-titular'), resultado };
     });
   };
 
