@@ -21,12 +21,8 @@ try {
   const ancho = async p => assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'se sale de ancho');
 
   const a = await movil(), c = await movil(); await c.goto(coor);
-  await a.goto(asis); await foto(a, '1-inscripcion'); await ancho(a);
-  await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click();
-  await a.getByRole('heading', { name: 'Ingresá el código' }).waitFor();
-  const k = coordina(c); await k.ir('Público'); const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 })).match(/\b\d{6}\b/)[0];
-  await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Entrar' }).click();
-  await a.locator('.qr svg').waitFor(); await foto(a, '2-pase'); await ancho(a);
+  // Sin escribir nada: la página abre con el QR, y es el mismo al volver.
+  await a.goto(asis); await a.locator('.qr svg').waitFor(); await foto(a, '2-pase'); await ancho(a); const k = coordina(c);
   const qr = JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr;
 
   await k.invitar('Ana'); await k.calma(); await k.B('Listo').click();
@@ -45,22 +41,22 @@ try {
   await l.context().setOffline(true); // la sala no tiene señal
   await l.getByRole('button', { name: 'Escanear' }).first().click();
   await l.locator('.camara.ok').waitFor({ timeout: 15000 }); await foto(l, '4-listo');
-  assert.equal(await l.locator('#cuenta').textContent(), 'Entraron: 1'); assert.match(await l.locator('#pendientes').textContent(), /^Sin subir: 1\./);
+  assert.equal(await l.locator('#cuenta').textContent(), '1 Leídos acá'); assert.equal(await l.locator('#pendientes').textContent(), '', 'lo que recién entra a la cola no se avisa');
   await l.waitForTimeout(2500); assert.equal(await l.locator('.camara.ok').count(), 1, 'el mismo pase quieto sigue en Registrado');
   await l.getByText('Apuntá al QR').waitFor({ timeout: 8000 });
-  await l.locator('.camara.ya').waitFor({ timeout: 8000 }); assert.match(await l.locator('.lectura .texto').textContent(), /^Registrado a las? \d\d:\d\d\. Puede entrar\.$/, 'el repetido dice la hora de la primera lectura');
+  await l.locator('.camara.ya').waitFor({ timeout: 8000 }); assert.match(await l.locator('.lectura .texto').textContent(), /^Registrado a las? \d\d:\d\d\.$/, 'el repetido dice la hora de la primera lectura');
   assert.equal(await l.locator('.sello svg path').count(), 2, 'el repetido lleva doble check'); await foto(l, '4b-ya-movil');
   await l.setViewportSize({ width: 744, height: 1133 }); await l.waitForTimeout(150);
-  // En el iPad mini: círculo, dibujo y textos sobre el mismo eje que la cámara (tinta, no contenedor).
+  // En el iPad mini: dibujo y textos sobre el mismo eje que la cámara, y el dibujo centrado en su ícono (tinta, no contenedor).
   const ejes = await l.evaluate(() => { const x = (r => (r.left + r.right) / 2), y = (r => (r.top + r.bottom) / 2), caja = q => document.querySelector(q).getBoundingClientRect();
     const tinta = q => { const r = document.createRange(); r.selectNodeContents(document.querySelector(q)); return r.getBoundingClientRect(); }, m = caja('.camara');
     const p = [...document.querySelectorAll('.sello path')].map(n => n.getBoundingClientRect()), de = (f, k) => Math[f](...p.map(r => r[k])), trazos = { left: de('min', 'left'), right: de('max', 'right'), top: de('min', 'top'), bottom: de('max', 'bottom') };
-    return { circulo: [x(caja('.sello .icono')) - x(m), y(caja('.sello .icono')) - y(m)], dibujo: [x(trazos) - x(m), y(trazos) - y(m)],
-      titulo: [x(tinta('.lectura .aviso')) - x(m)], sub: [x(tinta('.lectura .texto')) - x(m)], pendientes: [x(tinta('#pendientes')) - x(m)], pantalla: [x(m) - innerWidth / 2] }; });
+    return { circulo: [x(caja('.sello .icono')) - x(m)], dibujo: [x(trazos) - x(m), y(trazos) - y(caja('.sello .icono'))],
+      titulo: [x(tinta('.lectura .aviso')) - x(m)], sub: [x(tinta('.lectura .texto')) - x(m)], pantalla: [x(m) - innerWidth / 2] }; });
   console.log('EJES', JSON.stringify(ejes)); assert.ok(Object.values(ejes).flat().every(v => Math.abs(v) <= 1), 'algo fuera de eje');
   await l.screenshot({ path: `${FOTOS}/4b-ya-ipad.png` }); await l.setViewportSize({ width: 390, height: 844 });
   await l.locator('.camara.raro').waitFor({ timeout: 5000 }); await foto(l, '4c-ajeno'); await ancho(l);
-  assert.equal(await l.locator('#cuenta').textContent(), 'Entraron: 1'); assert.match(await l.locator('#pendientes').textContent(), /^Sin subir: 1\./);
+  assert.equal(await l.locator('#cuenta').textContent(), '1 Leídos acá'); await l.getByText('Sin subir: 1', { exact: true }).waitFor({ timeout: 12000 });
   await l.context().setOffline(false);
   await l.waitForFunction(() => document.querySelector('#pendientes').textContent === '', null, { timeout: 15000 });
 
@@ -80,8 +76,14 @@ try {
   const estrellas = a.getByRole('slider', { name: 'Tu voto' }), guardarVoto = a.getByRole('button', { name: 'Guardar', exact: true });
   await estrellas.waitFor(); assert.ok(await guardarVoto.isDisabled(), 'sin estrellas no se guarda');
   await estrellas.fill('4'); await a.getByText('4 de 5', { exact: true }).waitFor(); await foto(a, '5-votar'); await ancho(a);
-  await guardarVoto.click(); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
-  const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
+  // La primera vez se confirma el email; las estrellas esperan, también si la página se recarga.
+  await guardarVoto.click(); await a.getByRole('heading', { name: 'Falta confirmar tu email' }).waitFor(); await foto(a, '5b-email'); await ancho(a);
+  await a.getByLabel('Tu email').fill('prueba@ejemplo.test'); await a.getByRole('button', { name: 'Enviar código' }).click(); await a.getByRole('heading', { name: 'Ingresá el código' }).waitFor(); await foto(a, '5c-codigo');
+  await k.ir('Público'); const cod = (await c.getByText(/prueba@ejemplo\.test/).filter({ hasText: /\d{6}/ }).first().textContent({ timeout: 14000 })).match(/\b\d{6}\b/)[0];
+  await a.reload(); await a.getByLabel('Código').fill(cod); await a.getByRole('button', { name: 'Confirmar' }).click();
+  await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); await foto(a, '6-votado'); await ancho(a);
+  assert.ok(JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr, 'después de confirmar el teléfono sigue teniendo su QR guardado');
+  const boletaUrl = a.url(); await a.goto(asis); await a.getByRole('img', { name: 'Tu voto: 4 de 5' }).waitFor(); assert.equal(JSON.parse(await a.evaluate(() => localStorage.getItem('voto.pase'))).qr, qr, 'confirmar no cambia el QR'); await foto(a, '6b-pase-votado'); await ancho(a); await a.goto(boletaUrl);
   await pulsar('Sumar 12 de prueba');
   await k.ir('Funciones'); if (await c.locator('.dtab').count()) { await c.locator('.dtab').first().click(); await k.calma(); }
   await c.getByText('Cuenta para el resultado').first().waitFor(); await foto(c, '7-coordinador'); await ancho(c);

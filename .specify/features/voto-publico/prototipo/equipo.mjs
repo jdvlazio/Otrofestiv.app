@@ -48,6 +48,8 @@ export const equipo = ({ q, uno, ahora, hash, azar, identidad }) => {
     async coordina(sesion, fest) {
       const c = await deSesion(sesion); return c ? (await uno(`select e.festival from voto.equipo e where e.festival=$1 and e.correo_norm=$2 and e.rol='coordinador' and ${PERMITIDO} and voto.vigente(e,$3)`, [texto(fest), c, ahora()]))?.festival ?? null : null;
     },
+    // Su número en el equipo, para anotar quién decidió. Con la clave del festival no se sabe: nulo.
+    async quienEs(sesion, fest) { const c = await deSesion(sesion); return c ? (await uno(`select id::int from voto.equipo where festival=$1 and correo_norm=$2 and rol='coordinador'`, [texto(fest), c]))?.id ?? null : null; },
     // Quién escanea con esa sesión. También quien ya no está: lo que registró antes de saberlo llega igual, y va a revisión.
     async escanea(sesion, fest) {
       const c = await deSesion(sesion); return c ? uno(`select v.id,v.nombre,v.activo and voto.vigente(e,$3) activo,v.festival from voto.equipo e join voto.voluntario v on v.id=e.voluntario

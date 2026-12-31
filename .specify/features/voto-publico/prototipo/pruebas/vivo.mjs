@@ -1,4 +1,4 @@
-// Lo que ya está en internet, solo mirando: no crea, no vota, no pide códigos. Usa las claves guardadas en ~/.otrofestiv, sin mostrarlas.
+// Lo que ya está en internet, solo mirando: no vota ni pide códigos; abrir la portada deja un QR sin email, como el de cualquier visitante. Usa las claves guardadas en ~/.otrofestiv, sin mostrarlas.
 import { chromium } from 'playwright'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import assert from 'node:assert/strict'; import { paginas } from '../paginas.mjs';
 const WEB = 'https://voto.otrofestiv.app', API = 'https://isyvfjjnlgyewkpufcjs.supabase.co/functions/v1/voto', tiempos = [];
 const guardada = n => { try { return fs.readFileSync(path.join(os.homedir(), '.otrofestiv', n), 'utf8').trim().split('#').pop(); } catch { throw Error(`falta ~/.otrofestiv/${n}`); } };
@@ -25,10 +25,10 @@ const pasos = {
   'cada lector abre con las funciones de su festival': async () => { for (const [n, f] of [['voto-lector-ensayo.txt', /^(e|f)\d/], ['voto-lector-festival2.txt', /^prueba2-/], ['voto-lector-festival3.txt', /^prueba3-/]]) { const l = await pedir('lector', { token: guardada(n) }); assert.ok(l.funciones?.length && l.funciones.every(x => f.test(x.id)), n); } },
   'las cuatro páginas abren en un celular, y el pase también sin conexión': async () => {
     const b = await chromium.launch(); try { const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'es-CO' });
-      for (const [r, dice] of [['/', 'email'], ['/votar.html#x', 'enlace no funciona'], ['/lector.html#x', 'invitación no funciona'], ['/coordinador.html#x', '']]) { const p = await c.newPage(), mal = []; p.on('pageerror', e => mal.push(e.message));
+      for (const [r, dice] of [['/', 'mostralo en la puerta'], ['/votar.html#x', 'enlace no funciona'], ['/lector.html#x', 'invitación no funciona'], ['/coordinador.html#x', '']]) { const p = await c.newPage(), mal = []; p.on('pageerror', e => mal.push(e.message));
         await p.goto(WEB + r); await p.waitForFunction(t => document.body.innerText.length > 20 && (document.body.innerText + [...document.querySelectorAll('input')].map(i => i.type + i.placeholder).join()).toLowerCase().includes(t), dice, { timeout: 20000 });
         assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${r}: se sale de ancho`); assert.deepEqual(mal, [], r); if (r !== '/') await p.close(); }
-      const p = c.pages()[0]; await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(1500); await c.setOffline(true); await p.reload(); assert.ok((await p.innerText('body')).length > 20, 'sin conexión no abre');
+      const p = c.pages()[0]; await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(1500); await c.setOffline(true); await p.reload(); assert.ok((await p.innerText('body')).length > 20, 'sin conexión no abre'); assert.ok((await p.innerText('body')).includes('Mostralo en la puerta'), 'sin conexión no muestra el QR');
     } finally { await b.close(); }
   },
 };

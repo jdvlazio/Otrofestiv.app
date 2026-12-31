@@ -1,0 +1,258 @@
+{
+ ".ag-view padding": [
+  ".ag-view { padding:var(--sp-2) var(--sp-4) 60px }",
+  ".ag-view { padding-top:0 }",
+  ".ag-view { padding-left:var(--sp-4) }",
+  ".ag-view { padding-right:var(--sp-4) }",
+  ".ag-view { padding-bottom:calc(80px + env(safe-area-inset-bottom)) }",
+  ".ag-view { padding-left:var(--content-pad) }",
+  ".ag-view { padding-right:var(--content-pad) }",
+  ".ag-view { padding-top:var(--sp-3) }",
+  ".ag-view { padding-bottom:var(--sp-6) }"
+ ],
+ ".auth-btn margin": [
+  ".hdr-top .auth-btn { margin-left:var(--sp-2) }",
+  ".hdr-top .auth-btn { margin-right:-10px }",
+  ".hdr-top .auth-btn.signed-in { margin-right:-2px }"
+ ],
+ ".auth-cancel font-size": [
+  ".auth-cancel,.conflict-btn-cancel,.prio-limit-cancel { font-size:var(--t-sm) }"
+ ],
+ ".auth-cancel margin": [
+  ".auth-cancel { margin-top:var(--sp-3) }"
+ ],
+ ".auth-delete-btn font-weight": [
+  ".auth-delete-btn { font-weight:var(--w-med) }"
+ ],
+ ".auth-email-inp background": [
+  ".auth-email-inp { background:var(--surf-2) }"
+ ],
+ ".auth-email-inp border": [
+  ".auth-email-inp { border:1px solid var(--bdr) }",
+  ".auth-email-inp:focus { border-color:var(--amber) }"
+ ],
+ ".auth-msg color": [
+  ".auth-msg { color:#e05 }"
+ ],
+ ".auth-sheet background": [
+  ".auth-sheet { background:var(--overlay-60) }"
+ ],
+ ".auth-sheet-inner background": [
+  ".auth-sheet-inner { background:var(--surf-2) }"
+ ],
+ ".auth-sheet-inner padding": [
+  ".auth-sheet-inner { padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom)) }"
+ ],
+ ".auth-sheet-sub color": [
+  ".auth-sheet-sub { color:var(--gray) }"
+ ],
+ ".auth-sheet-sub font-size": [
+  ".auth-sheet-sub { font-size:var(--t-sm) }"
+ ],
+ ".auth-sheet-sub margin": [
+  ".auth-sheet-sub { margin-bottom:var(--sp-5) }"
+ ],
+ ".auth-sheet-title font-size": [
+  ".auth-sheet-title { font-size:var(--t-md) }"
+ ],
+ ".auth-sheet-title margin": [
+  ".auth-sheet-title { margin-bottom:var(--sp-3) }"
+ ],
+ ".auth-signout-btn background": [
+  ".auth-signout-btn { background:var(--surf-2) }"
+ ],
+ ".auth-signout-btn border": [
+  ".auth-signout-btn { border:1px solid var(--bdr) }"
+ ],
+ ".auth-signout-btn margin": [
+  ".auth-signout-btn { margin-top:var(--sp-3) }"
+ ],
+ ".av-day-chips margin": [
+  ".av-day-chips { margin-bottom:20px }"
+ ],
+ ".av-sheet-lbl margin": [
+  ".av-sheet-lbl { margin-bottom:var(--sp-2) }"
+ ],
+ ".ctx-aviso font-size": [
+  ".ctx-aviso { font-size:var(--t-sm) }"
+ ],
+ ".ctx-aviso margin": [
+  ".ctx-aviso { margin-bottom:var(--sp-2) }",
+  ".ctx-funcion .ctx-aviso { margin-bottom:0 }"
+ ],
+ ".dw-stars gap": [
+  ".dw-stars { gap:2px }"
+ ],
+ ".hdr-fest-selector padding": [
+  ".hdr-fest-selector { padding:var(--sp-2) var(--sp-4) }"
+ ],
+ ".int-item background": [
+  ".int-item:active { background:var(--surf-2) }"
+ ],
+ ".int-item padding": [
+  ".int-item { padding:var(--sp-3) 0 }"
+ ],
+ ".int-item-meta color": [
+  ".int-item-meta { color:var(--gray) }"
+ ],
+ ".int-item-meta font-size": [
+  ".int-item-meta { font-size:var(--t-sm) }"
+ ],
+ ".int-item-meta line-height": [
+  ".int-item-meta { line-height:1.4 }"
+ ],
+ ".int-item-meta margin": [
+  ".int-item-meta { margin-bottom:var(--sp-1) }"
+ ],
+ ".int-item-title font-size": [
+  ".int-item-title { font-size:var(--t-base) }"
+ ],
+ ".int-item-when font-size": [
+  ".int-item-when { font-size:var(--t-sm) }"
+ ],
+ ".lugar-opt background": [
+  ".lugar-opt:active,.lugar-opt:hover { background:var(--surf-2) }"
+ ],
+ ".lugar-opt border": [
+  ".lugar-opt { border-bottom:1px solid var(--bdr-l) }",
+  ".lugar-opt:last-child { border-bottom:none }"
+ ],
+ ".lugar-opt padding": [
+  ".lugar-opt { padding:10px var(--sp-4) }"
+ ],
+ ".mplan-prog-num color": [
+  ".mplan-prog-num { color:var(--gray2) }"
+ ],
+ ".nav-tabs padding": [
+  ".nav-tabs { padding:0 }"
+ ],
+ ".notice-badge margin": [
+  ".notice-badge { margin-right:var(--sp-2) }",
+  ".plist-badges .notice-badge { margin-right:0 }"
+ ],
+ ".pel-sheet-flags-dur font-size": [
+  ".pel-sheet-flags-dur { font-size:var(--t-sm) }"
+ ],
+ ".pel-sheet-meta gap": [
+  ".pel-sheet-meta { gap:var(--sp-1) }"
+ ],
+ ".pel-sheet-title font-size": [
+  ".pel-sheet-title { font-size:var(--t-md) }"
+ ],
+ ".pel-sheet-title line-height": [
+  ".pel-sheet-title { line-height:1.25 }"
+ ],
+ ".programa-active-filter padding": [
+  ".programa-active-filter { padding:var(--sp-2) var(--sp-3) }",
+  ".programa-mode-bar,.programa-active-filter,.hint,.cnt-line,#cartelera-stepper,#cartelera-cta { padding-left:var(--content-pad) }",
+  ".programa-mode-bar,.programa-active-filter,.hint,.cnt-line,#cartelera-stepper,#cartelera-cta { padding-right:var(--content-pad) }"
+ ],
+ ".programa-mode-bar background": [
+  ".programa-mode-bar { background:var(--surf) }",
+  ".programa-mode-bar { background:transparent }",
+  ".programa-mode-bar { background:var(--surf) }"
+ ],
+ ".programa-mode-bar padding": [
+  ".programa-mode-bar { padding:0 0 0 var(--sp-3) }",
+  ".programa-mode-bar,.programa-active-filter,.hint,.cnt-line,#cartelera-stepper,#cartelera-cta { padding-left:var(--content-pad) }",
+  ".programa-mode-bar,.programa-active-filter,.hint,.cnt-line,#cartelera-stepper,#cartelera-cta { padding-right:var(--content-pad) }"
+ ],
+ ".pv-actions gap": [
+  ".pv-actions { gap:var(--sp-2) }"
+ ],
+ ".pv-actions padding": [
+  ".pv-actions { padding:0 20px 44px }"
+ ],
+ ".pv-btn-later border": [
+  ".pv-btn-later { border:1px solid var(--bdr) }"
+ ],
+ ".pv-btn-later color": [
+  ".pv-btn-later { color:var(--gray) }"
+ ],
+ ".pv-btn-later padding": [
+  ".pv-btn-later { padding:var(--sp-btn) }"
+ ],
+ ".pv-context color": [
+  ".pv-context { color:var(--gray) }"
+ ],
+ ".pv-context font-size": [
+  ".pv-context { font-size:var(--t-sm) }"
+ ],
+ ".pv-context line-height": [
+  ".pv-context { line-height:1.6 }"
+ ],
+ ".pv-film-title font-size": [
+  ".pv-film-title { font-size:var(--t-md) }"
+ ],
+ ".pv-film-title line-height": [
+  ".pv-film-title { line-height:1.2 }"
+ ],
+ ".pv-film-title margin": [
+  ".pv-film-title { margin-bottom:5px }"
+ ],
+ ".pv-header gap": [
+  ".pv-header { gap:var(--sp-btn) }"
+ ],
+ ".pv-header padding": [
+  ".pv-header { padding:20px 20px 16px }"
+ ],
+ ".pv-question padding": [
+  ".pv-question { padding:22px 20px 6px }"
+ ],
+ ".pv-question-hint font-size": [
+  ".pv-question-hint { font-size:var(--t-caption) }"
+ ],
+ ".pv-question-hint margin": [
+  ".pv-question-hint { margin-top:var(--sp-1) }"
+ ],
+ ".pv-question-text font-size": [
+  ".pv-question-text { font-size:var(--t-icon) }"
+ ],
+ ".pv-question-text font-weight": [
+  ".pv-question-text { font-weight:var(--w-bold) }"
+ ],
+ ".pv-question-text letter-spacing": [
+  ".pv-question-text { letter-spacing:-.1px }"
+ ],
+ ".pv-rating-overlay background": [
+  ".pv-rating-overlay { background:var(--overlay-blur-78) }"
+ ],
+ ".pv-rating-sheet background": [
+  ".pv-rating-sheet { background:var(--surf-2) }"
+ ],
+ ".pv-stars-area padding": [
+  ".pv-stars-area { padding:18px 20px 22px }"
+ ],
+ ".pv-stars-row gap": [
+  ".pv-stars-row { gap:2px }"
+ ],
+ ".sec-hdr margin": [
+  ".sec-hdr { margin-bottom:var(--sp-2) }",
+  ".sec-hdr { margin-left:calc(-1*var(--sp-4)) }",
+  ".sec-hdr { margin-right:calc(-1*var(--sp-4)) }",
+  ".pel-sheet-inner .sec-hdr.sm { margin-top:var(--sp-5) }",
+  ".pel-sheet-inner .sec-hdr.sm:first-child { margin-top:0 }",
+  "#fs-festival-list .sec-hdr.sm { margin:var(--sp-5) 0 var(--sp-2) }"
+ ],
+ ".sec-hdr padding": [
+  ".sec-hdr { padding:var(--sp-2) var(--sp-4) }",
+  "#fs-festival-list .sec-hdr.sm { padding:var(--sp-2) var(--sp-5) }"
+ ],
+ ".suggestion-add background": [
+  ".suggestion-add,.excl-include-btn { background:none }"
+ ],
+ ".suggestion-add border": [
+  ".suggestion-add,.excl-include-btn { border:1px solid var(--bdr-btn) }",
+  ".suggestion-add:hover,.excl-include-btn:hover { border-color:var(--amber) }"
+ ],
+ ".suggestion-add color": [
+  ".suggestion-add,.excl-include-btn { color:var(--white-65) }",
+  ".suggestion-add:hover,.excl-include-btn:hover { color:var(--amber) }"
+ ],
+ ".suggestion-add font-size": [
+  ".suggestion-add,.excl-include-btn { font-size:var(--t-sm) }"
+ ],
+ ".suggestion-add font-weight": [
+  ".suggestion-add,.excl-include-btn { font-weight:var(--w-regular) }"
+ ]
+}

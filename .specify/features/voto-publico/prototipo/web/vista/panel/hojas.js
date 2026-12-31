@@ -8,8 +8,8 @@ import { fecha, hora } from '../../dominio/tiempo.js';
 import { nombrePropio, sinRepetir } from '../../dominio/palabras.js';
 import { cubre, equipoDe, otraAEsaHora, paso, vencida, viva } from '../../dominio/jornada.js';
 import { correccion } from '../../dominio/correccion.js';
-import { entradas, T } from '../../textos/coordinador.js';
-import { cuandoDonde, diaChico, diaEntero, ingreso, loQueCubre } from './nombres.js';
+import { confirmaron, entradas, escaneados, T } from '../../textos/coordinador.js';
+import { cuando, cuandoDonde, diaChico, diaEntero, ingreso, loQueCubre } from './nombres.js';
 
 const rotulo = t => el('div', { className: 'av-sheet-lbl' }, t), opciones = (...n) => el('div', { className: 'opciones' }, ...n);
 
@@ -52,7 +52,8 @@ function voluntario({ j, hoja }, a, poner) {
   const suyo = !v.correo ? secundario(T.nuevoQr, () => a.renovar(v))
     : vencida(v) && (suyas.length || !j.porVenir.length) ? secundario(T.invitarDeNuevo, () => a.invitarDeNuevo(v))
     : j.porVenir.length > 0 && secundario(T.elegirSalas, () => a.elegirSalas(v));
-  poner(v.nombre, [v.correo, (!v.correo || v.cubre?.salas.length || !suyas.length) && loQueCubre(v, j)].filter(Boolean).join('\n'), suyo && bloque(suyo),
+  poner(v.nombre, [v.correo, (!v.correo || v.cubre?.salas.length || !suyas.length) && loQueCubre(v, j)].filter(Boolean).join('\n'),
+    v.sin_subir > 0 && bloque(parrafo(T.sinSubir(v.sin_subir)), parrafo(T.sinSubirQue)), v.visto && bloque(parrafo(T.ultimaConexion(cuando(v.visto, j)))), suyo && bloque(suyo),
     suyas.length > 0 && listado('film', T.susFunciones, suyas.length, null, suyas.map(f => fila({
       cuando: `${diaChico(fecha(f.inicio))} · ${hora(f.inicio)}`, titulo: f.titulo, metas: [f.sala], alTocar: () => a.abrir({ t: 'funcion', id: f.id, de: hoja }) }))),
     bloque(peligro(T.retirar, () => a.retirar(v))), el('div', { className: 'pie' }, discreto(T.cerrar, a.cerrar)));
@@ -85,10 +86,20 @@ function funcion({ j, hoja, obras }, a, poner) {
     return fila({ titulo: v.nombre, metas: [otra && T.seCruza(hora(otra.inicio), otra.sala), ingreso(v)],
       fin: abierta && alFinal(pill(si ? T.quitar : T.asignar, () => a.asignar(f0, v, !si), { pide: !si && !otra, nombre: si ? T.quitarA(v.nombre) : T.asignarA(v.nombre) })) }); };
   poner(f.titulo, null, ficha({ ...f, id: f0.id }, true),
+    viva(f0) && bloque(parrafo(escaneados(f0.escaneos, f0.sillas)),
+      f0.escaneos > 0 && Number.isInteger(f0.confirmados) && parrafo(confirmaron(f0.confirmados)), !j.cerrada && secundario(f0.sillas ? T.cambiarSillas : T.ponerSillas, () => a.abrirSillas(f0))),
     listado('user', T.voluntarios, estan.length || null, undefined, estan.length ? estan.map(v => uno(v, true)) : [parrafo(T.sinVoluntario)]),
     abierta && pueden.length > 0 && listado('plus', T.masVoluntarios, null, null, [...pueden].sort((x, y) => !!otraAEsaHora(x, f0, j.porVenir) - !!otraAEsaHora(y, f0, j.porVenir)).map(v => uno(v, false))),
     el('div', { className: 'pie' }, abierta && bloque(secundario(T.invitarVoluntario, () => a.abrir({ t: 'invitar', funcion: f0.id, de: hoja }))), discreto(T.cerrar, a.cerrar)));
 }
 
-const HOJAS = { funcion, invitar, avisar: avisarle, salas, qr: invitacion, voluntario, corregir };
+// Cuántas sillas tiene la sala: si entran más, las de más quedan por revisar. Vacío, sin límite.
+function sillas({ j, hoja, borrador: b }, a, poner) {
+  if (j.cerrada || !j.salas.includes(hoja.id)) return a.cerrar();
+  const escribir = e => { e.target.value = e.target.value.replace(/\D/g, ''); a.anotar('sillas', null, e.target.value); };
+  const campo = el('input', { className: 'sheet-input', inputMode: 'numeric', autocomplete: 'off', maxLength: 5, value: b.sillas, 'aria-label': T.cuantasSillas, oninput: escribir });
+  poner(T.sillas, hoja.id, rotulo(T.cuantasSillas), campo, parrafo(T.sillasQue), pie(T.guardar, () => a.ponerSillas(hoja.id), a));
+}
+
+const HOJAS = { funcion, invitar, avisar: avisarle, salas, qr: invitacion, voluntario, corregir, sillas };
 export const ponerLaHoja = (m, a) => HOJAS[m.hoja.t](m, a, (titulo, sub, ...n) => ponerHoja({ cual: m.hoja.t + (m.hoja.id ?? ''), titulo, sub, cerrar: a.cerrar, conFicha: m.hoja.t === 'funcion' }, ...n.flat().filter(Boolean)));

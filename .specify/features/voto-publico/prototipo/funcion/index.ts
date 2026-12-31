@@ -10,7 +10,7 @@ import { publicas, coordinacion, generales, cuentas, atender, igual, TOPE } from
 import { identidad } from '../identidad.mjs';
 import { billetera, tarjetaApple, tarjetaGoogle, IMAGENES } from '../billetera.mjs';
 import { robots, dePrueba } from '../robots.mjs';
-import { correo, recordatorio } from '../correo.mjs';
+import { correo, recordatorio, servicios } from '../correo.mjs';
 
 const falta = (n: string) => { throw new Error(`Falta ${n}`); };
 // En Supabase todo va en un solo secreto, VOTO_CONFIG: estos mismos nombres en JSON y base64. Así se pega una sola vez.
@@ -27,16 +27,24 @@ const CUENTAS = { url: (local && leerla('VOTO_CUENTAS_URL')) || 'https://eytxrvb
 const origenes = new Set([origen, APP]);
 
 const claveCorreo = leerla('VOTO_RESEND_CLAVE');
-if (!claveCorreo) console.error('Sin VOTO_RESEND_CLAVE: no sale ningún correo, el código queda en el coordinador');
+// Opcional, en JSON: varios servicios de correo en orden, cada uno con su tope del día. Sin esto, sale todo por Resend, como siempre.
+// Si está mal escrito se dice solo eso: el error de JSON.parse muestra un pedazo del texto, y ahí va la clave.
+const leerLista = (t: string) => { try { return JSON.parse(t); } catch { throw new Error('VOTO_CORREOS no es JSON'); } };
+// La clave de cada uno puede ir aparte, en VOTO_BREVO_CLAVE, VOTO_RESEND_CLAVE…: así se pega sola, y esta lista queda sin ningún secreto.
+const conClave = (s: { tipo: string; clave?: string }) => ({ ...s, clave: s.clave ?? leerla(`VOTO_${String(s.tipo).toUpperCase()}_CLAVE`) });
+const lista = leerla('VOTO_CORREOS') ? servicios(leerLista(leerla('VOTO_CORREOS')!).map(conClave)) : undefined;
+if (lista?.some((s: { url?: string }) => s.url && !local)) throw new Error('VOTO_CORREOS no admite otra dirección de envío');
+if (!claveCorreo && !lista) console.error('Sin VOTO_RESEND_CLAVE: no sale ningún correo, el código queda en el coordinador');
 // La clave de los QR va en su propio secreto, con copia (llave-qr.mjs). Si falta, no arranca: con otra, ningún QR entregado serviría.
 const privada = crypto.createPrivateKey(atob(secreto('VOTO_LLAVE_QR').trim()));
 const api = await crear({ db, url: origen, identidad: identidad(CUENTAS), llaves: { privada, publica: crypto.createPublicKey(privada), secreto: secreto('VOTO_SECRETO') },
   // Opcional, en JSON: cambia los topes de códigos sin tocar el programa.
   limites: JSON.parse(leerla('VOTO_LIMITES') || '{}'),
   // Otra dirección de envío solo se admite en este computador, para probar sin Resend.
-  enviar: correo({ clave: claveCorreo, url: (local && leerla('VOTO_RESEND_URL')) || undefined }),
+  cupos: lista?.map((s: { via: string; dia: number }) => ({ via: s.via, dia: s.dia })) ?? null,
+  enviar: correo({ lista, clave: claveCorreo, url: (local && leerla('VOTO_RESEND_URL')) || undefined }),
   // Apagados: cada recordatorio es otro correo del mismo cupo diario. Encenderlos pide también una tarea que llame a «avisar» cada tanto.
-  recordar: recordatorio({ clave: claveCorreo, url: (local && leerla('VOTO_RESEND_URL')) || undefined }),
+  recordar: recordatorio({ lista, clave: claveCorreo, url: (local && leerla('VOTO_RESEND_URL')) || undefined }),
   recordatorios: leerla('VOTO_RECORDATORIOS') === '1' });
 const claveRobots = leerla('VOTO_ROBOTS_SECRETA');
 if (!claveRobots) console.error('Sin VOTO_ROBOTS_SECRETA: los códigos salen sin control antirobots');

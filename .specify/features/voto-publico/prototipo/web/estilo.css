@@ -1,5 +1,5 @@
 /* Solo lo que la app no tiene. Todo lo demás llega de /app.css, que sale en vivo de index.html. */
-:root{color-scheme:dark}
+:root{color-scheme:dark;--luz:none}
 main{max-width:430px;margin:0 auto}
 .con-barra main{max-width:none}
 button,input,select{font-family:var(--font)}
@@ -25,36 +25,16 @@ button,input,select{font-family:var(--font)}
 .insignia{justify-self:center;padding:0;border:0;background:none;cursor:pointer;border-radius:var(--r-lg)}
 .insignia img{display:block;height:48px;width:auto}
 .insignia:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
-.camara{aspect-ratio:1;border-radius:var(--r-lg);overflow:hidden;background:var(--black);border:6px solid var(--bdr)}
+.camara{position:relative;overflow:hidden;background:var(--black)}
 .camara video{display:block;width:100%;height:100%;object-fit:cover}
-.camara{position:relative}
-.camara.ok{border-color:var(--green)}.camara.ya{border-color:var(--white)}.camara.raro{border-color:var(--amber)}.camara.no{border-color:var(--red)}
-/* El resultado se lee de lejos y en una fila: círculo grande sobre la cámara, que sigue leyendo debajo. */
-.sello{position:absolute;inset:0;display:grid;place-items:center;background:var(--overlay-60)}
 .sello:empty{display:none}
-.sello .icono{width:128px;height:128px;border-radius:50%;align-items:center;justify-content:center;background:var(--green);color:var(--black)}
-.sello .icono svg{width:72px;height:72px}
-/* Todo bien, pero no es la primera vez: cambian el color y el dibujo, no solo el texto. */
-.ya .sello .icono{background:var(--white)}
-.raro .sello .icono{background:var(--amber)}.no .sello .icono{background:var(--red)}
-.lectura{display:grid;gap:var(--sp-1)}.lectura>*{margin:0}
-.lectura .texto{font-size:var(--t-base)}
 .aviso{text-align:center}
-/* El renglón existe aunque esté vacío: el botón de abajo no salta cuando algo queda sin subir. */
-#pendientes{min-height:1.6em}
 .sec-hdr+.texto{margin:0 0 var(--sp-3)}
-.bloque>.ficha{border-top:0;padding:var(--sp-3) 0 0}
-#cuenta{color:var(--white);font-weight:var(--w-semi)}
-/* La nota ya dada es más chica que la de la hoja: se lee, no se toca. */
-/* La vacía se tiene que ver: si no, el ojo centra solo las llenas y la fila parece corrida. */
-.nota .pv-star svg[opacity]{opacity:.5}
+.bloque>.ficha{padding:var(--sp-3) 0 0}
 /* El corte va antes de la preposición o conjunción: se escribe con \n en el texto. */
 .empty-state-sub{text-wrap:balance;white-space:pre-line}
-.nota .pv-star{width:28px;height:28px}
-.nota .pv-star svg{width:24px;height:24px}
-.guardada{color:var(--white);order:-1}
 /* La obra en el pase: la cabecera de la ficha de la app, con el afiche un cuarto más grande y el voto a todo el ancho. */
-.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--sp-3);padding:var(--sp-4) 0;border-top:1px solid var(--bdr-l)}
+.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--sp-3);padding:var(--sp-3) 0}
 .ficha .pel-sheet-poster{width:var(--poster-xs-w);height:var(--poster-xs-h)}
 .ficha .pel-sheet-title{margin:0;overflow-wrap:anywhere}
 .ficha .pel-sheet-title::before{content:none}
@@ -77,28 +57,26 @@ button,input,select{font-family:var(--font)}
 .ficha-accion{grid-column:1/-1;display:grid;gap:var(--sp-2);text-align:center}
 .ficha-accion button{width:100%}
 .funciones{margin-bottom:var(--sp-5)}
-.funciones>.ficha:first-child{border-top:0;padding-top:var(--sp-3)}
-/* El nombre del festival ya separa: la primera obra no repite la línea. */
-.sec-hdr+.ficha{border-top:0}
 .ficha .pel-sheet-meta>.pv-btn-later{flex:none;align-self:flex-start;min-height:44px;margin-top:var(--sp-1);padding:0 var(--sp-5)}
 /* Confirmación de entrada en el pase: el mismo check en círculo verde del lector. */
 .confirmado{display:flex;align-items:center;gap:var(--sp-1);font-size:var(--t-base);font-weight:var(--w-bold);color:var(--green)}
 .confirmado .icono{width:16px;height:16px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--green);color:var(--black)}
 .confirmado .icono svg{width:10px;height:10px}
-/* Entrada por revisar: el reloj de la app, sin círculo ni verde, que dirían que ya está. */
-.por-confirmar{color:var(--white)}
-.por-confirmar .icono{background:none;color:var(--white)}
-.por-confirmar .icono svg{width:16px;height:16px}
 .con-corte{white-space:pre-line}
 /* Control antirobots: no ocupa lugar salvo que haya que tocar la casilla. */
 /* Cloudflare exige 300 de ancho: en pantallas de 320 se centra y usa parte del margen. */
 .control.a-la-vista{width:max(100%,300px);margin:0 0 var(--sp-3) calc((100% - max(100%,300px))/2);line-height:0}
-/* Cerrar sesión: al final del pase, separado de lo que se usa en la sala. */
-.salida{padding-top:var(--sp-5);border-top:1px solid var(--bdr-l)}
-.salida .auth-signout-btn{min-height:44px;margin-top:0}
+/* El pase: el QR en el medio y, al pie de la pantalla, la billetera. Con obras, el pie va después de ellas. */
+main:has(>.ag-view>.con-qr){display:flex;flex-direction:column;min-height:100dvh}
+main>.ag-view.visible:has(>.con-qr){display:flex;flex-direction:column;flex:1;padding-bottom:calc(var(--sp-5) + env(safe-area-inset-bottom))}
+.ag-view:not(:has(.ficha))>.con-qr{margin:auto 0}
+.pie-pase{display:grid;margin-top:auto;padding-top:var(--sp-6)}
+.pie-pase .auth-signout-btn,.mi-cuenta .auth-signout-btn{min-height:44px;margin-top:0}
+/* Un aviso no se pega a lo que sigue. */
+.auth-msg:not(:empty)+.texto{margin-top:var(--sp-3)}
 /* Afiches del almacén: el programa de cortos y el fotograma ocupan la misma caja que un afiche. */
-div.pel-sheet-poster,div.pv-poster-img{overflow:hidden}
-.pel-sheet-poster>svg,.pv-poster-img>svg{display:block;width:100%;height:100%}
+div:is(.pel-sheet-poster,.pv-poster-img,.hecho-afiche,.en-curso-afiche,.puerta-afiche,.primera-afiche){overflow:hidden}
+:is(.pel-sheet-poster,.pv-poster-img,.hecho-afiche,.en-curso-afiche,.puerta-afiche,.primera-afiche)>svg{display:block;width:100%;height:100%}
 /* Votar un programa, obra por obra: el título arriba y las filas de la app. */
 .programa .bloque{justify-items:start;text-align:left;padding:var(--sp-5) 0 var(--sp-3);gap:var(--sp-2)}
 .programa .bloque>*{margin:0}.programa .texto{font-size:var(--t-base)}.programa .pel-sheet-title{font-size:var(--t-lg);line-height:1.15;text-wrap:balance}.programa .pel-sheet-title::before{content:none}
@@ -116,7 +94,6 @@ html:has(.con-barra){scroll-padding:180px 0 100px}
 .paf-pill::after{inset:-13px -4px}.av-day-chip::after{inset:-11px -2px}
 .lugar-btn svg{width:11px;height:11px}
 .suggestion-add,.av-day-chip,.auth-sheet-body .auth-cancel{position:relative}
-.suggestion-add.pide{color:var(--amber);border-color:var(--amber-30)}
 .con-barra .main-nav-ico svg{width:20px;height:20px}
 .main-nav-tab .row-dot{position:absolute;top:var(--sp-2);left:calc(50% + var(--sp-3))}
 .dtab:focus-visible{outline-offset:-2px}
@@ -125,8 +102,7 @@ html:has(.con-barra){scroll-padding:180px 0 100px}
 .con-barra .sec-hdr{min-height:34px} /* lo que mide la banda de la app con su número; sin número, igual */
 .con-barra .sec-hdr+.bloque{padding-top:var(--sp-2)}
 .int-item{cursor:default}
-button.int-item{cursor:pointer;width:100%;background:none;border:0;border-bottom:1px solid var(--bdr-l);text-align:left;font-family:var(--font);min-height:44px}
-button.int-item:last-child{border-bottom:0}
+button.int-item{cursor:pointer;width:100%;background:none;border:0;text-align:left;font-family:var(--font);min-height:44px}
 .int-item svg.int-item-actions{width:16px;height:16px;color:var(--gray)}
 .int-item:not(:has(.int-item-poster)) .int-item-info{align-self:center}
 .int-item-info>:last-child{margin-bottom:0}
@@ -135,9 +111,8 @@ button.int-item:last-child{border-bottom:0}
 .int-item .ctx-aviso{margin-top:var(--sp-1)}
 .int-item .notice-badge{margin-right:0}
 .is-cancelled :is(img,svg){filter:grayscale(1)}.is-cancelled .int-item-meta{text-decoration:line-through}
-.acciones{display:flex;gap:var(--sp-3);padding:var(--sp-2) 0}
 .acta .mplan-prog-num{align-self:center;min-width:20px}
-.puntaje{align-self:center;flex:none;font-size:var(--t-md);font-weight:var(--w-bold);color:var(--amber);font-variant-numeric:tabular-nums}
+.puntaje{align-self:center;flex:none;font-size:var(--t-lg);font-weight:var(--w-bold);color:var(--white);font-variant-numeric:tabular-nums}
 .centro{justify-items:center;text-align:center}.centro .texto{max-width:300px;white-space:pre-line}
 /* Las opciones de la app son div; acá son botones, para que se usen también con teclado y lector de pantalla. */
 button.lugar-opt{width:100%;background-color:transparent;border:0;border-bottom:1px solid var(--bdr-l);text-align:left;font-family:var(--font)}
@@ -188,4 +163,104 @@ input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-b
 .auth-sheet .auth-cancel{min-height:44px}
 .int-item .abrir{all:unset;flex:1;min-width:0;display:flex;align-items:inherit;gap:inherit;cursor:pointer}
 .int-item .abrir:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:var(--r-md)}
-.sheet-handle-bar+.ficha{border-top:0;padding-top:var(--sp-2)}
+.sheet-handle-bar+.ficha{padding-top:var(--sp-2)}
+.pv-film-title,.pel-sheet-title{text-wrap:balance}
+/* Avisos: una sola forma para decir en qué va algo, en el QR y en la puerta. */
+.franja{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--sp-3);align-items:start;padding:var(--sp-3) var(--sp-4) var(--sp-3) var(--sp-3);background:var(--surf-3);border-radius:var(--r-md);text-align:left}
+.franja>.icono{color:var(--white-60);height:20px;align-items:center}.franja>.icono svg{width:20px;height:20px}
+.franja.amb>.icono{color:var(--amber)}.franja.red>.icono{color:var(--red)}
+.franja strong,.franja span{display:block}
+.franja strong{font-size:var(--t-base);font-weight:var(--w-bold);line-height:20px;color:var(--white)}
+.franja div>span{font-size:var(--t-base);line-height:20px;color:var(--white-60);text-wrap:pretty}
+.auth-msg{color:var(--red)}.auth-sheet-sub{color:var(--white-60);font-size:var(--t-base);white-space:pre-line}
+#pendientes{display:grid;gap:var(--sp-2);min-height:0}#pendientes:empty{display:none}.ag-view>#pendientes{margin:0 0 var(--sp-2)}#pendientes+.ficha{padding-top:var(--sp-4)}
+.ficha:not(.grande) .franja{margin-top:var(--sp-2)}
+/* El QR: grande hasta que se puede votar; ahí la obra pasa al frente y el QR queda fijo abajo. */
+.bloque.con-qr{gap:var(--sp-4);padding:var(--sp-4) 0 var(--sp-5);margin-bottom:0}
+.bloque.con-qr>.qr{max-width:none;width:280px;padding:var(--sp-5)}
+.guia{font-size:var(--t-base);text-align:center;text-wrap:balance}
+.bloque.votando{gap:0;margin:0}.bloque.votando>.franja{margin:var(--sp-2) 0}
+.ag-view:has(.heroe){padding-bottom:128px}
+.heroe.ficha.grande{margin:calc(-1*var(--sp-2)) calc(-1*var(--sp-4)) 0;padding:var(--sp-5) var(--sp-4);background:var(--luz)}
+.heroe.grande .pel-sheet-poster{width:var(--ancho);height:calc(var(--ancho)*1.5);--ancho:calc(var(--poster-lg-w)*1.5)}
+.heroe.grande .pel-sheet-title{font-size:calc(var(--t-lg) + var(--sp-1))}
+.heroe .ficha-accion{margin-top:var(--sp-2);gap:var(--sp-3)}
+.mi-qr{position:fixed;z-index:300;left:var(--sp-4);right:var(--sp-4);bottom:calc(max(env(safe-area-inset-bottom),20px));max-width:398px;margin:0 auto;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:var(--sp-3);padding:var(--sp-2) var(--sp-4) var(--sp-2) var(--sp-2);background:var(--surf-3);border:1px solid var(--bdr);border-radius:var(--r-lg);text-align:left;cursor:pointer;box-shadow:0 0 var(--sp-6) var(--sp-5) var(--bg)}
+.mi-qr .qr{width:56px;padding:var(--sp-1);border-radius:var(--r-sm);margin:0}
+.mi-qr strong,.mi-qr span span{display:block;line-height:20px}.mi-qr strong{font-size:var(--t-icon);color:var(--white);font-weight:var(--w-bold)}.mi-qr span span{font-size:var(--t-base);color:var(--white-60)}
+.mi-qr>.icono{color:var(--white-60);transform:rotate(-90deg)}.mi-qr>.icono svg{width:20px;height:20px}
+.qr-grande{padding-left:var(--sp-4);padding-right:var(--sp-4);display:grid;gap:var(--sp-4);text-align:center}.qr-grande>*{margin:0}.qr-grande .auth-sheet-title{font-size:var(--t-lg)}.qr-grande .auth-sheet-sub{margin-top:calc(-1*var(--sp-3))}.qr-grande .qr{padding:var(--sp-5)}.qr-grande .pv-btn-later{color:var(--white-60)}
+/* Votar: estrellas, email y voto guardado son la misma hoja, con la obra siempre a la vista. */
+.pv-rating-overlay{background:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.pv-rating-sheet,.hecho{overflow-y:auto}
+.pv-rating-sheet,.hilo .auth-sheet-inner{top:calc(56px + env(safe-area-inset-top));background:var(--luz),var(--surf-2)}
+.pv-rating-sheet .ctx-eyebrow{display:none}
+.pv-header,.hecho{display:flex;flex-direction:column;align-items:center;gap:var(--sp-4);padding:var(--sp-6) var(--sp-4) 0;text-align:center}
+/* En un teléfono bajo se achica el afiche, no los botones. */
+.pv-poster-wrap,.pv-poster-img,.hecho-afiche{--alto:min(calc(var(--poster-lg-h)*1.75),30vh);width:calc(var(--alto)*2/3);height:var(--alto)}
+.hecho-afiche{border-radius:var(--r-poster);object-fit:cover}
+.pv-rating-sheet .pv-film-title,.hecho .pv-film-title{font-size:var(--t-lg);margin:0 0 var(--sp-1)}
+.pv-rating-sheet .pv-context,.hecho .pv-context{font-size:var(--t-base);line-height:20px;color:var(--white-60)}
+.pv-question{padding:var(--sp-6) var(--sp-4) 0}.pv-question-text{font-size:var(--t-md)}.pv-question-hint{font-size:var(--t-base);line-height:20px}
+.pv-stars-area{padding:var(--sp-4)}
+.pv-stars-area .pv-star,.hecho .pv-star{width:56px;height:56px}.pv-stars-area .pv-star svg,.hecho .pv-star svg{width:44px;height:44px}.pv-stars-row{gap:0}
+:is(.pv-stars-area,.hecho) .pv-star svg[opacity]{opacity:.5}
+.pv-actions{margin-top:auto;padding:0 var(--sp-4) calc(var(--sp-4) + max(env(safe-area-inset-bottom),20px));flex-direction:column;width:100%;box-sizing:border-box}
+.pv-actions>*{flex:none!important;width:100%;min-height:48px;margin:0}.pv-actions .pv-btn-later{border-color:transparent;color:var(--white-60)}
+.hecho{position:fixed;inset:calc(56px + env(safe-area-inset-top)) 0 0;max-width:560px;margin:0 auto;background:var(--luz),var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;gap:0;box-sizing:border-box}
+.hecho-afiche{margin:var(--sp-4) 0}.hecho>.pv-question-text{margin:var(--sp-6) 0 0;line-height:24px;padding-bottom:20px}.hecho>.nota{padding:var(--sp-4) 0}.hecho>.con-corte{margin:0}.hecho .pv-actions{padding-left:0;padding-right:0}
+.auth-sheet.hilo{background:none}.hilo .auth-sheet-inner{position:fixed;left:0;right:0;bottom:0;max-height:none;max-width:560px;margin:0 auto;box-sizing:border-box;padding:var(--sp-5) var(--sp-4)}
+.en-curso{display:flex;gap:var(--sp-4);align-items:center;margin-bottom:var(--sp-5)}
+.en-curso-afiche{width:var(--poster-xs-w);height:var(--poster-xs-h);border-radius:var(--r-poster);object-fit:cover}
+.en-curso .dw-stars{gap:var(--sp-1);margin-top:var(--sp-1)}.en-curso .dw-stars svg{width:20px;height:20px}
+.hilo .auth-sheet-title{font-size:var(--t-lg);margin-bottom:var(--sp-1)}.hilo .auth-sheet-sub{margin-bottom:var(--sp-4)}.hilo .auth-email-inp{min-height:48px;background:var(--bg);border-color:var(--gray2)}.hilo .auth-email-inp::placeholder{color:var(--gray)}
+.hilo .texto{text-align:center;font-size:var(--t-caption);color:var(--white-60);margin:0}.hilo .auth-cancel{font-size:var(--t-base);margin-top:var(--sp-1)}
+/* La puerta: se lee de lejos y en una fila. Todo el cuadro cambia de color con cada lectura. */
+/* El encabezado mide distinto con cuenta y sin ella: la puerta ocupa lo que quede. */
+main:has(>.puerta){position:fixed;inset:0;max-width:560px;display:flex;flex-direction:column}main:has(>.puerta)>.topbar{flex:none}
+.puerta{flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto}.puerta>*{flex:none}
+.puerta-obra{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--sp-3);align-items:center;padding:var(--sp-2) var(--sp-4) var(--sp-3)}
+.puerta-afiche{width:48px;height:72px;border-radius:var(--r-poster);object-fit:cover}
+.puerta-obra .ficha-hora,.puerta-obra .ficha-sala{line-height:16px}
+#cuenta{margin:0;display:grid;justify-items:end;font-size:var(--t-caption);font-weight:var(--w-semi);color:var(--white-60);line-height:16px}
+#cuenta strong{font-size:var(--t-display);line-height:32px;font-weight:var(--w-display);color:var(--white);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* Encima de la cámara: el resultado no se mueve de su lugar. */
+.camara #pendientes{position:absolute;inset:var(--sp-3) var(--sp-4) auto}
+.puerta .camara{flex:1 0 200px}
+.mira{position:absolute;inset:0;margin:auto;width:min(248px,60%);aspect-ratio:1;max-height:80%;--c:var(--white);--l:28px;--g:3px;background:linear-gradient(var(--c) 0 0) 0 0/var(--l) var(--g),linear-gradient(var(--c) 0 0) 0 0/var(--g) var(--l),linear-gradient(var(--c) 0 0) 100% 0/var(--l) var(--g),linear-gradient(var(--c) 0 0) 100% 0/var(--g) var(--l),linear-gradient(var(--c) 0 0) 0 100%/var(--l) var(--g),linear-gradient(var(--c) 0 0) 0 100%/var(--g) var(--l),linear-gradient(var(--c) 0 0) 100% 100%/var(--l) var(--g),linear-gradient(var(--c) 0 0) 100% 100%/var(--g) var(--l);background-repeat:no-repeat}
+.puerta .lectura{height:216px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--sp-1);padding:0 var(--sp-4);background:var(--surf-2);transition:background var(--tr-fast)}
+.puerta .aviso{margin:0;text-wrap:balance}.puerta .pv-question-text{font-size:var(--t-lg);line-height:24px}.puerta .lectura .texto{font-size:var(--t-icon);line-height:24px;color:var(--white-60)}
+.sello .icono{color:var(--black)}.sello .icono,.sello .icono svg{width:72px;height:72px}
+.camara.ok+.lectura{background:var(--green)}.camara.ya+.lectura{background:var(--white)}.camara.raro+.lectura{background:var(--amber)}.camara.no+.lectura{background:var(--red)}
+.camara:is(.ok,.ya,.raro,.no)+.lectura .aviso{color:var(--black)}.camara:is(.ok,.ya,.raro,.no)+.lectura .pv-question-text{font-size:var(--t-display);line-height:32px;font-weight:var(--w-display);letter-spacing:-.02em}
+.puerta>.auth-signout-btn{margin:var(--sp-2) var(--sp-4) calc(max(env(safe-area-inset-bottom),20px));width:auto;min-height:48px;background:none;border-color:transparent}
+/* Las cifras de quien coordina. */
+.acciones{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-2);padding:var(--sp-2) 0}
+.acciones .suggestion-add{min-height:44px;font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white-60)}.acciones .suggestion-add.pide{background:var(--amber-cta);border-color:transparent;color:var(--black)}.acciones .suggestion-add::after{content:none}
+.int-item{padding:var(--sp-3) 0}.int-item .int-item-meta,.int-item-when,.int-item .ctx-aviso{font-size:var(--t-caption);line-height:16px}.ahora .int-item-title{font-size:var(--t-icon)}.int-item-name{text-wrap:balance}
+.cifra{font-size:var(--t-caption);color:var(--white-60);line-height:16px;font-variant-numeric:tabular-nums}
+.cifra strong{color:var(--white);font-weight:var(--w-display);letter-spacing:-.02em}
+.cifra.fin{align-self:center;text-align:right;min-width:48px}.cifra.fin strong{display:block;font-size:var(--t-lg);line-height:24px}
+.ahora .int-item-poster{width:var(--poster-lg-w);height:var(--poster-lg-h)}.ahora .cifra{display:flex;align-items:baseline;gap:var(--sp-2);margin-top:var(--sp-2)}.ahora .cifra strong{font-size:var(--t-display);line-height:32px}
+.aforo{height:var(--sp-1);border-radius:var(--r-pill);background:var(--bdr);margin-top:var(--sp-2);overflow:hidden}.aforo i{display:block;height:100%;border-radius:inherit;background:var(--amber)}
+.primera{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--sp-4);align-items:center;margin:calc(-1*var(--sp-2)) calc(-1*var(--sp-4)) 0;padding:var(--sp-5) var(--sp-4);background:var(--luz)}
+.primera-afiche{width:calc(var(--poster-lg-w)*1.25);height:calc(var(--poster-lg-h)*1.25);border-radius:var(--r-poster);object-fit:cover}
+.primera .pel-sheet-title{font-size:var(--t-lg);line-height:24px;margin:0 0 var(--sp-1)}.primera .pel-sheet-title::before{content:none}.primera .int-item-meta{font-size:var(--t-base);line-height:20px;color:var(--white-60);margin:0;white-space:normal}
+.primera-n .icono{color:var(--amber);margin-right:var(--sp-1)}.primera-n .icono svg{width:16px;height:16px}.primera-n{display:flex;align-items:center;margin-bottom:var(--sp-2);font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white-60)}
+.primera-nota{font-size:calc(var(--t-display) + var(--sp-3));line-height:48px;font-weight:var(--w-display);letter-spacing:-.03em;color:var(--amber);margin-top:var(--sp-3);font-variant-numeric:tabular-nums}
+.con-barra .accion.al-pie{position:fixed;z-index:900;left:0;right:0;bottom:calc(52px + max(env(safe-area-inset-bottom),20px));padding:var(--sp-5) var(--sp-4) var(--sp-4);background:linear-gradient(transparent,var(--bg) 24px)}
+.con-barra .ag-view:has(.al-pie){padding-bottom:176px}
+.pv-question-text{line-height:24px}.pv-question-hint{margin-top:0}.hecho .pv-film-title,.pv-rating-sheet .pv-film-title{line-height:24px}
+.heroe :is(.pel-sheet-metaline,.ficha-sala,.ficha-accion .texto),.mi-qr span span{color:var(--white-60)}
+.acta .mplan-prog-num{color:var(--gray)}
+.con-barra .seccion-btn{position:relative}.con-barra .seccion-btn::after{content:'';position:absolute;inset:-12px -4px}
+@media(min-width:768px){.primera{margin-left:calc(-1*var(--content-pad));margin-right:calc(-1*var(--content-pad));padding-left:var(--content-pad);padding-right:var(--content-pad)}.con-barra .accion.al-pie{position:sticky;bottom:0;padding:var(--sp-5) 0 var(--sp-4)}.con-barra .ag-view:has(.al-pie){padding-bottom:var(--sp-6)}}
+/* Teléfono bajo: se aprieta lo demás, y el botón y el resultado quedan siempre a la vista. */
+.puerta-obra .pv-film-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+@media(max-height:700px){.pv-poster-wrap,.pv-poster-img,.hecho-afiche{--alto:22vh}
+.pv-question{padding-top:var(--sp-4)}.pv-stars-area,.hecho>.nota{padding-top:var(--sp-2);padding-bottom:var(--sp-2)}.hecho>.pv-question-text{margin-top:var(--sp-3);padding-bottom:0}
+.pv-rating-sheet .pv-actions,.hecho .pv-actions{position:sticky;z-index:3;bottom:0;gap:0;background:var(--surf-2);padding-top:var(--sp-2);padding-bottom:max(env(safe-area-inset-bottom),var(--sp-2))}
+.puerta .lectura{height:176px}.sello .icono,.sello .icono svg{width:48px;height:48px}}
+@media(max-height:600px){.pv-poster-wrap,.pv-poster-img,.hecho-afiche{--alto:16vh}}
+.programa>.ficha-accion{margin-top:var(--sp-5)}
+@media(max-height:700px){.camara .franja div>span{display:none}}

@@ -14,7 +14,7 @@ const local = (t, tz) => { const p = Object.fromEntries(new Intl.DateTimeFormat(
 function mediodiaSiguiente(t, tz) { const d = new Date(local(t, tz)), meta = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() + 1, 12); let x = meta; for (let i = 0; i < 3; i++) x += meta - local(x, tz); return x; }
 class Modelo {
   constructor(n) {
-    Object.assign(this, structuredClone(n)); this.esc = new Map(); this.voto = new Map(); this.guardado = new Map(); this.corr = [];
+    Object.assign(this, structuredClone(n)); this.esc = new Map(); this.voto = new Map(); this.guardado = new Map(); this.corr = []; this.guardada = [false, false];
     for (const f of this.funciones) { f.cancelada = false; f.fest = this.obras[f.obra].fest; f.cierra = mediodiaSiguiente(f.inicio, this.fests[f.fest].tz); }
     for (const v of this.vols) v.activo = true;
   }
@@ -23,21 +23,21 @@ class Modelo {
   abre(f) { const x = this.funciones[f]; return x.inicio + Math.max(x.dur - 10, 20) * MIN; }
   cierraPara(p, f) { return Math.max(this.funciones[f].cierra, this.esc.get(`${p}|${f}`)?.reabre ?? 0); }
   acta_desde(k) {
-    const suyas = this.funciones.filter(f => f.fest === k), h = suyas.filter(f => !f.cancelada).map(f => f.cierra + 7 * HORA);
+    const suyas = this.funciones.filter(f => f.fest === k), tope = Math.max(...suyas.filter(f => !f.cancelada).map(f => f.cierra)) + 360 * HORA, h = suyas.map(f => Math.min(f.cierra, tope) + 7 * HORA); if (suyas.every(f => f.cancelada)) return null; // aplazado entero: no hay cierre
     for (const e of this.esc.values()) if (this.funciones[e.f].fest === k && e.reabre) h.push(e.reabre);
     return h.length ? Math.max(...h) : null;
   }
   cerrada(k, t) { const c = this.acta_desde(k); return c !== null && t >= c; }
   enHora(h, f) { const i = this.funciones[f].inicio; return h >= i - 30 * MIN && h <= i + 20 * MIN; }
-  escanear(t, v, p, f, h) {
-    const x = this.funciones[f], quien = this.vols[v], k = `${p}|${f}`, ya = this.esc.get(k);
+  escanear(t, v, p, f, h, demora) {
+    const x = this.funciones[f], quien = this.vols[v], k = `${p}|${f}`, ya = this.esc.get(k), tope = x.inicio + (demora ? 60 : 20) * MIN;
     if (quien.fest !== x.fest) return { estado: 'no', motivo: 'desconocido' };
     if (t > x.cierra + 6 * HORA) return { estado: 'no', motivo: 'tarde' };
-    const [estado, motivo] = this.pases[p].creado > x.inicio + 20 * MIN ? ['no', 'pase creado después de la entrada'] : x.cancelada ? ['no', 'función cancelada']
-      : !quien.activo ? [quien.funciones.includes(f) ? 'revisar' : 'fuera', 'voluntario dado de baja'] : !quien.funciones.includes(f) ? ['revisar', 'puerta no asignada'] : !this.enHora(h, f) || h > t + 2 * MIN ? ['revisar', 'fuera de horario'] : ['ok', null];
+    const [estado, motivo] = this.pases[p].creado > tope ? ['no', 'pase creado después de la entrada'] : x.cancelada ? ['no', 'función cancelada']
+      : !quien.activo ? [quien.funciones.includes(f) ? 'revisar' : 'fuera', 'voluntario dado de baja'] : !quien.funciones.includes(f) ? ['revisar', 'puerta no asignada'] : h < x.inicio - 30 * MIN || h > tope || h > t + 2 * MIN ? ['revisar', 'fuera de horario'] : ['ok', h > x.inicio + 20 * MIN ? 'empezó tarde' : null];
     // Retirado y en una función que nunca fue suya: se rechaza sin guardar nada.
     if (estado === 'fuera') return { estado: 'no', motivo };
-    const nuevo = { p, f, v, hora: h, recibido: t, estado, motivo, reabre: ya?.reabre ?? null, dec: false };
+    const nuevo = { p, f, v, hora: h, recibido: t, estado, motivo, reabre: Math.max(ya?.reabre ?? 0, estado !== 'no' && t > x.cierra - 6 * HORA ? x.cierra + 6 * HORA : 0) || null, dec: false };
     // Lo decidido y lo ya bueno no cambian; un escaneo bueno arregla uno dudoso, nunca al revés.
     if (ya && (ya.dec || ya.estado === 'ok' || estado !== 'ok')) {
       // «Tapado»: el escaneo bueno llega cuando una corrección ya había puesto ahí a la persona. Al deshacerla, esa entrada queda.
@@ -55,14 +55,18 @@ class Modelo {
     if (t < this.abre(f)) return error('cerrado_aun');
     if (t >= this.cierraPara(p, f)) return error('cerrado');
     if (e?.estado === 'no') return error('sin_entrada');
-    const entro = e?.estado === 'ok';
-    if (ya && ya.f !== f) { if (this.esc.get(`${p}|${ya.f}`)?.estado === 'ok') return error('ya_voto_obra'); if (!entro) return error('sin_entrada'); }
+    const entro = e?.estado === 'ok', duda = e?.estado === 'revisar';
+    // Una corrección movió su entrada: con la pantalla de antes no vota la obra equivocada.
+    if (!entro && !duda && this.corr.some(c => (c.de === f || c.a === f) && c.pases.some(q => q.p === p))) return error('corregida');
+    if (ya && ya.f !== f) { if (this.esc.get(`${p}|${ya.f}`)?.estado === 'ok') return error('ya_voto_obra'); if (!entro && !duda) return error('sin_entrada'); }
     this.voto.set(k, { p, f, n, t }); return { ok: true, pendiente: !entro };
   }
   // Pases que se corrigen: se queda el que por la hora solo puede ser de la primera, salvo que ninguno sea de la hora de la segunda.
   mueve(v, de, a) {
-    const l = [...this.esc.values()].filter(e => e.v === v && e.f === de && e.estado !== 'no'), alguno = l.some(e => this.enHora(e.hora, a));
-    return l.filter(e => !alguno || !(this.enHora(e.hora, de) && !this.enHora(e.hora, a)));
+    // Si alguien entró a esa función cuando ya había empezado tarde, su hora buena dura hasta una hora.
+    const i = this.funciones[a].inicio, larga = [...this.esc.values()].some(e => e.f === a && e.estado === 'ok' && e.motivo === 'empezó tarde'), alla = h => this.enHora(h, a) || larga && h >= i && h <= i + 60 * MIN;
+    const l = [...this.esc.values()].filter(e => e.v === v && e.f === de && e.estado !== 'no'), alguno = l.some(e => alla(e.hora)), aca = e => this.enHora(e.hora, de) || e.motivo === 'empezó tarde';
+    return l.filter(e => !alguno || !(aca(e) && !alla(e.hora)));
   }
   reasignar(t, k, v, de, a, desde, hasta) {
     const F = this.funciones, x = F[de], y = F[a];
@@ -111,11 +115,14 @@ class Modelo {
     if (this.funciones[f].fest !== k) return { error: 'no hay nada por revisar' };
     if (this.cerrada(k, t)) return { error: 'acta cerrada' };
     if (e?.estado !== 'revisar') return { error: 'no hay nada por revisar' };
-    e.estado = si ? 'ok' : 'no'; e.dec = true; return { ok: true };
+    e.estado = si ? 'ok' : 'no'; e.dec = true;
+    // El voto de esa obra que quedó en otra función sin entrada buena viene a esta.
+    const v = this.voto.get(`${p}|${this.funciones[f].obra}`); if (si && v && v.f !== f && !this.funciones[f].cancelada && this.esc.get(`${p}|${v.f}`)?.estado !== 'ok') v.f = f;
+    return { ok: true };
   }
   motivo(f) {
     const x = this.funciones[f], ok = this.entradas(f, 'ok').length, dudas = this.entradas(f, 'revisar').length;
-    return x.cancelada ? 'cancelada' : !ok && !dudas ? 'sin escaneos' : dudas ? 'escaneos por revisar' : null;
+    return x.cancelada ? 'cancelada' : ok ? null : dudas ? 'escaneos por revisar' : 'sin escaneos';
   }
   // Las cuentas van en fracciones exactas: ajustado = (suma + m·media)/(votos + m).
   acta(t, k) {
@@ -154,7 +161,7 @@ function noche(semilla) {
   const lotes = vols.map(() => []);
   const escaneo = (p, f) => {
     const x = modelo[f], suyos = vols.flatMap((v, i) => v.funciones.includes(f) ? [i] : []), v = suyos.length && si(.88) ? de(suyos) : si(.9) ? de(vols.flatMap((v, i) => v.fest === x.fest ? [i] : [])) : ent(0, vols.length - 1);
-    const h = x.inicio + (si(.8) ? ent(-30, 20) * MIN : si(.5) ? de([-30, 20]) * MIN + borde() : ent(-90, 120) * MIN), e = { p, f, h: si(.04) ? h + 3 * HORA : h };
+    const h = x.inicio + (si(.8) ? ent(-30, 20) * MIN : si(.5) ? de([-30, 20]) * MIN + borde() : ent(-90, 120) * MIN), e = { p, f, h: si(.04) ? h + 3 * HORA : h, ...h > x.inicio + 20 * MIN && si(.6) && { demora: true } };
     if (si(.25)) return void lotes[v].push(e);
     pon(si(.7) ? h + ent(0, 3) * MIN : si(.6) ? h - de([2 * MIN, 2 * MIN + 1]) : si(.5) ? x.cierra + 6 * HORA + borde() : h + ent(1, 20) * HORA, 'subir', { v, lista: [e] });
   };
@@ -203,7 +210,7 @@ async function correr(n) {
   };
   const acta = async k => { const a = await api.acta(K(k)); return !a.listo ? { listo: false } : { listo: true, m: a.m, minimo: a.minimo, obras: a.obras.map(o => [+o.obra.slice(5), o.votos, o.promedio, o.ajustado, o.puesto]), funciones: a.funciones.map(f => [num(f.funcion), f.escaneos, f.no_suma]).sort((x, y) => x[0] - y[0]) }; };
   const hacer = {
-    subir: async a => [(await api.subir(puertas[a.v].token, a.lista.map(e => ({ qr: qrs[e.p], funcion: F(e.f), hora: e.h })))).resultados, a.lista.map(e => M.escanear(a.t, a.v, e.p, e.f, e.h))],
+    subir: async a => [(await api.subir(puertas[a.v].token, a.lista.map(e => ({ qr: qrs[e.p], funcion: F(e.f), hora: e.h, demora: e.demora })))).resultados, a.lista.map(e => M.escanear(a.t, a.v, e.p, e.f, e.h, e.demora))],
     votar: async a => [await api.votar(api.boleta(P(a.p), F(a.f)), a.n), M.votar(a.t, a.p, a.f, a.n)],
     reasignar: async a => {
       const k = n.vols[a.v].fest, r = [await api.reasignar(K(k), puertas[a.v].id, F(a.de), F(a.a), a.desde, a.hasta), M.reasignar(a.t, k, a.v, a.de, a.a, a.desde, a.hasta)];
@@ -217,16 +224,17 @@ async function correr(n) {
     mirar: async a => {
       const b = [], m = [];
       for (const k of [0, 1]) {
+        if (M.cerrada(k, a.t) && M.funciones.every(f => f.fest !== k || a.t >= f.cierra + 7 * HORA) && [...M.voto.values()].some(v => M.funciones[v.f].fest === k)) M.guardada[k] = true;
         const c = await api.coordinador(K(k)), elegibles = new Map(c.corregibles.map(x => [`${x.voluntario}|${x.de}`, x])), movibles = [], suyas = M.funciones.map((_, i) => i).filter(i => M.funciones[i].fest === k), pares = [];
         for (let v = 0; v < n.vols.length; v++) for (const de of suyas) for (const z of suyas) if (de !== z && !M.funciones[z].cancelada && n.vols[v].fest === k) { const total = [...M.esc.values()].filter(e => e.v === v && e.f === de && e.estado !== 'no').length; if (total) pares.push([v, de, z, total, M.mueve(v, de, z).length]); }
         // Los destinos llegan solo para lo elegido.
         for (const x of elegibles.values()) movibles.push(...(await api.coordinador(K(k), { vol: x.voluntario, de: x.de })).corregibles.filter(y => y.a && y.voluntario === x.voluntario && y.de === x.de));
         b.push(c.funciones.map(f => [num(f.id), f.escaneos, f.por_revisar, f.motivo, +f.cierra]).sort((x, y) => x[0] - y[0]), c.revisar.length, movibles.map(x => [V(x.voluntario), num(x.de), num(x.a), x.total, x.pases]).sort((x, y) => x[0] - y[0] || x[1] - y[1] || x[2] - y[2]));
-        m.push(suyas.map(i => [i, M.entradas(i, 'ok').length, M.entradas(i, 'revisar').length, M.motivo(i), M.funciones[i].cierra]), suyas.reduce((s, i) => s + M.entradas(i, 'revisar').length, 0), pares);
+        m.push(suyas.map(i => [i, M.entradas(i, 'ok').length, M.entradas(i, 'revisar').length, M.motivo(i), M.funciones[i].cierra]), suyas.reduce((s, i) => s + (M.funciones[i].cancelada ? 0 : M.entradas(i, 'revisar').length), 0), pares);
       }
       for (let p = 0; p < n.pases.length; p++) {
         b.push((await api.verPase(P(p))).funciones.map(f => [num(f.id), f.estado, f.puntaje, f.en_otra, f.entrada]).sort((x, y) => x[0] - y[0]));
-        m.push([...M.esc.values()].filter(e => e.p === p && (e.estado !== 'no' || e.dec) && !M.funciones[e.f].cancelada).sort((x, y) => x.f - y.f).map(({ f, estado: entrada }) => { const v = M.voto.get(`${p}|${M.funciones[f].obra}`); return [f, a.t < M.abre(f) ? 'espera' : a.t < M.cierraPara(p, f) ? 'abierta' : 'cerrada', v?.n ?? null, !!v && v.f !== f && M.esc.get(`${p}|${v.f}`)?.estado === 'ok', entrada]; }));
+        m.push([...M.esc.values()].filter(e => e.p === p && (e.estado !== 'no' || (M.funciones[e.f].cancelada ? e.motivo === 'función cancelada' : e.dec))).sort((x, y) => x.f - y.f).map(({ f, estado: entrada }) => { const v = M.voto.get(`${p}|${M.funciones[f].obra}`); const buena = !!v && v.f !== f && M.esc.get(`${p}|${v.f}`)?.estado === 'ok'; return [f, M.funciones[f].cancelada ? 'cancelada' : a.t < M.abre(f) ? 'espera' : a.t < M.cierraPara(p, f) ? 'abierta' : 'cerrada', v && (v.f === f || buena) ? v.n : null, buena, entrada]; }));
       }
       return [b, m];
     },
@@ -239,7 +247,8 @@ async function correr(n) {
   const cierres = async () => {
     for (const k of [0, 1]) {
       const c = M.acta_desde(k); if (c === null) { reloj = T0 + 9e9; const d = difiere('Acta sin funciones', await acta(k), { listo: false }); if (d) return d; continue; }
-      for (reloj of [c - 1, c]) { const m = M.acta(reloj, k), d = difiere(`Acta del festival ${k}, ${hora(reloj)}`, await acta(k), m); if (d) return d;
+      // Si alguien ya miró el panel después del cierre, el acta quedó guardada: atrasar el reloj no la abre de nuevo.
+      for (reloj of [c - 1, c]) { const m = M.acta(M.guardada[k] ? c : reloj, k), d = difiere(`Acta del festival ${k}, ${hora(reloj)}`, await acta(k), m); if (d) return d;
         if (m.listo) for (const [x, y] of [['actas', 1], ['obras con puesto', m.obras.filter(o => o[4]).length], ['empates', m.obras.filter((o, i, l) => o[4] && l.some((z, j) => j !== i && z[4] === o[4])).length], ['funciones que no suman', m.funciones.filter(f => f[3]).length]]) cuenta[x] = (cuenta[x] ?? 0) + y; }
     }
     return null;

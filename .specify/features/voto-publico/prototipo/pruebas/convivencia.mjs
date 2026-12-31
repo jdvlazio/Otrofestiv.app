@@ -21,6 +21,8 @@ try {
   // Con un solo modo, la puerta lleva derecho.
   await p.goto(`${U}/equipo/`); await p.waitForURL(/lector\.html\?f=f$/); await p.getByRole('heading', { name: 'Hola, Vale' }).waitFor();
   await p.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/equipo/sw.js'), null, { timeout: 15000 });
+  // Al pasar de la app al equipo, la página se vuelve a abrir sola una vez: se espera a que termine.
+  await p.waitForTimeout(1500); await p.getByRole('heading', { name: 'Hola, Vale' }).waitFor();
   const antes = await cajas(p), delEquipo = antes.filter(x => x.startsWith('voto-')); assert.equal(delEquipo.length, 1); assert.ok(antes.length > 1, 'la app también tiene lo suyo');
   assert.ok(!(await p.evaluate(async () => { for (const n of await caches.keys()) if (!n.startsWith('voto-')) for (const r of await (await caches.open(n)).keys()) if (new URL(r.url).pathname.startsWith('/equipo/')) return true; return false; })), 'la app no guarda páginas del equipo');
   // Sale una versión nueva de la app mientras alguien escanea.

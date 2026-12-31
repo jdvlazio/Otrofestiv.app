@@ -11,12 +11,13 @@ const puerta = b => b.sesion ? { sesion: b.sesion, festival: b.festival } : b.to
 
 // humano: la comprobación de robots.mjs, o null. Un email mal escrito no la gasta: cada prueba sirve una sola vez.
 export const publicas = (api, humano) => ({
-  codigo: async (b, ip) => humano && normalizar(b.correo) && !await humano(b.robots) ? { error: 'robot' } : api.pedirCodigo(b.correo, ip), entrar: b => api.entrar(b.correo, b.codigo),
+  codigo: async (b, ip) => humano && normalizar(b.correo) && !await humano(b.robots) ? { error: 'robot' } : api.pedirCodigo(b.correo, ip), entrar: b => api.entrar(b.correo, b.codigo, b.sesion, b.nueva),
+  nuevo: (b, ip) => api.nuevo(ip),
   // «pase», «wallet» y «google» están en billetera.mjs.
-  salir: b => api.salir(b.sesion),
-  boleta: b => api.verBoleta(b.boleta), votar: b => api.votar(b.boleta, b.puntaje),
+  salir: b => api.salir(b.sesion), olvidar: b => api.olvidar(b.sesion),
+  boleta: b => api.verBoleta(b.boleta, b.sesion), votar: b => api.votar(b.boleta, b.puntaje, b.sesion),
   // Quien escanea llega con su enlace o con su cuenta.
-  lector: b => api.verLector(puerta(b)), escaneos: b => Array.isArray(b.lista) ? api.subir(puerta(b), b.lista) : { error: 'lista' },
+  lector: b => api.verLector(puerta(b), b.quedan), escaneos: b => Array.isArray(b.lista) ? api.subir(puerta(b), b.lista, b.quedan) : { error: 'lista' },
 });
 // El equipo: se cambia la sesión de Otrofestiv por una propia, y cada quien ve solo sus permisos.
 export const cuentas = api => ({ entrar: b => api.entrarEquipo(b.token), roles: b => api.rolesDe(b.sesion), salir: b => api.salirEquipo(b.sesion), olvidar: b => api.olvidarPersona(b.sesion) });
@@ -26,9 +27,9 @@ export const coordinacion = (api, { prueba, controles, url }) => ({
   ver: async (b, f) => {
     await api.ponerAlDia(f);
     const { ahora, ...d } = await api.coordinador(f, { prueba, controles, vol: String(b.vol ?? ''), de: String(b.de ?? '') }); d.publico = `${url}/`; const h = huella(d); if (b.huella === h) return { igual: true, ahora };
-    const programa = huella(d.funciones.map(({ escaneos, por_revisar, motivo, ...x }) => x)); if (b.programa !== programa) return { ahora, ...d, huella: h, programa };
+    const programa = huella(d.funciones.map(({ escaneos, por_revisar, motivo, confirmados, ...x }) => x)); if (b.programa !== programa) return { ahora, ...d, huella: h, programa };
     const { funciones, ...resto } = d;
-    return { ahora, ...resto, huella: h, programa, cuentas: Object.fromEntries(funciones.filter(x => x.escaneos || x.por_revisar).map(x => [x.id, [x.escaneos, x.por_revisar, x.motivo]])) };
+    return { ahora, ...resto, huella: h, programa, cuentas: Object.fromEntries(funciones.filter(x => x.escaneos || x.por_revisar).map(x => [x.id, [x.escaneos, x.por_revisar, x.motivo, x.confirmados]])) };
   },
   afiches: (b, f) => api.afiches(f),
   renovar: async (b, f) => { const v = await api.renovar(f, b.id); return v.error ? v : { enlace: `${url}/lector.html#${v.token}` }; },
@@ -39,7 +40,10 @@ export const coordinacion = (api, { prueba, controles, url }) => ({
   asignar: (b, f) => api.asignar(f, b.id, b.funcion, b.si),
   baja: (b, f) => api.baja(f, b.id),
   reasignar: (b, f) => api.reasignar(f, b.voluntario, b.de, b.a, b.desde, b.hasta), deshacer: (b, f) => api.deshacer(f, b.id),
-  resolver: (b, f) => api.resolver(f, b.pase, b.funcion, b.acepta === true),
+  // Quién decidió: solo si entró con su cuenta.
+  resolver: async (b, f) => api.resolver(f, b.pase, b.funcion, b.acepta === true, await api.quienEs(b.sesion, f)),
+  todas: async (b, f) => api.aceptarTodas(f, String(b.funcion ?? ''), b.vistas, await api.quienEs(b.sesion, f)),
+  sillas: (b, f) => api.ponerSillas(f, b.sala, b.sillas),
 });
 // Lo de Otrofestiv: sumar festivales y renovar sus claves. Quien la tiene puede entrar a cualquiera renovando su clave (deja afuera a la anterior y queda en el registro): solo la guarda Otrofestiv.
 export const generales = (api, { url }) => {

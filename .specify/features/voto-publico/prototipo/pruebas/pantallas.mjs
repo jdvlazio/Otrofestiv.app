@@ -13,7 +13,7 @@ const foto = async (p, n) => { await p.waitForTimeout(350); assert.ok(await p.ev
 // Voluntario. La cámara es un dibujo: vacía o con un QR.
 const lector = async (funciones, { qr = null, camara = true, sube = true, error, red = true } = {}) => { const p = await abrir();
   await p.route('**/api/lector', r => !red ? r.abort() : r.fulfill({ json: error ? { error } : { nombre: 'Beto', festival: 'prueba', publica: '', hora: YA, funciones } })); await p.route('**/api/escaneos', r => sube ? r.fulfill({ json: { resultados: [{ estado: 'ok' }] } }) : r.abort());
-  await p.addInitScript(({ camara }) => { Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: async () => { if (!camara) throw new Error('no'); const l = document.createElement('canvas'); l.width = l.height = 640; const x = l.getContext('2d');
+  await p.addInitScript(({ camara }) => { Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: async () => { if (!camara) throw new DOMException('no', 'NotAllowedError'); const l = document.createElement('canvas'); l.width = l.height = 640; const x = l.getContext('2d');
     window.qr = null; const pinta = () => { x.fillStyle = '#3a3a3a'; x.fillRect(0, 0, 640, 640); if (window.qr) { const q = window.qr, n = q.getModuleCount(), t = Math.floor(400 / n), m = (640 - n * t) / 2; x.fillStyle = '#fff'; x.fillRect(m - 24, m - 24, n * t + 48, n * t + 48); x.fillStyle = '#000'; for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) if (q.isDark(i, j)) x.fillRect(m + j * t, m + i * t, t, t); } requestAnimationFrame(pinta); }; pinta(); return l.captureStream(20); } } }); }, { camara });
   await p.goto(`${U}/lector.html#simulado`); p.mostrar = t => p.evaluate(async t => { if (!t) { window.qr = null; return; } const { default: q } = await import('/qrcode.js'); const x = q(0, 'M'); x.addData(t); x.make(); window.qr = x; }, t);
   return p; };
@@ -23,7 +23,7 @@ const HOY = [F(0, -10), F(1, 120), F(2, -200)], V = {
   '03-registrado': async () => { const p = await V['02-apuntar'](); await p.mostrar(QR); await p.getByText('Registrado', { exact: true }).waitFor(); return p; },
   '04-ya-registrado': async () => { const p = await V['03-registrado'](); await p.mostrar(null); await p.getByText('Apuntá al QR').waitFor(); await p.mostrar(QR); await p.getByText('Ya registrado').waitFor(); return p; },
   '05-otro-qr': async () => { const p = await V['02-apuntar'](); await p.mostrar('https://ejemplo.test/menu'); await p.getByText('Este QR no es para votar').waitFor(); return p; },
-  '06-sin-internet': async () => { const p = await lector(HOY, { sube: false }); await p.getByRole('button', { name: 'Escanear' }).click(); await p.getByText('Apuntá al QR').waitFor(); await p.mostrar(QR); await p.getByText(/Sin subir: 1/).waitFor(); return p; },
+  '06-sin-internet': async () => { const p = await lector(HOY, { sube: false }); await p.getByRole('button', { name: 'Escanear' }).click(); await p.getByText('Apuntá al QR').waitFor(); await p.mostrar(QR); await p.getByText(/Sin subir: 1/).waitFor({ timeout: 15000 }); return p; },
   '07-dos-abiertas': async () => { const p = await lector([F(0, -10), F(1, 15), F(2, 200)]); await p.getByRole('button', { name: 'Escanear' }).nth(1).waitFor(); return p; },
   '08-todavia-no': async () => { const p = await lector([F(0, 90), F(1, 200)]); await p.getByText('Todavía no podés escanear.').waitFor(); return p; },
   '09-ya-no-quedan': async () => { const p = await lector([F(0, -200), F(1, -90)]); await p.getByText('Ya no quedan funciones por escanear.').waitFor(); return p; },

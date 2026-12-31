@@ -36,7 +36,13 @@ jobs:
         run: node --no-warnings guardianes.mjs
       - name: Reglas
         working-directory: .specify/features/voto-publico/prototipo
-        run: node --test pruebas/dominio.test.mjs pruebas/almacen.test.mjs pruebas/reglas.test.mjs pruebas/festivales.test.mjs pruebas/equipo.test.mjs pruebas/aislamiento.test.mjs pruebas/azar.test.mjs
+        run: node --test pruebas/dominio.test.mjs pruebas/almacen.test.mjs pruebas/reglas.test.mjs pruebas/festivales.test.mjs pruebas/equipo.test.mjs pruebas/aislamiento.test.mjs pruebas/azar.test.mjs pruebas/confirmar.test.mjs pruebas/escenarios.test.mjs
+      # Con cada cambio de diseño de la app, las pantallas del voto se miran acá antes de fusionar.
+      - name: Navegador de prueba
+        run: npx playwright install --with-deps chromium
+      - name: Pantallas del voto
+        working-directory: .specify/features/voto-publico/prototipo
+        run: node pruebas/todo.mjs '--solo=ficha|pantallas|graves|escenarios.mjs'
       # Lo mismo que hace pages.yml: si acá no se arma, allá frenaría la publicación.
       - name: Páginas del equipo
         run: node .specify/features/voto-publico/prototipo/compilar.mjs --equipo https://ejemplo.test/voto "$(mktemp -d)"

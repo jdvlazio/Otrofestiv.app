@@ -1,6 +1,6 @@
 // El envío del código, con un Resend simulado: acá no sale ningún correo.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { correo, carta, recordatorio, cartaRecordatorio, inventado } from '../correo.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { base } from './motor.mjs';
+import { correo, carta, recordatorio, cartaRecordatorio, inventado, firmar, servicios } from '../correo.mjs'; import { llavesNuevas } from '../nucleo.mjs'; import { base } from './motor.mjs';
 const bien = { ok: true, status: 200 }, mal = (status, name) => ({ ok: false, status, json: async () => ({ name }) });
 const con = (...rs) => { const v = []; return { v, enviar: correo({ clave: 're_x', pausa: 1, plazo: 200, pedir: async (u, o) => { v.push({ u, ...o, b: JSON.parse(o.body) }); const r = rs[v.length - 1]; if (r instanceof Error) throw r; return r; } }) }; };
 test('sin clave no hay envío', () => assert.equal(correo({}), null));
@@ -28,4 +28,48 @@ test('el código que sale por correo no queda en la base; si falla, se borra y s
   va = false; assert.deepEqual(await m.pedirCodigo(' a@b.co '), { error: 'envio' }); assert.deepEqual(await m.entrar('a@b.co', v[0][1]), { error: 'codigo' });
   va = true; assert.deepEqual(await m.pedirCodigo('a@b.co'), { ok: true }); assert.equal(v[1][0], 'a@b.co'); assert.deepEqual(await textos('a@b.co'), ['Código por correo', 'Código por correo']);
   assert.equal((await m.pedirCodigo('a@b.co')).error, 'espera'); assert.equal(v.length, 2, 'un pedido rechazado no envía'); assert.ok((await m.entrar('a@b.co', v[1][1])).sesion);
+});
+
+// Varios servicios. Ninguno es de verdad: se mira qué se les pediría.
+const LISTA = servicios([{ tipo: 'brevo', clave: 'kb', dia: 2 }, { tipo: 'zepto', clave: 'kz', dia: 2 }, { tipo: 'amazon', clave: 'AK:sk', dia: 2 }, { tipo: 'resend', clave: 'kr', dia: 2 }]);
+const DE_QUIEN = u => ({ 'api.brevo.com': 'brevo', 'cpaas.zoho.com': 'zepto', 'email.us-east-1.amazonaws.com': 'amazon', 'api.resend.com': 'resend' })[new URL(u).host];
+const varios = (contesta, x = {}) => { const v = []; return { v, enviar: correo({ lista: LISTA, pausa: 1, plazo: 200, pedir: async (u, o) => { const s = DE_QUIEN(u); v.push({ s, h: o.headers, b: JSON.parse(o.body) }); return contesta(s); }, ...x }) }; };
+test('a cada servicio se le pide como él lo entiende, con la misma carta', async () => {
+  const { v, enviar } = varios(() => bien); for (const via of ['brevo', 'zepto', 'amazon', 'resend']) assert.equal(await enviar('a@b.co', '012345', async () => via), true); const [b, z, a, r] = v, c = carta('012345'), NOMBRE = 'Otrofestiv', DESDE = 'codigo@send.otrofestiv.app';
+  assert.equal(b.h['api-key'], 'kb'); assert.deepEqual(b.b, { sender: { name: NOMBRE, email: DESDE }, to: [{ email: 'a@b.co' }], subject: c.subject, htmlContent: c.html, textContent: c.text });
+  assert.equal(z.h.authorization, 'Zoho-enczapikey kz'); assert.deepEqual(z.b, { from: { address: DESDE, name: NOMBRE }, to: [{ email_address: { address: 'a@b.co' } }], subject: c.subject, htmlbody: c.html, textbody: c.text });
+  assert.match(a.h.authorization, /^AWS4-HMAC-SHA256 Credential=AK\/\d{8}\/us-east-1\/ses\/aws4_request, SignedHeaders=host;x-amz-date, Signature=[0-9a-f]{64}$/); assert.deepEqual(a.b.Destination, { ToAddresses: ['a@b.co'] }); assert.equal(a.b.Content.Simple.Body.Text.Data, c.text);
+  assert.equal(r.h.authorization, 'Bearer kr'); assert.ok(r.h['idempotency-key']);
+});
+test('la firma de Amazon da lo mismo que el ejemplo publicado por Amazon', () => {
+  const f = firmar({ id: 'AKIDEXAMPLE', secreto: 'wJalrXUtnFEMI/K7MDENG+bPxRfiCYEXAMPLEKEY', region: 'us-east-1', servicio: 'service', url: 'https://example.amazonaws.com/', metodo: 'GET', ahora: new Date('2015-08-30T12:36:00Z') });
+  assert.match(f.authorization, /Signature=5fa00fa31553b73ebf1942676e86291e8372ff2a2260956d9b8aae1d763fbf31$/);
+});
+test('un servicio mal escrito no arranca', () => { for (const l of [[], [{ tipo: 'otro', clave: 'x', dia: 1 }], [{ tipo: 'brevo', dia: 1 }], [{ tipo: 'brevo', clave: 'x' }], [{ tipo: 'amazon', clave: 'sin', dia: 1 }], [{ tipo: 'brevo', clave: 'x', dia: 1 }, { tipo: 'brevo', clave: 'y', dia: 1 }]]) assert.throws(() => servicios(l)); });
+const conCupos = async (enviar, x = {}, tope = null) => { let t = new Date('2027-03-10T12:00:00-05:00'); const m = await base({ llaves: llavesNuevas(), ahora: () => t, enviar, cupos: LISTA.map(({ via, dia }) => ({ via, dia: tope ?? dia })), limites: { redDia: 99, ...x } }); m.poner = s => { t = new Date(s); }; m.vias = async () => (await m.q('select via from voto.pedido order by id')).map(p => p.via); return m; };
+test('cada servicio llega a su tope del día y sigue el próximo; al otro día vuelve a empezar', async () => {
+  const { v, enviar } = varios(() => bien), m = await conCupos(enviar); for (let i = 0; i < 8; i++) assert.deepEqual(await m.pedirCodigo(`p${i}@b.co`), { ok: true }, `pedido ${i}`);
+  assert.deepEqual(v.map(x => x.s), ['brevo', 'brevo', 'zepto', 'zepto', 'amazon', 'amazon', 'resend', 'resend']); assert.equal((await m.pedirCodigo('uno@mas.co')).error, 'limite'); assert.equal(v.length, 8, 'pasado el total no sale ninguno');
+  m.poner('2027-03-10T19:01:00-05:00'); assert.ok((await m.pedirCodigo('uno@mas.co')).ok); assert.equal(v.at(-1).s, 'brevo');
+});
+test('si uno falla sale por el siguiente, y el que falló descansa; si solo queda ese, se prueba igual', async () => {
+  let t = 1e6, malos = ['brevo']; const { v, enviar } = varios(s => malos.includes(s) ? mal(400, 'not_enough_credits') : bien, { reloj: () => t }), m = await conCupos(enviar, {}, 9);
+  assert.ok((await m.pedirCodigo('a@b.co')).ok); assert.deepEqual(v.map(x => x.s), ['brevo', 'zepto']); assert.equal(v[0].b.subject, v[1].b.subject, 'el mismo código'); assert.deepEqual(await m.vias(), [['brevo', 'zepto']]);
+  assert.ok((await m.pedirCodigo('b@b.co')).ok); assert.deepEqual(v.slice(2).map(x => x.s), ['zepto']); malos = []; t += 3e5; assert.ok((await m.pedirCodigo('c@b.co')).ok); assert.equal(v.at(-1).s, 'brevo');
+  malos = ['brevo', 'zepto', 'amazon', 'resend']; const n = v.length; assert.deepEqual(await m.pedirCodigo('d@b.co'), { error: 'envio' }); assert.equal(v.length - n, 2, 'dos como mucho: nadie espera de más'); await m.pedirCodigo('e@b.co'); malos = []; assert.ok((await m.pedirCodigo('f@b.co')).ok, 'con todos descansando se prueba igual');
+});
+test('lo que ya salió hoy por Resend cuenta para Resend, aunque todavía no hubiera varios servicios', async () => {
+  const { enviar } = varios(() => bien), m = await conCupos(enviar); await m.q(`insert into voto.pedido(correo_norm,hora,sale) select 'x'||n||'@b.co','2027-03-10T11:00:00-05:00',n<3 from generate_series(1,4) n`);
+  const elige = async dia => (await m.q(`select voto.elegir_via(0,$1::text::jsonb,'{}','2027-03-10T12:00:00-05:00') x`, [JSON.stringify([{ via: 'resend', dia }, { via: 'brevo', dia: 9 }])]))[0].x;
+  assert.equal(await elige(2), 'brevo', 'los dos que salieron ya llenan a Resend; los que no salen no cuentan'); assert.equal(await elige(3), 'resend');
+});
+test('una dirección que rechazan no pone a descansar al servicio; una respuesta que no llega cuenta igual', async () => {
+  let como = () => mal(400, 'invalid_parameter'); const { v, enviar } = varios(s => como(s)), m = await conCupos(enviar, {}, 9); assert.equal((await m.pedirCodigo('a@b.co')).error, 'envio'); como = () => bien; assert.ok((await m.pedirCodigo('b@b.co')).ok); assert.equal(v.at(-1).s, 'brevo');
+  como = s => { if (s === 'brevo') throw new DOMException('x', 'TimeoutError'); return bien; }; assert.ok((await m.pedirCodigo('c@b.co')).ok); assert.deepEqual((await m.vias()).at(-1), ['brevo', 'zepto']);
+});
+test('si la base falla al elegir servicio, no queda un código que nunca salió', async () => {
+  const { v, enviar } = varios(() => bien), m = await conCupos(enviar); await m.q('alter function voto.elegir_via(bigint,jsonb,text[],timestamptz) rename to otra'); assert.deepEqual(await m.pedirCodigo('a@b.co'), { error: 'envio' }); assert.equal(v.length, 0); assert.deepEqual(await m.q('select 1 from voto.codigo'), []);
+});
+test('dos servicios caídos no pasan de lo que espera la página', async () => {
+  const { enviar } = varios(async () => { await new Promise(r => setTimeout(r, 150)); return mal(500); }, { pausa: 700, plazo: 200 }), t = Date.now(); assert.equal(await enviar('a@b.co', '012345', async sin => ['brevo', 'zepto'].find(x => !sin.includes(x)) ?? null), false); assert.ok(Date.now() - t < 600, String(Date.now() - t));
 });

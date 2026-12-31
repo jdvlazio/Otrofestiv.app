@@ -19,8 +19,8 @@ for (const s of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(s, () => process.exi
 const raiz = new URL('..', import.meta.url).pathname, T = fs.mkdtempSync(path.join(os.tmpdir(), 'voto-mut-'));
 const roturas = todas.filter((r, i) => { const [, n, de] = /^(\d)\/(\d)$/.exec(process.argv[2] ?? '') ?? []; return n ? i % de === n - 1 : r[0].includes(process.argv[2] ?? ''); });
 // Primero, sin romper nada: si algo ya falla, cualquier rotura parecería detectada.
-roturas.unshift(['sin romper nada', 'esquema.sql', '', '']);
-const correr = async ([nombre, archivo, de, a], i) => {
+roturas.unshift(['sin romper nada', 'esquema.sql', '', '', 'a-la-vez']);
+const correr = async ([nombre, archivo, de, a, otra], i) => {
   const d = path.join(T, `${i}`, 'a', 'b', 'c', 'prototipo'); fs.mkdirSync(d, { recursive: true });
   for (const x of ['src', 'festivals', 'package.json']) fs.symlinkSync(path.join(raiz, '../../../..', x), path.join(T, `${i}`, x)); // las reglas y los datos de la app
   for (const f of fs.readdirSync(raiz)) if (!['node_modules', '.local', 'salida'].includes(f)) fs.cpSync(path.join(raiz, f), path.join(d, f), { recursive: true });
@@ -29,7 +29,7 @@ const correr = async ([nombre, archivo, de, a], i) => {
   fs.writeFileSync(path.join(d, archivo), t.replace(de, () => a));
   // Alcanza con la primera que falle.
   for (let v = 0; libre() < LIBRE_MINIMO; v++) { if (v === 60) throw Error('no hay memoria libre suficiente: cerrá algo y volvé a correrla'); await espera(5000); }
-  const quien = await new Promise(r => { const env = { ...process.env, NOCHES: '40' }; delete env.NODE_TEST_CONTEXT; const h = spawn('node', ['--test', '--test-concurrency=1', '--test-reporter=tap', ...['dominio', 'almacen', 'reglas', 'festivales', 'equipo', 'azar'].map(x => `pruebas/${x}.test.mjs`).filter(x => fs.existsSync(path.join(d, x)))], { cwd: d, env, detached: true, stdio: ['ignore', 'pipe', 'ignore'] }); vivos.add(h.pid); let s = '';
+  const quien = await new Promise(r => { const env = { ...process.env, NOCHES: '40' }; delete env.NODE_TEST_CONTEXT; const h = spawn('node', ['--test', '--test-concurrency=1', '--test-reporter=tap', ...[...(otra ? [otra] : []), 'dominio', 'confirmar', 'escenarios', 'almacen', 'reglas', 'festivales', 'equipo', 'azar'].map(x => `pruebas/${x}.test.mjs`).filter(x => fs.existsSync(path.join(d, x)))], { cwd: d, env, detached: true, stdio: ['ignore', 'pipe', 'ignore'] }); vivos.add(h.pid); let s = '';
     h.stdout.on('data', x => { s += x; const m = /^\s*not ok \d+ - (.*)\n/m.exec(s); if (m) { r(m[1]); try { process.kill(-h.pid); } catch {} } }); h.on('exit', () => { vivos.delete(h.pid); r(null); }); });
   if (!de) return [nombre, quien && `ya falla «${quien}»`, 'nada'];
   return [nombre, quien ? null : 'NINGUNA PRUEBA LO NOTÓ', quien];

@@ -55,7 +55,7 @@ export const clase = emisor => ({ id: `${emisor}.voto`, textModulesData: [{ id: 
 export const objeto = (emisor, { pase, qr }) => ({
   id: `${emisor}.${crypto.createHash('sha256').update(pase).digest('hex').slice(0, 32)}`, classId: `${emisor}.voto`, genericType: 'GENERIC_ENTRY_TICKET', state: 'ACTIVE',
   hexBackgroundColor: '#0B0A08', logo: { sourceUri: { uri: 'https://otrofestiv.app/icon-512.png' }, contentDescription: texto('Otrofestiv') },
-  cardTitle: texto('Otrofestiv'), header: texto('Voto del público'), barcode: { type: 'QR_CODE', value: qr } });
+  cardTitle: texto('Otrofestiv'), header: texto('Voto del público'), barcode: { type: 'QR_CODE', value: qr, alternateText: '\u00a0' } }); // sin él, Google escribe el código entero bajo el QR
 
 export const firmar = (datos, llave) => { const c = `${b64({ alg: 'RS256', typ: 'JWT' })}.${b64(datos)}`; return `${c}.${crypto.sign('RSA-SHA256', Buffer.from(c), llave).toString('base64url')}`; };
 export const tarjetaGoogle = ({ iss, llave, emisor }, origen) => datos =>
@@ -64,13 +64,15 @@ export const tarjetaGoogle = ({ iss, llave, emisor }, origen) => datos =>
 // Las rutas. El iPhone abre una dirección aparte: lleva un vale cifrado que vence en dos minutos, nunca la sesión ni el pase a la vista.
 export function billetera({ api, secreto, apple, google, base = '' }) {
   const k = crypto.createHash('sha256').update(`billetera|${secreto}`).digest(), sesion = async (b, f) => { const p = await api.deSesion(b.sesion); return p ? f(p) : { error: 'sesion' }; };
+  // La tarjeta se guarda por años: solo con el email confirmado.
+  const conEmail = async (p, f) => (await datos(p)).correo ? f() : { error: 'confirmar' };
   const datos = async pase => { const { correo, qr } = await api.verPase(pase); return { pase, qr, correo }; };
   const vale = pase => { const iv = crypto.randomBytes(12), c = crypto.createCipheriv('aes-256-gcm', k, iv), x = Buffer.concat([c.update(`${Date.now() + 120000}|${pase}`), c.final()]); return Buffer.concat([iv, c.getAuthTag(), x]).toString('base64url'); };
   const abrir = v => { try { const b = Buffer.from(String(v), 'base64url'), d = crypto.createDecipheriv('aes-256-gcm', k, b.subarray(0, 12), { authTagLength: 16 }); d.setAuthTag(b.subarray(12, 28));
     const t = Buffer.concat([d.update(b.subarray(28)), d.final()]).toString(), i = t.indexOf('|'); return +t.slice(0, i) > Date.now() ? t.slice(i + 1) : null; } catch { return null; } };
   return {
-    rutas: { pase: b => sesion(b, async p => ({ ...await api.verPase(p), wallet: !!apple, google: !!google })),
-      wallet: b => sesion(b, p => apple ? { enlace: `${base}/pase.pkpass?v=${vale(p)}` } : { error: 'wallet' }), google: b => sesion(b, async p => google ? { enlace: await google(await datos(p)) } : { error: 'wallet' }) },
+    rutas: { pase: b => sesion(b, async p => ({ ...await api.verPase(p, { abiertas: b.abiertas === true }), wallet: !!apple, google: !!google })),
+      wallet: b => sesion(b, p => apple ? conEmail(p, () => ({ enlace: `${base}/pase.pkpass?v=${vale(p)}` })) : { error: 'wallet' }), google: b => sesion(b, p => google ? conEmail(p, async () => ({ enlace: await google(await datos(p)) })) : { error: 'wallet' }) },
     archivo: async v => { const p = apple && abrir(v); return p ? apple(await datos(p)) : null; },
   };
 }

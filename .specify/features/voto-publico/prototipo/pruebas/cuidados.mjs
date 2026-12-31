@@ -12,8 +12,8 @@ await p.route('**/api/coord/*', async r => {
 });
 const { B, ir, llenar, corregir } = coordina(p), toast = p.locator('.prio-toast'), cuantos = q => pedidos.filter(x => x === q).length, calma = () => p.waitForTimeout(900), foto = async n => fotos && p.screenshot({ path: `${fotos}/cuidado-${n}.png` }), hoja = p.locator('.auth-sheet-body'), campo = p.getByLabel('Nombre del colaborador'), soltar = () => p.evaluate(() => document.activeElement.blur());
 await p.goto(`${origen}/coordinador.html#simulado`); await B('Rechazar').waitFor();
-// Doble toque: resuelve uno solo.
-const caja = await B('Rechazar').boundingBox(), x = caja.x + 20, y = caja.y + 10; await p.touchscreen.tap(x, y); await p.waitForTimeout(250); await p.touchscreen.tap(x, y); await calma(); assert.equal(cuantos('resolver'), 1);
+// Doble toque: pregunta y no resuelve. Con el sí, resuelve uno solo.
+const caja = await B('Rechazar').boundingBox(), x = caja.x + 20, y = caja.y + 10; await p.touchscreen.tap(x, y); await p.waitForTimeout(250); await p.touchscreen.tap(x, y); await calma(); assert.equal(cuantos('resolver'), 0); await p.locator('.conflict-modal-btn.confirm').click(); await calma(); assert.equal(cuantos('resolver'), 1);
 // Lo escrito sobrevive a un dato nuevo, a cerrar la hoja y a tocar afuera, que cierra sin invitar.
 await ir('Equipo'); await llenar('Carla'); await soltar(); extra = 1; await p.waitForTimeout(10600); assert.equal(await campo.inputValue(), 'Carla'); await B('Cancelar').click(); await calma();
 await B('Invitar colaborador').click(); assert.equal(await campo.inputValue(), 'Carla'); await calma(); await p.touchscreen.tap(200, 60); await hoja.waitFor({ state: 'detached' }); assert.equal(cuantos('invitar'), 0); await B('Invitar colaborador').click();
