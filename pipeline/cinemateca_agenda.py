@@ -11,11 +11,17 @@ la página pesa más de 3 MB de HTML de depuración: ni leyéndola cabe en conte
 Qué hace: baja la agenda con curl y la reduce a una línea por evento
 (categoría · título · subtítulo · sala · primera función · enlace).
 
-FALLA (código 1) si no pudo bajar o si no reconoce ningún evento: una agenda
-vacía es un parser roto o una página cambiada, nunca «no hay nada».
+«Sin eventos» y «no entendí la página» son cosas distintas (31 dic 2026: tres
+sedes con la agenda en blanco dieron error cuatro corridas seguidas). Una sede sin
+eventos trae la cuadrícula llena de casillas vacías, todas con la misma forma: solo
+si TODAS la tienen se informa «sin eventos publicados» (código 0). FALLA (código 1)
+si no pudo bajar, si no hay casillas, si hay contenido pero ninguna película, o si
+una casilla con función no se pudo leer. Las exposiciones, talleres y charlas no se
+listan, pero se cuentan.
 
 Uso:  python3 pipeline/cinemateca_agenda.py [--sede 11] [--categoria festivales] [--json]
-      sedes: 11 Cinemateca · 80 Fontanar · 112 El Tunal (CEFE)
+      sedes (el menú del propio sitio): 11 Centro · 12 El Tunal ·
+      80 Fontanar del Río · 112 CEFE Chapinero
 """
 import argparse
 import html
@@ -25,6 +31,8 @@ import subprocess
 import sys
 
 URL = 'https://cinematecadebogota.gov.co/agenda/{}'
+SEDES = {'11': 'Centro', '12': 'El Tunal', '80': 'Fontanar del Río', '112': 'CEFE Chapinero'}
+RE_VACIA = re.compile(r'\s*<div class="views-field views-field-nothing"><span class="field-content">\s*</span></div>\s*</div>')
 RE_ITEM = re.compile(r'<div class="views-view-responsive-grid__item-inner">(.*?)(?=<div class="views-view-responsive-grid__item">|\Z)', re.S)
 
 
@@ -61,15 +69,37 @@ def eventos(pagina):
     return out
 
 
+def revisar(pagina, ev):
+    """(error, otros): por qué no se puede confiar en la lectura, y cuántas casillas no son de cine."""
+    casillas = [re.sub(r'<!--.*?-->', '', b, flags=re.S) for b in RE_ITEM.findall(pagina)]
+    llenas = [b for b in casillas if not RE_VACIA.match(b)]
+    if not casillas:
+        return 'no encontré la cuadrícula de eventos (¿cambió la página?)', 0
+    if llenas and not ev:
+        return f'hay {len(llenas)} casilla(s) con contenido y no reconocí ninguna película (¿cambió la página?)', 0
+    funciones = sum('funcion-fecha' in b for b in llenas)
+    if funciones > len(ev):
+        return f'{funciones} casillas con función y solo pude leer {len(ev)} (¿cambió la página?)', 0
+    return None, len(llenas) - len(ev)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--sede', default='11')
     ap.add_argument('--categoria', help='filtra por texto de la categoría (ej. festivales)')
     ap.add_argument('--json', action='store_true')
     a = ap.parse_args()
-    ev = eventos(bajar(a.sede))
+    sede = f"{a.sede} ({SEDES.get(a.sede, 'sede sin nombre conocido')})"
+    pagina = bajar(a.sede)
+    ev = eventos(pagina)
+    error, otros = revisar(pagina, ev)
+    if error:
+        sys.exit(f'✗ cinemateca: la agenda {sede} bajó, pero {error}')
     if not ev:
-        sys.exit(f'✗ cinemateca: la agenda {a.sede} bajó pero no reconocí ningún evento (¿cambió la página?)')
+        if a.json:
+            print('[]')
+        print(f'— agenda {sede}: sin eventos publicados (todas las casillas en blanco)', file=sys.stderr)
+        return
     total = len(ev)
     if a.categoria:
         ev = [e for e in ev if a.categoria.lower() in e['categoria'].lower()]
@@ -79,7 +109,8 @@ def main():
     for e in ev:
         print(' · '.join(x for x in (e['categoria'], e['titulo'], e['subtitulo'], e['sala'],
                                      f"{e['fecha']} {e['hora']}".strip(), e['url']) if x))
-    print(f'— agenda {a.sede}: {len(ev)} evento(s) mostrados de {total}', file=sys.stderr)
+    print(f'— agenda {sede}: {len(ev)} evento(s) mostrados de {total}'
+          f' · {otros} de exposiciones, talleres o charlas sin listar', file=sys.stderr)
 
 
 if __name__ == '__main__':
