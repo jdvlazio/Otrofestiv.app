@@ -16,8 +16,8 @@ android {
         targetSdk = 36
         // Play exige un versionCode distinto por formato: el del reloj vive en otro
         // rango que el del teléfono para que nunca choquen.
-        versionCode = 1_000_004
-        versionName = "1.0.3"
+        versionCode = 1_000_005
+        versionName = "1.0.4"
     }
     // Firma: la MISMA llave del teléfono (si no, el Data Layer no los conecta), leída
     // igual que en ~/Otrofestiv.app/android: keystore y alias de ~/.gradle/gradle.properties,
