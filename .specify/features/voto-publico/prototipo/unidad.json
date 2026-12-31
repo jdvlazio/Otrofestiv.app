@@ -120,9 +120,6 @@
  ".lugar-opt padding": [
   ".lugar-opt { padding:10px var(--sp-4) }"
  ],
- ".mplan-prog-num color": [
-  ".mplan-prog-num { color:var(--gray2) }"
- ],
  ".nav-tabs padding": [
   ".nav-tabs { padding:0 }"
  ],
