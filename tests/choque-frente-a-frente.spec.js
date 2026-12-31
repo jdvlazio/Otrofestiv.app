@@ -22,7 +22,10 @@ for (const w of [390, 360]) test(`CF1 — una contra una: lado a lado y a la mis
   const m = await medir(page);
   expect(m.cartas).toHaveLength(2);
   expect(Math.abs(m.afiches[0].y - m.afiches[1].y)).toBeLessThanOrEqual(1);
-  expect(m.afiches.map(a => Math.round(a.w))).toEqual([112, 112]);
+  // De margen a margen: el conjunto mide lo mismo que el botón, y no queda hueco a la derecha.
+  expect(Math.abs(m.afiches[1].d - m.cta.d)).toBeLessThanOrEqual(1);
+  expect(Math.abs(m.afiches[1].x - m.afiches[0].d - 16)).toBeLessThanOrEqual(1);
+  for (const a of m.afiches) expect(Math.abs((a.b - a.y) / a.w - 1.5)).toBeLessThan(.02);
   expect(m.cartas[1].x).toBeGreaterThan(m.cartas[0].d);
   expect(Math.abs(m.cartas[0].x - m.cta.x)).toBeLessThanOrEqual(1);
   expect(m.desborda).toBe(false);
@@ -37,4 +40,14 @@ test('CF2 — con dos obras enfrente va en lista, y al volver a una sola, frente
   expect(m.cartas[2].y).toBeGreaterThan(m.cartas[1].b);
   await abrir(page, 1);
   expect((await medir(page)).cartas[1].x).toBeGreaterThan(100);
+});
+for (const [w, h] of [[375, 667], [360, 640]]) test(`CF3 — en pantalla baja la hoja entera cabe y el par queda centrado (${w}×${h})`, async ({ page }) => {
+  await page.setViewportSize({ width: w, height: h });
+  await enterFestival(page, 'miradas2026', '2026-11-04T10:00:00-05:00');
+  await abrir(page, 1);
+  await page.waitForTimeout(500);
+  const m = await medir(page);
+  expect(m.sheet.y).toBeGreaterThanOrEqual(20);
+  expect(await page.evaluate(() => [...document.querySelectorAll('.conflict-when')].every(e => e.getBoundingClientRect().height < 20))).toBe(true);
+  expect(Math.abs(m.afiches[0].x - (w - m.afiches[1].d))).toBeLessThanOrEqual(1);
 });
