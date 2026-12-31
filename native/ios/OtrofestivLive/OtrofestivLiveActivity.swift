@@ -1,6 +1,6 @@
 // ── OtrofestivLiveActivity.swift — la tarjeta en vivo (fase 1, aprobada 28 sep 2026)
 // Pantalla bloqueada, Dynamic Island y, desde watchOS 11, el Smart Stack del reloj.
-// Identidad (mockup v2): fondo #0B0A08 con filo ámbar, Plus Jakarta Sans, póster con
+// Identidad (mockup v2): fondo #000000 con filo ámbar, Plus Jakarta Sans, póster con
 // el radio proporcional de la app, el ícono (anillo ámbar + F de cuadritos).
 // Información: SOLO lo que es cierto en todo momento — horas y sede fijas — y el
 // reloj del sistema para la cuenta y la barra (corren solos, sin la app).
@@ -11,9 +11,9 @@ import UIKit
 
 private enum Brand {
     static let amber = Color(red: 0.961, green: 0.620, blue: 0.043)   // #F59E0B
-    static let warm  = Color(red: 0.941, green: 0.929, blue: 0.910)   // #F0EDE8
-    static let bg    = Color(red: 0.043, green: 0.039, blue: 0.031)   // #0B0A08
-    static let sec   = Color(red: 0.941, green: 0.929, blue: 0.910).opacity(0.62)
+    static let warm  = Color(red: 0.953, green: 0.953, blue: 0.957)   // #F3F3F4
+    static let bg    = Color(red: 0, green: 0, blue: 0)   // #000000
+    static let sec   = Color(red: 0.953, green: 0.953, blue: 0.957).opacity(0.62)
     static func font(_ size: CGFloat, _ w: Int) -> Font {
         .custom(w >= 800 ? "PlusJakartaSans-ExtraBold" : w >= 700 ? "PlusJakartaSans-Bold" : "PlusJakartaSans-SemiBold", size: size)
     }

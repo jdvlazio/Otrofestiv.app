@@ -28,9 +28,9 @@ struct WebViewContainer: UIViewRepresentable {
     let conexion: Conexion
     func makeCoordinator() -> Coordinator { Coordinator(conexion) }
 
-    // Fondo del chrome nativo = --bg del web (#0A0A0A). Debe coincidir con el
+    // Fondo del chrome nativo = --bg del web (#000000). Debe coincidir con el
     // launch screen y el <html>/body del HTML para una transición sin flash.
-    static let bg = UIColor(red: 0.039, green: 0.039, blue: 0.039, alpha: 1)
+    static let bg = UIColor(red: 0, green: 0, blue: 0, alpha: 1)
 
     func makeUIView(context: Context) -> WKWebView {
         let config = WKWebViewConfiguration()
@@ -47,7 +47,7 @@ struct WebViewContainer: UIViewRepresentable {
         webView.uiDelegate = context.coordinator
         webView.navigationDelegate = context.coordinator   // ← pantalla «Sin conexión»
         // ── Fix del flash blanco (capa 2: el WKWebView nace OPACO y BLANCO) ──
-        // isOpaque=false + bg #0A0A0A hacen que la ventana del WebView sea oscura
+        // isOpaque=false + bg #000000 hacen que la ventana del WebView sea oscura
         // (no blanca) mientras otrofestiv.app carga — tras el launch screen, antes
         // del primer paint del HTML. El contenido (incluida la animación de entrada
         // del splash) se pinta directamente sobre este fondo oscuro, SIN esperar a
@@ -276,10 +276,10 @@ struct ContentView: View {
     @StateObject private var conexion = Conexion()
     var body: some View {
         ZStack {
-            // Capa oscura (#0A0A0A) detrás del WebView — defensiva: con
+            // Capa oscura (#000000) detrás del WebView — defensiva: con
             // isOpaque=false, cualquier pixel sin contenido del WebView deja ver
             // esta capa en vez del blanco por default de SwiftUI.
-            Color(red: 0.039, green: 0.039, blue: 0.039).ignoresSafeArea()
+            Color(red: 0, green: 0, blue: 0).ignoresSafeArea()
             WebViewContainer(conexion: conexion)
                 .ignoresSafeArea(.container, edges: .bottom)
             if conexion.sinRed { SinConexionView(conexion: conexion) }
