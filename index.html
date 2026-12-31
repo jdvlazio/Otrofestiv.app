@@ -127,7 +127,6 @@ window.sentryOnLoad = function() {
 .excl-city-sub{padding:var(--sp-2) 0 var(--sp-1)}
 /* Lo que no se puede agendar no grita: las filas van atenuadas. */
 .ag-excl-city .int-item{opacity:.7}
-.ag-excl-block .int-item{border-bottom:none;padding:var(--sp-3) 0}
 
 
 </style>
@@ -927,8 +926,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .suggestion-day-lbl{font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white)}
 /* Sugerencias = variante film-list-item (--plan-saved): hora protagonista
    DENTRO de .suggestion-info arriba del título; mismo núcleo canónico. */
-.suggestion-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-2) 0;border-bottom:1px solid var(--bdr-l);opacity:.9}
-.suggestion-item:last-child{border-bottom:none}
+.suggestion-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) 0;opacity:.9}
 .suggestion-item:hover{opacity:1}
 .suggestion-time{font-family:var(--font);font-size:var(--t-md);font-weight:var(--w-bold);color:var(--amber);letter-spacing:normal;margin-bottom:2px}
 .suggestion-info{flex:1;min-width:0}
@@ -1180,7 +1178,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 /* Banda de HORA — misma anatomía que la banda del sec-hdr (tono surf-2, ritmo sp-2/sp-4, tracking .1em; border-top retirado: cero divisores sueltos). La hora se queda ÁMBAR: es dato temporal — las horas son ámbar en toda la app. Sticky funcional intacto. */
 .plist-time-hdr{padding:var(--sp-2) var(--sp-4);font-size:var(--t-label);font-weight:var(--w-bold);color:var(--amber);letter-spacing:.1em;background:var(--surf-2);position:sticky;top:var(--sticky-top-lista,0px);z-index:2;flex-shrink:0}
 .plist-hdr-city{float:right;color:var(--gray);font-weight:var(--w-semi);letter-spacing:.2px}
-.plist-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-2) var(--sp-4);border-bottom:1px solid var(--bdr-l);cursor:pointer}
+.plist-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);cursor:pointer}
 .plist-item:active{background:var(--surf-2)}
 .plist-item{position:relative}
 .plist-item.in-plan{isolation:isolate}
@@ -2326,8 +2324,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 /* Saved items */
 /* .saved-day-lbl — estilos compartidos con .suggestion-day-lbl */
-.saved-item{display:flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l)}
-.saved-item:last-child{border-bottom:none}
+.saved-item{display:flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) 0}
 .saved-item.done{opacity:.5}
 .saved-time{font-family:var(--font);font-size:var(--t-md);color:var(--amber);letter-spacing:.5px;flex-shrink:0;min-width:40px}
 .saved-item.done .saved-time{color:var(--gray2)}
@@ -2776,7 +2773,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   .ag-fi-btn{padding:var(--sp-1) var(--sp-2)}
 
   /* Lista desktop — sin border entre items, hover como separador visual */
-  .plist-item{border-bottom:none}
   .plist-item:hover{background:var(--surf-2)}
 
   /* Toast — pegado al borde derecho del marco de 960px */
@@ -3366,7 +3362,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .filter-drop.hay-mas{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 22px),transparent)}
 
 /* ── BUSCADOR — arquitectura overlay ─────────────────────────────────────
-   El overlay cubre la pantalla desde el topbar hacia abajo.
+   El overlay cubre desde la fila del festival hacia abajo: tapa filtros y días,
+   que no limitan la búsqueda (busca en todo el festival; Juan, 30 dic 2026).
    El teclado ajusta su altura via visualViewport.
    La página detrás no se ve, no interfiere.                              */
 .hdr-search-icon{
@@ -3380,6 +3377,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   position:relative;
 ;touch-action:manipulation;position:relative}
 .hdr-search-icon::after{content:'';position:absolute;inset:-6px}.hdr-search-icon:active{color:var(--white)}
+body.buscando .hdr-search-icon{visibility:hidden} /* la lupa ya está en el campo */
 
 #search-overlay{
   position:fixed;
@@ -3396,7 +3394,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .search-bar{
   display:flex;align-items:center;
   gap:var(--sp-2);
-  padding:0 var(--sp-3);
+  padding:0 var(--sp-4);
   height:44px;
   flex-shrink:0;
 }
@@ -3422,7 +3420,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   font-size:var(--t-sm);font-weight:var(--w-semi);
   color:var(--gray);cursor:pointer;flex-shrink:0;
   background:none;border:none;font-family:var(--font);
-  padding:0 var(--sp-1);
+  padding:0 0 0 var(--sp-1);
   -webkit-tap-highlight-color:transparent;
 ;touch-action:manipulation}
 
@@ -3440,12 +3438,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   display:flex;align-items:center;
   gap:var(--sp-3);
   padding:var(--sp-3) var(--sp-4);
-  border-bottom:1px solid var(--bdr-l);
   cursor:pointer;
   -webkit-tap-highlight-color:transparent;
   transition:background var(--tr-base);
 }
-.search-item:last-child{border-bottom:none}
 .search-item:active{background:var(--surf-2)}
 .search-item-poster{
   width:38px;height:57px;
@@ -3489,8 +3485,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* ── INTERESES — vista lista ─────────────────────────────────────────────
    Reemplaza el grid de posters por lista de decisión con metadata
    completa: próxima función, conflicto, acciones inline.             */
-.int-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-2) 0;border-bottom:1px solid var(--bdr-l);cursor:pointer;transition:background var(--tr-base);-webkit-tap-highlight-color:transparent}
-.int-item:last-child{border-bottom:none}
+.int-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) 0;cursor:pointer;transition:background var(--tr-base);-webkit-tap-highlight-color:transparent}
 .int-item.gone{opacity:.4}
 .int-item-rating{display:inline-flex;align-items:center;font-size:var(--t-xs);font-weight:var(--w-bold);color:var(--amber)}
 .int-item-rating-empty{position:relative;width:fit-content;font-size:var(--t-sm);color:var(--gray);cursor:pointer}

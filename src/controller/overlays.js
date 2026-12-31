@@ -198,6 +198,12 @@ function _seccionLabel(sec){
 // Dónde estaba la lista al abrir el buscador: cerrarlo te devuelve ahí. Elegir un
 // lugar o un día NO (searchClose(false)): cambia la lista.
 let _searchDesde=null;
+// Bajo la fila del festival, no bajo todo el encabezado: los filtros y los días no
+// limitan la búsqueda, y verlos encima hacía creer que sí (Juan, 30 dic 2026).
+function _searchTop(){
+  const b=document.getElementById('hdr-fest-bar')?.getBoundingClientRect().bottom;
+  return b?Math.ceil(b):88;
+}
 export function searchOpen(){
   const overlay = document.getElementById('search-overlay');
   const inp = document.getElementById('search-input');
@@ -208,11 +214,10 @@ export function searchOpen(){
   }
   window.scrollTo({top:0, behavior:'instant'});
   // Posicionar ANTES de mostrar para evitar flash sin top
-  const tb = document.querySelector('.topbar');
-  const top = tb ? Math.ceil(tb.getBoundingClientRect().bottom) : 88;
-  overlay.style.top = top + 'px';
+  overlay.style.top = _searchTop() + 'px';
   overlay.style.bottom = '0';
   overlay.style.display = 'flex';
+  document.body.classList.add('buscando');
   requestAnimationFrame(()=>{
     overlay.style.opacity = '1';
     searchPositionOverlay();
@@ -225,6 +230,7 @@ export function searchOpen(){
 }
 
 export function searchClose(volver=true){
+  document.body.classList.remove('buscando');
   const overlay = document.getElementById('search-overlay');
   const inp = document.getElementById('search-input');
   const results = document.getElementById('search-results');
@@ -243,11 +249,9 @@ export function searchPositionOverlay(){
   const overlay = document.getElementById('search-overlay');
   const results = document.getElementById('search-results');
   if(!overlay || overlay.style.display==='none') return;
-  // Overlay: desde topbar hasta el borde inferior de la pantalla (bottom:0)
+  // Overlay: desde la fila del festival hasta el borde inferior de la pantalla (bottom:0)
   // El teclado es UI del sistema — siempre por encima, no interfiere con el overlay
-  const tb = document.querySelector('.topbar');
-  const top = tb ? Math.ceil(tb.getBoundingClientRect().bottom) : 88;
-  overlay.style.top = top + 'px';
+  overlay.style.top = _searchTop() + 'px';
   overlay.style.bottom = '0';
   overlay.style.height = 'auto';
   // Padding-bottom en resultados = altura del teclado para que nada quede oculto
