@@ -60,7 +60,8 @@ test('AL3 — Planear: sin punto suelto, y la sede de los resultados arranca con
     const a = e.querySelector('.dato-alerta').getBoundingClientRect(), o = e.firstElementChild.getBoundingClientRect(), c = e.getBoundingClientRect();
     return { baja: a.top >= o.bottom - 2, puntoOculto: a.left - c.left < 1 && getComputedStyle(e).clipPath.includes('14px') };
   });
-  expect(m).toEqual({ baja: true, puntoOculto: true });
+  // El «·» se ve solo si comparten renglón (desde la tanda 32 el titular va aparte y suelen caber).
+  expect(m.puntoOculto).toBe(m.baja);
   await page.locator('.av-calc-btn').first().click();
   await page.locator('#ag-result .saved-venue').first().waitFor();
   // Sin pin desde la tanda 27: el texto cae en la misma columna que el título.

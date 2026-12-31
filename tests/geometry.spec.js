@@ -133,6 +133,9 @@ test('G02 — el grupo de sesiones comparte eje y no le roba ancho a la sede', a
   const m = await page.evaluate(() => {
     activeVenue = 'all';
     const taller = FILMS.find(f => f.is_recurring);
+    // En una sola sede la sede va aparte (tanda 32): el ancho se mide donde sigue en la fila.
+    const ses = FILMS.filter(f => f.title === taller.title);
+    ses[ses.length - 1].venue = FILMS.find(f => f.venue && f.venue !== taller.venue).venue;
     openPelSheet(taller.title, taller);
     const g = document.querySelector('.blq');
     if (!g) return { err: 'no se dibujó el grupo' };

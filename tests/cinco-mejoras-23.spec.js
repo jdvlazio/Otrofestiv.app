@@ -57,7 +57,7 @@ test('CY4 · Lista del programa: sin punto colgado ni palabra sola', async ({ pa
   await page.evaluate(()=>openPelSheet(FILMS.find(f=>/^Competencia VR/.test(f.title)).title));
   const f=page.locator('.pel-sheet-corto-item').first();
   await expect(f.locator('.mplan-prog-dur .datos > span')).toHaveCount(2);
-  const r=await f.locator('.datos').evaluate(e=>{const [a,b]=e.children,p=b.querySelector('.datos-p').getBoundingClientRect(),c=e.getBoundingClientRect();
+  const r=await f.locator('.datos').evaluate(e=>{e.style.width='190px'; /* sin el número (tanda 32) suele caber: se fuerza el corte */ const [a,b]=e.children,p=b.querySelector('.datos-p').getBoundingClientRect(),c=e.getBoundingClientRect();
     return {parte:b.offsetTop>a.offsetTop, oculto:p.left<c.left+8}});
   expect(r.parte).toBe(true); expect(r.oculto).toBe(true);
   expect(await page.locator('.mplan-prog-title').first().evaluate(e=>getComputedStyle(e).textWrapStyle||getComputedStyle(e).textWrap)).toContain('balance');

@@ -1111,7 +1111,7 @@ export const _minFmt   = m   => {
 
 export const flagFmt   = fl  => fl||'';
 
-export function _mkCortoItemHtml(item, n, {cls='mplan-prog-item', section='', ratingEl=''}={}){
+export function _mkCortoItemHtml(item, {cls='mplan-prog-item', section='', ratingEl=''}={}){
   // Póster por la fuente única: en tamaño thumb el marco va SIN texto en la
   // banda (solo color de sección + still), como los thumbs editoriales de films
   // (_posterThumb). UN solo póster propio en todas las superficies.
@@ -1132,11 +1132,8 @@ export function _mkCortoItemHtml(item, n, {cls='mplan-prog-item', section='', ra
   return`<div class="${cls}" data-ct="${_dt}" data-cc="${_dc}" data-cd="${_dd}" data-cdir="${_dir}" data-cg="${_dg}" data-cs="${_ds}" data-cp="${_dp}" data-action="openCortoSheetFromEl">
     ${thumbHtml}
     <div style="flex:1;min-width:0">
-      <div class="row-baseline">
-        <span class="mplan-prog-num">${n+1}</span>
-        <span class="mplan-prog-title">${tituloCortes(item.title)}</span>
-      </div>
-      <div class="indent-nested mplan-prog-dur">${datosFila([item.country&&paisesEn(item.country,_lang),durFmt(item.duration)])}</div>
+      <div class="mplan-prog-title">${tituloCortes(item.title)}</div>
+      <div class="mplan-prog-dur">${datosFila([item.country&&paisesEn(item.country,_lang),durFmt(item.duration)])}</div>
     </div>
     ${ratingEl}
   </div>`;

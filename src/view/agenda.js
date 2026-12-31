@@ -250,7 +250,8 @@ export function renderAgenda(){
             ?(_ev?'pre_actividad_planear':'pre_obra_planear')
             :(_ev?'pre_actividades_planear':'pre_obras_planear');
           const _yaTxt=_ya?t(_nP?'pre_ya_en_plan':_ev?(_ya===1?'pre_actividad_ya':'pre_actividades_ya'):_ya===1?'pre_obra_ya':'pre_obras_ya',{n:_ya}):'';
-          const _obras=[_nP&&!_fresco?t(_clave,{n:_nP}):'',_yaTxt].filter(Boolean).join(' · ')+(_prio&&!_fresco?t('pre_con_prio',{m:_prio}):'')+(abiertas.length?` · ${t('pre_sin_hora_fija',{n:abiertas.length})}`:'');
+          const _tit=_nP&&!cachedResult?t(_clave,{n:_nP}):''; // antes de calcular es el titular; con resultado a la vista, el titular es el resultado
+          const _obras=[_nP&&!_fresco&&!_tit?t(_clave,{n:_nP}):'',_yaTxt].filter(Boolean).join(' · ')+(_prio&&!_fresco?t('pre_con_prio',{m:_prio}):'')+(abiertas.length?` · ${t('pre_sin_hora_fija',{n:abiertas.length})}`:'');
           // La alerta vive SOLO antes de calcular (auditoría 18 ago): es un
           // PRE-diagnóstico —«esto va a costar»— y sobrevivía al cálculo, en
           // ámbar y con ícono, justo encima del resultado. Ahí se leía como «tu
@@ -261,9 +262,8 @@ export function renderAgenda(){
           // «No incluidas» dice la suya.
           const _aviso=(_cr&&!cachedResult)?`<span class="dato-alerta">${ICONS.alert} ${_cr===1?t('pre_cruce'):t('pre_cruces',{n:_cr})}</span>`:'';
           if(_fresco&&!_obras) return '';
-          return`<div class="pre-resumen">
-            <div class="dato-linea"><span>${_obras.replace(/^ · /,'')}</span>${_aviso}</div>
-          </div>`;
+          const _resto=_obras.replace(/^ · /,'');
+          return`<div class="pre-resumen">${_tit?`<div class="pre-titular">${_tit}</div>`:''}${_resto||_aviso?`<div class="dato-linea">${_resto?`<span>${_resto}</span>`:''}${_aviso}</div>`:''}</div>`;
         })()}
         ${_conTitular?'':`<div class="av-calc-wrap">
           ${(()=>{
@@ -759,7 +759,7 @@ export function renderMiPlanCalendar(state){
             ?`<button class="icon-btn-circle ag-fi-btn seen" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-venue="${(s.venue||'').replace(/"/g,'&quot;')}" data-dur="${s.duration||''}" data-action="markWatchedFromPlan" data-stop="1" aria-label="${t('aria_quitar_vista')}">${ICONS.check}</button>`
             :`<button class="icon-btn-circle ag-fi-btn del" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="removeFromAgenda" data-stop="1" aria-label="${t('plan_sacar')}">${ICONS.x}</button>`}
         </div>
-      </div>${_expandedFilm===(s._title||'')+(s.day||'')+(s.time||'')?`<div class="film-alts">${renderFilmAlternatives(state,s._title,s.day,s.time)}</div>`:''}${(()=>{const _mf=FILMS.find(fi=>sameEntry(fi,s));if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length) return'';return`<div class="mplan-prog-list">${_mf.film_list.map((item,n)=>_mkCortoItemHtml(item,n,{section:_mf.section||'',ratingEl:filmRatings[item.title]?`<span class="corto-rating-stars">${starsText(filmRatings[item.title])}</span>`:''})).join('')}</div>`;})()}`;
+      </div>${_expandedFilm===(s._title||'')+(s.day||'')+(s.time||'')?`<div class="film-alts">${renderFilmAlternatives(state,s._title,s.day,s.time)}</div>`:''}${(()=>{const _mf=FILMS.find(fi=>sameEntry(fi,s));if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length) return'';return`<div class="mplan-prog-list">${_mf.film_list.map(item=>_mkCortoItemHtml(item,{section:_mf.section||'',ratingEl:filmRatings[item.title]?`<span class="corto-rating-stars">${starsText(filmRatings[item.title])}</span>`:''})).join('')}</div>`;})()}`;
     });
   }
   listHtml+='</div>';
@@ -1034,7 +1034,7 @@ export function renderContextualHeader(state, consensus){
             <div class="ctx-next-title">${tituloHTML(dt)}</div>
             ${badge}
           </div>
-          <div class="ctx-next-detail">${next._antes&&!isNow?`<s class="mp-late-orig">${next._antes}</s>`:''}${next.time} · ${vc.short}${sala(next)?' \u00b7 '+sala(next):''}</div>
+          <div class="ctx-next-detail">${datosFila([(next._antes&&!isNow?`<s class="mp-late-orig">${next._antes}</s>`:'')+next.time,vc.short,sala(next)])}</div>
         </div>
       </div>
       ${consensusHtml}${delayHtml}${warnHtml}
@@ -2110,7 +2110,7 @@ export function mkAgendaRow(s, mode='saved'){
   // (saved Y scenario). El handler toggleMplanProg opera por DOM sibling
   // (.saved-item → .mplan-prog-list) y no depende del contexto Mi Plan.
   const _progBtn=(()=>{const _mf=f;if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length)return'';return`<button class="row-xs mplan-prog-toggle" data-action="toggleMplanProg">${t('label_programa')} ${ICONS.chevronD}</button>`;})();
-  const _progList=(()=>{const _mf=f;if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length)return'';return`<div class="mplan-prog-list">${_mf.film_list.map((item,n)=>_mkCortoItemHtml(item,n,{section:_mf.section||''})).join('')}</div>`;})();
+  const _progList=(()=>{const _mf=f;if(!_mf||!_mf.is_cortos||!_mf.film_list||!_mf.film_list.length)return'';return`<div class="mplan-prog-list">${_mf.film_list.map(item=>_mkCortoItemHtml(item,{section:_mf.section||''})).join('')}</div>`;})();
   // Layout: en Planear (scenario) la hora vive ARRIBA del título dentro de .saved-info
   // (jerarquía vertical: hora → título → venue). En Mi Plan (saved) la hora sigue como
   // columna lateral (layout familiar para usuarios del plan guardado).
