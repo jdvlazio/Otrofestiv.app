@@ -19,6 +19,11 @@ set -e
 cd "$(git rev-parse --show-toplevel)"
 
 git config core.hooksPath .githooks
+# Una copia de trabajo puede traer su propia ruta, apuntando a la carpeta principal: usaba
+# el candado atrasado de allá y no el de su rama (31 dic 2026).
+if [ "$(git config --type=bool extensions.worktreeConfig)" = true ] && git config --worktree core.hooksPath >/dev/null; then
+  git config --worktree core.hooksPath .githooks
+fi
 echo "✓ hooks activos      → .githooks/ (pre-commit, pre-push)"
 
 git config merge.bump.name   "build number: se resuelve solo, el contenido no"

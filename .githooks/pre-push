@@ -59,5 +59,16 @@ if command -v node >/dev/null 2>&1; then
   # 4. los tests unitarios de dominio
   salida=$(node --test tests/unit/*.test.js 2>&1) || _frenar 'tests unitarios' "$(printf '%s\n' "$salida" | grep -E "^not ok|^# fail" | head -15)"
 fi
-printf '\033[32m✓ candado: validate.py, validate-festivals y unit en verde\033[0m\n' >&2
+# 5. Los guardianes del voto (31 dic 2026). El voto usa los estilos y textos de la app:
+# un cambio de diseño lo rompía y se veía recién en GitHub, con correo de falla.
+_voto=.specify/features/voto-publico/prototipo
+if command -v node >/dev/null 2>&1 && [ -f "$_voto/guardianes.mjs" ] && git rev-parse -q --verify origin/main >/dev/null \
+   && ! git diff --quiet origin/main...HEAD -- src index.html festivals "$_voto"; then
+  if [ -d "$_voto/node_modules" ]; then
+    salida=$(cd "$_voto" && node --no-warnings guardianes.mjs 2>&1) || _frenar 'guardianes del voto' "$(printf '%s\n' "$salida" | grep -v '^bien')"
+  else
+    printf '  aviso: guardianes del voto sin correr (npm ci en %s)\n' "$_voto" >&2
+  fi
+fi
+printf '\033[32m✓ candado: validate.py, validate-festivals, unit y voto en verde\033[0m\n' >&2
 exit 0

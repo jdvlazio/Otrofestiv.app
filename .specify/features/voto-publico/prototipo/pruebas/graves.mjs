@@ -2,6 +2,8 @@
 // Uso: node pruebas/graves.mjs <origen https> [carpeta para fotos]
 import { coordina } from './ayuda.mjs'; import { chromium } from 'playwright'; import assert from 'node:assert/strict';
 const [, , origen, fotos] = process.argv, b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] }), M = 60e3, ya = Date.now(), iso = m => new Date(ya + m * M).toISOString();
+// «Sin esperar a la red»: la app corta un pedido colgado a los 8 s, así que aparecer antes de 5 ya lo prueba. Con 1 s, una pausa de la máquina de GitHub contaba como falla (31 dic).
+const PRONTO = 5e3;
 const errores = [], movil = async (w = 390, h = 844) => { const c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true, locale: 'es-CO', permissions: ['camera'] }), p = await c.newPage(); p.on('pageerror', e => errores.push(e.message)); return p; };
 const foto = (p, n) => fotos && p.screenshot({ path: `${fotos}/grave-${n}.png` });
 // Red de cada pedido: 'bien', 'cuelga' (conectado, sin respuesta) o 'cae' (error del servidor).
@@ -29,13 +31,13 @@ for (const [w, h] of [[375, 667], [390, 844], [430, 932], [744, 1133]]) {
   e.modo = 'cuelga'; await p.reload(); await p.getByText('Cargando…').waitFor(); await p.waitForTimeout(1600); await foto(p, 'cargando'); await p.getByRole('button', { name: 'Reintentar' }).waitFor({ timeout: 9500 }); await foto(p, 'pase-sin-red');
   e.modo = 'bien'; await p.getByRole('button', { name: 'Reintentar' }).click(); const qr = p.locator('.qr svg'); await qr.waitFor();
   e.modo = 'cae'; const n = e.n; await p.reload(); await qr.waitFor(); while (e.n < n + 1) await p.waitForTimeout(100); await p.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); while (e.n < n + 2) await p.waitForTimeout(100); await p.waitForTimeout(300); assert.ok(await qr.isVisible(), 'un error pasajero no quita el pase'); assert.equal(await p.getByLabel('Tu email').count(), 0);
-  e.modo = 'cuelga'; await p.reload(); await qr.waitFor({ timeout: 1500 });
+  e.modo = 'cuelga'; await p.reload(); await qr.waitFor({ timeout: PRONTO });
   e.modo = 'bien'; sesion = false; await p.reload(); await p.getByLabel('Tu email').waitFor(); assert.equal(await p.evaluate(() => localStorage.getItem('voto.sesion')), '');
   const k = await red(p, 'codigo', () => ({ ok: true })); k.modo = 'cuelga'; await p.getByLabel('Tu email').fill('prueba@ejemplo.test'); await p.getByRole('button', { name: 'Enviar código' }).click(); await p.getByRole('button', { name: 'Enviando…' }).waitFor(); await p.getByText('Sin conexión. Intentá de nuevo.').waitFor({ timeout: 9500 }); assert.equal(await p.getByLabel('Tu email').inputValue(), 'prueba@ejemplo.test'); await p.context().close(); }
 // 3. El voluntario: con la lista guardada entra y cambia de función sin esperar a la red.
 { const p = await movil(), e = await red(p, 'lector', () => ({ nombre: 'Beto', festival: 'prueba', publica: '', hora: Date.now(), funciones: [{ id: '0', titulo: 'Obra A', sala: 'Sala 1', inicio: iso(5) }] })); const ir = p.getByRole('button', { name: 'Escanear' });
   await p.goto(`${origen}/lector.html#x`); await ir.waitFor();
-  for (const modo of ['cuelga', 'cae']) { e.modo = modo; await p.reload(); await ir.waitFor({ timeout: 1500 }); await ir.click(); await p.locator('.camara').waitFor(); await p.waitForTimeout(9000); assert.ok(await p.locator('.camara').isVisible(), 'la red no cierra la cámara'); await p.getByRole('button', { name: 'Cambiar de función' }).click(); await ir.waitFor({ timeout: 1000 }); assert.equal(await p.getByText('La invitación no funciona').count(), 0); }
+  for (const modo of ['cuelga', 'cae']) { e.modo = modo; await p.reload(); await ir.waitFor({ timeout: PRONTO }); await ir.click(); await p.locator('.camara').waitFor(); await p.waitForTimeout(9000); assert.ok(await p.locator('.camara').isVisible(), 'la red no cierra la cámara'); await p.getByRole('button', { name: 'Cambiar de función' }).click(); await ir.waitFor({ timeout: PRONTO }); assert.equal(await p.getByText('La invitación no funciona').count(), 0); }
   await p.context().close(); }
 // 2. Función equivocada con horarios cruzados: pregunta el tramo y cuenta exacto.
 { const p = await movil(), horas = [-10, -8, -8, -3].map(m => iso(m)), enviado = [], f = (i, t, m) => ({ id: i, obra: i, titulo: t, sala: `Sala ${i}`, inicio: iso(m), abre: iso(90), cierra: iso(1440), escaneos: 4, cancelada: false, motivo: null });

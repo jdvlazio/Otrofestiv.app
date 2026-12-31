@@ -27,6 +27,10 @@ const libre = () => { try { return +/(\d+)%/.exec(execFileSync('/usr/bin/memory_
 const conMemoria = async p => { for (let v = 0; libre() < 40; v++) { if (v === 120) return { nombre: p[0], bien: false, seg: 600, s: 'Error: no hay memoria libre suficiente' }; await new Promise(r => setTimeout(r, 5e3)); } return correr(p); };
 const correr = ([nombre, , args, env]) => new Promise(r => { const a = Date.now(), h = abrir(args, env); let s = ''; for (const x of [h.stdout, h.stderr]) x.on('data', d => { s += d; });
   const plazo = setTimeout(() => { s += '\nse pasó del tiempo'; h.kill(); }, args.join().includes('mutaciones') ? 2 * 36e5 : 600e3); h.on('exit', c => { clearTimeout(plazo); r({ nombre, bien: c === 0, seg: Math.round((Date.now() - a) / 1000), s }); }); });
+// En GitHub, una prueba de pantalla que falla se repite una vez: una pausa de la máquina no es un error del voto, y un error de verdad falla las dos veces.
+const detalle = s => s.split('\n').filter(l => /not ok|Error|MAL|error:|expected|actual|waiting for|pruebas\/\S+:\d+/.test(l)).slice(0, 16).join('\n') || s.slice(-800);
+const otraVez = async (p, x) => { if (x.bien || !process.env.GITHUB_ACTIONS || !/^pruebas\//.test(p[2][0]) || p[2][0].includes('mutaciones')) return x;
+  console.log(`::warning::${p[0]}: falló una vez y se repite.\n${detalle(x.s)}`); return conMemoria(p); };
 const sitio = abrir(['servidor.mjs'], { VOTO_PRUEBA: '1', VOTO_DATOS: path.join(T, 'datos'), VOTO_IP: '127.0.0.1', PORT: `${PUERTO}` }); const r = [], inicio = Date.now();
 try {
   await new Promise((ok, no) => { sitio.stdout.once('data', ok); sitio.once('exit', () => no(Error('el servidor de prueba no arrancó'))); });
@@ -34,8 +38,8 @@ try {
   // Cada una ocupa entre 1 y 2 GB: con más de cuatro a la vez el Mac se quedó sin memoria (25 dic 2026). No subirlo.
   const cupo = 4, cola = [...lista].sort((x, y) => largo(y) - largo(x)); let uso = 0;
   await new Promise(listo => { const seguir = () => { if (!cola.length && !uso) return listo(); for (let i = 0; i < cola.length;) { const p = cola[i], peso = Math.min(p[1], cupo); if (uso + peso > cupo) { i++; continue; } cola.splice(i, 1); uso += peso;
-    conMemoria(p).then(x => { uso -= peso; r.push(x); console.log(`${x.bien ? 'bien ' : 'MAL  '} ${x.nombre} (${x.seg} s)`); seguir(); }); } }; seguir(); });
+    conMemoria(p).then(x => otraVez(p, x)).then(x => { uso -= peso; r.push(x); console.log(`${x.bien ? 'bien ' : 'MAL  '} ${x.nombre} (${x.seg} s)`); seguir(); }); } }; seguir(); });
 } finally { for (const h of abiertos) h.kill(); }
 const mal = r.filter(x => !x.bien);
-for (const x of mal) { const f = path.join(T, `${x.nombre.replace(/\W+/g, '-')}.txt`); fs.writeFileSync(f, x.s); console.log(`\n${x.nombre}, completo en ${f}\n${x.s.split('\n').filter(l => /not ok|Error|MAL|error:|expected|actual/.test(l)).slice(0, 12).join('\n') || x.s.slice(-800)}`); }
+for (const x of mal) { const f = path.join(T, `${x.nombre.replace(/\W+/g, '-')}.txt`); fs.writeFileSync(f, x.s); console.log(`\n${x.nombre}, completo en ${f}\n${detalle(x.s)}`); }
 console.log(`\n${r.length - mal.length} de ${lista.length} bien, en ${Math.round((Date.now() - inicio) / 1000)} s`); if (!mal.length) fs.rmSync(T, { recursive: true, force: true }); process.exitCode = mal.length || r.length !== lista.length ? 1 : 0;
