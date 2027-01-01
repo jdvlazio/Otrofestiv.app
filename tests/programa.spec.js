@@ -301,7 +301,7 @@ test('T49 — multiciudad: cada card del modo por días dice su ciudad', async (
   const r = await page.evaluate(() => {
     const items = [...document.querySelectorAll('.plist-item')];
     const n = x => ` ${x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ')} `;
-    const ciudades = festivalCities(FILMS).map(c => n(c.name));
+    const ciudades = [...new Set(Object.values(FESTIVAL_CONFIG.cinemancia2025.venues).map(v => v.city).filter(Boolean))].map(n);
     // La dice el nombre de la sede («Comfama Bello») o va aparte; nunca falta (1 ene 2027).
     return { items: items.length, conCiudad: items.filter(i => i.querySelector('.plist-city') || ciudades.some(c => n(i.querySelector('.plist-meta').textContent).includes(c))).length };
   });
