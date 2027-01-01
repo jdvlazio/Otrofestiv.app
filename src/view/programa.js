@@ -12,7 +12,7 @@
 
 import { FESTIVAL_CONFIG, SECTION_ORDER_LIST, _DEFAULT_FEST_ID } from '../config.js';
 import { datosFila, seccionFila, ICONS, _buildPosterV16, _secLabel, _secLabelFull, _sectionColor, escXML, makeProgramPoster, parseProgramTitle, tituloFrase } from './components.js';
-import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, ventanaDias, durFmt, emptyState, getFilmPoster, getFilmPosterUntitled, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, venueCity, programParts, isCitySel, venueSelLabel,
+import { _dayChips, _getItemPoster, _metaBadges, _plistPosterHtml, _programaStack, ventanaDias, durFmt, emptyState, getFilmPoster, getFilmPosterUntitled, isNowShowing, isQaOnlyNow, posterParts, sala, vcfg, venueMatches, secMatches, ciudadAparte, venueCity, programParts, isCitySel, venueSelLabel,
  tituloCortes, tituloHTML, abiertaLabel } from './helpers.js';
 import { festivalEnded, porHora, simTodayStr, toMin, simNow } from '../domain/time.js';
 import { screeningPassed, abiertaVigente } from '../domain/film.js';
@@ -237,7 +237,7 @@ function renderProgramaListHTML(state){
         <div class="plist-info">
           <div class="plist-title"><span class="plist-title-txt">${tituloHTML(dt,nowDot?'&nbsp;'+nowDot:'')}</span></div>
           ${(()=>{const _mb=noticeBadge+_metaBadges(f);return _mb||qaDot?`<div class="plist-badges">${_mb}${qaDot}</div>`:'';})()}
-          <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${datosFila([f.duration&&!f.info&&durFmt(f.duration),f.info&&`<span class="plist-abierta">${abiertaLabel(f,true)}</span>`,vc.short,sala(f),!_ciudadDia&&venueCity(f.venue)&&`<span class="plist-city">${venueCity(f.venue)}</span>`])}</div>
+          <div class="plist-meta" style="${f._cancelled?'text-decoration:line-through':''}">${datosFila([f.duration&&!f.info&&durFmt(f.duration),f.info&&`<span class="plist-abierta">${abiertaLabel(f,true)}</span>`,vc.short,sala(f),!_ciudadDia&&ciudadAparte(f.venue)&&`<span class="plist-city">${ciudadAparte(f.venue)}</span>`])}</div>
           ${noticeNote||`<div class="plist-sec">${seccionFila(f)}</div>`}
         </div>
         <div class="plist-heart${inWL?'':' empty'}" data-title="${f.title.replace(/"/g,'&quot;')}" data-action="toggleWLFromList" data-stop="1">${inWL?ICONS.heartFill:ICONS.heart}</div>

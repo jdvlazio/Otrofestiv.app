@@ -1736,7 +1736,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .salir-bar i{background:var(--white)}.salir-bar s{background:var(--red)}
 .mp-salida{display:inline-flex;align-items:center;margin-left:var(--sp-1);font-size:var(--t-xs);font-weight:var(--w-bold,700);color:var(--white);background:var(--surf-2);border:none;border-radius:var(--r-pill);padding:1px var(--sp-2);cursor:pointer;font-family:var(--font)}
 .mplan-wk-tail{position:absolute;left:5px;width:40%;background:var(--surf-2);pointer-events:none}
-.conflict-btn-keep{width:100%;background:none;border:1px solid transparent;border-radius:var(--r-pill);color:var(--white);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:0 var(--sp-btn);cursor:pointer}
+.conflict-btn-keep{width:100%;background:none;border:1px solid transparent;border-radius:var(--r-pill);color:var(--white);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:0 var(--sp-btn);cursor:pointer}
 .conflict-btn-cancel{width:100%} /* anatomía: regla CANCEL canónica */
 
 .prio-limit-overlay{position:fixed;inset:0;background:var(--overlay-blur-75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
@@ -1863,8 +1863,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    Medido pixel a pixel: 45,42,38 → 32,30,27 (= interior). Va en esta declaración y no
    en la regla base porque el atajo `background:` resetea background-origin. */
 .pel-sheet-action-btn.act-prio{background:var(--amber-cta-soft) border-box;border-color:var(--amber-30);color:var(--amber)}
-.pel-sheet-action-btn.btn-primary{background:var(--amber-cta);border-color:var(--amber);color:var(--black);font-size:var(--t-sm);padding:13px 4px}
-.pel-sheet-action-btn.btn-secondary{background:var(--surf-cta) border-box;border-color:transparent;color:rgba(255,255,255,.5);font-size:var(--t-sm);padding:13px 4px}
+.pel-sheet-action-btn.btn-primary{background:var(--amber-cta);border-color:var(--amber);color:var(--black);padding:13px 4px}
+.pel-sheet-action-btn.btn-secondary{background:var(--surf-cta) border-box;border-color:transparent;color:rgba(255,255,255,.5);padding:13px 4px}
 /* Los tres CTAs miden IGUAL. No con align-items:stretch —eso taparía la causa—
    sino igualando el icono: el corazón viene de ICONS a 14 y marcador/estrella a 13,
    con el mismo padding, así que el primario medía 42px y los secundarios 41 en la
@@ -1884,7 +1884,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 .pel-sheet-lb{display:inline-flex;align-items:center;gap:6px;margin-top:var(--sp-4);text-decoration:none}
 .pel-sheet-lb-text{font-size:var(--t-sm)}
-.pel-sheet-remove-plan{width:100%;margin-top:var(--sp-2);background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-caption);font-weight:var(--w-semi);padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1)}
+.pel-sheet-remove-plan{width:100%;margin-top:var(--sp-2);background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1)}
 .pel-sheet-corto-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-2) 0;border-bottom:1px solid var(--bdr-l);cursor:pointer;transition:background var(--tr-base);border-radius:var(--r-sm);margin:0 -6px;padding-left:6px;padding-right:6px}
 .pel-sheet-corto-item:last-child{border-bottom:none}
 
@@ -2149,7 +2149,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .dw-media{width:6.5px;overflow:hidden} /* media estrella: la mitad izquierda */
 /* checkin-opt / checkin-result — el panel de ALTERNATIVAS y su acción (vivos:
    comparten prefijo con el checkin de confirmación, que sí murió el 18 ago). */
-.checkin-result-btn{flex:1;padding:var(--sp-2);border-radius:var(--r-md);border:none;font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);cursor:pointer;touch-action:manipulation;transition:opacity var(--tr-base)}
+.checkin-result-btn{flex:1;padding:var(--sp-2);border-radius:var(--r-md);border:none;font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);cursor:pointer;touch-action:manipulation;transition:opacity var(--tr-base)}
 .checkin-result-btn.secondary{background:var(--card-b);color:var(--gray)}
 .checkin-opt{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-bottom:1px solid var(--bdr-l);cursor:pointer;transition:background var(--tr-base);touch-action:manipulation}
 .checkin-opt:active{background:var(--card-b)}

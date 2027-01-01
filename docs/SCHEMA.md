@@ -194,6 +194,8 @@ ambas automáticas (sin flags ni cambios de pipeline):
   devuelve '' si coincide con la del festival, para no repetirla en los de una
   sola ciudad). Sin esto, en FICDEH había que abrir la ficha para saber si una
   función era alcanzable.
+  Se escribe UNA vez: si el nombre de la sede ya la trae («Cinemateca de Bogotá»),
+  `ciudadAparte` no la repite. Para decidir se usa siempre `venueCity`.
 - **Conflicto entre ciudades** — `screensConflictReason` devuelve `kind:'ciudad'`
   con el nombre y **sin minutos**: `travelMins` usa velocidad urbana y a escala
   intermunicipal se equivoca 3× (Bogotá→Ibagué: estima 13 h, son ~4). Se dice el

@@ -6,7 +6,7 @@
 
 import { FILM_CATEGORY_LABEL, FILM_CATEGORY_ORDER, SECTION_ORDER_LIST } from '../config.js';
 import { ICONS, _secLabelFull, _secDosCol, parseProgramTitle, SEC_GRATIS, SEC_QA, SEC_FILTRO_EMOJI } from '../view/components.js';
-import { _afiche, emptyState, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, venueCity, isToday, abiertaLabel, tituloCortes } from '../view/helpers.js';
+import { _afiche, emptyState, vcfg, venueMatches, isCitySel, festivalCities, filterCity, SEDE_SEP, dayLabelLong, dayLabel, secMatches, sala, ciudadAparte, isToday, abiertaLabel, tituloCortes } from '../view/helpers.js';
 import { storage } from '../storage/storage.js';
 import { _quitarVelo, _renderProgramaContent, lugarClose, lugarOutside, render } from '../view/programa.js';
 import { t } from '../i18n/i18n.js';
@@ -343,7 +343,7 @@ function _siguiente(f,funciones){
 function _proxima(s){
   if(!s||festivalEnded()) return '';
   if(typeof s==='string') return t(s==='paso'?'ya_paso':'notice_cancelada');
-  const lugar=[s.venue?vcfg(s.venue).short||s.venue:'',venueCity(s.venue)].filter(Boolean).join(' · ');
+  const lugar=[s.venue?vcfg(s.venue).short||s.venue:'',ciudadAparte(s.venue)].filter(Boolean).join(' · ');
   return [isToday(s.day)?t('bar_hoy'):dayLabel(s.day),s.info?abiertaLabel(s):s.time,lugar].filter(Boolean).join(' · ');
 }
 const _cuando=s=>(FESTIVAL_DATES[s.day]||s.day)+' '+s.time.padStart(5,'0');
