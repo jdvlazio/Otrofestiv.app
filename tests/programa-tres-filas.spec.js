@@ -15,7 +15,7 @@ const medir = page => page.evaluate(() => {
   const q = s => { const b = document.querySelector(s).getBoundingClientRect(); return { x: b.left, y: (b.top + b.bottom) / 2, der: b.right }; };
   const dias = [...document.querySelectorAll('.dtab')].filter(e => e.dataset.day !== 'all' && e.checkVisibility());
   const x = dias.map(e => e.getBoundingClientRect()).map(b => (b.left + b.right) / 2);
-  return { pill: q('.hdr-fest-pill'), sec: q('#seccion-btn'), vista: q('.view-toggle-btn'), lupa: q('#hdr-search-icon'), logo: q('.topbar .hdr-wordmark'), lang: q('.lang-toggle'),
+  return { pill: q('.hdr-fest-pill'), sec: q('#seccion-btn'), vista: q('.view-toggle-btn'), lupa: q('#hdr-search-icon'), logo: q('.topbar .hdr-wordmark'), cuenta: q('#auth-btn'),
     todo: (() => { const r = document.createRange(); r.selectNodeContents(document.querySelector('.dtab[data-day="all"]')); return r.getBoundingClientRect().left; })(),
     dias: q('.dtab.on').y, pasos: x.slice(1).map((v, i) => Math.round((v - x[i]) * 10) / 10),
     caben: dias.every(e => { const s = e.querySelector('.dtab-date'), r = document.createRange(); r.selectNodeContents(s); return r.getBoundingClientRect().width <= e.clientWidth - 4; }),

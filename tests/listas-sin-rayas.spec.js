@@ -55,12 +55,12 @@ test('LR3 · parado en un día, encuentra lo de otros días', async ({ page }) =
   await expect(page.locator('#search-results .search-item-title').first()).toContainText(otra.split(' ')[0]);
 });
 
-test('LR4 · con el buscador abierto, el menú de idioma se ve entero', async ({ page }) => {
+test('LR4 · con el buscador abierto, la Cuenta tapa la lista y el idioma se toca', async ({ page }) => {
   await enterFestival(page, 'biff2026', AHORA);
   await page.click('#hdr-search-icon');
   await page.waitForFunction(() => document.getElementById('search-overlay').style.opacity==='1');
-  await page.click('#lang-trigger');
-  await page.waitForTimeout(300);
+  await page.click('#auth-btn');
+  await page.waitForTimeout(600);
   const tapadas = await page.evaluate(() => [...document.querySelectorAll('.lang-opt')].filter(e=>e.offsetParent).filter(e => {
     const r=e.getBoundingClientRect(); return !document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('.lang-opt');
   }).length);
