@@ -3,7 +3,7 @@
 // elegida (19 nov 2026, Juan). Al Este no es simultáneo: Medellín 18–22 nov y
 // Bogotá 25–29. Elegida una ciudad, los días de la otra se ocultan y el día
 // activo nunca queda en un día oculto. Dueños: diasDeCiudad (helpers.js) y
-// _syncDiasCiudad/_hoyManana (pipeline.js).
+// _syncDiasCiudad (pipeline.js).
 const { test, expect } = require('@playwright/test');
 const { enterFestival } = require('./helpers');
 
@@ -15,8 +15,8 @@ const tira = () => {
   const tabs = [...document.querySelectorAll('#dtabs .dtab')].filter(t => t.dataset.day !== 'all');
   const visibles = tabs.filter(t => getComputedStyle(t).display !== 'none').map(t => t.dataset.day);
   const on = document.querySelector('#dtabs .dtab.on');
-  const pildoras = ['hoy', 'manana'].filter(m => document.getElementById('pmode-' + m)?.classList.contains('on'));
-  return { visibles, activeDay, pildoras, onVisible: !!on && getComputedStyle(on).display !== 'none' };
+  const hoy = visibles.filter(d => /^hoy$/i.test(document.querySelector(`#dtabs .dtab[data-day="${d}"] .dtab-date`).textContent));
+  return { visibles, activeDay, hoy, onVisible: !!on && getComputedStyle(on).display !== 'none' };
 };
 
 test('DC1 — elegir ciudad oculta los días de la otra; «Todas» los muestra', async ({ page }) => {
@@ -41,8 +41,9 @@ test('DC1 — elegir ciudad oculta los días de la otra; «Todas» los muestra',
   }
   // El 19 con Bogotá elegida: Bogotá no empezó → su primer día, el 25.
   expect(r.bog.activeDay, 'Bogotá antes de empezar → su primer día').toBe('2026-11-25');
-  // El 25 no es ni hoy ni mañana: ninguna píldora se enciende sobre él.
-  expect(r.bog.pildoras, 'sin «Hoy»/«Mañana» encendidos sobre el 25').toEqual([]);
+  // Hoy es el 19: no está en la tira de Bogotá y nadie más lo dice.
+  expect(r.bog.hoy, 'sin «Hoy» en la tira de Bogotá').toEqual([]);
+  expect(r.med.hoy).toEqual(['2026-11-19']);
 });
 
 test('DC2 — elegir una ciudad que ya terminó con el día de hoy puesto lleva a «Todo»', async ({ page }) => {
@@ -59,22 +60,19 @@ test('DC2 — elegir una ciudad que ya terminó con el día de hoy puesto lleva 
   expect(r.visibles).toEqual(MED);
 });
 
-test('DC3 — «Mañana» en el último día de la ciudad no salta a un día ajeno', async ({ page }) => {
+test('DC3 — en el último día de la ciudad, la tira termina en «Hoy»', async ({ page }) => {
   await enterFestival(page, 'aleste2026', '2026-11-22T10:00:00-05:00');
   const r = await page.evaluate(async ({ tiraSrc }) => {
     const w = ms => new Promise(res => setTimeout(res, ms));
     const tira = eval(tiraSrc);
     const C = await import('/src/controller/handlers.js');
     C.citySheetPick('Medellín'); await w(300);
-    C.setProgramaMode('manana'); await w(300);
-    const pill = document.getElementById('pmode-manana');
-    return { ...tira(), pillOn: !!pill && pill.classList.contains('on') };
+    return tira();
   }, { tiraSrc: tira.toString() });
-  expect(MED, '«Mañana» queda dentro de Medellín').toContain(r.activeDay);
+  expect(r.visibles).toEqual(MED);
+  expect(r.hoy, '«Hoy» es el último de Medellín').toEqual(['2026-11-22']);
+  expect(MED, 'el día elegido queda dentro de Medellín').toContain(r.activeDay);
   expect(r.onVisible, 'y su pestaña se ve').toBe(true);
-  // Píldora y botón usan el MISMO cálculo (_hoyManana): la píldora «Mañana»
-  // queda encendida sobre el día al que llevó.
-  expect(r.pillOn, 'la píldora «Mañana» coincide con el día').toBe(true);
 });
 
 // DC4 — una actividad ABIERTA cuenta como programación del día. SiembraFest:

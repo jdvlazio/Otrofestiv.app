@@ -44,11 +44,11 @@ test('DC4 · Calificar: «Vista» se dice una vez', async ({ page }) => {
   await expect(page.locator('.pv-header .ctx-eyebrow')).toHaveText('Vista');
   expect(await page.locator('.pv-poster-wrap > *').count()).toBe(1);
 });
-for (const [w, fest, dia] of [[360, 'miradas2026', '2026-11-05'], [390, 'miradas2026', '2026-11-05'], [360, 'aleste2026', '2026-11-20']]) test(`DC5 · Cabecera a ${w} px (${fest}): el festival arranca donde el logo y la fecha va sin punto`, async ({ page }) => {
+for (const [w, fest, dia] of [[360, 'miradas2026', '2026-11-05'], [390, 'miradas2026', '2026-11-05'], [360, 'aleste2026', '2026-11-20']]) test(`DC5 · Cabecera a ${w} px (${fest}): el festival arranca donde el logo y la fecha, fuera de Programa, va sin punto y cabe`, async ({ page }) => {
   await page.setViewportSize({ width: w, height: 780 });
-  await enterFestival(page, fest, dia + 'T10:00:00-05:00');
-  const r = await page.evaluate(() => { const q = s => document.querySelector(s).getBoundingClientRect(); return { pill: q('.hdr-fest-pill').left, logo: q('.topbar .hdr-wordmark').left, fin: q('.hdr-fest-dates').right, lupa: q('#hdr-search-icon').left, f: document.querySelector('.hdr-fest-dates').textContent }; });
-  expect(Math.abs(r.pill - r.logo)).toBeLessThanOrEqual(1); expect(r.f).toMatch(/^\d/); expect(r.fin).toBeLessThan(r.lupa);
+  await enterFestival(page, fest, dia + 'T10:00:00-05:00'); await page.evaluate(() => document.querySelector('#mnav-miplan').click());
+  const r = await page.evaluate(() => { const q = s => document.querySelector(s).getBoundingClientRect(); return { pill: q('.hdr-fest-pill').left, logo: q('.topbar .hdr-wordmark').left, fin: q('.hdr-fest-dates').right, f: document.querySelector('.hdr-fest-dates').textContent }; });
+  expect(Math.abs(r.pill - r.logo)).toBeLessThanOrEqual(1); expect(r.f).toMatch(/^\d/); expect(r.fin).toBeLessThanOrEqual(w - 16);
 });
 test('DC6 · Prioridades a 360×640 con títulos largos: cabe, se desplaza y no se corta', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 640 });

@@ -31,15 +31,15 @@ test('LR2 · el buscador tapa filtros y días, una sola lupa, y al cerrar vuelve
     const arriba=(sel)=>{const r=document.querySelector(sel).getBoundingClientRect();
       return !!document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('#search-overlay');};
     const c=document.querySelector('.search-input-wrap').getBoundingClientRect();
-    return { filtros:arriba('#lugar-btn'), dias:arriba('.dtab-date'), x:c.x,
+    return { dias:arriba('.dtab-date'), x:c.x,
       der:document.querySelector('.search-cancel').getBoundingClientRect().right,
       junto:document.getElementById('search-overlay').getBoundingClientRect().top-document.getElementById('hdr-fest-bar').getBoundingClientRect().bottom };
   });
-  expect(g.filtros).toBe(true); expect(g.dias).toBe(true); expect(g.x).toBe(16); expect(g.der).toBeCloseTo(374,0);
+  await expect(page.locator('#lugar-btn')).toBeHidden(); expect(g.dias).toBe(true); expect(g.x).toBe(16); expect(g.der).toBeCloseTo(374,0);
   expect(g.junto).toBeGreaterThanOrEqual(0); expect(g.junto).toBeLessThan(1);
   await page.click('.search-cancel');
   await expect(page.locator('#search-overlay')).toBeHidden();
-  await expect(lupa).toBeVisible();
+  await expect(lupa).toBeVisible(); await expect(page.locator('#lugar-btn')).toBeVisible();
 });
 
 test('LR3 · parado en un día, encuentra lo de otros días', async ({ page }) => {

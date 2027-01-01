@@ -1009,6 +1009,14 @@ riel de afiches de la entrada y una lista de texto (miniaturas de 27px) en el sh
   tipografiado como título de pantalla y el chevron colgaba al otro extremo, pegado a
   las fechas → se leía como control de fecha. Sacar el chevron de la píldora revierte
   el problema (el guardián lo bloquea).
+- **Programa va en TRES filas** (Juan, 1 ene 2027; antes cuatro): logo + buscar +
+  idioma + cuenta · festival + Sección, Lugar, Prensa y vista · días. En Programa las
+  fechas del festival no se escriben (los días están debajo); en las demás pantallas
+  sí. Buscar vive arriba en **todas**: un control va siempre en el mismo sitio.
+- **Los días van al mismo paso** (46 px cada uno, tres letras). El de hoy dice «Hoy»
+  en vez de su día de la semana, esté elegido o no; no hay botones Hoy/Mañana aparte.
+  «Mañana» escrito se descartó: ocupaba el doble y rompía el ritmo. Dueño del rótulo:
+  `_syncDtabs` (pipeline.js). Prueba: `tests/programa-tres-filas.spec.js`.
 
 ### 8.12 · «En tu Plan» = la fila es una boleta (ficha y Programa)
 Desde el 28 dic 2026 (antes, una barra ámbar a la izquierda; Juan retiró los filetes

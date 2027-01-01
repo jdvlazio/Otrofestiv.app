@@ -15,7 +15,7 @@ import { dayLabel, keepCityOnly, planCityVenues, claveBoleta } from '../view/hel
 import { runCalc, _planCityVenues } from './calc.js';
 import { commitPlan, saveDelays, saveLastSlot, savePrio, saveSavedAgenda, saveState, saveWL, saveWatched, saveNotWatched, saveWatchedMeta, saveTicketed } from './persistence.js';
 import { cloudReportDelay, cloudClearDelay, cloudScreeningKey } from './delays-cloud.js';
-import { _getProgramaPhase, _reRenderIntereses, _updateProgramaActiveFilter, initProgramaModeBar, showAgView, showDayView, switchMainNav, updateAgTab, _syncPmodeTabs, primerDiaVigente, _hoyManana, _syncVistaIconos } from './pipeline.js';
+import { _reRenderIntereses, _updateProgramaActiveFilter, showAgView, showDayView, switchMainNav, updateAgTab, _syncDtabs, primerDiaVigente, _syncVistaIconos } from './pipeline.js';
 import { searchReciente, seccionClose } from './overlays.js';
 import { dayFullyPassed, festivalEnded, simNow, toMin } from '../domain/time.js';
 import { scoreFilm, yaFue, screeningPassed, isShortFilm, prioLiveCount, effectiveWatched, seCalifica, screeningEndDate, abiertaFase, caida } from '../domain/film.js';
@@ -948,7 +948,6 @@ export function _toggleEveningFilms(btn){
 export function filterByVenue(venue){
   cerrarFichas();
   activeVenue=venue;activeSec='all';selectedIdx=null;
-  programaSubMode='hoy';
   programaChip='all';_programaChipMatchFn=null;
   // Si el día activo ya pasó, ir al primer día vigente
   if(dayFullyPassed(activeDay)){
@@ -970,7 +969,7 @@ export function filterByDay(day){
   activeDay=day;activeVenue=keepCityOnly(activeVenue);selectedIdx=null;
   cartelaMode='horario';
   document.querySelectorAll('.dtab').forEach(t=>t.classList.toggle('on',t.dataset.day===day));
-  _syncPmodeTabs(); // la píldora Hoy/Mañana espeja al día elegido (y se apaga si no es ninguno)
+  _syncDtabs();
   requestAnimationFrame(scrollDtabsToActive);
   if(activeView!=='day') showDayView(); else switchMainNav('mnav-cartelera');   // desde Mi Plan quedaban dos pantallas a la vez
   _renderProgramaContent(true); // cambio de día → scroll al tope
@@ -981,7 +980,6 @@ export function filterBySection(section){
   // Navegar a Programa · Explorar con esa sección activa
   cerrarFichas();
   activeSec=section;activeVenue=keepCityOnly(activeVenue);selectedIdx=null;
-  programaSubMode='hoy';
   programaChip='all';
   _programaChipMatchFn=null;
   // Si el día activo ya pasó, ir al primer día vigente
@@ -1000,35 +998,6 @@ export function filterBySection(section){
     });
     _updateProgramaActiveFilter();
   },50);
-}
-
-export function setProgramaMode(mode){
-  programaSubMode=mode;
-  // Reset filtros al cambiar modo y cerrar dropdowns
-  activeSec='all';activeVenue=keepCityOnly(activeVenue);selectedIdx=null;
-  programaChip='all';_programaChipMatchFn=null;
-  lugarClose();seccionClose();
-  // Set active day for hoy/mañana modes
-  // DÍA HUECO EN MEDIO DEL FESTIVAL (Juan, 24 ago 2026 — CineAutopsia en curso).
-  // Un festival puede tener días sin programación entre medio: CineAutopsia va
-  // del 21 al 29 y no programa el 24. Ese día `findIndex` devuelve -1, y los
-  // fallbacks viejos —DAY_KEYS[0] para «Hoy», el ÚLTIMO para «Mañana»— mandaban
-  // a los extremos del array: «Hoy» abría el VIE 21, ya pasado, y «Mañana» el
-  // SÁB 29 en vez del MAR 25. Medido en producción, no supuesto.
-  //
-  // El fallback correcto es el primer día que NO pasó, que es exactamente lo que
-  // ya hacen filterByVenue y filterBySection en este mismo archivo. La respuesta
-  // estaba escrita dos veces al lado; esta función no la usaba.
-  // El cálculo vive en _hoyManana (pipeline.js), el mismo que enciende la
-  // píldora, y corre sobre los días de la ciudad elegida.
-  const _hm=_hoyManana();
-  if(mode==='hoy') activeDay=_hm.hoy;
-  else if(mode==='manana') activeDay=_hm.manana;
-  // filter-row visibility handled by initProgramaModeBar() below
-  // filter updates handled by lugarOpen()
-  _updateProgramaActiveFilter();
-  initProgramaModeBar();
-  _renderProgramaContent(true); // cambio de modo (hoy/mañana) → scroll al tope
 }
 
 export function toggleProgramaView(){
@@ -1241,8 +1210,6 @@ export function _closePelAndRate(title) {
 
 export function _navTo(tab) {
   if (tab === 'mnav-cartelera') {
-    const _ph = _getProgramaPhase();
-    programaSubMode = _ph.default;
     switchMainNav(tab);
     showDayView();
   } else {

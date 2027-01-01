@@ -42,7 +42,7 @@ test('CV4-4 — de noche, Programa abre en el próximo día', async ({ page }) =
   const abre = async hora => { await enterFestival(page, 'ficma2026', hora);
     return page.evaluate(async () => { await loadFestival('ficma2026'); return FESTIVAL_DATES[activeDay]; }); };
   expect(await abre('2026-09-19T22:30:00-05:00')).toBe('2026-09-20');
-  await expect(page.locator('#pmode-manana')).toHaveClass(/\bon\b/);
+  await expect(page.locator('.dtab.on .dtab-date')).toHaveText('DOM'); // mañana lleva su día; «Hoy» sigue en hoy
   expect(await abre('2026-09-19T12:00:00-05:00')).toBe('2026-09-19');
 });
 test('CV4-5 — la columna del calendario escribe la hora con cero', async ({ page }) => {

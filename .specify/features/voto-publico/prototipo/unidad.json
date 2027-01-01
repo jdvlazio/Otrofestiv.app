@@ -84,7 +84,8 @@
   ".dw-stars { gap:2px }"
  ],
  ".hdr-fest-selector padding": [
-  ".hdr-fest-selector { padding:var(--sp-2) var(--sp-4) }"
+  ".hdr-fest-selector { padding:var(--sp-2) var(--sp-4) }",
+  ".hdr-fest-bar.con-filtros .hdr-fest-selector { padding-right:var(--sp-2) }"
  ],
  ".int-item background": [
   ".int-item:active { background:var(--surf-2) }"
@@ -145,11 +146,12 @@
   ".programa-mode-bar,.programa-active-filter,.hint,.cnt-line,#cartelera-stepper,#cartelera-cta { padding-right:var(--content-pad) }"
  ],
  ".programa-mode-bar background": [
+  ".hdr-fest-bar .programa-mode-bar { background:none }",
   ".programa-mode-bar { background:var(--surf) }",
-  ".programa-mode-bar { background:transparent }",
-  ".programa-mode-bar { background:var(--surf) }"
+  ".programa-mode-bar { background:transparent }"
  ],
  ".programa-mode-bar padding": [
+  ".hdr-fest-bar .programa-mode-bar { padding:0 }",
   ".programa-mode-bar { padding:0 0 0 var(--sp-3) }",
   ".programa-mode-bar,.programa-active-filter,.hint,.cnt-line,#cartelera-stepper,#cartelera-cta { padding-left:var(--content-pad) }",
   ".programa-mode-bar,.programa-active-filter,.hint,.cnt-line,#cartelera-stepper,#cartelera-cta { padding-right:var(--content-pad) }"

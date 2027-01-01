@@ -121,6 +121,7 @@ test('T12 — día específico carga en vista lista por defecto', async ({ page 
 // T13 — Topbar fecha en una sola línea
 test('T13 — topbar fecha en una sola línea', async ({ page }) => {
   await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);
+  await page.locator('#mnav-miplan').click(); // en Programa esa fila lleva los filtros
   await page.waitForSelector('.hdr-fest-dates', { timeout: 5000 });
   const lineCount = await page.evaluate(() => {
     const el = document.querySelector('.hdr-fest-dates');
@@ -550,57 +551,29 @@ test('T60 — el toast del corazón es el mismo desde la ficha y desde la grilla
   expect(ficha, 'la ficha dice lo mismo que la grilla').toBe(grilla);
 });
 
-// T63 — la píldora Hoy/Mañana ESPEJA a su chip de día (ronda 3 + Juan, 16 ago)
-// La píldora es doble: botón (atajo al día) e indicador. La mitad de indicador
-// mentía: pintada desde programaSubMode quedaba subrayada mostrando MAR 18, y
-// nunca se atenuaba con su día agotado. Ahora deriva de activeDay (subrayado)
-// y dayFullyPassed (opacidad) — los mismos dueños del chip.
-test('T63 — la píldora Hoy espeja al día: se apaga en otro día, vuelve en hoy, se atenúa agotada', async ({ page }) => {
+// T63 — el día de HOY dice «Hoy» en la tira, esté elegido o no, y se atenúa agotado
+// (1 ene 2027: reemplaza a los botones Hoy/Mañana, que repetían la tira).
+test('T63 — la tira dice «Hoy» solo en hoy: al elegir otro día lo sigue diciendo, y se atenúa agotada', async ({ page }) => {
   await enterFestival(page, 'ficdeh2026', '2026-08-16T10:00');
-  const claves = await page.evaluate(() => {
+  const { hoy, otro } = await page.evaluate(() => {
     const hoy = DAY_KEYS.find(d => FESTIVAL_DATES[d] === simTodayStr());
-    const i = DAY_KEYS.indexOf(hoy);
-    // ni hoy ni MAÑANA: si tomás hoy+1, «Mañana» encendida es lo CORRECTO y el
-    // test se acusa solo (pasó en la primera corrida).
-    const otro = DAY_KEYS[i + 2];
-    return { hoy, otro };
+    return { hoy, otro: DAY_KEYS[DAY_KEYS.indexOf(hoy) + 2] };
   });
-  const leer = () => page.evaluate(() => ({
-    hoyOn: document.getElementById('pmode-hoy')?.classList.contains('on'),
-    hoyPast: document.getElementById('pmode-hoy')?.classList.contains('past'),
-    mananaOn: document.getElementById('pmode-manana')?.classList.contains('on'),
-  }));
+  const leer = () => page.evaluate(h => {
+    const b = document.querySelector(`.dtab[data-day="${h}"]`);
+    return { dicen: [...document.querySelectorAll('.dtab')].filter(x => /^hoy$/i.test(x.querySelector('.dtab-date')?.textContent || '')).map(x => x.dataset.day),
+      on: b.classList.contains('on'), past: b.classList.contains('past') };
+  }, hoy);
+  const tocar = d => page.evaluate(d => document.querySelector(`.dtab[data-day="${d}"]`).click(), d);
 
-  // Se opera por los BOTONES reales (dispatcher incluido): la píldora y los chips.
-  // (a) el atajo enciende su píldora
-  await page.evaluate(() => document.getElementById('pmode-hoy').click());
-  await page.waitForTimeout(300);
-  expect((await leer()).hoyOn, 'atajo Hoy → píldora encendida').toBe(true);
-
-  // (b) chip de OTRO día → ambas píldoras apagadas (el caso del agente)
-  await page.evaluate((c) => document.querySelector(`.dtab[data-day="${c.otro}"]`).click(), claves);
-  await page.waitForTimeout(300);
-  const b = await leer();
-  expect(b.hoyOn, 'viendo otro día, Hoy se apaga').toBe(false);
-  expect(b.mananaOn, 'y Mañana también').toBe(false);
-
-  // (c) chip del día de HOY → la píldora Hoy vuelve, aunque no viniste por el atajo
-  await page.evaluate((c) => document.querySelector(`.dtab[data-day="${c.hoy}"]`).click(), claves);
-  await page.waitForTimeout(300);
-  expect((await leer()).hoyOn, 'chip de hoy → Hoy encendida').toBe(true);
-
-  // (d) con el día de hoy AGOTADO, la píldora se atenúa igual que su chip
-  // (la mitad que vio Juan). Se llega por el camino real: mover el reloj y
-  // tocar un chip — el mismo gesto que dispara el espejo en producción.
-  await page.evaluate((c) => { _simTime = '2026-08-16T23:50:00-05:00';
-    document.querySelector(`.dtab[data-day="${c.otro}"]`).click(); }, claves);
-  await page.waitForTimeout(400);
-  const d = await leer();
-  expect(d.hoyPast, 'hoy agotado → píldora opaca').toBe(true);
-  expect(d.hoyOn, 'y sigue sin estar activa (estás en otro día)').toBe(false);
-  const chipPast = await page.evaluate((c) =>
-    document.querySelector(`.dtab[data-day="${c.hoy}"]`).classList.contains('past'), claves);
-  expect(chipPast, 'el chip de hoy también está opaco: píldora y chip coinciden').toBe(true);
+  await tocar(hoy);
+  expect(await leer()).toEqual({ dicen: [hoy], on: true, past: false });
+  await tocar(otro);
+  expect(await leer(), 'viendo otro día, «Hoy» no se muda').toEqual({ dicen: [hoy], on: false, past: false });
+  // El reloj corre y se toca un chip: el mismo gesto que refresca la tira en producción.
+  await page.evaluate(() => { _simTime = '2026-08-16T23:50:00-05:00'; });
+  await tocar(otro);
+  expect(await leer(), 'hoy agotado → atenuado').toEqual({ dicen: [hoy], on: false, past: true });
 });
 
 // T64 — el aviso de función compartida nombra el vínculo, y el número solo si es cierto
@@ -2379,9 +2352,9 @@ test('T100 — un día hueco del festival no manda «Hoy» a un día que ya pas�
 
   const leer = async (rotulo) => {
     await page.evaluate((r) => {
-      const p = [...document.querySelectorAll('.pmode-tab')]
-        .find(x => new RegExp(r, 'i').test(x.textContent));
-      if (p) p.click();
+      const tabs = [...document.querySelectorAll('.dtab')];
+      const i = tabs.findIndex(x => /^(hoy|today)$/i.test(x.querySelector('.dtab-date')?.textContent || ''));
+      tabs[i + (r === 'hoy' ? 0 : 1)].click();
     }, rotulo);
     await page.waitForTimeout(900);
     return page.evaluate(() => ({
@@ -2397,7 +2370,7 @@ test('T100 — un día hueco del festival no manda «Hoy» a un día que ya pas�
 
   // El 24 EXISTE en el calendario aunque no tenga funciones (regla de Juan,
   // 24 ago 2026): un día vacío se declara, no se omite. Así «Hoy» significa hoy.
-  const hoy = await leer('Hoy|Today');
+  const hoy = await leer('hoy');
   expect(hoy.pasado, '«Hoy» no puede abrir un día que ya pasó').toBe(false);
   expect(hoy.dia, '«Hoy» es HOY, aunque hoy no tenga funciones').toBe('2026-08-24');
   expect(hoy.vacio, 'el día vacío se muestra vacío, no se salta').toBe(true);
@@ -2410,9 +2383,9 @@ test('T100 — un día hueco del festival no manda «Hoy» a un día que ya pas�
   expect(hoy.motivo, 'el vacío no dice «hoy»: vale para cualquier día')
     .not.toMatch(/\bhoy\b|\btoday\b|\bhoje\b/i);
 
-  const manana = await leer('Mañana|Tomorrow');
-  expect(manana.pasado, '«Mañana» tampoco abre un día pasado').toBe(false);
-  expect(manana.dia, '«Mañana» es el día siguiente, no el final del festival').toBe('2026-08-25');
+  const manana = await leer('siguiente');
+  expect(manana.pasado, 'el día que sigue a «Hoy» no es pasado').toBe(false);
+  expect(manana.dia, 'y es el día siguiente, no el final del festival').toBe('2026-08-25');
 });
 
 test.describe('T101 — canal #4 (sin SW: page.route no ve los fetches que pasan por el service worker)', () => {
@@ -2731,17 +2704,17 @@ test('T117 — Prensa tiene etiqueta, anatomía de filtro, y la barra sigue cabi
         document.body.appendChild(b); b.click(); b.remove(); };
       tap('selectLang', { code: L });
       switchMainNav('mnav-cartelera');
-      // el caso PEOR: los dos tabs de modo visibles a la vez
-      const hoy = document.getElementById('pmode-hoy'), man = document.getElementById('pmode-manana');
-      hoy.style.display = ''; man.style.display = '';
       const pb = document.getElementById('prensa-btn');
       const lbl = document.getElementById('prensa-lbl');
       const sec = document.getElementById('seccion-btn');
       const cs = pb && getComputedStyle(pb), cse = sec && getComputedStyle(sec);
-      const sp = document.querySelector('.pmode-spacer');
+      // Los filtros comparten fila con el nombre del festival: lo que sobra es la
+      // distancia entre la píldora y el primer filtro.
+      const pill = document.querySelector('.hdr-fest-pill').getBoundingClientRect();
       return {
         etiqueta: lbl && lbl.textContent.trim(),
-        libre: sp ? Math.round(sp.getBoundingClientRect().width) : -1,
+        libre: Math.round(sec.getBoundingClientRect().left - pill.right),
+        ancho: document.documentElement.scrollWidth,
         // misma anatomía que su hermano Sección
         fondo: cs && cs.backgroundColor, borde: cs && cs.borderTopWidth,
         fuente: cs && cs.fontSize, fuenteHermano: cse && cse.fontSize,
@@ -2751,7 +2724,8 @@ test('T117 — Prensa tiene etiqueta, anatomía de filtro, y la barra sigue cabi
     }, lang);
     expect(r.etiqueta, `hay etiqueta en ${lang}`).toBeTruthy();
     expect(r.etiqueta.length, `la etiqueta es corta en ${lang}`).toBeLessThanOrEqual(9);
-    expect(r.libre, `la barra sigue cabiendo en ${lang}`).toBeGreaterThan(0);
+    expect(r.libre, `la barra sigue cabiendo en ${lang}`).toBeGreaterThan(8);
+    expect(r.ancho, `sin desborde en ${lang}`).toBe(390);
     expect(r.fondo, `sin fondo propio en ${lang}`).toBe('rgba(0, 0, 0, 0)');
     expect(parseFloat(r.borde), `sin borde en ${lang}`).toBe(0);
     expect(r.fuente, `misma tipografía que Sección en ${lang}`).toBe(r.fuenteHermano);

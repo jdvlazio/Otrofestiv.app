@@ -25,7 +25,6 @@ let cachedResult=null;
 // view-state núcleo (tests/helpers escriben activeDay/programaViewMode vía evaluate)
 let activeView='day',activeDay='Martes',activeVenue='all',activeSec='all',selectedIdx=null,activeMNav='mnav-cartelera';
 let cartelaMode='pelicula';      // 'horario' | 'pelicula' (interno)
-let programaSubMode='hoy';       // 'hoy' | 'manana'
 let miPlanViewMode='calendar';   // 'calendar' | 'list' para Mi Plan
 let programaViewMode='grid';     // 'grid' | 'list'
 let programaChip='all';          // chip activo en Explorar
@@ -60,7 +59,6 @@ const _lets = {
   activeSec:          [() => activeSec,          v => { activeSec = v; }],
   selectedIdx:        [() => selectedIdx,        v => { selectedIdx = v; }],
   activeMNav:         [() => activeMNav,         v => { activeMNav = v; }],
-  programaSubMode:    [() => programaSubMode,    v => { programaSubMode = v; }],
   programaViewMode:   [() => programaViewMode,   v => { programaViewMode = v; }],
   showPress:          [() => showPress,          v => { showPress = v; }],
   cartelaMode:        [() => cartelaMode,        v => { cartelaMode = v; }],

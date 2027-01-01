@@ -19,7 +19,7 @@ import { cargarConCopia, alDia } from './datos-fuente.js';
 import { avisarCopia } from './copia-local.js';
 import { subscribeDelaysCloud } from './delays-cloud.js';
 import { renderFestBar } from './festival.js';
-import { _updateProgramaActiveFilter, initProgramaModeBar, showAgView, showDayView, switchMainNav, _syncPmodeTabs, diasVisibles, _syncDiasCiudad } from './pipeline.js';
+import { _updateProgramaActiveFilter, initProgramaModeBar, showAgView, showDayView, switchMainNav, _syncDtabs, diasVisibles, _syncDiasCiudad } from './pipeline.js';
 import { seccionClose } from './overlays.js';
 import { setProgramaView } from './handlers.js';
 import { dayFullyPassed, simTodayStr } from '../domain/time.js';
@@ -339,9 +339,7 @@ export function publicarCatalogo(id, cfg){
   // el batchUpdate de arriba. Hecho en el DOM build, leía los del festival
   // anterior. Un solo dueño de la verdad — la función de dominio — evaluado
   // cuando la verdad existe. Gate: validate.py [calendario-entero].
-  document.querySelectorAll('.dtab[data-day]').forEach(b=>{
-    if(b.dataset.day!=='all') b.classList.toggle('past', dayFullyPassed(b.dataset.day));
-  });
+  _syncDtabs();
 
   // ► SYNC DEL PLAN CONTRA EL CATÁLOGO ───────────────────────────────
   // El hydrate de savedAgenda (BATCH 2) corre ANTES de que exista FILMS, así
@@ -502,14 +500,14 @@ export async function loadFestival(id){
       const todoBtn=document.createElement('button');
       todoBtn.className='dtab on';
       todoBtn.dataset.day='all';
-      todoBtn.style.cssText='display:flex;align-items:center;justify-content:center;padding:0 14px';
+      todoBtn.style.cssText='display:flex;align-items:center;justify-content:center;padding:0 14px 0 var(--sp-4)';
       todoBtn.innerHTML='<span data-i18n="bar_todo" style="font-size:var(--t-sm);font-weight:700;letter-spacing:.08em;text-transform:uppercase">'+t('bar_todo')+'</span>';
       todoBtn.onclick=()=>{
         activeDay='all';activeVenue=keepCityOnly(activeVenue);activeSec='all';selectedIdx=null;
         cartelaMode='horario';
         setProgramaView('grid'); // TODO → siempre Grid
         document.querySelectorAll('.dtab').forEach(t=>t.classList.toggle('on',t.dataset.day==='all'));
-        _syncPmodeTabs(); // la píldora Hoy/Mañana espeja al día activo (acá: ninguno)
+        _syncDtabs();
         _renderProgramaContent(true); // cambio de día (TODO) → scroll al tope
         _updateProgramaActiveFilter();
         if(activeMNav!=='mnav-cartelera') switchMainNav('mnav-cartelera');
@@ -528,6 +526,7 @@ export async function loadFestival(id){
       const _dtabLblES=day.lbl;
       const _dtabLblEN=(DAY_SHORT_EN[day.k]||'').split(' ')[0]||day.lbl;
       const _dtabLbl=_lang==='en'?_dtabLblEN:_dtabLblES;
+      btn.dataset.lbl=_dtabLbl;
       btn.dataset.lblEs=_dtabLblES;
       btn.dataset.lblEn=_dtabLblEN;
       btn.innerHTML=`<span class="dtab-date">${_dtabLbl}</span><span class="dtab-name">${day.d}</span>`;
@@ -535,7 +534,7 @@ export async function loadFestival(id){
         activeDay=day.k;activeVenue=keepCityOnly(activeVenue);selectedIdx=null;
         setProgramaView('list'); // día específico → siempre Lista (horarios/planificación)
         document.querySelectorAll('.dtab').forEach(t=>t.classList.toggle('on',t.dataset.day===day.k));
-        _syncPmodeTabs(); // la píldora Hoy/Mañana espeja al día elegido
+        _syncDtabs();
         _renderProgramaContent(true); // cambio de día específico → scroll al tope
         _updateProgramaActiveFilter();
         if(activeMNav!=='mnav-cartelera') switchMainNav('mnav-cartelera');
@@ -547,7 +546,7 @@ export async function loadFestival(id){
   activeDay=cfg.dayKeys[0];
   activeVenue='all';activeSec='all';selectedIdx=null;
   cachedResult=null; // invalidar cache del festival anterior — evita mostrar escenarios de otro festival
-  programaSubMode='hoy';cartelaMode='horario';activeDay='all';programaViewMode='grid';
+  cartelaMode='horario';activeDay='all';programaViewMode='grid';
   miPlanViewStart=0;activeMiPlanDay=0;
 
   // ► BATCH 2 — hidrate desde storage del nuevo fest ─────────────────
@@ -594,7 +593,6 @@ export async function loadFestival(id){
     // Durante el festival → directo a Hoy; si lo de hoy ya terminó, al próximo día.
     const _sig=dayFullyPassed(DAY_KEYS[_ni])?DAY_KEYS.slice(_ni+1).find(d=>!dayFullyPassed(d)):null;
     activeDay=_sig||DAY_KEYS[_ni];
-    programaSubMode=_sig?'manana':'hoy';
   }
   _syncDiasCiudad();   // ciudad recordada: la tira se recorta a sus días
   // Regla global inamovible: navegación por día específico → lista por defecto
@@ -766,7 +764,7 @@ export function togglePressScreenings(){
         if(_d){
           activeDay = _d;
           document.querySelectorAll('.dtab').forEach(t=>t.classList.toggle('on', t.dataset.day===_d));
-          _syncPmodeTabs();
+          _syncDtabs();
         }
       }
       setProgramaView('list');   // ya re-renderiza y sube al tope
