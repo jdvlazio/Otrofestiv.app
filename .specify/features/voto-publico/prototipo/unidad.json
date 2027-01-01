@@ -194,13 +194,15 @@
   ".pv-header { padding:20px 20px 16px }"
  ],
  ".pv-question padding": [
-  ".pv-question { padding:22px 20px 6px }"
+  ".pv-question { padding:22px 20px 6px }",
+  ".pv-datos .pv-question { padding:0 }"
  ],
  ".pv-question-hint font-size": [
   ".pv-question-hint { font-size:var(--t-caption) }"
  ],
  ".pv-question-hint margin": [
-  ".pv-question-hint { margin-top:var(--sp-1) }"
+  ".pv-question-hint { margin-top:var(--sp-1) }",
+  ".pv-datos .pv-question-hint { margin-top:0 }"
  ],
  ".pv-question-text font-size": [
   ".pv-question-text { font-size:var(--t-icon) }"
@@ -218,10 +220,12 @@
   ".pv-rating-sheet { background:var(--surf-2) }"
  ],
  ".pv-stars-area padding": [
-  ".pv-stars-area { padding:18px 20px 22px }"
+  ".pv-stars-area { padding:18px 20px 22px }",
+  ".pv-datos .pv-stars-area { padding:var(--sp-2) 0 0 }"
  ],
  ".pv-stars-row gap": [
-  ".pv-stars-row { gap:2px }"
+  ".pv-stars-row { gap:2px }",
+  ".pv-datos .pv-stars-row { gap:0 }"
  ],
  ".sec-hdr margin": [
   ".sec-hdr { margin-bottom:var(--sp-2) }",
