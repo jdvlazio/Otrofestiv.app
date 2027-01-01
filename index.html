@@ -709,7 +709,7 @@ body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el
 /* .alt — la 2ª intención de un modal de tres acciones. NO es primario (la regla
    dueña admite uno solo) ni el cancelar pelado: va con contorno. */
 .conflict-modal.hoja{align-items:flex-end;padding:0}
-.hoja .conflict-modal-box{max-width:560px;border:none;border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:var(--sp-4) var(--sp-5) calc(var(--sp-5) + env(safe-area-inset-bottom))}
+.hoja .conflict-modal-box{max-width:560px;border:none;border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:var(--sp-4) var(--sp-4) calc(var(--sp-5) + env(safe-area-inset-bottom))}
 .opc-titulo{font-size:var(--t-md);font-weight:var(--w-bold);color:var(--white);margin-bottom:var(--sp-2)}
 .opc{display:flex;align-items:center;gap:var(--sp-4);width:100%;padding:var(--sp-4) 0;background:none;border:none;border-bottom:1px solid var(--bdr);font-family:var(--font);text-align:left;cursor:pointer;touch-action:manipulation}
 .opc:has(+ .cancel){border-bottom:none}
@@ -988,7 +988,7 @@ body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el
 .pel-sheet-inner .sec-hdr.sm{margin-top:var(--sp-5)}
 .pel-sheet-inner .sec-hdr.sm:first-child{margin-top:0}
 /* Selector de festivales: los headers de grupo conservan los gutters del sheet. */
-#fs-festival-list .sec-hdr.sm{width:auto;margin:var(--sp-5) 0 var(--sp-2);padding:var(--sp-2) var(--sp-5);background:var(--card-b)}
+#fs-festival-list .sec-hdr.sm{width:auto;margin:var(--sp-5) 0 var(--sp-2);padding:var(--sp-2) var(--sp-4);background:var(--card-b)}
 /* Cejas migradas: color semántico por contexto (antes clases propias). */
 .ctx-eyebrow{font-size:var(--t-xs);font-weight:var(--w-bold);letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:var(--sp-1);margin-bottom:var(--sp-1)}
 .pv-header .ctx-eyebrow{color:var(--green);margin-bottom:5px}
@@ -1655,7 +1655,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    así la animación de cierre no cambia ni un frame. */
 .rating-overlay{position:fixed;inset:0;background:var(--overlay-50);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);z-index:9100;opacity:0;visibility:hidden;transition:opacity var(--tr-smooth),visibility 0s linear .4s;pointer-events:none}
 .rating-overlay.open{opacity:1;visibility:visible;transition:opacity var(--tr-smooth),visibility 0s;pointer-events:all}
-.rating-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9101;padding:16px 20px 40px;transform:translateY(100%);transition:var(--sheet-out)}
+.rating-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9101;padding:16px var(--sp-4) 40px;transform:translateY(100%);transition:var(--sheet-out)}
 .rating-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .rating-handle{width:36px;height:4px;background:var(--bdr);border-radius:var(--r-handle);margin:0 auto 18px}
 .rating-title{font-size:var(--t-base);color:var(--gray);margin-bottom:var(--sp-1)} /* prompt legible (--gray 4.94:1, no --gray2 2.35 que falla AA) — [sheet-meta-legible] */
@@ -1676,7 +1676,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pv-rating-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9301;display:none;transition:var(--sheet-out);overflow:hidden}
 .pv-rating-sheet.open{display:flex;flex-direction:column;transform:translateY(0);transition:var(--sheet-in)}
 .pv-handle{width:36px;height:4px;background:rgba(255,255,255,.1);border-radius:var(--r-handle);margin:12px auto 0}
-.pv-header{display:flex;gap:var(--sp-btn);align-items:flex-start;padding:20px 20px 16px}
+.pv-header{display:flex;gap:var(--sp-btn);align-items:flex-start;padding:20px var(--sp-4) 16px}
 .pv-poster-wrap{width:var(--poster-lg-w);height:var(--poster-lg-h);border-radius:var(--r-poster);flex-shrink:0}
 .pv-poster-img{width:var(--poster-lg-w);height:var(--poster-lg-h);border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3)}
 .pv-film-title{font-size:var(--t-md);font-weight:var(--w-display);color:var(--white);letter-spacing:-.02em;line-height:1.2;margin-bottom:5px}
@@ -1689,7 +1689,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pv-star{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
 .pv-range{position:absolute;inset:0;width:100%;height:100%;opacity:.01;cursor:pointer;z-index:2;-webkit-appearance:none;appearance:none;background:transparent;touch-action:none;margin:0}
 .pv-range::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;background:transparent}
-.pv-actions{padding:0 20px 44px;display:flex;gap:var(--sp-2)}
+.pv-actions{padding:0 var(--sp-4) 44px;display:flex;gap:var(--sp-2)}
 /* Calificar (1 ene 2027): las estrellas y su pista van junto al póster, al pie; la pregunta queda como nombre del control para el lector de pantalla. */
 .pv-datos{flex:1;min-width:0;display:flex;flex-direction:column;position:relative}
 .pv-datos .pv-stars-area{padding:var(--sp-2) 0 0;margin:auto 0 0 -5px;justify-content:flex-start}
@@ -1705,7 +1705,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9181;transform:translateY(100%);transition:var(--sheet-out);display:flex;flex-direction:column;max-height:calc(100dvh - 24px)}
 .conflict-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .conflict-handle{width:36px;height:4px;background:rgba(255,255,255,.1);border-radius:var(--r-handle);margin:12px auto 0}
-.conflict-hdr{padding:14px 20px 0}
+.conflict-hdr{padding:14px var(--sp-4) 0}
 .conflict-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white)}
 /* .cuenta — cuando el título ES la aritmética del veredicto (conflictAccount):
    frase de 2 líneas, tamaño de cuerpo; los <b> llevan el énfasis de los números. */
@@ -1714,10 +1714,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-title.cuenta i{font-style:italic}
 .conflict-sub{font-size:var(--t-base);color:var(--gray);margin-top:var(--sp-1)}
 /* Choque (Juan, 31 dic 2026): sin cajas ni «vs». Una contra una van frente a frente (.duelo); con más de una, en lista. */
-.conflict-arena{max-height:56vh;overflow-y:auto;padding:20px 20px 24px;display:flex;flex-direction:column;gap:var(--sp-5)}
+.conflict-arena{max-height:56vh;overflow-y:auto;padding:20px var(--sp-4) 24px;display:flex;flex-direction:column;gap:var(--sp-5)}
 .conflict-card{display:flex;align-items:center;gap:var(--sp-3)}
 .conflict-poster{width:56px;height:84px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--white-05)}
-.conflict-arena.duelo{flex-direction:row;gap:var(--sp-4);padding:24px 20px 20px}
+.conflict-arena.duelo{flex-direction:row;gap:var(--sp-4);padding:24px var(--sp-4) 20px}
 .duelo .conflict-card{flex:1 1 0;min-width:0;flex-direction:column;align-items:stretch}
 .duelo .conflict-poster{width:100%;height:auto;aspect-ratio:2/3}
 /* Pantalla baja: afiches más chicos y centrados, para que la hoja entera quepa. */
@@ -1727,7 +1727,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-card.incoming .conflict-role{color:var(--amber)}
 .conflict-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
 .conflict-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
-.conflict-actions{padding:4px 20px 44px;display:flex;flex-direction:column;gap:var(--sp-2)}
+.conflict-actions{padding:4px var(--sp-4) 44px;display:flex;flex-direction:column;gap:var(--sp-2)}
 .conflict-btn-replace{width:100%} /* anatomía: regla dueña */
 /* «Ir a las dos» (25 sep 2026): una decisión, no una acción cualquiera — filete ámbar. */
 .conflict-btn-both{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.3;background:var(--surf-2);border:1px solid var(--amber-45,rgba(245,158,11,.45));border-radius:var(--r-pill);color:var(--white);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-bold,700);padding:0 var(--sp-btn);cursor:pointer}
@@ -1744,7 +1744,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-sheet{position:fixed;bottom:0;left:0;right:0;max-height:88dvh;overflow-y:auto;overscroll-behavior:contain;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9201;transform:translateY(100%);transition:var(--sheet-out)}
 .prio-limit-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .prio-limit-handle{width:36px;height:4px;background:rgba(255,255,255,.1);border-radius:var(--r-handle);margin:12px auto 0}
-.prio-limit-hdr{padding:14px 20px 12px;border-bottom:1px solid var(--bdr-l)}
+.prio-limit-hdr{padding:14px var(--sp-4) 12px;border-bottom:1px solid var(--bdr-l)}
 .prio-limit-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white)}
 .prio-limit-sub{font-size:var(--t-base);color:var(--gray);margin-top:5px}
 /* aquí se elige cuál sale: el nombre va entero */
@@ -1752,7 +1752,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-new-title{font-size:var(--t-base);font-weight:var(--w-semi);color:var(--white);margin-top:var(--sp-1)}
 .prio-limit-new-title .tt-sub{margin-bottom:0}
 .prio-limit-list{padding:6px 0}
-.prio-limit-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) 20px;border-bottom:1px solid var(--bdr-l)}
+.prio-limit-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-bottom:1px solid var(--bdr-l)}
 .prio-limit-item:last-child{border-bottom:none}
 .prio-limit-thumb{width:32px;height:48px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
 .prio-limit-info{flex:1;min-width:0}
@@ -1763,10 +1763,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-when,.plan-confirm-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
 .prio-limit-swap{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:0 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;transition:all var(--tr-base)}
 .prio-limit-swap:active{border-color:var(--amber-30);color:var(--amber);background:var(--amber-10)}
-.prio-limit-cancel{width:calc(100% - 40px);margin:8px 20px 44px;display:block;text-align:center} /* anatomía: regla CANCEL canónica */
+.prio-limit-cancel{width:calc(100% - 2*var(--sp-4));margin:8px var(--sp-4) 44px;display:block;text-align:center} /* anatomía: regla CANCEL canónica */
 .plan-confirm-overlay{position:fixed;inset:0;background:var(--overlay-55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .plan-confirm-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
-.plan-confirm-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9201;padding:8px 20px 44px;display:none;transition:var(--sheet-out)}
+.plan-confirm-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9201;padding:8px var(--sp-4) 44px;display:none;transition:var(--sheet-out)}
 .plan-confirm-sheet.open{display:block;transform:translateY(0);transition:var(--sheet-in)}
 .plan-confirm-handle{width:36px;height:4px;background:rgba(255,255,255,.12);border-radius:var(--r-handle);margin:12px auto 20px}
 .plan-confirm-row{display:flex;align-items:center;gap:var(--sp-3);margin-bottom:18px}
@@ -2574,7 +2574,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .fs-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf);border-radius:var(--r) var(--r) 0 0;z-index:2001;padding:0 0 env(safe-area-inset-bottom);max-height:85dvh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateY(100%);transition:var(--sheet-out)}
 .fs-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .fs-handle{width:36px;height:4px;background:var(--bdr);border-radius:var(--r-handle);margin:var(--sp-3) auto 0}
-.fs-header{padding:var(--sp-5) var(--sp-5) var(--sp-3);display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-3)}
+.fs-header{padding:var(--sp-5) var(--sp-4) var(--sp-3);display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-3)}
 .fs-title{font-size:var(--t-sm);font-weight:var(--w-bold);letter-spacing:.1em;text-transform:uppercase;color:var(--gray)}
 /* Año de temporada — ancla única (minimalismo: no repetir el año en cada fila) */
 .fs-season{font-size:var(--t-sm);font-weight:var(--w-bold);letter-spacing:.06em;color:var(--amber);font-variant-numeric:tabular-nums}
@@ -3297,7 +3297,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .sec-hdr-opt{font-size:var(--t-xs);color:var(--gray);font-weight:var(--w-regular);letter-spacing:0;text-transform:none;margin-left:var(--sp-1)}
 .av-sheet-overlay{position:fixed;inset:0;background:var(--overlay-70);z-index:9100;display:none;align-items:flex-end;justify-content:center}
 .av-sheet-overlay.open{display:flex}
-.av-sheet{background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:8px 20px calc(env(safe-area-inset-bottom) + 32px);width:100%;max-width:480px;box-sizing:border-box}
+.av-sheet{background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:8px var(--sp-4) calc(env(safe-area-inset-bottom) + 32px);width:100%;max-width:480px;box-sizing:border-box}
 .av-sheet-handle{width:36px;height:4px;background:var(--bdr);border-radius:2px;margin:0 auto 20px}
 .av-sheet-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white);margin-bottom:var(--sp-4)}
 .av-sheet-lbl{font-size:var(--t-xs);color:var(--gray);letter-spacing:.8px;text-transform:uppercase;margin-bottom:var(--sp-2);font-weight:var(--w-bold)}
@@ -3355,6 +3355,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    el nombre del festival: el afiche que el usuario acaba de tocar ya lo dice.
    El póster reusa .splash-card-tpl/.splash-card-art con su propia escala —más
    chico que en el splash porque acá es contexto, no la elección. */
+#city-sheet .auth-sheet-inner,#review-sheet .auth-sheet-inner{padding-left:var(--sp-4);padding-right:var(--sp-4)}
 #city-sheet .auth-sheet-inner{--poster-h:150px;--poster-w:calc(var(--poster-h) * 2 / 3)}
 .city-sheet-art{margin:0 auto var(--sp-4)}
 #city-sheet .splash-fest-label{text-align:center;margin-bottom:var(--sp-4)}
@@ -3367,7 +3368,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    recorta con scroll solo en pantallas cortas. */
 .lugar-opt.city{font-weight:var(--w-semi);color:var(--white)}
 .lugar-opt.escape{color:var(--gray);font-size:var(--t-sm);justify-content:center}
-#city-sheet-list{max-height:66vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0 calc(-1*var(--sp-5))}
+#city-sheet-list{max-height:66vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin:0 calc(-1*var(--sp-4))}
 .lugar-back svg{color:var(--amber)}
 @keyframes lugarFadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
 /* Dropdown de filtro ÚNICO (sección + lugar) — auditoría overlays 18 jul 2026.
@@ -3604,6 +3605,7 @@ body.buscando .hdr-search-icon{visibility:hidden} /* la lupa ya está en el camp
 .hscroll-strip{display:flex;gap:10px;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-x}
 .flex-center{display:flex;align-items:center;justify-content:center}
 .auth-sheet-body{background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:24px 20px 40px;width:100%;max-width:480px;box-sizing:border-box}
+#display-name-sheet .auth-sheet-body{padding-left:var(--sp-4);padding-right:var(--sp-4)}
 .sheet-handle-bar{width:36px;height:4px;background:var(--bdr);border-radius:2px;margin:0 auto 20px}
 .sheet-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white);margin-bottom:6px}
 .sheet-subtitle{font-size:var(--t-sm);color:var(--gray);margin-bottom:var(--sp-4)}
