@@ -605,12 +605,12 @@ export async function deleteAccount(){
   if(!btn.dataset.confirmed){
     btn.dataset.confirmed='1';
     btn.textContent=t('auth_eliminar_confirm');
-    btn.style.fontWeight='var(--w-bold)';
+    btn.style.fontWeight='var(--w-bold)'; const pierde=document.getElementById('auth-eliminar-aviso'); if(pierde) pierde.hidden=false; // qué se borra, justo al confirmar
     setTimeout(()=>{
       if(btn.dataset.confirmed){
         delete btn.dataset.confirmed;
         btn.textContent=t('auth_eliminar');
-        btn.style.fontWeight='';
+        btn.style.fontWeight=''; if(pierde) pierde.hidden=true;
       }
     },4000);
     return;
