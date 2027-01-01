@@ -102,6 +102,24 @@ class Decidir(unittest.TestCase):
         with self.assertRaises(SystemExit):
             ou.decidir([], self.V, 'w_NO', 'xref.letterboxd', 'x', 'm', 'q', 'hoy')
 
+    def test_primera_sinopsis_y_primer_afiche(self):
+        """Una obra sin texto ni afiche los recibe por el almacén, y llegan a cada festival."""
+        f = fs(synopsis='', poster='')
+        V, e = ou.publicado(f)[0], {'work_id': 'w_1', 'motivo': 'm', 'quien': 'q'}
+        es, en = dict(e, campo='sinopsis.es', valor='Uno.'), dict(e, campo='sinopsis.en', valor='One.')
+        af, decs = dict(e, campo='afiche', valor='/assets/aff-2026/tmdb-1647154.jpg', veredicto='fotograma'), []
+        with self.assertRaises(SystemExit):
+            ou.decidir_lote([], V, [en], 'hoy')                       # inglés sin español
+        with self.assertRaises(SystemExit):
+            ou.decidir([], V, 'w_NO', 'sinopsis.es', 'Uno.', 'm', 'q', 'hoy')
+        with self.assertRaises(SystemExit):
+            ou.decidir([], V, 'w_1', 'generos', 'Drama', 'm', 'q', 'hoy')
+        ou.decidir_lote(decs, V, [es, en, af], 'hoy')
+        with mock.patch.object(obra_fuente, 'enrolado', lambda x: True):
+            n = b.recorrer(f, decs)[0]
+        for o in (n['f-1']['films'][0], n['f-2']['films'][0]['film_list'][0]):
+            self.assertEqual((o['synopsis'], o['synopsis_en'], o['poster'], o['posterSource']), ('Uno.', 'One.', af['valor'], 'editorial'))
+
     def test_lote_todas_o_ninguna(self):
         e = {'work_id': 'w_1', 'campo': 'xref.letterboxd', 'valor': 'x', 'motivo': 'm', 'quien': 'q'}
         decs = []

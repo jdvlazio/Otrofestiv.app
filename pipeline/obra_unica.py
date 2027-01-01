@@ -22,6 +22,7 @@ Lo decidido sin --bajar se baja después: bajar.py --escribir [--obra <work_id>]
 La decisión guarda en `antes` qué publicaba cada festival.
 El primer inglés de una obra que solo publica español se decide igual (sinopsis.en):
 --bajar lo lleva a cada festival. Igual el primer enlace de TMDB o de Letterboxd.
+Igual la primera sinopsis en español y el primer afiche de una obra que no tenía.
 """
 import os
 import sys
@@ -177,7 +178,10 @@ def decidir(decs, vals, w, campo, valor, motivo, quien, fecha, veredicto=None, b
     # obligó (26 nov 2026) a escribir el inglés en los festivales con un script suelto y
     # registrarlo después. La decisión entra y ficha_unica --aplicar lo completa en cada festival.
     # Igual el primer enlace (23 dic 2026): negarlo llevó a cargar 179 de Letterboxd en los festivales a mano.
-    primero = not antes and not vacio and (campo == 'sinopsis.en' and bool(vals.get(w, {}).get('synopsis')) or campo.startswith('xref.') and w in vals)
+    # Y la primera sinopsis en español o el primer afiche (1 ene 2027, repaso mensual: 48 obras sin
+    # texto tenían ya ficha y no había cómo cargarlo). El inglés pide español: publicado, o decidido antes.
+    hay_es = bool(vals.get(w, {}).get('synopsis')) or any(x['work_id'] == w and x['campo'] == 'sinopsis.es' and x.get('valor') for x in decs)
+    primero = not antes and not vacio and w in vals and (campo in ('sinopsis.es', 'afiche') or campo.startswith('xref.') or campo == 'sinopsis.en' and hay_es)
     if not antes and not primero:
         raise SystemExit(f'✗ {w} no publica {pub} en ningún festival' + (' (ni sinopsis en español de la que salga el inglés)' if campo == 'sinopsis.en' else ''))
     if d is None:
