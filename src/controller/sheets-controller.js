@@ -1232,7 +1232,7 @@ export function openPostViewRating(title, day, time, venue, duration){
   if(ctx){
     const parts=[];
     if(day) parts.push(dayLabel(day)||day);   // con número (ver cs-incoming-when)
-    if(venue) parts.push(venue.split('·')[0].trim().split('‒')[0].trim());
+    if(venue) parts.push(vcfg(venue).short||venue.split('·')[0].trim());
     if(duration) parts.push(duration);
     ctx.textContent=parts.join(' · ');
   }

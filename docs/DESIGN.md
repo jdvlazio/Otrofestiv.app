@@ -149,9 +149,12 @@ un sheet nuevo con curva propia rompe el build.
 ### Pósters (ratio 2:3)
 | Token | Dimensión | Uso |
 |---|---|---|
-| `--poster-xs-w/h` | 56×84 | thumbnail de lista (Programa, Mi Plan, Planear) |
+| `--poster-xs-w/h` | 17 % del ancho, entre 56 y 72 (66×99 a 390) | toda lista (Programa, Intereses, Planear, Mi Plan) |
 | `--poster-md-w/h` | 72×108 | chip standalone (prio strip) |
-| `--poster-lg-w/h` | 96×144 | card descubrimiento / sheet |
+| `--poster-lg-w/h` | 25 % del ancho, entre 96 y 112 (98×146 a 390) | ficha (con las funciones que tenga) y calificar |
+
+Dos tamaños que crecen con el teléfono (1 ene 2027, `[poster-dos]`): el póster lidera la fila y la
+ficha sin agrandar textos ni botones. Ninguna lista ni hoja escribe su medida a mano.
 
 ### Fuente
 `--font: 'Plus Jakarta Sans', sans-serif;` (con fallback calibrado `Plus Jakarta Sans Fallback`).
@@ -168,7 +171,7 @@ controladas por contexto**.
 
 | Elemento | Valor canónico |
 |---|---|
-| **Poster** | `56×84` (`--poster-xs`) · `border-radius:var(--r-sm)` · `background:var(--surf-2)` |
+| **Poster** | `--poster-xs` (66×99 a 390) · `border-radius:var(--r-sm)` · `background:var(--surf-2)` |
 | **Título** | `font-size:var(--t-base)` · `font-weight:var(--w-bold)` · `color:var(--white)` |
 | **Venue/meta** | `font-size:var(--t-sm)` · `font-weight:var(--w-thin)` · `color:var(--gray)` |
 | **Sección** (donde aplique) | `font-size:var(--t-label)` · `font-weight:var(--w-semi)` · `color:var(--white-60)` |
@@ -201,7 +204,7 @@ Valores **canónicos aprobados** por contexto:
 | Clase | Propiedades canónicas |
 |---|---|
 | `.plist-item` | `display:flex; align-items:flex-start; gap:var(--sp-3); padding:var(--sp-3) var(--sp-4)` |
-| `.plist-poster` | `56×84; border-radius:var(--r-sm); background:var(--surf-2); object-fit:cover; flex-shrink:0` |
+| `.plist-poster` | `--poster-xs; border-radius:var(--r-sm); background:var(--surf-2); object-fit:cover; flex-shrink:0` |
 | `.plist-info` | `flex:1; min-width:0` |
 | `.plist-title` | **`font-size:var(--t-base); font-weight:var(--w-bold); color:var(--white)`**; `margin-bottom:2px; display:flex; align-items:center; gap:var(--sp-1)` |
 | `.plist-title-txt` | `flex:1; min-width:0` + ellipsis |
@@ -235,7 +238,7 @@ Valores **canónicos aprobados** por contexto:
 | Clase | Propiedades canónicas |
 |---|---|
 | `.int-item` | `display:flex; align-items:flex-start; gap:var(--sp-3); padding:var(--sp-3) var(--sp-4)` |
-| `.int-item-poster` | `56×84; border-radius:var(--r-sm); background:var(--surf-2); flex-shrink:0` |
+| `.int-item-poster` | `--poster-xs; border-radius:var(--r-sm); background:var(--surf-2); flex-shrink:0` |
 | `.int-item-info` | `flex:1; min-width:0` |
 | `.int-item-title` | **`font-size:var(--t-base); font-weight:var(--w-bold); color:var(--white)`**; `margin-bottom:2px` |
 | `.int-item-days` | `margin-bottom:2px; line-height:1.3` |
@@ -256,7 +259,7 @@ Valores **canónicos aprobados** por contexto:
 | `.saved-info` | `flex:1; min-width:0` |
 | `.saved-title` | **`font-size:var(--t-base); font-weight:var(--w-bold); color:var(--white)`** |
 | `.saved-venue` | **`font-size:var(--t-sm); font-weight:var(--w-thin); color:var(--gray)`**; `margin-top:2px` |
-| `.lb-poster`/`-ph` | `56×84; border-radius:var(--r-sm)` |
+| `.lb-poster`/`-ph` | `--poster-xs; border-radius:var(--r-sm)` |
 | `.col-end` acciones | Cambiar (`.ag-fi-btn`, switch, gris) + **Intereses** (`.ag-fi-btn.wl`, corazón lleno, `color:var(--amber)`). En las cards el ícono va **sin disco** (30 dic 2026); el toque sigue en 44 px |
 | `.ag-day-band` (day landmark) | Banda sólida `surf-2` a sangre, igual que el separador de horas de Programa (`.plist-time-hdr`): día en `t-label`/`w-bold`/ámbar con tracking `.1em`, `count-badge` a la derecha, y **`position:sticky`** — sin el sticky no ancla nada. `.first` con `margin-top:sp-3`. |
 | ~~`.ag-day-label`~~ | **Retirada el 18 ago 2026.** La reemplazó `.ag-day-band`; sus reglas quedaron huérfanas en el CSS (cero usos en `src/`) y esta tabla siguió documentándolas medio día — el doc describía una pantalla que ya no existía. |
@@ -427,7 +430,7 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
 - **El choque de horario pone las dos obras frente a frente** (Juan, 31 dic 2026):
   `.conflict-arena.duelo`, los afiches de margen a margen, en la línea de los
   botones (16 px entre ellos, 24 arriba y abajo), y el dato debajo, sin cajas ni «vs». Con
-  más de una obra enfrente no caben: van en lista, con el afiche de 56 px.
+  más de una obra enfrente no caben: van en lista, con el afiche de lista (`--poster-xs`).
 
 ### 8.3b · Línea de dato — el canon (`[dato-linea]`)
 - **`.dato-linea`** es la línea que informa sin ser sección ni banda: el insumo

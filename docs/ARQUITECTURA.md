@@ -151,9 +151,9 @@ Los datos de cada festival viven en su propio JSON, **no** en `index.html`. Se c
 ### Pósters (ratio 2:3)
 | Token | Dimensiones | Uso |
 |---|---|---|
-| `--poster-xs` | `40×60px` | Lista Mi Plan, Planear, Sugerencias |
+| `--poster-xs` | `66×99` a 390 (17vw, 56–72) | Lista Mi Plan, Planear, Sugerencias |
 | `--poster-md` | `72×108px` | Prio strip |
-| `--poster-lg` | `96×144px` | Cards de descubrimiento, sheet |
+| `--poster-lg` | `98×146` a 390 (25vw, 96–112) | Ficha, calificar |
 
 ---
 

@@ -332,12 +332,14 @@ window.sentryOnLoad = function() {
   --sp-btn:14px;   /* padding vertical de botones primarios full-width  */
 
   /* ── Layout — pósters (ratio 2:3) ── */
-  --poster-xs-w: 56px;   /* thumbnail lista: Mi Plan, Planear, Sugerencias */
-  --poster-xs-h: 84px;
+  /* Crecen con el ancho del teléfono (1 ene 2027, [poster-dos]): 61/66/72 y 96/98/108
+     en 360/390/430. Una lista o una ficha nueva usa el token, nunca un número. */
+  --poster-xs-w: clamp(56px,17vw,72px);   /* toda lista */
+  --poster-xs-h: calc(var(--poster-xs-w)*1.5);
   --poster-md-w: 72px;   /* chip standalone: Prio strip                    */
   --poster-md-h: 108px;
-  --poster-lg-w: 96px;   /* card descubrimiento: Programa / sheet          */
-  --poster-lg-h: 144px;
+  --poster-lg-w: clamp(96px,25vw,112px);  /* ficha y calificar */
+  --poster-lg-h: calc(var(--poster-lg-w)*1.5);
   --ed-hdr-ratio: 28.89%;/* alto de la banda de sección del póster editorial
                             = 52/180 (header V16). UNA fuente — antes hardcodeado
                             en CSS y JS inline. Ver .poster-ed / editorialFrame. */
@@ -1183,10 +1185,10 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .plist-item{position:relative}
 .plist-item.in-plan{isolation:isolate}
 .plist-item.in-plan::before{content:'';position:absolute;z-index:-1;inset:3px 6px;background:var(--bol-obra)} /* boleta: ver .mplan-wk-block */
-.plist-poster{width:56px;height:84px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-2)}
-.plist-poster-stack{position:relative;width:56px;height:84px;flex-shrink:0}
-.plist-poster-stack .ps-back{position:absolute;top:0;right:0;width:46px;height:72px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3);opacity:.6;border:1px solid var(--bdr)}
-.plist-poster-stack .ps-front{position:absolute;bottom:0;left:0;width:46px;height:72px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3);box-shadow:2px -2px 0 rgba(0,0,0,.5)}
+.plist-poster{width:var(--poster-xs-w);height:var(--poster-xs-h);border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-2)}
+.plist-poster-stack{position:relative;width:var(--poster-xs-w);height:var(--poster-xs-h);flex-shrink:0}
+.plist-poster-stack .ps-back{position:absolute;top:0;right:0;width:82%;height:86%;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3);opacity:.6;border:1px solid var(--bdr)}
+.plist-poster-stack .ps-front{position:absolute;bottom:0;left:0;width:82%;height:86%;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3);box-shadow:2px -2px 0 rgba(0,0,0,.5)}
 .plist-info{flex:1;min-width:0}
 .plist-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);margin-bottom:var(--sp-1);min-width:0}
 /* EL TÍTULO CON JERARQUÍA (29 dic 2026) — dueño único: tituloHTML(). El nombre, fuerte; lo
@@ -1561,10 +1563,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* Poster editorial en sheet: SOLO aporta tamaño/radio; el marco (banda+img) lo
    pinta .poster-ed (clase añadida en el markup, ver editorialFrame). */
 .psp-editorial{width:var(--poster-lg-w);height:var(--poster-lg-h);border-radius:var(--r-poster);overflow:hidden;flex-shrink:0;container-type:inline-size}
-.pel-sheet.compact .psp-editorial{width:72px;height:108px}
 .pel-sheet-header{display:flex;gap:var(--sp-btn);margin-bottom:var(--sp-4)}
-/* Modo compacto: films con 3+ funciones reducen el poster para que CTAs sean visibles */
-.pel-sheet.compact .pel-sheet-poster,.pel-sheet.compact .pel-sheet-poster-ph,.pel-sheet.compact .pel-sheet-poster-stage,.pel-sheet.compact .psp-escalera{width:72px;height:108px}
+/* Modo compacto (3+ funciones): solo menos aire bajo la cabecera; el póster mide lo mismo que en toda ficha. */
 .pel-sheet.compact .pel-sheet-header{margin-bottom:var(--sp-3)}
 
 .pel-sheet-meta{flex:1;min-width:0;display:flex;flex-direction:column;gap:var(--sp-1);padding-top:2px}
@@ -1663,8 +1663,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pv-rating-sheet.open{display:flex;flex-direction:column;transform:translateY(0);transition:var(--sheet-in)}
 .pv-handle{width:36px;height:4px;background:rgba(255,255,255,.1);border-radius:var(--r-handle);margin:12px auto 0}
 .pv-header{display:flex;gap:var(--sp-btn);align-items:flex-start;padding:20px 20px 16px}
-.pv-poster-wrap{width:44px;height:66px;border-radius:var(--r-poster);flex-shrink:0}
-.pv-poster-img{width:44px;height:66px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3)}
+.pv-poster-wrap{width:var(--poster-lg-w);height:var(--poster-lg-h);border-radius:var(--r-poster);flex-shrink:0}
+.pv-poster-img{width:var(--poster-lg-w);height:var(--poster-lg-h);border-radius:var(--r-poster);object-fit:cover;background:var(--surf-3)}
 .pv-film-title{font-size:var(--t-md);font-weight:var(--w-display);color:var(--white);letter-spacing:-.02em;line-height:1.2;margin-bottom:5px}
 .pv-context{font-size:var(--t-sm);color:var(--gray);line-height:1.6}
 .pv-question{padding:22px 20px 6px;text-align:center}
@@ -2346,7 +2346,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    Anclado al sistema de diseño real (tokens existentes + plist-item del
    Programa como referencia de jerarquía). El separador entre días vive en
    la banda del día; los items dentro de un día respiran solo con padding. */
-#ag-result .lb-poster{width:56px;height:84px;border-radius:var(--r-poster)}
 #ag-result .ag-summary{
   background:none;
   border:none;
@@ -2592,8 +2591,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
     --sticky-top-carta:var(--tb-total);
     --sticky-top-modebar:calc(var(--tb-total) + 44px);
     --sticky-top-chips:calc(var(--tb-total) + 44px + 42px);
-    --poster-lg-w:112px;
-    --poster-lg-h:168px;
   }
 
   /* ══════════════════════════════════════════════
@@ -3496,7 +3493,7 @@ body.buscando .hdr-search-icon{visibility:hidden} /* la lupa ya está en el camp
 .int-item-rating-empty{position:relative;width:fit-content;font-size:var(--t-sm);color:var(--gray);cursor:pointer}
 .int-item-rating-empty::after{content:'';position:absolute;inset:-12px}
 .int-item:active{background:var(--surf-2)}
-.int-item-poster{width:56px;height:84px;border-radius:var(--r-poster);background:var(--surf-2);flex-shrink:0;overflow:hidden;object-fit:cover}
+.int-item-poster{width:var(--poster-xs-w);height:var(--poster-xs-h);border-radius:var(--r-poster);background:var(--surf-2);flex-shrink:0;overflow:hidden;object-fit:cover}
 
 .int-item-info{flex:1;min-width:0}
 /* El recorte se lo come el NOMBRE, nunca el número (30 ago 2026). Con nowrap +
