@@ -46,24 +46,30 @@
   "work_id": "w_R4HB84JYK50W",
   "campo": "sinopsis.es",
   "valor": "Cao Thị Hậu vive en un pueblo de Vietnam con sus nietos, a quienes enseña el rục, su lengua. Nació en una cueva hace más de 60 años y sueña que su difunta madre la llama de regreso. Filmada en 16mm, la película entrelaza palabras, agua y piedra, lo ancestral y lo moderno, y subraya la urgencia de mantener viva la lengua.",
-  "motivo": "catálogo oficial de FICCI 65, p. 126",
-  "fecha": "2026-11-24",
-  "quien": "Juan («Sí, publica»)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=126",
   "antes": {
-   "ficci-65": "A través de tres elementos — cabello, papel y agua — la película entrelaza historias de mujeres en Vietnam, Bélgica y Francia, explorando la memoria, el cuerpo y la herencia cultural en una poética visual de gran delicadeza."
-  }
+   "ficci-65": "A través de tres elementos — cabello, papel y agua — la película entrelaza historias de mujeres en Vietnam, Bélgica y Francia, explorando la memoria, el cuerpo y la herencia cultural en una poética visual de gran delicadeza.",
+   "midbo-2026": "Nacida en una cueva y ahora en su vejez, una mujer de la etnia Rục transita entre la memoria y la vida cotidiana, transmitiendo a sus nietos una lengua que está desapareciendo."
+  },
+  "vistas": [
+   "69211faf8112",
+   "ec5b881b7a42"
+  ]
  },
  {
   "work_id": "w_R4HB84JYK50W",
   "campo": "sinopsis.en",
   "valor": "Cao Thị Hậu lives in a village in Vietnam with her grandchildren, whom she teaches Rục, her language. Born in a cave over 60 years ago, she dreams her late mother calls her back. Shot on 16mm, the film interweaves words, water, and stone, the ancestral and the modern, stressing the urgency of keeping the language alive.",
-  "motivo": "catálogo oficial de FICCI 65, p. 126",
-  "fecha": "2026-11-24",
-  "quien": "Juan («Sí, publica»)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=126",
   "antes": {
-   "ficci-65": "Through three elements — hair, paper, and water — the film interweaves stories of women in Vietnam, Belgium, and France, exploring memory, the body, and cultural heritage in a visual poetry of great delicacy."
+   "ficci-65": "Through three elements — hair, paper, and water — the film interweaves stories of women in Vietnam, Belgium, and France, exploring memory, the body, and cultural heritage in a visual poetry of great delicacy.",
+   "midbo-2026": "She was born in a cave, more than 60 years ago. Now she lives in a village, with many children and grandchildren to look after. Sometimes, she dreams of her dead mother calling her home – to the cave."
   }
  },
  {
@@ -84,16 +90,53 @@
   "work_id": "w_R4HB84JYK50W",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg",
-   "veredicto": "oficial",
-   "fuente": "tmdb"
+   "archivo": "/assets/midbo-2026/hair-paper-water.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde ficci-65",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
-   "ficci-65": "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg"
+   "ficci-65": "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg",
+   "midbo-2026": "/assets/midbo-2026/hair-paper-water.jpg"
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg",
+     "veredicto": "oficial",
+     "fuente": "tmdb"
+    },
+    "motivo": "alta desde ficci-65",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4HB84JYK50W",
+  "campo": "xref.tmdb",
+  "valor": 1510333,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "midbo-2026": "1510333"
+  }
+ },
+ {
+  "work_id": "w_R4HB84JYK50W",
+  "campo": "xref.letterboxd",
+  "valor": "hair-paper-water",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "midbo-2026": "hair-paper-water"
   }
  }
 ]

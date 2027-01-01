@@ -17,9 +17,9 @@
   "work_id": "w_R4ET8F35NMRE",
   "campo": "anio",
   "valor": 2025,
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/cuerpo-creador-de-toda-vida-muerta/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "2025"
@@ -31,9 +31,9 @@
   "valor": [
    "CO"
   ],
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/cuerpo-creador-de-toda-vida-muerta/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Colombia"
@@ -50,5 +50,14 @@
   "antes": {
    "cinemancia-2025": "Explora la delgada línea entre creación y desintegración. A través de la figura de una madre que da vida a hijos efímeros y deformes, reflexiona sobre el duelo, la memoria y la corporalidad. Una invitación a reconciliarse con la transitoriedad."
   }
+ },
+ {
+  "work_id": "w_R4ET8F35NMRE",
+  "campo": "xref.tmdb",
+  "valor": 1538884,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/cuerpo-creador-de-toda-vida-muerta/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

@@ -1,7 +1,7 @@
 {
  "id": "w_R4ET8F2K3Z4V",
  "titulo_original": "Paroles/Images/Vitez",
- "anio": 1987,
+ "anio": 2025,
  "paises": [
   "FR"
  ],
@@ -9,8 +9,8 @@
   "Dominique Baumard"
  ],
  "sinopsis": {
-  "es": "Dos actores preparan un espectáculo a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en cada fase del trabajo con la constancia de un río que arrastra lo que toca.",
-  "en": "Two actors prepare a performance from texts by French playwright Antoine Vitez. The camera follows every phase of their work with the quiet persistence of a current that carries everything it touches."
+  "es": "Dos actores preparan un espectáculo teatral a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en todas las fases del trabajo, en una película veloz y de flujo constante, como un río cuya corriente arrastra a quien vuelve a entrar.",
+  "en": "Two actors prepare a stage show from texts by the great French playwright Antoine Vitez. The camera follows them through every phase of the work, in a fast-moving film of constant flow, like a river whose current sweeps along anyone who steps back in."
  },
  "generos": [
   "Documental"
@@ -20,7 +20,10 @@
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1538868,
+  "letterboxd": "paroles-images-vitez"
+ },
  "versiones": [
   {
    "etiqueta": "120 min",

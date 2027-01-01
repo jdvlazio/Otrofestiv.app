@@ -16,14 +16,22 @@
  {
   "work_id": "w_R4ET8G5M93YD",
   "campo": "anio",
-  "valor": 2020,
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 2023,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=tierras · https://www.hofer-filmtage.com/en/2023/films/the-lands-of-heaven · https://www.ecartelera.com/peliculas/las-tierras-del-cielo/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "2020"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": 2020,
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ET8G5M93YD",
@@ -56,26 +64,45 @@
  {
   "work_id": "w_R4ET8G5M93YD",
   "campo": "sinopsis.es",
-  "valor": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, inventadas y una vieja historia japonesa que circula de boca en boca como una corriente subterránea.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, historias inventadas y también una que va de conversación en conversación: la de una vieja película japonesa.",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, inventadas y una vieja historia japonesa que circula de boca en boca como una corriente subterránea."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, inventadas y una vieja historia japonesa que circula de boca en boca como una corriente subterránea.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "fbe712dd3adf"
+  ]
  },
  {
   "work_id": "w_R4ET8G5M93YD",
   "campo": "sinopsis.en",
-  "valor": "One night in Madrid. Five conversations between nine people — personal stories, invented stories, and an old Japanese story that passes from mouth to mouth like an underground current.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "One night in Madrid. Five conversations between nine characters who tell personal stories, invented stories and one that passes from conversation to conversation: the story of an old Japanese film.",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "One night in Madrid. Five conversations between nine people — personal stories, invented stories, and an old Japanese story that passes from mouth to mouth like an underground current."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "One night in Madrid. Five conversations between nine people — personal stories, invented stories, and an old Japanese story that passes from mouth to mouth like an underground current.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ET8G5M93YD",
@@ -92,5 +119,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/tpF01r8LN8XYR05nv4jradPTFdZ.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "xref.tmdb",
+  "valor": 1074288,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=tierras · https://www.hofer-filmtage.com/en/2023/films/the-lands-of-heaven · https://www.ecartelera.com/peliculas/las-tierras-del-cielo/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8G5M93YD",
+  "campo": "xref.letterboxd",
+  "valor": "las-tierras-del-cielo",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=tierras · https://www.hofer-filmtage.com/en/2023/films/the-lands-of-heaven · https://www.ecartelera.com/peliculas/las-tierras-del-cielo/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

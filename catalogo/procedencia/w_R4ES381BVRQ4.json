@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://www.cclm.cl/cineteca/esperando-a-godoy/ · https://cinemanciafestival.com/?s=godoy · https://www.elmostrador.cl/cultura/agenda/2025/08/28/filme-esperando-a-godoy-en-cineteca-nacional/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -44,5 +44,17 @@
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://www.cclm.cl/cineteca/esperando-a-godoy/ · https://cinemanciafestival.com/?s=godoy · https://www.elmostrador.cl/cultura/agenda/2025/08/28/filme-esperando-a-godoy-en-cineteca-nacional/",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://www.cclm.cl/cineteca/esperando-a-godoy/ · https://cinemanciafestival.com/?s=godoy · https://www.elmostrador.cl/cultura/agenda/2025/08/28/filme-esperando-a-godoy-en-cineteca-nacional/",
+  "fecha": "2027-01-01"
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "w_R4DM15CRNJ0G",
  "titulo_original": "Una isla",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "VE",
   "MX"
@@ -16,11 +16,18 @@
    "tipo": "traduccion"
   }
  ],
+ "sinopsis": {
+  "es": "Manuel y Laura toman una decisión difícil: migrar de su país en un viaje a pie. Para superar los desafíos de la travesía crean una íntima fantasía familiar en la que su pequeña hija, Isa, pueda refugiarse mientras ellos buscan un nuevo hogar.",
+  "en": "Manuel and Laura make a difficult choice: to migrate from their home country on foot. To overcome the challenges of the journey, they create an intimate family fantasy where their little daughter, Isa, can take refuge while they look for a new home."
+ },
  "afiche": {
   "archivo": "https://admin.alternativa.film/uploads/An_Island_Poster_5aa1d0a2b7.png",
   "veredicto": "oficial-festival"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1496216,
+  "letterboxd": "una-isla"
+ },
  "versiones": [
   {
    "etiqueta": "11 min",

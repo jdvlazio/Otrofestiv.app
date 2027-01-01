@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/take-me-home-2026 · https://en.wikipedia.org/wiki/Take_Me_Home_(2026_film) · https://screenanarchy.com/2026/02/sundance-2026-review-take-me-home-deeply-personal-drama-of-family-in-peril.html",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -30,19 +30,31 @@
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: «Adoptada coreana» es calco de «Korean adoptee». El contenido es fiel.",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde tribeca-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/take-me-home-2026 · https://en.wikipedia.org/wiki/Take_Me_Home_(2026_film) · https://screenanarchy.com/2026/02/sundance-2026-review-take-me-home-deeply-personal-drama-of-family-in-peril.html",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/take-me-home-2026 · https://en.wikipedia.org/wiki/Take_Me_Home_(2026_film) · https://screenanarchy.com/2026/02/sundance-2026-review-take-me-home-deeply-personal-drama-of-family-in-peril.html",
+  "fecha": "2027-01-01"
  }
 }

@@ -12,14 +12,14 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01"
  },
  "generos": {
   "fuente": "humano",
@@ -30,19 +30,31 @@
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: «she is to be married» da la boda por decidida; el original y el español dicen que quieren casarla.",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01"
  }
 }

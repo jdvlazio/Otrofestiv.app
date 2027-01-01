@@ -12,14 +12,14 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01"
  },
  "generos": {
   "fuente": "humano",
@@ -44,5 +44,17 @@
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01"
  }
 }

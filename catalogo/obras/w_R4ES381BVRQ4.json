@@ -1,7 +1,7 @@
 {
  "id": "w_R4ES381BVRQ4",
  "titulo_original": "Esperando a Godoy",
- "anio": 1972,
+ "anio": 2023,
  "paises": [
   "CL"
  ],
@@ -29,11 +29,14 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1205250,
+  "letterboxd": "esperando-a-godoy"
+ },
  "versiones": [
   {
-   "etiqueta": "82 min",
-   "duracion_min": 82
+   "etiqueta": "110 min",
+   "duracion_min": 110
   }
  ],
  "presentaciones": [

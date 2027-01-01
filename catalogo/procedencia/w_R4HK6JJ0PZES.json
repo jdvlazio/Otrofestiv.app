@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde ficdeh-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://www.ficdeh.com/peliculas/mother-love-amor-de-madre · https://yofest.ru/chetire_ostanovki · https://www.suzdalfest.ru/all-news/news/814-konkursnaya-programma-khkhkhi-suzdalfesta.html",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -44,5 +44,11 @@
   "regla": "decisión",
   "motivo": "alta desde ficdeh-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://www.ficdeh.com/peliculas/mother-love-amor-de-madre · https://yofest.ru/chetire_ostanovki · https://www.suzdalfest.ru/all-news/news/814-konkursnaya-programma-khkhkhi-suzdalfesta.html",
+  "fecha": "2027-01-01"
  }
 }

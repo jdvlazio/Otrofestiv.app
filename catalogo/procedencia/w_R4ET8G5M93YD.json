@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=tierras · https://www.hofer-filmtage.com/en/2023/films/the-lands-of-heaven · https://www.ecartelera.com/peliculas/las-tierras-del-cielo/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -30,19 +30,31 @@
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=tierras · https://www.hofer-filmtage.com/en/2023/films/the-lands-of-heaven · https://www.ecartelera.com/peliculas/las-tierras-del-cielo/",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=tierras · https://www.hofer-filmtage.com/en/2023/films/the-lands-of-heaven · https://www.ecartelera.com/peliculas/las-tierras-del-cielo/",
+  "fecha": "2027-01-01"
  }
 }

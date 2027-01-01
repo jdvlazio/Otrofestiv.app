@@ -18,9 +18,9 @@
   "work_id": "w_ZR5M4Q3PEAP2",
   "campo": "anio",
   "valor": 2026,
-  "motivo": "alta desde bhff-2026",
-  "fecha": "2026-11-25",
-  "quien": "Claude",
+  "motivo": "Varias fuentes (1 ene 2027): https://screamfestla.com/2026/film/anax · https://frightnights.eu/programm-2026/anax/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "bhff-2026": "2026"
@@ -78,5 +78,23 @@
   "antes": {
    "bhff-2026": "/assets/bhff-2026/anax.jpg"
   }
+ },
+ {
+  "work_id": "w_ZR5M4Q3PEAP2",
+  "campo": "xref.tmdb",
+  "valor": 1692030,
+  "motivo": "Varias fuentes (1 ene 2027): https://screamfestla.com/2026/film/anax · https://frightnights.eu/programm-2026/anax/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_ZR5M4Q3PEAP2",
+  "campo": "xref.letterboxd",
+  "valor": "anax",
+  "motivo": "Varias fuentes (1 ene 2027): https://screamfestla.com/2026/film/anax · https://frightnights.eu/programm-2026/anax/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

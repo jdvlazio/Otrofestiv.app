@@ -2603,6 +2603,15 @@
   "veredicto": "fiel",
   "verifica": "Claude (verificador independiente)"
  },
+ "w_6XS2ZH0R7V9C": {
+  "comprobado": "máquina: TMDB 1592617",
+  "contra": "https://www.themoviedb.org/movie/1592617",
+  "fecha": "2027-01-01",
+  "huella": "6954262112fb",
+  "redacta": "Claude (verificador 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "segundo verificador 1 ene 2027"
+ },
  "w_6XS32SSNGKPZ": {
   "comprobado": "a mano: segundo lector 26 nov: fuentes/anibia-2026/fichas/3617.txt — línea 59, bajo el título \"APPOL-O\" (línea 57)",
   "contra": "fuentes/anibia-2026/fichas/3617.txt",
@@ -4073,6 +4082,15 @@
   "veredicto": "fiel",
   "verifica": "primera lectura"
  },
+ "w_R4DM15CRNJ0G": {
+  "comprobado": "a mano: web de Alternativa, ficha de An Island: el verificador abrió la página y confirmó título, dirección y texto",
+  "contra": "https://alternativa.film/festival/aff-2026/an-island/",
+  "fecha": "2027-01-01",
+  "huella": "721c9bfbd14b",
+  "redacta": "Claude (redacción 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "verificador 1 ene 2027"
+ },
  "w_R4DM15TX08G9": {
   "comprobado": "máquina: TMDB 1403855",
   "contra": "https://www.themoviedb.org/movie/1403855",
@@ -4503,6 +4521,15 @@
   "veredicto": "fiel",
   "verifica": "segunda lectura"
  },
+ "w_R4ES381BVRQ4": {
+  "comprobado": "máquina: https://cinemanciafestival.com/pelicula/esperando-a-godoy/",
+  "contra": "https://cinemanciafestival.com/pelicula/esperando-a-godoy/",
+  "fecha": "2027-01-01",
+  "huella": "102134283558",
+  "redacta": "Claude (redacción 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "verificador 1 ene 2027"
+ },
  "w_R4ES38CFST8D": {
   "comprobado": "máquina: TMDB 1315409",
   "contra": "https://www.themoviedb.org/movie/1315409",
@@ -4529,6 +4556,15 @@
   "redacta": "Claude (repaso mensual, 1 ene 2027)",
   "veredicto": "fiel",
   "verifica": "verificador independiente (subagente), 1 ene 2027"
+ },
+ "w_R4ES38Z22XVT": {
+  "comprobado": "a mano: ficha de la obra en cinemanciafestival.com: el verificador abrió la página y confirmó título, dirección y texto",
+  "contra": "https://cinemanciafestival.com/pelicula/una-cita-de-amor/",
+  "fecha": "2027-01-01",
+  "huella": "b3203eb0287c",
+  "redacta": "Claude (verificador 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "segundo verificador 1 ene 2027"
  },
  "w_R4ES392MBRS0": {
   "comprobado": "máquina: TMDB 1450789",
@@ -4574,6 +4610,15 @@
   "redacta": "Claude (repaso mensual, 1 ene 2027)",
   "veredicto": "fiel",
   "verifica": "verificador independiente (subagente), 1 ene 2027"
+ },
+ "w_R4ESD3XQMH42": {
+  "comprobado": "a mano: ficha de la obra en cinemanciafestival.com: el verificador abrió la página y confirmó título, dirección y texto",
+  "contra": "https://cinemanciafestival.com/pelicula/classical-period/",
+  "fecha": "2027-01-01",
+  "huella": "7160a1e20d5d",
+  "redacta": "Claude (verificador 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "segundo verificador 1 ene 2027"
  },
  "w_R4ESD4EQV1YR": {
   "comprobado": "máquina: TMDB 1471202",
@@ -4629,6 +4674,15 @@
   "veredicto": "fiel",
   "verifica": "segunda lectura"
  },
+ "w_R4ET8F2K3Z4V": {
+  "comprobado": "a mano: ficha de la obra en cinemanciafestival.com: el verificador abrió la página y confirmó título, dirección y texto",
+  "contra": "https://cinemanciafestival.com/pelicula/paroles-images-vitez/",
+  "fecha": "2027-01-01",
+  "huella": "eb3c3d45d496",
+  "redacta": "Claude (verificador 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "segundo verificador 1 ene 2027"
+ },
  "w_R4ET8FA2JYP6": {
   "comprobado": "máquina: TMDB 1516678",
   "contra": "https://www.themoviedb.org/movie/1516678",
@@ -4660,10 +4714,10 @@
   "comprobado": "máquina: TMDB 1547359",
   "contra": "https://www.themoviedb.org/movie/1547359",
   "fecha": "2027-01-01",
-  "huella": "35538a768ee6",
-  "redacta": "Claude (repaso mensual, 1 ene 2027)",
+  "huella": "faf0b71c28b3",
+  "redacta": "Claude (redacción 1 ene 2027)",
   "veredicto": "fiel",
-  "verifica": "verificador independiente (subagente), 1 ene 2027"
+  "verifica": "verificador 1 ene 2027"
  },
  "w_R4ET8G3C2P7X": {
   "comprobado": "máquina: TMDB 1025376",
@@ -4682,6 +4736,15 @@
   "redacta": "Claude (repaso mensual, 1 ene 2027)",
   "veredicto": "fiel",
   "verifica": "verificador independiente (subagente), 1 ene 2027"
+ },
+ "w_R4ET8G5M93YD": {
+  "comprobado": "a mano: web de Cinemancia, ficha de Las tierras del cielo: el verificador abrió la página y confirmó título, dirección y texto",
+  "contra": "https://cinemanciafestival.com/pelicula/las-tierras-del-cielo/",
+  "fecha": "2027-01-01",
+  "huella": "9f6d6960aca3",
+  "redacta": "Claude (redacción 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "verificador 1 ene 2027"
  },
  "w_R4ET8GDD2J5P": {
   "comprobado": "máquina: TMDB 808477",
@@ -5614,12 +5677,13 @@
   "verifica": "agente verificador (FICCI 65)"
  },
  "w_R4HAG8K6DQSG": {
+  "comprobado": "a mano: copia en texto del catálogo oficial FICCI 65, págs. 269-270: el verificador confirmó título, dirección y texto",
   "contra": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=269",
-  "fecha": "2026-11-24",
-  "huella": "2e8a3428339f",
-  "redacta": "agente extractor (FICCI 65)",
+  "fecha": "2027-01-01",
+  "huella": "d9a3437d4c47",
+  "redacta": "Claude (redacción 1 ene 2027)",
   "veredicto": "fiel",
-  "verifica": "agente verificador (FICCI 65)"
+  "verifica": "verificador 1 ene 2027"
  },
  "w_R4HAG8Y85CJB": {
   "contra": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=78",
@@ -6872,11 +6936,11 @@
  "w_R4HJ5X96NBJC": {
   "comprobado": "máquina: TMDB 1670058",
   "contra": "https://www.themoviedb.org/movie/1670058",
-  "fecha": "2026-11-25",
-  "huella": "84c61f4e6c1c",
-  "redacta": "segunda lectura",
+  "fecha": "2027-01-01",
+  "huella": "e7fcdfb70793",
+  "redacta": "Claude (verificadores 1 ene 2027)",
   "veredicto": "fiel",
-  "verifica": "Onboarding"
+  "verifica": "Claude (sesión de datos)"
  },
  "w_R4HJ5XDMDM6F": {
   "comprobado": "máquina: TMDB 1739023",
@@ -7066,6 +7130,15 @@
   "redacta": "festival",
   "veredicto": "fiel",
   "verifica": "primera lectura"
+ },
+ "w_R4J6SRCRRH7G": {
+  "comprobado": "máquina: TMDB 1796534",
+  "contra": "https://www.themoviedb.org/movie/1796534",
+  "fecha": "2027-01-01",
+  "huella": "c1cc1489360e",
+  "redacta": "Claude (redacción 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "verificador 1 ene 2027"
  },
  "w_R4J6SRMMD6E9": {
   "comprobado": "máquina: TMDB 1694304",
@@ -7317,6 +7390,15 @@
   "redacta": "festival",
   "veredicto": "fiel",
   "verifica": "primera lectura"
+ },
+ "w_R4JG4K9YAS6V": {
+  "comprobado": "máquina: TMDB 1801324",
+  "contra": "https://www.themoviedb.org/movie/1801324",
+  "fecha": "2027-01-01",
+  "huella": "a0054f4d3883",
+  "redacta": "Claude (redacción 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "verificador 1 ene 2027"
  },
  "w_R4JG4KR5FX9V": {
   "comprobado": "máquina: fuentes/filcmar-2026/matriz/gid-0.csv",
@@ -8415,6 +8497,15 @@
   "veredicto": "fiel",
   "verifica": "verificador independiente (subagente), 1 ene 2027"
  },
+ "w_R4QPX67E8Y7E": {
+  "comprobado": "máquina: https://tribecafilm.com/films/take-me-home-2026",
+  "contra": "https://tribecafilm.com/films/take-me-home-2026",
+  "fecha": "2027-01-01",
+  "huella": "34679db8b8d0",
+  "redacta": "Claude (verificador 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "segundo verificador 1 ene 2027"
+ },
  "w_R4QPX8P3YFJZ": {
   "comprobado": "máquina: http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
   "contra": "http://ficfusa.com/catalogo/seleccion-oficial-2026.pdf",
@@ -8432,6 +8523,15 @@
   "redacta": "lector BOGOSHORTS A",
   "veredicto": "fiel",
   "verifica": "lector BOGOSHORTS E"
+ },
+ "w_R4QPX9606635": {
+  "comprobado": "máquina: https://tribecafilm.com/films/small-town-gay-bar-2026",
+  "contra": "https://tribecafilm.com/films/small-town-gay-bar-2026",
+  "fecha": "2027-01-01",
+  "huella": "0129ad187881",
+  "redacta": "Claude (verificadores 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "Claude (sesión de datos)"
  },
  "w_R4QPX96RJ65J": {
   "comprobado": "máquina: TMDB 1700769",
@@ -8594,6 +8694,15 @@
   "redacta": "redactor 3 26 nov",
   "veredicto": "fiel",
   "verifica": "verificador 3 26 nov"
+ },
+ "w_R4QQMNM724H3": {
+  "comprobado": "máquina: TMDB 1832923",
+  "contra": "https://www.themoviedb.org/movie/1832923",
+  "fecha": "2027-01-01",
+  "huella": "f8718eca2ac5",
+  "redacta": "Claude (redacción 1 ene 2027)",
+  "veredicto": "fiel",
+  "verifica": "verificador 1 ene 2027"
  },
  "w_R4QSRP2HK7JD": {
   "comprobado": "máquina: TMDB 1791664",

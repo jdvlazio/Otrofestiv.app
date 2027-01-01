@@ -3,15 +3,26 @@
   "work_id": "w_6XS2ZH0R7V9C",
   "campo": "directores",
   "valor": [
-   "Alexis Tafour"
+   "Alexis Tafur"
   ],
-  "motivo": "alta desde ficica-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "festicinerio-2026": "Alexis Tafur",
    "ficica-2026": "Alexis Tafour"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": [
+     "Alexis Tafour"
+    ],
+    "motivo": "alta desde ficica-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_6XS2ZH0R7V9C",
@@ -25,6 +36,104 @@
   "sembrada": true,
   "antes": {
    "ficica-2026": "Colombia"
+  }
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "xref.tmdb",
+  "valor": 1592617,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "festicinerio-2026": "1592617"
+  }
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "xref.letterboxd",
+  "valor": "post-family",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "festicinerio-2026": "post-family"
+  }
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "festicinerio-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "festicinerio-2026": "Drama"
+  }
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/festicinerio-2026/post-familia.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "festicinerio-2026": "/assets/festicinerio-2026/post-familia.jpg"
+  },
+  "vistas": []
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "sinopsis.es",
+  "valor": "Abel acaba de enterrar a su padre. En busca de las raíces que nunca tuvo y tratando de entender por qué este se suicidó, viaja al pueblo de sus parientes paternos, donde deberá enfrentar las historias inquietantes y las heridas abiertas de la familia que nunca conoció.",
+  "motivo": "Corregida al releerla contra su fuente: «Su suicidio» es ambiguo: con Abel como sujeto puede leerse como el de Abel; el original dice el del padre.",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
+  "antes": {
+   "festicinerio-2026": "Abel acaba de enterrar a su padre. En busca de las raíces que nunca tuvo y tratando de entender las razones de su suicidio, viaja al pueblo de sus parientes paternos, donde deberá enfrentar las historias inquietantes y las heridas abiertas de la familia que nunca conoció.",
+   "ficica-2026": "Abel acaba de enterrar a su padre. En busca de las raíces que nunca tuvo y tratando de entender las razones de su suicidio, viaja al pueblo de sus parientes paternos, donde deberá enfrentar las historias inquietantes y las heridas abiertas de la familia que nunca conoció."
+  },
+  "vistas": [
+   "781417e96219"
+  ],
+  "anteriores": [
+   {
+    "valor": "Abel acaba de enterrar a su padre. En busca de las raíces que nunca tuvo y tratando de entender las razones de su suicidio, viaja al pueblo de sus parientes paternos, donde deberá enfrentar las historias inquietantes y las heridas abiertas de la familia que nunca conoció.",
+    "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+    "fecha": "2027-01-01",
+    "quien": "Claude (fusión pedida por Juan)",
+    "vistas": [
+     "781417e96219"
+    ]
+   }
+  ]
+ },
+ {
+  "work_id": "w_6XS2ZH0R7V9C",
+  "campo": "sinopsis.en",
+  "valor": "Abel has just buried his father. In search of the roots he never had and trying to understand the reasons behind his father’s suicide, he travels to the village of his paternal relatives. There, he will confront the haunting stories and open wounds of the family he never knew.",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "festicinerio-2026": "Abel has just buried his father. In search of the roots he never had and trying to understand the reasons behind his father’s suicide, he travels to the village of his paternal relatives. There, he will confront the haunting stories and open wounds of the family he never knew."
   }
  }
 ]

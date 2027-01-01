@@ -1,16 +1,16 @@
 {
  "id": "w_R4QPX9606635",
  "titulo_original": "Small Town Gay Bar",
- "anio": 2026,
+ "anio": 2006,
  "paises": [
   "US"
  ],
  "directores": [
-  "Malcolm ingram"
+  "Malcolm Ingram"
  ],
  "sinopsis": {
-  "es": "Dos bares gay en pequeños pueblos de Misisipi luchan por la comunidad, la expresión y la supervivencia frente a la ignorancia y la opresión.",
-  "en": "Two small-town Mississippi gay bars fight for community, expression, and survival in the face of ignorance and oppression."
+  "es": "Los habituales de dos bares gay en pequeños pueblos de Misisipi luchan por tener una comunidad y poder expresarse frente a la ignorancia, la hipocresía y la opresión.",
+  "en": "The regulars at two small-town Mississippi gay bars fight for community and expression in the face of ignorance, hypocrisy and oppression."
  },
  "generos": [
   "Documental"
@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 48288,
+  "letterboxd": "small-town-gay-bar"
+ },
  "versiones": [
   {
    "etiqueta": "76 min",

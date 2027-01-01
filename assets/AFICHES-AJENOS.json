@@ -94,6 +94,7 @@
     "ficmontanas-2026",
     "girardota-2026",
     "jardin-2026",
+    "leviza-2026",
     "miradas-2026",
     "narrarelfuturo-2026",
     "villadeleyvaiff-2026"
@@ -862,6 +863,7 @@
    "sha1": "79d7988740263dd6b17d6888570ddd190e8be6be",
    "veredicto": "afiche",
    "usado_en": [
+    "cinemancia-2025",
     "cinemancia-2026"
    ]
   },
@@ -1094,6 +1096,13 @@
    "veredicto": "afiche",
    "usado_en": [
     "cineautopsia-2026"
+   ]
+  },
+  "/assets/festicinerio-2026/post-familia.jpg": {
+   "sha1": "0468993f0a4cec97896afe3949650ee83bec67e7",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficica-2026"
    ]
   },
   "/assets/festicinerio-2026/sirena-mecanica.jpg": {
@@ -1358,6 +1367,7 @@
    "sha1": "f6e5bee2958b854a94f8bbd8a95eae152c56e075",
    "veredicto": "afiche",
    "usado_en": [
+    "ficmontanas-2026",
     "siembrafest-2026"
    ]
   },
@@ -1698,13 +1708,6 @@
     "siembrafest-2026"
    ]
   },
-  "/assets/ficmontanas/el-huaquero.jpg": {
-   "sha1": "8d1dc5636811bc3deffa929ff059b3e2f8a12dc6",
-   "veredicto": "afiche",
-   "usado_en": [
-    "siembrafest-2026"
-   ]
-  },
   "/assets/ficmontanas/tmdb-1753835.jpg": {
    "sha1": "1019c3214c2dc076a1eed6cfda5f497fb853a138",
    "veredicto": "afiche",
@@ -1724,6 +1727,14 @@
    "veredicto": "afiche",
    "usado_en": [
     "guatape-2026"
+   ]
+  },
+  "/assets/ficpa-2026/el-huaquero.jpg": {
+   "sha1": "aca3808edb3ec085ecbd6eefc647729d72f2145f",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficmontanas-2026",
+    "siembrafest-2026"
    ]
   },
   "/assets/ficpa-2026/kueka-memoria-ancestral.jpg": {
@@ -1834,6 +1845,13 @@
    "veredicto": "afiche",
    "usado_en": [
     "villadeleyvaiff-2026"
+   ]
+  },
+  "/assets/filcmar-2026/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg": {
+   "sha1": "bdb10b61e09dc908e3e779ff3020f5e12d98a6be",
+   "veredicto": "afiche",
+   "usado_en": [
+    "siembrafest-2026"
    ]
   },
   "/assets/filcmar-2026/pude-ver-un-fantasma-desde-mi-ventana.jpg": {
@@ -2098,6 +2116,13 @@
     "bogoshorts-2026"
    ]
   },
+  "/assets/midbo-2026/hair-paper-water.jpg": {
+   "sha1": "e08174c0703d7ba9c3848551d1b496cac9cf7d29",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficci-65"
+   ]
+  },
   "/assets/midbo-2026/iniciacion-en-la-octava-dimension.jpg": {
    "sha1": "b0e4c4f404acbcfc7a5536bf4cd0abcbfe5791a2",
    "veredicto": "afiche",
@@ -2242,6 +2267,13 @@
    "usado_en": [
     "mubibogota-2026",
     "tiff-2026"
+   ]
+  },
+  "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg": {
+   "sha1": "d13dbfa8fa0ae62bdac2a9dc820e55b1b1f31a09",
+   "veredicto": "afiche",
+   "usado_en": [
+    "ficci-65"
    ]
   },
   "/assets/narrarelfuturo-2026/6-de-diciembre.jpg": {
@@ -2477,6 +2509,13 @@
    "veredicto": "afiche",
    "usado_en": [
     "ficidi-2026"
+   ]
+  },
+  "/assets/villadelcine-2026/1-paseo-por-la-ciudad.jpg": {
+   "sha1": "fbeb5d0ddec909aa781eab2c65edc3d39a9dcdee",
+   "veredicto": "afiche",
+   "usado_en": [
+    "under-2026"
    ]
   },
   "/assets/villadelcine-2026/aguapanela.jpg": {

@@ -1,7 +1,7 @@
 {
  "id": "w_R4ESD3XQMH42",
  "titulo_original": "Classical Period",
- "anio": 2023,
+ "anio": 2018,
  "paises": [
   "US"
  ],
@@ -9,8 +9,8 @@
   "Ted Fendt"
  ],
  "sinopsis": {
-  "es": "Un grupo de jóvenes intelectuales se reúne en rondas de debate académico sobre Dante, teología y lingüística. Cal guía las conversaciones, que van de la Historia a las preocupaciones más personales e inmediatas.",
-  "en": "Young intellectuals gather for rounds of academic debate on Dante, theology, and linguistics. Cal steers the conversations, which drift from history toward the more immediate and personal."
+  "es": "Un grupo de jóvenes intelectuales participa en rondas de debate académico. Entre grupos de discusión sobre Dante y ejercicios lingüísticos en solitario, Cal involucra a sus amigos en conversaciones que recorren distintos momentos de la Historia y acaban tocando preocupaciones más inmediatas y personales.",
+  "en": "A group of young intellectuals takes part in rounds of academic debate. Between discussion groups on Dante and solitary linguistic exercises, Cal draws his friends into conversations that range across different moments in history and end up touching on more immediate and personal concerns."
  },
  "generos": [
   "Comedia"
@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 499543,
+  "letterboxd": "classical-period"
+ },
  "versiones": [
   {
    "etiqueta": "62 min",

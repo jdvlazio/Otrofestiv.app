@@ -6,14 +6,14 @@
  "directores": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde ficdeh-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde ficdeh-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -30,31 +30,31 @@
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "misma imagen en varios festivales: la copia más completa",
-  "fecha": "2026-11-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "xref.tmdb": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "la lleva su página de Letterboxd; dirección comprobada contra TMDB",
-  "fecha": "2026-11-24"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "«carranguera», requinto, tiple y guacharaca no están en TMDB; se traduce el español.",
-  "fecha": "2026-11-25"
+  "motivo": "Ajuste de lengua en la segunda lectura: «affections» es calco de «los afectos».",
+  "fecha": "2027-01-01"
  },
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde ficdeh-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: «Instrumentos tradicionales» e «historias» no están en el original, y se perdía el carácter mestizo de la música.",
+  "fecha": "2027-01-01"
  },
  "xref.letterboxd": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde ficdeh-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  }
 }

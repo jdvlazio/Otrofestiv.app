@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde bhff-2026",
-  "fecha": "2026-11-25"
+  "motivo": "Varias fuentes (1 ene 2027): https://screamfestla.com/2026/film/anax · https://frightnights.eu/programm-2026/anax/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -38,5 +38,17 @@
   "regla": "decisión",
   "motivo": "alta desde bhff-2026",
   "fecha": "2026-11-25"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://screamfestla.com/2026/film/anax · https://frightnights.eu/programm-2026/anax/",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://screamfestla.com/2026/film/anax · https://frightnights.eu/programm-2026/anax/",
+  "fecha": "2027-01-01"
  }
 }

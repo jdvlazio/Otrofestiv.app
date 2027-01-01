@@ -6,14 +6,16 @@
    "archivo": "/assets/cinetoro-2026/puro-andar.jpg",
    "veredicto": "oficial"
   },
-  "motivo": "misma imagen en varios festivales: la copia más completa",
-  "fecha": "2026-11-23",
-  "quien": "Juan, 23 nov 2026 («unificar por este que dice sugerido»)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "vistas": [
    "/assets/cinetoro-2026/puro-andar.jpg",
+   "https://cinemanciafestival.com/wp-content/uploads/2025/08/31611160-41b1-424b-a6ce-8721a8675e39.jpg",
    "https://image.tmdb.org/t/p/w500/m12YlFzvHMciYQCnIz0ChnFC4Se.jpg"
   ],
   "antes": {
+   "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/31611160-41b1-424b-a6ce-8721a8675e39.jpg",
    "cinemancia-2026": "https://image.tmdb.org/t/p/w500/m12YlFzvHMciYQCnIz0ChnFC4Se.jpg",
    "cinetoro-2026": "/assets/cinetoro-2026/puro-andar.jpg"
   }
@@ -73,11 +75,12 @@
   "valor": [
    "Luciana Decker"
   ],
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "cinemancia-2025": "Luciana Decker Orozco",
    "cinemancia-2026": "Luciana Decker",
    "cinetoro-2026": "Luciana Decker"
   }
@@ -116,11 +119,12 @@
   "valor": [
    "Documental"
   ],
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "cinemancia-2026": "Documental",
    "cinetoro-2026": "Documental"
   }
  },
@@ -128,11 +132,12 @@
   "work_id": "w_R4F0RZFVZ94C",
   "campo": "xref.tmdb",
   "valor": 1419775,
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "cinemancia-2025": "1419775",
    "cinemancia-2026": "1419775",
    "cinetoro-2026": "1419775"
   }
@@ -141,11 +146,12 @@
   "work_id": "w_R4F0RZFVZ94C",
   "campo": "xref.letterboxd",
   "valor": "language-of-the-entrails",
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "cinemancia-2025": "language-of-the-entrails",
    "cinemancia-2026": "language-of-the-entrails",
    "cinetoro-2026": "language-of-the-entrails"
   }

@@ -3,26 +3,39 @@
   "work_id": "w_R4QQMNM724H3",
   "campo": "directores",
   "valor": [
-   "Sara Coello",
-   "Alejandro Acuña"
+   "Alejandro Acuña Sevilla",
+   "Sara Coello Coello"
   ],
-  "motivo": "alta desde villadelcine-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "under-2026": "Alejandro Acuña Sevilla, Sara Coello Coello",
    "villadelcine-2026": "Sara Coello, Alejandro Acuña"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": [
+     "Sara Coello",
+     "Alejandro Acuña"
+    ],
+    "motivo": "alta desde villadelcine-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4QQMNM724H3",
   "campo": "anio",
   "valor": 2025,
-  "motivo": "alta desde villadelcine-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "under-2026": "2025",
    "villadelcine-2026": "2025"
   }
  },
@@ -58,13 +71,17 @@
   "work_id": "w_R4QQMNM724H3",
   "campo": "sinopsis.es",
   "valor": "En las calles de Ciudad de México, Ema y Lautaro quedan atrapados entre el crimen, los recortes de papel y la desaparición del territorio que habitan. Mediante acción en vivo y stop motion en collage, buscan imaginar un camino posible para escapar, florecer después del salto y recuperar el olvidado oficio de volar.",
-  "motivo": "alta desde villadelcine-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "under-2026": "En las calles de Ciudad de México, Ema y Lautaro quedan atrapados entre el crimen, los recortes de papel y la desaparición del territorio que habitan. Mediante acción en vivo y stop motion en collage, buscan imaginar un camino posible para escapar, florecer después del salto y recuperar el olvidado oficio de volar.",
    "villadelcine-2026": "En las calles de Ciudad de México, Ema y Lautaro quedan atrapados entre el crimen, los recortes de papel y la desaparición del territorio que habitan. Mediante acción en vivo y stop motion en collage, buscan imaginar un camino posible para escapar, florecer después del salto y recuperar el olvidado oficio de volar."
-  }
+  },
+  "vistas": [
+   "c78426779be5"
+  ]
  },
  {
   "work_id": "w_R4QQMNM724H3",
@@ -73,12 +90,49 @@
    "archivo": "/assets/villadelcine-2026/1-paseo-por-la-ciudad.jpg",
    "veredicto": "oficial"
   },
-  "motivo": "alta desde villadelcine-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
+   "under-2026": "/assets/under-2026/1-paseo-por-la-ciudad.jpg",
    "villadelcine-2026": "/assets/villadelcine-2026/1-paseo-por-la-ciudad.jpg"
+  },
+  "vistas": [
+   "/assets/under-2026/1-paseo-por-la-ciudad.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4QQMNM724H3",
+  "campo": "xref.tmdb",
+  "valor": 1832923,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "under-2026": "1832923"
+  }
+ },
+ {
+  "work_id": "w_R4QQMNM724H3",
+  "campo": "xref.letterboxd",
+  "valor": "1-paseo-por-la-ciudad",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "under-2026": "1-paseo-por-la-ciudad"
+  }
+ },
+ {
+  "work_id": "w_R4QQMNM724H3",
+  "campo": "sinopsis.en",
+  "valor": "On the streets of Mexico City, Ema and Lautaro are trapped between crime, paper cutouts and the disappearance of the territory they inhabit. Through live action and collage stop motion, they try to imagine a possible way out, to bloom after the leap and to recover the forgotten craft of flying.",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "under-2026": "On the streets of Mexico City, Ema and Lautaro are trapped between crime, paper cutouts and the disappearance of the territory they inhabit. Through live action and collage stop motion, they try to imagine a possible way out, to bloom after the leap and to recover the forgotten craft of flying."
   }
  }
 ]

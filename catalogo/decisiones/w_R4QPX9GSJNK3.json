@@ -5,9 +5,9 @@
   "valor": [
    "Ming Wu"
   ],
-  "motivo": "ficha oficial de Tribeca",
-  "fecha": "2026-11-24",
-  "quien": "Juan («voy con las cinco»)",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "antes": {
    "tribeca-2026": "Tao Zhang"
   },
@@ -32,9 +32,9 @@
   "work_id": "w_R4QPX9GSJNK3",
   "campo": "anio",
   "valor": 2026,
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "2026"
@@ -80,5 +80,23 @@
   "antes": {
    "tribeca-2026": "Dayao and his pregnant wife work in the city but dream in different directions — he wants the countryside, she wants the city. When he is seriously injured at a construction site, she faces choices that belong to her alone."
   }
+ },
+ {
+  "work_id": "w_R4QPX9GSJNK3",
+  "campo": "xref.tmdb",
+  "valor": 1004354,
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX9GSJNK3",
+  "campo": "xref.letterboxd",
+  "valor": "against-the-flow-2026",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

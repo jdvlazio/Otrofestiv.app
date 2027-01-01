@@ -17,9 +17,9 @@
   "work_id": "w_R4ES39B1VGNK",
   "campo": "anio",
   "valor": 2025,
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/orinar-oro/ · https://www.retinalatina.org/peliculas/orinar-oro-alejandro-perez/ · https://www.invasioncine.com/muestrasfestivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "2025"
@@ -31,9 +31,9 @@
   "valor": [
    "CO"
   ],
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/orinar-oro/ · https://www.retinalatina.org/peliculas/orinar-oro-alejandro-perez/ · https://www.invasioncine.com/muestrasfestivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Colombia"
@@ -66,5 +66,14 @@
   "antes": {
    "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/ORINAR-ORO_FRAME01-scaled.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES39B1VGNK",
+  "campo": "xref.tmdb",
+  "valor": 1538888,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/orinar-oro/ · https://www.retinalatina.org/peliculas/orinar-oro-alejandro-perez/ · https://www.invasioncine.com/muestrasfestivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

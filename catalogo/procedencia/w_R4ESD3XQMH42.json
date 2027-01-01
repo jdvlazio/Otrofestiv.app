@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://berlinale.de/en/2018/programme/201810542.html · https://www.arsenal-berlin.de/en/berlinale-forum/archive/program-archive/2018/forum-program/main-program/classical-period-1/ · https://fidmarseille.org/en/festivals/festival-30/films/classical-period",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -30,19 +30,31 @@
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: La lingüística no es tema de los debates: son ejercicios que se hacen en solitario. Cal no «guía» las conversaciones, involucra a sus amigos en ellas.",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: Mismo motivo que en español.",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://berlinale.de/en/2018/programme/201810542.html · https://www.arsenal-berlin.de/en/berlinale-forum/archive/program-archive/2018/forum-program/main-program/classical-period-1/ · https://fidmarseille.org/en/festivals/festival-30/films/classical-period",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://berlinale.de/en/2018/programme/201810542.html · https://www.arsenal-berlin.de/en/berlinale-forum/archive/program-archive/2018/forum-program/main-program/classical-period-1/ · https://fidmarseille.org/en/festivals/festival-30/films/classical-period",
+  "fecha": "2027-01-01"
  }
 }

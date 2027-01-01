@@ -14,6 +14,10 @@
  "aliases": [
   {
    "titulo": "Hair, Paper, Water…",
+   "tipo": "festival"
+  },
+  {
+   "titulo": "Hair, Paper, Water…",
    "idioma": "en",
    "tipo": "traduccion"
   }
@@ -26,11 +30,13 @@
   "Drama"
  ],
  "afiche": {
-  "archivo": "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg",
-  "veredicto": "oficial",
-  "fuente": "tmdb"
+  "archivo": "/assets/midbo-2026/hair-paper-water.jpg",
+  "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1510333,
+  "letterboxd": "hair-paper-water"
+ },
  "versiones": [
   {
    "etiqueta": "71 min",
@@ -38,6 +44,7 @@
   }
  ],
  "presentaciones": [
-  "ficci-65"
+  "ficci-65",
+  "midbo-2026"
  ]
 }

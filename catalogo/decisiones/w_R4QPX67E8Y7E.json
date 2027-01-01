@@ -16,14 +16,22 @@
  {
   "work_id": "w_R4QPX67E8Y7E",
   "campo": "anio",
-  "valor": 2016,
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 2026,
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/take-me-home-2026 · https://en.wikipedia.org/wiki/Take_Me_Home_(2026_film) · https://screenanarchy.com/2026/02/sundance-2026-review-take-me-home-deeply-personal-drama-of-family-in-peril.html",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "2016"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": 2016,
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4QPX67E8Y7E",
@@ -56,26 +64,55 @@
  {
   "work_id": "w_R4QPX67E8Y7E",
   "campo": "sinopsis.es",
-  "valor": "Anna, adoptada coreana de 38 años con discapacidad cognitiva, sostiene a su familia envejecida en un equilibrio frágil. Cuando una ola de calor en Florida lo desestabiliza todo, debe encontrar su propio camino hacia la independencia.",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Anna, coreana adoptada de 38 años con discapacidad cognitiva, cuida a sus padres mayores en un frágil equilibrio de necesidades mutuas. Cuando una ola de calor en Florida destroza a la familia y la rutina de Anna, su futuro queda en el aire hasta que crea un mundo en el que puede prosperar.",
+  "motivo": "Corregida al releerla contra su fuente: «Adoptada coreana» es calco de «Korean adoptee». El contenido es fiel.",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "Anna, adoptada coreana de 38 años con discapacidad cognitiva, sostiene a su familia envejecida en un equilibrio frágil. Cuando una ola de calor en Florida lo desestabiliza todo, debe encontrar su propio camino hacia la independencia."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Anna, adoptada coreana de 38 años con discapacidad cognitiva, sostiene a su familia envejecida en un equilibrio frágil. Cuando una ola de calor en Florida lo desestabiliza todo, debe encontrar su propio camino hacia la independencia.",
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   },
+   {
+    "valor": "Anna, adoptada coreana de 38 años con discapacidad cognitiva, cuida a sus padres mayores en un frágil equilibrio de necesidades mutuas. Cuando una ola de calor en Florida destroza a la familia y la rutina de Anna, su futuro queda en el aire hasta que crea un mundo en el que puede prosperar.",
+    "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+    "fecha": "2027-01-01",
+    "quien": "Claude",
+    "vistas": [
+     "9abd232b55b1"
+    ]
+   }
+  ],
+  "vistas": [
+   "9204423cf3d3",
+   "9abd232b55b1"
+  ]
  },
  {
   "work_id": "w_R4QPX67E8Y7E",
   "campo": "sinopsis.en",
-  "valor": "Anna, a 38-year-old Korean adoptee with a cognitive disability, holds her aging family together in a fragile balance. When a Florida heat wave disrupts everything, she must find her own path toward independence.",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Anna, a 38-year-old Korean adoptee with a cognitive disability, cares for her aging parents in a fragile balance of mutual needs. When a Florida heat wave shatters the family and Anna’s routine, her future is uncertain until she creates a world where she can thrive.",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "Anna, a 38-year-old Korean adoptee with a cognitive disability, holds her aging family together in a fragile balance. When a Florida heat wave disrupts everything, she must find her own path toward independence."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Anna, a 38-year-old Korean adoptee with a cognitive disability, holds her aging family together in a fragile balance. When a Florida heat wave disrupts everything, she must find her own path toward independence.",
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4QPX67E8Y7E",
@@ -92,5 +129,23 @@
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6922/medium_Take_Me_Home-Clean-16x9-01.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "xref.tmdb",
+  "valor": 1569461,
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/take-me-home-2026 · https://en.wikipedia.org/wiki/Take_Me_Home_(2026_film) · https://screenanarchy.com/2026/02/sundance-2026-review-take-me-home-deeply-personal-drama-of-family-in-peril.html",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX67E8Y7E",
+  "campo": "xref.letterboxd",
+  "valor": "take-me-home-2026",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/take-me-home-2026 · https://en.wikipedia.org/wiki/Take_Me_Home_(2026_film) · https://screenanarchy.com/2026/02/sundance-2026-review-take-me-home-deeply-personal-drama-of-family-in-peril.html",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

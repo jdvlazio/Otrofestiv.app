@@ -17,9 +17,9 @@
   "work_id": "w_R4ET8F413XN4",
   "campo": "anio",
   "valor": 2024,
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "2024"
@@ -30,15 +30,26 @@
   "campo": "paises",
   "valor": [
    "AT",
-   "FR"
+   "US"
   ],
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Austria, Francia"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": [
+     "AT",
+     "FR"
+    ],
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ET8F413XN4",
@@ -93,5 +104,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w185/hP0elSqgbX1Ep7PXaH8k8vRvWIN.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "xref.tmdb",
+  "valor": 1330272,
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8F413XN4",
+  "campo": "xref.letterboxd",
+  "valor": "little-big-and-far",
+  "motivo": "Varias fuentes (1 ene 2027): https://thefilmstage.com/62nd-new-york-film-festival-adds-films-from-matias-pineiro-matthew-rankin-jem-cohen-ben-russell-more/ · https://visionsdureel.ch/en/film/2025/little-big-and-far · https://www.ifccenter.com/films/little-big-and-far/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

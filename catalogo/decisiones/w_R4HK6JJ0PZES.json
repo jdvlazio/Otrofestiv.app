@@ -17,9 +17,9 @@
   "work_id": "w_R4HK6JJ0PZES",
   "campo": "anio",
   "valor": 2026,
-  "motivo": "alta desde ficdeh-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://www.ficdeh.com/peliculas/mother-love-amor-de-madre · https://yofest.ru/chetire_ostanovki · https://www.suzdalfest.ru/all-news/news/814-konkursnaya-programma-khkhkhi-suzdalfesta.html",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "ficdeh-2026": "2026"
@@ -89,5 +89,14 @@
   "antes": {
    "ficdeh-2026": "/assets/ficdeh/mother-love-amor-de-madre.jpg"
   }
+ },
+ {
+  "work_id": "w_R4HK6JJ0PZES",
+  "campo": "xref.tmdb",
+  "valor": 1645816,
+  "motivo": "Varias fuentes (1 ene 2027): https://www.ficdeh.com/peliculas/mother-love-amor-de-madre · https://yofest.ru/chetire_ostanovki · https://www.suzdalfest.ru/all-news/news/814-konkursnaya-programma-khkhkhi-suzdalfesta.html",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

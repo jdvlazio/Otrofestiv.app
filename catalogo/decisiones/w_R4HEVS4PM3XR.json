@@ -26,45 +26,95 @@
    "BR",
    "PT"
   ],
-  "motivo": "catálogo oficial de FICCI 65, p. 86",
-  "fecha": "2026-11-24",
-  "quien": "Juan («Sí, publica»)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=86",
   "antes": {
-   "ficci-65": "Brasil, Portugal"
+   "ficci-65": "Brasil, Portugal",
+   "miradas-2026": "Brasil"
   }
  },
  {
   "work_id": "w_R4HEVS4PM3XR",
   "campo": "sinopsis.es",
   "valor": "La mirada de René se detiene ante un barco con contenedores en Lisboa al amanecer. Algo de lo que ve, o no alcanza a ver, la trastoca profundamente. Sus noches transcurren por la escena queer de Portugal, entre cerveza, amores a medias y charlas atravesadas por la experiencia del migrante. Una historia sobre estar extraviado en el mundo.",
-  "motivo": "catálogo oficial de FICCI 65, p. 86",
-  "fecha": "2026-11-24",
-  "quien": "Juan («Sí, publica»)",
-  "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=86"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=86",
+  "antes": {
+   "ficci-65": "La mirada de René se detiene ante un barco con contenedores en Lisboa al amanecer. Algo de lo que ve, o no alcanza a ver, la trastoca profundamente. Sus noches transcurren por la escena queer de Portugal, entre cerveza, amores a medias y charlas atravesadas por la experiencia del migrante. Una historia sobre estar extraviado en el mundo.",
+   "miradas-2026": "Durante una noche, René recorre su vibrante pero solitaria vida como inmigrante brasileña en Lisboa. Entre encuentros y dudas sobre su futuro, debe decidir si permanecer ilegalmente en una ciudad cada vez más ajena o regresar al hogar que alguna vez dejó atrás."
+  },
+  "vistas": [
+   "40ee771fd6ca",
+   "8d8cdc6ffa2d"
+  ]
  },
  {
   "work_id": "w_R4HEVS4PM3XR",
   "campo": "sinopsis.en",
   "valor": "René’s gaze lingers on a container ship in Lisbon at dawn. Something she sees, or fails to see, deeply unsettles her. Her nights unfold on Portugal’s queer scene, amid beer, unfinished love stories, and conversations shaped by the migrant experience. A story about feeling lost in the world.",
-  "motivo": "catálogo oficial de FICCI 65, p. 86",
-  "fecha": "2026-11-24",
-  "quien": "Juan («Sí, publica»)",
-  "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=86"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "fuente": "https://ficcifestival.com/sites/default/files/2026-05/Catalogo_Oficial_FICCI_65.pdf#page=86",
+  "antes": {
+   "ficci-65": "René’s gaze lingers on a container ship in Lisbon at dawn. Something she sees, or fails to see, deeply unsettles her. Her nights unfold on Portugal’s queer scene, amid beer, unfinished love stories, and conversations shaped by the migrant experience. A story about feeling lost in the world.",
+   "miradas-2026": "A Lisbon night is traversed by the intensity of René, a precarious young Brazilian who has anchored in town, immersed in personal and existential conflicts. Queer parties, love, rejection and loneliness move through her body, out of place between the two continents. Stephanie Ricci captures the experiences of a free soul on the run, of one who doesn’t know where, how and when, with vivid sequences and conversations that impregnate a magnificent city portrait."
+  }
  },
  {
   "work_id": "w_R4HEVS4PM3XR",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF",
-   "veredicto": "oficial-festival"
+   "archivo": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde ficci-65",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
-   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF"
+   "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF",
+   "miradas-2026": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg"
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF",
+     "veredicto": "oficial-festival"
+    },
+    "motivo": "alta desde ficci-65",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF"
+  ]
+ },
+ {
+  "work_id": "w_R4HEVS4PM3XR",
+  "campo": "xref.tmdb",
+  "valor": 1400371,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "miradas-2026": "1400371"
+  }
+ },
+ {
+  "work_id": "w_R4HEVS4PM3XR",
+  "campo": "xref.letterboxd",
+  "valor": "those-who-move",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "miradas-2026": "those-who-move"
   }
  }
 ]
