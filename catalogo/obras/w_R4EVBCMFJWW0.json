@@ -16,7 +16,10 @@
   "archivo": "/assets/cinemancia-2025/tmdb-808034.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 808034,
+  "letterboxd": "my-last-adventure"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

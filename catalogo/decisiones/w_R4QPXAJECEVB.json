@@ -55,16 +55,48 @@
   "work_id": "w_R4QPXAJECEVB",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6904/medium_His_House__Home-Clean-16x9-01.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tribeca-2026/tmdb-1511159.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6904/medium_His_House__Home-Clean-16x9-01.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6904/medium_His_House__Home-Clean-16x9-01.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6904/medium_His_House__Home-Clean-16x9-01.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4QPXAJECEVB",
+  "campo": "xref.tmdb",
+  "valor": 1511159,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXAJECEVB",
+  "campo": "xref.letterboxd",
+  "valor": "his-house-home",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

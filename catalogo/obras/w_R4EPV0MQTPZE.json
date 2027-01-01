@@ -15,7 +15,10 @@
   "archivo": "/assets/cineautopsia/desbordes.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1758058,
+  "letterboxd": "desbordes"
+ },
  "versiones": [
   {
    "etiqueta": "6 min",

@@ -26,5 +26,23 @@
   "antes": {
    "ficica-2026": "Irán"
   }
+ },
+ {
+  "work_id": "w_6XS2Q4J7K3PF",
+  "campo": "xref.tmdb",
+  "valor": 1886759,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_6XS2Q4J7K3PF",
+  "campo": "xref.letterboxd",
+  "valor": "chro",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

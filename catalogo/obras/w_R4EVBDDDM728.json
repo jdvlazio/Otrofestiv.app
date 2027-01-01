@@ -9,14 +9,18 @@
   "Matías Szulanski"
  ],
  "sinopsis": {
-  "es": "Laura es la novia de Juan. Cuando Juan se entera de que Marcos, su ex amigo, tiene una nueva novia, intentará conquistarla para vengarse de él por el pasado. Laura, celosa, recurre a su ex para intentar darle celos a Juan."
+  "es": "Laura es la novia de Juan. Cuando Juan se entera de que Marcos, su ex amigo, tiene una nueva novia, intentará conquistarla para vengarse de él por el pasado. Laura, celosa, recurre a su ex para intentar darle celos a Juan.",
+  "en": "Laura is Juan's girlfriend. When Juan finds out that his ex-friend Marcos has a new girlfriend, he sets out to win her over to get revenge on him for the past. Laura, jealous, turns to her ex to try to make Juan jealous."
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/nSXyIH5SkQRgMnvbVX7RRbO9JQF.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1450545,
+  "letterboxd": "the-rules-of-the-game-2025"
+ },
  "versiones": [
   {
    "etiqueta": "66 min",

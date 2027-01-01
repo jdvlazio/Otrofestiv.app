@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/14tSojMf88J6flF8U0F526B5mfc.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ETMJJ3NJZ5",
+  "campo": "xref.tmdb",
+  "valor": 1327628,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETMJJ3NJZ5",
+  "campo": "xref.letterboxd",
+  "valor": "julian-and-the-wind",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETMJJ3NJZ5",
+  "campo": "sinopsis.es",
+  "valor": "Un misterioso caso de sonambulismo se convierte en un tímido medio de conexión entre dos estudiantes de un internado, en una historia de anhelo adolescente.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ETMJJ3NJZ5",
+  "campo": "sinopsis.en",
+  "valor": "A mysterious case of sleepwalking becomes a tentative means of connection between two boarding school students in a story of adolescent longing.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

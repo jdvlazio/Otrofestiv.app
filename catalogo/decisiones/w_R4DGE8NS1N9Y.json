@@ -80,14 +80,22 @@
  {
   "work_id": "w_R4DGE8NS1N9Y",
   "campo": "xref.tmdb",
-  "valor": 1196513,
-  "motivo": "alta desde aff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 1103621,
+  "motivo": "la ficha anterior (1196513) ya no existe en TMDB; Letterboxd enlaza esta",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "aff-2026": "1196513"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": 1196513,
+    "motivo": "alta desde aff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4DGE8NS1N9Y",
@@ -104,5 +112,14 @@
   "antes": {
    "aff-2026": "https://image.tmdb.org/t/p/w185/fgWhmlpxPEJQTZeKOAEPlgrD0lB.jpg"
   }
+ },
+ {
+  "work_id": "w_R4DGE8NS1N9Y",
+  "campo": "xref.letterboxd",
+  "valor": "how-to-make-millions-before-grandma-dies",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB; director cotejado",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

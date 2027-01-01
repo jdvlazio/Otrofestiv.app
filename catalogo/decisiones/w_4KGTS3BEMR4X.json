@@ -92,5 +92,23 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/who-are-we-against-god.jpg"
   }
+ },
+ {
+  "work_id": "w_4KGTS3BEMR4X",
+  "campo": "xref.tmdb",
+  "valor": 1861882,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_4KGTS3BEMR4X",
+  "campo": "xref.letterboxd",
+  "valor": "who-are-we-against-god",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -93,5 +93,23 @@
   "antes": {
    "tribeca-2026": "https://image.tmdb.org/t/p/w500/8Tng4QWveeazE2gFcrZxvbyvvl8.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "xref.tmdb",
+  "valor": 822138,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXCZ1CGX7",
+  "campo": "xref.letterboxd",
+  "valor": "ascension-2021",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -104,16 +104,30 @@
   "work_id": "w_R4Q82CXJJ8JH",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3hACc4AvEVmTetWOKsJDI/d0c631f8d2c97e815108e0e5fd622c15/The-Housewife-01.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1241907.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/3hACc4AvEVmTetWOKsJDI/d0c631f8d2c97e815108e0e5fd622c15/The-Housewife-01.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/3hACc4AvEVmTetWOKsJDI/d0c631f8d2c97e815108e0e5fd622c15/The-Housewife-01.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/3hACc4AvEVmTetWOKsJDI/d0c631f8d2c97e815108e0e5fd622c15/The-Housewife-01.jpg"
+  ]
  }
 ]

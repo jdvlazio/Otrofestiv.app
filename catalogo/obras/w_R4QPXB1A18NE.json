@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXB1A18NE",
  "titulo_original": "Child of the Rouge",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1702009.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1702009,
+  "letterboxd": "child-of-the-rouge"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

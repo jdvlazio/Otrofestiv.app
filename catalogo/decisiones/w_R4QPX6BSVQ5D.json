@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "The science of artificial intelligence, rendered accessible without being simplified — its dangers, its true believers, and the red flags that early evangelists chose to ignore. Urgent viewing."
   }
+ },
+ {
+  "work_id": "w_R4QPX6BSVQ5D",
+  "campo": "xref.tmdb",
+  "valor": 1675254,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX6BSVQ5D",
+  "campo": "xref.letterboxd",
+  "valor": "ai-probably-nothing-to-worry-about",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

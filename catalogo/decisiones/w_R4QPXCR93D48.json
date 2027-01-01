@@ -92,5 +92,23 @@
   "antes": {
    "tribeca-2026": "https://image.tmdb.org/t/p/w500/7bu5XiVNVSlJkdihAv7Bnkdah3i.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPXCR93D48",
+  "campo": "xref.tmdb",
+  "valor": 46504,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXCR93D48",
+  "campo": "xref.letterboxd",
+  "valor": "guy-and-madeline-on-a-park-bench",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -42,13 +42,19 @@
  "xref.tmdb": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde aff-2026",
-  "fecha": "2026-12-23"
+  "motivo": "la ficha anterior (1196513) ya no existe en TMDB; Letterboxd enlaza esta",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde aff-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB; director cotejado",
+  "fecha": "2027-01-01"
  }
 }

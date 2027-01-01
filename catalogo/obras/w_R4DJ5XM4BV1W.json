@@ -17,7 +17,8 @@
   }
  ],
  "sinopsis": {
-  "es": "En el corazón rural de Colombia, Astrid, una joven guardabosques, defiende una reserva natural pristina contra cazadores, invasores y el atractivo urbano."
+  "es": "En el corazón rural de Colombia, Astrid, una joven guardabosques, defiende una reserva natural pristina contra cazadores, invasores y el atractivo urbano.",
+  "en": "In the rural heart of Colombia, Astrid, a young forest ranger, defends a pristine nature reserve against hunters, encroachers and the allure of the city."
  },
  "generos": [
   "Documental"
@@ -26,7 +27,10 @@
   "archivo": "https://admin.alternativa.film/uploads/3b5630f6ea_poster_Simon_Acosta_2aece7582f.jpg",
   "veredicto": "oficial-festival"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1586224,
+  "letterboxd": "corteza-1"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

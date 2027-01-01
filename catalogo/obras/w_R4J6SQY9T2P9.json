@@ -20,7 +20,10 @@
   "archivo": "/assets/ficmontanas/cada-voz.jpg",
   "veredicto": "oficial-festival"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 676060,
+  "letterboxd": "cada-voz-lleva-su-angustia"
+ },
  "presentaciones": [
   "ficmontanas-2026"
  ]

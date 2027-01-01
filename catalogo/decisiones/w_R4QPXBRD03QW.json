@@ -42,5 +42,42 @@
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6899/large_WinterPsalm-Clean-16x9-01.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPXBRD03QW",
+  "campo": "xref.tmdb",
+  "valor": 1704045,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBRD03QW",
+  "campo": "xref.letterboxd",
+  "valor": "winter-psalm",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBRD03QW",
+  "campo": "sinopsis.es",
+  "valor": "Irene, una mujer chino-estadounidense adoptada y agobiada por deudas de juego, vuelve a la casa de su infancia para robar, pero se enfrenta a su familia distanciada y a recuerdos que la persiguen. Ante su pasado y su frágil identidad, se debate entre quien es y quien fue.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBRD03QW",
+  "campo": "sinopsis.en",
+  "valor": "Irene, a Chinese-American Adoptee burdened by gambling debts, returns to her childhood home to steal but confronts her estranged family and haunting memories. Facing her past and fragile identity, she struggles between who she is and who she was.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

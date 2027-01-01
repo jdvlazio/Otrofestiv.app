@@ -2,13 +2,21 @@
  {
   "work_id": "w_R4EVBCRQN3KK",
   "campo": "xref.letterboxd",
-  "valor": null,
-  "motivo": "la página ya no existe en Letterboxd",
-  "fecha": "2026-11-24",
-  "quien": "Juan («voy con las cinco»)",
+  "valor": "mills-of-time",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "antes": {
    "cinemancia-2025": "mills-of-time-2025"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": null,
+    "motivo": "la página ya no existe en Letterboxd",
+    "fecha": "2026-11-24",
+    "quien": "Juan («voy con las cinco»)"
+   }
+  ]
  },
  {
   "work_id": "w_R4EVBCRQN3KK",
@@ -77,5 +85,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/4acN1XtdllBFjQ1JaZSDDkGpwF0.jpg"
   }
+ },
+ {
+  "work_id": "w_R4EVBCRQN3KK",
+  "campo": "xref.tmdb",
+  "valor": 1452600,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBCRQN3KK",
+  "campo": "sinopsis.en",
+  "valor": "On the banks of a river in the Cévennes, Philip and Tristan restore the irrigation system of a 17th-century mill. Following the water's path, they work together, pausing and sharing moments of calm.",
+  "motivo": "no tenía inglés; traducida de lo publicado y cotejada con TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 451918,
+  "letterboxd": "little-woods"
+ },
  "versiones": [
   {
    "etiqueta": "105 min",

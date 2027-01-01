@@ -56,5 +56,42 @@
    "bhff-2026": "/assets/bhff-2026/vientre.jpg",
    "fantasmagoria-2026": "/assets/bhff-2026/vientre.jpg"
   }
+ },
+ {
+  "work_id": "w_R4GBJ7G60X1C",
+  "campo": "xref.tmdb",
+  "valor": 1880182,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4GBJ7G60X1C",
+  "campo": "xref.letterboxd",
+  "valor": "womb-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4GBJ7G60X1C",
+  "campo": "sinopsis.es",
+  "valor": "En lo profundo de una reserva natural, las biólogas Diana y Sofía estudian los sonidos del bosque. Un fallo inexplicable del equipo guía a Diana a una grieta cósmica oculta en la cabaña, que la llama, la seduce y le exige sustancias, tejidos, cualquier forma de vida. Diana obedece, entre la fascinación y el secreto que Sofía no debe descubrir.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4GBJ7G60X1C",
+  "campo": "sinopsis.en",
+  "valor": "Deep within a nature reserve, biologists Diana and Sofía study the sounds of the forest. An inexplicable equipment failure leads Diana to a cosmic rift hidden in the cabin, which calls to her, seduces her and demands substances, tissues, any form of life. Diana obeys, caught between fascination and the secret that Sofía must not discover.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -92,5 +92,23 @@
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7056/large_Carmelo_Anthony-Clean-16x9-01.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "xref.tmdb",
+  "valor": 1675174,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX77Q1PKW",
+  "campo": "xref.letterboxd",
+  "valor": "born-melo",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

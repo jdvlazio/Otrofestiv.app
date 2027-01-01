@@ -83,16 +83,30 @@
   "work_id": "w_R4PYB1AD58VR",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1QDJBTRD9ahWKpBwOiWyUY/73ff140d457690ec3a7c40e08eb15ffa/Leftover-Women_Still_01.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1744863.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1QDJBTRD9ahWKpBwOiWyUY/73ff140d457690ec3a7c40e08eb15ffa/Leftover-Women_Still_01.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/1QDJBTRD9ahWKpBwOiWyUY/73ff140d457690ec3a7c40e08eb15ffa/Leftover-Women_Still_01.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/1QDJBTRD9ahWKpBwOiWyUY/73ff140d457690ec3a7c40e08eb15ffa/Leftover-Women_Still_01.jpg"
+  ]
  }
 ]

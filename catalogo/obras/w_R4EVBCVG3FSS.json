@@ -27,7 +27,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1450414,
+  "letterboxd": "standing-and-watching"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

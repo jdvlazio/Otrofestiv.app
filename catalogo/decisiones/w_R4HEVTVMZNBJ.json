@@ -65,5 +65,23 @@
   "antes": {
    "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/Afiche%20Fuego%20en%20el%20mar%20%281%29.jpg?itok=scGRKes4"
   }
+ },
+ {
+  "work_id": "w_R4HEVTVMZNBJ",
+  "campo": "xref.tmdb",
+  "valor": 951509,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4HEVTVMZNBJ",
+  "campo": "xref.letterboxd",
+  "valor": "fire-in-the-sea",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -16,11 +16,13 @@
   "Documental"
  ],
  "afiche": {
-  "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6896/large_How_to_Feed_a_Dictator-Clean-16x9-01.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/tribeca-2026/tmdb-1676477.jpg",
+  "veredicto": "fotograma"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1676477,
+  "letterboxd": "how-to-feed-a-dictator"
+ },
  "versiones": [
   {
    "etiqueta": "95 min",

@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1676176.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1676176,
+  "letterboxd": "time-warp-2026"
+ },
  "versiones": [
   {
    "etiqueta": "112 min",

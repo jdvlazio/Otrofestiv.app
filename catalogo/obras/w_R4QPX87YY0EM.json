@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1455193,
+  "letterboxd": "summer-of-three"
+ },
  "versiones": [
   {
    "etiqueta": "85 min",

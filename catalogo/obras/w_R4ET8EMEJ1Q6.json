@@ -15,7 +15,10 @@
   "archivo": "/assets/cinemancia-2025/tmdb-308679.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 308679,
+  "letterboxd": "sic"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

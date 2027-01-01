@@ -42,5 +42,42 @@
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7018/large_Stand_Clear_the_Closing_Doors-Clean-16x9-021.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPXBK6C618",
+  "campo": "xref.tmdb",
+  "valor": 1704033,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBK6C618",
+  "campo": "xref.letterboxd",
+  "valor": "stand-clear-the-closing-doors",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBK6C618",
+  "campo": "sinopsis.es",
+  "valor": "Cuando una mujer le hace una petición sencilla a otra persona que viaja en el metro de Nueva York, un momento cotidiano se convierte en una extraña batalla por el espacio, la paz y la dignidad.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBK6C618",
+  "campo": "sinopsis.en",
+  "valor": "When a woman makes a simple request of a fellow NYC subway passenger, an everyday moment turns into a bizarre battle for space, peace, and dignity.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

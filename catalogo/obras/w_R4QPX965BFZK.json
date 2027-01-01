@@ -20,7 +20,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1676454.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1676454,
+  "letterboxd": "stand-up-2026"
+ },
  "versiones": [
   {
    "etiqueta": "95 min",

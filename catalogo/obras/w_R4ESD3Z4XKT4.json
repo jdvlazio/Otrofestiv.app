@@ -27,7 +27,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 420638,
+  "letterboxd": "the-art-of-speech"
+ },
  "versiones": [
   {
    "etiqueta": "93 min",

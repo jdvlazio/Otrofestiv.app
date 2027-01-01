@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "A moody coming-of-age story set in an upstate Gothic haunted house, anchored by a riveting performance and the feeling of watching someone try to outrun a darkness that lives inside their own home."
   }
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "xref.tmdb",
+  "valor": 1563970,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX87J1JPA",
+  "campo": "xref.letterboxd",
+  "valor": "caity",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

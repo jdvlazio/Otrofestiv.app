@@ -1,19 +1,26 @@
 {
  "id": "w_R4QPXBK6C618",
  "titulo_original": "Stand Clear ’ the Closing Doors",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Stacey Sargeant"
  ],
+ "sinopsis": {
+  "es": "Cuando una mujer le hace una petición sencilla a otra persona que viaja en el metro de Nueva York, un momento cotidiano se convierte en una extraña batalla por el espacio, la paz y la dignidad.",
+  "en": "When a woman makes a simple request of a fellow NYC subway passenger, an everyday moment turns into a bizarre battle for space, peace, and dignity."
+ },
  "afiche": {
   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7018/large_Stand_Clear_the_Closing_Doors-Clean-16x9-021.jpg",
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1704033,
+  "letterboxd": "stand-clear-the-closing-doors"
+ },
  "versiones": [
   {
    "etiqueta": "7 min",

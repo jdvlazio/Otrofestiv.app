@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1575438,
+  "letterboxd": "finnegans-foursome"
+ },
  "versiones": [
   {
    "etiqueta": "120 min",

@@ -41,5 +41,42 @@
   "antes": {
    "tribeca-2026": "Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_R4QPXAPRSAMW",
+  "campo": "xref.tmdb",
+  "valor": 1704048,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXAPRSAMW",
+  "campo": "xref.letterboxd",
+  "valor": "you-tryna-say-you-love-me",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXAPRSAMW",
+  "campo": "sinopsis.es",
+  "valor": "Una pausa nocturna en el estudio se vuelve algo más profundo cuando un deportista universitario en duelo se sincera con la persona que le gusta de su clase de filosofía y desentraña un sentimiento que nunca se ha atrevido a nombrar.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXAPRSAMW",
+  "campo": "sinopsis.en",
+  "valor": "A late-night study break turns into something deeper when a grief-stricken college athlete opens up to his philosophy class crush—and unpacks a feeling he’s never dared name.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

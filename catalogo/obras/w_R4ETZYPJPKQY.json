@@ -8,12 +8,19 @@
  "directores": [
   "Alberto Lobelle"
  ],
+ "sinopsis": {
+  "es": "Al desprenderse del afán de control y abrazar lo inesperado, el proceso creativo encuentra un nuevo pulso. Así, Las entrañas saben lo que la razón no entiende intenta ser una celebración de lo que surge cuando confiamos en nuestra intuición y en las experiencias que el mundo nos ofrece.",
+  "en": "By letting go of the urge to control and embracing the unexpected, the creative process finds a new pulse. Thus, Gut Knows What Mind Does Not Understand aims to celebrate what emerges when we trust our intuition and the experiences the world offers us."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/ygwQE5nS5bwsyHc1XRbHPTXFKRT.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1486330,
+  "letterboxd": "gut-knows-what-mind-does-not-understand"
+ },
  "versiones": [
   {
    "etiqueta": "6 min",

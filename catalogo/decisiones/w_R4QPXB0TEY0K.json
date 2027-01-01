@@ -41,5 +41,42 @@
   "antes": {
    "tribeca-2026": "Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_R4QPXB0TEY0K",
+  "campo": "xref.tmdb",
+  "valor": 1703409,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXB0TEY0K",
+  "campo": "xref.letterboxd",
+  "valor": "so-boom",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXB0TEY0K",
+  "campo": "sinopsis.es",
+  "valor": "Con el tiempo en contra, Sweet Tea le da a su hermana menor un curso intensivo sobre cómo vivir en la cárcel: en quién confiar, cómo fabricar maquillaje casero, cómo cocinar. Pero cuando sale el sol queda una pregunta: ¿acepta la lección o huye?",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXB0TEY0K",
+  "campo": "sinopsis.en",
+  "valor": "With time running out, Sweet Tea gives her younger sister a crash course in how to jail: who to trust, how to make bootleg makeup, how to cook. But as the sun rises, one question remains. Does she take the lesson or run?",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

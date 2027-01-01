@@ -93,5 +93,23 @@
   "antes": {
    "tribeca-2026": "https://image.tmdb.org/t/p/w500/tnu15dwkehe1PumafBITO2b1lEy.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "xref.tmdb",
+  "valor": 1517105,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX8FZ640M",
+  "campo": "xref.letterboxd",
+  "valor": "one-woman-one-bra",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

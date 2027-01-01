@@ -8,12 +8,19 @@
  "directores": [
   "María Rojas Arias"
  ],
+ "sinopsis": {
+  "es": "Laura descubre nidos de abejas sin aguijón en las tumbas de sus ancestros, lo que da inicio a un viaje en el que se pregunta por la muerte, la violencia y la dulzura de la vida.",
+  "en": "Laura discovers stingless bee nests in the graves of her ancestors, which triggers a journey in which she questions death, violence and the sweetness of life."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/6Hiwr9CqomnyYG3n1YxLARAqO2Q.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1456220,
+  "letterboxd": "jirapo"
+ },
  "versiones": [
   {
    "etiqueta": "20 min",

@@ -45,5 +45,42 @@
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7004/large_Oscar-de-la-Renta_ALifeWellLived-Clean-16x9.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPXAQA3EJZ",
+  "campo": "xref.tmdb",
+  "valor": 1703766,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXAQA3EJZ",
+  "campo": "xref.letterboxd",
+  "valor": "oscar-de-la-renta-a-life-well-lived",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXAQA3EJZ",
+  "campo": "sinopsis.es",
+  "valor": "«A Life Well Lived» recorre el camino de Oscar de la Renta, de inmigrante dominicano a ícono de la moda estadounidense, y celebra seis décadas de creatividad, visión y un legado de belleza, alegría y elegancia.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXAQA3EJZ",
+  "campo": "sinopsis.en",
+  "valor": "A Life Well Lived traces Oscar de la Renta’s journey from Dominican immigrant to American fashion icon, celebrating six decades of creativity, vision, and a legacy in beauty, joy, and elegance.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

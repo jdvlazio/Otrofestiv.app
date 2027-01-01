@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "In this trans rom-com, insecure cartoonist Al must confess his feelings for his best friend before a handsome rival claims him."
   }
+ },
+ {
+  "work_id": "w_R4QPX8NHKDCN",
+  "campo": "xref.tmdb",
+  "valor": 1656571,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX8NHKDCN",
+  "campo": "xref.letterboxd",
+  "valor": "something-you-should-know-about-me",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

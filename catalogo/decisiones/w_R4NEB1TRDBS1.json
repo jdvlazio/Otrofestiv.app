@@ -99,5 +99,23 @@
    "cinetoro-2026": "Animación",
    "siembrafest-2026": "Animación"
   }
+ },
+ {
+  "work_id": "w_R4NEB1TRDBS1",
+  "campo": "xref.tmdb",
+  "valor": 1852879,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4NEB1TRDBS1",
+  "campo": "xref.letterboxd",
+  "valor": "three-pariah-cats",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

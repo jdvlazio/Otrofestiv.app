@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXANJ8YQ9",
  "titulo_original": "Am I a Bad Person?",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -17,7 +17,10 @@
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1701690,
+  "letterboxd": "am-i-a-bad-person"
+ },
  "versiones": [
   {
    "etiqueta": "13 min",

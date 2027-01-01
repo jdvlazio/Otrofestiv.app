@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXAQA3EJZ",
  "titulo_original": "Oscar de la Renta : A Life Well Lived",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US",
   "DO",
@@ -11,12 +11,19 @@
  "directores": [
   "Richard Kaufman"
  ],
+ "sinopsis": {
+  "es": "«A Life Well Lived» recorre el camino de Oscar de la Renta, de inmigrante dominicano a ícono de la moda estadounidense, y celebra seis décadas de creatividad, visión y un legado de belleza, alegría y elegancia.",
+  "en": "A Life Well Lived traces Oscar de la Renta’s journey from Dominican immigrant to American fashion icon, celebrating six decades of creativity, vision, and a legacy in beauty, joy, and elegance."
+ },
  "afiche": {
   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7004/large_Oscar-de-la-Renta_ALifeWellLived-Clean-16x9.jpg",
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703766,
+  "letterboxd": "oscar-de-la-renta-a-life-well-lived"
+ },
  "versiones": [
   {
    "etiqueta": "17 min",

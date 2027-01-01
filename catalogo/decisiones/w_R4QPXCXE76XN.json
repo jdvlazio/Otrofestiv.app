@@ -67,5 +67,23 @@
   "antes": {
    "tribeca-2026": "A film about collective belonging, identity, and what we hold in common."
   }
+ },
+ {
+  "work_id": "w_R4QPXCXE76XN",
+  "campo": "xref.tmdb",
+  "valor": 1703761,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXCXE76XN",
+  "campo": "xref.letterboxd",
+  "valor": "nio-ko-bokk-this-belongs-to-all-of-us",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

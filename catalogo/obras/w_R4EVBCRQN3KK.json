@@ -16,7 +16,8 @@
   }
  ],
  "sinopsis": {
-  "es": "En las riberas de un río de las Cevenas, Philip y Tristan restauran el sistema de riego de un molino del siglo XVII. Siguiendo el curso del agua, trabajan juntos, haciendo pausas y compartiendo momentos de calma."
+  "es": "En las riberas de un río de las Cevenas, Philip y Tristan restauran el sistema de riego de un molino del siglo XVII. Siguiendo el curso del agua, trabajan juntos, haciendo pausas y compartiendo momentos de calma.",
+  "en": "On the banks of a river in the Cévennes, Philip and Tristan restore the irrigation system of a 17th-century mill. Following the water's path, they work together, pausing and sharing moments of calm."
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/4acN1XtdllBFjQ1JaZSDDkGpwF0.jpg",
@@ -24,7 +25,8 @@
   "fuente": "tmdb"
  },
  "xref": {
-  "letterboxd": null
+  "tmdb": 1452600,
+  "letterboxd": "mills-of-time"
  },
  "versiones": [
   {

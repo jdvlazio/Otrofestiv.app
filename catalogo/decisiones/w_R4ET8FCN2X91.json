@@ -91,5 +91,23 @@
   "antes": {
    "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Afiche.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "xref.tmdb",
+  "valor": 1025314,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8FCN2X91",
+  "campo": "xref.letterboxd",
+  "valor": "skin-in-spring",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

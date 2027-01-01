@@ -71,5 +71,23 @@
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7028/medium_Am_I_a_Bad_Person_Clean-16x9-01.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPXANJ8YQ9",
+  "campo": "xref.tmdb",
+  "valor": 1701690,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXANJ8YQ9",
+  "campo": "xref.letterboxd",
+  "valor": "am-i-a-bad-person",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

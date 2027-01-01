@@ -50,5 +50,11 @@
   "regla": "decisión",
   "motivo": "alta desde leviza-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB; director cotejado",
+  "fecha": "2027-01-01"
  }
 }

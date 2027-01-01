@@ -1,7 +1,7 @@
 {
  "id": "w_R4Q8EYWYG8EV",
  "titulo_original": "The Hummingbird Paints Fragrant Songs",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "PE",
   "US",
@@ -22,7 +22,10 @@
   "archivo": "/assets/tiff-2026/tmdb-1753410.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1753410,
+  "letterboxd": "the-hummingbird-paints-fragrant-songs"
+ },
  "versiones": [
   {
    "etiqueta": "88 min",

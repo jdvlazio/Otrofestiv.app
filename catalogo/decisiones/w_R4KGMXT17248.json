@@ -41,5 +41,42 @@
   "antes": {
    "leviza-2026": "/assets/leviza/LaMujer.png"
   }
+ },
+ {
+  "work_id": "w_R4KGMXT17248",
+  "campo": "xref.tmdb",
+  "valor": 1566652,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4KGMXT17248",
+  "campo": "xref.letterboxd",
+  "valor": "la-mujer-en-el-espejo-1",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4KGMXT17248",
+  "campo": "sinopsis.es",
+  "valor": "Victoria, una joven actriz, llega a un casting muy importante y oye a dos mujeres compararla con su madre, una reconocida actriz de televisión. Desconcentrada, no logra seguir las indicaciones. Justo antes de repetir la prueba aparece Helena, su madre, con quien había discutido, y en medio de la actuación Victoria se desahoga con ella.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4KGMXT17248",
+  "campo": "sinopsis.en",
+  "valor": "Victoria, a young actress, arrives at a very important casting and hears two women comparing her to her mother, a well-known television actress. Thrown off, she cannot follow the directions. Just before she repeats the audition, her mother, Helena, with whom she had argued, appears, and mid-performance Victoria unburdens herself to her.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

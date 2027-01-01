@@ -92,5 +92,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w185/bcc9mO7fbf78NyvagxZ2CnU72nc.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "xref.tmdb",
+  "valor": 303936,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES37J6H5NY",
+  "campo": "xref.letterboxd",
+  "valor": "anyway-juan-is-your-name",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

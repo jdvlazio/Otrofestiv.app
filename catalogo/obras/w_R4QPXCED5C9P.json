@@ -21,7 +21,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 263614,
+  "letterboxd": "virunga"
+ },
  "versiones": [
   {
    "etiqueta": "100 min",

@@ -16,11 +16,13 @@
   "Romance"
  ],
  "afiche": {
-  "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6914/medium_Lucy_Schulman-Clean-16x9-01.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/tribeca-2026/tmdb-1514813.jpg",
+  "veredicto": "fotograma"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1514813,
+  "letterboxd": "lucy-schulman"
+ },
  "versiones": [
   {
    "etiqueta": "94 min",

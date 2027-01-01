@@ -1,19 +1,26 @@
 {
  "id": "w_R4ET8FA2JYP6",
  "titulo_original": "Licencia de conducción",
- "anio": null,
+ "anio": 2024,
  "paises": [
   "CO"
  ],
  "directores": [
   "Jose J. Martínez"
  ],
+ "sinopsis": {
+  "es": "Una joven sale a conducir en una noche de insomnio para despejar su mente. La alta velocidad hace que un agente de tránsito la detenga. Al informarle que su licencia ha vencido, la mujer toma un arma de la guantera y dispara al oficial. Arrepentida y en un estado de paranoia, decide disfrazarse de hombre para evitar ser capturada.",
+  "en": "A young woman goes out driving on a sleepless night to clear her mind. Her high speed gets her pulled over by a traffic officer. When he tells her that her license has expired, she takes a gun from the glove compartment and shoots him. Remorseful and in a state of paranoia, she decides to disguise herself as a man to avoid capture."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/lKXSrMde3jqu1Bolwz9OOrZ965Y.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1516678,
+  "letterboxd": "licencia-de-conduccion"
+ },
  "versiones": [
   {
    "etiqueta": "9 min",

@@ -42,5 +42,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/s8IOjzrStU5IQwfPAYMsw0b2sPW.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8FT5M9H3",
+  "campo": "xref.tmdb",
+  "valor": 1377345,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8FT5M9H3",
+  "campo": "xref.letterboxd",
+  "valor": "main-home",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8FT5M9H3",
+  "campo": "sinopsis.es",
+  "valor": "«Si una casa es como nuestro cuerpo, ¿dónde está su corazón?», pregunta la narradora de la película, que también habita la casa en cuestión. Mientras la observamos junto a su pareja en sus actividades diarias, la violenta historia del lugar se revela por indicios, a medida que este vuelve a la vida años después.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ET8FT5M9H3",
+  "campo": "sinopsis.en",
+  "valor": "“If a house is like our body, where is its heart located?” asks the narrator of the film, who is also one of the residents of the house in question. As we observe her and her partner going about their daily activities, the violent history of the place is revealed in hints as it comes back to life years later.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

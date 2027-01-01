@@ -41,5 +41,42 @@
   "antes": {
    "tribeca-2026": "Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_R4QPXBM6K6TA",
+  "campo": "xref.tmdb",
+  "valor": 1703408,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBM6K6TA",
+  "campo": "xref.letterboxd",
+  "valor": "sleep-call-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBM6K6TA",
+  "campo": "sinopsis.es",
+  "valor": "Un joven solitario encuentra el amor en línea cuando una llamada nocturna para dormir en compañía de alguien desconocido se convierte en un íntimo romance digital.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBM6K6TA",
+  "campo": "sinopsis.en",
+  "valor": "A lonely young man finds love online when a late-night sleep call with a stranger blossoms into an intimate digital romance.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

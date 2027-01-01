@@ -9,12 +9,19 @@
  "directores": [
   "Miñuca Villaverde"
  ],
+ "sinopsis": {
+  "es": "La vida y las vidas en la ciudad de Nueva York, las imágenes y los sonidos de sus calles y su gente, en los días de la primera llegada del hombre a la Luna.",
+  "en": "Life and lives in New York City, sights and sounds of its streets and its people, at the time of man's first landing on the Moon."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/aK9F6Jk1OKttrVqlo4LiDAJEoOu.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1446807,
+  "letterboxd": "apollo-man-to-the-moon"
+ },
  "versiones": [
   {
    "etiqueta": "28 min",

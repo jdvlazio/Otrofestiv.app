@@ -92,5 +92,23 @@
   "antes": {
    "tribeca-2026": "https://image.tmdb.org/t/p/w500/iGAa5sndcGIIq6icQ4155TnL3vz.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "xref.tmdb",
+  "valor": 1476682,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX697T3VV",
+  "campo": "xref.letterboxd",
+  "valor": "gail-daughtry-and-the-celebrity-sex-pass",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

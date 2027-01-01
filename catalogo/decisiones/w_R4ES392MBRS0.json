@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/qG31BvTykbHWtZtBISMsncI3KOg.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES392MBRS0",
+  "campo": "xref.tmdb",
+  "valor": 1450789,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES392MBRS0",
+  "campo": "xref.letterboxd",
+  "valor": "maria-henriqueta-was-here",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES392MBRS0",
+  "campo": "sinopsis.es",
+  "valor": "En 1872, el emperador de Brasil, Pedro II, viaja a Oporto y se hospeda en el Grand Hotel du Louvre, propiedad de Maria Henriqueta de Mello Lemos e Alvelos. Hoy, el intento de hacer una película sobre este episodio se convierte en una invocación. Maria Henriqueta está con nosotros. Recuerdos, sonidos y sensaciones se apoderan de la pantalla.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ES392MBRS0",
+  "campo": "sinopsis.en",
+  "valor": "In 1872, the Emperor of Brazil, Pedro II, travels to Porto and stays at the Grand Hotel du Louvre, property of Maria Henriqueta de Mello Lemos e Alvelos. Today, the attempt to make a film about this episode becomes an invocation. Maria Henriqueta is with us. Memories, sounds and sensations take over the screen.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

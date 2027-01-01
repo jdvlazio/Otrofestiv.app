@@ -43,16 +43,67 @@
   "work_id": "w_R4QKQ7T4BPQS",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/37UuVvoiEBsAuZsJyN5LsP/c6921c5dcd48f6fa78b4a98c4e5fd7b5/The-Address-Book_Still_HERO.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1748844.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/37UuVvoiEBsAuZsJyN5LsP/c6921c5dcd48f6fa78b4a98c4e5fd7b5/The-Address-Book_Still_HERO.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/37UuVvoiEBsAuZsJyN5LsP/c6921c5dcd48f6fa78b4a98c4e5fd7b5/The-Address-Book_Still_HERO.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/37UuVvoiEBsAuZsJyN5LsP/c6921c5dcd48f6fa78b4a98c4e5fd7b5/The-Address-Book_Still_HERO.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "xref.tmdb",
+  "valor": 1748844,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "xref.letterboxd",
+  "valor": "the-address-book-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "sinopsis.es",
+  "valor": "La libreta de direcciones del título perteneció a Joseph Cornell, artista estadounidense iconoclasta y solitario. Al avanzar por sus páginas se traza, en sentido figurado, una constelación de artistas, entre ellas Yayoi Kusama y Carolee Schneemann, y también su ubicación geográfica en el Manhattan de mediados de siglo.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ7T4BPQS",
+  "campo": "sinopsis.en",
+  "valor": "The titular index in 'The Address Book' belonged to the American iconoclast artist and recluse Joseph Cornell. As we progress through its pages it not only figuratively maps out a constellation of artists—among them Yayoi Kusama and Carolee Schneemann—but also their geographical location in mid-century Manhattan.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

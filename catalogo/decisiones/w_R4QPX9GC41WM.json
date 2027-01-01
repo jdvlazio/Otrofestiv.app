@@ -66,5 +66,23 @@
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7156/large_TheLittleCultThatCould-clean-16x9-01.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX9GC41WM",
+  "campo": "xref.tmdb",
+  "valor": 1786525,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX9GC41WM",
+  "campo": "xref.letterboxd",
+  "valor": "the-little-cult-that-could",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -9,12 +9,18 @@
  "directores": [
   "Rita Ferrando"
  ],
- "afiche": {
-  "archivo": "https://images.ctfassets.net/22n7d68fswlw/78LOVrDnEj4vzKo8LQ2XdB/0a4f7af33c6effe77468c3460b6d6956/After-Image_Still_HERO.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+ "sinopsis": {
+  "es": "Rita Ferrando reflexiona sobre la historia migratoria de su familia a partir de fragmentos de archivo y de una conversación a través del tiempo con su abuelo artista.",
+  "en": "Rita Ferrando considers her family’s history of migration by way of archival fragments and a conversation across time with her artist grandfather."
  },
- "xref": {},
+ "afiche": {
+  "archivo": "/assets/tiff-2026/tmdb-1748828.jpg",
+  "veredicto": "fotograma"
+ },
+ "xref": {
+  "tmdb": 1748828,
+  "letterboxd": "after-image-2026"
+ },
  "versiones": [
   {
    "etiqueta": "12 min",

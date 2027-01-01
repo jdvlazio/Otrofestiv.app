@@ -55,16 +55,48 @@
   "work_id": "w_R4EVBCSD6JQD",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/BRIGLIA-3-1024x576.png",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/cinemancia-2025/tmdb-710119.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/BRIGLIA-3-1024x576.png"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://cinemanciafestival.com/wp-content/uploads/2025/08/BRIGLIA-3-1024x576.png",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://cinemanciafestival.com/wp-content/uploads/2025/08/BRIGLIA-3-1024x576.png"
+  ]
+ },
+ {
+  "work_id": "w_R4EVBCSD6JQD",
+  "campo": "xref.tmdb",
+  "valor": 710119,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBCSD6JQD",
+  "campo": "xref.letterboxd",
+  "valor": "the-bridle-on-the-neck",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

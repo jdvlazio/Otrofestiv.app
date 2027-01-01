@@ -91,5 +91,23 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/szepty.jpg"
   }
+ },
+ {
+  "work_id": "w_4KE6WGWSC2GA",
+  "campo": "xref.tmdb",
+  "valor": 1889605,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_4KE6WGWSC2GA",
+  "campo": "xref.letterboxd",
+  "valor": "whispers-2026-1",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

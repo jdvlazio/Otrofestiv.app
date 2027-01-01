@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPX9GC41WM",
  "titulo_original": "The Little Cult That Could",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -17,7 +17,10 @@
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1786525,
+  "letterboxd": "the-little-cult-that-could"
+ },
  "versiones": [
   {
    "etiqueta": "50 min",
