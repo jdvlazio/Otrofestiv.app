@@ -1,19 +1,26 @@
 {
  "id": "w_R4QPXCMPARSX",
  "titulo_original": "ROAR",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Jesse Weglein"
  ],
+ "sinopsis": {
+  "es": "Tora, una niña neurodivergente no verbal de Tokio, se abre paso por el paisaje sensorial de San Francisco. Guiada por su madre y por una banda sonora inspirada en el K-pop, encuentra su «rugido» interior en esta historia de diáspora.",
+  "en": "Tora, a non-verbal neurodivergent girl from Tokyo, navigates San Francisco’s sensory landscape. Guided by her mother and a K-pop inspired soundtrack, she finds her inner \"roar\" in this diaspora story."
+ },
  "afiche": {
   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7015/large_ROAR-Bug-16x9-01.jpg",
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703777,
+  "letterboxd": "roar-2026"
+ },
  "versiones": [
   {
    "etiqueta": "4 min",

@@ -56,5 +56,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/m9v4uFtJOv0pZ1lQXPzy997E0vR.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8GJ7WWXQ",
+  "campo": "xref.tmdb",
+  "valor": 1378540,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8GJ7WWXQ",
+  "campo": "xref.letterboxd",
+  "valor": "unstable-rocks",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8GJ7WWXQ",
+  "campo": "sinopsis.es",
+  "valor": "La geología, los animales y el camino humano confluyen en este retrato subjetivo de paisajes portugueses. Filmado entre 2018 y 2023, a solas o junto a artistas y ecoactivistas, revela temas como la conservación, la etnografía y la lucha contra la gentrificación, al ritmo lento y contemplativo de una cámara Bolex.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ET8GJ7WWXQ",
+  "campo": "sinopsis.en",
+  "valor": "Geology, animals and the human path flow into this subjective portrait of Portuguese landscapes. Filmed between 2018 and 2023, alone or on the fringes of the work of artists and eco-activists, it reveals themes such as nature conservation, ethnography and actions against gentrification, at the slow, contemplative rhythm of a Bolex camera.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

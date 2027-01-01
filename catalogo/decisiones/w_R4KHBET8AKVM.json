@@ -41,5 +41,42 @@
   "antes": {
    "leviza-2026": "/assets/leviza/Luz-Blanca.jpg"
   }
+ },
+ {
+  "work_id": "w_R4KHBET8AKVM",
+  "campo": "xref.tmdb",
+  "valor": 1547393,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4KHBET8AKVM",
+  "campo": "xref.letterboxd",
+  "valor": "white-light-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4KHBET8AKVM",
+  "campo": "sinopsis.es",
+  "valor": "Retrato de los últimos días de una chica con depresión.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4KHBET8AKVM",
+  "campo": "sinopsis.en",
+  "valor": "Portrait of the last days of a girl with depression.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

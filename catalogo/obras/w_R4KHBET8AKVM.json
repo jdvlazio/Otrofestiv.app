@@ -1,18 +1,25 @@
 {
  "id": "w_R4KHBET8AKVM",
  "titulo_original": "Luz Blanca",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "CO"
  ],
  "directores": [
   "Luigui Acuña"
  ],
+ "sinopsis": {
+  "es": "Retrato de los últimos días de una chica con depresión.",
+  "en": "Portrait of the last days of a girl with depression."
+ },
  "afiche": {
   "archivo": "/assets/leviza/Luz-Blanca.jpg",
   "veredicto": "oficial-festival"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1547393,
+  "letterboxd": "white-light-2026"
+ },
  "presentaciones": [
   "leviza-2026"
  ]

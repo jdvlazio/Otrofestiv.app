@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXAJECEVB",
  "titulo_original": "His House, Home",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "IE"
  ],
@@ -13,11 +13,13 @@
   "en": "Luke, a closeted young man caring for his father with MS, must face his fears of coming out when a queer healthcare assistant enters their lives."
  },
  "afiche": {
-  "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6904/medium_His_House__Home-Clean-16x9-01.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/tribeca-2026/tmdb-1511159.jpg",
+  "veredicto": "fotograma"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1511159,
+  "letterboxd": "his-house-home"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

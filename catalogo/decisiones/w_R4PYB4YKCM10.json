@@ -78,5 +78,23 @@
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/5USKcqX7GaUjEDAPMAIufG/80e61c45cc0fde6238e2092a9f7c40c3/Call-Me-Tim_Still_01.jpg"
   }
+ },
+ {
+  "work_id": "w_R4PYB4YKCM10",
+  "campo": "xref.tmdb",
+  "valor": 1765392,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4PYB4YKCM10",
+  "campo": "xref.letterboxd",
+  "valor": "call-me-tim",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

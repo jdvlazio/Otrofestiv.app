@@ -33,20 +33,37 @@
   "work_id": "w_R4FSVYGMA2BD",
   "campo": "afiche",
   "valor": {
-   "archivo": "/assets/cinemancia/un-aparato-para-detectar-fantasmas.jpg",
-   "veredicto": "fotograma"
+   "archivo": "/assets/cinemancia-2026/tmdb-1593571.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "solo hay dos stills: el más claro y completo",
-  "fecha": "2026-11-24",
-  "quien": "Juan, 24 nov 2026 («prioridad a la vertical… lo demás a tu criterio»)",
+  "motivo": "afiche con título en la ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "a_mano": true,
   "vistas": [
+   "/assets/cinemancia/un-aparato-para-detectar-fantasmas.jpg",
    "/assets/jardin-2026/un-aparato-para-detectar-fantasmas.jpg"
   ],
   "antes": {
    "cinemancia-2026": "/assets/cinemancia/un-aparato-para-detectar-fantasmas.jpg",
+   "cinetoro-2026": "/assets/cinemancia/un-aparato-para-detectar-fantasmas.jpg",
    "jardin-2026": "/assets/jardin-2026/un-aparato-para-detectar-fantasmas.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/cinemancia/un-aparato-para-detectar-fantasmas.jpg",
+     "veredicto": "fotograma"
+    },
+    "motivo": "solo hay dos stills: el más claro y completo",
+    "fecha": "2026-11-24",
+    "quien": "Juan, 24 nov 2026 («prioridad a la vertical… lo demás a tu criterio»)",
+    "a_mano": true,
+    "vistas": [
+     "/assets/jardin-2026/un-aparato-para-detectar-fantasmas.jpg"
+    ]
+   }
+  ]
  },
  {
   "work_id": "w_R4FSVYGMA2BD",

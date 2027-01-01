@@ -8,12 +8,19 @@
  "directores": [
   "Guil Sela"
  ],
+ "sinopsis": {
+  "es": "En un hermoso día de otoño en el parque Montsouris de París, Jacques y Nathan buscan personas interesantes para rodar su documental. Por casualidad, se cruzan con Pierre y Martin, dos personajes peculiares que están a punto de vivir una experiencia insólita que cambiará el rumbo de su día y del proyecto de los cineastas.",
+  "en": "On a beautiful autumn day in Montsouris Park in Paris, Jacques and Nathan are looking for interesting people to shoot their documentary. By chance they come across Pierre and Martin, two peculiar characters about to have an unusual experience that will change the course of their day and of the filmmakers' project."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/BIuVjBNvPsOVErenHShDk905R5.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1277920,
+  "letterboxd": "montsouris-park"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

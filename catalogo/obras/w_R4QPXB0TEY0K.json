@@ -1,18 +1,25 @@
 {
  "id": "w_R4QPXB0TEY0K",
  "titulo_original": "So, Boom",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "US"
  ],
  "directores": [
   "Abby Pierce"
  ],
+ "sinopsis": {
+  "es": "Con el tiempo en contra, Sweet Tea le da a su hermana menor un curso intensivo sobre cómo vivir en la cárcel: en quién confiar, cómo fabricar maquillaje casero, cómo cocinar. Pero cuando sale el sol queda una pregunta: ¿acepta la lección o huye?",
+  "en": "With time running out, Sweet Tea gives her younger sister a crash course in how to jail: who to trust, how to make bootleg makeup, how to cook. But as the sun rises, one question remains. Does she take the lesson or run?"
+ },
  "afiche": {
   "archivo": "/assets/tribeca-2026/tmdb-1703409.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703409,
+  "letterboxd": "so-boom"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

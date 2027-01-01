@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXAW77M8Y",
  "titulo_original": "Buckets",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1701712.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1701712,
+  "letterboxd": "buckets-2026"
+ },
  "versiones": [
   {
    "etiqueta": "10 min",

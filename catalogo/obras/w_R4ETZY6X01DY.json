@@ -8,12 +8,19 @@
  "directores": [
   "Albéric Aurtenèche"
  ],
+ "sinopsis": {
+  "es": "Nemo es el célebre capitán de Veinte mil leguas de viaje submarino, a quien Julio Verne nombró con la palabra latina que significa «nadie». En las costas de Chittagong, Bangladés, el carguero NEMO 1 está varado entre cientos de barcos más. Un viaje hacia gigantes de acero reciclados por hombres minúsculos.",
+  "en": "Nemo is the name of the famous captain in Twenty Thousand Leagues Under the Seas, named by Jules Verne after the Latin word meaning \"no one, nobody\". On the shores of Chittagong, Bangladesh, the cargo ship NEMO 1 is beached amongst hundreds of others. A journey towards steel giants being recycled by minuscule men."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/jKGyV6HNvPRXu1UTx9NU6CmsPEh.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1362032,
+  "letterboxd": "nemo-1"
+ },
  "versiones": [
   {
    "etiqueta": "12 min",

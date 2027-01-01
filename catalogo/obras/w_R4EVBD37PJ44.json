@@ -9,13 +9,17 @@
   "Robert Morgan"
  ],
  "sinopsis": {
-  "es": "La historia de un gato que, según la leyenda, desea convertirse en un humano."
+  "es": "La historia de un gato que, según la leyenda, desea convertirse en un humano.",
+  "en": "The story of a cat who, legend has it, longs to become human."
  },
  "afiche": {
   "archivo": "/assets/cinemancia-2025/tmdb-46921.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 46921,
+  "letterboxd": "the-cat-with-hands"
+ },
  "versiones": [
   {
    "etiqueta": "4 min",

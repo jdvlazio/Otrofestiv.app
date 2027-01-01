@@ -89,16 +89,30 @@
   "work_id": "w_R4PYB2B5CNRF",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7IaaA93DjrstOvBPNCfDyO/f396b7e962259eb2b769f99e8eb6f5a8/Patronymic_Still_02.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1745765.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "afiche con título en la ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7IaaA93DjrstOvBPNCfDyO/f396b7e962259eb2b769f99e8eb6f5a8/Patronymic_Still_02.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/7IaaA93DjrstOvBPNCfDyO/f396b7e962259eb2b769f99e8eb6f5a8/Patronymic_Still_02.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/7IaaA93DjrstOvBPNCfDyO/f396b7e962259eb2b769f99e8eb6f5a8/Patronymic_Still_02.jpg"
+  ]
  }
 ]

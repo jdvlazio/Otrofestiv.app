@@ -24,8 +24,8 @@
  "xref.letterboxd": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "la página ya no existe en Letterboxd",
-  "fecha": "2026-11-24"
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01"
  },
  "sinopsis.es": {
   "fuente": "humano",
@@ -38,5 +38,11 @@
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01"
  }
 }

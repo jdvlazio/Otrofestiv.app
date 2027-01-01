@@ -1,7 +1,7 @@
 {
  "id": "w_R4QSRPF5B8K7",
  "titulo_original": "Enemigo en el espejo",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "CO"
  ],
@@ -18,7 +18,10 @@
   "archivo": "/assets/villadelcine-2026/enemy-in-the-mirror.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1354698,
+  "letterboxd": "enemy-in-the-mirror"
+ },
  "versiones": [
   {
    "etiqueta": "106 min",

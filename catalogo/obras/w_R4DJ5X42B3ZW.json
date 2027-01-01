@@ -1,7 +1,7 @@
 {
  "id": "w_R4DJ5X42B3ZW",
  "titulo_original": "Casa chica",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "MX"
  ],
@@ -16,13 +16,17 @@
   }
  ],
  "sinopsis": {
-  "es": "El término 'casa chica' describe una práctica en México donde hombres casados llevan una doble vida con otra familia. Esta es mi historia."
+  "es": "El término 'casa chica' describe una práctica en México donde hombres casados llevan una doble vida con otra familia. Esta es mi historia.",
+  "en": "The term 'casa chica' describes a practice in Mexico in which married men lead a double life with another family. This is my story."
  },
  "afiche": {
   "archivo": "https://admin.alternativa.film/uploads/Poster_CASACHICA_Berlinale_baja_Abraham_Arellano_67f3f5f258.jpg",
   "veredicto": "oficial-festival"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1416902,
+  "letterboxd": "casa-chica"
+ },
  "versiones": [
   {
    "etiqueta": "26 min",

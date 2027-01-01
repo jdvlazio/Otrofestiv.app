@@ -1,19 +1,26 @@
 {
  "id": "w_R4QPXA8GV1ZG",
  "titulo_original": "Selah",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Lara Everly"
  ],
+ "sinopsis": {
+  "es": "Selah, una adolescente decidida, emprende sola un viaje por carretera de Texas a California para entregar un cachorro de diseño a cambio de dinero. Sus responsabilidades y sus emociones se ponen a prueba hasta el límite, lo que termina por revelar el verdadero motivo del viaje.",
+  "en": "When Selah, a determined teen, takes on a solo road trip from Texas to California to deliver a designer puppy for cash, both her responsibilities and emotions get tested to the limit, ultimately revealing her real reason for the trip."
+ },
  "afiche": {
   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7045/large_Selah-Clean-16x9-01(2).jpg",
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703397,
+  "letterboxd": "selah-2026"
+ },
  "versiones": [
   {
    "etiqueta": "21 min",

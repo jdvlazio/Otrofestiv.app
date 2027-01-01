@@ -8,12 +8,19 @@
  "directores": [
   "Ewelina Rosińska"
  ],
+ "sinopsis": {
+  "es": "En una secuencia caleidoscópica, las imágenes buscan libremente historias que dan forma a las vidas: fe, patriotismo, anarquismo, turismo, regresos y llegadas, vida cotidiana y naturaleza. Como un libro de fotos, la película crea relaciones entre planos y recompone un viaje de impresiones. Filmada en 16 mm en cinco países, en siete capítulos.",
+  "en": "In a kaleidoscopic sequence, images search freely for stories that shape lives: faith, patriotism, anarchism, tourism, returns and arrivals, daily life and nature. Like a photo book, the film creates new relationships between shots, reassembling a journey of impressions. Shot on 16mm in five countries, in seven chapters."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/kJHH4aQvOZPw8crqB3IMmAz04H9.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 808477,
+  "letterboxd": "earth-in-the-mouth"
+ },
  "versiones": [
   {
    "etiqueta": "20 min",

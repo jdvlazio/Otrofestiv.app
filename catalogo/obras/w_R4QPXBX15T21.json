@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXBX15T21",
  "titulo_original": "Holo",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "CA"
  ],
@@ -17,7 +17,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1595896,
+  "letterboxd": "holo-2026"
+ },
  "versiones": [
   {
    "etiqueta": "12 min",

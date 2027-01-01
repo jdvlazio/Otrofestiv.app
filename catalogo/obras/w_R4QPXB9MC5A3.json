@@ -1,19 +1,26 @@
 {
  "id": "w_R4QPXB9MC5A3",
  "titulo_original": "Run In Beauty",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Devin Whetstone"
  ],
+ "sinopsis": {
+  "es": "Alex Staten, una mujer diné desconectada de sus raíces, entrena para la Western States 100 guiada por su abuela. Así recupera la identidad, la ceremonia y el sentido de pertenencia mientras aprende a correr en belleza.",
+  "en": "Alex Staten, a Diné woman disconnected from her roots, trains for the Western States 100 while guided by her grandmother—reclaiming identity, ceremony, and belonging as she learns to run in beauty."
+ },
  "afiche": {
   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7079/large_Run_In_Beauty-Clean-16x9-01.jpg",
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1704049,
+  "letterboxd": "run-in-beauty"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

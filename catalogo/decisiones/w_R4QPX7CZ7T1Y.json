@@ -92,5 +92,23 @@
   "antes": {
    "tribeca-2026": "https://image.tmdb.org/t/p/w500/eaVuQsTofgodi76nXkYoWtN9afH.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "xref.tmdb",
+  "valor": 1393929,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX7CZ7T1Y",
+  "campo": "xref.letterboxd",
+  "valor": "hallowarrior",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -1,19 +1,26 @@
 {
  "id": "w_R4QPXBKJ39AV",
  "titulo_original": "White Belt",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Branislav Jankic"
  ],
+ "sinopsis": {
+  "es": "En vísperas de su primer gran torneo de jiu-jitsu brasileño, la exsupermodelo Monika «Jac» Jagaciak, que fue el rostro de la moda mundial, revela su extraordinaria transformación: cambia las pasarelas por el tatami, enfrenta su pasado y recupera su vida mediante la disciplina del deporte de combate.",
+  "en": "On the eve of her first major Brazilian Jiu-Jitsu tournament, former supermodel Monika \"Jac\" Jagaciak—once the face of global fashion—reveals her extraordinary transformation as she trades runways for grappling mats, confronting her past and reclaiming her life through the discipline of combat sport."
+ },
  "afiche": {
   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6858/large_WhiteBelt-clean-16x9-01.jpg",
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1704052,
+  "letterboxd": "white-belt-2026"
+ },
  "versiones": [
   {
    "etiqueta": "18 min",

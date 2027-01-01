@@ -65,5 +65,23 @@
   "antes": {
    "ficci-65": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_ATADO_POSTER%20%281%29%20-%20Ran%20Shao.jpg?itok=3ykhh5PE"
   }
+ },
+ {
+  "work_id": "w_R4HAT4TMT7EK",
+  "campo": "xref.tmdb",
+  "valor": 1512862,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4HAT4TMT7EK",
+  "campo": "xref.letterboxd",
+  "valor": "atado-2025",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

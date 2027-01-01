@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "A twisty crime thriller with the punchy heart of a vintage pulp novel — classic noir lighting, spaghetti-western cues, and rat-a-tat dialogue that earns every comparison to the genre masters."
   }
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "xref.tmdb",
+  "valor": 983635,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX8J7J1Y8",
+  "campo": "xref.letterboxd",
+  "valor": "crooks-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

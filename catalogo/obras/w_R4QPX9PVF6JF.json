@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPX9PVF6JF",
  "titulo_original": "Kevin's Series of Unfortunate Events",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "GB"
  ],
@@ -17,7 +17,10 @@
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1786517,
+  "letterboxd": "kevins-series-of-unfortunate-events"
+ },
  "versiones": [
   {
    "etiqueta": "29 min",

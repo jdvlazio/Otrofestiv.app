@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "The legendary Mineshaft club of the 1970s and the murder that inspired William Friedkin to write Cruising — part elegy for a lost world, part tribute to the forgotten journalist at the center of the case."
   }
+ },
+ {
+  "work_id": "w_R4QPX7F2BECE",
+  "campo": "xref.tmdb",
+  "valor": 1034256,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX7F2BECE",
+  "campo": "xref.letterboxd",
+  "valor": "mineshaft-the-cruising-murders",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

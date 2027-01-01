@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1394821,
+  "letterboxd": "ensayos-y-errores"
+ },
  "versiones": [
   {
    "etiqueta": "70 min",

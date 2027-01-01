@@ -79,5 +79,23 @@
    "guatape-2026": "/assets/miradas-2026/luis-antonio.jpg",
    "miradas-2026": "/assets/miradas-2026/luis-antonio.jpg"
   }
+ },
+ {
+  "work_id": "w_R4N19E2TVK1Y",
+  "campo": "xref.tmdb",
+  "valor": 1841520,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4N19E2TVK1Y",
+  "campo": "xref.letterboxd",
+  "valor": "luis-antonio",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

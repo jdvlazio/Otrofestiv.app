@@ -8,11 +8,18 @@
  "directores": [
   "Danaya Chulphuthiphong"
  ],
+ "sinopsis": {
+  "es": "Poética y táctil, «Microcosmic Orbit: Encased» presenta recipientes que contienen tanto plantas como personas y se pregunta cómo esas barreras no solo podrían proteger, sino también asfixiar.",
+  "en": "Poetic and tactile, 'Microcosmic Orbit: Encased' presents containers of both plants and people, asking how such barriers might not only protect but stifle."
+ },
  "afiche": {
   "archivo": "/assets/tiff-2026/tmdb-1748842.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1748842,
+  "letterboxd": "microcosmic-orbit-encased"
+ },
  "versiones": [
   {
    "etiqueta": "17 min",

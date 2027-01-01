@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/jKGyV6HNvPRXu1UTx9NU6CmsPEh.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ETZY6X01DY",
+  "campo": "xref.tmdb",
+  "valor": 1362032,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZY6X01DY",
+  "campo": "xref.letterboxd",
+  "valor": "nemo-1",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZY6X01DY",
+  "campo": "sinopsis.es",
+  "valor": "Nemo es el célebre capitán de Veinte mil leguas de viaje submarino, a quien Julio Verne nombró con la palabra latina que significa «nadie». En las costas de Chittagong, Bangladés, el carguero NEMO 1 está varado entre cientos de barcos más. Un viaje hacia gigantes de acero reciclados por hombres minúsculos.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ETZY6X01DY",
+  "campo": "sinopsis.en",
+  "valor": "Nemo is the name of the famous captain in Twenty Thousand Leagues Under the Seas, named by Jules Verne after the Latin word meaning \"no one, nobody\". On the shores of Chittagong, Bangladesh, the cargo ship NEMO 1 is beached amongst hundreds of others. A journey towards steel giants being recycled by minuscule men.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

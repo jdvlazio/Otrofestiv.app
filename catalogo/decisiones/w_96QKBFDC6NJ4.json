@@ -40,5 +40,55 @@
   "antes": {
    "cinetoro-2026": "Alemania, Argentina, Polonia"
   }
+ },
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "xref.tmdb",
+  "valor": 1559669,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "xref.letterboxd",
+  "valor": "four-percent",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/cinetoro-2026/tmdb-1559669.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche con título en la ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "sinopsis.es",
+  "valor": "¿Vivir como criatura mítica, ratón o furry no es la forma más radical de autorrealización? En su película, Maslon recorre espacios de realidad virtual como avatar para explorar el tacto.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_96QKBFDC6NJ4",
+  "campo": "sinopsis.en",
+  "valor": "Is living as a mythical creature, mouse or furry not the most radical form of self-realization? In her film, Maslon moves through VR spaces as an avatar to explore touch.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

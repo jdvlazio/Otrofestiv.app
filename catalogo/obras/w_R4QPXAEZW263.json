@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXAEZW263",
  "titulo_original": "Freestyle",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1638021.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1638021,
+  "letterboxd": "freestyle-2026-1"
+ },
  "versiones": [
   {
    "etiqueta": "13 min",

@@ -94,5 +94,23 @@
   "antes": {
    "aff-2026": "https://image.tmdb.org/t/p/w185/rhNbwnUPW1h6umdYETaOiE8PPIk.jpg"
   }
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "xref.tmdb",
+  "valor": 1288748,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DGE8SBB0SV",
+  "campo": "xref.letterboxd",
+  "valor": "cactus-pears",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

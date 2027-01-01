@@ -8,12 +8,19 @@
  "directores": [
   "Maider Fernández Iriarte"
  ],
+ "sinopsis": {
+  "es": "Claudia trabaja. Maider lee. Claudia cocina y Maider sigue leyendo. ¿Quién te cuida para hacer una película?",
+  "en": "Claudia works. Maider reads. Claudia cooks and Maider keeps reading. Who takes care of you so that you can make a film?"
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/rSzkD8Af4gTkoLCo3E2kOzziRUV.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1414467,
+  "letterboxd": "una-trabaja-la-otra-no"
+ },
  "versiones": [
   {
    "etiqueta": "19 min",

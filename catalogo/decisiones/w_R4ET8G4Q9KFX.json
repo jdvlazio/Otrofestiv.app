@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/tbFczinMoSr2YeM9jQ4wAPH7gHX.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8G4Q9KFX",
+  "campo": "xref.tmdb",
+  "valor": 1538877,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8G4Q9KFX",
+  "campo": "xref.letterboxd",
+  "valor": "the-mystery-of-the-hobo-message",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8G4Q9KFX",
+  "campo": "sinopsis.es",
+  "valor": "Amelie y Veit llevan una doble vida como pájaros nocturnos.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ET8G4Q9KFX",
+  "campo": "sinopsis.en",
+  "valor": "Amelie and Veit lead a double life as night birds.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

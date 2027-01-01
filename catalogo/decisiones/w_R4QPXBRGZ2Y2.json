@@ -41,5 +41,42 @@
   "antes": {
    "tribeca-2026": "Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_R4QPXBRGZ2Y2",
+  "campo": "xref.tmdb",
+  "valor": 1703785,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBRGZ2Y2",
+  "campo": "xref.letterboxd",
+  "valor": "verse-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXBRGZ2Y2",
+  "campo": "sinopsis.es",
+  "valor": "Adam, de diecisiete años, se ve obligado a enfrentar dónde termina su personaje virtual y dónde empieza su verdadero yo cuando decide por fin conocer en la vida real a su novia de realidad virtual.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPXBRGZ2Y2",
+  "campo": "sinopsis.en",
+  "valor": "Seventeen year-old Adam is forced to confront where his virtual persona ends and his real self begins when he decides to finally meet his VR girlfriend in real life.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

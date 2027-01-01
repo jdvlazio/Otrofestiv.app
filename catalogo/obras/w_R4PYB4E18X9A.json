@@ -16,7 +16,10 @@
   "archivo": "/assets/tiff-2026/tmdb-1765396.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1765396,
+  "letterboxd": "pacific-spirit"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

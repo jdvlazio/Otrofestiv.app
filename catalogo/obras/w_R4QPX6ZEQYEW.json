@@ -16,11 +16,13 @@
   "Drama"
  ],
  "afiche": {
-  "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6913/medium_The_Revisionist-Clean-16x9-01.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/tribeca-2026/tmdb-1404080.jpg",
+  "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1404080,
+  "letterboxd": "the-revisionist"
+ },
  "versiones": [
   {
    "etiqueta": "90 min",

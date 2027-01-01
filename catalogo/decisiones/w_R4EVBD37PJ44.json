@@ -67,5 +67,32 @@
   "antes": {
    "cinemancia-2025": "La historia de un gato que, según la leyenda, desea convertirse en un humano."
   }
+ },
+ {
+  "work_id": "w_R4EVBD37PJ44",
+  "campo": "xref.tmdb",
+  "valor": 46921,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBD37PJ44",
+  "campo": "xref.letterboxd",
+  "valor": "the-cat-with-hands",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBD37PJ44",
+  "campo": "sinopsis.en",
+  "valor": "The story of a cat who, legend has it, longs to become human.",
+  "motivo": "no tenía inglés; traducida de lo publicado y cotejada con TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

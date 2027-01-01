@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXCKJA2YC",
  "titulo_original": "Mon Taxi",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US",
   "MA"
@@ -17,7 +17,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1703234.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703234,
+  "letterboxd": "mon-taxi"
+ },
  "versiones": [
   {
    "etiqueta": "8 min",

@@ -10,13 +10,25 @@
   "fecha": "2026-12-23"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "tmdb:1886759",
+  "regla": "tmdb-manda"
  },
  "paises": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde ficica-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01"
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXBMVS4XY",
  "titulo_original": "Getar Hero",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US",
   "IN"
@@ -17,7 +17,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1702555.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1702555,
+  "letterboxd": "getar-hero"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

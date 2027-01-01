@@ -19,7 +19,10 @@
   "archivo": "/assets/ficmontanas/me-dicen-el-panzer.jpg",
   "veredicto": "oficial-festival"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1233085,
+  "letterboxd": "me-dicen-el-panzer"
+ },
  "versiones": [
   {
    "etiqueta": "90 min",

@@ -67,5 +67,23 @@
   "antes": {
    "villadelcine-2026": "/assets/villadelcine-2026/enemy-in-the-mirror.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QSRPF5B8K7",
+  "campo": "xref.tmdb",
+  "valor": 1354698,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QSRPF5B8K7",
+  "campo": "xref.letterboxd",
+  "valor": "enemy-in-the-mirror",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

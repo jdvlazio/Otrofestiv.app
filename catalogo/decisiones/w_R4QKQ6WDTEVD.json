@@ -53,5 +53,42 @@
   "antes": {
    "tiff-2026": "Tailandia"
   }
+ },
+ {
+  "work_id": "w_R4QKQ6WDTEVD",
+  "campo": "xref.tmdb",
+  "valor": 1748842,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ6WDTEVD",
+  "campo": "xref.letterboxd",
+  "valor": "microcosmic-orbit-encased",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ6WDTEVD",
+  "campo": "sinopsis.es",
+  "valor": "Poética y táctil, «Microcosmic Orbit: Encased» presenta recipientes que contienen tanto plantas como personas y se pregunta cómo esas barreras no solo podrían proteger, sino también asfixiar.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ6WDTEVD",
+  "campo": "sinopsis.en",
+  "valor": "Poetic and tactile, 'Microcosmic Orbit: Encased' presents containers of both plants and people, asking how such barriers might not only protect but stifle.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

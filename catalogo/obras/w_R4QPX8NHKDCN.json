@@ -19,7 +19,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1656571.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1656571,
+  "letterboxd": "something-you-should-know-about-me"
+ },
  "versiones": [
   {
    "etiqueta": "85 min",

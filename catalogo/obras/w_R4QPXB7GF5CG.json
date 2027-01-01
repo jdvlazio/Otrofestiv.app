@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXB7GF5CG",
  "titulo_original": "Theatre of Dreams",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "QA"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1491344.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1491344,
+  "letterboxd": "theatre-of-dreams-2026"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

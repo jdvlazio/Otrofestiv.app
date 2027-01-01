@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXCEBTZM6",
  "titulo_original": "Listen",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1703223.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703223,
+  "letterboxd": "listen-2026"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

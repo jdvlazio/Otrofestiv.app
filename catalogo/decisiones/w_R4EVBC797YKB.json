@@ -67,5 +67,23 @@
   "antes": {
    "cinemancia-2025": "Primera película de la pareja de cineastas António Reis y Margarida Cordeiro. Filmada en el hospital psiquiátrico Miguel Bombarda de Lisboa, la película explora la vida y la obra pictórica del interno Jaime Fernandes desarrollada durante su encierro en el hospital hasta el día de su muerte."
   }
+ },
+ {
+  "work_id": "w_R4EVBC797YKB",
+  "campo": "xref.tmdb",
+  "valor": 243259,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBC797YKB",
+  "campo": "xref.letterboxd",
+  "valor": "jaime-1974",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

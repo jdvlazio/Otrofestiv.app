@@ -1,19 +1,26 @@
 {
  "id": "w_R4ESD4EQV1YR",
  "titulo_original": "A dónde van los pájaros cuando llueve",
- "anio": null,
+ "anio": 2024,
  "paises": [
   "CO"
  ],
  "directores": [
   "Juan Sebastián Sisa Archila"
  ],
+ "sinopsis": {
+  "es": "En el páramo de La Sarna, Sebastián se prepara para filmar un documental. Sin embargo, en su recorrido se ve obligado a reflexionar sobre la conexión entre su pérdida de visión y las cicatrices del pasado olvidado de su territorio.",
+  "en": "In the Páramo of La Sarna, Sebastian is getting ready to film a documentary. However, on his journey he is forced to reflect on the connection between his loss of vision and the scars of his territory's forgotten past."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/5km2RvCwsNCW5qFSbFD94EbbQlo.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1471202,
+  "letterboxd": "where-do-birds-go-when-it-rains"
+ },
  "versiones": [
   {
    "etiqueta": "17 min",

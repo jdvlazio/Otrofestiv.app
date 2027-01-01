@@ -21,7 +21,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1676521,
+  "letterboxd": "deepfake"
+ },
  "versiones": [
   {
    "etiqueta": "86 min",

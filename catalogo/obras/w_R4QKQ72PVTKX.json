@@ -9,12 +9,18 @@
  "directores": [
   "Simon Liu"
  ],
- "afiche": {
-  "archivo": "https://images.ctfassets.net/22n7d68fswlw/bv8FSY1cQ2Y2yhdab2oXi/713c964e470c7e5cf1df40645f3f89bb/Splits-in-Two_Still_HERO.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+ "sinopsis": {
+  "es": "«Splits in Two» toma como influencia las historias de fantasmas cantonesas para examinar el paisaje físico y figurado del Hong Kong contemporáneo, una ciudad cuya escena artística underground persiste mientras una identidad cultural más amplia corre el riesgo de disiparse.",
+  "en": "'Splits in Two' takes influence from Cantonese Ghost Stories as it parses both the physical and figurative landscape of contemporary Hong Kong, a city whose underground art scene persists as a larger cultural identity risks dissipation."
  },
- "xref": {},
+ "afiche": {
+  "archivo": "/assets/tiff-2026/tmdb-1748853.jpg",
+  "veredicto": "fotograma"
+ },
+ "xref": {
+  "tmdb": 1748853,
+  "letterboxd": "splits-in-two"
+ },
  "versiones": [
   {
    "etiqueta": "13 min",

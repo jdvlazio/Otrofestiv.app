@@ -65,5 +65,23 @@
   "antes": {
    "tribeca-2026": "To some, every day is leg day..."
   }
+ },
+ {
+  "work_id": "w_R4QPXC9ZY83R",
+  "campo": "xref.tmdb",
+  "valor": 1700765,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXC9ZY83R",
+  "campo": "xref.letterboxd",
+  "valor": "leg-day",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

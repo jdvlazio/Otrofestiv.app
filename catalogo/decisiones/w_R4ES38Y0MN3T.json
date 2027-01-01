@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/rSzkD8Af4gTkoLCo3E2kOzziRUV.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES38Y0MN3T",
+  "campo": "xref.tmdb",
+  "valor": 1414467,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES38Y0MN3T",
+  "campo": "xref.letterboxd",
+  "valor": "una-trabaja-la-otra-no",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES38Y0MN3T",
+  "campo": "sinopsis.es",
+  "valor": "Claudia trabaja. Maider lee. Claudia cocina y Maider sigue leyendo. ¿Quién te cuida para hacer una película?",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ES38Y0MN3T",
+  "campo": "sinopsis.en",
+  "valor": "Claudia works. Maider reads. Claudia cooks and Maider keeps reading. Who takes care of you so that you can make a film?",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

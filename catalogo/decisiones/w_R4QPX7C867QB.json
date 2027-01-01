@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "What should be a routine emergency call becomes a nightmare when a young paramedic walks into an apartment where a crime boss is bleeding out — and armed men won't let him leave until the job is done."
   }
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "xref.tmdb",
+  "valor": 1513261,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX7C867QB",
+  "campo": "xref.letterboxd",
+  "valor": "dante-2026-1",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

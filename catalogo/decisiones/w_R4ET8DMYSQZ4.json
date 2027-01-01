@@ -66,5 +66,32 @@
   "antes": {
    "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Photo-1-Captura_de_pantalla_2025-01-28_a_las_9.51.32_a.m-1024x554.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8DMYSQZ4",
+  "campo": "xref.tmdb",
+  "valor": 1547373,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8DMYSQZ4",
+  "campo": "xref.letterboxd",
+  "valor": "antes-del-temblor",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8DMYSQZ4",
+  "campo": "sinopsis.en",
+  "valor": "Gabriela, a young Indigenous woman from a lineage of taitas in the Colombian jungle of Putumayo, decides to abandon the path of traditional Yagé medicine. After a ceremony she does not attend, the spirits will take her to the páramos: the sacred place of origin of her Kamánú Biyá culture.",
+  "motivo": "no tenía inglés; traducida de lo publicado y cotejada con TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

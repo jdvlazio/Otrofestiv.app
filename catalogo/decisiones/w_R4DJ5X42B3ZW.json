@@ -53,5 +53,32 @@
   "antes": {
    "aff-2026": "https://admin.alternativa.film/uploads/Poster_CASACHICA_Berlinale_baja_Abraham_Arellano_67f3f5f258.jpg"
   }
+ },
+ {
+  "work_id": "w_R4DJ5X42B3ZW",
+  "campo": "xref.tmdb",
+  "valor": 1416902,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DJ5X42B3ZW",
+  "campo": "xref.letterboxd",
+  "valor": "casa-chica",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DJ5X42B3ZW",
+  "campo": "sinopsis.en",
+  "valor": "The term 'casa chica' describes a practice in Mexico in which married men lead a double life with another family. This is my story.",
+  "motivo": "no tenía inglés; traducida de lo publicado y cotejada con TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

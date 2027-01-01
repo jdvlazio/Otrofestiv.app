@@ -77,5 +77,23 @@
   "antes": {
    "tiff-2026": "It’s winter in Toronto. During the evening dinner rush, South Asian delivery drivers navigate the city streets, reflecting on the unique journeys that brought each of them here — stories that reveal a universal quest for belonging."
   }
+ },
+ {
+  "work_id": "w_R4PTWW87ETF6",
+  "campo": "xref.tmdb",
+  "valor": 1747685,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4PTWW87ETF6",
+  "campo": "xref.letterboxd",
+  "valor": "butter-chicken-to-go",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

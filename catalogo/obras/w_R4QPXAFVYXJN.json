@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXAFVYXJN",
  "titulo_original": "Odessa",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "NL"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1688435.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1688435,
+  "letterboxd": "odessa-2026"
+ },
  "versiones": [
   {
    "etiqueta": "19 min",

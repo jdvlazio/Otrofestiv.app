@@ -1,7 +1,7 @@
 {
  "id": "w_6XS2VCPW4FNZ",
  "titulo_original": "Dulce",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "CO"
  ],
@@ -9,7 +9,18 @@
   "Yurieth Romero Velasquez",
   "Edgar De Luque"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "Johanna y su madre han establecido una peculiar dinámica de cuidado en el hogar de Paulina, una anciana cuya demencia senil ha distorsionado su percepción de la realidad. Aterrorizada por la idea de que las hormigas la devoren debido a su diabetes, Paulina ha construido un mundo paralelo donde estos insectos representan una amenaza mortal.",
+  "en": "Johanna and her mother have established a peculiar caregiving dynamic in the home of Paulina, an elderly woman whose senile dementia has distorted her perception of reality. Terrified by the idea that ants will devour her due to her diabetes, Paulina has constructed a parallel world where these insects represent a mortal threat."
+ },
+ "afiche": {
+  "archivo": "/assets/ficica-2026/tmdb-1547179.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1547179,
+  "letterboxd": "dulce-2025"
+ },
  "presentaciones": [
   "ficica-2026"
  ]

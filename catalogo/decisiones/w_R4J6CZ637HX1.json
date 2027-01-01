@@ -92,5 +92,23 @@
   "antes": {
    "ficmontanas-2026": "/nWPPcmxoMboYDBSgjbAd3SUByTX.jpg"
   }
+ },
+ {
+  "work_id": "w_R4J6CZ637HX1",
+  "campo": "xref.tmdb",
+  "valor": 37061,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4J6CZ637HX1",
+  "campo": "xref.letterboxd",
+  "valor": "gatica-the-monkey",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -107,16 +107,30 @@
   "work_id": "w_R4QC5SJ05GE4",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/1yQdjB48rL8odKIQEIAMzo/0aa099c9fccc0e3c8e93ca6dc1716e65/Smell-of-Apples_1.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1484181.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "afiche con título en la ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/1yQdjB48rL8odKIQEIAMzo/0aa099c9fccc0e3c8e93ca6dc1716e65/Smell-of-Apples_1.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/1yQdjB48rL8odKIQEIAMzo/0aa099c9fccc0e3c8e93ca6dc1716e65/Smell-of-Apples_1.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/1yQdjB48rL8odKIQEIAMzo/0aa099c9fccc0e3c8e93ca6dc1716e65/Smell-of-Apples_1.jpg"
+  ]
  }
 ]

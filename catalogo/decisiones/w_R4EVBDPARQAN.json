@@ -68,5 +68,23 @@
   "antes": {
    "cinemancia-2025": "Basado en la historia 'Ah ¡Ernesto!', de Marguerite Duras. Abre un diálogo entre cuatro personajes: el pequeño estudiante Ernesto, su madre, el padre y el maestro de escuela. Mediante frases cortas e inconexas, se establece una comunicación absurda que se rebela contra las convenciones de la enseñanza institucional."
   }
+ },
+ {
+  "work_id": "w_R4EVBDPARQAN",
+  "campo": "xref.tmdb",
+  "valor": 129363,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBDPARQAN",
+  "campo": "xref.letterboxd",
+  "valor": "en-rachachant",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

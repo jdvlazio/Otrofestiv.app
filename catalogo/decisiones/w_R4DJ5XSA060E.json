@@ -69,5 +69,23 @@
   "antes": {
    "aff-2026": "https://admin.alternativa.film/uploads/ENTRE_LA_SAL_Y_EL_CIELO_POSTER_02_ENG_felipefotocine_b2edc14a97.jpg"
   }
+ },
+ {
+  "work_id": "w_R4DJ5XSA060E",
+  "campo": "xref.tmdb",
+  "valor": 1480520,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DJ5XSA060E",
+  "campo": "xref.letterboxd",
+  "valor": "entre-la-sal-y-el-cielo",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

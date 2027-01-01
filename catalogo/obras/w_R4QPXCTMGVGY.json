@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 80767,
+  "letterboxd": "jiro-dreams-of-sushi"
+ },
  "versiones": [
   {
    "etiqueta": "81 min",

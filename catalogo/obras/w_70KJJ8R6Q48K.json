@@ -1,16 +1,25 @@
 {
  "id": "w_70KJJ8R6Q48K",
  "titulo_original": "Muiyukuna - Relatos de la Chagra viva",
- "anio": null,
- "paises": [],
+ "anio": 2026,
+ "paises": [
+  "CO"
+ ],
  "directores": [
   "Alex Rufino"
  ],
+ "sinopsis": {
+  "es": "Una obra íntima que transforma las voces de los mayores ticuna en un territorio de memoria. A través del relato de origen y la relación con la tierra, defiende la tradición oral como forma viva de conocimiento e invita a escuchar la chagra no como paisaje, sino como memoria, origen y sujeto de existencia colectiva.",
+  "en": "An intimate work that transforms the voices of the Ticuna elders into a realm of memory. Through the story of origins and the relationship with the land, it champions oral tradition as a living form of knowledge and invites us to listen to the chagra not as a landscape, but as memory, origin and the subject of collective existence."
+ },
  "afiche": {
   "archivo": "/assets/ficcali-2026/muiyukuna-relatos-de-la-chagra-viva.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1814349,
+  "letterboxd": "muiyukuna-relatos-de-la-chagra-viva"
+ },
  "presentaciones": [
   "ficcali-2026"
  ]

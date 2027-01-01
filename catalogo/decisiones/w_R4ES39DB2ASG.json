@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/arw3YyQrvBZMY81Gm0nW7ScdOQe.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "xref.tmdb",
+  "valor": 1296926,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "xref.letterboxd",
+  "valor": "campos-belos",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "sinopsis.es",
+  "valor": "Campos Belos surge de la vivencia del realizador, obrero fabril en la región del Vale do Ave, en el norte de Portugal. Al paso de tres personajes se nos revela la naturaleza cíclica de la vida en un pequeño lugar donde la cotidianidad de sus habitantes gravita en torno a la fábrica.",
+  "motivo": "no tenía; traducida del portugués de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ES39DB2ASG",
+  "campo": "sinopsis.en",
+  "valor": "It grows out of the experience of the director, a factory worker in the Vale do Ave region of northern Portugal. Led by the steps of three characters, we are shown the cyclical nature of life in a small place where the inhabitants' daily lives revolve around the factory.",
+  "motivo": "no tenía; traducida del portugués de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

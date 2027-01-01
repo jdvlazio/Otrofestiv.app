@@ -9,14 +9,18 @@
   "Maria Inês Gonçalves"
  ],
  "sinopsis": {
-  "es": "La película reinterpreta la historia de la infanta Beatriz de Portugal, de la época medieval, a través de la fabulación y la imaginación infantil. Filmada íntegramente en el Monasterio de Sancti Spiritus de Toro, lugar que antaño habitó Beatriz y donde se encuentra su tumba."
+  "es": "La película reinterpreta la historia de la infanta Beatriz de Portugal, de la época medieval, a través de la fabulación y la imaginación infantil. Filmada íntegramente en el Monasterio de Sancti Spiritus de Toro, lugar que antaño habitó Beatriz y donde se encuentra su tumba.",
+  "en": "The film reinterprets the story of the medieval infanta Beatriz of Portugal through fabulation and children's imagination. It was shot entirely at the Monastery of Sancti Spiritus in Toro, where Beatriz once lived and where her tomb is located."
  },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w185/4aIz3rwmgzZrXr5mDtFUIrY4ZHo.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1410180,
+  "letterboxd": "la-durmiente"
+ },
  "versiones": [
   {
    "etiqueta": "20 min",

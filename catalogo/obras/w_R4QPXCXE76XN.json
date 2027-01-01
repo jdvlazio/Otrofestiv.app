@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXCXE76XN",
  "titulo_original": "NIO KO BOKK (This Belongs to All of Us)",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "FR",
   "SN",
@@ -18,7 +18,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1703761.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703761,
+  "letterboxd": "nio-ko-bokk-this-belongs-to-all-of-us"
+ },
  "versiones": [
   {
    "etiqueta": "10 min",

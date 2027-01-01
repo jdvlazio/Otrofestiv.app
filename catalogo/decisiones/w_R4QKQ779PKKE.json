@@ -85,16 +85,30 @@
   "work_id": "w_R4QKQ779PKKE",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/3qNJ89QgDfa9aDmQA0HemA/1de93c87f02cbe288148ee1facb7379a/Peacocks-Come-with-the-Clouds_Still_HERO.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1745775.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/3qNJ89QgDfa9aDmQA0HemA/1de93c87f02cbe288148ee1facb7379a/Peacocks-Come-with-the-Clouds_Still_HERO.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/3qNJ89QgDfa9aDmQA0HemA/1de93c87f02cbe288148ee1facb7379a/Peacocks-Come-with-the-Clouds_Still_HERO.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/3qNJ89QgDfa9aDmQA0HemA/1de93c87f02cbe288148ee1facb7379a/Peacocks-Come-with-the-Clouds_Still_HERO.jpg"
+  ]
  }
 ]

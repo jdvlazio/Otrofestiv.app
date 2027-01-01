@@ -81,16 +81,48 @@
   "work_id": "w_R4QPX7RV73XF",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7008/medium_Recluse-Clean-16x9-01.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tribeca-2026/tmdb-1504899.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7008/medium_Recluse-Clean-16x9-01.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7008/medium_Recluse-Clean-16x9-01.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7008/medium_Recluse-Clean-16x9-01.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "xref.tmdb",
+  "valor": 1504899,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX7RV73XF",
+  "campo": "xref.letterboxd",
+  "valor": "recluse-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

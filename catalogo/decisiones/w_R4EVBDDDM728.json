@@ -66,5 +66,32 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/nSXyIH5SkQRgMnvbVX7RRbO9JQF.jpg"
   }
+ },
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "xref.tmdb",
+  "valor": 1450545,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "xref.letterboxd",
+  "valor": "the-rules-of-the-game-2025",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBDDDM728",
+  "campo": "sinopsis.en",
+  "valor": "Laura is Juan's girlfriend. When Juan finds out that his ex-friend Marcos has a new girlfriend, he sets out to win her over to get revenge on him for the past. Laura, jealous, turns to her ex to try to make Juan jealous.",
+  "motivo": "no tenía inglés; traducida de lo publicado y cotejada con TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

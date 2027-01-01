@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "The city becomes a character as the film moves through bedrooms, coffee shops, and brownstone steps, peeking into the humorous lives of everyday New Yorkers struggling with the awkward art of modern city living."
   }
+ },
+ {
+  "work_id": "w_R4QPX8C94X8A",
+  "campo": "xref.tmdb",
+  "valor": 1616452,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX8C94X8A",
+  "campo": "xref.letterboxd",
+  "valor": "human-theories",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

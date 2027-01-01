@@ -66,5 +66,32 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w185/4aIz3rwmgzZrXr5mDtFUIrY4ZHo.jpg"
   }
+ },
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "xref.tmdb",
+  "valor": 1410180,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "xref.letterboxd",
+  "valor": "la-durmiente",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBDKR4BED",
+  "campo": "sinopsis.en",
+  "valor": "The film reinterprets the story of the medieval infanta Beatriz of Portugal through fabulation and children's imagination. It was shot entirely at the Monastery of Sancti Spiritus in Toro, where Beatriz once lived and where her tomb is located.",
+  "motivo": "no tenía inglés; traducida de lo publicado y cotejada con TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

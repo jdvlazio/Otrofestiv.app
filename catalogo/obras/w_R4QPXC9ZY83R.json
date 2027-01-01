@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXC9ZY83R",
  "titulo_original": "Leg Day",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "BR"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1700765.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1700765,
+  "letterboxd": "leg-day"
+ },
  "versiones": [
   {
    "etiqueta": "4 min",

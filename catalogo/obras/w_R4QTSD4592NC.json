@@ -1,7 +1,7 @@
 {
  "id": "w_R4QTSD4592NC",
  "titulo_original": "Nahuales",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "MX"
  ],
@@ -18,7 +18,10 @@
   "archivo": "/assets/villadelcine-2026/nahuales.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1831709,
+  "letterboxd": "nahuales-2026"
+ },
  "versiones": [
   {
    "etiqueta": "4 min",

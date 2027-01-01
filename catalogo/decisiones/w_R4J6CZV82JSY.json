@@ -92,5 +92,23 @@
   "antes": {
    "ficmontanas-2026": "/yxdgxxtFfZUbn5idvtLSh4ryol3.jpg"
   }
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "xref.tmdb",
+  "valor": 47142,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4J6CZV82JSY",
+  "campo": "xref.letterboxd",
+  "valor": "chronicle-of-a-boy-alone",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

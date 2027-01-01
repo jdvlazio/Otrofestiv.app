@@ -1,19 +1,26 @@
 {
  "id": "w_R4ET8FT5M9H3",
  "titulo_original": "La casa grande",
- "anio": null,
+ "anio": 2024,
  "paises": [
   "CO"
  ],
  "directores": [
   "Cristian Hidalgo"
  ],
+ "sinopsis": {
+  "es": "«Si una casa es como nuestro cuerpo, ¿dónde está su corazón?», pregunta la narradora de la película, que también habita la casa en cuestión. Mientras la observamos junto a su pareja en sus actividades diarias, la violenta historia del lugar se revela por indicios, a medida que este vuelve a la vida años después.",
+  "en": "“If a house is like our body, where is its heart located?” asks the narrator of the film, who is also one of the residents of the house in question. As we observe her and her partner going about their daily activities, the violent history of the place is revealed in hints as it comes back to life years later."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/s8IOjzrStU5IQwfPAYMsw0b2sPW.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1377345,
+  "letterboxd": "main-home"
+ },
  "versiones": [
   {
    "etiqueta": "28 min",

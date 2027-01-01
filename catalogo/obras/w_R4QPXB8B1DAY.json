@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXB8B1DAY",
  "titulo_original": "The Dark Knot at the Center",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "PT",
   "US"
@@ -17,7 +17,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1702025.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1702025,
+  "letterboxd": "the-dark-knot-at-the-center"
+ },
  "versiones": [
   {
    "etiqueta": "17 min",

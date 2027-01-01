@@ -19,7 +19,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-983635.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 983635,
+  "letterboxd": "crooks-2026"
+ },
  "versiones": [
   {
    "etiqueta": "80 min",

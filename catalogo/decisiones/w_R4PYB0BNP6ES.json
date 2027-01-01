@@ -78,5 +78,23 @@
   "antes": {
    "tiff-2026": "A virtual identity crisis meets dank British comedy in Varun Raman and Tom Hancock’s satirical take on the pressures of class and masculinity, and the value of homosocial friendship."
   }
+ },
+ {
+  "work_id": "w_R4PYB0BNP6ES",
+  "campo": "xref.tmdb",
+  "valor": 1754516,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4PYB0BNP6ES",
+  "campo": "xref.letterboxd",
+  "valor": "into-the-betaverse",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -92,5 +92,23 @@
   "antes": {
    "ficmontanas-2026": "/vc30zARSmbcnmS5BifqPWEMuKF9.jpg"
   }
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "xref.tmdb",
+  "valor": 127423,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4J6CZ7D7SN6",
+  "campo": "xref.letterboxd",
+  "valor": "sonar-sonar",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

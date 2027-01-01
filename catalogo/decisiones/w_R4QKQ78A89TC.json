@@ -44,16 +44,67 @@
   "work_id": "w_R4QKQ78A89TC",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/5cKsz05q8ajg3ZriwMdZ8P/28b74b7c6d3745625436734bbc640492/La-Prospettiva-_1653__Still_HERO.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1748233.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/5cKsz05q8ajg3ZriwMdZ8P/28b74b7c6d3745625436734bbc640492/La-Prospettiva-_1653__Still_HERO.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/5cKsz05q8ajg3ZriwMdZ8P/28b74b7c6d3745625436734bbc640492/La-Prospettiva-_1653__Still_HERO.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/5cKsz05q8ajg3ZriwMdZ8P/28b74b7c6d3745625436734bbc640492/La-Prospettiva-_1653__Still_HERO.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "xref.tmdb",
+  "valor": 1748233,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "xref.letterboxd",
+  "valor": "la-prospettiva-1653",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "sinopsis.es",
+  "valor": "La perspectiva y la permanencia inspiran esta pieza juguetona de Ben Russell, filmada en Roma en la columnata del Palazzo Spada, obra maestra del ilusionismo barroco. Capta su composición central, pero también momentos modestos del trabajo dedicado a su mantenimiento.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ78A89TC",
+  "campo": "sinopsis.en",
+  "valor": "Perspective and permanence inform Ben Russell’s playful La Prospettiva (1653), filmed in the Colonnade at the Palazzo Spada in Rome, capturing the central composition of the Baroque illusionism masterpiece but also modest moments of the labour dedicated to its upkeep.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

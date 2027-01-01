@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "A lonely aspiring actress joins a prestigious acting studio after being passed over for her school play. Her bond with a magnetic instructor deepens until the line between mentorship and manipulation blurs."
   }
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "xref.tmdb",
+  "valor": 1655544,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX6CBX6EB",
+  "campo": "xref.letterboxd",
+  "valor": "act-one-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

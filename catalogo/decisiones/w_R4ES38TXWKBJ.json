@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/cz9TcrxtfOhh1r49RefuMSP6N0P.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "xref.tmdb",
+  "valor": 1442542,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "xref.letterboxd",
+  "valor": "kilometro-126",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "sinopsis.es",
+  "valor": "Un día en la vida de dos adolescentes que pasan su último tiempo juntos descubriendo su pueblo natal.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ES38TXWKBJ",
+  "campo": "sinopsis.en",
+  "valor": "A day in the life of two teenagers as they spend their last time together discovering their hometown.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

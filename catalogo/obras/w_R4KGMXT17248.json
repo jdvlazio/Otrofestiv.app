@@ -8,11 +8,18 @@
  "directores": [
   "Luis Miguel Cuervo Ospina"
  ],
+ "sinopsis": {
+  "es": "Victoria, una joven actriz, llega a un casting muy importante y oye a dos mujeres compararla con su madre, una reconocida actriz de televisión. Desconcentrada, no logra seguir las indicaciones. Justo antes de repetir la prueba aparece Helena, su madre, con quien había discutido, y en medio de la actuación Victoria se desahoga con ella.",
+  "en": "Victoria, a young actress, arrives at a very important casting and hears two women comparing her to her mother, a well-known television actress. Thrown off, she cannot follow the directions. Just before she repeats the audition, her mother, Helena, with whom she had argued, appears, and mid-performance Victoria unburdens herself to her."
+ },
  "afiche": {
   "archivo": "/assets/leviza/LaMujer.png",
   "veredicto": "oficial-festival"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1566652,
+  "letterboxd": "la-mujer-en-el-espejo-1"
+ },
  "presentaciones": [
   "leviza-2026"
  ]

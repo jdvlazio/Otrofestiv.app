@@ -68,5 +68,23 @@
   "antes": {
    "cinemancia-2025": "Córdoba duerme o sueña que duerme tranquila. Pelu esta noche está despierto. Ya ha soñado demasiado tiempo cómo sería el momento en que todo empiece, que la suerte cambie. Gracias a su mejor amigo, el Jandro, intentará dar un golpe que cambie su destino."
   }
+ },
+ {
+  "work_id": "w_R4EVBCMFJWW0",
+  "campo": "xref.tmdb",
+  "valor": 808034,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBCMFJWW0",
+  "campo": "xref.letterboxd",
+  "valor": "my-last-adventure",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

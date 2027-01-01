@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "Someone is stealing magicians' greatest secrets and selling them online. A team of illusionists launches an international caper to track down the culprits."
   }
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "xref.tmdb",
+  "valor": 1675271,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX7Q3AJJD",
+  "campo": "xref.letterboxd",
+  "valor": "stealing-magic",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

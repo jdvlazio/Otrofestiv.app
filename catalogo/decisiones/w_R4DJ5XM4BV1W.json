@@ -68,5 +68,32 @@
   "antes": {
    "aff-2026": "https://admin.alternativa.film/uploads/3b5630f6ea_poster_Simon_Acosta_2aece7582f.jpg"
   }
+ },
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "xref.tmdb",
+  "valor": 1586224,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "xref.letterboxd",
+  "valor": "corteza-1",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DJ5XM4BV1W",
+  "campo": "sinopsis.en",
+  "valor": "In the rural heart of Colombia, Astrid, a young forest ranger, defends a pristine nature reserve against hunters, encroachers and the allure of the city.",
+  "motivo": "no tenía inglés; traducida de lo publicado y cotejada con TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

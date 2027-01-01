@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/BIuVjBNvPsOVErenHShDk905R5.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ETZYD3KHFN",
+  "campo": "xref.tmdb",
+  "valor": 1277920,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYD3KHFN",
+  "campo": "xref.letterboxd",
+  "valor": "montsouris-park",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYD3KHFN",
+  "campo": "sinopsis.es",
+  "valor": "En un hermoso día de otoño en el parque Montsouris de París, Jacques y Nathan buscan personas interesantes para rodar su documental. Por casualidad, se cruzan con Pierre y Martin, dos personajes peculiares que están a punto de vivir una experiencia insólita que cambiará el rumbo de su día y del proyecto de los cineastas.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ETZYD3KHFN",
+  "campo": "sinopsis.en",
+  "valor": "On a beautiful autumn day in Montsouris Park in Paris, Jacques and Nathan are looking for interesting people to shoot their documentary. By chance they come across Pierre and Martin, two peculiar characters about to have an unusual experience that will change the course of their day and of the filmmakers' project.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -9,12 +9,18 @@
  "directores": [
   "Ben Russell"
  ],
- "afiche": {
-  "archivo": "https://images.ctfassets.net/22n7d68fswlw/5cKsz05q8ajg3ZriwMdZ8P/28b74b7c6d3745625436734bbc640492/La-Prospettiva-_1653__Still_HERO.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+ "sinopsis": {
+  "es": "La perspectiva y la permanencia inspiran esta pieza juguetona de Ben Russell, filmada en Roma en la columnata del Palazzo Spada, obra maestra del ilusionismo barroco. Capta su composición central, pero también momentos modestos del trabajo dedicado a su mantenimiento.",
+  "en": "Perspective and permanence inform Ben Russell’s playful La Prospettiva (1653), filmed in the Colonnade at the Palazzo Spada in Rome, capturing the central composition of the Baroque illusionism masterpiece but also modest moments of the labour dedicated to its upkeep."
  },
- "xref": {},
+ "afiche": {
+  "archivo": "/assets/tiff-2026/tmdb-1748233.jpg",
+  "veredicto": "fotograma"
+ },
+ "xref": {
+  "tmdb": 1748233,
+  "letterboxd": "la-prospettiva-1653"
+ },
  "versiones": [
   {
    "etiqueta": "6 min",

@@ -8,12 +8,19 @@
  "directores": [
   "Matías Lima"
  ],
+ "sinopsis": {
+  "es": "Una carta navega hacia las orillas del Río de la Plata. En tierra firme, los mensajes se convierten en tragedia. Un asesinato trastorna la vida de un pequeño pueblo de pescadores. El documental y el género policial se funden para crear esta historia de amor e intriga.",
+  "en": "A letter is sailing to the shores of the river Plate. On dry land, messages turn to tragedy. A small fishing village whose life is upended by a murder. The documentary and detective genres merge to create this story of love and intrigue."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/5SG1qUVjZ5bJttBES1ThIoMnZ7t.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1376789,
+  "letterboxd": "la-balandra"
+ },
  "versiones": [
   {
    "etiqueta": "13 min",
