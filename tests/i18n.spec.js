@@ -3,16 +3,16 @@
 const { test, expect } = require('@playwright/test');
 const { LEVIZA_SIMTIME, enterFestival } = require('./helpers');
 
-// Abre el dropdown de idioma (las opciones están ocultas hasta abrir el trigger).
+// El idioma vive en la Cuenta (1 ene 2027). Cambiarlo no cierra la hoja.
 async function openLangDropdown(page) {
-  await page.locator('#lang-trigger').click();
+  if (!(await page.locator('#auth-sheet.open').count())) await page.locator('#auth-btn').click();
   await expect(page.locator('#lang-btn-en')).toBeVisible({ timeout: 3000 });
 }
 
 // I01 — Selector de idioma presente; al abrir muestra opciones ES y EN
 test('I01 — selector de idioma con opciones ES y EN', async ({ page }) => {
   await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);
-  await expect(page.locator('#lang-trigger')).toBeVisible({ timeout: 5000 });
+  await expect(page.locator('.hdr-top .lang-opt'), 'la cabecera ya no lleva idioma').toHaveCount(0);
   await openLangDropdown(page);
   await expect(page.locator('#lang-btn-es')).toBeVisible();
   await expect(page.locator('#lang-btn-en')).toBeVisible();

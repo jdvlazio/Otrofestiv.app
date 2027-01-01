@@ -11,7 +11,7 @@
   ".ag-view { padding-bottom:var(--sp-6) }"
  ],
  ".auth-btn margin": [
-  ".hdr-top .auth-btn { margin-left:var(--sp-2) }",
+  ".hdr-top .auth-btn { margin-left:var(--sp-3) }",
   ".hdr-top .auth-btn { margin-right:-10px }",
   ".hdr-top .auth-btn.signed-in { margin-right:-2px }"
  ],
@@ -41,7 +41,8 @@
   ".auth-sheet-inner { background:var(--surf-2) }"
  ],
  ".auth-sheet-inner padding": [
-  ".auth-sheet-inner { padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom)) }"
+  ".auth-sheet-inner { padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom)) }",
+  "#auth-sheet .auth-sheet-inner { padding:var(--sp-5) var(--sp-4) calc(var(--sp-2) + env(safe-area-inset-bottom)) }"
  ],
  ".auth-sheet-sub color": [
   ".auth-sheet-sub { color:var(--gray) }"
@@ -50,13 +51,15 @@
   ".auth-sheet-sub { font-size:var(--t-sm) }"
  ],
  ".auth-sheet-sub margin": [
-  ".auth-sheet-sub { margin-bottom:var(--sp-5) }"
+  ".auth-sheet-sub { margin-bottom:var(--sp-5) }",
+  "#auth-sheet .auth-sheet-sub { margin-bottom:var(--sp-4) }"
  ],
  ".auth-sheet-title font-size": [
   ".auth-sheet-title { font-size:var(--t-md) }"
  ],
  ".auth-sheet-title margin": [
-  ".auth-sheet-title { margin-bottom:var(--sp-3) }"
+  ".auth-sheet-title { margin-bottom:var(--sp-3) }",
+  "#auth-sheet .auth-sheet-title { margin-bottom:var(--sp-1) }"
  ],
  ".auth-signout-btn background": [
   ".auth-signout-btn { background:var(--surf-2) }"

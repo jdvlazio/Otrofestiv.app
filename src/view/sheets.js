@@ -245,6 +245,6 @@ export function pintarModos(roles){
   caja.hidden=!lista.length;
   caja.innerHTML=!lista.length?'':[{rol:'asistente'},...lista].map(r=>{
     const aca=r.rol==='asistente';
-    return `<button type="button" class="modo${aca?' on':''}" aria-current="${aca}" data-action="abrirModo" data-rol="${r.rol}" data-fest="${escXML(r.festival||'')}">${ICONS[_ICONO_MODO[r.rol]]}<span class="modo-rol">${t('modo_'+r.rol)}</span>${r.nombre?`<span class="modo-festival">${escXML(r.nombre)}</span>`:''}${aca?`<span class="modo-si">${ICONS.check}</span>`:''}</button>`;
+    return `<button type="button" class="modo${aca?' on':''}" aria-current="${aca}" data-action="abrirModo" data-rol="${r.rol}" data-fest="${escXML(r.festival||'')}">${ICONS[_ICONO_MODO[r.rol]]}<span class="modo-rol" data-i18n="modo_${r.rol}">${t('modo_'+r.rol)}</span>${r.nombre?`<span class="modo-festival">${escXML(r.nombre)}</span>`:''}${aca?`<span class="modo-si">${ICONS.check}</span>`:''}</button>`;
   }).join('');
 }

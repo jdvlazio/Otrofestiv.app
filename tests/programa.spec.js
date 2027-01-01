@@ -3375,15 +3375,14 @@ test('T157 — Cancelar es alcanzable, se ve enfocada y responde a Enter', async
 
   // 2 · llegar con Tab de verdad: :focus-visible solo se arma con el teclado
   await page.evaluate(() => { const i = document.getElementById('auth-email-inp'); if (i) i.focus(); });
-  await page.keyboard.press('Tab');
-  await page.keyboard.press('Tab');
+  await page.keyboard.press('Shift+Tab'); // la ✕ va antes del campo (1 ene 2027: reemplazó a «Cancelar» en la Cuenta)
   await page.waitForTimeout(300);
   const foco = await page.evaluate(() => {
     const a = document.activeElement;
-    return { esCancelar: a.classList.contains('auth-cancel'),
+    return { esCancelar: a.dataset.action === 'closeAuthAndReset',
       visible: (() => { try { return a.matches(':focus-visible'); } catch (e) { return null; } })() };
   });
-  expect(foco.esCancelar, 'tabulando desde el campo se llega a Cancelar').toBe(true);
+  expect(foco.esCancelar, 'desde el campo se llega a la salida').toBe(true);
   expect(foco.visible, 'y el foco se VE — un foco invisible no sirve de nada').toBe(true);
 
   // 3 · y Enter la opera

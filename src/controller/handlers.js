@@ -1222,6 +1222,7 @@ export function _closeAuthAndReset() {
   closeAuthSheet();
   const step1 = document.getElementById('auth-sheet-step1');
   const step2 = document.getElementById('auth-sheet-step2');
+  if (step2 && step2.style.display === 'none') return; // solo el código a medias vuelve al email
   if (step1) step1.style.display = 'block';
   if (step2) step2.style.display = 'none';
 }

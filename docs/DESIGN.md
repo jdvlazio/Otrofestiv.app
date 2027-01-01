@@ -332,7 +332,7 @@ Contada sobre la app entera: **solo 5 componentes usan fondo de card**
 | `.ag-film-item` | un ÍTEM (una fila de película) |
 | `.ag-summary` | un RESUMEN (una unidad de datos) |
 | `.film-alts` | un PANEL que se abre encima |
-| `.lang-dropdown` | un MENÚ |
+| `.filter-drop` | un MENÚ |
 
 Las secciones de contenido —Prioridades, Intereses, Sugerencias, Diario, el día
 de Mi Plan— son **todas planas**: solo margen y su banda `sec-hdr` a sangre
@@ -1010,9 +1010,13 @@ riel de afiches de la entrada y una lista de texto (miniaturas de 27px) en el sh
   las fechas → se leía como control de fecha. Sacar el chevron de la píldora revierte
   el problema (el guardián lo bloquea).
 - **Programa va en TRES filas** (Juan, 1 ene 2027; antes cuatro): logo + buscar +
-  idioma + cuenta · festival + Sección, Lugar, Prensa y vista · días. En Programa las
+  cuenta · festival + Sección, Lugar, Prensa y vista · días. En Programa las
   fechas del festival no se escriben (los días están debajo); en las demás pantallas
   sí. Buscar vive arriba en **todas**: un control va siempre en el mismo sitio.
+- **El idioma vive en la Cuenta** (Juan, 1 ene 2027), no en la cabecera: la app ya arranca
+  en el del teléfono. Entre el centro de la lupa y el de la cuenta hay 44 px.
+- **La Cuenta es una lista** (`.cta-fila`, 52 px, margen `--sp-4`): Idioma · Privacidad ·
+  Cerrar sesión · Eliminar. Se cierra con ✕; lo que se pierde al borrar se dice al confirmar.
 - **Los días van al mismo paso** (46 px cada uno, tres letras). El de hoy dice «Hoy»
   en vez de su día de la semana, esté elegido o no; no hay botones Hoy/Mañana aparte.
   «Mañana» escrito se descartó: ocupaba el doble y rompía el ritmo. Dueño del rótulo:

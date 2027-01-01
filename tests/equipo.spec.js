@@ -40,9 +40,9 @@ test('EQ2 — con equipo, salen sus modos, se pueden tocar y llevan a su página
   await page.waitForTimeout(500);
   const m = await page.evaluate(() => {
     const c = s => document.querySelector(s).getBoundingClientRect(), filas = [...document.querySelectorAll('.modo')].map(e => e.getBoundingClientRect()), hoja = c('#auth-sheet .auth-sheet-inner');
-    return { altos: filas.map(f => f.height), lado: filas.map(f => [f.left - hoja.left, hoja.right - f.right]), icono: c('.modo svg').left, email: c('#auth-signed-email').left, arriba: hoja.top, ancho: document.documentElement.scrollWidth, cancelar: c('#auth-sheet-step3 .auth-cancel').bottom };
+    return { altos: filas.map(f => f.height), lado: filas.map(f => [f.left - hoja.left, hoja.right - f.right]), icono: c('.modo svg').left, email: c('#auth-signed-email').left, arriba: hoja.top, ancho: document.documentElement.scrollWidth, cancelar: c('#auth-delete-btn').bottom };
   });
-  for (const a of m.altos) expect(a, '56 de alto').toBeGreaterThanOrEqual(56);
+  for (const a of m.altos) expect(a, 'el alto de toda la lista').toBe(52);
   for (const [i, d] of m.lado) { expect(i).toBe(0); expect(d).toBe(0); }
   expect(Math.abs(m.icono - m.email), 'el ícono arranca donde arranca el email').toBeLessThan(1);
   expect(m.arriba, 'la hoja entra en la pantalla').toBeGreaterThan(0); expect(m.cancelar).toBeLessThanOrEqual(844); expect(m.ancho).toBe(390);

@@ -50,7 +50,7 @@ export const _I18N = {
     "ics_todo_el_plan": "Todo el Plan",
     "plan_sin_plan": "No tenés un Plan guardado",
     "plan_dia_libre": "Día libre en tu Plan",
-    "plan_sincroniza": "Tu Plan se sincroniza automáticamente entre todos tus dispositivos.",
+    "auth_idioma": "Idioma",
     "av_seleccionar": "Seleccioná hora de inicio y fin",
     "av_eliminar": "Eliminar bloque",
     "av_todo_el_dia": "Todo el día",
@@ -652,7 +652,7 @@ export const _I18N = {
     "ics_todo_el_plan": "The whole Plan",
     "plan_sin_plan": "You don't have a saved Plan",
     "plan_dia_libre": "Free day in your Plan",
-    "plan_sincroniza": "Your Plan syncs automatically across all your devices.",
+    "auth_idioma": "Language",
     "av_seleccionar": "Select start and end time",
     "av_eliminar": "Remove block",
     "av_todo_el_dia": "All day",
@@ -1463,7 +1463,7 @@ export const _I18N = {
     "ics_todo_el_plan": "O Plano inteiro",
     "plan_sin_plan": "Você não tem um Plano salvo",
     "plan_dia_libre": "Dia livre no seu Plano",
-    "plan_sincroniza": "Seu Plano sincroniza automaticamente entre todos os seus dispositivos.",
+    "auth_idioma": "Idioma",
     "plan_listo": "Seu Plano está pronto!",
     "plan_ir_programa": "Ir para a Programação",
     "plan_tu_plan_empty": "Seu Plano aparece aqui.",
@@ -1810,16 +1810,8 @@ export function _applyI18nDOM(){
     const val=t(key);
     if(val && val!==key) el.title=val;
   });
-  // Lang toggle — marcar botón activo Y reflejar su código (ES/EN) en el trigger
-  // cerrado. Texto y no bandera (22 sep 2026): una bandera nombra un país, no un
-  // idioma. El código se sincroniza AQUÍ (no en una función aparte que haya que acordarse
-  // de llamar — ese patrón fue la causa del bug de mezcla al arranque): _applyI18nDOM
-  // es el único responsable de que TODO el estado visual de idioma sea coherente.
-  document.getElementById('lang-btn-es')?.classList.toggle('on', _lang==='es');
-  document.getElementById('lang-btn-en')?.classList.toggle('on', _lang==='en');
-  const _activeCode=document.querySelector('#lang-dropdown .lang-opt.on .lang-opt-code');
-  const _trgCode=document.getElementById('lang-trigger-code');
-  if(_activeCode && _trgCode) _trgCode.textContent=_activeCode.textContent;
+  // El idioma activo se marca ACÁ, en el mismo pase que traduce: así nunca queda a medias.
+  ['es','en'].forEach(l=>{ const b=document.getElementById('lang-btn-'+l); if(b){ b.classList.toggle('on',_lang===l); b.setAttribute('aria-pressed',_lang===l); } });
   // dtab labels — los 7 días de la semana son constantes universales
   // Se calculan desde el ISO date del día, sin depender de datos del festival
   const _DOW_ES=['DOM','LUN','MAR','MIÉ','JUE','VIE','SÁB'];

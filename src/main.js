@@ -112,7 +112,7 @@ import {
 // ── Step 7c: controller/pipeline.js — render dispatchers. ────────────────────
 import {
   renderActiveView, switchMainNav, showDayView, showAgView, updateAgTab, _reRenderIntereses, _rerenderFilmList, _syncDtabs, _updateProgramaActiveFilter, initProgramaModeBar, setLang, primerDiaVigente,
-  toggleLangDropdown, selectLang, closeLangDropdown,
+  selectLang,
 } from './controller/pipeline.js';
 
 // ── Step 7d-1: controller/sheets-controller.js — sheets+rating+AV+toast+utils. ──
@@ -209,7 +209,6 @@ const ACTION_REGISTRY = {
   undoDelay:          (el)    => undoDelay(el.dataset.title, el.dataset.day, el.dataset.time, el.dataset.venue),
   savePVRating:       ()      => savePVRating(),
   setLang:            (el)    => setLang(el.dataset.code),
-  toggleLangDropdown: ()      => toggleLangDropdown(),
   selectLang:         (el)    => selectLang(el),
   forceInclude:       (el)    => forceInclude(el.dataset.title),
   includeAnyway:      (el)    => includeAnyway(el.dataset.title, el.dataset.day, el.dataset.time),
