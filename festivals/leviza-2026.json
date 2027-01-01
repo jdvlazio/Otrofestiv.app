@@ -96,7 +96,8 @@
    "synopsis_lang": "es",
    "posterSource": "tmdb",
    "work_id": "w_R4KFXWS33ACS",
-   "id": "f_bdb394900f"
+   "id": "f_bdb394900f",
+   "lbSlug": "la-suprema"
   },
   {
    "title": "Rebelión",
@@ -118,7 +119,8 @@
    "synopsis_lang": "es",
    "posterSource": "tmdb",
    "work_id": "w_R4KG8QBBVRPG",
-   "id": "f_6f1678ef81"
+   "id": "f_6f1678ef81",
+   "lbSlug": "rebellion-2022"
   },
   {
    "title": "Muestra Competencia Nacional de Ficción — Jueves",
@@ -153,7 +155,12 @@
      "flags": "🇨🇴",
      "poster": "/assets/leviza/LaMujer.png",
      "posterSource": "custom",
-     "work_id": "w_R4KGMXT17248"
+     "work_id": "w_R4KGMXT17248",
+     "synopsis": "Victoria, una joven actriz, llega a un casting muy importante y oye a dos mujeres compararla con su madre, una reconocida actriz de televisión. Desconcentrada, no logra seguir las indicaciones. Justo antes de repetir la prueba aparece Helena, su madre, con quien había discutido, y en medio de la actuación Victoria se desahoga con ella.",
+     "synopsis_lang": "es",
+     "tmdb_id": 1566652,
+     "lbSlug": "la-mujer-en-el-espejo-1",
+     "synopsis_en": "Victoria, a young actress, arrives at a very important casting and hears two women comparing her to her mother, a well-known television actress. Thrown off, she cannot follow the directions. Just before she repeats the audition, her mother, Helena, with whom she had argued, appears, and mid-performance Victoria unburdens herself to her."
     },
     {
      "title": "Legado Sinuano",
@@ -299,7 +306,8 @@
    "synopsis_lang": "es",
    "posterSource": "tmdb",
    "work_id": "w_R4KGMYY2KR49",
-   "id": "f_2e4a2ce794"
+   "id": "f_2e4a2ce794",
+   "lbSlug": "mateo-2014"
   },
   {
    "title": "Sumas y Restas",
@@ -322,7 +330,8 @@
    "synopsis_lang": "es",
    "posterSource": "tmdb",
    "work_id": "w_R4KGZD5Q7T9V",
-   "id": "f_a00ea9e1ad"
+   "id": "f_a00ea9e1ad",
+   "lbSlug": "addictions-and-subtractions"
   },
   {
    "title": "Muestra Competencia Nacional de Ficción — Sábado",
@@ -365,7 +374,12 @@
      "flags": "🇨🇴",
      "poster": "/assets/leviza/Luz-Blanca.jpg",
      "posterSource": "custom",
-     "work_id": "w_R4KHBET8AKVM"
+     "work_id": "w_R4KHBET8AKVM",
+     "synopsis": "Retrato de los últimos días de una chica con depresión.",
+     "synopsis_lang": "es",
+     "tmdb_id": 1547393,
+     "lbSlug": "white-light-2026",
+     "synopsis_en": "Portrait of the last days of a girl with depression."
     },
     {
      "title": "Retrato de un Adiós",
@@ -423,7 +437,8 @@
    "synopsis_lang": "es",
    "posterSource": "tmdb",
    "work_id": "w_R4KHBEB7FSRD",
-   "id": "f_aa60162814"
+   "id": "f_aa60162814",
+   "lbSlug": "the-rose-seller"
   },
   {
    "title": "Los Súper Descendientes",
@@ -722,7 +737,8 @@
      "synopsis_lang": "es",
      "posterSource": "tmdb",
      "work_id": "w_R4KJ61C0ZKD5",
-     "tmdb_id": 483787
+     "tmdb_id": 483787,
+     "synopsis_en": "Two pensioners, a video camera and an indecent proposal."
     }
    ],
    "poster": "/3xszLcSPv2ntc5QLKx86UAsp52E.jpg",
