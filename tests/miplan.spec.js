@@ -1371,8 +1371,8 @@ test('T147 — cada fila del Plan listo trae póster y su día, y el pie cuenta 
   // 3 · la fila es la canónica: lleva el póster del dueño único, en su token
   for (const p of r.posters) {
     expect(p, 'la fila lleva póster — es la anatomía de las otras cinco listas').not.toBeNull();
-    expect(p.w, 'y en el token --poster-xs, el mismo de la fila de Mi Plan').toBe(56);
-    expect(p.h, 'idem alto').toBe(84);
+    expect(p.w, 'y en el token --poster-xs, el mismo de la fila de Mi Plan').toBeCloseTo(66.3, 0);
+    expect(p.h, 'idem alto').toBeCloseTo(99.45, 0);
   }
 
   // 4 · el pie cuenta el rango de LAS QUE FALTAN, no el del Plan entero

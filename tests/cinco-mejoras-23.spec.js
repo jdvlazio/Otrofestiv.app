@@ -14,7 +14,7 @@ test('CY1 · Intereses: el programa muestra la mesa con sus obras; una obra sola
   const m=page.locator('.int-item-poster.mesa-thumb');
   await expect(m).toHaveCount(1);
   expect(await m.locator('svg image').count()).toBeGreaterThan(1);
-  const b=await m.boundingBox(); expect([Math.round(b.width),Math.round(b.height)]).toEqual([56,84]);
+  const b=await m.boundingBox(); expect([Math.round(b.width),Math.round(b.height)]).toEqual([66,99]);
 });
 test('CY1b · Buscador: el programa sale con la mesa', async ({ page }) => {
   await enterFestival(page,G,TG);

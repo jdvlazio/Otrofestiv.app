@@ -2628,6 +2628,43 @@ try:
 except Exception as _e:
     warn(check, f'no se pudo verificar button-canon: {_e}')
 
+# ── [poster-dos] dos tamaños de póster: lista y ficha ────────────────────────
+# Juan, 1 ene 2027: pósters más protagonistas, que crecen con el teléfono. Siete
+# lugares escribían 56, 72 o 44 a mano; acá se frena el próximo. Lo DIBUJADO lo
+# mide tests/poster-dos.spec.js.
+check = 'poster-dos'
+try:
+    import re as _re
+    _html = _re.sub(r'/\*.*?\*/', '', open('index.html', encoding='utf-8').read(), flags=_re.S)
+    _lista = ['.lb-poster', '.plist-poster', '.plist-poster-stack', '.int-item-poster', '.c-film-thumb']
+    _ficha = ['.pel-sheet-poster', '.pel-sheet-poster-ph', '.pel-sheet-poster-stage', '.psp-escalera', '.psp-editorial', '.pv-poster-wrap', '.pv-poster-img']
+    _errs = []
+    for _t in ('xs-w: clamp(56px,17vw,72px)', 'lg-w: clamp(96px,25vw,112px)'):
+        if _html.count('--poster-' + _t) != 1:
+            _errs.append(f'--poster-{_t} cambió')
+    if len(_re.findall(r'--poster-(?:xs|lg)-[wh]:', _html)) != 4:
+        _errs.append('un token de póster se redefine en otro lado')
+    _vistos = set()
+    for _m in _re.finditer(r'([^{}]+)\{([^{}]*)\}', _html):
+        for _s in (_x.strip() for _x in _m.group(1).split(',')):
+            _fin = _s.split()[-1] if _s else ''
+            _tok = 'xs' if _fin in _lista else 'lg' if _fin in _ficha else None
+            _w = _re.search(r'(?<![\w-])width:([^;]+)', _m.group(2))
+            if not _tok or not _w:
+                continue
+            _vistos.add(_fin)
+            if _w.group(1).strip() != f'var(--poster-{_tok}-w)':
+                _errs.append(f'{_s}: ancho {_w.group(1)} a mano (usar --poster-{_tok}-w)')
+    _falta = set(_lista + _ficha) - _vistos
+    if _falta:
+        _errs.append('sin regla de ancho: ' + ', '.join(sorted(_falta)))
+    if _errs:
+        fail(check, '; '.join(_errs[:6]))
+    else:
+        ok(check, f'{len(_vistos)} pósters en dos tamaños')
+except Exception as _e:
+    fail(check, f'no se pudo verificar: {_e}')
+
 # ── [boton-alto] dos medidas de botón: 44 y 26 ───────────────────────────────
 # Juan, 31 dic 2026: «Ir a las dos» medía 58 al lado de un «Agendar» de 44, y
 # [button-canon] no lo vio porque mira color, no tamaño. Acá se frena la pastilla
