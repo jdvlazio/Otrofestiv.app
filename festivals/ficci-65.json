@@ -250,8 +250,10 @@
      "synopsis": "Tras el triunfo de la Revolución Sandinista en 1979, Nicaragua emprende una campaña nacional de alfabetización con campesinos, obreros y jóvenes como «maestros populares». El documental los acompaña por montañas, hogares y campos, entre cuadernos, machetes y pizarras improvisadas. La movilización despierta la violencia contrarrevolucionaria.",
      "synopsis_lang": "es",
      "director": "Rosa Martha Fernández",
-     "year": 1992,
-     "synopsis_en": "After the triumph of the Sandinista Revolution in 1979, Nicaragua launches a national literacy campaign with peasants, workers and young people as “popular teachers.” The documentary follows them through mountains, homes and fields, amid notebooks, machetes and makeshift blackboards. The mobilization stirs counterrevolutionary violence."
+     "year": 1985,
+     "synopsis_en": "After the triumph of the Sandinista Revolution in 1979, Nicaragua launches a national literacy campaign with peasants, workers and young people as “popular teachers.” The documentary follows them through mountains, homes and fields, amid notebooks, machetes and makeshift blackboards. The mobilization stirs counterrevolutionary violence.",
+     "tmdb_id": 1479569,
+     "lbSlug": "nicaragua-semilla-de-soles"
     },
     {
      "title": "Palestina, otro Vietnam",
@@ -1293,10 +1295,12 @@
    "synopsis_en": "Cao Thị Hậu lives in a village in Vietnam with her grandchildren, whom she teaches Rục, her language. Born in a cave over 60 years ago, she dreams her late mother calls her back. Shot on 16mm, the film interweaves words, water, and stone, the ancestral and the modern, stressing the urgency of keeping the language alive.",
    "genre": "Drama",
    "synopsis_lang": "es",
-   "posterSource": "tmdb",
-   "poster": "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg",
+   "posterSource": "oficial",
+   "poster": "/assets/midbo-2026/hair-paper-water.jpg",
    "work_id": "w_R4HB84JYK50W",
-   "id": "f_1800cd5029"
+   "id": "f_1800cd5029",
+   "tmdb_id": 1510333,
+   "lbSlug": "hair-paper-water"
   },
   {
    "title": "Queen at Sea",
@@ -2732,7 +2736,7 @@
    "lbSlug": "phantoms-of-july"
   },
   {
-   "title": "Tehran Bedoune Mojavez",
+   "title": "Put Your Soul on Your Hand and Walk",
    "title_en": "Put Your Soul on Your Hand and Walk",
    "country": "Francia, Palestina",
    "flags": "🇫🇷🇵🇸",
@@ -2753,7 +2757,12 @@
    "posterSource": "tmdb",
    "poster": "https://image.tmdb.org/t/p/w185/q7p2t4k4RclT9piJk7HSzE2tIvJ.jpg",
    "work_id": "w_R4HCNCESY9A6",
-   "id": "f_30bfcc8511"
+   "id": "f_30bfcc8511",
+   "titulos_anteriores": [
+    "Tehran Bedoune Mojavez"
+   ],
+   "tmdb_id": 1465560,
+   "lbSlug": "put-your-soul-on-your-hand-and-walk"
   },
   {
    "title": "Dracula",
@@ -3461,7 +3470,7 @@
    "lbSlug": "obscure-night-aint-i-a-child"
   },
   {
-   "title": "Tehran Bedoune Mojavez",
+   "title": "Put Your Soul on Your Hand and Walk",
    "title_en": "Put Your Soul on Your Hand and Walk",
    "country": "Francia, Palestina",
    "flags": "🇫🇷🇵🇸",
@@ -3482,7 +3491,12 @@
    "poster": "https://image.tmdb.org/t/p/w185/q7p2t4k4RclT9piJk7HSzE2tIvJ.jpg",
    "posterSource": "tmdb",
    "work_id": "w_R4HCNCESY9A6",
-   "id": "f_8b2cff8217"
+   "id": "f_8b2cff8217",
+   "titulos_anteriores": [
+    "Tehran Bedoune Mojavez"
+   ],
+   "tmdb_id": 1465560,
+   "lbSlug": "put-your-soul-on-your-hand-and-walk"
   },
   {
    "title": "El mundo al revés",
@@ -4004,10 +4018,12 @@
    "synopsis_en": "Cao Thị Hậu lives in a village in Vietnam with her grandchildren, whom she teaches Rục, her language. Born in a cave over 60 years ago, she dreams her late mother calls her back. Shot on 16mm, the film interweaves words, water, and stone, the ancestral and the modern, stressing the urgency of keeping the language alive.",
    "genre": "Drama",
    "synopsis_lang": "es",
-   "poster": "https://image.tmdb.org/t/p/w500/4z2v3v2v4y54oABfqtAwmB0YCep.jpg",
-   "posterSource": "tmdb",
+   "poster": "/assets/midbo-2026/hair-paper-water.jpg",
+   "posterSource": "oficial",
    "work_id": "w_R4HB84JYK50W",
-   "id": "f_4497da23c3"
+   "id": "f_4497da23c3",
+   "tmdb_id": 1510333,
+   "lbSlug": "hair-paper-water"
   },
   {
    "title": "Cortos Iberoamérica — Prog. 1",
@@ -4115,15 +4131,23 @@
      "title": "Quem se Move",
      "country": "Brasil, Portugal",
      "duration": "20 min",
-     "posterSource": "custom",
-     "poster": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF",
+     "posterSource": "oficial",
+     "poster": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg",
      "work_id": "w_R4HEVS4PM3XR",
      "flags": "🇧🇷🇵🇹",
      "synopsis": "La mirada de René se detiene ante un barco con contenedores en Lisboa al amanecer. Algo de lo que ve, o no alcanza a ver, la trastoca profundamente. Sus noches transcurren por la escena queer de Portugal, entre cerveza, amores a medias y charlas atravesadas por la experiencia del migrante. Una historia sobre estar extraviado en el mundo.",
      "synopsis_lang": "es",
      "director": "Stephanie Ricci",
      "year": 2025,
-     "synopsis_en": "René’s gaze lingers on a container ship in Lisbon at dawn. Something she sees, or fails to see, deeply unsettles her. Her nights unfold on Portugal’s queer scene, amid beer, unfinished love stories, and conversations shaped by the migrant experience. A story about feeling lost in the world."
+     "synopsis_en": "René’s gaze lingers on a container ship in Lisbon at dawn. Something she sees, or fails to see, deeply unsettles her. Her nights unfold on Portugal’s queer scene, amid beer, unfinished love stories, and conversations shaped by the migrant experience. A story about feeling lost in the world.",
+     "tmdb_id": 1400371,
+     "lbSlug": "those-who-move",
+     "title_en": "Those Who Move",
+     "_src": {
+      "heredado": {
+       "title_en": "catálogo w_R4HEVS4PM3XR (ficci-65, miradas-2026)"
+      }
+     }
     },
     {
      "title": "Samba Infinito",
@@ -5738,15 +5762,23 @@
      "title": "Quem se Move",
      "country": "Brasil, Portugal",
      "duration": "20 min",
-     "poster": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF",
-     "posterSource": "custom",
+     "poster": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg",
+     "posterSource": "oficial",
      "work_id": "w_R4HEVS4PM3XR",
      "flags": "🇧🇷🇵🇹",
      "synopsis": "La mirada de René se detiene ante un barco con contenedores en Lisboa al amanecer. Algo de lo que ve, o no alcanza a ver, la trastoca profundamente. Sus noches transcurren por la escena queer de Portugal, entre cerveza, amores a medias y charlas atravesadas por la experiencia del migrante. Una historia sobre estar extraviado en el mundo.",
      "synopsis_lang": "es",
      "director": "Stephanie Ricci",
      "year": 2025,
-     "synopsis_en": "René’s gaze lingers on a container ship in Lisbon at dawn. Something she sees, or fails to see, deeply unsettles her. Her nights unfold on Portugal’s queer scene, amid beer, unfinished love stories, and conversations shaped by the migrant experience. A story about feeling lost in the world."
+     "synopsis_en": "René’s gaze lingers on a container ship in Lisbon at dawn. Something she sees, or fails to see, deeply unsettles her. Her nights unfold on Portugal’s queer scene, amid beer, unfinished love stories, and conversations shaped by the migrant experience. A story about feeling lost in the world.",
+     "tmdb_id": 1400371,
+     "lbSlug": "those-who-move",
+     "title_en": "Those Who Move",
+     "_src": {
+      "heredado": {
+       "title_en": "catálogo w_R4HEVS4PM3XR (ficci-65, miradas-2026)"
+      }
+     }
     },
     {
      "title": "Samba Infinito",
@@ -7401,7 +7433,9 @@
      "director": "Ben Rivers",
      "year": 2010,
      "synopsis_en": "Post-apocalyptic science fiction between documentary, ethnographic study and fiction. It applies insular biogeography, the study of how species and ecosystems evolve in isolation, to a future Earth where the sea rises to absurd levels and creates hyperbolic utopias, possible minisocieties of the future.",
-     "flags": "🇬🇧"
+     "flags": "🇬🇧",
+     "tmdb_id": 85107,
+     "lbSlug": "slow-action"
     },
     {
      "title": "Look Then Below",
@@ -7886,7 +7920,6 @@
   "Staatsschutz": "prosecution",
   "Suite intercontinental": "suite-intercontinental",
   "Taxi Moto": "taxi-moto",
-  "Tehran Bedoune Mojavez": "put-your-soul-on-your-hand-and-walk",
   "The Chronology of Water": "the-chronology-of-water",
   "The Loneliest Man in Town": "the-loneliest-man-in-town-2026",
   "The Masked Monkeys": "the-masked-monkeys",
