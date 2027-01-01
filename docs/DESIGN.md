@@ -40,7 +40,7 @@ Valores resueltos, extraídos de `:root` en `index.html`.
 | `--sp-1` | 4px | micro: gaps inline, separaciones mínimas |
 | `--sp-2` | 8px | xs: gaps entre elementos, padding vertical de ítems |
 | `--sp-3` | 12px | sm: padding componentes pequeños |
-| `--sp-4` | 16px | md: padding lateral de ítems de lista |
+| `--sp-4` | 16px | md: **margen lateral de toda la app**, pantallas y hojas (`tests/margen-unico.spec.js`) |
 | `--sp-5` | 24px | lg: padding secciones y contenedores |
 | `--sp-6` | 32px | xl: separación entre secciones |
 | `--sp-7` | 48px | empty-state hero |

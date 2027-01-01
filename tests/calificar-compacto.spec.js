@@ -26,7 +26,7 @@ for (const [W, H] of [[360, 740], [390, 844], [430, 932]]) {
       expect(r.fila.t, 'aire bajo los datos').toBeGreaterThanOrEqual(r.datos.b + 7);
       expect(r.pista.t, 'la pista bajo las estrellas').toBeGreaterThanOrEqual(r.fila.b - 1);
       expect(r.guardar.t, 'los botones no pisan la pista').toBeGreaterThanOrEqual(Math.max(r.pista.b, r.poster.b) + 12);
-      expect(r.fila.r, 'no desborda').toBeLessThanOrEqual(r.ancho - 20);
+      expect(r.fila.r, 'no desborda').toBeLessThanOrEqual(r.ancho - 16);
       expect(r.hoja, 'hoja compacta').toBeLessThan(360);
     }
     await expect(page.getByRole('slider', { name: '¿La calificás?' })).toHaveCount(1);
