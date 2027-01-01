@@ -19,9 +19,9 @@ const tinta = (page, sel, texto) => page.evaluate(([sel, texto]) => {
   return { derecha: innerWidth - Math.max(...cajas.map(b => b.right)), dy: centro === null ? null : (arriba + abajo) / 2 - centro };
 }, [sel, texto]);
 
-test('AL1 — cuenta, buscar, vista y corazón terminan a 16px del borde, sin desbordar', async ({ page }) => {
+test('AL1 — cuenta, vista y corazón terminan a 16px del borde, sin desbordar', async ({ page }) => {
   await entrar(page, '2026-10-31T10:00:00-05:00');
-  for (const sel of ['.auth-btn svg', '.hdr-search-icon svg', '.view-toggle-btn svg', '.plist-heart svg']) {
+  for (const sel of ['.auth-btn svg', '.view-toggle-btn svg', '.plist-heart svg']) {
     const { derecha } = await tinta(page, sel);
     expect(Math.abs(derecha - 16), `${sel}: a ${derecha}px`).toBeLessThanOrEqual(1);
   }

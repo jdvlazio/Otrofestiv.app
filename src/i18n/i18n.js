@@ -17,7 +17,6 @@ export const _I18N = {
     "nav_planear": "PLANEAR",
     "nav_miplan": "MI PLAN",
     "bar_hoy": "Hoy",
-    "bar_manana": "Mañana",
     "bar_seccion": "Sección",
     "bar_lugar": "Lugar",
     "bar_prensa": "Prensa e Industria",
@@ -620,7 +619,6 @@ export const _I18N = {
     "nav_planear": "PLANNER",
     "nav_miplan": "MY PLAN",
     "bar_hoy": "Today",
-    "bar_manana": "Tomorrow",
     "bar_seccion": "Section",
     "bar_lugar": "Venue",
     "bar_prensa": "Press & Industry",
@@ -1227,7 +1225,6 @@ export const _I18N = {
     "nav_miplan": "MEU PLANO",
     // ── Lote 2: barra de filtros + CTAs principales ──
     "bar_hoy": "Hoje",
-    "bar_manana": "Amanhã",
     "bar_seccion": "Seção",
     "bar_lugar": "Local",
     "bar_prensa": "Imprensa e Indústria",
@@ -1841,7 +1838,7 @@ export function _applyI18nDOM(){
       // Fallback: usar data-lbl-es/en del DOM (formato legado Leviza/FICCI)
       lbl=_lang==='en'?(btn.dataset.lblEn||btn.dataset.lblEs):btn.dataset.lblEs||'';
     }
-    if(lbl) dateSpan.textContent=lbl;
+    if(lbl) dateSpan.textContent=btn.dataset.lbl=lbl;   // «Hoy» lo pone _syncDtabs (pipeline.js)
   });
 
 }

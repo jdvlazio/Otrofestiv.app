@@ -7,12 +7,12 @@
 import { searchClose } from './overlays.js';
 import { FESTIVAL_CONFIG } from '../config.js';
 import { ICONS, _secLabelFull } from '../view/components.js';
-import { venueSelLabel, diasDeCiudad } from '../view/helpers.js';
+import { venueSelLabel, diasDeCiudad, isToday } from '../view/helpers.js';
 import { _renderProgramaContent, renderProgramaChips, scrollDtabsToActive } from '../view/programa.js';
 import { _fixStickyOffset, renderAgenda, renderFilmListHTML } from '../view/agenda.js';
 import { runCalc } from './calc.js';
 import { _renderSplashRail, _renderFestivalSelector, renderEndedBanner, renderPostponedBanner, renderFestBar } from './festival.js';
-import { dayFullyPassed, festivalEnded, simNow, simTodayStr } from '../domain/time.js';
+import { dayFullyPassed, festivalEnded } from '../domain/time.js';
 import { screeningPassed } from '../domain/film.js';
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
@@ -74,6 +74,7 @@ export function showDayView(){
   if(modeBar){
     modeBar.style.removeProperty('display');// removeProperty is more reliable than =""
     modeBar.setAttribute('data-sdv',Date.now());// tag for debugging
+    modeBar.parentElement.classList.add('con-filtros');
   }
   // Ocultar toggle legacy
   const toggle=document.getElementById('carta-mode-toggle');if(toggle) toggle.style.display='none';
@@ -98,7 +99,7 @@ export function showDayView(){
 export function showAgView(){
   activeView='agenda';
   const _toggle=document.getElementById('carta-mode-toggle');if(_toggle) _toggle.style.display='none';
-  const _mbar=document.getElementById('programa-mode-bar');if(_mbar) _mbar.style.display='none';
+  const _mbar=document.getElementById('programa-mode-bar');if(_mbar){ _mbar.style.display='none'; _mbar.parentElement.classList.remove('con-filtros'); }
   const _chips=document.getElementById('programa-chips');if(_chips) _chips.classList.add('hidden');
   const _paf=document.getElementById('programa-active-filter');if(_paf) _paf.classList.remove('visible');
   const _lista=document.getElementById('programa-list');if(_lista) _lista.classList.remove('visible');
@@ -168,23 +169,6 @@ export function _rerenderFilmList(){
   lel.innerHTML=renderFilmListHTML(state);
 }
 
-export function _getProgramaPhase(){
-  // Retorna qué tabs deben ser visibles y cuál es el default
-  // Explorar eliminado — dtab TODO cubre ese caso
-  if(festivalEnded()) return {tabs:[],default:'hoy'};
-  const now=simNow();
-  const firstDayKey=DAY_KEYS[0];
-  const firstDayDate=FESTIVAL_DATES[firstDayKey];
-   const _tzOff=(FESTIVAL_CONFIG[_activeFestId]||{}).timezoneOffset||'-05:00';
-   const FEST_START=firstDayDate?new Date(firstDayDate+'T09:00:00'+_tzOff):new Date('2099-01-01');
-  if(now<FEST_START) return {tabs:[],default:'hoy'};
-  const todayStr=simTodayStr();
-  const lastDayKey=DAY_KEYS[DAY_KEYS.length-1];
-  const isLastDay=todayStr===FESTIVAL_DATES[lastDayKey];
-  const tabs=isLastDay?['hoy']:['hoy','manana'];
-  return{tabs,default:'hoy'};
-}
-
 function _seccionPillLabel(sec){
   // Pill: emoji + label localizado (EN→SECTION_EN, ES→original con emoji).
   if(!sec||sec==='all') return sec;
@@ -193,11 +177,10 @@ function _seccionPillLabel(sec){
 
 // ── DÍAS DE LA CIUDAD ELEGIDA (19 nov 2026, aprobado por Juan) ──────────────
 // En un festival multiciudad no simultáneo (Al Este: Medellín 18–22, Bogotá
-// 25–29) la tira de días se recorta a los días de la ciudad elegida. Tres
+// 25–29) la tira de días se recorta a los días de la ciudad elegida. Dos
 // piezas, y todo lo que elige un día pasa por ellas:
 //   diasVisibles()      → los días de la tira (los de la ciudad, o todos)
 //   primerDiaVigente()  → el primer día visible que no pasó (o null)
-//   _hoyManana()        → el par Hoy/Mañana sobre los días visibles
 // La lista sale de diasDeCiudad (helpers.js, dueño único).
 export function diasVisibles(){
   const dias=diasDeCiudad(activeVenue, FILMS);
@@ -205,25 +188,6 @@ export function diasVisibles(){
 }
 export function primerDiaVigente(){
   return diasVisibles().find(d=>!dayFullyPassed(d))||null;
-}
-// Hoy/Mañana — UN cálculo para la píldora (_syncPmodeTabs) y para el botón
-// (setProgramaMode): si se calculan por separado, la píldora encendida y el día
-// al que lleva dejan de coincidir. Reglas (las de setProgramaMode, 24 ago 2026):
-// hoy fuera de los días → el próximo vigente; sin vigentes → el último.
-// Mañana: el día visible siguiente a hoy; sin hoy, el próximo vigente; en el
-// último día, el último.
-export function _hoyManana(){
-  const dias=diasVisibles();
-  const ultimo=dias.length-1;
-  const pti=dias.findIndex(d=>FESTIVAL_DATES[d]===simTodayStr());
-  const vivo=dias.findIndex(d=>!dayFullyPassed(d));
-  const hoy=pti>=0?dias[pti]:(vivo>=0?dias[vivo]:dias[ultimo]);
-  const base=pti>=0?pti+1:vivo;
-  const manana=(base>=0&&base<=ultimo)?dias[base]:dias[ultimo];
-  // enCurso: hoy ES un día de la tira. Si no (Bogotá elegida el 19, o un día
-  // hueco), los botones llevan al próximo día igual, pero la píldora no se
-  // enciende: «Hoy» o «Mañana» encendidos sobre el 25 dicen algo falso.
-  return {hoy, manana, enCurso:pti>=0};
 }
 // Aplica la ciudad a la tira: oculta los días ajenos y, si el día activo quedó
 // fuera, lo lleva al primer día vigente de la ciudad, o a «Todo» si la ciudad
@@ -253,7 +217,7 @@ export function _syncDiasCiudad(){
     programaViewMode=activeDay==='all'?'grid':'list';
     _syncVistaIconos();
     document.querySelectorAll('.dtab').forEach(t=>t.classList.toggle('on', t.dataset.day===activeDay));
-    _syncPmodeTabs();
+    _syncDtabs();
   }
 }
 
@@ -284,46 +248,24 @@ export function _updateProgramaActiveFilter(){
   af.classList.add('visible');
 }
 
-// _syncPmodeTabs — la píldora Hoy/Mañana ESPEJA a su chip de día (16 ago 2026,
-// hallazgo de la ronda 3 + observación de Juan). La píldora es doble: BOTÓN
-// (el atajo que salta al día) e INDICADOR — y la mitad de indicador mentía por
-// omisión: pintada desde programaSubMode, quedaba subrayada mostrando MAR 18,
-// y nunca se atenuaba cuando su día ya no tenía nada. Ahora las dos dimensiones
-// se derivan de lo mismo que el chip: activa si su día ES el día activo,
-// opaca si su día está agotado (dayFullyPassed, el mismo dueño del .past del
-// chip). El destino de cada píldora se calcula con las MISMAS fórmulas del
-// atajo (setProgramaMode) para que indicador y botón nunca diverjan.
-export function _syncPmodeTabs(){
-  const _keys=_hoyManana();   // el mismo cálculo que setProgramaMode
-  ['hoy','manana'].forEach(m=>{
-    const el=document.getElementById('pmode-'+m);
-    if(!el) return;
-    el.classList.toggle('on', _keys.enCurso && activeDay===_keys[m]);
-    el.classList.toggle('past', dayFullyPassed(_keys[m]));
-  });
-  // Y los chips se refrescan con el MISMO cálculo: al cruzar la medianoche o
-  // agotarse el día, píldora y chip tienen que atenuarse JUNTOS (Juan, 16 ago).
-  // Sin esto la píldora quedaba opaca y su chip brillante — la discrepancia
-  // inversa a la que veníamos a arreglar, y la cazó el test.
-  document.querySelectorAll('.dtab').forEach(t=>{
-    if(t.dataset.day&&t.dataset.day!=='all') t.classList.toggle('past', dayFullyPassed(t.dataset.day));
+// _syncDtabs — DUEÑO ÚNICO de lo que un día de la tira dice según el reloj: el de
+// HOY dice «Hoy» en vez de su día de la semana, y el que ya no tiene nada se
+// atenúa. Siempre tres letras y el mismo ancho: «Mañana» escrito rompía el paso de
+// la tira (Juan, 1 ene 2027). Lo llama también el minutero, para que pasada la
+// medianoche «Hoy» no quede sobre ayer.
+export function _syncDtabs(){
+  document.querySelectorAll('.dtab').forEach(b=>{
+    const d=b.dataset.day, rotulo=b.querySelector('.dtab-date');
+    if(!d||d==='all'||!rotulo) return;
+    b.classList.toggle('past', dayFullyPassed(d));
+    // Aplazado: sus fechas viejas siguen en el dato, pero hoy no pasa nada.
+    const txt=isToday(d)&&!FESTIVAL_POSTPONED?t('bar_hoy'):b.dataset.lbl;
+    if(txt&&rotulo.textContent!==txt) rotulo.textContent=txt;
   });
 }
 
 export function initProgramaModeBar(){
-  const phase=_getProgramaPhase();
-  // Mostrar/ocultar tabs según fase
-  ['hoy','manana'].forEach(m=>{
-    const el=document.getElementById('pmode-'+m);
-    if(!el) return;
-    el.style.display=phase.tabs.includes(m)?'':'none';
-  });
-  // Si el sub-modo actual no está disponible, resetear al default
-  if(!phase.tabs.includes(programaSubMode)){
-    programaSubMode=phase.default;
-  }
-  // Tab activo/atenuado: derivado del día, no de programaSubMode (el espejo).
-  _syncPmodeTabs();
+  _syncDtabs();
   _syncVistaIconos();
   // Mostrar/ocultar chips
   const chipsEl=document.getElementById('programa-chips');
@@ -341,7 +283,6 @@ export function initProgramaModeBar(){
   if(navRow) navRow.classList.toggle('hidden', activeMNav!=='mnav-cartelera');
   document.querySelectorAll('.dtab').forEach(t=>{
     t.classList.toggle('on', activeDay==='all' ? t.dataset.day==='all' : t.dataset.day===activeDay);
-    t.classList.toggle('past', t.dataset.day!=='all' && dayFullyPassed(t.dataset.day));
   });
   // tag dismissible
   _updateProgramaActiveFilter();

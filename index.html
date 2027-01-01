@@ -519,8 +519,9 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 /* Fila wordmark + account */
 .hdr-top{display:flex;align-items:center;padding:var(--sp-2) var(--sp-4);min-height:36px;width:100%}
 .hdr-top .hdr-wordmark{flex:none;margin:0}
-.hdr-top .lang-toggle{margin-left:auto}
-/* COLUMNA DERECHA: el dibujo de cuenta, buscar, vista y corazón termina a 16px
+.hdr-top .hdr-search-icon{margin-left:auto}
+.hdr-top .lang-toggle{margin-left:var(--sp-1)}
+/* COLUMNA DERECHA: el dibujo de cuenta, vista y corazón termina a 16px
    del borde (--sp-4), no la caja del botón. Guardián: tests/alineacion.spec.js. */
 .hdr-top .auth-btn{margin-left:var(--sp-2);margin-right:-10px}
 .hdr-top .auth-btn.signed-in{margin-right:-2px}
@@ -588,6 +589,11 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
   border-radius:var(--r-pill,999px);padding:3px var(--sp-2) 3px 10px;
 }
 .hdr-fest-dates{font-size:var(--t-label);font-weight:var(--w-semi);letter-spacing:.05em;text-transform:uppercase;color:var(--white-60);white-space:nowrap;flex-shrink:0}
+/* En Programa la fila lleva los filtros y no las fechas: los días ya están debajo. */
+.hdr-fest-bar.con-filtros .hdr-fest-dates{display:none}
+.hdr-fest-bar.con-filtros .hdr-fest-selector{padding-right:var(--sp-2)}
+.hdr-fest-bar .programa-mode-bar{padding:0;position:relative;top:auto;background:none}
+body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el festival: los filtros no la limitan */
 .hdr-fest-chev{display:flex;align-items:center;color:var(--white-60);opacity:.7;flex:none}
 
 /* Nav row (tabs de días en Planear) */
@@ -605,6 +611,8 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .day-chip-abr{font-size:var(--t-xs);font-weight:var(--w-bold);color:var(--gray2);text-transform:uppercase;letter-spacing:.5px;line-height:1}
 .day-chip-num{font-size:var(--t-lg);font-weight:var(--w-semi);color:var(--white);line-height:1}
 .dtab{flex-shrink:0;background:none;border:none;border-bottom:2px solid transparent;margin-bottom:-1px;padding:var(--sp-2) var(--sp-3) var(--sp-2);cursor:pointer;color:var(--gray);font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);text-align:center}
+/* Cada día mide lo mismo: la tira lleva un paso parejo (Juan, 1 ene 2027). */
+.dtab[data-day]:not([data-day="all"]){width:46px;padding-left:0;padding-right:0}
 .dtab-name{font-size:var(--t-lg);font-weight:var(--w-semi);display:block;line-height:1;letter-spacing:.08em;text-transform:uppercase;font-family:var(--font)}
 .dtab-date{font-size:var(--t-xs);font-weight:var(--w-bold);display:block;margin-top:var(--sp-1);letter-spacing:.5px;text-transform:uppercase}
 
@@ -1139,13 +1147,13 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 
 /* ── Toggle Por Horario / Por Película — mismo sistema que fdr-btn ── */
 .carta-mode-toggle{display:none} /* reemplazado por programa-mode-bar */
-/* ── Programa: mode bar Explorar/Hoy/Mañana ── */
+/* ── Programa: filtros en la fila del festival. .pmode-tab y .pmode-spacer los usa
+   solo el panel del voto, que se pinta con este mismo estilo. ── */
 /* Chrome sin líneas (18 jul 2026): el glass es UNA lámina — separación por aire
    y jerarquía, no bordes. Guardián [chrome-glass] veta borders opacos aquí. */
 .programa-mode-bar{display:flex;align-items:center;padding:0 0 0 var(--sp-3);flex-shrink:0;background:var(--surf)}
 .pmode-tab{padding:var(--sp-2) var(--sp-3);font-size:var(--t-sm);font-weight:var(--w-semi);color:var(--gray);border-bottom:2px solid transparent;min-height:36px;cursor:pointer;background:none;border-top:none;border-left:none;border-right:none;font-family:var(--font);transition:color var(--tr-base),border-color var(--tr-base);white-space:nowrap;display:inline-flex;align-items:center}
 .pmode-tab.on{color:var(--white);border-bottom-color:var(--amber)}
-.pmode-tab.past{opacity:.35} /* espeja al .dtab.past: su día ya no tiene nada */
 .pmode-spacer{flex:1}
 .pmode-controls{display:flex;align-items:center;gap:var(--sp-3)}
 /* ── View switch — sistema unificado (Programa / Mi Plan / Intereses) ── */
@@ -2535,7 +2543,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
   /* ── Único sticky container — topbar envuelve TODO el chrome ─────────
      .topbar es el ÚNICO position:sticky en mobile. Contiene dentro:
        .hdr  (wordmark + fest-bar)
-       #hdr-programa  (cartelera: modo bar + nav-row day tabs)
+       #hdr-programa  (cartelera: nav-row day tabs)
      El ::before provee frosted glass sin interferir con sticky (iOS fix).
      Elimina permanentemente el gap entre dos stickies con --sticky-top-carta
      calculado erróneamente por timing de fuentes/datos. */
@@ -2715,7 +2723,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
     padding-left:var(--content-pad);
     padding-right:var(--content-pad);
   }
-  .programa-mode-bar{position:sticky;top:var(--sticky-top-modebar);z-index:197;background:var(--surf)}
   .programa-active-filter{position:sticky;top:calc(var(--sticky-top-modebar) + 44px);z-index:196}
   #hdr-programa{padding:0;position:relative;top:auto}
 
@@ -3707,6 +3714,9 @@ setTimeout(function(){
 <div class="hdr">
   <div class="hdr-top">
     <h1 class="hdr-wordmark" data-action="backToSplash" role="button" tabindex="0" data-i18n-aria="aria_inicio" aria-label="Volver al inicio">Otro<span>festiv</span></h1>
+    <button class="hdr-search-icon" id="hdr-search-icon" data-action="searchOpen" data-i18n-aria="aria_buscar" data-i18n-title="aria_buscar" aria-label="Buscar">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+    </button>
     <!-- Orden (18 jul 2026): idioma ADENTRO (se toca una vez en la vida),
          cuenta en la ESQUINA (recurrente + sync-dot; convención de avatar). -->
     <div class="lang-toggle" id="lang-toggle" aria-label="Idioma / Language">
@@ -3733,21 +3743,10 @@ setTimeout(function(){
       </div>
     </div>
   </div>
-  <button class="hdr-search-icon" id="hdr-search-icon" data-action="searchOpen" data-i18n-aria="aria_buscar" data-i18n-title="aria_buscar" aria-label="Buscar">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
-  </button>
-</div>
-  
-
-</div>
-
-<div id="hdr-programa">
-<!-- ── Programa: barra de modos Explorar/Hoy/Mañana ── -->
-<div class="programa-mode-bar" id="programa-mode-bar" style="display:none">
-
-  <button class="pmode-tab" id="pmode-hoy" data-i18n="bar_hoy" data-action="setProgramaMode" data-mode="hoy">Hoy</button>
-  <button class="pmode-tab" id="pmode-manana" data-i18n="bar_manana" data-action="setProgramaMode" data-mode="manana">Mañana</button>
-  <div class="pmode-spacer"></div>
+  <!-- Filtros de Programa: viven en la fila del festival (1 ene 2027, Juan). Otras
+       pantallas los ocultan y muestran ahí las fechas. Hoy/Mañana ya no son botones
+       aparte: el día de hoy dice «Hoy» en la tira. -->
+  <div class="programa-mode-bar" id="programa-mode-bar" style="display:none">
   <div class="pmode-controls" style="position:relative">
     <button class="seccion-btn" id="seccion-btn" data-action="seccionToggle">
       <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2.755 0 5.455.232 8.083.678.533.09.917.556.917 1.096v1.044a2.25 2.25 0 01-.659 1.591l-5.432 5.432a2.25 2.25 0 00-.659 1.591v2.927a2.25 2.25 0 01-1.244 2.013L9.75 21v-6.568a2.25 2.25 0 00-.659-1.591L3.659 7.409A2.25 2.25 0 013 5.818V4.774c0-.54.384-1.006.917-1.096A48.32 48.32 0 0112 3z"/></svg>
@@ -3784,6 +3783,10 @@ setTimeout(function(){
     </div>
   </div>
 </div>
+</div>
+</div>
+
+<div id="hdr-programa">
 <div id="cartelera-cta" style="display:none">
   <div class="cartelera-cta">
     <span class="cartelera-cta-text" id="cartelera-hint-text"><span data-i18n="misc_toca">Tocá</span> <span style="color:var(--amber)">♥</span> <span data-i18n="cartelera_hint_sfx">en cualquier título para agregarlo a Intereses</span></span>

@@ -119,7 +119,6 @@ for (const festId of FESTIVALES) {
     }
 
     test('06 — Topbar selector', async ({ page }) => {
-      await page.waitForSelector('.hdr-fest-dates', { timeout: 5000 });
       const bar = page.locator('.hdr-fest-bar');
       await esperarImagenes(page);
       await bar.screenshot({ path: `test-results/visual/${festId}-topbar.png` });

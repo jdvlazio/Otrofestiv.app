@@ -1319,7 +1319,7 @@ try:
     import re as _re
     _vs_keys = [
         'DAY_KEYS', 'cachedResult', 'activeDay', 'activeView', 'activeVenue',
-        'activeSec', 'selectedIdx', 'activeMNav', 'programaSubMode',
+        'activeSec', 'selectedIdx', 'activeMNav', 
         'programaViewMode', 'cartelaMode', 'miPlanViewMode',
         '_sbUser', '_sb', 'LB_SLUGS', 'POSTERS', 'CUSTOM_POSTERS',
         '_splashSelectedFestId', 'programaChip', '_programaChipMatchFn',
@@ -2539,7 +2539,7 @@ try:
                 _errs.append(f'#fs-info perdió la línea {_cls} (las 4 del splash son el canon)')
                 break
     # El chevron debe ir dentro de la píldora, pegado al nombre.
-    _pill = _html.find('hdr-fest-pill')
+    _pill = _html.find('class="hdr-fest-pill"')   # el marcado, no la regla CSS
     if _pill < 0:
         _errs.append('falta la píldora del selector en el header (hdr-fest-pill)')
     elif 'hdr-fest-chev' not in _html[_pill:_pill + 700]:
@@ -8221,6 +8221,11 @@ try:
             _pref = '-'.join(_p[:_i]) + '-'
             if _r.search(r'[`\'"]' + _r.escape(_pref) + r'(\$\{|[\'"]\s*\+)', _src): return True
         return False
+    # El panel del voto se pinta con ESTE <style>: estas dos ya no las emite la app
+    # (Hoy/Mañana salió de Programa, 1 ene 2027) y siguen vivas allá. Nombradas una
+    # por una, y solo mientras el voto las emita de verdad.
+    _voto = '\n'.join(open(_f, encoding='utf-8').read() for _f in _g.glob('.specify/features/voto-publico/prototipo/web/**/*.js', recursive=True))
+    _tokens |= {_c for _c in ('pmode-tab', 'pmode-spacer') if _r.search(r'[\'"` ]' + _c + r'\b', _voto)}
     _huer = sorted(_c for _c in _defs if _c not in _tokens and not _dinamica(_c))
     if _huer:
         fail(check, f'{len(_huer)} clase(s) en <style> que nada emite — o se emite o se quita su regla POR LÍNEA: ' + ', '.join(_huer[:10]) + (' …' if len(_huer) > 10 else ''))

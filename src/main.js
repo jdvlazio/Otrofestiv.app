@@ -111,7 +111,7 @@ import {
 
 // ── Step 7c: controller/pipeline.js — render dispatchers. ────────────────────
 import {
-  renderActiveView, switchMainNav, showDayView, showAgView, updateAgTab, _reRenderIntereses, _rerenderFilmList, _getProgramaPhase, _updateProgramaActiveFilter, initProgramaModeBar, setLang, primerDiaVigente,
+  renderActiveView, switchMainNav, showDayView, showAgView, updateAgTab, _reRenderIntereses, _rerenderFilmList, _syncDtabs, _updateProgramaActiveFilter, initProgramaModeBar, setLang, primerDiaVigente,
   toggleLangDropdown, selectLang, closeLangDropdown,
 } from './controller/pipeline.js';
 
@@ -128,7 +128,7 @@ import {
 // ── Step 7d-3: controller/handlers.js — mutators+filters+composites. ─────────
 import {
   citySheetPick, citySheetAll,
-  toggleWL, toggleWatched, diaryToggleVista, diaryNotaCerrar, togglePelPrio, togglePelWL, setDelay, undoDelay, clearDelay, applyOwnCloudDelay, removeFromAgenda, addSuggestion, addRecurringBlock, removeRecurringBlock, _planFixNotice,  forceInclude, includeAnyway, togglePriority, swapPriority, markWatchedFromPlan, toggleBoleta, toggleSoloSinBoleta, abrirAviso, confirmReplace, removeFilmFromScenario, _dismissNotice, selectMiPlanDay, miPlanNav, toggleMplanProg, setActivePlanFilm, selectFromDetail, toggleFilmAlternatives, _toggleEveningFilms, filterByVenue, filterByDay, filterBySection, setProgramaMode, toggleProgramaView, setProgramaView, setProgramaChip, clearProgramaChip, _pafClearSec, _pafClearVenue, _toggleWLFromList, saveCurrentScenario, _setExpandedFilm, _closePelAndRemove, _closePelAndRate, _navTo, _closeAuthAndReset, _toggleCtxOlder, _toggleWatchedAndClose, _toggleWLAndClose, _activatePlanFilm, _scrollToSuggestions, _removeConflictModal, _scrollToTop, _searchOpenFilm, _searchOpenCorto,
+  toggleWL, toggleWatched, diaryToggleVista, diaryNotaCerrar, togglePelPrio, togglePelWL, setDelay, undoDelay, clearDelay, applyOwnCloudDelay, removeFromAgenda, addSuggestion, addRecurringBlock, removeRecurringBlock, _planFixNotice,  forceInclude, includeAnyway, togglePriority, swapPriority, markWatchedFromPlan, toggleBoleta, toggleSoloSinBoleta, abrirAviso, confirmReplace, removeFilmFromScenario, _dismissNotice, selectMiPlanDay, miPlanNav, toggleMplanProg, setActivePlanFilm, selectFromDetail, toggleFilmAlternatives, _toggleEveningFilms, filterByVenue, filterByDay, filterBySection, toggleProgramaView, setProgramaView, setProgramaChip, clearProgramaChip, _pafClearSec, _pafClearVenue, _toggleWLFromList, saveCurrentScenario, _setExpandedFilm, _closePelAndRemove, _closePelAndRate, _navTo, _closeAuthAndReset, _toggleCtxOlder, _toggleWatchedAndClose, _toggleWLAndClose, _activatePlanFilm, _scrollToSuggestions, _removeConflictModal, _scrollToTop, _searchOpenFilm, _searchOpenCorto,
 } from './controller/handlers.js';
 import { setDelaysRerender, setOwnDelayCb } from './controller/delays-cloud.js';
 import { initWatchBridge } from './controller/watch-bridge.js';
@@ -270,7 +270,6 @@ const ACTION_REGISTRY = {
   switchMainNav:       (el)    => switchMainNav(el.dataset.nav),
   miPlanNav:           (el)    => miPlanNav(el.dataset.dir),
   selectMiPlanDay:     (el)    => selectMiPlanDay(+el.dataset.index),
-  setProgramaMode:     (el)    => setProgramaMode(el.dataset.mode),
   setProgramaChip:     (el)    => setProgramaChip(el.dataset.chip),
   setAvType:           (el)    => setAvType(el.dataset.type),
   toggleProgramaView:  ()      => toggleProgramaView(),
@@ -932,7 +931,7 @@ const _isoToFlag = c  => c&&c.length===2 ? String.fromCodePoint(0x1F1E6+c.toUppe
 
 // ── CALENDAR VIEW ──
 // p8 8b: view-state (activeView/activeDay/activeVenue/activeSec/selectedIdx/
-// activeMNav/cartelaMode/programaSubMode/miPlanViewMode/
+// activeMNav/cartelaMode/miPlanViewMode/
 // programaViewMode/programaChip/_programaChipMatchFn/_currentChips) →
 // state/viewstate.js (bridge). main.js los lee/escribe vía globalThis.
 
@@ -1542,6 +1541,7 @@ initWatchBridge();
 function _tickRender(){
   try{
     if(activeMNav==='mnav-cartelera'){
+      _syncDtabs();
       if(activeView==='day') render();
     }else{
       renderAgenda();
