@@ -153,6 +153,8 @@ un sheet nuevo con curva propia rompe el build.
 | `--poster-md-w/h` | 72×108 | chip standalone (prio strip) |
 | `--poster-lg-w/h` | 25 % del ancho, entre 96 y 112 (98×146 a 390) | ficha (con las funciones que tenga) y calificar |
 
+**Calificar tras ver (1 ene 2027).** Las estrellas y su pista van junto al póster, alineadas con el título y al pie de él; los botones quedan debajo. La pregunta «¿La calificás?» no se ve: es el nombre del control para el lector de pantalla. Lo vigila `tests/calificar-compacto.spec.js`.
+
 Dos tamaños que crecen con el teléfono (1 ene 2027, `[poster-dos]`): el póster lidera la fila y la
 ficha sin agrandar textos ni botones. Ninguna lista ni hoja escribe su medida a mano.
 

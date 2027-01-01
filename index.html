@@ -1676,6 +1676,14 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pv-range{position:absolute;inset:0;width:100%;height:100%;opacity:.01;cursor:pointer;z-index:2;-webkit-appearance:none;appearance:none;background:transparent;touch-action:none;margin:0}
 .pv-range::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;background:transparent}
 .pv-actions{padding:0 20px 44px;display:flex;gap:var(--sp-2)}
+/* Calificar (1 ene 2027): las estrellas y su pista van junto al póster, al pie; la pregunta queda como nombre del control para el lector de pantalla. */
+.pv-datos{flex:1;min-width:0;display:flex;flex-direction:column;position:relative}
+.pv-datos .pv-stars-area{padding:var(--sp-2) 0 0;margin:auto 0 0 -5px;justify-content:flex-start}
+.pv-datos .pv-stars-row{gap:0;width:100%;max-width:230px}
+.pv-datos .pv-star{flex:1;width:auto}
+.pv-datos .pv-question{padding:0;text-align:left}
+.pv-datos .pv-question-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pv-datos .pv-question-hint{margin-top:0}
 .pv-btn-save{flex:2} /* anatomía: regla dueña */
 .pv-btn-later{flex:1;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:0 var(--sp-btn);cursor:pointer;white-space:nowrap}
 .conflict-sheet-overlay{position:fixed;inset:0;background:var(--overlay-blur-72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:9180;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
@@ -3867,19 +3875,19 @@ setTimeout(function(){
     <div class="pv-poster-wrap">
       <img class="pv-poster-img" id="pv-poster" src="" alt="" loading="lazy">
     </div>
-    <div style="flex:1;min-width:0">
+    <div class="pv-datos">
       <div class="ctx-eyebrow"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg><span data-i18n="cta_vista">Vista</span></div>
       <div class="pv-film-title" id="pv-film-title"></div>
       <div class="pv-context" id="pv-context"></div>
+      <div class="pv-stars-area">
+        <div class="pv-stars-row" id="pv-stars-row"></div>
+        <input type="range" class="pv-range" id="pv-range" min="0" max="10" step="1" value="0">
+      </div>
+      <div class="pv-question">
+        <label class="pv-question-text" for="pv-range" data-i18n="rating_califica">¿La calificás?</label>
+        <div class="pv-question-hint" id="pv-hint">Deslizá sobre las estrellas</div>
+      </div>
     </div>
-  </div>
-  <div class="pv-question">
-    <div class="pv-question-text" data-i18n="rating_califica">¿La calificás?</div>
-    <div class="pv-question-hint" id="pv-hint">Deslizá sobre las estrellas</div>
-  </div>
-  <div class="pv-stars-area">
-    <div class="pv-stars-row" id="pv-stars-row"></div>
-    <input type="range" class="pv-range" id="pv-range" min="0" max="10" step="1" value="0">
   </div>
   <div class="pv-actions">
     <button class="pv-btn-save" id="pv-btn-save" data-i18n="misc_guardar" disabled data-action="savePVRating">Guardar</button>
