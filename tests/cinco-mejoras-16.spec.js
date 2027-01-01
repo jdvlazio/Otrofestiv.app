@@ -66,5 +66,5 @@ test('CR5 — «Calificar» sale en las obras y no en las charlas, y siempre abr
   await expect(it('Gabin').locator('.int-item-rating-empty')).toBeVisible();
   await expect(it(ev.slice(0, 20)).locator('.int-item-rating-empty')).toHaveCount(0);
   await it('Gabin').locator('.int-item-rating-empty').click();
-  await expect(page.locator('#rating-sheet')).toHaveClass(/open/);
+  await expect(page.locator('#pv-rating-sheet')).toHaveClass(/open/);
 });

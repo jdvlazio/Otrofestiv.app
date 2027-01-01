@@ -2353,7 +2353,7 @@ except Exception as _e:
 check = 'sheet-meta-legible'
 try:
     _html = open('index.html', encoding='utf-8').read()
-    _INFO = ['.pel-sheet-flags-dur{', '.pel-sheet-metaline{', '.rating-title{',
+    _INFO = ['.pel-sheet-flags-dur{', '.pel-sheet-metaline{', '.pv-question-hint{',
              '.lugar-opt.escape{', '.c-lb-text{']
     _bad = []
     for _sel in _INFO:
@@ -2636,7 +2636,7 @@ check = 'poster-dos'
 try:
     import re as _re
     _html = _re.sub(r'/\*.*?\*/', '', open('index.html', encoding='utf-8').read(), flags=_re.S)
-    _lista = ['.lb-poster', '.plist-poster', '.plist-poster-stack', '.int-item-poster', '.c-film-thumb']
+    _lista = ['.lb-poster', '.plist-poster', '.plist-poster-stack', '.int-item-poster', '.c-film-thumb', '.search-item-poster']
     _ficha = ['.pel-sheet-poster', '.pel-sheet-poster-ph', '.pel-sheet-poster-stage', '.psp-escalera', '.psp-editorial', '.pv-poster-wrap', '.pv-poster-img']
     _errs = []
     for _t in ('xs-w: clamp(56px,17vw,72px)', 'lg-w: clamp(96px,25vw,112px)'):
@@ -8590,15 +8590,15 @@ except Exception as _e:
 # ── [califica-dueno] los eventos no llevan estrellas (27 sep 2026) ───────────
 # La regla «un taller no se califica» vivía solo en el contador (#624) y cinco
 # superficies ofrecían estrellas a charlas y talleres. Ahora hay un dueño,
-# seCalifica (domain/film.js), y las DOS puertas de la calificación —la hoja y la
-# cola post-función— lo consultan al entrar: aunque una superficie nueva olvide
+# seCalifica (domain/film.js), y la ÚNICA puerta de la calificación
+# (openPostViewRating, desde el 1 ene 2027) lo consulta al entrar: aunque una superficie nueva olvide
 # preguntar, un evento no llega a ver estrellas.
 check = 'califica-dueno'
 try:
     import re as _r5
     _sc = open('src/controller/sheets-controller.js', encoding='utf-8').read()
     _faltan = []
-    for _fn in ('openRatingSheet', 'openPostViewRating'):
+    for _fn in ('openPostViewRating',):
         _m = _r5.search(r'export function ' + _fn + r'\([^)]*\)\{(.{0,400})', _sc, _r5.S)
         if not _m or 'seCalifica' not in _m.group(1):
             _faltan.append(_fn)
@@ -8609,7 +8609,7 @@ try:
         fail(check, 'la puerta de calificar no consulta seCalifica: ' + ', '.join(_faltan) +
                     ' — un evento (charla, taller) volvería a pedir estrellas')
     else:
-        ok(check, 'las dos puertas de calificar consultan seCalifica — los eventos solo llevan el ojo')
+        ok(check, 'la puerta de calificar consulta seCalifica — los eventos solo llevan el ojo')
 except Exception as _e:
     warn(check, f'no se pudo verificar califica-dueno: {_e}')
 

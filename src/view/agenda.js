@@ -1317,7 +1317,7 @@ export function renderFilmListHTML(state){
       ratingHtml=stars
         ?`<div class="int-item-rating">${stars}</div>`
         :f&&!seCalifica(f)?'' // una charla no lleva estrellas: el enlace no abría nada
-        :`<div class="int-item-rating-empty" data-title="${escXML(title)}" data-action="openRatingSheet" data-stop="1">${t('cta_calificar')} →</div>`;
+        :`<div class="int-item-rating-empty" data-title="${escXML(title)}" data-action="openPostViewRating" data-stop="1">${t('cta_calificar')} →</div>`;
     }
     return`<div class="int-item js-open-pel" data-title="${escXML(title)}">
       ${posterHtml}
@@ -1619,7 +1619,7 @@ function _dwCard(state,{title,duena=title,poster,posterSVG,rating,off,califica=t
     :(!califica?''
       :rating
       ?`<div class="dw-stars">${`<span class="dw-star on">${ICONS.starFill}</span>`.repeat(Math.floor(rating))}${rating%1?`<span class="dw-star on dw-media">${ICONS.starFill}</span>`:''}</div>`
-      :`<button class="dw-ctrl dw-ctrl-star" data-action="openRatingSheet" data-title="${safe}" data-stop="1" aria-label="${t('aria_calificar')}">${ICONS.star}</button>`);
+      :`<button class="dw-ctrl dw-ctrl-star" data-action="openPostViewRating" data-title="${safe}" data-stop="1" aria-label="${t('aria_calificar')}">${ICONS.star}</button>`);
   return`<div class="dw-card">
     <div class="dw-poster${off?' dw-off':''} js-open-pel" data-title="${safeD}">
       ${posterSVG

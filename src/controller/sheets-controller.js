@@ -8,7 +8,7 @@
 
 import { cerrarMeses } from './splash-meses.js';
 import {FESTIVAL_CONFIG, MAX_REMEMBERED_SLOTS, TMDB_IMG} from '../config.js';
-import { datosFila, DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle, renderRatingStarsHTML } from '../view/components.js';
+import { datosFila, DAY_ABBR, DAY_NUM, ICONS, _secLabel, _sectionColor, escXML, festivalTagline, isFullDayBlocked, _posterForma, makeMesaDeLuzSVG, makeProgramPoster, parseProgramTitle } from '../view/components.js';
 import { _afiche, ponAfiche, hayEvento, tituloCortes, tituloHTML, tituloFrase, _getItemPoster, _mkCortoItemHtml, _posterStyle, _posterThumb, dayLabel, dayLabelLong, ventanaDias, emptyState, durFmt, flagFmt, getCortoItemPoster, getFilmPoster, getFilmPosterUntitled, getPosterSrc, itemPosterParts, posterAmbient, posterParts, sala, starsText, vcfg, venueCity, venueMatches, isCitySel, ticketBadgeTarget, conflictAccount, programParts, abiertaLabel, abiertaRango, venueLabel, funcionPaga, urlCompra, isToday } from '../view/helpers.js';
 // countryToFlags vive en dominio (src/domain/banderas.js), junto a la tabla de
 // países GENERADA (scripts/generate-paises.js, ICU es+en). Aquí había un
@@ -23,7 +23,7 @@ import { renderAgenda, renderAvBlocks, renderDiaryHTML } from '../view/agenda.js
 import { runCalc } from './calc.js';
 import { _tactoEstrellas } from './estrellas.js';
 import { commitPlan, saveAV, saveLastSlot, saveRating, saveSavedAgenda, saveState } from './persistence.js';
-import { _reRenderIntereses, showAgView, switchMainNav, updateAgTab } from './pipeline.js';
+import { showAgView, switchMainNav } from './pipeline.js';
 import { dayFullyPassed, durEstimada, festivalEnded, porHora, toMin, simNow, _festNowMin } from '../domain/time.js';
 import { prioLiveCount, creditoDe, yaFue, screeningPassed, blockDuration, premiereBadgeKey, seCalifica, effectiveWatched, yaVistas, caida, abiertaVigente } from '../domain/film.js';
 import { sameEntry, screensConflict, screensConflictReason, plannableScreens, salidaParaAmbas, esLaQueSale } from '../domain/schedule.js';
@@ -63,8 +63,6 @@ let _pvTitle='', _pvRating=0;
 // Fútbol Poético = corto de 8 min + largo de 73). null = film suelto (flujo de siempre).
 let _pvQueue=null, _pvQueueIdx=0, _pvRatedCount=0, _pvSection='';
 let _conflictPending=null;
-let _ratingTitle='';
-let _currentRating=0;
 let _cortoParentHtml=null, _cortoParentTit=null, _pelTit=null;
 
 // _screeningRows — DUEÑO ÚNICO de la fila de función (día · hora · sede [· Añadir]),
@@ -688,7 +686,6 @@ export function _closeTopSheet(){
   if(document.getElementById('pv-rating-sheet')?.classList.contains('open')){closePVRating();return true;}
   if(document.getElementById('conflict-sheet')?.classList.contains('open')){closeConflictSheet();return true;}
   if(document.getElementById('prio-limit-sheet')?.classList.contains('open')){closePrioLimit();return true;}
-  if(document.getElementById('rating-overlay')?.classList.contains('open')){closeRatingSheet();return true;}
   if(document.getElementById('pel-sheet')?.classList.contains('open')){closePelSheet();return true;}
   if(document.getElementById('diary-sheet')?.classList.contains('open')){closeDiary();return true;}
   // Las que faltaban (26 dic 2026): «Atrás» de Android minimizaba la app con una de
@@ -1220,8 +1217,9 @@ export function openPostViewRating(title, day, time, venue, duration){
 
   const{displayTitle}=parseProgramTitle(title);
 
-  // Poster
-  ponAfiche('pv-poster',f);
+  // Una obra de un programa no está en FILMS: su afiche y su duración son los del ítem.
+  const _it=f?null:_findParentProgram(title)?.film_list.find(c=>c.title===title);
+  ponAfiche('pv-poster',f||null,_it?_pvAficheItem(_it,_findParentProgram(title).section):undefined);
 
   // Título
   const titleEl=document.getElementById('pv-film-title');
@@ -1233,12 +1231,15 @@ export function openPostViewRating(title, day, time, venue, duration){
     const parts=[];
     if(day) parts.push(dayLabel(day)||day);   // con número (ver cs-incoming-when)
     if(venue) parts.push(vcfg(venue).short||venue.split('·')[0].trim());
-    if(duration) parts.push(duration);
+    const _dur=duration||f?.duration||_it?.duration;
+    if(_dur) parts.push(durFmt(_dur));
     ctx.textContent=parts.join(' · ');
   }
 
   _pvMountAndOpen();
 }
+
+const _pvAficheItem=(item,sec)=>getCortoItemPoster(item)||_posterForma({forma:'boleta', accent:_sectionColor(sec||''), title:'', dato:''});
 
 // _pvShowCurrent — pinta la obra actual de la cola en el MISMO sheet post-vista:
 // su póster (real → generativo del programa), su título, y el paso "1 de 2 · dur · país".
@@ -1246,7 +1247,7 @@ function _pvShowCurrent(){
   const item=_pvQueue[_pvQueueIdx], total=_pvQueue.length;
   _pvTitle=item.title;
   _pvRating=filmRatings[item.title]||0;
-  ponAfiche('pv-poster',null,getCortoItemPoster(item)||_posterForma({forma:'boleta', accent:_sectionColor(_pvSection||''), title:'', dato:''}));
+  ponAfiche('pv-poster',null,_pvAficheItem(item,_pvSection));
   const titleEl=document.getElementById('pv-film-title');
   if(titleEl) titleEl.textContent=item.title;
   const ctx=document.getElementById('pv-context');
@@ -1286,119 +1287,6 @@ function _pvMountAndOpen(){
   if(_pvSheet){ _pvSheet.style.display=''; requestAnimationFrame(()=>_pvSheet.classList.add('open')); }
 }
 
-export function openRatingSheet(title){
-  const _f=FILMS.find(fi=>fi.title===title);
-  if(_f&&!seCalifica(_f)) return; // un evento no lleva estrellas [califica-dueno]
-  _ratingTitle=title;
-  _pushSheetState();
-  const _rs=document.getElementById('rating-sheet');
-  if(_rs) _rs.scrollTop=0;
-  _currentRating=filmRatings[title]||0;
-  const{displayTitle}=parseProgramTitle(title);
-  document.getElementById('rating-film-title').textContent=displayTitle;
-  renderRatingStars(_currentRating);
-  const _btn=document.getElementById('rating-action-btn');
-  if(_btn){
-    if(_currentRating>0){_btn.textContent=t('misc_guardar');_btn.className='rating-action-btn save';}
-    else{_btn.textContent=t('misc_omitir');_btn.className='rating-action-btn skip';}
-  }
-  document.getElementById('rating-overlay').classList.add('open');
-  document.getElementById('rating-sheet').classList.add('open');
-  requestAnimationFrame(()=>{
-    const range=document.getElementById('rating-range');
-    if(range){range.value=Math.round(_currentRating*2);range._ratingInit=false;}
-    _initRatingInteraction();
-  });
-}
-
-export function closeRatingSheet(){
-  if(_currentRating>0){
-    saveRating(_ratingTitle,_currentRating);
-    _refreshDiaryIfOpen();
-    const _stars=starsDisplay(_currentRating,11);
-    showToast(`<span class="row-xs">${_stars}</span>`,'info');
-  } else {
-    if(filmRatings[_ratingTitle]){
-      saveRating(_ratingTitle,0);
-      showToast(t('toast_calif_elim'),'info');
-    }
-  }
-  document.getElementById('rating-overlay').classList.remove('open');
-  document.getElementById('rating-sheet').classList.remove('open');
-  // Re-render para reflejar el nuevo rating
-  _reRenderIntereses();
-  // Actualizar Mi Plan si está activo
-  if(activeMNav==='mnav-miplan') renderAgenda();
-  // Actualizar Intereses
-  if(activeMNav==='mnav-seleccion') updateAgTab();
-  // Actualizar el rating visible en el sheet si está abierto
-  const _pelSheet=document.getElementById('pel-sheet');
-  if(_pelSheet&&_pelSheet.classList.contains('open')){
-    // Actualizar estrellas en el sheet actual (si el título coincide)
-    const _rStars=_pelSheet.querySelector('.pel-sheet-rating-stars');
-    if(_rStars&&_currentRating>0) _rStars.textContent=starsText(_currentRating);
-  }
-}
-
-function renderRatingStars(current){
-  const el=document.getElementById('rating-stars');
-  if(!el) return;
-  el.innerHTML=renderRatingStarsHTML(state, current);
-}
-
-function updateRatingStars(current){
-  const el=document.getElementById('rating-stars');
-  if(!el) return;
-  const wraps=el.querySelectorAll('div');
-  if(wraps.length!==5){renderRatingStars(current);return;}
-  for(let i=0;i<5;i++){
-    const star=i+1;
-    const fill=current>=star?'full':current>=star-0.5?'half':'none';
-    const poly=wraps[i].querySelector('polygon');
-    const defs=wraps[i].querySelector('defs');
-    if(!poly) continue;
-    if(fill==='none'){
-      poly.setAttribute('fill','none');
-      poly.setAttribute('stroke','rgba(255,255,255,.2)');
-      if(defs) defs.remove();
-    } else if(fill==='full'){
-      if(defs) defs.remove();
-      poly.setAttribute('fill','var(--amber)');
-      poly.setAttribute('stroke','var(--amber)');
-    } else {
-      // half — recrear gradient solo cuando es necesario
-      const svg=wraps[i].querySelector('svg');
-      if(svg&&!defs){
-        const id='rg'+i;
-        svg.insertAdjacentHTML('afterbegin',
-          `<defs><linearGradient id="${id}"><stop offset="50%" stop-color="var(--amber)"/><stop offset="50%" stop-color="transparent"/></linearGradient></defs>`);
-        poly.setAttribute('fill',`url(#${id})`);
-        poly.setAttribute('stroke','var(--amber)');
-      }
-    }
-  }
-}
-
-function setRating(val){
-  _currentRating=val;
-  updateRatingStars(val); // rápido, sin recrear DOM
-  const btn=document.getElementById('rating-action-btn');
-  if(btn){
-    if(val>0){btn.textContent=t('misc_guardar');btn.className='rating-action-btn save';}
-    else{btn.textContent=t('misc_omitir');btn.className='rating-action-btn skip';}
-  }
-}
-
-function _initRatingInteraction(){
-  const range=document.getElementById('rating-range');
-  if(!range||range._ratingInit) return;
-  range._ratingInit=true;
-  _tactoEstrellas(range,document.getElementById('rating-stars'));
-  range.addEventListener('input',()=>{
-    setRating(parseInt(range.value)/2);
-  });
-}
-
 function _pvStarSVG(fill){
   if(fill==='full')  return`<svg width="34" height="34" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="var(--amber)" stroke="var(--amber)" stroke-width="1.75" stroke-linejoin="round"/></svg>`;
   if(fill==='half')  return`<svg width="34" height="34" viewBox="0 0 24 24"><defs><linearGradient id="pvhg"><stop offset="50%" stop-color="var(--amber)"/><stop offset="50%" stop-color="transparent"/></linearGradient></defs><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="url(#pvhg)" stroke="var(--amber)" stroke-width="1.75" stroke-linejoin="round"/></svg>`;
@@ -1421,7 +1309,7 @@ function _pvRenderStars(val){
   const btn=document.getElementById('pv-btn-save');
   if(hint) hint.textContent=val>0?t('pv_de_5',{val}):t('misc_deslizar');
   if(hint) hint.style.color=val>0?'var(--amber)':'var(--gray)';
-  if(btn)  btn.disabled=val===0;
+  if(btn)  btn.disabled=val===0&&!filmRatings[_pvTitle]; // en cero, «Guardar» quita la nota que había
 }
 
 function starsDisplay(rating,size){
@@ -1922,9 +1810,11 @@ export function savePVRating(){
     saveRating(_pvTitle,_pvRating);
     if(_pvQueue){ _pvRatedCount++; }
     else{
-      const stars=['','★','★★','★★★','★★★★','★★★★★'];
-      showToast(stars[Math.round(_pvRating)]||t('toast_calificada'),'info');
+      showToast(`<span class="row-xs">${starsDisplay(_pvRating,11)}</span>`,'info'); // con su media estrella
     }
+  } else if(filmRatings[_pvTitle]){
+    saveRating(_pvTitle,0);
+    showToast(t('toast_calif_elim'),'info');
   }
   // Cola de programa: avanzar a la siguiente obra; el toast del conteo va al final.
   if(_pvQueue&&_pvQueueIdx<_pvQueue.length-1){
@@ -1957,5 +1847,6 @@ function _pvFinish(){
   }
   _pvQueue=null;
   closePVRating();
+  repaintPelFoot(_pvTitle);
   _refreshDiaryIfOpen();
 }

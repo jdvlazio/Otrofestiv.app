@@ -103,36 +103,36 @@ test('V01 — botón Seen abre modal de confirmación', async ({ page }) => {
 });
 
 // V02 — Rating sheet abre correctamente
-// openRatingSheet directo — el botón en sheet usa setTimeout que complica el selector
+// openPostViewRating directo — el botón en sheet usa setTimeout que complica el selector
 test('V02 — rating sheet abre correctamente', async ({ page }) => {
   await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);
-  await page.evaluate(() => openRatingSheet('La Suprema'));
-  await page.waitForSelector('#rating-sheet.open', { timeout: 5000 });
-  expect(await page.locator('#rating-sheet.open').count()).toBe(1);
+  await page.evaluate(() => openPostViewRating('La Suprema'));
+  await page.waitForSelector('#pv-rating-sheet.open', { timeout: 5000 });
+  expect(await page.locator('#pv-rating-sheet.open').count()).toBe(1);
 });
 
 // V03 — Rating sheet se cierra quitando clase .open
-// closeRatingSheet usa classList.remove('open'), no display:none
-test('V03 — rating sheet se cierra con omitir', async ({ page }) => {
+// closePVRating usa classList.remove('open'), no display:none
+test('V03 — rating sheet se cierra con Después', async ({ page }) => {
   await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);
-  await page.evaluate(() => openRatingSheet('La Suprema'));
-  await page.waitForSelector('#rating-sheet.open', { timeout: 5000 });
-  await page.locator('#rating-action-btn').click();
-  await page.waitForSelector('#rating-sheet:not(.open)', { timeout: 5000 });
-  expect(await page.locator('#rating-sheet.open').count()).toBe(0);
+  await page.evaluate(() => openPostViewRating('La Suprema'));
+  await page.waitForSelector('#pv-rating-sheet.open', { timeout: 5000 });
+  await page.locator('[data-action="pvLater"]').click();
+  await page.waitForSelector('#pv-rating-sheet:not(.open)', { timeout: 5000, state: 'attached' });
+  expect(await page.locator('#pv-rating-sheet.open').count()).toBe(0);
 });
 
 // V04 — Rating sheet muestra estrellas correctamente
 // Testea DOM observable: las estrellas están presentes en el rating sheet
 test('V04 — rating sheet muestra estrellas', async ({ page }) => {
   await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);
-  await page.evaluate(() => openRatingSheet('La Suprema'));
-  await page.waitForSelector('#rating-sheet.open', { timeout: 5000 });
-  // El rating-film-title debe mostrar el nombre de la película
-  const filmTitle = await page.locator('#rating-film-title').textContent();
+  await page.evaluate(() => openPostViewRating('La Suprema'));
+  await page.waitForSelector('#pv-rating-sheet.open', { timeout: 5000 });
+  // El pv-film-title debe mostrar el nombre de la película
+  const filmTitle = await page.locator('#pv-film-title').textContent();
   expect(filmTitle).toContain('Suprema');
   // El área de estrellas debe estar presente
-  await expect(page.locator('.rating-stars')).toBeVisible({ timeout: 3000 });
+  await expect(page.locator('.pv-stars-row')).toBeVisible({ timeout: 3000 });
 });
 
 // ─── AÑADIR FUNCIÓN AL PLAN DESDE EL SHEET (Mitad B · pin-funcion) ─────────────
@@ -459,7 +459,7 @@ test('T143 — el toast se aparta de la hoja, y solo cuando hay hoja', async ({ 
     b.setAttribute('data-time', obra.time || ''); b.setAttribute('data-venue', obra.venue || '');
     document.body.appendChild(b); b.click(); b.remove();
     await w(1200);
-    const estrellas = document.querySelector('.pv-stars-area, .rating-stars');
+    const estrellas = document.querySelector('.pv-stars-area');
     if (!estrellas) return { sinEstrellas: true, sinHoja };
     F.showToast('Movida a Ya vistas', 'info');
     await w(400);
@@ -480,10 +480,9 @@ test('T143 — el toast se aparta de la hoja, y solo cuando hay hoja', async ({ 
 
 // ── T203 — la estrella que se toca es la que se marca ────────────────────────
 // El range cubría toda la hoja y las estrellas solo el centro: tocar la 5.ª
-// marcaba entre 3 y 4 (15 dic 2026). Las DOS hojas que califican, con el puntero.
+// marcaba entre 3 y 4 (15 dic 2026). La hoja que califica, con el puntero.
 for (const hoja of [
   { nombre: 'post-vista', accion: 'openPostViewRating', sheet: '#pv-rating-sheet', fila: '#pv-stars-row', range: '#pv-range' },
-  { nombre: 'calificación', accion: 'openRatingSheet', sheet: '#rating-sheet', fila: '#rating-stars', range: '#rating-range' },
 ]) {
   test(`T203 — tocar una estrella marca esa estrella (${hoja.nombre})`, async ({ page }) => {
     await enterFestival(page, 'leviza2026', LEVIZA_SIMTIME);

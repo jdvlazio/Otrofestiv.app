@@ -23,7 +23,7 @@ import { isScreeningBlocked, screensConflict, sortScreensByStrategy, plannableSc
 import { state } from '../state/state.js';
 import { storage } from '../storage/storage.js';
 import { t } from '../i18n/i18n.js';
-import { _refreshDiaryIfOpen, _removePlanItem, cerrarFichas, closePelSheet, openConflictSheet, openCortoSheet, openPelSheet, openPlanConfirm, openPostViewRating, openPrioLimit, openRatingSheet, repaintPelFoot, showActionToast } from './sheets-controller.js';
+import { _refreshDiaryIfOpen, _removePlanItem, cerrarFichas, closePelSheet, openConflictSheet, openCortoSheet, openPelSheet, openPlanConfirm, openPostViewRating, openPrioLimit, repaintPelFoot, showActionToast } from './sheets-controller.js';
 
 // ── module-local + const privado ─────────────────────────────────────────────
 let _ctaRemovedTimer=null;
@@ -224,7 +224,7 @@ export function toggleWatched(title,e){
       showToast(t('toast_marcada_vista'),'info');
       const _f=FILMS.find(fi=>fi.title===title);
       if(_f?.is_cortos&&_f.film_list?.length){ closePelSheet(); setTimeout(()=>openPostViewRating(title),350); }
-      else if(!_f?.is_cortos&&seCalifica(_f)) setTimeout(()=>openRatingSheet(title),350);
+      else if(!_f?.is_cortos&&seCalifica(_f)) setTimeout(()=>openPostViewRating(title),350);
     }
   );
 }
@@ -1205,7 +1205,7 @@ export function _closePelAndRemove(title) {
 
 export function _closePelAndRate(title) {
   closePelSheet();
-  setTimeout(() => openRatingSheet(title), 100);
+  setTimeout(() => openPostViewRating(title), 100);
 }
 
 export function _navTo(tab) {

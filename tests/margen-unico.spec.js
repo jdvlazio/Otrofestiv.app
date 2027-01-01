@@ -21,7 +21,6 @@ const HOJAS = [
   ['cuándo no podés ir', 'biff2026', '.av-sheet', `m.openAvSheet()`],
   ['choque', 'biff2026', '#conflict-sheet', `m.openConflictSheet(F[1].title,F[1],[{...F[2],_title:F[2].title}])`],
   ['calificar', 'biff2026', '#pv-rating-sheet', `m.openPostViewRating(F[2].title,F[2].day,F[2].time,F[2].venue,F[2].duration)`],
-  ['calificar desde la ficha', 'biff2026', '#rating-sheet', `m.openRatingSheet(F[2].title)`],
   ['tres prioridades', 'biff2026', '#prio-limit-sheet', `F.slice(0,8).forEach((f,i)=>{watchlist.add(f.title);if(i<3)prioritized.add(f.title)});m.openPrioLimit(F[6].title)`],
   ['Plan listo', 'biff2026', '#plan-confirm-sheet', `m.openPlanConfirm(F.slice(0,3).map(f=>({...f,_title:f.title})))`],
   ['compartir', 'biff2026', '#conflict-modal .conflict-modal-box', `state.set('savedAgenda',{schedule:F.slice(0,3).map(f=>({...f,_title:f.title}))});(await import('/src/controller/story.js')).abrirCompartirPlan()`],
