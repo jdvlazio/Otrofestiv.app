@@ -1970,7 +1970,6 @@ test('T92 — el resultado: sin banda «Opción», resumen en línea y días com
       caps: b0 && getComputedStyle(b0).letterSpacing,
       conteoDia: !!b0?.querySelector('.count-badge'),
       txt: b0?.textContent.replace(/\s+/g, ' ').trim(),
-      // y el conteo del día coincide con las filas que lo siguen
       dias: new Set((cachedResult.scenarios[cachedResult.currentIdx || 0].schedule || []).map(s => s.day)).size,
     };
   });
@@ -1984,7 +1983,8 @@ test('T92 — el resultado: sin banda «Opción», resumen en línea y días com
   expect(r.nBandas, 'hay una banda por día del plan').toBe(r.dias);
   expect(r.color, 'los días van en ámbar, como las horas de Programa').toBe('rgb(245, 158, 11)');
   expect(parseFloat(r.caps), 'con el tracking del separador de horas').toBeGreaterThan(0.5);
-  expect(r.conteoDia, 'y conservan su conteo').toBe(true);
+  // 1 ene 2027 (Juan): las obras están justo debajo y el total va arriba; el número sobraba.
+  expect(r.conteoDia, 'el día va solo, sin conteo').toBe(false);
   expect(r.txt, 'el día va en mayúsculas').toMatch(/^[A-ZÁÉÍÓÚÑ]/);
 });
 

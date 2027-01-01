@@ -2070,7 +2070,7 @@ export function buildResultHTML(scenarios){
     // Anatomía del separador de HORAS de Programa (.plist-time-hdr): banda a
     // sangre, ámbar, mayúsculas con tracking — el día ancla la lista igual que
     // «18:30» ancla las funciones. Muere el «Día N» en blanco (Juan, 18 ago).
-    html+=`<div class="ag-day-band${_firstDay?' first':''}"><span>${dayLabelLong(day).toUpperCase()}</span><span class="count-badge cb-neutral">${films.length}</span></div>`;
+    html+=`<div class="ag-day-band${_firstDay?' first':''}"><span>${dayLabelLong(day).toUpperCase()}</span></div>`;
     _firstDay=false;
     films.forEach((s,i)=>{
       if(i>0){const warn=travelWarn(films[i-1],s);if(warn) html+=`<div class="mplan-warn-row">${warn}</div>`;}

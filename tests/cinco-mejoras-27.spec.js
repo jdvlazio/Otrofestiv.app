@@ -43,8 +43,10 @@ test('DB3 · Planear: con resultado hay un solo titular y «Recalcular» va en s
 
 test('DB4 · Contadores: el número va solo, sin anillo', async ({ page }) => {
   await planear(page, 'ficcali2026', '2026-10-20T14:00:00-05:00');
-  const r = await page.locator('#ag-result .count-badge.cb-neutral:visible').evaluateAll(l => l.map(e => ({ b: getComputedStyle(e).borderTopWidth, f: getComputedStyle(e).backgroundColor, t: e.textContent.trim() })));
-  expect(r.length).toBeGreaterThan(2);
+  await page.evaluate(() => switchMainNav('mnav-seleccion'));
+  await expect(page.locator('.count-badge.cb-neutral:visible').first()).toBeVisible();
+  const r = await page.locator('.count-badge.cb-neutral:visible').evaluateAll(l => l.map(e => ({ b: getComputedStyle(e).borderTopWidth, f: getComputedStyle(e).backgroundColor, t: e.textContent.trim() })).filter(x => x.t));   // el del Diario cerrado está vacío
+  expect(r.length).toBeGreaterThan(0);
   for (const x of r) { expect(x.b).toBe('0px'); expect(x.f).toBe('rgba(0, 0, 0, 0)'); expect(x.t).toMatch(/^\d+$/); }
 });
 
