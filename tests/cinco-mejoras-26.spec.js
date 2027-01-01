@@ -14,8 +14,10 @@ test('DA1 · Programa: la duración abre el renglón de la sede en todas las fil
 test('DA2 · Sección: el emoji queda centrado con su texto y en blanco pleno', async ({ page }) => {
   await enterFestival(page, 'miradas2026', '2026-11-05T10:00:00-05:00');
   const r = await page.locator('.plist-sec .sec-fila:visible').evaluateAll(l => l.map(e => {
-    const [a, b] = [...e.children].map(x => x.getBoundingClientRect()), n = parseFloat(getComputedStyle(e).lineHeight) || b.height;
-    return { d: Math.abs((a.top + a.height / 2) - (b.top + Math.min(n, b.height) / 2)), c: getComputedStyle(e.children[0]).color };
+    // Contra el PRIMER renglón: un nombre largo ocupa dos, y su bloque entero no dice dónde va el emoji.
+    const g = document.createRange(); g.selectNodeContents(e.children[1]);
+    const a = e.children[0].getBoundingClientRect(), b = g.getClientRects()[0];
+    return { d: Math.abs((a.top + a.height / 2) - (b.top + b.height / 2)), c: getComputedStyle(e.children[0]).color };
   }));
   expect(r.length).toBeGreaterThan(2);
   for (const x of r) { expect(x.d).toBeLessThanOrEqual(1.5); expect(x.c).toMatch(/^rgb\(/); }

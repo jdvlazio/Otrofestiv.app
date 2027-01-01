@@ -430,7 +430,7 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
 - **El choque de horario pone las dos obras frente a frente** (Juan, 31 dic 2026):
   `.conflict-arena.duelo`, los afiches de margen a margen, en la línea de los
   botones (16 px entre ellos, 24 arriba y abajo), y el dato debajo, sin cajas ni «vs». Con
-  más de una obra enfrente no caben: van en lista, con el afiche de lista (`--poster-xs`).
+  más de una obra enfrente no caben: van en lista, con el afiche de 56 px.
 
 ### 8.3b · Línea de dato — el canon (`[dato-linea]`)
 - **`.dato-linea`** es la línea que informa sin ser sección ni banda: el insumo
