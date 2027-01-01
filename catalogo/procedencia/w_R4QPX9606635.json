@@ -6,14 +6,14 @@
  "directores": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01"
  },
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -30,19 +30,31 @@
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Ajuste de lengua en la segunda lectura: «Luchan por la comunidad y la expresión» es calco y se lee como luchar en favor de la comunidad; el original habla de conseguir comunidad y expresarse.",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: Mismo motivo que en español.",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde tribeca-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01"
  }
 }

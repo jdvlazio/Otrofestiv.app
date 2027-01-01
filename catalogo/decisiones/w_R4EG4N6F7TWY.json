@@ -18,9 +18,9 @@
   "work_id": "w_R4EG4N6F7TWY",
   "campo": "anio",
   "valor": 2025,
-  "motivo": "alta desde cineautopsia-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinematecadebogota.gov.co/node/peliculas/2845 · https://flyer.it/extra/open-call-mute-2021/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cineautopsia-2026": "2025"
@@ -78,5 +78,23 @@
   "antes": {
    "cineautopsia-2026": "/assets/cineautopsia/la-descrizione-delle-stelle-fisse.jpg"
   }
+ },
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "xref.tmdb",
+  "valor": 1756618,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinematecadebogota.gov.co/node/peliculas/2845 · https://flyer.it/extra/open-call-mute-2021/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EG4N6F7TWY",
+  "campo": "xref.letterboxd",
+  "valor": "la-descrizione-delle-stelle-fisse",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinematecadebogota.gov.co/node/peliculas/2845 · https://flyer.it/extra/open-call-mute-2021/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

@@ -5,9 +5,9 @@
   "valor": [
    "Drama"
   ],
-  "motivo": "un género por obra: el más preciso, sin genéricos ni secciones",
-  "fecha": "2026-11-24",
-  "quien": "Claude, recomendación (Juan: «sigue con género y sinopsis en inglés»)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "antes": {
    "ficmontanas-2026": "Drama",
    "siembrafest-2026": "Familia"
@@ -17,29 +17,49 @@
   "work_id": "w_R4J6SRCRRH7G",
   "campo": "directores",
   "valor": [
-   "Harold De Vasten"
+   "Harold DeVasten"
   ],
-  "motivo": "alta desde ficmontanas-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
    "ficmontanas-2026": "Harold De Vasten",
-   "siembrafest-2026": "Harold De Vasten"
-  }
+   "siembrafest-2026": "Harold De Vasten",
+   "ficpa-2026": "Harold DeVasten"
+  },
+  "anteriores": [
+   {
+    "valor": [
+     "Harold De Vasten"
+    ],
+    "motivo": "alta desde ficmontanas-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4J6SRCRRH7G",
   "campo": "anio",
-  "valor": 2026,
-  "motivo": "alta desde ficmontanas-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 2025,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
    "ficmontanas-2026": "2026",
-   "siembrafest-2026": "2026"
-  }
+   "siembrafest-2026": "2026",
+   "ficpa-2026": "2025"
+  },
+  "anteriores": [
+   {
+    "valor": 2026,
+    "motivo": "alta desde ficmontanas-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4J6SRCRRH7G",
@@ -59,43 +79,106 @@
  {
   "work_id": "w_R4J6SRCRRH7G",
   "campo": "sinopsis.es",
-  "valor": "Manuel quiere vender su cosecha de maíz para costear el viaje a la ciudad y dejar la vereda de sus padres ancianos. Conocer a Ezequiel —un viejo ermitaño y huaquero que parece haber hallado algo grande— lo enfrenta a su ambición, el amor y sus anhelos más profundos.",
-  "motivo": "alta desde ficmontanas-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Manuel no se resigna a quedarse en la vereda con Silvio y Etelvina, sus padres septuagenarios: todos sus hermanos, como la mayoría de los jóvenes, ya dejaron la región. Conocer a Ezequiel, un viejo buscador de tesoros que al parecer ha encontrado algo grande, lo hace confrontar su ambición, el amor, sus valores y sus anhelos más profundos.",
+  "motivo": "Se reescribe desde la sinopsis de la ficha TMDB 1796534; la anterior traía datos sin fuente (la cosecha de maíz, el ermitaño)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "ficmontanas-2026": "Manuel quiere vender su cosecha de maíz para costear el viaje a la ciudad y dejar la vereda de sus padres ancianos. Conocer a Ezequiel —un viejo ermitaño y huaquero que parece haber hallado algo grande— lo enfrenta a su ambición, el amor y sus anhelos más profundos.",
+   "ficpa-2026": "Manuel no se resigna a quedarse en la vereda con Silvio y Etelvina, sus padres septuagenarios. Todos sus hermanos han salido de la región, como la mayoría de los jóvenes, seducidos por las luces del mundo. Sin embargo, al conocer a Ezequiel, un viejo buscador de tesoros, que, al parecer, ha encontrado algo grande, le hacen confrontar su ambición, el amor, sus valores y los anhelos profundos de la vida.",
    "siembrafest-2026": "Manuel quiere vender su cosecha de maíz para costear el viaje a la ciudad y dejar la vereda de sus padres ancianos. Conocer a Ezequiel —un viejo ermitaño y huaquero que parece haber hallado algo grande— lo enfrenta a su ambición, el amor y sus anhelos más profundos."
-  }
+  },
+  "vistas": [
+   "5f8fcdd45860",
+   "fdc35536550f"
+  ],
+  "anteriores": [
+   {
+    "valor": "Manuel quiere vender su cosecha de maíz para costear el viaje a la ciudad y dejar la vereda de sus padres ancianos. Conocer a Ezequiel —un viejo ermitaño y huaquero que parece haber hallado algo grande— lo enfrenta a su ambición, el amor y sus anhelos más profundos.",
+    "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+    "fecha": "2027-01-01",
+    "quien": "Claude (fusión pedida por Juan)",
+    "vistas": [
+     "5f8fcdd45860",
+     "fdc35536550f"
+    ]
+   }
+  ]
  },
  {
   "work_id": "w_R4J6SRCRRH7G",
   "campo": "sinopsis.en",
-  "valor": "Manuel wants to sell his corn harvest to fund his trip to the city and leave the hamlet where his elderly parents live. Meeting Ezequiel —an old hermit and treasure-hunting huaquero who seems to have found something big— forces him to confront his ambition, love and his deepest longings.",
-  "motivo": "alta desde ficmontanas-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Manuel refuses to resign himself to staying in the hamlet with Silvio and Etelvina, his parents in their seventies: all his siblings, like most young people, have left the region. Meeting Ezequiel, an old treasure hunter who has apparently found something big, makes him confront his ambition, love, his values and his deepest longings.",
+  "motivo": "Se reescribe desde la sinopsis de la ficha TMDB 1796534; la anterior traía datos sin fuente (la cosecha de maíz, el ermitaño)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "ficmontanas-2026": "Manuel wants to sell his corn harvest to fund his trip to the city and leave the hamlet where his elderly parents live. Meeting Ezequiel —an old hermit and treasure-hunting huaquero who seems to have found something big— forces him to confront his ambition, love and his deepest longings.",
+   "ficpa-2026": "Manuel wants to sell his corn harvest to fund his trip to the city and leave the hamlet where his elderly parents live. Meeting Ezequiel —an old hermit and treasure-hunting huaquero who seems to have found something big— forces him to confront his ambition, love and his deepest longings.",
    "siembrafest-2026": "Manuel wants to sell his corn harvest to fund his trip to the city and leave the hamlet where his elderly parents live. Meeting Ezequiel —an old hermit and treasure-hunting huaquero who seems to have found something big— forces him to confront his ambition, love and his deepest longings."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Manuel wants to sell his corn harvest to fund his trip to the city and leave the hamlet where his elderly parents live. Meeting Ezequiel —an old hermit and treasure-hunting huaquero who seems to have found something big— forces him to confront his ambition, love and his deepest longings.",
+    "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+    "fecha": "2027-01-01",
+    "quien": "Claude (fusión pedida por Juan)"
+   }
+  ]
  },
  {
   "work_id": "w_R4J6SRCRRH7G",
   "campo": "afiche",
   "valor": {
-   "archivo": "/assets/ficmontanas/el-huaquero.jpg",
-   "veredicto": "oficial-festival"
+   "archivo": "/assets/ficpa-2026/el-huaquero.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde ficmontanas-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
    "ficmontanas-2026": "/assets/ficmontanas/el-huaquero.jpg",
-   "siembrafest-2026": "/assets/ficmontanas/el-huaquero.jpg"
+   "siembrafest-2026": "/assets/ficmontanas/el-huaquero.jpg",
+   "ficpa-2026": "/assets/ficpa-2026/el-huaquero.jpg"
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "/assets/ficmontanas/el-huaquero.jpg",
+     "veredicto": "oficial-festival"
+    },
+    "motivo": "alta desde ficmontanas-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "/assets/ficmontanas/el-huaquero.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4J6SRCRRH7G",
+  "campo": "xref.tmdb",
+  "valor": 1796534,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "ficpa-2026": "1796534"
+  }
+ },
+ {
+  "work_id": "w_R4J6SRCRRH7G",
+  "campo": "xref.letterboxd",
+  "valor": "el-huaquero",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "ficpa-2026": "el-huaquero"
   }
  }
 ]

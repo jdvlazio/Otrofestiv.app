@@ -78,5 +78,16 @@
   "fecha": "2027-01-01",
   "quien": "Claude (repaso mensual, 1 ene 2027)",
   "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8FYE5A0A",
+  "campo": "anio",
+  "valor": 2024,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/retrato-de-la-luz/ · https://cinemanciafestival.com/premios-jurados/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {
+   "cinemancia-2025": "2024"
+  }
  }
 ]

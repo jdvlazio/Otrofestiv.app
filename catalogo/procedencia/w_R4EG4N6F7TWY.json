@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cineautopsia-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinematecadebogota.gov.co/node/peliculas/2845 · https://flyer.it/extra/open-call-mute-2021/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -38,5 +38,17 @@
   "regla": "decisión",
   "motivo": "alta desde cineautopsia-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinematecadebogota.gov.co/node/peliculas/2845 · https://flyer.it/extra/open-call-mute-2021/",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinematecadebogota.gov.co/node/peliculas/2845 · https://flyer.it/extra/open-call-mute-2021/",
+  "fecha": "2027-01-01"
  }
 }

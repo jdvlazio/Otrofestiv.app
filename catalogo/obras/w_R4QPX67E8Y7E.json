@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPX67E8Y7E",
  "titulo_original": "Take Me Home",
- "anio": 2016,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -9,8 +9,8 @@
   "Liz Sargent"
  ],
  "sinopsis": {
-  "es": "Anna, adoptada coreana de 38 años con discapacidad cognitiva, sostiene a su familia envejecida en un equilibrio frágil. Cuando una ola de calor en Florida lo desestabiliza todo, debe encontrar su propio camino hacia la independencia.",
-  "en": "Anna, a 38-year-old Korean adoptee with a cognitive disability, holds her aging family together in a fragile balance. When a Florida heat wave disrupts everything, she must find her own path toward independence."
+  "es": "Anna, coreana adoptada de 38 años con discapacidad cognitiva, cuida a sus padres mayores en un frágil equilibrio de necesidades mutuas. Cuando una ola de calor en Florida destroza a la familia y la rutina de Anna, su futuro queda en el aire hasta que crea un mundo en el que puede prosperar.",
+  "en": "Anna, a 38-year-old Korean adoptee with a cognitive disability, cares for her aging parents in a fragile balance of mutual needs. When a Florida heat wave shatters the family and Anna’s routine, her future is uncertain until she creates a world where she can thrive."
  },
  "generos": [
   "Drama"
@@ -20,7 +20,10 @@
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1569461,
+  "letterboxd": "take-me-home-2026"
+ },
  "versiones": [
   {
    "etiqueta": "90 min",

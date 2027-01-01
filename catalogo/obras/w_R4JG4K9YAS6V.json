@@ -6,13 +6,23 @@
   "CO"
  ],
  "directores": [
-  "Juan David Rodriguez"
+  "Juan David Rodríguez Pantoja"
+ ],
+ "sinopsis": {
+  "es": "En la oficina changuista, Miguel Ángel planea un colectivo artístico para resignificar el changuismo, movimiento de los años treinta del que poco se sabe. Federico llega como primer integrante, pero las interrupciones de Michael Jordan cantando kpop por la carretera del sol impiden que afloren los sentimientos y, de nuevo, las conexiones humanas.",
+  "en": "At the Changuista office, Miguel Ángel plans an art collective to give new meaning to Changuismo, a little-known movement born in the 1930s. Federico is the first to join, but constant interruptions from Michael Jordan, singing K-pop along the Carretera del Sol, keep feelings from surfacing and make human connection impossible once again."
+ },
+ "generos": [
+  "Drama"
  ],
  "afiche": {
   "archivo": "/assets/filcmar-2026/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1801324,
+  "letterboxd": "miguel-angel-federico-y-el-carro-que-paso"
+ },
  "versiones": [
   {
    "etiqueta": "13 min",
@@ -20,6 +30,7 @@
   }
  ],
  "presentaciones": [
-  "filcmar-2026"
+  "filcmar-2026",
+  "siembrafest-2026"
  ]
 }

@@ -12,19 +12,25 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/cuerpo-creador-de-toda-vida-muerta/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/cuerpo-creador-de-toda-vida-muerta/",
+  "fecha": "2027-01-01"
  },
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/cuerpo-creador-de-toda-vida-muerta/",
+  "fecha": "2027-01-01"
  }
 }

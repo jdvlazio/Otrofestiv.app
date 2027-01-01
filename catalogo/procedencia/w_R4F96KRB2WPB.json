@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/el-santo-y-el-milagro/ · https://cinetecanacionalbd.gob.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf1.php?mp=inf&mh=inf1&id_registro=1974 · https://cinetecanacional-bd.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf2.php?mp=inf&mh=inf2&id_director=269",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -32,5 +32,17 @@
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/el-santo-y-el-milagro/ · https://cinetecanacionalbd.gob.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf1.php?mp=inf&mh=inf1&id_registro=1974 · https://cinetecanacional-bd.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf2.php?mp=inf&mh=inf2&id_director=269",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/el-santo-y-el-milagro/ · https://cinetecanacionalbd.gob.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf1.php?mp=inf&mh=inf1&id_registro=1974 · https://cinetecanacional-bd.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf2.php?mp=inf&mh=inf2&id_director=269",
+  "fecha": "2027-01-01"
  }
 }

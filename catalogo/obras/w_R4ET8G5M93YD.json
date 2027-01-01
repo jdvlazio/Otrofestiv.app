@@ -1,7 +1,7 @@
 {
  "id": "w_R4ET8G5M93YD",
  "titulo_original": "Las tierras del cielo",
- "anio": 2020,
+ "anio": 2023,
  "paises": [
   "ES"
  ],
@@ -9,8 +9,8 @@
   "Pablo García Canga"
  ],
  "sinopsis": {
-  "es": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, inventadas y una vieja historia japonesa que circula de boca en boca como una corriente subterránea.",
-  "en": "One night in Madrid. Five conversations between nine people — personal stories, invented stories, and an old Japanese story that passes from mouth to mouth like an underground current."
+  "es": "Una noche en Madrid. Cinco conversaciones entre nueve personajes que cuentan historias personales, historias inventadas y también una que va de conversación en conversación: la de una vieja película japonesa.",
+  "en": "One night in Madrid. Five conversations between nine characters who tell personal stories, invented stories and one that passes from conversation to conversation: the story of an old Japanese film."
  },
  "generos": [
   "Drama"
@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1074288,
+  "letterboxd": "las-tierras-del-cielo"
+ },
  "versiones": [
   {
    "etiqueta": "83 min",

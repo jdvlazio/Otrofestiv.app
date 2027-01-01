@@ -6,14 +6,14 @@
  "directores": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "ficha oficial de Tribeca",
-  "fecha": "2026-11-24"
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01"
  },
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -38,5 +38,17 @@
   "regla": "decisión",
   "motivo": "alta desde tribeca-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/festival/archive/against-the-flow-2026 · https://torinofilmlab.it/films/918250/completed-films/Against-the-Flow · https://filmfund.lu/catalogue/film/dayao-swim-against-water/",
+  "fecha": "2027-01-01"
  }
 }

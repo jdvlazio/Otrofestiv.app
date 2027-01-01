@@ -10,8 +10,10 @@
   "fecha": "2026-12-23"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://alternativa.film/festival/aff-2026/an-island/ · https://charlottefilmfestival.org/2025/movies/an-island/ · https://cg.com.ve/una-isla-se-proyectara-del-20-al-28-de-febrero-en-la-seleccion-oficial-de-a-corto-plazo-2026/",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -24,5 +26,29 @@
   "regla": "decisión",
   "motivo": "alta desde aff-2026",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://alternativa.film/festival/aff-2026/an-island/ · https://charlottefilmfestival.org/2025/movies/an-island/ · https://cg.com.ve/una-isla-se-proyectara-del-20-al-28-de-febrero-en-la-seleccion-oficial-de-a-corto-plazo-2026/",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://alternativa.film/festival/aff-2026/an-island/ · https://charlottefilmfestival.org/2025/movies/an-island/ · https://cg.com.ve/una-isla-se-proyectara-del-20-al-28-de-febrero-en-la-seleccion-oficial-de-a-corto-plazo-2026/",
+  "fecha": "2027-01-01"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01"
  }
 }

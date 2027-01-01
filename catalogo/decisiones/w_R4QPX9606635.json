@@ -3,27 +3,45 @@
   "work_id": "w_R4QPX9606635",
   "campo": "directores",
   "valor": [
-   "Malcolm ingram"
+   "Malcolm Ingram"
   ],
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "Malcolm ingram"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": [
+     "Malcolm ingram"
+    ],
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4QPX9606635",
   "campo": "anio",
-  "valor": 2026,
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 2006,
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "2026"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": 2026,
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4QPX9606635",
@@ -56,26 +74,55 @@
  {
   "work_id": "w_R4QPX9606635",
   "campo": "sinopsis.es",
-  "valor": "Dos bares gay en pequeños pueblos de Misisipi luchan por la comunidad, la expresión y la supervivencia frente a la ignorancia y la opresión.",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Los habituales de dos bares gay en pequeños pueblos de Misisipi luchan por tener una comunidad y poder expresarse frente a la ignorancia, la hipocresía y la opresión.",
+  "motivo": "Ajuste de lengua en la segunda lectura: «Luchan por la comunidad y la expresión» es calco y se lee como luchar en favor de la comunidad; el original habla de conseguir comunidad y expresarse.",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "Dos bares gay en pequeños pueblos de Misisipi luchan por la comunidad, la expresión y la supervivencia frente a la ignorancia y la opresión."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Dos bares gay en pequeños pueblos de Misisipi luchan por la comunidad, la expresión y la supervivencia frente a la ignorancia y la opresión.",
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   },
+   {
+    "valor": "Los habituales de dos bares gay en pequeños pueblos de Misisipi luchan por la comunidad y la expresión frente a la ignorancia, la hipocresía y la opresión.",
+    "motivo": "Corregida al releerla contra su fuente: Quienes luchan son las personas que frecuentan los bares, no los bares; «supervivencia» no está en la frase de referencia y faltaba «hipocresía».",
+    "fecha": "2027-01-01",
+    "quien": "Claude",
+    "vistas": [
+     "15e119a6be17"
+    ]
+   }
+  ],
+  "vistas": [
+   "0923b1e01dd3",
+   "15e119a6be17"
+  ]
  },
  {
   "work_id": "w_R4QPX9606635",
   "campo": "sinopsis.en",
-  "valor": "Two small-town Mississippi gay bars fight for community, expression, and survival in the face of ignorance and oppression.",
-  "motivo": "alta desde tribeca-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "The regulars at two small-town Mississippi gay bars fight for community and expression in the face of ignorance, hypocrisy and oppression.",
+  "motivo": "Corregida al releerla contra su fuente: Mismo motivo que en español.",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "tribeca-2026": "Two small-town Mississippi gay bars fight for community, expression, and survival in the face of ignorance and oppression."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Two small-town Mississippi gay bars fight for community, expression, and survival in the face of ignorance and oppression.",
+    "motivo": "alta desde tribeca-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4QPX9606635",
@@ -92,5 +139,23 @@
   "antes": {
    "tribeca-2026": "https://image.tmdb.org/t/p/w500/pmtStF3fFKohqL1uteBkIDSd2no.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "xref.tmdb",
+  "valor": 48288,
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX9606635",
+  "campo": "xref.letterboxd",
+  "valor": "small-town-gay-bar",
+  "motivo": "Varias fuentes (1 ene 2027): https://tribecafilm.com/films/small-town-gay-bar-2026 · https://variety.com/2006/film/reviews/small-town-gay-bar-1200518812/ · https://mubi.com/en/us/films/small-town-gay-bar",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

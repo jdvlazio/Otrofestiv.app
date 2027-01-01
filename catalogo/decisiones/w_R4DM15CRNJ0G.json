@@ -42,5 +42,53 @@
   "antes": {
    "aff-2026": "https://admin.alternativa.film/uploads/An_Island_Poster_5aa1d0a2b7.png"
   }
+ },
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "xref.tmdb",
+  "valor": 1496216,
+  "motivo": "Varias fuentes (1 ene 2027): https://alternativa.film/festival/aff-2026/an-island/ · https://charlottefilmfestival.org/2025/movies/an-island/ · https://cg.com.ve/una-isla-se-proyectara-del-20-al-28-de-febrero-en-la-seleccion-oficial-de-a-corto-plazo-2026/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "xref.letterboxd",
+  "valor": "una-isla",
+  "motivo": "Varias fuentes (1 ene 2027): https://alternativa.film/festival/aff-2026/an-island/ · https://charlottefilmfestival.org/2025/movies/an-island/ · https://cg.com.ve/una-isla-se-proyectara-del-20-al-28-de-febrero-en-la-seleccion-oficial-de-a-corto-plazo-2026/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "anio",
+  "valor": 2025,
+  "motivo": "Varias fuentes (1 ene 2027): https://alternativa.film/festival/aff-2026/an-island/ · https://charlottefilmfestival.org/2025/movies/an-island/ · https://cg.com.ve/una-isla-se-proyectara-del-20-al-28-de-febrero-en-la-seleccion-oficial-de-a-corto-plazo-2026/",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {
+   "aff-2026": "2025"
+  }
+ },
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "sinopsis.es",
+  "valor": "Manuel y Laura toman una decisión difícil: migrar de su país en un viaje a pie. Para superar los desafíos de la travesía crean una íntima fantasía familiar en la que su pequeña hija, Isa, pueda refugiarse mientras ellos buscan un nuevo hogar.",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4DM15CRNJ0G",
+  "campo": "sinopsis.en",
+  "valor": "Manuel and Laura make a difficult choice: to migrate from their home country on foot. To overcome the challenges of the journey, they create an intimate family fantasy where their little daughter, Isa, can take refuge while they look for a new home.",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
+  "antes": {}
  }
 ]

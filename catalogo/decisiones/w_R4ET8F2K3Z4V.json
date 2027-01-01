@@ -16,14 +16,22 @@
  {
   "work_id": "w_R4ET8F2K3Z4V",
   "campo": "anio",
-  "valor": 1987,
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 2025,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=vitez · https://cinemanciafestival.com/cinemancia-2025-revela-su-programacion-de-peliculas-e-invitados/ · https://lesarchivesduspectacle.net/?IDX_Personne=16608",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "1987"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": 1987,
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ET8F2K3Z4V",
@@ -56,26 +64,45 @@
  {
   "work_id": "w_R4ET8F2K3Z4V",
   "campo": "sinopsis.es",
-  "valor": "Dos actores preparan un espectáculo a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en cada fase del trabajo con la constancia de un río que arrastra lo que toca.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Dos actores preparan un espectáculo teatral a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en todas las fases del trabajo, en una película veloz y de flujo constante, como un río cuya corriente arrastra a quien vuelve a entrar.",
+  "motivo": "Corregida al releerla contra su fuente: La imagen del río describe el flujo de la película y arrastra al espectador; no describe a la cámara ni «arrastra lo que toca».",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Dos actores preparan un espectáculo a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en cada fase del trabajo con la constancia de un río que arrastra lo que toca."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Dos actores preparan un espectáculo a partir de textos de Antoine Vitez, gran dramaturgo francés. La cámara los sigue en cada fase del trabajo con la constancia de un río que arrastra lo que toca.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "cd095f0ee410"
+  ]
  },
  {
   "work_id": "w_R4ET8F2K3Z4V",
   "campo": "sinopsis.en",
-  "valor": "Two actors prepare a performance from texts by French playwright Antoine Vitez. The camera follows every phase of their work with the quiet persistence of a current that carries everything it touches.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Two actors prepare a stage show from texts by the great French playwright Antoine Vitez. The camera follows them through every phase of the work, in a fast-moving film of constant flow, like a river whose current sweeps along anyone who steps back in.",
+  "motivo": "Corregida al releerla contra su fuente: «Quiet persistence» no está en el original (que habla de una película veloz); el río describe la película, no la cámara; faltaba «gran».",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Two actors prepare a performance from texts by French playwright Antoine Vitez. The camera follows every phase of their work with the quiet persistence of a current that carries everything it touches."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Two actors prepare a performance from texts by French playwright Antoine Vitez. The camera follows every phase of their work with the quiet persistence of a current that carries everything it touches.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ET8F2K3Z4V",
@@ -92,5 +119,23 @@
   "antes": {
    "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Paroles_Images_Vitez.png"
   }
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "xref.tmdb",
+  "valor": 1538868,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=vitez · https://cinemanciafestival.com/cinemancia-2025-revela-su-programacion-de-peliculas-e-invitados/ · https://lesarchivesduspectacle.net/?IDX_Personne=16608",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8F2K3Z4V",
+  "campo": "xref.letterboxd",
+  "valor": "paroles-images-vitez",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=vitez · https://cinemanciafestival.com/cinemancia-2025-revela-su-programacion-de-peliculas-e-invitados/ · https://lesarchivesduspectacle.net/?IDX_Personne=16608",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

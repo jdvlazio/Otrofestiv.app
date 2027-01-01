@@ -4,7 +4,7 @@
  "anio": 2024,
  "paises": [
   "AT",
-  "FR"
+  "US"
  ],
  "directores": [
   "Jem Cohen"
@@ -28,7 +28,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1330272,
+  "letterboxd": "little-big-and-far"
+ },
  "versiones": [
   {
    "etiqueta": "122 min",

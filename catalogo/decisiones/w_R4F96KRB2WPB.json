@@ -17,9 +17,9 @@
   "work_id": "w_R4F96KRB2WPB",
   "campo": "anio",
   "valor": 1993,
-  "motivo": "alta desde cinemancia-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/el-santo-y-el-milagro/ · https://cinetecanacionalbd.gob.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf1.php?mp=inf&mh=inf1&id_registro=1974 · https://cinetecanacional-bd.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf2.php?mp=inf&mh=inf2&id_director=269",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2026": "1993"
@@ -66,5 +66,23 @@
   "antes": {
    "cinemancia-2026": "/assets/cinemancia/el-santo-y-el-milagro.jpg"
   }
+ },
+ {
+  "work_id": "w_R4F96KRB2WPB",
+  "campo": "xref.tmdb",
+  "valor": 1745535,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/el-santo-y-el-milagro/ · https://cinetecanacionalbd.gob.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf1.php?mp=inf&mh=inf1&id_registro=1974 · https://cinetecanacional-bd.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf2.php?mp=inf&mh=inf2&id_director=269",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4F96KRB2WPB",
+  "campo": "xref.letterboxd",
+  "valor": "el-santo-y-el-milagro",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/pelicula/el-santo-y-el-milagro/ · https://cinetecanacionalbd.gob.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf1.php?mp=inf&mh=inf1&id_registro=1974 · https://cinetecanacional-bd.cl/acervo/8320ba399a46a571140bea0780b119917d74a0fc/ffb3a13e1b09dcd4663930b3b118ae5f992221b5/inf2.php?mp=inf&mh=inf2&id_director=269",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

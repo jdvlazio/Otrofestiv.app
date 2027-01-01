@@ -1,22 +1,60 @@
 {
  "titulo_original": {
-  "fuente": "festival:ficica-2026",
+  "fuente": "festival:festicinerio-2026",
   "regla": "el título que más festivales imprimen"
  },
  "directores": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde ficica-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "anio": {
-  "fuente": "festival",
-  "regla": "único"
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde ficica-2026",
   "fecha": "2026-12-23"
+ },
+ "generos": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
+ },
+ "afiche": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
+ },
+ "sinopsis.es": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Corregida al releerla contra su fuente: «Su suicidio» es ambiguo: con Abel como sujeto puede leerse como el de Abel; el original dice el del padre.",
+  "fecha": "2027-01-01"
+ },
+ "sinopsis.en": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  }
 }

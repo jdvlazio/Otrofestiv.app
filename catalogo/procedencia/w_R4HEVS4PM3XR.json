@@ -18,25 +18,37 @@
  "paises": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "catálogo oficial de FICCI 65, p. 86",
-  "fecha": "2026-11-24"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "catálogo oficial de FICCI 65, p. 86",
-  "fecha": "2026-11-24"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "catálogo oficial de FICCI 65, p. 86",
-  "fecha": "2026-11-24"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde ficci-65",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  }
 }

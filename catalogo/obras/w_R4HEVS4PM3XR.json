@@ -9,15 +9,29 @@
  "directores": [
   "Stephanie Ricci"
  ],
+ "aliases": [
+  {
+   "titulo": "Quem se move (Quien se mueve)",
+   "tipo": "festival"
+  },
+  {
+   "titulo": "Those Who Move",
+   "idioma": "en",
+   "tipo": "traduccion"
+  }
+ ],
  "sinopsis": {
   "es": "La mirada de René se detiene ante un barco con contenedores en Lisboa al amanecer. Algo de lo que ve, o no alcanza a ver, la trastoca profundamente. Sus noches transcurren por la escena queer de Portugal, entre cerveza, amores a medias y charlas atravesadas por la experiencia del migrante. Una historia sobre estar extraviado en el mundo.",
   "en": "René’s gaze lingers on a container ship in Lisbon at dawn. Something she sees, or fails to see, deeply unsettles her. Her nights unfold on Portugal’s queer scene, amid beer, unfinished love stories, and conversations shaped by the migrant experience. A story about feeling lost in the world."
  },
  "afiche": {
-  "archivo": "https://ficcifestival.com/sites/default/files/styles/250px_x_312px/public/img-catalogo/result_QSM-cartaz-3-PT-menor%20%281%29.png?itok=PlEjYkVF",
-  "veredicto": "oficial-festival"
+  "archivo": "/assets/miradas-2026/quem-se-move-quien-se-mueve.jpg",
+  "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1400371,
+  "letterboxd": "those-who-move"
+ },
  "versiones": [
   {
    "etiqueta": "20 min",
@@ -25,6 +39,7 @@
   }
  ],
  "presentaciones": [
-  "ficci-65"
+  "ficci-65",
+  "miradas-2026"
  ]
 }

@@ -6,8 +6,8 @@
  "directores": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "anio": {
   "fuente": "humano",
@@ -24,14 +24,14 @@
  "generos": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "misma imagen en varios festivales: la copia más completa",
-  "fecha": "2026-11-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "sinopsis.es": {
   "fuente": "humano",
@@ -48,13 +48,13 @@
  "xref.tmdb": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  },
  "xref.letterboxd": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinetoro-2026",
-  "fecha": "2026-12-23"
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01"
  }
 }

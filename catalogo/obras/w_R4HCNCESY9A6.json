@@ -1,6 +1,6 @@
 {
  "id": "w_R4HCNCESY9A6",
- "titulo_original": "Tehran Bedoune Mojavez",
+ "titulo_original": "Put Your Soul on Your Hand and Walk",
  "anio": 2025,
  "paises": [
   "FR",
@@ -11,9 +11,8 @@
  ],
  "aliases": [
   {
-   "titulo": "Put Your Soul on Your Hand and Walk",
-   "idioma": "en",
-   "tipo": "traduccion"
+   "titulo": "Tehran Bedoune Mojavez",
+   "tipo": "festival"
   }
  ],
  "sinopsis": {
@@ -25,7 +24,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1465560,
+  "letterboxd": "put-your-soul-on-your-hand-and-walk"
+ },
  "versiones": [
   {
    "etiqueta": "112 min",

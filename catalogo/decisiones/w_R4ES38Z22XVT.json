@@ -16,14 +16,22 @@
  {
   "work_id": "w_R4ES38Z22XVT",
   "campo": "anio",
-  "valor": 1956,
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 1958,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "1956"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": 1956,
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ES38Z22XVT",
@@ -31,9 +39,9 @@
   "valor": [
    "MX"
   ],
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "México"
@@ -56,26 +64,51 @@
  {
   "work_id": "w_R4ES38Z22XVT",
   "campo": "sinopsis.es",
-  "valor": "Soledad ama a Román en secreto, pero sus familias son rivales y su padre quiere casarla con otro. Una pelea en el pueblo desencadena muertes que hacen imposible lo que ya era difícil.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Soledad ama a Román, dueño de un pequeño rancho vecino a la gran hacienda de su padre. Como sus familias son rivales, guardan la relación en secreto, hasta que ella se entera de que quieren casarla con Ernesto, un hombre muy adinerado. Una pelea en el pueblo desencadena varias muertes que afectan una relación ya difícil.",
+  "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Soledad ama a Román en secreto, pero sus familias son rivales y su padre quiere casarla con otro. Una pelea en el pueblo desencadena muertes que hacen imposible lo que ya era difícil."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Soledad ama a Román en secreto, pero sus familias son rivales y su padre quiere casarla con otro. Una pelea en el pueblo desencadena muertes que hacen imposible lo que ya era difícil.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "111b463b717c"
+  ]
  },
  {
   "work_id": "w_R4ES38Z22XVT",
   "campo": "sinopsis.en",
-  "valor": "Soledad loves Román in secret — their families are rivals and her father has chosen another man for her. A village brawl sets off a chain of deaths that makes an already impossible love fatal.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Soledad loves Román, owner of a small ranch near her father’s great hacienda. Because their families are rivals, they keep the relationship secret, until she learns that they want to marry her off to Ernesto, a very wealthy man. A brawl in the village sets off several deaths that affect an already difficult relationship.",
+  "motivo": "Corregida al releerla contra su fuente: «she is to be married» da la boda por decidida; el original y el español dicen que quieren casarla.",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Soledad loves Román in secret — their families are rivals and her father has chosen another man for her. A village brawl sets off a chain of deaths that makes an already impossible love fatal."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Soledad loves Román in secret — their families are rivals and her father has chosen another man for her. A village brawl sets off a chain of deaths that makes an already impossible love fatal.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   },
+   {
+    "valor": "Soledad loves Román, owner of a small ranch near her father’s great hacienda. Because their families are rivals, they keep the relationship secret, until she learns she is to be married to Ernesto, a very wealthy man. A brawl in the village sets off several deaths that affect an already difficult relationship.",
+    "motivo": "Redactada desde la fuente del festival al releer la obra (1 ene 2027)",
+    "fecha": "2027-01-01",
+    "quien": "Claude"
+   }
+  ]
  },
  {
   "work_id": "w_R4ES38Z22XVT",
@@ -92,5 +125,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w185/o06ep4PFFe77wfWiHRIVYHCIMWZ.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "xref.tmdb",
+  "valor": 267190,
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES38Z22XVT",
+  "campo": "xref.letterboxd",
+  "valor": "una-cita-de-amor",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=cita+de+amor · https://es.wikipedia.org/wiki/Una_cita_de_amor · https://mubi.com/en/us/films/una-cita-de-amor",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

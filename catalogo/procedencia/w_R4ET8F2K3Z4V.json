@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=vitez · https://cinemanciafestival.com/cinemancia-2025-revela-su-programacion-de-peliculas-e-invitados/ · https://lesarchivesduspectacle.net/?IDX_Personne=16608",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -30,19 +30,31 @@
  "sinopsis.es": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: La imagen del río describe el flujo de la película y arrastra al espectador; no describe a la cámara ni «arrastra lo que toca».",
+  "fecha": "2027-01-01"
  },
  "sinopsis.en": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23"
+  "motivo": "Corregida al releerla contra su fuente: «Quiet persistence» no está en el original (que habla de una película veloz); el río describe la película, no la cámara; faltaba «gran».",
+  "fecha": "2027-01-01"
  },
  "afiche": {
   "fuente": "humano",
   "regla": "decisión",
   "motivo": "alta desde cinemancia-2025",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=vitez · https://cinemanciafestival.com/cinemancia-2025-revela-su-programacion-de-peliculas-e-invitados/ · https://lesarchivesduspectacle.net/?IDX_Personne=16608",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://cinemanciafestival.com/?s=vitez · https://cinemanciafestival.com/cinemancia-2025-revela-su-programacion-de-peliculas-e-invitados/ · https://lesarchivesduspectacle.net/?IDX_Personne=16608",
+  "fecha": "2027-01-01"
  }
 }

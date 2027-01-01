@@ -16,14 +16,22 @@
  {
   "work_id": "w_R4ESD3XQMH42",
   "campo": "anio",
-  "valor": 2023,
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": 2018,
+  "motivo": "Varias fuentes (1 ene 2027): https://berlinale.de/en/2018/programme/201810542.html · https://www.arsenal-berlin.de/en/berlinale-forum/archive/program-archive/2018/forum-program/main-program/classical-period-1/ · https://fidmarseille.org/en/festivals/festival-30/films/classical-period",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "2023"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": 2023,
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ESD3XQMH42",
@@ -56,26 +64,45 @@
  {
   "work_id": "w_R4ESD3XQMH42",
   "campo": "sinopsis.es",
-  "valor": "Un grupo de jóvenes intelectuales se reúne en rondas de debate académico sobre Dante, teología y lingüística. Cal guía las conversaciones, que van de la Historia a las preocupaciones más personales e inmediatas.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "Un grupo de jóvenes intelectuales participa en rondas de debate académico. Entre grupos de discusión sobre Dante y ejercicios lingüísticos en solitario, Cal involucra a sus amigos en conversaciones que recorren distintos momentos de la Historia y acaban tocando preocupaciones más inmediatas y personales.",
+  "motivo": "Corregida al releerla contra su fuente: La lingüística no es tema de los debates: son ejercicios que se hacen en solitario. Cal no «guía» las conversaciones, involucra a sus amigos en ellas.",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Un grupo de jóvenes intelectuales se reúne en rondas de debate académico sobre Dante, teología y lingüística. Cal guía las conversaciones, que van de la Historia a las preocupaciones más personales e inmediatas."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Un grupo de jóvenes intelectuales se reúne en rondas de debate académico sobre Dante, teología y lingüística. Cal guía las conversaciones, que van de la Historia a las preocupaciones más personales e inmediatas.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "629dc0d6ae11"
+  ]
  },
  {
   "work_id": "w_R4ESD3XQMH42",
   "campo": "sinopsis.en",
-  "valor": "Young intellectuals gather for rounds of academic debate on Dante, theology, and linguistics. Cal steers the conversations, which drift from history toward the more immediate and personal.",
-  "motivo": "alta desde cinemancia-2025",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "valor": "A group of young intellectuals takes part in rounds of academic debate. Between discussion groups on Dante and solitary linguistic exercises, Cal draws his friends into conversations that range across different moments in history and end up touching on more immediate and personal concerns.",
+  "motivo": "Corregida al releerla contra su fuente: Mismo motivo que en español.",
+  "fecha": "2027-01-01",
+  "quien": "Claude",
   "sembrada": true,
   "antes": {
    "cinemancia-2025": "Young intellectuals gather for rounds of academic debate on Dante, theology, and linguistics. Cal steers the conversations, which drift from history toward the more immediate and personal."
-  }
+  },
+  "anteriores": [
+   {
+    "valor": "Young intellectuals gather for rounds of academic debate on Dante, theology, and linguistics. Cal steers the conversations, which drift from history toward the more immediate and personal.",
+    "motivo": "alta desde cinemancia-2025",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4ESD3XQMH42",
@@ -92,5 +119,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/yFmzDJ1cqK2gnXVq44W0ji83SXq.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "xref.tmdb",
+  "valor": 499543,
+  "motivo": "Varias fuentes (1 ene 2027): https://berlinale.de/en/2018/programme/201810542.html · https://www.arsenal-berlin.de/en/berlinale-forum/archive/program-archive/2018/forum-program/main-program/classical-period-1/ · https://fidmarseille.org/en/festivals/festival-30/films/classical-period",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ESD3XQMH42",
+  "campo": "xref.letterboxd",
+  "valor": "classical-period",
+  "motivo": "Varias fuentes (1 ene 2027): https://berlinale.de/en/2018/programme/201810542.html · https://www.arsenal-berlin.de/en/berlinale-forum/archive/program-archive/2018/forum-program/main-program/classical-period-1/ · https://fidmarseille.org/en/festivals/festival-30/films/classical-period",
+  "fecha": "2027-01-01",
+  "quien": "Claude (revisión de varias fuentes pedida por Juan)",
+  "antes": {}
  }
 ]

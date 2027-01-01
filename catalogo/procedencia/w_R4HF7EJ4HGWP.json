@@ -12,8 +12,8 @@
  "anio": {
   "fuente": "humano",
   "regla": "decisión",
-  "motivo": "catálogo oficial de FICCI 65, p. 282",
-  "fecha": "2026-11-24"
+  "motivo": "Varias fuentes (1 ene 2027): https://lux.org.uk/work/slow-action/ · https://archives.cinemadureel.org/en/film/slow-action-2/ · https://kviff.com/en/programme/film/31/8250-slow-action",
+  "fecha": "2027-01-01"
  },
  "paises": {
   "fuente": "humano",
@@ -38,5 +38,17 @@
   "regla": "decisión",
   "motivo": "alta desde ficci-65",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://lux.org.uk/work/slow-action/ · https://archives.cinemadureel.org/en/film/slow-action-2/ · https://kviff.com/en/programme/film/31/8250-slow-action",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Varias fuentes (1 ene 2027): https://lux.org.uk/work/slow-action/ · https://archives.cinemadureel.org/en/film/slow-action-2/ · https://kviff.com/en/programme/film/31/8250-slow-action",
+  "fecha": "2027-01-01"
  }
 }

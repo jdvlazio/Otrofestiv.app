@@ -15,15 +15,15 @@
   }
  ],
  "sinopsis": {
-  "es": "La música campesina ha transmitido durante generaciones las historias, costumbres y afectos de las comunidades rurales del interior colombiano. A través de coplas, ritmos e instrumentos tradicionales, jóvenes y mayores mantienen viva una herencia cultural nacida de la tierra, el trabajo y las fusiones musicales que dieron identidad a toda una región.",
-  "en": "For generations, peasant music has carried the stories, customs and affections of rural communities in Colombia's interior. Through coplas, rhythms and traditional instruments, young and old keep alive a heritage born of the land, work and the musical fusions that gave a whole region its identity."
+  "es": "La música campesina ha transmitido durante generaciones el valor del trabajo, la familia, los afectos y las costumbres en las poblaciones rurales del interior colombiano. Jóvenes y viejos, orgullosos de su tierra y sus tradiciones, cantan coplas y músicas mestizas, fruto de fusiones que crearon el aire típico con el que identifican su región.",
+  "en": "For generations, peasant music has passed on the value of work, family, affection and customs in the rural communities of Colombia's interior. Young and old, proud of their land and traditions, sing coplas and mestizo music, the fruit of fusions that created the typical sound with which they identify their region."
  },
  "generos": [
   "Documental"
  ],
  "afiche": {
   "archivo": "/assets/ficdeh/herencia-los-cantos-de-la-tierra.jpg",
-  "veredicto": "oficial-festival"
+  "veredicto": "oficial"
  },
  "xref": {
   "tmdb": 1670058,
@@ -37,6 +37,7 @@
  ],
  "presentaciones": [
   "ficdeh-2026",
+  "ficmontanas-2026",
   "siembrafest-2026"
  ]
 }

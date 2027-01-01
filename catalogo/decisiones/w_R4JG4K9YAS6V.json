@@ -3,26 +3,38 @@
   "work_id": "w_R4JG4K9YAS6V",
   "campo": "directores",
   "valor": [
-   "Juan David Rodriguez"
+   "Juan David Rodríguez Pantoja"
   ],
-  "motivo": "alta desde filcmar-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
-   "filcmar-2026": "Juan David Rodriguez"
-  }
+   "filcmar-2026": "Juan David Rodriguez",
+   "siembrafest-2026": "Juan David Rodríguez Pantoja"
+  },
+  "anteriores": [
+   {
+    "valor": [
+     "Juan David Rodriguez"
+    ],
+    "motivo": "alta desde filcmar-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ]
  },
  {
   "work_id": "w_R4JG4K9YAS6V",
   "campo": "anio",
   "valor": 2025,
-  "motivo": "alta desde filcmar-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
-   "filcmar-2026": "2025"
+   "filcmar-2026": "2025",
+   "siembrafest-2026": "2025"
   }
  },
  {
@@ -46,12 +58,66 @@
    "archivo": "/assets/filcmar-2026/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg",
    "veredicto": "oficial"
   },
-  "motivo": "alta desde filcmar-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
   "sembrada": true,
   "antes": {
-   "filcmar-2026": "/assets/filcmar-2026/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg"
+   "filcmar-2026": "/assets/filcmar-2026/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg",
+   "siembrafest-2026": "/assets/siembrafest/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg"
+  },
+  "vistas": [
+   "/assets/siembrafest/miguel-angel-federico-y-el-carro-que-paso-encima-de-las-gafa.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "xref.tmdb",
+  "valor": 1801324,
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "xref.letterboxd",
+  "valor": "miguel-angel-federico-y-el-carro-que-paso",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "generos",
+  "valor": [
+   "Drama"
+  ],
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {
+   "siembrafest-2026": "Drama"
   }
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "sinopsis.es",
+  "valor": "En la oficina changuista, Miguel Ángel planea un colectivo artístico para resignificar el changuismo, movimiento de los años treinta del que poco se sabe. Federico llega como primer integrante, pero las interrupciones de Michael Jordan cantando kpop por la carretera del sol impiden que afloren los sentimientos y, de nuevo, las conexiones humanas.",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4JG4K9YAS6V",
+  "campo": "sinopsis.en",
+  "valor": "At the Changuista office, Miguel Ángel plans an art collective to give new meaning to Changuismo, a little-known movement born in the 1930s. Federico is the first to join, but constant interruptions from Michael Jordan, singing K-pop along the Carretera del Sol, keep feelings from surfacing and make human connection impossible once again.",
+  "motivo": "Fusión de obra repetida (Juan, 1 ene 2027): un solo dato para todos sus festivales",
+  "fecha": "2027-01-01",
+  "quien": "Claude (fusión pedida por Juan)",
+  "antes": {}
  }
 ]
