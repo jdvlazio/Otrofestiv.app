@@ -21,7 +21,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1301221,
+  "letterboxd": "bluish"
+ },
  "versiones": [
   {
    "etiqueta": "83 min",

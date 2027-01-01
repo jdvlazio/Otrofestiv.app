@@ -77,5 +77,23 @@
   "antes": {
    "cineautopsia-2026": "/assets/cineautopsia/this-light-is-not-ours.jpg"
   }
+ },
+ {
+  "work_id": "w_R4EM34T87Y6N",
+  "campo": "xref.tmdb",
+  "valor": 1758601,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EM34T87Y6N",
+  "campo": "xref.letterboxd",
+  "valor": "this-light-is-not-ours",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -66,5 +66,23 @@
   "antes": {
    "cinemancia-2026": "/assets/cinemancia/valparaiso-eterno.jpg"
   }
+ },
+ {
+  "work_id": "w_R4F9KZ720EW9",
+  "campo": "xref.tmdb",
+  "valor": 1745963,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4F9KZ720EW9",
+  "campo": "xref.letterboxd",
+  "valor": "valparaiso-eterno",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXA1ZFV43",
  "titulo_original": "The Barbershop",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "DK"
  ],
@@ -17,7 +17,10 @@
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1701701,
+  "letterboxd": "the-barbershop-2026"
+ },
  "versiones": [
   {
    "etiqueta": "12 min",

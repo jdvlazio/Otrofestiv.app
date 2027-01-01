@@ -91,5 +91,23 @@
   "antes": {
    "ficmontanas-2026": "/assets/ficmontanas/me-dicen-el-panzer.jpg"
   }
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "xref.tmdb",
+  "valor": 1233085,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4J6SRX88EB0",
+  "campo": "xref.letterboxd",
+  "valor": "me-dicen-el-panzer",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

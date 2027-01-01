@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1213643,
+  "letterboxd": "killing-castro"
+ },
  "versiones": [
   {
    "etiqueta": "90 min",

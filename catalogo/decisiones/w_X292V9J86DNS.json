@@ -38,5 +38,42 @@
   "antes": {
    "under-2026": "Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_X292V9J86DNS",
+  "campo": "xref.tmdb",
+  "valor": 1664492,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_X292V9J86DNS",
+  "campo": "xref.letterboxd",
+  "valor": "binary-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_X292V9J86DNS",
+  "campo": "sinopsis.es",
+  "valor": "Collage de material encontrado en 16 mm y fotos de 35 mm, con Super 8 y 16 mm filmados por el cineasta. Parte de la serie SMUD (trastorno por uso de redes sociales), explora la relación del público con etiquetas identitarias opuestas, como reflejo de cómo las empresas moldean nuestros algoritmos para generar interacción y publicidad.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_X292V9J86DNS",
+  "campo": "sinopsis.en",
+  "valor": "A collage of found 16mm footage and 35mm stills, mixed with Super 8 and 16mm shot by the filmmaker. Part of the SMUD (Social Media Use Disorder) series, it explores the audience’s relationship to opposing identity labels as a proxy for how corporations and tech companies curate our social media algorithms for engagement and advertising.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

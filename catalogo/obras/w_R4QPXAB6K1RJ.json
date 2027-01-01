@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXAB6K1RJ",
  "titulo_original": "I, of an Accident or of love",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "FR"
  ],
@@ -17,7 +17,10 @@
   "veredicto": "fotograma",
   "elegido": true
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1702933,
+  "letterboxd": "i-of-an-accident-or-of-love"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

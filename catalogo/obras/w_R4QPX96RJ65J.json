@@ -1,18 +1,25 @@
 {
  "id": "w_R4QPX96RJ65J",
  "titulo_original": "Violet and Marlowe Rob a Bank",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Wesley Wang"
  ],
+ "sinopsis": {
+  "es": "Después de que el tiránico presidente Conejo monopoliza las zanahorias del mundo, una pareja de conejos del campo, marido y mujer, arriesga la vida en una serie de robos a fábricas para recuperarlas.",
+  "en": "After the tyrannical President Rabbit monopolizes the world’s carrots, a pair of husband-and-wife rabbits from the countryside risk their lives in a series of factory heists to take them back."
+ },
  "afiche": {
   "archivo": "/assets/tribeca-2026/tmdb-1700769.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1700769,
+  "letterboxd": "violet-and-marlowe-rob-a-bank"
+ },
  "versiones": [
   {
    "etiqueta": "2 min",

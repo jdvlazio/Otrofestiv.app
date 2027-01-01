@@ -67,5 +67,23 @@
   "antes": {
    "villadelcine-2026": "/assets/villadelcine-2026/nahuales.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QTSD4592NC",
+  "campo": "xref.tmdb",
+  "valor": 1831709,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QTSD4592NC",
+  "campo": "xref.letterboxd",
+  "valor": "nahuales-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

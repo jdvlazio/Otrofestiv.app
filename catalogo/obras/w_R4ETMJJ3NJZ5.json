@@ -8,12 +8,19 @@
  "directores": [
   "Connor Jessup"
  ],
+ "sinopsis": {
+  "es": "Un misterioso caso de sonambulismo se convierte en un tímido medio de conexión entre dos estudiantes de un internado, en una historia de anhelo adolescente.",
+  "en": "A mysterious case of sleepwalking becomes a tentative means of connection between two boarding school students in a story of adolescent longing."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/14tSojMf88J6flF8U0F526B5mfc.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1327628,
+  "letterboxd": "julian-and-the-wind"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

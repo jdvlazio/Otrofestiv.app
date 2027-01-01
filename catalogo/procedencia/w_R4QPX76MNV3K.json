@@ -44,5 +44,17 @@
   "regla": "decisión",
   "motivo": "afiche oficial de TMDB 1675264 (w780), candado comprobado contra la API y revisado a ojo; reemplaza un fotograma",
   "fecha": "2026-12-23"
+ },
+ "xref.tmdb": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01"
+ },
+ "xref.letterboxd": {
+  "fuente": "humano",
+  "regla": "decisión",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01"
  }
 }

@@ -92,5 +92,23 @@
   "antes": {
    "ficmontanas-2026": "/assets/ficmontanas/cada-voz.jpg"
   }
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "xref.tmdb",
+  "valor": 676060,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4J6SQY9T2P9",
+  "campo": "xref.letterboxd",
+  "valor": "cada-voz-lleva-su-angustia",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

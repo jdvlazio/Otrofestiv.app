@@ -77,5 +77,23 @@
   "antes": {
    "tiff-2026": "Tracing the enduring power of cultural knowledge passed between generations through the practice of making bannock."
   }
+ },
+ {
+  "work_id": "w_R4PTWWHHCM21",
+  "campo": "xref.tmdb",
+  "valor": 1747677,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4PTWWHHCM21",
+  "campo": "xref.letterboxd",
+  "valor": "pahkwesikan-sakihitowin-bannock-is-love",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

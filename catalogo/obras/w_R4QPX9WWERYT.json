@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 103,
+  "letterboxd": "taxi-driver"
+ },
  "versiones": [
   {
    "etiqueta": "114 min",

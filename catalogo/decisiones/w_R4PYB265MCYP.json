@@ -78,5 +78,23 @@
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7jylEZknvLoDKq7H9HDvme/8aef400eb45cef87a6591e586b91bfdf/Fight-Kid_Still_01.jpg"
   }
+ },
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "xref.tmdb",
+  "valor": 1765395,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4PYB265MCYP",
+  "campo": "xref.letterboxd",
+  "valor": "fight-kid",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

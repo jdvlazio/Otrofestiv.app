@@ -16,11 +16,13 @@
   "Aventura"
  ],
  "afiche": {
-  "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6909/medium_Odyssey-Clean-16x9-01.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/tribeca-2026/tmdb-1529269.jpg",
+  "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1529269,
+  "letterboxd": "odyssey-2026-1"
+ },
  "versiones": [
   {
    "etiqueta": "88 min",

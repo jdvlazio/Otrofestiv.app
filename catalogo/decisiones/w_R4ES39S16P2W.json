@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/5SG1qUVjZ5bJttBES1ThIoMnZ7t.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES39S16P2W",
+  "campo": "xref.tmdb",
+  "valor": 1376789,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES39S16P2W",
+  "campo": "xref.letterboxd",
+  "valor": "la-balandra",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES39S16P2W",
+  "campo": "sinopsis.es",
+  "valor": "Una carta navega hacia las orillas del Río de la Plata. En tierra firme, los mensajes se convierten en tragedia. Un asesinato trastorna la vida de un pequeño pueblo de pescadores. El documental y el género policial se funden para crear esta historia de amor e intriga.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ES39S16P2W",
+  "campo": "sinopsis.en",
+  "valor": "A letter is sailing to the shores of the river Plate. On dry land, messages turn to tragedy. A small fishing village whose life is upended by a murder. The documentary and detective genres merge to create this story of love and intrigue.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

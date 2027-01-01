@@ -92,5 +92,23 @@
   "antes": {
    "ficmontanas-2026": "/assets/ficmontanas/trashumantes.jpg"
   }
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "xref.tmdb",
+  "valor": 1482167,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4J6SQ340ZKW",
+  "campo": "xref.letterboxd",
+  "valor": "trashumantes-suso-eliseo",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

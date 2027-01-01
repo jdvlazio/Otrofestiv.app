@@ -41,5 +41,42 @@
   "antes": {
    "cinemancia-2025": "https://cinemanciafestival.com/wp-content/uploads/2025/08/Poster-RDLL.png"
   }
+ },
+ {
+  "work_id": "w_R4ET8FYE5A0A",
+  "campo": "xref.tmdb",
+  "valor": 1547359,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8FYE5A0A",
+  "campo": "xref.letterboxd",
+  "valor": "retrato-de-la-luz",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8FYE5A0A",
+  "campo": "sinopsis.es",
+  "valor": "Entre los cuadros de la casa de su abuelo, una joven cineasta busca las razones de la depresión de él y descubre lo que los une: cada uno trabaja en un retrato. Ella convierte un cuadro que la obsesiona en un tableau vivant, su forma de pintar. Otro la hechiza: el último que pintó su abuelo, inacabado. Ahora ella quiere terminarlo.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ET8FYE5A0A",
+  "campo": "sinopsis.en",
+  "valor": "Searching for the reasons for her grandfather's depression among the paintings in his house, a young filmmaker finds what unites them: each works on a portrait. She turns a painting that obsesses her into a tableau vivant, her own way of painting. Another bewitches her: the last one he painted, left unfinished. Now she wants to finish it.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

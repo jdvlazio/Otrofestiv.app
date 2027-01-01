@@ -77,5 +77,23 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/amara.jpg"
   }
+ },
+ {
+  "work_id": "w_4KF855GMS8DF",
+  "campo": "xref.tmdb",
+  "valor": 1889598,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_4KF855GMS8DF",
+  "campo": "xref.letterboxd",
+  "valor": "amara-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXBPHJNVA",
  "titulo_original": "Insufficient Fare",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -17,7 +17,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1702903.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1702903,
+  "letterboxd": "insufficient-fare"
+ },
  "versiones": [
   {
    "etiqueta": "5 min",

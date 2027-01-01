@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXB4ZZNRC",
  "titulo_original": "Fabric",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1702055.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1702055,
+  "letterboxd": "fabric-2026-1"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

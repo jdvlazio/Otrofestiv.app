@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXACG4F3F",
  "titulo_original": "Last Minute",
- "anio": null,
+ "anio": 2025,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1566572.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1566572,
+  "letterboxd": "last-minute-2025-2"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

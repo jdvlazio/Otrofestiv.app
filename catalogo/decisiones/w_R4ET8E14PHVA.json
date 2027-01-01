@@ -92,5 +92,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w185/wQc4RkfqZMLNAhEWoVDW21LhDJJ.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "xref.tmdb",
+  "valor": 428762,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8E14PHVA",
+  "campo": "xref.letterboxd",
+  "valor": "devotion-a-film-about-ogawa-productions",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -77,5 +77,23 @@
   "antes": {
    "bogoshorts-2026": "/assets/bogoshorts-2026/escritorio.jpg"
   }
+ },
+ {
+  "work_id": "w_4KG1PY0VQ221",
+  "campo": "xref.tmdb",
+  "valor": 1874758,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_4KG1PY0VQ221",
+  "campo": "xref.letterboxd",
+  "valor": "desk",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

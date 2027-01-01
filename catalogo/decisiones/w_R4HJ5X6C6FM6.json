@@ -91,5 +91,23 @@
   "antes": {
    "ficdeh-2026": "/assets/ficdeh/aminetu.jpg"
   }
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "xref.tmdb",
+  "valor": 1652389,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4HJ5X6C6FM6",
+  "campo": "xref.letterboxd",
+  "valor": "aminetu",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

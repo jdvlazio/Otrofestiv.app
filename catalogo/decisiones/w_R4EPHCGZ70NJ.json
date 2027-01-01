@@ -65,5 +65,23 @@
   "antes": {
    "cineautopsia-2026": "/assets/cineautopsia/posdata-para-el-fin-del-mundo.jpg"
   }
+ },
+ {
+  "work_id": "w_R4EPHCGZ70NJ",
+  "campo": "xref.tmdb",
+  "valor": 1758038,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EPHCGZ70NJ",
+  "campo": "xref.letterboxd",
+  "valor": "posdata-para-el-fin-del-mundo",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

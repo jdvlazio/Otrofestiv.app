@@ -27,5 +27,55 @@
   "antes": {
    "ficica-2026": "Colombia"
   }
+ },
+ {
+  "work_id": "w_6XS2VCPW4FNZ",
+  "campo": "xref.tmdb",
+  "valor": 1547179,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_6XS2VCPW4FNZ",
+  "campo": "xref.letterboxd",
+  "valor": "dulce-2025",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_6XS2VCPW4FNZ",
+  "campo": "afiche",
+  "valor": {
+   "archivo": "/assets/ficica-2026/tmdb-1547179.jpg",
+   "veredicto": "oficial"
+  },
+  "motivo": "afiche con título en la ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_6XS2VCPW4FNZ",
+  "campo": "sinopsis.es",
+  "valor": "Johanna y su madre han establecido una peculiar dinámica de cuidado en el hogar de Paulina, una anciana cuya demencia senil ha distorsionado su percepción de la realidad. Aterrorizada por la idea de que las hormigas la devoren debido a su diabetes, Paulina ha construido un mundo paralelo donde estos insectos representan una amenaza mortal.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_6XS2VCPW4FNZ",
+  "campo": "sinopsis.en",
+  "valor": "Johanna and her mother have established a peculiar caregiving dynamic in the home of Paulina, an elderly woman whose senile dementia has distorted her perception of reality. Terrified by the idea that ants will devour her due to her diabetes, Paulina has constructed a parallel world where these insects represent a mortal threat.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

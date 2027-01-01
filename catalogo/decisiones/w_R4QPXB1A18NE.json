@@ -70,5 +70,23 @@
   "antes": {
    "tribeca-2026": "Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_R4QPXB1A18NE",
+  "campo": "xref.tmdb",
+  "valor": 1702009,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXB1A18NE",
+  "campo": "xref.letterboxd",
+  "valor": "child-of-the-rouge",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

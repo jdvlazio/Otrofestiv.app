@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPX98BF1WP",
  "titulo_original": "CVNT",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1681647.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1681647,
+  "letterboxd": "cvnt"
+ },
  "versiones": [
   {
    "etiqueta": "16 min",

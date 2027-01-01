@@ -1,7 +1,7 @@
 {
  "id": "w_R4R3DYCTA2YR",
  "titulo_original": "Language Of The Wind",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "NG"
  ],
@@ -18,7 +18,10 @@
   "archivo": "/assets/villadelcine-2026/language-of-the-wind.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1804839,
+  "letterboxd": "language-of-the-wind"
+ },
  "versiones": [
   {
    "etiqueta": "83 min",

@@ -92,5 +92,23 @@
   "antes": {
    "tribeca-2026": "Jocelyne, New York's so-called 'Catwoman,' built a cult following through sheer force of personality. An affectionate portrait of a true original, made more precious by her passing at the end of 2024."
   }
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "xref.tmdb",
+  "valor": 1674012,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX7GTCMF4",
+  "campo": "xref.letterboxd",
+  "valor": "the-lion-queen",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

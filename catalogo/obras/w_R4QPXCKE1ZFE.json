@@ -1,7 +1,7 @@
 {
  "id": "w_R4QPXCKE1ZFE",
  "titulo_original": "ChikaBOOM!",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
@@ -16,7 +16,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1700760.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1700760,
+  "letterboxd": "chikaboom"
+ },
  "versiones": [
   {
    "etiqueta": "9 min",

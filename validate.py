@@ -7009,6 +7009,10 @@ try:
                    ('popayan-2026', 'Nascemos para semente'):
                    'TMDB 1700918: sin overview en español; en inglés dice «Born to Be Seed», que es el título '
                    '(23 nov 2026). Lo publicado era la lista de actores',
+                   ('cinemancia-2025', 'Unas bolitas de mercurio'):
+                   'TMDB 1508245: sin overview en ningún idioma (1 ene 2027)',
+                   ('ficica-2026', 'Chro'):
+                   'TMDB 1886759: sin overview en ningún idioma (1 ene 2027)',
                    ('bhff-2026', 'Esquirlas de Caracol'):
                    'TMDB 1718595: overview vacío en es-ES, es-MX y en-US (7 oct); la parrilla no trae sinopsis'}
     _malos = []

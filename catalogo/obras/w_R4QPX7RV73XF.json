@@ -16,11 +16,13 @@
   "Crimen"
  ],
  "afiche": {
-  "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/7008/medium_Recluse-Clean-16x9-01.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/tribeca-2026/tmdb-1504899.jpg",
+  "veredicto": "fotograma"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1504899,
+  "letterboxd": "recluse-2026"
+ },
  "versiones": [
   {
    "etiqueta": "106 min",

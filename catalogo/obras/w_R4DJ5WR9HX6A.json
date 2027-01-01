@@ -30,7 +30,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1400793,
+  "letterboxd": "cutting-through-rocks"
+ },
  "versiones": [
   {
    "etiqueta": "94 min",

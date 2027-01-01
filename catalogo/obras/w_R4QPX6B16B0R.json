@@ -20,7 +20,10 @@
   "archivo": "/assets/tribeca-2026/tmdb-1087393.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1087393,
+  "letterboxd": "the-leader-2026"
+ },
  "versiones": [
   {
    "etiqueta": "104 min",

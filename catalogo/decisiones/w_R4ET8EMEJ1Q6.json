@@ -67,5 +67,23 @@
   "antes": {
    "cinemancia-2025": "Tras una estancia en Kioto, el cineasta francés Éric Baudelaire filma a una chica en una librería mientras practica el arte de oscurecer las imágenes (bokashi) haciendo de la película una inmersión sensorial de los límites de la mirada."
   }
+ },
+ {
+  "work_id": "w_R4ET8EMEJ1Q6",
+  "campo": "xref.tmdb",
+  "valor": 308679,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8EMEJ1Q6",
+  "campo": "xref.letterboxd",
+  "valor": "sic",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

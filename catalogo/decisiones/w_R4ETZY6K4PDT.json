@@ -55,5 +55,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/aK9F6Jk1OKttrVqlo4LiDAJEoOu.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ETZY6K4PDT",
+  "campo": "xref.tmdb",
+  "valor": 1446807,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZY6K4PDT",
+  "campo": "xref.letterboxd",
+  "valor": "apollo-man-to-the-moon",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZY6K4PDT",
+  "campo": "sinopsis.es",
+  "valor": "La vida y las vidas en la ciudad de Nueva York, las imágenes y los sonidos de sus calles y su gente, en los días de la primera llegada del hombre a la Luna.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ETZY6K4PDT",
+  "campo": "sinopsis.en",
+  "valor": "Life and lives in New York City, sights and sounds of its streets and its people, at the time of man's first landing on the Moon.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

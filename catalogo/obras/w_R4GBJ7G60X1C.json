@@ -9,11 +9,18 @@
   "Pablo Sánchez Mejía",
   "Moisés Cataño Rivillas"
  ],
+ "sinopsis": {
+  "es": "En lo profundo de una reserva natural, las biólogas Diana y Sofía estudian los sonidos del bosque. Un fallo inexplicable del equipo guía a Diana a una grieta cósmica oculta en la cabaña, que la llama, la seduce y le exige sustancias, tejidos, cualquier forma de vida. Diana obedece, entre la fascinación y el secreto que Sofía no debe descubrir.",
+  "en": "Deep within a nature reserve, biologists Diana and Sofía study the sounds of the forest. An inexplicable equipment failure leads Diana to a cosmic rift hidden in the cabin, which calls to her, seduces her and demands substances, tissues, any form of life. Diana obeys, caught between fascination and the secret that Sofía must not discover."
+ },
  "afiche": {
   "archivo": "/assets/bhff-2026/vientre.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1880182,
+  "letterboxd": "womb-2026"
+ },
  "versiones": [
   {
    "etiqueta": "14 min",

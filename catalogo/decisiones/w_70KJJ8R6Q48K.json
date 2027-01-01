@@ -27,5 +27,42 @@
   "antes": {
    "ficcali-2026": "/assets/ficcali-2026/muiyukuna-relatos-de-la-chagra-viva.jpg"
   }
+ },
+ {
+  "work_id": "w_70KJJ8R6Q48K",
+  "campo": "xref.tmdb",
+  "valor": 1814349,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_70KJJ8R6Q48K",
+  "campo": "xref.letterboxd",
+  "valor": "muiyukuna-relatos-de-la-chagra-viva",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_70KJJ8R6Q48K",
+  "campo": "sinopsis.es",
+  "valor": "Una obra íntima que transforma las voces de los mayores ticuna en un territorio de memoria. A través del relato de origen y la relación con la tierra, defiende la tradición oral como forma viva de conocimiento e invita a escuchar la chagra no como paisaje, sino como memoria, origen y sujeto de existencia colectiva.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_70KJJ8R6Q48K",
+  "campo": "sinopsis.en",
+  "valor": "An intimate work that transforms the voices of the Ticuna elders into a realm of memory. Through the story of origins and the relationship with the land, it champions oral tradition as a living form of knowledge and invites us to listen to the chagra not as a landscape, but as memory, origin and the subject of collective existence.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

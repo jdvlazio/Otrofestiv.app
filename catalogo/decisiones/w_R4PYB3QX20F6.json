@@ -80,5 +80,23 @@
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7epRDhww3jEcX2beiOxGYL/9c134e1db4efa4669fdf57540f4a73d9/Beans-And-Belief_Still_02.jpg"
   }
+ },
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "xref.tmdb",
+  "valor": 1764675,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4PYB3QX20F6",
+  "campo": "xref.letterboxd",
+  "valor": "beans-and-belief",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

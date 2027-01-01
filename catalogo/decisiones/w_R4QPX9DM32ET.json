@@ -91,5 +91,23 @@
   "antes": {
    "tribeca-2026": "In the favelas of Rio de Janeiro, funk music reigns supreme. And for Sabrina, becoming the queen of 'kinky funk' isn't a dream. It's an inevitability."
   }
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "xref.tmdb",
+  "valor": 1289485,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX9DM32ET",
+  "campo": "xref.letterboxd",
+  "valor": "funk",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

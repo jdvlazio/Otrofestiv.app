@@ -67,5 +67,23 @@
   "antes": {
    "villadelcine-2026": "/assets/villadelcine-2026/language-of-the-wind.jpg"
   }
+ },
+ {
+  "work_id": "w_R4R3DYCTA2YR",
+  "campo": "xref.tmdb",
+  "valor": 1804839,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4R3DYCTA2YR",
+  "campo": "xref.letterboxd",
+  "valor": "language-of-the-wind",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

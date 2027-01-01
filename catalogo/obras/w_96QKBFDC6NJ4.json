@@ -10,7 +10,18 @@
  "directores": [
   "Monika Maslon"
  ],
- "xref": {},
+ "sinopsis": {
+  "es": "¿Vivir como criatura mítica, ratón o furry no es la forma más radical de autorrealización? En su película, Maslon recorre espacios de realidad virtual como avatar para explorar el tacto.",
+  "en": "Is living as a mythical creature, mouse or furry not the most radical form of self-realization? In her film, Maslon moves through VR spaces as an avatar to explore touch."
+ },
+ "afiche": {
+  "archivo": "/assets/cinetoro-2026/tmdb-1559669.jpg",
+  "veredicto": "oficial"
+ },
+ "xref": {
+  "tmdb": 1559669,
+  "letterboxd": "four-percent"
+ },
  "presentaciones": [
   "cinetoro-2026"
  ]

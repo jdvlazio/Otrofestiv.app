@@ -54,5 +54,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/6Hiwr9CqomnyYG3n1YxLARAqO2Q.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ES39DG4NNE",
+  "campo": "xref.tmdb",
+  "valor": 1456220,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES39DG4NNE",
+  "campo": "xref.letterboxd",
+  "valor": "jirapo",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ES39DG4NNE",
+  "campo": "sinopsis.es",
+  "valor": "Laura descubre nidos de abejas sin aguijón en las tumbas de sus ancestros, lo que da inicio a un viaje en el que se pregunta por la muerte, la violencia y la dulzura de la vida.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ES39DG4NNE",
+  "campo": "sinopsis.en",
+  "valor": "Laura discovers stingless bee nests in the graves of her ancestors, which triggers a journey in which she questions death, violence and the sweetness of life.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

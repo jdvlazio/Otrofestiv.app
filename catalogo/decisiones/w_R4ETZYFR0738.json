@@ -55,5 +55,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/aINYMLiHOdNqcpxaxSgKvFAuF0T.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ETZYFR0738",
+  "campo": "xref.tmdb",
+  "valor": 1432341,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYFR0738",
+  "campo": "xref.letterboxd",
+  "valor": "to-my-father-1973",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYFR0738",
+  "campo": "sinopsis.es",
+  "valor": "La cineasta visita por última vez a su padre moribundo, un exiliado cubano en Texas. Cuando ella se va, no queda nada: ni el padre ni el país donde ella nació. Una carta de despedida a todo lo perdido y una bienvenida al futuro.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ETZYFR0738",
+  "campo": "sinopsis.en",
+  "valor": "The filmmaker visits her dying father, a Cuban exile in Texas, for the last time. When she leaves, nothing remains: neither the father nor the country where she was born. A farewell letter to all that was lost and a welcome to the future.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -92,5 +92,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w185/4aQjIUzL9m8FXcW1gxWGiQ7FHCE.jpg"
   }
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "xref.tmdb",
+  "valor": 1385674,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4EVBBRDE3NZ",
+  "campo": "xref.letterboxd",
+  "valor": "debut-or-objects-of-the-field-of-debris-as",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

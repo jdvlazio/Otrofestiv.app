@@ -9,12 +9,19 @@
  "directores": [
   "Miñuca Villaverde"
  ],
+ "sinopsis": {
+  "es": "La historia de un grupo de cubanos que llegó a Miami durante el éxodo del Mariel y fue alojado en un campamento improvisado en el corazón de la ciudad. Todos vivían juntos, hombres y mujeres, homosexuales y heterosexuales, separados solo por cortinas de tela que colgaban de cuerdas tendidas entre las camas, como paredes flotantes.",
+  "en": "The story of a group of Cubans who arrived in Miami during the Mariel Boatlift and were housed in an improvised camp in the heart of the city. Everyone lived together —men and women, homosexuals and heterosexuals, separated only by cloth curtains that hung from ropes suspended between the beds, like floating walls."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/ol5YhWJw3E4f8DHwCgmHOEX1ChI.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1389758,
+  "letterboxd": "tent-city-1981"
+ },
  "versiones": [
   {
    "etiqueta": "30 min",

@@ -22,7 +22,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1592790,
+  "letterboxd": "just-look-up"
+ },
  "versiones": [
   {
    "etiqueta": "95 min",

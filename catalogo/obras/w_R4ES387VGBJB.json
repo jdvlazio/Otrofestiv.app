@@ -21,7 +21,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 730087,
+  "letterboxd": "eureka-2023"
+ },
  "versiones": [
   {
    "etiqueta": "147 min",

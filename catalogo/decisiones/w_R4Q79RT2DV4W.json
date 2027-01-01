@@ -105,16 +105,30 @@
   "work_id": "w_R4Q79RT2DV4W",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/7mCL08An35GFwDSchNSiB9/3bc3281594189a7b0f4ce295aa9391d5/The-Final-Act_Still_01.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1324042.jpg",
+   "veredicto": "oficial"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "afiche con título en la ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/7mCL08An35GFwDSchNSiB9/3bc3281594189a7b0f4ce295aa9391d5/The-Final-Act_Still_01.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/7mCL08An35GFwDSchNSiB9/3bc3281594189a7b0f4ce295aa9391d5/The-Final-Act_Still_01.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/7mCL08An35GFwDSchNSiB9/3bc3281594189a7b0f4ce295aa9391d5/The-Final-Act_Still_01.jpg"
+  ]
  }
 ]

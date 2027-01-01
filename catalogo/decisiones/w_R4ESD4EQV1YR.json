@@ -42,5 +42,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/5km2RvCwsNCW5qFSbFD94EbbQlo.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ESD4EQV1YR",
+  "campo": "xref.tmdb",
+  "valor": 1471202,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ESD4EQV1YR",
+  "campo": "xref.letterboxd",
+  "valor": "where-do-birds-go-when-it-rains",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ESD4EQV1YR",
+  "campo": "sinopsis.es",
+  "valor": "En el páramo de La Sarna, Sebastián se prepara para filmar un documental. Sin embargo, en su recorrido se ve obligado a reflexionar sobre la conexión entre su pérdida de visión y las cicatrices del pasado olvidado de su territorio.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ESD4EQV1YR",
+  "campo": "sinopsis.en",
+  "valor": "In the Páramo of La Sarna, Sebastian is getting ready to film a documentary. However, on his journey he is forced to reflect on the connection between his loss of vision and the scars of his territory's forgotten past.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

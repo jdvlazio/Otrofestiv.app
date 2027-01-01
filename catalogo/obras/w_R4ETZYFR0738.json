@@ -9,12 +9,19 @@
  "directores": [
   "Miñuca Villaverde"
  ],
+ "sinopsis": {
+  "es": "La cineasta visita por última vez a su padre moribundo, un exiliado cubano en Texas. Cuando ella se va, no queda nada: ni el padre ni el país donde ella nació. Una carta de despedida a todo lo perdido y una bienvenida al futuro.",
+  "en": "The filmmaker visits her dying father, a Cuban exile in Texas, for the last time. When she leaves, nothing remains: neither the father nor the country where she was born. A farewell letter to all that was lost and a welcome to the future."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/aINYMLiHOdNqcpxaxSgKvFAuF0T.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1432341,
+  "letterboxd": "to-my-father-1973"
+ },
  "versiones": [
   {
    "etiqueta": "23 min",

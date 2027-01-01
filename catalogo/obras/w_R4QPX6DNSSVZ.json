@@ -17,11 +17,13 @@
   "Comedia"
  ],
  "afiche": {
-  "archivo": "https://d13jj08vfqimqg.cloudfront.net/uploads/film/photo_1/6917/medium_That_Friend_Clean_16x9.jpg",
-  "veredicto": "fotograma",
-  "elegido": true
+  "archivo": "/assets/tribeca-2026/tmdb-1336808.jpg",
+  "veredicto": "fotograma"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1336808,
+  "letterboxd": "that-friend"
+ },
  "versiones": [
   {
    "etiqueta": "87 min",

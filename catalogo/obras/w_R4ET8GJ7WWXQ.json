@@ -10,12 +10,19 @@
  "directores": [
   "Ewelina Rosińska"
  ],
+ "sinopsis": {
+  "es": "La geología, los animales y el camino humano confluyen en este retrato subjetivo de paisajes portugueses. Filmado entre 2018 y 2023, a solas o junto a artistas y ecoactivistas, revela temas como la conservación, la etnografía y la lucha contra la gentrificación, al ritmo lento y contemplativo de una cámara Bolex.",
+  "en": "Geology, animals and the human path flow into this subjective portrait of Portuguese landscapes. Filmed between 2018 and 2023, alone or on the fringes of the work of artists and eco-activists, it reveals themes such as nature conservation, ethnography and actions against gentrification, at the slow, contemplative rhythm of a Bolex camera."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/m9v4uFtJOv0pZ1lQXPzy997E0vR.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1378540,
+  "letterboxd": "unstable-rocks"
+ },
  "versiones": [
   {
    "etiqueta": "26 min",

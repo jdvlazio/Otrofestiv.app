@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 303936,
+  "letterboxd": "anyway-juan-is-your-name"
+ },
  "versiones": [
   {
    "etiqueta": "99 min",

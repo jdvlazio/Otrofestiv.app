@@ -8,12 +8,19 @@
  "directores": [
   "Nuno Pimentel"
  ],
+ "sinopsis": {
+  "es": "En 1872, el emperador de Brasil, Pedro II, viaja a Oporto y se hospeda en el Grand Hotel du Louvre, propiedad de Maria Henriqueta de Mello Lemos e Alvelos. Hoy, el intento de hacer una película sobre este episodio se convierte en una invocación. Maria Henriqueta está con nosotros. Recuerdos, sonidos y sensaciones se apoderan de la pantalla.",
+  "en": "In 1872, the Emperor of Brazil, Pedro II, travels to Porto and stays at the Grand Hotel du Louvre, property of Maria Henriqueta de Mello Lemos e Alvelos. Today, the attempt to make a film about this episode becomes an invocation. Maria Henriqueta is with us. Memories, sounds and sensations take over the screen."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/qG31BvTykbHWtZtBISMsncI3KOg.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1450789,
+  "letterboxd": "maria-henriqueta-was-here"
+ },
  "versiones": [
   {
    "etiqueta": "13 min",

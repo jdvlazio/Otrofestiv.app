@@ -92,5 +92,23 @@
   "antes": {
    "tribeca-2026": "https://image.tmdb.org/t/p/w500/wL8zEII7tZh8Li0s1RnENTBX2Ty.jpg"
   }
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "xref.tmdb",
+  "valor": 1455193,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX87YY0EM",
+  "campo": "xref.letterboxd",
+  "valor": "summer-of-three",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

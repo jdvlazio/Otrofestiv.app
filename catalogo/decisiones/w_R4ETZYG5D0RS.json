@@ -55,5 +55,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/2S1FndeoWymmUttNGWrZkUAryo9.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ETZYG5D0RS",
+  "campo": "xref.tmdb",
+  "valor": 1432344,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYG5D0RS",
+  "campo": "xref.letterboxd",
+  "valor": "blanca-putica-a-girl-in-love",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYG5D0RS",
+  "campo": "sinopsis.es",
+  "valor": "A partir de la noticia de un crimen machista, la directora y su esposo ponen en escena los momentos previos a la muerte de una prostituta. Una película sobre el amor y sobre hacer el amor.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ETZYG5D0RS",
+  "campo": "sinopsis.en",
+  "valor": "Based on the news of a sexist crime, the director and her husband stage the moments before the death of a prostitute. A film on love and making love.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

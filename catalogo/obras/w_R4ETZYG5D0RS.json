@@ -9,12 +9,19 @@
  "directores": [
   "Miñuca Villaverde"
  ],
+ "sinopsis": {
+  "es": "A partir de la noticia de un crimen machista, la directora y su esposo ponen en escena los momentos previos a la muerte de una prostituta. Una película sobre el amor y sobre hacer el amor.",
+  "en": "Based on the news of a sexist crime, the director and her husband stage the moments before the death of a prostitute. A film on love and making love."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/2S1FndeoWymmUttNGWrZkUAryo9.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1432344,
+  "letterboxd": "blanca-putica-a-girl-in-love"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

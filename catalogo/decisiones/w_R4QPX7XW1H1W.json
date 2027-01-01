@@ -92,5 +92,23 @@
   "antes": {
    "tribeca-2026": "Over 25 years, the design collective threeASFOUR has prioritized collaboration over profit, merging couture and technology for Björk and Chloë Sevigny — while battling debt and an industry that values commerce over vision."
   }
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "xref.tmdb",
+  "valor": 1674139,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX7XW1H1W",
+  "campo": "xref.letterboxd",
+  "valor": "threeasfour-full-circle",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

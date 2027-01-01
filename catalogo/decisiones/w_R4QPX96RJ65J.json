@@ -41,5 +41,42 @@
   "antes": {
    "tribeca-2026": "Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_R4QPX96RJ65J",
+  "campo": "xref.tmdb",
+  "valor": 1700769,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX96RJ65J",
+  "campo": "xref.letterboxd",
+  "valor": "violet-and-marlowe-rob-a-bank",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPX96RJ65J",
+  "campo": "sinopsis.es",
+  "valor": "Después de que el tiránico presidente Conejo monopoliza las zanahorias del mundo, una pareja de conejos del campo, marido y mujer, arriesga la vida en una serie de robos a fábricas para recuperarlas.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QPX96RJ65J",
+  "campo": "sinopsis.en",
+  "valor": "After the tyrannical President Rabbit monopolizes the world’s carrots, a pair of husband-and-wife rabbits from the countryside risk their lives in a series of factory heists to take them back.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

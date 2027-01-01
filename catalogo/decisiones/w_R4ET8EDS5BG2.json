@@ -67,5 +67,23 @@
   "antes": {
    "cinemancia-2025": "João es el único empleado en la Duplicadora de Llaves Morais. Es hijo del dueño y no duda en salir de la tienda para gastar monedas en una Máquina del Amor. Marta de las Colinas, estudiante de Bellas Artes, trae una petición inusual. La llave que João duplica para ella abre más de una puerta."
   }
+ },
+ {
+  "work_id": "w_R4ET8EDS5BG2",
+  "campo": "xref.tmdb",
+  "valor": 176774,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8EDS5BG2",
+  "campo": "xref.letterboxd",
+  "valor": "song-of-love-and-health",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

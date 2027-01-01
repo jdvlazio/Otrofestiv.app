@@ -1,18 +1,25 @@
 {
  "id": "w_R4QPXBRGZ2Y2",
  "titulo_original": "Verse",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Noam Argov"
  ],
+ "sinopsis": {
+  "es": "Adam, de diecisiete años, se ve obligado a enfrentar dónde termina su personaje virtual y dónde empieza su verdadero yo cuando decide por fin conocer en la vida real a su novia de realidad virtual.",
+  "en": "Seventeen year-old Adam is forced to confront where his virtual persona ends and his real self begins when he decides to finally meet his VR girlfriend in real life."
+ },
  "afiche": {
   "archivo": "/assets/tribeca-2026/tmdb-1703785.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1703785,
+  "letterboxd": "verse-2026"
+ },
  "versiones": [
   {
    "etiqueta": "18 min",

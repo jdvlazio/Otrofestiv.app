@@ -29,7 +29,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1288748,
+  "letterboxd": "cactus-pears"
+ },
  "versiones": [
   {
    "etiqueta": "112 min",

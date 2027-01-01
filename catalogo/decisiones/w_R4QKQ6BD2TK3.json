@@ -44,16 +44,67 @@
   "work_id": "w_R4QKQ6BD2TK3",
   "campo": "afiche",
   "valor": {
-   "archivo": "https://images.ctfassets.net/22n7d68fswlw/78LOVrDnEj4vzKo8LQ2XdB/0a4f7af33c6effe77468c3460b6d6956/After-Image_Still_HERO.jpg",
-   "veredicto": "fotograma",
-   "elegido": true
+   "archivo": "/assets/tiff-2026/tmdb-1748828.jpg",
+   "veredicto": "fotograma"
   },
-  "motivo": "alta desde tiff-2026",
-  "fecha": "2026-12-23",
-  "quien": "Claude (sesión de datos)",
+  "motivo": "imagen vertical de su ficha de TMDB, provisional hasta que salga el afiche con título",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
   "sembrada": true,
   "antes": {
    "tiff-2026": "https://images.ctfassets.net/22n7d68fswlw/78LOVrDnEj4vzKo8LQ2XdB/0a4f7af33c6effe77468c3460b6d6956/After-Image_Still_HERO.jpg"
-  }
+  },
+  "anteriores": [
+   {
+    "valor": {
+     "archivo": "https://images.ctfassets.net/22n7d68fswlw/78LOVrDnEj4vzKo8LQ2XdB/0a4f7af33c6effe77468c3460b6d6956/After-Image_Still_HERO.jpg",
+     "veredicto": "fotograma",
+     "elegido": true
+    },
+    "motivo": "alta desde tiff-2026",
+    "fecha": "2026-12-23",
+    "quien": "Claude (sesión de datos)"
+   }
+  ],
+  "vistas": [
+   "https://images.ctfassets.net/22n7d68fswlw/78LOVrDnEj4vzKo8LQ2XdB/0a4f7af33c6effe77468c3460b6d6956/After-Image_Still_HERO.jpg"
+  ]
+ },
+ {
+  "work_id": "w_R4QKQ6BD2TK3",
+  "campo": "xref.tmdb",
+  "valor": 1748828,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ6BD2TK3",
+  "campo": "xref.letterboxd",
+  "valor": "after-image-2026",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QKQ6BD2TK3",
+  "campo": "sinopsis.es",
+  "valor": "Rita Ferrando reflexiona sobre la historia migratoria de su familia a partir de fragmentos de archivo y de una conversación a través del tiempo con su abuelo artista.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4QKQ6BD2TK3",
+  "campo": "sinopsis.en",
+  "valor": "Rita Ferrando considers her family’s history of migration by way of archival fragments and a conversation across time with her artist grandfather.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

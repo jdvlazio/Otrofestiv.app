@@ -15,7 +15,10 @@
   "archivo": "/assets/cineautopsia/de-tragedia-hare-gloria.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1757579,
+  "letterboxd": "de-tragedia-hare-gloria"
+ },
  "versiones": [
   {
    "etiqueta": "30 min",

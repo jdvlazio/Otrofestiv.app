@@ -8,12 +8,19 @@
  "directores": [
   "Ewelina Rosińska"
  ],
+ "sinopsis": {
+  "es": "La cineasta polaca Ewelina Rosińska explora las texturas y los paisajes de su tierra natal, un lugar de contrastes y paralelismos donde el catolicismo y el mundo natural se arremolinan en un gesto barroco. Una historia delicada y melancólica se entreteje en los detalles de esta impresión poética y conmovedora.",
+  "en": "Polish filmmaker Ewelina Rosińska explores the textures and landscapes of her homeland, a place of contrasts and parallels, where Catholicism and the natural world swirl in a baroque gesture. A delicate, melancholy history weaves through the details of this poetic and poignant impression."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/d8oe6aYTnix3dgu39p2Tk4U2Akf.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1025376,
+  "letterboxd": "ashes-by-name-is-man"
+ },
  "versiones": [
   {
    "etiqueta": "21 min",

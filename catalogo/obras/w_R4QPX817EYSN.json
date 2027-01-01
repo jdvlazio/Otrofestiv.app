@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1676506,
+  "letterboxd": "mexicanamerican"
+ },
  "versiones": [
   {
    "etiqueta": "98 min",

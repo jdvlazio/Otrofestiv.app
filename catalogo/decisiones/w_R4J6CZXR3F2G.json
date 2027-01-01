@@ -92,5 +92,23 @@
   "antes": {
    "ficmontanas-2026": "/ivhLR0qIZSL3NlS0cFUC3P0Y3uo.jpg"
   }
+ },
+ {
+  "work_id": "w_R4J6CZXR3F2G",
+  "campo": "xref.tmdb",
+  "valor": 127424,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4J6CZXR3F2G",
+  "campo": "xref.letterboxd",
+  "valor": "nazareno-cruz-and-the-wolf",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

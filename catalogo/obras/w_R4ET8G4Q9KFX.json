@@ -8,12 +8,19 @@
  "directores": [
   "Ewelina Rosińska"
  ],
+ "sinopsis": {
+  "es": "Amelie y Veit llevan una doble vida como pájaros nocturnos.",
+  "en": "Amelie and Veit lead a double life as night birds."
+ },
  "afiche": {
   "archivo": "https://image.tmdb.org/t/p/w500/tbFczinMoSr2YeM9jQ4wAPH7gHX.jpg",
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1538877,
+  "letterboxd": "the-mystery-of-the-hobo-message"
+ },
  "versiones": [
   {
    "etiqueta": "9 min",

@@ -71,5 +71,23 @@
   "antes": {
    "tribeca-2026": "Portugal, Estados Unidos"
   }
+ },
+ {
+  "work_id": "w_R4QPXB8B1DAY",
+  "campo": "xref.tmdb",
+  "valor": 1702025,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4QPXB8B1DAY",
+  "campo": "xref.letterboxd",
+  "valor": "the-dark-knot-at-the-center",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

@@ -21,7 +21,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 12527,
+  "letterboxd": "strawberry-and-chocolate"
+ },
  "versiones": [
   {
    "etiqueta": "108 min",

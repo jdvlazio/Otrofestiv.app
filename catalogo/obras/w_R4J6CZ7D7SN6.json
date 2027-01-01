@@ -20,7 +20,10 @@
   "veredicto": "oficial",
   "fuente": "tmdb"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 127423,
+  "letterboxd": "sonar-sonar"
+ },
  "versiones": [
   {
    "etiqueta": "85 min",

@@ -8,6 +8,10 @@
  "directores": [
   "Frank Alexander Rodríguez Rojas"
  ],
+ "sinopsis": {
+  "es": "Cientos de caminos ancestrales cargados de tradición, herencia y cultura atraviesan el Cañón del Chicamocha, en los Andes colombianos. Al recorrerlos aparecen quienes habitan lo profundo del lugar: arrieros, constructores artesanales, cocineros, campesinos y caminantes se unen en un relato coral que da voz a un escenario agreste y sorprendente.",
+  "en": "Hundreds of ancestral paths laden with tradition, heritage and culture cross the Chicamocha Canyon in the Colombian Andes. Traveling them reveals those who live deep within it: muleteers, traditional builders, cooks, farmers and walkers come together in a choral account that gives voice to this rugged and surprising natural setting."
+ },
  "generos": [
   "Documental"
  ],
@@ -15,7 +19,10 @@
   "archivo": "/assets/siembrafest/camino-al-chicamocha.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1858495,
+  "letterboxd": "camino-al-chicamocha"
+ },
  "versiones": [
   {
    "etiqueta": "15 min",

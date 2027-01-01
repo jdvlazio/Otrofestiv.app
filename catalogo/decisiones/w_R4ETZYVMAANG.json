@@ -55,5 +55,42 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/ol5YhWJw3E4f8DHwCgmHOEX1ChI.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "xref.tmdb",
+  "valor": 1389758,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "xref.letterboxd",
+  "valor": "tent-city-1981",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "sinopsis.es",
+  "valor": "La historia de un grupo de cubanos que llegó a Miami durante el éxodo del Mariel y fue alojado en un campamento improvisado en el corazón de la ciudad. Todos vivían juntos, hombres y mujeres, homosexuales y heterosexuales, separados solo por cortinas de tela que colgaban de cuerdas tendidas entre las camas, como paredes flotantes.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {},
+  "vistas": []
+ },
+ {
+  "work_id": "w_R4ETZYVMAANG",
+  "campo": "sinopsis.en",
+  "valor": "The story of a group of Cubans who arrived in Miami during the Mariel Boatlift and were housed in an improvised camp in the heart of the city. Everyone lived together —men and women, homosexuals and heterosexuals, separated only by cloth curtains that hung from ropes suspended between the beds, like floating walls.",
+  "motivo": "no tenía; condensada o traducida del texto de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]

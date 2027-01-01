@@ -1,18 +1,25 @@
 {
  "id": "w_R4QPXAPRSAMW",
  "titulo_original": "You Tryna Say You Love Me?",
- "anio": null,
+ "anio": 2026,
  "paises": [
   "US"
  ],
  "directores": [
   "Ty Molbak"
  ],
+ "sinopsis": {
+  "es": "Una pausa nocturna en el estudio se vuelve algo más profundo cuando un deportista universitario en duelo se sincera con la persona que le gusta de su clase de filosofía y desentraña un sentimiento que nunca se ha atrevido a nombrar.",
+  "en": "A late-night study break turns into something deeper when a grief-stricken college athlete opens up to his philosophy class crush—and unpacks a feeling he’s never dared name."
+ },
  "afiche": {
   "archivo": "/assets/tribeca-2026/tmdb-1704048.jpg",
   "veredicto": "oficial"
  },
- "xref": {},
+ "xref": {
+  "tmdb": 1704048,
+  "letterboxd": "you-tryna-say-you-love-me"
+ },
  "versiones": [
   {
    "etiqueta": "11 min",

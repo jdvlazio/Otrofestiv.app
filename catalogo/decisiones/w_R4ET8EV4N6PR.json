@@ -96,5 +96,23 @@
   "antes": {
    "cinemancia-2025": "https://image.tmdb.org/t/p/w500/uZ4GABzjCIiQNlYSgjXoaf6rpK5.jpg"
   }
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "xref.tmdb",
+  "valor": 511819,
+  "motivo": "título, director y año cuadran con la ficha; leído por un segundo verificador",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
+ },
+ {
+  "work_id": "w_R4ET8EV4N6PR",
+  "campo": "xref.letterboxd",
+  "valor": "memoria-2021",
+  "motivo": "Letterboxd enlaza esa misma ficha de TMDB",
+  "fecha": "2027-01-01",
+  "quien": "Claude (repaso mensual, 1 ene 2027)",
+  "antes": {}
  }
 ]
