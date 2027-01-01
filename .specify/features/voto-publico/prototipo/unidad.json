@@ -42,7 +42,9 @@
  ],
  ".auth-sheet-inner padding": [
   ".auth-sheet-inner { padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom)) }",
-  "#auth-sheet .auth-sheet-inner { padding:var(--sp-5) var(--sp-4) calc(var(--sp-2) + env(safe-area-inset-bottom)) }"
+  "#auth-sheet .auth-sheet-inner { padding:var(--sp-5) var(--sp-4) calc(var(--sp-2) + env(safe-area-inset-bottom)) }",
+  "#city-sheet .auth-sheet-inner,#review-sheet .auth-sheet-inner { padding-left:var(--sp-4) }",
+  "#city-sheet .auth-sheet-inner,#review-sheet .auth-sheet-inner { padding-right:var(--sp-4) }"
  ],
  ".auth-sheet-sub color": [
   ".auth-sheet-sub { color:var(--gray) }"
@@ -163,7 +165,7 @@
   ".pv-actions { gap:var(--sp-2) }"
  ],
  ".pv-actions padding": [
-  ".pv-actions { padding:0 20px 44px }"
+  ".pv-actions { padding:0 var(--sp-4) 44px }"
  ],
  ".pv-btn-later border": [
   ".pv-btn-later { border:1px solid var(--bdr) }"
@@ -196,7 +198,7 @@
   ".pv-header { gap:var(--sp-btn) }"
  ],
  ".pv-header padding": [
-  ".pv-header { padding:20px 20px 16px }"
+  ".pv-header { padding:20px var(--sp-4) 16px }"
  ],
  ".pv-question padding": [
   ".pv-question { padding:22px 20px 6px }",
@@ -242,7 +244,7 @@
  ],
  ".sec-hdr padding": [
   ".sec-hdr { padding:var(--sp-2) var(--sp-4) }",
-  "#fs-festival-list .sec-hdr.sm { padding:var(--sp-2) var(--sp-5) }"
+  "#fs-festival-list .sec-hdr.sm { padding:var(--sp-2) var(--sp-4) }"
  ],
  ".suggestion-add background": [
   ".suggestion-add,.excl-include-btn { background:none }"
