@@ -253,6 +253,12 @@
       "fecha": "2026-12-31",
       "resultado": "encontro",
       "nota": "portada: solo el enlace a la convocatoria 2027 (11ª); sin selección ni programación"
+     },
+     {
+      "url": "https://www.sanfici.com/",
+      "fecha": "2027-01-01",
+      "resultado": "encontro",
+      "nota": "portada: solo el enlace a la convocatoria 2027 (11ª); Festival, Noticias y Sedes sin nada de 2027"
      }
     ],
     "convocatoria": [
@@ -261,6 +267,12 @@
       "fecha": "2026-12-29",
       "resultado": "encontro",
       "nota": "22–26 FEB 2027; cerró el 15 DIC; notificación el 10 ENE"
+     },
+     {
+      "url": "https://filmmakers.festhome.com/festival/4227",
+      "fecha": "2027-01-01",
+      "resultado": "encontro",
+      "nota": "22–26 FEB 2027; notificación el 10 ENE; sin obras"
      }
     ]
    }
@@ -380,6 +392,12 @@
      {
       "url": "https://www.comfama.com/festivales/animacion/cortometrajes/",
       "fecha": "2026-12-31",
+      "resultado": "encontro",
+      "nota": "11–14 mar; seleccionadas, 28 ene; sin obras"
+     },
+     {
+      "url": "https://www.comfama.com/festivales/animacion/cortometrajes/",
+      "fecha": "2027-01-01",
       "resultado": "encontro",
       "nota": "11–14 mar; seleccionadas, 28 ene; sin obras"
      }
@@ -9779,6 +9797,12 @@
       "fecha": "2026-12-31",
       "resultado": "encontro",
       "nota": "4–7 mar; Selección Oficial, 25 ene; sin obras"
+     },
+     {
+      "url": "https://2490fc.com",
+      "fecha": "2027-01-01",
+      "resultado": "encontro",
+      "nota": "4–7 mar; Selección Oficial, 25 ene; sedes: Colombo Americano Centro, Cineprox Las Américas y MAMM; sin obras"
      }
     ]
    }
@@ -10363,7 +10387,17 @@
    "origen": [
     "descubridor 24 dic",
     "Juan 24 dic"
-   ]
+   ],
+   "fuentes_miradas": {
+    "convocatoria": [
+     {
+      "url": "https://filmfreeway.com/ciclosshortsfest3",
+      "fecha": "2027-01-01",
+      "resultado": "encontro",
+      "nota": "3 feb 2027, Presenza, Riosucio; recibe hasta el 26 ene y avisa el 28 ene; sin obras"
+     }
+    ]
+   }
   },
   {
    "clave": "fice-engativa",
@@ -10615,6 +10649,12 @@
       "fecha": "2026-12-31",
       "resultado": "encontro",
       "nota": "sin cambios frente al 30 dic: una sola entrada, de junio; sin día ni obras"
+     },
+     {
+      "url": "https://planetshorts.wordpress.com",
+      "fecha": "2027-01-01",
+      "resultado": "encontro",
+      "nota": "sigue una sola entrada, de junio; sin día ni obras"
      }
     ],
     "redes": [
@@ -10627,6 +10667,12 @@
      {
       "url": "https://www.instagram.com/cartagenaplanetshorts/",
       "fecha": "2026-12-31",
+      "resultado": "ilegible",
+      "nota": "sin sesión; el aviso de registro tapa los posts: no se vio si anunció la selección"
+     },
+     {
+      "url": "https://www.instagram.com/cartagenaplanetshorts/",
+      "fecha": "2027-01-01",
       "resultado": "ilegible",
       "nota": "sin sesión; el aviso de registro tapa los posts: no se vio si anunció la selección"
      }
@@ -10651,6 +10697,12 @@
       "fecha": "2026-12-31",
       "resultado": "encontro",
       "nota": "la ficha ahora dice 2 jul 2027, con cierre el 22 jun y aviso el 23 jun; el 30 dic decía 4 ene. No explica si es otra edición"
+     },
+     {
+      "url": "https://filmfreeway.com/PlanetShorts",
+      "fecha": "2027-01-01",
+      "resultado": "encontro",
+      "nota": "2 jul 2027, Masaya; recibe hasta el 22 jun y avisa el 23 jun; no menciona el 4 ene"
      }
     ],
     "sede": [
@@ -10673,6 +10725,12 @@
       "fecha": "2026-12-31",
       "resultado": "encontro",
       "nota": "sigue el lunes 4 ene, 7:00 p. m., Masaya, entrada libre; sin obras"
+     },
+     {
+      "url": "https://cartagena.events/evento/2802/que-hacer-en-cartagena-cartagena-planet-shorts-muestra-nacional-e-internacional-de-cortometrajes-ambientales-proyeccion-cine-2027-01-eventos-cartagena",
+      "fecha": "2027-01-01",
+      "resultado": "encontro",
+      "nota": "sigue el lunes 4 ene, 7:00 p. m., Masaya, entrada libre; sin obras"
      }
     ],
     "obras": [
@@ -10681,6 +10739,12 @@
       "fecha": "2026-12-30",
       "resultado": "nada",
       "nota": "ningún título ni director anunciado"
+     },
+     {
+      "url": "búsqueda: \"Planet Shorts\" Cartagena selección oficial cortometrajes ambientales 4 de enero 2027 Masaya",
+      "fecha": "2027-01-01",
+      "resultado": "nada",
+      "nota": "ningún título anunciado"
      }
     ],
     "anfitrion": [
