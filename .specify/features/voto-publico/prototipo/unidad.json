@@ -16,7 +16,7 @@
   ".hdr-top .auth-btn.signed-in { margin-right:-2px }"
  ],
  ".auth-cancel font-size": [
-  ".auth-cancel,.conflict-btn-cancel,.prio-limit-cancel { font-size:var(--t-sm) }"
+  ".auth-cancel,.prio-limit-cancel { font-size:var(--t-sm) }"
  ],
  ".auth-cancel margin": [
   ".auth-cancel { margin-top:var(--sp-3) }"

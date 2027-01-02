@@ -3337,7 +3337,7 @@ test('T153 — el sustantivo de Planear sigue al contenido, no a la pantalla', a
 // salidas «Cancelar» —los tres pasos de la hoja de cuenta, la de reseña y la
 // del nombre al compartir— que ningún teclado podía alcanzar.
 //
-// Y estaban en la MISMA regla CSS que `.conflict-btn-cancel` y
+// Y estaban en la MISMA regla CSS que la ya retirada `.conflict-btn-cancel` y
 // `.prio-limit-cancel`, que es un reset de botón (background:none, border:none,
 // cursor:pointer) y cuyas otras dos clases ya eran `<button>`. La etiqueta era
 // lo único que faltaba; el anillo de foco ya existía
