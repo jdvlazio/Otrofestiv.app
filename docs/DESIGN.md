@@ -514,6 +514,8 @@ helpers.js o `--amb` a mano = build roto. Safari iOS: muestrear con URL propia
 - **ALTO** (31 dic 2026, `[boton-alto]`): dos medidas. **44** (`--btn-h`) toda acción grande;
   **26** (`--btn-h-sm`) el botón que va dentro de una fila, como «Agendar», con área de toque
   de 44. Ni 41 ni 46 ni 58: `tests/boton-alto.spec.js` abre las hojas y mide lo dibujado.
+  Las pastillas de ELEGIR de una hoja (días y tipo en «¿Cuándo NO podés ir?») miden **36**
+  (2 ene 2027). Las ventanas de confirmar usan la misma letra (`t-base`) que toda acción de 44.
 - **CANCEL**: una regla dueña (texto `--gray` `t-sm` `w-semi`, sin caja).
 - **Secundario/terciario**: outline pill 1px `--bdr`, texto informativo SIEMPRE
   `--gray` (nunca `gray2`), radio pill.
@@ -763,7 +765,9 @@ queda es lo que siempre funcionó, y ambos viven en el compositor:
 **Lo que SÍ se conserva del intento FLIP**, porque era un defecto real e
 independiente: **un póster = un radio**. Había tres en juego (card 12px, ficha
 8px, thumb de corto 4px); las **6 superficies** usan `--r-poster`. Guardián
-`[poster-radius]`.
+`[poster-radius]`. Desde el 2 ene 2027 también la lista de Programa, el afiche del
+festival (Palmarés, Diario, inicio y sus hojas) y las tiras: `[poster-radio-unico]`
+lee además los `style=` de `src/`, y `tests/poster-esquinas.spec.js` mide lo dibujado.
 
 ### 8.4.4 · Orden de los avisos en una ficha (regla única, 29 jul 2026)
 

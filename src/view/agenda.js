@@ -107,8 +107,8 @@ export function renderAgenda(){
       const _vistas=_wl.filter(x=>_eff.has(x));
       const _ganas=_wl.filter(x=>!_eff.has(x));
       view.innerHTML=`<div class="ag-section">
-        ${_vistas.length?`<div class="sec-hdr sm">${ICONS.eye} <span>${t('int_vistas_hdr')}</span></div>${_vistas.map(x=>_row(x,true)).join('')}`:''}
-        ${_ganas.length?`<div class="sec-hdr sm">${ICONS.heart} <span>${t('int_ganas')}</span></div>${_ganas.map(x=>_row(x,false)).join('')}`:''}
+        ${_vistas.length?`<div class="sec-hdr">${ICONS.eye} <span>${t('int_vistas_hdr')}</span></div>${_vistas.map(x=>_row(x,true)).join('')}`:''}
+        ${_ganas.length?`<div class="sec-hdr">${ICONS.heart} <span>${t('int_ganas')}</span></div>${_ganas.map(x=>_row(x,false)).join('')}`:''}
       </div>`;
       return;
     }

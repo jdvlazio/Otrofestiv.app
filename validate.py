@@ -2686,6 +2686,8 @@ try:
                 continue
             if _s == '.ag-fi-btn':  # solo icono: es el círculo de 30 (.icon-btn-circle)
                 continue
+            if _s == '.av-type-btn' and 'height:36px' in _b:  # elegir, no acción: igual a .av-day-chip (2 ene 2027)
+                continue
             _n += 1
             if _s not in _con_alto and 'height:44px' not in _b:
                 _errs.append(f'{_s}: pastilla con alto propio (usar --btn-h o --btn-h-sm)')
@@ -3432,7 +3434,7 @@ try:
     # en verde con 4px mientras el resto de la app usaba el radio proporcional.
     # Un guardián que solo mira la puerta de adelante no es un guardián.
     for _m in re.finditer(r'^([#.][a-zA-Z0-9_.\-]+(?: +[.#][a-zA-Z0-9_.\-]+)*)\{([^}]*)\}', _html, re.M):
-        if not re.search(r'(poster|thumb)', _m.group(1)):
+        if not re.search(r'(poster|thumb|keyart|palm-(ka|po)|strip-p|sm-art|splash-card-(tpl|art))(?![\w-]*-sheet)', _m.group(1)):
             continue
         _sel, _cuerpo = _m.group(1), _m.group(2)
         if _sel in _ENCIMA:
@@ -3444,6 +3446,13 @@ try:
         if _val != 'var(--r-poster)':
             _linea = _html[:_m.start()].count('\n') + 1
             _malos.append(f'{_sel} (L{_linea}): {_val}')
+    # 2 ene 2027: la lista de Programa llevaba el radio escrito en el style= de
+    # helpers.js y este guardián solo leía el CSS. Ninguna <img> trae radio propio.
+    import glob as _glob
+    for _js in sorted(_glob.glob('src/**/*.js', recursive=True)):
+        for _m in re.finditer(r'<img[^>]*?border-radius:([^;"]+)', open(_js, encoding='utf-8').read()):
+            if _m.group(1).strip() != 'var(--r-poster)':
+                _malos.append(f'<img> en {_js}: {_m.group(1).strip()}')
     if _malos:
         fail(check, 'superficie(s) de póster con radio propio en vez de var(--r-poster): '
                     + ' · '.join(_malos[:5]) + (f' +{len(_malos)-5} más' if len(_malos) > 5 else ''))
