@@ -1052,7 +1052,6 @@ document.addEventListener('keydown',function(e){
   if(e.key==='Escape') _closeTopSheet();
 });
 (function(){
-  let _startY=0,_dragging=false;
   // BUG DE TIMING (store-gate): main.js se inyecta como <script type=module>
   // dinámico (bootApp en index.html) → NO bloquea DOMContentLoaded, que ya
   // disparó cuando este módulo evalúa. Un listener 'DOMContentLoaded' aquí
@@ -1131,35 +1130,6 @@ document.addEventListener('click',function(e){
   const el=e.target.closest('.js-open-pel');
   if(el) _openPelMorph(el, el.dataset.title||'');
 },true);
-  // Swipe-down en el topbar para cerrar el sheet
-  function _initSheetSwipe(){
-    const topbar=document.querySelector('.pel-sheet-topbar');
-    if(!topbar||topbar._swipeInit) return;
-    topbar._swipeInit=true;
-    topbar.addEventListener('touchstart',e=>{
-      _startY=e.touches[0].clientY;_dragging=true;
-    },{passive:true});
-    topbar.addEventListener('touchmove',e=>{
-      if(!_dragging) return;
-      const sheet=document.getElementById('pel-sheet');
-      const dy=e.touches[0].clientY-_startY;
-      if(dy>0) sheet.style.transform=`translateY(${dy}px)`;
-    },{passive:true});
-    topbar.addEventListener('touchend',e=>{
-      if(!_dragging) return;
-      _dragging=false;
-      const sheet=document.getElementById('pel-sheet');
-      const dy=e.changedTouches[0].clientY-_startY;
-      sheet.style.transform='';
-      if(dy>80) closePelSheet();
-    },{passive:true});
-  }
-  // Inicializar cuando se abre el sheet
-  const _origOpen=window.openPelSheet;
-  window.openPelSheet=function(title){
-    if(_origOpen) _origOpen(title);
-    setTimeout(_initSheetSwipe,50);
-  };
 })();
 
 // ─────────────────────────────────────────────────────────────────

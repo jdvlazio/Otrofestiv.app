@@ -199,7 +199,7 @@
   ".pv-header { gap:var(--sp-btn) }"
  ],
  ".pv-header padding": [
-  ".pv-header { padding:20px var(--sp-4) 16px }"
+  ".pv-header { padding:var(--sp-5) var(--sp-4) 16px }"
  ],
  ".pv-question padding": [
   ".pv-question { padding:22px 20px 6px }",

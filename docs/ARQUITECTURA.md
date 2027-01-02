@@ -321,7 +321,6 @@ CON palabra (`.splash-rail-div` "ANTERIORES").
 ```
 .sheet-overlay          ← overlay oscuro (overlay-60)
 .sheet / .av-sheet      ← panel blanco desde abajo, r-sheet arriba
-.sheet-handle           ← handle drag (r-handle)
 ```
 Abierta con `openXxxSheet()`, cerrada con `closeXxxSheet()`. El overlay llama al close si se toca fuera.
 

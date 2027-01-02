@@ -42,7 +42,7 @@ export const recordarFoco = () => { volverA = senas(document.activeElement); };
 export function ponerHoja({ cual, titulo, sub, cerrar, conFicha }, ...n) {
   const marca = cual + titulo, nueva = telon.dataset.hoja !== marca, sube = nueva ? 0 : telon.firstChild?.scrollTop ?? 0, tenia = conFoco(telon);
   const cuerpo = el('div', { className: 'auth-sheet-body', role: 'dialog', 'aria-modal': 'true', 'aria-label': titulo, tabIndex: -1 },
-    el('div', { className: 'sheet-handle-bar' }), !conFicha && el('div', { className: 'sheet-title' }, titulo), sub && el('div', { className: 'sheet-subtitle' }, sub), ...n);
+    !conFicha && el('div', { className: 'sheet-title' }, titulo), sub && el('div', { className: 'sheet-subtitle' }, sub), ...n);
   alCerrar = cerrar; telon.dataset.hoja = marca; telon.replaceChildren(cuerpo); telon.classList.add('open'); pagina().inert = true; abrirCapa(telon);
   // El teclado se abre cuando la persona toca el campo: abrirlo solo, con la hoja recién puesta, corre la barrita de escritura.
   cuerpo.scrollTop = sube; if (nueva) cuerpo.focus({ preventScroll: true }); else enfocar(telon, tenia);

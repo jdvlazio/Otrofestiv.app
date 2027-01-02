@@ -164,7 +164,7 @@ input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-b
 .auth-sheet .auth-cancel{min-height:44px}
 .int-item .abrir{all:unset;flex:1;min-width:0;display:flex;align-items:inherit;gap:inherit;cursor:pointer}
 .int-item .abrir:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:var(--r-md)}
-.sheet-handle-bar+.ficha{padding-top:var(--sp-2)}
+.auth-sheet-body>.ficha:first-child{padding-top:0}
 .pv-film-title,.pel-sheet-title{text-wrap:balance}
 /* Avisos: una sola forma para decir en qué va algo, en el QR y en la puerta. */
 .franja{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--sp-3);align-items:start;padding:var(--sp-3) var(--sp-4) var(--sp-3) var(--sp-3);background:var(--surf-3);border-radius:var(--r-md);text-align:left}
