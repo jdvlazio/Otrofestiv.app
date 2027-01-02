@@ -117,7 +117,7 @@ import {
 
 // ── Step 7d-1: controller/sheets-controller.js — sheets+rating+AV+toast+utils. ──
 import {
-  openPelSheet, closePelSheet, _closeTopSheet, quedarmeHastaFinal, openCortoSheet, openCortoSheetFromEl, _openCombinedFilmSheet, _findParentProgram, openConflictSheet, closeConflictSheet, openPrioLimit, openPlanConfirm, closePlanConfirm, invitarCuenta, openPostViewRating, openRatingSheet, closeRatingSheet, openAvSheet, selectAvDay, setAvType, confirmAvBlock, renderAvDay, addBlock, removeBlock, toggleFullDay, _setAvAddOpen, showActionToast, _dismissToastAction, countryToFlags, filmDisplayTitle, _genreEN, _removePlanItem, savePVRating, pvLater, openDiary, closeDiary, openPalmares, closePalmares, openVenueSheet, closeVenueSheet,
+  openPelSheet, closePelSheet, _closeTopSheet, quedarmeHastaFinal, openCortoSheet, openCortoSheetFromEl, _openCombinedFilmSheet, _findParentProgram, openConflictSheet, closeConflictSheet, openPrioLimit, openPlanConfirm, closePlanConfirm, invitarCuenta, openPostViewRating, openAvSheet, selectAvDay, setAvType, confirmAvBlock, renderAvDay, addBlock, removeBlock, toggleFullDay, _setAvAddOpen, showActionToast, _dismissToastAction, countryToFlags, filmDisplayTitle, _genreEN, _removePlanItem, savePVRating, pvLater, openDiary, closeDiary, openPalmares, closePalmares, openVenueSheet, closeVenueSheet,
 } from './controller/sheets-controller.js';
 
 // ── Step 7d-2: controller/overlays.js — seccion/search/lugar dropdowns. ──────
@@ -221,7 +221,6 @@ const ACTION_REGISTRY = {
   openAuthSheet:         ()      => openAuthSheet(),
   openFestivalSheet:     ()      => openFestivalSheet(),
   backToSplash:          ()      => backToSplash(),
-  openRatingSheet:       (el)    => openRatingSheet(el.dataset.title),
   openCortoSheetFromEl:  (el, e) => { const _m=globalThis._morphOpen; _m ? _m(el, () => openCortoSheetFromEl(el, e)) : openCortoSheetFromEl(el, e); }, // hero morph también dentro de programas (puente: _morphOpen vive en el IIFE)
   closePelSheet:         ()      => closePelSheet(),
   closeAuthSheet:        ()      => closeAuthSheet(),
@@ -240,7 +239,6 @@ const ACTION_REGISTRY = {
   closeConflictSheet:    ()      => closeConflictSheet(),
   quedarmeHastaFinal:    (el)    => quedarmeHastaFinal(el.dataset.title, el.dataset.day, el.dataset.time),
   closeFestivalSheet:    ()      => closeFestivalSheet(),
-  closeRatingSheet:      ()      => closeRatingSheet(),
   closePVRating:         ()      => closePVRating(),
   pvLater:               ()      => pvLater(),
   closePlanConfirm:      (el)    => closePlanConfirm(el.dataset.force === '1'),
@@ -1503,7 +1501,7 @@ document.addEventListener('click', function(e){
     // choque con el plan que ya tenés.
     getSuggestions,
     _renderProgramaContent, closeAuthSheet, closePelSheet, exportICS, loadFestival, normTitle,
-    openAuthSheet, openPelSheet, openRatingSheet, openCortoSheet, renderAgenda,
+    openAuthSheet, openPelSheet, openPostViewRating, openCortoSheet, renderAgenda,
     render, saveSavedAgenda, saveState, savePrio, saveWL, saveWatched, searchOpen,
     searchClose, selectSplashFest, dismissSplash, showAgView, showDayView,
     simNow, simTodayStr, switchMainNav, runCalc, _getFestivalPhase,

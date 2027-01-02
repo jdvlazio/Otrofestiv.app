@@ -149,11 +149,11 @@ un sheet nuevo con curva propia rompe el build.
 ### Pósters (ratio 2:3)
 | Token | Dimensión | Uso |
 |---|---|---|
-| `--poster-xs-w/h` | 17 % del ancho, entre 56 y 72 (66×99 a 390) | toda lista (Programa, Intereses, Planear, Mi Plan) |
+| `--poster-xs-w/h` | 17 % del ancho, entre 56 y 72 (66×99 a 390) | toda lista (Programa, Intereses, Planear, Mi Plan, buscador) |
 | `--poster-md-w/h` | 72×108 | chip standalone (prio strip) |
 | `--poster-lg-w/h` | 25 % del ancho, entre 96 y 112 (98×146 a 390) | ficha (con las funciones que tenga) y calificar |
 
-**Calificar tras ver (1 ene 2027).** Las estrellas y su pista van junto al póster, alineadas con el título y al pie de él; los botones quedan debajo. La pregunta «¿La calificás?» no se ve: es el nombre del control para el lector de pantalla. Lo vigila `tests/calificar-compacto.spec.js`.
+**Calificar tras ver (1 ene 2027).** Las estrellas y su pista van junto al póster, alineadas con el título y al pie de él; los botones quedan debajo. La pregunta «¿La calificás?» no se ve: es el nombre del control para el lector de pantalla. Es la ÚNICA hoja de calificar: la abren el check-in, la ficha, Intereses y el Diario. Bajar la nota a cero y guardar la quita. Lo vigilan `tests/calificar-compacto.spec.js` y `tests/calificar-una-hoja.spec.js`.
 
 Dos tamaños que crecen con el teléfono (1 ene 2027, `[poster-dos]`): el póster lidera la fila y la
 ficha sin agrandar textos ni botones. Ninguna lista ni hoja escribe su medida a mano.
@@ -263,7 +263,7 @@ Valores **canónicos aprobados** por contexto:
 | `.saved-venue` | **`font-size:var(--t-sm); font-weight:var(--w-thin); color:var(--gray)`**; `margin-top:2px` |
 | `.lb-poster`/`-ph` | `--poster-xs; border-radius:var(--r-sm)` |
 | `.col-end` acciones | Cambiar (`.ag-fi-btn`, switch, gris) + **Intereses** (`.ag-fi-btn.wl`, corazón lleno, `color:var(--amber)`). En las cards el ícono va **sin disco** (30 dic 2026); el toque sigue en 44 px |
-| `.ag-day-band` (day landmark) | Banda sólida `surf-2` a sangre, igual que el separador de horas de Programa (`.plist-time-hdr`): día en `t-label`/`w-bold`/ámbar con tracking `.1em`, `count-badge` a la derecha, y **`position:sticky`** — sin el sticky no ancla nada. `.first` con `margin-top:sp-3`. |
+| `.ag-day-band` (day landmark) | Banda sólida `surf-2` a sangre, igual que el separador de horas de Programa (`.plist-time-hdr`): día en `t-label`/`w-bold`/ámbar con tracking `.1em`, sin conteo (1 ene 2027: las obras están debajo y el total arriba), y **`position:sticky`** — sin el sticky no ancla nada. `.first` con `margin-top:sp-3`. |
 | ~~`.ag-day-label`~~ | **Retirada el 18 ago 2026.** La reemplazó `.ag-day-band`; sus reglas quedaron huérfanas en el CSS (cero usos en `src/`) y esta tabla siguió documentándolas medio día — el doc describía una pantalla que ya no existía. |
 
 ### 2.5 · `.mplan-row` — **Mi Plan** (lista del día, variante `--plan-saved`)
@@ -931,6 +931,7 @@ sin borde): entre obras DENTRO de un programa (ficha), opciones de menú, funcio
 confirmar. Toda divisoria de lista usa `--bdr-l` (el tenue), nunca `--bdr`.
 Las listas de obras con póster (Programa, Intereses, «Lo que viste», Sugerencias,
 buscador) **no llevan raya** desde el 30 dic 2026: el póster ya marca cada fila.
+La hoja de sede tampoco (1 ene 2027): la hora en ámbar hace de eje, filas de 48 como en la ficha.
 
 ### 8.7 · Banderas de país (`[country-flags]`, `[paises-generados]`, `[banderas-paridad]`)
 Un país **siempre** produce bandera. Nunca globo 🌍.

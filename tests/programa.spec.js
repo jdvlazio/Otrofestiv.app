@@ -1641,7 +1641,7 @@ test('T86 — Diario: el afiche es solo afiche; los controles viven debajo', asy
       posterAbreFicha: cards.every(c => c.querySelector('.dw-poster')?.classList.contains('js-open-pel')),
       // la negada ofrece el ojo; la no calificada, la estrella; la calificada, sus estrellas
       negadaOjo: !!negada?.querySelector('.dw-ctrl[data-action="diaryToggleVista"]'),
-      sinCalEstrella: !!sinCal?.querySelector('.dw-ctrl-star[data-action="openRatingSheet"]'),
+      sinCalEstrella: !!sinCal?.querySelector('.dw-ctrl-star[data-action="openPostViewRating"]'),
       calEstrellas: cal?.querySelectorAll('.dw-stars .dw-star.on').length,
       negadaSinEstrella: !negada?.querySelector('.dw-ctrl-star'),
       bajo: [cal, sinCal, negada].every(bajoElAfiche),
@@ -1686,7 +1686,7 @@ test('T87 — la card ofrece VISTA con el ojo, y calificar viene después', asyn
     await new Promise(r => setTimeout(r, 700));
     const marcada = watched.has(f.title);
     // «¿Qué te pareció?» se omite — como hace la usuaria — y se vuelve a la ficha
-    document.getElementById('rating-action-btn')?.click();
+    document.querySelector('#pv-rating-sheet.open [data-action="pvLater"]').click();
     await new Promise(r => setTimeout(r, 500));
     const vistos = [...document.querySelectorAll('.pel-sheet-ctas-watched .pel-sheet-action-btn')]
       .map(b => ({ txt: b.textContent.trim(), ojo: !!b.querySelector('circle'), estrella: !!b.querySelector('polygon'), accion: b.dataset.action }));
@@ -1973,7 +1973,6 @@ test('T92 — el resultado: sin banda «Opción», resumen en línea y días com
       caps: b0 && getComputedStyle(b0).letterSpacing,
       conteoDia: !!b0?.querySelector('.count-badge'),
       txt: b0?.textContent.replace(/\s+/g, ' ').trim(),
-      // y el conteo del día coincide con las filas que lo siguen
       dias: new Set((cachedResult.scenarios[cachedResult.currentIdx || 0].schedule || []).map(s => s.day)).size,
     };
   });
@@ -1987,7 +1986,8 @@ test('T92 — el resultado: sin banda «Opción», resumen en línea y días com
   expect(r.nBandas, 'hay una banda por día del plan').toBe(r.dias);
   expect(r.color, 'los días van en ámbar, como las horas de Programa').toBe('rgb(245, 158, 11)');
   expect(parseFloat(r.caps), 'con el tracking del separador de horas').toBeGreaterThan(0.5);
-  expect(r.conteoDia, 'y conservan su conteo').toBe(true);
+  // 1 ene 2027 (Juan): las obras están justo debajo y el total va arriba; el número sobraba.
+  expect(r.conteoDia, 'el día va solo, sin conteo').toBe(false);
   expect(r.txt, 'el día va en mayúsculas').toMatch(/^[A-ZÁÉÍÓÚÑ]/);
 });
 

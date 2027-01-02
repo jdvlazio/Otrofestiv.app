@@ -38,5 +38,8 @@ for (const [W, H, xs, lg] of [[360, 740, 61, 96], [390, 844, 66, 98], [430, 932,
     }
     await page.evaluate(async t => { const m = await import('/src/controller/sheets-controller.js'); const b = FILMS.find(f => f.title === t); m.openPostViewRating(b.title, b.day, b.time, b.venue, '119 min'); }, T.tres);
     await mira('calificar', '.pv-poster-img', lg);
+    await page.evaluate(async () => { (await import('/src/view/sheets.js')).closePVRating(); searchOpen(); });
+    await page.locator('#search-input').fill('la');
+    await mira('buscador', '.search-item-poster', xs);
   });
 }

@@ -3189,8 +3189,8 @@ test('T200 — eventos: el Diario, la ficha y la hoja de calificar no ofrecen es
       peEstrella: !!cPe?.querySelector('.dw-ctrl-star'),
     };
     tap('closeDiary'); await w(300);
-    openRatingSheet(ev.title); await w(400);
-    out.hojaAbre = !!document.querySelector('#rating-overlay.open, #rating-sheet.open');
+    openPostViewRating(ev.title); await w(400);
+    out.hojaAbre = !!document.querySelector('#pv-rating-overlay.open, #pv-rating-sheet.open');
     watched.add(ev.title); saveWatched();
     openPelSheet(ev.title); await w(600);
     out.fichaCalificar = !!document.querySelector('#pel-sheet [data-action="closePelAndRate"]');
