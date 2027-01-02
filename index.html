@@ -763,11 +763,11 @@ body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el
    El ancho no se puede negociar y el scroll sí: la categoría sube de 138 a
    ~180px, y a cambio el título vuelve a caber en una línea. */
 .palm-row{display:flex;align-items:center;gap:var(--sp-3)}
-.palm-mrow2{margin-top:var(--sp-3);padding-left:var(--sp-1)}
-.palm-g{display:flex;gap:var(--sp-3);align-items:center;cursor:pointer}
+.palm-mrow2{margin-top:var(--sp-3)}
+.palm-g{display:flex;gap:var(--sp-3);align-items:flex-start;cursor:pointer}
 .palm-g+.palm-g{margin-top:var(--sp-3)}
 .palm-g .palm-wtx{flex:1;min-width:0}
-.palm-g .palm-po{width:76px;flex:0 0 76px}
+.palm-g .palm-po{width:var(--poster-xs-w);flex:0 0 var(--poster-xs-w)} /* el de toda lista; la mención sigue más chica */
 .palm-wtx{flex:1;min-width:0}
 .palm-wt{font-size:var(--t-md);font-weight:var(--w-bold);letter-spacing:-.02em;line-height:1.15}
 /* Rótulo del premio EXACTO cuando el festival lo distingue (Primer/Segundo
@@ -782,7 +782,7 @@ body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el
 /* 52px, el mismo ancho que los afiches del Diario (.dw-strip-p): es el tamaño
    más chico en el que un afiche de esta app sigue leyéndose como afiche. A 38px
    no distinguía nada, solo se veía pequeño (Juan, medido en el teléfono). */
-.palm-m{display:flex;align-items:center;gap:var(--sp-3);cursor:pointer}
+.palm-m{display:flex;align-items:flex-start;gap:var(--sp-3);cursor:pointer}
 .palm-m .palm-po{width:52px;flex:0 0 52px}
 .palm-m:active{opacity:.7}
 /* El divisor del splash, reusado: la barra vertical con el rótulo rotado que ya
@@ -790,7 +790,7 @@ body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el
    el gesto ya existe y el usuario ya lo leyó, así que no hay que enseñarlo.
    Las barras se acortan al alto de esta fila (allá se miden contra --poster-h,
    que es el del splash y acá no aplica). */
-.palm-div-v{margin:0 var(--sp-1)}
+.palm-div-v{margin:0 var(--sp-1) 0 0}
 .palm-div-v .srd-bar{height:14px}
 
 
@@ -1635,7 +1635,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .venue-pasadas .venue-fn-poster{opacity:.35}
 .venue-fn-time{display:block;color:var(--amber);font-weight:var(--w-bold);font-size:var(--t-md);line-height:1.3}
 .venue-fn-title{flex:1;min-width:0;color:var(--white);font-size:var(--t-base);line-height:1.35}
-.venue-fn-title .tt{font-weight:var(--w-semi)}
+.venue-fn-title .tt{font-weight:var(--w-bold)}
 .venue-fn-row>:is(.venue-fn-badge,.venue-fn-int,.notice-badge){align-self:center;margin-inline:0}
 .venue-fn-sala{display:block;color:var(--gray);font-size:var(--t-sm)}
 .venue-fn-row.scr-void .venue-fn-time{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1.5px;color:var(--gray)}
@@ -1748,7 +1748,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4)} /* lista canónica: póster de lista, texto arriba, sin rayas */
 .prio-limit-thumb{width:var(--poster-xs-w);height:var(--poster-xs-h);border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
 .prio-limit-info{flex:1;min-width:0}
-.prio-limit-name{font-size:var(--t-base);font-weight:var(--w-semi);color:var(--white)}
+.prio-limit-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white)}
 /* Un solo dueño para la línea «día · hora» de las dos hojas hermanas: si cambia
    el ritmo o el gris, cambia en las dos. Declararla otra vez con otro nombre
    habría sido la variante gris número 90 — que es justo lo que [dato-linea] frena. */
@@ -2340,11 +2340,11 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 /* Saved items */
 /* .saved-day-lbl — estilos compartidos con .suggestion-day-lbl */
-.saved-item{display:flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) 0}
+.saved-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) 0}
 .saved-item.done{opacity:.5}
 .saved-time{font-family:var(--font);font-size:var(--t-md);color:var(--amber);letter-spacing:.5px;flex-shrink:0;min-width:40px}
 .saved-item.done .saved-time{color:var(--gray2)}
-.saved-info{flex:1;min-width:0}
+.saved-info{flex:1;min-width:0;align-self:flex-start} /* texto arriba, como toda lista */
 .saved-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);line-height:1.3;text-wrap:balance}
 .saved-venue{font-size:var(--t-sm);font-weight:var(--w-thin);color:var(--gray);margin-top:1px}
 .saved-check{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);cursor:pointer;font-size:var(--t-sm);padding:var(--sp-1) var(--sp-2);color:var(--gray2);transition:color var(--tr-base),border-color var(--tr-base);flex-shrink:0;font-family:var(--font);display:inline-flex;align-items:center;gap:var(--sp-1);line-height:1}
