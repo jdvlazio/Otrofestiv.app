@@ -20,3 +20,13 @@ test('VI2: «Cambiar festival» lleva el título de las demás ventanas', async 
   }));
   expect(a).toBe(b);
 });
+
+test('VI3: ninguna ventana lleva la rayita de arrastre, y el contenido arranca a 24', async ({ page }) => {
+  await enterFestival(page, 'biff2026', '2026-10-12T14:00:00-05:00');
+  const r = await page.evaluate(() => {
+    const pad = q => getComputedStyle(document.querySelector(q)).paddingTop;
+    return { rayitas: document.querySelectorAll('[class*="handle"]').length,
+      pads: ['.conflict-hdr', '.prio-limit-hdr', '.plan-confirm-sheet', '.av-sheet', '.fs-header', '.pv-header', '.diary-hdr', '.palm-hd', '#auth-sheet .auth-sheet-inner'].filter(q => pad(q) !== '24px') };
+  });
+  expect(r).toEqual({ rayitas: 0, pads: [] });
+});

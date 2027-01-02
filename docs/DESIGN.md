@@ -81,7 +81,6 @@ Valores resueltos, extraídos de `:root` en `index.html`.
 | `--r-md` | 8px |
 | `--r` | 12px |
 | `--r-sheet` | 28px (squircle generoso — 18 jul 2026) |
-| `--r-handle` | 2px |
 | `--r-pill` | 999px |
 
 ### Color — superficies (NEGRO TOTAL, Juan 30 dic 2026)
@@ -540,6 +539,8 @@ ambas a la vez, 200ms. Cero JS.
 **Toda ventana, el mismo desenfoque (2 ene 2027):** los demás fondos usan
 `blur(var(--blur-veil))`; ninguno escribe su propio radio. Lo mide
 `tests/ventanas-iguales.spec.js`, junto con el título de «Cambiar festival».
+**Sin rayita arriba (2 ene 2027):** prometía «arrastrá para cerrar» y ninguna
+ventana respondía. Las ventanas sin ✕ arrancan su contenido a `--sp-5`.
 
 **Por qué se cayó el driver rAF (medido en device, 7 de 7 aperturas):** rAF corre
 en el **hilo principal**, que es exactamente el que el sheet bloquea ~230ms

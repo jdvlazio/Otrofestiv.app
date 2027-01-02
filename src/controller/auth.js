@@ -117,9 +117,8 @@ export function _promptDisplayName(onSave){
   const prev=document.getElementById('display-name-sheet');if(prev)prev.remove();
   const el=document.createElement('div');
   el.id='display-name-sheet';
-  el.style.cssText='position:fixed;inset:0;background:var(--overlay-70);z-index:9999;display:flex;align-items:flex-end;justify-content:center';
+  el.style.cssText='position:fixed;inset:0;background:var(--overlay-70);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9999;display:flex;align-items:flex-end;justify-content:center';
   el.innerHTML=`<div class="auth-sheet-body">
-    <div class="sheet-handle-bar"></div>
     <div class="sheet-title">${t('export_como_aparecer')}</div>
     <div class="sheet-subtitle">${t('export_aparecera')}</div>
     <input class="sheet-input" id="dname-input" type="text" maxlength="30" placeholder="${t('auth_nombre')}" autocomplete="name">
