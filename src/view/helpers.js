@@ -1138,7 +1138,7 @@ export function _mkCortoItemHtml(item, {cls='mplan-prog-item', section='', ratin
   const _dp=encodeURIComponent(thumb||'');
   return`<div class="${cls}" data-ct="${_dt}" data-cc="${_dc}" data-cd="${_dd}" data-cdir="${_dir}" data-cg="${_dg}" data-cs="${_ds}" data-cp="${_dp}" data-action="openCortoSheetFromEl">
     ${thumbHtml}
-    <div style="flex:1;min-width:0">
+    <div class="mplan-prog-info">
       <div class="mplan-prog-title">${tituloCortes(item.title)}</div>
       <div class="mplan-prog-dur">${datosFila([item.country&&paisesEn(item.country,_lang),durFmt(item.duration)])}</div>
     </div>

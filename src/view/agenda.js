@@ -1098,9 +1098,7 @@ export function renderContextualHeader(state, consensus){
     const pendingRating=allWatched.filter(s=>!_isRated(s));
     const total=allWatched.length;
     if(!total) return '';
-    // Máximo 2 posters visibles — el resto se expande con "Ver todo (N)"
-    // Consistente con el sistema: link-gray-xs, misc_ver_todo existente
-    const MAX_VISIBLE=2;
+    // Todas a la vista (Juan, 1 ene 2027): caben cuatro y el resto se desliza.
     const mkChip=s=>{
       const f=FILMS.find(fi=>fi.title===s._title);
       // El plan guardado puede referenciar títulos que ya no existen en FILMS
@@ -1117,13 +1115,6 @@ export function renderContextualHeader(state, consensus){
         </div>`:''}
       </div>`;
     };
-    const visible=allWatched.slice(0,MAX_VISIBLE).map(mkChip).join('');
-    const hidden=allWatched.length>MAX_VISIBLE
-      ?`<span id="eve-films-extra" style="display:none">${allWatched.slice(MAX_VISIBLE).map(mkChip).join('')}</span>`
-      :'';
-    const verTodas=allWatched.length>MAX_VISIBLE
-      ?`<div class="sim-hdr-pad"><button class="link-gray-xs" data-action="toggleEveningFilms">${t('misc_ver_todo')} (${allWatched.length})</button></div>`
-      :'';
     // Día COMPLETO: la abreviatura en minúscula decía «tu mar en FICDEH» — el
     // MAR de martes leído como océano (cazado en el inventario del 18 ago).
     // ES/PT escriben los días en minúscula; EN los capitaliza.
@@ -1138,8 +1129,7 @@ export function renderContextualHeader(state, consensus){
       </div>
       <div class="ctx-main-title">${total} ${_hayEvento?(total!==1?t('misc_actividades'):t('misc_actividad')):(total!==1?t('misc_peliculas'):t('misc_pelicula'))} ${total===1?t('plan_vista_hoy'):t('plan_vistas_hoy')}</div>
       ${pendingRating.length?`<div class="mb-3 ctx-sub">${pendingRating.length===1?t('plan_una_pendiente'):t('empty_calificar')}</div>`:`<div class="mb-3"></div>`}
-      <div class="hscroll-strip">${visible}${hidden}</div>
-      ${verTodas}
+      <div class="hscroll-strip">${allWatched.map(mkChip).join('')}</div>
     </div>`;
   }
 

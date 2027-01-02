@@ -937,14 +937,6 @@ export function toggleFilmAlternatives(key,_title,_day,_time){
   renderAgenda();
 }
 
-export function _toggleEveningFilms(btn){
-  const extra=document.getElementById('eve-films-extra');
-  if(!extra) return;
-  const open=extra.style.display!=='none';
-  extra.style.display=open?'none':'contents';
-  btn.style.display='none'; // ocultar el botón al expandir — ya no hace falta
-}
-
 export function filterByVenue(venue){
   cerrarFichas();
   activeVenue=venue;activeSec='all';selectedIdx=null;
