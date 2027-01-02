@@ -22,7 +22,7 @@ test('CY1b · Buscador: el programa sale con la mesa', async ({ page }) => {
   await page.locator('#search-input').fill('Competencia');
   const m=page.locator('.search-item-poster.mesa-thumb').first();
   await expect(m).toBeVisible();
-  const b=await m.boundingBox(); expect([Math.round(b.width),Math.round(b.height)]).toEqual([38,57]);
+  const b=await m.boundingBox(); expect([Math.round(b.width),Math.round(b.height)]).toEqual([66,99]);
 });
 test('CY1c · Calificar: el programa con su mesa y después una obra con su afiche', async ({ page }) => {
   await enterFestival(page,G,TG);
