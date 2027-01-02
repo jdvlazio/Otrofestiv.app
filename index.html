@@ -526,14 +526,14 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .auth-msg{font-size:var(--t-sm);color:#e05;margin-top:var(--sp-1)}
 /* CANCEL canónico (auditoría 18 jul): 4 copias casi idénticas → una anatomía.
    background none, texto --gray t-sm w-semi, padding 10px. Layout por clase. */
-.auth-cancel,.conflict-btn-cancel,.prio-limit-cancel{background:none;border:none;color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:10px;cursor:pointer}
+.auth-cancel,.prio-limit-cancel{background:none;border:none;color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:10px;cursor:pointer}
 /* `width:100%` porque .auth-cancel pasó de <span> a <button> (2 sep 2026):
    un botón `display:block` se encoge a su contenido —medido, 68px contra los
    335px del span— y esta salida se lee como una fila, no como una pastilla.
    El cambio de etiqueta es de accesibilidad: era el ÚNICO span con
    data-action de todo el index, así que las cinco salidas «Cancelar» no se
    alcanzaban por teclado. Sus dos hermanas de esta misma regla
-   (.conflict-btn-cancel, .prio-limit-cancel) ya eran <button>: la regla es
+   (.prio-limit-cancel) ya eran <button>: la regla es
    un reset de botón y solo esta clase no lo era. El anillo de foco ya
    existía: `:focus-visible{outline:2px solid var(--amber)}`. */
 .auth-cancel{display:block;width:100%;text-align:center;margin-top:var(--sp-3)}
@@ -1709,7 +1709,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* Choque (Juan, 31 dic 2026): sin cajas ni «vs». Una contra una van frente a frente (.duelo); con más de una, en lista. */
 .conflict-arena{max-height:56vh;overflow-y:auto;padding:20px var(--sp-4) 24px;display:flex;flex-direction:column;gap:var(--sp-5)}
 .conflict-card{display:flex;align-items:flex-start;gap:var(--sp-3)}
-.conflict-poster{width:56px;height:84px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--white-05)}
+.conflict-poster{width:var(--poster-xs-w);height:var(--poster-xs-h);border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--white-05)}
 .conflict-arena.duelo{flex-direction:row;gap:var(--sp-4);padding:24px var(--sp-4) 20px}
 .duelo .conflict-card{flex:1 1 0;min-width:0;flex-direction:column;align-items:stretch}
 .duelo .conflict-poster{width:100%;height:auto;aspect-ratio:2/3}
@@ -1730,7 +1730,6 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mp-salida{display:inline-flex;align-items:center;margin-left:var(--sp-1);font-size:var(--t-xs);font-weight:var(--w-bold,700);color:var(--white);background:var(--surf-2);border:none;border-radius:var(--r-pill);padding:1px var(--sp-2);cursor:pointer;font-family:var(--font)}
 .mplan-wk-tail{position:absolute;left:5px;width:40%;background:var(--surf-2);pointer-events:none}
 .conflict-btn-keep{width:100%;background:none;border:1px solid transparent;border-radius:var(--r-pill);color:var(--white);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:0 var(--sp-btn);cursor:pointer}
-.conflict-btn-cancel{width:100%} /* anatomía: regla CANCEL canónica */
 
 .prio-limit-overlay{position:fixed;inset:0;background:var(--overlay-blur-75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .prio-limit-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
@@ -1776,8 +1775,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    de la hermana es un tamaño crudo, no un token. El título se clampea a 2 líneas
    como las otras cuatro listas, en vez de cortarse en JS. */
 .plan-confirm-films{margin-bottom:var(--sp-2)}
-.plan-confirm-film{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l)}
-.plan-confirm-film:last-child{border-bottom:none}
+.plan-confirm-film{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) 0}
 .plan-confirm-info{flex:1;min-width:0}
 .plan-confirm-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);min-width:0}
 /* El aire vive en el CTA y no en la línea «+N más», que puede no existir:
@@ -1833,7 +1831,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .int-prio-btn:active,.int-seen-btn:active{opacity:.6;transform:scale(.96)}
 
 /* Conflict modal */
-.conflict-btn-cancel:active,.conflict-btn-keep:active,
+.conflict-btn-keep:active,
 .conflict-btn-replace:active,.conflict-modal-btn:active{opacity:.6;transform:scale(.96)}
 .pel-sheet-remove-plan:active, .corto-rate-btn:active, .checkin-result-btn:active{opacity:.6;transform:scale(.96)}
 
@@ -1842,7 +1840,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 /* Auth */
 .auth-cancel:active,.auth-signout-btn:active,.auth-send-btn:active{opacity:.6}
-.lugar-opt, .fdr-opt, .pchip, .prio-chip, .av-day-chip, .av-type-btn, .dtab, .ag-fi-btn, .int-prio-btn, .int-seen-btn, .conflict-btn-cancel, .conflict-btn-keep, .conflict-btn-replace, .conflict-modal-btn, .pmode-tab, .av-add-btn, .av-plus-btn, .corto-rate-btn, .toast-action-btn, .checkin-result-btn{
+.lugar-opt, .fdr-opt, .pchip, .prio-chip, .av-day-chip, .av-type-btn, .dtab, .ag-fi-btn, .int-prio-btn, .int-seen-btn, .conflict-btn-keep, .conflict-btn-replace, .conflict-modal-btn, .pmode-tab, .av-add-btn, .av-plus-btn, .corto-rate-btn, .toast-action-btn, .checkin-result-btn{
   touch-action:manipulation
 }
 .pel-sheet-action-btn.act-on{background:rgba(21,145,92,.08);border-color:rgba(21,145,92,.25);color:var(--green)}
@@ -3910,7 +3908,6 @@ setTimeout(function(){
     <button class="conflict-btn-replace" id="cs-replace-btn" data-i18n="conflict_anadir_btn">Agendar</button>
     <button class="conflict-btn-both" id="cs-both-btn" style="display:none"><span data-i18n="salir_ir_a_las_dos">Ir a las dos</span><small id="cs-both-sub"></small></button>
     <button class="conflict-btn-keep" id="cs-keep-btn" data-i18n="misc_conservar">Conservar</button>
-    <button class="conflict-btn-cancel" data-action="closeConflictSheet" data-i18n="misc_cancelar">Cancelar</button>
   </div>
 </div>
 <!-- ── Prio Limit Sheet ── -->

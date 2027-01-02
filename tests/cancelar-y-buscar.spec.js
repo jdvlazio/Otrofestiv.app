@@ -15,12 +15,12 @@ const planTIFF = page => page.evaluate(async () => {
 });
 const plan = page => page.evaluate(() => savedAgenda.schedule.map(s => s._title).sort());
 
-test('CB1 — cancelar en la hoja de choque deja el Plan y los Intereses como estaban', async ({ page }) => {
+test('CB1 — conservar en la hoja de choque deja el Plan y los Intereses como estaban', async ({ page }) => {
   await enterFestival(page, 'tiff2026', '2026-09-11T17:00:00-04:00');
   await planTIFF(page); await page.waitForTimeout(150);
   await page.locator('#replace-ok').click();
   await expect(page.locator('#conflict-sheet')).toHaveClass(/open/);
-  await page.locator('.conflict-btn-cancel').click();
+  await page.locator('#cs-keep-btn').click();
   expect(await plan(page)).toEqual(["The Secret Lives of Baba Segi's Wives", 'Trash Mountain']);
   expect(await page.evaluate(() => watchlist.has('The Remotes'))).toBe(false);
 });

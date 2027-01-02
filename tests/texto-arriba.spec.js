@@ -52,3 +52,26 @@ test('TA3: cierre del día — todas las obras en la tira, sin botón', async ({
   await expect(page.locator('.ctx-header .hscroll-strip ~ *')).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('TA4: choque — una sola salida que conserva el Plan; con varias, póster de lista; «Plan listo» sin rayas', async ({ page }) => {
+  await enterFestival(page, 'biff2026', '2026-10-12T14:00:00-05:00');
+  const abre = n => page.evaluate(async ([u, n]) => {
+    const m = await import(u), Z = [...new Map(FILMS.filter(f => f.time && !f.info && f.poster && f.day === '2026-10-13').map(f => [f.title, f])).values()];
+    const e = Z.slice(1, 1 + n).map(f => ({ ...f, _title: f.title }));
+    state.set('savedAgenda', { scenarioIdx: 0, schedule: e }); m.openConflictSheet(Z[0].title, Z[0], e);
+  }, [SHEETS, n]);
+  const ancho = () => page.locator('.conflict-poster').first().evaluate(e => Math.round(e.getBoundingClientRect().width));
+  await abre(1);
+  await expect(page.locator('#conflict-sheet.open')).toBeVisible();
+  await expect(page.locator('#conflict-sheet').getByText('Cancelar')).toHaveCount(0);
+  expect(await ancho()).toBeGreaterThan(150);
+  await page.locator('#cs-keep-btn').click();
+  await expect(page.locator('#conflict-sheet.open')).toHaveCount(0);
+  expect(await page.evaluate(() => savedAgenda.schedule.length)).toBe(1);
+  await abre(2);
+  expect(await ancho()).toBe(66);
+  await page.locator('#cs-keep-btn').click();
+  expect(await page.evaluate(() => savedAgenda.schedule.length)).toBe(2);
+  await page.evaluate(async u => (await import(u)).openPlanConfirm(FILMS.filter(f => f.time && !f.info && f.poster && f.day > '2026-10-12').slice(0, 3).map(f => ({ ...f, _title: f.title }))), SHEETS);
+  await expect(page.locator('.plan-confirm-film').first()).toHaveCSS('border-bottom-width', '0px');
+});
