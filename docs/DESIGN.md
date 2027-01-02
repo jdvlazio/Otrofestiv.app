@@ -158,6 +158,9 @@ un sheet nuevo con curva propia rompe el build.
 Dos tamaños que crecen con el teléfono (1 ene 2027, `[poster-dos]`): el póster lidera la fila y la
 ficha sin agrandar textos ni botones. Ninguna lista ni hoja escribe su medida a mano.
 
+Junto a un póster, el texto arranca SIEMPRE en su borde de arriba, nunca centrado (Juan, 1 ene 2027;
+lo mide `tests/texto-arriba.spec.js`).
+
 ### Fuente
 `--font: 'Plus Jakarta Sans', sans-serif;` (con fallback calibrado `Plus Jakarta Sans Fallback`).
 

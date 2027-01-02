@@ -1708,7 +1708,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .conflict-sub{font-size:var(--t-base);color:var(--gray);margin-top:var(--sp-1)}
 /* Choque (Juan, 31 dic 2026): sin cajas ni «vs». Una contra una van frente a frente (.duelo); con más de una, en lista. */
 .conflict-arena{max-height:56vh;overflow-y:auto;padding:20px var(--sp-4) 24px;display:flex;flex-direction:column;gap:var(--sp-5)}
-.conflict-card{display:flex;align-items:center;gap:var(--sp-3)}
+.conflict-card{display:flex;align-items:flex-start;gap:var(--sp-3)}
 .conflict-poster{width:56px;height:84px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--white-05)}
 .conflict-arena.duelo{flex-direction:row;gap:var(--sp-4);padding:24px var(--sp-4) 20px}
 .duelo .conflict-card{flex:1 1 0;min-width:0;flex-direction:column;align-items:stretch}
@@ -1776,7 +1776,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    de la hermana es un tamaño crudo, no un token. El título se clampea a 2 líneas
    como las otras cuatro listas, en vez de cortarse en JS. */
 .plan-confirm-films{margin-bottom:var(--sp-2)}
-.plan-confirm-film{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l)}
+.plan-confirm-film{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l)}
 .plan-confirm-film:last-child{border-bottom:none}
 .plan-confirm-info{flex:1;min-width:0}
 .plan-confirm-name{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);min-width:0}
@@ -2221,7 +2221,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-prog-list.open{display:block}
 .mplan-prog-item{display:flex;align-items:center;gap:var(--sp-2);padding:var(--sp-3) 0;border-bottom:1px solid var(--bdr-l);cursor:pointer;transition:background var(--tr-fast)}.mplan-prog-item:active{background:var(--surf-2)}
 .mplan-prog-item:last-child{border-bottom:none}
-.mplan-prog-title{text-wrap:balance;font-size:var(--t-sm);color:var(--white);flex:1;min-width:0;line-height:1.35}
+.mplan-prog-info{flex:1;min-width:0;align-self:flex-start}
+.mplan-prog-title{text-wrap:balance;font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);min-width:0;line-height:1.35}
 .mplan-prog-dur{font-size:var(--t-sm);color:var(--gray);flex-shrink:0}
 .mplan-prog-toggle{background:none;border:none;color:var(--amber);font-size:var(--t-sm);font-weight:var(--w-semi);cursor:pointer;font-family:var(--font);padding:0;margin-top:var(--sp-1);display:inline-flex;align-items:center;gap:var(--sp-1);touch-action:manipulation;line-height:1}
 .mplan-prog-toggle:active{color:var(--amber)}
@@ -2462,7 +2463,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .recap-top-txt{display:flex;flex-direction:column;gap:var(--sp-1);flex:0 0 100%;min-width:0}
 .recap-top-title{font-size:var(--t-sm);font-weight:var(--w-bold);color:var(--white);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;line-height:1.2}
 .recap-top-stars{font-size:var(--t-sm);color:var(--amber)}
-.ctx-next-row{display:flex;align-items:center;gap:var(--sp-3);margin-top:8px}
+.ctx-next-row{display:flex;align-items:flex-start;gap:var(--sp-3);margin-top:8px}
 .ctx-next-poster{width:36px;height:54px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
 .ctx-next-title{font-size:var(--t-base);font-weight:var(--w-bold);color:var(--white);letter-spacing:-.1px;flex:1;min-width:0}
 .ctx-next-title-row{display:flex;align-items:center;gap:var(--sp-2);margin-bottom:3px}
@@ -3575,7 +3576,6 @@ body.buscando .hdr-search-icon{visibility:hidden} /* la lupa ya está en el camp
 .film-sub-label{font-size:var(--t-sm);color:var(--amber);font-weight:var(--w-bold);margin-top:1px;line-height:1}
 .error-box{margin:var(--sp-4);padding:var(--sp-4);border:1px solid var(--red);border-radius:var(--r);font-size:var(--t-sm);color:var(--red)}
 .txt-xs-dim{font-size:var(--t-xs);opacity:.8}
-.sim-hdr-pad{padding:var(--sp-1) var(--sp-btn) var(--sp-2)}
 .link-gray-xs{background:none;border:none;color:var(--gray);font-size:var(--t-xs);cursor:pointer;font-family:var(--font)}
 .scenario-label{padding:var(--sp-btn) var(--sp-3);font-size:var(--t-sm);color:var(--gray)}
 .scenario-footer{padding:0 var(--sp-btn)} /* el aire es del botón: se toca en 44 */
