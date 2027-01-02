@@ -166,6 +166,24 @@
      }
     ],
     "fuentes_lista_2026-10-20": null
+   },
+   "fuentes_miradas": {
+    "web": [
+     {
+      "url": "https://cinematecadebogota.gov.co/",
+      "fecha": "2027-01-02",
+      "resultado": "nada",
+      "nota": "la portada no menciona Cinemateca al Parque"
+     }
+    ],
+    "prensa": [
+     {
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-en-la-cinemateca-de-bogota-programacion-de-pelis-en-enero-2027",
+      "fecha": "2027-01-02",
+      "resultado": "nada",
+      "nota": "programación de enero de la Cinemateca: no la menciona"
+     }
+    ]
    }
   },
   {
@@ -259,6 +277,12 @@
       "fecha": "2027-01-01",
       "resultado": "encontro",
       "nota": "portada: solo el enlace a la convocatoria 2027 (11ª); Festival, Noticias y Sedes sin nada de 2027"
+     },
+     {
+      "url": "https://www.sanfici.com/",
+      "fecha": "2027-01-02",
+      "resultado": "encontro",
+      "nota": "portada: solo el enlace a la convocatoria 2027 (11ª); sin fechas ni selección"
      }
     ],
     "convocatoria": [
@@ -6699,6 +6723,16 @@
    "copias": {
     "ancla_2026-10-11": null,
     "fuentes_lista_2026-10-20": null
+   },
+   "fuentes_miradas": {
+    "convocatoria": [
+     {
+      "url": "https://filmfreeway.com/FestivalFINCALI",
+      "fecha": "2027-01-02",
+      "resultado": "encontro",
+      "nota": "1–8 sep 2027; abre el 17 mar, cierra el 15 may y avisa el 15 jul; una sola fuente"
+     }
+    ]
    }
   },
   {
@@ -8531,6 +8565,12 @@
       "fecha": "2026-11-25",
       "resultado": "nada",
       "nota": "edición de febrero"
+     },
+     {
+      "url": "https://bogota.siggraph.org/",
+      "fecha": "2027-01-02",
+      "resultado": "ilegible",
+      "nota": "403 en el navegador"
      }
     ],
     "redes": [
@@ -9803,6 +9843,12 @@
       "fecha": "2027-01-01",
       "resultado": "encontro",
       "nota": "4–7 mar; Selección Oficial, 25 ene; sedes: Colombo Americano Centro, Cineprox Las Américas y MAMM; sin obras"
+     },
+     {
+      "url": "https://2490fc.com",
+      "fecha": "2027-01-02",
+      "resultado": "encontro",
+      "nota": "4–7 mar; Selección Oficial el 25 ene; sin obras"
      }
     ]
    }
@@ -10395,6 +10441,12 @@
       "fecha": "2027-01-01",
       "resultado": "encontro",
       "nota": "3 feb 2027, Presenza, Riosucio; recibe hasta el 26 ene y avisa el 28 ene; sin obras"
+     },
+     {
+      "url": "https://filmfreeway.com/ciclosshortsfest3",
+      "fecha": "2027-01-02",
+      "resultado": "encontro",
+      "nota": "sigue el 3 feb 2027; recibe hasta el 26 ene y avisa el 28 ene; sin obras"
      }
     ]
    }
@@ -10655,6 +10707,12 @@
       "fecha": "2027-01-01",
       "resultado": "encontro",
       "nota": "sigue una sola entrada, de junio; sin día ni obras"
+     },
+     {
+      "url": "https://planetshorts.wordpress.com",
+      "fecha": "2027-01-02",
+      "resultado": "encontro",
+      "nota": "sigue una sola entrada, de junio; sin día ni obras"
      }
     ],
     "redes": [
@@ -10673,6 +10731,12 @@
      {
       "url": "https://www.instagram.com/cartagenaplanetshorts/",
       "fecha": "2027-01-01",
+      "resultado": "ilegible",
+      "nota": "sin sesión; el aviso de registro tapa los posts: no se vio si anunció la selección"
+     },
+     {
+      "url": "https://www.instagram.com/cartagenaplanetshorts/",
+      "fecha": "2027-01-02",
       "resultado": "ilegible",
       "nota": "sin sesión; el aviso de registro tapa los posts: no se vio si anunció la selección"
      }
@@ -10703,6 +10767,12 @@
       "fecha": "2027-01-01",
       "resultado": "encontro",
       "nota": "2 jul 2027, Masaya; recibe hasta el 22 jun y avisa el 23 jun; no menciona el 4 ene"
+     },
+     {
+      "url": "https://filmfreeway.com/PlanetShorts",
+      "fecha": "2027-01-02",
+      "resultado": "encontro",
+      "nota": "sigue en 2 jul 2027, Masaya; avisa el 23 jun; no menciona el 4 ene"
      }
     ],
     "sede": [
@@ -10711,6 +10781,18 @@
       "fecha": "2026-12-30",
       "resultado": "nada",
       "nota": "pies de sus posts del 8 al 29 dic, y los de @masayaexperience: ninguno habla del evento; la terraza es coautora del post del 11 dic"
+     },
+     {
+      "url": "https://www.masaya-experience.com/en/originals/cartagena/",
+      "fecha": "2027-01-02",
+      "resultado": "nada",
+      "nota": "página de la sede en Getsemaní: no menciona el evento ni trae agenda"
+     },
+     {
+      "url": "https://www.facebook.com/masayaexperience/",
+      "fecha": "2027-01-02",
+      "resultado": "nada",
+      "nota": "sin sesión solo se ve un post, del 14 dic, y no es del evento; el resto no se pudo leer"
      }
     ],
     "boleteria": [
@@ -10731,6 +10813,12 @@
       "fecha": "2027-01-01",
       "resultado": "encontro",
       "nota": "sigue el lunes 4 ene, 7:00 p. m., Masaya, entrada libre; sin obras"
+     },
+     {
+      "url": "https://cartagena.events/evento/2802/que-hacer-en-cartagena-cartagena-planet-shorts-muestra-nacional-e-internacional-de-cortometrajes-ambientales-proyeccion-cine-2027-01-eventos-cartagena",
+      "fecha": "2027-01-02",
+      "resultado": "encontro",
+      "nota": "sigue el lunes 4 ene, 7:00 p. m., Masaya, entrada libre; sin obras"
      }
     ],
     "obras": [
@@ -10743,6 +10831,12 @@
      {
       "url": "búsqueda: \"Planet Shorts\" Cartagena selección oficial cortometrajes ambientales 4 de enero 2027 Masaya",
       "fecha": "2027-01-01",
+      "resultado": "nada",
+      "nota": "ningún título anunciado"
+     },
+     {
+      "url": "búsqueda: \"Planet Shorts\" Cartagena selección oficial cortometrajes enero 2027 Masaya",
+      "fecha": "2027-01-02",
       "resultado": "nada",
       "nota": "ningún título anunciado"
      }
