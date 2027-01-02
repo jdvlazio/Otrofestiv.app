@@ -734,6 +734,13 @@ export function venueCity(v){
   const c=vcfg(v).city||'';
   return (c&&c!==festCity)?c:'';
 }
+// ciudadAparte(v) — la ciudad para ESCRIBIRLA junto a la sede: si el nombre ya la trae
+// («Cinemateca de Bogotá»), no se repite (1 ene 2027). Para decidir, venueCity.
+export function ciudadAparte(v){
+  const c=venueCity(v); if(!c) return '';
+  const n=x=>` ${String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()} `;
+  return n(vcfg(v).short||v).includes(n(c))?'':c;
+}
 export function keepCityOnly(sel){ return isCitySel(sel)?sel:'all'; }
 
 // sala(v) — la sala dentro del edificio, DECLARADA o, en su defecto, deducida.

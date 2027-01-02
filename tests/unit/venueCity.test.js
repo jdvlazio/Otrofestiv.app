@@ -11,9 +11,12 @@ const VENUES = {
   'Cinemateca':  { short: 'Cinemateca',  city: 'Bogotá' },
   'Panóptico':   { short: 'Panóptico',   city: 'Ibagué' },
   'Sin ciudad':  { short: 'Sin ciudad' },
+  'CB':          { short: 'Cinemateca de Bogotá', city: 'Bogotá' },
+  'Tilde':       { short: 'Teatro BOGOTA', city: 'Bogotá' },
+  'Calima':      { short: 'Teatro Calima', city: 'Cali' },
 };
 const load = festCity => loadDomain({
-  functions: ['_resolveVenue', 'vcfg', 'venueCity', 'isCitySel', 'keepCityOnly'],
+  functions: ['_resolveVenue', 'vcfg', 'venueCity', 'ciudadAparte', 'isCitySel', 'keepCityOnly'],
   globals: { FESTIVAL_CONFIG: { f: { venues: VENUES, city: festCity } }, _activeFestId: 'f' },
 });
 
@@ -33,6 +36,17 @@ test('festival de una ciudad: NO se repite en cada card', () => {
 test('sede sin ciudad declarada → vacío, nunca "undefined"', () => {
   assert.strictEqual(load('Colombia').venueCity('Sin ciudad'), '');
   assert.strictEqual(load('Colombia').venueCity('Inexistente'), '');
+});
+
+// ciudadAparte — para escribirla: si la sede ya la nombra, no se dice dos veces (1 ene 2027).
+test('ciudadAparte: «Cinemateca de Bogotá» no repite Bogotá; «Teatro Calima» sí dice Cali', () => {
+  const { ciudadAparte, venueCity } = load('Colombia');
+  assert.strictEqual(ciudadAparte('CB'), '');
+  assert.strictEqual(ciudadAparte('Tilde'), '', 'sin mirar tildes ni mayúsculas');
+  assert.strictEqual(ciudadAparte('Calima'), 'Cali', 'palabra entera, no un pedazo');
+  assert.strictEqual(ciudadAparte('Cinemateca'), 'Bogotá');
+  assert.strictEqual(ciudadAparte('Sin ciudad'), '');
+  assert.strictEqual(venueCity('CB'), 'Bogotá', 'para decidir, la ciudad sigue estando');
 });
 
 // keepCityOnly — la ciudad es CONTEXTO, la sede un filtro momentáneo. Al cambiar

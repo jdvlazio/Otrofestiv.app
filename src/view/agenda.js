@@ -15,7 +15,7 @@ import { datosFila, sedeFila,
 import { familiaActividad, CLASE_BOLETA } from './actividades.js';
 import { emptyStateHero, asentarVacio } from './vacios.js';
 import {
-  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, getFilmPoster, getFilmPosterUntitled, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
+  DAYS, DAY_SHORT_EN, _dayChips, _lblLocalized, _minFmt, _mkCortoItemHtml, _afiche, _posterThumb, hayEvento, getCortoItemPoster, dayLabel, dayLabelLong, dayEnFrase, durFmt, emptyState, getFilmPoster, getFilmPosterUntitled, isToday, keepCityOnly, mplanBlockType, mplanEndStr, programParts, planCityVenues, planInputSignature, sala, starsText, travelWarn, vcfg, ciudadAparte, venueCity, venueMatches, delayConsensusBadge, conflictAccount,
  tituloCortes, tituloHTML, tituloPartes, tituloFrase, obrasDeMas, abiertaLabel, funcionPaga, urlCompra, claveBoleta, faltaBoleta } from './helpers.js';
 import {
   _festNowMin, dayFullyPassed, durEstimada, festivalEnded, minToStr, simNow, simTodayStr, toMin,
@@ -630,7 +630,7 @@ export function renderMiPlanCalendar(state){
           <div class="mplan-hora"><div class="mplan-t1 mp-abierta${_isPastRow?' mp-past':''}${_cae?' mp-void-t':''}">${_lbl}</div>
           <div class="mplan-t2">${_cae?`<span class="notice-badge">${t(s._retirada?'notice_retirada':'notice_cancelada')}</span>${_isPastRow?'':`<button class="suggestion-add mplan-fix" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="planFixNotice" data-stop="1">${t('plan_fix_cancelada')}</button>`}`:(!_isPastRow&&abiertaFase(s,simNow())==='antes'?t('plan_hasta',{h:minToStr(screeningBlockEndMin(s))})+' · ':'')+t('vas_cuando_quieras')}</div></div>
           <div class="mplan-rtitle"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>
-          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${venueCity(s.venue)?` · <span class="plist-city">${venueCity(s.venue)}</span>`:''}</div>
+          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(s.venue||'').replace(/"/g,'&quot;')}">${ICONS.pin} ${vcfg(s.venue).short||s.venue}${ciudadAparte(s.venue)?` · <span class="plist-city">${ciudadAparte(s.venue)}</span>`:''}</div>
         </div>
         <div class="col-end">
           <button class="icon-btn-circle ag-fi-btn del" data-title="${safeT}" data-day="${s.day||''}" data-time="${s.time||''}" data-action="removeFromAgenda" data-stop="1" aria-label="${t('plan_sacar')}">${ICONS.x}</button>
@@ -748,7 +748,7 @@ export function renderMiPlanCalendar(state){
           })()}${prioritized.has(s._title)?` <span class="txt-amber60-xs">${ICONS.bookmarkFill}</span>`:''}${_rowStars?` <span class="txt-amber-sm">${_rowStars}</span>`:''}${isNow?` <span class="txt-green-semi">${t('label_en_curso_min')}</span>`:''}</div></div>
           <div>${(()=>{const{displayTitle:_dt,progSuffix:_ps}=parseProgramTitle(s._title||'');const _mfqa=FILMS.find(fi=>sameEntry(fi,s));const _qab=_mfqa?.has_qa?`<div class="plist-badges"><span class="meta-badge sm">Q&A</span></div>`:'';return`<div class="mplan-rtitle"><span class="mplan-rtitle-txt">${tituloHTML(_dt)}</span></div>${_qab}${_ps?`<div class="prog-suffix">${_ps}</div>`:''}`;})()} </div>
           ${_sedeVieja?`<div class="mplan-rvenue"><s class="mp-late-orig">${_lugar(_sedeVieja).short}</s></div>`:''}
-          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,sala(_sv),venueCity(_sv.venue)&&`<span class="plist-city">${venueCity(_sv.venue)}</span>`])}</div>
+          <div class="mplan-rvenue" data-action="openVenueSheet" data-venue="${String(_sv.venue||'').replace(/"/g,'&quot;')}">${sedeFila([vcfg(_sv.venue).short||_sv.venue,sala(_sv),ciudadAparte(_sv.venue)&&`<span class="plist-city">${ciudadAparte(_sv.venue)}</span>`])}</div>
           ${_voidFix}
           ${_sesionDeBloque(s)}
           ${_filaBoleta(s)}
@@ -2138,7 +2138,7 @@ export function mkAgendaRow(s, mode='saved'){
     <div class="saved-info">
       ${mode==='scenario'?_timeHTML:''}
       <div class="saved-title">${tituloHTML(displayTitle)}</div>${progSuffix?`<div class="film-sub-label">${progSuffix}</div>`:''}
-      <div class="saved-venue">${datosFila([vc2.short,sl,venueCity(s.venue)&&`<span class="plist-city">${venueCity(s.venue)}</span>`])}</div>
+      <div class="saved-venue">${datosFila([vc2.short,sl,ciudadAparte(s.venue)&&`<span class="plist-city">${ciudadAparte(s.venue)}</span>`])}</div>
       ${_sesionDeBloque(s)}
       ${_progBtn}
     </div>
