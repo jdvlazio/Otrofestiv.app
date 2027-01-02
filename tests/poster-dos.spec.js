@@ -41,5 +41,7 @@ for (const [W, H, xs, lg] of [[360, 740, 61, 96], [390, 844, 66, 98], [430, 932,
     await page.evaluate(async () => { (await import('/src/view/sheets.js')).closePVRating(); searchOpen(); });
     await page.locator('#search-input').fill('la');
     await mira('buscador', '.search-item-poster', xs);
+    await page.evaluate(async () => { const m = await import('/src/controller/sheets-controller.js'); const Z = [...new Set(FILMS.filter(f => f.time && !f.info).map(f => f.title))]; Z.slice(0, 4).forEach(t => prioritized.add(t)); m.openPrioLimit(Z[5]); });
+    await mira('prioridades', '.prio-limit-thumb', xs);
   });
 }

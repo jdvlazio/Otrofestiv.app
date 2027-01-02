@@ -558,8 +558,8 @@ export function openVenueSheet(venueName){
   const _fnRow=f=>{
     const _inPlan=savedAgenda&&savedAgenda.schedule.some(e=>sameEntry(e,f));
     return`<div class="venue-fn-row${f._cancelled?' scr-void':''}" data-action="openPelFromVenue" data-title="${f.title.replace(/"/g,'&quot;')}">
-      <span class="venue-fn-time">${f.time}</span>
-      <span class="venue-fn-title">${tituloHTML(filmDisplayTitle(f).main)}${_sala(f)}</span>
+      ${_afiche(f,'venue-fn-poster')}
+      <span class="venue-fn-title"><span class="venue-fn-time">${f.time}</span>${tituloHTML(filmDisplayTitle(f).main)}${_sala(f)}</span>
       ${f._cancelled?`<span class="notice-badge">${t('notice_cancelada')}</span>`:_inPlan?`<span class="venue-fn-badge">${ICONS.check} ${t('plan_en_tu_plan')}</span>`:_faltan.length&&watchlist.has(f.title)?`<span class="venue-fn-int" role="img" aria-label="${t('cta_en_intereses')}">${ICONS.heartFill}</span>`:''}
     </div>`;
   };

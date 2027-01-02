@@ -2636,7 +2636,7 @@ check = 'poster-dos'
 try:
     import re as _re
     _html = _re.sub(r'/\*.*?\*/', '', open('index.html', encoding='utf-8').read(), flags=_re.S)
-    _lista = ['.lb-poster', '.plist-poster', '.plist-poster-stack', '.int-item-poster', '.c-film-thumb', '.search-item-poster']
+    _lista = ['.lb-poster', '.plist-poster', '.plist-poster-stack', '.int-item-poster', '.c-film-thumb', '.search-item-poster', '.prio-limit-thumb', '.venue-fn-poster']
     _ficha = ['.pel-sheet-poster', '.pel-sheet-poster-ph', '.pel-sheet-poster-stage', '.psp-escalera', '.psp-editorial', '.pv-poster-wrap', '.pv-poster-img']
     _errs = []
     for _t in ('xs-w: clamp(56px,17vw,72px)', 'lg-w: clamp(96px,25vw,112px)'):

@@ -131,7 +131,8 @@
  ],
  ".notice-badge margin": [
   ".notice-badge { margin-right:var(--sp-2) }",
-  ".plist-badges .notice-badge { margin-right:0 }"
+  ".plist-badges .notice-badge { margin-right:0 }",
+  ".venue-fn-row>:is(.venue-fn-badge,.venue-fn-int,.notice-badge) { margin-inline:0 }"
  ],
  ".pel-sheet-flags-dur font-size": [
   ".pel-sheet-flags-dur { font-size:var(--t-sm) }"
