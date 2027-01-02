@@ -149,7 +149,7 @@ un sheet nuevo con curva propia rompe el build.
 ### Pósters (ratio 2:3)
 | Token | Dimensión | Uso |
 |---|---|---|
-| `--poster-xs-w/h` | 17 % del ancho, entre 56 y 72 (66×99 a 390) | toda lista (Programa, Intereses, Planear, Mi Plan, buscador) |
+| `--poster-xs-w/h` | 17 % del ancho, entre 56 y 72 (66×99 a 390) | toda lista (Programa, Intereses, Planear, Mi Plan, buscador, prioridades) |
 | `--poster-md-w/h` | 72×108 | chip standalone (prio strip) |
 | `--poster-lg-w/h` | 25 % del ancho, entre 96 y 112 (98×146 a 390) | ficha (con las funciones que tenga) y calificar |
 
@@ -281,7 +281,7 @@ Valores **canónicos aprobados** por contexto:
 | `.mplan-rtitle` | **`font-size:var(--t-base); font-weight:var(--w-bold); color:var(--white)`** |
 | `.mplan-rvenue` | **`font-size:var(--t-sm); color:var(--gray)`** |
 | `.col-end` acción | Quitar (`.ag-fi-btn.del`, X) |
-| `.mplan-list-hdr` (day landmark) | `align-items:baseline; justify-content:space-between; padding:var(--sp-2) 0`; sin borde (Mi Plan muestra un solo día); nombre `t-md`/`w-semi`/`white` (`.mplan-day-name`) + `count-badge` |
+| `.mplan-list-hdr` (day landmark) | el mismo rótulo que Sugerencias (`.suggestion-day-lbl`): `t-md`/`w-semi`/`white`, al filo del póster, sin conteo ni borde (1 ene 2027) |
 | `.count-badge.cb-neutral` | El número solo, en gris, sin anillo ni fondo (30 dic 2026). `cb-amber`/`cb-green` conservan su píldora: son estados |
 
 ### 2.6 · Mecánica del offset de 16px

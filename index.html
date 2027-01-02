@@ -934,7 +934,7 @@ body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el
 
 /* ── Sugerencias ── */
 .suggestion-wrap{margin-top:var(--sp-5)}
-.suggestion-day-lbl{font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white);display:flex;flex-direction:column;align-items:flex-start;gap:var(--sp-1);margin:var(--sp-3) 0 var(--sp-2);padding-left:2px}
+.suggestion-day-lbl{font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white);display:flex;flex-direction:column;align-items:flex-start;gap:var(--sp-1);margin:var(--sp-3) 0 var(--sp-2)}
 /* Sugerencias en formato largo ("Viernes 5") — igual que el day landmark de
    Mi Plan/Planear (t-md/w-semi/white). El archive (.saved-day-lbl) sigue con
    dayChip: sus spans internos (.day-chip-*) tienen font propio y no se afectan. */
@@ -1730,7 +1730,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-sheet{position:fixed;bottom:0;left:0;right:0;max-height:88dvh;overflow-y:auto;overscroll-behavior:contain;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9201;transform:translateY(100%);transition:var(--sheet-out)}
 .prio-limit-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .prio-limit-handle{width:36px;height:4px;background:rgba(255,255,255,.1);border-radius:var(--r-handle);margin:12px auto 0}
-.prio-limit-hdr{padding:14px var(--sp-4) 12px;border-bottom:1px solid var(--bdr-l)}
+.prio-limit-hdr{padding:14px var(--sp-4) 0}
 .prio-limit-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white)}
 .prio-limit-sub{font-size:var(--t-base);color:var(--gray);margin-top:5px}
 /* aquí se elige cuál sale: el nombre va entero */
@@ -1738,16 +1738,15 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-new-title{font-size:var(--t-base);font-weight:var(--w-semi);color:var(--white);margin-top:var(--sp-1)}
 .prio-limit-new-title .tt-sub{margin-bottom:0}
 .prio-limit-list{padding:6px 0}
-.prio-limit-item{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-bottom:1px solid var(--bdr-l)}
-.prio-limit-item:last-child{border-bottom:none}
-.prio-limit-thumb{width:32px;height:48px;border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
+.prio-limit-item{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4)} /* lista canónica: póster de lista, texto arriba, sin rayas */
+.prio-limit-thumb{width:var(--poster-xs-w);height:var(--poster-xs-h);border-radius:var(--r-poster);flex-shrink:0;object-fit:cover;background:var(--surf-3)}
 .prio-limit-info{flex:1;min-width:0}
 .prio-limit-name{font-size:var(--t-base);font-weight:var(--w-semi);color:var(--white)}
 /* Un solo dueño para la línea «día · hora» de las dos hojas hermanas: si cambia
    el ritmo o el gris, cambia en las dos. Declararla otra vez con otro nombre
    habría sido la variante gris número 90 — que es justo lo que [dato-linea] frena. */
 .prio-limit-when,.plan-confirm-when{font-size:var(--t-sm);color:var(--gray);margin-top:2px}
-.prio-limit-swap{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:0 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;transition:all var(--tr-base)}
+.prio-limit-swap{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:0 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;align-self:center;transition:all var(--tr-base)}
 .prio-limit-swap:active{border-color:var(--amber-30);color:var(--amber);background:var(--amber-10)}
 .prio-limit-cancel{width:calc(100% - 2*var(--sp-4));margin:8px var(--sp-4) 44px;display:block;text-align:center} /* anatomía: regla CANCEL canónica */
 .plan-confirm-overlay{position:fixed;inset:0;background:var(--overlay-55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
@@ -2203,12 +2202,10 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 
 :focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 
-/* Day landmark de Mi Plan — mismo patrón que la banda de días de Planear
-   (.ag-day-band): nombre
-   + badge a los lados, flush horizontal, sin border-bottom (no separa header
-   de sus funciones). Mi Plan muestra un solo día, así que no lleva border-top. */
-.mplan-list-hdr{display:flex;flex-direction:row;align-items:baseline;justify-content:space-between;gap:var(--sp-2);padding:var(--sp-3) var(--sp-2) var(--sp-2)}
-.mplan-day-name{font-size:var(--t-sm);font-weight:var(--w-semi);color:var(--gray);line-height:1}
+/* Día de la lista de Mi Plan: el mismo rótulo que Sugerencias, al filo del
+   póster y sin conteo (1 ene 2027; antes caption gris con número). */
+.mplan-list-hdr{padding:var(--sp-3) 0 var(--sp-2)}
+.mplan-day-name{display:block;font-size:var(--t-md);font-weight:var(--w-semi);color:var(--white);line-height:1.3}
 /* film-list-item: flush horizontal (16px vía .ag-view), flex-start, sin
    divisor por item (agrupa por día, igual que Planear). */
 .mplan-row{display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3) 0;transition:background var(--tr-smooth);cursor:pointer}

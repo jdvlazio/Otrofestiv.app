@@ -584,7 +584,7 @@ export function renderMiPlanCalendar(state){
   const isPastDay=nowDayIdx>=0&&activeMiPlanDay<nowDayIdx;
 
   // Día landmark en formato largo (mismo patrón que Planear/buildResultHTML).
-  let listHtml=`<div class="mplan-list" id="mplan-detail"><div class="mplan-list-hdr"><span class="mplan-day-name">${dayLabelLong(activeKey)}</span>${dayFilms.length?`<span class="count-badge cb-neutral">${dayFilms.length}</span>`:''}</div>`;
+  let listHtml=`<div class="mplan-list" id="mplan-detail"><div class="mplan-list-hdr"><span class="mplan-day-name">${dayLabelLong(activeKey)}</span></div>`;
   if(!dayFilms.length){
     // La promesa se verifica antes de hacerse: la caja mandaba «mirá abajo» sin
     // mirar si abajo había algo, y el usuario aterrizaba en un Sugerencias vacío.
@@ -2056,9 +2056,8 @@ export function buildResultHTML(scenarios){
 `;
 
   // ── Film list by day ──
-  // Day landmark: nombre completo lang-aware + badge con cantidad de films.
-  // Mismo patrón que Mi Plan (.mplan-list-hdr): nombre del día + count-badge
-  // cb-neutral. Sin total de horas — info no relevante y potencialmente abrumadora.
+  // Day landmark: nombre completo lang-aware.
+  // Sin conteo, como Mi Plan. Sin total de horas — info no relevante y potencialmente abrumadora.
   const byDay={};
   sc.schedule.forEach(s=>{if(!byDay[s.day])byDay[s.day]=[];byDay[s.day].push(s);});
   let _firstDay=true;
