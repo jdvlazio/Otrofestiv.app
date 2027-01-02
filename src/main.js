@@ -1594,6 +1594,8 @@ setPlanRerender(function(){
   let y0=window.scrollY; const onScroll=()=>{ const y=Math.min(window.scrollY,document.documentElement.scrollHeight-window.innerHeight),d=y-y0; if(y>200&&Math.abs(d)<8) return; y0=y; btn.classList.toggle('visible', y>200&&d<0); };
   window.addEventListener('scroll',onScroll,{passive:true});
 })();
+// La X de una hoja lleva círculo solo cuando hay texto pasando por debajo.
+document.addEventListener('scroll',e=>{ const h=/** @type {HTMLElement} */(e.target); if(h.classList?.contains('pel-sheet')) h.classList.toggle('bajo',h.scrollTop>8); },{capture:true,passive:true});
 document.addEventListener('visibilitychange', function(){
   if(document.visibilityState!=='visible') return;
   // Al volver al primer plano: si hay función en los próximos 30min → Mi Plan.

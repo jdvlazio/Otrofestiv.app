@@ -149,7 +149,7 @@ un sheet nuevo con curva propia rompe el build.
 ### Pósters (ratio 2:3)
 | Token | Dimensión | Uso |
 |---|---|---|
-| `--poster-xs-w/h` | 17 % del ancho, entre 56 y 72 (66×99 a 390) | toda lista (Programa, Intereses, Planear, Mi Plan, buscador, prioridades) |
+| `--poster-xs-w/h` | 17 % del ancho, entre 56 y 72 (66×99 a 390) | toda lista (Programa, Intereses, Planear, Mi Plan, buscador, prioridades, sede) |
 | `--poster-md-w/h` | 72×108 | chip standalone (prio strip) |
 | `--poster-lg-w/h` | 25 % del ancho, entre 96 y 112 (98×146 a 390) | ficha (con las funciones que tenga) y calificar |
 
