@@ -513,7 +513,7 @@ h1.hdr-wordmark,.hdr-wordmark{margin:0;font-family:var(--font);font-size:var(--t
 .sync-dot{position:absolute;top:2px;right:2px;width:6px;height:6px;border-radius:50%;display:none}
 
 /* Auth sheet */
-.auth-sheet{display:none;position:fixed;inset:0;z-index:9999;background:var(--overlay-60);align-items:flex-end;justify-content:center}
+.auth-sheet{display:none;position:fixed;inset:0;z-index:9999;background:var(--overlay-60);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));align-items:flex-end;justify-content:center}
 .auth-sheet.open .auth-sheet-inner{transform:translateY(0);transition:var(--sheet-in)}
 .auth-sheet-inner{background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:var(--sp-5) var(--sp-5) calc(var(--sp-4) + env(safe-area-inset-bottom));width:100%;max-width:480px;transform:translateY(100%);transition:var(--sheet-out)}
 .auth-sheet-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white);margin-bottom:var(--sp-3);line-height:1.2}
@@ -687,7 +687,7 @@ body.buscando .programa-mode-bar{visibility:hidden} /* la búsqueda mira todo el
 /* ── Búsqueda ── */
 
 /* ── Modal de conflictos ── */
-.conflict-modal{position:fixed;top:0;left:0;right:0;bottom:0;background:var(--overlay-70);z-index:9999;display:flex;align-items:center;justify-content:center;padding:var(--sp-5)}
+.conflict-modal{position:fixed;top:0;left:0;right:0;bottom:0;background:var(--overlay-70);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9999;display:flex;align-items:center;justify-content:center;padding:var(--sp-5)}
 /* Un SOLO riel: el padding vive en la caja y ni el rótulo, ni el cuerpo, ni los
    botones lo repiten. Antes había tres bordes izquierdos distintos —36, 52 y 60—
    y el rótulo, con padding 0, quedaba pegado al borde superior: la esquina
@@ -1664,7 +1664,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* ── Sheet añadir a Intereses desde Programa ── */
 /* ── Sheet conflicto de horario ── */
 /* ── Sheet rating post-función desde Mi Plan ── */
-.pv-rating-overlay{position:fixed;inset:0;background:var(--overlay-blur-78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);z-index:9300;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
+.pv-rating-overlay{position:fixed;inset:0;background:var(--overlay-blur-78);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9300;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .pv-rating-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
 .pv-rating-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9301;display:none;transition:var(--sheet-out);overflow:hidden}
 .pv-rating-sheet.open{display:flex;flex-direction:column;transform:translateY(0);transition:var(--sheet-in)}
@@ -1693,7 +1693,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .pv-datos .pv-question-hint{margin-top:0}
 .pv-btn-save{flex:2} /* anatomía: regla dueña */
 .pv-btn-later{flex:1;background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:0 var(--sp-btn);cursor:pointer;white-space:nowrap}
-.conflict-sheet-overlay{position:fixed;inset:0;background:var(--overlay-blur-72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:9180;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
+.conflict-sheet-overlay{position:fixed;inset:0;background:var(--overlay-blur-72);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9180;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .conflict-sheet-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
 .conflict-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9181;transform:translateY(100%);transition:var(--sheet-out);display:flex;flex-direction:column;max-height:calc(100dvh - 24px)}
 .conflict-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
@@ -1731,7 +1731,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .mplan-wk-tail{position:absolute;left:5px;width:40%;background:var(--surf-2);pointer-events:none}
 .conflict-btn-keep{width:100%;background:none;border:1px solid transparent;border-radius:var(--r-pill);color:var(--white);font-family:var(--font);font-size:var(--t-base);font-weight:var(--w-semi);padding:0 var(--sp-btn);cursor:pointer}
 
-.prio-limit-overlay{position:fixed;inset:0;background:var(--overlay-blur-75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
+.prio-limit-overlay{position:fixed;inset:0;background:var(--overlay-blur-75);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .prio-limit-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
 .prio-limit-sheet{position:fixed;bottom:0;left:0;right:0;max-height:88dvh;overflow-y:auto;overscroll-behavior:contain;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9201;transform:translateY(100%);transition:var(--sheet-out)}
 .prio-limit-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
@@ -1755,7 +1755,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .prio-limit-swap{background:none;border:1px solid var(--bdr);border-radius:var(--r-pill);color:var(--gray);font-family:var(--font);font-size:var(--t-sm);font-weight:var(--w-semi);padding:0 11px;cursor:pointer;white-space:nowrap;flex-shrink:0;align-self:center;transition:all var(--tr-base)}
 .prio-limit-swap:active{border-color:var(--amber-30);color:var(--amber);background:var(--amber-10)}
 .prio-limit-cancel{width:calc(100% - 2*var(--sp-4));margin:8px var(--sp-4) 44px;display:block;text-align:center} /* anatomía: regla CANCEL canónica */
-.plan-confirm-overlay{position:fixed;inset:0;background:var(--overlay-55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
+.plan-confirm-overlay{position:fixed;inset:0;background:var(--overlay-55);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9200;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .4s}
 .plan-confirm-overlay.open{opacity:1;visibility:visible;transition:opacity .25s,visibility 0s;pointer-events:all}
 .plan-confirm-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:9201;padding:8px var(--sp-4) 44px;display:none;transition:var(--sheet-out)}
 .plan-confirm-sheet.open{display:block;transform:translateY(0);transition:var(--sheet-in)}
@@ -2259,7 +2259,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* Sección archivo */
 /* ── DIARIO (17 jul): lo visto como destino propio (patrón Letterboxd/Things).
    Sheet propio bajo pel-sheet (z 9001): tocar una card abre la película ENCIMA. */
-.diary-overlay,.palm-ov{position:fixed;inset:0;background:var(--overlay-70);z-index:8900;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s linear .4s}
+.diary-overlay,.palm-ov{position:fixed;inset:0;background:var(--overlay-70);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:8900;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s linear .4s}
 .diary-overlay.open,.palm-ov.open{opacity:1;visibility:visible;transition:opacity .25s ease,visibility 0s;pointer-events:auto}
 .diary-sheet,.palm-sh{position:fixed;bottom:0;left:0;right:0;max-height:86dvh;background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;z-index:8901;display:flex;flex-direction:column;transform:translateY(100%);transition:var(--sheet-out)}
 .diary-sheet.open,.palm-sh.open{transform:translateY(0);transition:var(--sheet-in)}
@@ -2555,13 +2555,13 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 }
 
 /* ── FESTIVAL BOTTOM SHEET ── */
-.fs-overlay{position:fixed;inset:0;background:var(--overlay-60);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);z-index:2000;opacity:0;visibility:hidden;transition:opacity var(--tr-smooth),visibility 0s linear .4s;pointer-events:none}
+.fs-overlay{position:fixed;inset:0;background:var(--overlay-60);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:2000;opacity:0;visibility:hidden;transition:opacity var(--tr-smooth),visibility 0s linear .4s;pointer-events:none}
 .fs-overlay.open{opacity:1;visibility:visible;transition:opacity var(--tr-smooth),visibility 0s;pointer-events:all}
 .fs-sheet{position:fixed;bottom:0;left:0;right:0;background:var(--surf);border-radius:var(--r) var(--r) 0 0;z-index:2001;padding:0 0 env(safe-area-inset-bottom);max-height:85dvh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;transform:translateY(100%);transition:var(--sheet-out)}
 .fs-sheet.open{transform:translateY(0);transition:var(--sheet-in)}
 .fs-handle{width:36px;height:4px;background:var(--bdr);border-radius:var(--r-handle);margin:var(--sp-3) auto 0}
 .fs-header{padding:var(--sp-5) var(--sp-4) var(--sp-3);display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-3)}
-.fs-title{font-size:var(--t-sm);font-weight:var(--w-bold);letter-spacing:.1em;text-transform:uppercase;color:var(--gray)}
+.fs-title{font-size:var(--t-md);font-weight:var(--w-display);letter-spacing:-.02em;color:var(--white)}
 /* Año de temporada — ancla única (minimalismo: no repetir el año en cada fila) */
 .fs-season{font-size:var(--t-sm);font-weight:var(--w-bold);letter-spacing:.06em;color:var(--amber);font-variant-numeric:tabular-nums}
 /* ── Chooser de festival del sheet — LA ESTRUCTURA DEL SPLASH ─────────────────
@@ -3281,7 +3281,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .av-block-rm{background:none;border:none;color:var(--gray2);cursor:pointer;padding:4px;display:flex;align-items:center;font-size:var(--t-base);transition:color var(--tr-base);flex-shrink:0}
 .av-block-rm:hover{color:var(--white)}
 .sec-hdr-opt{font-size:var(--t-xs);color:var(--gray);font-weight:var(--w-regular);letter-spacing:0;text-transform:none;margin-left:var(--sp-1)}
-.av-sheet-overlay{position:fixed;inset:0;background:var(--overlay-70);z-index:9100;display:none;align-items:flex-end;justify-content:center}
+.av-sheet-overlay{position:fixed;inset:0;background:var(--overlay-70);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9100;display:none;align-items:flex-end;justify-content:center}
 .av-sheet-overlay.open{display:flex}
 .av-sheet{background:var(--surf-2);border-radius:var(--r-sheet) var(--r-sheet) 0 0;padding:8px var(--sp-4) calc(env(safe-area-inset-bottom) + 32px);width:100%;max-width:480px;box-sizing:border-box}
 .av-sheet-handle{width:36px;height:4px;background:var(--bdr);border-radius:2px;margin:0 auto 20px}
@@ -3363,7 +3363,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    El build sólo aporta position top/right. Guardián [filter-drop-canon]. */
 /* Velo de los dos paneles (Juan, 27 dic 2026): lo de abajo se desenfoca. Arranca bajo
    la barra de los botones (top lo pone el build): tocar el otro botón sigue siendo un toque. */
-.filter-velo{position:fixed;left:0;right:0;bottom:0;background:var(--overlay-50);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:9998;animation:filterVeloIn .12s ease}
+.filter-velo{position:fixed;left:0;right:0;bottom:0;background:var(--overlay-50);-webkit-backdrop-filter:blur(var(--blur-veil));backdrop-filter:blur(var(--blur-veil));z-index:9998;animation:filterVeloIn .12s ease}
 @keyframes filterVeloIn{from{opacity:0}to{opacity:1}}
 .filter-drop{position:fixed;width:max-content;min-width:200px;max-width:calc(100vw - 16px);max-height:55vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r);box-shadow:0 8px 24px var(--overlay-55);z-index:9999;animation:lugarFadeIn .12s ease}
 /* El pie se desvanece SOLO mientras queda lista por debajo (clase puesta por

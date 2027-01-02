@@ -537,6 +537,10 @@ compositor.** Dos capas —los pseudo-elementos de `.pel-sheet-overlay`— con r
 aprobado de 10px) y opacidad escalonada (0ms / 110ms, 220ms lineal). Cerrar:
 ambas a la vez, 200ms. Cero JS.
 
+**Toda ventana, el mismo desenfoque (2 ene 2027):** los demás fondos usan
+`blur(var(--blur-veil))`; ninguno escribe su propio radio. Lo mide
+`tests/ventanas-iguales.spec.js`, junto con el título de «Cambiar festival».
+
 **Por qué se cayó el driver rAF (medido en device, 7 de 7 aperturas):** rAF corre
 en el **hilo principal**, que es exactamente el que el sheet bloquea ~230ms
 mientras se construye. El velo progresaba hasta ~68%, **se congelaba 233ms** y
