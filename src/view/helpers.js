@@ -1298,7 +1298,7 @@ export function _plistPosterHtml(f, src){
     // Marco editorial único (lista = banda + img, sin label) vía posterParts.
     return '<div class="plist-poster poster-ed" style="--ed-accent:'+_pp.accent+'">'+_pp.inner+'</div>';
   }
-  return src?'<div class="plist-poster"><img src="'+src+'" loading="lazy" data-err="quitar" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:var(--r-sm)"></div>':'<div class="plist-poster"></div>';
+  return src?'<div class="plist-poster"><img src="'+src+'" loading="lazy" data-err="quitar" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:var(--r-poster)"></div>':'<div class="plist-poster"></div>';
 }
 
 // ── Step 6f addendum: shared leaves (emptyState/DAYS) ───────────
