@@ -2416,10 +2416,8 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 /* ctx-header FLUSH (decisión Juan, 17 jul): sin panel surf ni border-bottom — el color del chrome es solo para el chrome; el contenido jerarquiza con eyebrow+título (como el héroe del Recuerdo). Cero divisores sueltos. */
 /* margin-bottom sp-5: el gap ENTRE secciones es UN token (auditoría 18 ago,
    punto 5 — convivían 0/8/16/55/24). El hero estaba PEGADO a la banda del Plan. */
-.ctx-header{padding:var(--sp-3) var(--sp-4) var(--sp-3);margin-bottom:var(--sp-5)}
-/* El eyebrow del hero es BANDA canónica desde el 18 ago (pedido de Juan: la
-   última zona sin encabezado). El sangrado negativo de sec-hdr (-sp-4) empata
-   el padding sp-4 de .ctx-header → banda a sangre. La urgencia que cargaba el
+.ctx-header{padding:var(--sp-3) 0;margin-bottom:var(--sp-5)} /* el margen de 16 lo pone .ag-view; sumar otro lo metía a 32 (1 ene 2027) */
+/* El eyebrow del hero (18 ago, pedido de Juan: la última zona sin encabezado). La urgencia que cargaba el
    ámbar la dice ahora el sistema: EN CURSO lleva el punto verde (regla #652,
    el punto dice cuándo). */
 /* ctx-aviso — el AVISO del sistema (opción A, 18 ago): estado temporal en texto
@@ -2441,26 +2439,26 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
 .ctx-main-title{font-size:var(--t-md);font-weight:var(--w-display);color:var(--white);letter-spacing:-.2px;line-height:1.2;margin-bottom:3px}
 .ctx-sub{font-size:var(--t-base);color:var(--gray)}
 /* Header del Recuerdo (Mi Plan post-festival): título + chip de estado en UNA línea,
-   alineado al ritmo de los días (padding-left 2px = .saved-day-lbl), no indentado de
+   al margen de la pantalla, no indentado de
    más como el wrapper anterior (reporte de Juan 21 jul 2026). El chip reusa la paleta
    de .count-badge (cb-green/cb-amber): verde=logrado, ámbar=pendiente. */
-.recap-hdr{display:flex;align-items:center;gap:var(--sp-2);flex-wrap:wrap;padding:var(--sp-3) 2px}
+.recap-hdr{display:flex;align-items:center;gap:var(--sp-2);flex-wrap:wrap;padding:var(--sp-3) 0}
 .recap-hdr .ctx-main-title{margin:0}
 .recap-chip{display:inline-flex;align-items:center;gap:4px;font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.4px;text-transform:uppercase;padding:3px 9px;border-radius:var(--r-pill);white-space:nowrap;line-height:1}
 .recap-chip svg{width:11px;height:11px}
 .recap-chip.done{background:var(--green-12);color:var(--green);border:1px solid var(--green-20)}
 .recap-chip.pend{background:var(--amber-10);color:var(--amber);border:1px solid var(--amber-30)}
 /* «Tu festival» (#1055): recorrido + Tus mejores, debajo del titular del Recuerdo */
-.recap-recorrido{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--sp-1);padding:0 2px var(--sp-3);font-size:var(--t-base);color:var(--gray)}
+.recap-recorrido{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--sp-1);padding:0 0 var(--sp-3);font-size:var(--t-base);color:var(--gray)}
 .recap-recorrido b{color:var(--white);font-weight:var(--w-bold)}
 .recap-sep{color:var(--gray2)}
-.recap-mejores{padding:0 2px var(--sp-3)}
+.recap-mejores{padding:0 0 var(--sp-3)}
 .recap-eyebrow,.palm-cat{font-size:var(--t-label);font-weight:var(--w-bold);letter-spacing:.8px;text-transform:uppercase;color:var(--gray);margin-bottom:var(--sp-2)}
 .palm-cat{line-height:1.3;margin-bottom:var(--sp-3)}
 .recap-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3)}
 .recap-top-item{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:flex-end;gap:var(--sp-2);min-width:0}
 .recap-top-n{font-size:var(--t-md);font-weight:var(--w-display);color:var(--amber);flex-shrink:0}
-.recap-top-poster{width:32px;height:48px;border-radius:var(--r-poster);object-fit:cover;background:var(--surf-2);flex-shrink:0}
+.recap-top-poster{width:var(--poster-xs-w);height:var(--poster-xs-h);border-radius:var(--r-poster);object-fit:cover;background:var(--surf-2);flex-shrink:0}
 .recap-top-txt{display:flex;flex-direction:column;gap:var(--sp-1);flex:0 0 100%;min-width:0}
 .recap-top-title{font-size:var(--t-sm);font-weight:var(--w-bold);color:var(--white);overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;line-height:1.2}
 .recap-top-stars{font-size:var(--t-sm);color:var(--amber)}
@@ -2474,7 +2472,7 @@ background:radial-gradient(ellipse 85% 55% at 100% 100%,color-mix(in srgb,var(--
    estado, lo que falta y el ajuste de hora comparten UNA línea; la barra y el − / +
    aparecen al tocarla. En curso la línea mide 44px: es el área táctil del ajuste y
    no pisa el título. */
-.ctx-header.ctx-funcion{padding:var(--sp-2) var(--sp-4);margin-bottom:var(--sp-2)}
+.ctx-header.ctx-funcion{padding:var(--sp-2) 0;margin-bottom:var(--sp-2)}
 .ctx-funcion .ctx-aviso{margin-bottom:0;white-space:nowrap}
 .ctx-funcion .ctx-next-row{margin-top:var(--sp-2)}
 .ctx-header.ctx-funcion.en-curso{padding-top:0}
